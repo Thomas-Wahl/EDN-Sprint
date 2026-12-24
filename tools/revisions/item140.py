@@ -178,3 +178,38 @@ C(Carte("v71-140-04", "140-03", "prises-en-charge", "Il ne veut pas savoir", "un
     "Attitude",
     "On explore ce qu’il sait et souhaite savoir.",
     ("Collège national des enseignants pour la formation universitaire en soins palliatifs · Référentiel, items 139-140", "https://www.sfap.org"), saisie=unique("+Respecter sans forcer", "Répéter le mot cancer", "Convoquer la famille", "Demander un avis psychiatrique d’office")))
+C(Carte("v71-140-05", "140-07", "sante-publique", "Rester assis à côté", "unique", 1,
+    "Accompagner un mourant : quelle attitude soignante passe avant les gestes techniques ?",
+    ["La disponibilité et l’écoute"],
+    ["Temps", "Présence"],
+    "Attitude",
+    "Le soutien des proches et des aidants en fait partie.",
+    ("Collège national des enseignants pour la formation universitaire en soins palliatifs · Référentiel, items 139-140", "https://www.sfap.org"), saisie=unique("+La disponibilité et l’écoute", "La rapidité et l’efficacité", "La neutralité et le silence prescrit", "La fermeté et la distance")))
+C(Carte("v71-140-06", "140-07", "sante-publique", "Des gens en plus", "unique", 1,
+    "Fin de vie : quels intervenants non soignants offrent une présence aux malades ?",
+    ["Des bénévoles d’accompagnement"],
+    ["Association", "Convention"],
+    "Intervenants",
+    "Ils sont formés et ne remplacent ni soignants ni famille.",
+    ("Collège national des enseignants pour la formation universitaire en soins palliatifs · Référentiel, items 139-140", "https://www.sfap.org"), saisie=unique("+Des bénévoles d’accompagnement", "Des visiteurs médicaux", "Des délégués syndicaux", "Des experts judiciaires")))
+C(Carte("v71-140-07", "140-07", "sante-publique", "Croire, douter, prier", "unique", 2,
+    "Maladie grave : à quels besoins répond l’aumônier de l’hôpital ?",
+    ["Aux besoins spirituels"],
+    ["Sens de la vie", "Rites"],
+    "Besoins",
+    "Ils existent aussi chez les personnes non croyantes.",
+    ("Collège national des enseignants pour la formation universitaire en soins palliatifs · Référentiel, items 139-140", "https://www.sfap.org"), saisie=unique("+Aux besoins spirituels", "Aux besoins nutritionnels", "Aux besoins financiers", "Aux besoins juridiques")))
+C(Carte("v71-140-08", "140-08", "prises-en-charge", "Un regard extérieur", "unique", 2,
+    "Procédure collégiale : quel avis extérieur au service est obligatoire ?",
+    ["L’avis d’un médecin consultant"],
+    ["Sans lien hiérarchique", "Motivé"],
+    "Avis",
+    "Le médecin en charge décide et inscrit ses raisons dans le dossier.",
+    ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+L’avis d’un médecin consultant", "L’avis d’un juge", "L’avis d’un prêtre", "L’avis d’un psychologue scolaire")))
+C(Carte("v71-140-09", "140-08", "prises-en-charge", "Si elle ne peut plus parler", "unique", 2,
+    "Patient incapable de s’exprimer, sans écrit : qui consulter avant la famille ?",
+    ["La personne de confiance"],
+    ["Désignation par écrit", "Témoignage prioritaire"],
+    "Qui",
+    "Son témoignage prévaut sur tout autre.",
+    ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+La personne de confiance", "Le voisin le plus proche", "Le notaire", "Le maire")))

@@ -485,3 +485,17 @@ C(Carte("v71-123-08", "123-12", "mecanismes", "Des artères comme des tuyaux", "
     "Cause",
     "Une diastolique trop basse limite le traitement.",
     ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+Rigidité des grosses artères", "Rétrécissement des artères rénales", "Dilatation des petites veines", "Spasme des artérioles")))
+C(Carte("v71-123-09", "123-04", "sante-publique", "Le même âge, deux vies", "unique", 2,
+    "Pourquoi l’âge civil ne suffit-il pas à définir la vieillesse ?",
+    ["État fonctionnel très variable"],
+    ["Autonomie", "Fragilité"],
+    "Raison",
+    "C’est pourquoi on évalue la fragilité, pas seulement les années.",
+    ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+État fonctionnel très variable", "Date de naissance souvent inconnue", "Retraite trop tardive", "Espérance de vie identique pour tous")))
+C(Carte("v71-123-10", "123-04", "sante-publique", "Quand vient le gériatre", "unique", 2,
+    "À partir de quel âge parle-t-on souvent de population gériatrique ?",
+    ["Plus de 75 ans"],
+    ["Polypathologie", "Service spécialisé"],
+    "Âge",
+    "L’OMS retient un seuil plus bas pour la « personne âgée ».",
+    ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+Plus de 75 ans", "Plus de 50 ans", "Plus de 95 ans", "Plus de 55 ans")))

@@ -3630,3 +3630,38 @@ C(Carte("v71-267-131", "267-23", "prises-en-charge", "Ce qui fait courir", "uniq
     "Critère",
     "Un bolus de 150 mL de NaCl à 3 % est alors recommandé.",
     ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Sévérité des symptômes", "Cause retrouvée", "Âge du patient", "Volume des urines")))
+C(Carte("v71-267-132", "267-32", "mecanismes", "Le rein sourd à l’hormone", "unique", 2,
+    "Hypernatrémie avec polyurie sous lithium : quel type de diabète insipide ?",
+    ["Néphrogénique"],
+    ["Pas de réponse à la desmopressine", "Aquaporines"],
+    "Type",
+    "L’amiloride est parfois utile.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Néphrogénique", "Central", "Gestationnel", "Psychogène")))
+C(Carte("v71-267-133", "267-32", "etiologies", "Boire dépend des autres", "unique", 1,
+    "Hypernatrémie du sujet âgé en EHPAD : quelle cause est la plus fréquente ?",
+    ["Accès à l’eau impossible"],
+    ["Troubles de la soif", "Dépendance"],
+    "Cause",
+    "La canicule et la fièvre majorent les pertes insensibles.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Accès à l’eau impossible", "Excès de sel dans les plats", "Hyperaldostéronisme", "Diurèse aqueuse volontaire")))
+C(Carte("v71-267-134", "267-28", "etiologies", "Boire et mal manger", "unique", 3,
+    "Prévention de la myélinolyse osmotique : quel terrain augmente le risque ?",
+    ["L’alcoolisme"],
+    ["Dénutrition", "Hépatopathie"],
+    "Terrain",
+    "Une hypokaliémie associée majore aussi le risque.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+L’alcoolisme", "L’hypertension", "L’asthme", "L’obésité")))
+C(Carte("v71-267-135", "267-28", "prises-en-charge", "Trop vite remonté", "unique", 3,
+    "Myélinolyse osmotique : par quoi une correction excessive peut-elle être compensée ?",
+    ["De l’eau libre"],
+    ["Glucosé 5 %", "Desmopressine"],
+    "Soluté",
+    "On vise à redescendre sous la limite de correction.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+De l’eau libre", "Du sérum salé hypertonique", "Du bicarbonate", "De l’albumine")))
+C(Carte("v71-267-136", "267-28", "etiologies", "Le potassium aussi", "unique", 3,
+    "Quel trouble ionique associé majore le risque de myélinolyse osmotique ?",
+    ["Une hypokaliémie associée"],
+    ["Thiazidique", "Correction qui élève le sodium"],
+    "Trouble",
+    "Sa correction fait elle-même remonter la natrémie.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Une hypokaliémie associée", "Une hyperphosphatémie associée", "Une hyperuricémie associée", "Une hypochlorémie associée")))

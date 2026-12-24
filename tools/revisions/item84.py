@@ -1544,3 +1544,17 @@ C(Carte("v71-084-69", "084-05", "medicaments", "Une tension déjà normale", "un
     "But",
     "La pression supportée varie d’un nerf optique à l’autre.",
     ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Baisser la PIO", "Dilater la pupille", "Stimuler les larmes", "Assécher la macula")))
+C(Carte("v71-084-70", "084-15", "medicaments", "La goutte vient après", "unique", 3,
+    "Fermeture aiguë de l’angle : quand instiller la pilocarpine ?",
+    ["Une fois la PIO abaissée"],
+    ["Sphincter irien ischémique", "Acétazolamide d’abord"],
+    "Moment",
+    "Tant que la pression est très haute, l’iris ne répond pas.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Une fois la PIO abaissée", "Avant tout autre traitement", "Après l’iridotomie seulement", "Le lendemain matin")))
+C(Carte("v71-084-71", "084-15", "medicaments", "Attirer l’eau hors de l’œil", "unique", 3,
+    "Glaucome aigu résistant à l’acétazolamide : quelle classe ajouter en perfusion ?",
+    ["Un agent hyperosmolaire"],
+    ["Mannitol 20 %", "Insuffisance cardiaque"],
+    "Classe",
+    "On vérifie d’abord les fonctions rénale et cardiaque.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Un agent hyperosmolaire", "Un antibiotique", "Un curare", "Un corticoïde inhalé")))

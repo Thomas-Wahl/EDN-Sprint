@@ -1056,3 +1056,17 @@ C(Carte("v71-245-22", "245-02", "biologie", "L’eau retenue par excès d’ADH"
     "Trouble",
     "L’hydrocortisone corrige rapidement ce trouble.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Hyponatrémie", "Hypernatrémie", "Natriurie nulle", "Aucun trouble possible")))
+C(Carte("v71-245-23", "245-13", "prises-en-charge", "Fièvre : doubler", "unique", 1,
+    "Maladie d’Addison : que faire du traitement en cas d’infection ?",
+    ["Augmenter l’hydrocortisone"],
+    ["Stress", "Deux à trois fois"],
+    "Conduite",
+    "En cas de vomissements, on passe à la voie injectable puis on consulte.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Augmenter l’hydrocortisone", "Arrêter l’hydrocortisone", "Doubler la fludrocortisone seule", "Remplacer par un AINS")))
+C(Carte("v71-245-24", "245-13", "prises-en-charge", "Une carte dans la poche", "unique", 1,
+    "Maladie d’Addison : quel document porter toujours sur soi ?",
+    ["Une carte d’insuffisant surrénalien"],
+    ["Urgences", "Hydrocortisone injectable"],
+    "Document",
+    "Elle guide les secours si le patient ne peut pas parler.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Une carte d’insuffisant surrénalien", "Un carnet de vaccination", "Une carte de groupe sanguin", "Un certificat d’aptitude")))

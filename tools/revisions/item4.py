@@ -1518,3 +1518,17 @@ C(Carte("v71-004-27", "004-46", "sante-publique", "Un appel avant l’ambulance"
     "Étape",
     "L’information suit aussi le patient en ville.",
     ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Informer le service d’aval", "Raser le patient", "Attendre trois mois", "Arrêter les précautions contact")))
+C(Carte("v71-004-28", "004-22", "sante-publique", "Demander la permission", "unique", 2,
+    "Démarche qui évalue un risque avant l’événement : comment la qualifier ?",
+    ["A priori"],
+    ["AMDEC", "Cartographie"],
+    "Qualificatif",
+    "La RMM et la CREX travaillent, elles, sur des événements survenus.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+A priori", "A posteriori", "Rétrospective", "Réactive")))
+C(Carte("v71-004-29", "004-22", "sante-publique", "Le comprimé de trop", "unique", 2,
+    "REMED : sur quel type d’événement porte cette revue ?",
+    ["Les erreurs médicamenteuses"],
+    ["Prescripteur, pharmacien, infirmier", "Après l’événement"],
+    "Objet",
+    "Elle se déroule en équipe, sans recherche de coupable.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Les erreurs médicamenteuses", "Les infections nosocomiales", "Les chutes de patients", "Les pannes de matériel")))

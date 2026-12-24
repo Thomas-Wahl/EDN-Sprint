@@ -630,3 +630,17 @@ C(Carte("v71-028-14", "028-09", "prises-en-charge", "Deux tracés sur le papier"
     "Enregistrement",
     "La fièvre maternelle accélère le cœur du fœtus.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Monitoring cardiaque", "Électroencéphalogramme", "Spirométrie", "Holter tensionnel")))
+C(Carte("v71-028-15", "028-03", "biologie", "Sans globules blancs", "unique", 2,
+    "Grossesse : que penser de l’absence de globules blancs devant 10⁶ E. coli ?",
+    ["Leucocyturie non requise"],
+    ["Sans symptôme", "Même germe"],
+    "Critère",
+    "Le compte bactérien suffit à définir la bactériurie asymptomatique gravidique.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Leucocyturie non requise", "Leucocyturie indispensable", "Résultat à refaire sous antibiotique", "Souillure certaine")))
+C(Carte("v71-028-16", "028-03", "complications", "Négliger une culture", "unique", 2,
+    "Colonisation urinaire gravidique non traitée : dans quelle proportion évolue-t-elle vers une pyélonéphrite ?",
+    ["20 à 40 % des cas"],
+    ["Stase urinaire", "Dépistage mensuel"],
+    "Proportion",
+    "C’est ce risque qui justifie le traitement, contrairement à la femme non enceinte.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+20 à 40 % des cas", "1 à 2 % des cas", "80 à 90 % des cas", "5 pour mille cas")))

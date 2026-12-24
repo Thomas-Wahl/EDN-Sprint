@@ -1818,3 +1818,31 @@ C(Carte("v71-101-84", "101-08", "complications", "Mauvais présage", "unique", 2
     "Pronostic",
     "L’électromyogramme précise la perte axonale après dix jours.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Risque accru de séquelles", "Guérison certaine en une semaine", "Récidive annuelle systématique", "Passage à l’autre côté")))
+C(Carte("v71-101-85", "101-02", "signes", "Le bras aussi", "unique", 3,
+    "Paralysie centrale du visage : quel signe moteur des membres la complète souvent ?",
+    ["Hémiparésie homolatérale au déficit facial"],
+    ["Territoire inférieur", "Faisceau pyramidal"],
+    "Signe moteur",
+    "Une hémiparésie de l’autre côté évoque une lésion du tronc cérébral.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+Hémiparésie homolatérale au déficit facial", "Hémiparésie controlatérale au déficit facial", "Paraparésie avec niveau sensitif", "Tétraparésie aréflexique")))
+C(Carte("v71-101-86", "101-02", "signes", "Le visage a deux commandes", "unique", 3,
+    "Paralysie faciale centrale : qu’est-ce qui reste intact dans l’expression du visage ?",
+    ["La mimique émotionnelle"],
+    ["Rire spontané", "Voie distincte"],
+    "Expression",
+    "C’est la dissociation automatico-volontaire.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+La mimique émotionnelle", "La mimique volontaire", "Le sourire sur commande", "Le gonflement des joues")))
+C(Carte("v71-101-87", "101-02", "prises-en-charge", "La joue compte aussi", "unique", 2,
+    "Paralysie faciale périphérique : quel geste d’examen cherche une tumeur salivaire ?",
+    ["La parotide est palpée"],
+    ["Angle de la mandibule", "Paralysie progressive"],
+    "Geste",
+    "L’examen de l’oreille cherche aussi un cholestéatome et des vésicules.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+La parotide est palpée", "La thyroïde est auscultée", "Le rachis est percuté", "Les sinus sont transilluminés")))
+C(Carte("v71-101-88", "101-10", "imagerie", "Trois mois sans bouger", "unique", 2,
+    "Paralysie faciale périphérique : quelle évolution impose une imagerie ?",
+    ["Pas de récupération à 3 mois"],
+    ["IRM", "Tumeur du VII"],
+    "Évolution",
+    "Une installation progressive ou l’atteinte d’un autre nerf l’imposent aussi.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Pas de récupération à 3 mois", "Début de récupération à 3 semaines", "Guérison en un mois", "Larmoiement passager")))

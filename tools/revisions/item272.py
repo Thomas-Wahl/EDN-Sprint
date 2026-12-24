@@ -1160,3 +1160,10 @@ C(Carte("v71-272-43", "272-08", "scores", "Rentrer chez soi ou rester", "unique"
     "Score",
     "Le score de Rockall complet a besoin de l’endoscopie.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Glasgow-Blatchford", "Child-Pugh", "Forrest", "Balthazar")))
+C(Carte("v71-272-44", "272-10", "prises-en-charge", "Vider l’estomac", "unique", 2,
+    "Ulcère perforé : quel dispositif vide l’estomac en attendant le bloc ?",
+    ["Une aspiration nasogastrique"],
+    ["À jeun", "Méthode de Taylor"],
+    "Dispositif",
+    "IPP intraveineux et avis chirurgical urgent sont associés.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Une aspiration nasogastrique", "Une gastrostomie", "Un ballonnet œsophagien", "Un lavement")))

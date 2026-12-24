@@ -224,3 +224,17 @@ C(Carte("v71-006-03", "006-06", "sante-publique", "Trois pauses au bloc", "uniqu
     "Nombre",
     "Avant l’induction, avant l’incision et avant la sortie de salle.",
     ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+3", "1", "5", "10")))
+C(Carte("v71-006-04", "006-05", "sante-publique", "Trois regards minimum", "unique", 2,
+    "RCP de cancérologie : combien de spécialités différentes au moins ?",
+    ["Au moins trois spécialités"],
+    ["Quorum", "Fiche"],
+    "Composition",
+    "L’avis est tracé dans le dossier et présenté au patient.",
+    ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Au moins trois spécialités", "Au moins six spécialités", "Une seule spécialité", "Au moins dix spécialités")))
+C(Carte("v71-006-05", "006-05", "sante-publique", "Pas seulement le cancer", "unique", 2,
+    "RCP : qui, en dehors de l’hôpital, peut y prendre part ?",
+    ["Le médecin traitant peut participer"],
+    ["Visioconférence", "Connaissance du patient"],
+    "Médecin de ville",
+    "Ces réunions existent aussi hors cancer.",
+    ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Le médecin traitant peut participer", "Le conjoint peut voter", "Le pharmacien d’industrie peut voter", "L’assureur peut assister")))

@@ -718,3 +718,17 @@ C(Carte("v71-055-09", "055-04", "signes", "L’équilibre de grande section", "u
     "Incapacité",
     "Un trouble du développement de la coordination peut s’annoncer ainsi.",
     ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Ne tient pas à cloche-pied", "Ne saute pas à la corde", "Ne roule pas sans petites roues", "Ne jongle pas à trois balles")))
+C(Carte("v71-055-10", "055-05", "mecanismes", "Encore des couches la nuit", "unique", 1,
+    "Sommeil et propreté de l’enfant : à quel âge les nuits sèches ?",
+    ["Vers 3 à 4 ans"],
+    ["Après la propreté diurne", "Variabilité"],
+    "Âge",
+    "On ne parle d’énurésie qu’après 5 ans.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+Vers 3 à 4 ans", "Vers 12 à 15 mois", "Vers 7 à 8 ans", "Vers 9 à 10 mois")))
+C(Carte("v71-055-11", "055-05", "prises-en-charge", "Pas avant deux ans, vraiment ?", "unique", 2,
+    "Alimentation de l’enfant, œuf et arachide : quand débuter ?",
+    ["Dès la diversification"],
+    ["4 à 6 mois", "Même en cas d’atopie familiale"],
+    "Moment",
+    "Les retarder augmente le risque d’allergie.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+Dès la diversification", "Après 1 an", "Après 3 ans", "À la naissance")))

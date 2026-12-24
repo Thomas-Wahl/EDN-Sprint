@@ -798,3 +798,17 @@ C(Carte("v71-220-22", "220-08", "maladies", "La vascularite à échographier", "
     "Vascularite",
     "Les immunoglobulines réduisent le risque d’anévrisme.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Maladie de Kawasaki", "Purpura rhumatoïde", "Périartérite noueuse", "Artérite de Takayasu")))
+C(Carte("v71-220-23", "220-10", "biologie", "Avant la biopsie", "unique", 1,
+    "Polyadénopathie de l’adulte : quel examen sanguin demander en tout premier ?",
+    ["Un hémogramme avec frottis"],
+    ["Blastes", "Lymphocytes atypiques"],
+    "Examen",
+    "Une biopsie ganglionnaire suit si le bilan ne conclut pas.",
+    ("CMIT · E. Pilly, ECN Pilly, adénopathies infectieuses", "https://www.infectiologie.com"), saisie=unique("+Un hémogramme avec frottis", "Un dosage de la vitamine D", "Un groupe sanguin", "Une recherche de facteur V Leiden")))
+C(Carte("v71-220-24", "220-10", "germes", "Steak saignant et litière", "unique", 2,
+    "Polyadénopathie cervicale peu fébrile, asthénie, chat à la maison : quelle parasitose ?",
+    ["Toxoplasmose"],
+    ["Sérologie", "Viande peu cuite"],
+    "Parasitose",
+    "Elle est bénigne, sauf grossesse et immunodépression.",
+    ("CMIT · E. Pilly, ECN Pilly, adénopathies infectieuses", "https://www.infectiologie.com"), saisie=unique("+Toxoplasmose", "Giardiose", "Amibose", "Oxyurose")))

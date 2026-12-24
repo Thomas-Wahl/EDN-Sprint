@@ -396,3 +396,17 @@ C(Carte("v71-143-15", "143-03", "prises-en-charge", "Avant la maladie", "unique"
     "Critère",
     "L’âge seul ne doit pas décider.",
     ("SRLF · Limitation et arrêt des traitements en réanimation adulte, actualisation des recommandations (2010) ; loi n° 2016-87 du 2 février 2016", "https://www.srlf.org"), saisie=unique("+Autonomie", "Religion", "Profession passée", "Niveau d’études")))
+C(Carte("v71-143-16", "143-02", "prises-en-charge", "Quand continuer n’a plus de sens", "unique", 2,
+    "Arrêt cardiaque récupéré, réanimation poursuivie malgré tout : quel état rend cela déraisonnable ?",
+    ["Coma post-anoxique de pronostic catastrophique"],
+    ["Évaluation multimodale", "Collégialité"],
+    "État",
+    "Le pronostic repose sur plusieurs examens concordants, à distance de la sédation.",
+    ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Coma post-anoxique de pronostic catastrophique", "Coma toxique aux benzodiazépines", "Coma hypoglycémique récent", "État de mal épileptique débutant")))
+C(Carte("v71-143-17", "143-02", "prises-en-charge", "Le mur thérapeutique", "unique", 2,
+    "Réanimation : quelle évolution fait discuter une limitation malgré des soins optimaux ?",
+    ["Défaillance multiviscérale réfractaire"],
+    ["Aucune amélioration", "Catécholamines croissantes"],
+    "Évolution",
+    "La décision se prend au cours d’une procédure collégiale.",
+    ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Défaillance multiviscérale réfractaire", "Défaillance rénale isolée sous dialyse", "Défaillance respiratoire en sevrage", "Infection urinaire résistante")))

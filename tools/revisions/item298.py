@@ -1304,3 +1304,17 @@ C(Carte("v71-298-58", "298-09", "imagerie", "Cartilages et ganglions", "unique",
     "Imagerie",
     "L’examen se fait si possible avant les biopsies, pour éviter l’œdème.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Scanner cervicothoracique injecté", "Échographie du plancher buccal", "Radiographie du larynx", "Scintigraphie osseuse")))
+C(Carte("v71-298-59", "298-01", "mecanismes", "Derrière la dernière molaire", "unique", 3,
+    "Quelle zone de la cavité buccale se trouve derrière la dernière molaire ?",
+    ["Le trigone rétromolaire"],
+    ["Trismus", "Mandibule"],
+    "Zone",
+    "Le voile et la base de langue appartiennent à l’oropharynx.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Le trigone rétromolaire", "Le voile du palais", "La vallécule", "Le sinus piriforme")))
+C(Carte("v71-298-60", "298-01", "mecanismes", "La corde sans ganglion", "unique", 3,
+    "Pourquoi un petit cancer de la corde vocale donne-t-il rarement des adénopathies ?",
+    ["La glotte est pauvre en lymphatiques"],
+    ["Dysphonie précoce", "Bon pronostic"],
+    "Raison",
+    "La sus-glotte, très drainée, métastase au contraire tôt.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+La glotte est pauvre en lymphatiques", "La glotte est trop vascularisée", "Le cartilage est poreux", "La glotte est innervée par le XII")))

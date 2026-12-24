@@ -668,3 +668,24 @@ C(Carte("v71-297-22", "297-01", "sante-publique", "Un message d’espoir", "uniq
     "Survie",
     "Les séquelles tardives sont à surveiller.",
     ("INCa · Les cancers de l’enfant et de l’adolescent, données épidémiologiques (registres nationaux)", "https://www.e-cancer.fr"), saisie=unique("+Plus de 80 %", "Moins de 10 %", "Environ 30 %", "Environ 50 %")))
+C(Carte("v71-297-23", "297-07", "imagerie", "Où prélever ?", "unique", 2,
+    "Tumeur de l’enfant : quel geste l’imagerie aide-t-elle à réaliser ?",
+    ["Guider la biopsie"],
+    ["Zone viable", "Trajet"],
+    "Rôle",
+    "Elle précise aussi l’origine et l’extension de la masse.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Imagerie des tumeurs de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Guider la biopsie", "Poser le diagnostic histologique", "Calculer la dose de vaccin", "Remplacer la chirurgie")))
+C(Carte("v71-297-24", "297-07", "imagerie", "D’où vient la masse ?", "unique", 2,
+    "Masse abdominale de l’enfant : quelle première question pose-t-on à l’échographie ?",
+    ["Préciser l’origine"],
+    ["Rein ou surrénale", "Contenu"],
+    "Question",
+    "Néphroblastome et neuroblastome se distinguent ainsi.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Imagerie des tumeurs de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Préciser l’origine", "Mesurer la fièvre", "Prédire la taille adulte", "Dater la dernière vaccination")))
+C(Carte("v71-297-25", "297-07", "imagerie", "La nuit, l’os", "unique", 2,
+    "Quelle plainte d’un adolescent impose une radiographie de l’os ?",
+    ["Une douleur osseuse nocturne persistante"],
+    ["Ostéosarcome", "Genou"],
+    "Plainte",
+    "On ne parle de « douleurs de croissance » qu’après avoir éliminé une tumeur.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Imagerie des tumeurs de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Une douleur osseuse nocturne persistante", "Une courbature après le sport", "Une crampe au réveil", "Une raideur après immobilité prolongée")))

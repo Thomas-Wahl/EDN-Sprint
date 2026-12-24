@@ -276,3 +276,17 @@ C(Carte("v71-018-04", "018-09", "sante-publique", "Secret et réseaux", "unique"
     "Condition",
     "Nom, date, tatouage ou anecdote suffisent parfois à reconnaître quelqu’un. Une messagerie sécurisée est préférable.",
     ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Aucune donnée identifiante", "Groupe de moins de dix personnes", "Photo en couleur", "Accord du chef de service")))
+C(Carte("v71-018-05", "018-03", "sante-publique", "L’algorithme et le médecin", "unique", 3,
+    "IA en médecine : quel principe impose un contrôle par un soignant ?",
+    ["La garantie humaine"],
+    ["Loi de bioéthique 2021", "Supervision"],
+    "Principe",
+    "Le patient doit aussi être informé de l’usage de l’outil.",
+    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+La garantie humaine", "La neutralité du réseau", "La portabilité des données", "Le droit à l’oubli")))
+C(Carte("v71-018-06", "018-03", "sante-publique", "Vos pas valent de l’argent", "unique", 2,
+    "Applications de santé : quel risque pèse sur les informations collectées ?",
+    ["Une exploitation commerciale"],
+    ["Revente", "Consentement"],
+    "Risque",
+    "Le RGPD encadre leur usage.",
+    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Une exploitation commerciale", "Une usure du téléphone", "Une perte de poids", "Une erreur de traduction")))

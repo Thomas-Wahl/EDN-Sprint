@@ -1146,3 +1146,10 @@ C(Carte("v71-091-40", "091-10", "imagerie", "Une cause à chercher dans le cœur
     "Examen",
     "L’épreuve de contraste révèle un passage entre les oreillettes.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Échographie transœsophagienne", "Coronarographie", "Scintigraphie myocardique", "Radiographie de face")))
+C(Carte("v71-091-41", "091-12", "signes", "Tout de suite au maximum", "unique", 2,
+    "Quel début est un argument pour un AIT, contre une aura migraineuse ?",
+    ["Un début brutal maximal d’emblée"],
+    ["Terrain vasculaire", "Signes négatifs"],
+    "Début",
+    "L’aura migraineuse, elle, s’étend de proche en proche.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Un début brutal maximal d’emblée", "Un début progressif sur 20 minutes", "Un début au réveil après cauchemar", "Un début rythmé par les saisons")))

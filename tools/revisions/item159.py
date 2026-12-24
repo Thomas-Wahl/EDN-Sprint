@@ -1205,3 +1205,10 @@ C(Carte("v71-159-39", "159-08", "medicaments", "Calmer l’inflammation", "uniqu
     "Traitement associé",
     "Le traitement antituberculeux dure alors 12 mois.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Corticoïdes", "Antiépileptiques", "Anticoagulants", "Immunoglobulines")))
+C(Carte("v71-159-40", "159-09", "biologie", "Trois matins de suite", "unique", 2,
+    "Suspicion de tuberculose pulmonaire : combien d’échantillons de crachats ?",
+    ["Trois prélèvements respiratoires"],
+    ["Expectorations", "Isolement"],
+    "Nombre",
+    "Culture et antibiogramme sont faits, et la sérologie VIH proposée.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Trois prélèvements respiratoires", "Un seul prélèvement respiratoire", "Dix prélèvements en une heure", "Aucun si la radio est typique")))

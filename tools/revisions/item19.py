@@ -468,3 +468,17 @@ C(Carte("v71-019-17", "019-13", "sante-publique", "Les premiers jours sans rien"
     "Nombre de jours",
     "Un accident du travail n’en comporte pas.",
     ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+3", "1", "7", "10")))
+C(Carte("v71-019-18", "019-09", "sante-publique", "Payé quand on ne travaille pas", "unique", 1,
+    "Assurance maladie : que verse-t-elle pendant un arrêt de travail ?",
+    ["Des indemnités journalières"],
+    ["Trois jours de carence", "Certificat"],
+    "Prestation",
+    "Elle rembourse aussi les soins et finance la prévention.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Des indemnités journalières", "Une allocation chômage", "Une pension de retraite", "Une prime d’activité")))
+C(Carte("v71-019-19", "019-09", "sante-publique", "Payer pour éviter", "unique", 1,
+    "Assurance maladie : quel rôle joue-t-elle avant la maladie ?",
+    ["Financer des actions de prévention"],
+    ["Dépistages", "M’T dents"],
+    "Rôle",
+    "Elle prend en charge à 100 % certains dépistages.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Financer des actions de prévention", "Juger les fautes médicales", "Fixer les études de médecine", "Nommer les chefs de service")))

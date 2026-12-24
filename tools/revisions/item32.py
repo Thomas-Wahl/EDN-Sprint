@@ -1500,3 +1500,24 @@ C(Carte("v71-032-75", "032-02", "signes", "Un signe discret de maturité", "uniq
     "Aspect",
     "Chez la prématurée, les petites lèvres restent visibles.",
     ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Recouvrent les petites lèvres", "Restent écartés", "Fusionnent entre eux", "Manquent totalement")))
+C(Carte("v71-032-76", "032-05", "prises-en-charge", "Les fesses d’abord", "unique", 2,
+    "Quelle présentation à la naissance justifie une échographie de hanche à un mois ?",
+    ["La présentation du siège"],
+    ["Luxation congénitale", "Fille"],
+    "Présentation",
+    "Un antécédent au premier degré ou un examen douteux la justifient aussi.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+La présentation du siège", "La présentation du front", "La présentation de la face", "La présentation du sommet")))
+C(Carte("v71-032-77", "032-05", "signes", "Un doigt dans la bouche", "unique", 2,
+    "Examen du nouveau-né : quelle anomalie cherche-t-on en palpant la bouche ?",
+    ["Une fente palatine"],
+    ["Voile du palais", "Tétée difficile"],
+    "Anomalie",
+    "Une forme sous-muqueuse échappe à l’inspection.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Une fente palatine", "Une dent surnuméraire", "Une macroglossie passagère", "Un muguet")))
+C(Carte("v71-032-78", "032-05", "signes", "Une pupille blanche", "unique", 2,
+    "Lueur pupillaire absente en maternité : quelle affection chirurgicale évoquer ?",
+    ["Une cataracte congénitale"],
+    ["Ophtalmoscope", "Amblyopie"],
+    "Affection",
+    "Un rétinoblastome est l’autre urgence à écarter.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Une cataracte congénitale", "Une myopie forte", "Une conjonctivite à gonocoque", "Un strabisme")))

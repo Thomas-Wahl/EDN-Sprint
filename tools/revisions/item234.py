@@ -2251,3 +2251,17 @@ C(Carte("v71-234-92", "234-23", "prises-en-charge", "Le cathéter avant tout", "
     "Technique",
     "Les autres lésions sont traitées dans un second temps.",
     ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Angioplastie coronaire en urgence", "Thrombolyse à demi-dose", "Pontage programmé à froid", "Héparine seule")))
+C(Carte("v71-234-93", "234-21", "complications", "Le cœur s’arrête net", "unique", 2,
+    "Insuffisance cardiaque à FEVG basse : quelle complication explique les décès brutaux ?",
+    ["La mort subite rythmique"],
+    ["Tachycardie ventriculaire", "Défibrillateur"],
+    "Complication",
+    "Un défibrillateur se discute si FEVG ≤ 35 % après trois mois de traitement.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+La mort subite rythmique", "La rupture aortique", "L’embolie graisseuse", "L’état de mal asthmatique")))
+C(Carte("v71-234-94", "234-21", "complications", "Le rein souffre avec le cœur", "unique", 2,
+    "Insuffisance cardiaque : comment appelle-t-on la dégradation conjointe de la fonction rénale ?",
+    ["Syndrome cardio-rénal"],
+    ["Bas débit", "Congestion veineuse"],
+    "Syndrome",
+    "Une hausse modérée de créatinine ne doit pas faire arrêter les traitements de fond.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Syndrome cardio-rénal", "Syndrome néphrotique", "Syndrome hépato-rénal", "Syndrome de lyse")))

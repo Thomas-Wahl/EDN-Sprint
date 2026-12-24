@@ -833,3 +833,38 @@ C(Carte("v71-147-29", "147-08", "prises-en-charge", "Trop jeune pour rentrer", "
     "Conduite",
     "L’examen clinique ne suffit pas à rassurer à cet âge.",
     ("GPIP-SFP · Fièvre du nourrisson de moins de 3 mois, recommandations", "https://gpip.sfpediatrie.com"), saisie=unique("+Hospitalisation", "Consultation le lendemain", "Paracétamol à domicile", "Appel dans 48 heures")))
+C(Carte("v71-147-30", "147-06", "medicaments", "Des boutons, donc pas celui-là", "unique", 2,
+    "Fièvre de l’enfant : quel médicament éviter pendant la varicelle ?",
+    ["L’ibuprofène"],
+    ["Fasciite", "Streptocoque A"],
+    "Médicament",
+    "Il est aussi à éviter en cas de déshydratation.",
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+L’ibuprofène", "Le paracétamol", "L’aciclovir", "Le sérum physiologique")))
+C(Carte("v71-147-31", "147-06", "prises-en-charge", "Le bain froid de grand-mère", "unique", 1,
+    "Fièvre et mesures physiques : que dire de l’eau fraîche ?",
+    ["Bains frais non recommandés"],
+    ["Inconfort", "Frissons"],
+    "Avis",
+    "On découvre l’enfant et on lui propose à boire.",
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+Bains frais non recommandés", "Bains frais toutes les heures", "Enveloppements glacés", "Bains froids avant le paracétamol")))
+C(Carte("v71-147-32", "147-06", "prises-en-charge", "Pour qu’il se sente mieux", "unique", 1,
+    "Traitement symptomatique de la fièvre : dans quel but ?",
+    ["Pour le confort de l’enfant"],
+    ["Pleurs", "Refus de jouer"],
+    "But",
+    "La fièvre bien tolérée n’a pas à être traitée.",
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+Pour le confort de l’enfant", "Pour la prévention des convulsions", "Pour la guérison de l’infection", "Pour l’arrêt de la contagion")))
+C(Carte("v71-147-33", "147-02", "complications", "La peau noircit vite", "unique", 2,
+    "Fièvre et douleur disproportionnée d’un membre : quelle infection opérer sans délai ?",
+    ["Une cellulite nécrosante"],
+    ["Crépitation", "Bulles hémorragiques"],
+    "Infection",
+    "Syndrome méningé et purpura sont les autres urgences.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Une cellulite nécrosante", "Un érysipèle simple", "Une lymphangite", "Une folliculite")))
+C(Carte("v71-147-34", "147-02", "signes", "Il gémit et tient mal sa tête", "unique", 2,
+    "Fièvre du nourrisson : quel comportement est un signe de gravité ?",
+    ["Geignard et hypotonique"],
+    ["Teint gris", "Ne fixe pas"],
+    "Comportement",
+    "Un âge inférieur à trois mois et un purpura en sont d’autres.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Geignard et hypotonique", "Souriant et joueur", "Affamé et agité", "Bavard et insomniaque")))

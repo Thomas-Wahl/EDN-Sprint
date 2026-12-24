@@ -622,3 +622,31 @@ C(Carte("v71-097-16", "097-05", "biologie", "Des protéines sans cellules", "uni
     "Profil",
     "Le liquide peut être normal la première semaine.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Dissociation albumino-cytologique", "Pléiocytose à polynucléaires", "Hypoglycorachie", "Liquide hématique")))
+C(Carte("v71-097-17", "097-03", "signes", "Les réflexes ont disparu", "unique", 2,
+    "Syndrome de Guillain-Barré, clinique : que montre le marteau ?",
+    ["Les réflexes sont abolis"],
+    ["Déficit ascendant", "Paresthésies"],
+    "Signe",
+    "Des réflexes vifs font chercher une atteinte centrale.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Les réflexes sont abolis", "Les réflexes sont vifs", "Les réflexes sont pendulaires", "Les réflexes sont polycinétiques")))
+C(Carte("v71-097-18", "097-03", "biologie", "Trop tôt pour la ponction", "unique", 2,
+    "Guillain-Barré, LCR normal au troisième jour : que conclure ?",
+    ["C’est possible au début"],
+    ["Dissociation albumino-cytologique", "Deuxième semaine"],
+    "Conclusion",
+    "On traite sur la clinique, sans attendre les protéines.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+C’est possible au début", "Le diagnostic est exclu", "Le tube a été interverti", "Il s’agit d’une méningite")))
+C(Carte("v71-097-19", "097-03", "signes", "Les deux joues tombent", "unique", 2,
+    "Signes du syndrome de Guillain-Barré : quelle paralysie bilatérale touche la tête ?",
+    ["Une diplégie faciale possible"],
+    ["Fermeture des yeux", "Sourire absent"],
+    "Atteinte",
+    "Des troubles de déglutition imposent la réanimation.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Une diplégie faciale possible", "Une surdité brusque", "Une cécité", "Une paralysie unilatérale de la langue")))
+C(Carte("v71-097-20", "097-03", "imagerie", "À l’électromyogramme", "unique", 3,
+    "Guillain-Barré démyélinisant : que montre l’électroneuromyogramme ?",
+    ["Des vitesses de conduction ralenties"],
+    ["Blocs", "Normal les premiers jours"],
+    "Résultat",
+    "Le diagnostic reste d’abord clinique.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Des vitesses de conduction ralenties", "Un décrément à la stimulation répétitive", "Un tracé myopathique", "Une fibrillation diffuse isolée")))

@@ -2742,3 +2742,38 @@ C(Carte("v71-334-57", "334-40", "signes", "Un pouls qui rassure à tort", "uniqu
     "Pouls distaux",
     "La microcirculation souffre bien avant les grosses artères.",
     ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr"), saisie=unique("+Souvent présents", "Abolis dès le début", "Toujours asymétriques", "Remplacés par un frémissement")))
+C(Carte("v71-334-58", "334-56", "signes", "Du liquide clair au nez", "unique", 2,
+    "TC léger : quelle fracture suspectée impose un scanner immédiat ?",
+    ["Une fracture de la base"],
+    ["Otorragie", "Ecchymose mastoïdienne"],
+    "Fracture",
+    "L’ecchymose en lunettes a la même valeur.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Une fracture de la base", "Une fracture des os propres du nez", "Une fracture dentaire", "Une fracture de la mandibule")))
+C(Carte("v71-334-59", "334-56", "imagerie", "L’examen d’autrefois", "unique", 1,
+    "Traumatisme crânien léger : quel examen a été abandonné ?",
+    ["La radiographie du crâne"],
+    ["Ni sang ni contusion visibles", "Fausse sécurité"],
+    "Examen",
+    "Une fracture absente n’exclut pas un hématome.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+La radiographie du crâne", "Le scanner sans injection", "Le score de Glasgow", "L’examen des pupilles")))
+C(Carte("v71-334-60", "334-56", "signes", "Le trou dans la journée", "unique", 3,
+    "TC léger : quelle durée d’amnésie rétrograde indique un scanner ?",
+    ["Amnésie de plus de 30 min"],
+    ["Règle canadienne", "Avant le choc"],
+    "Durée",
+    "Il ne se souvient plus de ce qui précède le choc.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Amnésie de plus de 30 min", "Amnésie de plus de 30 s", "Amnésie de plus de 24 h", "Amnésie de plus de 8 h")))
+C(Carte("v71-334-61", "334-47", "signes", "Pression basse, pouls lent", "unique", 3,
+    "Traumatisé du rachis à 80/40 mmHg : quel pouls oriente vers un choc neurogénique ?",
+    ["Une bradycardie"],
+    ["Extrémités chaudes", "Lésion au-dessus de T6"],
+    "Pouls",
+    "Un choc hémorragique donne une tachycardie et une peau froide.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Une bradycardie", "Une tachycardie à 140", "Un pouls paradoxal", "Un pouls alternant")))
+C(Carte("v71-334-62", "334-47", "signes", "Un signe gênant mais précieux", "unique", 3,
+    "Traumatisé inconscient : quel signe génital évoque une lésion médullaire ?",
+    ["Un priapisme"],
+    ["Béance anale", "Niveau sensitif"],
+    "Signe",
+    "On présume une lésion du rachis chez tout inconscient.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Un priapisme", "Un phimosis", "Une hématocèle", "Une hypospadias")))

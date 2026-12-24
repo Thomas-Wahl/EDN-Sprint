@@ -784,3 +784,31 @@ C(Carte("v71-200-17", "200-04", "signes", "Des yeux de graisse dans la seringue"
     "Lésion",
     "La graisse vient de la moelle osseuse.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Fracture articulaire", "Rupture méniscale", "Entorse bénigne", "Kyste poplité")))
+C(Carte("v71-200-18", "200-11", "etiologies", "Du sang sans trauma", "unique", 2,
+    "Hémarthrose spontanée chez un homme jeune : quelle cause rechercher ?",
+    ["Un trouble de l’hémostase"],
+    ["TCA", "Facteur VIII"],
+    "Cause",
+    "Hémophilie, surdosage en AVK ou AOD sont en tête.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un trouble de l’hémostase", "Une goutte", "Une spondyloarthrite", "Une maladie de Lyme")))
+C(Carte("v71-200-19", "200-11", "etiologies", "Le genou du skieur", "unique", 2,
+    "Genou gonflé dans l’heure après une torsion : quelle cause est la plus fréquente ?",
+    ["Une lésion ligamentaire"],
+    ["Pivot central", "Craquement"],
+    "Cause",
+    "Une hémarthrose avec graisse en surface signe une fracture articulaire.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une lésion ligamentaire", "Une lésion cutanée", "Une bursite prérotulienne", "Une arthrite réactionnelle")))
+C(Carte("v71-200-20", "200-11", "imagerie", "Des gouttes de graisse", "unique", 2,
+    "Hémarthrose avec globules graisseux à la ponction : que signifient-ils ?",
+    ["Une fracture articulaire"],
+    ["Moelle osseuse", "Niveau à la radio"],
+    "Signification",
+    "On parle de lipohémarthrose.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une fracture articulaire", "Une goutte tophacée", "Une hyperlipidémie", "Une infection à pyogènes")))
+C(Carte("v71-200-21", "200-11", "etiologies", "Le sang trop fluide", "unique", 2,
+    "Hémarthrose sans chute sous AVK : quelle cause ?",
+    ["Un surdosage en anticoagulant"],
+    ["INR", "Vitamine K"],
+    "Cause",
+    "L’hémophilie est la grande cause constitutionnelle.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un surdosage en anticoagulant", "Une ostéoporose", "Une goutte", "Une borréliose")))

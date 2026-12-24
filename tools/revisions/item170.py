@@ -1626,3 +1626,17 @@ C(Carte("v71-170-75", "170-04", "complications", "Deux semaines plus tard", "uni
     "Mécanisme",
     "Elle touche surtout les patients à forte parasitémie.",
     ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Hémolyse retardée", "Carence en fer", "Aplasie médullaire", "Saignement digestif")))
+C(Carte("v71-170-76", "170-01", "medicaments", "Un comprimé par jour", "unique", 3,
+    "Chimioprophylaxie palustre : quelle association s’arrête 7 jours après le retour ?",
+    ["Atovaquone-proguanil"],
+    ["Prise quotidienne", "Repas gras"],
+    "Association",
+    "La doxycycline se poursuit 4 semaines.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Atovaquone-proguanil", "Artéméther-luméfantrine", "Sulfadoxine-pyriméthamine", "Quinine-clindamycine")))
+C(Carte("v71-170-77", "170-01", "sante-publique", "Qui écrit le guide ?", "unique", 3,
+    "Recommandations aux voyageurs : quelle instance française les élabore ?",
+    ["Le HCSP"],
+    ["Mise à jour annuelle", "BEH"],
+    "Instance",
+    "Les cartes mondiales viennent, elles, de l’OMS.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Le HCSP", "La CNAM", "L’Ordre des pharmaciens", "Le ministère du Tourisme")))

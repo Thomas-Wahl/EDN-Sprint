@@ -306,3 +306,17 @@ C(Carte("v71-065-07", "065-04", "signes", "Un message dans le silence", "unique"
     "Mécanisme",
     "Les voix peuvent être acoustiques ou purement psychiques.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Hallucinatoire", "Interprétatif", "Imaginatif", "Intuitif")))
+C(Carte("v71-065-08", "065-07", "maladies", "Triste et persuadé d’être ruiné", "unique", 3,
+    "Idée délirante de ruine chez un patient mélancolique : quel diagnostic ?",
+    ["Épisode dépressif avec caractéristiques psychotiques"],
+    ["Congruence à l’humeur", "Suicide"],
+    "Diagnostic",
+    "C’est un diagnostic différentiel du trouble délirant persistant.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Épisode dépressif avec caractéristiques psychotiques", "Trouble délirant persistant", "Bouffée délirante", "Trouble schizotypique")))
+C(Carte("v71-065-09", "065-07", "etiologies", "Des insectes sous la peau", "unique", 3,
+    "Persécution et sensation d’insectes cutanés : quelle intoxication chercher ?",
+    ["Une intoxication à la cocaïne"],
+    ["Mydriase", "Tachycardie"],
+    "Intoxication",
+    "Un trouble neurocognitif débutant est l’autre piège après 60 ans.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Une intoxication à la cocaïne", "Une intoxication au paracétamol", "Une intoxication au plomb", "Une intoxication au fer")))

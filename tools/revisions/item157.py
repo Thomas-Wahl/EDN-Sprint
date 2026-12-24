@@ -1314,3 +1314,38 @@ C(Carte("v71-157-54", "157-14", "prises-en-charge", "Vérifier que le sang est p
     "Délai",
     "Une positivité persistante fait chercher une endocardite.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+48 à 72 heures", "1 à 2 heures", "10 à 15 jours", "1 à 2 mois")))
+C(Carte("v71-157-55", "157-18", "complications", "Le pus se cache", "unique", 2,
+    "Bactériémie traitée, encore 39 °C au cinquième jour : quelle collection rechercher ?",
+    ["Abcès non drainé"],
+    ["Imagerie", "Geste de source"],
+    "Collection",
+    "Endocardite et germe résistant sont les autres hypothèses.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Abcès non drainé", "Hématome sous-unguéal", "Kyste rénal simple", "Lipome profond")))
+C(Carte("v71-157-56", "157-18", "etiologies", "Un corps étranger", "unique", 2,
+    "Bactériémie traitée, température qui remonte : quel dispositif suspecter ?",
+    ["Un matériel infecté"],
+    ["Cathéter", "Prothèse"],
+    "Cause",
+    "Le retrait est souvent nécessaire, surtout avec S. aureus ou Candida.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Un matériel infecté", "Un pansement humide", "Un bas de contention", "Un masque à oxygène")))
+C(Carte("v71-157-57", "157-18", "prises-en-charge", "Le thermomètre tous les jours", "unique", 1,
+    "Bactériémie traitée : quel suivi simple au lit juge de l’efficacité ?",
+    ["La courbe thermique"],
+    ["Défervescence", "48 à 72 heures"],
+    "Suivi",
+    "On y associe la CRP et, pour S. aureus, des prélèvements de contrôle.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+La courbe thermique", "La courbe de poids", "Le périmètre abdominal", "Le score de Norton")))
+C(Carte("v71-157-58", "157-18", "prises-en-charge", "Le doré voyage", "unique", 2,
+    "Bactériémie à S. aureus : que cherche-t-on au-delà du foyer initial ?",
+    ["Des localisations secondaires"],
+    ["Rachis", "Valves"],
+    "Objet",
+    "L’échocardiographie est systématique.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Des localisations secondaires", "Une résistance à la colistine", "Une allergie croisée", "Un déficit en complément")))
+C(Carte("v71-157-59", "157-18", "biologie", "La CRP qui descend", "unique", 2,
+    "S. aureus dans le sang, traitement en cours : quels paramètres sanguins suivre ?",
+    ["Les marqueurs inflammatoires"],
+    ["CRP", "Leucocytes"],
+    "Paramètres",
+    "Leur remontée fait chercher un foyer persistant.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Les marqueurs inflammatoires", "Les marqueurs tumoraux", "Les enzymes musculaires", "Les hormones thyroïdiennes")))

@@ -385,3 +385,17 @@ C(Carte("v71-001-07", "001-11", "sante-publique", "Il a repris à Noël", "uniqu
     "Interprétation",
     "Plusieurs tentatives précèdent souvent l’arrêt durable.",
     ("Miller WR, Rollnick S · L’entretien motivationnel (3e édition, 2013)", "https://www.guilford.com"), saisie=unique("+Partie normale du processus", "Échec définitif", "Preuve de mauvaise volonté", "Contre-indication à un nouvel essai")))
+C(Carte("v71-001-08", "001-07", "mecanismes", "Demander un coup de main", "unique", 2,
+    "Coping : comment nomme-t-on le recours à l’entourage face au stress ?",
+    ["La recherche de soutien social"],
+    ["Conscient", "Volontaire"],
+    "Stratégie",
+    "Les mécanismes de défense sont, eux, inconscients.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+La recherche de soutien social", "Le refoulement", "Le clivage", "La régression")))
+C(Carte("v71-001-09", "001-07", "mecanismes", "Un mal pour un bien", "unique", 2,
+    "« Cette maladie m’a appris l’essentiel » : quelle stratégie d’ajustement ?",
+    ["La réévaluation positive"],
+    ["Trouver un sens", "Émotion"],
+    "Stratégie",
+    "Elle modifie le regard porté sur la situation, pas la situation.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+La réévaluation positive", "La résignation", "La banalisation", "L’évitement")))

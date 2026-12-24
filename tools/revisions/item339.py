@@ -1704,3 +1704,17 @@ C(Carte("v71-339-81", "339-03", "sante-publique", "Un retard évitable", "unique
     "Patients",
     "La douleur thoracique reste pourtant le signe le plus fréquent chez elles.",
     ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Femmes", "Hommes", "Sportifs de haut niveau", "Fumeurs jeunes")))
+C(Carte("v71-339-82", "339-01", "etiologies", "Cœur emballé", "unique", 2,
+    "Quel trouble du rythme provoque un infarctus de type 2 ?",
+    ["Une tachyarythmie rapide"],
+    ["Diastole raccourcie", "180/min"],
+    "Trouble",
+    "Anémie sévère et hypoxémie sont d’autres situations favorisantes.",
+    ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une tachyarythmie rapide", "Une bradycardie sinusale", "Une extrasystole isolée", "Une arythmie respiratoire")))
+C(Carte("v71-339-83", "339-01", "imagerie", "Le segment qui ne bouge plus", "unique", 2,
+    "Infarctus : quel signe d’échocardiographie s’ajoute à la hausse de troponine ?",
+    ["Une nouvelle anomalie de contraction"],
+    ["Segment", "Akinésie"],
+    "Signe",
+    "Symptômes, modifications ECG ou onde Q peuvent aussi compléter la définition.",
+    ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une nouvelle anomalie de contraction", "Une nouvelle calcification de la valve", "Une dilatation de l’aorte", "Une hypertrophie septale ancienne")))

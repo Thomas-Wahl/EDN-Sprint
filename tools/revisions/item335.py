@@ -2431,3 +2431,10 @@ C(Carte("v71-335-94", "335-14", "imagerie", "Voir tous les traits", "unique", 1,
     "Imagerie",
     "Il montre aussi le plancher de l’orbite.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Scanner du massif facial", "Cliché de Blondeau", "Panoramique dentaire", "Échographie de l’orbite")))
+C(Carte("v71-335-95", "335-27", "complications", "Le palais qui recule", "unique", 3,
+    "Risques des fractures de Le Fort : que provoque le recul du maxillaire ?",
+    ["L’obstruction du pharynx"],
+    ["Voies aériennes", "Intubation difficile"],
+    "Risque",
+    "On prépare le plateau d’intubation difficile.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+L’obstruction du pharynx", "La fracture du larynx", "La perforation de l’œsophage", "La luxation du cristallin")))

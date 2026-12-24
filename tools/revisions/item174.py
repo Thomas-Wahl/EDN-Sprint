@@ -321,3 +321,17 @@ C(Carte("v71-174-14", "174-02", "imagerie", "À l’arrivée en France", "unique
     "Examen",
     "Chez le jeune, on ajoute un test IGRA.",
     ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Radiographie thoracique", "Bronchoscopie avec lavage", "Scanner cérébral", "Biopsie pleurale")))
+C(Carte("v71-174-15", "174-05", "prises-en-charge", "Les dents aussi", "unique", 2,
+    "Migrant primo-arrivant : quel dépistage non infectieux est souvent oublié ?",
+    ["La santé bucco-dentaire"],
+    ["Caries", "Accès aux soins"],
+    "Dépistage",
+    "Les troubles psychiques sont aussi à rechercher.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+La santé bucco-dentaire", "La densité osseuse", "La vision nocturne", "Le groupe HLA")))
+C(Carte("v71-174-16", "174-05", "germes", "Baigné dans le fleuve", "unique", 2,
+    "Migrant d’Afrique subsaharienne : quelle parasitose dépister selon l’origine ?",
+    ["La bilharziose"],
+    ["Hématurie", "Praziquantel"],
+    "Parasitose",
+    "On propose aussi une radiographie du thorax et trois sérologies virales.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+La bilharziose", "La trichinose", "La babésiose", "L’anisakiase")))

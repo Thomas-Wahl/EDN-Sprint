@@ -1491,3 +1491,10 @@ C(Carte("v71-105-73", "105-05", "prises-en-charge", "Un loisir interdit", "uniqu
     "Loisir",
     "La baignade se fait accompagnée et prévenue.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Plongée sous-marine", "Aquagym encadrée", "Pêche au bord", "Marche dans l’eau")))
+C(Carte("v71-105-74", "105-04", "etiologies", "Un anticorps et un bras qui sursaute", "unique", 3,
+    "Épilepsie et crises dystoniques brachio-faciales : quel anticorps chercher ?",
+    ["Anti-LGI1"],
+    ["Encéphalite limbique", "Corticoïdes"],
+    "Anticorps",
+    "C’est une épilepsie de cause immune.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Anti-LGI1", "Anti-aquaporine 4", "Anti-récepteur de l’acétylcholine", "Anti-GQ1b")))

@@ -427,3 +427,17 @@ C(Carte("v71-021-10", "021-06", "sante-publique", "Ceux qui votent à la MDPH", 
     "Instance",
     "Elle compte des représentants d’associations.",
     ("OMS · Classification internationale du fonctionnement, du handicap et de la santé (CIF), 2001", "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"), saisie=unique("+CDAPH", "CPAM", "ARS", "CCAS")))
+C(Carte("v71-021-11", "021-04", "sante-publique", "Quarante et un mille", "unique", 2,
+    "Décès annuels en France : quelle consommation en cause ≈ 41 000 ?",
+    ["La consommation d’alcool"],
+    ["Deuxième cause évitable", "Cancers"],
+    "Consommation",
+    "Le tabac est la première cause évitable, le suicide fait environ 9 000 morts.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+La consommation d’alcool", "La consommation de cannabis", "La consommation d’opioïdes", "La consommation de sucre")))
+C(Carte("v71-021-12", "021-04", "sante-publique", "Le mal-être, priorité", "unique", 2,
+    "Quel domaine de santé publique regroupe dépression et passages à l’acte ?",
+    ["Santé mentale et suicide"],
+    ["3114", "Jeunes"],
+    "Domaine",
+    "Le numéro national de prévention est joignable jour et nuit.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Santé mentale et suicide", "Santé environnementale", "Santé bucco-dentaire", "Santé au travail")))

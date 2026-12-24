@@ -821,3 +821,24 @@ C(Carte("v71-323-16", "323-20", "methodologie", "Mon malade ressemble-t-il à ce
     "Validité",
     "L’interne porte sur les biais de l’étude.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Externe", "Interne", "Statistique", "Psychométrique")))
+C(Carte("v71-323-17", "323-23", "methodologie", "Un pour combien", "unique", 2,
+    "Comment calcule-t-on le nombre de sujets à traiter ?",
+    ["1/réduction absolue du risque"],
+    ["Deux pourcentages", "Soustraction"],
+    "Calcul",
+    "Une baisse de 10 à 8 % donne 50 patients à traiter.",
+    ("HAS · Niveau de preuve et gradation des recommandations de bonne pratique (2013)", "https://www.has-sante.fr"), saisie=unique("+1/réduction absolue du risque", "1/risque relatif", "1/réduction relative du risque", "1/risque du groupe témoin")))
+C(Carte("v71-323-18", "323-23", "methodologie", "Baisse de moitié, vraiment ?", "unique", 2,
+    "Décision partagée : sous quelle forme annoncer au mieux bénéfices et risques ?",
+    ["En valeurs absolues"],
+    ["Pour 1 000 personnes", "Même dénominateur"],
+    "Forme",
+    "Un risque relatif seul exagère l’effet perçu.",
+    ("HAS · Niveau de preuve et gradation des recommandations de bonne pratique (2013)", "https://www.has-sante.fr"), saisie=unique("+En valeurs absolues", "En valeurs relatives", "En odds ratio", "En valeur p")))
+C(Carte("v71-323-19", "323-12", "methodologie", "Quarante mille patients", "unique", 2,
+    "Taille de l’effet dans un très grand essai : quel piège ?",
+    ["Une différence minime mais significative"],
+    ["p < 0,001", "Pertinence clinique"],
+    "Piège",
+    "La taille de l’effet dit l’ampleur, la valeur p non.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Une différence minime mais significative", "Une absence de puissance", "Un effet placebo inversé", "Un aveugle impossible")))

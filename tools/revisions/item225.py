@@ -1128,3 +1128,17 @@ C(Carte("v71-225-28", "225-16", "biologie", "Normal au début, haut trop tard", 
     "Dosage",
     "L’angioscanner ne doit pas attendre ce résultat.",
     ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Lactates", "Acide urique", "Ferritine", "TSH")))
+C(Carte("v71-225-29", "225-15", "prises-en-charge", "Pas trop, surtout", "unique", 3,
+    "Rupture d’anévrisme de l’aorte abdominale : comment conduire la perfusion ?",
+    ["Un remplissage limité"],
+    ["Hypotension permissive", "Clampage"],
+    "Conduite",
+    "Remonter trop la pression aggrave le saignement.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Un remplissage limité", "Un apport de 5 litres d’emblée", "Un remplissage à l’albumine seule", "Un arrêt de toute perfusion")))
+C(Carte("v71-225-30", "225-15", "prises-en-charge", "Du sang avant le bistouri", "unique", 2,
+    "Rupture d’anévrisme aortique avec choc : que demander à la banque du sang ?",
+    ["Des culots globulaires"],
+    ["Groupe et RAI", "Transfusion massive"],
+    "Demande",
+    "Deux voies veineuses de gros calibre sont posées sans retarder le bloc.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Des culots globulaires", "Des cellules souches", "Des granulocytes", "Du plasma lyophilisé pour un mois")))

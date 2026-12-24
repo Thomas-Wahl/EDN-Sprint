@@ -1307,3 +1307,24 @@ C(Carte("v71-094-38", "094-02", "sante-publique", "Le temps travaille pour vous"
     "Proportion",
     "Les récidives restent fréquentes.",
     ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+≈ 90 %", "≈ 20 %", "≈ 40 %", "≈ 60 %")))
+C(Carte("v71-094-39", "094-05", "etiologies", "Obéir sans choisir", "unique", 3,
+    "Quel facteur organisationnel du travail favorise la lombalgie ?",
+    ["Une faible latitude décisionnelle"],
+    ["Karasek", "Stress"],
+    "Facteur",
+    "Les facteurs psychosociaux pèsent autant que les contraintes physiques.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Une faible latitude décisionnelle", "Une forte autonomie", "Un salaire variable", "Un trajet court")))
+C(Carte("v71-094-40", "094-05", "etiologies", "Le siège qui tremble", "unique", 2,
+    "Conducteur d’engins et rachis lombaire : quelle exposition est en cause ?",
+    ["Des vibrations du corps entier"],
+    ["Tableau 97", "Sciatique"],
+    "Exposition",
+    "Une hernie discale L4-L5 ou L5-S1 peut être reconnue maladie professionnelle.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Des vibrations du corps entier", "Un bruit continu", "Une lumière artificielle", "Une chaleur sèche")))
+C(Carte("v71-094-41", "094-05", "mecanismes", "Le pire est à venir", "unique", 2,
+    "« Je finirai en fauteuil » : quel facteur psychosocial de lombalgie chronique ?",
+    ["Le catastrophisme"],
+    ["Drapeau jaune", "Questionnaire"],
+    "Facteur",
+    "Peur-évitement et insatisfaction au travail sont les autres drapeaux jaunes.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Le catastrophisme", "Le perfectionnisme", "Le déni", "Le fatalisme religieux")))

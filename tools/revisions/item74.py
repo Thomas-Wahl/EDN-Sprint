@@ -1357,3 +1357,17 @@ C(Carte("v71-074-49", "074-07", "prises-en-charge", "Négocier d’abord", "uniq
     "Voie",
     "L’effet apparaît en une à deux heures.",
     ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Orale", "Intraveineuse", "Intramusculaire", "Sous-cutanée")))
+C(Carte("v71-074-50", "074-22", "medicaments", "Ajouter pour renforcer", "unique", 3,
+    "Dépression résistante : quel rôle peut jouer le lithium ?",
+    ["La potentialisation d’un antidépresseur"],
+    ["Deux échecs", "Lithiémie"],
+    "Rôle",
+    "Ses autres indications sont l’accès maniaque et la prévention des rechutes.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+La potentialisation d’un antidépresseur", "Le sevrage d’une benzodiazépine", "Le traitement d’une phobie", "L’induction du sommeil")))
+C(Carte("v71-074-51", "074-22", "prises-en-charge", "Avant la première gélule", "unique", 2,
+    "Femme de 30 ans, lithium envisagé : quel examen lié à la tératogénicité ?",
+    ["Un test de grossesse"],
+    ["Cardiopathie d’Ebstein", "Contraception"],
+    "Examen",
+    "Créatininémie, TSH, calcémie et ECG complètent le bilan.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Un test de grossesse", "Une mammographie", "Un frottis cervical", "Un dosage de FSH")))

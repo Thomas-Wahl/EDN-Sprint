@@ -629,3 +629,24 @@ C(Carte("v71-181-02", "181-16", "sante-publique", "Quatre lignes à relire", "un
     "Traits d’identité",
     "On compare aussi avec le bracelet.",
     ("HAS · Événements indésirables graves associés aux soins, déclaration et accréditation", "https://www.has-sante.fr"), saisie=unique("+Nom, prénom, date de naissance, sexe", "Chambre, lit, étage, couloir", "Poids, taille, groupe, allergies", "Mutuelle, médecin, téléphone, adresse")))
+C(Carte("v71-181-03", "181-03", "sante-publique", "Prévenir le ministère", "unique", 2,
+    "À quoi sert avant tout la veille sanitaire ?",
+    ["Alerter les pouvoirs publics"],
+    ["Santé publique France", "Anticipation"],
+    "But",
+    "Elle s’appuie sur des réseaux et sur les déclarations.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 181 Sécurité sanitaire", "https://www.cuesp.fr"), saisie=unique("+Alerter les pouvoirs publics", "Rembourser les soins", "Former les médecins", "Noter les hôpitaux")))
+C(Carte("v71-181-04", "181-03", "sante-publique", "La pompe en panne", "unique", 1,
+    "Rupture d’une prothèse de hanche : quelle famille d’événements déclarer en vigilance ?",
+    ["Incidents des dispositifs médicaux"],
+    ["Prothèse", "ANSM"],
+    "Événement",
+    "La déclaration est obligatoire en cas d’incident grave.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 181 Sécurité sanitaire", "https://www.cuesp.fr"), saisie=unique("+Incidents des dispositifs médicaux", "Effets des vaccins", "Réactions aux transfusions", "Accidents de laboratoire animal")))
+C(Carte("v71-181-05", "181-03", "sante-publique", "L’ARS se mobilise", "unique", 3,
+    "Santé publique : à partir de quand parle-t-on d’alerte ?",
+    ["Signal validé appelant une réponse"],
+    ["ARS", "Menace pour la population"],
+    "Définition",
+    "La veille détecte, la validation trie, l’alerte déclenche l’action.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 181 Sécurité sanitaire", "https://www.cuesp.fr"), saisie=unique("+Signal validé appelant une réponse", "Rumeur non vérifiée", "Donnée statistique annuelle", "Plainte d’un patient isolé")))

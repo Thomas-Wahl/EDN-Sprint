@@ -705,3 +705,17 @@ C(Carte("v71-208-19", "208-07", "seuils", "Un peu, pas trop", "unique", 1,
     "Cible",
     "Trop d’oxygène aggrave l’hypercapnie.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+88 à 92 %", "70 à 75 %", "80 à 84 %", "98 à 100 %")))
+C(Carte("v71-208-20", "208-13", "mecanismes", "Le poumon qui s’ouvre au mauvais endroit", "unique", 3,
+    "Trop d’oxygène chez un BPCO hypercapnique : quel mécanisme vasculaire ?",
+    ["Levée de la vasoconstriction hypoxique"],
+    ["Effet shunt", "Espace mort"],
+    "Mécanisme",
+    "Effet Haldane et moindre stimulation ventilatoire s’y ajoutent.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Levée de la vasoconstriction hypoxique", "Embolie de la circulation bronchique", "Hypertension veineuse", "Spasme coronaire")))
+C(Carte("v71-208-21", "208-13", "mecanismes", "L’hémoglobine lâche son gaz", "unique", 3,
+    "Hypercapnie sous oxygène : quel effet libère le CO₂ porté par l’hémoglobine ?",
+    ["L’effet Haldane"],
+    ["Oxygénation", "Carbamino-hémoglobine"],
+    "Effet",
+    "On vise 88 à 92 % de saturation pour l’éviter.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+L’effet Haldane", "L’effet Bohr", "L’effet Venturi", "L’effet Doppler")))

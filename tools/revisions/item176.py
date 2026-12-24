@@ -1459,3 +1459,31 @@ C(Carte("v71-176-49", "176-03", "maladies", "Trois lettres sur la feuille", "uni
     "Sigle",
     "Le SHU atypique est lié au complément.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+SHU typique", "PTT", "PTI", "CIVD")))
+C(Carte("v71-176-50", "176-16", "signes", "La peau qui ne revient pas", "unique", 2,
+    "Nourrisson diarrhéique : quel signe circulatoire impose l’urgence ?",
+    ["Un temps de recoloration allongé"],
+    ["Extrémités froides", "Somnolence"],
+    "Signe",
+    "La tachycardie le précède, l’hypotension est tardive.",
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Un temps de recoloration allongé", "Une fièvre à 38,2 °C", "Un érythème fessier", "Des gargouillis abdominaux")))
+C(Carte("v71-176-51", "176-16", "signes", "Le regard enfoncé", "unique", 1,
+    "Quel signe du visage trahit une déshydratation sévère du nourrisson ?",
+    ["Des yeux creux"],
+    ["Fontanelle déprimée", "Pas de larmes"],
+    "Signe",
+    "Les troubles de conscience signent la gravité.",
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Des yeux creux", "Un érythème des pommettes", "Un strabisme", "Des paupières gonflées")))
+C(Carte("v71-176-52", "176-16", "prises-en-charge", "Rien ne passe", "unique", 2,
+    "Diarrhée de l’enfant : quel symptôme associé fait échouer le soluté oral ?",
+    ["Des vomissements incoercibles"],
+    ["Hospitalisation", "Sonde ou perfusion"],
+    "Symptôme",
+    "On essaie d’abord de petites quantités fractionnées.",
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Des vomissements incoercibles", "Une toux sèche", "Un prurit anal", "Une constipation secondaire")))
+C(Carte("v71-176-53", "176-16", "prises-en-charge", "L’avion de mardi", "unique", 2,
+    "Diarrhée aiguë : quelle situation de voyageur est à prendre en charge en urgence ?",
+    ["Un retour de zone tropicale"],
+    ["Frottis", "Moins de trois mois"],
+    "Contexte",
+    "Tout fébrile qui revient d’une zone d’endémie est un paludisme jusqu’à preuve du contraire.",
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Un retour de zone tropicale", "Un repas de famille copieux", "Un changement de lessive", "Un début de régime végétarien")))

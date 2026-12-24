@@ -1999,3 +1999,24 @@ C(Carte("v71-342-80", "342-03", "signes", "Combien de temps pour revenir ?", "un
     "Donnée",
     "Une syncope peut donner quelques clonies, sans épilepsie.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Durée de la confusion", "Couleur des vêtements", "Heure du repas", "Saison")))
+C(Carte("v71-342-81", "342-16", "prises-en-charge", "Ne pas le remettre debout", "unique", 1,
+    "Malaise vagal : quelle erreur commettre le moins possible devant le patient au sol ?",
+    ["Relever vite le patient"],
+    ["Récidive", "Position allongée"],
+    "Erreur",
+    "On le laisse allongé jusqu’à disparition des symptômes.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Relever vite le patient", "Surélever ses jambes", "Desserrer son col", "Aérer la pièce")))
+C(Carte("v71-342-82", "342-16", "medicaments", "Les comprimés de la tension", "unique", 2,
+    "Malaise orthostatique du sujet âgé : que revoir en premier sur l’ordonnance ?",
+    ["Les traitements hypotenseurs"],
+    ["Alpha-bloquant", "Diurétique"],
+    "Traitements",
+    "On mesure la pression couché puis debout.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Les traitements hypotenseurs", "Les laxatifs", "Les vitamines", "Les collyres mouillants")))
+C(Carte("v71-342-83", "342-16", "prises-en-charge", "Éviter la chute", "unique", 2,
+    "Prodromes d’un malaise vagal : quelle manœuvre peut l’éviter ?",
+    ["Croiser les jambes"],
+    ["Contraction des mollets", "Poings serrés"],
+    "Manœuvre",
+    "Ces manœuvres font remonter la pression artérielle.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Croiser les jambes", "Se lever d’un bond", "Retenir sa respiration", "Fermer les yeux debout")))

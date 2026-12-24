@@ -785,3 +785,17 @@ C(Carte("v71-082-10", "082-01", "signes", "La même moitié du monde", "unique",
     "Constat",
     "L’acuité est conservée.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Même moitié manquante", "Moitiés opposées manquantes", "Centre manquant d’un côté", "Champ complet")))
+C(Carte("v71-082-11", "082-15", "signes", "Le rideau qui tombe", "unique", 2,
+    "Rétine décollée : comment évolue l’amputation du champ visuel ?",
+    ["Un voile progressif"],
+    ["Rideau", "Du côté opposé à la lésion"],
+    "Évolution",
+    "La macula encore à plat rend la chirurgie urgente.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Un voile progressif", "Une perte maximale en une seconde", "Une amélioration par paliers", "Une gêne seulement nocturne")))
+C(Carte("v71-082-12", "082-15", "signes", "Cent points noirs", "unique", 2,
+    "Décollement de rétine : que voit le patient quand un vaisseau se rompt ?",
+    ["Une pluie de suie"],
+    ["Hémorragie du vitré", "Déchirure"],
+    "Symptôme",
+    "Éclairs lumineux et voile progressif sont les autres signes.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Une pluie de suie", "Des halos colorés", "Une diplopie verticale", "Un voile laiteux au réveil")))

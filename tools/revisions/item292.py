@@ -552,3 +552,24 @@ C(Carte("v71-292-08", "292-06", "scores", "Autonome, mais plus au bureau", "uniq
     "Score",
     "Un traitement oncologique reste souvent possible.",
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+2", "0", "4", "5")))
+C(Carte("v71-292-09", "292-01", "signes", "Ce ganglion ne bouge pas", "unique", 2,
+    "Symptômes devant faire évoquer un cancer : quel ganglion ?",
+    ["Une adénopathie dure fixée"],
+    ["Indolore", "Sus-claviculaire"],
+    "Ganglion",
+    "Dysphonie persistante et amaigrissement inexpliqué alertent aussi.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Une adénopathie dure fixée", "Une adénopathie molle et mobile", "Une adénopathie sensible et fluctuante", "Une adénopathie petite et ancienne")))
+C(Carte("v71-292-10", "292-01", "signes", "Une toux de trop", "unique", 1,
+    "Terrain et point d’appel d’un cancer : quel symptôme banal chez un fumeur ?",
+    ["Une toux persistante"],
+    ["Radiographie", "Trois semaines"],
+    "Symptôme",
+    "Une modification récente de la toux a la même valeur.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Une toux persistante", "Une toux de deux jours", "Un éternuement", "Un rhume des foins")))
+C(Carte("v71-292-11", "292-01", "signes", "Une horloge déréglée", "unique", 1,
+    "Après 50 ans, quel changement digestif récent est un point d’appel de cancer ?",
+    ["Une modification du transit"],
+    ["Coloscopie", "Sang dans les selles"],
+    "Signe",
+    "Une altération de l’état général ou un syndrome paranéoplasique sont d’autres alertes.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Une modification du transit", "Une aérophagie ancienne", "Une intolérance aux épices", "Une régurgitation après le café")))

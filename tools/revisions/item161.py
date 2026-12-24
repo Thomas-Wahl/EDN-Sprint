@@ -2270,3 +2270,24 @@ C(Carte("v71-161-120", "161-04", "imagerie", "La marque laissée par la fièvre"
     "Examen",
     "Elle se fait au moins six mois après l’épisode.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Scintigraphie rénale au DMSA", "Cystographie rétrograde", "Urographie", "ASP")))
+C(Carte("v71-161-121", "161-14", "medicaments", "Bonne pour elle, pas pour lui", "unique", 2,
+    "Infection urinaire masculine : pourquoi exclure la fosfomycine en dose unique ?",
+    ["Diffusion prostatique insuffisante"],
+    ["Cystite de la femme", "Deux semaines"],
+    "Raison",
+    "La nitrofurantoïne pose le même problème.",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+Diffusion prostatique insuffisante", "Allergie croisée fréquente", "Toxicité auditive", "Coût excessif")))
+C(Carte("v71-161-122", "161-14", "medicaments", "Le sachet de trop", "unique", 2,
+    "Prostatite aiguë : quel traitement de la cystite est à proscrire ?",
+    ["Fosfomycine en dose unique"],
+    ["Mauvaise diffusion", "Récidive"],
+    "Traitement",
+    "Nitrofurantoïne et amoxicilline-acide clavulanique ne conviennent pas non plus.",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+Fosfomycine en dose unique", "Ofloxacine sur documentation", "Ceftriaxone injectable", "Cotrimoxazole sur antibiogramme")))
+C(Carte("v71-161-123", "161-14", "imagerie", "Il n’urine presque plus", "unique", 2,
+    "Infection urinaire masculine fébrile : quand demander une échographie en urgence ?",
+    ["En cas de rétention"],
+    ["Douleur lombaire", "Absence d’amélioration"],
+    "Situation",
+    "Un globe impose un drainage par voie sus-pubienne ou urétrale.",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+En cas de rétention", "En cas de nausées", "En cas de pollakiurie", "En cas de courbatures")))

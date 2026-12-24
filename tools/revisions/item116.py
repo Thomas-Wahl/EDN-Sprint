@@ -659,3 +659,24 @@ C(Carte("v71-116-19", "116-12", "etiologies", "Un nerf pincé dans le dos", "uni
     "Origine",
     "La tache brune vient du grattage.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Neuropathique", "Allergique", "Parasitaire", "Cholestatique")))
+C(Carte("v71-116-20", "116-07", "maladies", "Gratter avant les bulles", "unique", 2,
+    "Prurit tenace du sujet âgé, peau presque nue : quelle dermatose bulleuse envisager ?",
+    ["Pemphigoïde au stade prébulleux"],
+    ["Éosinophilie", "Immunofluorescence directe"],
+    "Dermatose",
+    "Les bulles peuvent n’apparaître que des semaines plus tard.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Pemphigoïde au stade prébulleux", "Pemphigus vulgaire", "Épidermolyse staphylococcique", "Porphyrie cutanée tardive")))
+C(Carte("v71-116-21", "116-07", "etiologies", "Un ganglion en retard", "unique", 3,
+    "Prurit inexpliqué, bilan normal : quelle maladie peut se déclarer plus tard ?",
+    ["Lymphome révélé secondairement"],
+    ["Surveillance clinique", "Ganglions"],
+    "Maladie",
+    "On réexamine donc régulièrement le patient, aires ganglionnaires comprises.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Lymphome révélé secondairement", "Eczéma atopique", "Mastocytose de l’enfant", "Gale norvégienne")))
+C(Carte("v71-116-22", "116-07", "prises-en-charge", "Partout ou à un endroit", "unique", 2,
+    "Démarche devant un prurit sans lésion spécifique : quelle distinction faire ensuite ?",
+    ["Localisé ou généralisé"],
+    ["Xérose", "Médicaments"],
+    "Distinction",
+    "Une forme diffuse fait rechercher une cause générale ou médicamenteuse.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Localisé ou généralisé", "Matinal ou vespéral", "Héréditaire ou acquis", "Sec ou suintant")))

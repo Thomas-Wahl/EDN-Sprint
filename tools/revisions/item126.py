@@ -400,3 +400,10 @@ C(Carte("v71-126-13", "126-03", "scores", "Cinq questions, une note", "unique", 
     "Note",
     "En dessous, on parle de trouble léger puis modéré.",
     ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+22 sur 25", "8 sur 25", "12 sur 25", "17 sur 25")))
+C(Carte("v71-126-14", "126-04", "maladies", "Il s’est courbé avec l’âge", "unique", 2,
+    "Lapeyronie : qu’est-ce qui la distingue d’une malformation de naissance ?",
+    ["Une courbure acquise"],
+    ["Après 50 ans", "Plaque palpable"],
+    "Différence",
+    "La chirurgie attend la phase stable.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Une courbure acquise", "Une courbure ventrale congénitale", "Un hypospadias", "Un frein court")))

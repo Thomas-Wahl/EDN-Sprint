@@ -437,3 +437,10 @@ C(Carte("v71-137-20", "137-02", "seuils", "Six visages dessinés", "unique", 1,
     "Âge",
     "L’EVA vient un peu plus tard, vers 6 ans.",
     ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+4 ans", "1 an", "2 ans", "10 ans")))
+C(Carte("v71-137-21", "137-05", "prises-en-charge", "Avant que ça fasse mal", "unique", 2,
+    "Antalgiques après une opération chez l’enfant : comment les donner ?",
+    ["À horaires fixes"],
+    ["Prévention", "Réévaluation"],
+    "Mode",
+    "La présence des parents aide aussi.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+À horaires fixes", "À la demande des parents", "Au coucher seulement", "Après chaque pleur")))

@@ -1231,3 +1231,17 @@ C(Carte("v71-222-48", "222-12", "medicaments", "Trois molécules, une gélule", 
     "Moyen",
     "Les molécules sont les mêmes que séparément.",
     ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Meilleure observance", "Doses supérieures", "Absorption digestive accrue", "Moindre coût hospitalier")))
+C(Carte("v71-222-49", "222-09", "mecanismes", "L’hormone n’ouvre plus la porte", "unique", 2,
+    "Obésité abdominale : quel mécanisme métabolique mène au diabète et à l’athérome ?",
+    ["L’insulinorésistance"],
+    ["Acides gras libres", "Stéatose"],
+    "Mécanisme",
+    "L’HTA et l’apnée du sommeil s’y ajoutent.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+L’insulinorésistance", "L’insulinodépendance", "L’hyperthyroïdie", "L’hypercatabolisme")))
+C(Carte("v71-222-50", "222-09", "signes", "Le mètre ruban", "unique", 2,
+    "Tour de taille de 105 cm chez un homme : quelle signification ?",
+    ["Une obésité abdominale"],
+    ["Crête iliaque", "Risque cardiométabolique"],
+    "Signification",
+    "Le seuil féminin est plus bas.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Une obésité abdominale", "Une corpulence normale", "Une dénutrition", "Une ascite certaine")))

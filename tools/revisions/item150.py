@@ -647,3 +647,17 @@ C(Carte("v71-150-16", "150-01", "etiologies", "À la descente", "unique", 1,
     "Otite",
     "On déconseille de voler ou de plonger enrhumé.",
     ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Barotraumatique", "Externe mycosique", "Séreuse tubaire", "Nécrosante")))
+C(Carte("v71-150-17", "150-06", "prises-en-charge", "Tympan rouge, on attend", "unique", 2,
+    "Quelle otite ne justifie pas d’antibiotique d’emblée ?",
+    ["L’otite congestive"],
+    ["Tympan non bombé", "Réévaluation"],
+    "Otite",
+    "L’otite séromuqueuse n’en relève pas non plus.",
+    ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+L’otite congestive", "L’otite purulente à 1 an", "L’otite purulente avec otorrhée", "L’otite purulente de l’adulte")))
+C(Carte("v71-150-18", "150-06", "prises-en-charge", "À partir de trente-neuf cinq", "unique", 3,
+    "OMA purulente à 4 ans : qu’est-ce qui fait prescrire l’antibiotique d’emblée ?",
+    ["Fièvre à 39,5 °C"],
+    ["Symptômes intenses", "Amoxicilline"],
+    "Critère",
+    "Sinon, on réévalue après 48 à 72 heures.",
+    ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Fièvre à 39,5 °C", "Toux grasse", "Rhinorrhée claire", "Cérumen abondant")))

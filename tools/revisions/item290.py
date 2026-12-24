@@ -1399,3 +1399,10 @@ C(Carte("v71-290-36", "290-17", "etiologies", "Des années ou des paquets", "uni
     "Paramètre",
     "Doubler la durée multiplie le risque par environ 20.",
     ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+La durée du tabagisme", "Le nombre quotidien de cigarettes", "La marque fumée", "Le taux de goudron")))
+C(Carte("v71-290-37", "290-16", "etiologies", "Hodgkin guéri", "unique", 3,
+    "Quel antécédent de traitement place une femme à haut risque mammaire ?",
+    ["Une irradiation thoracique"],
+    ["Lymphome", "Avant 30 ans"],
+    "Antécédent",
+    "IRM et mammographie débutent huit ans après.",
+    ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+Une irradiation thoracique", "Une appendicectomie", "Une cure d’iode 131", "Une amygdalectomie")))

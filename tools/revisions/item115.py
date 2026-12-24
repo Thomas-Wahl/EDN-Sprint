@@ -945,3 +945,10 @@ C(Carte("v71-115-38", "115-02", "mecanismes", "Une allergie à cellules", "uniqu
     "Mécanisme",
     "Lors d’une réintroduction, elle survient plus vite.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Hypersensibilité retardée T", "Hypersensibilité immédiate à IgE", "Toxicité directe dose-dépendante", "Dépôts de complexes immuns")))
+C(Carte("v71-115-39", "115-01", "prises-en-charge", "Comprimés jetés lundi", "unique", 1,
+    "Toxidermie : quel argument chronologique suit le retrait du médicament ?",
+    ["Une évolution favorable à l’arrêt"],
+    ["Quinze jours", "Desquamation"],
+    "Argument",
+    "L’absence d’autre cause complète le raisonnement.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Une évolution favorable à l’arrêt", "Une extension définitive", "Une absence de tout changement", "Une fièvre durable")))

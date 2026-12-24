@@ -1296,3 +1296,24 @@ C(Carte("v71-099-39", "099-01", "sante-publique", "Un déséquilibre entre les s
     "Répartition",
     "La migraine, elle, touche davantage les femmes.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Hommes 3 à 4 fois plus", "Femmes 3 fois plus", "Autant chez les deux", "Femmes 10 fois plus")))
+C(Carte("v71-099-40", "099-04", "signes", "Descendre l’escalier", "unique", 1,
+    "Céphalée migraineuse : comment réagit-elle à la montée d’un escalier ?",
+    ["Aggravée par l’activité physique"],
+    ["Besoin de s’allonger", "Obscurité"],
+    "Effet",
+    "La céphalée de tension, elle, n’est pas majorée.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Aggravée par l’activité physique", "Soulagée par la marche", "Calmée par l’alcool", "Modifiée par la mastication")))
+C(Carte("v71-099-41", "099-04", "signes", "Des étincelles puis un trou", "unique", 2,
+    "Aura visuelle typique : dans quel ordre se succèdent les signes ?",
+    ["Phénomènes positifs puis négatifs"],
+    ["Scintillement", "Marche lente"],
+    "Ordre",
+    "Un déficit maximal d’emblée fait craindre un AIT.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Phénomènes positifs puis négatifs", "Phénomènes négatifs d’emblée", "Phénomènes positifs isolés et permanents", "Phénomènes simultanés des deux côtés")))
+C(Carte("v71-099-42", "099-04", "signes", "Ça rampe sur la peau", "unique", 2,
+    "Quel trouble sensitif oriente vers une aura migraineuse plutôt qu’un AIT ?",
+    ["Fourmillements qui remontent du bras"],
+    ["Marche en quelques minutes", "Langue"],
+    "Trouble",
+    "Le déficit de l’AIT est maximal d’emblée.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Fourmillements qui remontent du bras", "Anesthésie brutale de tout l’hémicorps", "Douleur en éclair du V3", "Hypoesthésie en selle")))

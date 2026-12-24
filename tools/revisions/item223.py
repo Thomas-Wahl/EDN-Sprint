@@ -777,3 +777,24 @@ C(Carte("v71-223-32", "223-10", "sante-publique", "Deux œufs le dimanche", "uni
     "Résultat",
     "Charcuterie, beurre et fromage pèsent davantage.",
     ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Effet mineur", "Baisse de moitié du LDL", "Hausse du LDL", "Guérison")))
+C(Carte("v71-223-33", "223-02", "mecanismes", "Quand le sérum devient laiteux", "unique", 2,
+    "Dyslipidémies : au-dessus de quel taux de triglycérides craindre une pancréatite ?",
+    ["> 10 g/L"],
+    ["Sérum lactescent", "Douleur transfixiante"],
+    "Seuil",
+    "On traite alors la triglycéridémie avant le LDL.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+> 10 g/L", "> 2 g/L", "> 1,5 g/L", "> 100 g/L")))
+C(Carte("v71-223-34", "223-02", "biologie", "Une seule ligne en rouge", "unique", 2,
+    "Dyslipidémie de type IV : quelle est l’anomalie ?",
+    ["Une hausse isolée des triglycérides"],
+    ["VLDL", "Alcool, surpoids"],
+    "Anomalie",
+    "Le type IIa touche le LDL seul, le type IIb les deux.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Une hausse isolée des triglycérides", "Une hausse isolée du LDL", "Une baisse isolée du LDL", "Une hausse isolée du HDL")))
+C(Carte("v71-223-35", "223-02", "mecanismes", "Le monter ne sert à rien", "unique", 3,
+    "Dyslipidémies : quelle est la place d’un HDL bas ?",
+    ["Un marqueur de risque"],
+    ["Essais négatifs", "Activité physique"],
+    "Place",
+    "Aucun médicament qui l’élève n’a réduit les événements.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Un marqueur de risque", "Une cible thérapeutique", "Une contre-indication aux statines", "Un critère de diagnostic d’AVC")))

@@ -1871,3 +1871,17 @@ C(Carte("v71-071-38", "071-31", "seuils", "Compter les crises", "unique", 2,
     "Fréquence",
     "La sévérité se cote ensuite selon le nombre de crises.",
     ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Une fois par semaine, trois mois", "Une fois par jour, un an", "Une fois par an, cinq ans", "Cinq fois par semaine, six mois")))
+C(Carte("v71-071-39", "071-07", "complications", "Le corps et le désespoir", "unique", 2,
+    "Anorexie mentale et risque vital : quelle cause de décès, hors dénutrition ?",
+    ["Le suicide"],
+    ["Dépression", "Évaluation répétée"],
+    "Cause",
+    "La mortalité est parmi les plus élevées en psychiatrie.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Le suicide", "L’embolie pulmonaire", "Le cancer digestif", "L’accident de la route")))
+C(Carte("v71-071-40", "071-07", "maladies", "Une dépendance peut en cacher une autre", "unique", 2,
+    "Anorexie mentale avec crises de boulimie : quelle comorbidité addictive chercher ?",
+    ["L’usage de substances"],
+    ["Alcool", "Laxatifs détournés"],
+    "Comorbidité",
+    "On l’évalue comme la dépression et l’anxiété.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+L’usage de substances", "L’achat compulsif de livres", "La pratique d’un instrument", "Le refus de l’écran")))

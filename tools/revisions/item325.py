@@ -1274,3 +1274,17 @@ C(Carte("v71-325-43", "325-05", "complications", "Une goutte de trop", "unique",
     "Danger",
     "On évite l’association ou l’on surveille la NFS de très près.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Aplasie médullaire", "Polyglobulie", "Hyperéosinophilie", "Thrombocytose")))
+C(Carte("v71-325-44", "325-11", "sante-publique", "Cathinones et compagnie", "unique", 3,
+    "Addictovigilance : quelles molécules récentes surveille-t-elle particulièrement ?",
+    ["Les nouveaux produits de synthèse"],
+    ["3-MMC", "Vente en ligne"],
+    "Molécules",
+    "Elle peut mener au classement comme stupéfiant.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Les nouveaux produits de synthèse", "Les édulcorants", "Les pesticides agricoles", "Les nouveaux vaccins")))
+C(Carte("v71-325-45", "325-11", "sante-publique", "L’ordonnance trafiquée", "unique", 2,
+    "Addictovigilance : quel document suspect le pharmacien doit-il signaler ?",
+    ["Les ordonnances falsifiées"],
+    ["OSIAP", "CEIP-A"],
+    "Document",
+    "L’enquête OSIAP repose sur ces signalements.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Les ordonnances falsifiées", "Les ordonnances périmées de lunettes", "Les certificats de sport", "Les notices traduites")))

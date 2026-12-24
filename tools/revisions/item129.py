@@ -1124,3 +1124,17 @@ C(Carte("v71-129-38", "129-03", "maladies", "Un pouce qui coince", "unique", 1,
     "Nom",
     "Une déformation en Z du pouce est tardive.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Rhizarthrose", "Gonarthrose", "Omarthrose", "Cervicarthrose")))
+C(Carte("v71-129-39", "129-16", "scores", "De zéro à quatre", "unique", 2,
+    "Radiographie d’arthrose : quel stade consigner avant de discuter la chirurgie ?",
+    ["Stade de Kellgren-Lawrence"],
+    ["Ostéophytes", "Pincement"],
+    "Stade",
+    "Il va de 0 à 4 ; la gêne du patient pèse davantage que l’image.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Stade de Kellgren-Lawrence", "Stade de Ficat", "Stade de Risser", "Stade de Larsen")))
+C(Carte("v71-129-40", "129-16", "signes", "Trois pattes", "unique", 1,
+    "Arthrose de hanche : quelle aide à la marche témoigne d’un retentissement important ?",
+    ["L’utilisation d’une canne"],
+    ["Périmètre réduit", "Main opposée"],
+    "Aide",
+    "Elle compte dans l’indice de Lequesne.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+L’utilisation d’une canne", "Le port de semelles souples", "Le port de chaussettes", "Le port d’une montre podomètre")))
