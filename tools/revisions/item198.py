@@ -939,3 +939,10 @@ C(Carte("v71-198-16", "198-08", "signes", "Même sans colchicine", "unique", 1,
     "Évolution",
     "Sans traitement de fond, les crises se rapprochent.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Résolution spontanée en 1-2 semaines", "Destruction articulaire en quelques jours", "Passage immédiat à la chronicité", "Fistulisation cutanée")))
+C(Carte("v71-198-17", "198-02", "etiologies", "La pilule qui fait uriner", "unique", 6,
+    "Hypertendu goutteux : quel antihypertenseur remplacer en premier ?",
+    ["Le diurétique thiazidique"],
+    ["Hydrochlorothiazide", "Réabsorption d’urate"],
+    "Antihypertenseur",
+    "Le losartan a au contraire un effet uricosurique modeste.",
+    ("EULAR · Recommendations for the management of calcium pyrophosphate deposition, 2023 ; gout 2016", "https://www.eular.org"), saisie=unique("+Le diurétique thiazidique", "Le losartan", "L’amlodipine", "Le périndopril")))

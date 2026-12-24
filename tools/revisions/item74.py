@@ -1371,3 +1371,24 @@ C(Carte("v71-074-51", "074-22", "prises-en-charge", "Avant la première gélule"
     "Examen",
     "Créatininémie, TSH, calcémie et ECG complètent le bilan.",
     ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Un test de grossesse", "Une mammographie", "Un frottis cervical", "Un dosage de FSH")))
+C(Carte("v71-074-52", "074-03", "medicaments", "Du lait sans bébé", "unique", 7,
+    "Galactorrhée sous neuroleptique atypique : quelle molécule soupçonner le plus ?",
+    ["La rispéridone"],
+    ["Aménorrhée", "Blocage D2 hypophysaire"],
+    "Molécule",
+    "L’amisulpride et la palipéridone sont aussi très hyperprolactinémiants.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+La rispéridone", "L’aripiprazole", "La clozapine", "La quétiapine")))
+C(Carte("v71-074-53", "074-08", "medicaments", "Dormir et manger", "unique", 6,
+    "Déprimé amaigri et insomniaque : quel antidépresseur profite de ses effets indésirables ?",
+    ["La mirtazapine"],
+    ["Blocage H1", "Prise au coucher"],
+    "Molécule",
+    "Son blocage alpha-2 renforce noradrénaline et sérotonine.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+La mirtazapine", "La fluoxétine", "Le bupropion", "La venlafaxine")))
+C(Carte("v71-074-54", "074-24", "biologie", "Avant, pendant, après", "unique", 6,
+    "Enfant traité pour un TDAH : que mesure-t-on à chaque visite semestrielle ?",
+    ["Pression, pouls, poids et taille"],
+    ["Méthylphénidate", "Carnet de santé"],
+    "Mesures",
+    "L’appétit coupé peut freiner la croissance.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Pression, pouls, poids et taille", "Glycémie, sodium, calcium et TSH", "Vue, ouïe, odorat et goût", "Température, SpO2, débit de pointe et VEMS")))

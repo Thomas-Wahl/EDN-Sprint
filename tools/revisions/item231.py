@@ -1859,3 +1859,17 @@ C(Carte("v71-231-56", "231-10", "etiologies", "Des halos jaunes", "unique", 3,
     "Surdosage",
     "Bêtabloquants et hyperkaliémie en sont d’autres causes.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Un surdosage digitalique", "Un surdosage en furosémide", "Un surdosage en insuline", "Un surdosage en salbutamol")))
+C(Carte("v71-231-57", "231-03", "imagerie", "Autour de la ligne", "unique", 7,
+    "QT long puis salve polymorphe en fuseau : quel nom donner au tracé ?",
+    ["Des torsades de pointes"],
+    ["Magnésium", "Hypokaliémie"],
+    "Tracé",
+    "Elles peuvent dégénérer en fibrillation ventriculaire.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Des torsades de pointes", "Un flutter atrial", "Une tachycardie jonctionnelle", "Un rythme idioventriculaire")))
+C(Carte("v71-231-58", "231-03", "imagerie", "Chacun pour soi", "unique", 6,
+    "P à 80 et QRS à 32, sans lien entre eux : quel diagnostic électrique ?",
+    ["Un bloc auriculoventriculaire complet"],
+    ["Dissociation", "Stimulateur"],
+    "Diagnostic",
+    "On parle aussi de troisième degré.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Un bloc auriculoventriculaire complet", "Une dysfonction sinusale", "Un bloc de type Wenckebach", "Un bloc bifasciculaire")))

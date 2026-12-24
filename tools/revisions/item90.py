@@ -1706,3 +1706,17 @@ C(Carte("v71-090-83", "090-07", "etiologies", "Un côté, puis l’autre", "uniq
     "Cause",
     "La vaccination ROR les a rendus rares.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Les oreillons", "La lithiase", "La parotidite à pyogènes", "La tumeur mixte")))
+C(Carte("v71-090-84", "090-01", "mecanismes", "Une idée reçue", "unique", 6,
+    "Calcul du canal de Wharton : que montre le bilan phosphocalcique ?",
+    ["Aucun rapport, il est normal"],
+    ["Stase salivaire", "Glande submandibulaire"],
+    "Bilan",
+    "La stase et l’anatomie du canal expliquent la lithiase.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Aucun rapport, il est normal", "Une hypercalcémie constante", "Une hypocalcémie", "Une hyperphosphatémie")))
+C(Carte("v71-090-85", "090-07", "prises-en-charge", "Du dos vers l’avant", "unique", 6,
+    "Parotidite aiguë suppurée du sujet âgé : quel geste local prescrire ?",
+    ["Des massages de la glande"],
+    ["Sialagogues", "Hydratation"],
+    "Geste",
+    "Le pus sort alors par l’orifice du canal de Sténon.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Des massages de la glande", "Une ligature du canal", "Un pansement compressif", "Une irradiation")))

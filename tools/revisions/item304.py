@@ -1149,3 +1149,10 @@ C(Carte("v71-304-51", "304-07", "complications", "Du sang dans l’ascite", "uni
     "Complication",
     "L’embolisation en urgence arrête le saignement.",
     ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Rupture tumorale", "Rupture de varices œsophagiennes", "Infection du liquide d’ascite", "Thrombose de l’artère mésentérique")))
+C(Carte("v71-304-52", "304-01", "maladies", "Un adénocarcinome des canaux", "unique", 7,
+    "Masse du foie, canaux biliaires inflammatoires depuis dix ans, CK7 positive : quelle tumeur ?",
+    ["Un cholangiocarcinome"],
+    ["Douve", "Capsule rétractée"],
+    "Tumeur",
+    "Le rehaussement est progressif et tardif au scanner.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 304", "https://www.cdu-hge.fr"), saisie=unique("+Un cholangiocarcinome", "Un carcinome hépatocellulaire", "Un hémangiome", "Une métastase colique")))

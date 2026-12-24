@@ -448,3 +448,31 @@ C(Carte("v71-021-13", "021-07", "sante-publique", "Cadres et ouvriers", "unique"
     "Constat",
     "L’écart entre hommes et femmes, lui, est faible.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Des écarts sociaux importants", "Une égalité parfaite", "Un avantage aux ouvriers", "Une baisse chez les cadres")))
+C(Carte("v71-021-14", "021-02", "maladies", "Vivre plus longtemps malade", "unique", 6,
+    "Trithérapie du VIH, nouveaux cas stables : que devient le nombre de personnes atteintes ?",
+    ["Augmentation de la prévalence"],
+    ["Survie allongée", "Pas de guérison"],
+    "Évolution",
+    "La prévalence dépend de l’incidence et de la durée de la maladie.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Augmentation de la prévalence", "Baisse de l’incidence", "Baisse de la prévalence", "Augmentation de la létalité")))
+C(Carte("v71-021-15", "021-02", "methodologie", "La photo de groupe", "unique", 6,
+    "Enquête transversale un jour donné : quel indicateur mesure-t-elle ?",
+    ["La prévalence"],
+    ["Photographie", "Cas anciens et nouveaux"],
+    "Indicateur",
+    "Elle ne renseigne pas sur la chronologie exposition-maladie.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+La prévalence", "L’incidence", "Le taux d’attaque", "Le risque relatif")))
+C(Carte("v71-021-16", "021-02", "methodologie", "Le film des nouveaux", "unique", 6,
+    "Cohorte suivie cinq ans, sujets sains au départ : quel indicateur calcule-t-on ?",
+    ["L’incidence"],
+    ["Suivi dans le temps", "Cas neufs"],
+    "Indicateur",
+    "Seuls les sujets indemnes à l’entrée comptent au dénominateur.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+L’incidence", "La prévalence", "La létalité", "La sensibilité")))
+C(Carte("v71-021-17", "021-02", "methodologie", "À âge égal", "unique", 6,
+    "Département côtier peuplé de retraités, mortalité brute élevée : quelle correction ?",
+    ["La standardisation sur l’âge"],
+    ["Structure de population", "Taux comparatif"],
+    "Correction",
+    "La standardisation directe ou indirecte neutralise la structure par âge.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+La standardisation sur l’âge", "L’appariement sur le sexe", "Le tirage au sort", "L’analyse en intention de traiter")))

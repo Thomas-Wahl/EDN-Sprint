@@ -556,3 +556,17 @@ C(Carte("v71-037-05", "037-11", "seuils", "Fertile sans attendre", "unique", 2,
     "Moment",
     "Une contraception se commence donc le jour même.",
     ("CNGOF · Recommandations pour la pratique clinique : interruption volontaire de grossesse (2016) ; référentiel du Collège, item 37", "https://www.cngof.fr"), saisie=unique("+Dès le 8e jour", "Après 3 mois", "Après le retour de couches", "Après 6 semaines")))
+C(Carte("v71-037-06", "037-02", "seuils", "Un sur cinq", "unique", 6,
+    "Coït interrompu : quelle part de grossesses la première année ?",
+    ["Environ 20 %"],
+    ["Indice de Pearl", "Utilisation courante"],
+    "Part",
+    "Utilisé parfaitement, il échoue encore dans environ 4 % des cas.",
+    ("DREES · Interruptions volontaires de grossesse : statistiques annuelles", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+Environ 20 %", "Environ 0,3 %", "Environ 2 %", "Environ 80 %")))
+C(Carte("v71-037-07", "037-05", "medicaments", "À la maison ou ailleurs", "unique", 6,
+    "Neuf semaines d’aménorrhée, IVG demandée : quelle technique domine en France ?",
+    ["La méthode médicamenteuse"],
+    ["Mifépristone", "Misoprostol"],
+    "Technique",
+    "Elle représente plus de trois quarts des IVG.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+La méthode médicamenteuse", "L’aspiration sous anesthésie locale", "Le curetage", "L’aspiration sous anesthésie générale")))

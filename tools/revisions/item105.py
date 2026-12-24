@@ -1540,3 +1540,10 @@ C(Carte("v71-105-80", "105-14", "signes", "Il se plie en deux", "unique", 2,
     "Crises",
     "La régression psychomotrice complète la triade.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Des spasmes en flexion en salves", "Des absences de dix secondes", "Des crises toniques isolées", "Des myoclonies au réveil d’un adolescent")))
+C(Carte("v71-105-81", "105-14", "complications", "Voir par une serrure", "unique", 7,
+    "Traitement du syndrome de West par un inhibiteur de la GABA-transaminase : quel risque oculaire ?",
+    ["Un rétrécissement du champ visuel"],
+    ["Vigabatrin", "Irréversible"],
+    "Risque",
+    "Un contrôle ophtalmologique régulier est obligatoire.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Un rétrécissement du champ visuel", "Une cataracte", "Un glaucome aigu", "Une kératite")))

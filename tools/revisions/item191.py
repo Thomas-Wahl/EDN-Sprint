@@ -742,3 +742,10 @@ C(Carte("v71-191-18", "191-11", "prises-en-charge", "Octobre, en plein traitemen
     "Moment",
     "L’entourage est à vacciner également.",
     ("HCSP 2014 et calendrier vaccinal 2025 · Vaccination des personnes immunodéprimées ou aspléniques", "https://www.hcsp.fr"), saisie=unique("+Entre deux cures", "Le jour de la perfusion", "Pendant l’aplasie", "Un an après la fin")))
+C(Carte("v71-191-19", "191-10", "medicaments", "Dents et rate absente", "unique", 7,
+    "Capnocytophaga, risque majeur du splénectomisé : quel antibiotique après morsure ?",
+    ["Amoxicilline-acide clavulanique"],
+    ["Chien", "Sans attendre la fièvre"],
+    "Antibiotique",
+    "Une fièvre impose une hospitalisation immédiate.",
+    ("HCSP 2014 et calendrier vaccinal 2025 · Vaccination des personnes immunodéprimées ou aspléniques", "https://www.hcsp.fr"), saisie=unique("+Amoxicilline-acide clavulanique", "Gentamicine", "Vancomycine", "Fluconazole")))

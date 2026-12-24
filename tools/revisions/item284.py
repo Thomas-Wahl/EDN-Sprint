@@ -540,3 +540,10 @@ C(Carte("v71-284-18", "284-02", "signes", "Soulagé en sortant", "unique", 2,
     "Acte",
     "Il faut deux critères sur trois.",
     ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+À la défécation", "À la miction", "À la déglutition", "À la mastication")))
+C(Carte("v71-284-19", "284-06", "seuils", "Un risque à dire", "unique", 6,
+    "Information avant une coloscopie sans polype à retirer : quelle probabilité de perforation ?",
+    ["Moins de 1 pour 1 000"],
+    ["Consentement", "Geste diagnostique"],
+    "Probabilité",
+    "Elle augmente avec la résection de grosses lésions.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 284 Colopathie fonctionnelle", "https://www.snfge.org"), saisie=unique("+Moins de 1 pour 1 000", "Environ 1 pour 10", "Environ 1 pour 100", "Environ 5 pour 100")))

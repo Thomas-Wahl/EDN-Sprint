@@ -429,3 +429,10 @@ C(Carte("v71-221-03", "221-01", "mecanismes", "Un éboueur débordé", "unique",
     "Cellule",
     "Ses récepteurs éboueurs ne se saturent pas.",
     ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Macrophage", "Fibroblaste", "Lymphocyte B", "Mastocyte")))
+C(Carte("v71-221-04", "221-07", "etiologies", "Un souffle à l’ombilic", "unique", 7,
+    "OAP flash et trois antihypertenseurs, créatinine montée sous IEC : quelle artère imager ?",
+    ["L’artère rénale"],
+    ["Souffle abdominal", "Sténose"],
+    "Artère",
+    "L’angioplastie se discute dans ces formes instables.",
+    ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+L’artère rénale", "L’artère mésentérique", "L’artère sous-clavière", "L’artère carotide")))

@@ -1509,3 +1509,17 @@ C(Carte("v71-063-62", "063-03", "complications", "Penser moins vite", "unique", 
     "Symptômes",
     "Ils précèdent souvent la maladie et répondent peu aux antipsychotiques.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Des troubles cognitifs", "Des troubles perceptifs", "Des troubles somatiques", "Des troubles de la marche")))
+C(Carte("v71-063-63", "063-08", "mecanismes", "Une évidence soudaine", "unique", 7,
+    "« J’ai su d’un coup que j’étais visé, sans rien voir ni entendre » : quel mécanisme ?",
+    ["Une intuition délirante"],
+    ["Conviction immédiate", "Aucun raisonnement"],
+    "Mécanisme",
+    "L’interprétation part, elle, d’un fait réel mal compris.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Une intuition délirante", "Une hallucination auditive", "Une interprétation", "Une imagination")))
+C(Carte("v71-063-64", "063-08", "signes", "Tous contre lui", "unique", 6,
+    "Paranoïa : quel thème domine le délire ?",
+    ["La persécution"],
+    ["Complot", "Méfiance"],
+    "Thème",
+    "La jalousie et l’érotomanie en sont d’autres formes.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+La persécution", "La grossesse", "La ruine", "La négation d’organes")))

@@ -587,3 +587,10 @@ C(Carte("v71-292-13", "292-12", "mecanismes", "Là où il aime aller", "unique",
     "Guide",
     "On se limite aux examens utiles à la décision.",
     ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Les sites métastatiques préférentiels", "L’âge du radiologue", "Le groupe sanguin", "Le sexe du patient seul")))
+C(Carte("v71-292-14", "292-08", "biologie", "Le pic qui trompe", "unique", 8,
+    "ACE en hausse à J10 de la première cure, scanner stable : quelle explication ?",
+    ["Une lyse tumorale possible"],
+    ["Pic transitoire", "Recontrôle"],
+    "Explication",
+    "On ne change pas de traitement sur ce seul résultat précoce.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Une lyse tumorale possible", "Un échec certain", "Une seconde tumeur", "Une erreur d’étiquetage")))

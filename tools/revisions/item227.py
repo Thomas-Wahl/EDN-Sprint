@@ -595,3 +595,17 @@ C(Carte("v71-227-15", "227-03", "medicaments", "Un bas remis en question", "uniq
     "Niveau de preuve",
     "On les garde si la jambe gonfle ou fait mal.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Discuté (SOX négative)", "Efficacité certaine", "Danger prouvé", "Bénéfice majeur chez tous")))
+C(Carte("v71-227-16", "227-01", "scores", "Une cicatrice sans ulcère", "unique", 7,
+    "Plaque ivoire cernée de capillaires dilatés à la cheville : quel stade veineux ?",
+    ["C4b"],
+    ["CEAP", "Peau fragile"],
+    "Stade",
+    "La lipodermatosclérose est classée au même stade.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+C4b", "C2", "C3", "C6")))
+C(Carte("v71-227-17", "227-01", "signes", "Taille fine, mollet rond", "unique", 7,
+    "Panniculite scléreuse du bas de jambe variqueux : à quel objet la compare-t-on ?",
+    ["Une bouteille de champagne renversée"],
+    ["Guêtre rigide", "Lipodermatosclérose"],
+    "Comparaison",
+    "Le tiers inférieur se rétrécit, l’œdème siège au-dessus.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+Une bouteille de champagne renversée", "Un poteau", "Une peau de crocodile", "Un tronc d’éléphant")))

@@ -1565,3 +1565,17 @@ C(Carte("v71-081-76", "081-08", "signes", "Une tache au milieu des mots", "uniqu
     "Symptôme",
     "Les métamorphopsies peuvent précéder.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Un scotome central", "Une vision en tunnel", "Une héméralopie", "Une hémianopsie")))
+C(Carte("v71-081-77", "081-05", "imagerie", "Le faisceau étroit", "unique", 6,
+    "Tyndall, synéchies, dépôts cornéens : quel appareil les montre ?",
+    ["La lampe à fente"],
+    ["Biomicroscope", "Mentonnière"],
+    "Appareil",
+    "Elle permet aussi l’examen du fond d’œil avec une lentille.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+La lampe à fente", "Le tonomètre à air", "L’ophtalmoscope direct", "Le rétinographe")))
+C(Carte("v71-081-78", "081-05", "imagerie", "D’avant en arrière", "unique", 7,
+    "Calcul de l’implant avant chirurgie de cataracte : quelle dimension du globe mesurer ?",
+    ["La longueur axiale"],
+    ["Biométrie", "Kératométrie"],
+    "Dimension",
+    "Une erreur de 1 mm change la réfraction d’environ 3 dioptries.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+La longueur axiale", "Le diamètre pupillaire", "La largeur palpébrale", "L’épaisseur de la conjonctive")))

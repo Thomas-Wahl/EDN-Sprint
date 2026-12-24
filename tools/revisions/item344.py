@@ -1287,3 +1287,38 @@ C(Carte("v71-344-58", "344-06", "biologie", "Le dosage de l’angiogenèse", "un
     "Signification",
     "Bas, il écarte une pré-éclampsie à court terme.",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Une dysfonction placentaire", "Une maturité pulmonaire", "Une infection ovulaire", "Une anémie fœtale")))
+C(Carte("v71-344-59", "344-07", "imagerie", "Le ventre du fœtus", "unique", 7,
+    "Insuffisance placentaire : quelle biométrie décroche la première ?",
+    ["Le périmètre abdominal"],
+    ["Foie et réserves", "Doppler ombilical"],
+    "Biométrie",
+    "Le cerveau est longtemps protégé par la redistribution des flux.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Le périmètre abdominal", "Le périmètre céphalique", "La longueur du fémur", "Le diamètre bipariétal")))
+C(Carte("v71-344-60", "344-07", "signes", "Bébé bouge moins", "unique", 7,
+    "Mouvements actifs du fœtus : quel changement doit faire consulter en urgence ?",
+    ["Une baisse par rapport à l’habitude"],
+    ["RCF", "Pas de seuil chiffré"],
+    "Changement",
+    "Chaque femme connaît le rythme de son enfant.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Une baisse par rapport à l’habitude", "Une pause de dix minutes", "Des hoquets", "Des mouvements surtout le soir")))
+C(Carte("v71-344-61", "344-07", "etiologies", "L’histoire se répète", "unique", 7,
+    "Enceinte de nouveau après un RCIU vasculaire : quel antécédent guide la surveillance ?",
+    ["Un petit poids de naissance"],
+    ["Aspirine avant 16 SA", "Placenta"],
+    "Antécédent",
+    "La récidive justifie des échographies rapprochées.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Un petit poids de naissance", "Un grand poids de naissance", "Une gémellité", "Un accouchement rapide")))
+C(Carte("v71-344-62", "344-07", "complications", "Un placenta qui se détache", "unique", 7,
+    "HTA gravidique, ventre de bois, sang noir : quel danger pour l’enfant ?",
+    ["Une hypoxie par décollement"],
+    ["Contracture utérine", "Extraction"],
+    "Danger",
+    "L’hématome rétroplacentaire menace aussi la mère de CIVD.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Une hypoxie par décollement", "Une infection à streptocoque", "Une macrosomie", "Une anémie par carence")))
+C(Carte("v71-344-63", "344-08", "prises-en-charge", "Le tracé ne laisse pas le choix", "unique", 7,
+    "Prééclampsie à 34 SA, rythme fœtal pathologique persistant : quelle issue ?",
+    ["Une césarienne en urgence"],
+    ["Hors travail", "Anesthésie prévenue"],
+    "Issue",
+    "Le sulfate de magnésium accompagne les formes sévères.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Une césarienne en urgence", "Un déclenchement sur 48 heures", "Une maturation par corticoïdes", "Un retour à domicile")))

@@ -500,3 +500,17 @@ C(Carte("v71-054-18", "054-06", "signes", "La main sur le genou", "unique", 1,
     "Signe",
     "CRP élevée et épanchement renforcent la suspicion.",
     ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Une douleur à la mobilisation passive", "Un craquement indolore", "Une hyperlaxité", "Un ressaut de Barlow")))
+C(Carte("v71-054-19", "054-02", "maladies", "L’os d’à côté", "unique", 7,
+    "Enfant qui boite, 39 °C, aucun épanchement articulaire : quel foyer chercher ?",
+    ["Une ostéomyélite"],
+    ["CRP élevée", "IRM"],
+    "Foyer",
+    "L’IRM précoce montre l’œdème métaphysaire.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Une ostéomyélite", "Une synovite aiguë transitoire", "Une ostéochondrite", "Une épiphysiolyse")))
+C(Carte("v71-054-20", "054-07", "maladies", "Le noyau qui s’écrase", "unique", 6,
+    "Tête fémorale condensée puis fragmentée à 7 ans : quelle maladie ?",
+    ["Une ostéochondrite de la hanche"],
+    ["Legg-Perthes-Calvé", "Garçon"],
+    "Maladie",
+    "C’est une nécrose de l’épiphyse fémorale supérieure.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Une ostéochondrite de la hanche", "Une épiphysiolyse", "Une luxation congénitale", "Une arthrite septique")))

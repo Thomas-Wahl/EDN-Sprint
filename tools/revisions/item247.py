@@ -3211,3 +3211,24 @@ C(Carte("v71-247-133", "247-14", "sante-publique", "Le podologue remboursé", "u
     "Niveau",
     "Un antécédent d’ulcère classe au grade 3.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Dès le grade 2", "Dès le grade 0", "Seulement au grade 3", "Après amputation")))
+C(Carte("v71-247-134", "247-22", "prises-en-charge", "Courir sans tomber", "unique", 7,
+    "Course à pied à 14 h, déjeuner à 12 h 30, schéma basal-bolus : que modifier ?",
+    ["Réduire la rapide du repas précédent"],
+    ["Resucrage", "Baisse de 30 à 50 %"],
+    "Adaptation",
+    "Il faut aussi des glucides sous la main et contrôler le soir.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Réduire la rapide du repas précédent", "Doubler la lente", "Supprimer le repas", "Ajouter une rapide de correction")))
+C(Carte("v71-247-135", "247-22", "seuils", "Du vert sur l’écran", "unique", 7,
+    "Capteur continu du glucose : quel temps passé dans l’intervalle viser ?",
+    ["Plus de 70 %"],
+    ["TIR", "Moins de 4 % en hypoglycémie"],
+    "Objectif",
+    "Il correspond à une HbA1c voisine de 7 %.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Plus de 70 %", "Plus de 20 %", "Plus de 40 %", "Plus de 99 %")))
+C(Carte("v71-247-136", "247-07", "etiologies", "Un bouclier perdu", "unique", 7,
+    "Avantage féminin face à l’infarctus, diabète à 42 ans : qu’en advient-il ?",
+    ["Il disparaît"],
+    ["Infarctus précoce", "Symptômes atypiques"],
+    "Avantage",
+    "Le risque relatif d’infarctus est plus élevé que chez l’homme diabétique.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Il disparaît", "Il double", "Il persiste jusqu’à 60 ans", "Il augmente avec l’âge")))

@@ -1272,3 +1272,17 @@ C(Carte("v71-020-31", "020-26", "methodologie", "Ils ont disparu", "unique", 2,
     "Exemple",
     "L’analyse en intention de traiter limite son effet.",
     ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Des perdus de vue inégaux", "Un rappel différent des cas", "Un tabagisme associé au café", "Un évaluateur informé")))
+C(Carte("v71-020-32", "020-29", "methodologie", "Rien ne se passe", "unique", 6,
+    "Test statistique : quelle proposition cherche-t-on à rejeter ?",
+    ["L’hypothèse nulle"],
+    ["Absence de différence", "p < 0,05"],
+    "Proposition",
+    "On ne démontre pas qu’elle est vraie, on échoue à la rejeter.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+L’hypothèse nulle", "L’hypothèse alternative", "Le critère de jugement", "L’intervalle de confiance")))
+C(Carte("v71-020-33", "020-24", "methodologie", "Plus on est", "unique", 6,
+    "Différence attendue plus grande, même effectif : que devient la puissance ?",
+    ["Elle augmente"],
+    ["Taille d’effet", "Risque bêta plus faible"],
+    "Évolution",
+    "La puissance vaut 1 moins bêta.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Elle augmente", "Elle diminue", "Elle reste inchangée", "Elle devient nulle")))

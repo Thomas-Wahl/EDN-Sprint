@@ -212,3 +212,17 @@ C(Carte("v71-046-02", "046-03", "mecanismes", "Irinotécan", "unique", 8,
     "Gène",
     "UGT1A1 inactive le métabolite actif SN-38 par glucuronoconjugaison. Le même gène est en cause dans la maladie de Gilbert.",
     ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+UGT1A1", "DPYD", "TPMT", "BRCA2")))
+C(Carte("v71-046-03", "046-03", "biologie", "Avant le premier comprimé", "unique", 7,
+    "Syndrome de Lyell sous carbamazépine en Asie du Sud-Est : quel marqueur génétique ?",
+    ["HLA-B*15:02"],
+    ["Han", "Prévention"],
+    "Marqueur",
+    "En Europe, HLA-A*31:01 expose aussi à ce risque.",
+    ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+HLA-B*15:02", "HLA-B27", "HLA-DQ2", "HLA-DR4")))
+C(Carte("v71-046-04", "046-03", "biologie", "Une diarrhée évitable", "unique", 7,
+    "Glucuronidation défaillante du SN-38 : quel gène en cause ?",
+    ["UGT1A1"],
+    ["Irinotécan", "Gilbert"],
+    "Gène",
+    "Le variant *28 homozygote augmente neutropénies et diarrhées.",
+    ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+UGT1A1", "DPYD", "TPMT", "CYP2D6")))

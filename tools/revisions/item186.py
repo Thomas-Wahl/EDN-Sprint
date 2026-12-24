@@ -1062,3 +1062,17 @@ C(Carte("v71-186-39", "186-12", "biologie", "Une liste de couleurs, et après ?"
     "Limite",
     "Ils orientent, mais une sensibilisation peut rester muette.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Le bilan allergologique", "La prise de sang", "Le carnet de vaccination", "Le bilan lipidique")))
+C(Carte("v71-186-40", "186-06", "biologie", "La goutte et la papule", "unique", 6,
+    "Diagnostic d’allergie respiratoire : que faut-il en plus d’un prick-test positif ?",
+    ["Une histoire clinique concordante"],
+    ["Sensibilisation", "Avril"],
+    "Condition",
+    "Les antihistaminiques s’arrêtent quelques jours avant.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Une histoire clinique concordante", "Une éosinophilie sanguine", "Un second prélèvement", "Une radiographie normale")))
+C(Carte("v71-186-41", "186-09", "prises-en-charge", "Deux dans la poche", "unique", 6,
+    "Trousse d’urgence d’un allergique ayant déjà fait un choc : quel contenu essentiel ?",
+    ["Un stylo d’adrénaline"],
+    ["PAI", "Face externe de cuisse"],
+    "Contenu",
+    "Il est conseillé d’avoir deux dispositifs.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Un stylo d’adrénaline", "Un collyre antiallergique", "Un sirop de corticoïde seul", "Un spray nasal décongestionnant")))

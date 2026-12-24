@@ -370,3 +370,10 @@ C(Carte("v71-138-12", "138-04", "methodologie", "Lui demander d’abord, à sa f
     "Démarche",
     "L’hétéroévaluation vient en cas d’échec.",
     ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Tenter une autoévaluation adaptée", "Demander seulement à la famille", "Se fier à la tension", "Attendre la rééducation")))
+C(Carte("v71-138-13", "138-06", "medicaments", "Un soulagement à risque", "unique", 7,
+    "Impulsivité, overdoses passées, lombalgie rebelle : quels antalgiques redouter ?",
+    ["Les opioïdes"],
+    ["Mésusage", "Trouble de personnalité"],
+    "Antalgiques",
+    "Prescription courte, un seul prescripteur et délivrance fractionnée.",
+    ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Les opioïdes", "Les anti-inflammatoires topiques", "Le paracétamol", "La neurostimulation")))

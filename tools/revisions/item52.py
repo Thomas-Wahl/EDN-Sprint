@@ -753,3 +753,10 @@ C(Carte("v71-052-30", "052-05", "etiologies", "Un reflet blanc sur la photo", "u
     "Tumeur",
     "Le fond d’œil se fait sans délai.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Rétinoblastome", "Mélanome choroïdien", "Neuroblastome orbitaire", "Gliome du nerf optique")))
+C(Carte("v71-052-31", "052-01", "signes", "Deux points brillants", "unique", 6,
+    "Test de Hirschberg : que compare-t-on entre les deux yeux ?",
+    ["Le reflet cornéen"],
+    ["Lampe à 30 cm", "Centrage"],
+    "Repère",
+    "Un décalage nasal traduit une divergence, temporal une convergence.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Le reflet cornéen", "La taille des pupilles", "La couleur de l’iris", "La tension oculaire")))

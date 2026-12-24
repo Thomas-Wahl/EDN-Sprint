@@ -491,3 +491,17 @@ C(Carte("v71-316-15", "316-03", "etiologies", "Vingt ans de station-service", "u
     "Cause",
     "Chimiothérapie et radiothérapie antérieures sont les autres causes.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une exposition au benzène", "Une exposition au bruit", "Une exposition au froid", "Une exposition à la farine")))
+C(Carte("v71-316-16", "316-01", "biologie", "Un clone sans maladie", "unique", 9,
+    "Variant DNMT3A à 4 % dans le sang, NFS normale à 72 ans : quelle situation ?",
+    ["Une hématopoïèse clonale (CHIP)"],
+    ["Risque cardiovasculaire", "Moins de 1 % par an"],
+    "Situation",
+    "Le risque de progression hématologique est de 0,5 à 1 % par an.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une hématopoïèse clonale (CHIP)", "Une leucémie aiguë", "Une myélodysplasie", "Une aplasie médullaire")))
+C(Carte("v71-316-17", "316-01", "scores", "Blastes, caryotype, cytopénies", "unique", 7,
+    "Anémie macrocytaire avec dysplasie à la moelle : quel index pronostique calculer ?",
+    ["L’IPSS-R"],
+    ["Cinq catégories", "Azacitidine si haut risque"],
+    "Index",
+    "Une version moléculaire intègre désormais les mutations.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+L’IPSS-R", "L’ISS", "Le FLIPI", "Le score de Sokal")))

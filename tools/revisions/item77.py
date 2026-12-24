@@ -503,3 +503,10 @@ C(Carte("v71-077-15", "077-08", "prises-en-charge", "Toujours la même quantité
     "Objectif",
     "L’association à un opioïde fait remettre de la naloxone.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Stabiliser à une dose fixe", "Arrêter tout le jour même", "Doubler en cas d’angoisse", "Alterner trois molécules")))
+C(Carte("v71-077-16", "077-09", "seuils", "Doucement, par marches", "unique", 6,
+    "Diazépam pris depuis six ans : de combien réduire à chaque étape ?",
+    ["10 à 25 %"],
+    ["Une à deux semaines", "Rebond anxieux"],
+    "Réduction",
+    "Un arrêt brutal expose aux convulsions.",
+    ("HAS · Arrêt des benzodiazépines et médicaments apparentés : démarche du médecin traitant en ambulatoire (2015)", "https://www.has-sante.fr"), saisie=unique("+10 à 25 %", "1 à 2 %", "40 à 50 %", "75 à 80 %")))

@@ -879,3 +879,17 @@ C(Carte("v71-286-29", "286-09", "medicaments", "Cuillère après cuillère", "un
     "Façon",
     "On reprend vite l’alimentation habituelle.",
     ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+En petites quantités fractionnées", "En un seul biberon", "En perfusion rapide", "Mélangé au lait")))
+C(Carte("v71-286-30", "286-07", "imagerie", "Ne pas insuffler", "unique", 7,
+    "Choc et ventre météorisé après antibiotiques : quel examen mesure le côlon ?",
+    ["Un scanner abdominal"],
+    ["Plus de 6 cm", "Avis chirurgical"],
+    "Examen",
+    "L’endoscopie exposerait à une perforation.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Un scanner abdominal", "Une coloscopie totale", "Un lavement baryté", "Une échographie rénale")))
+C(Carte("v71-286-31", "286-11", "medicaments", "Par les deux bouts", "unique", 7,
+    "C. difficile avec arrêt du transit : comment faire arriver la vancomycine au côlon ?",
+    ["Par voies orale et rectale"],
+    ["Métronidazole IV associé", "Lavements"],
+    "Administration",
+    "La chirurgie se discute en l’absence d’amélioration.",
+    ("ESCMID 2021 · Update of treatment guidance document for Clostridioides difficile infection. Clin Microbiol Infect 2021;27:S1-21", "https://doi.org/10.1016/j.cmi.2021.09.038"), saisie=unique("+Par voies orale et rectale", "Par voie intraveineuse seule", "Par voie sous-cutanée", "Par voie inhalée")))

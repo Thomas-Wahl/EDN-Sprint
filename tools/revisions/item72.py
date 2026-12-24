@@ -444,3 +444,38 @@ C(Carte("v71-072-06", "072-08", "etiologies", "Ce que l’enfant tait", "unique"
     "Cause",
     "On implique la famille, sauf si elle est en cause.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Une maltraitance ou un harcèlement", "Un conflit de voisinage", "Une dispute sportive", "Un litige entre enseignants")))
+C(Carte("v71-072-07", "072-01", "mecanismes", "Couper le lien", "unique", 7,
+    "Amnésie d’un choc et sensation d’être hors de soi : quel mécanisme ?",
+    ["La dissociation"],
+    ["Trauma", "Trouble fonctionnel"],
+    "Mécanisme",
+    "Elle rompt l’intégration entre conscience, corps et mémoire.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+La dissociation", "Le refoulement volontaire", "La simulation", "Le conditionnement")))
+C(Carte("v71-072-08", "072-01", "signes", "Sûr d’être condamné", "unique", 6,
+    "Bilans normaux répétés, certitude d’un cancer, aucun symptôme net : quel trouble ?",
+    ["Une hypocondrie"],
+    ["Auto-examen", "Nomadisme médical"],
+    "Trouble",
+    "Le DSM-5 parle de crainte excessive d’avoir une maladie.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une hypocondrie", "Un trouble factice", "Une phobie sociale", "Une anorexie")))
+C(Carte("v71-072-09", "072-02", "mecanismes", "Se faire soigner, à tout prix", "unique", 7,
+    "Syndrome de Münchhausen : quel bénéfice recherche le patient ?",
+    ["Le rôle de malade"],
+    ["Symptômes provoqués", "Aucun gain matériel"],
+    "Bénéfice",
+    "Le simulateur vise, lui, un gain concret.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Le rôle de malade", "Une indemnité financière", "Une dispense de travail", "Une peine allégée")))
+C(Carte("v71-072-10", "072-07", "medicaments", "Moins de douleur, meilleur moral", "unique", 6,
+    "Trouble somatique, humeur triste, réveils à 4 heures : quelle classe essayer ?",
+    ["Un antidépresseur"],
+    ["IRS ou IRSN", "Quatre semaines"],
+    "Classe",
+    "Il s’ajoute à l’alliance et à la psychothérapie.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Un antidépresseur", "Un opioïde fort", "Un antiépileptique", "Un corticoïde")))
+C(Carte("v71-072-11", "072-11", "prises-en-charge", "Parler plutôt que prescrire", "unique", 6,
+    "Symptômes somatiques handicapants, moral conservé : quel soin privilégier ?",
+    ["Une thérapie cognitive"],
+    ["Interprétations catastrophistes", "Reprise d’activité"],
+    "Soin",
+    "Les examens répétés entretiennent le trouble.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Une thérapie cognitive", "Un antalgique de palier 3", "Une chirurgie exploratrice", "Un arrêt prolongé")))

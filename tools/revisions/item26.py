@@ -646,3 +646,10 @@ C(Carte("v71-026-30", "026-03", "prises-en-charge", "La fièvre est tombée", "u
     "Étape",
     "Un ECBU est refait chaque mois.",
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Relais oral selon l’antibiogramme", "Arrêt de tout antibiotique", "Césarienne programmée", "Cystoscopie de contrôle")))
+C(Carte("v71-026-31", "026-05", "prises-en-charge", "Un cliché, pas un drame", "unique", 6,
+    "Cliché thoracique à trois semaines de grossesse ignorée : quel message ?",
+    ["Un risque négligeable"],
+    ["Dose < 100 mGy", "Réassurance"],
+    "Message",
+    "En dessous de 100 mGy au fœtus, aucun effet malformatif n’est attendu.",
+    ("SFR-CIRTACI · Imagerie et grossesse : irradiation et produits de contraste (guide du bon usage des examens d’imagerie)", "https://gbu.radiologie.fr"), saisie=unique("+Un risque négligeable", "Une malformation probable", "Une fausse couche certaine", "Un retard mental attendu")))

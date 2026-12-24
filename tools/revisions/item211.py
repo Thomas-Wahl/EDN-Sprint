@@ -906,3 +906,31 @@ C(Carte("v71-211-34", "211-10", "mecanismes", "Le soleil lui réussit mal", "uni
     "Substance",
     "Vitamine D et soleil sont donc déconseillés.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Du calcitriol", "De la calcitonine", "De la PTH", "De la rénine")))
+C(Carte("v71-211-35", "211-08", "mecanismes", "Sous la peau", "unique", 6,
+    "Panniculite septale : quel compartiment cutané est atteint ?",
+    ["L’hypoderme"],
+    ["Nouures", "Sans ulcération"],
+    "Compartiment",
+    "La guérison se fait sans cicatrice.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+L’hypoderme", "L’épiderme", "La jonction dermo-épidermique", "La couche cornée")))
+C(Carte("v71-211-36", "211-08", "maladies", "La route de la soie", "unique", 7,
+    "Bipolarité aphteuse et nouures chez un homme turc : quelle maladie ?",
+    ["La maladie de Behçet"],
+    ["HLA-B51", "Hyperréactivité cutanée"],
+    "Maladie",
+    "Uvéite et thromboses veineuses en font la gravité.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+La maladie de Behçet", "La maladie de Crohn", "Le syndrome de Sweet", "La maladie de Whipple")))
+C(Carte("v71-211-37", "211-08", "signes", "Des bleus sans coup", "unique", 6,
+    "Dermo-hypodermite nodulaire qui passe du rouge au jaune-vert : quel diagnostic ?",
+    ["Un érythème noueux"],
+    ["Trois semaines", "Fièvre"],
+    "Diagnostic",
+    "Streptocoque et sarcoïdose en sont les causes classiques.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Un érythème noueux", "Un purpura vasculaire", "Un lymphome cutané", "Une gomme syphilitique")))
+C(Carte("v71-211-38", "211-08", "signes", "Devant plutôt que derrière", "unique", 6,
+    "Boules rouges symétriques de l’érythème noueux : où les chercher ?",
+    ["Aux faces d’extension des jambes"],
+    ["Tibias", "Bilatéral"],
+    "Siège",
+    "Au mollet, on pense à l’érythème induré de Bazin.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Aux faces d’extension des jambes", "Aux paumes", "Au cuir chevelu", "Aux plis inguinaux")))

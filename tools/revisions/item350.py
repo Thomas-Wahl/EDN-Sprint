@@ -1369,3 +1369,10 @@ C(Carte("v71-350-56", "350-02", "prises-en-charge", "Entre les orteils", "unique
     "Mesure",
     "Une antibioprophylaxie se discute après plusieurs épisodes.",
     ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Traiter l’intertrigo", "Prendre des bains chauds", "Éviter la marche", "Porter des gants")))
+C(Carte("v71-350-57", "350-02", "etiologies", "La peau se souvient", "unique", 7,
+    "Rougeur cutanée limitée à un ancien champ de radiothérapie, après gemcitabine : quel nom ?",
+    ["Une dermite de rappel"],
+    ["Radio-sensibilisation", "Contours nets"],
+    "Nom",
+    "Elle peut survenir des mois ou des années après l’irradiation.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Une dermite de rappel", "Un érysipèle", "Une thrombophlébite", "Un lymphœdème")))

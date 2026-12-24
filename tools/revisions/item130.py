@@ -933,3 +933,10 @@ C(Carte("v71-130-39", "130-14", "prises-en-charge", "Attaché, il décline", "un
     "Conséquence",
     "Elle ne prévient pas les chutes graves.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+La dépendance", "La guérison", "La continence", "L’appétit")))
+C(Carte("v71-130-40", "130-11", "seuils", "Entre robuste et fragile", "unique", 6,
+    "Phénotype de Fried : combien d’anomalies avant le stade fragile ?",
+    ["1 ou 2 critères"],
+    ["État intermédiaire", "Réversible"],
+    "Nombre",
+    "À partir de trois, la personne est dite fragile.",
+    ("HAS 2013 · Comment repérer la fragilité en soins ambulatoires ? ; Fried, J Gerontol 2001", "https://www.has-sante.fr"), saisie=unique("+1 ou 2 critères", "0 critère", "3 ou 4 critères", "5 critères")))

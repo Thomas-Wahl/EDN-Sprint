@@ -709,3 +709,17 @@ C(Carte("v71-236-17", "236-02", "seuils", "Un grand carreau dépassé", "unique"
     "Mesure",
     "Chaque onde P reste suivie d’un QRS dans le premier degré.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+> 200 ms", "> 120 ms", "> 320 ms", "> 440 ms")))
+C(Carte("v71-236-18", "236-03", "maladies", "Un poumon, un œil, un cœur", "unique", 7,
+    "Bloc de haut degré à 38 ans, ganglions médiastinaux symétriques : quelle maladie ?",
+    ["Une sarcoïdose"],
+    ["Granulome sans nécrose", "TEP cardiaque"],
+    "Maladie",
+    "L’atteinte cardiaque justifie une corticothérapie.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Une sarcoïdose", "Une amylose", "Une maladie de Lyme", "Une tuberculose")))
+C(Carte("v71-236-19", "236-03", "maladies", "La poigne qui colle", "unique", 7,
+    "Myotonie, calvitie frontale et PR long : quelle maladie neuromusculaire ?",
+    ["La maladie de Steinert"],
+    ["Expansion CTG", "ECG annuel"],
+    "Maladie",
+    "La mort subite rythmique impose un suivi cardiologique.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+La maladie de Steinert", "La maladie de Duchenne", "La maladie de Charcot", "La maladie de Pompe")))

@@ -2373,3 +2373,31 @@ C(Carte("v71-093-99", "093-13", "complications", "La vessie muette", "unique", 1
     "Séquelle",
     "Un geste dans les 24 à 48 heures réduit ce risque.",
     ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Rétention d’urines", "Polyurie", "Hématurie", "Énurésie nocturne")))
+C(Carte("v71-093-100", "093-08", "maladies", "Le fil avant coupé", "unique", 7,
+    "Artère d’Adamkiewicz obstruée après chirurgie aortique : quel syndrome ?",
+    ["Un syndrome médullaire antérieur"],
+    ["Infarctus spinal", "Vibration conservée"],
+    "Syndrome",
+    "Les cordons postérieurs ont leur propre vascularisation.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Un syndrome médullaire antérieur", "Un syndrome cordonal postérieur", "Une queue de cheval", "Un syndrome radiculaire")))
+C(Carte("v71-093-101", "093-08", "maladies", "La cape insensible", "unique", 7,
+    "Syringomyélie cervicale : quel syndrome réalise-t-elle ?",
+    ["Un syndrome centromédullaire"],
+    ["Brûlures indolores", "Tact conservé"],
+    "Syndrome",
+    "La cavité interrompt les fibres qui croisent la ligne médiane.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Un syndrome centromédullaire", "Un syndrome de Brown-Séquard", "Une queue de cheval", "Un syndrome cordonal postérieur")))
+C(Carte("v71-093-102", "093-04", "imagerie", "Le disque ne ment pas", "unique", 6,
+    "Dorsalgie nocturne, cancer du sein ancien, image « borgne » : quelle lésion ?",
+    ["Une métastase vertébrale"],
+    ["Pédicule lysé", "Hyposignal T1"],
+    "Lésion",
+    "Une infection toucherait aussi l’espace intervertébral.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Une métastase vertébrale", "Une spondylodiscite", "Un angiome", "Une dystrophie de croissance")))
+C(Carte("v71-093-103", "093-08", "signes", "Le bon côté du diapason", "unique", 7,
+    "Syndrome de Brown-Séquard : de quel côté est le déficit vibratoire ?",
+    ["Homolatéral à la lésion"],
+    ["Cordon postérieur", "Croisement bulbaire"],
+    "Côté",
+    "La sensibilité thermoalgique est perdue de l’autre côté.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Homolatéral à la lésion", "Controlatéral à la section", "Présent des deux côtés", "Situé au-dessus du niveau")))

@@ -790,3 +790,17 @@ C(Carte("v71-160-37", "160-03", "seuils", "Une protection qui s’efface", "uniq
     "Durée",
     "La vaccination prend ensuite le relais.",
     ("HCSP · Prévention du tétanos après une plaie, conduite à tenir, 2013 ; calendrier vaccinal 2026", "https://www.hcsp.fr"), saisie=unique("+Environ un mois", "Environ un jour", "Environ deux ans", "Environ dix ans")))
+C(Carte("v71-160-38", "160-04", "seuils", "Une semaine de silence", "unique", 6,
+    "Clou rouillé, non vacciné : quand attendre en moyenne la contracture ?",
+    ["Environ 8 jours"],
+    ["Incubation", "3 à 21"],
+    "Délai",
+    "Plus elle est courte, plus la forme est grave.",
+    ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Environ 8 jours", "Environ 6 heures", "Environ 2 mois", "Environ 1 an")))
+C(Carte("v71-160-39", "160-04", "signes", "La mâchoire ne cède pas", "unique", 6,
+    "Tétanos débutant : comment décrire la contracture des masséters ?",
+    ["Permanente et invincible"],
+    ["Trismus", "Apyrexie"],
+    "Caractère",
+    "Elle s’étend ensuite au visage, au cou et au tronc.",
+    ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Permanente et invincible", "Intermittente et indolore", "Fatigable à l’effort", "Limitée au sommeil")))

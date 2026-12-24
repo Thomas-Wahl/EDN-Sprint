@@ -1732,3 +1732,17 @@ C(Carte("v71-162-41", "162-06", "signes", "Ça picote, ça revient", "unique", 2
     "Signification",
     "Prendre l’antiviral à ce moment raccourcit la poussée.",
     ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Des prodromes avant récurrence", "Une guérison définitive", "Une allergie au latex", "Une surinfection")))
+C(Carte("v71-162-42", "162-15", "biologie", "Un écouvillon sur la bulle", "unique", 6,
+    "Bouquet douloureux de la vulve, première poussée : quel prélèvement ?",
+    ["Une PCR herpès"],
+    ["HSV 1 et 2", "Écouvillon"],
+    "Prélèvement",
+    "Une sérologie VIH et syphilis complète le bilan.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Une PCR herpès", "Un frottis", "Un examen parasitologique", "Une culture mycologique")))
+C(Carte("v71-162-43", "162-22", "medicaments", "Dans les trois jours", "unique", 7,
+    "HSH à IST répétées : quel comprimé prendre dans les 72 heures après l’exposition ?",
+    ["La doxycycline"],
+    ["DoxyPEP", "200 mg"],
+    "Comprimé",
+    "L’effet est net sur la syphilis et Chlamydia, faible sur le gonocoque.",
+    ("HAS · Vaccination HPV, rattrapage jusqu’à 26 ans (2025)", "https://www.has-sante.fr"), saisie=unique("+La doxycycline", "La fosfomycine", "L’amoxicilline", "La nitrofurantoïne")))

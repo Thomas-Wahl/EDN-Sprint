@@ -684,3 +684,10 @@ C(Carte("v71-250-15", "250-07", "seuils", "Un mois, sept kilos", "unique", 2,
     "Seuil",
     "Le seuil est de 15 % sur six mois.",
     ("HAS-FFN 2021 · Diagnostic de la dénutrition chez la personne de 70 ans et plus", "https://www.has-sante.fr"), saisie=unique("+≥ 10 %", "≥ 1 %", "≥ 3 %", "≥ 40 %")))
+C(Carte("v71-250-16", "250-04", "signes", "Le cœur au ralenti", "unique", 6,
+    "Anorexie avec IMC à 13 : quelle anomalie de la fréquence cardiaque ?",
+    ["Une bradycardie"],
+    ["Hypotension", "Économie d’énergie"],
+    "Anomalie",
+    "En dessous de 40/min, une hospitalisation s’impose.",
+    ("Collège des enseignants de nutrition (CEN) · Référentiel, item 250 ; SFNCM, syndrome de renutrition inappropriée", "https://www.sfncm.org"), saisie=unique("+Une bradycardie", "Une tachycardie jonctionnelle", "Une fibrillation atriale", "Un flutter")))

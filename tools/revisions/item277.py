@@ -1333,3 +1333,10 @@ C(Carte("v71-277-34", "277-05", "etiologies", "Nourri par la veine", "unique", 2
     "Traitement",
     "L’hémolyse chronique et la cirrhose y exposent aussi.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+La nutrition parentérale", "La corticothérapie inhalée", "La vitamine C orale", "La kinésithérapie")))
+C(Carte("v71-277-35", "277-22", "complications", "Un clip au mauvais endroit", "unique", 7,
+    "Ictère au troisième jour d’une ablation de vésicule : quel accident opératoire ?",
+    ["Une plaie de la voie principale"],
+    ["Triangle de Calot", "Cholangiographie"],
+    "Accident",
+    "La dissection prudente du triangle de Calot la prévient.",
+    ("Collège français de chirurgie digestive · Référentiel, item 277", "https://www.snfcp.org"), saisie=unique("+Une plaie de la voie principale", "Une hépatite virale", "Un lâchage de moignon appendiculaire", "Une plaie de rate")))

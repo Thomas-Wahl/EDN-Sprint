@@ -1483,3 +1483,24 @@ C(Carte("v71-290-48", "290-24", "sante-publique", "Un courrier pour tous", "uniq
     "Caractéristique",
     "Il comporte aussi un contrôle qualité.",
     ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+L’invitation de la population cible", "La prescription médicale", "Le paiement à l’acte", "Le choix du laboratoire")))
+C(Carte("v71-290-49", "290-22", "sante-publique", "Savoir s’abstenir", "unique", 6,
+    "Refuser une IRM inutile pour une lombalgie simple : quel but de prévention ?",
+    ["Éviter la surmédicalisation"],
+    ["Primum non nocere", "Quaternaire"],
+    "But",
+    "Elle protège des examens et traitements sans bénéfice.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Éviter la surmédicalisation", "Éviter la maladie", "Dépister tôt", "Réduire les séquelles")))
+C(Carte("v71-290-50", "290-25", "methodologie", "Les lents se laissent prendre", "unique", 7,
+    "Tumeurs indolentes majoritaires parmi les cas dépistés : quel biais ?",
+    ["Le biais de temps d’évolution"],
+    ["Length bias", "Survie flatteuse"],
+    "Biais",
+    "Les cancers rapides apparaissent entre deux dépistages.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Le biais de temps d’évolution", "Le biais d’avance au diagnostic", "Le biais de classement", "Le biais de mémorisation")))
+C(Carte("v71-290-51", "290-26", "sante-publique", "Tous les deux ans", "unique", 6,
+    "Femme de 56 ans sans antécédent : que propose le programme national pour les seins ?",
+    ["Une mammographie tous les deux ans"],
+    ["50 à 74 ans", "Double lecture"],
+    "Proposition",
+    "Un examen clinique est fait le même jour.",
+    ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+Une mammographie tous les deux ans", "Une IRM chaque année", "Une échographie tous les six mois", "Un frottis tous les cinq ans")))

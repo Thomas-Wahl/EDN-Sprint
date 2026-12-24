@@ -1325,3 +1325,17 @@ C(Carte("v71-269-55", "269-01", "signes", "Les genoux au menton", "unique", 1,
     "Posture",
     "Il ne sait pas localiser sa douleur.",
     ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Les jambes repliées sur l’abdomen", "Les bras en croix", "La nuque en extension", "Les jambes étendues et souples")))
+C(Carte("v71-269-56", "269-09", "signes", "Le souffle coupé", "unique", 6,
+    "Main sous les côtes droites, le patient s’interrompt : à quel temps respiratoire ?",
+    ["À l’inspiration profonde"],
+    ["Signe de Murphy", "Vésicule"],
+    "Temps",
+    "Il est aussi recherché avec la sonde d’échographie.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 269", "https://www.cdu-hge.fr"), saisie=unique("+À l’inspiration profonde", "À l’expiration forcée", "En apnée volontaire", "Pendant la toux")))
+C(Carte("v71-269-57", "269-09", "signes", "Impossible de rester en place", "unique", 6,
+    "Douleur lombaire en vagues irradiant vers la bourse : comment se tient le patient ?",
+    ["Agité, sans position antalgique"],
+    ["Hématurie", "Nausées"],
+    "Attitude",
+    "La péritonite, elle, impose l’immobilité.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 269", "https://www.cdu-hge.fr"), saisie=unique("+Agité, sans position antalgique", "Immobile, ventre dur", "Prostré en chien de fusil", "Assis, penché en avant")))

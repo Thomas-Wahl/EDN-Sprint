@@ -799,3 +799,38 @@ C(Carte("v71-192-36", "192-05", "etiologies", "La paupière lilas alerte", "uniq
     "Association",
     "Le risque est maximal dans les trois ans autour du diagnostic.",
     ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Cancer", "Diabète", "Tuberculose", "Allergie")))
+C(Carte("v71-192-37", "192-01", "mecanismes", "Le chef des régulateurs", "unique", 8,
+    "Syndrome IPEX, lié à l’X : quel gène muté supprime les T régulateurs ?",
+    ["FOXP3"],
+    ["Entéropathie", "Diabète néonatal"],
+    "Gène",
+    "Eczéma et endocrinopathies complètent le tableau.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+FOXP3", "AIRE", "FAS", "CTLA-4")))
+C(Carte("v71-192-38", "192-01", "mecanismes", "Un sosie bactérien", "unique", 7,
+    "Protéine M du streptocoque proche de la myosine : quel mécanisme pathogène ?",
+    ["Un mimétisme moléculaire"],
+    ["Réaction croisée", "Rhumatisme"],
+    "Mécanisme",
+    "Il explique aussi certains Guillain-Barré post-Campylobacter.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Un mimétisme moléculaire", "Une anergie clonale", "Une délétion centrale", "Un déficit en complément")))
+C(Carte("v71-192-39", "192-01", "mecanismes", "La paix rompue", "unique", 6,
+    "Maladies auto-immunes : quel événement initial les définit ?",
+    ["Une rupture de tolérance"],
+    ["Soi", "Lymphocytes autoréactifs"],
+    "Événement",
+    "Elle résulte de facteurs génétiques, hormonaux et environnementaux.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Une rupture de tolérance", "Une carence vitaminique", "Une infection chronique obligatoire", "Une mutation unique")))
+C(Carte("v71-192-40", "192-01", "mecanismes", "Les casques bleus", "unique", 7,
+    "CD4+ CD25+ qui sécrètent IL-10 et TGF-bêta : quel nom ?",
+    ["Les cellules T régulatrices"],
+    ["Tolérance périphérique", "Suppression"],
+    "Nom",
+    "Leur déficit complet provoque une auto-immunité du nourrisson.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Les cellules T régulatrices", "Les cellules natural killer", "Les plasmocytes", "Les cellules dendritiques")))
+C(Carte("v71-192-41", "192-08", "biologie", "Un stock qui fond", "unique", 6,
+    "Glomérulonéphrite lupique en poussée : comment évoluent les composants du complément ?",
+    ["Ils baissent"],
+    ["Consommation", "CH50"],
+    "Évolution",
+    "Un déficit constitutionnel en C4 peut fausser la lecture.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Ils baissent", "Ils augmentent", "Ils ne changent pas", "Ils oscillent chaque jour")))

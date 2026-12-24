@@ -825,3 +825,24 @@ C(Carte("v71-207-28", "207-11", "imagerie", "Des bosses dans le médiastin", "un
     "Contour",
     "Le thymus normal est souple et ne comprime rien.",
     ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Une masse polylobée", "Un bord ondulé", "Une forme en voile", "Un bord lisse et souple")))
+C(Carte("v71-207-29", "207-04", "imagerie", "La frontière mobile", "unique", 7,
+    "Endroit où le glissement réapparaît à chaque inspiration : quel est ce signe ?",
+    ["Le point poumon"],
+    ["Spécificité 100 %", "Limite du décollement"],
+    "Signe",
+    "Il aide aussi à estimer l’étendue du décollement.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Le point poumon", "La ligne A", "La ligne B", "Le signe du rideau")))
+C(Carte("v71-207-30", "207-04", "imagerie", "Un écran immobile", "unique", 6,
+    "Échographie d’un hémithorax sans murmure : quel signe évoque un pneumothorax ?",
+    ["L’abolition du glissement pleural"],
+    ["Mode TM en code-barres", "Point poumon"],
+    "Signe",
+    "Une intubation sélective ou une symphyse donnent le même aspect.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+L’abolition du glissement pleural", "Des lignes B diffuses", "Une hépatisation", "Un épanchement anéchogène")))
+C(Carte("v71-207-31", "207-04", "imagerie", "Ça bouge, donc ça va", "unique", 6,
+    "Pneumothorax éliminé sous la sonde : quel signe l’a permis ?",
+    ["Un glissement pleural présent"],
+    ["Aspect de bord de mer", "Contact des feuillets"],
+    "Signe",
+    "La conclusion ne vaut que sous la sonde.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Un glissement pleural présent", "Une ligne A isolée", "Un point poumon", "Un code-barres")))

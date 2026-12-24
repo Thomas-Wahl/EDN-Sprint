@@ -1913,3 +1913,17 @@ C(Carte("v71-071-44", "071-30", "signes", "Encore capable de sourire", "unique",
     "Caractéristique",
     "La forme mélancolique perd cette capacité.",
     ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une réactivité de l’humeur", "Un ralentissement figé", "Une insomnie matinale", "Un délire de ruine")))
+C(Carte("v71-071-45", "071-19", "signes", "Agir avant de penser", "unique", 6,
+    "Boulimie avec achats compulsifs et alcoolisations : quel trait de personnalité ?",
+    ["L’impulsivité"],
+    ["Passage à l’acte", "Automutilations"],
+    "Trait",
+    "L’anorexie restrictive s’accompagne plutôt de contrôle.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+L’impulsivité", "Le perfectionnisme", "La froideur affective", "La méfiance")))
+C(Carte("v71-071-46", "071-32", "prises-en-charge", "Changer les pensées", "unique", 6,
+    "Accès hyperphagiques sans vomissements : quelle psychothérapie proposer d’abord ?",
+    ["Une thérapie comportementale et cognitive"],
+    ["Auto-observation", "Carnet alimentaire"],
+    "Approche",
+    "L’intervention guidée d’auto-support en est la première marche.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Une thérapie comportementale et cognitive", "Une cure de jeûne", "Une hypnose isolée", "Une psychanalyse classique")))

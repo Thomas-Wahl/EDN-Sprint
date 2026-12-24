@@ -675,3 +675,17 @@ C(Carte("v71-136-17", "136-09", "mecanismes", "Plus longtemps endormi, moins de 
     "Intérêt",
     "La résorption plus lente limite aussi la toxicité.",
     ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Prolonger l’effet", "Accélérer l’élimination", "Éviter l’allergie", "Réduire l’acidité")))
+C(Carte("v71-136-18", "136-03", "signes", "La courbe carrée", "unique", 6,
+    "Anesthésie générale : quel gaz mesure le capnographe ?",
+    ["Le dioxyde de carbone"],
+    ["Tube trachéal bien placé", "Fin d’expiration"],
+    "Gaz",
+    "Une chute brutale évoque débranchement, embolie ou arrêt cardiaque.",
+    ("Décret n° 94-1050 du 5 décembre 1994 relatif à la sécurité anesthésique (articles D. 6124-91 à 103 CSP)", "https://www.legifrance.gouv.fr"), saisie=unique("+Le dioxyde de carbone", "Le protoxyde d’azote", "L’oxygène", "Le sévoflurane")))
+C(Carte("v71-136-19", "136-03", "seuils", "Un regard pour trois", "unique", 6,
+    "SSPI pleine : quel nombre de lits un infirmier peut-il surveiller ?",
+    ["3"],
+    ["Recommandation SFAR", "Réveil"],
+    "Effectif",
+    "Un médecin anesthésiste doit pouvoir intervenir sans délai.",
+    ("Décret n° 94-1050 du 5 décembre 1994 relatif à la sécurité anesthésique (articles D. 6124-91 à 103 CSP)", "https://www.legifrance.gouv.fr"), saisie=unique("+3", "1", "6", "10")))

@@ -887,3 +887,17 @@ C(Carte("v71-206-41", "206-07", "imagerie", "La courbe de Damoiseau", "unique", 
     "Aspect",
     "On n’y voit pas de bronchogramme aérien.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Une limite supérieure concave", "Une limite en escalier", "Une limite spiculée", "Une limite inférieure convexe")))
+C(Carte("v71-206-42", "206-01", "imagerie", "La courbe du liquide", "unique", 6,
+    "Opacité pleurale libre de la base : quelle forme a sa limite haute ?",
+    ["Concave en haut et en dedans"],
+    ["Damoiseau", "Silhouette effacée"],
+    "Forme",
+    "Un niveau horizontal signe la présence d’air.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Concave en haut et en dedans", "Convexe en haut et en dehors", "Horizontale et rectiligne", "Verticale le long du médiastin")))
+C(Carte("v71-206-43", "206-06", "imagerie", "Une lentille entre deux peaux", "unique", 7,
+    "Pleurésie purulente ou abcès du poumon : quel signe au scanner injecté tranche ?",
+    ["Le clivage des feuillets rehaussés"],
+    ["Split pleura sign", "Lentille"],
+    "Signe",
+    "L’abcès garde une paroi épaisse et irrégulière.",
+    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Le clivage des feuillets rehaussés", "Un nodule cavitaire", "Un arbre en bourgeon", "Un verre dépoli")))

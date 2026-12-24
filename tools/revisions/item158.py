@@ -1719,3 +1719,10 @@ C(Carte("v71-158-61", "158-14", "prises-en-charge", "Le corps étranger coupable
     "Mesure",
     "Un abcès se draine, un obstacle urinaire se lève.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+L’ablation du matériel infecté", "Le rinçage à l’alcool", "Le changement du pansement", "La pose d’un second capteur")))
+C(Carte("v71-158-62", "158-07", "seuils", "Le premier flacon gagne", "unique", 7,
+    "Infection de chambre implantable : quelle avance de positivité la prouve ?",
+    ["Plus de 2 heures"],
+    ["Flacons simultanés", "Même germe"],
+    "Avance",
+    "Prélevés en même temps et en même volume.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Plus de 2 heures", "Plus de 5 minutes", "Plus de 24 heures", "Plus de 5 jours")))

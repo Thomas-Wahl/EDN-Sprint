@@ -523,3 +523,17 @@ C(Carte("v71-153-15", "153-04", "signes", "Un frisson n’est pas anodin", "uniq
     "Circonstance",
     "Des hémocultures précèdent tout antibiotique.",
     ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Au moindre frisson", "Chaque soir", "Avant chaque repas", "Une fois par mois")))
+C(Carte("v71-153-16", "153-05", "seuils", "Un demi-point de part et d’autre", "unique", 7,
+    "Prothèse mitrale mécanique : l’INR visé est 3, jusqu’où peut-il osciller ?",
+    ["± 0,5"],
+    ["Fourchette", "Autosurveillance"],
+    "Marge",
+    "On vise donc 2,5 à 3,5.",
+    ("ESC/EACTS 2021 · Vahanian A et al. Guidelines for the management of valvular heart disease. Eur Heart J 2022;43:561-632", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+± 0,5", "± 0,1", "± 1,5", "± 2,5")))
+C(Carte("v71-153-17", "153-02", "imagerie", "Compter les battements d’ailettes", "unique", 7,
+    "Prothèse mécanique thrombosée : quel examen rapide montre l’ouverture des ailettes ?",
+    ["Le radiocinéma de valve"],
+    ["Amplificateur de brillance", "Aucune injection"],
+    "Examen",
+    "L’ETO précise ensuite thrombus et pannus.",
+    ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Le radiocinéma de valve", "La scintigraphie osseuse", "L’IRM de stress", "Le doppler cervical")))

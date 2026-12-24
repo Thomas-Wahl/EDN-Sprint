@@ -893,3 +893,10 @@ C(Carte("v71-332-33", "332-12", "medicaments", "Garder les veines pleines", "uni
     "Classe",
     "Il réduit la précharge.",
     ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Diurétique", "Sérum salé", "Oxygène", "Adrénaline")))
+C(Carte("v71-332-34", "332-04", "mecanismes", "Un pouls qui se resserre", "unique", 7,
+    "Tension à 90/75 chez un traumatisé : que traduit cet écart réduit ?",
+    ["Une baisse du volume d’éjection"],
+    ["Hémorragie", "Tachycardie"],
+    "Signification",
+    "Elle précède souvent la chute de la systolique.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Une baisse du volume d’éjection", "Une vasoplégie", "Une rigidité artérielle", "Une fuite aortique")))

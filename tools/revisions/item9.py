@@ -1150,3 +1150,24 @@ C(Carte("v71-009-25", "009-13", "sante-publique", "Un secret bien gardé", "uniq
     "Condition",
     "Elle est accompagnée par un majeur de son choix.",
     ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Sans autorisation parentale", "Sans entretien psychosocial", "Sans majeur accompagnant", "Sans son propre accord")))
+C(Carte("v71-009-26", "009-06", "complications", "Le choix confisqué", "unique", 6,
+    "Risque connu jamais signalé au patient, puis réalisé : que répare le juge ?",
+    ["Une perte de chance"],
+    ["Refus possible", "Indemnité partielle"],
+    "Préjudice",
+    "S’y ajoute un préjudice moral d’impréparation.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Une perte de chance", "Une faute pénale", "Une rupture de contrat", "Une atteinte au secret")))
+C(Carte("v71-009-27", "009-06", "seuils", "Le temps de changer d’avis", "unique", 5,
+    "Liposuccion programmée : combien de temps sépare au minimum devis et intervention ?",
+    ["15 jours"],
+    ["Devis signé", "Acte non thérapeutique"],
+    "Délai",
+    "Le devis détaillé est obligatoire et aucun acompte n’est exigible pendant ce temps.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+15 jours", "48 heures", "7 jours", "2 mois")))
+C(Carte("v71-009-28", "009-21", "sante-publique", "Qui porte le fardeau ?", "unique", 6,
+    "Rapport Belmont : quel principe règle le choix équitable des sujets ?",
+    ["La justice"],
+    ["Répartition des bénéfices", "Populations vulnérables"],
+    "Principe",
+    "Charges et bénéfices de la recherche se répartissent équitablement.",
+    ("Collège des enseignants de médecine légale et de santé publique · Item 9, éthique médicale", "https://www.uness.fr"), saisie=unique("+La justice", "L’autonomie", "La bienfaisance", "La confidentialité")))

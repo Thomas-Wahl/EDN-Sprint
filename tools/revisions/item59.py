@@ -1543,3 +1543,31 @@ C(Carte("v71-059-58", "059-05", "sante-publique", "Un pont vers le soin", "uniqu
     "Rôle",
     "Il aide aussi à retrouver ses droits et à suivre un parcours.",
     ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Relier patient et soignants", "Prescrire à la place du médecin", "Juger les litiges", "Contrôler les arrêts de travail")))
+C(Carte("v71-059-59", "059-03", "etiologies", "Des heures en moins", "unique", 6,
+    "Caissière à 20 heures par semaine, sous le seuil de pauvreté : quelle cause principale ?",
+    ["Un temps partiel subi"],
+    ["Femme seule", "Salaire horaire normal"],
+    "Cause",
+    "Le nombre d’heures travaillées pèse plus que le salaire horaire.",
+    ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Un temps partiel subi", "Un impôt trop élevé", "Un surendettement caché", "Une retraite anticipée")))
+C(Carte("v71-059-60", "059-03", "signes", "L’assiette vide", "unique", 6,
+    "Restriction financière à l’université : quel premier signe chercher ?",
+    ["Des repas sautés"],
+    ["Fin de mois", "Épicerie solidaire"],
+    "Signe",
+    "Le renoncement aux soins vient souvent juste après.",
+    ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Des repas sautés", "Des cours manqués", "Des transports évités", "Des loisirs supprimés")))
+C(Carte("v71-059-61", "059-04", "seuils", "Trente ans volés", "unique", 6,
+    "Mortalité prématurée des personnes à la rue : à quel âge surviennent les décès ?",
+    ["Vers 49 ans"],
+    ["Collectif Les Morts de la Rue", "Moyenne"],
+    "Âge",
+    "L’écart avec la population générale est d’environ trente ans.",
+    ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+Vers 49 ans", "Vers 30 ans", "Vers 62 ans", "Vers 75 ans")))
+C(Carte("v71-059-62", "059-02", "sante-publique", "Quand tout s’additionne", "unique", 6,
+    "Rapport Wresinski : à partir de quand parle-t-on de grande pauvreté ?",
+    ["Quand des précarités durables se cumulent"],
+    ["Plusieurs domaines", "Longue durée"],
+    "Seuil",
+    "Il faut plusieurs insécurités, qui compromettent la reprise de ses droits.",
+    ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+Quand des précarités durables se cumulent", "Quand le loyer dépasse un tiers du revenu", "Quand un emploi est perdu", "Quand la famille s’agrandit")))

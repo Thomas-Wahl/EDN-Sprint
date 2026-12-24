@@ -1588,3 +1588,10 @@ C(Carte("v71-177-51", "177-23", "mecanismes", "La seringue de vingt-quatre heure
     "Profil",
     "Les aminosides sont, eux, concentration-dépendants.",
     ("CA-SFM / EUCAST · Comité de l’antibiogramme de la Société française de microbiologie", "https://www.sfm-microbiologie.org"), saisie=unique("+Temps-dépendantes", "Concentration-dépendantes", "Dose-indépendantes", "Inductrices lentes")))
+C(Carte("v71-177-52", "177-21", "biologie", "Le gène de la résistance", "unique", 6,
+    "PCR sur hémoculture à staphylocoque doré : quel gène fait changer l’oxacilline ?",
+    ["mecA"],
+    ["PLP2a", "Méticilline"],
+    "Gène",
+    "Il rend inefficaces presque toutes les bêtalactamines.",
+    ("ANSM · Liste des antibiotiques critiques, 2015", "https://ansm.sante.fr"), saisie=unique("+mecA", "vanA", "KPC", "OXA-48")))

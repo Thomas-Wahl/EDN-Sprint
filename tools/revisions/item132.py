@@ -1499,3 +1499,10 @@ C(Carte("v71-132-61", "132-06", "etiologies", "D’abord le caractère", "unique
     "Cause",
     "La mémoire est longtemps préservée.",
     ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+La dégénérescence fronto-temporale", "La maladie d’Alzheimer", "L’hydrocéphalie à pression normale", "L’encéphalopathie alcoolique")))
+C(Carte("v71-132-62", "132-02", "prises-en-charge", "Dire le mot", "unique", 6,
+    "Bilan de mémoire terminé, biomarqueurs positifs : à qui revient l’annonce ?",
+    ["Au médecin spécialiste"],
+    ["Consultation dédiée", "Médecin traitant informé"],
+    "Annonceur",
+    "La personne malade est informée en premier, avec son accord pour les proches.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Au médecin spécialiste", "À la secrétaire", "Au pharmacien", "À l’aidant principal")))

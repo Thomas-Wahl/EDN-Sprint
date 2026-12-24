@@ -1259,3 +1259,17 @@ C(Carte("v71-064-46", "064-07", "mecanismes", "Mille petits effets", "unique", 2
     "Type",
     "Les rythmes circadiens sont aussi impliqués.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Polygénique", "Monogénique", "Mitochondrial", "Lié à l’X")))
+C(Carte("v71-064-47", "064-01", "signes", "Deux humeurs à la fois", "unique", 7,
+    "Pleurs, idées noires, mais agitation et logorrhée : quel tableau ?",
+    ["Des symptômes maniaques et dépressifs mêlés"],
+    ["Même période", "Risque suicidaire"],
+    "Tableau",
+    "Cet épisode mixte est à haut risque suicidaire.",
+    ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Des symptômes maniaques et dépressifs mêlés", "Une anxiété généralisée", "Un épuisement professionnel", "Une simple cyclothymie")))
+C(Carte("v71-064-48", "064-03", "etiologies", "Trop tôt pour être simple", "unique", 6,
+    "Premier épisode mélancolique à 19 ans : pourquoi penser au trouble bipolaire ?",
+    ["Début avant 25 ans"],
+    ["Âge jeune", "Antécédent familial"],
+    "Argument",
+    "Récurrences nombreuses et formes psychotiques orientent aussi.",
+    ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Début avant 25 ans", "Sexe masculin", "Absence d’antécédent", "Durée de deux semaines")))

@@ -1245,3 +1245,10 @@ C(Carte("v71-067-60", "067-06", "medicaments", "L’heure de la gélule", "uniqu
     "Moment",
     "Une prise tardive retarde le sommeil.",
     ("ANSM · Méthylphénidate, conditions de prescription et de délivrance", "https://ansm.sante.fr"), saisie=unique("+Matin", "Goûter", "Coucher", "Dîner")))
+C(Carte("v71-067-61", "067-05", "seuils", "Deux classes derrière", "unique", 6,
+    "Élève en difficulté de lecture depuis le CP : à partir de quel recul conclure ?",
+    ["Environ 2 ans"],
+    ["Bilan orthophonique", "Fin de CE1"],
+    "Recul",
+    "La rééducation, elle, commence dès les premières difficultés.",
+    ("APA · DSM-5-TR (2022)", "https://www.psychiatry.org"), saisie=unique("+Environ 2 ans", "Environ 2 mois", "Environ 6 mois", "Environ 5 ans")))

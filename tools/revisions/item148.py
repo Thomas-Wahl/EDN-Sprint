@@ -1533,3 +1533,17 @@ C(Carte("v71-148-63", "148-13", "signes", "Le cou raide", "unique", 1,
     "Signe",
     "Une céphalée intense doit aussi alerter.",
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Une raideur de nuque", "Une narine bouchée", "Une voix nasonnée", "Une dent sensible")))
+C(Carte("v71-148-64", "148-13", "complications", "Du pus contre le cerveau", "unique", 7,
+    "Pansinusite, convulsion, collection en croissant au scanner : qui appeler ?",
+    ["Le neurochirurgien en urgence"],
+    ["Craniotomie", "Antibiothérapie IV"],
+    "Avis",
+    "Drainage de la collection et du sinus dans le même temps.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Le neurochirurgien en urgence", "Le stomatologue en consultation", "Le radiothérapeute", "Le rhumatologue")))
+C(Carte("v71-148-65", "148-10", "signes", "Au sommet du crâne", "unique", 6,
+    "Infection du sinus le plus profond : où la céphalée est-elle ressentie ?",
+    ["Au vertex ou derrière l’œil"],
+    ["Sphénoïde", "Insomniante"],
+    "Siège",
+    "Un scanner est nécessaire car la fosse nasale peut paraître normale.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Au vertex ou derrière l’œil", "À la joue", "Au menton", "À l’angle de la mâchoire")))

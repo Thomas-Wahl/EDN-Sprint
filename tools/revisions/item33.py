@@ -417,3 +417,17 @@ C(Carte("v71-033-02", "033-01", "sante-publique", "Un bénéfice pour la mère",
     "Organe",
     "Le sein est l’autre organe mieux protégé.",
     ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Ovaire", "Vessie", "Col utérin", "Rectum")))
+C(Carte("v71-033-03", "033-03", "etiologies", "Un angle à corriger", "unique", 6,
+    "Mamelon fissuré à J4 de l’allaitement : que corriger d’abord ?",
+    ["La prise du sein"],
+    ["Bouche grande ouverte", "Position"],
+    "Correction",
+    "Lèvres retroussées, menton contre la peau, aréole largement en bouche.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+La prise du sein", "L’alimentation maternelle", "La fréquence des tétées", "La marque du savon")))
+C(Carte("v71-033-04", "033-04", "maladies", "Blanc, bleu, rouge", "unique", 6,
+    "Douleur du mamelon après chaque tétée, déclenchée par le froid : quel phénomène ?",
+    ["Un vasospasme"],
+    ["Raynaud", "Chaleur sèche"],
+    "Phénomène",
+    "La chaleur sèche et la correction de la prise du sein aident.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Un vasospasme", "Une candidose", "Un canal bouché", "Un eczéma")))

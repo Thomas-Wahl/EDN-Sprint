@@ -578,3 +578,10 @@ C(Carte("v71-092-18", "092-02", "complications", "Il ne sent pas qu’il a mal",
     "Déficit associé",
     "L’absence de douleur supprime les changements de position spontanés.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Troubles sensitifs", "Troubles du goût", "Troubles auditifs", "Troubles de la parole")))
+C(Carte("v71-092-19", "092-05", "maladies", "Un pied du mésencéphale", "unique", 7,
+    "Ptosis et mydriase à droite, hémiplégie à gauche : quel syndrome alterne ?",
+    ["Un syndrome de Weber"],
+    ["Pédoncule cérébral", "Tronc cérébral"],
+    "Syndrome",
+    "La lésion siège du côté du nerf crânien atteint.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Un syndrome de Weber", "Un syndrome de Wallenberg", "Un syndrome de Claude Bernard-Horner", "Un syndrome de Parinaud")))

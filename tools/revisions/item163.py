@@ -1071,3 +1071,24 @@ C(Carte("v71-163-41", "163-06", "medicaments", "Vomir en jet après un antibioti
     "Complication",
     "Le risque prédomine dans les premières semaines de vie.",
     ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Sténose du pylore", "Atrésie de l’œsophage", "Invagination iléo-colique", "Maladie de Hirschsprung")))
+C(Carte("v71-163-42", "163-01", "seuils", "Elle revient", "unique", 6,
+    "Adulte ayant eu la coqueluche à 6 ans : combien de temps en a-t-il été protégé ?",
+    ["Quelques années"],
+    ["Immunité décroissante", "Rappel"],
+    "Durée",
+    "Ni la maladie ni le vaccin ne protègent définitivement.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Quelques années", "Quelques jours", "Toute la vie", "Un mois environ")))
+C(Carte("v71-163-43", "163-01", "germes", "Pas de vache, pas de rat", "unique", 6,
+    "Bordetella pertussis : quel est son unique réservoir ?",
+    ["L’homme"],
+    ["Gouttelettes", "Adultes contaminateurs"],
+    "Réservoir",
+    "Parents et fratrie sont la source habituelle du nourrisson.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+L’homme", "Le chien", "Le sol humide", "Les oiseaux")))
+C(Carte("v71-163-44", "163-04", "biologie", "Une formule inversée", "unique", 6,
+    "Bébé de 7 semaines, quintes, apnées : quelle élévation à la NFS ?",
+    ["Les lymphocytes"],
+    ["Hyperleucocytose", "Toxine pertussique"],
+    "Élévation",
+    "Au-delà de 50 G/L, il faut craindre une forme maligne.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Les lymphocytes", "Les éosinophiles", "Les basophiles", "Les réticulocytes")))

@@ -1546,3 +1546,10 @@ C(Carte("v71-004-31", "004-19", "sante-publique", "On ne sait pas encore", "uniq
     "Contexte",
     "La prévention s’applique, elle, à un risque avéré.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Une incertitude scientifique", "Un danger démontré", "Une décision de justice", "Une absence de tout risque")))
+C(Carte("v71-004-32", "004-51", "methodologie", "Entre confrères", "unique", 6,
+    "Réunion mensuelle d’analyse de dossiers sans expert ni animateur extérieur : qui y participe ?",
+    ["Des médecins de même spécialité"],
+    ["Dossiers tirés au sort", "Égalité"],
+    "Participants",
+    "Chacun expose à son tour des dossiers choisis au hasard.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Des médecins de même spécialité", "Des délégués de l’Assurance maladie", "Des experts de la HAS", "Des représentants d’usagers")))

@@ -2279,3 +2279,17 @@ C(Carte("v71-234-96", "234-22", "signes", "Le froid du bas", "unique", 1,
     "Argument",
     "Les lactates mesurent la souffrance des tissus.",
     ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Des marbrures et extrémités froides", "Des plaques urticariennes et chaudes", "Un érythème diffus", "Des mains moites et chaudes")))
+C(Carte("v71-234-97", "234-12", "etiologies", "Un taux trompeur", "unique", 6,
+    "Dyspnée d’effort, IMC à 43, BNP à 60 : pourquoi ne pas s’y fier ?",
+    ["L’obésité l’abaisse"],
+    ["Tissu adipeux", "Fraction d’éjection préservée"],
+    "Raison",
+    "L’échocardiographie reste nécessaire en cas de doute.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+L’obésité l’abaisse", "L’âge avancé l’abaisse", "Le tabac l’abaisse", "L’anémie l’abaisse")))
+C(Carte("v71-234-98", "234-22", "scores", "Cinq lettres du choc", "unique", 7,
+    "Gravité d’un choc d’origine cardiaque de « à risque » à « extrême » : quelle échelle ?",
+    ["La classification SCAI"],
+    ["Stades A à E", "Lactate"],
+    "Échelle",
+    "Le stade C est le choc constitué.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+La classification SCAI", "La classification NYHA", "La classification de Killip", "La classification de Forrester")))

@@ -1561,3 +1561,17 @@ C(Carte("v71-331-70", "331-13", "prises-en-charge", "Personne n’a massé", "un
     "Délai",
     "Comorbidités terminales et souhaits exprimés comptent aussi.",
     ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Un no-flow long", "Un trajet court", "Un réveil rapide", "Un massage immédiat")))
+C(Carte("v71-331-71", "331-02", "prises-en-charge", "Appeler, puis appuyer", "unique", 6,
+    "Inconscient qui ne respire pas, 15 prévenu : quel maillon le témoin enchaîne-t-il ?",
+    ["Le massage cardiaque"],
+    ["100 à 120 par minute", "Défibrillateur"],
+    "Maillon",
+    "Chaque minute sans lui fait perdre environ 10 % de chances de survie.",
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Le massage cardiaque", "Le transport en voiture", "La prise de tension", "La position demi-assise")))
+C(Carte("v71-331-72", "331-16", "medicaments", "L’antiarythmique attend son tour", "unique", 7,
+    "Fibrillation ventriculaire d’un enfant de 6 ans : après combien de chocs l’amiodarone ?",
+    ["Après le troisième choc"],
+    ["5 mg/kg", "Adrénaline au même moment"],
+    "Moment",
+    "Une seconde dose suit le cinquième choc.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Après le troisième choc", "Avant le premier choc", "Après le premier choc", "Après le dixième choc")))

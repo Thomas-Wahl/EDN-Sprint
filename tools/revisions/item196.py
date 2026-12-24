@@ -1168,3 +1168,10 @@ C(Carte("v71-196-38", "196-03", "scores", "Compter avec ses doigts", "unique", 2
     "Domaine",
     "Biologie et durée des symptômes complètent le score.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Nombre et type d’articulations atteintes", "Vitesse de sédimentation", "Titre des autoanticorps", "Érosions radiologiques")))
+C(Carte("v71-196-39", "196-03", "imagerie", "Le long du cinquième métacarpien", "unique", 7,
+    "Échographie du poignet dans une PR récente : quelle ténosynovite est évocatrice ?",
+    ["Celle de l’extenseur ulnaire du carpe"],
+    ["Cinquième rayon", "Doppler"],
+    "Ténosynovite",
+    "Elle peut précéder les érosions de la styloïde ulnaire.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Celle de l’extenseur ulnaire du carpe", "Celle du long abducteur du pouce", "Celle du biceps", "Celle du fléchisseur profond du III")))

@@ -439,3 +439,10 @@ C(Carte("v71-326-17", "326-01", "medicaments", "Une mention sur l’ordonnance",
     "Obligation",
     "La responsabilité du prescripteur est pleinement engagée.",
     ("Code de la santé publique, art. L. 5121-12-1 (prescription hors AMM) et L. 5125-23 (substitution)", "https://www.legifrance.gouv.fr"), saisie=unique("+Motiver dans le dossier, informer", "Déclarer à la police, archiver", "Prévenir l’employeur, signer", "Payer le surcoût, avertir")))
+C(Carte("v71-326-18", "326-05", "methodologie", "Le rapport des deux", "unique", 7,
+    "NNH 200 et NNT 20 : combien de patients aidés pour un patient lésé ?",
+    ["10"],
+    ["Rapport bénéfice-risque", "Division"],
+    "Nombre",
+    "On divise le NNH par le NNT.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+10", "2", "40", "220")))

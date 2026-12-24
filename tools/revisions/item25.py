@@ -1496,3 +1496,10 @@ C(Carte("v71-025-66", "025-05", "signes", "Un bleu autour du nombril", "unique",
     "Signe",
     "Grey Turner désigne l’ecchymose des flancs.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Signe de Cullen", "Signe de Murphy", "Signe de Homans", "Signe de Chadwick")))
+C(Carte("v71-025-67", "025-07", "biologie", "Le sommet puis la pente", "unique", 6,
+    "Vomissements gravidiques au plus fort : quelle période du pic hormonal ?",
+    ["Vers 8 à 10 SA"],
+    ["hCG", "Redescente ensuite"],
+    "Période",
+    "Le taux décroît ensuite jusqu’à un plateau.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Vers 8 à 10 SA", "Vers 4 à 5 SA", "Vers 18 à 20 SA", "Vers 28 à 30 SA")))

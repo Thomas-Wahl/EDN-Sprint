@@ -806,3 +806,10 @@ C(Carte("v71-124-23", "124-18", "biologie", "Tôt et sans petit-déjeuner", "uni
     "Conditions",
     "L’interprétation tient compte de la SHBG.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Dosage matinal à jeun", "Dosage vespéral après repas", "Dosage après un effort", "Dosage à toute heure")))
+C(Carte("v71-124-24", "124-04", "signes", "Un critère hors service", "unique", 6,
+    "Stérilet au lévonorgestrel à 51 ans : quel signe de ménopause devient muet ?",
+    ["L’aménorrhée, non interprétable"],
+    ["Endomètre atrophié", "Dosage FSH"],
+    "Critère",
+    "Un dosage de FSH et d’estradiol peut alors aider.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+L’aménorrhée, non interprétable", "Les bouffées de chaleur", "L’âge", "Le poids")))

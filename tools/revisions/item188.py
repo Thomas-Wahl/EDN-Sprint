@@ -2585,3 +2585,24 @@ C(Carte("v71-188-122", "188-13", "medicaments", "Laver le corps de ses comprimé
     "Durée",
     "Les traitements inhalés de l’asthme sont maintenus.",
     ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+≈ 5 à 7 jours", "≈ 6 à 12 heures", "≈ 4 semaines", "≈ 3 mois")))
+C(Carte("v71-188-123", "188-12", "mecanismes", "L’air prisonnier", "unique", 6,
+    "Pléthysmographie : CPT et VR hauts chez un bronchopathe, quel mot l’exprime ?",
+    ["Une distension"],
+    ["Air piégé", "Thorax en tonneau"],
+    "Mot",
+    "Elle met le diaphragme en position défavorable.",
+    ("SPLF 2021 · Prise en charge de l’asthme de l’adulte", "https://splf.fr"), saisie=unique("+Une distension", "Une restriction", "Un épanchement", "Une fibrose")))
+C(Carte("v71-188-124", "188-17", "medicaments", "Deux maladies, une injection", "unique", 8,
+    "Anti-récepteur de l’IL-4 et de l’IL-13, utile au poumon et à la peau : lequel ?",
+    ["Le dupilumab"],
+    ["Eczéma sévère", "Polypose nasale"],
+    "Molécule",
+    "Une conjonctivite est un effet indésirable fréquent.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Le dupilumab", "L’omalizumab", "Le mépolizumab", "Le benralizumab")))
+C(Carte("v71-188-125", "188-17", "medicaments", "En amont de tout", "unique", 8,
+    "Anti-TSLP de l’asthme sévère : quel est son nom ?",
+    ["Le tézépélumab"],
+    ["Tout phénotype", "Alarmine épithéliale"],
+    "Molécule",
+    "Il agit même quand les éosinophiles et les IgE sont bas.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Le tézépélumab", "Le tralokinumab", "Le bénralizumab", "L’omalizumab")))

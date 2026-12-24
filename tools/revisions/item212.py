@@ -821,3 +821,10 @@ C(Carte("v71-212-30", "212-01", "biologie", "Une norme différente", "unique", 3
     "Explication",
     "Elle ne demande ni traitement ni myélogramme.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Une neutropénie ethnique", "Une leucémie aiguë", "Une agranulocytose", "Une aplasie médullaire")))
+C(Carte("v71-212-31", "212-07", "biologie", "La formule des petits", "unique", 6,
+    "NFS d’un bambin de 18 mois : quelle inversion est physiologique ?",
+    ["Les lymphocytes dominent"],
+    ["Jusqu’à 4-6 ans", "Formule leucocytaire"],
+    "Particularité",
+    "Les normes de l’adulte ne s’appliquent pas à cet âge.",
+    ("OMS · Haemoglobin concentrations for the diagnosis of anaemia, 2011 ; guideline 2024", "https://www.who.int"), saisie=unique("+Les lymphocytes dominent", "Les éosinophiles dominent", "Les monocytes dominent", "Les blastes dominent")))

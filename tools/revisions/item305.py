@@ -481,3 +481,10 @@ C(Carte("v71-305-15", "305-02", "etiologies", "Ce que voit le pathologiste", "un
     "Facteur",
     "La longueur atteinte compte aussi.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+La présence de dysplasie", "La couleur de la muqueuse", "Le nombre d’anneaux", "Le pH gastrique")))
+C(Carte("v71-305-16", "305-02", "seuils", "Trois ans de répit", "unique", 8,
+    "Endobrachyœsophage de 4 cm, biopsies sans dysplasie : quand revenir ?",
+    ["Dans 3 ans"],
+    ["Entre 3 et 10 cm", "Protocole de Seattle"],
+    "Rendez-vous",
+    "Au-delà de 10 cm, un centre expert est conseillé.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Dans 3 ans", "Dans 3 mois", "Dans 6 mois", "Dans 10 ans")))

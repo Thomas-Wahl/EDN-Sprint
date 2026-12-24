@@ -2028,3 +2028,17 @@ C(Carte("v71-348-81", "348-20", "complications", "Le frottement qui dialyse", "u
     "Atteinte",
     "On évite l’héparine pendant ces séances.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+La péricardite urémique", "L’endocardite infectieuse", "Le rétrécissement aortique", "La fibrillation atriale")))
+C(Carte("v71-348-82", "348-04", "biologie", "Des globules à oreilles", "unique", 7,
+    "Hématurie avec acanthocytes : quelle provenance ?",
+    ["Glomérulaire"],
+    ["Cylindres hématiques", "Protéinurie"],
+    "Provenance",
+    "Une biopsie est souvent nécessaire devant une IRA.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Glomérulaire", "Vésicale", "Urétérale", "Urétrale")))
+C(Carte("v71-348-83", "348-21", "sante-publique", "Un sur quatre", "unique", 7,
+    "Suivi trois ans après une dialyse aiguë : quelle fréquence de maladie rénale chronique ?",
+    ["Un quart environ"],
+    ["Créatinine à 3 mois", "Albuminurie"],
+    "Fréquence",
+    "D’où une consultation néphrologique systématique.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Un quart environ", "Un centième environ", "Neuf dixièmes environ", "Un cinquantième environ")))

@@ -2066,3 +2066,17 @@ C(Carte("v71-213-114", "213-02", "mecanismes", "Le bébé prend le fer", "unique
     "Mécanisme",
     "Des grossesses rapprochées majorent le déficit.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Des besoins accrus", "Une hémolyse", "Une malabsorption", "Un blocage inflammatoire")))
+C(Carte("v71-213-115", "213-01", "seuils", "Fort à la naissance", "unique", 7,
+    "Hémoglobine de cordon à 12,8 g/dL à terme : sous quel seuil est-ce anormal ?",
+    ["14 g/dL"],
+    ["Premier jour", "Allo-immunisation"],
+    "Seuil",
+    "Le nadir physiologique survient ensuite vers 2 mois.",
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+14 g/dL", "8 g/dL", "11 g/dL", "18 g/dL")))
+C(Carte("v71-213-116", "213-01", "mecanismes", "Une chute en retard", "unique", 7,
+    "Accouchée exsangue, NFS précoce normale : pourquoi ce chiffre rassure-t-il à tort ?",
+    ["Plasma et globules perdus ensemble"],
+    ["Hémodilution différée", "Concentration"],
+    "Raison",
+    "La baisse apparaît après remplissage, en quelques heures.",
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Plasma et globules perdus ensemble", "Production médullaire immédiate", "Transfusion spontanée", "Hémolyse compensée")))

@@ -526,3 +526,10 @@ C(Carte("v71-271-27", "271-07", "medicaments", "Bébé régurgite, bébé sourit
     "Constat",
     "Donnés à tort, ils augmentent les infections digestives et respiratoires.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Œsophagite érosive prouvée", "Régurgitations simples", "Pleurs du soir", "Hoquet")))
+C(Carte("v71-271-28", "271-05", "seuils", "Six pour cent du temps", "unique", 8,
+    "pH-métrie œsophagienne : au-delà de quel temps à pH < 4 l’exposition est-elle pathologique ?",
+    ["Plus de 6 % du temps"],
+    ["Consensus de Lyon", "Zone grise dès 4"],
+    "Seuil",
+    "En dessous de 4 %, l’exposition est normale.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Plus de 6 % du temps", "Plus de 1 % du temps", "Plus de 2 % du temps", "Plus de 50 % du temps")))

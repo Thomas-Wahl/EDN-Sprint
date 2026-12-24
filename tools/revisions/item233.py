@@ -1063,3 +1063,31 @@ C(Carte("v71-233-38", "233-10", "seuils", "La mitrale à l’écho", "unique", 3
     "Mesure",
     "Pour l’insuffisance aortique, le seuil est de 50 mm.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Diamètre télésystolique ≥ 40 mm", "Diamètre télésystolique ≥ 25 mm", "Épaisseur septale ≥ 9 mm", "Diamètre aortique ≥ 30 mm")))
+C(Carte("v71-233-39", "233-01", "signes", "Un pouls qui bondit", "unique", 7,
+    "Fuite aortique chronique sévère : comment évolue l’écart entre systole et diastole ?",
+    ["Il s’élargit"],
+    ["Diastolique effondrée", "Hyperpulsatilité"],
+    "Évolution",
+    "Signe de Musset et pouls capillaire en découlent.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Il s’élargit", "Il se pince", "Il s’annule", "Il varie avec la respiration")))
+C(Carte("v71-233-40", "233-11", "imagerie", "Mesurer avant de poser", "unique", 7,
+    "Choix de la taille d’une valve percutanée : quel examen est indispensable ?",
+    ["Un angioscanner"],
+    ["Artères fémorales", "Anneau aortique"],
+    "Examen",
+    "Il recherche aussi des calcifications et des tortuosités.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Un angioscanner", "Une scintigraphie", "Une radiographie de face", "Un test d’effort")))
+C(Carte("v71-233-41", "233-01", "seuils", "Une valve à la mesure du corps", "unique", 7,
+    "Rétrécissement aortique d’un petit gabarit : quel seuil indexé retient-on ?",
+    ["Moins de 0,6 cm²/m²"],
+    ["Surface corporelle", "Sténose serrée"],
+    "Seuil",
+    "Sans indexer, le seuil est de 1 cm².",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Moins de 0,6 cm²/m²", "Moins de 1,5 cm²/m²", "Moins de 2 cm²/m²", "Moins de 0,1 cm²/m²")))
+C(Carte("v71-233-42", "233-08", "seuils", "Une valve qui vieillit", "unique", 7,
+    "Prothèse porcine posée à 66 ans : quand s’attendre à sa dégénérescence ?",
+    ["Après 10 à 15 ans"],
+    ["Calcifications", "Plus rapide chez le jeune"],
+    "Échéance",
+    "Une réintervention par cathéter est parfois possible.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Après 10 à 15 ans", "Après 1 à 2 ans", "Après 3 à 5 ans", "Après 30 à 40 ans")))

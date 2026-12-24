@@ -826,3 +826,10 @@ C(Carte("v71-200-23", "200-02", "signes", "Long à se mettre en route", "unique"
     "Signe",
     "L’arthrose dérouille en quelques minutes.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un dérouillage matinal prolongé", "Un blocage bref et soudain", "Un craquement isolé", "Une hyperlaxité")))
+C(Carte("v71-200-24", "200-03", "signes", "Après la journée", "unique", 6,
+    "Arthrose du genou : à quel moment souffre-t-on le plus ?",
+    ["Le soir"],
+    ["Effort", "Soulagement au repos"],
+    "Moment",
+    "Le dérouillage matinal dure moins de 30 minutes.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Le soir", "Au réveil", "En fin de nuit", "À jeun")))

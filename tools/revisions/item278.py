@@ -2410,3 +2410,31 @@ C(Carte("v71-278-125", "278-14", "prises-en-charge", "Un appel sans attendre", "
     "Contact",
     "On arrête aussi tous les médicaments hépatotoxiques.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Un centre de transplantation", "Un centre de dépistage", "Un centre antidouleur", "Un centre de rééducation")))
+C(Carte("v71-278-126", "278-05", "mecanismes", "Trop bien accompagnée", "unique", 7,
+    "Hyperbilirubinémie non conjuguée, urines claires : pourquoi ne passe-t-elle pas le glomérule ?",
+    ["Elle est liée à l’albumine"],
+    ["Insoluble dans l’eau", "Gilbert"],
+    "Raison",
+    "La forme conjuguée, hydrosoluble, colore les urines.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Elle est liée à l’albumine", "Elle est trop acide", "Elle est détruite par le rein", "Elle est réabsorbée en entier")))
+C(Carte("v71-278-127", "278-05", "mecanismes", "Un pigment qui n’arrive plus", "unique", 6,
+    "Cholédoque obstrué : pourquoi les selles perdent-elles leur couleur ?",
+    ["Par absence de stercobiline"],
+    ["Bilirubine non déversée", "Mastic"],
+    "Mécanisme",
+    "Les bactéries coliques la produisent normalement.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Par absence de stercobiline", "Par excès de graisses", "Par excès de fer", "Par accélération du transit")))
+C(Carte("v71-278-128", "278-12", "imagerie", "Trois temps pour une tête", "unique", 7,
+    "Vésicule palpable et jaunisse sans douleur : quel protocole de scanner ?",
+    ["Un scanner triphasique injecté"],
+    ["Bilan d’extension", "Vaisseaux mésentériques"],
+    "Protocole",
+    "On le fait avant toute prothèse biliaire.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Un scanner triphasique injecté", "Un scanner sans injection", "Un scanner basse dose", "Un scanner thoracique")))
+C(Carte("v71-278-129", "278-12", "imagerie", "Voir les canaux sans y entrer", "unique", 7,
+    "Dilatation intrahépatique, échographie non concluante : quel examen non invasif ?",
+    ["Une cholangio-IRM"],
+    ["Lithiase ou sténose", "Sans irradiation"],
+    "Examen",
+    "L’écho-endoscopie est une alternative très sensible.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Une cholangio-IRM", "Une CPRE diagnostique", "Une laparoscopie", "Une biopsie du foie")))

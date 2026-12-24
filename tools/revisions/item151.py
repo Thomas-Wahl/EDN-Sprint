@@ -2005,3 +2005,10 @@ C(Carte("v71-151-82", "151-19", "prises-en-charge", "Guéri, mais encore porteur
     "Situation",
     "La ceftriaxone suffit à éradiquer le portage.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Celui traité sans C3G", "Celui sorti après une semaine", "Celui vacciné contre le B", "Celui âgé de plus de 60 ans")))
+C(Carte("v71-151-83", "151-17", "medicaments", "La tique et le nerf facial", "unique", 7,
+    "Méningoradiculite après morsure de tique : quel antibiotique par voie orale ?",
+    ["La doxycycline"],
+    ["Lyme", "Ceftriaxone en alternative"],
+    "Antibiotique",
+    "La durée est de 14 jours.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+La doxycycline", "La clindamycine", "La ciprofloxacine", "Le métronidazole")))

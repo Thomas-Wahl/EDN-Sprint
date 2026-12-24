@@ -520,3 +520,10 @@ C(Carte("v71-317-11", "317-01", "signes", "Une larme au frottis", "unique", 2,
     "Terme",
     "On le voit quand la moelle est envahie ou fibreuse.",
     ("OMS · Arber DA et al. The 2016 revision to the WHO classification of myeloid neoplasms. Blood 2016;127:2391-405", "https://doi.org/10.1182/blood-2016-03-643544"), saisie=unique("+Dacryocyte", "Schizocyte", "Drépanocyte", "Acanthocyte")))
+C(Carte("v71-317-12", "317-05", "prises-en-charge", "Oser arrêter", "unique", 8,
+    "Imatinib depuis six ans, BCR::ABL1 indétectable : quelle condition pour s’en passer ?",
+    ["Une réponse moléculaire profonde prolongée"],
+    ["Suivi PCR mensuel", "Moitié sans rechute"],
+    "Condition",
+    "Une reprise du traitement restaure presque toujours la réponse.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Une réponse moléculaire profonde prolongée", "Une rémission hématologique seule", "Une splénectomie préalable", "Une greffe autologue")))

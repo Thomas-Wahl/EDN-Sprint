@@ -973,3 +973,31 @@ C(Carte("v71-341-32", "341-06", "biologie", "Aucun tube ne s’éclaircit", "uni
     "Aspect",
     "Une piqûre traumatique s’éclaircit au fil des tubes.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Uniformément rosé dans les 3 tubes", "Trouble dans le premier tube", "Clair puis purulent", "Eau de roche")))
+C(Carte("v71-341-33", "341-01", "sante-publique", "Au milieu de la vie", "unique", 7,
+    "Rupture d’anévrisme intracrânien : quel âge est le plus typique ?",
+    ["Vers 55 ans"],
+    ["Prédominance féminine", "Tabac"],
+    "Âge",
+    "Les infarctus cérébraux surviennent en moyenne vingt ans plus tard.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Vers 55 ans", "Vers 15 ans", "Vers 30 ans", "Vers 80 ans")))
+C(Carte("v71-341-34", "341-03", "signes", "Du sang derrière l’iris", "unique", 8,
+    "Coma, rupture d’anévrisme, fond d’œil masqué par du sang : quel éponyme ?",
+    ["Le syndrome de Terson"],
+    ["Hémorragie du vitré", "Gravité"],
+    "Éponyme",
+    "Une vitrectomie se discute si le sang persiste.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Le syndrome de Terson", "Le syndrome de Horner", "Le syndrome d’Adie", "Le syndrome de Kearns-Sayre")))
+C(Carte("v71-341-35", "341-03", "signes", "Un coup de tonnerre", "unique", 6,
+    "Sang dans les citernes : comment le patient raconte-t-il le début de la douleur ?",
+    ["Brutal, maximal d’emblée"],
+    ["Explosive", "Vomissements"],
+    "Début",
+    "Elle atteint son pic en moins d’une minute.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Brutal, maximal d’emblée", "Progressif sur deux jours", "Pulsatile après une aura", "En éclairs répétés")))
+C(Carte("v71-341-36", "341-03", "etiologies", "Des kystes et des artères", "unique", 6,
+    "Anévrismes familiaux, HTA à 30 ans, gros reins : quelle maladie de fond ?",
+    ["Une polykystose rénale"],
+    ["PKD1", "Foie kystique"],
+    "Maladie",
+    "Un dépistage par IRM se propose en cas d’antécédent familial de rupture.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Une polykystose rénale", "Une néphropathie diabétique", "Un syndrome d’Alport", "Une néphronophtise")))

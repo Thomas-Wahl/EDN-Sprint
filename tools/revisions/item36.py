@@ -1501,3 +1501,31 @@ C(Carte("v71-036-42", "036-02", "seuils", "Quand la balance compte", "unique", 3
     "Poids",
     "L’obésité est aussi un facteur de risque thromboembolique.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+90 kg", "50 kg", "60 kg", "70 kg")))
+C(Carte("v71-036-43", "036-07", "prises-en-charge", "Une hormone de trop", "unique", 6,
+    "Tumeur méningée bénigne sur l’IRM : quelle méthode proscrire ?",
+    ["La contraception progestative"],
+    ["Récepteurs hormonaux", "Avis du neurochirurgien"],
+    "Méthode",
+    "La tumeur peut régresser après l’arrêt.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+La contraception progestative", "Le DIU au cuivre", "Le préservatif", "La vasectomie du partenaire")))
+C(Carte("v71-036-44", "036-11", "seuils", "Un quinquennat", "unique", 6,
+    "Contraception orale bien tolérée, cholestérol normal : quel rythme de contrôle ?",
+    ["Tous les 5 ans"],
+    ["Aucun facteur de risque", "Bilan normal"],
+    "Rythme",
+    "Il se rapproche en cas de dyslipidémie ou d’antécédent familial.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Tous les 5 ans", "Tous les 3 mois", "Tous les ans", "Tous les 15 ans")))
+C(Carte("v71-036-45", "036-19", "sante-publique", "Un mot sur l’ordonnance", "unique", 6,
+    "Ordonnance de pilule à 16 ans, parents non informés : quelle mention écrire ?",
+    ["« Contraception mineure »"],
+    ["Gratuité", "Anonymat"],
+    "Mention",
+    "Les actes n’apparaissent alors pas sur les relevés des parents.",
+    ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+« Contraception mineure »", "« Affection longue durée »", "« Non substituable »", "« Usage compassionnel »")))
+C(Carte("v71-036-46", "036-19", "medicaments", "Sans y penser", "unique", 6,
+    "LARC : quelles méthodes désigne ce sigle anglais ?",
+    ["Implant et DIU"],
+    ["Longue durée", "Aucune observance"],
+    "Méthodes",
+    "Leur efficacité ne dépend pas de la prise quotidienne.",
+    ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+Implant et DIU", "Pilule et patch", "Anneau et préservatif", "Spermicide et diaphragme")))

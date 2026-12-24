@@ -1096,3 +1096,24 @@ C(Carte("v71-351-40", "351-04", "biologie", "Dix secondes au doigt", "unique", 1
     "Test",
     "La correction par le sucre peut tout régler.",
     ("SFMU · Agitation en urgence (petit enfant excepté), conférence de consensus 2002", "https://www.sfmu.org"), saisie=unique("+Glycémie capillaire", "Troponine", "Groupe sanguin", "Calcémie")))
+C(Carte("v71-351-41", "351-01", "maladies", "Pas une crise de nerfs", "unique", 7,
+    "Agité, désorienté, fébrile, sans antécédent psychiatrique : quel cadre syndromique ?",
+    ["Une confusion"],
+    ["Cause organique", "Fluctuations"],
+    "Cadre",
+    "Glycémie, SpO₂ et température se contrôlent d’emblée.",
+    ("SFMU · Agitation en urgence (petit enfant excepté), conférence de consensus 2002", "https://www.sfmu.org"), saisie=unique("+Une confusion", "Un trouble de personnalité", "Une manie", "Une attaque de panique")))
+C(Carte("v71-351-42", "351-01", "signes", "Trop de gestes, trop de pensées", "unique", 6,
+    "Déambulation, cris, tension intérieure : comment définir l’agitation ?",
+    ["Un excès d’activité motrice et psychique"],
+    ["Improductive", "Perte de contrôle"],
+    "Définition",
+    "C’est un symptôme, pas une maladie.",
+    ("SFMU · Agitation en urgence (petit enfant excepté), conférence de consensus 2002", "https://www.sfmu.org"), saisie=unique("+Un excès d’activité motrice et psychique", "Une perte de mémoire isolée", "Une diminution de la vigilance", "Un trouble du langage")))
+C(Carte("v71-351-43", "351-02", "signes", "Voir ce qui n’est pas là", "unique", 6,
+    "Il converse avec une personne absente : quel phénomène, par définition ?",
+    ["Une perception sans objet"],
+    ["Hallucination", "Conviction"],
+    "Phénomène",
+    "L’illusion, elle, part d’un objet réel.",
+    ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Une perception sans objet", "Une déformation d’un objet réel", "Une croyance fausse", "Un souvenir intrusif")))

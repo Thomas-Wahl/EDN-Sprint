@@ -3403,3 +3403,24 @@ C(Carte("v71-045-154", "045-19", "mecanismes", "Quand les triplets s’allongent
     "Moment",
     "Un père prémuté transmet la prémutation à toutes ses filles.",
     ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Lors de la transmission maternelle", "Lors de la puberté", "Lors d’une infection", "Lors de la transmission paternelle")))
+C(Carte("v71-045-155", "045-05", "seuils", "Un pour mille", "unique", 6,
+    "Trisomie 21, risque combiné calculé : quel résultat fait proposer un test sanguin ?",
+    ["Entre 1/50 et 1/1 000"],
+    ["ADN fœtal", "Prise en charge"],
+    "Intervalle",
+    "À partir de 1/50, le caryotype est proposé d’emblée.",
+    ("HAS · Dépistage de la trisomie 21", "https://www.has-sante.fr/jcms/pprd_2974260/fr/trisomie-21-les-tests-adn-libre-circulant-integres-dans-le-depistage"), saisie=unique("+Entre 1/50 et 1/1 000", "Entre 1/2 000 et 1/5 000", "Au-delà de 1/10 000", "Entre 1/5 000 et 1/9 000")))
+C(Carte("v71-045-156", "045-20", "prises-en-charge", "L’horloge avance", "unique", 7,
+    "Femme de 27 ans porteuse d’une prémutation FMR1 : quel projet discuter ?",
+    ["Une grossesse non tardive"],
+    ["Réserve ovarienne", "Ménopause précoce"],
+    "Conseil",
+    "Une insuffisance ovarienne prématurée touche environ une femme sur cinq.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Une grossesse non tardive", "Une ligature des trompes", "Une hystérectomie", "Un traitement œstrogénique")))
+C(Carte("v71-045-157", "045-20", "mecanismes", "De père en fils", "unique", 7,
+    "Homme à prémutation FMR1, épouse saine : que risquent ses garçons ?",
+    ["Rien, il donne son Y"],
+    ["Transmission liée à l’X", "Père transmetteur"],
+    "Risque",
+    "L’expansion vers la mutation complète passe par la mère.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Rien, il donne son Y", "Une forme complète", "Une forme en mosaïque", "Un tremblement tardif")))

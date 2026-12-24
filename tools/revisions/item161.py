@@ -2291,3 +2291,31 @@ C(Carte("v71-161-123", "161-14", "imagerie", "Il n’urine presque plus", "uniqu
     "Situation",
     "Un globe impose un drainage par voie sus-pubienne ou urétrale.",
     ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+En cas de rétention", "En cas de nausées", "En cas de pollakiurie", "En cas de courbatures")))
+C(Carte("v71-161-124", "161-06", "biologie", "Un tube à refaire", "unique", 6,
+    "Flore mixte et cellules squameuses à l’ECBU : quelle interprétation ?",
+    ["Un recueil souillé"],
+    ["Toilette", "Milieu de jet"],
+    "Interprétation",
+    "Il faut refaire le prélèvement dans de bonnes conditions.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Un recueil souillé", "Une pyélonéphrite", "Une colonisation à traiter", "Une tuberculose")))
+C(Carte("v71-161-125", "161-06", "seuils", "Mille suffisent", "unique", 7,
+    "Brûlures mictionnelles, Escherichia coli à 5.10³ UFC/mL, leucocyturie : que conclure ?",
+    ["Une infection significative"],
+    ["Seuil 10³", "Symptômes"],
+    "Conclusion",
+    "Pour l’entérocoque chez la femme, le seuil est à 10⁴.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Une infection significative", "Une contamination", "Un portage sans valeur", "Un résultat ininterprétable")))
+C(Carte("v71-161-126", "161-06", "maladies", "Des leucocytes sans germe", "unique", 7,
+    "Pyurie aseptique, pollakiurie, sueurs du soir : quelle infection rechercher ?",
+    ["Une tuberculose urinaire"],
+    ["BAAR", "Trois matins de suite"],
+    "Infection",
+    "Une urétrite à Chlamydia donne aussi des urines stériles.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Une tuberculose urinaire", "Une blennorragie", "Une leptospirose", "Une candidose")))
+C(Carte("v71-161-127", "161-10", "medicaments", "Matin et soir, trois jours", "unique", 6,
+    "Cystite simple, fosfomycine mal tolérée : comment prescrire le pivmécillinam ?",
+    ["400 mg deux fois par jour"],
+    ["Durée 3 jours", "Deuxième intention"],
+    "Posologie",
+    "La durée passe à sept jours en cas de risque de complication.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+400 mg deux fois par jour", "100 mg une fois par jour", "1 g trois fois par jour", "3 g en une prise")))

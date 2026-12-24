@@ -937,3 +937,17 @@ C(Carte("v71-228-22", "228-13", "signes", "La peau avance", "unique", 1,
     "Aspect",
     "On protège cette peau neuve du moindre arrachement.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Liseré rosé depuis les berges", "Fibrine jaune étendue", "Croûte noire sèche", "Bourrelet violacé décollé")))
+C(Carte("v71-228-23", "228-02", "maladies", "Deux coupables", "unique", 6,
+    "Plaie malléolaire, varices, index de pression à 0,75 : quel type d’ulcère ?",
+    ["Un ulcère mixte"],
+    ["Artère et veine", "Compression réduite"],
+    "Type",
+    "La compression est allégée et surveillée.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Un ulcère mixte", "Un ulcère veineux pur", "Un mal perforant", "Un angiodermite nécrotique")))
+C(Carte("v71-228-24", "228-02", "maladies", "Le trou sur l’orteil", "unique", 6,
+    "Petite plaie profonde du dos du pied, douleur calmée jambe pendante : quelle cause ?",
+    ["Un ulcère artériel"],
+    ["IPS à 0,4", "Revascularisation"],
+    "Cause",
+    "La compression y est contre-indiquée.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Un ulcère artériel", "Un ulcère variqueux", "Un mal perforant plantaire", "Un ecthyma")))

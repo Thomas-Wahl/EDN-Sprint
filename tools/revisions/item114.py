@@ -1096,3 +1096,10 @@ C(Carte("v71-114-30", "114-13", "sante-publique", "Avant les boutons", "unique",
     "Durée",
     "Fièvre élevée, toux et conjonctivite dominent alors.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+2 à 4 jours", "10 à 15 jours", "Quelques heures", "3 semaines")))
+C(Carte("v71-114-31", "114-06", "complications", "Trop de sang pour la peau", "unique", 7,
+    "Dermatose généralisée du sujet âgé : quelle défaillance d’organe redouter ?",
+    ["Une insuffisance cardiaque à débit élevé"],
+    ["Vasodilatation cutanée", "Tachycardie"],
+    "Défaillance",
+    "Pertes thermiques et hydroélectrolytiques s’y associent.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Une insuffisance cardiaque à débit élevé", "Une tamponnade", "Une insuffisance mitrale aiguë", "Un choc hémorragique")))

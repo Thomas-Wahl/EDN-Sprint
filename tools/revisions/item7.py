@@ -757,3 +757,10 @@ C(Carte("v71-007-26", "007-04", "sante-publique", "Il préfère ne pas savoir", 
     "Exception",
     "Ce refus est noté dans le dossier.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Un risque pour les tiers", "Un accord de la famille", "Une demande de l’employeur", "Un âge avancé")))
+C(Carte("v71-007-27", "007-06", "sante-publique", "Sans rien demander", "unique", 6,
+    "Mon espace santé : comment se crée-t-il pour un assuré ?",
+    ["Automatiquement, par l’Assurance maladie"],
+    ["Opposition possible", "2022"],
+    "Création",
+    "L’usager peut s’y opposer ou le fermer à tout moment.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Automatiquement, par l’Assurance maladie", "À l’initiative du médecin traitant", "Sur dossier déposé en mairie", "Lors d’une hospitalisation")))

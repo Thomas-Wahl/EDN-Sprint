@@ -650,3 +650,17 @@ C(Carte("v71-320-11", "320-01", "sante-publique", "Une maladie du sujet mûr", "
     "Âge",
     "Il représente environ 10 % des hémopathies malignes.",
     ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+≈ 70 ans", "≈ 20 ans", "≈ 35 ans", "≈ 50 ans")))
+C(Carte("v71-320-12", "320-03", "complications", "Des yeux cernés de sang", "unique", 7,
+    "Purpura périorbitaire, syndrome néphrotique, pic lambda : quelle complication du myélome ?",
+    ["Une amylose AL"],
+    ["Rouge Congo", "Macroglossie"],
+    "Complication",
+    "L’atteinte cardiaque en fait le pronostic.",
+    ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+Une amylose AL", "Une leucémie secondaire", "Un syndrome d’hyperviscosité", "Une neuropathie au bortézomib")))
+C(Carte("v71-320-13", "320-03", "complications", "Des bouchons dans les tubes", "unique", 7,
+    "IRA d’un myélome, protéinurie faite de chaînes légères : quelle lésion ?",
+    ["Une tubulopathie à cylindres"],
+    ["Déshydratation", "AINS"],
+    "Lésion",
+    "L’hypercalcémie et l’iode la favorisent.",
+    ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+Une tubulopathie à cylindres", "Une néphropathie à IgA", "Une nécrose papillaire", "Une glomérulosclérose")))

@@ -1688,3 +1688,10 @@ C(Carte("v71-309-82", "309-10", "imagerie", "Viser juste", "unique", 1,
     "Guidage",
     "L’échographie convient seulement si la lésion touche la paroi.",
     ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Scanner", "Radiographie de face", "Scintigraphie osseuse", "Mammographie")))
+C(Carte("v71-309-83", "309-02", "sante-publique", "Un diagnostic qui arrive tard", "unique", 6,
+    "Cancer bronchique découvert ce jour : quelle proportion est au stade IV ?",
+    ["Environ la moitié"],
+    ["Symptômes tardifs", "Survie à 5 ans faible"],
+    "Proportion",
+    "D’où l’intérêt étudié du scanner faible dose.",
+    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Environ la moitié", "Environ un vingtième", "Environ un dixième", "Environ neuf sur dix")))

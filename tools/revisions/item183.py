@@ -858,3 +858,10 @@ C(Carte("v71-183-34", "183-03", "sante-publique", "L’air de l’atelier", "uni
     "Outil",
     "Les visites des lieux de travail guident ces mesures.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Les prélèvements atmosphériques", "Les visites médicales", "Le registre du personnel", "Les questionnaires de sommeil")))
+C(Carte("v71-183-35", "183-02", "sante-publique", "Traiter la source", "unique", 6,
+    "Hiérarchie de la prévention du bruit : quelle mesure passe avant le casque ?",
+    ["Capoter la machine"],
+    ["Protection collective", "À la source"],
+    "Mesure",
+    "La protection individuelle ne vient qu’en dernier recours.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Capoter la machine", "Distribuer des bouchons", "Faire un audiogramme annuel", "Afficher une consigne")))

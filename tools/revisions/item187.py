@@ -2145,3 +2145,17 @@ C(Carte("v71-187-104", "187-04", "signes", "Passer le doigt dessus", "unique", 1
     "Surface",
     "Une squame ou une croûte ferait chercher autre chose.",
     ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Lisse", "Rugueuse", "Croûteuse", "Ulcérée")))
+C(Carte("v71-187-105", "187-10", "signes", "Un pli de plus", "unique", 6,
+    "Critère mineur d’atopie visible sur le visage : quel pli porte deux noms ?",
+    ["Le pli de Dennie-Morgan"],
+    ["Sous l’œil", "Dès l’enfance"],
+    "Pli",
+    "La pâleur du visage et la chéilite sont d’autres signes associés.",
+    ("EuroGuiDerm · Eczéma atopique (2026)", "https://www.guidelines.edf.one/files/euroguiderm-guideline-on-atopic-eczema.pdf"), saisie=unique("+Le pli de Dennie-Morgan", "Le pli palmaire unique", "Le pli de Beau", "Le pli du siège")))
+C(Carte("v71-187-106", "187-10", "signes", "Le trait qui pâlit", "unique", 7,
+    "Peau atopique frottée à la pointe mousse : quelle réaction paradoxale ?",
+    ["Un dermographisme blanc"],
+    ["Vasoconstriction", "Une minute"],
+    "Réaction",
+    "La réponse habituelle est une ligne rouge.",
+    ("EuroGuiDerm · Eczéma atopique (2026)", "https://www.guidelines.edf.one/files/euroguiderm-guideline-on-atopic-eczema.pdf"), saisie=unique("+Un dermographisme blanc", "Un signe de Darier", "Un signe de Nikolsky", "Un phénomène de Köbner")))

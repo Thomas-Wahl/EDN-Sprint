@@ -1428,3 +1428,17 @@ C(Carte("v71-023-54", "023-03", "mecanismes", "Avant même la conception", "uniq
     "Date",
     "Les semaines de grossesse se comptent depuis la conception.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Depuis le premier jour des règles", "Depuis le test positif", "Depuis l’ovulation", "Depuis la fin des règles")))
+C(Carte("v71-023-55", "023-12", "imagerie", "Tête en bas ?", "unique", 6,
+    "Échographie de 32 SA : que précise-t-elle pour préparer l’accouchement ?",
+    ["La présentation du fœtus"],
+    ["Siège ou céphalique", "Placenta"],
+    "Élément",
+    "Elle contrôle aussi la croissance et l’insertion placentaire.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+La présentation du fœtus", "La clarté nucale", "Le caryotype", "La date de conception")))
+C(Carte("v71-023-56", "023-19", "prises-en-charge", "Rien sans elle", "unique", 6,
+    "Épisiotomie envisagée pendant l’expulsion : quelle condition préalable ?",
+    ["Le consentement de la patiente"],
+    ["Information", "Loi du 4 mars 2002"],
+    "Condition",
+    "Un refus se note dans le dossier et se respecte.",
+    ("Haut Conseil à l’égalité 2018 · Actes sexistes durant le suivi gynécologique et obstétrical", "https://www.haut-conseil-egalite.gouv.fr"), saisie=unique("+Le consentement de la patiente", "L’accord du père", "Une signature du chef de service", "Une décision du juge")))

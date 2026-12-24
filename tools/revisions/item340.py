@@ -2400,3 +2400,38 @@ C(Carte("v71-340-119", "340-13", "imagerie", "Personne n’a vu le début", "uni
     "Situation",
     "Une FLAIR normale suggère un début de moins de 4 h 30.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Si l’heure est inconnue", "Si le patient est jeune", "Si le scanner est en panne", "Si le déficit a régressé")))
+C(Carte("v71-340-120", "340-03", "signes", "La première lettre", "unique", 7,
+    "VITE : quel signe de l’AVC ouvre l’acronyme ?",
+    ["Le visage paralysé"],
+    ["Sourire asymétrique", "15"],
+    "Signe",
+    "Suivent inertie d’un membre, trouble de la parole, et urgence.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+Le visage paralysé", "La vision trouble", "Le vertige", "La voix rauque")))
+C(Carte("v71-340-121", "340-03", "medicaments", "Pas encore", "unique", 7,
+    "Hémiplégie de 40 minutes au domicile : quel comprimé serait une faute avant le scanner ?",
+    ["L’aspirine"],
+    ["Hémorragie possible", "Thrombolyse retardée"],
+    "Comprimé",
+    "Une fois l’hémorragie exclue, il se donne dans les 48 heures.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+L’aspirine", "Le paracétamol", "L’antidiabétique oral", "La vitamine B1")))
+C(Carte("v71-340-122", "340-03", "sante-publique", "L’expert à l’écran", "unique", 7,
+    "Hôpital de proximité, neurologue à 90 km, thrombolyse possible : grâce à quel dispositif ?",
+    ["Le télé-AVC"],
+    ["Visioconférence", "Images partagées"],
+    "Dispositif",
+    "Le patient peut être transféré ensuite pour thrombectomie.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+Le télé-AVC", "La télésurveillance du diabète", "La pharmacovigilance", "Le registre des cancers")))
+C(Carte("v71-340-123", "340-08", "scores", "Un score qui inquiète", "unique", 7,
+    "NIHSS à 21 à l’arrivée : quelle valeur seuil dit que l’AVC est sévère ?",
+    ["Plus de 15 à 20"],
+    ["0 à 42", "Occlusion proximale"],
+    "Seuil",
+    "Il guide aussi le pronostic et la thrombectomie.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Plus de 15 à 20", "Plus de 1", "Plus de 3 à 5", "Plus de 35")))
+C(Carte("v71-340-124", "340-11", "imagerie", "Encore à sauver", "unique", 7,
+    "Diffusion petite, perfusion large : que représente la différence des deux volumes ?",
+    ["Le tissu récupérable"],
+    ["Pénombre", "Horaire inconnu"],
+    "Zone",
+    "Elle permet de traiter au-delà des fenêtres habituelles.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Le tissu récupérable", "Le cœur nécrosé", "L’œdème vasogénique", "L’hématome")))

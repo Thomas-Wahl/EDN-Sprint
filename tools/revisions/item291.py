@@ -873,3 +873,10 @@ C(Carte("v71-291-21", "291-02", "prises-en-charge", "Du tissu à la famille", "u
     "Orientation",
     "Elle précise si la mutation est héritée.",
     ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Consultation d’oncogénétique", "Consultation d’addictologie", "Centre de dépistage du VIH", "Médecine du travail")))
+C(Carte("v71-291-22", "291-03", "mecanismes", "Trop loin du capillaire", "unique", 7,
+    "Angiogenèse tumorale non enclenchée : à quelle dimension la croissance stagne-t-elle ?",
+    ["1 à 2 mm"],
+    ["VEGF", "Hypoxie"],
+    "Dimension",
+    "L’hypoxie stabilise HIF, qui stimule le VEGF.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+1 à 2 mm", "0,01 mm", "1 à 2 cm", "5 cm")))

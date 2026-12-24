@@ -320,3 +320,10 @@ C(Carte("v71-065-09", "065-07", "etiologies", "Des insectes sous la peau", "uniq
     "Intoxication",
     "Un trouble neurocognitif débutant est l’autre piège après 60 ans.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Une intoxication à la cocaïne", "Une intoxication au paracétamol", "Une intoxication au plomb", "Une intoxication au fer")))
+C(Carte("v71-065-10", "065-06", "maladies", "À deux dans l’erreur", "unique", 7,
+    "Deux sœurs recluses, même conviction, l’une guérit loin de l’autre : quel syndrome ?",
+    ["Une folie à deux"],
+    ["Lasègue et Falret", "Séparation"],
+    "Syndrome",
+    "Le sujet inducteur est malade, l’induit s’améliore avec l’éloignement.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Une folie à deux", "Une schizophrénie débutante", "Une hystérie collective", "Une mythomanie")))

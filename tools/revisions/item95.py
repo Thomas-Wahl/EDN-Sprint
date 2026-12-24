@@ -1587,3 +1587,10 @@ C(Carte("v71-095-60", "095-05", "signes", "Elle fait des détours", "unique", 2,
     "Indice",
     "Elle vient souvent des articulaires postérieures ou de la hanche.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une irradiation sans trajet précis", "Un Lasègue à 30°", "Une aréflexie achilléenne", "Une hypoesthésie du cinquième orteil")))
+C(Carte("v71-095-61", "095-07", "signes", "Sur le ventre, on plie", "unique", 6,
+    "Hernie L3-L4 : quelle manœuvre en décubitus ventral est positive ?",
+    ["Le signe de Léri"],
+    ["Extension de hanche", "Racine L4"],
+    "Manœuvre",
+    "Le genou fléchi puis la hanche étendue tendent le nerf fémoral.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Le signe de Léri", "Le signe de Lasègue", "Le signe de Phalen", "Le signe de Tinel")))

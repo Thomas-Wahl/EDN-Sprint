@@ -946,3 +946,31 @@ C(Carte("v71-243-40", "243-10", "medicaments", "Le test vient de virer", "unique
     "Ajustement",
     "Le fœtus dépend de la thyroxine maternelle au premier trimestre.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Une dose augmentée sans attendre", "Une dose diminuée de moitié", "Une dose arrêtée", "Une dose inchangée")))
+C(Carte("v71-243-41", "243-11", "seuils", "Un chiffre plus souple", "unique", 7,
+    "TSH à 7,5 mUI/L à 86 ans, T4L normale : jusqu’où s’abstenir de traiter ?",
+    ["Jusqu’à 10 mUI/L"],
+    ["Surtraitement", "Fibrillation"],
+    "Limite",
+    "La TSH monte physiologiquement avec l’âge.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Jusqu’à 10 mUI/L", "Jusqu’à 2,5 mUI/L", "Jusqu’à 4 mUI/L", "Jusqu’à 30 mUI/L")))
+C(Carte("v71-243-42", "243-11", "mecanismes", "Un moteur relancé trop vite", "unique", 7,
+    "Lévothyroxine et angor stable : qu’est-ce qui augmente et fait souffrir le cœur ?",
+    ["La consommation myocardique d’O₂"],
+    ["Fréquence et contractilité", "Coronaires sténosées"],
+    "Augmentation",
+    "On commence donc à 12,5 ou 25 µg.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+La consommation myocardique d’O₂", "La viscosité du sang", "Le retour veineux passif", "La pression oncotique")))
+C(Carte("v71-243-43", "243-11", "prises-en-charge", "Petites marches", "unique", 6,
+    "Hypothyroïdie franche après un infarctus : comment débuter la lévothyroxine ?",
+    ["À faible dose, par paliers lents"],
+    ["12,5 à 25 µg", "ECG"],
+    "Début",
+    "On augmente toutes les 2 à 4 semaines.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+À faible dose, par paliers lents", "À pleine dose d’emblée", "Par voie intraveineuse", "Un jour sur sept")))
+C(Carte("v71-243-44", "243-11", "complications", "Un cœur pris de vitesse", "unique", 6,
+    "Lévothyroxine 100 µg d’emblée chez un pontage de 75 ans : que risque-t-il ?",
+    ["Une décompensation de l’angor"],
+    ["Demande en oxygène", "Troubles du rythme"],
+    "Risque",
+    "Un avis cardiologique précède parfois le traitement.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Une décompensation de l’angor", "Une embolie pulmonaire", "Une agranulocytose", "Une crise de goutte")))

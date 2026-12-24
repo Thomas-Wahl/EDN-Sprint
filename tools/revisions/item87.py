@@ -681,3 +681,10 @@ C(Carte("v71-087-15", "087-03", "prises-en-charge", "Ni en arrière, ni couché"
     "Position",
     "En arrière, le sang coule dans la gorge.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Tête penchée en avant", "Tête renversée en arrière", "Allongé sur le dos", "Debout bras levés")))
+C(Carte("v71-087-16", "087-11", "prises-en-charge", "Libérer les fosses nasales", "unique", 6,
+    "Épistaxis qui ne cède pas : quel premier geste pour évacuer les caillots ?",
+    ["Se moucher"],
+    ["Caillots", "Avant compression"],
+    "Geste",
+    "La compression bidigitale dure ensuite dix minutes, tête en avant.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Se moucher", "Pencher la tête en arrière", "S’allonger", "Avaler de l’eau glacée")))

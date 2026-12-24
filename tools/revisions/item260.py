@@ -932,3 +932,10 @@ C(Carte("v71-260-32", "260-04", "signes", "Seulement au début du jet", "unique"
     "Siège",
     "La fin de miction sanglante oriente vers la vessie.",
     ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Urétrale", "Rénale", "Urétérale", "Vésicale")))
+C(Carte("v71-260-33", "260-06", "imagerie", "L’image qui bouge", "unique", 7,
+    "Uroscanner au temps excréteur : caillot ou tumeur, quel aspect plaide pour le premier ?",
+    ["Une lacune qui se déplace"],
+    ["Changement de position", "Non rehaussé"],
+    "Aspect",
+    "Une lacune fixe impose une urétéroscopie.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Une lacune qui se déplace", "Une lacune rehaussée", "Une calcification fixe", "Un épaississement de paroi")))

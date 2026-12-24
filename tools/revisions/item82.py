@@ -820,3 +820,17 @@ C(Carte("v71-082-15", "082-04", "signes", "L’œil sain commande encore", "uniq
     "Réaction",
     "En passant la lampe à droite, les pupilles se redilatent.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Il contracte les deux pupilles", "Il ne provoque rien", "Il dilate la droite seule", "Il dilate la gauche seule")))
+C(Carte("v71-082-16", "082-03", "signes", "L’œil qui n’obéit plus", "unique", 7,
+    "Éclairer l’œil droit ne resserre que la pupille gauche : quelle voie est atteinte ?",
+    ["La voie efférente droite"],
+    ["Parasympathique du III", "Vision conservée"],
+    "Voie",
+    "Une atteinte afférente abolirait les deux réponses à l’éclairement droit.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+La voie efférente droite", "La voie afférente droite", "Le chiasma", "Le tractus optique gauche")))
+C(Carte("v71-082-17", "082-07", "medicaments", "Quatre heures et demie", "unique", 7,
+    "Cécité brutale d’un œil depuis 2 heures, tache rouge cerise : quel traitement envisager en UNV ?",
+    ["Une thrombolyse intraveineuse"],
+    ["Alerte AVC", "Hors contre-indication"],
+    "Traitement",
+    "Le niveau de preuve reste limité, la décision est collégiale.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Une thrombolyse intraveineuse", "Une vitrectomie", "Une injection d’anti-VEGF", "Une photocoagulation")))

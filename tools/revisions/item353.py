@@ -1466,3 +1466,17 @@ C(Carte("v71-353-62", "353-05", "etiologies", "Boire pour ne plus penser", "uniq
     "Comorbidité",
     "Après une tentative, la récidive est surtout à craindre dans l’année.",
     ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Les addictions", "Le végétarisme", "La potomanie", "L’orthorexie")))
+C(Carte("v71-353-63", "353-04", "sante-publique", "Un poids de plus", "unique", 7,
+    "Minorités sexuelles et suicide à l’adolescence : quel sur-risque de tentative ?",
+    ["Environ 2 à 5 fois"],
+    ["Rejet familial", "Harcèlement"],
+    "Sur-risque",
+    "Le soutien des proches et de l’école est protecteur.",
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Environ 2 à 5 fois", "Environ 0,5 fois", "Environ 20 fois", "Environ 100 fois")))
+C(Carte("v71-353-64", "353-05", "prises-en-charge", "Quand, où, comment", "unique", 7,
+    "Idées suicidaires avouées : comment préciser l’imminence du passage à l’acte ?",
+    ["Avez-vous fixé un moment ?"],
+    ["RUD", "Scénario"],
+    "Question",
+    "L’accès au moyen se demande dans la foulée.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Avez-vous fixé un moment ?", "Votre mère est-elle au courant ?", "Dormez-vous bien ?", "Avez-vous déjà consulté ?")))

@@ -1785,3 +1785,10 @@ C(Carte("v71-047-41", "047-32", "sante-publique", "Une enveloppe pour qui ?", "u
     "Destinataire",
     "Ils servent au suivi de la santé des enfants.",
     ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Au médecin de PMI", "À la mairie", "À l’école", "Au juge des enfants")))
+C(Carte("v71-047-42", "047-18", "seuils", "Derrière les dents de lait", "unique", 6,
+    "Première dent permanente derrière les dents lactéales : vers quel âge perce-t-elle ?",
+    ["6 ans"],
+    ["Molaire", "Aucune chute préalable"],
+    "Âge",
+    "Elle sort derrière les dents lactéales, sans en remplacer.",
+    ("UFSBD · Prévention bucco-dentaire de l’enfant", "https://www.ufsbd.fr"), saisie=unique("+6 ans", "3 ans", "9 ans", "12 ans")))

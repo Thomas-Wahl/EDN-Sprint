@@ -804,3 +804,24 @@ C(Carte("v71-258-23", "258-12", "biologie", "Compter plutôt que colorer", "uniq
     "Examen",
     "Des cylindres hématiques signent l’origine glomérulaire.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+La cytologie urinaire quantitative", "La bandelette", "Le rapport protéinurie sur créatininurie", "L’uroculture")))
+C(Carte("v71-258-24", "258-09", "signes", "Du thé dans le flacon", "unique", 6,
+    "Oligurie par déshydratation : comment se présentent les urines ?",
+    ["Foncées et concentrées"],
+    ["Natriurèse basse", "Osmolalité élevée"],
+    "Aspect",
+    "Le rein retient l’eau et le sel.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Foncées et concentrées", "Claires et diluées", "Laiteuses", "Mousseuses et abondantes")))
+C(Carte("v71-258-25", "258-09", "seuils", "Trois jours de preuve", "unique", 7,
+    "Créatinine à 210 après une gastro-entérite, perfusée : quel délai prouve l’origine fonctionnelle ?",
+    ["Une correction en 72 heures"],
+    ["Réversible", "Volémie restaurée"],
+    "Preuve",
+    "Si elle persiste, on évoque une nécrose tubulaire.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Une correction en 72 heures", "Une correction en 10 minutes", "Une correction en 3 semaines", "Une correction en 3 mois")))
+C(Carte("v71-258-26", "258-11", "maladies", "Le tubule qui meurt", "unique", 6,
+    "Choc septique puis IRA persistante malgré le remplissage : quelle lésion rénale ?",
+    ["Une nécrose tubulaire aiguë"],
+    ["Natriurèse conservée", "Aminoside"],
+    "Lésion",
+    "La récupération prend une à trois semaines.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Une nécrose tubulaire aiguë", "Une néphrite interstitielle", "Une glomérulonéphrite", "Une néphropathie vasculaire")))

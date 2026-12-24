@@ -537,3 +537,10 @@ C(Carte("v71-270-22", "270-05", "seuils", "Pas dans la minute", "unique", 2,
     "Délai",
     "Une fièvre ou une anurie impose l’urgence.",
     ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+48 heures", "1 heure", "15 jours", "3 mois")))
+C(Carte("v71-270-23", "270-01", "signes", "Vers le genou, par devant", "unique", 7,
+    "Radiculalgie avec réflexe rotulien aboli : quel trajet de cuisse ?",
+    ["La face antérieure"],
+    ["Racine L4", "Quadriceps"],
+    "Trajet",
+    "Elle descend jusqu’au bord interne de la jambe.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+La face antérieure", "La face postérieure", "La face externe", "Le pli fessier")))

@@ -1351,3 +1351,17 @@ C(Carte("v71-106-54", "106-05", "medicaments", "Moins, mais plus souvent", "uniq
     "Adaptation",
     "Un ICOMT ou un IMAO-B peut être ajouté.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Fractionner la lévodopa", "Tout donner le soir", "Doubler chaque comprimé", "Arrêter une semaine")))
+C(Carte("v71-106-55", "106-10", "medicaments", "Avant la lévodopa", "unique", 7,
+    "Parkinson à 48 ans, gêne modérée au travail : quelle classe en première intention ?",
+    ["Un agoniste dopaminergique"],
+    ["Ropinirole", "Risque d’addictions"],
+    "Classe",
+    "Le jeu pathologique et l’hypersexualité sont à rechercher à chaque visite.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Un agoniste dopaminergique", "Un anticholinestérasique", "Un neuroleptique", "Un bêtabloquant")))
+C(Carte("v71-106-56", "106-10", "medicaments", "Un repas concurrent", "unique", 6,
+    "L-dopa moins efficace après un steak : quel conseil horaire donner ?",
+    ["À distance des protéines"],
+    ["30 minutes avant", "Compétition d’absorption"],
+    "Conseil",
+    "Les acides aminés partagent son transporteur intestinal.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+À distance des protéines", "Au milieu du dîner", "Avec un produit laitier", "Juste après le dessert")))

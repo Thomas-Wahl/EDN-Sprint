@@ -1281,3 +1281,24 @@ C(Carte("v71-311-68", "311-02", "etiologies", "Rein, peau, épilepsie", "unique"
     "Maladie",
     "Les angiomyolipomes sont souvent multiples et bilatéraux.",
     ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+La sclérose tubéreuse de Bourneville", "La polypose adénomateuse", "Le syndrome de Marfan", "La neurofibromatose de type 1")))
+C(Carte("v71-311-69", "311-05", "scores", "Petit rein, petit T", "unique", 8,
+    "Tumeur rénale de 3,5 cm confinée à l’organe : quelle limite supérieure du T1a ?",
+    ["4 cm"],
+    ["Néphrectomie partielle", "TNM"],
+    "Limite",
+    "Entre 4 et 7 cm, elle est T1b.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+4 cm", "2 cm", "7 cm", "10 cm")))
+C(Carte("v71-311-70", "311-05", "prises-en-charge", "Une poche d’eau claire", "unique", 6,
+    "Kyste rénal simple à paroi fine, sans cloison : quelle suite donner ?",
+    ["Rien, aucune surveillance"],
+    ["Bosniak I", "Bénin"],
+    "Suite",
+    "On ne traite que les rares formes symptomatiques.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Rien, aucune surveillance", "Une ponction", "Une biopsie", "Une IRM tous les six mois")))
+C(Carte("v71-311-71", "311-05", "scores", "Quatre grades de nucléoles", "unique", 7,
+    "Carcinome rénal à cellules claires : quelle gradation a remplacé Fuhrman ?",
+    ["Le grade ISUP"],
+    ["Nucléole", "1 à 4"],
+    "Gradation",
+    "Le grade 4 comporte des cellules sarcomatoïdes ou rhabdoïdes.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Le grade ISUP", "Le score de Gleason", "Le score de Nottingham", "Le grade de Edmondson")))

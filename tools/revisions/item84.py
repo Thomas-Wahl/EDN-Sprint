@@ -1593,3 +1593,17 @@ C(Carte("v71-084-76", "084-06", "imagerie", "Le nerf se creuse", "unique", 1,
     "Anomalie",
     "Les déficits du champ visuel sont, eux, fonctionnels.",
     ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Une excavation papillaire élargie", "Un scotome arciforme", "Un ressaut nasal", "Un déficit fasciculaire")))
+C(Carte("v71-084-77", "084-10", "mecanismes", "Une pupille en tête d’épingle", "unique", 6,
+    "Crise de fermeture de l’angle : que provoque le collyre parasympathomimétique ?",
+    ["Un myosis"],
+    ["Traction sur l’iris", "Pilocarpine"],
+    "Effet",
+    "L’iris se dégage alors du trabéculum.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Un myosis", "Une mydriase", "Une cycloplégie", "Un nystagmus")))
+C(Carte("v71-084-78", "084-10", "mecanismes", "Moins d’eau, plus de sortie", "unique", 7,
+    "Collyre qui réduit la sécrétion d’humeur aqueuse, somnolence de l’enfant : quelle cible ?",
+    ["Le récepteur alpha-2 adrénergique"],
+    ["Brimonidine", "Apnées du nourrisson"],
+    "Cible",
+    "Il est contre-indiqué avant 2 ans.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Le récepteur alpha-2 adrénergique", "Le récepteur bêta-1", "Le récepteur muscarinique M3", "Le récepteur FP")))

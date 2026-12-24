@@ -1288,3 +1288,17 @@ C(Carte("v71-325-45", "325-11", "sante-publique", "L’ordonnance trafiquée", "
     "Document",
     "L’enquête OSIAP repose sur ces signalements.",
     ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Les ordonnances falsifiées", "Les ordonnances périmées de lunettes", "Les certificats de sport", "Les notices traduites")))
+C(Carte("v71-325-46", "325-16", "complications", "L’ampoule interdite", "unique", 7,
+    "Événement qui ne devrait jamais arriver : lequel concerne un électrolyte ?",
+    ["Du potassium concentré en IV directe"],
+    ["Arrêt cardiaque", "Dilution obligatoire"],
+    "Événement",
+    "Les ampoules doivent être rangées à part et étiquetées.",
+    ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+Du potassium concentré en IV directe", "Du glucosé en perfusion lente", "Du sodium en gélules", "Du magnésium oral")))
+C(Carte("v71-325-47", "325-16", "sante-publique", "Ouf, rattrapé", "unique", 6,
+    "Mauvaise poche repérée au contrôle ultime, rien n’est passé : comment classer ?",
+    ["En presque accident"],
+    ["Déclaration", "Retour d’expérience"],
+    "Classement",
+    "Il est très utile à analyser, car plus fréquent que l’accident.",
+    ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+En presque accident", "En événement indésirable grave", "En aléa thérapeutique", "En infection associée aux soins")))

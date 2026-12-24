@@ -1332,3 +1332,10 @@ C(Carte("v71-302-54", "302-05", "etiologies", "Cinquante ans plus tard", "unique
     "Lésion",
     "Un ulcère chronique ou un lichen scléreux aussi.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Une cicatrice de brûlure", "Une cicatrice d’appendicectomie", "Une vergeture", "Une tache de naissance")))
+C(Carte("v71-302-55", "302-08", "mecanismes", "Un bleu d’optique", "unique", 7,
+    "Mélanocytes dermiques et effet Tyndall : à quoi tient la teinte bleue ?",
+    ["À un pigment profond"],
+    ["Derme", "Lésion stable"],
+    "Origine",
+    "La même mélanine paraît brune dans l’épiderme.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+À un pigment profond", "À un vaisseau dilaté", "À un dépôt d’argent", "À une encre exogène")))

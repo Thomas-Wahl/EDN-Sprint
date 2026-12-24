@@ -705,3 +705,10 @@ C(Carte("v71-218-18", "218-14", "etiologies", "Promenons-nous dans les bois", "u
     "Contamination",
     "Congeler ne suffit pas toujours : il faut cuire.",
     ("ANOFEL · Parasitologie et mycologie médicales, éosinophilies parasitaires", "https://anofel.net"), saisie=unique("+Baies sauvages et renard", "Poisson cru et hareng", "Viande de porc fumée", "Eau de piscine")))
+C(Carte("v71-218-19", "218-01", "biologie", "L’ombre du cortisol", "unique", 6,
+    "Numération à 8 h ou à 20 h : comment est l’éosinophilie au lever ?",
+    ["Plus basse"],
+    ["Cortisol", "Cycle nycthéméral"],
+    "Variation",
+    "On compare donc des prélèvements faits à la même heure.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Plus basse", "Plus élevée", "Identique", "Nulle")))

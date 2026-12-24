@@ -724,3 +724,24 @@ C(Carte("v71-287-13", "287-04", "complications", "Des selles dans la cavité", "
     "Complication",
     "C’est le stade le plus grave de Hinchey.",
     ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Péritonite stercorale", "Abcès pelvien", "Fistule colovésicale", "Sténose sigmoïdienne")))
+C(Carte("v71-287-14", "287-01", "signes", "Un S sous pression", "unique", 6,
+    "Diverticulose en Occident : où prédomine-t-elle ?",
+    ["Au sigmoïde"],
+    ["Pression élevée", "Fosse iliaque gauche"],
+    "Siège",
+    "Le rectum est toujours épargné.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Au sigmoïde", "Au cæcum", "Au rectum", "Au transverse")))
+C(Carte("v71-287-15", "287-01", "mecanismes", "Une paroi incomplète", "unique", 7,
+    "Pseudo-diverticule du côlon : quelles tuniques le constituent ?",
+    ["La muqueuse et la séreuse"],
+    ["Point de pénétration vasculaire", "Fragilité"],
+    "Tuniques",
+    "L’absence de musculeuse explique saignement et perforation.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+La muqueuse et la séreuse", "La musculeuse seule", "Les quatre tuniques", "La sous-muqueuse et la musculeuse")))
+C(Carte("v71-287-16", "287-05", "maladies", "La règle des deux", "unique", 7,
+    "Reliquat du canal omphalo-mésentérique enflammé : quel diverticule ?",
+    ["Le diverticule de Meckel"],
+    ["Iléon", "60 cm de la valvule"],
+    "Diverticule",
+    "Il peut aussi saigner, par hétérotopie gastrique.",
+    ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Le diverticule de Meckel", "Le diverticule de Zenker", "Un diverticule sigmoïdien", "Un diverticule duodénal")))

@@ -1448,3 +1448,10 @@ C(Carte("v71-149-46", "149-07", "prises-en-charge", "Une gorge, un cœur", "uniq
     "Complication",
     "Il réduit aussi la contagion et la durée des symptômes.",
     ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Le rhumatisme articulaire aigu", "Le lupus", "La polyarthrite rhumatoïde", "La goutte")))
+C(Carte("v71-149-47", "149-15", "medicaments", "Laisser passer l’été", "unique", 6,
+    "Fièvre, vésicules du voile chez un enfant de 3 ans : quelle ordonnance ?",
+    ["Un traitement symptomatique"],
+    ["Coxsackie A", "Boissons fraîches"],
+    "Ordonnance",
+    "Guérison spontanée en moins d’une semaine.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Un traitement symptomatique", "Un antibiotique", "Un antiviral", "Un antifongique")))

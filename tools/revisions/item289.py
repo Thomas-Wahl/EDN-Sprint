@@ -553,3 +553,10 @@ C(Carte("v71-289-21", "289-07", "mecanismes", "Un passage resté ouvert", "uniqu
     "Anomalie",
     "La prématurité augmente donc le risque.",
     ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Canal péritonéovaginal perméable", "Faiblesse musculaire acquise", "Anneau ombilical large", "Gubernaculum absent")))
+C(Carte("v71-289-22", "289-06", "prises-en-charge", "Pas de temps d’observation", "unique", 6,
+    "Garçon de 5 mois, hernie inguinale réductible : quel moment pour la cure ?",
+    ["Dès le diagnostic"],
+    ["Étranglement", "Testicule menacé"],
+    "Moment",
+    "La hernie ombilicale, elle, s’observe jusqu’à 4 ans environ.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Dès le diagnostic", "À l’âge de 2 ans", "À la puberté", "À la première douleur")))

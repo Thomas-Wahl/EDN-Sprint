@@ -889,3 +889,10 @@ C(Carte("v71-111-23", "111-01", "mecanismes", "La glande sous influence", "uniqu
     "Hormone",
     "Les récepteurs de la glande sébacée y sont plus sensibles chez l’acnéique.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Dihydrotestostérone", "Œstradiol", "Cortisol", "Progestérone")))
+C(Carte("v71-111-24", "111-10", "medicaments", "La peau qui s’arrache", "unique", 6,
+    "Traitement oral d’une acné sévère et esthéticienne : quel soin refuser ?",
+    ["L’épilation à la cire"],
+    ["Isotrétinoïne", "Fragilité cutanée"],
+    "Soin",
+    "Le délai se prolonge six mois après l’arrêt, comme pour le laser et la dermabrasion.",
+    ("SFD · Recommandations de prise en charge de l’acné (2015) et ANSM, programme de prévention des grossesses sous isotrétinoïne", "https://www.sfdermato.org"), saisie=unique("+L’épilation à la cire", "Le vernis à ongles", "Le maquillage non comédogène", "La manucure")))

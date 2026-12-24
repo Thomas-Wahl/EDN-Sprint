@@ -1618,3 +1618,17 @@ C(Carte("v71-195-75", "195-03", "sante-publique", "Jamais à trente ans", "uniqu
     "Âge",
     "Elles touchent davantage l’Europe du Nord.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Après 50 ans", "Avant 20 ans", "Entre 20 et 40 ans", "Dès la puberté")))
+C(Carte("v71-195-76", "195-06", "mecanismes", "Des muscles sans sang", "unique", 7,
+    "Artérite temporale et vision double : qu’est-ce qui prive le muscle droit de fonctionner ?",
+    ["Une ischémie oculomotrice"],
+    ["Ptosis transitoire", "Prodrome"],
+    "Cause",
+    "Elle annonce parfois une cécité et impose une corticothérapie immédiate.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Une ischémie oculomotrice", "Une inflammation orbitaire", "Une compression tumorale", "Une dénutrition musculaire")))
+C(Carte("v71-195-77", "195-12", "biologie", "L’anticorps qui dit non", "unique", 7,
+    "Épaules raides à 70 ans, poignets gonflés : quel anticorps ferait changer de diagnostic ?",
+    ["L’anti-CCP"],
+    ["Polyarthrite rhumatoïde", "Érosions"],
+    "Anticorps",
+    "Une PR du sujet âgé peut débuter par les ceintures.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+L’anti-CCP", "L’anti-Sm", "L’anti-centromère", "L’anti-mitochondrie")))

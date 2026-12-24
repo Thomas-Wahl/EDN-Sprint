@@ -2125,3 +2125,10 @@ C(Carte("v71-203-97", "203-14", "signes", "Le mouchoir de 3 heures", "unique", 1
     "Aspect",
     "L’embolie, elle, laisse souvent l’auscultation normale.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Mousseuse et rosée", "Verte et épaisse", "Rouillée", "Perlée et visqueuse")))
+C(Carte("v71-203-98", "203-04", "mecanismes", "Trop pâle pour bleuir", "unique", 7,
+    "Anémie profonde et hypoxémie : pourquoi la peau ne devient-elle pas bleue ?",
+    ["Trop peu d’hémoglobine réduite"],
+    ["Seuil de 5 g/dL", "Valeur absolue"],
+    "Raison",
+    "À l’inverse, le polyglobulique bleuit très tôt.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Trop peu d’hémoglobine réduite", "Trop de carboxyhémoglobine", "Trop de plasma", "Trop de fer sérique")))
