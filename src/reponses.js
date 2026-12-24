@@ -802,6 +802,7 @@ const typoGuard = (a, b) =>
 // Toutes les réponses de la banque, préparées pendant les temps libres (warmUp, game.js).
 const knownAnswerKeys = new Set();
 const listKnownAnswers = inSteps(function* () {
+  fillCatalog();
   const known = new Set();
   let index = 0;
   for (const labels of [...Object.values(answerCatalog), ...cards.map((card) => card.answers)]) {
@@ -875,6 +876,7 @@ function updateSuggestions() {
   closeSuggestions();
   const query = normalizeAnswer(el('answer').value);
   if (!query || !round?.active || round.current.input) return;
+  fillCatalog();
   const { category, answers } = round.current;
   suggestions = (answerCatalog[category] ? suggestionsFor(category) : answers.map((value) => ({ value, text: normalizeAnswer(value) })))
     .filter((option) => option.text.includes(query))

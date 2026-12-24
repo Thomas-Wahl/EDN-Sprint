@@ -118,6 +118,8 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 - `historyIndex`, `memoryStates` et `calculate` n'ajoutent que les nouvelles réponses (`runningTally`, `progression.js`). Le résultat est partagé : le lire sans le modifier. Après avoir corrigé une réponse déjà enregistrée, appeler `attemptEdited()`.
 - Un calcul sur toute la banque s'écrit avec `inSteps` (`questions.js`) et se confie à `warmUp` (`game.js`), qui l'avance pendant les temps libres.
 - Dans la boucle d'animation, ne pas lire `clientWidth` ou `offsetWidth` : utiliser `courseSize`, `riderSize` et `clueWidth`.
+- **Ouverture de la page** : seuls les fichiers nécessaires à la première question sont dans `index.html`. `offline-variantes.js` puis `offline-details.js` (textes de correction, dans l'ordre des cartes) sont chargés ensuite par `loadLater` (`game.js`). Lire un texte de correction avec `detailOf(card)`, qui vaut `null` tant que le fichier n'est pas là, et une déclinaison avec `variantsOf(card)`.
+- Au chargement d'un script, éviter de recopier ou de parcourir la banque : préparer à la première utilisation (`cluesOf`, `cardType`, `kept`) ou avec `inSteps`.
 - Pour mesurer : Chrome, outils de développement, Performance, CPU « 4x slowdown ».
 
 ## 4. Comment le jeu choisit une question
@@ -203,7 +205,7 @@ Le jeu est prêt pour un site statique : chemins relatifs, aucune requête exter
 2. Dans Settings, Pages, choisir la branche `main` et le dossier racine.
 3. Garder `.nojekyll`, qui évite un traitement inutile du site.
 
-Repères : le dossier pèse environ 120 Mo, pour 1 Go au plus par site. Une première visite télécharge environ 8 Mo si le serveur compresse les fichiers (39 Mo sinon). La limite indicative est de 100 Go par mois. Sources : [limites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), [fichiers volumineux](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+Repères : le dossier pèse environ 120 Mo, pour 1 Go au plus par site. Une première visite télécharge environ 6 Mo compressés avant de pouvoir jouer, puis 6 Mo en arrière-plan. La limite indicative est de 100 Go par mois. Sources : [limites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), [fichiers volumineux](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
 **Historique git** : chaque reconstruction réécrit une centaine de Mo, soit jusqu'à 15 Mo compressés par version enregistrée. Regrouper les ajouts de questions dans peu de versions, sinon le dépôt grossit vite.
 
@@ -220,7 +222,7 @@ Le contrôle du 22 décembre 2026 n'a trouvé ni mot de passe, ni clé, ni adres
 
 Par ordre d'intérêt :
 
-1. **Éviter le mélange de versions après une mise à jour** : le navigateur peut garder d'anciens fichiers quelques minutes. Ajouter `?v=70` aux adresses des scripts et de la feuille de style dans `index.html`, et changer ce numéro à chaque publication.
+1. **Changer le numéro de version à chaque publication** : `index.html` ajoute `?v=20261224` aux adresses des scripts et de la feuille de style, pour qu'un navigateur ne mélange pas anciens et nouveaux fichiers. Remplacer ce numéro partout dans `index.html` quand le code ou les questions changent. Oublié, il ne casse rien : le navigateur peut seulement garder d'anciens fichiers environ dix minutes.
 2. **Tester sous Safari et Firefox**, ordinateur et téléphone. Seul Chrome a été testé, le téléphone par simulation (de 360×640 à 430×932, et 844×390).
 3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.

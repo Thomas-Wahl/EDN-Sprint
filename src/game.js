@@ -289,6 +289,29 @@ const setText = (node, text) => {
   if (node.textContent !== text) node.textContent = text;
 };
 
+// Numéro de version des fichiers (?v=… dans index.html), repris pour les suivants.
+const fileVersion = document.currentScript.src.split('?')[1] ?? '';
+
+// Fichiers dont le jeu peut se passer pour démarrer. Une balise de script marche
+// aussi quand index.html est ouvert par double-clic. Trois essais, puis false.
+async function loadLater(address) {
+  for (const wait of [0, 3000, 10000]) {
+    if (wait) await new Promise((next) => setTimeout(next, wait));
+    const loaded = await new Promise((done) => {
+      const script = document.createElement('script');
+      script.src = address + (fileVersion && '?' + fileVersion);
+      script.onload = () => done(true);
+      script.onerror = () => done(false);
+      document.head.append(script);
+    });
+    if (loaded) return true;
+  }
+  return false;
+}
+// Les reformulations d’abord : elles servent dès les premières questions.
+const variantsReady = loadLater('data/offline-variantes.js');
+const detailsReady = variantsReady.then(() => loadLater('data/offline-details.js'));
+
 // Calculs longs faits à l’avance, par tranches de quelques millisecondes : le jeu
 // n’attend plus leur résultat au milieu d’une question. Avant la partie, les
 // tranches s’enchaînent ; pendant, elles prennent surtout les temps libres, avec
@@ -872,7 +895,10 @@ function finish(result) {
     card.formParts,
   );
   const detail = document.createElement('p');
-  detail.textContent = card.detail;
+  detail.textContent = detailOf(card) ?? '';
+  // Réponse donnée avant l’arrivée des corrections : le texte se complète tout seul.
+  if (detailOf(card) === null)
+    detailsReady.then((ready) => (detail.textContent = ready ? detailOf(card) : 'Explication indisponible : recharge la page.'));
   const source = document.createElement('a');
   [source.textContent, source.href] = card.source;
   source.target = '_blank';
@@ -1215,7 +1241,7 @@ const saveReady = loadSave().then(() => {
   resetRankBaseline();
   render();
   drawPatience = 10;
-  for (const work of [findTwins, countKinWords, listKnownAnswers]) warmUp(work);
+  for (const work of [fillCatalog, findTwins, countKinWords, listKnownAnswers]) warmUp(work);
 });
 drawScenery(offset);
 

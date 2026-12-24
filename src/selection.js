@@ -131,9 +131,9 @@ function dueReview() {
   const recent = withTwins(new Set(sessionAttempts().slice(-3).map((attempt) => attempt.card)));
   const due = [];
   for (const [id, state] of states) {
-    if (state.due > now || id === lastCard || recent.has(id) || !playableCards.has(id)) continue;
-    if (!inScope(playableCards.get(id).item)) continue;
-    due.push({ card: playableCards.get(id), state });
+    if (state.due > now || id === lastCard || recent.has(id) || !cardsById.has(id)) continue;
+    if (!inScope(cardsById.get(id).item)) continue;
+    due.push({ card: cardsById.get(id), state });
   }
   if (!due.length) return null;
   const relearning = due.filter(({ state }) => !state.lastOk);
@@ -173,7 +173,6 @@ function dueReview() {
   if (relay) relayedBy.set(relay.id, card.id);
   return relay ?? card;
 }
-const playableCards = new Map(cards.map((card) => [card.id, card]));
 // Carte posée à la place d’une carte ratée (id posée → id ratée), notée dans la tentative.
 const standInFor = new Map();
 // Carte voisine posée à la place d’une révision à échéance (id posée → id révisée).
@@ -191,7 +190,7 @@ function siblingFor(card, states, recent, now) {
   const twins = new Set(twinsOf(card.id));
   const options = (cardsByObjective.get(card.objective) ?? []).filter((other) => {
     if (other.id === card.id || other.id === lastCard || twins.has(other.id) || recent.has(other.id)) return false;
-    if (!playableCards.has(other.id)) return false;
+    if (!cardsById.has(other.id)) return false;
     const state = states.get(other.id);
     return !state || (state.lastOk && state.last < now - 10 * 60e3);
   });

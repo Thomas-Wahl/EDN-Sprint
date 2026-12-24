@@ -340,7 +340,7 @@ function relatedAbbreviations(labels) {
 
 function revisionDetail(detail, source) {
   const row = dashboardNode('li', undefined, 'revision-detail');
-  row.append(dashboardNode('p', detail));
+  row.append(dashboardNode('p', detail ?? ''));
   if (source) {
     const link = dashboardNode('a', source[0]);
     link.href = source[1];
@@ -373,7 +373,7 @@ const notionEntry = kept((notion) => {
     },
     expand() {
       const details = new Map();
-      for (const { detail, source } of related) details.set(detail, source);
+      for (const card of related) details.set(detailOf(card), card.source);
       if (notion.note) details.set(notion.note.detail, notion.note.source);
       return [
         ...meanings().map((meaning) => dashboardNode('li', meaning, 'revision-abbreviation')),
@@ -384,8 +384,7 @@ const notionEntry = kept((notion) => {
   };
 });
 
-const playableIds = new Set(cards.map((card) => card.id));
-for (const notion of ednProgramme.notions) notion.cards = notion.cards.filter((id) => playableIds.has(id));
+for (const notion of ednProgramme.notions) notion.cards = notion.cards.filter((id) => cardsById.has(id));
 const cataloguedCardIds = new Set(ednProgramme.notions.flatMap((notion) => notion.cards));
 
 const contextualEntry = kept((card) => {
@@ -413,12 +412,12 @@ const contextualEntry = kept((card) => {
     expand() {
       return [
         dashboardNode('li', card.subject + ' · ' + itemLabel(dashboardItems.get(card.item))),
-        ...(incoming.get(card.idNode) ?? []).map(({ cue }) => dashboardNode('li', cue.forms[0])),
+        ...card.k.slice(1).map((forms) => dashboardNode('li', forms[0])),
         dashboardNode('li', 'Réponse attendue · ' + card.answers[0]),
         ...relatedAbbreviations(card.answers).map((meaning) =>
           dashboardNode('li', meaning, 'revision-abbreviation'),
         ),
-        revisionDetail(card.detail, card.source),
+        revisionDetail(detailOf(card), card.source),
       ];
     },
   };
@@ -548,7 +547,9 @@ function renderResults(history) {
         nested.append(header, list);
         const identity = key + '|' + (entry.id ?? entry.label);
         const openEntry = () => {
-          if (!list.children.length) list.append(...entry.expand(history));
+          if (list.children.length) return;
+          list.append(...entry.expand(history));
+          if (typeof ednDetails === 'undefined') detailsReady.then(() => list.replaceChildren(...entry.expand(history)));
         };
         nested.open = dashboardEntryOpen.has(identity);
         if (nested.open) openEntry();

@@ -84,7 +84,7 @@ function prepareObstacle(card, distance, linked, streak) {
     riderHeight = lineHeight(currentTerrain, distance);
   }
   advertisedTerrain = null;
-  el('obstacleLabel').textContent = card.type;
+  el('obstacleLabel').textContent = cardType(card);
   el('obstacleLabel').hidden = false;
   el('trackAnswer').hidden = true;
 }

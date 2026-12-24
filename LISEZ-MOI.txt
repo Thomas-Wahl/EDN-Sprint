@@ -152,6 +152,13 @@ Fluidité (24 décembre 2026)
   par réponse avant, environ 0,1 s après ; première révision, 4 s avant,
   moins de 0,3 s après. Les tirages du simulateur sont inchangés.
 
+Ouverture de la page (24 décembre 2026)
+  Les reformulations et les textes de correction (data/offline-details.js)
+  arrivent après l'ouverture, et le jeu ne prépare plus que ce qui sert tout de
+  suite. Processeur ralenti 4 fois, connexion à 20 Mbit/s : prêt à jouer en 5 s
+  au lieu de 10,5 à la première visite, 3 s au lieu de 6,5 ensuite. Mémoire :
+  environ 140 Mo au lieu de 210.
+
 Affichage sur téléphone (22 décembre 2026)
   Le panneau de réponse cachait l'énoncé, puis le rappelait coupé sur une
     ligne. L'énoncé s'affiche maintenant en entier en haut du panneau, dès le

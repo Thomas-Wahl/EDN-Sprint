@@ -61,13 +61,19 @@ const answerKinds = {
 };
 
 const itemByObjective = new Map(ednProgramme.objectives.map(([id, item]) => [id, item]));
-const cards = ednGraph.concepts.map((node) => ({
-  ...node,
-  idNode: node.id,
-  id: node.history,
-  item: itemByObjective.get(node.objective),
-  subject: themes[node.theme].label,
-}));
+// Les fiches sont complétées sur place : les recopier doublerait la mémoire et
+// allongerait l’ouverture de la page.
+const cards = ednGraph.concepts;
+for (const [position, card] of cards.entries()) {
+  card.position = position;
+  card.idNode = card.id;
+  card.id = card.history;
+  card.item = itemByObjective.get(card.objective);
+  card.subject = themes[card.theme].label;
+}
+// Les corrections pèsent un quart de la banque et ne servent qu’après une réponse :
+// elles arrivent après l’ouverture (loadLater, game.js). null : pas encore là.
+const detailOf = (card) => (typeof ednDetails === 'undefined' ? null : ednDetails[card.position]);
 // L’étiquette de la piste annonce ce que l’on cherche : la case de la notion
 // attendue (médicament, germe, score…), précisée par la modalité de réponse.
 const kindLabels = {
@@ -90,10 +96,11 @@ const kindLabels = {
 const labelKey = (text) =>
   text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const kindByCard = new Map();
-const kindByLabel = new Map();
-for (const notion of ednProgramme.notions) {
-  for (const id of notion.cards) kindByCard.set(id, notion.kind);
-  kindByLabel.set(labelKey(notion.label), notion.kind);
+for (const notion of ednProgramme.notions) for (const id of notion.cards) kindByCard.set(id, notion.kind);
+let labelKinds = null;
+function kindByLabel(label) {
+  labelKinds ??= new Map(ednProgramme.notions.map((notion) => [labelKey(notion.label), notion.kind]));
+  return labelKinds.get(labelKey(label));
 }
 function answerTypeLabel(kind, input, answers = []) {
   const unit = input?.fields?.[0]?.unit ?? input?.field?.unit;
@@ -123,7 +130,12 @@ function answerTypeLabel(kind, input, answers = []) {
   if (input?.mode === 'truefalse') return base + ' · vrai ou faux';
   return base;
 }
-for (const card of cards) card.type = answerTypeLabel(kindByCard.get(card.id), card.input, card.answers);
+// Étiquette d’une carte affichée ; une autre forme ou un tirage partiel fournit la sienne (formes.js).
+function cardType(card) {
+  if (card.type) return card.type;
+  const { id, input, answers } = cardsById.get(card.id);
+  return answerTypeLabel(kindByCard.get(id), input, answers);
+}
 // Précision bonus : la case est déduite de la réponse quand elle correspond à une notion connue.
 // Sinon, l’intitulé de la précision dit ce qu’elle demande ; à défaut, la case de la carte mère.
 const promptKinds = [
@@ -142,7 +154,7 @@ const promptKinds = [
 ];
 function precisionTypeLabel(step, card) {
   const kind =
-    (step.answers ?? []).map((answer) => kindByLabel.get(labelKey(answer))).find(Boolean) ??
+    (step.answers ?? []).map((answer) => kindByLabel(answer)).find(Boolean) ??
     promptKinds.find(([pattern]) => pattern.test(step.prompt ?? ''))?.[1] ??
     kindByCard.get(card?.id);
   return 'Précision · ' + answerTypeLabel(kind, step.input, step.answers);
@@ -156,25 +168,26 @@ const retiredCardIds = new Set([
   ...ednProgramme.retired,
 ]);
 
-const cuesById = new Map(ednGraph.cues.map((cue) => [cue.id, cue]));
-const incoming = new Map();
-for (const edge of ednGraph.clueEdges) {
-  if (!incoming.has(edge.target)) incoming.set(edge.target, []);
-  incoming.get(edge.target).push({ ...edge, cue: cuesById.get(edge.source) });
+// Indices d’une carte : k = [icône, formulations de chaque signe…, formulations du discriminant].
+function cluesOf(card) {
+  const [icon, ...forms] = card.k;
+  const cues = forms.map((texts, i) => ({
+    id: card.idNode + (i < forms.length - 1 ? ':s' + (i + 1) : ':d'),
+    forms: texts,
+    icon,
+  }));
+  return { signs: cues.slice(0, -1), anchor: cues.at(-1) };
 }
-const answerCatalog = Object.fromEntries(
-  Object.entries(ednGraph.lexicon).map(([kind, words]) => [
-    kind,
-    [
-      ...new Set([
-        ...words,
-        ...cards
-          .filter((card) => card.category === kind && !card.input)
-          .flatMap((card) => card.answers),
-      ]),
-    ],
-  ]),
-);
+// Réponses proposées à la saisie, par catégorie ; formes.js y ajoute les viviers
+// du rappel. Rempli pendant les temps libres, ou à la première réponse à écrire.
+const answerCatalog = {};
+const fillCatalog = inSteps(function* () {
+  const written = new Map(Object.entries(ednGraph.lexicon).map(([kind, words]) => [kind, new Set(words)]));
+  for (const card of cards) if (!card.input) for (const answer of card.answers) written.get(card.category)?.add(answer);
+  for (const [kind, words] of written) answerCatalog[kind] = [...words];
+  yield;
+  yield* recallPools();
+});
 
 // La balise initiale fixe le contexte. Tous les indices de la carte défilent,
 // dans un ordre et des formulations tirés au sort ; l’indice discriminant vient
@@ -188,9 +201,7 @@ const shuffled = (list) => {
   return copy;
 };
 function makeVariant(card, previous) {
-  const edges = incoming.get(card.idNode);
-  const anchor = edges.find((edge) => edge.relation === 'discriminant').cue;
-  const pool = edges.filter((edge) => edge.relation === 'signe').map((edge) => edge.cue);
+  const { signs: pool, anchor } = cluesOf(card);
   const opening = {
     id: 'opening',
     label: card.opening.label,

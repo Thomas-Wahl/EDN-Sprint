@@ -378,7 +378,7 @@ def main():
     ), "liens d’indices non déductibles"
     # Compaction (V26) : les indices sont rangés dans leur carte (k = [icône,
     # formes s1…sN, formes d]), history est omis quand il vaut id, revised
-    # quand il vaut true ; le script final reconstruit ednGraph.cues à l’identique.
+    # quand il vaut true ; cluesOf (src/questions.js) les relit carte par carte.
     cues = runtime.pop("cues")
     position = 0
     for concept in runtime["concepts"]:
@@ -398,6 +398,14 @@ def main():
     assert position == len(cues), "indices hors de l’ordre des cartes"
     # Les cartes sont réparties en trois fichiers, tous chargés par index.html
     # (offline-data.js, -2 et -3 ; les derniers peuvent être vides).
+    # Les corrections, inutiles pour démarrer, vont dans un fichier que le jeu charge
+    # après l’ouverture de la page ; elles suivent l’ordre des cartes.
+    details = [concept.pop("detail") for concept in runtime["concepts"]]
+    (root / "offline-details.js").write_text(
+        "// Produit par tools/build_content.py, chargé après l’ouverture (src/game.js).\n"
+        + "const ednDetails=" + compact_json(details) + ";\n",
+        encoding="utf-8",
+    )
     parties = en_parties(runtime.pop("concepts"))
     assert len(parties) <= 3, "banque trop grosse : ajouter un offline-data-4.js dans index.html"
     reste = compact_json(runtime)
@@ -417,13 +425,8 @@ def main():
     (root / "offline-programme.js").write_text(
         "// Produit par tools/build_content.py, à charger après offline-data-3.js.\n"
         + "const ednProgramme=" + compact_json(program) + ";\n"
-        + "(function(sources){const cues=[];for(const c of ednGraph.concepts){c.source=sources[c.source];"
-        + "if(!(\"history\" in c))c.history=c.id;if(!(\"revised\" in c))c.revised=true;"
-        + "const k=c.k,icon=k[0],n=k.length-1;delete c.k;"
-        + "for(let j=1;j<n;j++)cues.push({id:c.id+\":s\"+j,forms:k[j],icon});"
-        + "cues.push({id:c.id+\":d\",forms:k[n],icon});}ednGraph.cues=cues;"
-        + "ednGraph.clueEdges=ednGraph.cues.map(c=>{const i=c.id.lastIndexOf(\":\");"
-        + "return{source:c.id,target:c.id.slice(0,i),relation:c.id.slice(i+1)===\"d\"?\"discriminant\":\"signe\"}});})("
+        + "(function(sources){for(const c of ednGraph.concepts){c.source=sources[c.source];"
+        + "if(!(\"history\" in c))c.history=c.id;}})("
         + compact_json(sources) + ");\n",
         encoding="utf-8",
     )

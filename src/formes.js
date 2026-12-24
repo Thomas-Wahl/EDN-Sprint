@@ -29,7 +29,9 @@
 //    sort dans un vivier (celui de la carte, complété par ses variantes).
 // La première rencontre montre toutes les bonnes réponses de la carte ; les
 // suivantes n’en tirent qu’une partie, et la correction rappelle les autres.
-const cardVariants = typeof ednVariantes === 'undefined' ? {} : ednVariantes;
+// Le fichier des reformulations arrive après l’ouverture de la page (loadLater,
+// game.js) : d’ici là, une carte garde son énoncé et ses pièges d’origine.
+const variantsOf = (card) => (typeof ednVariantes === 'undefined' ? undefined : ednVariantes[card.id]);
 const randomInt = (low, high) => low + Math.floor(Math.random() * (high - low + 1));
 const sample = (list, size) => shuffled(list).slice(0, Math.max(0, size));
 
@@ -41,7 +43,7 @@ const keepsCount = (card) => fixedCount.test(labelKey(card.opening?.context ?? '
 
 // Formulation la moins souvent lue, puis la plus ancienne ; départage au hasard.
 function pickWording(card, record) {
-  const wordings = [card.opening.context, ...(cardVariants[card.id]?.e ?? [])];
+  const wordings = [card.opening.context, ...(variantsOf(card)?.e ?? [])];
   if (wordings.length === 1) return 0;
   const seen = record?.enonces ?? [];
   if (!seen.length) return randomInt(0, wordings.length - 1);
@@ -52,7 +54,7 @@ function pickWording(card, record) {
 // Carte complétée : énoncé choisi et vivier entier (pièges, affirmations, paires de rechange).
 function enrichCard(card) {
   const record = historyIndex().get(card.id);
-  const extra = cardVariants[card.id] ?? {};
+  const extra = variantsOf(card) ?? {};
   const enonce = pickWording(card, record);
   const next = { ...card, enonce, seenBefore: Boolean(record) };
   if (enonce) next.opening = { ...card.opening, context: extra.e[enonce - 1] };
@@ -201,20 +203,20 @@ function recallEligible(card) {
 // Viviers de suggestions pour le rappel : toutes les étiquettes (bonnes et
 // pièges) des QRU et QRM de la même case de notion, dans toute la banque. Le
 // vivier est enregistré dans answerCatalog sous une clé propre à la forme.
-const recallPools = (() => {
+function* recallPools() {
   const pools = new Map();
   const add = (key, label) => {
     if (!pools.has(key)) pools.set(key, new Set());
     pools.get(key).add(label);
   };
-  for (const card of cards) {
-    const key = 'forme:' + (kindByCard.get(card.id) ?? card.item);
+  for (const [index, card] of cards.entries()) {
+    if (index % 500 === 499) yield;
+    const key = recallCategory(card);
     for (const option of card.input?.options ?? []) add(key, option.label);
     if (!card.input) for (const answer of card.answers) add(key, answer);
   }
   for (const [key, labels] of pools) answerCatalog[key] = [...labels];
-  return pools;
-})();
+}
 const recallCategory = (card) => 'forme:' + (kindByCard.get(card.id) ?? card.item);
 
 // Formes possibles d’une carte, avec leur poids. Le rappel pèse plus une fois
