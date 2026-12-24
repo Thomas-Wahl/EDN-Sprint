@@ -488,7 +488,10 @@ function startRound() {
     level: stats.level,
     intensity: stats.intensity,
     beat: 0,
+    // Cette question fait suite à l’erreur précédente (followUpFor).
+    followed: followUp?.id === card.id ? followUp : null,
   };
+  followUp = null;
   {
     // Étire la piste pour que la manche dure roundSeconds à la vitesse du niveau.
     const nominal = speeds[stats.level] + stats.intensity * 4;
@@ -779,7 +782,7 @@ const listAnswerHomes = inSteps(function* () {
 // Hors de l’item, seules ces cases donnent un rappel utile (« 10 % » ou « Tous les
 // ans » répondent à trop de questions sans rapport).
 const contrastKinds = new Set(['maladies', 'germes', 'medicaments', 'imagerie', 'biologie', 'signes', 'scores', 'mecanismes']);
-function contrastFor(label, card) {
+function contrastFor(label, card, usable = () => true) {
   const key = labelKey(label);
   if (!answerHomesReady || key.length < 3 || recallStoplist.has(key)) return null;
   if (card.answers.some((answer) => labelKey(answer) === key)) return null;
@@ -787,14 +790,28 @@ function contrastFor(label, card) {
   let best = null;
   for (const index of answerHomes.get(key) ?? []) {
     const home = cards[index];
-    if (home.id === card.id) continue;
+    if (home.id === card.id || !usable(home)) continue;
     const near = home.item === card.item;
     if (!near && (/\d/.test(key) || !contrastKinds.has(kind) || kindByCard.get(home.id) !== kind)) continue;
     // Le plus proche d’abord (item, puis matière), puis le plus simple.
     const rank = (near ? 0 : home.theme === card.theme ? 100 : 200) + home.difficulty;
     if (!best || rank < best.rank) best = { rank, home };
   }
-  return best && fillTemplate(best.home.opening.context, false);
+  return best?.home ?? null;
+}
+// Question suivante liée à l’erreur (Thomas, 2026-12-24) : celle dont la mauvaise
+// réponse donnée est la bonne réponse. Jamais une question vue depuis moins d’un
+// jour, ni deux fois de suite : le but est de distinguer deux notions sur le
+// moment, sans faire revenir plus souvent les mêmes questions.
+let followUp = null;
+function followUpFor(label, card) {
+  if (focusPlan || demoAttempts || round.followed) return null;
+  const history = historyIndex();
+  const recent = recentCardIds();
+  return contrastFor(label, card, (home) => {
+    const last = history.get(home.id)?.last.date;
+    return inScope(home.item) && !recent.has(home.id) && !(last > Date.now() - day);
+  });
 }
 // Explication courte : la phrase de la correction qui parle de l’erreur est
 // surlignée. Deux au plus (la bonne notion et celle
@@ -894,7 +911,6 @@ function finish(result) {
     relais: relayedBy.get(card.id),
     enonce: card.enonce || undefined,
     vu: card.vu,
-    // Avant l’ajout à l’historique : la mémoire s’en sert (slipped, progression.js).
     rate: missed ? textPrint(missed.source ?? missed.label) : undefined,
   };
   standInFor.delete(card.id);
@@ -919,8 +935,18 @@ function finish(result) {
   el('clock').textContent = (elapsed / 1000).toFixed(1) + ' s';
   el('type').textContent = card.item === 'lca' ? 'Correction · LCA' : 'Correction · Item ' + card.item;
   const finale = comboSuccess ? combo.path.length : 0;
-  queuedCard = pendingLink?.card ?? selectCard();
-  queuedCombo = pendingLink ? null : planRoundCombo(queuedCard);
+  // Réponse choisie ou écrite, fausse, qui est la bonne réponse d’une autre question.
+  const confused =
+    missed?.label &&
+    typeof result === 'number' &&
+    (round.coreMode === 'single' || typed || card.form === 'vf') &&
+    (!card.form || card.form === 'vf' || card.form === 'rappel')
+      ? missed.label
+      : null;
+  const next = confused && !pendingLink ? followUpFor(confused, card) : null;
+  followUp = next && { id: next.id, answer: card.answers[0], question: card.clues[0].text };
+  queuedCard = pendingLink?.card ?? next ?? selectCard();
+  queuedCombo = pendingLink || next ? null : planRoundCombo(queuedCard);
   showObstacleResult(
     outcome,
     card,
@@ -1009,10 +1035,16 @@ function finish(result) {
     notes.push(dashboardNode('p', 'Faute de frappe tolérée · tu as écrit « ' + round.coreGiven + ' »', 'given-answer typo'));
   // La mauvaise réponse choisie, remise à sa place.
   if (missed?.pair) notes.push(dashboardNode('p', 'À ne pas confondre · ' + missed.pair, 'contrast'));
-  else if (missed?.label && (round.coreMode === 'single' || typed || card.form === 'vf') && (!card.form || card.form === 'vf' || card.form === 'rappel')) {
-    const other = contrastFor(missed.label, card);
-    if (other) notes.push(dashboardNode('p', '« ' + missed.label + ' » répond à une autre question · ' + other, 'contrast'));
+  // Si elle fait l’objet de la question suivante, ne pas en donner la réponse.
+  else if (followUp) notes.push(dashboardNode('p', 'Question suivante · liée à ton erreur', 'contrast'));
+  else if (confused) {
+    const other = contrastFor(confused, card);
+    if (other)
+      notes.push(dashboardNode('p', '« ' + confused + ' » répond à une autre question · ' + fillTemplate(other.opening.context, false), 'contrast'));
   }
+  // Question liée à l’erreur précédente : les deux notions côte à côte.
+  if (round.followed)
+    notes.push(dashboardNode('p', 'À distinguer de « ' + round.followed.answer + ' » · ' + round.followed.question, 'contrast'));
   // Bonnes réponses de la carte que ce tirage n’affichait pas.
   if (card.restAnswers)
     notes.push(dashboardNode('p', (card.restLabel ?? 'À savoir aussi') + ' · ' + card.restAnswers.join(card.form === 'rang' ? ' → ' : ' ; '), 'rest-answers'));
@@ -1021,8 +1053,6 @@ function finish(result) {
   if (memory)
     notes.push(dashboardNode('p', !memory.lastOk
       ? 'Mémoire · notion en rouge · elle reviendra dans quelques questions'
-      : memory.slip
-      ? 'Mémoire · réussie, avec une erreur · elle reviendra dans environ ' + formatDelay(slipDelay)
       : 'Mémoire · acquise · ' + memory.ok + ' rappel' + (memory.ok > 1 ? 's' : '') +
         ' réussi' + (memory.ok > 1 ? 's' : '') + ' · demi-vie ' + formatDelay(memory.half) +
         ' · prochaine révision dans ' + formatDelay(memory.due - Date.now()),

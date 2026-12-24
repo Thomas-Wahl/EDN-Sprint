@@ -173,10 +173,6 @@ const relearnStep = (misses) => relearnSteps[Math.max(0, Math.min(relearnSteps.l
 // Variante réussie : la carte ratée revient plus tard, pour vérifier la notion
 // sous sa forme d’origine sans doubler la file des erreurs.
 const standInSuccessDelay = 30 * 60e3;
-// Question comptée réussie malgré une affirmation ratée (3 justes sur 4) : le
-// score ne change pas, mais elle revient dans la séance (2026-12-24).
-const slipDelay = relearnSteps[1];
-const slipped = (attempt) => attempt.outcome === 'correct' && attempt.fraction < 1 && Boolean(attempt.rate);
 const memoryStates = runningTally(
   () => new Map(),
   (states, attempt) => {
@@ -210,9 +206,7 @@ const memoryStates = runningTally(
       // Réponse rapide : la carte est mieux sue, elle revient plus tard. Une carte
       // trouvée vite dès la première rencontre attend ≈ 1,4 jour au lieu de 11 h.
       const ease = attempt.fast === false ? 0.8 : 1.2;
-      // Retour rapide d’une affirmation ratée : il vérifie, il n’allonge pas l’intervalle.
-      const checking = state.slip && attempt.date - state.last < day;
-      if (!checking) state.half = !state.half
+      state.half = !state.half
         ? (!state.ko && attempt.fast !== false ? knownHalfLife : firstHalfLife)
         : state.half * (1.6 + 1.6 * (1 - recall)) * ease;
       state.ok++;
@@ -225,12 +219,10 @@ const memoryStates = runningTally(
       state.misses = relearning ? state.misses + 1 : 1;
     }
     state.lastOk = ok;
-    state.slip = slipped(attempt);
     state.last = attempt.date;
     // Échéance : rappel estimé sous 85 %, ou 1 min à 1 jour après une erreur selon
     // les erreurs d’affilée (la sélection attend en plus trois autres questions).
     state.due = ok ? state.last + state.half * Math.log2(1 / reviewThreshold) : state.last + relearnStep(state.misses);
-    if (state.slip) state.due = state.last + slipDelay;
     // Variante ratée : la carte d’origine revient et porte la notion ; la
     // variante attend au moins 10 min pour ne pas embouteiller les rappels.
     if (!ok && replaced && !replaced.lastOk) state.due = state.last + Math.max(10 * 60e3, relearnStep(state.misses));
