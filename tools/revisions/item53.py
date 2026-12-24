@@ -602,3 +602,24 @@ C(Carte("v71-053-14", "053-02", "seuils", "Où commence la petite taille", "uniq
     "Seuil",
     "Une cassure de la courbe compte autant que le seuil.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 53", "https://www.sfpediatrie.com"), saisie=unique("+< −2 DS", "< −1 DS", "< −3 DS", "< −4 DS")))
+C(Carte("v71-053-15", "053-05", "imagerie", "Comparer à un album", "unique", 2,
+    "Radiographie de la main d’un enfant petit : à quel recueil d’images la comparer ?",
+    ["Atlas de Greulich et Pyle"],
+    ["Main et poignet gauches", "Points d’ossification"],
+    "Référence",
+    "On compare les points d’ossification.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 53", "https://www.sfpediatrie.com"), saisie=unique("+Atlas de Greulich et Pyle", "Courbes de l’OMS", "Échelle de Tanner", "Atlas de Netter")))
+C(Carte("v71-053-16", "053-05", "biologie", "La thyroïde freine l’os", "unique", 2,
+    "Fille qui ne grandit plus, âge osseux très retardé, constipation : quel bilan hormonal d’abord ?",
+    ["TSH et T4L"],
+    ["Hypothyroïdie acquise", "Prise de poids associée"],
+    "Dosage",
+    "Une hypothyroïdie acquise freine la croissance.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 53", "https://www.sfpediatrie.com"), saisie=unique("+TSH et T4L", "FSH et LH", "Cortisol et ACTH", "Prolactine et hCG")))
+C(Carte("v71-053-17", "053-05", "imagerie", "Un grain d’os près du pouce", "unique", 3,
+    "Petit os rond apparu près du pouce, chez une fille : quel âge osseux ?",
+    ["11 ans"],
+    ["Treize ans chez le garçon", "Début de la puberté"],
+    "Âge osseux",
+    "Chez le garçon, c’est 13 ans.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 53", "https://www.sfpediatrie.com"), saisie=unique("+11 ans", "5 ans", "8 ans", "16 ans")))

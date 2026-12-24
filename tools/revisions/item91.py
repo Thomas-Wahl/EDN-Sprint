@@ -1055,3 +1055,17 @@ C(Carte("v71-091-27", "091-02", "etiologies", "Un faux déficit", "unique", 2,
     "Origine",
     "Une fracture ou une arthrite peut mimer une paralysie.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Cause ostéo-articulaire", "Cause centrale", "Cause radiculaire", "Cause musculaire primitive")))
+C(Carte("v71-091-28", "091-03", "mecanismes", "Un diagnostic qui s’affirme", "unique", 2,
+    "Tremblement qui cesse quand on compte à rebours : sur quoi fonde-t-on un trouble neurologique fonctionnel ?",
+    ["Signes positifs"],
+    ["Distractibilité, Hoover", "Annonce explicite au patient"],
+    "Base",
+    "La distractibilité et le Hoover en font partie.",
+    ("Stone et al. · Functional neurological disorder, Lancet Neurol 2020", "https://doi.org/10.1016/S1474-4422(20)30145-8"), saisie=unique("+Signes positifs", "Exclusion de toute lésion", "IRM anormale", "Profil psychologique")))
+C(Carte("v71-091-29", "091-03", "signes", "La jambe morte pousse quand même", "unique", 3,
+    "Jambe dite paralysée : que sent la main sous le talon quand l’autre jambe se lève ?",
+    ["Extension involontaire de la hanche déficitaire"],
+    ["Force absente sur ordre, présente par réflexe", "Trouble fonctionnel"],
+    "Définition",
+    "La force est absente sur ordre, présente sans y penser.",
+    ("Stone et al. · Functional neurological disorder, Lancet Neurol 2020", "https://doi.org/10.1016/S1474-4422(20)30145-8"), saisie=unique("+Extension involontaire de la hanche déficitaire", "Flexion du gros orteil sain", "Tremblement du mollet", "Rotation du bassin")))

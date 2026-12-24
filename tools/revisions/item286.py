@@ -802,3 +802,31 @@ C(Carte("v71-286-18", "286-10", "prises-en-charge", "Une cuillère toutes les ci
     "Modalité",
     "On augmente ensuite à volonté.",
     ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Petites gorgées répétées", "Biberon entier d’un trait", "Perfusion d’emblée", "Deux prises par jour")))
+C(Carte("v71-286-19", "286-14", "prises-en-charge", "Un sachet plutôt qu’une perfusion", "unique", 1,
+    "Nourrisson de 8 mois, diarrhée, perte de 6 % du poids, conscient : quel traitement d’abord ?",
+    ["Soluté de réhydratation orale"],
+    ["À volonté, petites quantités", "Pesée répétée"],
+    "Traitement",
+    "On le propose à volonté, en petites quantités.",
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Soluté de réhydratation orale", "Perfusion de glucosé", "Lopéramide", "Antibiotique")))
+C(Carte("v71-286-20", "286-14", "prises-en-charge", "Trop de sucre, pas assez de sel", "unique", 1,
+    "Nourrisson qui a la diarrhée : quelle boisson pétillante souvent donnée à tort l’aggrave ?",
+    ["Soda"],
+    ["Osmolarité élevée", "Presque pas de sodium"],
+    "Boisson",
+    "Elle est hyperosmolaire et pauvre en sodium.",
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Soda", "Soluté de réhydratation", "Lait maternel", "Eau de source")))
+C(Carte("v71-286-21", "286-14", "prises-en-charge", "Cuillère après cuillère", "unique", 2,
+    "Bébé qui rejette le soluté bu d’un trait : quelle nouvelle façon de le proposer ?",
+    ["SRO par petites gorgées fréquentes"],
+    ["Toutes les cinq minutes environ", "Boisson fraîche"],
+    "Modalité",
+    "Toutes les cinq minutes, frais.",
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+SRO par petites gorgées fréquentes", "Grand biberon toutes les six heures", "Jeûne de douze heures", "Antiémétique systématique")))
+C(Carte("v71-286-22", "286-14", "prises-en-charge", "Une dose, un volume", "unique", 2,
+    "Sachet de SRO acheté en pharmacie : dans quelle quantité de liquide le diluer ?",
+    ["Dans 200 mL d’eau"],
+    ["Eau faiblement minéralisée", "Conserver au frais 24 heures"],
+    "Préparation",
+    "On le garde au frais, 24 heures au plus.",
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Dans 200 mL d’eau", "Dans 50 mL d’eau", "Dans 1 L d’eau", "Dans 200 mL de lait")))

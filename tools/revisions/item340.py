@@ -2225,3 +2225,24 @@ C(Carte("v71-340-94", "340-09", "etiologies", "Une migraine mal accompagnée", "
     "Facteurs",
     "Une autre contraception est choisie.",
     ("HAS · Prévention vasculaire après infarctus cérébral", "https://www.has-sante.fr/jcms/c_1252051/fr/prevention-vasculaire-apres-un-infarctus-cerebral-ou-un-accident-ischemique-transitoire"), saisie=unique("+Tabac et œstrogènes", "Café et chocolat", "Sport et jeûne", "Aspirine et triptan")))
+C(Carte("v71-340-95", "340-12", "imagerie", "Des semaines d’enregistrement", "unique", 2,
+    "AVC embolique, ECG et vingt-quatre heures de scope normaux : quel examen du rythme poursuivre ?",
+    ["Holter ECG prolongé"],
+    ["Moniteur implantable possible", "FA silencieuse"],
+    "Examen",
+    "Un moniteur implantable est possible.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Holter ECG prolongé", "Épreuve d’effort", "Tilt-test", "Potentiels tardifs")))
+C(Carte("v71-340-96", "340-12", "etiologies", "Un passage entre deux oreillettes", "unique", 2,
+    "AVC à 39 ans, artères et rythme normaux : quelle anomalie l’échographie de contraste cherche-t-elle ?",
+    ["Foramen ovale perméable"],
+    ["Bulles à gauche en trois cycles", "Anévrisme du septum"],
+    "Anomalie",
+    "On injecte des microbulles pendant une manœuvre de Valsalva.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Foramen ovale perméable", "Sténose aortique", "Canal artériel", "Bicuspidie")))
+C(Carte("v71-340-97", "340-12", "imagerie", "Un vaisseau anormal derrière le sang", "unique", 2,
+    "Hémorragie lobaire à 32 ans, tension normale : quelle imagerie chercher une malformation ?",
+    ["Angio-IRM ou angioscanner"],
+    ["Artériographie ensuite si besoin", "Cavernome, fistule"],
+    "Examen",
+    "L’artériographie vient ensuite si besoin.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Angio-IRM ou angioscanner", "EEG", "Scintigraphie de perfusion", "Doppler des membres")))

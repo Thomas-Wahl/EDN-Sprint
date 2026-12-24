@@ -694,3 +694,31 @@ C(Carte("v71-007-17", "007-05", "sante-publique", "Là où l’oral ne suffit pa
     "Actes",
     "La stérilisation et l’AMP en font aussi partie.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Recherche, don, IVG", "Prise de sang, ECG, vaccin", "Suture, plâtre, pansement", "Auscultation, échographie, frottis")))
+C(Carte("v71-007-18", "007-07", "seuils", "Avant cinq ans, on va vite", "unique", 1,
+    "Patient qui réclame ses comptes rendus de l’an dernier : quel délai maximal pour l’hôpital ?",
+    ["8 jours"],
+    ["Informations de moins de cinq ans", "Après 48 heures de réflexion"],
+    "Délai",
+    "Au-delà de cinq ans, le délai passe à deux mois.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+8 jours", "24 heures", "2 mois", "1 an")))
+C(Carte("v71-007-19", "007-07", "seuils", "Après la mort aussi", "unique", 2,
+    "Patient mort pendant son séjour : combien de temps garder les documents médicaux ?",
+    ["10 ans après le décès"],
+    ["Exception aux vingt ans", "Recours de la famille possible"],
+    "Durée",
+    "C’est une exception à la règle des vingt ans.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+10 ans après le décès", "1 an après le décès", "5 ans après le décès", "50 ans après le décès")))
+C(Carte("v71-007-20", "007-07", "seuils", "Un temps pour réfléchir", "unique", 2,
+    "Accès au dossier demandé ce matin : quel délai incompressible avant l’envoi ?",
+    ["48 heures"],
+    ["Temps de réflexion légal", "Accompagnement possible"],
+    "Délai",
+    "La loi impose un temps de réflexion.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+48 heures", "2 heures", "8 jours", "1 mois")))
+C(Carte("v71-007-21", "007-07", "seuils", "Majorité plus dix ans", "unique", 3,
+    "Séjour à l’âge de 5 ans : jusqu’à quel anniversaire garder les documents ?",
+    ["Ses 28 ans"],
+    ["Vingt ans après le séjour, sinon", "Règle propre aux mineurs"],
+    "Échéance",
+    "La règle prolonge la durée pour les mineurs.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Ses 28 ans", "Ses 10 ans", "Ses 18 ans", "Ses 40 ans")))

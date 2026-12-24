@@ -771,3 +771,17 @@ C(Carte("v71-082-08", "082-12", "seuils", "Moins d’une heure", "unique", 2,
     "Durée",
     "Au-delà, un avis neurologique s’impose.",
     ("Collège des enseignants de neurologie · Référentiel, troubles visuels d’origine neurologique", "https://www.cen-neurologie.fr"), saisie=unique("+5 à 60 minutes", "2 à 10 secondes", "6 à 12 heures", "2 à 3 jours")))
+C(Carte("v71-082-09", "082-01", "signes", "Un œil caché, deux images", "unique", 2,
+    "Vision double qui persiste quand on cache l’œil normal : où est la lésion ?",
+    ["Atteinte du globe"],
+    ["Diplopie monoculaire", "Cataracte ou cornée"],
+    "Origine",
+    "Une cataracte ou une cornée irrégulière l’explique.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Atteinte du globe", "Paralysie du VI", "Tronc cérébral", "Myasthénie")))
+C(Carte("v71-082-10", "082-01", "signes", "La même moitié du monde", "unique", 3,
+    "Lésion du tractus optique gauche : que perçoit chaque œil testé séparément ?",
+    ["Même moitié manquante"],
+    ["Côté droit du champ", "Acuité conservée"],
+    "Constat",
+    "L’acuité est conservée.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Même moitié manquante", "Moitiés opposées manquantes", "Centre manquant d’un côté", "Champ complet")))

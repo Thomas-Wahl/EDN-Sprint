@@ -1035,3 +1035,38 @@ C(Carte("v71-169-32", "169-10", "imagerie", "Des couronnes dans le cerveau", "un
     "Imagerie",
     "Un traitement d’épreuve est débuté sans biopsie.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Abcès multiples en anneau, œdème", "Lésion unique homogène périventriculaire", "Atrophie diffuse", "Démyélinisation sans effet de masse")))
+C(Carte("v71-169-33", "169-15", "medicaments", "Un vaccin vivant interdit", "unique", 2,
+    "Enfant né avec le VIH, parents venus de zone d’endémie tuberculeuse : le BCG est-il possible ?",
+    ["Non, contre-indiqué chez le VIH+"],
+    ["Bacille vivant atténué", "Infection disséminée"],
+    "Réponse",
+    "Le bacille est vivant et peut se disséminer.",
+    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+Non, contre-indiqué chez le VIH+", "Oui, si CD4 normaux", "Oui, à demi-dose", "Oui, après dix ans")))
+C(Carte("v71-169-34", "169-15", "seuils", "La barre des vaccins vivants", "unique", 2,
+    "Séropositif non immunisé contre la rougeole : sous quel taux de CD4 ne pas le vacciner ?",
+    ["200/mm³"],
+    ["ROR, varicelle, fièvre jaune", "Recontrôler après traitement"],
+    "Seuil",
+    "Il vaut aussi pour la varicelle et la fièvre jaune.",
+    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+200/mm³", "50/mm³", "800/mm³", "1 200/mm³")))
+C(Carte("v71-169-35", "169-15", "medicaments", "Contre le germe des sinus et du poumon", "unique", 1,
+    "Consultation VIH, CD4 à 480 : que dire du vaccin contre le pneumocoque ?",
+    ["Recommandé"],
+    ["Vaccin inerte conjugué", "Risque d’infection invasive accru"],
+    "Avis",
+    "Le risque d’infection invasive est augmenté.",
+    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+Recommandé", "Interdit", "Réservé aux enfants", "Inutile sous traitement")))
+C(Carte("v71-169-36", "169-15", "medicaments", "Frapper deux fois plus fort", "unique", 3,
+    "Séropositif jamais immunisé contre le VHB : quel schéma vaccinal améliore la réponse ?",
+    ["4 doubles doses"],
+    ["0, 1, 2 et 6 mois", "Contrôle des anti-HBs"],
+    "Schéma",
+    "Les injections ont lieu à 0, 1, 2 et 6 mois.",
+    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+4 doubles doses", "1 dose unique", "2 demi-doses", "3 doses intradermiques")))
+C(Carte("v71-169-37", "169-15", "complications", "Un vaccin qui se répand", "unique", 2,
+    "BCG injecté par erreur à un patient au stade sida : quel accident craindre ?",
+    ["Bécégite disséminée"],
+    ["Fièvre, ganglions, foie", "Bacille vivant atténué"],
+    "Accident",
+    "Le bacille vivant gagne ganglions, foie et moelle.",
+    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+Bécégite disséminée", "Anaphylaxie retardée", "Syndrome de Guillain-Barré", "Myocardite")))

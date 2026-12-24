@@ -911,3 +911,10 @@ C(Carte("v71-260-29", "260-08", "biologie", "Trop de comprimés effervescents", 
     "Supplément",
     "Son pouvoir réducteur bloque la réaction colorée.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Vitamine C", "Vitamine D", "Magnésium", "Fer")))
+C(Carte("v71-260-30", "260-08", "biologie", "Rouge sans globules", "unique", 2,
+    "CPK à 60 000 UI/L, urines foncées sans globules : quelle explication ?",
+    ["Myoglobinurie"],
+    ["CPK très élevées", "Rhabdomyolyse"],
+    "Explication",
+    "Les CPK sont très élevées.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Myoglobinurie", "Glomérulonéphrite", "Cystite", "Calcul urétéral")))

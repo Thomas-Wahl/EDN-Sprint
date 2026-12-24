@@ -1248,3 +1248,24 @@ C(Carte("v71-110-24", "110-22", "signes", "Turbulent plutôt que somnolent", "un
     "Signe",
     "Contrairement à l’adulte, il est rarement somnolent.",
     ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hyperactivité, troubles de l’attention", "Mutisme, repli sur soi", "Vols, mensonges répétés", "Tics vocaux, compulsions")))
+C(Carte("v71-110-25", "110-15", "signes", "Le mètre ruban autour du col", "unique", 2,
+    "Ronfleur somnolent : quelle mesure au ruban, en plus de l’IMC, fait craindre des apnées ?",
+    ["Tour de cou élevé"],
+    ["Plus de 43 cm chez l’homme", "Rétrognathie associée"],
+    "Mesure",
+    "Le seuil est d’environ 43 cm chez l’homme.",
+    ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Tour de cou élevé", "Périmètre crânien élevé", "Tour de mollet élevé", "Envergure élevée")))
+C(Carte("v71-110-26", "110-15", "prises-en-charge", "Le camion reste au garage", "unique", 1,
+    "Chauffeur routier apnéique qui s’assoupit au volant : que lui annoncer sur la conduite ?",
+    ["Restreinte jusqu’au traitement efficace"],
+    ["Test de maintien d’éveil si professionnel", "Médecin agréé"],
+    "Conduite automobile",
+    "Un test de maintien d’éveil est demandé au professionnel.",
+    ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Restreinte jusqu’au traitement efficace", "Autorisée de jour seulement", "Interdite à vie", "Libre avec un café")))
+C(Carte("v71-110-27", "110-15", "scores", "Huit situations, une note", "unique", 1,
+    "Lire, regarder la télévision, attendre au feu : quelle échelle cote le risque de s’assoupir ?",
+    ["Epworth"],
+    ["Score pathologique au-dessus de 10", "Autoquestionnaire"],
+    "Échelle",
+    "Un score supérieur à 10 est pathologique.",
+    ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Epworth", "Berlin", "Pittsburgh", "Hamilton")))

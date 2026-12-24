@@ -1226,3 +1226,10 @@ C(Carte("v71-099-29", "099-06", "signes", "Le bas du visage", "unique", 1,
     "Territoires",
     "L’atteinte ophtalmique isolée fait chercher une cause.",
     ("EAN · Recommandations névralgie du trijumeau (2019)", "https://doi.org/10.1111/ene.13950"), saisie=unique("+V2 et V3", "V1 seul", "V1 et VII", "V1 et XII")))
+C(Carte("v71-099-30", "099-13", "prises-en-charge", "Un carnet qui compte les comprimés", "unique", 1,
+    "Migraineux qui avale des comprimés presque chaque jour : quel document lui confier ?",
+    ["Agenda des crises"],
+    ["Dates, durée, prises notées", "Seuils de 10 ou 15 jours par mois"],
+    "Outil",
+    "On y note dates, durée et prises.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Agenda des crises", "Carnet de vaccination", "Échelle de douleur HAD", "Courbe de tension")))

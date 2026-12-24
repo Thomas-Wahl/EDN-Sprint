@@ -3462,3 +3462,24 @@ C(Carte("v71-267-107", "267-04", "complications", "L’os sert de tampon", "uniq
     "Effet",
     "Le traitement alcalin permet un rattrapage.",
     ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Retard de croissance", "Puberté précoce", "Avance staturale", "Macrocéphalie isolée")))
+C(Carte("v71-267-108", "267-05", "seuils", "Une soustraction utile", "unique", 2,
+    "Na 140, Cl 104, bicarbonates 24 : quel trou anionique, et est-il normal ?",
+    ["12 mmol/L"],
+    ["Calcul sans la kaliémie", "Albumine à prendre en compte"],
+    "Valeur",
+    "Une albumine basse l’abaisse.",
+    ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+12 mmol/L", "2 mmol/L", "24 mmol/L", "40 mmol/L")))
+C(Carte("v71-267-109", "267-05", "etiologies", "Le rein fait son travail", "unique", 3,
+    "Acidose à trou anionique plasmatique normal, ammoniurie élevée : d’où vient la perte ?",
+    ["Pertes digestives de bicarbonates"],
+    ["Diarrhée profuse", "Réponse rénale adaptée"],
+    "Origine",
+    "Une diarrhée profuse est la cause type.",
+    ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+Pertes digestives de bicarbonates", "Acidose tubulaire distale", "Intoxication au méthanol", "Acidocétose")))
+C(Carte("v71-267-110", "267-05", "mecanismes", "Souffler l’acide", "unique", 1,
+    "Bicarbonates à 10 mmol/L, malade conscient, poumons sains : comment s’adaptent-ils ?",
+    ["Hyperventilation avec baisse de la PaCO2"],
+    ["Respiration de Kussmaul", "Réponse en quelques heures"],
+    "Compensation",
+    "C’est la respiration de Kussmaul.",
+    ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+Hyperventilation avec baisse de la PaCO2", "Hypoventilation avec hausse de la PaCO2", "Apnée réflexe", "Hypoxémie compensatrice")))

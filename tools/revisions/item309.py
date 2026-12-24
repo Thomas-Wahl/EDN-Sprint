@@ -1597,3 +1597,17 @@ C(Carte("v71-309-69", "309-01", "biologie", "Jamais fumé", "unique", 1,
     "Gène",
     "L’osimertinib cible cette mutation.",
     ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+EGFR", "KRAS", "BRCA1", "APC")))
+C(Carte("v71-309-70", "309-09", "imagerie", "Un nuage dans le lobe", "unique", 3,
+    "Scanner : opacité en verre dépoli de 15 mm inchangée à trois mois. Quelle nature craindre ?",
+    ["Adénocarcinome"],
+    ["Croissance lente", "Non-fumeur aussi"],
+    "Nature",
+    "La croissance est lente, même chez un non-fumeur.",
+    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Adénocarcinome", "Tuberculome", "Infarctus", "Hamartochondrome")))
+C(Carte("v71-309-71", "309-09", "imagerie", "Du maïs éclaté dans le poumon", "unique", 2,
+    "Nodule à graisse et calcifications grossières, inchangé depuis quatre ans : quelle tumeur bénigne ?",
+    ["Hamartochondrome"],
+    ["Contours nets", "Pas de surveillance si typique"],
+    "Nature",
+    "S’il est typique, on ne le surveille pas.",
+    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Hamartochondrome", "Adénocarcinome", "Aspergillome", "Kyste bronchogénique")))

@@ -1374,3 +1374,17 @@ C(Carte("v71-361-35", "361-13", "imagerie", "L’os monte vers l’acromion", "u
     "Déplacement",
     "La réparation est alors souvent impossible.",
     ("HAS · Prise en charge des tendinopathies de la coiffe des rotateurs", "https://www.has-sante.fr"), saisie=unique("+Ascension de la tête humérale", "Chute de la clavicule", "Bascule du coude", "Luxation postérieure")))
+C(Carte("v71-361-36", "361-15", "mecanismes", "Un éclat qui en dit long", "unique", 2,
+    "Fracture de Segond sur une radiographie de genou : quel ligament est presque toujours rompu ?",
+    ["Rupture du croisé antérieur"],
+    ["Avulsion capsulaire latérale", "Lachman mou"],
+    "Lésion associée",
+    "Le Lachman est à arrêt mou.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Rupture du croisé antérieur", "Rupture du collatéral médial", "Rupture du tendon rotulien", "Rupture du croisé postérieur")))
+C(Carte("v71-361-37", "361-15", "imagerie", "Un tiroir dans le genou", "unique", 1,
+    "Pivot, craquement, tiroir antérieur sans arrêt dur : quelle imagerie confirmer la rupture ?",
+    ["IRM du genou"],
+    ["Ménisques vus aussi", "Radiographies d’abord"],
+    "Imagerie",
+    "Elle montre aussi les ménisques.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+IRM du genou", "Scintigraphie osseuse", "Doppler poplité", "Arthrographie simple")))

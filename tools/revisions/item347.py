@@ -702,3 +702,17 @@ C(Carte("v71-347-14", "347-01", "seuils", "L’échographe de poche", "unique", 
     "Volume",
     "Au-delà, il faut évacuer les urines.",
     ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Plus de 400 mL", "Plus de 50 mL", "Plus de 100 mL", "Plus de 3 L")))
+C(Carte("v71-347-15", "347-04", "signes", "Une bosse sous le nombril", "unique", 1,
+    "Envie d’uriner douloureuse, rien ne vient depuis dix heures : que palpe-t-on au-dessus du pubis ?",
+    ["Globe vésical"],
+    ["Matité convexe", "Soulagé par la sonde"],
+    "Signe",
+    "La sonde le fait disparaître.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Globe vésical", "Fécalome", "Hernie ombilicale", "Anévrisme aortique")))
+C(Carte("v71-347-16", "347-04", "prises-en-charge", "Un sondé trop jeune", "unique", 2,
+    "Rétention d’urine à 25 ans, prostate normale : que faut-il encore examiner ?",
+    ["Examen neurologique"],
+    ["Réflexes, périnée, sensibilité", "Compression médullaire, SEP"],
+    "Examen",
+    "On cherche une compression médullaire ou une SEP.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Examen neurologique", "Dosage du PSA", "Coloscopie", "Spermogramme")))

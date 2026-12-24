@@ -720,3 +720,17 @@ C(Carte("v71-258-11", "258-10", "biologie", "La preuve par la perfusion", "uniqu
     "Preuve",
     "Elle survient en 24 à 72 heures.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Correction rapide après remplissage", "Biopsie rénale normale", "Dilatation des cavités", "Protéinurie au-delà de 3 g")))
+C(Carte("v71-258-12", "258-07", "etiologies", "Un obstacle sans dilatation", "unique", 3,
+    "Anurie, reins engainés, échographie « normale » : quelle cause d’obstacle empêche la dilatation ?",
+    ["Fibrose rétropéritonéale"],
+    ["Uretères enserrés", "Maladie liée aux IgG4"],
+    "Cause",
+    "Elle peut entrer dans une maladie à IgG4.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Fibrose rétropéritonéale", "Calcul coralliforme", "Caillot vésical", "Hypertrophie prostatique")))
+C(Carte("v71-258-13", "258-07", "imagerie", "Le rein en patte d’ours", "unique", 1,
+    "Anurie, globe absent, échographie en urgence : quelle image prouve l’obstacle ?",
+    ["Dilatation des cavités pyélocalicielles"],
+    ["Diurèse absente ou conservée", "Dérivation des urines"],
+    "Argument",
+    "Une dérivation des urines s’impose.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Dilatation des cavités pyélocalicielles", "Petits reins hyperéchogènes", "Kystes corticaux multiples", "Angiomyolipome")))

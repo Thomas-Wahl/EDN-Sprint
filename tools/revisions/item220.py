@@ -784,3 +784,10 @@ C(Carte("v71-220-20", "220-06", "seuils", "Une quadrithérapie qui s’allège",
     "Durée",
     "La quadrithérapie dure deux mois, puis on passe à deux molécules.",
     ("CMIT · E. Pilly, ECN Pilly, adénopathies infectieuses", "https://www.infectiologie.com"), saisie=unique("+6 mois", "6 semaines", "24 mois", "10 jours")))
+C(Carte("v71-220-21", "220-07", "maladies", "Le cou penché du bébé", "unique", 3,
+    "Bébé de trois semaines, olive dure dans le sterno-cléido-mastoïdien, tête inclinée : quel diagnostic ?",
+    ["Fibromatosis colli"],
+    ["Accouchement difficile", "Kinésithérapie, guérison spontanée"],
+    "Diagnostic",
+    "La kinésithérapie suffit le plus souvent.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Fibromatosis colli", "Kyste branchial", "Lymphangiome", "Abcès cervical")))

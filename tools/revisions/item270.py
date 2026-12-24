@@ -509,3 +509,31 @@ C(Carte("v71-270-18", "270-04", "prises-en-charge", "Une passoire utile", "uniqu
     "But",
     "La spectrophotométrie infrarouge en donne la composition.",
     ("AFU-SFMU · Prise en charge des coliques néphrétiques de l’adulte dans les services d’urgences (2008, actualisée)", "https://www.urofrance.org"), saisie=unique("+Analyser le calcul", "Mesurer la diurèse", "Dépister une infection", "Compter les mictions")))
+C(Carte("v71-270-19", "270-05", "imagerie", "Une vertèbre qui brûle", "unique", 1,
+    "Mal de dos fébrile, CRP à 160, souffle cardiaque : quelle imagerie voir en urgence ?",
+    ["IRM du rachis"],
+    ["Spondylodiscite", "Hémocultures associées"],
+    "Imagerie",
+    "On y ajoute des hémocultures.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+IRM du rachis", "Radiographie seule", "Densitométrie", "Échographie lombaire")))
+C(Carte("v71-270-20", "270-05", "imagerie", "Trois mois, c’est long", "unique", 2,
+    "Mal au bas du dos depuis cinq mois : quelle imagerie en premier choix ?",
+    ["IRM lombaire"],
+    ["Sans irradiation", "Plus d’un trimestre d’évolution"],
+    "Examen",
+    "Elle n’irradie pas et montre disques et racines.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+IRM lombaire", "Scanner cérébral", "Radiographie du bassin seule", "Scintigraphie osseuse")))
+C(Carte("v71-270-21", "270-05", "imagerie", "Dater un tassement", "unique", 3,
+    "Deux vertèbres tassées sur la radiographie : quel signe IRM désigne la fracture du mois ?",
+    ["Œdème médullaire"],
+    ["Hypersignal STIR", "Disparaît en quelques mois"],
+    "Signe",
+    "Il disparaît en quelques mois.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Œdème médullaire", "Hyposignal en T2", "Ostéophytes", "Pincement discal")))
+C(Carte("v71-270-22", "270-05", "seuils", "Pas dans la minute", "unique", 2,
+    "Colique néphrétique calmée par le kétoprofène, apyrétique : sous combien de temps faire le scanner ?",
+    ["48 heures"],
+    ["Sans injection", "Urgence si fièvre ou anurie"],
+    "Délai",
+    "Une fièvre ou une anurie impose l’urgence.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+48 heures", "1 heure", "15 jours", "3 mois")))

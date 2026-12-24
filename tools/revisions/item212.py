@@ -737,3 +737,38 @@ C(Carte("v71-212-18", "212-05", "maladies", "Des lymphocytes mûrs en trop", "un
     "Hémopathie",
     "Le score de Matutes la confirme.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Leucémie lymphoïde chronique", "Maladie de Vaquez", "Leucémie aiguë lymphoblastique", "Mononucléose infectieuse")))
+C(Carte("v71-212-19", "212-03", "seuils", "Presque plus de défense", "unique", 1,
+    "Angine nécrotique sous carbimazole : au-dessous de quel nombre de neutrophiles parle-t-on d’agranulocytose ?",
+    ["< 0,5 G/L"],
+    ["Isolement protecteur", "Risque infectieux majeur"],
+    "Seuil",
+    "Le risque infectieux devient majeur.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+< 0,5 G/L", "< 1,5 G/L", "< 2 G/L", "< 5 G/L")))
+C(Carte("v71-212-20", "212-03", "biologie", "Un point de départ à connaître", "unique", 1,
+    "Énoxaparine curative débutée ce soir : quel chiffre de l’hémogramme servira de référence ?",
+    ["Plaquettes"],
+    ["Thrombopénie induite à dépister", "Contrôle en chirurgie"],
+    "Paramètre",
+    "On dépiste ainsi une thrombopénie induite.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Plaquettes", "Réticulocytes", "Éosinophiles", "VGM")))
+C(Carte("v71-212-21", "212-03", "prises-en-charge", "Pas de NFS par habitude", "unique", 2,
+    "Hernie inguinale simple, adulte sain : quand demander un hémogramme avant le bloc ?",
+    ["Selon le contexte clinique"],
+    ["Chirurgie hémorragique ou maladie connue", "Recommandation d’anesthésie"],
+    "Règle",
+    "Une chirurgie hémorragique ou une maladie connue le justifie.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Selon le contexte clinique", "À chaque patient", "Après 18 ans", "La veille au soir")))
+C(Carte("v71-212-22", "212-03", "biologie", "Trois lignées, trois alarmes", "unique", 2,
+    "Pâleur, angine ulcérée, purpura : quels syndromes cumulés imposent une NFS dans l’heure ?",
+    ["Anémique, infectieux, hémorragique"],
+    ["Insuffisance médullaire", "Appel du laboratoire"],
+    "Trio",
+    "Il traduit une insuffisance médullaire.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Anémique, infectieux, hémorragique", "Méningé, cérébelleux, vestibulaire", "Œdémateux, rénal, hépatique", "Digestif, urinaire, cutané")))
+C(Carte("v71-212-23", "212-03", "prises-en-charge", "Un rendez-vous régulier au laboratoire", "unique", 2,
+    "Schizophrénie résistante, traitement débuté lundi : à quel rythme surveiller les neutrophiles au départ ?",
+    ["Hebdomadaire"],
+    ["Dix-huit semaines", "Puis mensuel"],
+    "Rythme",
+    "Le contrôle devient mensuel après dix-huit semaines.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Hebdomadaire", "Quotidien", "Trimestriel", "Annuel")))

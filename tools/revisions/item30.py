@@ -353,3 +353,31 @@ C(Carte("v71-030-02", "030-01", "prises-en-charge", "Ne pas attendre la CRP", "u
     "Conduite",
     "On arrête à 48 heures si l’hémoculture est stérile.",
     ("HAS · Prise en charge du nouveau-né à risque d’infection néonatale bactérienne précoce (≥ 34 SA), 2017", "https://www.has-sante.fr"), saisie=unique("+Prélèvements puis antibiotiques IV", "Simple surveillance six heures", "Antibiotique oral", "CRP à J3")))
+C(Carte("v71-030-03", "030-02", "signes", "Dix points, mais à l’envers", "unique", 1,
+    "Nouveau-né qui geint et creuse le thorax : quel score évalue sa lutte ?",
+    ["Score de Silverman"],
+    ["Cinq critères", "Zéro est le meilleur résultat"],
+    "Score",
+    "Il a cinq critères et zéro est normal.",
+    ("Collège national des pédiatres universitaires · Pédiatrie, items 30 et 40", "https://www.sfpediatrie.com"), saisie=unique("+Score de Silverman", "Score de Glasgow", "Score d’Apgar", "Score de Bishop")))
+C(Carte("v71-030-04", "030-02", "scores", "De rien à beaucoup", "unique", 2,
+    "Détresse néonatale : entre quelles valeurs cote-t-on un item de Silverman ?",
+    ["0 à 2"],
+    ["Cinq items", "Total sur dix"],
+    "Cotation",
+    "Le total est sur dix.",
+    ("Collège national des pédiatres universitaires · Pédiatrie, items 30 et 40", "https://www.sfpediatrie.com"), saisie=unique("+0 à 2", "0 à 1", "1 à 5", "0 à 4")))
+C(Carte("v71-030-05", "030-02", "scores", "La barre de l’inquiétude", "unique", 2,
+    "Score de Silverman : au-dessus de combien appelle-t-on le réanimateur ?",
+    ["Au-delà de 3"],
+    ["Détresse modérée puis sévère", "Support ventilatoire"],
+    "Limite",
+    "Il faut discuter un support ventilatoire.",
+    ("Collège national des pédiatres universitaires · Pédiatrie, items 30 et 40", "https://www.sfpediatrie.com"), saisie=unique("+Au-delà de 3", "Au-delà de 0", "Au-delà de 8", "Au-delà de 9")))
+C(Carte("v71-030-06", "030-02", "signes", "Des extrémités bleues", "unique", 1,
+    "Dix minutes de vie, bébé rose et vigoureux : où une teinte bleue reste-t-elle normale ?",
+    ["Mains et pieds"],
+    ["Acrocyanose", "Quelques jours"],
+    "Siège",
+    "C’est l’acrocyanose, banale quelques jours.",
+    ("Collège national des pédiatres universitaires · Pédiatrie, items 30 et 40", "https://www.sfpediatrie.com"), saisie=unique("+Mains et pieds", "Lèvres et langue", "Tronc et abdomen", "Visage entier")))

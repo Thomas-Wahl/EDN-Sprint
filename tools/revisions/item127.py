@@ -465,3 +465,17 @@ C(Carte("v71-127-15", "127-05", "signes", "Quand la vessie ne sait pas attendre"
     "Symptômes",
     "Une hyperactivité du détrusor peut les expliquer.",
     ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Pollakiurie, urgenturie", "Dysurie, jet faible", "Gouttes retardataires, attente", "Rétention, globe")))
+C(Carte("v71-127-16", "127-03", "signes", "Un dôme mat", "unique", 2,
+    "Percuter l’abdomen d’un homme qui n’urine plus : quel résultat au-dessus du pubis ?",
+    ["Matité hypogastrique convexe"],
+    ["Envie d’uriner à la pression", "Limite supérieure bombée"],
+    "Signe",
+    "La pression réveille l’envie d’uriner.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Matité hypogastrique convexe", "Tympanisme diffus", "Matité des flancs", "Sonorité pubienne")))
+C(Carte("v71-127-17", "127-03", "prises-en-charge", "Vider la vessie d’abord", "unique", 1,
+    "Prostate volumineuse, bas-ventre tendu, plus une goutte depuis la nuit : quel geste ?",
+    ["Drainage vésical"],
+    ["Sonde ou cathéter sus-pubien", "Clamper n’est pas nécessaire"],
+    "Geste",
+    "On pose une sonde ou un cathéter sus-pubien.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Drainage vésical", "Alphabloquant et retour", "Résection immédiate", "Biopsie prostatique")))

@@ -824,3 +824,38 @@ C(Carte("v71-291-14", "291-11", "medicaments", "Une clé dans la serrure", "uniq
     "Famille",
     "L’alectinib en est un exemple, efficace au cerveau.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Inhibiteur de tyrosine kinase", "Inhibiteur de PARP", "Anticorps monoclonal anti-CD20", "Anti-aromatase")))
+C(Carte("v71-291-15", "291-14", "etiologies", "Une fibre et trente ans", "unique", 1,
+    "Quel matériau d’isolation explique la majorité des cancers de la plèvre ?",
+    ["Amiante"],
+    ["Interdit depuis 1997", "Tableaux 30 et 30 bis"],
+    "Matériau",
+    "Il est interdit en France depuis 1997.",
+    ("INRS · Cancers professionnels, agents cancérogènes et tableaux de maladies professionnelles", "https://www.inrs.fr"), saisie=unique("+Amiante", "Laine de mouton", "Silice", "Ciment frais")))
+C(Carte("v71-291-16", "291-14", "etiologies", "Un solvant et la moelle", "unique", 2,
+    "Raffinerie, exposition ancienne au benzène : quelle hémopathie maligne redouter ?",
+    ["Leucémie aiguë myéloïde"],
+    ["Tableau 4", "Myélodysplasie auparavant parfois"],
+    "Hémopathie",
+    "Une myélodysplasie la précède parfois.",
+    ("INRS · Cancers professionnels, agents cancérogènes et tableaux de maladies professionnelles", "https://www.inrs.fr"), saisie=unique("+Leucémie aiguë myéloïde", "Maladie de Hodgkin", "Myélome multiple", "Lymphome du MALT")))
+C(Carte("v71-291-17", "291-14", "etiologies", "Vingt ans dans les fumées", "unique", 2,
+    "Conducteur d’engins de mine : quel cancer les émissions diesel favorisent-elles ?",
+    ["Cancer bronchopulmonaire"],
+    ["Groupe 1 du CIRC", "Vessie possible"],
+    "Cancer",
+    "Elles sont classées cancérogènes certaines par le CIRC.",
+    ("INRS · Cancers professionnels, agents cancérogènes et tableaux de maladies professionnelles", "https://www.inrs.fr"), saisie=unique("+Cancer bronchopulmonaire", "Cancer du sein", "Mélanome", "Cancer de la thyroïde")))
+C(Carte("v71-291-18", "291-14", "etiologies", "Un poison des vignes", "unique", 3,
+    "Kératoses des paumes et carcinomes chez un ancien vigneron : quel toxique en cause ?",
+    ["Arsenic"],
+    ["Traitements interdits en 2001", "Angiosarcome du foie aussi"],
+    "Toxique",
+    "Il provoque aussi un angiosarcome du foie.",
+    ("INRS · Cancers professionnels, agents cancérogènes et tableaux de maladies professionnelles", "https://www.inrs.fr"), saisie=unique("+Arsenic", "Plomb", "Mercure", "Cuivre seul")))
+C(Carte("v71-291-19", "291-14", "etiologies", "Un gaz sorti du granit", "unique", 2,
+    "Maison bretonne mal ventilée, gaz radioactif du sol : quel cancer craindre ?",
+    ["Bronchique"],
+    ["Deuxième cause après le tabac", "Aérer le sous-sol"],
+    "Siège",
+    "Il en est la deuxième cause après le tabac.",
+    ("INRS · Cancers professionnels, agents cancérogènes et tableaux de maladies professionnelles", "https://www.inrs.fr"), saisie=unique("+Bronchique", "Thyroïdien", "Cutané", "Osseux")))

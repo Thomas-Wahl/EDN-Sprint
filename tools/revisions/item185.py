@@ -572,3 +572,10 @@ C(Carte("v71-185-13", "185-07", "biologie", "Presque une journée", "unique", 2,
     "Demi-vie",
     "Elle permet de suivre l’effet d’un traitement au jour le jour.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+≈ 19 heures", "≈ 1 heure", "≈ 4 heures", "≈ 21 jours")))
+C(Carte("v71-185-14", "185-03", "mecanismes", "Des messagers de l’inflammation", "unique", 2,
+    "IL-1, IL-6, TNF alpha : quelle famille de médiateurs explique fièvre, asthénie et perte de poids ?",
+    ["Cytokines pro-inflammatoires"],
+    ["Action sur l’hypothalamus", "CRP fabriquée par le foie"],
+    "Médiateurs",
+    "Elles agissent sur l’hypothalamus et le foie.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Cytokines pro-inflammatoires", "Hormones thyroïdiennes", "Histamine", "Endorphines")))

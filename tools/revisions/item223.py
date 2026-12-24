@@ -651,3 +651,38 @@ C(Carte("v71-223-14", "223-05", "complications", "Un sérum comme du lait", "uni
     "Complication",
     "Le risque grandit au-delà de 10 g/L.",
     ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Pancréatite", "Cholécystite lithiasique", "Perforation d’ulcère", "Infarctus mésentérique")))
+C(Carte("v71-223-15", "223-01", "seuils", "Une fenêtre d’âge", "unique", 2,
+    "SCORE2 chez un homme sain : dans quelle tranche d’âge l’utiliser ?",
+    ["40 à 69 ans"],
+    ["SCORE2-OP au-delà", "Prévention primaire"],
+    "Âge",
+    "Au-delà, on utilise SCORE2-OP.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+40 à 69 ans", "15 à 39 ans", "30 à 49 ans", "70 à 95 ans")))
+C(Carte("v71-223-16", "223-01", "biologie", "Une soustraction lipidique", "unique", 3,
+    "Calculer un SCORE2 : quelle donnée du bilan lipidique saisir ?",
+    ["Cholestérol non-HDL"],
+    ["Total moins HDL", "Valable sans être à jeun"],
+    "Paramètre",
+    "On soustrait le HDL du cholestérol total.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+Cholestérol non-HDL", "Triglycérides", "Lipoprotéine(a)", "Apolipoprotéine A1")))
+C(Carte("v71-223-17", "223-01", "seuils", "Un seuil bas chez les jeunes", "unique", 3,
+    "Homme de 45 ans, SCORE2 calculé : au-dessus de quelle valeur le classer à haut risque ?",
+    ["2,5 %"],
+    ["Seuil plus haut après 50 ans", "Très élevé à partir de 7,5 %"],
+    "Seuil",
+    "Le seuil passe à 5 % après 50 ans.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+2,5 %", "0,5 %", "7,5 %", "15 %")))
+C(Carte("v71-223-18", "223-01", "sante-publique", "Pas besoin de calculatrice", "unique", 2,
+    "LDL très élevé chez toute une fratrie, mutation du récepteur : quelle catégorie de risque ?",
+    ["Au moins haut risque"],
+    ["SCORE2 inapplicable", "Exposition depuis la naissance"],
+    "Catégorie",
+    "L’exposition au LDL commence à la naissance.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+Au moins haut risque", "Risque faible", "Risque modéré", "Risque à calculer par SCORE2")))
+C(Carte("v71-223-19", "223-01", "sante-publique", "Morts et survivants comptés", "unique", 3,
+    "SCORE2 à 6 % : qu’additionne exactement ce chiffre à dix ans ?",
+    ["Événements fatals et non fatals"],
+    ["Infarctus, AVC et décès", "Ancien SCORE limité aux décès"],
+    "Issue",
+    "L’ancien SCORE ne prédisait que les décès.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+Événements fatals et non fatals", "Décès seulement", "Hospitalisations pour HTA", "Cancers et infarctus")))

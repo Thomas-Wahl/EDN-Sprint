@@ -1396,3 +1396,24 @@ C(Carte("v71-059-37", "059-14", "sante-publique", "Plus que la population géné
     "Affection",
     "La rupture de soins y contribue.",
     ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Psychoses", "Phobies simples", "Troubles du sommeil", "Tics")))
+C(Carte("v71-059-38", "059-13", "prises-en-charge", "Une porte ouverte à l’hôpital", "unique", 1,
+    "Sans papiers ni assurance, plaie infectée : quel service hospitalier soigne et aide aux droits ?",
+    ["PASS"],
+    ["Accès aux soins et assistante sociale", "Loi de 1998"],
+    "Dispositif",
+    "Une assistante sociale y ouvre les droits.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+PASS", "HAD", "SSIAD", "CLIC")))
+C(Carte("v71-059-39", "059-13", "sante-publique", "Des soins hors des murs", "unique", 2,
+    "Consultation associative gratuite, sans rendez-vous : à qui est-elle d’abord destinée ?",
+    ["Personnes éloignées du système de soins"],
+    ["Précarité, migration", "Orientation vers les droits communs"],
+    "Public",
+    "L’équipe oriente ensuite vers le droit commun.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Personnes éloignées du système de soins", "Touristes assurés", "Salariés en arrêt", "Étudiants boursiers seulement")))
+C(Carte("v71-059-40", "059-13", "prises-en-charge", "Usager de drogue, sans jugement", "unique", 1,
+    "Jeune qui fume du crack et veut de l’aide : quel centre pluridisciplinaire, sans frais ?",
+    ["CSAPA"],
+    ["Addictologue, psychologue, éducateur", "Anonymat possible"],
+    "Structure",
+    "Il réunit addictologue, psychologue et éducateur.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+CSAPA", "SAMSAH", "CAMSP", "ESAT")))

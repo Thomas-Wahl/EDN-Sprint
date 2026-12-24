@@ -1499,3 +1499,10 @@ C(Carte("v71-103-51", "103-04", "signes", "Une question qui trie", "unique", 1,
     "Question",
     "Une illusion de rotation oriente vers le vestibule.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+« Les objets tournent-ils ? »", "« Avez-vous mangé ce matin ? »", "« Dormez-vous bien ? »", "« Avez-vous mal au cou ? »")))
+C(Carte("v71-103-52", "103-09", "maladies", "L’oreille sous pression", "unique", 1,
+    "Oreille pleine, puis vertige rotatoire de trois heures et surdité des graves : quelle maladie ?",
+    ["Maladie de Ménière"],
+    ["Hydrops endolymphatique", "Audition fluctuante"],
+    "Diagnostic",
+    "Un hydrops endolymphatique en est la cause.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Maladie de Ménière", "Neuronite vestibulaire", "Otospongiose", "Schwannome vestibulaire")))

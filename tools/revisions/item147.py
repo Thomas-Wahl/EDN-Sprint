@@ -805,3 +805,31 @@ C(Carte("v71-147-25", "147-03", "etiologies", "Une urgence de voyageur", "unique
     "Diagnostic",
     "Le frottis se fait en urgence, résultat en deux heures.",
     ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Paludisme", "Dengue", "Fièvre typhoïde", "Schistosomose")))
+C(Carte("v71-147-26", "147-08", "medicaments", "Deux antibiotiques à trois semaines", "unique", 2,
+    "Fièvre chez un bébé de trois semaines, LCS normal : quelle association débuter ?",
+    ["Céfotaxime et amoxicilline"],
+    ["Listeria et streptocoque B", "Gentamicine en plus si gravité"],
+    "Antibiothérapie",
+    "L’amoxicilline couvre Listeria.",
+    ("GPIP-SFP · Fièvre du nourrisson de moins de 3 mois, recommandations", "https://gpip.sfpediatrie.com"), saisie=unique("+Céfotaxime et amoxicilline", "Ceftriaxone et macrolide", "Vancomycine et rifampicine", "Cotrimoxazole et aciclovir")))
+C(Carte("v71-147-27", "147-08", "medicaments", "Un virus venu de la mère", "unique", 2,
+    "Nouveau-né fébrile, bouquet vésiculeux du cuir chevelu : quel antiviral débuter sans attendre la PCR ?",
+    ["Aciclovir IV"],
+    ["Herpès néonatal", "Vingt et un jours si méningite"],
+    "Traitement",
+    "Un herpès néonatal peut être mortel.",
+    ("GPIP-SFP · Fièvre du nourrisson de moins de 3 mois, recommandations", "https://gpip.sfpediatrie.com"), saisie=unique("+Aciclovir IV", "Oséltamivir", "Ganciclovir oral", "Ribavirine")))
+C(Carte("v71-147-28", "147-08", "sante-publique", "Un risque trop haut pour attendre", "unique", 3,
+    "Bilan systématique justifié par la fréquence des infections : laquelle, avant un mois ?",
+    ["≈ 10 à 20 %"],
+    ["Urinaire le plus souvent", "Justifie le bilan systématique"],
+    "Fréquence",
+    "L’infection urinaire est la plus fréquente.",
+    ("GPIP-SFP · Fièvre du nourrisson de moins de 3 mois, recommandations", "https://gpip.sfpediatrie.com"), saisie=unique("+≈ 10 à 20 %", "≈ 0,1 %", "≈ 1 %", "≈ 60 à 70 %")))
+C(Carte("v71-147-29", "147-08", "prises-en-charge", "Trop jeune pour rentrer", "unique", 1,
+    "Bébé fébrile de deux semaines, examen normal : retour à domicile ou autre choix ?",
+    ["Hospitalisation"],
+    ["Bilan complet avec ponction lombaire", "Examen clinique peu fiable"],
+    "Conduite",
+    "L’examen clinique ne suffit pas à rassurer à cet âge.",
+    ("GPIP-SFP · Fièvre du nourrisson de moins de 3 mois, recommandations", "https://gpip.sfpediatrie.com"), saisie=unique("+Hospitalisation", "Consultation le lendemain", "Paracétamol à domicile", "Appel dans 48 heures")))

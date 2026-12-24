@@ -1211,3 +1211,31 @@ C(Carte("v71-325-34", "325-15", "sante-publique", "La bonne dose, le mauvais lit
     "Type",
     "La règle des 5 B l’aurait évitée.",
     ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+Erreur de patient", "Erreur de voie", "Erreur de péremption", "Erreur de calcul")))
+C(Carte("v71-325-35", "325-02", "sante-publique", "Un lit occupé par un comprimé", "unique", 2,
+    "Sur cent entrées à l’hôpital, combien sont causées par un médicament ?",
+    ["≈ 3 à 5 %"],
+    ["Davantage chez le sujet âgé", "Anticoagulants en tête"],
+    "Part",
+    "Les anticoagulants sont les premiers en cause.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+≈ 3 à 5 %", "≈ 0,1 %", "≈ 20 à 25 %", "≈ 40 %")))
+C(Carte("v71-325-36", "325-02", "sante-publique", "Plus âgé, plus exposé", "unique", 2,
+    "Passé 65 ans, quelle part des séjours hospitaliers vient d’un traitement mal toléré ?",
+    ["Plus de 10 %"],
+    ["Polymédication", "Insuffisance rénale méconnue"],
+    "Part",
+    "La polymédication en est la cause principale.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Plus de 10 %", "Moins de 1 %", "Environ 2 %", "Plus de 60 %")))
+C(Carte("v71-325-37", "325-02", "sante-publique", "Ce qu’on aurait pu éviter", "unique", 2,
+    "Accidents médicamenteux relus par des experts : quelle fraction aurait pu ne pas survenir ?",
+    ["Près de la moitié"],
+    ["Dose, interaction, surveillance", "Marge de progrès"],
+    "Fraction",
+    "Dose, interaction ou surveillance étaient en défaut.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Près de la moitié", "Presque aucune", "Un sur vingt", "La quasi-totalité")))
+C(Carte("v71-325-38", "325-02", "sante-publique", "Pompe, prothèse, pansement", "unique", 1,
+    "Pompe à insuline qui se bloque : quelle vigilance alerter ?",
+    ["Matériovigilance"],
+    ["Dispositifs médicaux", "Déclaration à l’ANSM"],
+    "Vigilance",
+    "Elle concerne les dispositifs médicaux.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Matériovigilance", "Pharmacovigilance", "Hémovigilance", "Cosmétovigilance")))

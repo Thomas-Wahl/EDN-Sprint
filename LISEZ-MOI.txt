@@ -7,7 +7,7 @@ L’historique est stocké dans le navigateur. Utilise Exporter puis Importer
 pour le déplacer vers une autre installation. La démo a son propre historique.
 
 État de la banque (décembre 2026)
-  44 392 cartes révisées jouables (23 décembre 2026).
+  44 737 cartes révisées jouables (23 décembre 2026).
   Les 367 items et la LCA ont chacun leur module dans tools/revisions/
   (itemNNN.py, itemlca.py) : les 4 879 objectifs officiels sont couverts
   (2 717 de rang A, 2 155 de rang B, 7 de LCA), au moins une carte par
@@ -67,14 +67,14 @@ Nouveautés v61
     sont des tuiles avec anneau de maîtrise.
 
 Nouveautés v71 (moins de répétitions)
-  10 166 questions nouvelles, préfixe « v71- », chacune avec deux reformulations
+  10 511 questions nouvelles, préfixe « v71- », chacune avec deux reformulations
     et trois pièges de rechange : 104 sur les posologies, seuils et durées des
     items fréquents (152, 161, 188, 209, 213, 226, 232, 279, 312, 330, 340),
     puis 374 sur les items peu fournis (digestif, pédiatrie, psychiatrie,
     urologie, rein, santé numérique, génétique, déficits immunitaires…) et
     les doses d'urgence et d'ordonnance, puis 246 sur la lecture critique
     (60) et sur une centaine d'objectifs où le jeu reposait souvent les
-    mêmes questions, puis 9 442 questions « voisines » : la même notion qu'une
+    mêmes questions, puis 9 787 questions « voisines » : la même notion qu'une
     question souvent reposée, sous un autre angle. Le jeu les pose à la
     place de la première quand sa révision arrive.
   9 093 questions existantes déclinées pour la première fois, les plus tirées

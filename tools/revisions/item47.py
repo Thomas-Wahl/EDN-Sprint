@@ -1715,3 +1715,17 @@ C(Carte("v71-047-31", "047-14", "signes", "Le silence des syllabes", "unique", 1
     "Signe",
     "Un bébé sourd peut vocaliser avant 6 mois.",
     ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Babillage absent ou disparu", "Marche non acquise", "Refus des morceaux", "Sommeil agité")))
+C(Carte("v71-047-32", "047-16", "mecanismes", "Un code à deux chiffres", "unique", 2,
+    "Numérotation dentaire internationale : où se trouvent les dents 11 à 18 ?",
+    ["Supérieur droit"],
+    ["Sens horaire vu de face", "Dents définitives"],
+    "Quadrant",
+    "On tourne dans le sens horaire, vu de face.",
+    ("FDI World Dental Federation · Numérotation dentaire", "https://www.fdiworlddental.org"), saisie=unique("+Supérieur droit", "Supérieur gauche", "Inférieur gauche", "Inférieur droit")))
+C(Carte("v71-047-33", "047-16", "seuils", "Une bouche complète à trente mois", "unique", 1,
+    "Enfant de 3 ans, toutes ses dents temporaires sorties : combien en compte-t-on ?",
+    ["20"],
+    ["Pas de prémolaire", "Complète vers 30 mois"],
+    "Nombre",
+    "Il n’y a pas de prémolaire.",
+    ("FDI World Dental Federation · Numérotation dentaire", "https://www.fdiworlddental.org"), saisie=unique("+20", "10", "24", "32")))

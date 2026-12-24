@@ -611,3 +611,17 @@ C(Carte("v71-210-16", "210-03", "etiologies", "Un fourrage mal séché", "unique
     "Maladie",
     "Elle est reconnue comme maladie professionnelle.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Poumon de fermier", "Maladie des silos", "Fièvre Q", "Byssinose")))
+C(Carte("v71-210-17", "210-07", "imagerie", "Des coupes d’un millimètre", "unique", 1,
+    "Dyspnée d’effort, crépitants velcro, radiographie réticulaire : quel examen classe la pneumopathie ?",
+    ["Scanner thoracique haute résolution"],
+    ["Coupes fines sans injection", "Décubitus ventral parfois"],
+    "Imagerie",
+    "Les coupes sont fines et sans injection.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Scanner thoracique haute résolution", "Scintigraphie pulmonaire", "IRM cardiaque", "Radiographie en expiration")))
+C(Carte("v71-210-18", "210-07", "imagerie", "Des trous d’abeille", "unique", 2,
+    "Homme de 70 ans, fibrose idiopathique probable : quelle image et quelle distribution au scanner ?",
+    ["Rayon de miel basal, sous-pleural"],
+    ["Bronchectasies de traction", "Aspect de PIC"],
+    "Aspect",
+    "Des bronchectasies de traction s’y associent.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Rayon de miel basal, sous-pleural", "Verre dépoli des sommets", "Micronodules diffus", "Cavernes apicales")))

@@ -903,3 +903,38 @@ C(Carte("v71-100-30", "100-05", "complications", "Le nerf optique étranglé", "
     "Séquelle",
     "L’atrophie optique en est le mécanisme.",
     ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Cécité", "Surdité", "Anosmie", "Aphasie")))
+C(Carte("v71-100-31", "100-09", "medicaments", "Attendre que la tête fasse mal", "unique", 2,
+    "Zigzags lumineux depuis dix minutes, pas encore mal : quand avaler le triptan ?",
+    ["Au début de la céphalée"],
+    ["Inefficace pendant l’aura", "Précocement, mais pas trop"],
+    "Moment",
+    "Pris pendant l’aura, il est inefficace.",
+    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+Au début de la céphalée", "Dès le premier zigzag", "Le lendemain matin", "Au pic, après deux heures")))
+C(Carte("v71-100-32", "100-09", "medicaments", "Un étau du vendredi soir", "unique", 1,
+    "Serrement bilatéral modéré après une semaine d’écran : quel médicament ?",
+    ["Paracétamol ou AINS"],
+    ["Sans nausée ni phonophobie", "Moins de dix jours par mois"],
+    "Traitement",
+    "Il faut éviter l’abus au-delà de dix à quinze jours par mois.",
+    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+Paracétamol ou AINS", "Triptan", "Opioïde faible", "Vérapamil")))
+C(Carte("v71-100-33", "100-09", "medicaments", "Quand la douleur revient chaque nuit", "unique", 2,
+    "Crises orbitaires de vingt minutes, larmes, toutes les nuits à 2 h : quel médicament préventif ?",
+    ["Vérapamil"],
+    ["ECG avant et pendant", "Inhibiteur calcique"],
+    "Prévention",
+    "Un ECG surveille l’espace PR.",
+    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+Vérapamil", "Propranolol", "Carbamazépine", "Morphine")))
+C(Carte("v71-100-34", "100-09", "seuils", "Trop de jours perdus", "unique", 2,
+    "Migraineuse : à partir de quel rythme lui proposer une prévention quotidienne ?",
+    ["3 à 4 crises par mois"],
+    ["Handicap pris en compte", "Consommation de triptans"],
+    "Seuil",
+    "Le handicap et les prises comptent aussi.",
+    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+3 à 4 crises par mois", "Une crise par an", "Une crise par trimestre", "Plus de 20 crises par mois")))
+C(Carte("v71-100-35", "100-09", "medicaments", "Artères à risque, triptan exclu", "unique", 1,
+    "Sumatriptan prescrit pour une migraine : quel passé cardiaque l’interdit ?",
+    ["Infarctus"],
+    ["Vasoconstriction coronaire", "Ni AVC, ni artérite"],
+    "Antécédent",
+    "Il resserre les coronaires.",
+    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+Infarctus", "Extrasystoles bénignes", "Souffle innocent", "Péricardite virale")))

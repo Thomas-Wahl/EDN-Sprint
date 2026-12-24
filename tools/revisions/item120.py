@@ -503,3 +503,31 @@ C(Carte("v71-120-08", "120-06", "seuils", "Tourner régulièrement", "unique", 1
     "Intervalle",
     "Un matelas adapté n’en dispense pas.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+2 à 3 heures", "10 à 12 heures", "24 à 36 heures", "20 à 30 minutes")))
+C(Carte("v71-120-09", "120-08", "etiologies", "Deux heures sans bouger", "unique", 1,
+    "Talon rouge chez un opéré immobile : quelle contrainte mécanique en est la cause principale ?",
+    ["Pression prolongée"],
+    ["Supérieure à 32 mmHg", "Changement de position toutes les deux heures"],
+    "Facteur",
+    "On change de position toutes les deux heures.",
+    ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Pression prolongée", "Chaleur sèche", "Vibration répétée", "Traction du drap")))
+C(Carte("v71-120-10", "120-08", "signes", "Assis trop longtemps", "unique", 2,
+    "Paraplégique douze heures par jour en fauteuil : quelle saillie osseuse surveiller ?",
+    ["Ischion"],
+    ["Coussin adapté", "Soulèvements réguliers"],
+    "Relief",
+    "Un coussin adapté et des soulèvements la protègent.",
+    ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Ischion", "Occiput", "Talon", "Trochanter")))
+C(Carte("v71-120-11", "120-07", "seuils", "Impossible à noter pour l’instant", "unique", 2,
+    "Talon couvert d’une croûte noire et sèche : quel stade d’escarre inscrire ?",
+    ["Non classable avant détersion"],
+    ["Profondeur invisible", "Nécrose à retirer"],
+    "Stade",
+    "La profondeur est cachée par la nécrose.",
+    ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Non classable avant détersion", "Stade 1", "Stade 2", "Stade 3")))
+C(Carte("v71-120-12", "120-07", "signes", "L’épiderme s’ouvre", "unique", 1,
+    "Perte de substance limitée au derme : quel aspect a cette escarre ?",
+    ["Phlyctène ou ulcération superficielle"],
+    ["Perte partielle du derme", "Pansement hydrocolloïde possible"],
+    "Aspect",
+    "La perte de substance touche une partie du derme.",
+    ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Phlyctène ou ulcération superficielle", "Rougeur persistante", "Os visible", "Nécrose noire")))

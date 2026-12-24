@@ -445,3 +445,24 @@ C(Carte("v71-145-02", "145-04", "methodologie", "Dessiner l’épidémie", "uniq
     "Graphique",
     "Un pic unique évoque une source commune.",
     ("CMIT · ECN Pilly, item 145 Surveillance des maladies infectieuses transmissibles", "https://www.infectiologie.com"), saisie=unique("+Histogramme des cas", "Courbe de survie de Kaplan-Meier", "Diagramme en secteurs", "Forest plot")))
+C(Carte("v71-145-03", "145-01", "mecanismes", "Au-dessus de un", "unique", 1,
+    "Chaque malade contamine deux personnes : que va faire l’épidémie ?",
+    ["Extension"],
+    ["R0 supérieur à 1", "Seuil d’immunité collective"],
+    "Évolution",
+    "Le nombre de cas croît tant que R dépasse 1.",
+    ("Santé publique France · Maladies à déclaration obligatoire", "https://www.santepubliquefrance.fr"), saisie=unique("+Extension", "Extinction", "Stabilité", "Disparition saisonnière")))
+C(Carte("v71-145-04", "145-01", "mecanismes", "La courbe se retourne", "unique", 2,
+    "Confinement, le R effectif passe à 0,7 : que devient le nombre de nouveaux cas ?",
+    ["Décroissance de l’épidémie"],
+    ["Moins d’un cas secondaire par malade", "Mesures ou immunité"],
+    "Signification",
+    "Chaque malade contamine moins d’une personne.",
+    ("Santé publique France · Maladies à déclaration obligatoire", "https://www.santepubliquefrance.fr"), saisie=unique("+Décroissance de l’épidémie", "Croissance exponentielle", "Plateau durable", "Second pic immédiat")))
+C(Carte("v71-145-05", "145-01", "mecanismes", "Passer d’un être à l’autre", "unique", 2,
+    "Rage, grippe ou gale : quel point commun les réunit malgré des voies différentes ?",
+    ["Agent transmis d’un hôte"],
+    ["Direct, vecteur ou environnement", "Homme ou animal"],
+    "Définition",
+    "La voie peut être directe, vectorielle ou environnementale.",
+    ("Santé publique France · Maladies à déclaration obligatoire", "https://www.santepubliquefrance.fr"), saisie=unique("+Agent transmis d’un hôte", "Fièvre obligatoire", "Vaccin disponible", "Origine virale")))

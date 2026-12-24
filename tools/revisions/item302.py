@@ -1136,3 +1136,31 @@ C(Carte("v71-302-26", "302-09", "maladies", "Comme collée sur la peau", "unique
     "Diagnostic",
     "Le dermoscope montre des pseudokystes cornés.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Kératose séborrhéique", "Mélanome nodulaire", "Kératose actinique", "Nævus bleu")))
+C(Carte("v71-302-27", "302-01", "maladies", "Une perle sur la joue", "unique", 1,
+    "Lésion perlée télangiectasique de la tempe, lentement progressive : quel cancer, premier en fréquence ?",
+    ["Carcinome basocellulaire"],
+    ["Soleil", "Métastases exceptionnelles"],
+    "Cancer",
+    "Il ne métastase presque pas.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Carcinome basocellulaire", "Mélanome", "Carcinome de Merkel", "Lymphome cutané")))
+C(Carte("v71-302-28", "302-01", "mecanismes", "Une peau râpeuse au soleil", "unique", 2,
+    "Crâne chauve d’un marin, plaques râpeuses adhérentes : quelle est la signification de ces kératoses ?",
+    ["Lésion précancéreuse"],
+    ["Carcinome épidermoïde possible", "Cryothérapie"],
+    "Nature",
+    "Elle peut évoluer vers un carcinome épidermoïde.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Lésion précancéreuse", "Infection mycosique", "Cicatrice de brûlure", "Lésion virale contagieuse")))
+C(Carte("v71-302-29", "302-01", "sante-publique", "Il ronge mais ne voyage pas", "unique", 2,
+    "« Mon carcinome basocellulaire va-t-il aller dans mes poumons ? » : que répondre ?",
+    ["Quasi nul, extension locale"],
+    ["Destruction de proche en proche", "Récidive possible"],
+    "Risque",
+    "Il détruit de proche en proche et peut récidiver.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Quasi nul, extension locale", "Un risque sur deux", "Fréquent après 5 ans", "Constant si le nez est touché")))
+C(Carte("v71-302-30", "302-01", "germes", "Un virus dans une tumeur rare", "unique", 3,
+    "Nodule violacé de la joue, croissance en quelques semaines : quel virus dans la tumeur ?",
+    ["Polyomavirus"],
+    ["Tumeur neuroendocrine", "Avelumab"],
+    "Virus",
+    "C’est une tumeur neuroendocrine agressive.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Polyomavirus", "HHV-8", "HTLV-1", "Poxvirus")))

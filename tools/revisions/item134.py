@@ -605,3 +605,17 @@ C(Carte("v71-134-13", "134-05", "sante-publique", "Presque un adulte sur trois",
     "Proportion",
     "Les femmes sont davantage touchées.",
     ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Environ 30 %", "Environ 5 %", "Environ 60 %", "Environ 80 %")))
+C(Carte("v71-134-14", "134-08", "scores", "Quatre questions, dix points", "unique", 1,
+    "Interrogatoire et examen de la peau terminés : quel DN4 oriente vers une origine neuropathique ?",
+    ["≥ 4/10"],
+    ["Brûlure, froid douloureux, décharges", "Examen compris"],
+    "Score",
+    "L’examen de la peau compte pour trois points.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+≥ 4/10", "≥ 1/10", "≥ 8/10", "≥ 9/10")))
+C(Carte("v71-134-15", "134-08", "mecanismes", "Le câble est abîmé", "unique", 2,
+    "Névralgie post-zostérienne ou membre fantôme : quelle atteinte est à l’origine de la douleur ?",
+    ["Lésion du système somatosensoriel"],
+    ["Périphérique ou centrale", "Antalgiques usuels peu efficaces"],
+    "Définition",
+    "L’atteinte est périphérique ou centrale.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Lésion du système somatosensoriel", "Stimulation excessive des nocicepteurs", "Trouble de l’humeur", "Inflammation articulaire")))

@@ -690,3 +690,24 @@ C(Carte("v71-055-05", "055-12", "mecanismes", "Le grand-père tremble", "unique"
     "Gène",
     "La prémutation donne ces deux tableaux.",
     ("Inserm · Déficiences intellectuelles, expertise collective (2016)", "https://www.inserm.fr"), saisie=unique("+FMR1", "MECP2", "HTT", "SMN1")))
+C(Carte("v71-055-06", "055-03", "seuils", "Deux mots mis bout à bout", "unique", 1,
+    "« Encore lait », « maman partie » : à quel âge ces phrases sont-elles attendues ?",
+    ["2 ans"],
+    ["Cinquante mots environ", "Alerte si absent à 30 mois"],
+    "Âge",
+    "Le vocabulaire compte environ cinquante mots.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+2 ans", "9 mois", "12 mois", "4 ans")))
+C(Carte("v71-055-07", "055-03", "seuils", "Une tête, des jambes, des yeux", "unique", 2,
+    "Dessin d’un bonhomme avec tête, corps et jambes : quel âge pour ce résultat ?",
+    ["4 ans"],
+    ["Rond déjà acquis", "Dessine un carré ensuite"],
+    "Âge",
+    "Il dessine le carré un peu plus tard.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+4 ans", "18 mois", "2 ans", "8 ans")))
+C(Carte("v71-055-08", "055-03", "seuils", "Les deux pieds quittent le sol", "unique", 2,
+    "Il saute sur place des deux pieds, sans appui : à quel âge attend-on cela ?",
+    ["2 ans et demi"],
+    ["Avant le tricycle", "Après l’escalier"],
+    "Âge",
+    "Il pédale sur un tricycle un peu plus tard.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+2 ans et demi", "12 mois", "18 mois", "5 ans")))

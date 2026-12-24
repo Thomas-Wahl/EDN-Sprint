@@ -2826,3 +2826,17 @@ C(Carte("v71-247-78", "247-02", "mecanismes", "Le capteur du glucose", "unique",
     "Gène",
     "Aucun traitement n’est utile hors grossesse.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Glucokinase", "HNF1A", "Insuline", "KCNJ11")))
+C(Carte("v71-247-79", "247-11", "signes", "Des vaisseaux de trop", "unique", 1,
+    "Diabète depuis vingt ans, fond d’œil : quelle lésion impose une panphotocoagulation rapide ?",
+    ["Néovaisseaux"],
+    ["Hémorragie du vitré", "Forme proliférante"],
+    "Lésion",
+    "Ils peuvent saigner dans le vitré.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Néovaisseaux", "Microanévrismes isolés", "Exsudats secs", "Drusen")))
+C(Carte("v71-247-80", "247-11", "signes", "Un flocon dans la rétine", "unique", 2,
+    "Fond d’œil : tache blanche superficielle aux bords flous, chez un diabétique. Quel nom ?",
+    ["Nodule cotonneux"],
+    ["Micro-infarctus des fibres", "HTA maligne aussi"],
+    "Lésion",
+    "C’est un micro-infarctus des fibres nerveuses.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Nodule cotonneux", "Exsudat sec", "Drusen", "Cicatrice de laser")))

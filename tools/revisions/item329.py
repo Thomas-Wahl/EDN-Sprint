@@ -1608,3 +1608,24 @@ C(Carte("v71-329-50", "329-10", "sante-publique", "Ne rien jeter trop vite", "un
     "Durée",
     "On garde aussi la tubulure et la carte.",
     ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Au moins 2 heures", "Au moins 2 semaines", "Au moins 10 minutes", "Au moins 3 mois")))
+C(Carte("v71-329-51", "329-02", "medicaments", "Pas le temps de grouper", "unique", 1,
+    "Homme exsangue, groupe inconnu : quels culots délivrer tout de suite ?",
+    ["O positif"],
+    ["RAI non attendues", "O négatif pour la femme jeune"],
+    "Culots",
+    "Le rhésus négatif est gardé pour la femme en âge de procréer.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+O positif", "AB positif", "A négatif", "B positif")))
+C(Carte("v71-329-52", "329-02", "medicaments", "Donneur généreux, receveur difficile", "unique", 1,
+    "Patient de groupe O : de quels donneurs accepte-t-il les globules rouges ?",
+    ["O uniquement"],
+    ["Anti-A et anti-B dans son plasma", "Plasma : l’inverse"],
+    "Groupe",
+    "Son plasma contient anti-A et anti-B.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+O uniquement", "AB et O", "A et O", "Tous les groupes")))
+C(Carte("v71-329-53", "329-02", "medicaments", "Des plaquettes choisies", "unique", 3,
+    "Transfusions de plaquettes sans effet, anticorps anti-HLA : pour qui choisir un donneur compatible ?",
+    ["Malade allo-immunisé"],
+    ["Rendement transfusionnel nul", "Rechercher les anticorps"],
+    "Malade",
+    "Le rendement transfusionnel est nul.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Malade allo-immunisé", "Malade fébrile", "Donneur régulier", "Nouveau-né sain")))

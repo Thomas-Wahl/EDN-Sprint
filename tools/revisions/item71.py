@@ -1780,3 +1780,31 @@ C(Carte("v71-071-25", "071-24", "prises-en-charge", "Tout noter, même la crise"
     "Outil",
     "Elle y note repas, émotions et vomissements.",
     ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Carnet alimentaire", "Arbre généalogique", "Test de personnalité", "Agenda du sommeil")))
+C(Carte("v71-071-26", "071-10", "prises-en-charge", "Soigner sans hospitaliser", "unique", 1,
+    "Anorexie à IMC 17, sans complication : quelle organisation des soins proposer d’abord ?",
+    ["Ambulatoire pluridisciplinaire"],
+    ["Somatique, psychique, nutritionnel", "Famille associée"],
+    "Cadre",
+    "Psychiatre, somaticien et diététicien se coordonnent.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Ambulatoire pluridisciplinaire", "Isolement prolongé", "Réanimation", "Séjour en long séjour")))
+C(Carte("v71-071-27", "071-10", "biologie", "Trop vite, trop riche", "unique", 2,
+    "Renutrition d’une anorexique : quel ion, consommé par les cellules, faut-il doser chaque jour ?",
+    ["Phosphore"],
+    ["Syndrome de renutrition inappropriée", "Insuline en cause"],
+    "Ion",
+    "L’insuline le fait entrer dans les cellules.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Phosphore", "Chlore", "Fer", "Zinc")))
+C(Carte("v71-071-28", "071-10", "seuils", "Doucement sur la balance", "unique", 2,
+    "IMC à 16, suivi en ville : quel gain pondéral mensuel fixer au contrat ?",
+    ["1 kg par mois"],
+    ["Paliers acceptés par la patiente", "Plus rapide à l’hôpital"],
+    "Objectif",
+    "À l’hôpital, le rythme est plus rapide.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+1 kg par mois", "100 g par mois", "4 kg par mois", "8 kg par mois")))
+C(Carte("v71-071-29", "071-10", "medicaments", "Avant le sucre", "unique", 2,
+    "Anorexique à IMC 12, perfusion glucosée prête : quelle vitamine passe la première ?",
+    ["Vitamine B1"],
+    ["Encéphalopathie de Gayet-Wernicke", "Cofacteur du glucose"],
+    "Vitamine",
+    "On prévient l’encéphalopathie de Gayet-Wernicke.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Vitamine B1", "Vitamine C", "Vitamine K", "Vitamine D")))

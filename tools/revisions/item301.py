@@ -951,3 +951,24 @@ C(Carte("v71-301-24", "301-09", "sante-publique", "Cinq ans plus tôt", "unique"
     "Âge",
     "La règle : 45 ans, ou cinq ans avant l’âge du parent atteint.",
     ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+43 ans", "48 ans", "25 ans", "55 ans")))
+C(Carte("v71-301-25", "301-04", "seuils", "Compter les polypes", "unique", 2,
+    "Coloscopie : à partir de combien de lésions parle-t-on de polypose ?",
+    ["Plus de 10 polypes coliques"],
+    ["Consultation d’oncogénétique", "APC ou MUTYH"],
+    "Définition",
+    "Une consultation d’oncogénétique est proposée.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Plus de 10 polypes coliques", "Plus de 2 polypes coliques", "Plus de 5 polypes gastriques", "Plus de 500 polypes coliques")))
+C(Carte("v71-301-26", "301-04", "mecanismes", "Un mot qui décrit une forme", "unique", 1,
+    "« Polype » est un terme macroscopique : que désigne-t-il ?",
+    ["Saillie muqueuse dans la lumière"],
+    ["Pédiculé ou sessile", "Histologie nécessaire"],
+    "Définition",
+    "Seule l’histologie en donne la nature.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Saillie muqueuse dans la lumière", "Ulcère creusant", "Cancer invasif", "Dilatation d’une veine")))
+C(Carte("v71-301-27", "301-04", "signes", "Des taches autour de la bouche", "unique", 2,
+    "Adolescent, invaginations à répétition, polypes hamartomateux du grêle : quel signe cutané ?",
+    ["Lentigines des lèvres"],
+    ["Gène STK11", "Muqueuse des joues aussi"],
+    "Signe",
+    "La muqueuse des joues est aussi atteinte.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Lentigines des lèvres", "Taches café au lait", "Xanthélasma", "Angiomes stellaires")))
