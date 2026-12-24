@@ -48,7 +48,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 - Pendant la correction, la musique peut ralentir mais ne perd pas ses couches.
 - La musique s'inspire de l'énergie de Geometry Dash et doit rester originale.
 - Phases secrètes : rares au début, plus fréquentes aux hautes difficultés, avec leurs propres décors, couleurs et musiques.
-- Touches : F plein écran, P pause, ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix, Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
+- Touches : F plein écran, P pause, ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
 
 ## 3. Organisation
 

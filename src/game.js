@@ -1222,9 +1222,12 @@ document.addEventListener('keydown', (event) => {
   if (!running || pausedAt !== null) return;
   if (round?.active) {
     const host = el('specialAnswer');
-    if (/^[1-9]$/.test(key)) {
+    // Rangée du haut : la position de la touche (Digit1 à Digit9) compte autant
+    // que son caractère. En AZERTY, elle donne & é " ' sans Maj, pas 1 2 3 4.
+    const digit = /^[1-9]$/.test(key) ? key : /^Digit([1-9])$/.exec(event.code)?.[1];
+    if (digit) {
       const choices = host.querySelectorAll('.choice-card');
-      const choice = choices[Number(key) - 1];
+      const choice = choices[Number(digit) - 1];
       if (choice && !choice.disabled) {
         event.preventDefault();
         choice.click();
