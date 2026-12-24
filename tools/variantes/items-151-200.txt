@@ -366,6 +366,7 @@ x Un bébé somnolent est rassurant ⇄ Un bébé trop somnolent inquiète
 = Abcès cérébral : éléments d’orientation ? ⇒ Hypertension intracrânienne ; Porte d’entrée ORL ou dentaire ; Cardiopathie cyanogène ; Prise de contraste annulaire à l’imagerie
 ~ Abcès du cerveau : quels indices ?
 ~ Qu’est-ce qui fait penser à un abcès cérébral ?
+~ Fièvre, céphalées, hémiparésie progressive : quels éléments orientent vers un abcès cérébral ?
 
 @ r61-men-u3-phy1
 = Méningite bactérienne communautaire : voie d’accès habituelle aux méninges ? ⇒ Bactériémie après colonisation nasopharyngée
@@ -1440,6 +1441,7 @@ x Une seule hémoculture suffit avant de traiter ⇄ Trois paires d’hémocultu
 = Germe d’endocardite à hémocultures négatives et contexte : appariez. ⇒ Appariement
 ~ Relie chaque germe difficile à cultiver à son contexte.
 ~ Hémocultures muettes : quel contact pour quel germe ?
+~ Bétail, poux, chat : quel germe d’endocardite culture-négative évoquer ?
 
 @ r61-ei-osler
 = Nodosités pulpaires douloureuses et fugaces au cours d’une endocardite ? ⇒ Faux panaris d’Osler
@@ -6011,6 +6013,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 ~ Prendre ses antituberculeux : quelles règles ? Vrai ou faux ?
 ~ Quadrithérapie au quotidien : que sais-tu ?
 + Un bilan hépatique est surveillé ⇄ Un bilan lipidique est surveillé
+~ Administration des antituberculeux : quelles affirmations sont exactes ?
 
 @ r61-tbc-b-fdr1
 = Facteurs de risque de tuberculose ? ⇒ Naissance en zone d’endémie ; Immunosuppresseurs ; Insuffisance rénale ; Âges extrêmes
@@ -6156,6 +6159,7 @@ x Une tuberculose rénale donne des urines stériles sans leucocytes ⇄ Une tub
 ~ Comprimés contre le BK : que sais-tu ?
 ~ Antituberculeux, à jeun ou au repas ? Vrai ou faux ?
 + Une grossesse justifie la vitamine B6 ⇄ Une grossesse justifie l’arrêt du traitement
+~ Antituberculeux et vitamine B6 : quelles affirmations sont exactes ?
 
 @ r61-tbc-n2-cli1
 = Signes évocateurs de tuberculose pulmonaire ? ⇒ Toux prolongée ; Sueurs nocturnes ; Amaigrissement ; Hémoptysie
@@ -6382,6 +6386,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 ~ Combien d’humains portent une infection tuberculeuse latente ?
 ~ Infection tuberculeuse dans le monde : quelle proportion ?
 - Un sur mille / Un sur cent / La moitié
+~ Tuberculose latente à l’échelle de la planète : quelle fraction des habitants ?
 
 @ r61-v70-159-07
 = Que libèrent les lymphocytes mesurés par un test IGRA ? ⇒ Interféron gamma
@@ -9018,6 +9023,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Que montre la NFS dans la coqueluche du nourrisson ?
 ~ Toux quinteuse et leucocytes à 40 G/L : quelle cellule domine ?
 - Thrombopénie / Monocytose / Polyglobulie
+~ Quintes et apnées chez un bébé de 6 semaines : que chercher sur l’hémogramme ?
 
 @ r61-v70-163-20
 = « Chant du coq » de la coqueluche : à quel moment de la quinte ? ⇒ Reprise inspiratoire
@@ -9864,6 +9870,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Hépatite aiguë : examens virologiques de première intention ? ⇒ IgM anti-VHA ; IgM anti-HBc ; IgM anti-VHE
 ~ Hépatite aiguë : quelles sérologies demander d’abord ?
 ~ Cytolyse aiguë à 30 N : quels marqueurs viraux rechercher ?
+~ Ictère fébrile, transaminases à 2 500 : quels anticorps viraux doser ?
 
 @ r61-hep-d-chr1
 = Hépatite B chronique : virus à rechercher en plus ? ⇒ Delta
@@ -12546,6 +12553,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 = Indications de l’examen parasitologique dans la gale ? ⇒ Doute diagnostique ; Gale hyperkératosique ; Échec du traitement
 ~ Gale : quand chercher le parasite au microscope ?
 ~ Quelles gales justifient un prélèvement ?
+~ Dans quelles situations de gale gratter la peau pour confirmer ?
 
 @ r61-gale-r-les1
 = Gale : lésions spécifiques ? ⇒ Sillons ; Vésicules perlées ; Nodules scabieux
@@ -13117,6 +13125,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Voyageur ayant pris un antibiotique, diarrhée au retour : quelle bactérie en plus ?
 ~ Diarrhée du retour après antibiotiques : que rechercher ?
 - Oxyures / Rotavirus
+~ Azithromycine prise au Mexique, diarrhée qui continue à Paris : quelle bactérie ajouter au bilan ?
 
 @ r61-voy-e-cons1
 = Consultation avant un voyage tropical : délai conseillé avant le départ ? ⇒ 4 à 6 semaines
@@ -13427,6 +13436,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ À partir de combien de selles liquides parle-t-on de diarrhée ?
 ~ Selles molles : quel nombre par jour définit la diarrhée ?
 - Au moins 2 / Au moins 8
+~ OMS et diarrhée : quel nombre minimal de selles liquides quotidiennes ?
 
 @ r61-dia-n-def4
 = Diarrhée persistante : durée ? ⇒ 2 à 4 semaines
@@ -14134,6 +14144,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 = Antiviraux actifs sur HSV et VZV ? ⇒ Aciclovir ; Valaciclovir ; Famciclovir ; Foscarnet
 ~ Herpès et varicelle : quels antiviraux agissent ?
 ~ Quels médicaments bloquent HSV et VZV ?
+~ Zona ou méningo-encéphalite herpétique : quels antiviraux ont une action ?
 
 @ r61-ainf-i-imi1
 = Métronidazole : points clés ? ⇒ Actif sur les anaérobies ; Vaginose bactérienne ; Neuropathie si traitement prolongé ; Effet antabuse
@@ -14144,6 +14155,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 = Clindamycine : caractéristiques ? ⇒ Bonne diffusion osseuse ; Inhibition de la production de toxines ; Association dans les fasciites nécrosantes ; Colite à Clostridioides difficile
 ~ Clindamycine : que faut-il savoir ?
 ~ Quelles propriétés a la clindamycine ?
+~ Clindamycine dans une infection ostéoarticulaire : quels atouts et quelles limites ?
 
 @ r61-ainf-i-par1
 = Antiparasitaire et indication : appariez. ⇒ Appariement
@@ -14210,6 +14222,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Céfixime, cefpodoxime : que sais-tu ?
 ~ C3G orales : vrai ou faux ?
 + Leurs indications sont restreintes ⇄ Leur usage est conseillé dans l’angine
+~ Céphalosporines orales de troisième génération : quelles affirmations sont exactes ?
 
 @ r61-ainf-o-ped1
 = Infection de l’enfant et bactérie fréquente : appariez. ⇒ Appariement
@@ -14746,6 +14759,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 = Produits relevant de l’ANSM plutôt que d’une autre agence ? ⇒ Médicaments dérivés du sang ; Matières premières pharmaceutiques ; Dispositifs médicaux
 ~ De quels produits l’ANSM s’occupe-t-elle ?
 ~ Quels produits de santé l’ANSM surveille-t-elle ?
+~ Quels produits de cette liste dépendent de l’ANSM ?
 
 @ r61-v70-181-01
 = Boîtes de prégabaline, ordonnances falsifiées : quel signalement ? ⇒ Addictovigilance
@@ -17713,6 +17727,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Asthme léger : ancienne règle ou règle actuelle ? ⇒ Actuelle : CSI-formotérol à la demande
 ~ Asthme léger : consigne d’hier ou d’aujourd’hui ?
 ~ Trie : salbutamol seul d’avant ou GINA actuel.
+~ Traiter un asthme au palier 1 : cette consigne est-elle encore valable ?
 
 @ r61-as-aspirine
 = Asthme, polypose nasale et intolérance à l’aspirine : quel syndrome ? ⇒ Syndrome de Widal
@@ -18763,6 +18778,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 ~ Quel geste après l’inhalation limite les effets locaux du corticoïde ?
 ~ Asthmatique enroué par son traitement de fond : que conseiller ?
 - Doubler la dose / Parler moins / Inhaler couché
+~ Prévenir muguet et enrouement sous budésonide : que faire après chaque prise ?
 
 @ r61-v70-188-45
 = Asthme sévère allergique, IgE élevées : quelle biothérapie ? ⇒ Omalizumab
@@ -20259,6 +20275,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ SAPL et infarctus cérébral : quel traitement au long cours ?
 ~ Thrombose d’artère dans un SAPL : que prescrire ?
 - Aspirine seule à forte dose / HBPM pendant 6 semaines
+~ AVC à 34 ans, anticoagulant lupique confirmé deux fois : quel traitement antithrombotique discuter ?
 
 @ r61-lup-c3-ssa1
 = Poussée de lupus non infectée : profil inflammatoire typique ? ⇒ VS élevée, CRP normale
@@ -23723,6 +23740,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 ~ Quelle fracture du membre supérieur se complique le plus souvent de SDRC ?
 ~ SDRC de la main : après quelle fracture surtout ?
 - Fracture du scaphoïde tarsien / Fracture de l’olécrane
+~ Main chaude, gonflée, raide un mois après un plâtre : quelle fracture l’explique d’ordinaire ?
 
 @ r61-sdrc-z-dm1
 = Suspicion de SDRC du pied avec CRP élevée : interprétation ? ⇒ Chercher une autre cause
@@ -24157,6 +24175,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 = Causes d’épanchement articulaire mécanique ? ⇒ Arthrose ; Lésion méniscale ; Ostéonécrose ; Lésion ligamentaire
 ~ Liquide pauvre en cellules dans un genou : quelles causes ?
 ~ Genou gonflé, moins de 1 000 cellules/mm³ : à quoi penser ?
+~ Genou gonflé sans fièvre, liquide jaune et visqueux : quelles causes envisager ?
 
 @ r61-epan-u2-dd1
 = Associer chaque diagnostic différentiel d’épanchement à son indice. ⇒ Appariement
@@ -24873,6 +24892,7 @@ x La sérologie est négative dans l’abcès du foie ⇄ La sérologie est posi
 ~ Que fait un antibiotique ? Vrai ou faux ?
 ~ Un antibiotique face à une bactérie : vrai ou faux ?
 + Il modifie le microbiote ⇄ Il épargne la flore digestive
+~ Un antibiotique, en général : quelles affirmations sont exactes ?
 
 @ r61-bcm-catheter
 = Infection liée au cathéter : vrai ou faux ? ⇒ Hémocultures couplées, délai différentiel, retrait si S. aureus ou Candida
@@ -26174,6 +26194,7 @@ x P. vivax récidive au plus 1 mois ⇄ P. vivax peut récidiver après 1 an
 ~ Surveiller la chaîne transfusionnelle : vrai ou faux ?
 x La déclaration se fait sous 8 jours ⇄ La déclaration se fait sous 8 heures
 x Un incident sans gravité se tait ⇄ Un incident sans gravité se déclare
+~ Hémovigilance : quelles affirmations sont exactes ?
 
 @ r61-secs-l-cri1
 = Crise sanitaire : organisation et médias, vrai ou faux ? ⇒ Évaluer
@@ -26181,6 +26202,7 @@ x Un incident sans gravité se tait ⇄ Un incident sans gravité se déclare
 ~ Répondre à une épidémie majeure : vrai ou faux ?
 x Le maire déclenche le plan blanc ⇄ Le directeur déclenche le plan blanc
 x Le plan ORSAN concerne un seul hôpital ⇄ Le plan ORSAN concerne la région
+~ Crise sanitaire : quelles affirmations sur son organisation sont exactes ?
 
 @ r61-crist-a-mor1
 = Goutte et risque cardiovasculaire : vrai ou faux ? ⇒ Évaluer
@@ -26188,6 +26210,7 @@ x Le plan ORSAN concerne un seul hôpital ⇄ Le plan ORSAN concerne la région
 ~ Urate élevé, cœur et rein : vrai ou faux ?
 x Un diurétique thiazidique est conseillé ⇄ Le losartan est un choix intéressant
 x Le syndrome métabolique y est rare ⇄ Le syndrome métabolique y est fréquent
+~ Goutte et risque cardiovasculaire : quelles affirmations sont exactes ?
 
 @ r61-gale-l-par1
 = Examen parasitologique de la gale : vrai ou faux ? ⇒ Évaluer
@@ -26195,6 +26218,7 @@ x Le syndrome métabolique y est rare ⇄ Le syndrome métabolique y est fréque
 ~ Prélever un sillon : vrai ou faux ?
 x Un résultat négatif élimine la gale ⇄ Un résultat négatif laisse la gale possible
 x La sérologie est utile ⇄ La dermoscopie est utile
+~ Examen parasitologique de la gale : quelles affirmations sont exactes ?
 
 @ r61-bcm-j3-sa1
 = Bactériémie à Staphylococcus aureus : vrai ou faux ? ⇒ Vrai/Faux
@@ -27872,12 +27896,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Diarrhée post-antibiotique qui dure, C. difficile écarté : quel examen ?
 ~ Toxine de C. difficile absente et diarrhée tenace : que faire ?
 - Scanner des sinus / Coproculture quotidienne / Test respiratoire au lactose
+~ Colite sous amoxicilline, toxine négative, dixième jour : quel examen demander ?
 
 @ r61-icut-ov2-bul1
 = Impétigo bulleux du nourrisson : bactérie en cause ? ⇒ Staphylococcus aureus
 ~ Bulles d’impétigo chez un bébé : quelle bactérie ?
 ~ Quel germe sécrète la toxine de l’impétigo bulleux ?
 - Haemophilus influenzae / Moraxella catarrhalis / Escherichia coli
+~ Exfoliatines responsables de bulles fragiles chez un nourrisson : quelle bactérie les fabrique ?
 
 @ r61-irb-x2-phy1
 = Pneumonie : mécanisme d’infection le plus fréquent ? ⇒ Micro-inhalation oropharyngée
@@ -28872,6 +28898,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Effets indésirables et interactions de l’amoxicilline ? ⇒ Éruption au cours d’une mononucléose ; Colite à Clostridioides difficile ; Toxicité accrue du méthotrexate
 ~ Amoxicilline : quels risques et quelles interactions ?
 ~ Que craindre sous amoxicilline ?
+~ Prescrire de l’amoxicilline : quels effets indésirables et quelles interactions annoncer ?
 
 @ r61-migr-depistage
 = Dépistages recommandés lors du bilan de santé d’un migrant primo-arrivant ? ⇒ Hépatites B et C ; VIH ; Tuberculose ; Psychotraumatisme
@@ -29856,6 +29883,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Goutte et pronostic : vrai ou faux ? ⇒ Surmortalité cardiovasculaire et rénale si non traitée ; marqueur de risque cardiovasculaire
 ~ Ce que la goutte dit du cœur et du rein : vrai ou faux ?
 ~ Goutte : quel risque à long terme ? Vrai ou faux ?
+~ Goutte et pronostic à long terme : quelles affirmations sont exactes ?
 
 @ r61-zoo-echino-loc
 = Localisations des échinococcoses : vrai ou faux ? ⇒ Foie en premier, puis poumon
@@ -30079,6 +30107,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Maladie d’importation et incubation : appariez. ⇒ Appariement
 ~ Fièvre au retour : quelle incubation pour chaque maladie ?
 ~ Relie chaque maladie du voyageur à son délai.
+~ Abcès amibien, dengue, paludisme : combien de temps après le voyage se déclarent-ils ?
 
 @ lot-181-03
 = Associez chaque notion à sa définition. ⇒ Vigilance → surveillance des effets indésirables d’un produit
@@ -30493,21 +30522,25 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Notion et définition : appariez. ⇒ Appariement
 ~ Sécurité sanitaire : que surveille chaque dispositif ?
 ~ Veille, pharmacovigilance, matériovigilance : quelle mission ?
+~ Vigilances sanitaires : quel objet pour chacune ?
 
 @ r61-men-u2-pur1
 = Associer chaque contexte de méningite au germe évoqué. ⇒ Appariement
 ~ Méningite bactérienne : quel germe pour chaque contexte ?
 ~ Relie chaque patient méningitique à sa bactérie.
+~ Âge, terrain ou signe cutané : quelle bactérie de méningite suspecter ?
 
 @ r61-icut-w2-imp1
 = Associer chaque forme d’impétigo à sa caractéristique. ⇒ Appariement
 ~ Formes d’impétigo : quel trait pour chacune ?
 ~ Relie croûteux, bulleux, ecthyma et impétiginisation à leur signe.
+~ Croûteux, bulleux, creusant : quelle particularité a chaque impétigo ?
 
 @ lot-177-05
 = Associe chaque pénicilline à son indication typique. ⇒ Péni G : syphilis ; péni M : staphylocoque méti-S ; amoxicilline : pneumocoque ; pipéracilline : Pseudomonas
 ~ Pénicillines : dans quelle infection utiliser chacune ?
 ~ Relie chaque pénicilline à son usage de choix.
+~ Staphylocoque, syphilis, Pseudomonas, pneumocoque : quelle pénicilline choisir ?
 
 @ r61-irb-k3-phy1
 = Associer chaque voie de contamination à son exemple ⇒ Appariement
@@ -35257,6 +35290,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel prélèvement demander devant une toux quinteuse récente ?
 ~ Toux nocturne depuis dix jours, crèche touchée : quel examen ?
 - Intradermoréaction / Crachat BAAR / IgE totales
+~ Coqueluche suspectée, toux depuis huit jours : comment la confirmer ?
 
 @ r61-v71-163-04
 = Quelle anomalie de l’hémogramme entraîne la toxine de pertussis ? ⇒ Hyperlymphocytose
@@ -36162,6 +36196,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ PNA de l’enfant : quelle durée totale, injections comprises ?
 ~ 2 ans, ceftriaxone trois jours puis sirop : combien de temps en tout ?
 - 1 mois / 2 jours / 28 jours
+~ Infection du rein chez un enfant de 3 ans : quelle durée totale d’antibiotique ?
 
 @ r61-v71-161-36
 = Céfixime d’emblée dans une PNA pédiatrique : dès quel âge ? ⇒ 3 mois
@@ -36948,18 +36983,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel portrait dresse Santé publique France des rares tétanos ?
 ~ Trismus aux urgences en août : à quel profil s’attend-on ?
 - Homme jeune sportif / Vétérinaire à jour / Voyageur asiatique
+~ Moins de dix tétanos par an en France : chez qui surviennent-ils surtout ?
 
 @ r61-v71-160-06
 = Tétanos sans blessure récente chez une veuve de 84 ans : quelle porte d’entrée chercher ? ⇒ Ulcère de jambe
 ~ Quelle plaie chronique abrite volontiers Clostridium tetani ?
 ~ Bas de contention, pansement tous les deux jours, mâchoire serrée : où regarder ?
 - Mycose des ongles / Conjonctivite / Otite
+~ Trismus chez une patiente à l’insuffisance veineuse ancienne : quelle plaie incriminer ?
 
 @ r61-v71-160-07
 = Tétanos du nouveau-né dans certains pays : qu’est-ce qui l’explique ? ⇒ Faible couverture vaccinale
 ~ Quelle lacune chez les mères expose au tétanos ombilical ?
 ~ Village sans maternité, trois décès à J8 de vie : quel défaut collectif ?
 - Eau trop calcaire / Excès de césariennes / Consanguinité
+~ Bébés morts de tétanos ombilical : qu’a-t-on négligé chez les femmes enceintes ?
 
 @ r61-v71-160-08
 = Pourquoi l’alcool ne détruit-il pas Clostridium tetani d’une épine de rosier ? ⇒ Spore
@@ -36973,6 +37011,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle blessure classe-t-on à haut risque de tétanos ?
 ~ Pied passé sous un tracteur, boue dans la plaie : comment la décrire ?
 - Piqûre d’insecte / Ampoule / Griffure de chat
+~ Plaie tétanigène majeure : laquelle, parmi ces blessures ?
 
 @ r61-v71-160-10
 = Deux cas de tétanos dans un département : le médecin doit-il en avertir l’ARS ? ⇒ Oui, obligatoire
@@ -37000,6 +37039,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle protection laisse une première attaque de tétanos ?
 ~ Rétabli après trois semaines de réanimation : quelle protection garde-t-il ?
 - Immunité de dix ans / Immunité croisée / Immunité à vie
+~ Guéri du tétanos : quelle protection contre une récidive ?
 
 @ r61-v71-160-14
 = Tétanos plus fréquent chez les aînées que chez leurs maris : pourquoi ? ⇒ Moins de rappels que les hommes
@@ -37135,6 +37175,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ À quel stade débute le dépistage urinaire mensuel chez une femme enceinte ?
 ~ Consultation de 16 SA, grossesse simple : quel dépistage démarre à ce terme ?
 - 2e mois / 7e mois / 8e mois
+~ Bandelette urinaire systématique de la grossesse : à partir de quand ?
 
 @ r61-v71-161-47
 = Triméthoprime en début de grossesse : quel mécanisme menace le tube neural ? ⇒ Il bloque les folates
@@ -37445,6 +37486,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle complication crée une fuite paravalvulaire récente et fébrile ?
 ~ Valve mécanique, 39 °C, hémolyse, valve instable à l’écho : quel mécanisme ?
 - Fracture de l’ailette / Pannus fibreux / Calcifications
+~ Valve artificielle qui bouge anormalement sous fièvre : que s’est-il passé ?
 
 @ r61-v71-152-79
 = Valve mécanique fébrile, ETO gênée par des échos : quel examen isotopique ? ⇒ TEP-scanner au FDG
@@ -37556,12 +37598,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Comment sont les vibrations vocales sur un poumon devenu solide ?
 ~ « Dites 33 » : que sent-on sur un foyer du lobe inférieur ?
 - Normales / Douloureuses / Saccadées
+~ Palpation du thorax devant une pneumonie lobaire : comment sont les vibrations ?
 
 @ r61-v71-154-29
 = Enfant de 5 ans, 40 °C, fosse iliaque droite sensible, polypnée : quelle douleur égare ? ⇒ Abdominale
 ~ Quelle douleur projetée fait passer une infection pulmonaire pour une appendicite ?
 ~ Garçon fébrile adressé au chirurgien viscéral, cliché du thorax anormal : quelle douleur ?
 - Occipitale / Fémorale / Scapulaire
+~ Pneumonie de la base chez l’enfant : quelle douleur trompe le chirurgien ?
 
 @ r61-v71-154-30
 = Frisson solennel puis point de côté : quel mode d’installation évoque le pneumocoque ? ⇒ Brutal
@@ -37575,12 +37619,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel souffle rude naît du passage de l’air dans une bronche entourée de pus ?
 ~ Matité, crépitants en couronne et souffle rude à droite : quel est ce souffle ?
 - Carotidien / Caverneux / Vésiculaire
+~ Auscultation d’une pneumonie lobaire franche : quel souffle au centre du foyer ?
 
 @ r61-v71-154-32
 = Retour de croisière, 39,5 °C, confusion, sodium à 128 : quel signe digestif attendre ? ⇒ Diarrhée
 ~ Quel signe digestif fait penser à Legionella ?
 ~ Toux, céphalées, hyponatrémie, tour aéroréfrigérante proche : quel trouble du transit ?
 - Ictère / Méléna / Pyrosis
+~ Pneumopathie à Legionella : quel trouble digestif l’accompagne souvent ?
 
 @ r61-v71-188-47
 = Sifflements nocturnes, VEMS normalisé après salbutamol : quelle maladie ? ⇒ Asthme
@@ -37756,6 +37802,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel palier hebdomadaire de méthotrexate juge vraiment de son efficacité ?
 ~ PR encore active à trois mois sous 10 mg : jusqu’où augmenter ?
 - 5 à 7,5 mg / 30 à 50 mg / 70 à 90 mg
+~ Polyarthrite et méthotrexate : quelle dose hebdomadaire vise-t-on après la montée progressive ?
 
 @ r61-v71-196-23
 = Tofacitinib chez un fumeur de 68 ans : que dit l’agence européenne ? ⇒ Faute d’alternative seulement

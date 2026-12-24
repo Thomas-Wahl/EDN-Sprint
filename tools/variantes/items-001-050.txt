@@ -249,6 +249,7 @@
 = Résistances transférables : supports génétiques ? ⇒ Plasmides ; Transposons ; Intégrons
 ~ Gènes de résistance qui passent d’une bactérie à l’autre : par quels supports ?
 ~ Quels éléments mobiles diffusent une résistance ?
+~ Quels éléments d’ADN mobiles portent les gènes de résistance ?
 
 @ r61-qs-antiseptiques
 = Associe chaque site à l’antiseptique adapté. ⇒ Peau saine : alcoolique ; muqueuse ou plaie : aqueux
@@ -368,6 +369,7 @@
 = Accréditation HAS des médecins : caractéristiques ? ⇒ Volontaire ; Réservée aux spécialités à risque ; Déclaration des événements porteurs de risque
 ~ Se faire accréditer par la HAS : qu’est-ce que cela suppose ?
 ~ Médecins accrédités : quels traits décrivent cette démarche ?
+~ Anesthésiste qui s’engage auprès de la HAS : quelles caractéristiques a sa démarche ?
 
 @ r61-qs-kt-prev
 = Mesures de prévention des infections liées aux cathéters ? ⇒ Retrait dès qu’il est inutile ; Chlorhexidine alcoolique 2 % ; Pansement transparent
@@ -384,6 +386,7 @@
 = Missions de la HAS ? ⇒ Analyse nationale des EIGS ; Évaluation des médicaments ; Certification des établissements
 ~ À quoi sert la Haute Autorité de santé ?
 ~ Quelles tâches reviennent à la HAS ?
+~ Quelles missions la loi confie-t-elle à la HAS ?
 
 @ r61-qs-l-iso2
 = Préparation cutanée et terrain avant chirurgie : mesures utiles ? ⇒ Tondeuse si dépilation ; Équilibre glycémique ; Sevrage tabagique
@@ -420,11 +423,13 @@
 = Culture de sécurité : éléments ? ⇒ Culture juste ; Engagement de la direction ; Méthode SAED ; Signalement des événements
 ~ Sur quoi repose une culture de sécurité dans un service ?
 ~ Quels éléments montrent une bonne culture de sécurité ?
+~ Service où l’on ose parler de ses erreurs : quels éléments y trouve-t-on ?
 
 @ r61-qs-o-desi1
 = Dispositif médical : niveau de traitement ? ⇒ Appariement
 ~ Relie chaque contact d’un dispositif médical au traitement qu’il exige.
 ~ Désinfection ou stérilisation : associe le dispositif au niveau requis.
+~ Cavité stérile, muqueuse ou peau saine : quel niveau de traitement du matériel ?
 
 @ r61-qs-o-det1
 = Détersion avant antisepsie : quelles affirmations sont exactes ? ⇒ Évaluer
@@ -491,6 +496,7 @@ x Un laboratoire choisit les sujets ⇄ Les participants choisissent les sujets
 ~ Développement professionnel continu : que sais-tu ?
 ~ La formation obligatoire des médecins : vrai ou faux ?
 + Les professionnels de santé y sont soumis ⇄ Les étudiants en médecine y sont soumis
+~ Développement professionnel continu des soignants : quelles affirmations sont exactes ?
 
 @ r61-qs-r-epp1
 = EPP : ordonner la démarche ⇒ Ordonner
@@ -509,6 +515,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = Associer notion qualité et définition ⇒ Associer
 ~ Vocabulaire de la qualité des soins : associe terme et sens.
 ~ Démarche qualité : relie chaque notion à ce qu’elle désigne.
+~ Assurance, amélioration, plan, check : quel sens donner à chaque notion qualité ?
 
 @ r61-qs-r-sig1
 = IAS justifiant un signalement externe ? ⇒ Germe inhabituel ; Résistance particulière ; Décès lié à l’infection ; Maladie à déclaration obligatoire
@@ -607,6 +614,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Implant ou ciseaux de chirurgie : quel niveau de traitement ?
 ~ Quel procédé détruit toute forme de vie microbienne ?
 - Séchage / Aération / Désinfection de niveau moyen
+~ Boîte d’instruments chirurgicaux réutilisables : quel procédé avant la prochaine intervention ?
 
 @ r61-v70-004-03
 = Bactéries résistantes à l’alcool par leurs spores : quel exemple hospitalier ? ⇒ Clostridioides difficile
@@ -638,6 +646,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Après la vérification : quelle étape du cycle qualité ?
 ~ Quelle action termine et relance le cycle PDCA ?
 - Annuler / Annoncer / Auditer
+~ PDCA : quel verbe français pour la dernière lettre ?
 
 @ r61-v70-004-08
 = Comparer sa pratique à un référentiel par des critères mesurés : quelle méthode ? ⇒ Audit clinique
@@ -965,6 +974,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Majeur sous tutelle et directives anticipées : que sais-tu ?
 ~ Peut-on écrire ses directives sous tutelle ? Vrai ou faux ?
 + Le majeur protégé écrit lui-même ses volontés ⇄ Le tuteur écrit les volontés du majeur protégé
+~ Majeur sous tutelle qui veut écrire ses directives anticipées : quelles affirmations sont exactes ?
 
 @ r61-droi-c-da2
 = Directives anticipées : situations où le médecin peut les écarter ? ⇒ Urgence vitale pendant l’évaluation ; Manifestement inappropriées
@@ -2866,6 +2876,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Agression sexuelle cette nuit : quel geste peut effacer des preuves ?
 ~ Victime de viol en route vers l’UMJ : que doit-elle ne pas faire ?
 - Prendre un antalgique / Noter l’heure des faits / Appeler le 17
+~ Violée il y a deux heures, elle rentre chez elle : que lui déconseiller ?
 
 @ r61-v69-012-04
 = Sous-vêtements portés lors d’un viol : dans quel contenant les garder ? ⇒ Enveloppe en papier
@@ -3222,6 +3233,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 = Ordonne la consultation d’une victime récente d’agression sexuelle ⇒ Accueil, consentement, récit, examen, prélèvements, certificat
 ~ Victime d’agression sexuelle récente : remets la consultation dans l’ordre.
 ~ Agression sexuelle : étapes de l’examen médical, de la première à la dernière ?
+~ Victime de viol reçue aux urgences : comment se déroule la consultation ?
 
 @ r61-vsx-h-urg1
 = Agression sexuelle récente : contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
@@ -3258,6 +3270,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 = Associe chaque type de mutilation (OMS) à sa description ⇒ Type III : infibulation
 ~ Mutilations génitales : relie chaque type à ce qui est coupé.
 ~ Types de l’OMS : quelle lésion pour chacun ?
+~ Excision, infibulation : quelle description de l’OMS correspond à chaque type ?
 
 @ r61-vsx-obj
 = Objectifs de la prise en charge d’une victime d’agression sexuelle ? ⇒ Prévenir une grossesse ; Prévenir les IST ; Recueillir des preuves ; Soutien psychologique
@@ -3380,6 +3393,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 ~ Excision et loi française : que sais-tu ?
 ~ Réparer et punir les mutilations sexuelles : vrai ou faux ?
 + Des séquelles obstétricales sont possibles ⇄ Les séquelles sont limitées à l’enfance
+~ Mutilations sexuelles féminines : quelles affirmations sur la loi et la réparation sont exactes ?
 
 @ r61-vsx-r-req1
 = Réquisition : motifs légitimes de refus ? ⇒ Inaptitude technique ; Lien de parenté ; Médecin traitant de la personne
@@ -3805,6 +3819,7 @@ x Une mort suspecte n’impose rien de particulier ⇄ Une mort suspecte impose 
 ~ Grandir au milieu de violences conjugales : quel risque pour l’enfant ?
 ~ Enfant témoin de violences dans le couple : quel effet ?
 - Protection par l’habitude / Puberté retardée
+~ Il a 4 ans et voit son père frapper sa mère : que craindre pour lui ?
 
 @ r61-cert-n-psy3
 = Certificat de violences conjugales : retentissement psychique à évaluer ? ⇒ ITT psychologique
@@ -5143,6 +5158,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Taille d’échantillon : quelle correction prévoir avant d’inclure ?
 ~ Des patients vont quitter l’étude : comment adapter l’effectif prévu ?
 - Ajout d’un critère de jugement / Baisse du risque alpha
+~ Calcul donnant 200 sujets, on en prévoit 220 : pourquoi ce supplément ?
 
 @ r61-rech-e3-proto1
 = Protocole de recherche : éléments fixés à l’avance ? ⇒ Critère de jugement principal ; Nombre de sujets nécessaire ; Plan d’analyse statistique
@@ -5161,6 +5177,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Lire un intervalle de confiance : que sais-tu ?
 ~ Intervalle de confiance et significativité : quelles règles ?
 + Plus l’effectif est grand, plus il est étroit ⇄ Plus l’effectif est grand, plus il est large
+~ Intervalle de confiance à 95 % : quelles affirmations sont exactes ?
 
 @ r61-rech-informatique
 = Bonnes pratiques informatiques dans un essai clinique ? ⇒ Pseudonymisation des participants ; Traçabilité des modifications ; Conformité au RGPD
@@ -5214,6 +5231,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Recherche clinique : que fait le promoteur ?
 ~ Qui lance et finance une étude chez l’homme : quel rôle ?
 - Traitement des malades / Relecture de l’article
+~ Loi Jardé : quelle responsabilité revient au promoteur ?
 
 @ r61-rech-nsn-calc
 = Différence attendue divisée par deux : facteur multiplicatif du nombre de sujets ? ⇒ 4
@@ -5237,6 +5255,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Associer exemple et biais ⇒ Associer
 ~ Quel biais derrière quelle situation ?
 ~ Relie chaque exemple au biais qu’il illustre.
+~ Étude critiquée : quel biais nommer devant chaque défaut ?
 
 @ r61-rech-r-pui1
 = Associer modification et effet sur la puissance ⇒ Associer
@@ -5323,12 +5342,14 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Deux sondages identiques aux résultats un peu différents : quelle cause ?
 ~ Quelle erreur diminue quand l’effectif augmente ?
 - Biais de mémorisation / Contamination / Effet Hawthorne
+~ Pourquoi un même sondage répété ne donne-t-il jamais tout à fait le même chiffre ?
 
 @ r61-v70-020-08
 = IC à 99 % comparé à l’IC à 95 % : quelle largeur ? ⇒ Plus large
 ~ Passer de 95 à 99 % de confiance : comment change l’intervalle ?
 ~ Quelle conséquence sur l’intervalle si l’on exige plus de certitude ?
 - Identique / Nul / Inversé
+~ Même échantillon, confiance portée à 99 % : que devient l’intervalle ?
 
 @ r61-v70-020-09
 = Recherche translationnelle : quel passage organise-t-elle ? ⇒ Du laboratoire au patient
@@ -5841,6 +5862,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 ~ Accompagner la future mère : que sais-tu ?
 ~ Entretiens et soutien autour de la naissance : vrai ou faux ?
 + Un entretien prénatal précoce est obligatoire ⇄ Un entretien prénatal précoce est payant
+~ Suivi psychosocial autour de la naissance : quelles affirmations sont exactes ?
 
 @ r61-gn-o-t21
 = Risque élevé de T21 : vrai ou faux ? ⇒ Évaluer
@@ -6319,12 +6341,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Hémorragie après l’accouchement : dans quel délai la dit-on du post-partum immédiat ?
 ~ Jusqu’à quand parle-t-on d’hémorragie de la délivrance ?
 - 48 heures / 6 heures
+~ Hémorragie du post-partum immédiat : jusqu’à quand après la naissance ?
 
 @ r61-cg-j-hpp2
 = Hémorragie du post-partum : cause la plus fréquente ? ⇒ Atonie utérine
 ~ Saignement après l’accouchement : première cause ?
 ~ Hémorragie de la délivrance : quelle cause domine ?
 - Trouble de la coagulation / Déchirure du col
+~ 700 mL perdus vingt minutes après la naissance : quelle cause envisager en premier ?
 
 @ r61-cg-j-map1
 = Menace d’accouchement prématuré : première cause à rechercher ? ⇒ Infection
@@ -7877,18 +7901,21 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 = Médicament pris en début de grossesse : démarche ? ⇒ Consulter le CRAT ; Dater précisément l’exposition ; Avis CPDPN si risque avéré
 ~ Elle a pris un médicament sans se savoir enceinte : que faire ?
 ~ Exposition médicamenteuse précoce : quelles étapes ?
+~ Enceinte de six semaines, isotrétinoïne prise par erreur : quelles démarches faire ?
 
 @ r61-rfoet-o-med2
 = Fin de la période d’organogenèse principale (en SA) ? ⇒ ≈ 10 SA
 ~ Jusqu’à quel terme les organes se forment-ils ?
 ~ Risque de malformation : à quel terme diminue-t-il ?
 - ≈ 6 SA / ≈ 16 SA
+~ Cœur, tube neural, membres : à quel terme leur formation est-elle terminée ?
 
 @ r61-rfoet-o-vhb1
 = Mère AgHBs positive : prévention chez le nouveau-né ? ⇒ Sérovaccination dans les 12 h
 ~ Mère porteuse du virus B : que faire à la naissance ?
 ~ Bébé d’une mère AgHBs positif : quelle protection dès la naissance ?
 - Antiviral pendant 6 mois / Vaccin à 2 mois
+~ Hépatite B maternelle chronique : que reçoit le bébé en salle de naissance ?
 
 @ r61-rfoet-o-vzv1
 = Femme enceinte non immune exposée à la varicelle : conduite ? ⇒ Sérologie VZV en urgence ; Immunoglobulines dans les 96 h
@@ -10441,6 +10468,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Règles abondantes : causes ? ⇒ Fibrome sous-muqueux ; Maladie de Willebrand ; Traitement anticoagulant ; Adénomyose
 ~ Ménorragies : quelles origines possibles ?
 ~ Pourquoi une femme saigne-t-elle trop pendant ses règles ?
+~ Protections changées toutes les heures : quelles causes rechercher ?
 
 @ r61-cyme-p-urg1
 = Saignement utérin abondant : ordonnez la prise en charge. ⇒ Évaluer les constantes
@@ -10868,12 +10896,14 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 = Contraception progestative et inconvénient typique : appariez. ⇒ Appariement
 ~ Progestatif seul : quel moyen, quel défaut ?
 ~ Relie chaque contraception sans estrogène à son inconvénient.
+~ Implant, injection, micropilule : de quoi la patiente risque-t-elle de se plaindre ?
 
 @ r61-ctr-p-pro2
 = Contraceptions progestatives seules : vrai ou faux ? ⇒ Vrai/Faux
 ~ Implant, micropilule, injection : que sais-tu ?
 ~ Contraception sans œstrogènes : tri du vrai et du faux.
 x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitement
+~ Contraceptions progestatives seules : quelles affirmations sont exactes ?
 
 @ r61-ctr-presc
 = Vrai ou faux sur le démarrage d’une pilule ⇒ Démarrage rapide possible
@@ -14946,6 +14976,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Associe chaque examen à ce qu’il explore ⇒ OEA : cellules ciliées externes
 ~ Audition de l’enfant : que teste chaque examen ?
 ~ Relie chaque test auditif à la structure explorée.
+~ Dépistage auditif : quelle partie de l’oreille chaque examen explore-t-il ?
 
 @ r61-suiv-audition
 = Associe chaque âge au dépistage auditif ⇒ Maternité : OEA ou PEA automatisés
@@ -16274,6 +16305,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Examens devant une orchi-épididymite d’un homme jeune ? ⇒ ECBU ; PCR Chlamydia et gonocoque sur premier jet ; Sérologie VIH ; Sérologie syphilis
 ~ Homme jeune, bourse chaude et brûlures en urinant : quel bilan ?
 ~ Orchi-épididymite et rapports à risque : que demander ?
+~ 22 ans, testicule gonflé et fièvre, partenaire récente : quels prélèvements prescrire ?
 
 @ edn-050-14-v58
 = Ordonne la prise en charge d’un paraphimosis. ⇒ Antalgie, compression de l’œdème, réduction manuelle, chirurgie si échec
@@ -16336,6 +16368,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Nouveau-né, testicules non palpables des deux côtés : à faire en urgence ? ⇒ Caryotype ; 17-OH-progestérone ; Ionogramme sanguin ; Avis spécialisé rapide
 ~ Nouveau-né sans testicule palpable : que faire tout de suite ?
 ~ Aucun testicule à la naissance : quels examens sans attendre ?
+~ Deux bourses vides en salle de naissance : quel bilan urgent ?
 
 @ r61-scrot-crypto-imagerie
 = Imagerie devant une cryptorchidie unilatérale : vrai ou faux ? ⇒ Pas d’imagerie systématique ; testicule non palpable : cœlioscopie
@@ -16423,6 +16456,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Bourse vide chez un garçon : que faire ?
 ~ Testicule introuvable : tri du vrai et du faux.
 + Une cryptorchidie s’opère vers 1 an ⇄ Une cryptorchidie s’opère à la puberté
+~ Garçon dont la bourse est vide : quelles affirmations sur la conduite sont exactes ?
 
 @ r61-scrot-kyste-cordon
 = Masse transilluminable du cordon, séparée du testicule, chez un enfant ? ⇒ Kyste du cordon
@@ -18409,6 +18443,7 @@ x La métoclopramide est le premier choix ⇄ La doxylamine est un premier choix
 ~ De l’arbre familial au test : vrai ou faux ?
 + Un consentement écrit précède le test ⇄ Un accord de l’employeur précède le test
 + Le caryotype voit les grands remaniements ⇄ Le caryotype voit les mutations ponctuelles
+~ Maladie génétique suspectée : quelles affirmations sur le diagnostic sont exactes ?
 
 @ r61-qs-a-iun1
 = Sonde urinaire et infection : vrai ou faux ? ⇒ Évaluer
@@ -18416,6 +18451,7 @@ x La métoclopramide est le premier choix ⇄ La doxylamine est un premier choix
 ~ Bactéries et sonde à demeure : vrai ou faux ?
 x Une antibioprophylaxie suit la pose ⇄ La pose se fait sans antibioprophylaxie
 x Une urine trouble impose un traitement ⇄ Une fièvre impose un ECBU
+~ Patient porteur d’une sonde vésicale : quelles affirmations sur ses urines sont exactes ?
 
 @ r61-qs-l-bmr1
 = BMR : transmission, vrai ou faux ? ⇒ Évaluer
@@ -18423,6 +18459,7 @@ x Une urine trouble impose un traitement ⇄ Une fièvre impose un ECBU
 ~ SARM et BLSE dans un service : vrai ou faux ?
 x Le lavage au savon remplace la SHA ⇄ La friction hydroalcoolique est la mesure clé
 x Le porteur sain est non contagieux ⇄ Le porteur sain peut transmettre
+~ Bactéries multirésistantes : quelles affirmations sur leur passage d’un patient à l’autre sont exactes ?
 
 @ r61-rfoet-o-vzv2
 = Vaccin varicelle de la femme en âge de procréer : vrai ou faux ? ⇒ Évaluer
@@ -18430,6 +18467,7 @@ x Le porteur sain est non contagieux ⇄ Le porteur sain peut transmettre
 ~ Projet de grossesse sans varicelle passée : vrai ou faux ?
 x Le vaccin est inactivé ⇄ Le vaccin est vivant atténué
 x Il se fait enceinte ⇄ Il est contre-indiqué enceinte
+~ Vaccin varicelle de la femme en âge de procréer : quelles affirmations sont exactes ?
 
 @ r61-spp-w2-sur1
 = Surveillance des suites de couches : vrai ou faux ? ⇒ Vrai/Faux
@@ -18437,6 +18475,7 @@ x Il se fait enceinte ⇄ Il est contre-indiqué enceinte
 ~ Accouchée à la maternité, que surveiller ? Vrai ou faux ?
 x Les lochies durent 3 jours ⇄ Les lochies durent 2 à 4 semaines
 x Le baby blues dure un mois ⇄ Le baby blues dure moins de 2 semaines
+~ Suites de couches : quelles affirmations sur leur surveillance sont exactes ?
 
 @ r61-qs-o-pn1
 = Pneumopathie associée aux soins : vrai ou faux ? ⇒ Évaluer
@@ -20105,24 +20144,28 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Enfant avec déficience intellectuelle : quel test chromosomique d’abord ?
 ~ Chercher une microdélétion : par quel examen ?
 - Groupe HLA / Test de paternité / Électrophorèse de l’ADN fœtal
+~ Retard global sans cause trouvée : quel examen recherche une délétion infime ?
 
 @ r61-qs-a-apo1
 = Analyse a posteriori d’un événement indésirable : méthode classique ? ⇒ ALARM
 ~ Un accident est survenu : quelle méthode l’analyse ?
 ~ Quelle grille cherche les causes profondes d’un événement indésirable ?
 - PDCA / Score de Charlson / Méthode Delphi
+~ Erreur de côté au bloc hier : quelle méthode d’analyse des causes choisir ?
 
 @ r61-cg-c-fc3
 = Fausse couche traitée médicalement : délai du contrôle ? ⇒ 7 à 14 jours
 ~ Après misoprostol pour fausse couche : quand revoir la patiente ?
 ~ Contrôle de vacuité utérine : à quel moment ?
 - 48 heures / 2 mois / 6 semaines
+~ Mifépristone et misoprostol pris ce matin pour une grossesse arrêtée : contrôle dans combien de temps ?
 
 @ r61-cg-c-fc4
 = Fausses couches précoces répétées : définition ? ⇒ Au moins 3 consécutives
 ~ Fausses couches à répétition : combien pour parler de maladie ?
 ~ À partir de combien de fausses couches fait-on un bilan ?
 - Au moins 1 avant 20 ans / Au moins 6 consécutives / Au moins 4 avec césarienne
+~ Quel nombre de fausses couches précoces justifie un bilan de couple ?
 
 @ r61-qs-independance
 = Outil garantissant l’indépendance des experts en santé ? ⇒ Déclaration publique d’intérêts
@@ -21143,11 +21186,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels examens prescrire devant une puberté précoce avérée ? ⇒ Radiographie de la main et du poignet gauches ; Test de stimulation à la LHRH ; Estradiol ou testostérone ; Échographie pelvienne chez la fille
 ~ Puberté précoce confirmée : quel bilan ?
 ~ Seins à 6 ans, poussée de croissance : quels examens ?
+~ Développement mammaire S3 à 7 ans : quels examens demander ?
 
 @ r61-ampx-preservation-indications
 = Indications de préservation de la fertilité ? ⇒ Chimiothérapie gonadotoxique ; Radiothérapie pelvienne ; Chirurgie ovarienne itérative ; Autoconservation sans raison médicale
 ~ Congeler ses gamètes : dans quels cas ?
 ~ Quand proposer une préservation de la fertilité ?
+~ Quels traitements ou maladies justifient de congeler ovocytes ou sperme ?
 
 @ r61-qs-c-ris1
 = Événements indésirables graves liés aux soins : trois grandes causes ? ⇒ Médicaments ; Actes invasifs ; Infections associées aux soins
@@ -22200,6 +22245,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur la réunion de concertation pluridisciplinaire en cancérologie ? ⇒ Obligatoire pour tout patient atteint de cancer
 ~ RCP en cancérologie : vrai ou faux ?
 ~ Réunion entre spécialistes du cancer : vrai ou faux ?
+~ Réunion de concertation pluridisciplinaire en cancérologie : quelles affirmations sont exactes ?
 
 @ r61-cert-photo-lividites
 = Lividités et rigidité cadavériques : vrai ou faux ? ⇒ Lividités déclives qui se fixent en quelques heures ; rigidité de la nuque vers les membres puis levée
@@ -22246,11 +22292,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Infection urinaire associée aux soins : vrai ou faux ? ⇒ Signes cliniques et uroculture positive
 ~ Patient sondé : est-ce une infection urinaire ? Vrai ou faux ?
 ~ Urines infectées à l’hôpital : vrai ou faux ?
+~ Infection urinaire associée aux soins : quelles affirmations sur son diagnostic sont exactes ?
 
 @ r61-qs-plasmide
 = Résistances bactériennes transférables : vrai ou faux ? ⇒ Plasmides, conjugaison, BLSE et carbapénémases
 ~ Plasmides et résistance : vrai ou faux ?
 ~ Comment une résistance passe-t-elle d’un germe à l’autre ? Vrai ou faux ?
+~ Résistances bactériennes transférables : quelles affirmations sont exactes ?
 
 @ r61-qs-precaution
 = Principe de précaution : vrai ou faux ? ⇒ Incertitude, dommage grave, mesures proportionnées et provisoires
@@ -22785,11 +22833,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Résultat et origine de la puberté précoce : appariez. ⇒ Appariement
 ~ Puberté précoce : que conclure de chaque dosage ?
 ~ Relie chaque résultat hormonal à l’origine de la puberté.
+~ Test au LHRH et stéroïdes sexuels : quelle origine selon le résultat ?
 
 @ r61-cyme-g3-palm1
 = Classification FIGO PALM-COEIN : lettre et cause : appariez. ⇒ Appariement
 ~ PALM-COEIN : que signifie chaque lettre ?
 ~ P, A, L, C : quelle cause de saignement pour chacune ?
+~ Saignement utérin anormal : quelle cause derrière chaque initiale de la FIGO ?
 
 @ r61-qs-structures
 = Associe chaque structure à son rôle. ⇒ ARS, ANSM, CPias, EOH, HAS
@@ -22801,6 +22851,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Fausse couche précoce et prise en charge : appariez. ⇒ Appariement
 ~ Fausse couche : quelle prise en charge dans chaque cas ?
 ~ Relie chaque situation de fausse couche au traitement.
+~ Hémorragie, rhésus négatif, grossesse arrêtée : quelle conduite pour chaque situation ?
 
 @ r61-qs-principes
 = Associe chaque principe de sécurité sanitaire à sa traduction. ⇒ Évaluation, précaution, indépendance, transparence
@@ -23533,6 +23584,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Classez chaque cause : puberté précoce centrale ou périphérique ? ⇒ Hamartome hypothalamique → centrale
 ~ Puberté trop précoce : cause centrale ou périphérique ?
 ~ Trie ces causes de puberté précoce : centrales ou périphériques.
+~ Développement sexuel avant 8 ans : l’hypothalamus est-il en cause ou non ?
 
 @ r61-valp-normes
 = Norme ou valeur professionnelle ? ⇒ Secret médical codifié : norme
@@ -23807,16 +23859,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Suspicion de maladie génétique : démarche ? ⇒ Arbre généalogique et examen clinique
 ~ Maladie héréditaire suspectée : que faire d’abord, puis ensuite ?
 ~ Ordonne les étapes d’un diagnostic génétique.
+~ De la consultation au résultat génétique : dans quel ordre avance-t-on ?
 
 @ lot-044-11
 = Hiérarchisez les examens d’imagerie d’une tuméfaction pelvienne. ⇒ Échographie pelvienne, puis IRM pelvienne
 ~ Masse pelvienne : quelle imagerie d’abord, puis lesquelles ?
 ~ Ordonne l’imagerie d’une masse du pelvis.
+~ Masse pelvienne palpée au toucher : dans quel ordre demander les images ?
 
 @ r61-tpel-a-ima1
 = Tuméfaction pelvienne : hiérarchie de l’imagerie ? ⇒ Échographie pelvienne
 ~ Masse du petit bassin : quelle étape d’imagerie, puis laquelle ?
 ~ De l’échographie à la décision : ordonne le bilan pelvien.
+~ Annexe suspecte chez une femme de 50 ans : dans quel ordre explorer ?
 
 @ lot-003-09
 = Classez les étapes de la logique thérapeutique. ⇒ Objectif, options, balance, choix partagé, réévaluation
@@ -26697,6 +26752,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel effet fait retirer le plus d’implants contraceptifs ?
 ~ Implant depuis quatre mois, protections tous les jours, examen normal : quel effet ?
 - Ménorragie du post-partum / Aménorrhée définitive / Hirsutisme
+~ Bâtonnet d’étonogestrel dans le bras : quel désagrément gynécologique est le plus fréquent ?
 
 @ r61-v71-036-05
 = Que perd l’os sous médroxyprogestérone injectable prolongée ? ⇒ Densité minérale
@@ -26709,6 +26765,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel nouveau-né a le plus souvent un testicule non descendu ?
 ~ Né à 31 SA, bourse droite vide : quel facteur l’explique ?
 - Jumeau / Né par le siège / Né en été
+~ Testicule non descendu : quel bébé y est le plus exposé ?
 
 @ r61-v71-013-01
 = Quel dépôt autour d’une plaie par balle prouve un tir proche ? ⇒ Tatouage de poudre
@@ -26864,12 +26921,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle complication ORL suit un voile du palais malformé ?
 ~ Fente opérée à 9 mois, fait répéter à l’école, tympans ternes : quelle otite ?
 - Cholestéatome / Otospongiose / Otite barotraumatique
+~ Division palatine et baisse d’audition : quelle otite est en cause ?
 
 @ r61-v71-032-13
 = Quel antiépileptique expose le plus aux malformations du fœtus ? ⇒ Valproate
 ~ Quel traitement du trouble bipolaire est proscrit chez la femme fertile ?
 ~ Épileptique de 24 ans, projet de grossesse, à changer absolument : quel médicament ?
 - Éthosuximide / Clobazam / Carbimazole
+~ Quelle molécule contre l’épilepsie donne spina bifida et troubles du neurodéveloppement ?
 
 @ r61-v71-032-14
 = Quelle échographie étudie en détail la morphologie du fœtus ? ⇒ Échographie du 2e trimestre
@@ -27210,6 +27269,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel geste naturel détruit les traces après un viol ?
 ~ Elle appelle, en larmes, la douche coule déjà : que lui dire d’éviter ?
 - Appeler la police / Dormir / Prendre un antalgique
+~ Traces d’ADN après un viol : quel réflexe de la victime les fait disparaître ?
 
 @ r61-v71-012-17
 = Quel emballage évite la moisissure des vêtements placés sous scellés ? ⇒ Enveloppe en papier
@@ -27222,12 +27282,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Agression sexuelle : quel est le délai limite pour débuter les antirétroviraux préventifs ?
 ~ Violée samedi soir, elle consulte lundi matin : quelle limite vérifier ?
 - 12 heures / 5 jours / 10 jours
+~ Prophylaxie du VIH après une agression sexuelle : passé quel délai y renonce-t-on ?
 
 @ r61-v71-012-19
 = Quatre jours après un viol : quel comprimé prévient encore une grossesse ? ⇒ Ulipristal
 ~ Quelle pilule d’urgence reste utile entre 72 et 120 heures ?
 ~ Agression mardi, consultation samedi, test négatif : quel comprimé ?
 - Désogestrel / Clomifène / Dydrogestérone
+~ Lévonorgestrel dépassé depuis hier après un viol : quel autre comprimé proposer ?
 
 @ r61-v71-012-20
 = Écouvillons d’ADN : dans quelles conditions les garder ? ⇒ Secs, à température ambiante
@@ -27246,12 +27308,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Constats après violences sexuelles : quelle conclusion appartient au juge seul ?
 ~ L’interne tape son certificat, lésions périnéales nettes : quelle phrase supprimer ?
 - « Déclare des douleurs » / « Prélèvements réalisés » / « ITT de trois jours »
+~ Certificat après agression sexuelle : quels mots le médecin ne doit-il pas écrire ?
 
 @ r61-v71-012-23
 = Quel équipement protège les prélèvements de l’ADN du médecin ? ⇒ Gants et masque
 ~ Comment éviter de souiller un écouvillon avec son propre ADN ?
 ~ Il prépare ses écouvillons en discutant, visage découvert : que lui manque-t-il ?
 - Bottes et tablier / Badge et charlotte / Gel et sabots
+~ Prélèvements génétiques après un viol : que porte le médecin pour ne pas les contaminer ?
 
 @ r61-v71-012-24
 = Agression sexuelle : pendant combien de temps cherche-t-on encore des traces biologiques ? ⇒ Jusqu’à 72 heures ou plus
@@ -27264,6 +27328,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Qui peut interrompre l’examen après une agression sexuelle ?
 ~ Réquisition signée, elle dit « arrêtez » au milieu : qui décide ?
 - L’avocat / Le juge d’instruction / L’infirmière
+~ Spéculum, photos, prélèvements après une agression : qui garde le droit de tout arrêter ?
 
 @ r61-v71-041-10
 = Endométriome ancien qui se cancérise : quel sous-type attend-on, avec l’endométrioïde ? ⇒ À cellules claires

@@ -60,6 +60,7 @@
 ~ Pipi au lit : que sais-tu ?
 ~ Énurésie nocturne de l’enfant : vrai ou faux ?
 + Un antécédent familial est fréquent ⇄ Un trouble psychiatrique est fréquent
+~ Énurésie nocturne : quelles affirmations sur sa définition et son évolution sont exactes ?
 
 @ r61-mict-n3-enq1
 = Trouble mictionnel de l’enfant : éléments d’enquête clinique ? ⇒ Calendrier mictionnel ; Recherche de constipation ; Examen de la région lombosacrée ; Bandelette urinaire
@@ -1610,6 +1611,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Selon l’OMS, qu’est-ce qui fait la maltraitance ?
 ~ Maltraitance : quel élément suffit à la définir ?
 - Condamnation pénale / Aveu des parents
+~ Définition de l’OMS : quelle conséquence pour l’enfant caractérise la maltraitance ?
 
 @ r61-mal-b-def2
 = Enfant en danger : inclut-il le risque de danger ? ⇒ Oui
@@ -1874,6 +1876,7 @@ x Garder un double est interdit ⇄ Un double est gardé dans le dossier
 ~ Enfant en danger : quelles formes de maltraitance ?
 ~ Maltraitance : tri du vrai et du faux.
 + La violence psychologique en est une forme ⇄ La violence psychologique relève d’un simple conflit
+~ Maltraitance de l’enfant : quelles affirmations sur ses formes sont exactes ?
 
 @ r61-mal-v-enquete
 = Entretien d’un enfant suspect de maltraitance : vrai ou faux ? ⇒ Questions ouvertes, enfant vu seul si possible
@@ -2338,6 +2341,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 = Associe chaque forme de maltraitance à un exemple. ⇒ Physique : coups ; psychologique : humiliations ; négligence : soins non assurés ; sexuelle : abus
 ~ Maltraitance : quel type, quel exemple ?
 ~ Relie chaque type de maltraitance à une situation.
+~ Coups, insultes, soins absents : quelle forme de maltraitance pour chaque exemple ?
 
 @ r61-v69-057-01
 = Bébé secoué : quelle lésion du cerveau explique surtout les séquelles ? ⇒ Ischémie-hypoxie
@@ -2364,6 +2368,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Petite fille qui raconte un attouchement : quelle façon de parler avec elle ?
 ~ Révélation d’abus : quelle règle quand l’enfant parle ?
 - En minimisant les faits / En interrogeant la fratrie d’abord / En exigeant des preuves
+~ « Papi m’a touchée », dit-elle à 6 ans : comment mener l’entretien ?
 
 @ r61-v70-057-01
 = Nourrisson hypotonique, vomissements sans fièvre ni diarrhée : quel périmètre mesurer ? ⇒ Périmètre crânien
@@ -2535,12 +2540,14 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quelle collectivité territoriale finance la PMI ?
 ~ PMI et aide sociale à l’enfance : quel échelon territorial les gère ?
 - État / Union européenne / Académie
+~ Quelle collectivité locale emploie le personnel de la PMI ?
 
 @ r61-v70-057-29
 = Le suivi en PMI est-il payant pour les familles ? ⇒ Non, gratuit
 ~ Consultation de nourrisson en PMI : faut-il payer ?
 ~ Vaccin fait en PMI : les parents doivent-ils avancer l’argent ?
 - Oui, dépassement possible / Oui, 30 euros / Oui, après 1 an
+~ Bébé suivi en PMI, parents sans mutuelle : combien coûte la visite ?
 
 @ r61-v70-057-30
 = Bébé secoué : quel signe neurologique associé à la pâleur alerte ? ⇒ Fontanelle bombante
@@ -2661,6 +2668,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quand l’ONU a-t-elle adopté la convention sur les droits de l’enfant ?
 ~ Affiche du 20 novembre à l’école : quel texte et de quelle année ?
 - 1959 / 1975 / 2016
+~ Année du texte international qui protège les moins de 18 ans : laquelle ?
 
 @ r61-v70-057-50
 = Nourrisson : que suggère un frein de lèvre déchiré ? ⇒ Biberon forcé
@@ -2693,6 +2701,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quel métier de la PMI accompagne les jeunes parents chez eux ?
 ~ Mère isolée inquiète du poids de son bébé : qui peut venir la voir ?
 - Psychomotricienne / Éducatrice sportive / Auxiliaire de vie
+~ Retour de maternité difficile : quelle professionnelle de PMI passe à la maison ?
 
 @ r61-v70-057-55
 = Médecin scolaire et doute sur une négligence : qui peut le conseiller ? ⇒ Médecin référent de protection
@@ -3265,6 +3274,7 @@ x Il demande le montant du salaire ⇄ Il explore aussi les loisirs et les liens
 = Associer notion et définition ⇒ Associer
 ~ Relie chaque terme de la précarité à ce qu’il signifie.
 ~ Pauvreté ou précarité : quelle définition pour chaque mot ?
+~ Précarité, pauvreté, vulnérabilité, marginalisation : que recouvre chaque terme ?
 
 @ r61-prc-r-pat1
 = Domaines de pathologies fréquents en situation de précarité ? ⇒ Santé mentale ; Addictions ; Infections ; Dénutrition
@@ -3638,6 +3648,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Quelle part des Français vit sous le seuil de pauvreté ?
 ~ Près de dix millions de personnes pauvres : quel pourcentage de la population ?
 - ≈ 1 % / ≈ 28 % / ≈ 5 %
+~ Sur cent habitants en France, combien vivent sous 60 % du revenu médian ?
 
 @ r61-v70-059-18
 = Sans-abri sans adresse : quel service fournit une domiciliation ? ⇒ CCAS
@@ -5602,12 +5613,14 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble anxieux généralisé : principes de prise en charge ? ⇒ TCC ; ISRS ou IRSNa ; Activité physique ; Benzodiazépines en cure courte
 ~ TAG : comment le soigner ?
 ~ Anxiété généralisée : quels traitements proposer ?
+~ Soucis permanents depuis un an, tensions musculaires : quels traitements prévoir ?
 
 @ r61-p66-i-tag2
 = Benzodiazépine anxiolytique : durée maximale de prescription ? ⇒ 12 semaines, sevrage compris
 ~ Anxiolytique de type benzodiazépine : combien de semaines au plus ?
 ~ Alprazolam contre l’anxiété : quelle durée légale maximale ?
 - 4 semaines renouvelables 5 fois / 28 semaines
+~ Oxazépam contre l’anxiété : au bout de combien de temps doit-il être arrêté ?
 
 @ r61-p66-i-tcc1
 = Troubles anxieux : traitement non médicamenteux de référence ? ⇒ Thérapie cognitivo-comportementale
@@ -5620,6 +5633,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble obsessionnel-compulsif : principes de prise en charge ? ⇒ TCC avec exposition et prévention de la réponse ; ISRS à doses élevées ; Prise en charge ambulatoire
 ~ Comment soigner un TOC ?
 ~ TOC : quels sont les piliers du traitement ?
+~ Vérifications deux heures par jour : quels traitements associer ?
 
 @ r61-p66-i-toc2
 = TOC : traitement pharmacologique au long cours, vrai ou faux ? ⇒ Évaluer
@@ -5681,6 +5695,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ TOC : à quelle dose donner un ISRS ?
 ~ ISRS dans le TOC : comme dans la dépression ou davantage ?
 - Demi-dose au coucher / Un jour sur deux
+~ Sertraline chez un laveur compulsif : quel niveau de dose viser ?
 
 @ r61-p66-n2-imm1
 = Prise en charge immédiate après un événement traumatique ? ⇒ Information sur les réactions normales ; Repérage des sujets à risque ; CUMP si événement collectif
@@ -5793,6 +5808,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble de stress post-traumatique : symptômes ? ⇒ Souvenirs intrusifs ; Évitement ; Hypervigilance ; Altérations négatives des cognitions
 ~ Après un attentat, quels symptômes durables ?
 ~ TSPT : de quoi souffre-t-on ?
+~ Rescapée d’un incendie, six mois plus tard : quels symptômes rechercher ?
 
 @ r61-p66-perso-pec
 = Prise en charge d’un trouble de la personnalité : vrai ou faux ? ⇒ Psychothérapie au long cours ; médicaments seulement symptomatiques
@@ -5881,6 +5897,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Trouble de l’adaptation : quand adresser au psychiatre ?
 ~ Réaction à un stress qui dure ou s’aggrave : tri du vrai et du faux.
 + Un soutien simple suffit souvent ⇄ Un antipsychotique est donné d’emblée
+~ Trouble de l’adaptation : quelles affirmations sur le recours au psychiatre sont exactes ?
 
 @ r61-p66-s-adapt1
 = Trouble de l’adaptation : durée maximale après la fin du facteur de stress ? ⇒ 6 mois
@@ -7179,6 +7196,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Enfant qui s’oppose à tout : depuis combien de temps pour parler de trouble ?
 ~ Trouble oppositionnel : quelle durée exige le DSM-5 ?
 - 1 semaine / 3 ans
+~ Colères, défis et rancune : combien de temps avant de nommer ce trouble ?
 
 @ r61-tcea-n-dg2
 = Violation répétée des droits d’autrui chez un adolescent : diagnostic ? ⇒ Trouble des conduites
@@ -7470,6 +7488,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Boulimie avec vomissements provoqués : signes physiques ? ⇒ Érosion de l’émail dentaire ; Callosités sur le dos des doigts ; Hypertrophie parotidienne
 ~ Se faire vomir souvent : quelles traces sur le corps ?
 ~ Boulimique vomisseuse : que montre l’examen ?
+~ Vomissements provoqués depuis deux ans : que trouver sur les dents, les mains, les joues ?
 
 @ r61-am-n2-hyp1
 = Hyperphagie : diagnostics différentiels ? ⇒ Dépression à caractéristiques atypiques ; Prise d’antipsychotiques ; Causes endocriniennes
@@ -7510,6 +7529,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Hyperphagie boulimique : éléments cliniques associés ? ⇒ Manger jusqu’à l’inconfort ; Manger sans faim ; Honte après la crise
 ~ Crise d’hyperphagie : comment la patiente la vit-elle ?
 ~ Accès hyperphagiques : quels traits à l’interrogatoire ?
+~ Elle engloutit vite et en cachette : quels autres traits d’hyperphagie rechercher ?
 
 @ r61-am-pec
 = Principes de la prise en charge d’une anorexie mentale ? ⇒ Prise en charge pluridisciplinaire ; Implication de la famille ; Renutrition progressive ; Psychothérapie
@@ -7800,6 +7820,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Complications somatiques associées à l’hyperphagie boulimique ? ⇒ Obésité ; Diabète de type 2 ; Syndrome d’apnées obstructives du sommeil ; Stéatopathie métabolique
 ~ Hyperphagie boulimique : que risque le corps ?
 ~ Crises alimentaires sans vomissements : quelles maladies physiques à la longue ?
+~ Hyperphagie depuis dix ans : quelles maladies dépister ?
 
 @ r61-hb-comorb
 = Trouble psychiatrique le plus souvent associé à l’hyperphagie boulimique ? ⇒ Dépression
@@ -8740,6 +8761,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Ancienne règle ou règle actuelle ? ⇒ Substituts désormais remboursés, associés, possibles en cas de grossesse et cardiopathie
 ~ Aide à l’arrêt du tabac : règle dépassée ou actuelle ?
 ~ Trie les règles de prescription : avant ou maintenant.
+~ Prescrire l’aide au sevrage tabagique : qu’est-ce qui a changé ?
 
 @ r61-taba-b3-crohn1
 = Tabac et maladies digestives : vrai ou faux ? ⇒ Vrai/Faux
@@ -8805,6 +8827,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 ~ Infarctus chez un fumeur : quel geste le protège le plus ?
 ~ Coronarien fumeur : quelle décision évite le plus de récidives ?
 - Tabac à chauffer / Tabac à chiquer
+~ Statine, aspirine, mode de vie : quelle mesure protège le mieux un fumeur après un infarctus ?
 
 @ r61-taba-i-psy1
 = Patient sous olanzapine qui arrête de fumer : risque ? ⇒ Surdosage en olanzapine
@@ -8932,6 +8955,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Fumeur : comorbidités à rechercher selon le terrain ? ⇒ Troubles anxieux et dépressifs ; Usage de cannabis ; HTA ; BPCO
 ~ Fumeur en consultation : quelles autres maladies dépister ?
 ~ Que chercher d’autre chez un patient qui fume ?
+~ Quarante paquets-années : quelles maladies associées dépister en consultation ?
 
 @ r61-taba-o-epi1
 = Part attribuable au tabac : vrai ou faux ? ⇒ Évaluer
@@ -14949,6 +14973,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Jambes paralysées : qu’est-ce qui expose le plus aux escarres ?
 ~ Paraplégie : quel déficit associé fait craindre des escarres ?
 - Réflexes vifs / Fonte musculaire
+~ Paraplégique qui reste des heures dans la même position : quel déficit supprime l’alerte ?
 
 @ r61-dms-g3-vesi1
 = Atteinte médullaire : complications urinaires à prévenir ? ⇒ Rétention urinaire ; Infections urinaires récidivantes ; Lithiase urinaire
@@ -15757,6 +15782,7 @@ x Un déficit discret permet d’attendre ⇄ Un déficit même discret la rend 
 = Quels cancers donnent le plus souvent des métastases vertébrales ? ⇒ Sein ; Poumon ; Prostate ; Rein ; Thyroïde
 ~ Métastases dans les vertèbres : quels cancers chercher ?
 ~ Quels cancers primitifs vont souvent au rachis ?
+~ Fracture vertébrale suspecte chez un sujet de 65 ans : quels cancers primitifs rechercher ?
 
 @ r61-pec-ordre
 = Ordonne la prise en charge d’une compression médullaire métastatique. ⇒ Corticoïdes → IRM du rachis entier → avis neurochirurgical → chirurgie ou radiothérapie
@@ -16570,6 +16596,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Lombalgie : facteurs professionnels et physiques ? ⇒ Faible latitude décisionnelle ; Gestes en flexion-rotation ; Déconditionnement physique
 ~ Quels éléments du travail ou du corps favorisent la lombalgie ?
 ~ Lombalgie : quels facteurs au travail et dans le mode de vie ?
+~ Manutentionnaire au dos douloureux : quels facteurs favorisants relever ?
 
 @ r61-rch-l-mec1
 = Rachialgie : imagerie et douleur, vrai ou faux ? ⇒ Évaluer
@@ -17904,6 +17931,7 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 = Guillain-Barré : facteurs de mauvais pronostic ? ⇒ Âge élevé ; Ventilation mécanique ; Forme axonale
 ~ Guillain-Barré : qui récupère mal ?
 ~ Quels éléments assombrissent un Guillain-Barré ?
+~ Quels patients atteints de Guillain-Barré garderont le plus souvent des séquelles ?
 
 @ r61-pra-c3-def1
 = Polyradiculonévrite aiguë : anomalie du LCS ? ⇒ Dissociation albuminocytologique
@@ -18650,6 +18678,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Migraine ou céphalée de tension ? Que sais-tu ?
 ~ Deux céphalées primaires : tri du vrai et du faux.
 + La céphalée de tension est bilatérale ⇄ La céphalée de tension est pulsatile
+~ Migraine et céphalée de tension : quelles affirmations sont exactes ?
 
 @ r61-nt-secondaire
 = Éléments orientant vers une névralgie du trijumeau secondaire ? ⇒ Hypoesthésie dans le territoire douloureux ; Abolition du réflexe cornéen ; Début avant 40 ans ; Fond douloureux permanent
@@ -18750,6 +18779,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Quels tissus palper devant une céphalée en casque ?
 ~ Quel signe d’examen accompagne la céphalée de tension ?
 - Fontanelle / Mastoïde / Nerf optique
+~ Tête prise dans un étau : quelle zone anatomique est sensible sous les doigts ?
 
 @ r61-v70-099-09
 = Claquement et douleur devant l’oreille en mâchant : quelle structure souffre ? ⇒ Articulation temporomandibulaire
@@ -20777,6 +20807,7 @@ x Patch et gomme sont incompatibles ⇄ Patch et gomme s’associent
 ~ Coronarien fumeur, comment l’aider ? Vrai ou faux ?
 x Le bénéfice apparaît après 10 ans ⇄ Le risque baisse dès la première année
 x Fumer 2 cigarettes par jour est sans risque ⇄ Fumer 2 cigarettes par jour reste dangereux
+~ Sevrage tabagique après un infarctus : quelles affirmations sont exactes ?
 
 @ r61-taba-i-rec1
 = Rechutes après arrêt du tabac : vrai ou faux ? ⇒ Évaluer
@@ -20978,6 +21009,7 @@ x Le délai d’alerte est de 3 mois ⇄ Le délai d’alerte est de 3 semaines
 ~ Paralysie flasque ascendante, la suite : vrai ou faux ?
 x L’extension dure 3 mois ⇄ L’extension dure au plus 4 semaines
 x Les corticoïdes accélèrent la guérison ⇄ Les immunoglobulines accélèrent la guérison
+~ Syndrome de Guillain-Barré : quelles affirmations sur son évolution sont exactes ?
 
 @ r61-dpm-k3-tnd1
 = Prévalence des troubles du neurodéveloppement : vrai ou faux ? ⇒ Vrai/Faux
@@ -20993,6 +21025,7 @@ x Les corticoïdes accélèrent la guérison ⇄ Les immunoglobulines accélère
 ~ Avant un antidépresseur, quel bilan ? Vrai ou faux ?
 + La natrémie se surveille chez l’âgé ⇄ La calcémie se surveille chez le jeune
 + Une cause médicamenteuse est cherchée ⇄ Une cause infectieuse est présumée
+~ Syndrome dépressif : quelles affirmations sur les examens complémentaires sont exactes ?
 
 @ r61-am-u2-evo1
 = Évolution de l’anorexie mentale : vrai ou faux ? ⇒ Vrai/Faux
@@ -21000,6 +21033,7 @@ x Les corticoïdes accélèrent la guérison ⇄ Les immunoglobulines accélère
 ~ Avenir d’une anorexique : vrai ou faux ?
 x La guérison prend 3 mois ⇄ La guérison prend plusieurs années
 x Le suicide est une cause de décès négligeable ⇄ Le suicide est une cause de décès notable
+~ Anorexie mentale : quelles affirmations sur son évolution sont exactes ?
 
 @ r61-am-g3-mer1
 = Mérycisme : vrai ou faux ? ⇒ Vrai/Faux
@@ -22541,12 +22575,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ À partir de quand un stress post-traumatique mérite-t-il ce nom ?
 ~ Cauchemars et évitement après un accident : au-delà de quel délai est-ce un TSPT ?
 - Plus de 3 jours / Plus de 10 jours / Plus de 3 mois
+~ Stress aigu ou post-traumatique : quelle durée des symptômes les sépare ?
 
 @ r61-am-p-hyp2
 = Hyperphagie boulimique : complication somatique principale ? ⇒ Obésité et ses complications
 ~ Quelles conséquences physiques a l’hyperphagie boulimique ?
 ~ Crises sans compensation : quel risque pour le corps ?
 - Érosions dentaires par l’acidité / Ostéoporose par maigreur / Rupture de l’œsophage
+~ Accès hyperphagiques sans vomissement ni jeûne : quelle conséquence corporelle attendre ?
 
 @ r61-refr-e-ast1
 = Focalisation différente selon les méridiens de la cornée : amétropie ? ⇒ Astigmatisme
@@ -22628,42 +22664,49 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Guillain-Barré : jusqu’à quand les signes peuvent-ils s’aggraver ?
 ~ Au bout de combien de temps un Guillain-Barré atteint-il son maximum ?
 - Plus de 8 semaines / Moins de 48 heures / Environ 6 mois
+~ Guillain-Barré ou forme chronique : combien de temps dure l’aggravation dans le premier cas ?
 
 @ r61-paup-p-iii1
 = Ptosis douloureux avec mydriase aréactive : diagnostic à suspecter ? ⇒ Anévrisme de la communicante postérieure
 ~ Paupière qui tombe, pupille dilatée et douleur : que suspecter ?
 ~ III intrinsèque et douloureux : quelle lésion ?
 - Névralgie d’Arnold / Blépharospasme / Orbitopathie de Basedow
+~ Troisième nerf crânien, céphalée brutale, pupille large : quelle lésion vasculaire craindre ?
 
 @ r61-paup-z2-iii1
 = Paralysie du III pupille épargnée chez un diabétique : conduite ? ⇒ Surveillance de la pupille
 ~ III sans mydriase chez un diabétique : que surveiller ?
 ~ Paralysie du III d’allure ischémique : quel suivi ?
 - Prisme définitif d’emblée / Embolisation préventive / Chirurgie de la paupière rapide
+~ Diabétique, œil en dehors, pupille normale : que contrôler les jours suivants ?
 
 @ r61-am-ov2-psy1
 = Thérapie familiale : indication de référence parmi les troubles des conduites alimentaires ? ⇒ Anorexie mentale de l’adolescent
 ~ Dans quel TCA la thérapie familiale est-elle la référence ?
 ~ Thérapie avec les parents : pour quel trouble alimentaire ?
 - Pica de l’enfant / Potomanie / Mérycisme de l’adulte
+~ Séances avec les parents recommandées en premier : pour quelle maladie alimentaire ?
 
 @ r61-am-ov2-psy2
 = Anorexie mentale, IMC à 13 : préalable au travail psychothérapeutique ? ⇒ Renutrition
 ~ IMC à 13 : par quoi commencer avant la psychothérapie ?
 ~ Anorexie très dénutrie : quelle priorité ?
 - Activité physique encadrée / Psychanalyse / Reprise des études
+~ Pensée figée par la maigreur, IMC à 13 : que faire avant toute thérapie ?
 
 @ r61-am-f3-bou3
 = Boulimie (DSM-5) : critère de gradation de la sévérité ? ⇒ Fréquence des compensations
 ~ Boulimie légère ou sévère : sur quoi se fonde le DSM-5 ?
 ~ Quel critère mesure la gravité d’une boulimie ?
 - Quantité de calories ingérées / Âge de début / Nombre de tentatives de régime
+~ Boulimie légère, moyenne, sévère, extrême : que compte-t-on par semaine ?
 
 @ r61-am-z2-bo3
 = Boulimie (DSM-5) : condition vis-à-vis de l’anorexie ? ⇒ Hors épisode d’anorexie
 ~ Boulimie : que doit-on exclure pour poser le diagnostic ?
 ~ DSM-5 : quelle relation entre boulimie et anorexie ?
 - Avant la puberté / En dehors de toute dépression / Après un épisode d’hyperphagie
+~ Crises et vomissements avec un IMC à 15 : quelle condition manque pour dire boulimie ?
 
 @ r61-voix-x2-imm1
 = Dyspnée laryngée après thyroïdectomie : conduite immédiate ? ⇒ Appel ORL et anesthésiste immédiat
@@ -23544,21 +23587,25 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Causes psychologiques et relationnelles de dysfonctions sexuelles ? ⇒ Anxiété de performance ; Dépression ; Conflit conjugal ; Antécédent de violences sexuelles
 ~ Difficulté sexuelle : quelles origines psychiques ou de couple ?
 ~ Trouble sexuel sans cause organique : pourquoi ?
+~ Panne sexuelle, examen et bilan normaux : quels facteurs explorer ?
 
 @ r61-p66-e3-edc1
 = Épisode dépressif : indications d’imagerie cérébrale ? ⇒ Signe neurologique focal ; Début tardif ; Troubles cognitifs associés
 ~ Dépression : quand demander une IRM cérébrale ?
 ~ Déprimé : quels éléments justifient une imagerie ?
+~ Premier épisode dépressif à 68 ans : quels éléments mènent à l’imagerie ?
 
 @ r61-p66-edc-bilan
 = Examens de première intention devant un premier EDC ? ⇒ TSH ; NFS ; Ionogramme sanguin ; Glycémie
 ~ Première dépression : quels examens de base ?
 ~ EDC inaugural : quelle biologie demander ?
+~ Tristesse et fatigue depuis un mois, jamais explorées : quelle prise de sang ?
 
 @ r61-p66-x2-bio1
 = Syndrome dépressif : examens utiles ? ⇒ TSH ; Calcémie ; β-hCG si femme en âge de procréer
 ~ Déprimé : que doser pour éliminer une cause organique ?
 ~ Quels examens avant de retenir une dépression primaire ?
+~ Dépression ou maladie endocrinienne : quels dosages pour trancher ?
 
 @ lot-055-09
 = Quels facteurs de risque de trouble du neurodéveloppement justifient une surveillance renforcée ? ⇒ Naissance avant 32 SA ; Exposition prénatale à l’alcool ; Exposition in utero au valproate ; TND chez un frère
@@ -24595,6 +24642,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur la dépression du sujet âgé ? ⇒ Plaintes somatiques au premier plan
 ~ Comment se présente la dépression d’un aîné ? Vrai ou faux ?
 ~ Signes de dépression après 75 ans : vrai ou faux ?
+~ Dépression du sujet âgé : quelles affirmations sont exactes ?
 
 @ r61-voix-laryngite
 = Vrai ou faux sur les laryngites ? ⇒ Laryngite aiguë virale : repos vocal
@@ -25227,26 +25275,31 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associez chaque forme de polyradiculonévrite à sa caractéristique. ⇒ PIDC → aggravation au-delà de 8 semaines
 ~ Polyradiculonévrites : quel trait pour chaque forme ?
 ~ Relie chaque atteinte des racines nerveuses à sa particularité.
+~ Atteintes étendues des racines nerveuses : quelle particularité a chaque forme ?
 
 @ r61-scz-diffp
 = Associe chaque tableau au diagnostic psychiatrique ⇒ Psychose de moins d’un mois : trouble psychotique bref
 ~ Délire : quelle maladie psychiatrique pour chaque tableau ?
 ~ Relie chaque patient délirant à son diagnostic.
+~ Durée, humeur, jalousie : quel diagnostic pour chaque tableau délirant ?
 
 @ r61-scz-j3-dd1
 = Associer chaque tableau au diagnostic différentiel ⇒ Appariement
 ~ Psychose sans schizophrénie : quel diagnostic dans chaque cas ?
 ~ Relie chaque profil psychotique à sa maladie.
+~ Idées délirantes : quelle autre maladie que la schizophrénie dans chaque cas ?
 
 @ edn-060-06-v58
 = Associez chaque notion à sa définition. ⇒ Facteur de stress → événement déclenchant
 ~ Psychiatrie : facteur de risque, vulnérabilité ou stress ?
 ~ Relie chaque type de facteur à ce qu’il décrit.
+~ Troubles psychiques : quelle définition pour chaque type de facteur ?
 
 @ r61-ehan-typologie
 = Associez chaque type de handicap de l’enfant à un exemple. ⇒ Polyhandicap → déficience motrice et intellectuelle sévères
 ~ Handicaps de l’enfant : quel exemple pour chaque type ?
 ~ Relie chaque catégorie de handicap à une maladie.
+~ Surdité, autisme, paralysie cérébrale : de quel handicap parle-t-on ?
 
 @ r61-tdpe-i3-form1
 = Associer chaque forme de trouble délirant à sa caractéristique ⇒ Appariement
@@ -26041,6 +26094,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Syndrome de Guillain-Barré : phases ? ⇒ Extension
 ~ Guillain-Barré : aggravation, stabilité ou amélioration, dans quel ordre ?
 ~ Ordonne les phases d’une polyradiculonévrite aiguë.
+~ Guillain-Barré du premier fourmillement à la guérison : quelle succession de phases ?
 
 @ r61-p66-i-dep1
 = Épisode dépressif traité : étapes du traitement ? ⇒ Phase d’attaque
@@ -28323,6 +28377,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel trouble suit une catastrophe quand les signes durent plus d’un mois ?
 ~ Conducteur de train, suicide sur la voie en mars, cauchemars en juillet : quel trouble ?
 - TOC / Phobie sociale / Trouble bipolaire
+~ Soldat qui revit une embuscade chaque nuit depuis un an : quel trouble ?
 
 @ r61-v71-066-12
 = Revivre la scène « comme si elle recommençait », en plein jour : quel terme ? ⇒ Flash-back
@@ -28662,6 +28717,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle mesure sans ordonnance sauve le plus de coronariens fumeurs ?
 ~ Stent posé hier, vingt cigarettes par jour : quelle mesure prioritaire ?
 - Cure thermale / Magnésium / Repos au lit
+~ Coronarien qui fume encore : quel changement lui sauvera le plus d’années ?
 
 @ r61-v71-075-07
 = À quel moment peut-on proposer la varénicline à un fumeur ? ⇒ Dès la première intention
@@ -29140,6 +29196,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel signe de violence peut faire défaut malgré un secouement ?
 ~ Hématome sous-dural de deux âges, peau sans défaut : quel signe absent ne rassure pas ?
 - Nævus / Eczéma / Desquamation
+~ Nourrisson secoué : quelle lésion visible s’attend-on à tort à trouver ?
 
 @ r61-v71-057-17
 = Quelles lésions de la rétine évoquent un secouement ? ⇒ Hémorragies rétiniennes
@@ -30604,6 +30661,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel siège explique un seul réflexe perdu et une bande cutanée endormie ?
 ~ Cruralgie, réflexe rotulien aboli, face interne de jambe engourdie : quel siège ?
 - Plexus / Pédoncule / Nerf cutané
+~ Un seul muscle faible et une bandelette de peau insensible : où est la lésion ?
 
 @ r61-v71-091-14
 = Quel signe affirme une lésion pyramidale chez l’adulte ? ⇒ Babinski
@@ -30623,6 +30681,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Myasthénie : quel site l’auto-anticorps touche-t-il ?
 ~ Elle mâche de plus en plus mal au fil du repas : quel site ?
 - Racine dorsale / Tronc nerveux / Noyaux gris
+~ Faiblesse qui apparaît à l’effort et cède au repos : où se situe la lésion ?
 
 @ r61-v71-091-16
 = Infarctus sylvien à la première heure : comment est le tonus du côté atteint ? ⇒ Souvent flasque au début
@@ -30938,6 +30997,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel diagnostic l’emporte si cinq symptômes durent plus de deux semaines après un stress ?
 ~ Rupture en mai, amaigrissement, réveil à 4 heures, idées noires : quel diagnostic ?
 - Trouble anxieux généralisé / État de stress aigu / Trouble bipolaire
+~ Divorce suivi d’un mois sans plaisir, sans appétit, sans sommeil : quel diagnostic retenir ?
 
 @ r61-v71-066-45
 = Anxiété généralisée sans complication : qui assure le suivi de première ligne ? ⇒ Le médecin traitant
@@ -31273,12 +31333,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel geste freine le passage des gouttes vers les fosses nasales ?
 ~ Bradycardie sous collyre bêtabloquant : quel geste lui apprendre ?
 - Rincer l’œil à l’eau / Doubler la goutte / Frotter la paupière
+~ Gouttes antiglaucomateuses et asthme : quel geste du doigt limite leur passage dans le sang ?
 
 @ r61-v71-084-21
 = Deux collyres et un laser sans effet, champ visuel qui s’aggrave : quelle opération ? ⇒ Trabéculectomie
 ~ Quelle opération crée une bulle de filtration sous la conjonctive ?
 ~ Pression à 28 malgré trois molécules : que propose le chirurgien ?
 - Phacoémulsification seule / Laser excimer / Cerclage
+~ Glaucome qui progresse malgré gouttes et laser : quelle chirurgie filtrante ?
 
 @ r61-v71-084-22
 = Glaucome équilibré : quel intervalle maximal entre deux contrôles de pression ? ⇒ Tous les 6 mois

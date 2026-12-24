@@ -3968,6 +3968,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle étape reste-t-il avant d’utiliser un score dans un autre pays ?
 ~ Score lyonnais très performant à Lyon, à utiliser à Dakar : que faut-il ?
 - Validation orale / Validation par le patient / Validation de l’éditeur
+~ Bootstrap réussi sur la cohorte d’origine : quelle vérification fait encore défaut ?
 
 @ r61-v71-lca-84
 = Registre qui manque un quart des cas : quelle qualité fait défaut ? ⇒ L’exhaustivité
@@ -3995,18 +3996,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Qu’est-ce qui interdit de tester une chimiothérapie chez un étudiant en bonne santé ?
 ~ Étudiant candidat à une phase I de chimiothérapie, refusé : pour quel motif ?
 - Consentement impossible / Goût désagréable / Effectif complet
+~ Premier essai chez l’homme réservé à des malades : quelle raison ?
 
 @ r61-v71-lca-88
 = Critères RECIST au scanner : que mesurent-ils en phase II ? ⇒ Réponse tumorale
 ~ À quoi servent les mesures de lésions cibles répétées ?
 ~ Métastases mesurées au scanner toutes les huit semaines : quel critère juge-t-on ?
 - Mortalité opératoire / Coût du séjour / Dose maximale
+~ Somme des diamètres des cibles avant et après traitement : qu’évalue-t-on ?
 
 @ r61-v71-lca-89
 = Maladie concordante chez 90 % des vrais jumeaux, 15 % des faux : qu’est-ce qui domine ? ⇒ La génétique
 ~ Un grand écart de concordance entre vrais et faux jumeaux plaide pour quoi ?
 ~ Autisme, concordance bien plus forte chez les vrais jumeaux : quelle influence est majeure ?
 - Les infections / Le mode d’accouchement / La vaccination
+~ Vrais jumeaux souvent atteints ensemble, faux jumeaux rarement : quel facteur pèse le plus ?
 
 @ r61-v71-lca-90
 = « Les deux traitements ont le même effet » : quel nom en statistique ? ⇒ Hypothèse nulle
