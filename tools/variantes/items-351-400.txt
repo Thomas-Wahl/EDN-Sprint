@@ -312,6 +312,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Vieux patient agité, boule au-dessus du pubis : pourquoi ?
 ~ Agitation et masse sus-pubienne mate : quelle cause ?
 - Fécalome / Hernie étranglée
+~ Dément soudain agité, sous oxybutynine, couche sèche : que chercher sous l’ombilic ?
 
 @ r61-agit-w-etio-del
 = Délire aigu chez un adolescent : cause toxique fréquente ? ⇒ Cannabis
@@ -617,6 +618,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Quel type de cause suspecter si le délirant ignore la date et le lieu ?
 ~ « Nous sommes en 1987 », agité, hallucine depuis hier : quelle origine ?
 - Névrotique / Paranoïaque / Mélancolique
+~ Hallucinations visuelles et perte des repères chez un septuagénaire : quel type de cause ?
 
 @ r61-v70-351-23
 = Patient sous contention : quelle complication vasculaire prévenir ? ⇒ Thrombose veineuse
@@ -2898,6 +2900,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Invagination du nourrisson, ventre souple : comment la réduire ?
 ~ Air ou eau par le rectum chez un bébé : quel traitement ?
 - Purge orale / Résection du grêle
+~ Bébé qui se plie par accès, image en cocarde, état stable : quel traitement ?
 
 @ r61-hdig-h3-def1
 = Associer chaque saignement à son origine habituelle ⇒ Appariement
@@ -3129,6 +3132,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Saignement de l’estomac : quel résultat de prise de sang monte ?
 ~ Sang digéré dans le grêle : quelle analyse s’élève sans la créatinine ?
 - TSH augmentée / Glycémie augmentée
+~ Méléna, créatinine normale : quel autre marqueur du bilan rénal est haut ?
 
 @ r61-hdig-w-def
 = Hémorragie d’un ulcère bulbaire duodénal : haute ou basse ? ⇒ Haute, avant l’angle de Treitz
@@ -3176,23 +3180,27 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Érythromycine en perfusion avant la fibroscopie : dans quel but ?
 ~ Mieux voir un ulcère qui saigne : que fait l’érythromycine ?
 - Calmer la douleur / Coaguler le sang
+~ 250 mg d’érythromycine 30 minutes avant le fibroscope : pour quoi faire ?
 
 @ r61-hdig-y-ur2
 = Rupture de varices œsophagiennes, traitement : vrai ou faux ? ⇒ Vrai
 ~ Rupture de varices : que sais-tu ?
 ~ Cirrhotique et sang : vrai ou faux ?
 + Une ligature est le geste endoscopique ⇄ Une dilatation est le geste endoscopique
+~ Cirrhotique qui vomit du sang : vasoactif, ligature, antibiotique ? Vrai ou faux ?
 
 @ r61-hdig-y-ur3
 = Hémorragie digestive : seuil transfusionnel habituel sans comorbidité (g/dL) ? ⇒ 7
 ~ Il saigne du ventre, cœur sain : sous quelle hémoglobine transfuser ?
 ~ Hémorragie digestive : quel seuil de transfusion, en g/dL ?
+~ Ulcère qui saigne, cœur sain : en dessous de combien de g/dL prescrire une poche ?
 
 @ r61-hdig-y-ur4
 = Antithrombotiques et hémorragie digestive : vrai ou faux ? ⇒ Vrai
 ~ Saignement digestif sous antithrombotique : que sais-tu ?
 ~ Reprendre un anticoagulant après une hémorragie digestive : vrai ou faux ?
 + Un IPP accompagne la reprise de l’aspirine ⇄ Un AINS accompagne la reprise de l’aspirine
+~ Aspirine ou anticoagulant interrompus pour un ulcère : quand reprendre ? Vrai ou faux ?
 
 @ r61-hdig-z2-ulc1
 = Associer chaque cause d’hémorragie digestive haute à son contexte. ⇒ Appariement
@@ -3272,6 +3280,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Enfant, rectorragie massive indolore : quel examen isotopique ?
 ~ Quel examen utilise le pertechnétate dans une rectorragie d’enfant ?
 - TEP au FDG / Transit baryté / Manométrie
+~ Isotope fixé en fosse iliaque droite d’un enfant : quel examen a-t-on fait ?
 
 @ r61-v70-355-12
 = Hématémèse du nourrisson allaité, examen normal : quelle cause bénigne ? ⇒ Crevasse du sein
@@ -3936,6 +3945,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Scanner du ventre à 20 ans : pourquoi hésiter ?
 ~ Jeune adulte et scanner : quel inconvénient ?
 - Durée de 3 heures / Douleur
+~ Échographie d’abord pour une fosse iliaque douloureuse à 19 ans : pour éviter quoi ?
 
 @ r61-app-w-nourr
 = Appendicite du nourrisson : caractéristique principale ? ⇒ Souvent perforée au diagnostic
@@ -4656,6 +4666,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Petit enfant fébrile, diarrhée, état altéré : quelle urgence chirurgicale ne pas manquer ?
 ~ Fausse gastroentérite sévère à 2 ans : quel diagnostic chirurgical ?
 - Coqueluche / Intolérance au gluten
+~ 2 ans, « gastro » depuis quatre jours, ventre ballonné, teint gris : que ne pas rater ?
 
 @ r61-peri-v-grav
 = Péritonite, PA 80/40 malgré remplissage, lactates à 5. Situation ? ⇒ Choc septique
@@ -4703,6 +4714,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Ventre de l’enfant avec péritonite : que sent-on le plus souvent ?
 ~ Péritonite pédiatrique : quel signe remplace le ventre de bois ?
 - Matité / Souplesse parfaite
+~ Main posée sur le ventre d’un enfant péritonitique : quelle résistance trouve-t-on ?
 
 @ r61-peri-w-grav-terrain
 = Péritonite : forme de plus mauvais pronostic ? ⇒ Péritonite postopératoire
@@ -5850,6 +5862,7 @@ x Un BNP bas confirme l’OAP ⇄ Un BNP bas écarte presque l’OAP
 ~ Adulte en détresse respiratoire : que sais-tu ?
 ~ IRA de l’adulte, quelles causes ? Vrai ou faux ?
 + Une embolie pulmonaire peut en être la cause ⇄ Une sinusite peut en être la cause
+~ SpO2 à 80 % chez un adulte essoufflé : d’où cela vient-il ? Vrai ou faux ?
 
 @ r61-dra-v-causes-enfant
 = Nourrisson en hiver, rhinite puis sibilants et crépitants : cause ? ⇒ Bronchiolite
@@ -5933,6 +5946,7 @@ x La spirométrie est faite en urgence ⇄ La spirométrie attend l’état stab
 ~ Fumeur au souffle court, crachats plus verts : quelle cause ?
 ~ BPCO, plus de toux et de pus depuis 3 jours : que se passe-t-il ?
 - Cancer du larynx / Tuberculose miliaire
+~ BPCO, crachats jaunes et souffle plus court depuis dimanche : quelle cause ?
 
 @ r61-dra-w-causes-enfant
 = Jeune enfant, toux rauque aboyante nocturne, voix rauque, sans fièvre élevée : cause ? ⇒ Laryngite sous-glottique
@@ -6636,6 +6650,7 @@ x Le poumon se remplit de liquide ⇄ Le poumon se rétracte
 ~ Jeune longiligne très essoufflé, grand pneumothorax : quel premier geste ?
 ~ Pneumothorax primaire symptomatique : comment évacuer l’air simplement ?
 - Fibroaspiration / Ponction péricardique
+~ Pneumothorax complet à 22 ans, polypnée, sans choc : que faire à l’aiguille ?
 
 @ r61-pnx-v-grav
 = Radiographie d’un pneumothorax : signes radiologiques de gravité ? ⇒ Déviation médiastinale controlatérale ; Abaissement de la coupole ; Niveau hydro-aérique
@@ -6684,6 +6699,7 @@ x Il touche surtout la femme âgée ⇄ Le primaire touche surtout l’homme jeu
 ~ Où enfoncer l’aiguille pour vider un pneumothorax ?
 ~ Exsufflation à l’aiguille : où piquer ?
 - Sous la xiphoïde / 7e espace axillaire postérieur
+~ Aiguille au bord supérieur d’une côte pour un pneumothorax : à quel niveau ?
 
 @ r61-pnx-w-grav-bilat
 = Pneumothorax : terrain imposant une prise en charge plus agressive ? ⇒ BPCO sous-jacente
@@ -6836,6 +6852,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Quels critères autorisent l’ablation d’un drain pour pneumothorax ?
 ~ Drain au deuxième jour, patient confortable : que vérifier avant de l’enlever ?
 - Quand la CRP est basse / Dès la marche reprise / Quand la fièvre cède
+~ Aspiration arrêtée, radiographie de contrôle : quelles conditions pour ôter le drain ?
 
 @ r61-v70-360-17
 = Drain qui bulle encore après cinq jours : quelle étape ? ⇒ Avis chirurgical
@@ -7142,6 +7159,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Épaule bloquée dans tous les sens depuis {2-4} mois : que montre la radio ?
 ~ Capsulite rétractile : quel aspect des radios ?
 - Ostéolyse de la clavicule / Géodes de la glène
+~ Rotation externe bloquée, diabétique de 52 ans : à quoi s’attendre sur les clichés ?
 
 @ r61-pa-ov4-irm1
 = Torsion au ski, Lachman positif, radiographies normales : imagerie ? ⇒ IRM du genou
@@ -8472,12 +8490,14 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Que devient l’os privé de ses artères après cette fracture ?
 ~ Vissage du col il y a un an, douleur de l’aine, hanche raide : quelle complication ?
 - Sepsis précoce / Embolie graisseuse / Luxation congénitale
+~ Fracture Garden IV vissée à 50 ans : que craindre sur l’IRM un an après ?
 
 @ r61-v70-363-22
 = Fracture du radius distal : quel syndrome douloureux dans les mois suivants ? ⇒ SDRC
 ~ Quel syndrome régional complique une immobilisation du poignet ?
 ~ Déplâtrée il y a un mois, main gonflée, sueurs, douleur disproportionnée : quel syndrome ?
 - Lupus / Raynaud primitif / Pouce à ressaut
+~ Poignet consolidé, main violacée et raide qui brûle : quelle complication ?
 
 @ r61-v70-363-23
 = Garden IV à 82 ans, active : quel traitement ? ⇒ Prothèse de hanche
@@ -9845,12 +9865,14 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Quel taux de plomb sanguin impose le signalement ?
 ~ 3 ans, logement de 1930 aux peintures écaillées, plombémie à 82 µg/L : quel seuil ?
 - 10 µg/L / 250 µg/L / 150 µg/L
+~ Peintures anciennes au plomb : à partir de quelle plombémie prévenir l’ARS ?
 
 @ r61-v70-367-04
 = Biométrologie du benzène : quand recueillir les urines ? ⇒ En fin de poste
 ~ À quel moment prélever un métabolite à demi-vie courte ?
 ~ Mécanicien exposé aux solvants, visite de santé au travail : quand uriner dans le flacon ?
 - Un mois après les congés / Au milieu de la nuit / Avant la prise de poste du lundi
+~ Muconique urinaire d’un garagiste : à quel moment de la journée le prélever ?
 
 @ r61-v70-367-05
 = Radon : quel gaz, issu de quoi ? ⇒ Radioactif, issu de l’uranium du sol
@@ -12168,6 +12190,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle anomalie de l’iléon la scintigraphie au pertechnétate recherche-t-elle ?
 ~ Enfant de 3 ans, sang rouge abondant sans douleur, Hb à 7 : quelle anomalie ?
 - Angiome / Fissure / Appendice sous-hépatique
+~ Muqueuse gastrique perdue sur l’iléon : quelle malformation saigne ?
 
 @ r61-v71-355-14
 = Quelle maladie du prématuré donne une pneumatose intestinale ? ⇒ Entérocolite ulcéronécrosante
@@ -12181,6 +12204,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle arythmie fréquente précipite un œdème pulmonaire ?
 ~ OAP à 82 ans, pouls irrégulier à 150 : quel facteur déclenchant ?
 - Tachycardie sinusale / Rythme idioventriculaire / Pause sinusale
+~ Rétrécissement mitral stable, étouffement brutal, pouls anarchique : quel déclencheur ?
 
 @ r61-v71-359-16
 = Quel accident pleural guette un malade ventilé avec forte pression ? ⇒ Pneumothorax
@@ -12305,6 +12329,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel dérivé de la somatostatine réduit la pression portale ?
 ~ 7 ans, cavernome porte, hématémèse abondante : quelle molécule débuter ?
 - Noradrénaline / Isoprénaline / Vasopressine nasale
+~ Varices œsophagiennes chez un enfant : quelle perfusion avant l’endoscopie ?
 
 @ r61-v71-356-11
 = Quel petit test réveille l’irritation péritonéale d’un enfant ? ⇒ Sauter à cloche-pied

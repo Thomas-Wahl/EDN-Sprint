@@ -482,6 +482,7 @@ x Des vésicules du conduit sont banales ⇄ Des vésicules du conduit évoquent
 ~ Bouche attirée vers la gauche au sourire : quel côté est paralysé ?
 ~ Commissure labiale droite qui ne monte pas : quel côté est atteint ?
 - Aucun des deux / Alternant
+~ Sourire de travers sur un selfie : comment repérer le côté paralysé ?
 
 @ r61-pf-w-unilat-vf
 = Photographie d’une PFP gauche : vrai ou faux ? ⇒ Œil gauche ne se ferme pas
@@ -1199,6 +1200,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ On cache un œil et on teste l’autre : comment nommer ce mouvement ?
 ~ Mouvement monoculaire : quel terme ?
 - Convergence / Poursuite binoculaire
+~ Main posée devant l’œil droit, l’œil gauche suit le doigt : que teste-t-on ?
 
 @ r61-dipl-w-iii
 = Paralysie du III intrinsèque : signe pupillaire ? ⇒ Mydriase aréflexique
@@ -1676,6 +1678,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quelle plainte visuelle fait craindre une atteinte du tronc ?
 ~ Tourne depuis ce matin et voit double : quel signe est inquiétant ?
 - Pâleur / Nausées / Plénitude d’oreille
+~ Vertige aigu chez un hypertendu : quelle plainte des yeux fait appeler le neurologue ?
 
 @ r61-v70-103-30
 = Nystagmus : qu’est-ce qui définit son sens ? ⇒ La phase rapide
@@ -2193,12 +2196,14 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 ~ Quelle question sépare le mieux les causes de vertige ?
 ~ Vertige : quelle donnée d’anamnèse oriente le plus ?
 - Position du sommeil / Latéralité du patient
+~ « Ça tourne, docteur » : quelle précision demander d’abord ?
 
 @ r61-vert-w-interro-migr
 = Femme jeune, vertiges récurrents de quelques heures avec photophobie et céphalées : cause ? ⇒ Migraine vestibulaire
 ~ Migraineuse avec vertiges et gêne à la lumière : quel diagnostic ?
 ~ Vertiges épisodiques accompagnant des céphalées migraineuses : quelle cause ?
 - Fistule périlymphatique / Vertige positionnel bénin
+~ 30 ans, manège de trois heures chaque mois, bruit et lumière pénibles : quelle cause ?
 
 @ r61-vert-w-nevrite-ttt
 = Névrite vestibulaire : traitement favorisant la compensation ? ⇒ Rééducation vestibulaire précoce
@@ -2558,6 +2563,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ Œil qui voit mal, pupille dilatée à l’éclairage alterné : quelle structure est lésée ?
 ~ Pupille de Marcus Gunn avec baisse de vision : quelle structure souffre ?
 - Cornée / Muscle ciliaire
+~ Éclairage alterné anormal, couleurs délavées, douleur à la mobilisation de l’œil : quel siège ?
 
 @ r61-sep-ov3-irm1
 = Baisse visuelle {droite|gauche} en {2-5} jours, douleur aux mouvements oculaires : imagerie ? ⇒ IRM cérébrale et des orbites
@@ -2578,6 +2584,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ Une poussée de SEP empêche de marcher, urines propres : que donner ?
 ~ Raccourcir une poussée de SEP gênante : quel traitement ?
 - Prednisone faible dose au long cours / Fingolimod
+~ SEP, jambe droite traînante depuis quatre jours, pas d’infection : quelle perfusion ?
 
 @ r61-sep-ov3-oin1
 = Adulte jeune, ophtalmoplégie internucléaire bilatérale : diagnostic le plus probable ? ⇒ Sclérose en plaques
@@ -2832,6 +2839,7 @@ x Une IRM normale est habituelle ⇄ Une IRM normale est rare
 ~ Quelles couleurs un patient atteint de NORB confond-il ?
 ~ Névrite optique : quel trouble des couleurs attendre ?
 - Dyschromatopsie d’axe bleu-jaune isolée / Vision en noir et blanc permanente
+~ Planches d’Ishihara ratées après une névrite optique : quelle confusion ?
 
 @ r61-sep-w-norb-irm
 = NORB récente : examen d’imagerie à obtenir rapidement ? ⇒ IRM cérébrale et des orbites
@@ -2845,6 +2853,7 @@ x Une IRM normale est habituelle ⇄ Une IRM normale est rare
 ~ Où manque la vision dans une névrite optique ?
 ~ Campimétrie d’une NORB : quelle anomalie ?
 - Hémianopsie bitemporale / Agrandissement de la tache aveugle seul
+~ Elle voit les bords du visage mais pas le nez : quel déficit du champ visuel ?
 
 @ r61-sep-w-norb-toxique
 = Baisse visuelle bilatérale progressive, alcoolotabagisme, scotome cæcocentral : diagnostic ? ⇒ Neuropathie optique toxique
@@ -3696,6 +3705,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quand parle-t-on d’épilepsie ? Vrai ou faux ?
 ~ Une ou deux crises : est-ce une épilepsie ? Que sais-tu ?
 + Une crise avec fort risque de récidive suffit ⇄ Une crise fébrile simple suffit
+~ Une crise avec fort risque de récidive : épilepsie ? Vrai ou faux ?
 
 @ r61-epi-w-diff-cnep
 = Crise longue, yeux fermés résistant à l’ouverture, mouvements asynchrones : diagnostic ? ⇒ Crise non épileptique psychogène
@@ -3726,6 +3736,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Adolescent qui lâche sa tasse le matin par sursauts des bras : quel type de crise ?
 ~ Sursauts brefs au réveil sans perte de connaissance : quelle crise épileptique ?
 - Focale avec automatismes / Spasme en flexion
+~ Chocolat renversé au petit déjeuner par une secousse, lycéen fatigué : quelle crise ?
 
 @ r61-epi-w-vie-baignade
 = Patient épileptique : activité à pratiquer accompagné ? ⇒ Baignade
@@ -3752,6 +3763,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Sensation de déjà-vu, regard fixe, mâchonnements : d’où part la crise ?
 ~ Automatismes de la bouche après une aura digestive : quel siège de l’épilepsie ?
 - Frontal moteur / Insulaire droit seul / Rolandique
+~ Peur montante, odeur étrange, puis il mâche dans le vide : quel lobe est en cause ?
 
 @ r61-v69-105-02
 = Convulsion fébrile simple : quel effet sur le développement intellectuel ? ⇒ Aucun
@@ -3926,6 +3938,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quel bruit respiratoire marque la phase résolutive ?
 ~ Crise finie, malade mou et bruyant : quel type de respiration ?
 - Paradoxale / De Cheyne-Stokes / Stridoreuse
+~ Secousses terminées, inconscient, bave aux lèvres : comment respire-t-il ?
 
 @ r61-v70-105-26
 = Crise épileptique ou non : quel dosage dans l’heure peut aider ? ⇒ Prolactine
@@ -4358,6 +4371,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Parkinson et nausées : que prescrire sans risque moteur ?
 ~ Quel antiémétique passe peu la barrière du cerveau ?
 - Chlorpromazine / Dropéridol
+~ Nausées au début de la lévodopa : quel comprimé ajouter sans aggraver la raideur ?
 
 @ r61-pk-s-iat2
 = Antivertigineux pouvant induire un syndrome parkinsonien ? ⇒ Flunarizine
@@ -5274,6 +5288,7 @@ x Une confusion est une démence débutante ⇄ Une confusion n’est pas une d�
 ~ Hématome sous-dural chronique au scanner : que voit-on ?
 ~ Hématome sous-dural ancien au scanner : tri du vrai et du faux.
 + Il a une forme de croissant ⇄ Il a une forme de lentille
+~ Lame sous la dure-mère vieille de six semaines, vue au scanner : vrai ou faux ?
 
 @ r61-conf-w-hsd-effet
 = Scanner d’un hématome sous-dural chronique : vrai ou faux ? ⇒ Croissant qui franchit les sutures
@@ -5362,6 +5377,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Démence inhabituelle : que montre le sucre radioactif ?
 ~ TEP au FDG dans une démence : quelle information ?
 - Présence d’un caillot / Âge du cerveau
+~ IRM peu parlante, diagnostic de démence hésitant : que chercher sur la TEP ?
 
 @ r61-conf2-hpn
 = Imagerie d’une hydrocéphalie chronique de l’adulte ? ⇒ Dilatation ventriculaire disproportionnée ; Sillons serrés de la convexité ; Hypersignaux périventriculaires
@@ -5413,6 +5429,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Hallucinations visuelles et raideur : quel examen de la dopamine ?
 ~ Corps de Lewy : quel examen confirme la perte de dopamine ?
 - Doppler des carotides / Scintigraphie myocardique à l’effort
+~ Démence fluctuante, chutes, personnages vus dans le salon : quelle imagerie du striatum ?
 
 @ r61-v69-108-01
 = Confusion inexpliquée, clonies des paupières : quel examen ? ⇒ EEG
@@ -5845,6 +5862,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quelle collection ne franchit pas les sutures crâniennes ?
 ~ Collection biconvexe arrêtée net à la suture : quel hématome ?
 - Hygrome / Sous-dural subaigu
+~ Lentille hyperdense sous une fracture temporale : quel saignement ?
 
 @ r61-v70-108-60
 = Traumatisme et hématome sous-dural chronique : quel délai habituel ? ⇒ 3 semaines ou plus
@@ -6628,6 +6646,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Il dort mal depuis des mois : que lui faire remplir d’abord ?
 ~ Quel relevé quotidien explore une insomnie ?
 - Dosage du cortisol / Électroencéphalogramme de veille
+~ Trois semaines d’horaires notés au réveil avant la consultation : quel outil ?
 
 @ r61-somm-w-hyg
 = Hygiène du sommeil : conseil concernant les écrans ? ⇒ Les arrêter avant le coucher
@@ -6680,6 +6699,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Quel index chiffre la gravité d’une insomnie ?
 ~ Insomniaque suivi en thérapie : quel questionnaire répéter ?
 - MMSE / HAD / FACE
+~ Sept items, score de 0 à 28 sur les nuits difficiles : quel questionnaire ?
 
 @ r61-v70-110-03
 = Sommeil : quel stade domine au début de la nuit ? ⇒ Lent profond
@@ -7667,6 +7687,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quelle limite de temps pour prévenir les anévrismes coronaires ?
 ~ 3 ans, sixième jour de fièvre, langue framboisée, conjonctivite : avant quand perfuser ?
 - Après 3 mois / Avant le 45e jour / Au 30e jour
+~ Kawasaki reconnu tard : quelle échéance ne pas dépasser pour la perfusion ?
 
 @ r61-v70-114-07
 = Rubéole : quels ganglions la font évoquer ? ⇒ Occipitaux
@@ -7692,6 +7713,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quel syndrome toxinique évoquer avec un tampon oublié ?
 ~ 23 ans, 40 °C, 75/40, peau rouge, règles : quelle cause ?
 - Lyell / Méningococcie / Paludisme
+~ Éruption diffuse, 70 de systolique et diarrhée, tampon gardé deux jours : quelle cause ?
 
 # --- item 115 ---
 
@@ -8574,18 +8596,21 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Quelle forme touche les plis en restant lisse ?
 ~ Pli sous le sein luisant, antifongique inefficace : quelle forme ?
 - Annulaire / Unguéal / Palmoplantaire
+~ Aisselles et aines rouge vif, brillantes, bords nets : quelle variante de psoriasis ?
 
 @ r61-v70-117-17
 = Plaque annulaire squameuse à bord actif : quel prélèvement ? ⇒ Mycologique
 ~ Quel prélèvement élimine un champignon ?
 ~ Rond rouge sur la cuisse, a grattouillé le chat : quel examen ?
 - Patch-test / Immunofluorescence / Hémoculture
+~ Anneau squameux qui s’étend au bras d’un éleveur de lapins : que prélever ?
 
 @ r61-v70-117-18
 = Pityriasis rosé : quelle première lésion précède l’éruption ? ⇒ Médaillon initial
 ~ Quel nom porte la plaque isolée du début ?
 ~ Grande tache ovale du flanc, puis des dizaines plus petites une semaine après : quelle lésion ?
 - Nodule / Tubercule / Vésicule
+~ Tache rosée unique prise pour une mycose, éruption en sapin ensuite : son nom ?
 
 @ r61-v70-117-19
 = Rhumatisme psoriasique : quel aspect d’un orteil entier gonflé ? ⇒ Dactylite
@@ -9285,6 +9310,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Quelle affection endocrine donne des bouffées de chaleur en dehors de la ménopause ?
 ~ 58 ans, flushs du visage, selles liquides, souffle tricuspide : quelle cause ?
 - Diabète insipide / Insulinome / Goitre simple
+~ Visage écarlate après l’alcool, sifflements, foie nodulaire : quelle cause endocrine ?
 
 @ r61-v70-124-11
 = THM après hystérectomie : que peut-on retirer du traitement ? ⇒ Le progestatif
@@ -9517,6 +9543,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Quel délai fait du priapisme ischémique une urgence ?
 ~ Drépanocytaire, érection rigide depuis ce matin 5 h, il est 11 h : quel délai critique ?
 - 48 heures / 10 minutes / 1 semaine
+~ Érection douloureuse sans désir depuis la nuit : avant combien de temps agir ?
 
 @ r61-v70-126-03
 = Érection réflexe : quels segments médullaires ? ⇒ S2 à S4
@@ -10123,6 +10150,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quelle maladie vasculaire interdit l’anti-sclérostine ?
 ~ Avant un anti-sclérostine, quel passé médical rechercher ?
 - Migraine / Glaucome / Épilepsie
+~ Anti-sclérostine envisagé à 74 ans : quel accident passé fait y renoncer ?
 
 @ r61-v70-128-13
 = Perte de hauteur qui définit une fracture vertébrale : à partir de combien ? ⇒ 20 %
@@ -10224,12 +10252,14 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Que redouter si une injection semestrielle est oubliée ?
 ~ Rendez-vous d’injection manqué depuis cinq mois, dos bloqué : quel risque ?
 - Fibrose pulmonaire / Arthrose rapide / Thrombose
+~ Anti-RANKL arrêté sans relais : quel accident osseux en série ?
 
 @ r61-v70-128-28
 = Avant un bisphosphonate : quelle carence corriger ? ⇒ Vitamine D
 ~ Quel déficit vitaminique combler avant l’acide zolédronique ?
 ~ Perfusion prévue lundi, 25-OH à 8 ng/mL : que corriger d’abord ?
 - Vitamine K / Vitamine A
+~ Hypocalcémie redoutée après une perfusion d’acide zolédronique : que supplémenter avant ?
 
 @ r61-v70-128-29
 = Tassement : quel signe radiographique fait suspecter une métastase ? ⇒ Pédicule effacé
@@ -10793,6 +10823,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Pourquoi est-il utile de repérer la fragilité ?
 ~ Fragilité : quel trait permet d’agir ?
 - Caractère héréditaire / Survenue brutale
+~ « Il est fragile, mais rien n’est perdu » : quelle propriété justifie cette phrase ?
 
 @ r61-pag-w-glob
 = Prise en charge globale du sujet âgé : dimension à évaluer en plus du médical ? ⇒ Sociale et environnementale
@@ -11007,6 +11038,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Quel score signe une dénutrition avec cet outil ?
 ~ EHPAD, MNA à 14 : quel seuil est franchi ?
 - < 26 sur 30 / < 10 sur 20 / < 2 sur 30
+~ Questionnaire MNA complet : au-dessous de quel score la dénutrition est-elle avérée ?
 
 @ r61-v70-130-26
 = Dépistage hospitalier de la fragilité aux urgences : quel score français ? ⇒ TRST
@@ -11331,11 +11363,13 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = HSD chronique au scanner : aspect ? ⇒ Croissant concave vers le cerveau ; Franchit les sutures ; Iso- ou hypodense
 ~ Hématome sous-dural chronique : quelle image au scanner ?
 ~ Scanner d’un vieux saignement sous-dural : que voit-on ?
+~ Chute oubliée il y a deux mois, confusion : à quoi ressemble la collection au scanner ?
 
 @ r61-tnc-m-hsd2
 = HSD chronique : facteurs favorisants ? ⇒ Anticoagulants ; Alcoolisme ; Âge avancé ; Chute minime
 ~ Qui fait un hématome sous-dural chronique ?
 ~ Hématome sous-dural chronique : quels terrains, quelle cause ?
+~ Pourquoi ce vieux monsieur saigne-t-il lentement sous la dure-mère ?
 
 @ r61-tnc-ov3-ach1
 = Alzheimer, sous {oxybutynine|solifénacine} pour incontinence : conduite ? ⇒ Arrêt des anticholinergiques
@@ -11585,6 +11619,7 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 ~ À partir de quand un trouble neurocognitif est-il dit majeur ?
 ~ Trouble neurocognitif léger ou majeur : qu’est-ce qui fait la différence ?
 - Plainte mnésique / Durée supérieure à un an
+~ Mêmes tests abaissés chez deux sœurs, l’une ne gère plus ses médicaments : quelle différence ?
 
 @ r61-tnc-w-dft
 = Sujet de {50-64} ans, désinhibition, apathie, hyperoralité, mémoire préservée : diagnostic ? ⇒ Dégénérescence frontotemporale
@@ -11827,6 +11862,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quel nombre minimal de fonctions touchées définit un trouble neurocognitif ?
 ~ Langage seul altéré, mémoire intacte : combien de domaines suffisent ?
 - 3 / 5 / 8
+~ Attention, mémoire, langage, gnosies : combien d’atteintes exige le DSM-5 ?
 
 @ r61-v70-132-17
 = LCR : quel rapport de peptides est abaissé dans l’Alzheimer ? ⇒ Aβ42/Aβ40
@@ -12180,6 +12216,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ À partir de quand une douleur devient-elle chronique ?
 ~ Douleur persistante : seuil temporel de la chronicité ?
 - Plus de 1 mois / Plus de 6 semaines
+~ Mal de dos depuis l’été : après combien de temps change-t-il de nom ?
 
 @ r61-dlr-w-eval
 = Douleur de l’adulte communicant : échelle d’auto-évaluation de l’intensité ? ⇒ Échelle numérique
@@ -12218,6 +12255,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Que fait le cœur lors d’une douleur aiguë intense ?
 ~ Fémur cassé, livide, en sueur, crispé : que montre le scope ?
 - Bradypnée / Myosis serré / Rythme jonctionnel
+~ Colique néphrétique, patient agité, tension haute : que fait le pouls ?
 
 @ r61-v70-134-05
 = Douleur postopératoire : quand mesurer son intensité ? ⇒ Au repos et au mouvement
@@ -14310,12 +14348,14 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Que contient le vaccin antitétanique ?
 ~ Une toxine rendue inoffensive : quel antigène vaccinal ?
 - Paroi bactérienne / Virus atténué / Adjuvant seul
+~ Toxine tétanique traitée au formol : quel nom porte cet antigène ?
 
 @ r61-v70-146-03
 = Rôle des sels d’aluminium dans un vaccin ? ⇒ Adjuvant
 ~ Pourquoi ajouter de l’aluminium à un vaccin inactivé ?
 ~ Sel d’aluminium : quelle fonction dans la seringue ?
 - Antibiotique / Solvant / Stabilisant
+~ Hydroxyde d’aluminium dans un vaccin : quel rôle joue-t-il ?
 
 @ r61-v70-146-04
 = Vaccin polysaccharidique non conjugué : inefficace avant quel âge ? ⇒ 2 ans
@@ -14434,6 +14474,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Dans quel compartiment l’ARN vaccinal est-il traduit ?
 ~ Où la protéine codée par un vaccin à ARN est-elle produite ?
 - Mitochondries / Paroi bactérienne / Foie du vaccinateur
+~ Vaccin contre la Covid-19 : à quel endroit précis l’ARN est-il lu ?
 
 @ r61-v70-146-22
 = Rougeole : combien de personnes un malade contamine-t-il en moyenne ? ⇒ 12 à 18
@@ -14952,6 +14993,7 @@ x La rougeole ne concerne pas les soignants ⇄ Un soignant non immunisé se vac
 = Associez le vaccin à son type. ⇒ Polio injectable : virus inactivé
 ~ Vivant, inactivé ou sous-unitaire : quel type pour chaque vaccin ?
 ~ Relie chaque vaccin à sa nature.
+~ Dans le carnet de vaccination, chaque vaccin a une nature : relie-les.
 
 @ r61-vacc-z-ty2
 = Vaccins et immunité : vrai ou faux ? ⇒ Vrai
@@ -15507,6 +15549,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Rhinite allergique rebelle au traitement habituel : que proposer ?
 ~ Allergie nasale aux acariens non contrôlée : quel traitement de fond spécifique ?
 - Chirurgie des sinus d’emblée
+~ Rhinite aux acariens, trois sprays essayés sans succès : quel traitement de plusieurs années ?
 
 @ r61-sin-f3-def1
 = Sinusite maxillaire aiguë bactérienne : arguments ? ⇒ Douleur unilatérale ; Augmentation en tête penchée ; Rhinorrhée purulente unilatérale
@@ -15936,12 +15979,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Enfant enrhumé et fébrile : que prescrire ?
 ~ Rhume de l’enfant : quelle prise en charge ?
 - Aérosols de bronchodilatateur / Macrolide 5 jours
+~ Trois ans, nez qui coule, 38,5 °C, tympans normaux : quelle ordonnance ?
 
 @ r61-sin-w-rhino-vaso
 = Vasoconstricteurs oraux pour un rhume : risque à connaître ? ⇒ AVC et infarctus
 ~ Pourquoi déconseiller la pseudoéphédrine orale ?
 ~ Décongestionnant oral : quels accidents graves redouter ?
 - Cirrhose / Surdité brutale
+~ Comprimé contre le nez bouché chez un hypertendu : quel danger vasculaire ?
 
 @ r61-sin-w2-chr1
 = Associer chaque sinusite chronique à sa cause évoquée. ⇒ Appariement
@@ -16185,12 +16230,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Combien de temps poursuivre une immunothérapie allergénique ?
 ~ Comprimés de graminées commencés en janvier : jusqu’à quand ?
 - 2 mois / 1 semaine / 12 ans
+~ Allergène à dose croissante sous la langue : combien d’années de traitement ?
 
 @ r61-v70-148-35
 = Spray nasal de corticoïde : vers où diriger l’embout ? ⇒ Vers la paroi externe
 ~ Comment orienter le flacon pour éviter l’épistaxis ?
 ~ Saigne du nez depuis qu’il traite sa rhinite : quelle direction conseiller ?
 - Vers le plancher / Vers l’œil / Vers le menton
+~ Pulvérisation nasale : quelle partie de la narine viser ?
 
 @ r61-v70-148-36
 = Sinusite compliquée d’un empyème sous-dural : quelle prise en charge ? ⇒ Neurochirurgie en urgence
@@ -17196,11 +17243,13 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Le tympan est rouge mais plat, l’enfant hurle : quelle otite ?
 ~ Rougeur isolée du tympan : que conclure ?
 - Otite séreuse / Perforation tympanique
+~ Tympan rouge parce qu’il crie, relief conservé : que conclure sur l’otite ?
 
 @ r61-oto-u-oma2
 = OMA purulente : signes à l’otoscopie ? ⇒ Tympan bombant ; Tympan opaque ; Épanchement rétrotympanique
 ~ À quoi ressemble le tympan d’une otite purulente ?
 ~ Otoscopie : quels signes d’otite moyenne aiguë purulente ?
+~ 14 mois, 39 °C, oreille tirée : quelles anomalies l’otoscope doit-il montrer ?
 
 @ r61-oto-u3-epi1
 = Otite moyenne aiguë de l’enfant : facteurs favorisants ? ⇒ Crèche ; Tabagisme passif ; Absence d’allaitement maternel
@@ -17213,6 +17262,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Tympan rosé, relief normal, enrhumé : comment nommer cette otite ?
 ~ Fièvre et tympan rouge sans pus derrière : quel diagnostic ?
 - Mastoïdite / Cholestéatome
+~ Rhinopharyngite, tympan vascularisé, marteau bien visible : quel diagnostic d’oreille ?
 
 @ r61-oto-w-def
 = Oreille douloureuse, otoscopie normale : quel nom ? ⇒ Otalgie réflexe
@@ -24510,6 +24560,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Comment savoir si une douleur retentit sur la vie ?
 ~ Quelle question mesure la gêne causée par la douleur ?
 - Lieu de naissance / Allergies connues / Siège de la douleur
+~ « Vous réveille-t-elle la nuit ? » : quelle conséquence de la douleur cherche-t-on ?
 
 @ r61-dlr-w-neuro
 = Questionnaire de dépistage d’une douleur neuropathique ? ⇒ DN4
@@ -24522,6 +24573,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Femme douloureuse partout, fatiguée, bilan normal : quelle maladie ?
 ~ Quel diagnostic évoque une douleur diffuse avec sommeil non réparateur ?
 - Spondylarthrite / Sclérose en plaques / Ostéomalacie
+~ Douleurs de la tête aux pieds, réveil épuisé, VS normale, 45 ans : quel diagnostic ?
 
 @ r61-hbpr-g-dem1
 = SBAU de l’homme : intérêt de l’échographie réno-vésico-prostatique ? ⇒ Résidu post-mictionnel et retentissement
@@ -24734,6 +24786,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Marche talonnante et VGM élevé : que doser ?
 ~ Quel dosage devant une sclérose combinée de la moelle ?
 - Cuprurie / Plombémie / Acide urique
+~ Végétalien, pas de sens de position des orteils, hématies géantes : que doser ?
 
 @ r61-dipl-w-trop
 = Déviation manifeste d’un œil vers le dehors : terme ? ⇒ Exotropie
@@ -24746,6 +24799,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel nerf souffre d’une hypertension intracrânienne, où que soit la lésion ?
 ~ HTIC et vision double horizontale : quel nerf atteint ?
 - II / VIII / XI
+~ Tumeur frontale, diplopie à l’horizontale trompeuse : quel nerf est étiré ?
 
 @ r61-depa-a-iat2
 = Sujets âgés hospitalisés perdant de l’indépendance : proportion ? ⇒ Environ un tiers
@@ -27004,6 +27058,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle portion de la langue dépend du VII pour les saveurs ?
 ~ Opéré de l’oreille moyenne, sucre mal perçu à gauche : quelle zone ?
 - Bord droit seul / Pointe seule / Luette
+~ Paralysie faciale avec goût altéré : sur quelle surface de langue ?
 
 @ r61-v71-109-02
 = Quel trouble extrême de la marche donne une atteinte bifrontale ? ⇒ Astasie-abasie
@@ -27042,6 +27097,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que fait la démyélinisation à la vitesse d’un signal visuel ?
 ~ Damier, P100 à 135 ms à gauche, 100 à droite : quelle anomalie ?
 - Fréquence augmentée / Onde dédoublée / Tracé plat
+~ Potentiels évoqués visuels, séquelle de névrite : quel paramètre reste perturbé ?
 
 @ r61-v71-146-06
 = Quel vaccin donné à la mère protège son bébé de la bronchiolite ? ⇒ Abrysvo

@@ -743,6 +743,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Dans quel cas laver la peau avant l’antiseptique alcoolique ?
 ~ Pied terreux à préparer au bloc : pourquoi le laver d’abord ?
 - Si le patient est à jeun / Après la suture / Si l’opérateur le souhaite
+~ Préparation cutanée : quelle situation rend le savon obligatoire avant l’antiseptique ?
 
 @ r61-v70-004-18
 = Signalement externe d’une infection nosocomiale : quel outil national ? ⇒ e-SIN
@@ -1253,6 +1254,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Adulte lucide opposé à un traitement vital : que faire ?
 ~ Adulte capable qui décline un traitement indispensable à sa survie : attitude ?
 - Saisir le procureur pour le contraindre / Administrer le soin à son insu
+~ « Je ne veux pas de cette transfusion », dit un adulte lucide en danger : que faire ?
 
 @ r61-droi-y-da1
 = Directives anticipées (loi Claeys-Leonetti 2016) : vrai ou faux ? ⇒ Vrai
@@ -1967,6 +1969,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Coma et limitation des soins : quel écrit consulter d’abord ?
 ~ Où chercher en premier ce que voulait un patient inconscient ?
 - Carte Vitale / Témoignage des soignants
+~ Limiter les traitements d’un patient dans le coma : quel document primer sur les proches ?
 
 @ r61-ethi-l-rip1
 = RIPH (loi Jardé) : vrai ou faux ? ⇒ Évaluer
@@ -2523,6 +2526,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Quel numéro d’écoute donner à une victime de violences conjugales ?
 ~ Voisine frappée, pas de danger ce soir, besoin d’être écoutée : quel numéro ?
 - 3977 / 115 / 116 117
+~ Affiche aux toilettes de la maternité, femmes battues : quel numéro y lit-on ?
 
 @ r61-v70-011-38
 = Violence vicariante : que désigne-t-elle ? ⇒ Atteindre l’autre à travers l’enfant
@@ -4515,6 +4519,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Qui a un droit de refus quand le procureur ordonne l’examen ?
 ~ Suicide suspect, parents opposés à l’examen du corps : qui peut l’empêcher ?
 - Le conjoint seul / Le notaire / La personne de confiance
+~ Famille, conjoint, avocat : lequel peut bloquer une autopsie décidée par la justice ?
 
 # --- item 14 ---
 
@@ -6310,6 +6315,7 @@ x C’est un contrat signé avec l’hôpital ⇄ C’est un échange sans valeu
 ~ Jusqu’à quel terme déclarer une grossesse à l’Assurance maladie ?
 ~ Déclaration de grossesse : terme à ne pas dépasser ?
 - 18 SA / 32 SA
+~ Enceinte de 12 SA, formulaire oublié : jusqu’à quand peut-elle l’envoyer ?
 
 @ r61-gn-v-diag
 = Retard de règles, hCG positive : examen localisant la grossesse ? ⇒ Échographie endovaginale
@@ -6356,6 +6362,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Pourquoi déclarer la grossesse avant 14 SA ?
 ~ À quoi sert surtout la déclaration de grossesse précoce ?
 - Réservation du bloc opératoire / Choix du mode d’accouchement
+~ « À quoi bon l’envoyer avant 14 SA ? », dit une femme enceinte : que répondre ?
 
 @ r61-gn-w-diag-hcg
 = Diagnostic biologique de grossesse le plus fiable ? ⇒ hCG plasmatique
@@ -6863,12 +6870,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Enceinte et fébrile : quelle bactérie redoutée dans le sang ?
 ~ Fièvre de grossesse : quel germe menace le fœtus sans signe local ?
 - Helicobacter pylori / Bordetella pertussis
+~ Fromage au lait cru, 28 SA, 38,8 °C : quel germe chercher dans le sang ?
 
 @ r61-cg-s-fiev2
 = Fièvre isolée sans point d’appel à 30 SA : antibiothérapie probabiliste ? ⇒ Amoxicilline
 ~ Enceinte, {38,5-39,5} °C, aucun foyer : quel antibiotique ?
 ~ Fièvre nue de la grossesse : quel traitement contre Listeria ?
 - Vancomycine orale / Fosfomycine monodose
+~ 39 °C à 26 SA, examen et ECBU normaux : que prescrire sans attendre les hémocultures ?
 
 @ r61-cg-t-hpp1
 = Hémorragie du post-partum : premiers gestes ? ⇒ Délivrance artificielle ; Révision utérine ; Massage utérin ; Sondage vésical
@@ -7076,12 +7085,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel type d’hypertension existe déjà au premier trimestre ?
 ~ Première consultation à 11 SA, 152/96 deux fois : quel type ?
 - Éclampsie / Effet blouse blanche certain / HTA du post-partum
+~ Tension à 15/10 déjà avant 20 SA : dans quelle catégorie ranger cette hypertension ?
 
 @ r61-v70-024-11
 = HTA de la grossesse : à partir de quelle pression est-elle sévère ? ⇒ 160/110 mmHg
 ~ Quels chiffres imposent de traiter sans délai une femme enceinte ?
 ~ 33 SA, céphalées, tension prise deux fois : quels chiffres imposent l’urgence ?
 - 150/95 mmHg / 135/85 mmHg / 180/130 mmHg
+~ Au-dessus de quels chiffres hospitaliser aussitôt une femme enceinte hypertendue ?
 
 @ r61-v70-024-12
 = Hémorragie du post-partum : quand l’acide tranexamique n’est-il plus utile ? ⇒ Après 3 heures
@@ -8431,6 +8442,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Au-delà de quel ARN viral éviter la voie basse ?
 ~ Séropositive mal observante en fin de grossesse : quel seuil fait opérer ?
 - > 10 copies/mL / > 500 000 copies/mL / > 2 copies/mL
+~ Séropositive en fin de grossesse : au-dessus de quel chiffre éviter l’accouchement naturel ?
 
 @ r61-v70-027-04
 = Prévenir la listériose : quelle température maximale du réfrigérateur ? ⇒ 4 °C
@@ -8451,6 +8463,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quelle part des nouveau-nés souffre d’un trouble du spectre lié à l’alcool ?
 ~ Maternité de 2 000 naissances par an : quelle proportion touchée ?
 - Environ 8 % / Environ 50 % / Environ 0,01 %
+~ Sur 100 bébés nés en France, combien portent la marque d’un alcool maternel ?
 
 @ r61-v70-027-07
 = Toxoplasmose congénitale : quel suivi ophtalmologique pour l’enfant ? ⇒ Fond d’œil répété plusieurs années
@@ -8464,6 +8477,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quand le parasite traverse-t-il le plus souvent le placenta ?
 ~ Séroconversion pendant la grossesse : à quel terme le passage est-il le plus fréquent ?
 - Cinquième semaine / Péri-conceptionnel / Quatrième mois
+~ Plus la grossesse avance, plus le toxoplasme passe : à quelle période est-ce le pire ?
 
 @ r61-v70-027-09
 = Femme enceinte non immunisée : qui doit changer la litière du chat ? ⇒ Une autre personne
@@ -8520,6 +8534,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quel délai pour la prophylaxie antirétrovirale du bébé ?
 ~ Naissance à 9 h, mère traitée, charge indétectable : quand donner le sirop ?
 - À 6 semaines / À 1 mois / À 3 mois
+~ Zidovudine du bébé d’une mère séropositive : quel délai maximal après la naissance ?
 
 @ r61-v70-027-18
 = Varicelle maternelle : quelle période autour de l’accouchement menace le nouveau-né ? ⇒ 5 jours avant à 2 jours après
@@ -11072,6 +11087,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Ado dont les règles sont hémorragiques depuis le début : que vérifier ?
 ~ Premières règles très abondantes : quel bilan sanguin ?
 - Dosage du cortisol / Caryotype
+~ Anémie par les règles à 13 ans, saignements de nez fréquents : que doser ?
 
 @ r61-cyme-h-men1
 = Arguments pour un trouble de l’hémostase devant des ménorragies ? ⇒ Début dès la ménarche ; Saignement après extraction dentaire ; Épistaxis répétées
@@ -11151,6 +11167,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Règles anarchiques, test de grossesse négatif : quelle image ?
 ~ Quel examen regarde l’utérus en premier ?
 - TEP-scanner / Radiographie du bassin
+~ Saignements irréguliers à 42 ans, non enceinte : quel premier examen d’imagerie ?
 
 @ r61-cyme-w-cycle
 = Cycle menstruel normal (FIGO) : durée habituelle des règles ? ⇒ ≤ 8 jours
@@ -11513,6 +11530,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Jeune femme sans antécédent qui débute la pilule : quel progestatif ?
 ~ Débuter une pilule combinée : quelle molécule progestative ?
 - Gestodène / Chlormadinone
+~ Première ordonnance de contraception à 19 ans : quel progestatif associer à l’éthinylestradiol ?
 
 @ r61-ctr-ov3-mama1
 = Allaitement exclusif, bébé de {2-5} mois, retour des règles : condition MAMA manquante ? ⇒ Aménorrhée persistante
@@ -11526,6 +11544,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Pilule au {gestodène|désogestrel}, mollet gonflé et douloureux : que craindre ?
 ~ Mollet chaud et tendu sous pilule combinée : quel diagnostic ?
 - Sciatique / Déchirure musculaire
+~ Pilule de troisième génération depuis deux mois, jambe gonflée : quel accident ?
 
 @ r61-ctr-ov3-uli1
 = Rapport à risque il y a {4-5} jours : pilule d’urgence ? ⇒ Ulipristal acétate
@@ -11697,6 +11716,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Pilules et DIU : que sais-tu de leurs risques ?
 ~ Contraception et effets indésirables : vrai ou faux ?
 + Le DIU hormonal réduit le volume des règles ⇄ Le DIU hormonal augmente le volume des règles
+~ Pilule, implant, stérilet : effets secondaires, vrai ou faux ?
 
 @ r61-ctr-v-modal
 = Modalités de contraception : vrai ou faux ? ⇒ Hormonale, DIU, barrière, naturelle, définitive
@@ -11758,6 +11778,7 @@ x L’acte peut se faire le jour de la demande ⇄ Un délai de réflexion de 4 
 ~ Pilule combinée : quelle complication grave surveiller ?
 ~ Œstroprogestatifs : quel danger vital ?
 - Hyperthyroïdie / Insuffisance rénale terminale
+~ Pourquoi interroger sur les phlébites familiales avant une pilule combinée ?
 
 @ r61-ctr-w-mineure
 = Mineure demandant une contraception sans ses parents : conduite ? ⇒ Prescription confidentielle
@@ -11819,6 +11840,7 @@ x L’acte peut se faire le jour de la demande ⇄ Un délai de réflexion de 4 
 ~ Pilule du lendemain : comment agit-elle ? Vrai ou faux ?
 ~ Contraception d’urgence en comprimé : que sais-tu ?
 x Elle provoque un avortement ⇄ Elle retarde l’ovulation
+~ Rapport non protégé il y a trois jours, pilule d’urgence : vrai ou faux ?
 
 @ r61-v70-036-01
 = Contraception la plus efficace en pratique courante ? ⇒ Implant
@@ -11943,6 +11965,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ À partir de quelle corpulence préférer une autre méthode au lévonorgestrel ?
 ~ Lévonorgestrel demandé par une femme en surpoids : à partir de quel IMC faiblit-il ?
 - De 23 à 24 / Moins de 16 / De 19 à 21
+~ Pilule du lendemain moins fiable chez une femme ronde : quel IMC pose problème ?
 
 @ r61-v70-036-19
 = Préservatif masculin : quel produit le fragilise ? ⇒ Lubrifiant gras
@@ -12438,12 +12461,14 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Quelle limite d’âge féminin fixe la loi pour l’implantation ?
 ~ 44 ans, embryons congelés : quelle limite de transfert ?
 - 50 ans / 38 ans / 55 ans
+~ Don d’ovocytes : à partir de quel anniversaire l’implantation devient-elle impossible ?
 
 @ r61-v70-039-03
 = FIV : quelle complication grave du traitement par gonadotrophines ? ⇒ Hyperstimulation ovarienne
 ~ Quel syndrome associe ascite et gros ovaires après une ponction folliculaire ?
 ~ Ponction il y a cinq jours, +4 kg, ventre tendu, oligurie : quelle complication ?
 - Ménopause / Prolapsus / Insuffisance ovarienne
+~ Stimulation pour FIV, ventre gonflé, essoufflement, hématocrite à 48 % : que se passe-t-il ?
 
 @ r61-v70-039-04
 = Autoconservation d’ovocytes sans motif médical : à partir de quel âge ? ⇒ 29 ans
@@ -12588,6 +12613,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Kyste de l’ovaire, douleur soudaine et vomissements : que craindre ?
 ~ Femme de {20-35} ans : douleur brutale d’un côté du bassin, hCG négatives. Diagnostic ?
 - Endométriose superficielle / Colique hépatique
+~ Étudiante pliée en deux depuis une heure, masse ovarienne de 8 cm : quel diagnostic ?
 
 @ r61-algp-w-chro
 = Douleur pelvienne chronique : caractéristique distinctive par rapport à la douleur aiguë ? ⇒ Retentissement psychologique et social
@@ -12634,6 +12660,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Ovaire tordu : que sais-tu ?
 ~ Suspicion de torsion ovarienne : vrai ou faux ?
 + Un kyste de l’ovaire la favorise ⇄ Une contraception orale la favorise
+~ Annexe tordue chez une femme jeune : quelle prise en charge, vrai ou faux ?
 
 @ r61-algp-z-hcg
 = Avant toute imagerie d’une douleur pelvienne aiguë : dosage sanguin ? ⇒ hCG plasmatiques
@@ -12647,6 +12674,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Kyste ovarien, douleur puis tension qui chute, hCG négatives : quoi suspecter ?
 ~ Du sang plein le ventre, pas de grossesse, un kyste connu : diagnostic ?
 - Fibrome en nécrobiose / Pyosalpinx
+~ Test de grossesse négatif, hémopéritoine, ovaire kystique : quelle cause ?
 
 @ r61-apel-m-img1
 = Algie pelvienne : associer situation et imagerie ⇒ Associer
@@ -12714,24 +12742,28 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Quel piège éviter devant une aggravation brutale ?
 ~ Endométriose suivie, douleur différente depuis ce matin, malaise : quel réflexe ?
 - Augmenter l’opioïde / Arrêter la contraception / Conseiller le repos
+~ Douleurs anciennes du bassin, crise inhabituelle ce soir : quelle attitude avoir ?
 
 @ r61-v70-040-10
 = Douleur pelvienne chronique avec sensibilisation : quel antalgique de fond ? ⇒ Amitriptyline
 ~ Quel antidépresseur tricyclique soulage ce type de douleur ?
 ~ Brûlures du bassin depuis deux ans, bilan normal, sommeil haché : que proposer ?
 - Fentanyl / Colchicine / Codéine
+~ Bassin hypersensible au moindre contact, sommeil perturbé : quelle molécule à faible dose ?
 
 @ r61-v70-040-11
 = Douleur chronique : que perd-elle par rapport à l’aiguë ? ⇒ Fonction d’alarme
 ~ Quel rôle biologique n’a plus une douleur installée ?
 ~ Dix ans de douleurs, lésions traitées : quel rôle cette douleur a-t-elle perdu ?
 - Durée / Mémoire / Rythme
+~ Une douleur aiguë protège ; une douleur chronique, non : qu’a-t-elle perdu ?
 
 @ r61-v70-040-12
 = Névralgie pudendale : quelle position soulage ? ⇒ Assise sur les toilettes
 ~ Dans quelle position s’efface la douleur du périnée ?
 ~ Comptable, brûlure du périnée assise au bureau : qu’est-ce qui la soulage ?
 - Sur un tabouret dur / Jambes croisées / À moto
+~ Critères de Nantes : sur quel siège la douleur du périnée cède-t-elle ?
 
 @ r61-v70-040-13
 = Salpingite : où prélever pour chercher la bactérie ? ⇒ Endocol
@@ -13115,28 +13147,33 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Aménorrhée primaire : range chaque cause selon le développement mammaire. ⇒ Syndrome de Rokitansky
 ~ Jamais réglée : seins présents ou non, quelle cause ?
 ~ Range les causes d’aménorrhée primaire selon la poitrine.
+~ Jeune fille de 16 ans jamais réglée : classe les causes selon ses seins.
 
 @ r61-amen-x-pr2
 = Aménorrhée primaire, seins développés, utérus absent : examen distinguant les deux causes ? ⇒ Caryotype
 ~ Pas d’utérus mais des seins normaux : quel test sépare Rokitansky et insensibilité ?
 ~ Agénésie utérine, puberté mammaire normale : examen décisif ?
 - Hystérosalpingographie / Dosage du cortisol
+~ Seins normaux, vagin court, pas d’utérus à l’échographie : quel examen tranche ?
 
 @ r61-amen-x-se1
 = Aménorrhée secondaire, hCG négatives : associe le profil à la cause. ⇒ FSH élevée : cause ovarienne
 ~ Interprète FSH et œstradiol dans une aménorrhée secondaire.
 ~ Aménorrhée : relie chaque profil hormonal à son origine.
+~ Règles absentes depuis six mois : que disent les dosages ? Associe.
 
 @ r61-amen-x-se2
 = Aménorrhée secondaire : signes cliniques à rechercher ? ⇒ Bouffées de chaleur ; Galactorrhée ; Hirsutisme ; Amaigrissement
 ~ Que chercher à l’interrogatoire et à l’examen devant des règles disparues ?
 ~ Aménorrhée secondaire : signes orientant vers la cause ?
+~ Règles arrêtées depuis quatre mois : quels symptômes demander à la patiente ?
 
 @ r61-amen-x-se3
 = Aménorrhée secondaire, FSH et œstradiol bas, prolactine normale : examen ? ⇒ IRM hypothalamo-hypophysaire
 ~ Hypogonadisme central sans hyperprolactinémie chez une femme : quelle imagerie ?
 ~ FSH et œstradiol effondrés : quel examen d’imagerie ?
 - Scanner surrénalien / Radiographie de la main
+~ Aménorrhée, gonadotrophines basses, céphalées : où regarder, et avec quel examen ?
 
 @ r61-amen-x-se4
 = Démarche devant une aménorrhée secondaire : vrai ou faux ? ⇒ Vrai
@@ -13165,6 +13202,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ FSH très haute chez une femme de 32 ans sans règles : diagnostic ?
 ~ Ovaires épuisés avant 40 ans : quel nom ?
 - Syndrome de Sheehan / Hyperthyroïdie / Synéchies
+~ 34 ans, bouffées de chaleur, règles disparues, FSH à 60 : quel diagnostic ?
 
 @ r61-v70-042-04
 = Aménorrhée hypothalamique fonctionnelle : quel risque à long terme ? ⇒ Ostéoporose
@@ -13499,6 +13537,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Règles hémorragiques sans lésion : quel traitement sans hormone ?
 ~ Réduire vite des règles abondantes sans hormone : quel médicament ?
 - Aspirine / Protamine
+~ Règles très abondantes, pilule refusée : quel comprimé antifibrinolytique ?
 
 @ r61-hgen-x-bi1
 = Adolescente, ménorragies depuis la ménarche : maladie à rechercher en tête ? ⇒ Maladie de Willebrand
@@ -13903,6 +13942,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Fille avec X fragile : est-elle aussi atteinte qu’un garçon ?
 ~ Mutation complète FMR1 : que donne-t-elle chez une fille ?
 - Toujours une cécité / Une intelligence supérieure
+~ X fragile : à quelle atteinte s’attendre quand l’enfant est une fille ?
 
 @ edn-045-fmr1-macroorchidie
 = Quels signes évoquent un syndrome de l’X fragile chez le garçon ? ⇒ Visage allongé ; Grandes oreilles décollées ; Macroorchidie après la puberté ; Hyperlaxité articulaire
@@ -15700,6 +15740,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 = Quels risques expose une femme porteuse d’une prémutation FMR1 ? ⇒ Insuffisance ovarienne prématurée ; Syndrome tremblement-ataxie (FXTAS) ; Enfant porteur d’une mutation complète
 ~ Femme avec prémutation de l’X fragile : que risque-t-elle ?
 ~ Prémutation FMR1 : quels risques pour elle et ses enfants ?
+~ Entre 55 et 200 répétitions CGG chez une femme : à quoi s’attendre ?
 
 @ r61-xf-q-mec1
 = X fragile, mutation complète : conséquence sur le gène FMR1 ? ⇒ Méthylation et extinction
@@ -15718,12 +15759,14 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Pourquoi une fille avec X fragile est-elle souvent peu touchée ?
 ~ X fragile chez la fille : qu’est-ce qui la protège en partie ?
 - Présence d’un chromosome Y / Alimentation précoce
+~ Deux X dont un muté : quel phénomène atténue l’atteinte des filles ?
 
 @ r61-xf-s-form2
 = Femme prémutée FMR1 : risque pour sa descendance ? ⇒ Expansion en mutation complète
 ~ Mère porteuse d’une prémutation FMR1 : que peut-il arriver à la répétition ?
 ~ Prémutation chez la mère : quel danger pour l’enfant ?
 - Fusion de deux chromosomes / Perte totale de l’X
+~ 90 répétitions CGG chez la mère : que risque le gène en passant à l’enfant ?
 
 @ r61-xf-test
 = Quel gène analyser pour confirmer un syndrome de l’X fragile ? ⇒ FMR1
@@ -15791,6 +15834,7 @@ x Le diagnostic repose sur le caryotype standard ⇄ Le diagnostic repose sur l�
 ~ Tremblement et marche ivre chez un grand-père d’enfant X fragile : quel nom ?
 ~ Un homme de {60-75} ans porteur de prémutation tremble : diagnostic ?
 - Maladie de Wilson / Sclérose latérale amyotrophique
+~ Grand-père ataxique, IRM avec hypersignal des pédoncules cérébelleux, porteur FMR1 : quel syndrome ?
 
 @ r61-xf-w-macro
 = Garçon pubère, déficience intellectuelle, grandes oreilles, gros testicules : diagnostic ? ⇒ Syndrome de l’X fragile
@@ -20097,6 +20141,7 @@ x La progestérone est effondrée ⇄ Une sensibilité aux hormones est en cause
 ~ Débuter une pilule estroprogestative : vrai ou faux ?
 x La pilule débute au 14e jour ⇄ La pilule débute au premier jour des règles
 x Le tabac après 35 ans est compatible ⇄ Le tabac après 35 ans est contre-indiquant
+~ Consultation pour une première contraception orale : vrai ou faux ?
 
 @ r61-ctr-w-risquev
 = Contraception chez une femme à risque vasculaire : vrai ou faux ? ⇒ Œstroprogestatifs contre-indiqués si fumeuse après 35 ans
@@ -26952,6 +26997,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Dyschésie cataméniale : quel organe est probablement atteint ?
 ~ Dysménorrhée depuis l’adolescence, douleurs à la selle rythmées par les règles : quelle localisation digestive ?
 - Appendice / Estomac / Vésicule biliaire
+~ Défécation douloureuse chaque mois au moment des règles : où est le nodule ?
 
 @ r61-v71-018-01
 = Mon espace santé : de quel délai dispose l’usager pour s’opposer à l’ouverture de son profil ? ⇒ 1 mois
@@ -28146,12 +28192,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Certificat de décès : quelle partie sert aux statistiques de l’Inserm ?
 ~ Médecin de garde, décès par infarctus, certificat électronique : où noter la cause ?
 - Livret de famille / Permis d’inhumer / Registre communal
+~ Partie anonyme et cachetée du certificat de décès : comment s’appelle-t-elle ?
 
 @ r61-v71-013-05
 = Qu’est-ce qui remplace la visite pour inscrire un enfant au judo ou au tennis ? ⇒ Questionnaire de santé
 ~ Licence sportive d’un mineur : quel document les parents remplissent-ils ?
 ~ Fille de 9 ans, inscription au basket, aucun souci connu : quel papier fournir ?
 - Attestation scolaire / Électrocardiogramme / Courbe de croissance
+~ Petite footballeuse de 10 ans, première licence : que remplissent ses parents ?
 
 @ r61-v71-050-11
 = Quel contexte de naissance expose à la hernie inguinale du garçon ? ⇒ Prématurité

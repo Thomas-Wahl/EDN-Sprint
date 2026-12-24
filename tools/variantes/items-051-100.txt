@@ -1077,6 +1077,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Arthrite septique avant 4 ans : quelle bactérie domine ?
 ~ Genou infecté chez un enfant de {2-3} ans : germe attendu ?
 - Neisseria gonorrhoeae / Haemophilus influenzae b
+~ Crèche, 18 mois, boiterie, CRP à 25 : quel germe chercher par PCR ?
 
 @ r61-boit-y-ar1
 = Enfant qui boite avec de la fièvre : vrai ou faux ? ⇒ Vrai
@@ -1146,6 +1147,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Quelle urgence le score de Kocher aide-t-il à reconnaître ?
 ~ Score de Kocher à 4 chez un enfant boiteux : quel diagnostic ?
 - Synovite aiguë transitoire / Fracture sous-périostée / Arthrite juvénile
+~ Fièvre, appui impossible, CRP haute : que redoute-t-on chez ce petit boiteux ?
 
 @ r61-v70-054-04
 = Boiterie : quelle marche révèle une faiblesse du moyen fessier ? ⇒ Dandinante
@@ -2038,6 +2040,7 @@ x Un seul médecin gère tout ⇄ La décision se prend à plusieurs
 ~ Brûlures symétriques des pieds à bord net chez un petit : comment ont-elles été faites ?
 ~ Brûlure en chaussette ou en gant : quel mécanisme suspecter ?
 - Contact avec du sable chaud / Allergie de contact
+~ Pieds brûlés jusqu’aux chevilles, trace en chaussette : qu’a-t-on fait à l’enfant ?
 
 @ r61-mal-w-carnet
 = Enquête clinique devant une suspicion de maltraitance : vrai ou faux ? ⇒ Carnet de santé, antécédents, développement
@@ -2316,11 +2319,13 @@ x Le secret médical interdit de signaler ⇄ La loi délie du secret pour signa
 ~ Nourrisson, sang sous la dure-mère des deux côtés, aucun choc raconté : que craindre ?
 ~ Hématomes sous-duraux inexpliqués d’un nourrisson : quelle cause ?
 - Chute du canapé / Anévrisme rompu
+~ Enfant de 4 mois somnolent, saignements crâniens d’âges différents : que suspecter ?
 
 @ r61-malt-m-tdm2
 = Suspicion de bébé secoué : bilan associé ? ⇒ Fond d’œil ; Squelette complet ; Bilan d’hémostase
 ~ Bébé secoué suspecté : quels autres examens ?
 ~ Après le scanner d’un bébé secoué : que compléter ?
+~ Nourrisson secoué hospitalisé : que chercher aux yeux, aux os et dans le sang ?
 
 @ r61-malt-m-tdm3
 = TDM du bébé secoué : vrai ou faux ? ⇒ Vrai/Faux
@@ -2416,6 +2421,7 @@ x Un cliché du seul membre douloureux suffit ⇄ Un bilan du squelette entier e
 ~ Fracture métaphysaire en coin chez un bébé : que faut-il en penser ?
 ~ Que signifie une fracture en coin de la métaphyse chez un nourrisson ?
 - Séquelle d’une vaccination dans la cuisse / Signe d’ostéomyélite
+~ Radiographie à 4 mois, arrachement métaphysaire « en anse de seau » : qu’en déduire ?
 
 @ r61-silv-w-spec
 = Fracture du nourrisson : très ou peu spécifique de maltraitance ? ⇒ Très : côtes postérieures, métaphyses ; peu : clavicule
@@ -2718,6 +2724,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Que signifie un écart entre canines supérieur à 3 cm sur une morsure ?
 ~ Morsure humaine large de 3,5 cm : quel auteur probable ?
 - Un nourrisson / Un frère de 3 ans / Un rongeur
+~ « C’est son petit frère », arcade dentaire large de 3,8 cm : qui a mordu ?
 
 @ r61-v70-057-37
 = Enfant maltraité qui suit n’importe quel adulte inconnu : quel trouble ? ⇒ Désinhibition du contact social
@@ -2819,6 +2826,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ De combien de temps le département dispose-t-il pour évaluer une situation ?
 ~ CRIP saisie aujourd’hui : quand l’évaluation doit-elle être rendue au plus tard ?
 - 6 mois / 1 semaine / 18 mois
+~ Situation d’enfant signalée à la CRIP : au bout de combien de temps une conclusion ?
 
 @ r61-v70-057-52
 = France : à quelle fréquence un enfant est-il tué par sa famille ? ⇒ Un tous les 5 jours
@@ -3174,6 +3182,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Riche ou pauvre : combien d’années de vie séparent les hommes ?
 ~ Hommes les plus riches et les plus pauvres : quel écart de durée de vie ?
 - ≈ 5 ans / ≈ 20 ans
+~ Espérance de vie des 5 % d’hommes les plus aisés : combien de plus ?
 
 @ r61-prc-def
 = Vrai ou faux sur la définition de la précarité (Wresinski) ⇒ Absence d’une ou plusieurs sécurités
@@ -3278,6 +3287,7 @@ x Son nom peut être donné à un centre d’hébergement ⇄ Son nom ne se donn
 ~ La précarité s’installe partout et dure : comment l’appelle-t-on ?
 ~ Logement, travail, santé perdus depuis des années : quel terme ?
 - Pauvreté monétaire simple / Vulnérabilité légère
+~ Ressources, logement, santé : quand tout manque durablement, de quoi parle-t-on ?
 
 @ r61-prc-n-rec1
 = Santé et précarité : vrai ou faux ? ⇒ Vrai/Faux
@@ -3332,6 +3342,7 @@ x Elle mène vite à la grande pauvreté ⇄ Elle ne mène à la pauvreté que s
 ~ En France depuis {3-9} semaines sans papiers, appendicite : qui paie ?
 ~ Trop tôt pour l’AME, vie en danger : quel dispositif ?
 - Assurance du pays d’origine / Paiement total par le patient
+~ En France depuis un mois, sans titre de séjour, elle accouche : quelle prise en charge ?
 
 @ r61-prc-ov4-empp1
 = À la rue, propos délirants, calme, refuse de consulter : dispositif ? ⇒ Équipe mobile de psychiatrie-précarité
@@ -3626,6 +3637,7 @@ x L’espérance de vie à la rue est la même qu’ailleurs ⇄ L’espérance 
 ~ Sans papiers, en France depuis {4-10} mois : quelle couverture ?
 ~ Quel dispositif paie les soins d’un étranger sans titre de séjour ?
 - Allocation aux adultes handicapés / Régime agricole
+~ Résident sans papiers depuis six mois, faibles ressources : quel droit ouvrir ?
 
 @ r61-prc-w-cumul
 = Personnes en grande précarité : facteur de risque le plus surreprésenté ? ⇒ Tabagisme
@@ -4126,6 +4138,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Schizophrène dangereux qui refuse les soins : que faire ?
 ~ Rechute psychotique, danger, refus : quelle mesure ?
 - Traitement caché dans le repas / Simple rendez-vous à un mois
+~ Il se croit persécuté, menace ses voisins, refuse d’être hospitalisé : quel cadre légal ?
 
 @ r61-scz-b-reh1
 = Schizophrénie : interventions psychosociales au long cours ? ⇒ Remédiation cognitive ; Pair-aidance ; Aide au logement
@@ -5174,6 +5187,7 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 ~ Patient bipolaire déprimé traité par antidépresseur seul : que craindre ?
 ~ Quel accident thymique redouter sous antidépresseur chez un bipolaire ?
 - Syndrome malin des neuroleptiques / Démence
+~ Bipolaire déprimé sous sertraline seule, il ne dort plus : que se passe-t-il ?
 
 @ r61-bip-w2-som1
 = Patient bipolaire sous lithium : surveillance par le médecin généraliste ? ⇒ Lithiémie ; Fonction rénale ; TSH et calcémie ; Interactions avec AINS et thiazidiques
@@ -5361,12 +5375,14 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Combien de temps le lithium met-il à calmer un accès maniaque ?
 ~ Avant de juger le lithium inefficace dans la manie : combien de temps attendre ?
 - 10 minutes / 48 heures / 6 mois
+~ Accès maniaque sous lithium depuis hier, rien ne change : quel délai annoncer ?
 
 @ r61-v70-064-20
 = Manie résistante aux médicaments : quel traitement non médicamenteux ? ⇒ Électroconvulsivothérapie
 ~ Que proposer pour une manie grave après échec des thymorégulateurs ?
 ~ Accès maniaque réfractaire : quelle technique sous anesthésie ?
 - Psychanalyse / Jeûne / Hypnose
+~ Manie grave malgré lithium et olanzapine : quel traitement au bloc proposer ?
 
 @ r61-v70-064-21
 = Trouble bipolaire stabilisé : quel rythme de vie protéger en premier ? ⇒ Le sommeil
@@ -5586,6 +5602,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quel nom porte la conviction d’avoir des bêtes sous la peau ?
 ~ 72 ans, apporte des « insectes » dans un sachet, peau grattée : quel syndrome ?
 - Ganser / Münchhausen / Diogène
+~ Il gratte sa peau pour en sortir des vers que personne ne voit : quel syndrome ?
 
 @ r61-v70-065-03
 = Trouble délirant : pourquoi éviter de contredire frontalement ? ⇒ Rupture de l’alliance
@@ -6206,6 +6223,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Troubles anxieux du sujet âgé : particularités ? ⇒ Plaintes somatiques ; Troubles du sommeil ; Facteurs de stress liés aux pertes ; Risque suicidaire à évaluer
 ~ Anxiété après 70 ans : quelles particularités ?
 ~ Personne âgée anxieuse : que voit-on, que chercher ?
+~ Anxieux à 78 ans : par quels signes cela s’exprime-t-il ?
 
 @ r61-p66-r-anx1
 = Troubles anxieux, traitement de fond : vrai ou faux ? ⇒ Évaluer
@@ -6397,6 +6415,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Qu’appelle-t-on stress ?
 ~ En physiologie, à quoi correspond le stress ?
 - Forme légère de dépression / Trait de personnalité anxieuse
+~ Examen, froid ou deuil : comment définir ce que ces épreuves provoquent en nous ?
 
 @ r61-p66-w-def-toc
 = Compulsions : définition ? ⇒ Actes répétitifs pour réduire l’anxiété
@@ -6409,6 +6428,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Reviviscences 10 jours après un accident grave : quel diagnostic ?
 ~ Moins d’un mois après un traumatisme psychique : quel trouble ?
 - Trouble panique / Bouffée délirante aiguë
+~ Attentat il y a deux semaines, cauchemars et évitement : quel nom à ce stade ?
 
 @ r61-p66-w-pan
 = Attaque de panique aux urgences, bilan organique normal : conduite ? ⇒ Réassurance et contrôle respiratoire
@@ -6619,6 +6639,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quelle hormone accélère le cœur dès le premier instant d’un stress ?
 ~ Freinage brutal en voiture, cœur qui cogne : quelle hormone surrénalienne ?
 - DHEA / Rénine / Aldostérone
+~ Chien qui surgit, pupilles larges, mains moites : quelle hormone en quelques secondes ?
 
 @ r61-v70-066-11
 = Burn-out : quel médecin associer pour adapter le poste ? ⇒ Médecin du travail
@@ -9594,6 +9615,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Une femme enceinte fume : que risque surtout le bébé ?
 ~ Tabac et grossesse : quel effet sur le fœtus ?
 - Maturité pulmonaire retardée / Post-maturité
+~ Dix cigarettes par jour pendant la grossesse : qu’attend-on sur les courbes du fœtus ?
 
 @ r61-v70-075-01
 = Un paquet de cigarettes par jour pendant trois décennies : combien de paquets-années ? ⇒ 30
@@ -9718,6 +9740,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quelle fraction des cancers du poumon est attribuable au tabac ?
 ~ Sur 100 cancers bronchiques, combien tiennent à la cigarette ?
 - Environ 20 % / Environ 100 % / Environ 5 %
+~ Cancer du poumon : quelle proportion disparaîtrait sans cigarette ?
 
 @ r61-v70-075-20
 = Fagerström : quel délai avant la première cigarette cote le maximum ? ⇒ Moins de 5 minutes après le réveil
@@ -11129,6 +11152,7 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 ~ Quel nombre de critères signe la forme grave ?
 ~ Craving, tolérance, sevrage, perte de contrôle, abandon des loisirs, dangers : quel seuil atteint ?
 - 3 / 9 / 10
+~ DSM-5, onze critères d’addiction : combien au minimum pour la forme la plus grave ?
 
 @ r61-v70-078-11
 = Buprénorphine : quel délai après la dernière prise d’héroïne ? ⇒ Au moins 6 à 8 heures
@@ -11554,18 +11578,21 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 ~ Quel facteur non modifiable domine dans cette maculopathie ?
 ~ Mère et fille consultent, drusen chez la mère seule : quel facteur ?
 - Sexe masculin / Port de lentilles / Traumatisme
+~ Maladie de la macula : pourquoi touche-t-elle surtout les octogénaires ?
 
 @ r61-v70-081-52
 = DMLA : combien de personnes touchées en France environ ? ⇒ Plus d’un million
 ~ Quel ordre de grandeur pour cette maladie de la macula en France ?
 ~ Campagne de dépistage des seniors : combien de Français seraient concernés ?
 - Mille / Dix millions
+~ Première cause de malvoyance après 50 ans en France : combien de malades ?
 
 @ r61-v70-081-53
 = DMLA : quel facteur alimentaire protège ? ⇒ Poissons gras et légumes verts
 ~ Quelle alimentation réduit le risque de maladie maculaire ?
 ~ Mère malvoyante, 60 ans, drusen débutants : quoi mettre dans l’assiette ?
 - Sel iodé / Céréales raffinées / Eau minérale riche en calcium
+~ Quels aliments conseiller à la fille d’une patiente atteinte de DMLA ?
 
 @ r61-v70-081-54
 = Cécité dans le monde : quelle première cause curable ? ⇒ Cataracte
@@ -12542,6 +12569,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Œil violacé, douleur intense, bonne vue : que faire ?
 ~ Sclérite probable : quelle conduite ?
 - Collyre décongestionnant / Port d’un cache pendant 8 jours
+~ Rougeur violacée qui ne blanchit pas à la néosynéphrine, douleur nocturne : que faire ?
 
 @ r61-oeil-s-sbav2
 = Œil rouge en médecine générale : collyre à ne pas prescrire sans avis ophtalmologique ? ⇒ Corticoïde
@@ -12585,6 +12613,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Œil collé de pus le matin, vue normale : quel diagnostic ?
 ~ Pus et rougeur sans baisse de vue : que retenir ?
 - Dacryocystite aiguë / Sclérite
+~ Paupières collées au réveil, sécrétions jaunes, vision nette : quelle cause ?
 
 @ r61-oeil-v-exam
 = Examen d’un œil rouge : vrai ou faux ? ⇒ Acuité, douleur, rougeur, pupille, fluorescéine
@@ -12646,6 +12675,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Œil rouge, vue conservée, gêne modérée : quelle cause d’abord ?
 ~ Quelle est la cause la plus banale d’œil rouge ?
 - Sclérite / Hyphéma
+~ Œil rose, larmoyant, il lit sans gêne : à quoi penser en premier ?
 
 @ r61-oeil-w-scler
 = Sclérite : caractère qui la distingue de l’épisclérite ? ⇒ Douleur intense
@@ -12968,6 +12998,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Asthmatique avec un glaucome : quelles gouttes éviter ?
 ~ Glaucome : quel collyre peut déclencher un bronchospasme ?
 - Bimatoprost / Brinzolamide
+~ Gouttes pour l’œil, puis crise d’asthme dans la nuit : quel collyre ?
 
 @ r61-glc-ov4-gafa1
 = Œil rouge douloureux au sortir du cinéma, halos colorés : diagnostic ? ⇒ Fermeture aiguë de l’angle
@@ -12999,6 +13030,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Cils plus longs, iris plus foncé : quelles gouttes en sont la cause ?
 ~ Quel collyre change la couleur de l’œil ?
 - Larmes artificielles / Antibiotique
+~ Cils épais, paupière foncée, iris brunissant : à quelle classe appartient ce collyre ?
 
 @ r61-glc-ov4-tub1
 = Glaucome évolué, acuité à {8-10}/10, se cogne aux portes : explication ? ⇒ Champ visuel tubulaire
@@ -13536,18 +13568,21 @@ x La vision reste normale ⇄ La vision chute
 ~ Quel rythme d’instillation pour le latanoprost ?
 ~ PIO 26 mmHg, première ordonnance de latanoprost : quelle posologie ?
 - Quatre par œil / Deux au réveil / Une avant chaque repas
+~ Latanoprost : combien d’instillations, et à quel moment de la journée ?
 
 @ r61-v70-084-39
 = Glaucome : quel collyre donne une couleur plus foncée à l’iris ? ⇒ Latanoprost
 ~ Quel traitement assombrit définitivement des yeux verts ?
 ~ Un seul œil traité depuis un an, devenu plus brun : quel collyre ?
 - Pilocarpine / Carbachol / Apraclonidine
+~ Yeux noisette qui brunissent d’un côté sous traitement antiglaucomateux : lequel ?
 
 @ r61-v70-084-40
 = Bêtabloquant en collyre : quel geste limite son passage général ? ⇒ Fermer l’œil et comprimer
 ~ Quel geste simple après la goutte protège le cœur ?
 ~ Timolol, pouls à 48 depuis la mise en route : quelle précaution enseigner ?
 - Doubler la goutte / Boire froid / Mettre une lentille
+~ Collyre au timolol chez un cardiaque : quel geste apprendre après la goutte ?
 
 @ r61-v70-084-41
 = Pilocarpine : par quel effet ouvre-t-elle l’angle ? ⇒ Myosis
@@ -14690,6 +14725,7 @@ x Les antibiotiques dissolvent le calcul ⇄ Les antibiotiques ne traitent que l
 ~ Calcul salivaire accessible de quelques millimètres : quelle technique ?
 ~ Comment retirer un petit calcul du canal de Wharton en gardant la glande ?
 - Ablation d’emblée de la glande / Antibiothérapie de 3 mois
+~ Colique salivaire, calcul de 3 mm mobile : quel geste épargne la glande ?
 
 @ r61-sal-w-lith-wharton
 = Lithiase submandibulaire : où palper le calcul ? ⇒ Plancher buccal
@@ -15351,6 +15387,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Lequel de ces signes désigne une zone précise du cerveau ?
 ~ Quel signe localise la lésion ?
 - Agitation nocturne / Troubles de l’attention
+~ Confusion, fatigue, vertige ou perte d’un demi-champ visuel : quel signe est focal ?
 
 @ r61-defn-gbs
 = Déficit ascendant symétrique, aréflexie, après une diarrhée : diagnostic ? ⇒ Syndrome de Guillain-Barré
@@ -15493,6 +15530,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Déficit central récent : quelles causes ?
 ~ Faiblesse soudaine d’origine cérébrale : que sais-tu ?
 + Une tumeur peut se révéler par un déficit ⇄ Un déficit progressif écarte une tumeur
+~ Déficit brutal d’un bras d’origine centrale : quelles causes ? Vrai ou faux ?
 
 @ r61-defn-v-moelle
 = Paraplégie aiguë avec niveau sensitif. Examen urgent ? ⇒ IRM médullaire
@@ -15678,6 +15716,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Accouchée, crises et déficit à bascule : quel diagnostic ?
 ~ Quelle cause vasculaire donne des déficits alternants hors territoire artériel ?
 - Tumeur cérébrale / Hypoglycémie / Méningiome
+~ J8 d’un accouchement, main droite puis gauche paralysée, crise : quel diagnostic ?
 
 @ r61-v70-091-13
 = Déficit moteur aigu, douleurs abdominales, urines rouges à la lumière : quelle maladie ? ⇒ Porphyrie aiguë intermittente
@@ -15957,6 +15996,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Douleur et déficit suivant une racine : quelle imagerie ?
 ~ Radiculopathie déficitaire : quel examen montre le conflit ?
 - Radiographie du membre / Scintigraphie osseuse
+~ Douleur de L5, steppage, réflexes modifiés : quel examen demander ?
 
 @ r61-dms-z-to1
 = Déficit moteur des membres : ordre de la démarche diagnostique ? ⇒ Central ou périphérique
@@ -17838,6 +17878,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Lumbago : quel médicament si la douleur gêne ?
 ~ Lombalgie aiguë très douloureuse : quel antalgique en premier ?
 - Antiépileptique / Infiltration épidurale
+~ Tour de reins hier, aucun drapeau rouge, estomac sain : quel comprimé quelques jours ?
 
 @ r61-rch-x-dr1
 = Rachialgie : drapeaux rouges liés au terrain ? ⇒ Usage de drogues IV ; Immunodépression ; Antécédent de cancer ; Corticothérapie prolongée
@@ -18063,18 +18104,21 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Quel changement de position réveille la douleur du coccyx ?
 ~ Tombée sur les fesses, redoute la fin des réunions : quand a-t-elle mal ?
 - En nageant / En toussant / Bras levés
+~ Coussin en anneau acheté pour son coccyx : quel mouvement lui fait le plus mal ?
 
 @ r61-v70-094-22
 = Coccygodynie : quel examen clinique confirme l’origine ? ⇒ Palpation du coccyx
 ~ Quel geste reproduit la douleur du bas du dos en position assise ?
 ~ Douleur entre les fesses, rachis lombaire souple : quel geste d’examen ?
 - Percussion rénale / Test d’Adson / Lasègue
+~ Chute sur les fesses il y a un mois : quelle zone presser pour confirmer ?
 
 @ r61-v70-094-23
 = Douleur du sillon interfessier, orifice médian et pus : quel diagnostic ? ⇒ Kyste pilonidal
 ~ Quelle affection du sillon peut mimer une douleur coccygienne ?
 ~ 21 ans, tuméfaction rouge près du coccyx, poils visibles : quel diagnostic ?
 - Escarre / Coccygodynie / Lipome
+~ Conducteur poilu et longtemps assis, abcès du pli interfessier : quelle maladie ?
 
 @ r61-v70-094-24
 = Lombalgie aiguë : quelle proportion guérit en 6 semaines ? ⇒ ≈ 90 %
@@ -18286,6 +18330,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sciatique et pied très faible, à {1-2}/5 : comment la nommer ?
 ~ Force à 2/5 sur une sciatique : quelle forme ?
 - Chronique / Bilatérale à bascule
+~ Sciatique, pied qui ne se relève plus contre la pesanteur : quel qualificatif ?
 
 @ r61-rad-j3-def1
 = Associer chaque atteinte à sa définition ⇒ Appariement
@@ -18363,12 +18408,14 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sciatique, pied qui tombe depuis hier : que faire ?
 ~ Déficit à {1-2}/5 récent sur sciatique : quelle urgence ?
 - Repos au lit deux semaines / ENMG dans un mois
+~ Steppage apparu ce matin sur une sciatique, force à 2/5 : quelle conduite ?
 
 @ r61-rad-ov3-qdc1
 = Lombosciatique, anesthésie périnéale, mictions difficiles : diagnostic ? ⇒ Syndrome de la queue de cheval
 ~ Sciatique, périnée endormi, il urine mal : diagnostic ?
 ~ Selle insensible et vessie bloquée avec sciatique : que craindre ?
 - Prostatite aiguë / Canal carpien
+~ Sciatique des deux côtés, papier toilette non senti, fuites d’urine : quel diagnostic ?
 
 @ r61-rad-ov3-s1
 = Douleur postérieure de jambe jusqu’au bord externe du pied : racine ? ⇒ S1
@@ -18474,12 +18521,14 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Que coupe-t-on pour libérer le nerf médian ?
 ~ Opérer un canal carpien : quel geste ?
 - Neurotomie du médian / Pose d’une plaque
+~ Pouce qui fond malgré l’attelle et les infiltrations : que fait le chirurgien ?
 
 @ r61-rad-s-ccttt2
 = Canal carpien bilatéral chez une femme : facteur favorisant endocrinien à rechercher ? ⇒ Hypothyroïdie
 ~ Deux canaux carpiens chez une femme fatiguée : quelle hormone vérifier ?
 ~ Canal carpien des deux côtés : quelle maladie endocrinienne chercher ?
 - Maladie d’Addison / Insuline trop élevée
+~ Prise de poids, frilosité, mains engourdies la nuit des deux côtés : que chercher ?
 
 @ r61-rad-t3-cor1
 = Sciatique commune : efficacité des corticoïdes oraux ? ⇒ Modeste
@@ -18538,6 +18587,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Traitement de première intention d’un canal carpien non compliqué ? ⇒ Attelle nocturne ; Infiltration de corticoïde ; Recherche d’une cause favorisante
 ~ Canal carpien simple : que proposer d’abord ?
 ~ Fourmis nocturnes sans déficit : quel traitement ?
+~ Caissière réveillée par des fourmillements du pouce, force normale : quelles mesures ?
 
 @ r61-rad-v-exam
 = Sciatique commune depuis 10 jours, sans signe d’alerte. Imagerie ? ⇒ Aucune
@@ -18565,12 +18615,14 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ Sciatique : quand courir aux urgences ? Vrai ou faux ?
 ~ Sciatique grave : que sais-tu ?
 + Des troubles urinaires en font une urgence ⇄ Une toux douloureuse en fait une urgence
+~ Douleur de sciatique ou de cruralgie : qui opérer sans attendre ? Vrai ou faux ?
 
 @ r61-rad-w-cc-attelle
 = Canal carpien non compliqué : traitement de première intention ? ⇒ Attelle nocturne
 ~ Canal carpien débutant : premier traitement ?
 ~ Canal carpien sans fonte musculaire : que prescrire d’abord ?
 - Morphinique au coucher / Antiépileptique d’emblée
+~ Mains engourdies au réveil depuis un mois, EMG peu altéré : quel premier traitement ?
 
 @ r61-rad-w-cc-enmg
 = Canal carpien : examen à réaliser avant une chirurgie ? ⇒ ENMG
@@ -18596,6 +18648,7 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ Une racine est pincée à la sortie du canal : quel terme ?
 ~ Disque contre racine : comment nomme-t-on l’atteinte ?
 - Myélopathie / Tendinopathie
+~ Douleur d’un dermatome, réflexe aboli, conflit discal : quel mot désigne cette atteinte ?
 
 @ r61-rad-w-etio-sympto
 = Radiculalgie : signes orientant vers une cause symptomatique ? ⇒ Douleur nocturne ; Amaigrissement ; Antécédent de cancer
@@ -18893,6 +18946,7 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Polyneuropathie : quelles zones perdent la sensibilité ?
 ~ Nerfs longs malades : où la sensibilité baisse-t-elle ?
 - En bande thoracique / En selle
+~ Diabète ancien : dans quel ordre la sensibilité disparaît-elle aux membres ?
 
 @ r61-npp-w-sla
 = Déficit moteur avec réflexes vifs et fasciculations, sans trouble sensitif : diagnostic ? ⇒ Sclérose latérale amyotrophique
@@ -20230,6 +20284,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Migraine connue et typique : faut-il une imagerie ?
 ~ Migraineux à l’examen normal : quelle imagerie ?
 - IRM annuelle de surveillance / Scanner injecté à chaque crise
+~ « Je veux un scanner pour mes migraines », crises identiques depuis dix ans : que répondre ?
 
 @ r61-ceph-w-pl1
 = Suspicion d’hémorragie méningée : aspect du LCS spécifique ? ⇒ Xanthochromie
@@ -20277,6 +20332,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 = Céphalée récente : contextes faisant rechercher une cause secondaire ? ⇒ Post-partum ; Traitement anticoagulant ; Premier épisode après 50 ans
 ~ Mal de tête nouveau : quels terrains doivent alerter ?
 ~ Qui risque une céphalée secondaire ?
+~ Céphalée inhabituelle : quels éléments du dossier imposent un bilan ?
 
 @ r61-ceph-y-dg2
 = Céphalée : éléments de l’examen clinique ? ⇒ Pression artérielle ; Fond d’œil ; Raideur de nuque
@@ -20339,12 +20395,14 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Mal de tête dès qu’on se lève, disparu allongé : quel mécanisme ?
 ~ Céphalée après péridurale, soulagée au lit : cause ?
 - Thrombose veineuse / Artérite temporale / Méningite
+~ Ponction lombaire avant-hier, mal de tête seulement debout : que se passe-t-il ?
 
 @ r61-v70-100-02
 = Femme jeune obèse, œdème papillaire, IRM normale : diagnostic ? ⇒ HTIC idiopathique
 ~ Céphalées, éclipses visuelles et surpoids, imagerie normale : à quoi penser ?
 ~ Papilles gonflées sans masse ni thrombose : quelle maladie ?
 - Hypotension intracrânienne / Migraine / Glaucome
+~ IMC à 38, flou visuel bref en se penchant, ponction à 32 cmH2O : quel diagnostic ?
 
 @ r61-v70-100-03
 = Alcoolique anticoagulé, céphalées et ralentissement depuis 3 semaines : cause ? ⇒ Hématome sous-dural chronique
@@ -29178,6 +29236,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle atteinte cardiaque précoce impose d’arrêter la clozapine ?
 ~ Schizophrénie résistante, clozapine depuis 15 jours, douleur thoracique, CRP élevée : quel diagnostic évoquer ?
 - Tamponnade / Rétrécissement aortique / Péricardite constrictive
+~ Clozapine à J20, tachycardie, fièvre, troponine haute : quel accident ?
 
 @ r61-v71-076-01
 = Sevrage alcoolique : combien de temps après le dernier verre survient le delirium tremens ? ⇒ 48 à 72 heures
@@ -29196,6 +29255,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Par quelle phase débute classiquement une érotomanie ?
 ~ Patiente convaincue d’être aimée d’un chirurgien célèbre, lettres quotidiennes : quelle phase d’érotomanie ?
 - Culpabilité / Colère / Résignation
+~ Trois phases dans l’érotomanie, dépit et rancune à la fin : laquelle ouvre la série ?
 
 @ r61-v71-054-01
 = Ostéochondrite primitive de hanche : quel signe radiographique précoce montre l’incidence de profil ? ⇒ Fracture sous-chondrale en coup d’ongle
@@ -30710,6 +30770,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel délai légal pour rendre l’évaluation d’une information préoccupante ?
 ~ Courrier parti le 2 mars : pour quand l’évaluation doit-elle être finie ?
 - 24 heures / 18 mois / 5 ans
+~ Évaluation d’une situation d’enfant en danger par le département : quelle durée maximale ?
 
 @ r61-v71-057-21
 = Que fait-on après un signalement par téléphone au parquet ? ⇒ Confirmation écrite
@@ -31021,6 +31082,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelles maladies inflammatoires des vaisseaux infarcissent les nerfs ?
 ~ Asthme, éosinophiles à 5 G/L, nerf fibulaire puis nerf ulnaire atteints : quel groupe ?
 - Dysthyroïdies / Myélopathies / Porphyries
+~ Pied tombant puis main tombante à trois semaines d’écart, purpura : quelles maladies chercher ?
 
 @ r61-v71-054-05
 = Arthrite de l’enfant : quand prélever les hémocultures ? ⇒ Avant antibiothérapie
@@ -31883,6 +31945,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Qui a écrit que la précarité est l’absence d’une ou plusieurs sécurités ?
 ~ Exposé étudiant : « l’absence d’une ou plusieurs sécurités… » : quel nom citer ?
 - Simone Veil / Xavier Emmanuelli / Bernard Kouchner
+~ Fondateur d’ATD Quart Monde, il a défini la précarité : qui est-ce ?
 
 @ r61-v71-059-20
 = Onze questions sur vacances, famille, mutuelle : que cote ce score ? ⇒ Précarité individuelle

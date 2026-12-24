@@ -65,6 +65,7 @@
 ~ Quel apport énergétique quotidien conseiller après 70 ans ?
 ~ 60 kg, 81 ans, autonome : combien de kcal par kilo prévoir ?
 - 100 / 15 / 60
+~ Résidente de 50 kg, menu à 1 500 kcal : quel apport par kilo ?
 
 @ r61-v70-252-02
 = Albumine : quelle demi-vie ? ⇒ ≈ 20 jours
@@ -672,6 +673,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Quel intervalle correspond à la classe II ?
 ~ 1,68 m, 103 kg : dans quel intervalle d’IMC est ce grade ?
 - 18,5 à 24,9 / 50 à 55 / 40 à 44,9
+~ IMC à 37 : entre quelles bornes se situe ce grade d’obésité ?
 
 @ r61-v70-253-20
 = Poids regagné cinq ans après un régime restrictif : quelle proportion ? ⇒ 80 % des patients
@@ -1016,6 +1018,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Quelle histoire dans la famille fait suspecter une cardiopathie héréditaire ?
 ~ Footballeur de 16 ans, oncle décédé sur un terrain : quel antécédent est-ce ?
 - Lombalgie / Allergie au pollen / Myopie
+~ Certificat de sport : quel drame familial précoce fait demander un ECG et un avis ?
 
 @ r61-v70-256-02
 = Licence sportive d’un mineur : quel document remplace le certificat ? ⇒ Questionnaire de santé
@@ -1780,6 +1783,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Quelle variable utilise Cockcroft mais pas CKD-EPI ?
 ~ Compte-rendu du labo rendu sans connaître la corpulence : quelle donnée manquait ?
 - Âge / Taux sanguin / Genre
+~ Âge, sexe, créatinine suffisent à CKD-EPI : quelle mesure du patient est inutile ?
 
 @ r61-v70-258-02
 = Créatinine : quel repas récent peut l’élever ? ⇒ Viande cuite
@@ -2336,6 +2340,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Des caillots bouchent les deux uretères : que devient le rein ?
 ~ Anurie avec caillots dans les deux uretères : quel diagnostic ?
 - Nécrose tubulaire par déshydratation / Glomérulonéphrite rapidement progressive
+~ Plus d’urine, créatinine à 600, cavités dilatées des deux côtés : quel mécanisme ?
 
 @ r61-hemu-f3-cyst1
 = Hématurie macroscopique de l’adulte : bilan urologique ? ⇒ Cystoscopie ; Uroscanner ; Cytologie urinaire
@@ -2608,6 +2613,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quel inconvénient d’une sonde simple devant une hématurie caillotante ?
 ~ Pourquoi choisir une sonde à trois voies en cas de caillots ?
 - Ballonnet trop petit / Durée de pose limitée / Longueur insuffisante
+~ Urines rouges et caillots, sonde classique proposée : que ne permettra-t-elle pas ?
 
 @ r61-v70-260-09
 = Hématurie avec cylindres hématiques : quelle origine ? ⇒ Glomérulaire
@@ -3391,6 +3397,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ De quoi meurent surtout les insuffisants rénaux ?
 ~ MRC : quelle cause de décès arrive en tête ?
 - Hémorragique / Pulmonaire obstructive
+~ DFG à 30 : plutôt mourir du rein, d’un cancer ou du cœur ?
 
 @ r61-irc-f3-prog1
 = Maladie rénale chronique : médicaments à éviter ? ⇒ AINS ; Aminosides ; Produits de contraste non indispensables
@@ -3553,6 +3560,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Rein d’un diabétique : quel dosage chaque année dans l’urine ?
 ~ Repérer tôt l’atteinte rénale du diabète : que doser dans l’urine ?
 - Glycosurie / Sodium urinaire
+~ Échantillon du matin d’un diabétique : quel résultat dépiste son rein ?
 
 @ r61-irc-ov3-ram1
 = MRC sous ramipril, {canicule|gastroentérite}, oligurie : conduite pour le ramipril ? ⇒ Suspension temporaire
@@ -4084,6 +4092,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quel recul faut-il pour mesurer la vitesse de déclin ?
 ~ DFG à 48 en mars, 45 en juin : quel recul attendre pour juger la pente ?
 - 1 semaine / 1 jour / 1 mois
+~ Rapidité de perte du DFG : après combien de temps peut-on l’affirmer ?
 
 @ r61-v70-264-28
 = Maladie de Fabry : quelle douleur commence dans l’enfance ? ⇒ Acroparesthésies
@@ -6954,11 +6963,13 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Calcium haut : quel médicament du cœur devient dangereux ?
 ~ Avec quel digitalique l’hypercalcémie est-elle redoutable ?
 - Aspirine / Ramipril
+~ Calcémie à 3,2 et arythmie : quel comprimé cardiaque suspendre ?
 
 @ r61-hca-x-re1
 = Hypercalcémie : ordonne le cercle vicieux rénal. ⇒ Défaut de concentration des urines
 ~ Pourquoi trop de calcium abîme-t-il vite le rein ?
 ~ Du calcium trop haut à la créatinine haute : remets les étapes.
+~ Il urine trop, se déshydrate, sa calcémie monte encore : dans quel ordre ?
 
 @ r61-hca-x-re2
 = Hypercalcémie et rein : vrai ou faux ? ⇒ Vrai
@@ -7083,12 +7094,14 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Femme triste et fatiguée, calcémie 2,9 : quel tableau psychique lui attribuer ?
 ~ Quel trouble de l’humeur révèle parfois un excès de calcium ?
 - Trouble obsessionnel / Anorexie mentale / Hypomanie
+~ Pleurs, perte d’élan, constipation, soif, calcium élevé : quel tableau psychiatrique ?
 
 @ r61-v70-268-08
 = Hyperparathyroïdie ancienne : quelle atteinte rénale chercher ? ⇒ Lithiase calcique
 ~ Quelle complication urinaire suit une hypercalcémie chronique ?
 ~ Échographie rénale de l’hyperparathyroïdie : que rechercher ?
 - Tumeur du bassinet / Hydronéphrose congénitale / Nécrose corticale
+~ Adénome parathyroïdien : que risque-t-on de voir dans les cavités rénales ?
 
 @ r61-v70-268-09
 = Hypercalcémie : quel segment de l’ECG se raccourcit ? ⇒ ST
@@ -7128,6 +7141,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Dans quel organe l’hyperparathyroïdie fait-elle des calculs ?
 ~ Coliques récidivantes et calcium à 2,75 : quelle localisation des calculs ?
 - Pancréas / Prostate / Foie
+~ PTH élevée depuis des années : où cherche-t-on des calculs à l’échographie ?
 
 @ r61-v70-268-15
 = Hypercalcémie, PTH normale-haute, rapport calcium/créatinine urinaire très bas : quel gène ? ⇒ CASR
@@ -8551,6 +8565,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quel nombre de prélèvements faire autour de l’ulcère ?
 ~ Ulcère de l’angle gastrique d’allure bénigne : combien de fragments prélever ?
 - 3 / 12 / 15
+~ Cratère antral vu en fibroscopie : combien de coups de pince sur ses bords ?
 
 @ r61-v70-272-13
 = Ulcère duodénal non compliqué : quel contrôle après traitement ? ⇒ Test respiratoire seul
@@ -8773,6 +8788,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Les solides coincent, puis les liquides, avec perte de poids : quelle origine ?
 ~ Dysphagie qui s’aggrave en quelques semaines : quel mécanisme ?
 - Neurologique / Allergique
+~ Fumeur, pain puis soupe qui ne passent plus, 8 kg perdus : quel type de dysphagie ?
 
 @ r61-dysph-v-odyno
 = Douleur à la déglutition, sans gêne au passage des aliments ? ⇒ Odynophagie
@@ -8808,6 +8824,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Avaler l’eau est plus difficile que le pain : quel type de dysphagie ?
 ~ Dysphagie aux liquides d’abord : quel mécanisme œsophagien ?
 - Ulcère gastrique / Corps étranger
+~ L’eau remonte, la viande passe : quel mécanisme d’abord ?
 
 @ r61-dysph-z2-typ1
 = Associer chaque cause à son type de dysphagie. ⇒ Appariement
@@ -8853,6 +8870,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Quel segment digestif explorer après une impaction alimentaire ?
 ~ Asthmatique de 24 ans, morceau de steak coincé : quel organe biopsier ?
 - Larynx / Thyroïde / Glotte
+~ Aliment coincé derrière le sternum chez un jeune atopique : où faire les biopsies ?
 
 @ r61-v70-273-06
 = Déglutition douloureuse trois jours après de la doxycycline : quelle cause ? ⇒ Ulcère médicamenteux
@@ -10603,12 +10621,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel état du sang à la naissance augmente la production de bilirubine ?
 ~ Hématocrite à 60 % à J1, teint jaune à J3 : quel état du sang l’explique ?
 - Carence en fer / Thrombopénie / Hémodilution
+~ Fœtus en manque relatif d’oxygène : qu’a-t-il en excès à la naissance ?
 
 @ r61-v70-278-46
 = Quel hématome de naissance aggrave l’ictère du nouveau-né ? ⇒ Céphalhématome
 ~ Quelle collection de sang crânienne majore la bilirubine ?
 ~ Ventouse, bosse pariétale ferme à J2, teint jaune : quelle lésion en cause ?
 - Hématome du cordon / Hématome surrénalien / Purpura du siège
+~ Tuméfaction du crâne limitée par les sutures, bilirubine en hausse : quelle lésion ?
 
 @ r61-v70-278-47
 = Encéphalopathie bilirubinémique : quelle posture inquiétante ? ⇒ Opisthotonos
@@ -10967,12 +10987,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Surveiller un foie cirrhotique : qui doit tenir la sonde ?
 ~ Échographie semestrielle : qu’est-ce qui la rend fiable ?
 - Le matin avant 8 h / Après arrêt des bêtabloquants
+~ Petit nodule manqué sur un foie cirrhotique : de qui dépend surtout l’examen ?
 
 @ r61-cir-e-chc2
 = Dépistage du CHC : cirrhotique pour lequel il n’est pas proposé ? ⇒ Non candidat à un traitement
 ~ Quel cirrhotique ne gagne rien au dépistage du CHC ?
 ~ Dépistage du CHC inutile : chez qui ?
 - Cirrhose virale B traitée / Absence de symptôme
+~ Child C très âgé, aucun soin du cancer possible : pourquoi arrêter les échographies ?
 
 @ r61-cir-e-ee1
 = Cirrhotique, encéphalopathie hépatique sous diurétiques : facteur déclenchant à rechercher ? ⇒ Troubles hydroélectrolytiques
@@ -10998,6 +11020,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Cirrhose et ferritine haute : quel dosage pour parler de surcharge en fer ?
 ~ Hémochromatose suspectée : quel calcul demander ?
 - Fer urinaire / Réticulocytes
+~ Ferritine à 1 500 et foie fibreux : quel rapport sanguin demander ensuite ?
 
 @ r61-cir-hd-ordre
 = Ordonne la prise en charge d’une hémorragie digestive du cirrhotique. ⇒ Remplissage prudent → vasoactif et antibiotique → endoscopie dans les 12 h
@@ -11046,6 +11069,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Cirrhose, transferrine saturée à {72-90} % : quelle maladie ?
 ~ Cirrhose, teint gris et diabète : quelle maladie du fer ?
 - Cholangite biliaire primitive / Hépatite auto-immune
+~ Foie dur, peau bronzée, arthrite des deuxièmes métacarpiennes : quelle cause ?
 
 @ r61-cir-ov3-htp1
 = Cirrhose, splénomégalie, circulation veineuse collatérale abdominale : mécanisme ? ⇒ Hypertension portale
@@ -11240,6 +11264,7 @@ x Un bêtabloquant arrête le saignement en cours ⇄ Un bêtabloquant ne traite
 ~ Tous les combien chercher un CHC chez un cirrhotique ?
 ~ Échographie du cirrhotique : quel rythme ?
 - 18 mois / 5 ans
+~ Cirrhotique vu en mars, échographie normale : quand reviendra-t-il pour la suivante ?
 
 @ r61-cir-v2-child
 = Éléments du score de Child-Pugh ? ⇒ Bilirubine ; Albuminémie ; Ascite ; Encéphalopathie
@@ -11765,6 +11790,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Quel marqueur tumoral du foie manque de sensibilité ?
 ~ Surveillance du cirrhotique : quel dosage ne remplace pas l’échographie ?
 - CA 125 / HCG / Calcitonine
+~ « Un simple dosage à la place de l’échographie ? » : quel marqueur ne suffit pas ?
 
 @ r61-v70-279-38
 = Astérixis : comment le rechercher ? ⇒ Bras tendus, mains relevées
@@ -12072,6 +12098,7 @@ x Une petite ascite se voit à l’œil nu ⇄ Une petite ascite ne se voit qu�
 ~ Ascite et veines sus-hépatiques bouchées au Doppler : quel diagnostic ?
 ~ Quelle maladie obstrue les veines qui quittent le foie ?
 - Thrombose porte / Maladie de Wilson
+~ Jeune femme sous pilule, gros foie douloureux, ascite rapide : quelle maladie ?
 
 @ r61-asci-v-carcino
 = Ascite sans cirrhose, gradient d’albumine < 11 g/L, cellules atypiques. Cause ? ⇒ Carcinose péritonéale
@@ -12101,6 +12128,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Cirrhotique : 400 neutrophiles/mm³ dans l’ascite, que conclure ?
 ~ Ascite trouble à plus de 250 neutrophiles/mm³ : quelle complication ?
 - Hémopéritoine / Péricardite constrictive
+~ Cirrhotique confus, ventre sensible, 600 neutrophiles à la ponction : quel diagnostic ?
 
 @ r61-asci-w-cause-cardio
 = Ascite avec turgescence jugulaire et reflux hépatojugulaire : cause ? ⇒ Insuffisance cardiaque droite
@@ -12142,24 +12170,28 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Très peu de liquide dans l’abdomen : quel examen le voit ?
 ~ Comment confirmer une ascite minime ?
 - Percussion attentive / Coloscopie
+~ Pas de matité mobile mais un doute sur 200 mL : quel examen trancherait ?
 
 @ r61-asci-w-img-pct
 = Ponction d’ascite exploratrice : site habituel ? ⇒ Fosse iliaque gauche
 ~ Où piquer pour ponctionner une ascite ?
 ~ Ponction d’ascite : quel point de l’abdomen choisir ?
 - Ombilic / Flanc droit au contact du foie
+~ Trocart d’ascite : de quel côté et à quelle hauteur piquer ?
 
 @ r61-asci-w-img-signes
 = Échographie devant une ascite : signe orientant vers une cirrhose ? ⇒ Foie dysmorphique à contours bosselés
 ~ Ascite à l’échographie : quel aspect du foie désigne la cirrhose ?
 ~ Que montre le foie quand une cirrhose explique l’ascite ?
 - Foie hyperéchogène lisse / Dilatation des voies biliaires
+~ Ascite à la sonde : quel aspect du foie accuse la cirrhose ?
 
 @ r61-asci-w-liq-proti
 = Ascite du cirrhotique : taux de protides habituel ? ⇒ Moins de 25 g/L
 ~ Ascite de cirrhose : combien de protides dans le liquide ?
 ~ Quel taux de protides trouve-t-on dans une ascite de cirrhose ?
 - Environ 40 g/L / Environ 80 g/L
+~ Ascite jaune citrin d’un cirrhotique : sous quel chiffre sont ses protéines ?
 
 @ r61-asci-z2-pc1
 = Péricardite constrictive : caractéristique de l’ascite ? ⇒ Gradient élevé, riche en protides
@@ -12180,12 +12212,14 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Foie cardiaque et ascite : que montre l’échographie sur les veines sus-hépatiques ?
 ~ Veines hépatiques au Doppler : quel calibre dans l’insuffisance cardiaque droite ?
 - Thrombosées / Comprimées / Inversées
+~ Foie congestif d’une insuffisance droite : à quoi ressemblent ses veines ?
 
 @ r61-v69-280-03
 = Carcinose au scanner : quel aspect prend le grand épiploon ? ⇒ Aspect en gâteau
 ~ Ascite et épiploon infiltré au scanner : comment nomme-t-on l’image ?
 ~ Quel signe scanographique de l’épiploon évoque une carcinose ?
 - Signe du tourbillon / Rail calcifié / Niveau hydroaérique
+~ Tissu graisseux devant les anses, épaissi et nodulaire au scanner : quel nom imagé ?
 
 @ r61-v69-280-04
 = Ascite, Doppler sans flux dans le tronc porte : quelle cause ? ⇒ Thrombose portale
@@ -12904,6 +12938,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ Quel déficit immunitaire rend la sérologie faussement rassurante ?
 ~ Atrophie villositaire, sérologie négative : quel dosage manque ?
 - IgE / Zinc / B12
+~ Forte suspicion de cœliaque, sérologie négative : quelle classe d’anticorps vérifier ?
 
 @ r61-v70-285-16
 = Maladie cœliaque négligée : quel lymphome craindre ? ⇒ Lymphome T intestinal
@@ -13958,6 +13993,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Quel stade correspond au prolapsus permanent ?
 ~ Paquet qui ne rentre plus, même au doigt : quel grade ?
 - 0 / 5 / 2 bis
+~ Hémorroïde sortie en permanence, irréductible : quel numéro de classification ?
 
 @ r61-v70-288-08
 = Prolapsus rectal ou hémorroïdaire : quels plis dans le prolapsus rectal ? ⇒ Circulaires, concentriques
@@ -14048,6 +14084,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Pourquoi un bébé a-t-il une hernie de l’aine ?
 ~ Hernie de l’aine avant 1 an : quelle cause anatomique ?
 - Déchirure traumatique / Excès de poids
+~ Boule de l’aine d’un bébé en pleurs : quel conduit ne s’est pas refermé ?
 
 @ r61-hern-w-etr
 = Hernie inguinale devenue dure, douloureuse, irréductible : diagnostic ? ⇒ Hernie étranglée
@@ -14068,6 +14105,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ De quel côté la hernie inguinale du garçon est-elle la plus fréquente ?
 ~ Nourrisson de 2 mois, boule de l’aine aux pleurs : quel côté parier ?
 - Croisé / Supérieur / Postérieur
+~ Un testicule descend plus tard que l’autre : de quel côté l’aine est-elle fragile ?
 
 @ r61-v70-289-03
 = Hernie : quelles trois structures la composent ? ⇒ Orifice, sac, contenu
@@ -15389,18 +15427,21 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Quel type de preuve exige-t-on avant une chimiothérapie ?
 ~ Masse pulmonaire typique au scanner, fumeur : quelle preuve manque ?
 - Génétique familiale / Thermographique / Endocrinienne
+~ « Le scanner est très évocateur, on traite ? » : quelle preuve réclame la RCP ?
 
 @ r61-v70-292-04
 = TNM : que précise la lettre M ? ⇒ Métastases à distance
 ~ Quelle extension code la troisième lettre ?
 ~ Cancer du côlon, trois nodules du foie : quelle lettre passe à 1 ?
 - Morphologie / Mutation / Mortalité
+~ T2 N1 M1 : que raconte la dernière lettre ?
 
 @ r61-v70-292-05
 = Performance status à 2 : que signifie-t-il ? ⇒ Alité moins d’un demi-jour
 ~ Quel état général correspond au grade 2 de l’OMS ?
 ~ S’habille seul, ne travaille plus, sieste de trois heures : que vaut son score ?
 - Décédé / Coma / Dépendance totale
+~ OMS à 2 chez un cancéreux : combien de temps passe-t-il au lit ?
 
 @ r61-v70-292-06
 = Marge « R1 » après chirurgie : que signifie-t-elle ? ⇒ Résidu microscopique
@@ -15427,6 +15468,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Quel performance status autonome mais inactif ?
 ~ Fait sa toilette, sieste deux heures, a arrêté l’usine : quel score OMS ?
 - 0 / 5 / 6
+~ Se lave seul, au lit un tiers du jour, a cessé son métier : quel chiffre ?
 
 @ r61-v70-292-10
 = Quel marqueur sert au dépistage organisé en population générale ? ⇒ Aucun
@@ -15689,6 +15731,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Combien de temps laisser un fragment dans le fixateur ?
 ~ Biopsie mammaire, récepteurs hormonaux à tester : quelle durée de fixation ?
 - 1 heure / 10 jours / 1 an
+~ Biopsie reçue après quatre jours dans le formol : quelle fourchette fallait-il respecter ?
 
 @ r61-v70-293-08
 = Bleu de Perls : que colore-t-il ? ⇒ Fer
@@ -16603,6 +16646,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Après une agranulocytose médicamenteuse : que sais-tu ?
 ~ Médicament responsable d’une agranulocytose : vrai ou faux ?
 + L’arrêt se fait dès la suspicion ⇄ L’arrêt attend le myélogramme
+~ Neutrophiles remontés après l’arrêt du médicament : et pour l’avenir ? Vrai ou faux ?
 
 @ r61-agra-z-pc2
 = Agranulocytose fébrile : type d’antibiothérapie ? ⇒ β-lactamine IV à large spectre
@@ -17687,6 +17731,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Cavum et virus EBV : quel cancer ?
 ~ Quel type de tumeur trouve-t-on dans le nasopharynx ?
 - Sarcome / Schwannome
+~ Homme né à Canton, ganglion cervical haut, otite unilatérale : quel type de tumeur ?
 
 @ r61-vads-k3-lang1
 = Carcinome épidermoïde de la langue : vrai ou faux ? ⇒ Vrai/Faux
@@ -26652,6 +26697,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quand poser un stent sur une sténose athéromateuse rénale ?
 ~ Quelle complication cardiaque justifie une angioplastie rénale ?
 - Protéinurie minime / HTA débutante / Rein atrophique de 6 cm
+~ Trois œdèmes pulmonaires brutaux, FEVG normale, artères rénales serrées : quelle indication ?
 
 @ r61-v71-251-01
 = Quel antidiabétique oral expose à un amaigrissement et à une acidocétose ? ⇒ Gliflozine
@@ -27299,6 +27345,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel caillot aggrave brutalement une cirrhose ?
 ~ Cirrhose décompensée en deux jours, Doppler porte silencieux : quelle complication ?
 - Torsion de rate / Anévrisme aortique / Hépatite aiguë
+~ Cirrhotique équilibré, ventre gonflé en deux jours, flux porte absent : quel diagnostic ?
 
 @ r61-v71-280-05
 = Ascite inexpliquée d’une femme de 60 ans : quel examen des ovaires ? ⇒ Échographie endovaginale
@@ -27311,12 +27358,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel récessus voit-on en premier lors d’une FAST écho ?
 ~ Accident de moto, lame noire entre foie et rein : quel récessus est rempli ?
 - Loge de Baréty / Espace de Retzius / Ligament falciforme
+~ Sang sous-hépatique à la FAST écho : dans quel recoin s’accumule-t-il d’abord ?
 
 @ r61-v71-280-07
 = Ascite riche en protides, cœur et foie normaux : quelle imagerie large ? ⇒ Scanner thoraco-abdomino-pelvien
 ~ Quel examen d’imagerie cherche la cause d’une ascite exsudative ?
 ~ Migrant de 35 ans, fièvre, ascite lymphocytaire : quelle imagerie large ?
 - Scintigraphie osseuse / Artériographie / TEP cérébrale
+~ Ascite exsudative inexpliquée : quel examen balaie ganglions, péritoine et poumons ?
 
 @ r61-v71-280-08
 = Plaquettes à 45 G/L et TP à 35 % : la ponction d’ascite est-elle possible ? ⇒ Oui, sans transfusion
@@ -27337,12 +27386,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quels vaisseaux drainent le foie vers la veine cave ?
 ~ Femme de 28 ans, polyglobulie, hépatomégalie et ascite en une semaine : quels vaisseaux ?
 - Veines rénales / Artère mésentérique / Canal thoracique
+~ Budd-Chiari : dans quels vaisseaux se trouve le caillot ?
 
 @ r61-v71-280-11
 = Liquide d’ascite blanc laiteux : quel dosage prescrire ? ⇒ Triglycérides
 ~ Quel lipide élevé signe une fuite de lymphe dans le ventre ?
 ~ Curage lombo-aortique il y a un mois, ascite couleur lait : quel dosage ?
 - Urée / LDH / Lipase
+~ Ascite chyleuse suspectée : quel dosage du liquide la prouve ?
 
 @ r61-v71-286-03
 = Selles glairo-sanglantes, fièvre, très faible inoculum : quelle bactérie ? ⇒ Shigella
@@ -27898,6 +27949,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Faut-il corriger la coagulation avant une ponction d’ascite ?
 ~ Interne commandant du plasma pour une ponction d’ascite : que lui dire ?
 - Fibrinogène / Desmopressine / Acide tranexamique
+~ INR à 2 chez un cirrhotique à ponctionner : quelle préparation ?
 
 @ r61-v71-280-14
 = Créatinine plus haute dans l’ascite que dans le sang : d’où vient le liquide ? ⇒ Voies urinaires
@@ -27911,6 +27963,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle maladie du péritoine donne un « gâteau épiploïque » ?
 ~ CA 125 à 900, ascite, nodules sous-diaphragmatiques : quel diagnostic ?
 - Hémopéritoine / Endométriose / Appendagite
+~ Ventre distendu, ovaire tumoral, épiploon en plaque : que dit le scanner ?
 
 @ r61-v71-280-16
 = Ascite et veines sus-hépatiques dilatées au Doppler : quelle origine ? ⇒ Cardiaque
@@ -28571,6 +28624,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Foie congestif, veines du cou pleines et épanchement : d’où vient l’ascite ?
 ~ Ancien irradié du thorax, ascite, jugulaires saillantes : quelle origine ?
 - Tuberculeuse / Biliaire / Ovarienne
+~ Ascite, reflux hépatojugulaire, péricarde calcifié : quel organe est en cause ?
 
 @ r61-v71-269-10
 = L’échelle des visages : quel type de mesure de la douleur ? ⇒ Auto-évaluation
@@ -28724,6 +28778,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Tous les combien faire l’échographie d’un foie à risque de tumeur primitive ?
 ~ Cirrhose virale B stable, dernière échographie en janvier : quand refaire l’examen ?
 - 3 ans / 10 ans / 2 semaines
+~ Porteur du virus B, score PAGE-B élevé : quel rythme d’échographie ?
 
 @ r61-v71-279-36
 = CHC au scanner : quel aspect suit le rehaussement artériel ? ⇒ Lavage portal
