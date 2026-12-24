@@ -420,11 +420,11 @@ C(Carte("fa-w-mal-tol", "232-15", "prises-en-charge", "FA mal tolérée", "truef
                           "V Un OAP est un signe de mauvaise tolérance | Un OAP est un signe de bonne tolérance")))
 C(Carte("fa-w-clinique", "232-06", "signes", "Présentation clinique", "single", 5,
     "Pouls radial inférieur à la fréquence cardiaque auscultée en FA rapide : nom ?",
-    ["Déficit pulsatile"],
+    ["Pouls déficitaire"],
     ["Pouls", "Auscultation", "Écart"],
     "Systoles inefficaces",
     "En FA rapide, certaines systoles trop précoces n’éjectent pas assez de sang pour être perçues au pouls : la fréquence au pouls est inférieure à la fréquence auscultée (déficit pulsatile).",
-    ESC, saisie=unique("+Déficit pulsatile", "Pouls paradoxal", "Pouls alternant", "Pouls bondissant de l’insuffisance aortique")))
+    ESC, saisie=unique("+Pouls déficitaire", "Pouls paradoxal", "Pouls alternant", "Pouls bondissant de l’insuffisance aortique")))
 C(Carte("fa-w-formes", "232-07", "maladies", "Formes cliniques usuelles", "single", 6,
     "FA de 3 semaines, cardioversion envisagée : forme ?",
     ["Persistante"],
@@ -678,7 +678,7 @@ C(Carte("fa-s2-cli1", "232-06", "signes", "FA : présentation clinique", "truefa
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("fa-u2-com1", "232-09", "etiologies", "Comorbidités de la FA", "multiple", 2,
     "Comorbidités de la FA à rechercher et traiter ?",
-    ["HTA", "Obésité", "Apnées du sommeil", "Consommation d’alcool", "Hypothyroïdie fruste corrigée"],
+    ["HTA", "Obésité", "Apnées du sommeil", "Consommation d’alcool"],
     ["Oreillette", "AF-CARE"],
     "Facteurs",
     "Comorbidités de la FA à traiter systématiquement (approche AF-CARE de l’ESC 2024) : HTA, obésité, diabète, apnées du sommeil, alcool, sédentarité, insuffisance cardiaque, coronaropathie, valvulopathies, cardiomyopathies, hyperthyroïdie. Elles favorisent le remodelage atrial. Autres déclencheurs : tonus vagal, effort.",

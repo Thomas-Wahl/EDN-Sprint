@@ -450,7 +450,7 @@ C(Carte("secs-a-nut3", "181-19", "sante-publique", "Produits de la nutrivigilanc
     ["Anses", "Alimentation"],
     "Champ",
     "Compléments alimentaires, aliments enrichis, nouveaux aliments et denrées destinées à une alimentation particulière.",
-    CSP, saisie=multiple("+Compléments alimentaires", "+Aliments enrichis", "+Nouveaux aliments", "Médicaments génériques", "Dispositifs médicaux")))
+    CSP, saisie=multiple("+Compléments alimentaires", "+Aliments enrichis", "+Nouveaux aliments", "Vaccins pédiatriques", "Dispositifs médicaux")))
 C(Carte("secs-a-bio1", "181-20", "sante-publique", "Biovigilance", "truefalse", 3,
     "Biovigilance : vrai ou faux ?",
     ["Évaluer"],

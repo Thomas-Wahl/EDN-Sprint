@@ -248,7 +248,7 @@ C(Carte("nour-x-ch1", "048-01", "medicaments", "Choix du lait", "multi", 5,
     ["Protéines", "Arsenic", "Carences"],
     "Contre-indications",
     "Pas de lait de vache (trop riche en protéines, pauvre en fer), ni de lait de chèvre ou de brebis, ni de boissons végétales (les boissons au riz contiennent de l’arsenic). Seules les préparations infantiles conformes (y compris à base de protéines de riz ou de soja) sont utilisables.",
-    ESPGHAN, saisie=multiple("+Lait de vache", "+Lait de chèvre", "+Boisson au riz", "+Boisson à l’amande", "Préparation à base de protéines de riz", "Préparation pour nourrissons")))
+    ESPGHAN, saisie=multiple("+Lait de vache", "+Lait de chèvre", "+Boisson au riz", "+Boisson à l’amande", "Hydrolysat de protéines de riz", "Préparation pour nourrissons")))
 C(Carte("nour-x-ch2", "048-01", "medicaments", "Allergie aux protéines du lait de vache", "order", 5,
     "APLV du nourrisson non allaité : ordonne les laits de substitution.",
     ["Hydrolysat poussé de protéines"],
@@ -274,11 +274,11 @@ C(Carte("nour-x-vk1", "048-01", "medicaments", "Vitamine K", "single", 5,
     SFP, saisie=unique("+Deux doses", "Une dose", "Quatre doses", "Une dose hebdomadaire jusqu’à 3 mois")))
 C(Carte("nour-x-am1", "048-01", "prises-en-charge", "Allaitement maternel", "single", 4,
     "OMS : après 6 mois, durée de poursuite de l’allaitement ?",
-    ["Aussi longtemps que souhaité"],
+    ["Arrêt quand mère et enfant veulent"],
     ["Diversification", "Mère", "Enfant"],
     "Durée",
     "Allaitement maternel exclusif recommandé jusqu’à 6 mois, puis poursuivi pendant la diversification aussi longtemps que la mère et l’enfant le souhaitent (l’OMS propose jusqu’à 2 ans ou plus). Il renforce le lien mère-enfant.",
-    OMS, saisie=unique("+Aussi longtemps que souhaité", "Arrêt à 6 mois", "Arrêt à 9 mois", "Arrêt à la première dent")))
+    OMS, saisie=unique("+Arrêt quand mère et enfant veulent", "Arrêt à 6 mois", "Arrêt à 9 mois", "Arrêt à la première dent")))
 
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("nour-y-di1", "048-04", "prises-en-charge", "Pratique de la diversification", "truefalse", 4,
@@ -395,11 +395,11 @@ C(Carte("v70-048-02", "048-01", "sante-publique", "Alimentation lactée", "uniqu
     ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+HTLV-1", "Hépatite C", "Hépatite B", "Toxoplasmose")))
 C(Carte("v70-048-03", "048-01", "medicaments", "Alimentation lactée", "unique", 5,
     "Allergie aux protéines de lait de vache confirmée : quel lait en premier ?",
-    ["Hydrolysat poussé"],
+    ["Lait à hydrolysat poussé"],
     ["Moins de 6 mois", "Lait médical"],
     "Biologie",
     "L’hydrolysat extensif (caséine, protéines solubles ou riz) est le premier choix ; acides aminés si échec ou forme grave.",
-    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Hydrolysat poussé", "Lait de chèvre", "Lait sans lactose", "Lait de croissance")))
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Lait à hydrolysat poussé", "Lait de chèvre", "Lait sans lactose", "Lait de croissance")))
 C(Carte("v70-048-04", "048-01", "mecanismes", "Alimentation lactée", "unique", 5,
     "Teneur du lait maternel en protéines par rapport au lait de vache ?",
     ["Plus faible"],
@@ -739,11 +739,11 @@ C(Carte("v71-048-18", "048-01", "medicaments", "Un schéma plus court", "unique"
     ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Deux doses", "Une dose", "Six doses", "Dix doses")))
 C(Carte("v71-048-19", "048-01", "sante-publique", "Quand sevrer ?", "unique", 1,
     "Diversification faite, mère qui aime allaiter : jusqu’à quand poursuivre ?",
-    ["Aussi longtemps que souhaité"],
+    ["Jusqu’à la date souhaitée"],
     ["Deux ans et plus selon l’OMS", "Aucune limite médicale"],
     "Durée",
     "L’OMS cite deux ans ou plus.",
-    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Aussi longtemps que souhaité", "Jusqu’à huit mois au plus", "Jusqu’à la reprise du travail", "Jusqu’aux premières dents")))
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Jusqu’à la date souhaitée", "Jusqu’à huit mois au plus", "Jusqu’à la reprise du travail", "Jusqu’aux premières dents")))
 C(Carte("v71-048-20", "048-01", "sante-publique", "Un bouclier digestif", "unique", 1,
     "Quelle maladie infectieuse recule le plus chez les bébés nourris au sein ?",
     ["Gastro-entérite"],

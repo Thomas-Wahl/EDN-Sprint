@@ -629,7 +629,7 @@ C(Carte("v70-240-23", "240-07", "sante-publique", "Hypoglycémie", "unique", 7,
     ["Patient inconscient", "Kit au réfrigérateur"],
     "Acteur",
     "École et conjoint formés.",
-    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+L’entourage", "Le patient seul", "Le pharmacien seul", "L’employeur seul")))
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+L’entourage", "Le patient lui-même", "Le pharmacien", "L’employeur")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-240-24", "240-01", "complications", "Hypoglycémie", "unique", 7,

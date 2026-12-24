@@ -794,7 +794,7 @@ C(Carte("taba-g3-dose1", "075-26", "medicaments", "Substituts nicotiniques : sur
     ["Tabac", "Sevrage"],
     "Surdosage",
     "Substituts nicotiniques : dose adaptée à la dépendance (Fagerström), association patch + forme orale ; sous-dosage : envie de fumer, irritabilité, troubles du sommeil, faim ; surdosage : nausées, céphalées, palpitations, bouche pâteuse, diarrhée → réduire la dose.",
-    CUNEA, saisie=multiple("+Nausées", "+Palpitations", "+Céphalées", "Irritabilité et envie de fumer", "Envie de fumer")))
+    CUNEA, saisie=multiple("+Nausées", "+Palpitations", "+Céphalées", "Irritabilité", "Augmentation de l’appétit")))
 C(Carte("taba-g3-mst1", "075-27", "sante-publique", "Tabac : professionnels prescripteurs", "multiple", 3,
     "Substituts nicotiniques : professionnels autorisés à prescrire ?",
     ["Infirmiers", "Sages-femmes", "Masseurs-kinésithérapeutes"],

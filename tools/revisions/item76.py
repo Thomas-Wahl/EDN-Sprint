@@ -306,11 +306,11 @@ C(Carte("alc-w-comorb", "076-09", "maladies", "Comorbidités addictives et psych
     SFA, saisie=unique("+Tabac", "Jeux vidéo", "Café", "Achats compulsifs")))
 C(Carte("alc-w-social", "076-10", "sante-publique", "Alcool et précarité", "single", 6,
     "Mésusage d’alcool chez un patient précaire : dispositif médico-social spécialisé ?",
-    ["CSAPA"],
+    ["Centre d’addictologie (CSAPA)"],
     ["Addictologie", "Gratuit", "Ambulatoire"],
     "Centre de soins",
     "Les CSAPA (centres de soins, d’accompagnement et de prévention en addictologie) assurent gratuitement une prise en charge médico-psycho-sociale. Les CAARUD accueillent les usagers actifs (réduction des risques).",
-    SFA, saisie=unique("+CSAPA", "Centre de vaccination", "Centre de planification", "Centre médico-psychologique de l’enfant")))
+    SFA, saisie=unique("+Centre d’addictologie (CSAPA)", "Centre de vaccination", "Centre de planification", "Centre médico-psychologique de l’enfant")))
 C(Carte("alc-w-compl-neuro", "076-12", "complications", "Complications médicales de l’alcool", "multi", 6,
     "Complications neurologiques du mésusage chronique d’alcool ?",
     ["Polyneuropathie, Wernicke, Korsakoff, atrophie cérébelleuse"],

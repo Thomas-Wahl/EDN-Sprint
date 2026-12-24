@@ -345,7 +345,7 @@ C(Carte("conv-t-pl2", "346-06", "imagerie", "Ponction lombaire après convulsion
     ["Vaccination", "12 mois"],
     "Indications",
     "PL : signes méningés, troubles de conscience persistants, âge < 6 mois, vaccination incomplète avant 12 mois, antibiothérapie préalable.",
-    PED, saisie=multiple("+Signes méningés", "+Troubles de conscience persistants", "+Antibiothérapie préalable", "Crise brève chez un enfant de 2 ans", "Antécédent familial de crise fébrile")))
+    PED, saisie=multiple("+Signes méningés", "+Troubles de conscience persistants", "+Antibiothérapie préalable", "Épisode bref chez un enfant de 2 ans", "Antécédent familial de crise fébrile")))
 
 # --- couverture 2026-12 (vague 23) ---
 C(Carte("conv-p-eti1", "346-03", "etiologies", "Convulsion fébrile du nourrisson", "truefalse", 3,

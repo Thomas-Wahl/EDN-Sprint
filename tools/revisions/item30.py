@@ -15,7 +15,7 @@ C(Carte("prem-inbp", "30-01", "signes", "Infection bactérienne néonatale", "mu
     ["Température", "Hémodynamique"],
     "INBP",
     "Tout nouveau-né qui va mal, sans cause évidente, est a priori infecté : fièvre (> 38 °C) ou hypothermie (< 36 °C), tachycardie (> 160/min) ou bradycardie, signes de détresse respiratoire, troubles hémodynamiques (temps de recoloration > 3 s, marbrures, teint gris), troubles neurologiques (hypotonie, léthargie, convulsions), troubles digestifs (refus de boire, vomissements). Facteurs de risque : portage de streptocoque B sans antibioprophylaxie complète, fièvre maternelle > 38 °C, rupture des membranes > 12 h, prématurité spontanée < 37 SA. Urgence : hémoculture, ponction lombaire si possible, antibiothérapie probabiliste (amoxicilline + aminoside ± céfotaxime).",
-    HAS, saisie=multiple("+Hypothermie", "+Teint gris", "+Refus de boire", "+Temps de recoloration supérieur à 3 secondes", "Ictère apparu au troisième jour isolé", "Érythème toxique isolé")))
+    HAS, saisie=multiple("+Hypothermie", "+Teint gris", "+Refus de boire", "+Temps de recoloration supérieur à 3 secondes", "Ictère du troisième jour", "Érythème toxique")))
 C(Carte("prem-inbp-ancien", "30-01", "prises-en-charge", "Infection bactérienne néonatale", "sort", 3,
     "Ancienne ou actuelle pratique face au risque d’infection néonatale ?",
     ["Surveillance clinique standardisée : actuelle"],

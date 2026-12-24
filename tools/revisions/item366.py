@@ -403,7 +403,7 @@ C(Carte("aes-s2-vio1", "366-07", "prises-en-charge", "Exposition sexuelle après
     ["Violence", "Agression"],
     "Prise en charge",
     "Après un viol : accueil, examen et prélèvements médico-légaux idéalement en unité médico-judiciaire ; test de grossesse et contraception d’urgence ; sérologies initiales (VIH, VHB, VHC, syphilis) ; prophylaxie VIH selon l’évaluation (souvent si source inconnue), vaccination VHB, traitement présomptif des IST selon le cas ; suivi psychologique ; signalement si mineur.",
-    CNS, saisie=multiple("+Prophylaxie VIH selon l’évaluation", "+Contraception d’urgence", "+Sérologies initiales", "+Test de grossesse", "Toilette vaginale avant l’examen", "Report de l’examen à 1 mois")))
+    CNS, saisie=multiple("+Prophylaxie VIH selon l’évaluation", "+Contraception d’urgence", "+Sérologies initiales", "+Test de grossesse", "Toilette vaginale avant l’examen", "Premier rendez-vous à 1 mois")))
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("aes-w2-tpe1", "366-01", "seuils", "Délai du traitement post-exposition", "unique", 2,
@@ -516,7 +516,7 @@ C(Carte("aes-s3-pre1", "366-09", "sante-publique", "Prévention des AES : mesure
     ["Soignant", "Exposition"],
     "Prévention",
     "Prévention des AES : précautions standard (gants si contact avec du sang, lunettes), matériel sécurisé, ne jamais recapuchonner, élimination immédiate dans un collecteur adapté placé à portée de main ; vaccination VHB obligatoire pour les professionnels de santé exposés (article L.3111-4 du Code de la santé publique).",
-    PILLY, saisie=multiple("+Gants si contact avec du sang", "+Collecteur à portée de main", "+Matériel sécurisé", "Recapuchonnage des aiguilles", "Désinfection des aiguilles pour réutilisation")))
+    PILLY, saisie=multiple("+Gants si contact avec du sang", "+Collecteur à portée de main", "+Matériel sécurisé", "Recapuchonnage des aiguilles", "Rinçage du matériel pour réemploi")))
 
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("aes-t3-pea1", "366-01", "maladies", "AES : peau saine", "unique", 2,
@@ -761,7 +761,7 @@ C(Carte("v71-366-07", "366-09", "germes", "Un liquide innocent", "unique", 3,
     ["Sauf si sang visible", "Comme la salive"],
     "Liquide",
     "Salive, sueur et larmes ne transmettent pas non plus.",
-    ("INRS · Accidents d’exposition au sang, prévention", "https://www.inrs.fr"), saisie=unique("+Urine", "Liquide pleural", "Liquide amniotique", "Liquide céphalorachidien")))
+    ("INRS · Accidents d’exposition au sang, prévention", "https://www.inrs.fr"), saisie=unique("+Urine", "Liquide pleural", "Liquide amniotique", "Sécrétions vaginales")))
 C(Carte("v71-366-08", "366-09", "prises-en-charge", "Elle se recouvre toute seule", "unique", 4,
     "Prise de sang : quel dispositif recouvre la pointe juste après usage ?",
     ["Aiguille à gaine activable"],

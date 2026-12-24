@@ -423,7 +423,7 @@ C(Carte("adp-d3-bio1", "220-12", "biologie", "Adénopathie de l’enfant : bilan
     ["Ganglion", "Enfant"],
     "Examens",
     "Adénopathie superficielle de l’enfant sans porte d’entrée évidente : NFS-frottis, CRP, LDH, échographie ganglionnaire, sérologies orientées (EBV, CMV, toxoplasmose, Bartonella), IDR ou test IGRA, radiographie thoracique (masse médiastinale, indispensable avant toute anesthésie générale pour biopsie) ; biopsie si signes de malignité.",
-    HEMA, saisie=multiple("+NFS avec frottis", "+Échographie ganglionnaire", "+Radiographie thoracique", "IRM cervicale d’emblée", "Biopsie chirurgicale d’emblée")))
+    HEMA, saisie=multiple("+NFS avec frottis", "+Échographie ganglionnaire", "+Radiographie thoracique", "IRM cervicale d’emblée", "Biopsie chirurgicale en premier")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("adp-e3-bio1", "220-10", "biologie", "Adénopathies : sérologies", "multiple", 2,
@@ -432,7 +432,7 @@ C(Carte("adp-e3-bio1", "220-10", "biologie", "Adénopathies : sérologies", "mul
     ["Ganglion", "Infection"],
     "Sérologies",
     "Polyadénopathies : bilan de première intention : hémogramme avec frottis (syndrome mononucléosique, lymphocytose), CRP, LDH, sérologies orientées (VIH, EBV, CMV, toxoplasmose, syphilis), radiographie thoracique ; biopsie ganglionnaire si persistance > 4-6 semaines ou signes de gravité.",
-    PILLY, saisie=multiple("+VIH", "+EBV", "+Toxoplasmose", "Sérologie de la rage", "Sérologie de la leptospirose")))
+    PILLY, saisie=multiple("+VIH", "+EBV", "+Toxoplasmose", "Rage", "Leptospirose")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("adp-h3-enf1", "220-08", "maladies", "Adénopathie de l’enfant : causes", "match", 2,

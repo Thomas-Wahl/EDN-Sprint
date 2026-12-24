@@ -1042,7 +1042,7 @@ C(Carte("v71-163-37", "163-06", "medicaments", "Un sirop resté au placard", "un
     ["Risque de dépression respiratoire", "Aucune efficacité prouvée"],
     "Conseil",
     "Il expose à l’apnée.",
-    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Contre-indiqué", "Utile le soir", "Utile à demi-dose", "Utile en cas de cyanose")))
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Contre-indiqué", "Utile le soir", "Utile à demi-dose", "Conseillé après 1 mois")))
 C(Carte("v71-163-38", "163-06", "prises-en-charge", "Six semaines et déjà bleu", "unique", 1,
     "Bébé de 6 semaines, quintes avec bradycardies : où le prendre en charge ?",
     ["À l’hôpital, sous monitorage"],

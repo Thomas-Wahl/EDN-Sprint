@@ -30,7 +30,7 @@ C(Carte("dage-map", "26-02", "signes", "Menace d’accouchement prématuré", "m
     ["Col", "Activité utérine"],
     "Étiologies fréquentes",
     "La MAP associe des contractions utérines régulières et douloureuses et des modifications cervicales (raccourcissement, ouverture au toucher vaginal, longueur du col < 25 mm à l’échographie endovaginale) entre 22 et 36 SA + 6 jours. Rechercher une cause : infection urinaire ou pyélonéphrite, chorioamniotite, rupture prématurée des membranes, hydramnios, grossesse multiple, placenta prævia, HRP. Prise en charge : tocolyse, corticothérapie anténatale avant 34 SA, sulfate de magnésium avant 32 SA si accouchement imminent, transfert en maternité adaptée.",
-    CNGOF, saisie=multiple("+Contractions utérines régulières et douloureuses", "+Col raccourci à l’échographie", "+Terme entre 22 et 37 SA", "+Recherche d’une infection urinaire", "Col sans modification", "Contractions indolores irrégulières sans modification du col")))
+    CNGOF, saisie=multiple("+Contractions utérines régulières et douloureuses", "+Col raccourci à l’échographie", "+Terme entre 22 et 37 SA", "+Recherche d’une infection urinaire", "Col sans modification", "Contractions indolores et espacées")))
 C(Carte("dage-hrp-pec", "26-03", "prises-en-charge", "Urgence de l’hématome rétroplacentaire", "multi", 1,
     "Quelle prise en charge en urgence d’un hématome rétroplacentaire avec fœtus vivant ?",
     ["Extraction fœtale urgente, réanimation, bilan CIVD"],
@@ -132,7 +132,7 @@ C(Carte("dage-x-hrp1", "026-03", "signes", "Hématome rétroplacentaire", "multi
     ["Utérus de bois", "Sang", "Prééclampsie"],
     "Tableau",
     "Hématome rétroplacentaire : douleur abdominale brutale en coup de poignard, contracture utérine permanente (utérus de bois), métrorragies noirâtres peu abondantes, souvent HTA ou prééclampsie, anomalies du rythme cardiaque fœtal, risque de CIVD.",
-    CNGOF, saisie=multiple("+Douleur brutale en coup de poignard", "+Contracture utérine permanente", "+Métrorragies noirâtres peu abondantes", "+Hypertension artérielle", "Utérus souple indolore", "Saignement rouge abondant indolore")))
+    CNGOF, saisie=multiple("+Douleur brutale en coup de poignard", "+Contracture utérine permanente", "+Métrorragies noirâtres peu abondantes", "+Hypertension artérielle", "Utérus souple entre les contractions", "Saignement rouge abondant sans douleur")))
 C(Carte("dage-x-hrp2", "026-03", "prises-en-charge", "Hématome rétroplacentaire", "sort", 5,
     "HRP : range chaque mesure selon l’état fœtal.",
     ["Césarienne en urgence"],
@@ -271,7 +271,7 @@ C(Carte("dage-d3-hrp1", "026-01", "maladies", "Hématome rétroplacentaire", "mu
     ["Placenta", "Grossesse"],
     "Signes",
     "Douleur abdominale aiguë de la femme enceinte : hématome rétroplacentaire (douleur en coup de poignard, utérus de bois, métrorragies noirâtres peu abondantes, contexte de prééclampsie, anomalies du rythme cardiaque fœtal, risque de CIVD : extraction fœtale souvent indiquée), rupture utérine, HELLP, causes non obstétricales (appendicite, pyélonéphrite).",
-    CNGOF, saisie=multiple("+Douleur en coup de poignard", "+Utérus de bois", "+Anomalies du rythme cardiaque fœtal", "Contractions indolores espacées", "Utérus souple indolore")))
+    CNGOF, saisie=multiple("+Douleur en coup de poignard", "+Utérus de bois", "+Anomalies du rythme cardiaque fœtal", "Contractions espacées", "Utérus souple indolore")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("dage-g3-dif1", "026-02", "etiologies", "Douleur abdominale de la grossesse : HRP", "unique", 3,

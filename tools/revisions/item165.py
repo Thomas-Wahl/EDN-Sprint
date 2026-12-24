@@ -70,7 +70,7 @@ C(Carte("orei-vaccin", "165-09", "prises-en-charge", "Vaccination ROR", "multi",
     ["12 mois", "16-18 mois"],
     "Vaccin trivalent",
     "Prévention : vaccin vivant atténué rougeole-oreillons-rubéole (ROR), obligatoire pour les enfants nés depuis 2018, deux doses à 12 mois et 16-18 mois ; rattrapage à deux doses pour toute personne née depuis 1980. Contre-indications : grossesse, immunodépression. Autour d’un cas : vérifier et mettre à jour la vaccination des contacts (une dose de ROR supplémentaire peut être proposée en situation épidémique). Pas d’immunoglobulines efficaces.",
-    CAL, saisie=multiple("+ROR à 12 mois", "+Deuxième dose à 16-18 mois", "+Rattrapage chez les personnes nées depuis 1980", "Vaccin contre-indiqué chez l’enfant", "Vaccin vivant autorisé pendant la grossesse")))
+    CAL, saisie=multiple("+ROR à 12 mois", "+Deuxième dose à 16-18 mois", "+Rattrapage chez les personnes nées depuis 1980", "Immunoglobulines à la naissance", "ROR possible pendant la grossesse")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {

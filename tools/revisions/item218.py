@@ -71,7 +71,7 @@ C(Carte("eos-urgence", "218-09", "prises-en-charge", "Urgences d’une éosinoph
     ["Atteinte myocardique", "Anguillulose maligne"],
     "Urgence",
     "Urgences : hyperéosinophilie majeure (> 10 G/L) ou avec atteinte d’organe menaçante (myocardite : troponine, ECG, échographie ; thrombose ; atteinte neurologique ou respiratoire), DRESS, et risque d’anguillulose maligne avant toute corticothérapie chez un patient ayant séjourné en zone d’endémie (ivermectine préalable, même sans preuve). Hospitalisation, avis spécialisé, corticothérapie après prélèvements utiles.",
-    COL, saisie=multiple("+Élévation de la troponine", "+Éruption fébrile sous allopurinol", "+Corticothérapie prévue après séjour tropical", "Éosinophilie à 0,6 G/L chez un atopique", "Éosinophilie isolée au décours d’une rhinite")))
+    COL, saisie=multiple("+Élévation de la troponine", "+Éruption fébrile sous allopurinol", "+Corticothérapie prévue après séjour tropical", "Éosinophilie à 0,6 G/L chez un atopique", "Rhinite allergique saisonnière isolée")))
 C(Carte("eos-dress", "218-10", "complications", "DRESS", "multi", 1,
     "Éléments évocateurs d’un DRESS ?",
     ["Éruption, fièvre, éosinophilie, atteinte viscérale"],

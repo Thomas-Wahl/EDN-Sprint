@@ -255,7 +255,7 @@ C(Carte("rcsp-c-sta1", "053-04", "biologie", "Bilan d’un retard statural", "mu
     ["Croissance", "Enfant"],
     "Bilan",
     "Bilan de première intention : NFS, ionogramme, créatinine, IgA anti-transglutaminase (et IgA totales), TSH et T4 libre, IGF-1, radiographie de la main (âge osseux), caryotype chez toute fille dont la petite taille n’est pas expliquée (Turner) ; tests de stimulation de la GH en second temps.",
-    SFEDP, saisie=multiple("+IgA anti-transglutaminase", "+TSH et T4 libre", "+IGF-1", "+Caryotype chez la fille", "Tests de stimulation de GH d’emblée", "IRM cérébrale d’emblée")))
+    SFEDP, saisie=multiple("+IgA anti-transglutaminase", "+TSH et T4 libre", "+IGF-1", "+Caryotype chez la fille", "Tests de stimulation de GH", "IRM cérébrale")))
 C(Carte("rcsp-c-sta2", "053-04", "maladies", "Fille de petite taille", "unique", 3,
     "Fille, petite taille inexpliquée sans dysmorphie : examen ?",
     ["Caryotype"],

@@ -278,7 +278,7 @@ C(Carte("prot-s2-cpl1", "362-05", "complications", "Prothèses : complications t
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("prot-u2-ost1", "362-03", "complications", "Complications des ostéosynthèses", "multiple", 2,
     "Complications des ostéosynthèses ?",
-    ["Infection du site opératoire", "Pseudarthrose", "Syndrome douloureux régional complexe", "Gêne liée au matériel", "Ostéoporose généralisée"],
+    ["Infection du site opératoire", "Pseudarthrose", "Syndrome douloureux régional complexe", "Gêne liée au matériel"],
     ["Chirurgie", "Fracture"],
     "Complications",
     "Complications : infection du site opératoire, désunion cicatricielle, lésion vasculaire ou nerveuse, déplacement secondaire, cal vicieux, pseudarthrose (absence de consolidation à 6 mois), syndrome douloureux régional complexe, thrombose veineuse. Une gêne liée au matériel après consolidation peut justifier son ablation.",

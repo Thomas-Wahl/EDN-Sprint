@@ -82,7 +82,7 @@ C(Carte("smt-v-sir", "183-04", "sante-publique", "Suivi individuel renforcé", "
     ["Fibres", "Dosimétrie", "Mutagène"],
     "Risques particuliers",
     "Suivi individuel renforcé pour les postes à risques particuliers : amiante, plomb, agents cancérogènes, mutagènes ou toxiques pour la reproduction, agents biologiques des groupes 3 et 4, rayonnements ionisants, risque hyperbare, chute de hauteur au montage d’échafaudages. Examen d’aptitude à l’embauche.",
-    LEGI, saisie=multiple("+Exposition à l’amiante", "+Rayonnements ionisants", "+Agents cancérogènes", "Travail sur écran", "Travail de bureau")))
+    LEGI, saisie=multiple("+Exposition à l’amiante", "+Rayonnements ionisants", "+Agents cancérogènes", "Travail sur écran", "Port ponctuel de charges légères")))
 C(Carte("smt-v-niv", "183-06", "sante-publique", "Niveaux de prévention", "single", 5,
     "Audiométrie de dépistage chez des salariés exposés au bruit : niveau de prévention ?",
     ["Secondaire"],
@@ -316,7 +316,7 @@ C(Carte("smt-r2-out1", "183-03", "sante-publique", "Outils du médecin du travai
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("smt-u2-doc1", "183-05", "sante-publique", "Documents du médecin du travail", "multiple", 3,
     "Documents rédigés par le médecin du travail ?",
-    ["Fiche d’entreprise", "Attestations de suivi", "Avis d’aptitude ou d’inaptitude", "Signalement de maladie à caractère professionnel", "Document unique d’évaluation des risques"],
+    ["Fiche d’entreprise", "Attestations de suivi", "Avis d’aptitude ou d’inaptitude", "Signalement de maladie à caractère professionnel"],
     ["Employeur", "Salarié"],
     "Santé au travail",
     "Le médecin du travail rédige la fiche d’entreprise (risques, effectifs exposés, mise à jour régulière), les attestations de suivi et avis d’aptitude ou d’inaptitude, le dossier médical en santé au travail, les signalements de maladies à caractère professionnel et les certificats de maladie professionnelle. Le DUERP est rédigé par l’employeur.",
@@ -354,7 +354,7 @@ C(Carte("smt-c3-fent1", "183-05", "sante-publique", "Fiche d’entreprise : cont
     ["Entreprise", "Document"],
     "Caractéristiques",
     "Fiche d’entreprise : établie par le médecin du travail, elle décrit les risques professionnels et les effectifs exposés ; mise à jour régulière ; transmise à l’employeur, tenue à disposition de l’inspection du travail et du CSE ; à distinguer du DUERP rédigé par l’employeur.",
-    CIMT, saisie=multiple("+Rédigée par le médecin du travail", "+Effectifs exposés", "+Mise à jour régulière", "Rédigée par l’employeur", "Confidentielle vis-à-vis de l’employeur")))
+    CIMT, saisie=multiple("+Rédigée par le médecin du travail", "+Effectifs exposés", "+Mise à jour régulière", "Rédigée par l’employeur", "Transmise au seul inspecteur du travail")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("smt-h3-eq1", "183-03", "sante-publique", "Service de santé au travail : équipe", "multiple", 3,

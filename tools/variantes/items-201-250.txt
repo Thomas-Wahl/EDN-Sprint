@@ -1153,7 +1153,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Asthme aigu : quel silence auscultatoire signe la gravité ? ⇒ Thorax sans sibilants
 ~ Crise d’asthme dont les sifflements disparaissent, patient épuisé : que signifie l’auscultation ?
 ~ Quelle auscultation annonce l’arrêt respiratoire dans l’asthme ?
-- Sibilants expiratoires / Frottement pleural / Ronchi
+- Sibilants expiratoires / Absence de bruits digestifs / Ronchi
 ~ Asthmatique épuisé, murmure presque inaudible : quel constat alarmant au stéthoscope ?
 
 @ r61-v70-203-26
@@ -6382,7 +6382,7 @@ x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
 ~ Nourrisson pâle, globules blancs et plaquettes normaux, pouce à trois phalanges : quelle lignée ?
 
 @ r61-v70-213-53
-= Enfant, pancytopénie, petite taille et anomalie des pouces : quelle maladie ? ⇒ Anémie de Fanconi
+= Enfant, pancytopénie, petite taille et anomalie des pouces : quelle maladie ? ⇒ Maladie de Fanconi
 ~ Quelle aplasie constitutionnelle associe malformations et fragilité de l’ADN ?
 ~ 7 ans, plaquettes 60, Hb 8, radius court : quelle maladie ?
 - Purpura rhumatoïde / Bêta-thalassémie / Mononucléose
@@ -11937,7 +11937,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Chevilles gonflées le soir, ECG et rein normaux, lercanidipine récente : quel effet indésirable ?
 
 @ r61-hta-w-enf-brassard
-= Mesure de la PA de l’enfant : taille du brassard ? ⇒ Adaptée au bras
+= Mesure de la PA de l’enfant : taille du brassard ? ⇒ Brassard adapté au bras
 ~ Quel brassard choisir pour un enfant ?
 ~ Tension trop haute chez un petit : que vérifier sur le brassard ?
 - Taille nourrisson pour tous / Taille adulte serrée au maximum
@@ -12431,7 +12431,7 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 ~ AOMI : que deviennent les patients ?
 
 @ r61-artm-ia-causes
-= Causes d’ischémie aiguë hors embolie cardiaque et thrombose d’AOMI ? ⇒ Anévrisme poplité thrombosé ; Dissection aortique ; Traumatisme artériel
+= Ischémie aiguë, ni arythmie ni athérome : quelles causes chercher ? ⇒ Anévrisme poplité thrombosé ; Dissection aortique ; Traumatisme artériel
 ~ Jambe froide et blanche : quelles causes en dehors du cœur ?
 ~ Ischémie aiguë : quelles causes artérielles moins classiques ?
 ~ Jambe ischémique sans arythmie ni athérome connu : quelles lésions rechercher ?
@@ -12941,7 +12941,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 = Suspicion d’embolie pulmonaire, clairance de la créatinine à 20 mL/min : imagerie ? ⇒ Scintigraphie pulmonaire
 ~ EP possible, clairance à {15-25} mL/min : quelle imagerie ?
 ~ Produit de contraste à éviter : comment chercher une EP ?
-- Artériographie pulmonaire / TEP-scanner
+- Radiographie thoracique / TEP-scanner
 ~ Insuffisant rénal sévère et EP possible : quel examen sans iode ?
 
 @ r61-mtev-ov4-amb1
@@ -15072,7 +15072,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Vous lisez un ECG à 3 heures : quelles anomalies réveillent le cardiologue ?
 
 @ r61-ekg-h-esv1
-= Extrasystole ventriculaire : pause qui la suit ? ⇒ Repos compensateur complet
+= Extrasystole ventriculaire : pause qui la suit ? ⇒ Pause compensatrice complète
 ~ Après une extrasystole ventriculaire : que fait le cœur ?
 ~ ESV : comment s’appelle le silence qui suit ?
 - Aucune pause / Pause de plus de 10 secondes
@@ -15872,7 +15872,7 @@ x L’anticoagulant s’arrête dès le retour en rythme sinusal ⇄ Le risque d
 ~ FA, 70 ans, tension traitée, aucun autre antécédent : quel total au score d’embolie ?
 
 @ r61-fa-w-clinique
-= Pouls radial inférieur à la fréquence cardiaque auscultée en FA rapide : nom ? ⇒ Déficit pulsatile
+= Pouls radial inférieur à la fréquence cardiaque auscultée en FA rapide : nom ? ⇒ Pouls déficitaire
 ~ Cœur à 140, pouls à 110 dans une FA : quel nom ?
 ~ Tous les battements n’arrivent pas au poignet : quel terme ?
 - Pouls bigéminé / Pouls lent permanent
@@ -19606,7 +19606,7 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 = Sclérodermie systémique : extension cutanée définissant la forme diffuse ? ⇒ Au-delà des coudes et genoux
 ~ Sclérodermie : jusqu’où va la peau dure dans la forme diffuse ?
 ~ Forme diffuse de sclérodermie : quelle étendue cutanée ?
-- Mains et avant-bras sans dépasser les coudes / Une seule plaque du tronc
+- Visage, sans les membres / Pieds et chevilles
 ~ Score cutané de Rodnan : quelle topographie signe la sclérodermie diffuse ?
 
 @ r61-acro-u-allen1
@@ -20512,7 +20512,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 @ r61-v70-240-11
 = Hypoglycémie sévère : quelle définition ? ⇒ Aide d’un tiers nécessaire
 ~ Diabétique incapable de se resucrer seul : quel critère de gravité ?
-~ Quel critère, autre que la glycémie, fait la sévérité ?
+~ Quel critère fait la sévérité d’un épisode chez le diabétique ?
 - Survenue la nuit / Tremblements / Soif
 ~ Hypoglycémie sévère : qu’est-ce qui la distingue d’une hypoglycémie simple ?
 
@@ -21402,7 +21402,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 = Nodule toxique : aspect scintigraphique ? ⇒ Nodule chaud avec parenchyme freiné
 ~ Quelle image donne un nodule toxique ?
 ~ Nodule thyroïdien qui sécrète trop : que montre la scintigraphie ?
-- Nodule froid avec parenchyme actif / Fixation intense des os
+- Fixation hétérogène en damier / Fixation intense des os
 ~ Hyperthyroïdie nodulaire : quel aspect à l’iode 123 ?
 
 @ r61-thyx-h3-tsh1
@@ -21857,7 +21857,7 @@ x Une douleur du thorax pendant le traitement est banale ⇄ Une douleur du thor
 = Hypothyroïdie d’origine hypophysaire : profil biologique ? ⇒ T4L basse, TSH inadaptée
 ~ Hypothyroïdie par panne de l’hypophyse : que montre le bilan ?
 ~ T4L basse : quelle TSH fait accuser l’hypophyse ?
-- T3 basse isolée / T4L et TSH toutes deux très élevées
+- T4L normale et TSH élevée / T4L et TSH toutes deux très élevées
 
 @ r61-hypot-v-clin
 = Frilosité, constipation, bradycardie, peau sèche, prise de poids. Diagnostic ? ⇒ Hypothyroïdie
@@ -24673,7 +24673,7 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 - 25-30 kcal/kg/j / 1-2 kcal/kg/j
 
 @ r61-dnut-d-ren3
-= Renutrition à risque : vitamine à donner avant les glucides ? ⇒ Thiamine
+= Renutrition à risque : vitamine à donner avant les glucides ? ⇒ Vitamine B1
 ~ Avant de perfuser du glucose à un dénutri : quelle vitamine ?
 ~ Quelle vitamine protège le cerveau d’un dénutri qu’on renourrit ?
 - Vitamine B12 / Vitamine A
@@ -27225,7 +27225,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = MNA chez la personne âgée : rôle ? ⇒ Outil de dépistage
 ~ À quoi sert le MNA ?
 ~ Mini Nutritional Assessment : quelle est sa place ?
-- Mesure de la masse musculaire / Calcul des besoins énergétiques / Diagnostic de démence
+- Critère de sévérité / Calcul des besoins énergétiques / Diagnostic de démence
 ~ MNA à 20 points : à quoi a servi ce questionnaire ?
 
 @ r61-dnut-l3-imc1
@@ -27411,7 +27411,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que propose-t-on contre l’œdème maculaire diabétique ?
 
 @ r61-thr-c3-myelo1
-= Thrombopénie : situation où le myélogramme est inutile ? ⇒ PTI typique de l’enfant
+= Thrombopénie : situation où le myélogramme est inutile ? ⇒ Thrombopénie immunologique typique de l’enfant
 ~ Plaquettes basses : quand se passer de myélogramme ?
 ~ Quelle thrombopénie dispense d’une ponction de moelle ?
 - Thrombopénie avec splénomégalie tumorale / Thrombopénie avec macrocytose / Thrombopénie avec myélémie
@@ -31890,7 +31890,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = EP non provoquée, faible risque hémorragique : durée de l’anticoagulation ? ⇒ Prolongée au-delà de 6 mois
 ~ Embolie spontanée chez un patient qui saigne peu : combien de temps traiter ?
 ~ EP sans facteur déclenchant : quelle durée d’anticoagulant ?
-- 1 mois puis aspirine / 6 mois fixes puis arrêt / Jusqu’à disparition du caillot
+- 1 mois puis aspirine / 6 mois fixes puis arrêt / 10 jours d’HBPM puis arrêt
 
 @ r61-soue-o-ic2
 = Nourrisson de {1-3} mois, insuffisance cardiaque : cause typique ? ⇒ Large communication interventriculaire
@@ -32524,7 +32524,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = QRS tantôt grands, tantôt petits, tension basse : quel signe ECG ? ⇒ Alternance électrique
 ~ Quel signe ECG traduit un cœur flottant dans le péricarde ?
 ~ Cancer du poumon, turgescence jugulaire, amplitude des QRS variable : quel signe ?
-- Pré-excitation / Bigéminisme / Microvoltage isolé
+- Onde J / Bigéminisme / Microvoltage isolé
 ~ Tamponnade débutante, QRS qui changent de taille un battement sur deux : quel nom ?
 
 @ r61-v71-230-04
@@ -42162,7 +42162,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Rupture de grossesse extra-utérine, choc, carte de groupe absente : quels globules demander ? ⇒ O Rhésus négatif
 ~ Allo-immunisation anti-D à éviter sans connaître le groupe : quel culot ?
 ~ SMUR, accouchée exsangue, deux poches universelles dans la glacière : de quel groupe ?
-- AB Rhésus négatif / Groupe du mari / Tout culot disponible
+- B Rhésus positif / Groupe du mari / Tout culot disponible
 ~ Donneur universel de globules rouges pour une jeune femme : quel groupe ?
 
 @ r61-v71-213-86
@@ -43944,7 +43944,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Ganglion du cou et conjonctivite sans pus chez un nourrisson fébrile : quelle vascularite ?
 
 @ r61-v71-223-24
-= LDL, HDL et triglycérides dans les normes : que devient ce bilan les années suivantes ? ⇒ Non répété
+= LDL, HDL et triglycérides dans les normes : que devient ce bilan les années suivantes ? ⇒ Refait seulement si changement de situation
 ~ Poids stable, aucun facteur de risque nouveau : quel sort pour le dosage ?
 ~ 52 ans, résultats parfaits l’an dernier, réclame un nouveau contrôle : que répondre ?
 - Refait chaque mois / Remplacé par une Lp(a) annuelle / Complété par un dosage génétique
@@ -45183,7 +45183,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Hypertendu nouvellement diagnostiqué : quelle analyse informe sur ses néphrons ?
 
 @ r61-v71-233-37
-= Rétrécissement aortique serré : quelle douleur impose l’intervention ? ⇒ Un angor d’effort
+= Rétrécissement aortique serré : quelle douleur impose l’intervention ? ⇒ Une douleur angineuse d’effort
 ~ Syncope, dyspnée : quelle douleur s’ajoute aux indications ?
 ~ Souffle râpeux, serrement dans la côte, repos efficace : pourquoi opérer ?
 - Un point de côté / Une douleur de l’épaule / Une brûlure épigastrique
@@ -46369,7 +46369,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Hémopéricarde après infarctus : au-delà de quel délai un faux anévrisme ? ⇒ > 1 mois
 ~ Rupture contenue, collet étroit : quel délai ?
 ~ Six semaines après l’infarctus, poche communiquant avec le ventricule : depuis quand existe-t-elle au moins ?
-- > 2 heures / > 1 an / > 12 heures
+- > 2 heures / > 6 heures / > 12 heures
 ~ Pseudo-anévrisme du ventricule gauche dit chronique : à partir de quand ?
 
 @ r61-v71-230-56
@@ -46828,7 +46828,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Obstruction partielle ou complète : quelles deux capacités ont disparu dans la seconde ?
 
 @ r61-v71-204-36
-= Toux du nourrisson : quelle forme est un signe de gravité ? ⇒ La quinte asphyxiante
+= Toux du nourrisson : quelle forme est un signe de gravité ? ⇒ La toux quinteuse asphyxiante
 ~ Apnée, avant trois mois : quelle forme de toux ?
 ~ Six semaines, accès de toux sans reprise, visage bleu puis vomissement : comment nommer l’accès ?
 - La toux aboyante brève / La toux rare de l’éveil / La toux des pleurs

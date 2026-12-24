@@ -280,11 +280,11 @@ C(Carte("rfoet-saf", "27-37", "complications", "Syndrome d’alcoolisation fœta
     COLL, saisie=multiple("+Fentes palpébrales courtes", "+Philtrum lisse", "+Retard de croissance", "+Microcéphalie", "+Troubles de l’attention", "Macrosomie")))
 C(Carte("rfoet-alcool-dose", "27-38", "seuils", "Alcool et grossesse : seuil", "single", 1,
     "Quelle consommation d’alcool est sans risque pendant la grossesse ?",
-    ["Aucune"],
+    ["Zéro verre"],
     ["Zéro alcool", "Pas de seuil"],
     "Relation dose-effet",
     "L’alcool traverse librement le placenta ; le fœtus, dont le foie est immature, l’élimine mal. Il existe une relation dose-effet (risque maximal avec les consommations importantes et les alcoolisations ponctuelles importantes), mais aucun seuil sans risque n’est connu, à tout moment de la grossesse : la recommandation est zéro alcool pendant toute la grossesse et l’allaitement.",
-    COLL, saisie=unique("+Aucune", "Un verre par jour", "Un verre par semaine", "Deux verres par semaine après le 1er trimestre")))
+    COLL, saisie=unique("+Zéro verre", "Un verre par jour", "Un verre par semaine", "Deux verres par semaine après le 1er trimestre")))
 C(Carte("rfoet-alcool-depistage", "27-39", "sante-publique", "Dépistage de l’alcool", "truefalse", 1,
     "Dépistage de la consommation d’alcool pendant la grossesse : vrai ou faux ?",
     ["Questionner systématiquement, à chaque consultation"],
@@ -788,7 +788,7 @@ C(Carte("rfoet-c-tab1", "027-34", "mecanismes", "Monoxyde de carbone et fœtus",
     ["Toxiques", "Hypoxie"],
     "Physiopathologie",
     "Monoxyde de carbone (carboxyhémoglobine) réduisant le transport d’oxygène, nicotine vasoconstrictrice (placenta), hydrocarbures et autres toxiques ; altération du transport tubaire (GEU), RCIU, prématurité, hématome rétroplacentaire.",
-    COLL, saisie=multiple("+Carboxyhémoglobine", "+Vasoconstriction placentaire", "+Transport tubaire altéré", "Hyperglycémie fœtale", "Hyperoxie fœtale")))
+    COLL, saisie=multiple("+Carboxyhémoglobine", "+Vasoconstriction placentaire", "+Transport tubaire altéré", "Hyperglycémie fœtale", "Excès d’oxygène placentaire")))
 C(Carte("rfoet-c-add1", "027-40", "medicaments", "Produits et grossesse", "match", 3,
     "Produit et effet principal pendant la grossesse : appariez.",
     ["Appariement"],

@@ -187,11 +187,11 @@ C(Carte("v71-144-02", "144-02", "sante-publique", "Deuil périnatal", "unique", 
     ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Psychologue", "Notaire", "Kinésithérapeute", "Assistant dentaire")))
 C(Carte("v71-144-03", "144-01", "maladies", "Le film qui revient", "unique", 1,
     "Flash-back, évitement et hypervigilance depuis plus d’un mois : quel trouble ?",
-    ["État de stress post-traumatique"],
+    ["Trouble de stress post-traumatique"],
     ["Événement violent", "Psychothérapie centrée"],
     "Trouble",
     "L’EMDR et les TCC centrées sont les premiers choix.",
-    ("American Psychiatric Association · DSM-5-TR, Prolonged grief disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+État de stress post-traumatique", "Trouble anxieux généralisé", "Trouble panique", "Trouble de l’adaptation")))
+    ("American Psychiatric Association · DSM-5-TR, Prolonged grief disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+Trouble de stress post-traumatique", "Trouble anxieux généralisé", "Trouble panique", "Trouble de l’adaptation")))
 C(Carte("v71-144-04", "144-01", "signes", "Rêver de l’absent", "unique", 1,
     "Rêver du défunt ou lui parler tout bas : comment l’interpréter ?",
     ["Phénomène normal"],

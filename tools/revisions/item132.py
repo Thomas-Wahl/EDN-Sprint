@@ -71,7 +71,7 @@ C(Carte("tnc-diff2", "132-05", "maladies", "Causes curables à éliminer", "mult
     ["Biologie et imagerie", "Avant de conclure à une cause dégénérative"],
     "Curable",
     "Avant de retenir une cause neurodégénérative : hypothyroïdie, carence en B12, hypercalcémie, hyponatrémie, hydrocéphalie à pression normale, hématome sous-dural chronique, tumeur, iatrogénie, dépression.",
-    HAS, saisie=multiple("+Hypothyroïdie", "+Carence en vitamine B12", "+Hydrocéphalie à pression normale", "+Hématome sous-dural chronique", "Maladie à corps de Lewy", "Maladie d’Alzheimer")))
+    HAS, saisie=multiple("+Hypothyroïdie", "+Carence en vitamine B12", "+Hydrocéphalie à pression normale", "+Hématome sous-dural chronique", "Dégénérescence frontotemporale", "Maladie d’Alzheimer")))
 C(Carte("tnc-causes", "132-06", "etiologies", "Causes de trouble neurocognitif", "sort", 2,
     "Range chaque cause : neurodégénérative ou non dégénérative ?",
     ["Dégénératives : Alzheimer, Lewy, DLFT"],
@@ -471,7 +471,7 @@ C(Carte("tnc-d-agit1", "132-12", "prises-en-charge", "Agitation et trouble cogni
     ["Somatique", "Environnement"],
     "Facteur déclenchant",
     "Devant une agitation dans un trouble neurocognitif : rechercher une cause somatique (douleur, infection, rétention, fécalome), iatrogène ou environnementale ; approches non médicamenteuses d’abord ; psychotrope seulement en cas de danger, à faible dose, sur une courte durée, réévalué.",
-    CNEG, saisie=multiple("+Douleur", "+Infection", "+Iatrogénie", "+Fécalome", "Hyperthyroïdie ancienne traitée", "Ancienneté de la maladie")))
+    CNEG, saisie=multiple("+Douleur", "+Infection", "+Iatrogénie", "+Fécalome", "Presbyacousie appareillée", "Ancienneté de la maladie")))
 C(Carte("tnc-d-agit2", "132-12", "prises-en-charge", "Psychotrope dans l’agitation", "single", 5,
     "Agitation dangereuse dans un TNC : modalités d’un psychotrope ?",
     ["Faible dose, courte durée"],
@@ -688,7 +688,7 @@ C(Carte("tnc-g3-bio1", "132-08", "biologie", "TNC : bilan selon contexte", "mult
     ["Cognition", "Bilan"],
     "Contexte",
     "Bilan biologique d’un trouble neurocognitif : systématique : TSH, NFS, ionogramme, calcémie, glycémie, albumine, créatinine ; selon le contexte : vitamine B12, folates, bilan hépatique, sérologies syphilis, VIH, Lyme ; biomarqueurs du LCR (Aβ42, tau) dans les formes atypiques ou jeunes.",
-    HAS, saisie=multiple("+Sérologie syphilitique", "+Sérologie VIH", "+Biomarqueurs du LCR", "Dosage de la ferritine", "Dosage de la troponine")))
+    HAS, saisie=multiple("+Sérologie syphilitique", "+Sérologie VIH", "+Biomarqueurs du LCR", "Ferritine", "Troponine")))
 C(Carte("tnc-g3-sc1", "132-11", "prises-en-charge", "SPCD : traitement", "truefalse", 2,
     "Démence avec troubles du comportement, traitement : vrai ou faux ?",
     ["Vrai/Faux"],

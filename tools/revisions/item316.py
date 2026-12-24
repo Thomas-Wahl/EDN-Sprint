@@ -254,7 +254,7 @@ C(Carte("smdy-c3-tox1", "316-03", "etiologies", "SMD : causes secondaires", "mul
     ["Moelle", "Toxique"],
     "Causes",
     "SMD : anémie macrocytaire arégénérative, souvent associée à d’autres cytopénies, monocytose dans les formes frontières ; le frottis montre des anomalies morphologiques (dysgranulopoïèse : anomalies de segmentation des neutrophiles type pseudo-Pelger-Huët, dégranulation) ; SMD secondaires : une cause médicamenteuse (chimiothérapie, alkylants), une cause toxique (benzène), radiothérapie.",
-    SFH, saisie=multiple("+Chimiothérapie antérieure", "+Exposition au benzène", "+Radiothérapie", "Carence en fer", "Carence en vitamine C")))
+    SFH, saisie=multiple("+Chimiothérapie antérieure", "+Exposition au benzène", "+Radiothérapie", "Hémolyse chronique", "Carence en vitamine C")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("smdy-d3-eti1", "316-02", "etiologies", "SMD secondaires", "multiple", 2,
@@ -263,7 +263,7 @@ C(Carte("smdy-d3-eti1", "316-02", "etiologies", "SMD secondaires", "multiple", 2
     ["Moelle", "Dysplasie"],
     "Causes",
     "Étiologies des SMD : le plus souvent primitifs, liés à l’âge (médiane ≈ 70 ans, hématopoïèse clonale) ; secondaires (≈ 10-20 %) : chimiothérapie (agents alkylants, inhibiteurs de topo-isomérase II), radiothérapie, benzène, tabac ; prédispositions constitutionnelles rares (Fanconi, GATA2).",
-    SFH, saisie=multiple("+Agents alkylants", "+Radiothérapie", "+Benzène", "Carence martiale", "Carence en vitamine C")))
+    SFH, saisie=multiple("+Agents alkylants", "+Radiothérapie", "+Benzène", "Hémodialyse au long cours", "Carence en vitamine C")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("smdy-f3-mac1", "316-05", "biologie", "Macrocytose : bilan avant myélodysplasie", "multiple", 2,
@@ -290,7 +290,7 @@ C(Carte("smdy-j3-eti1", "316-02", "etiologies", "SMD : étiologies", "multiple",
     ["Moelle", "Âge"],
     "SMD",
     "SMD primitifs surtout liés à l’âge (accumulation de mutations, hématopoïèse clonale) ; secondaires (pronostic plus sombre) : chimiothérapie (alkylants, inhibiteurs de topo-isomérase II), radiothérapie, benzène ; prédispositions constitutionnelles : anémie de Fanconi, mutations germinales de GATA2, trisomie 21.",
-    SFH, saisie=multiple("+Inhibiteurs de topo-isomérase II", "+Anémie de Fanconi", "+Mutations germinales de GATA2", "Carence martiale", "Carence en vitamine C")))
+    SFH, saisie=multiple("+Inhibiteurs de topo-isomérase II", "+Anémie de Fanconi", "+Mutations germinales de GATA2", "Hémodialyse au long cours", "Carence en vitamine C")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("smdy-l3-dd1", "316-05", "biologie", "Myélodysplasie : diagnostic différentiel", "multiple", 2,

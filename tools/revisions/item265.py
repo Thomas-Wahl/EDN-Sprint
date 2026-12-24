@@ -385,7 +385,7 @@ C(Carte("lith-r2-cpl1", "265-08", "prises-en-charge", "Colique néphrétique fé
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("lith-u2-fdr1", "265-06", "etiologies", "Facteurs favorisant la lithiase", "multiple", 2,
     "Facteurs favorisant la lithiase urinaire ?",
-    ["Faibles apports hydriques", "Apports excessifs en oxalate", "Excès de sel et de protéines animales", "Immobilisation prolongée", "Apports calciques normaux"],
+    ["Faibles apports hydriques", "Apports excessifs en oxalate", "Excès de sel et de protéines animales", "Immobilisation prolongée"],
     ["Calcul", "Diurèse"],
     "Sursaturation",
     "Facteurs favorisants : faibles apports hydriques et pertes (chaleur, profession exposée) qui augmentent la concentration urinaire, apports excessifs en oxalate, sel, protéines animales et sucres, obésité, immobilisation prolongée (hypercalciurie), infections à germes uréasiques. Prévention : diurèse > 2 L avec boissons réparties sur le nycthémère, apports calciques normaux (un régime pauvre en calcium augmente l’oxalurie).",
@@ -482,7 +482,7 @@ C(Carte("lith-h3-prev1", "265-06", "prises-en-charge", "Lithiase : prévention",
     ["Rein", "Calcul"],
     "Prévention",
     "Prévention de la lithiase : diurèse > 2 L avec boissons réparties sur le nycthémère, apports calciques normaux (un régime pauvre en calcium augmente l’oxalurie), limiter sel, protéines animales et oxalates ; facteurs favorisants : profession exposée, chaleur, sport intense qui augmentent la concentration urinaire, anomalies anatomiques, antécédents familiaux ; struvite (phosphate ammoniaco-magnésien) favorisée par les germes uréasiques.",
-    AFU, saisie=multiple("+Diurèse supérieure à 2 L par jour", "+Apports calciques normaux", "+Réduire le sel", "Régime pauvre en calcium", "Régime riche en sel")))
+    AFU, saisie=multiple("+Diurèse supérieure à 2 L par jour", "+Apports calciques normaux", "+Réduire le sel", "Régime pauvre en calcium", "Alimentation salée")))
 C(Carte("lith-h3-cn1", "265-07", "signes", "Colique néphrétique simple : clinique", "multiple", 2,
     "Colique néphrétique simple : signes ?",
     ["Douleur lombaire unilatérale brutale", "Irradiation vers les organes génitaux", "Nausées associées"],

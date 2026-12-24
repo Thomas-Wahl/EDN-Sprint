@@ -36,7 +36,7 @@ C(Carte("peri-causes-adulte", "357-04", "etiologies", "Trois principales causes 
     ["Pneumopéritoine", "Fosse iliaque"],
     "Étiologies",
     "Les trois principales causes de péritonite chez l’adulte sont l’appendicite compliquée (perforée), la perforation d’ulcère gastroduodénal (début brutal, pneumopéritoine, AINS) et la sigmoïdite diverticulaire perforée (sujet plus âgé, fosse iliaque gauche). Autres : perforation colique sur tumeur ou occlusion, cholécystite gangréneuse, infarctus mésentérique, salpingite, péritonite postopératoire.",
-    CDU, saisie=multiple("+Appendicite perforée", "+Ulcère gastroduodénal perforé", "+Sigmoïdite diverticulaire perforée", "Pancréatite œdémateuse", "Colique néphrétique", "Gastroentérite virale")))
+    CDU, saisie=multiple("+Appendicite perforée", "+Ulcère gastroduodénal perforé", "+Sigmoïdite diverticulaire perforée", "Pancréatite œdémateuse", "Perforation utérine", "Gastroentérite virale")))
 C(Carte("peri-enfant-signes", "357-05", "signes", "Péritonite de l’enfant", "truefalse", 2,
     "Péritonite de l’enfant : vrai ou faux ?",
     ["Tableau souvent trompeur : diarrhée, fièvre, altération ; défense plus que contracture"],
@@ -458,7 +458,7 @@ C(Carte("peri-x2-enf1", "357-06", "etiologies", "Péritonites de l’enfant", "m
     ["Enfant", "Abdomen"],
     "Causes",
     "Chez l’enfant : appendicite perforée (première cause), diverticule de Meckel, invagination intestinale ou volvulus négligés avec nécrose, péritonite primitive (néphrotique). L’ulcère perforé et la sigmoïdite sont exceptionnels à cet âge.",
-    PED, saisie=multiple("+Appendicite perforée", "+Diverticule de Meckel", "+Invagination négligée", "Sigmoïdite diverticulaire", "Diverticulite sigmoïdienne")))
+    PED, saisie=multiple("+Appendicite perforée", "+Diverticule de Meckel", "+Invagination négligée", "Sigmoïdite diverticulaire", "Perforation d’un cancer colique")))
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("peri-z2-cau1", "357-04", "etiologies", "Péritonites moins fréquentes", "multiple", 2,

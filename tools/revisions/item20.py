@@ -524,7 +524,7 @@ C(Carte("rech-b-apd3", "020-33", "scores", "Caractéristique intrinsèque", "mul
     ["Indépendant", "Population"],
     "Propriété",
     "Sensibilité, spécificité et rapports de vraisemblance ne dépendent pas de la prévalence ; les valeurs prédictives en dépendent.",
-    CIMES, saisie=multiple("+Sensibilité", "+Spécificité", "+Rapport de vraisemblance positif", "Valeur prédictive positive", "Valeur prédictive négative")))
+    CIMES, saisie=multiple("+Sensibilité", "+Spécificité", "+Rapport de vraisemblance positif", "Valeur prédictive positive", "Prévalence de la maladie")))
 C(Carte("rech-b-or1", "020-23", "scores", "Odds ratio : significativité", "single", 4,
     "Odds ratio : condition de significativité ?",
     ["IC 95 % excluant 1"],
@@ -888,7 +888,7 @@ C(Carte("rech-e3-proto1", "020-02", "methodologie", "Protocole de recherche", "m
     ["Recherche", "Méthode"],
     "Éléments",
     "Méthodologie de la recherche : question et hypothèse, revue de la littérature, protocole fixant a priori l’objectif et le critère de jugement principal, la population (critères d’inclusion et d’exclusion), le schéma d’étude, le nombre de sujets nécessaire, le plan d’analyse statistique ; puis recueil, analyse, publication.",
-    CIMES, saisie=multiple("+Critère de jugement principal", "+Nombre de sujets nécessaire", "+Plan d’analyse statistique", "Résultats attendus publiés", "Interprétation des résultats")))
+    CIMES, saisie=multiple("+Critère de jugement principal", "+Nombre de sujets nécessaire", "+Plan d’analyse statistique", "Résultats attendus publiés", "Conclusion de l’essai")))
 C(Carte("rech-e3-std1", "020-21", "methodologie", "Standardisation directe", "unique", 3,
     "Standardisation directe : principe ?",
     ["Taux par âge appliqués à une population de référence"],

@@ -653,7 +653,7 @@ C(Carte("v71-150-17", "150-06", "prises-en-charge", "Tympan rouge, on attend", "
     ["Tympan non bombé", "Réévaluation"],
     "Otite",
     "L’otite séromuqueuse n’en relève pas non plus.",
-    ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+L’otite congestive", "L’otite purulente à 1 an", "L’otite purulente avec otorrhée", "L’otite purulente de l’adulte")))
+    ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+L’otite congestive", "L’otite purulente à 1 an", "L’otite purulente avec otorrhée", "L’otite avec mastoïdite")))
 C(Carte("v71-150-18", "150-06", "prises-en-charge", "À partir de trente-neuf cinq", "unique", 3,
     "OMA purulente à 4 ans : qu’est-ce qui fait prescrire l’antibiotique d’emblée ?",
     ["Fièvre à 39,5 °C"],

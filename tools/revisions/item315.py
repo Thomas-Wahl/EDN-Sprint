@@ -44,7 +44,7 @@ C(Carte("lam-gravite", "315-05", "signes", "Signes de gravité d’une LA", "mul
     ["Leucostase", "CIVD"],
     "Signes de gravité",
     "Urgences : sepsis ou choc septique sur neutropénie (antibiothérapie probabiliste en urgence), hémorragie grave (thrombopénie profonde, CIVD surtout dans la LAM3 promyélocytaire : acide tout-trans-rétinoïque en urgence dès la suspicion), hyperleucocytose avec leucostase (> 50-100 G/L : détresse respiratoire, troubles neurologiques, priapisme), syndrome de lyse tumorale (hyperkaliémie, hyperphosphorémie, hypocalcémie, hyperuricémie, insuffisance rénale aiguë), atteinte neuroméningée, masse médiastinale compressive. Toute LA suspectée impose une hospitalisation en urgence en hématologie.",
-    SFH, saisie=multiple("+Coagulation intravasculaire disséminée", "+Hyperleucocytose avec détresse respiratoire", "+Hyperkaliémie et hyperphosphorémie", "+Fièvre avec neutropénie", "Anémie à 11 g/dL isolée", "Fatigue modérée isolée")))
+    SFH, saisie=multiple("+Coagulation intravasculaire disséminée", "+Hyperleucocytose avec détresse respiratoire", "+Hyperkaliémie et hyperphosphorémie", "+Fièvre avec neutropénie", "Anémie à 11 g/dL", "Fatigue modérée")))
 C(Carte("lam-hemogramme", "315-06", "biologie", "Hémogramme évocateur de LA", "multi", 1,
     "Quels éléments de l’hémogramme évoquent une leucémie aiguë ?",
     ["Bi- ou pancytopénie, blastes circulants"],
@@ -58,7 +58,7 @@ C(Carte("lam-myelogramme", "315-07", "biologie", "Intérêt du myélogramme", "m
     ["Pronostic", "Lignée"],
     "Myélogramme",
     "Le myélogramme, indispensable, affirme le diagnostic (≥ 20 % de blastes) et permet la caractérisation : cytologie et cytochimie (myéloperoxydase), immunophénotypage par cytométrie en flux (lignée myéloïde ou lymphoïde B ou T), caryotype et FISH (anomalies récurrentes pronostiques : t(15;17), t(8;21), chromosome Philadelphie dans la LAL), biologie moléculaire (NPM1, FLT3, BCR-ABL), et la conservation de matériel (cryothèque). La biopsie ostéomédullaire n’est utile que si la moelle est fibreuse ou pauvre (aspiration « sèche »).",
-    SFH, saisie=multiple("+Cytologie", "+Immunophénotypage", "+Caryotype", "+Biologie moléculaire", "Dosage de la vitamine B12", "Dosage de la ferritine")))
+    SFH, saisie=multiple("+Cytologie", "+Immunophénotypage", "+Caryotype", "+Biologie moléculaire", "Vitamine B12", "Ferritine")))
 C(Carte("lam-enfant-epi", "315-08", "sante-publique", "Leucémies aiguës de l’enfant", "truefalse", 1,
     "Leucémies aiguës de l’enfant : vrai ou faux ?",
     ["Premier cancer de l’enfant, LAL majoritaire"],
@@ -428,7 +428,7 @@ C(Carte("lam-j3-myel1", "315-10", "biologie", "Myélogramme chez l’enfant", "m
     ["Moelle", "Enfant"],
     "Myélogramme",
     "Indications chez l’enfant : cytopénie(s) inexpliquée(s), blastes circulants, cytopénie avec syndrome tumoral (adénopathies, hépatosplénomégalie), douleurs osseuses inexpliquées avec anomalie de l’hémogramme ; il est réalisé sous anesthésie en centre spécialisé, avant toute corticothérapie.",
-    SFH, saisie=multiple("+Cytopénie avec adénopathies", "+Douleurs osseuses et hémogramme anormal", "+Hépatosplénomégalie avec cytopénie", "Thrombopénie isolée lors d’une varicelle", "Anémie ferriprive isolée")))
+    SFH, saisie=multiple("+Cytopénie avec adénopathies", "+Douleurs osseuses et hémogramme anormal", "+Hépatosplénomégalie avec cytopénie", "Thrombopénie isolée lors d’une varicelle", "Anémie ferriprive")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("lam-l3-enf1", "315-09", "signes", "Leucémie aiguë de l’enfant", "multiple", 2,

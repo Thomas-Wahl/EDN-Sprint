@@ -346,11 +346,11 @@ C(Carte("snep-b-bio2", "259-10", "biologie", "Biopsie de l’enfant", "single", 
     PNDS, saisie=unique("+Non, sauf corticorésistance", "Oui, avant corticoïdes", "Oui, à 1 an", "Non, sauf protéinurie > 1 g")))
 C(Carte("snep-b-bio3", "259-10", "biologie", "Amylose et biopsie", "single", 5,
     "Syndrome néphrotique avec amylose AL prouvée sur glandes salivaires : biopsie rénale ?",
-    ["Pas nécessaire"],
+    ["Biopsie rénale non nécessaire"],
     ["Autre site", "Preuve"],
     "Indication",
     "Une amylose prouvée sur un autre site dispense souvent de la biopsie rénale ; recherche d’un clone par immunofixation et chaînes légères libres.",
-    CUEN, saisie=unique("+Pas nécessaire", "Biopsie rénale urgente", "Biopsie rénale controlatérale", "Biopsie hépatique")))
+    CUEN, saisie=unique("+Biopsie rénale non nécessaire", "Biopsie rénale urgente", "Biopsie rénale controlatérale", "Biopsie hépatique")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("snep-m-bu1", "259-03", "biologie", "Limites de la bandelette", "multiple", 5,
@@ -615,11 +615,11 @@ C(Carte("v70-259-08", "259-07", "medicaments", "Syndrome néphrotique", "unique"
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-259-09", "259-03", "biologie", "Protéinurie", "unique", 6,
     "Protéinurie orthostatique : quel échantillon d’urine est négatif ?",
-    ["Le premier du matin"],
+    ["Celui du lever"],
     ["Adolescent longiligne", "Bénigne"],
     "Biologie",
     "Elle disparaît après 20 ans.",
-    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Le premier du matin", "Celui du soir", "Celui d’après sport", "Celui de midi")))
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Celui du lever", "Celui du soir", "Celui d’après sport", "Celui de midi")))
 C(Carte("v70-259-10", "259-03", "etiologies", "Protéinurie", "unique", 7,
     "Protéinurie transitoire : quelle situation banale en est la cause ?",
     ["Fièvre ou effort"],

@@ -98,11 +98,11 @@ C(Carte("addc-i-typ1", "079-04", "maladies", "Addictions comportementales", "mul
     CUNEA, saisie=multiple("+Jeu d’argent pathologique", "+Trouble du jeu vidéo", "+Addiction à l’exercice physique", "+Usage problématique des écrans", "Trouble panique", "Phobie sociale")))
 C(Carte("addc-i-typ2", "079-04", "maladies", "Jeu pathologique et DSM-5", "unique", 3,
     "Addiction comportementale classée dans le DSM-5 ?",
-    ["Jeu d’argent pathologique"],
+    ["Addiction aux jeux d’argent"],
     ["Classification", "Comportement"],
     "DSM-5",
     "Le jeu d’argent pathologique est la seule addiction comportementale classée dans le DSM-5 avec les addictions aux substances ; le trouble du jeu vidéo figure dans la CIM-11.",
-    CUNEA, saisie=unique("+Jeu d’argent pathologique", "Addiction aux achats", "Addiction au travail", "Addiction au sport")))
+    CUNEA, saisie=unique("+Addiction aux jeux d’argent", "Addiction aux achats", "Addiction au travail", "Addiction au sport")))
 C(Carte("addc-i-com1", "079-05", "maladies", "Comorbidités des addictions comportementales", "truefalse", 4,
     "Jeu pathologique et comorbidités : vrai ou faux ?",
     ["Évaluer"],

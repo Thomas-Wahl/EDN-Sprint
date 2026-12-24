@@ -248,11 +248,11 @@ C(Carte("pros-w-pres-anurie", "310-05", "complications", "Présentation du cance
     AFU, saisie=unique("+Dérivation urinaire", "Hémodialyse au long cours d’emblée", "Restriction hydrique stricte", "Diurétiques de l’anse à forte dose")))
 C(Carte("pros-w-pres-hbp", "310-05", "signes", "Présentation du cancer de la prostate", "single", 6,
     "Toucher rectal : prostate augmentée de volume, souple, régulière, indolore. Orientation ?",
-    ["Hypertrophie bénigne"],
+    ["Hypertrophie bénigne de la prostate"],
     ["Consistance", "Sillon", "Élastique"],
     "Aspect rassurant",
     "Une prostate augmentée de volume, souple, régulière, élastique, indolore évoque une hypertrophie bénigne. Un nodule dur, irrégulier, pierreux évoque un cancer ; une prostate très douloureuse, une prostatite.",
-    AFU, saisie=unique("+Hypertrophie bénigne", "Cancer de la prostate", "Prostatite aiguë", "Abcès prostatique collecté")))
+    AFU, saisie=unique("+Hypertrophie bénigne de la prostate", "Cancer de la prostate", "Prostatite aiguë", "Abcès prostatique collecté")))
 C(Carte("pros-w-pres-vf", "310-05", "signes", "Présentation du cancer de la prostate", "truefalse", 6,
     "Cancer de la prostate localisé : vrai ou faux ?",
     ["Souvent découvert par le PSA"],
@@ -558,7 +558,7 @@ C(Carte("v69-310-02", "310-01", "sante-publique", "Foyers trouvés à l’autops
     ["Séries d’autopsies", "Décès d’une autre cause"],
     "Surdiagnostic",
     "La plupart de ces foyers n’auraient jamais donné de symptôme : d’où le risque de surdiagnostic du PSA chez l’homme âgé.",
-    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Plus de la moitié", "Environ 1 %", "Environ 10 %", "Environ 20 %")))
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Plus de la moitié", "Environ 1 %", "Presque aucun", "Environ 20 %")))
 C(Carte("v69-310-03", "310-03", "seuils", "Porteur de BRCA2", "unique", 6,
     "Homme porteur d’une mutation BRCA2 : PSA dès quel âge ?",
     ["40 ans"],

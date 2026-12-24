@@ -85,7 +85,7 @@ C(Carte("amen-hypothalamique", "42-09", "maladies", "Aménorrhée hypothalamique
     ["Triade de la sportive", "Ostéoporose"],
     "Hypothalamique fonctionnelle",
     "L’aménorrhée hypothalamique fonctionnelle est la première cause d’aménorrhée secondaire chez la femme jeune : déficit énergétique (restriction alimentaire, troubles du comportement alimentaire dont l’anorexie mentale), activité physique intense (triade de la sportive : déficit énergétique, aménorrhée, baisse de la densité osseuse), stress psychologique. Biologie : œstradiol bas, LH plus basse que la FSH, prolactine et TSH normales ; diagnostic d’élimination (IRM si doute, surtout si céphalées ou autres déficits). Risque d’ostéoporose ; traitement de la cause et apports énergétiques.",
-    ESHRE, saisie=multiple("+Restriction alimentaire", "+Activité physique intensive", "+Œstradiol bas avec gonadotrophines basses", "+Prolactine normale", "FSH très élevée", "Testostérone élevée")))
+    ESHRE, saisie=multiple("+Restriction alimentaire", "+Activité physique intensive", "+Œstradiol bas avec gonadotrophines basses", "+Prolactine normale", "FSH très élevée", "Hirsutisme marqué")))
 C(Carte("amen-prolactine", "42-10", "etiologies", "Causes d’hyperprolactinémie", "multi", 1,
     "Causes d’hyperprolactinémie à rechercher ?",
     ["Grossesse, médicaments (neuroleptiques, antiémétiques), adénome à prolactine, hypothyroïdie, insuffisance rénale"],
@@ -145,14 +145,14 @@ C(Carte("amen-w-def2", "042-01", "seuils", "Définition de l’aménorrhée", "s
     ["Intervalle prolongé", "Espacement", "Oligoménorrhée"],
     "Rythme des règles",
     "Spanioménorrhée : cycles longs > 35 jours (règles espacées). Aménorrhée secondaire : absence de règles ≥ 3 mois.",
-    COLL, saisie=unique("+Cycles de plus de 35 jours", "Règles abondantes", "Règles douloureuses", "Saignements entre les règles en milieu de cycle")))
+    COLL, saisie=unique("+Cycles de plus de 35 jours", "Cycles de 28 jours", "Règles douloureuses", "Saignements entre les règles en milieu de cycle")))
 C(Carte("amen-w-ute", "042-04", "maladies", "Absence d’utérus", "single", 6,
     "Aménorrhée primaire, seins développés, pilosité absente, caryotype 46,XY : diagnostic ?",
-    ["Insensibilité complète aux androgènes"],
+    ["Syndrome d’insensibilité aux androgènes"],
     ["Testicules", "Récepteur", "Phénotype féminin"],
     "Cause génétique",
     "Absence d’utérus : syndrome de Rokitansky (46,XX, pilosité normale) ou insensibilité complète aux androgènes (46,XY, pilosité absente, testostérone élevée, gonades à retirer).",
-    COLL, saisie=unique("+Insensibilité complète aux androgènes", "Syndrome de Turner", "Syndrome de Kallmann", "Syndrome de Mayer-Rokitansky-Küster-Hauser")))
+    COLL, saisie=unique("+Syndrome d’insensibilité aux androgènes", "Syndrome de Turner", "Syndrome de Kallmann", "Syndrome de Mayer-Rokitansky-Küster-Hauser")))
 C(Carte("amen-w-uterin", "042-05", "etiologies", "Causes utérines d’aménorrhée secondaire", "single", 6,
     "Aménorrhée secondaire après curetage endo-utérin : diagnostic ?",
     ["Synéchie utérine"],
@@ -187,7 +187,7 @@ C(Carte("amen-w-ahf", "042-09", "etiologies", "Aménorrhée hypothalamique fonct
     ["Œstradiol bas", "Hypogonadisme", "Gonadotrophines"],
     "Bilan hormonal",
     "AHF : œstradiol bas, gonadotrophines basses ou normales, prolactine normale, IRM normale. Causes : restriction alimentaire, sport intensif, stress. Diagnostic d’élimination.",
-    CEEDMM, saisie=unique("+FSH et LH basses ou normales", "FSH très élevée", "Prolactine très élevée", "Testostérone élevée et LH augmentée")))
+    CEEDMM, saisie=unique("+FSH et LH basses ou normales", "FSH très haute", "FSH et LH hautes", "Testostérone haute")))
 C(Carte("amen-w-prl", "042-10", "etiologies", "Causes d’hyperprolactinémie", "single", 6,
     "Hyperprolactinémie modérée chez une patiente sous rispéridone : cause ?",
     ["Médicamenteuse"],
@@ -748,7 +748,7 @@ C(Carte("v71-042-13", "042-09", "biologie", "L’hypothalamus au repos", "unique
     ["Estradiol bas", "IRM de l’hypophyse sans lésion"],
     "Dosage",
     "Le défaut de commande est hypothalamique, pas ovarien.",
-    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses ou normales", "FSH et LH très élevées", "LH élevée avec FSH effondrée", "FSH élevée et LH indosable")))
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses ou normales", "FSH et LH hautes", "LH haute, FSH basse", "FSH haute, LH basse")))
 C(Carte("v71-042-14", "042-02", "mecanismes", "Quand le cerveau coupe les cycles", "unique", 4,
     "Stress ou dénutrition : comment l’hypothalamus interrompt-il les cycles ?",
     ["Baisse de pulsatilité de la GnRH"],

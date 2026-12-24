@@ -817,11 +817,11 @@ C(Carte("v70-309-17", "309-05", "imagerie", "Cancer du poumon", "unique", 5,
     ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Voit les métastases extra-thoraciques", "Évite toute irradiation", "Donne l’histologie", "Remplace l’IRM cérébrale")))
 C(Carte("v70-309-18", "309-05", "prises-en-charge", "Cancer du poumon", "unique", 5,
     "Cancer bronchique : quel score décrit l’état général ?",
-    ["Performance status OMS"],
+    ["Score OMS (performance status)"],
     ["0 à 4", "Chimiothérapie"],
     "Évaluation",
     "PS 0 : activité normale ; PS 4 : alité en permanence.",
-    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Performance status OMS", "Score de Child", "Score de Gleason", "Score ABCD2")))
+    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Score OMS (performance status)", "Score de Child", "Score de Gleason", "Score ABCD2")))
 C(Carte("v70-309-19", "309-08", "imagerie", "Cancer du poumon", "unique", 4,
     "Radiographie : opacité spiculée de 3 cm : que suggèrent les spicules ?",
     ["Malignité"],

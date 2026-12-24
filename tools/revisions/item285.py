@@ -426,7 +426,7 @@ C(Carte("dch-d3-mot1", "285-10", "maladies", "Diarrhée motrice", "multiple", 2,
     ["Intestin", "Diarrhée"],
     "Caractéristiques",
     "Diarrhée motrice : selles impérieuses, postprandiales précoces, fréquentes, peu abondantes, avec aliments non digérés (lientérie), cédant aux ralentisseurs du transit ; causes : syndrome de l’intestin irritable, hyperthyroïdie, neuropathie diabétique (dysautonomie), carcinoïde, cancer médullaire de la thyroïde, après chirurgie digestive.",
-    CDU, saisie=multiple("+Selles postprandiales précoces", "+Aliments non digérés", "+Efficacité des ralentisseurs du transit", "Persistance au jeûne avec trou osmotique bas", "Diarrhée nocturne persistante au jeûne")))
+    CDU, saisie=multiple("+Selles postprandiales précoces", "+Aliments non digérés", "+Efficacité des ralentisseurs du transit", "Persistance au jeûne avec trou osmotique bas", "Selles grasses, luisantes, flottantes")))
 C(Carte("dch-d3-exp1", "285-09", "signes", "Diarrhée chronique : mécanismes", "match", 2,
     "Mécanisme de diarrhée chronique et indice : appariez.",
     ["Appariement"],
@@ -440,7 +440,7 @@ C(Carte("dch-d3-bio1", "285-08", "biologie", "Diarrhée chronique : 1re intentio
     ["Selles", "Bilan"],
     "Bilan",
     "Diarrhée chronique : examens biologiques systématiques de première intention : NFS, CRP, ionogramme, créatinine, albumine, bilan martial, folates et vitamine B12, TP, TSH, anticorps anti-transglutaminase IgA avec dosage des IgA totales ; coloscopie et endoscopie haute avec biopsies selon l’orientation.",
-    CDU, saisie=multiple("+TSH", "+Anti-transglutaminase IgA", "+Albuminémie", "Dosage de la gastrine", "Dosage de la chromogranine A")))
+    CDU, saisie=multiple("+TSH", "+Anti-transglutaminase IgA", "+Albuminémie", "Gastrinémie", "Chromogranine A")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("dch-e3-meca1", "285-05", "mecanismes", "Diarrhée sécrétoire : test", "unique", 3,
@@ -520,7 +520,7 @@ C(Carte("dch-n3-exa1", "285-08", "biologie", "Diarrhée chronique : 1re intentio
     ["Selles", "Bilan"],
     "Première intention",
     "Examens biologiques systématiques de première intention : hémogramme, CRP, ionogramme, albumine, ferritine, folates, B12, TSH, anticorps anti-transglutaminase IgA avec dosage des IgA totales ; la calprotectine fécale oriente vers une cause lésionnelle ; l’examen parasitologique des selles se fait selon le contexte ; puis iléocoloscopie avec biopsies étagées, gastroscopie avec biopsies duodénales selon l’orientation.",
-    CDU, saisie=multiple("+Anticorps anti-transglutaminase IgA", "+TSH", "+Hémogramme et CRP", "+Ferritine", "Dosage de la gastrinémie d’emblée", "Dosage de la chromogranine A")))
+    CDU, saisie=multiple("+Anticorps anti-transglutaminase IgA", "+TSH", "+Hémogramme et CRP", "+Ferritine", "Gastrinémie", "Chromogranine A")))
 
 # --- couverture 2026-12 (vague 48) ---
 C(Carte("dch-p3-ord1", "285-08", "prises-en-charge", "Diarrhée chronique : démarche", "order", 2,

@@ -137,11 +137,11 @@ C(Carte("cgen-v-bois", "291-14", "etiologies", "Cancers professionnels", "single
     INRS, saisie=unique("+Poussières de bois", "Vapeurs de benzène", "Fibres d’amiante", "Bruit")))
 C(Carte("cgen-v-synd", "291-07", "maladies", "Cancer familial ou syndrome de prédisposition", "single", 6,
     "Cancer du sein à 35 ans, mutation BRCA1 identifiée. Catégorie ?",
-    ["Syndrome de prédisposition"],
+    ["Cancer sur prédisposition génétique"],
     ["Mutation constitutionnelle", "Transmission", "Oncogénétique"],
     "Héréditaire",
     "Cancer sporadique : sans contexte familial particulier (le plus fréquent). Cancer familial : agrégation de cas dans une famille sans mutation identifiée. Syndrome de prédisposition génétique : mutation constitutionnelle transmissible (BRCA1/2, syndrome de Lynch), consultation d’oncogénétique.",
-    INCA, saisie=unique("+Syndrome de prédisposition", "Cancer sporadique sans contexte", "Cancer familial sans mutation", "Cancer radio-induit")))
+    INCA, saisie=unique("+Cancer sur prédisposition génétique", "Cancer sporadique sans contexte", "Cancer familial sans mutation", "Cancer radio-induit")))
 C(Carte("cgen-v-pro", "291-12", "sante-publique", "Généralités sur les cancers professionnels", "truefalse", 6,
     "Caractéristiques des cancers professionnels : vrai ou faux ?",
     ["Latence longue, sous-déclarés"],
@@ -725,7 +725,7 @@ C(Carte("v70-291-23", "291-11", "medicaments", "Anomalies génétiques", "unique
     ["Alectinib, lorlatinib", "Jeune non fumeur"],
     "Repère",
     "Diffusion cérébrale bonne.",
-    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Inhibiteur de tyrosine kinase", "Radiothérapie seule", "Taxane seul", "Anti-VEGF seul")))
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Inhibiteur de tyrosine kinase", "Radiothérapie", "Taxane", "Anti-VEGF")))
 C(Carte("v71-291-01", "291-07", "sante-publique", "Le premier de la famille", "unique", 1,
     "Premier apparenté atteint à être testé en oncogénétique : quel nom ?",
     ["Cas index"],

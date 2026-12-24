@@ -575,7 +575,7 @@ C(Carte("bcm-g3-hc1", "157-08", "biologie", "Hémocultures : modalités", "multi
     ["Bactériémie", "Culture"],
     "Modalités",
     "Hémocultures : avant toute antibiothérapie, asepsie rigoureuse, volume suffisant (8-10 mL par flacon, 40-60 mL au total chez l’adulte : 4 à 6 flacons aérobie et anaérobie), prélèvement unique possible (méthode unique) ; ne pas retarder l’antibiothérapie d’un choc septique ; prélèvements orientés vers la porte d’entrée.",
-    SSC, saisie=multiple("+Avant l’antibiothérapie", "+Volume de sang suffisant", "+Flacons aérobie et anaérobie", "Attendre un pic fébrile pour prélever", "Prélèvement sur la tubulure de perfusion")))
+    SSC, saisie=multiple("+Avant l’antibiothérapie", "+Volume de sang suffisant", "+Flacons aérobie et anaérobie", "Attendre un pic fébrile", "Prélèvement sur la tubulure de perfusion")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("bcm-j3-nos1", "157-17", "medicaments", "Bactériémie associée aux soins : probabiliste", "multiple", 3,
@@ -600,7 +600,7 @@ C(Carte("bcm-t3-kt1", "157-12", "medicaments", "Bactériémie sur cathéter : pr
     ["Cathéter", "Sang"],
     "Probabiliste",
     "Antibiothérapie probabiliste d’une bactériémie selon la porte d’entrée et le terrain : sur cathéter ou liée aux soins récents, vancomycine ou daptomycine ± anti-Gram négatif ; élargir en cas de sepsis grave ou de choc ; à doses adaptées, puis désescalade selon l’antibiogramme.",
-    PILLY, saisie=unique("+Vancomycine ou daptomycine ± anti-Gram négatif", "Amoxicilline seule à forte dose par voie orale", "Fluoroquinolone seule en monothérapie orale", "Fluconazole seul")))
+    PILLY, saisie=unique("+Vancomycine ou daptomycine ± anti-Gram négatif", "Amoxicilline orale à forte dose", "Fluoroquinolone orale", "Fluconazole seul")))
 C(Carte("bcm-t3-vol1", "157-08", "seuils", "Hémocultures : volume", "unique", 2,
     "Hémocultures de l’adulte : volume de sang par flacon ?",
     ["8 à 10 mL"],

@@ -281,7 +281,7 @@ C(Carte("lup-w-visc-bu", "194-04", "biologie", "Repérage des atteintes viscéra
     ["Protéinurie", "Hématurie", "Surveillance"],
     "Dépistage",
     "Le dépistage de la néphropathie lupique repose sur la bandelette urinaire, le rapport protéinurie/créatininurie, la créatinine et la PA, à chaque consultation.",
-    PNDS, saisie=unique("+Bandelette urinaire", "Échographie rénale", "Biopsie rénale", "Scintigraphie rénale au DMSA")))
+    PNDS, saisie=unique("+Bandelette urinaire", "Fond d’œil", "Biopsie rénale", "Radiographie de l’abdomen")))
 C(Carte("lup-w-sapl-crit", "194-07", "biologie", "Critères de SAPL", "single", 6,
     "Critères biologiques de SAPL : délai minimal entre deux dosages positifs ?",
     ["12 semaines"],
@@ -624,7 +624,7 @@ C(Carte("lup-p-vis2", "194-04", "imagerie", "Bilan systématique d’un lupus", 
     ["Organes", "Bilan"],
     "Bilan",
     "Repérage systématique : examen clinique dont neurologique, bandelette et protéinurie, NFS, créatinine, radiographie thoracique ; échographie cardiaque si point d’appel (péricardite, valvulopathie).",
-    PNDS, saisie=multiple("+Bandelette urinaire", "+Radiographie thoracique", "+Examen neurologique", "Coronarographie de dépistage", "IRM cérébrale de dépistage")))
+    PNDS, saisie=multiple("+Bandelette urinaire", "+Radiographie thoracique", "+Examen neurologique", "Coronarographie", "IRM cérébrale")))
 
 # --- couverture 2026-12 (vague 24) ---
 C(Carte("lup-n2-bio1", "194-11", "biologie", "Biologie du lupus", "multiple", 4,
@@ -821,7 +821,7 @@ C(Carte("lup-ov3-rpc1", "194-04", "biologie", "Quantifier la protéinurie", "uni
     ["Échantillon urinaire", "Seuil 0,5 g/g"],
     "Quantification",
     "Lupus : dépistage de l’atteinte rénale par bandelette urinaire, pression artérielle et créatininémie ; une protéinurie à la bandelette est quantifiée par le rapport protéinurie/créatininurie sur échantillon (ou protéinurie des 24 h) ; > 0,5 g/g ou g/24 h → biopsie rénale.",
-    PNDS, saisie=unique("+Rapport protéinurie/créatininurie", "Biopsie rénale sans quantification", "Échographie rénale", "Scintigraphie rénale")))
+    PNDS, saisie=unique("+Rapport protéinurie/créatininurie", "Ponction-biopsie sans quantification", "Échographie rénale", "Scintigraphie rénale")))
 
 # --- questions nouvelles v69 ---
 C(Carte("v69-194-01", "194-05", "signes", "Mains lupiques", "unique", 6,
@@ -1614,11 +1614,11 @@ C(Carte("v71-194-56", "194-08", "signes", "Pas de pus dans le lupus", "unique", 
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Pustule", "Squame fine", "Érythème", "Œdème")))
 C(Carte("v71-194-57", "194-08", "medicaments", "Une crème sur les joues", "unique", 2,
     "Poussée cutanée limitée du lupus : que prescrire localement ?",
-    ["Dermocorticoïde"],
+    ["Corticoïde local"],
     ["Durée courte sur le visage", "Hydroxychloroquine associée"],
     "Topique",
     "Le tacrolimus topique est une autre possibilité.",
-    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermocorticoïde", "Antifongique local", "Rétinoïde local", "Antibiotique local")))
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Corticoïde local", "Antifongique local", "Rétinoïde local", "Antibiotique local")))
 C(Carte("v71-194-58", "194-11", "biologie", "Une consommation", "unique", 2,
     "Glomérulonéphrite lupique active : que devient le C3 ?",
     ["Abaissé"],

@@ -79,7 +79,7 @@ C(Carte('funnel', 'jo2023-lca-07', 'methodologie', 'Funnel plot', 'methodology',
 C(Carte('heterogeneite', 'jo2023-lca-07', 'methodologie', 'Hétérogénéité (I²)', 'methodology', 6, 'Statistique quantifiant la variabilité des effets entre études d’une méta-analyse ?', ['I²', 'I2', 'Hétérogénéité I²'], ['Pourcentage de variabilité non due au hasard', "Seuil de 50 %"], 'Incohérence entre études', 'I² exprime la part de variabilité entre études non due au hasard ; au-delà de 50 %, l’hétérogénéité est importante.', ('Cochrane Handbook · Méta-analyse', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10'), historique='v60-inconsistance', precisions=[{'prompt': 'Au-delà de quel I² l’hétérogénéité est-elle importante ?', 'input': {'mode': 'range', 'fields': [{'label': 'I²', 'value': 50, 'min': 0, 'max': 100, 'step': 5, 'unit': '%'}]}}]))
 C(Carte('effets-aleatoires', 'jo2023-lca-07', 'methodologie', 'Modèle à effets aléatoires', 'methodology', 7, 'Modèle de méta-analyse supposant que l’effet vrai varie entre études ?', ['Modèle à effets aléatoires', 'Effets aléatoires'], ['Hétérogénéité attendue', "Plus conservateur"], "Variabilité entre études", 'Le modèle à effets aléatoires suppose une distribution des effets vrais ; il élargit l’IC.', ('Cochrane Handbook · Méta-analyse', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10'), historique='v60-effets-aleatoires'))
 C(Carte('prediction', 'jo2023-lca-07', 'methodologie', 'Intervalle de prédiction', 'methodology', 8, 'Intervalle donnant l’effet plausible dans une nouvelle étude, en méta-analyse ?', ['Intervalle de prédiction'], ['Plus large que l’IC', 'Intègre l’hétérogénéité'], 'Nouvelle étude', 'L’intervalle de prédiction intègre l’hétérogénéité et décrit l’effet attendu dans un nouveau contexte.', ('Cochrane Handbook · Méta-analyse', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10'), historique='v60-prediction'))
-C(Carte('grade', 'jo2023-lca-07', 'methodologie', 'Critères GRADE', 'signs', 6, 'Quels éléments abaissent la certitude des preuves selon GRADE ?', ['Risque de biais, incohérence, caractère indirect, imprécision, biais de publication'], ['Cinq domaines', 'Certitude élevée à très faible'], 'Certitude des preuves', 'GRADE abaisse la certitude pour risque de biais, incohérence, caractère indirect, imprécision et biais de publication.', ('Cochrane Handbook · Certitude des preuves (GRADE)', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14'), saisie={'mode': 'multi', 'options': [{'label': 'Risque de biais', 'correct': True}, {'label': 'Imprécision', 'correct': True}, {'label': 'Caractère indirect', 'correct': True}, {'label': 'Incohérence', 'correct': True}, {'label': 'Grand nombre de patients', 'correct': False}, {'label': 'Effet de grande ampleur', 'correct': False}]}, historique='edn-lca-certitude-imprecision'))
+C(Carte('grade', 'jo2023-lca-07', 'methodologie', 'Critères GRADE', 'signs', 6, 'Quels éléments abaissent la certitude des preuves selon GRADE ?', ['Risque de biais, incohérence, caractère indirect, imprécision, biais de publication'], ['Cinq domaines', 'Certitude élevée à très faible'], 'Certitude des preuves', 'GRADE abaisse la certitude pour risque de biais, incohérence, caractère indirect, imprécision et biais de publication.', ('Cochrane Handbook · Certitude des preuves (GRADE)', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14'), saisie={'mode': 'multi', 'options': [{'label': 'Risque de biais', 'correct': True}, {'label': 'Imprécision', 'correct': True}, {'label': 'Caractère indirect', 'correct': True}, {'label': 'Incohérence', 'correct': True}, {'label': 'Grand nombre de patients', 'correct': False}, {'label': 'Effet de forte ampleur', 'correct': False}]}, historique='edn-lca-certitude-imprecision'))
 C(Carte('indirect', 'jo2023-lca-07', 'methodologie', 'Caractère indirect des preuves', 'methodology', 7, 'Études menées sur une autre population que celle visée : quelle limite GRADE ?', ['Caractère indirect', 'Caractère indirect des preuves', 'Indirectness'], ['Population, intervention ou critère différents', 'Abaisse la certitude'], 'Transposabilité', 'Le caractère indirect abaisse la certitude quand population, intervention, comparateur ou critère diffèrent de la question.', ('Cochrane Handbook · Certitude des preuves (GRADE)', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14'), historique='v60-indirectness'))
 C(Carte('abstract', 'jo2023-lca-07', 'methodologie', 'Résumé structuré', 'signs', 5, 'Que doit contenir la restitution d’un résultat thérapeutique ?', ['Population, comparaison, effet chiffré, IC et limites'], ['Fidèle aux résultats', "Quantifier"], 'Restituer un résultat', 'Un résumé fidèle précise population, comparaison, effet (absolu et relatif) avec IC, et limites.', ('Cochrane Handbook · Interpréter les résultats', 'https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15'), saisie={'mode': 'multi', 'options': [{'label': 'Population étudiée', 'correct': True}, {'label': 'Effet chiffré avec son IC', 'correct': True}, {'label': 'Limites principales', 'correct': True}, {'label': 'Seulement la valeur de p', 'correct': False}, {'label': 'Nom de la revue', 'correct': False}]}, historique='edn-lca-synthese-structuree'))
 
@@ -438,13 +438,13 @@ C(Carte("lca-berkson", "jo2023-lca-03", "methodologie", "Biais de Berkson", "sin
     "Témoins",
     "Les témoins doivent représenter l’exposition de la population source des cas. Choisir des témoins hospitalisés pour des maladies liées à l’exposition (témoins fumeurs pour une étude sur le tabac) biaise l’association : biais de sélection de type Berkson. Des témoins en population générale ou hospitalisés pour des causes non liées sont préférables.",
     CNCI, saisie=unique("+Biais de sélection", "Biais de mesure", "Biais de confusion", "Biais d’attrition")))
-C(Carte("lca-healthy-worker", "jo2023-lca-03", "methodologie", "Effet du travailleur sain", "single", 3,
+C(Carte("lca-healthy-worker", "jo2023-lca-03", "methodologie", "Biais du travailleur sain", "single", 3,
     "Cohorte de travailleurs comparée à la population générale : biais attendu ?",
-    ["Effet du travailleur sain"],
+    ["Biais du travailleur sain"],
     ["Sous-estimation du risque", "Population générale inclut les malades"],
     "Sélection à l’embauche",
     "Les travailleurs sont en meilleure santé que la population générale (qui inclut les malades et invalides) : comparer leur mortalité à celle de la population générale sous-estime le risque lié à l’exposition professionnelle. On préfère un groupe de comparaison interne (travailleurs non exposés).",
-    CNCI, saisie=unique("+Effet du travailleur sain", "Biais de Neyman", "Biais de déclaration", "Biais de vérification")))
+    CNCI, saisie=unique("+Biais du travailleur sain", "Biais de Neyman", "Biais de déclaration", "Biais de vérification")))
 C(Carte("lca-volontaires", "jo2023-lca-03", "methodologie", "Biais d’auto-sélection", "truefalse", 2,
     "Étude sur volontaires répondant à une annonce : vrai ou faux ?",
     ["Biais d’auto-sélection : volontaires différents de la population"],
@@ -804,13 +804,13 @@ C(Carte("lca-croise-conditions", "jo2023-lca-05", "methodologie", "Conditions d�
     "Élimination du traitement",
     "L’essai croisé (chaque patient reçoit les deux traitements dans un ordre tiré au sort) exige une maladie chronique stable, un traitement à effet rapide et réversible, une période d’élimination (wash-out) suffisante pour éviter l’effet report. Avantage : chaque patient est son propre témoin, d’où moins de sujets. Inadapté aux maladies curables ou évolutives.",
     CONSORT, saisie=multiple("+Maladie chronique stable", "+Effet réversible", "+Période de wash-out", "Maladie aiguë curable", "Critère de jugement décès")))
-C(Carte("lca-factoriel", "jo2023-lca-05", "methodologie", "Plan factoriel", "single", 3,
+C(Carte("lca-factoriel", "jo2023-lca-05", "methodologie", "Essai en plan factoriel", "single", 3,
     "Essai testant aspirine et vitamine E en 2×2 : quel plan ?",
-    ["Plan factoriel"],
+    ["Essai en plan factoriel"],
     ["Deux questions en un essai", "Absence d’interaction supposée"],
     "2×2",
     "Le plan factoriel 2×2 randomise deux interventions simultanément (aspirine ou placebo, vitamine E ou placebo) : quatre groupes, deux questions avec un seul effectif, à condition qu’il n’y ait pas d’interaction entre les traitements.",
-    CONSORT, saisie=unique("+Plan factoriel", "Essai croisé", "Essai en grappes", "Essai adaptatif")))
+    CONSORT, saisie=unique("+Essai en plan factoriel", "Essai croisé", "Essai en grappes", "Essai adaptatif")))
 C(Carte("lca-grappes-limites", "jo2023-lca-05", "methodologie", "Essai en grappes", "truefalse", 3,
     "Essai randomisé en grappes : vrai ou faux ?",
     ["Évite la contamination ; corrélation intra-grappe, effectif accru"],
@@ -1253,7 +1253,7 @@ C(Carte("lca-itt-avantages", "jo2023-lca-06", "methodologie", "Intérêt de l’
     ["Tous les randomisés", "Écarts au protocole"],
     "Groupes comparables",
     "L’ITT analyse chaque patient dans son bras de randomisation, quel que soit le traitement reçu : elle préserve la comparabilité créée par la randomisation, reste conservatrice en supériorité (les écarts au protocole rapprochent les bras) et reflète l’efficacité de la stratégie en pratique.",
-    CONSORT, saisie=multiple("+Préserve la comparabilité initiale", "+Conservatrice en supériorité", "+Reflète la stratégie en pratique", "Exclut les mauvais observants", "Maximise l’effet observé")))
+    CONSORT, saisie=multiple("+Préserve la comparabilité initiale", "+Conservatrice en supériorité", "+Reflète la stratégie en pratique", "Écarte les patients peu assidus", "Maximise l’effet observé")))
 C(Carte("lca-risque-competitif", "jo2023-lca-06", "methodologie", "Risques compétitifs", "single", 3,
     "Critère « récidive » chez des sujets âgés dont beaucoup décèdent avant : quel problème ?",
     ["Risque compétitif"],
@@ -3896,13 +3896,13 @@ C(Carte("v71-lca-137", "jo2023-lca-03", "methodologie", "Interaction", "unique",
     "Phénomène",
     "L’effet varie vraiment d’un groupe à l’autre. On le teste, on ne l’efface pas par ajustement.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Interaction", "Confusion", "Contamination", "Attrition")))
-C(Carte("v71-lca-138", "jo2023-lca-03", "methodologie", "Désirabilité sociale", "unique", 6,
+C(Carte("v71-lca-138", "jo2023-lca-03", "methodologie", "Biais de désirabilité sociale", "unique", 6,
     "Consommation d’alcool déclarée très en dessous des ventes nationales : quel biais ?",
-    ["Désirabilité sociale"],
+    ["Biais de désirabilité sociale"],
     ["Autoquestionnaire", "Sujet sensible"],
     "Biais",
     "On déclare ce qui est bien vu. L’anonymat et les dosages biologiques limitent l’écart.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Désirabilité sociale", "Biais de publication", "Biais d’avance", "Biais de survie")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Biais de désirabilité sociale", "Biais de publication", "Biais d’avance", "Biais de survie")))
 C(Carte("v71-lca-139", "jo2023-lca-03", "methodologie", "Surdiagnostic", "unique", 6,
     "Microcancers de la thyroïde multipliés par dix, mortalité stable : quel phénomène ?",
     ["Surdiagnostic"],
@@ -5060,11 +5060,11 @@ C(Carte("v71-lca-303", "jo2023-lca-01", "methodologie", "Conclusion interdite", 
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Essai négatif, hypothèse à confirmer", "Essai positif", "Traitement efficace", "Équivalence démontrée")))
 C(Carte("v71-lca-304", "jo2023-lca-01", "methodologie", "Critère flou", "unique", 5,
     "« Amélioration clinique » sans échelle ni date : quel défaut du critère ?",
-    ["Mal défini"],
+    ["Trop vague"],
     ["Mesure, seuil, délai", "Reproductible"],
     "Défaut",
     "Deux équipes ne mesureraient pas la même chose.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Mal défini", "Trop objectif", "Trop fréquent", "Trop coûteux")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Trop vague", "Trop objectif", "Trop fréquent", "Trop coûteux")))
 C(Carte("v71-lca-305", "jo2023-lca-01", "methodologie", "Placebo éthique", "unique", 6,
     "Maladie disposant d’un traitement efficace : pourquoi un placebo seul est-il refusé ?",
     ["Perte de chance"],
@@ -5494,11 +5494,11 @@ C(Carte("v71-lca-365", "jo2023-lca-07", "methodologie", "Préférences partagée
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Décider avec lui", "Imposer le traitement", "Taire l’incertitude", "Saisir le comité d’éthique")))
 C(Carte("v71-lca-366", "jo2023-lca-07", "methodologie", "Réseau d’essais", "unique", 6,
     "Qu’est-ce qui relie deux traitements dans une méta-analyse en réseau ?",
-    ["Un bras commun"],
+    ["Un même comparateur"],
     ["Placebo le plus souvent", "Comparaison indirecte"],
     "Lien",
     "La comparaison suppose des essais assez semblables.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un bras commun", "Un même auteur", "Un même pays", "Une même année")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un même comparateur", "Un même auteur", "Un même pays", "Une même année")))
 C(Carte("v71-lca-367", "jo2023-lca-07", "methodologie", "NNT des campagnes", "unique", 4,
     "Quel équivalent du NNT s’applique à une campagne de mammographies ?",
     ["Nombre de sujets à dépister"],
@@ -5666,7 +5666,7 @@ C(Carte("v71-lca-390", "jo2023-lca-01", "methodologie", "Rien d’efficace encor
     ["Pas de perte de chance", "Déclaration d’Helsinki"],
     "Motif",
     "Dès qu’un standard existe, on compare à lui.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Aucun traitement efficace connu", "Coût trop élevé", "Patients trop âgés", "Essai trop court")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Aucun traitement efficace connu", "Essai privé", "Patients trop âgés", "Essai trop court")))
 C(Carte("v71-lca-391", "jo2023-lca-01", "methodologie", "Avant et après seulement", "unique", 3,
     "Que manque-t-il à une étude avant-après pour conclure ?",
     ["Un groupe contrôle"],

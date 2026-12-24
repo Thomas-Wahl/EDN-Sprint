@@ -643,7 +643,7 @@ C(Carte("ugd-g3-hp1", "272-18", "medicaments", "H. pylori : éradication", "uniq
     ["Estomac", "Infection"],
     "Schéma",
     "Éradication d’Helicobacter pylori : guidée par l’antibiogramme si disponible (trithérapie IPP + amoxicilline + clarithromycine ou lévofloxacine) ; sans antibiogramme : quadrithérapie bismuthée 10 jours (IPP + bismuth + métronidazole + tétracycline) ou concomitante ; contrôle par test respiratoire à l’urée ≥ 4 semaines après l’antibiotique et 2 semaines après l’IPP.",
-    MAAS, saisie=unique("+Quadrithérapie bismuthée 10 jours", "IPP pendant 8 semaines", "Amoxicilline pendant 7 jours", "Clarithromycine et IPP pendant 14 jours")))
+    MAAS, saisie=unique("+Quadrithérapie bismuthée 10 jours", "IPP 8 semaines", "Amoxicilline pendant 7 jours", "Clarithromycine et IPP pendant 14 jours")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("ugd-h3-dlr1", "272-04", "signes", "Douleur ulcéreuse : caractéristiques", "truefalse", 2,
@@ -851,7 +851,7 @@ C(Carte("v70-272-13", "272-12", "imagerie", "Ulcère", "unique", 7,
     ["Pas de dégénérescence", "Vérifier l’éradication"],
     "Principe",
     "Gastrique : contrôle à 8-12 semaines.",
-    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Test respiratoire seul", "Endoscopie à 4 semaines", "Endoscopie avec biopsies", "Endoscopie chaque année")))
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Test respiratoire seul", "Endoscopie à 4 semaines", "Aucun contrôle", "Endoscopie chaque année")))
 C(Carte("v70-272-14", "272-15", "complications", "Gastrite", "unique", 7,
     "Biermer : quelle tumeur surveiller par endoscopie ?",
     ["Tumeur neuroendocrine"],

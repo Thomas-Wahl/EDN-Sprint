@@ -535,7 +535,7 @@ C(Carte("v70-052-21", "052-01", "signes", "Strabisme", "unique", 7,
     ["Symétrie sur les pupilles", "Test de Hirschberg"],
     "Sémiologie",
     "Puis test de l’écran.",
-    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Reflet cornéen", "Réflexe photomoteur consensuel", "Réflexe de clignement", "Réflexe oculocéphalique")))
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Reflet cornéen", "Réflexe photomoteur consensuel", "Réflexe de clignement", "Lueur jaune")))
 C(Carte("v70-052-22", "052-02", "signes", "Strabisme", "unique", 7,
     "Strabisme : que dépister avec un prisme ou le test de Lang ?",
     ["Vision du relief"],

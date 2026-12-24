@@ -38,7 +38,7 @@ C(Carte("prov-ei-risque", "153-04", "prises-en-charge", "Prévention de l’endo
     ["Haut risque", "Dentiste"],
     "Sujet à risque infectieux",
     "Tout porteur de prothèse valvulaire (ou de matériel de réparation, TAVI) est à haut risque d’endocardite infectieuse. Prévention : hygiène bucco-dentaire rigoureuse et suivi dentaire régulier (au moins une à deux fois par an), antibioprophylaxie avant les soins dentaires avec manipulation gingivale ou de la région périapicale ou effraction muqueuse (amoxicilline 2 g per os 30 à 60 minutes avant), asepsie stricte des gestes invasifs, éviter piercings et tatouages, traitement rapide des foyers infectieux cutanés, prudence avec les cathéters. Divergence : en cas d’allergie, la clindamycine (référentiels français) n’est plus recommandée par l’ESC 2023 (céphalexine ou azithromycine).",
-    ESC_EI, saisie=multiple("+Hygiène bucco-dentaire rigoureuse", "+Suivi dentaire régulier", "+Amoxicilline avant un détartrage", "+Asepsie stricte des gestes invasifs", "Antibioprophylaxie avant une fibroscopie digestive simple", "Antibioprophylaxie au long cours systématique")))
+    ESC_EI, saisie=multiple("+Hygiène bucco-dentaire rigoureuse", "+Suivi dentaire régulier", "+Amoxicilline avant un détartrage", "+Asepsie stricte des gestes invasifs", "Antibioprophylaxie avant une fibroscopie digestive simple", "Pénicilline orale au long cours")))
 C(Carte("prov-ei-fievre", "153-04", "prises-en-charge", "Fièvre chez un porteur de prothèse", "single", 1,
     "Fièvre chez un porteur de valve mécanique : quel examen avant tout antibiotique ?",
     ["Hémocultures répétées"],
@@ -174,13 +174,13 @@ C(Carte("prov-z-meca", "153-01", "medicaments", "Prothèse mécanique", "truefal
     ESC, saisie=vrai_faux("V Elle est préférée chez le sujet jeune | Elle est préférée chez le sujet très âgé",
                           "V Les anticoagulants oraux directs y sont contre-indiqués | Les anticoagulants oraux directs y sont recommandés",
                           "V Le modèle à double ailette est le plus répandu | Le modèle à double ailette a disparu de la pratique")))
-C(Carte("prov-z-bio", "153-01", "medicaments", "Bioprothèse", "single", 5,
+C(Carte("prov-z-bio", "153-01", "medicaments", "Prothèse biologique", "single", 5,
     "Femme désirant une grossesse, valve aortique à remplacer : prothèse ?",
-    ["Bioprothèse"],
+    ["Prothèse biologique"],
     ["Tératogénicité", "Grossesse", "Anticoagulation"],
     "Choix",
     "Les bioprothèses n’imposent qu’une anticoagulation de quelques mois ; on les choisit chez le sujet âgé ou la femme désirant une grossesse (AVK tératogènes), au prix d’une dégénérescence avec le temps.",
-    ESC, saisie=unique("+Bioprothèse", "Prothèse mécanique à double ailette", "Prothèse mécanique à bille", "Prothèse mécanique à disque basculant")))
+    ESC, saisie=unique("+Prothèse biologique", "Prothèse mécanique à double ailette", "Prothèse mécanique à bille", "Anneau tricuspide")))
 C(Carte("prov-z-anticoag", "153-01", "medicaments", "Anticoagulation des bioprothèses", "single", 5,
     "Bioprothèse chirurgicale en rythme sinusal : durée de l’anticoagulation ?",
     ["Quelques mois"],

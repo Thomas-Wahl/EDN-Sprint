@@ -42,7 +42,7 @@ C(Carte("trau-gravite", "334-04", "signes", "Critères physiologiques de gravit�
     "Physiologie",
     "Critères physiologiques : Glasgow < 13, PAS < 90 mmHg, SpO2 < 90 % ; s’y ajoutent cinétique (éjection, chute > 6 m, décès dans le véhicule) et lésions.",
     SFAR, saisie=multiple("+Glasgow inférieur à 13", "+PAS inférieure à 90 mmHg", "+SpO2 inférieure à 90 %",
-                          "Fréquence cardiaque à 95/min", "Âge supérieur à 50 ans isolé")))
+                          "Fréquence cardiaque inférieure à 100/min", "Âge supérieur à 50 ans")))
 C(Carte("trau-cinetique", "334-04", "signes", "Critères de cinétique", "multi", 3,
     "Éléments de cinétique violente selon Vittel ?",
     ["Éjection, chute > 6 m, passager décédé, piéton projeté"],
@@ -436,7 +436,7 @@ C(Carte("tc-specialise", "334-55", "prises-en-charge", "Traumatisme crânien lé
     "Scanner",
     "Scanner si Glasgow < 15 à 2 h, suspicion de fracture, signe de fracture de la base, crise, déficit, plus d’un vomissement, âge > 65 ans, anticoagulant, amnésie > 30 min.",
     TC, saisie=multiple("+Traitement anticoagulant", "+Deux épisodes de vomissements", "+Crise convulsive", "+Otorrhée claire",
-                        "Bosse frontale isolée", "Céphalée modérée isolée")))
+                        "Bosse frontale", "Céphalée modérée")))
 C(Carte("tc-imagerie", "334-56", "imagerie", "Scanner cérébral sans injection", "imaging", 1,
     "Imagerie d’un traumatisme crânien à la phase aiguë ?",
     ["Scanner cérébral sans injection", "TDM cérébrale", "Scanner cérébral"],
@@ -1328,14 +1328,14 @@ C(Carte("mb-u2-abd1", "334-30", "imagerie", "Imagerie du traumatisme abdominal",
     COLL, saisie=appariement(("Instable avec FAST positive", "Laparotomie"), ("Stable", "Scanner injecté"), ("Blush artériel au scanner", "Embolisation"))))
 C(Carte("mb-u2-ts1", "334-01", "seuils", "Définition du traumatisé sévère", "multiple", 2,
     "Critères de Vittel orientant vers un trauma center ?",
-    ["Glasgow < 13", "PAS < 90 mmHg", "SpO2 < 90 %", "Éjection d’un véhicule", "Fracture isolée d’un poignet"],
+    ["Glasgow < 13", "PAS < 90 mmHg", "SpO2 < 90 %", "Éjection d’un véhicule"],
     ["Vittel", "Polytraumatisé"],
     "Gravité",
     "Critères de Vittel (variables physiologiques : Glasgow < 13, PAS < 90 mmHg, SpO2 < 90 % ; cinétique : éjection, chute > 6 m, décès dans le véhicule ; lésions anatomiques ; réanimation préhospitalière) : un seul suffit pour orienter vers un trauma center. Le terrain module la décision.",
-    SFAR, saisie=multiple("+Glasgow < 13", "+PAS < 90 mmHg", "+SpO2 < 90 %", "+Éjection d’un véhicule", "Fracture isolée d’un poignet", "Entorse de cheville isolée")))
+    SFAR, saisie=multiple("+Glasgow < 13", "+PAS < 90 mmHg", "+SpO2 < 90 %", "+Éjection d’un véhicule", "Fracture d’un poignet", "Entorse de cheville")))
 C(Carte("mb-u2-bva1", "334-17", "signes", "Brûlure des voies aériennes", "multiple", 3,
     "Signes de brûlure des voies aériennes ?",
-    ["Crachats noirs", "Dysphonie", "Stridor", "Vibrisses brûlées", "Brûlure isolée du dos de la main"],
+    ["Crachats noirs", "Dysphonie", "Stridor", "Vibrisses brûlées"],
     ["Incendie", "Inhalation"],
     "Intubation",
     "Brûlure des voies aériennes (incendie en espace clos) : brûlures de la face, vibrisses brûlées, suies, crachats noirs, dysphonie, toux. Dysphonie et stridor imposent une intubation précoce avant que l’œdème ne rende l’intubation impossible. Penser à l’intoxication au CO et aux cyanures.",
@@ -1408,7 +1408,7 @@ C(Carte("mb-y2-mal1", "334-39", "signes", "Fracture diaphysaire du nourrisson", 
     ["Maltraitance", "Nourrisson"],
     "Sévices",
     "Une fracture diaphysaire des os longs chez un enfant qui ne marche pas, sans traumatisme cohérent, doit faire évoquer une maltraitance : hospitalisation, bilan squelettique complet, imagerie cérébrale, fond d’œil, bilan d’hémostase, signalement.",
-    COLL, saisie=multiple("+Bilan squelettique complet", "+Imagerie cérébrale", "+Fond d’œil", "Retour à domicile", "Plâtre et retour à domicile sans enquête")))
+    COLL, saisie=multiple("+Bilan squelettique complet", "+Imagerie cérébrale", "+Fond d’œil", "Retour à domicile", "Simple plâtre et ordonnance d’antalgique")))
 C(Carte("mb-y2-lc1", "334-52", "mecanismes", "Lésions cérébrales traumatiques", "truefalse", 2,
     "Traumatisme crânien : lésions, vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1461,7 +1461,7 @@ C(Carte("mb-a3-brg1", "334-16", "signes", "Brûlure : localisations à risque", 
     ["Brûlure", "Peau"],
     "Localisations",
     "Critères de gravité chez l’adulte : surface > 20 % (profonde > 10 %), localisations à risque (visage, cou, mains, pieds, périnée, plis de flexion, circulaires), inhalation de fumées (suies narinaires, voix rauque), brûlure électrique ou chimique, âges extrêmes, terrain fragile.",
-    BRUL, saisie=multiple("+Périnée", "+Mains", "+Brûlure circulaire", "Dos superficiel", "Cuisse superficielle")))
+    BRUL, saisie=multiple("+Périnée", "+Mains", "+Brûlure circulaire", "Dos superficiel", "Face avant de la cuisse")))
 C(Carte("mb-a3-vn1", "334-36", "prises-en-charge", "Fracture : examen vasculonerveux", "truefalse", 2,
     "Fracture, examen vasculonerveux : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1475,7 +1475,7 @@ C(Carte("mb-a3-ab1", "334-29", "signes", "Traumatisme abdominal : signes", "mult
     ["Abdomen", "Accident"],
     "Lésion",
     "Évoquer devant une douleur, une défense, une ecchymose (signe de la ceinture de sécurité : lésion du grêle, fracture de Chance par flexion-distraction), un choc inexpliqué ; rate et foie les plus souvent lésés ; perforation d’organe creux : péritonite secondaire, parfois retardée.",
-    COLL, saisie=multiple("+Choc inexpliqué", "+Ecchymose de ceinture", "+Défense abdominale", "Bradycardie isolée", "Hématurie microscopique isolée")))
+    COLL, saisie=multiple("+Choc inexpliqué", "+Ecchymose de ceinture", "+Défense abdominale", "Bradycardie modérée", "Hématurie microscopique isolée")))
 C(Carte("mb-a3-sec1", "334-03", "prises-en-charge", "Traumatisé : évaluation secondaire", "unique", 2,
     "Traumatisé sévère : étape après l’examen primaire ABCDE ?",
     ["Évaluation de la tête aux pieds"],
@@ -1503,7 +1503,7 @@ C(Carte("mb-a3-tcl1", "334-55", "imagerie", "TC léger : amnésie", "multiple", 
     ["Crâne", "Choc"],
     "Scanner",
     "Scanner si : Glasgow < 15 à 2 h, suspicion de fracture, vomissements répétés, crise convulsive, déficit focal, âge > 65 ans avec perte de connaissance, amnésie > 30 min des faits précédant le choc, mécanisme violent, anticoagulant ou trouble de la coagulation, antiagrégant selon le contexte.",
-    TC, saisie=multiple("+Amnésie rétrograde > 30 min", "+Déficit focal", "+Trouble de la coagulation", "Céphalée modérée isolée", "Bosse frontale isolée")))
+    TC, saisie=multiple("+Amnésie rétrograde > 30 min", "+Déficit focal", "+Trouble de la coagulation", "Céphalée modérée", "Bosse frontale")))
 C(Carte("mb-a3-hp1", "334-05", "prises-en-charge", "Hypotension permissive", "unique", 2,
     "Traumatisé hémorragique avec traumatisme crânien grave : objectif de PAM ?",
     ["PAM ≥ 80 mmHg"],
@@ -1570,14 +1570,14 @@ C(Carte("mb-c3-brul1", "334-18", "prises-en-charge", "Brûlure : premiers soins"
     ["Brûlure", "Eau"],
     "Gestes",
     "Soins locaux d’une brûlure : refroidir à l’eau tiède (15 °C, 15 minutes, règle des 15), retirer vêtements non adhérents et bijoux, nettoyage, excision des phlyctènes rompues, pansement gras ou interface ; sulfadiazine argentique si profond ; vaccination antitétanique ; antalgiques.",
-    BRUL, saisie=multiple("+Retirer les bijoux", "+Retirer les vêtements non adhérents", "+Refroidir à l’eau tiède", "Appliquer de la glace", "Appliquer du beurre")))
+    BRUL, saisie=multiple("+Retirer les bijoux", "+Retirer les vêtements non adhérents", "+Refroidir à l’eau tiède", "Appliquer de la glace", "Mettre du beurre")))
 C(Carte("mb-c3-tc1", "334-56", "imagerie", "TC léger : scanner immédiat", "multiple", 2,
     "TC léger : indications du scanner immédiat ?",
     ["Vomissements répétés", "Fracture suspectée de la base", "Glasgow 14 à 2 heures"],
     ["Crâne", "Scanner"],
     "Indications",
     "Traumatisme crânien léger : scanner cérébral sans injection (fenêtres parenchymateuses et osseuses) immédiat si Glasgow < 15 à 2 h, suspicion de fracture ouverte ou embarrure, signe de fracture de la base, vomissements répétés, crise convulsive, déficit neurologique, anticoagulants ; dans les 8 h si amnésie rétrograde > 30 min ou perte de connaissance avec âge > 65 ans ; pas de radiographie du crâne.",
-    TC, saisie=multiple("+Vomissements répétés", "+Fracture suspectée de la base", "+Glasgow 14 à 2 heures", "Céphalée isolée sans autre signe", "Bosse frontale isolée")))
+    TC, saisie=multiple("+Vomissements répétés", "+Fracture suspectée de la base", "+Glasgow 14 à 2 heures", "Céphalée légère", "Bosse frontale")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("mb-d3-hmt1", "334-25", "prises-en-charge", "Hémothorax : thoracotomie", "multiple", 3,
@@ -1600,7 +1600,7 @@ C(Carte("mb-d3-vit1", "334-01", "seuils", "Critères de Vittel", "multiple", 2,
     ["Traumatisme", "Triage"],
     "Critères",
     "Traumatisé sévère : critères de Vittel (un seul suffit pour l’orientation en trauma center) : variables physiologiques (Glasgow < 13, PAS < 90 mmHg, SpO2 < 90 %), cinétique (éjection, chute > 6 m, victime projetée ou écrasée, autre passager décédé), lésions anatomiques (trauma pénétrant, volet thoracique, brûlure grave, fracas du bassin, amputation, ischémie aiguë de membre), réanimation préhospitalière, terrain.",
-    SFAR, saisie=multiple("+Glasgow inférieur à 13", "+PAS inférieure à 90 mmHg", "+SpO2 inférieure à 90 %", "Fréquence cardiaque à 90/min", "Pression artérielle systolique à 130 mmHg")))
+    SFAR, saisie=multiple("+Glasgow inférieur à 13", "+PAS inférieure à 90 mmHg", "+SpO2 inférieure à 90 %", "Fréquence cardiaque inférieure à 100/min", "Pression artérielle systolique à 130 mmHg")))
 C(Carte("mb-d3-loge1", "334-43", "signes", "Syndrome des loges", "multiple", 2,
     "Syndrome des loges de jambe : signes précoces ?",
     ["Douleur à l’étirement passif", "Loge tendue", "Douleur résistant aux antalgiques"],
@@ -1630,7 +1630,7 @@ C(Carte("mb-e3-fast1", "334-07", "imagerie", "FAST : cibles", "multiple", 2,
     ["Trauma", "Échographie"],
     "Cibles",
     "Arrivée à l’hôpital du traumatisé grave : bilan initial au déchocage : radiographie thoracique et du bassin, échographie FAST (épanchement péritonéal : Morison, Douglas, périsplénique ; épanchement péricardique ; ± pneumothorax en eFAST) ; patient stabilisé : body-scanner (scanner corps entier injecté).",
-    ATLS, saisie=multiple("+Péritonéal", "+Péricardique", "+Pleural", "Intra-articulaire", "Intra-cérébral")))
+    ATLS, saisie=multiple("+Péritonéal", "+Péricardique", "+Pleural", "Intra-articulaire", "Sous-dural")))
 C(Carte("mb-e3-rach1", "334-50", "prises-en-charge", "Traumatisme du rachis : immobilisation", "multiple", 2,
     "Traumatisé suspect du rachis : mesures préhospitalières ?",
     ["Matelas à dépression", "Maintien de la pression artérielle", "Collier cervical"],
@@ -1758,7 +1758,7 @@ C(Carte("mb-f3-tcl1", "334-55", "imagerie", "Trauma crânien léger : scanner", 
     ["Crâne", "Scanner"],
     "Indications",
     "Trauma crânien léger : scanner immédiat si GCS < 15 à 2 heures, suspicion de fracture ouverte ou embarrure, signe de fracture de la base, plus d’un vomissement, convulsion, déficit neurologique ; dans les 8 heures si anticoagulant, âge > 65 ans, amnésie rétrograde > 30 min, cinétique violente.",
-    SFAR, saisie=multiple("+Convulsion post-traumatique", "+Signe de fracture de la base", "+GCS inférieur à 15 à 2 heures", "Céphalée isolée transitoire", "Bosse du cuir chevelu isolée")))
+    SFAR, saisie=multiple("+Convulsion post-traumatique", "+Signe de fracture de la base", "+GCS inférieur à 15 à 2 heures", "Céphalée transitoire", "Bosse du cuir chevelu")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("mb-g3-pre1", "334-05", "prises-en-charge", "Traumatisé grave : préhospitalier", "multiple", 2,
@@ -1850,7 +1850,7 @@ C(Carte("mb-j3-tc1", "334-56", "imagerie", "Traumatisme crânien léger : scanne
     ["Crâne", "Choc"],
     "Scanner",
     "Traumatisme crânien léger (SFMU 2012) : scanner sans injection, fenêtres parenchymateuses et osseuses, dans l’heure si GCS < 15 à 2 h, suspicion de fracture ouverte ou embarrure, signe de fracture de la base, crise, déficit, vomissements répétés, anticoagulant ; dans les 8 h si amnésie rétrograde > 30 min, cinétique violente, ou perte de connaissance avec âge > 65 ans.",
-    TC, saisie=multiple("+Perte de connaissance avec âge > 65 ans", "+Amnésie rétrograde > 30 min", "+Suspicion de fracture ouverte", "Céphalée isolée résolutive", "Bosse frontale isolée")))
+    TC, saisie=multiple("+Perte de connaissance avec âge > 65 ans", "+Amnésie rétrograde > 30 min", "+Suspicion de fracture ouverte", "Céphalée résolutive", "Bosse frontale")))
 C(Carte("mb-j3-fum1", "334-20", "prises-en-charge", "Inhalation de fumées d’incendie", "multiple", 2,
     "Victime d’incendie en milieu clos : traitements à débuter ?",
     ["Oxygène à haut débit", "Hydroxocobalamine si cyanure suspecté", "Intubation précoce si dysphonie"],
@@ -2158,11 +2158,11 @@ C(Carte("mb-ov3-fx1", "334-41", "prises-en-charge", "Premiers gestes devant une 
     COLL, saisie=unique("+Antalgie et immobilisation", "Plâtre circulaire d’emblée", "Traction collée continue", "Anticoagulation curative")))
 C(Carte("mb-ov3-ott1", "334-37", "imagerie", "Règles d’Ottawa appliquées", "unique", 5,
     "{18-54} ans, entorse de cheville, marche 4 pas, malléoles non douloureuses : radiographie ?",
-    ["Non indiquée"],
+    ["Radiographie non indiquée"],
     ["Règles d’Ottawa", "Appui possible"],
     "Palpation osseuse",
     "Règles d’Ottawa (cheville et pied) : radiographie seulement si âge > 55 ans, impossibilité de faire 4 pas en appui, douleur à la palpation du bord postérieur ou de la pointe d’une malléole, de la base du 5e métatarsien ou de l’os naviculaire ; sinon pas de radiographie.",
-    COLL, saisie=unique("+Non indiquée", "Radiographie de cheville", "Scanner de cheville", "IRM de cheville")))
+    COLL, saisie=unique("+Radiographie non indiquée", "Radiographie immédiate", "Scanner de cheville", "IRM de cheville")))
 
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-334-01", "334-10", "maladies", "Brûlure", "unique", 5,
@@ -2370,7 +2370,7 @@ C(Carte("v71-334-04", "334-56", "imagerie", "Radiographie du crâne", "unique", 
     ["Ne voit pas le cerveau", "Scanner"],
     "Réponse",
     "Une radiographie normale n’élimine pas un hématome et une fracture isolée ne dit rien du cerveau.",
-    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Aucune utilité", "Indiquée dans tous les cas", "Indiquée après 6 heures", "Indiquée si bosse")))
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Aucune utilité", "Indiquée dans tous les cas", "Indiquée après 6 heures", "Remplace le scanner")))
 C(Carte("v71-334-05", "334-56", "imagerie", "Rachis associé", "unique", 5,
     "Coma après accident de voiture, scanner cérébral lancé : quel segment inclure ?",
     ["Rachis cervical"],

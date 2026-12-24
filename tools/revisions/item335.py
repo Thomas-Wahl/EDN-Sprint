@@ -36,7 +36,7 @@ C(Carte("tf-incarceration", "335-19", "signes", "Incarcération musculaire orbit
     "Urgence chirurgicale",
     "Incarcération : limitation douloureuse du regard vertical, nausées, vomissements, bradycardie par réflexe oculocardiaque.",
     R2C, saisie=multiple("+Limitation douloureuse du regard vertical", "+Bradycardie", "+Nausées et vomissements",
-                         "Épistaxis isolée", "Ecchymose palpébrale isolée")))
+                         "Épistaxis modérée", "Ecchymose palpébrale")))
 C(Carte("tf-mandibule", "335-09", "signes", "Signes de fracture de la mandibule", "signs", 3,
     "Quels signes évoquent une fracture de la mandibule ?",
     ["Trouble de l’articulé dentaire, douleur, trismus, hypoesthésie labio-mentonnière"],
@@ -888,7 +888,7 @@ C(Carte("tf-n2-pec1", "335-31", "scores", "Traumatisme crânien de l’enfant", 
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("tf-u2-zyg1", "335-14", "signes", "Fracture du zygoma", "multiple", 3,
     "Fracture de l’os zygomatique : quels signes rechercher ?",
-    ["Hémorragie sous-conjonctivale externe", "Ecchymose vestibulaire supérieure", "Hypoesthésie sous-orbitaire", "Limitation de l’ouverture buccale", "Otorragie"],
+    ["Hémorragie sous-conjonctivale externe", "Ecchymose vestibulaire supérieure", "Hypoesthésie sous-orbitaire", "Limitation de l’ouverture buccale"],
     ["Pommette", "Orbite"],
     "Clinique",
     "Fracture du zygoma : enfoncement de la pommette (masqué par l’œdème), hémorragie sous-conjonctivale externe, ecchymose vestibulaire supérieure, hypoesthésie sous-orbitaire (V2), diplopie, emphysème (interdire le mouchage). Une arcade zygomatique enfoncée bloque le processus coronoïde de la mandibule : limitation de l’ouverture buccale.",
@@ -1124,7 +1124,7 @@ C(Carte("tf-i3-nez1", "335-24", "complications", "Fracture des os nasaux : gravi
     ["Nez", "Traumatisme"],
     "Gravité",
     "Critères de gravité : hématome de cloison (tuméfaction bleutée bilatérale obstruant les fosses nasales) qui impose un drainage chirurgical en urgence pour éviter l’abcès et la nécrose cartilagineuse ; épistaxis abondante ; rhinorrhée cérébrospinale ; fracture déplacée simple : réduction vers J5-J10 après fonte de l’œdème.",
-    CMF, saisie=multiple("+Hématome de cloison", "+Rhinorrhée cérébrospinale", "+Épistaxis abondante", "Ecchymose isolée du dos du nez", "Douleur modérée isolée")))
+    CMF, saisie=multiple("+Hématome de cloison", "+Rhinorrhée cérébrospinale", "+Épistaxis abondante", "Ecchymose du dos du nez", "Douleur modérée")))
 C(Carte("tf-i3-mors1", "335-05", "methodologie", "Morsure animale : déclarations", "truefalse", 3,
     "Morsure de chien : obligations, vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1297,11 +1297,11 @@ C(Carte("tf-ov3-ctr1", "335-09", "signes", "Fracture du condyle", "unique", 6,
     CMF, saisie=unique("+Fracture du condyle gauche", "Fracture du condyle droit", "Fracture du rocher gauche", "Luxation temporo-mandibulaire")))
 C(Carte("tf-ov3-bh1", "335-09", "signes", "Fracture de la branche horizontale", "unique", 6,
     "Coup sur la mâchoire, lèvre inférieure insensible, articulé décalé : fracture ?",
-    ["Branche horizontale de la mandibule"],
+    ["Fracture de la branche horizontale mandibulaire"],
     ["Nerf alvéolaire inférieur", "Signe de Vincent"],
     "Hypoesthésie V3",
     "Fracture de la branche horizontale (corps) de la mandibule : trouble de l’articulé dentaire, mobilité anormale, plaie gingivale, hypoesthésie labio-mentonnière (signe de Vincent, nerf alvéolaire inférieur dans son canal) ; panoramique dentaire puis scanner si besoin.",
-    CMF, saisie=unique("+Branche horizontale de la mandibule", "Fracture du zygoma", "Fracture des os nasaux", "Fracture de Le Fort I")))
+    CMF, saisie=unique("+Fracture de la branche horizontale mandibulaire", "Fracture du zygoma", "Fracture des os nasaux", "Fracture de Le Fort I")))
 C(Carte("tf-ov3-scan1", "335-20", "imagerie", "Imagerie du plancher de l’orbite", "unique", 6,
     "Coup de poing sur l’œil, diplopie verticale : imagerie ?",
     ["Scanner du massif facial"],
@@ -2577,7 +2577,7 @@ C(Carte("v71-335-115", "335-03", "imagerie", "Le visage et ce qu’il cache", "u
     ["Coupes fines", "Reconstructions osseuses"],
     "Territoires",
     "Le rachis cervical s’ajoute au moindre doute.",
-    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Cérébral et massif facial", "Thorax et bassin seuls", "Rachis lombaire seul", "Orbites seules")))
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Cérébral et massif facial", "Thorax et bassin seuls", "Rachis lombaire", "Sinus et orbites")))
 C(Carte("v71-335-116", "335-19", "prises-en-charge", "Un muscle pris au piège", "unique", 6,
     "Plancher de l’orbite cassé : quel signe oculaire impose le bloc rapidement ?",
     ["Limitation douloureuse du regard vertical"],

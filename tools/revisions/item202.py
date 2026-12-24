@@ -240,7 +240,7 @@ C(Carte("bioth-x2-sur1", "202-05", "prises-en-charge", "Surveillance des biothé
     ["Immunosuppression", "Infection"],
     "Surveillance",
     "Surveillance clinique (infections, cancers), NFS (neutrophiles sous anti-IL-6), bilan hépatique et lipidique (anti-IL-6, inhibiteurs de JAK). Les inhibiteurs de JAK exposent à un risque cardiovasculaire, thromboembolique et néoplasique accru chez les patients de plus de 65 ans, d’où une restriction d’utilisation.",
-    COFER, saisie=multiple("+Neutrophiles sous anti-IL-6", "+Bilan lipidique sous inhibiteur de JAK", "+Recherche d’infections", "Fond d’œil mensuel", "Audiogramme mensuel")))
+    COFER, saisie=multiple("+Neutrophiles sous anti-IL-6", "+Bilan lipidique sous inhibiteur de JAK", "+Recherche d’infections", "Fond d’œil", "Audiogramme")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("bioth-b3-csc1", "202-02", "medicaments", "Traitements de fond conventionnels", "multiple", 2,

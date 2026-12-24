@@ -149,7 +149,7 @@ C(Carte("sexn-l-gen2", "058-01", "sante-publique", "Transidentité et CIM-11", "
     ["Dépathologisation", "OMS"],
     "Classification",
     "Dans la CIM-11 (OMS), la transidentité a été retirée des troubles mentaux : l’incongruence de genre figure dans le chapitre de la santé sexuelle. L’homosexualité avait été retirée des classifications des maladies mentales (DSM 1973, OMS 1990).",
-    CNUP, saisie=unique("+Chapitre de la santé sexuelle", "Troubles de la personnalité", "Troubles anxieux", "Troubles du neurodéveloppement")))
+    CNUP, saisie=unique("+Chapitre de la santé sexuelle", "Troubles de la personnalité", "Maladies endocriniennes", "Troubles du neurodéveloppement")))
 
 # --- couverture 2026-12 (vague 30) ---
 

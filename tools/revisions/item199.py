@@ -804,7 +804,7 @@ C(Carte("v71-199-01", "199-01", "signes", "Distribution de la douleur", "unique"
     ["SDRC", "Disproportionnée"],
     "Distribution",
     "La douleur déborde tout territoire tronculaire ou radiculaire. Un territoire précis ferait chercher une compression.",
-    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Régionale, hors territoire nerveux", "Limitée au nerf médian", "Limitée à une racine", "Limitée à un doigt")))
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Régionale, hors territoire nerveux", "Limitée au nerf médian", "Limitée à une racine", "En éclair facial")))
 C(Carte("v71-199-02", "199-01", "signes", "Troubles vasomoteurs", "unique", 5,
     "Main tantôt rouge et chaude, tantôt froide et bleue : quels troubles ?",
     ["Vasomoteurs"],

@@ -707,11 +707,11 @@ C(Carte("app-s3-rec1", "356-17", "complications", "Appendicite traitée par anti
     WSES, saisie=unique("+Récidives fréquentes", "Mortalité accrue", "Péritonite systématique", "Stérilité")))
 C(Carte("app-s3-pso1", "356-09", "signes", "Appendicite rétro-cæcale : signe", "unique", 2,
     "Appendicite rétro-cæcale : signe d’examen évocateur ?",
-    ["Psoïtis"],
+    ["Signe du psoas"],
     ["Appendice", "Examen"],
     "Signe",
     "Appendicite : douleur épigastrique ou péri-ombilicale qui migre en fosse iliaque droite et devient continue, vomissements, fébricule ; point de McBurney, défense, douleur à la décompression ; formes atypiques : rétro-cæcale (psoïtis, douleur lombaire), pelvienne (signes urinaires, toucher rectal douloureux), sous-hépatique.",
-    WSES, saisie=unique("+Psoïtis", "Signe de Murphy", "Signe de Cullen", "Signe de Kehr")))
+    WSES, saisie=unique("+Signe du psoas", "Signe de Murphy", "Signe de Cullen", "Signe de Kehr")))
 C(Carte("app-s3-bu1", "356-15", "biologie", "Appendicite : bandelette urinaire", "unique", 2,
     "Suspicion d’appendicite : intérêt de la bandelette urinaire ?",
     ["Orienter vers une cause urinaire"],
@@ -1777,7 +1777,7 @@ C(Carte("v71-356-91", "356-17", "medicaments", "Une ordonnance de sortie", "uniq
     ["Une dose à l’induction", "Sortie précoce"],
     "Suite",
     "Une forme perforée demande trois à cinq jours de traitement.",
-    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Pas d’antibiotique postopératoire", "Métronidazole cinq jours", "Amoxicilline sept jours", "Céphalosporine dix jours")))
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Pas d’antibiotique postopératoire", "Métronidazole seul", "Amoxicilline orale", "Céphalosporine injectable")))
 C(Carte("v71-356-92", "356-16", "seuils", "Un tube trop large", "unique", 6,
     "Appendice non compressible sous la sonde : quel calibre évoque l’inflammation ?",
     ["Plus de 6 mm"],

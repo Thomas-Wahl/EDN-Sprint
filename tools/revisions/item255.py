@@ -313,11 +313,11 @@ C(Carte("v71-255-03", "255-03", "biologie", "Dépistage précoce", "unique", 4,
     ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Glycémie à jeun", "HbA1c seule", "Fructosamine", "Glycosurie")))
 C(Carte("v71-255-04", "255-03", "etiologies", "Terrain hormonal", "unique", 5,
     "Spanioménorrhée, hyperandrogénie, puis grossesse : quel syndrome expose au diabète gestationnel ?",
-    ["SOPK"],
+    ["Syndrome des ovaires polykystiques"],
     ["Insulinorésistance", "Ovaires multifolliculaires"],
     "Syndrome",
     "Il justifie une vigilance glycémique dès le début de la grossesse.",
-    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+SOPK", "Syndrome de Turner", "Syndrome d’Asherman", "Syndrome de Sheehan")))
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Syndrome des ovaires polykystiques", "Syndrome de Turner", "Syndrome d’Asherman", "Syndrome de Sheehan")))
 C(Carte("v71-255-05", "255-03", "biologie", "Sucre dans les urines", "unique", 4,
     "Que vaut la glycosurie pour dépister un diabète gestationnel ?",
     ["Aucune valeur"],

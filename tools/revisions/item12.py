@@ -59,7 +59,7 @@ C(Carte("vsx-conj2", "12-04", "signes", "Signes d’alerte de violences conjugal
     ["Grossesse : période à risque", "Poser la question"],
     "Repérage",
     "Signes d’alerte : lésions mal expliquées, consultations répétées pour plaintes vagues, troubles psychiques, IST ou IVG répétées, conjoint qui répond à la place de la patiente, retard aux soins, début ou aggravation pendant la grossesse.",
-    HAS_VC, saisie=multiple("+Ecchymoses d’âges différents", "+Conjoint qui répond à sa place", "+IVG répétées", "+Plaintes somatiques répétées", "Consultation annuelle de contraception", "Couple consultant ensemble sereinement")))
+    HAS_VC, saisie=multiple("+Ecchymoses d’âges différents", "+Conjoint qui répond à sa place", "+IVG répétées", "+Plaintes somatiques répétées", "Consultation annuelle de contraception", "Couple venant ensemble, détendu")))
 C(Carte("vsx-signal", "12-05", "sante-publique", "Signalement et réquisition", "match", 2,
     "Associe chaque acte à sa définition",
     ["Réquisition : demande d’une autorité judiciaire"],
@@ -82,7 +82,7 @@ C(Carte("vsx-obj", "12-07", "prises-en-charge", "Objectifs de la prise en charge
     ["Urgence médico-légale", "Unité médico-judiciaire"],
     "Quatre objectifs",
     "Objectifs : soins des lésions, prévention des IST et de la grossesse, constatations médico-légales et prélèvements pour la preuve, soutien psychologique et prévention du stress post-traumatique, orientation sociale et juridique (UMJ, associations), certificat.",
-    SFML, saisie=multiple("+Prévenir une grossesse", "+Prévenir les IST", "+Recueillir des preuves", "+Soutien psychologique", "Obtenir des aveux de l’agresseur", "Confronter la victime à l’agresseur")))
+    SFML, saisie=multiple("+Prévenir une grossesse", "+Prévenir les IST", "+Recueillir des preuves", "+Soutien psychologique", "Mener l’enquête sur les faits", "Confronter la victime à l’agresseur")))
 C(Carte("vsx-exam", "12-08", "prises-en-charge", "Examen d’une victime", "order", 3,
     "Ordonne la consultation d’une victime récente d’agression sexuelle",
     ["Accueil, consentement, récit, examen, prélèvements, certificat"],
@@ -266,11 +266,11 @@ C(Carte("vsx-w-mutil", "012-11", "maladies", "Mutilations sexuelles", "single", 
     OMS, saisie=unique("+Infibulation", "Excision", "Clitoridectomie", "Incision isolée de la muqueuse vaginale")))
 C(Carte("vsx-w-loi", "012-03", "sante-publique", "Législation", "single", 6,
     "Viol sur mineur : point de départ du délai de prescription ?",
-    ["Majorité de la victime"],
+    ["Date de majorité de la victime"],
     ["Trente ans", "Plainte", "Mineur"],
     "Prescription",
     "Viol sur mineur : prescription de 30 ans à compter de la majorité de la victime. Viol sur majeur : 20 ans à compter des faits. Le médecin peut donc être sollicité pour des faits anciens.",
-    CP, saisie=unique("+Majorité de la victime", "Date de commission des faits", "Date de la plainte", "Date du premier certificat")))
+    CP, saisie=unique("+Date de majorité de la victime", "Date de commission des faits", "Date de la plainte", "Date du premier certificat")))
 C(Carte("vsx-w-requis", "012-05", "methodologie", "Réquisition judiciaire", "single", 6,
     "Médecin requis par un officier de police judiciaire : obligation ?",
     ["Déférer à la réquisition"],
@@ -349,7 +349,7 @@ C(Carte("vsx-s-def1", "012-01", "sante-publique", "Mineur de moins de 15 ans", "
     ["Loi de 2021", "Consentement", "Âge"],
     "Définition",
     "Depuis la loi du 21 avril 2021, toute pénétration ou tout acte bucco-génital commis par un majeur sur un mineur de moins de 15 ans, avec au moins 5 ans d’écart, est un viol, sans qu’il soit besoin de prouver violence, contrainte, menace ou surprise.",
-    CP, saisie=unique("+Viol", "Atteinte sexuelle simple", "Agression sexuelle sans pénétration", "Exhibition sexuelle")))
+    CP, saisie=unique("+Viol", "Atteinte sexuelle simple", "Agression sexuelle sans pénétration", "Corruption de mineur")))
 C(Carte("vsx-s-def2", "012-01", "sante-publique", "Agression sexuelle", "single", 5,
     "Attouchement imposé par surprise, sans pénétration : qualification ?",
     ["Agression sexuelle"],
@@ -1470,7 +1470,7 @@ C(Carte("v71-012-70", "012-12", "prises-en-charge", "Trop tard", "unique", 2,
     ["Sérologies répétées", "Suivi à trois mois"],
     "Conclusion",
     "Le vaccin contre l’hépatite B reste discuté.",
-    ("CNS-ANRS · Recommandations de prise en charge VIH, traitement post-exposition", "https://cns.sante.fr"), saisie=unique("+Hors délai", "Indiqué d’urgence", "Indiqué à demi-dose", "Indiqué si agresseur jeune")))
+    ("CNS-ANRS · Recommandations de prise en charge VIH, traitement post-exposition", "https://cns.sante.fr"), saisie=unique("+Hors délai", "Indiqué d’urgence", "À débuter après sérologie", "Indiqué si agresseur jeune")))
 C(Carte("v71-012-71", "012-02", "sante-publique", "Un chiffre sous-estimé", "unique", 3,
     "Enquêtes françaises : combien de femmes subissent viol ou tentative chaque année ?",
     ["≈ 90 000 à 100 000"],

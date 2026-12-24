@@ -412,7 +412,7 @@ C(Carte("div-b3-scan1", "287-04", "imagerie", "Diverticulite : scanner", "multip
     ["Côlon", "Scanner"],
     "Scanner",
     "Diverticulite : douleur de la fosse iliaque gauche, fièvre, troubles du transit, syndrome inflammatoire ; scanner abdominopelvien injecté (sauf récidive typique chez un patient connu), qui montre l’épaississement pariétal, l’infiltration de la graisse péricolique et recherche aussi les complications (abcès, perforation) ; les formes compliquées associent signes péritonéaux ; coloscopie à distance.",
-    CDU, saisie=multiple("+Épaississement pariétal", "+Infiltration de la graisse", "+Abcès éventuel", "Image en pile d’assiettes", "Image en cocarde du grêle")))
+    CDU, saisie=multiple("+Épaississement pariétal", "+Infiltration de la graisse", "+Abcès éventuel", "Image en pile d’assiettes", "Dilatation du cholédoque")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("div-c3-hem1", "287-06", "prises-en-charge", "Hémorragie diverticulaire : démarche", "multiple", 2,

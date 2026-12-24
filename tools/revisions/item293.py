@@ -386,7 +386,7 @@ C(Carte("acp-o3-fiche1", "293-03", "prises-en-charge", "Fiche de renseignements 
     ["Échantillon", "Laboratoire"],
     "Fiche",
     "La fiche de renseignements précise : identité, site précis du prélèvement, type de geste, renseignements cliniques et antécédents (traitement néoadjuvant : disparition partielle de la tumeur, ne pas méconnaître un résidu tumoral), heure de prélèvement et durée de fixation conditionnant l’immunohistochimie (formol tamponné à 4 %), repères d’orientation pour dire quelle berge est envahie, question posée ; une fiche incomplète expose à des erreurs d’interprétation.",
-    ACP, saisie=multiple("+Site précis du prélèvement", "+Traitement néoadjuvant reçu", "+Repères d’orientation de la pièce", "+Durée de fixation", "Groupe sanguin du patient", "Taille du patient")))
+    ACP, saisie=multiple("+Site précis du prélèvement", "+Traitement néoadjuvant reçu", "+Repères d’orientation de la pièce", "+Durée de fixation", "Groupe sanguin du patient", "Profession des parents")))
 
 # --- couverture 2026-12 (vague 48) ---
 C(Carte("acp-p3-reg1", "293-01", "prises-en-charge", "Prélèvement anatomopathologique : règles", "match", 2,

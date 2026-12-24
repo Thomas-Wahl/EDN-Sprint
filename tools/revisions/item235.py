@@ -42,7 +42,7 @@ C(Carte("peric-ponction", "235-05", "methodologie", "Indications de la ponction 
     ["Bactérienne", "Cytologie"],
     "Ponction péricardique",
     "La ponction péricardique n’est pas réalisée dans la forme usuelle. Elle est thérapeutique en cas de tamponnade, et diagnostique en cas de suspicion de péricardite purulente (bactérienne), tuberculeuse ou néoplasique, ou d’épanchement abondant persistant inexpliqué. Analyses : cytologie, biochimie, bactériologie (direct, culture, BK, PCR), adénosine désaminase. La biopsie péricardique se discute dans les formes chroniques ou tuberculeuses.",
-    ESC, saisie=multiple("+Suspicion de péricardite purulente", "+Suspicion de péricardite tuberculeuse", "+Suspicion de péricardite néoplasique", "+Tamponnade", "Péricardite virale typique de l’adulte jeune", "Récidive de péricardite virale bénigne")))
+    ESC, saisie=multiple("+Suspicion de péricardite purulente", "+Suspicion de péricardite tuberculeuse", "+Suspicion de péricardite néoplasique", "+Tamponnade", "Péricardite virale typique de l’adulte jeune", "Récidive bénigne d’une forme idiopathique")))
 C(Carte("peric-imagerie", "235-06", "imagerie", "Imagerie de la péricardite", "truefalse", 2,
     "Imagerie d’une péricardite aiguë : vrai ou faux ?",
     ["Échographie systématique ; normale n’élimine pas"],

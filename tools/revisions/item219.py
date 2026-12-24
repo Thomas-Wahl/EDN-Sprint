@@ -539,7 +539,7 @@ C(Carte("fer-w2-sur1", "219-06", "signes", "Signes de surcharge en fer", "multip
     ["Ferritine", "Foie"],
     "Surcharge",
     "Signes de surcharge : asthénie, arthropathie des 2e et 3e MCP (« poignée de main douloureuse »), mélanodermie, hépatomégalie puis cirrhose, diabète, hypogonadisme, cardiomyopathie (insuffisance cardiaque, troubles du rythme). Chez la femme, l’expression est plus tardive du fait des pertes menstruelles, des grossesses.",
-    HASH, saisie=multiple("+Asthénie", "+Arthropathie (« poignée de main douloureuse »)", "+Mélanodermie", "+Insuffisance cardiaque", "Hypertrophie gingivale", "Hypertrophie des amygdales")))
+    HASH, saisie=multiple("+Asthénie", "+Arthropathie (« poignée de main douloureuse »)", "+Mélanodermie", "+Insuffisance cardiaque", "Hypertrophie gingivale", "Ictère cutanéomuqueux intense")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("fer-x2-bil1", "219-16", "biologie", "Bilan d’une surcharge en fer", "truefalse", 2,
@@ -585,7 +585,7 @@ C(Carte("fer-c3-enf1", "219-07", "etiologies", "Carence martiale de l’enfant :
     ["Enfant", "Fer"],
     "Situations",
     "Situations à risque chez l’enfant : prématurité, petit poids de naissance, gémellité, carence martiale maternelle, insuffisance de lait de croissance chez le jeune enfant (lait de vache avant 1 an ou en excès), période de 6 mois à 3 ans, adolescence (croissance, règles) ; saignement digestif (diverticule de Meckel : muqueuse gastrique ectopique qui donne des rectorragies indolores).",
-    PED, saisie=multiple("+Petit poids de naissance", "+Gémellité", "+Lait de vache en excès", "Allaitement prolongé avec diversification", "Diversification riche en viande")))
+    PED, saisie=multiple("+Petit poids de naissance", "+Gémellité", "+Lait de vache en excès", "Allaitement prolongé avec diversification", "Menus riches en viande")))
 C(Carte("fer-c3-rstf1", "219-10", "biologie", "Carence et inflammation", "unique", 3,
     "Anémie inflammatoire avec suspicion de carence martiale associée : marqueur utile ?",
     ["Récepteur soluble de la transferrine"],
@@ -622,7 +622,7 @@ C(Carte("fer-e3-hfe1", "219-06", "signes", "Hémochromatose : atteintes tardives
     ["Fer", "Organes"],
     "Atteintes",
     "Hémochromatose HFE (homozygotie C282Y) : signes précoces : asthénie, arthralgies (2e-3e MCP : « poignée de main douloureuse »), cytolyse modérée ; tardifs : mélanodermie, hépatomégalie, cirrhose (carcinome hépatocellulaire), diabète, cardiomyopathie, hypogonadisme, ostéoporose.",
-    HEMA, saisie=multiple("+Cirrhose", "+Cardiomyopathie", "+Diabète", "Insuffisance surrénale", "Insuffisance rénale")))
+    HEMA, saisie=multiple("+Cirrhose", "+Cardiomyopathie", "+Diabète", "Insuffisance surrénale", "Lithiase urinaire")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("fer-g3-trt1", "219-07", "medicaments", "Carence martiale : traitement oral", "multiple", 2,

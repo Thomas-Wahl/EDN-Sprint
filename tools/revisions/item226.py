@@ -381,7 +381,7 @@ C(Carte("mtev-w-duree", "226-14", "medicaments", "Durée de l’anticoagulation"
     ["Récidive", "Facteur", "Réévaluation"],
     "Sans facteur déclenchant",
     "Durée : 3 mois si facteur transitoire majeur ; au moins 6 mois puis discussion d’un traitement prolongé si MTEV non provoquée à faible risque hémorragique ; prolongée tant que le cancer est actif.",
-    SMV, saisie=unique("+Prolongée au-delà de 6 mois", "6 semaines puis arrêt", "10 jours d’HBPM puis arrêt", "3 mois puis arrêt sans discussion")))
+    SMV, saisie=unique("+Prolongée au-delà de 6 mois", "6 semaines puis arrêt", "Jusqu’à disparition du caillot", "3 mois puis arrêt sans discussion")))
 C(Carte("mtev-w-tvs", "226-18", "prises-en-charge", "Thrombose veineuse superficielle", "truefalse", 6,
     "Thrombose veineuse superficielle de jambe : vrai ou faux ?",
     ["Écho-doppler pour chercher une TVP associée"],
@@ -853,7 +853,7 @@ C(Carte("mtev-s3-con1", "226-12", "medicaments", "Après MTEV : contraceptions p
     ["Contraception", "Thrombose"],
     "Contraception",
     "Après une MTEV : contre-indication des contraceptions contenant un œstrogène quelle que soit la voie (pilule, patch, anneau) ; DIU au cuivre, DIU au lévonorgestrel, implant et microprogestatifs restent possibles.",
-    HAS_COMP, saisie=multiple("+DIU au cuivre", "+DIU au lévonorgestrel", "+Microprogestatif", "Anneau vaginal œstroprogestatif", "Patch œstroprogestatif")))
+    HAS_COMP, saisie=multiple("+DIU au cuivre", "+DIU au lévonorgestrel", "+Microprogestatif", "Anneau vaginal", "Patch contraceptif")))
 C(Carte("mtev-s3-pla1", "226-13", "prises-en-charge", "Plâtre : prévention de la MTEV", "unique", 2,
     "Immobilisation plâtrée du membre inférieur : prévention de la MTEV ?",
     ["Selon le risque individuel"],
@@ -890,7 +890,7 @@ C(Carte("mtev-ov1-scin", "226-08", "imagerie", "Suspicion d’EP et insuffisance
     ["Ventilation-perfusion", "Sans contraste iodé"],
     "Alternative",
     "Embolie pulmonaire suspectée chez un patient ayant une insuffisance rénale sévère ou une allergie aux produits de contraste iodés : scintigraphie pulmonaire de ventilation-perfusion, après un écho-Doppler veineux des membres inférieurs (une TVP proximale suffit au diagnostic) ; l’angioscanner thoracique reste l’examen de référence dans les autres cas.",
-    ESC, saisie=unique("+Scintigraphie pulmonaire", "Angioscanner thoracique", "IRM thoracique", "Radiographie thoracique")))
+    ESC, saisie=unique("+Scintigraphie pulmonaire", "Angioscanner thoracique", "IRM thoracique", "Artériographie pulmonaire")))
 
 # --- surapprentissage 2026-12 (S4) ---
 C(Carte("mtev-ov4-dd1", "226-06", "seuils", "D-dimères ajustés à l’âge", "unique", 7,

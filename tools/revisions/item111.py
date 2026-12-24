@@ -494,7 +494,7 @@ C(Carte("dfac-a3-tt1", "111-14", "medicaments", "Dermatite séborrhéique : trai
     ["Squames", "Visage"],
     "Traitement",
     "Dermatite séborrhéique : plaques érythémato-squameuses grasses de topographie évocatrice (sillons nasogéniens, sourcils, lisière du cuir chevelu), croûtes de lait du nourrisson ; diagnostic clinique ; forme étendue ou résistante : rechercher le VIH ; traitement par antifongiques locaux (kétoconazole) et shampooings antifongiques.",
-    CEDEF, saisie=unique("+Kétoconazole local", "Corticoïde oral au long cours", "Isotrétinoïne orale", "Antibiotique oral prolongé")))
+    CEDEF, saisie=unique("+Kétoconazole local", "Corticoïde oral au long cours", "Trétinoïne locale", "Antibiotique oral prolongé")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("dfac-b3-ros1", "111-12", "signes", "Rosacée : facteurs déclenchants des flushs", "truefalse", 2,
@@ -560,7 +560,7 @@ C(Carte("dfac-g3-ros1", "111-12", "prises-en-charge", "Rosacée : traitements lo
     ["Visage", "Rougeur"],
     "Local",
     "Rosacée : formes érythémato-télangiectasique (laser, brimonidine), papulo-pustuleuse (local : métronidazole, ivermectine, acide azélaïque ; étendue : doxycycline), rhinophyma (chirurgie, laser) ; éviter les dermocorticoïdes (aggravation, rosacée stéroïdienne) ; photoprotection.",
-    SFD, saisie=multiple("+Ivermectine crème", "+Métronidazole gel", "+Acide azélaïque", "Dermocorticoïde fort", "Isotrétinoïne locale à forte dose")))
+    SFD, saisie=multiple("+Ivermectine crème", "+Métronidazole gel", "+Acide azélaïque", "Dermocorticoïde fort", "Peroxyde de benzoyle concentré")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("dfac-j3-ds1", "111-15", "signes", "Dermatite séborrhéique", "multiple", 2,

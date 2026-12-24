@@ -561,11 +561,11 @@ C(Carte("thr-b3-pti1", "214-09", "prises-en-charge", "PTI : transfusion", "uniqu
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("thr-c3-myelo1", "214-11", "biologie", "Thrombopénie : myélogramme inutile", "unique", 2,
     "Thrombopénie : situation où le myélogramme est inutile ?",
-    ["PTI typique de l’enfant"],
+    ["Thrombopénie immunologique typique de l’enfant"],
     ["Plaquettes", "Moelle"],
     "Situation",
     "Myélogramme devant une thrombopénie : indiqué si autre cytopénie, anomalie du frottis (blastes), organomégalie, âge > 60 ans (myélodysplasie), échec du traitement d’un PTI ou avant une corticothérapie en cas de doute ; inutile devant un PTI typique de l’enfant ou de l’adulte jeune.",
-    PNDS, saisie=unique("+PTI typique de l’enfant", "Thrombopénie avec blastes au frottis", "Thrombopénie après 60 ans", "Thrombopénie avec anémie et neutropénie")))
+    PNDS, saisie=unique("+Thrombopénie immunologique typique de l’enfant", "Thrombopénie avec blastes au frottis", "Thrombopénie après 60 ans", "Thrombopénie avec anémie et neutropénie")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("thr-h3-edta1", "214-08", "biologie", "Fausse thrombopénie : mécanisme", "unique", 2,
@@ -942,7 +942,7 @@ C(Carte("v70-214-30", "214-07", "scores", "PTT", "unique", 7,
     ["< 10 %", "Prélever avant plasma"],
     "Biologie",
     "Le score français associe plaquettes < 30 G/L et créatinine < 200 µmol/L.",
-    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Activité ADAMTS13", "Facteur VIII", "Anti-facteur 4", "Facteur Willebrand antigène")))
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Activité ADAMTS13", "Facteur VIII", "Anticorps anti-PF4", "Facteur Willebrand antigène")))
 C(Carte("v70-214-31", "214-07", "medicaments", "PTT", "unique", 8,
     "PTT : quel nanocorps bloque le facteur Willebrand ?",
     ["Caplacizumab"],

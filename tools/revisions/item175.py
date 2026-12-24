@@ -15,7 +15,7 @@ C(Carte("voy-risque", "175-01", "sante-publique", "Voyageurs à risque et source
     ["VFR", "BEH"],
     "Populations et situations à risque",
     "Voyageurs à risque : migrants retournant voir leur famille et leurs amis (« VFR » : séjours longs, en milieu rural, sans prophylaxie, se croyant immunisés), séjours longs ou en conditions précaires (aventure, humanitaire), destinations d’Afrique subsaharienne (paludisme), saison des pluies, enfants, femmes enceintes, sujets âgés ou malades chroniques. Sources : recommandations sanitaires aux voyageurs du HCSP (BEH annuel), site Conseils aux voyageurs du ministère des Affaires étrangères, Institut Pasteur, OMS. La première cause de décès en voyage reste les accidents et les maladies cardiovasculaires.",
-    HCSP, saisie=multiple("+Migrant rendant visite à sa famille", "+Séjour prolongé en zone rurale", "+Voyage en Afrique subsaharienne", "+Femme enceinte", "Séjour d’une semaine en hôtel climatisé en Europe", "Croisière fluviale en Europe")))
+    HCSP, saisie=multiple("+Migrant rendant visite à sa famille", "+Séjour prolongé en zone rurale", "+Voyage en Afrique subsaharienne", "+Femme enceinte", "Séjour d’une semaine en hôtel climatisé en Europe", "Croisière sur le Rhin")))
 C(Carte("voy-prevention", "175-02", "prises-en-charge", "Prévention avant le départ", "multi", 1,
     "Quelles mesures conseiller avant un séjour en Afrique subsaharienne ?",
     ["Protection antivectorielle, chimioprophylaxie, hygiène, vaccins"],
@@ -393,7 +393,7 @@ C(Carte("voy-i-fie2", "175-11", "signes", "Courbe thermique : limites", "unique"
     ["Irrégulière", "Frottis"],
     "Rythme",
     "P. falciparum donne une fièvre souvent irrégulière, sans périodicité : l’analyse de la courbe est un argument d’orientation, jamais suffisant. Frottis et goutte épaisse en urgence.",
-    PILLY, saisie=unique("+Possible", "Exclu", "Exclu sans fièvre tierce", "Exclu sans fièvre quarte")))
+    PILLY, saisie=unique("+Possible", "Exclu", "Improbable", "Confirmé")))
 C(Carte("voy-i-inc1", "175-10", "seuils", "Incubation et fièvre au retour", "match", 5,
     "Durée d’incubation et cause : appariez.",
     ["Appariement"],

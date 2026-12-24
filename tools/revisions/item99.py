@@ -43,7 +43,7 @@ C(Carte("mig-alarme", "99-03", "signes", "Drapeaux rouges", "multi", 1,
     "Changement",
     "Signes d’alarme : début brutal (coup de tonnerre), aggravation progressive, fièvre ou syndrome méningé, signe neurologique focal, début après 50 ans, immunodépression ou cancer, céphalée positionnelle, changement récent des caractères d’une céphalée connue. Ils imposent une imagerie et un bilan.",
     ICHD, saisie=multiple("+Début en coup de tonnerre", "+Aggravation progressive sur plusieurs semaines", "+Fièvre avec raideur méningée", "+Début après 50 ans",
-                          "Crise identique aux précédentes", "Nausées pendant la crise")))
+                          "Crise identique aux précédentes", "Nausées durant la céphalée")))
 C(Carte("mig-ssaura", "99-04", "signes", "Critères de la migraine sans aura", "multi", 1,
     "Caractères de la céphalée migraineuse (ICHD-3) ?",
     ["Unilatérale, pulsatile, modérée à sévère, aggravée par l’effort"],
@@ -707,7 +707,7 @@ C(Carte("mig-h3-fav1", "099-12", "signes", "Migraine : facteurs favorisants", "m
     ["Tête", "Crise"],
     "Facteurs",
     "Facteurs favorisants de migraine : repas sauté, stress ou détente (migraine du week-end), règles (migraine cataméniale), changements de météo, certains aliments, alcool, manque ou excès de sommeil ; les identifier grâce à l’agenda des crises ; ils ne sont pas la cause de la maladie et leur éviction stricte n’est pas toujours possible.",
-    SFEMC, saisie=multiple("+Repas sauté", "+Règles", "+Détente du week-end", "Activité physique régulière modérée", "Sommeil régulier")))
+    SFEMC, saisie=multiple("+Repas sauté", "+Règles", "+Détente du week-end", "Marche quotidienne", "Sommeil régulier")))
 C(Carte("mig-h3-abus1", "099-13", "medicaments", "Céphalée par abus médicamenteux", "truefalse", 2,
     "Céphalée et consommation excessive d’antalgiques : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -868,7 +868,7 @@ C(Carte("v70-099-02", "099-05", "medicaments", "Algie vasculaire", "unique", 5,
     ["Voie sous-cutanée", "Action en 10 minutes"],
     "Traitement",
     "Sumatriptan 6 mg SC, 2 injections par jour au maximum, ou oxygène à haut débit.",
-    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Sumatriptan injectable", "Zolmitriptan oral", "Naratriptan oral", "Almotriptan oral")))
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Sumatriptan injectable", "Zolmitriptan oral", "Lithium", "Almotriptan oral")))
 C(Carte("v70-099-03", "099-05", "signes", "Algie vasculaire", "unique", 5,
     "Algie vasculaire : quels signes du même côté que la douleur ?",
     ["Larmoiement, rhinorrhée"],

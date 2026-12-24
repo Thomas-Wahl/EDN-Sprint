@@ -306,7 +306,7 @@ C(Carte("dimm-s2-acq1", "189-01", "etiologies", "Déficits immunitaires acquis e
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("dimm-u2-hyp1", "189-07", "biologie", "Exploration d’une hypogammaglobulinémie", "multiple", 3,
     "Hypogammaglobulinémie : examens de première intention ?",
-    ["Protéinurie et albuminémie", "Électrophorèse et immunofixation des protéines", "Anticorps vaccinaux (tétanos, pneumocoque)", "Dosage pondéral des IgG, IgA et IgM", "Biopsie ostéomédullaire"],
+    ["Protéinurie et albuminémie", "Électrophorèse et immunofixation des protéines", "Anticorps vaccinaux (tétanos, pneumocoque)", "Dosage pondéral des IgG, IgA et IgM"],
     ["Immunoglobulines", "Déficit"],
     "Première intention",
     "Éliminer d’abord une cause secondaire : pertes (syndrome néphrotique : protéinurie, albuminémie ; entéropathie exsudative), hémopathie (myélome, LLC : immunofixation, chaînes légères), médicaments (rituximab). Dosage pondéral des IgG, IgA, IgM. On teste la production d’anticorps vaccinaux : anticorps antitétaniques, antipneumococciques après vaccin polysaccharidique.",
@@ -584,7 +584,7 @@ C(Carte("v71-189-18", "189-01", "etiologies", "Chercher d’abord ce qui affaibl
     ["Bien plus fréquent que les formes génétiques", "Médicaments à passer en revue"],
     "Type",
     "On cherche d’abord un médicament, un virus ou une hémopathie.",
-    ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Déficit acquis secondaire", "Déficit héréditaire en IgA", "Déficit héréditaire en complément", "Déficit héréditaire en phagocytes")))
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Déficit acquis secondaire", "Déficit héréditaire en IgA", "Déficit héréditaire en complément", "Déficit congénital en phagocytes")))
 C(Carte("v71-189-19", "189-01", "etiologies", "Dès les premières semaines", "unique", 2,
     "Muguet tenace, diarrhée, cassure pondérale à 3 mois : quelle origine immunitaire ?",
     ["Héréditaire"],

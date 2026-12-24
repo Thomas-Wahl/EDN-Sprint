@@ -1023,7 +1023,7 @@ C(Carte("suiv-e3-sco1", "047-33", "sante-publique", "Médecine scolaire : missio
     ["École", "Enfant"],
     "Missions",
     "Médecine scolaire (service de l’Éducation nationale) : bilans de santé (6 ans, 12 ans), dépistage des troubles des apprentissages, sensoriels et du langage, mise en place des projets d’accueil individualisés (PAI) pour maladie chronique, participation aux plans d’accompagnement (PAP, PPS avec la MDPH), protection de l’enfance, éducation à la santé ; elle ne prescrit pas de traitement.",
-    EN, saisie=multiple("+Bilan de santé de la 6e année", "+Projet d’accueil individualisé", "+Repérage de l’enfance en danger", "Prescription des traitements", "Prescription d’antibiotiques")))
+    EN, saisie=multiple("+Bilan de santé de la 6e année", "+Projet d’accueil individualisé", "+Repérage de l’enfance en danger", "Prescription des traitements", "Suivi des grossesses")))
 C(Carte("suiv-e3-aud1", "047-12", "signes", "Audition : repérage par l’âge", "match", 2,
     "Âge et test de repérage auditif : appariez.",
     ["Appariement"],

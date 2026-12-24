@@ -45,7 +45,7 @@ C(Carte("tcut-pec", "302-04", "prises-en-charge", "Principes de prise en charge"
     ["Histologie indispensable", "Autosurveillance"],
     "Histologie",
     "Toute lésion suspecte de malignité doit avoir une confirmation histologique (exérèse complète, ou biopsie si lésion étendue ou siège difficile ; exérèse complète d’emblée si suspicion de mélanome). Examen cutané complet et des aires ganglionnaires, décision en réunion de concertation pluridisciplinaire pour les formes à risque, éducation à l’autosurveillance et à la photoprotection, surveillance dermatologique prolongée.",
-    CEDEF, saisie=multiple("+Examen histologique", "+Examen cutané complet", "+Photoprotection", "+Surveillance dermatologique", "Biopsie partielle d’un mélanome suspect", "Destruction par cryothérapie sans histologie d’une lésion suspecte")))
+    CEDEF, saisie=multiple("+Examen histologique", "+Examen cutané complet", "+Photoprotection", "+Surveillance dermatologique", "Biopsie partielle d’un mélanome suspect", "Cryothérapie sans analyse de la pièce")))
 C(Carte("tcut-cbc", "302-05", "signes", "Carcinome basocellulaire", "multi", 1,
     "Caractéristiques du carcinome basocellulaire ?",
     ["Perle translucide télangiectasique, zones photoexposées, jamais sur les muqueuses"],
@@ -527,7 +527,7 @@ C(Carte("tcut-b3-ce1", "302-05", "etiologies", "Carcinome épidermoïde : terrai
     ["Peau", "Cancer"],
     "Terrain",
     "Carcinome épidermoïde cutané : sur kératose actinique, cicatrice de brûlure, ulcère chronique, radiodermite, HPV ; très fréquent chez le transplanté ; lésion ulcéro-bourgeonnante indurée, métastases possibles ; localisation à la lèvre de pronostic péjoratif. Carcinome basocellulaire : perle, pas de métastase sauf exception, forme superficielle du tronc.",
-    CEDEF, saisie=multiple("+Transplantation d’organe", "+Cicatrice de brûlure", "+Ulcère chronique", "Naevus congénital géant", "Nævus bleu")))
+    CEDEF, saisie=multiple("+Transplantation d’organe", "+Cicatrice de brûlure", "+Ulcère chronique", "Angiome plan", "Nævus bleu")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("tcut-c3-vpc1", "302-17", "signes", "Signe du vilain petit canard", "unique", 2,
@@ -711,11 +711,11 @@ C(Carte("v70-302-09", "302-09", "signes", "Nævus", "unique", 5,
     ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Dermatofibrome", "Kyste épidermoïde", "Molluscum", "Lipome")))
 C(Carte("v70-302-10", "302-11", "signes", "Mélanome", "unique", 4,
     "Un grain de beauté différent de tous les autres : quel signe ?",
-    ["Vilain petit canard"],
+    ["Signe du vilain petit canard"],
     ["Comparaison", "Patient aux nævus multiples"],
     "Sémiologie",
     "Signe du vilain petit canard.",
-    ("HAS · Stratégie de diagnostic précoce du mélanome, 2006", "https://www.has-sante.fr"), saisie=unique("+Vilain petit canard", "Signe du halo", "Signe de Köbner", "Signe de la tache d’huile")))
+    ("HAS · Stratégie de diagnostic précoce du mélanome, 2006", "https://www.has-sante.fr"), saisie=unique("+Signe du vilain petit canard", "Signe du halo", "Signe de Köbner", "Signe de la tache d’huile")))
 C(Carte("v70-302-11", "302-13", "sante-publique", "Mélanome", "unique", 4,
     "Photoprotection : première mesure avant la crème ?",
     ["Vêtements et ombre"],

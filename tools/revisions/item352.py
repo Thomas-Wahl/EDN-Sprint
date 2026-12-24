@@ -536,8 +536,8 @@ C(Carte("v71-352-17", "352-01", "signes", "Sans crier gare", "unique", 1,
     ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Elle peut être inattendue", "Elle suit toujours un effort", "Elle exige un traumatisme", "Elle survient à heure fixe")))
 C(Carte("v71-352-18", "352-01", "maladies", "Plusieurs fois, sans raison", "unique", 2,
     "Trouble panique, définition : quelles crises sont exigées ?",
-    ["Des attaques récurrentes inattendues"],
+    ["Des crises récurrentes inattendues"],
     ["Répétition", "Hors contexte"],
     "Critère",
     "L’agoraphobie est fréquente, mais pas obligatoire.",
-    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Des attaques récurrentes inattendues", "Une crise unique et intense", "Des crises en public seulement", "Des crises après alcool")))
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Des crises récurrentes inattendues", "Une crise unique et intense", "Des crises en public seulement", "Des crises après alcool")))

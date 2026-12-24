@@ -921,7 +921,7 @@ C(Carte("v70-090-30", "090-08", "complications", "Lithiase salivaire", "unique",
     ["Branche du VII", "Incision à deux doigts sous l’os"],
     "Anatomie",
     "Incision basse pour protéger le rameau marginal du nerf facial.",
-    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Rameau mandibulaire marginal", "Nerf hypoglosse", "Nerf lingual", "Nerf phrénique")))
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Rameau mandibulaire marginal", "Nerf hypoglosse", "Nerf lingual", "Rameau temporal du facial")))
 C(Carte("v70-090-31", "090-09", "prises-en-charge", "Tumeurs salivaires", "unique", 5,
     "Cancer parotidien de haut grade opéré : traitement complémentaire habituel ?",
     ["Radiothérapie"],
@@ -1348,7 +1348,7 @@ C(Carte("v71-090-32", "090-08", "complications", "Un sourire de travers", "uniqu
     ["Incision basse de 4 cm", "Sourire asymétrique"],
     "Nerf",
     "Une incision deux travers de doigt sous l’os le protège.",
-    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Rameau mandibulaire marginal", "Nerf auriculotemporal", "Nerf grand auriculaire", "Nerf laryngé récurrent")))
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Rameau mandibulaire marginal", "Rameau zygomatique", "Nerf grand auriculaire", "Nerf laryngé récurrent")))
 C(Carte("v71-090-33", "090-08", "germes", "Du pus au canal de Sténon", "unique", 3,
     "Sujet âgé déshydraté, joue gonflée, pus au canal : quel germe ?",
     ["Staphylocoque doré"],

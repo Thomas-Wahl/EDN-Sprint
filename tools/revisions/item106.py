@@ -591,11 +591,11 @@ C(Carte("pk-a3-deb1", "106-01", "signes", "Parkinson : âge et mode de début", 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("pk-b3-lune1", "106-05", "maladies", "Parkinson : phase de lune de miel", "unique", 2,
     "Parkinson : phase de bonne réponse stable au traitement ?",
-    ["Lune de miel"],
+    ["Phase de lune de miel"],
     ["Dopamine", "Évolution"],
     "Phase",
     "Phases : lune de miel (3 à 8 ans, bonne réponse stable au traitement), complications motrices (fluctuations : fin de dose, on-off ; dyskinésies), puis déclin avec signes axiaux peu sensibles à la dopa (troubles de la marche, chutes, troubles de déglutition, dysarthrie) et cognitifs.",
-    CEN, saisie=unique("+Lune de miel", "Phase de déclin", "Phase on-off", "Phase prodromique")))
+    CEN, saisie=unique("+Phase de lune de miel", "Phase de déclin", "Phase on-off", "Phase prodromique")))
 C(Carte("pk-b3-ake1", "106-02", "signes", "Akinésie : décrément", "multiple", 2,
     "Akinésie parkinsonienne : signes à l’examen ?",
     ["Décrément aux mouvements répétés", "Micrographie", "Ballant du bras diminué"],
@@ -880,11 +880,11 @@ C(Carte("v70-106-12", "106-01", "signes", "Maladie de Parkinson", "unique", 6,
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Constipation", "Diarrhée", "Vomissements bilieux", "Dysphagie aux liquides")))
 C(Carte("v70-106-13", "106-01", "signes", "Maladie de Parkinson", "unique", 7,
     "Parkinson débutant : quel examen du bras à la marche ?",
-    ["Perte du ballant"],
+    ["Perte du ballant du bras"],
     ["Unilatéral", "Akinésie"],
     "Exploration",
     "Il s’observe dès la consultation, en faisant marcher le patient.",
-    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Perte du ballant", "Bras levé", "Agitation du bras", "Bras en croix")))
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Perte du ballant du bras", "Bras levé", "Agitation du bras", "Bras en croix")))
 
 # --- questions nouvelles v70, lot 7 ---
 C(Carte("v70-106-14", "106-01", "signes", "Parkinson", "unique", 7,

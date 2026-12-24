@@ -32,7 +32,7 @@ C(Carte("dia-urg", "176-03", "signes", "Diarrhée grave", "multi", 1,
     ["Nourrisson et sujet âgé", "Hospitalisation"],
     "Déshydratation",
     "Gravité : déshydratation (perte de poids, hypotension, oligurie, troubles de conscience), sepsis ou choc, syndrome dysentérique sévère, terrain fragile (nourrisson, sujet âgé, immunodépression, comorbidité), signes de SHU.",
-    PILLY, saisie=multiple("+Perte de poids de 10 %", "+Hypotension", "+Oligurie", "+Immunodépression", "Selles molles depuis 2 jours sans fièvre", "Une seule selle liquide")))
+    PILLY, saisie=multiple("+Perte de poids de 10 %", "+Hypotension", "+Oligurie", "+Immunodépression", "Selles molles depuis 2 jours sans fièvre", "Nausées du matin")))
 C(Carte("dia-shu", "176-03", "complications", "Syndrome hémolytique et urémique", "multi", 3,
     "Triade du syndrome hémolytique et urémique post-diarrhéique ?",
     ["Anémie hémolytique, thrombopénie, insuffisance rénale"],
@@ -134,7 +134,7 @@ C(Carte("dia-prev", "176-14", "prises-en-charge", "Prévention des diarrhées in
     ["Transmission féco-orale", "Isolement contact à l’hôpital"],
     "Hygiène",
     "Prévention : lavage des mains, eau potable, cuisson suffisante (viande hachée à cœur, volaille), chaîne du froid, éviction des collectivités en phase aiguë, isolement contact à l’hôpital, vaccination rotavirus des nourrissons, vaccins typhoïde et choléra du voyageur selon le cas.",
-    SPF, saisie=multiple("+Lavage des mains", "+Cuisson à cœur des steaks hachés pour l’enfant", "+Vaccination rotavirus du nourrisson", "Antibioprophylaxie du voyageur", "Antibiotique préventif")))
+    SPF, saisie=multiple("+Lavage des mains", "+Cuisson à cœur des steaks hachés pour l’enfant", "+Vaccination rotavirus du nourrisson", "Antibioprophylaxie du voyageur", "Régime sans fibres")))
 C(Carte("dia-tiac", "176-15", "sante-publique", "Toxi-infection alimentaire collective", "truefalse", 1,
     "Vrai ou faux sur la toxi-infection alimentaire collective",
     ["Au moins 2 cas, même source alimentaire"],
@@ -402,7 +402,7 @@ C(Carte("dia-f-atb1", "176-13", "medicaments", "Diarrhée grave : antibiotique I
     ["Bactériémie", "Grave"],
     "Probabiliste",
     "La plupart des diarrhées aiguës guérissent sans antibiotique ; si indiqué (dysentérie sévère, terrain fragile, typhoïde) : azithromycine ou fluoroquinolone selon le germe (Campylobacter souvent résistant aux fluoroquinolones), C3G IV si grave.",
-    PILLY, saisie=unique("+C3G intraveineuse", "Amoxicilline orale", "Métronidazole oral", "Vancomycine orale")))
+    PILLY, saisie=unique("+C3G intraveineuse", "Amoxicilline orale", "Métronidazole intraveineux", "Vancomycine orale")))
 C(Carte("dia-f-cd1", "176-07", "methodologie", "C. difficile : hygiène", "single", 6,
     "Infection à Clostridioides difficile : hygiène des mains adaptée ?",
     ["Lavage au savon puis friction"],
@@ -1290,7 +1290,7 @@ C(Carte("v71-176-25", "176-13", "medicaments", "Une salmonelle qui passe dans le
     ["Résistance aux quinolones", "Hémocultures"],
     "Traitement",
     "Les fluoroquinolones sont souvent inefficaces en Asie.",
-    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+C3G intraveineuse", "Amoxicilline orale", "Métronidazole oral", "Doxycycline orale")))
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+C3G intraveineuse", "Amoxicilline orale", "Métronidazole intraveineux", "Doxycycline orale")))
 C(Carte("v71-176-26", "176-13", "prises-en-charge", "Laisser faire la toxine ?", "unique", 2,
     "STEC O157 : que craint-on en donnant un antibiotique ?",
     ["Risque de SHU"],

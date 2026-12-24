@@ -526,11 +526,11 @@ C(Carte("ethi-l-rip1", "009-22", "sante-publique", "Recherches impliquant la per
     CSP, saisie=vrai_faux("V CPP tiré au sort | CPP choisi par le promoteur", "V Retrait possible à tout moment | Retrait interdit après inclusion", "V Loi votée en 2012 | Loi votée en 1988")))
 C(Carte("ethi-l-vul1", "009-09", "sante-publique", "Vulnérabilité", "unique", 3,
     "Personne vulnérable : définition ?",
-    ["Capacité à défendre ses intérêts réduite"],
+    ["Personne défendant mal ses intérêts"],
     ["Protection", "Autonomie"],
     "Définition",
     "Une personne vulnérable est une personne dont la capacité à défendre ses intérêts et à consentir est réduite, de façon durable ou transitoire (maladie, âge, précarité, situation d’urgence). La vulnérabilité appelle une protection renforcée sans supprimer l’autonomie résiduelle.",
-    COLL, saisie=unique("+Capacité à défendre ses intérêts réduite", "Personne âgée de plus de 75 ans", "Personne sous mesure de tutelle", "Personne sans domicile")))
+    COLL, saisie=unique("+Personne défendant mal ses intérêts", "Personne âgée de plus de 75 ans", "Personne sous mesure de tutelle", "Personne sans domicile")))
 C(Carte("ethi-l-vul2", "009-09", "sante-publique", "Vulnérabilité : conséquences", "truefalse", 3,
     "Vulnérabilité en éthique médicale : vrai ou faux ?",
     ["Évaluer"],

@@ -164,7 +164,7 @@ C(Carte("sein-presentation", "312-06", "signes", "Circonstances de découverte",
     ["Circonstance la plus fréquente", "Métastase révélatrice"],
     "Asymptomatique",
     "Découverte : mammographie de dépistage (le plus souvent), nodule palpé, rétraction cutanée ou du mamelon, écoulement mamelonnaire unipore sanglant, lésion eczématiforme du mamelon (Paget), adénopathie axillaire, sein inflammatoire, métastase révélatrice.",
-    CNGOF, saisie=multiple("+Mammographie de dépistage", "+Écoulement unipore sanglant", "+Rétraction du mamelon", "+Adénopathie axillaire", "Mastodynie cyclique bilatérale", "Écoulement lactescent bilatéral")))
+    CNGOF, saisie=multiple("+Mammographie de dépistage", "+Écoulement unipore sanglant", "+Rétraction du mamelon", "+Adénopathie axillaire", "Mastodynie cyclique bilatérale", "Écoulement lactescent des deux seins")))
 C(Carte("sein-ecoulement", "312-06", "signes", "Écoulement mamelonnaire", "sort", 2,
     "Range chaque écoulement mamelonnaire : suspect ou plutôt bénin ?",
     ["Suspect : unipore, unilatéral, sanglant ; bénin : multipore, bilatéral"],
@@ -540,11 +540,11 @@ C(Carte("sein-w-ttt-rcp", "312-12", "prises-en-charge", "Principes du traitement
                            "V Un programme personnalisé de soins est remis | Un programme personnalisé de soins est facultatif")))
 C(Carte("sein-w-ttt-gs", "312-12", "prises-en-charge", "Chirurgie axillaire", "single", 6,
     "Cancer du sein T1, aisselle cliniquement et échographiquement normale : geste axillaire ?",
-    ["Ganglion sentinelle"],
+    ["Ganglion sentinelle axillaire"],
     ["Aisselle", "Technétium", "Bleu"],
     "Désescalade",
     "En l’absence d’atteinte ganglionnaire clinique et échographique, la technique du ganglion sentinelle est recommandée pour les tumeurs de petite taille. Le curage est réservé aux atteintes prouvées selon les situations.",
-    CNGOF, saisie=unique("+Ganglion sentinelle", "Curage axillaire complet", "Radiothérapie axillaire exclusive", "Abstention axillaire sans évaluation")))
+    CNGOF, saisie=unique("+Ganglion sentinelle axillaire", "Curage axillaire complet", "Radiothérapie axillaire exclusive", "Abstention axillaire sans évaluation")))
 C(Carte("sein-w-ttt-tamox", "312-12", "medicaments", "Hormonothérapie", "single", 6,
     "Femme non ménopausée, cancer RH+ : hormonothérapie de référence ?",
     ["Tamoxifène"],
@@ -1637,11 +1637,11 @@ C(Carte("v70-312-70", "312-11", "signes", "Extension du cancer du sein", "unique
 # --- questions nouvelles v70, lot 6 ---
 C(Carte("v70-312-71", "312-01", "sante-publique", "Cancer du sein", "unique", 6,
     "Cancer du sein en France : quelle survie nette à 5 ans ?",
-    ["Près de 90 %"],
+    ["Environ 90 %"],
     ["Tous stades", "En hausse depuis 1990"],
     "Santé publique",
     "Proche de 100 % aux stades localisés.",
-    ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+Près de 90 %", "Environ 50 %", "Environ 30 %", "Environ 65 %")))
+    ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+Environ 90 %", "Environ 50 %", "Environ 30 %", "Environ 65 %")))
 C(Carte("v70-312-72", "312-02", "sante-publique", "Cancer du sein", "unique", 8,
     "Hyperplasie canalaire atypique : par combien le risque est-il multiplié ?",
     ["4"],
@@ -1788,11 +1788,11 @@ C(Carte("v70-312-91", "312-06", "signes", "Cancer du sein", "unique", 7,
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Maladie de Mondor", "Maladie de Paget", "Maladie de Bowen", "Maladie de Castleman")))
 C(Carte("v70-312-92", "312-08", "imagerie", "Mammographie", "unique", 7,
     "Mammographie : quel cliché complémentaire analyse des calcifications ?",
-    ["Agrandissement"],
+    ["Cliché en agrandissement"],
     ["Foyer fin", "Profil strict souvent associé"],
     "Imagerie",
     "Précise forme et nombre.",
-    ("ACR · BI-RADS Atlas, 5e édition", "https://www.acr.org"), saisie=unique("+Agrandissement", "Cliché à jeun", "Cliché debout de dos", "Cliché en apnée")))
+    ("ACR · BI-RADS Atlas, 5e édition", "https://www.acr.org"), saisie=unique("+Cliché en agrandissement", "Cliché à jeun", "Cliché debout de dos", "Cliché en apnée")))
 C(Carte("v70-312-93", "312-08", "imagerie", "Mammographie", "unique", 7,
     "Compression du sein pendant la mammographie : quel est son principal intérêt ?",
     ["Étaler les tissus"],

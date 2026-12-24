@@ -1151,7 +1151,7 @@ C(Carte("v70-203-25", "203-04", "signes", "Dyspnée aiguë", "unique", 4,
     ["Débit d’air trop faible", "Épuisement"],
     "Sémiologie",
     "Silence auscultatoire : obstruction majeure, arrêt imminent.",
-    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Thorax sans sibilants", "Absence de souffle cardiaque", "Absence de bruits digestifs", "Absence de râles")))
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Thorax sans sibilants", "Absence de souffle cardiaque", "Frottement pleural", "Absence de râles")))
 C(Carte("v70-203-26", "203-15", "signes", "Dyspnée aiguë", "unique", 4,
     "Marbrures chez un patient dyspnéique : où apparaissent-elles d’abord ?",
     ["Genoux"],

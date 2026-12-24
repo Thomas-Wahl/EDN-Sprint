@@ -455,7 +455,7 @@ C(Carte("hem-h3-civd1", "216-09", "maladies", "CIVD : étiologies", "multiple", 
     ["Coagulation", "Plaquettes"],
     "Étiologies",
     "CIVD : sepsis, cancers, leucémie aiguë promyélocytaire (traitée en urgence par acide tout-trans-rétinoïque), causes obstétricales (hématome rétroplacentaire, mort fœtale in utero, embolie amniotique), polytraumatisme ; score ISTH ; urgence thérapeutique.",
-    ISTH, saisie=multiple("+Leucémie aiguë promyélocytaire", "+Mort fœtale in utero", "+Sepsis", "Carence en vitamine B12", "Carence martiale")))
+    ISTH, saisie=multiple("+Leucémie aiguë promyélocytaire", "+Mort fœtale in utero", "+Sepsis", "Carence en vitamine B12", "Thalassémie mineure")))
 C(Carte("hem-h3-civd2", "216-09", "medicaments", "LAP : traitement de la CIVD", "unique", 3,
     "CIVD de leucémie promyélocytaire : traitement urgent spécifique ?",
     ["Acide tout-trans-rétinoïque"],

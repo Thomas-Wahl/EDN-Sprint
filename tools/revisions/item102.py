@@ -655,11 +655,11 @@ C(Carte("dipl-t3-iii1", "102-06", "signes", "Paralysie du III : muscles épargn�
     COUF, saisie=multiple("+Droit latéral", "+Oblique supérieur", "Droit médial", "Releveur de la paupière")))
 C(Carte("dipl-t3-htic1", "102-07", "signes", "VI et HTIC", "unique", 2,
     "Paralysie du VI au cours d’une hypertension intracrânienne : valeur localisatrice ?",
-    ["Aucune"],
+    ["Lésion de siège non précisable"],
     ["Œil", "Pression"],
     "Valeur",
     "Paralysie du VI : limitation de l’abduction, diplopie horizontale maximale dans le regard du côté paralysé, l’œil controlatéral suit normalement en adduction ; tête tournée du côté paralysé ; dans l’hypertension intracrânienne elle est sans valeur localisatrice (atteinte par étirement du nerf).",
-    CEN, saisie=unique("+Aucune", "Lésion du tronc cérébral", "Lésion du sinus caverneux", "Lésion orbitaire")))
+    CEN, saisie=unique("+Lésion de siège non précisable", "Lésion du tronc cérébral", "Lésion du sinus caverneux", "Lésion orbitaire")))
 
 # --- questions nouvelles v70, lot 1 ---
 C(Carte("v70-102-01", "102-08", "signes", "Paralysie du III", "unique", 5,
@@ -1198,8 +1198,8 @@ C(Carte("v71-102-52", "102-04", "signes", "Le nez au bout du crayon", "unique", 
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Convergence", "Divergence", "Élévation", "Extorsion")))
 C(Carte("v71-102-53", "102-07", "mecanismes", "Un nerf très long", "unique", 6,
     "HTIC et diplopie horizontale : que vaut l’atteinte du VI pour localiser la tumeur ?",
-    ["Rien"],
+    ["Un siège impossible à préciser"],
     ["Long trajet", "« Faux signe de localisation »"],
     "Valeur",
     "Il est étiré à distance par la pression.",
-    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Rien", "Un siège frontal", "Un siège occipital", "Un siège médullaire")))
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Un siège impossible à préciser", "Un siège frontal", "Un siège occipital", "Un siège médullaire")))

@@ -30,14 +30,14 @@ C(Carte("algp-physio", "40-03", "mecanismes", "Physiopathologie des douleurs pel
     ["Mécanisme central", "Innervation partagée"],
     "Physiopathologie",
     "Douleur aiguë : nociceptive viscérale (distension, ischémie, inflammation, irritation péritonéale par le sang ou le pus), mal localisée, avec signes neurovégétatifs, puis pariétale localisée en cas d’atteinte péritonéale. Douleur chronique : composante nociceptive (endométriose), neuropathique (névralgie pudendale), et nociplastique par sensibilisation périphérique et centrale (abaissement des seuils, convergence viscéro-viscérale expliquant l’association à un syndrome de l’intestin irritable ou de la vessie douloureuse), facteurs psychologiques et antécédents de violences.",
-    CNGOF, saisie=multiple("+Sensibilisation centrale", "+Convergence viscéro-viscérale", "+Composante neuropathique", "+Facteurs psychologiques", "Disparition de la douleur à l’ablation de la lésion", "Absence de modulation centrale de la douleur")))
+    CNGOF, saisie=multiple("+Sensibilisation centrale", "+Convergence viscéro-viscérale", "+Composante neuropathique", "+Facteurs psychologiques", "Guérison à l’ablation de la lésion", "Absence de modulation centrale")))
 C(Carte("algp-clinique", "40-04", "signes", "Interrogatoire et examen d’une DPA", "multi", 1,
     "Quels éléments recueillir en priorité devant une douleur pelvienne aiguë ?",
     ["Date des règles, hCG, constantes, toucher vaginal"],
     ["Femme en âge de procréer", "Fièvre"],
     "Interrogatoire et examen",
     "Interrogatoire : date des dernières règles et contraception (grossesse ?), caractéristiques de la douleur (brutale ou progressive, siège, irradiation, facteur déclenchant comme l’effort ou le rapport sexuel), signes associés (fièvre, métrorragies, leucorrhées, vomissements, signes urinaires et digestifs), antécédents (IST, GEU, chirurgie, kyste connu, DIU). Examen : constantes (choc hémorragique), palpation abdominale (défense), spéculum, toucher vaginal (douleur à la mobilisation utérine, masse latéro-utérine, cri du Douglas), fosses lombaires. Test de grossesse systématique.",
-    CNGOF, saisie=multiple("+Date des dernières règles", "+Test de grossesse", "+Pression artérielle et pouls", "+Toucher vaginal", "Hystéroscopie diagnostique", "Coloscopie diagnostique")))
+    CNGOF, saisie=multiple("+Date des dernières règles", "+Test de grossesse", "+Pression artérielle et pouls", "+Toucher vaginal", "Hystéroscopie diagnostique", "Coloscopie")))
 C(Carte("algp-biologie", "40-05", "biologie", "Biologie d’une douleur pelvienne aiguë", "multi", 2,
     "Quels examens biologiques prescrire devant une douleur pelvienne aiguë ?",
     ["hCG, NFS, CRP, BU-ECBU, prélèvements"],

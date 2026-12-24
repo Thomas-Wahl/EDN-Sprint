@@ -28,7 +28,7 @@ C(Carte("hbpr-aigues", "127-03", "complications", "Complications aiguës", "mult
     ["Globe", "Sondage"],
     "Complications aiguës",
     "Complications aiguës : rétention aiguë d’urine (globe vésical douloureux, besoin impérieux sans pouvoir uriner ; drainage par sonde urétrale ou cathéter sus-pubien, alpha-bloquant pour faciliter le sevrage de la sonde), infections (prostatite aiguë, orchi-épididymite), hématurie macroscopique (après élimination d’une autre cause), insuffisance rénale aiguë obstructive.",
-    CFU, saisie=multiple("+Rétention aiguë d’urine", "+Prostatite aiguë", "Infarctus testiculaire", "+Insuffisance rénale aiguë obstructive", "Cancer de la prostate", "Priapisme")))
+    CFU, saisie=multiple("+Rétention aiguë d’urine", "+Prostatite aiguë", "Torsion testiculaire aiguë", "+Insuffisance rénale aiguë obstructive", "Cancer de la prostate", "Priapisme")))
 C(Carte("hbpr-chroniques", "127-04", "complications", "Complications chroniques", "multi", 3,
     "Complications chroniques de l’HBP ?",
     ["Rétention chronique, lithiase vésicale, insuffisance rénale"],
@@ -175,7 +175,7 @@ C(Carte("hbpr-l-exa2", "127-06", "imagerie", "Bilan initial d’une HBP", "multi
     ["Prostate", "Obstruction"],
     "Bilan",
     "Première intention : examen clinique avec toucher rectal, catalogue mictionnel, ECBU (bandelette), débitmétrie (débit maximal < 10-15 mL/s en faveur d’une obstruction), échographie avec résidu post-mictionnel, PSA total dans les conditions du dépistage individuel. Créatinine en cas de rétention.",
-    CFU, saisie=multiple("+Débitmétrie", "+Résidu post-mictionnel", "+ECBU", "Cystoscopie d’emblée", "IRM prostatique d’emblée")))
+    CFU, saisie=multiple("+Débitmétrie", "+Résidu post-mictionnel", "+ECBU", "Cystoscopie", "IRM prostatique")))
 C(Carte("hbpr-l-trt1", "127-08", "medicaments", "Traitements de l’HBP", "match", 3,
     "Traitement et caractéristique : appariez.",
     ["Appariement"],

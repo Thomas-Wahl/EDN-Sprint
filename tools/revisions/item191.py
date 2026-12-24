@@ -404,7 +404,7 @@ C(Carte("fimd-x2-bil1", "191-08", "biologie", "Neutropénie fébrile : bilan", "
     ["Neutrophiles", "Fièvre"],
     "Première ligne",
     "Systématiquement : hémocultures (périphériques et sur cathéter), ECBU, radiographie thoracique, NFS, ionogramme, créatinine, bilan hépatique, lactates. Selon l’orientation : scanner thoracique, galactomannane, bêta-D-glucane, lavage bronchoalvéolaire si infiltrat.",
-    ECIL, saisie=multiple("+Hémocultures périphériques et sur cathéter", "+ECBU", "+Bilan hépatique", "Ponction médullaire", "Ponction lombaire systématique")))
+    ECIL, saisie=multiple("+Hémocultures périphériques et sur cathéter", "+ECBU", "+Bilan hépatique", "Ponction médullaire", "Fond d’œil")))
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("fimd-z2-cor1", "191-06", "prises-en-charge", "Fièvre sous corticoïdes forte dose", "unique", 2,

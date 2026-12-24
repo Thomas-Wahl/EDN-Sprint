@@ -1112,7 +1112,7 @@ C(Carte("v71-128-46", "128-04", "sante-publique", "Des règles arrêtées trop t
     ["Avant 40 ans", "Carence œstrogénique longue"],
     "Facteur",
     "Un traitement hormonal est proposé dans ce cas jusqu’à 50 ans environ.",
-    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Ménopause précoce", "Premières règles tardives", "Première grossesse", "Première contraception")))
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Ménopause précoce", "Premières règles tardives", "Première grossesse", "Dernier frottis")))
 C(Carte("v71-128-47", "128-09", "imagerie", "Les vertèbres qui cèdent", "unique", 2,
     "Fracture vertébrale par fragilité : entre quels étages siège-t-elle d’ordinaire ?",
     ["T7 à L2"],

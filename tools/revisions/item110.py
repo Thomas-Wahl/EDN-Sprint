@@ -749,14 +749,14 @@ C(Carte("somm-e3-hyp1", "110-11", "maladies", "Narcolepsie : tétrade", "multipl
     ["Nuit", "Somnolence"],
     "Symptômes",
     "Hypersomnolence : somnolence diurne excessive (score d’Epworth > 10, sévère > 16) ; causes : privation de sommeil, SAHOS, médicaments sédatifs, dépression, hypersomnies centrales ; narcolepsie de type 1 : somnolence avec accès de sommeil irrépressibles, cataplexie (perte brutale du tonus déclenchée par une émotion, rire), hallucinations hypnagogiques, paralysie du sommeil ; déficit en hypocrétine.",
-    SFRMS, saisie=multiple("+Cataplexie", "+Hallucinations hypnagogiques", "+Paralysie du sommeil", "Insomnie d’endormissement isolée", "Insomnie matinale")))
+    SFRMS, saisie=multiple("+Cataplexie", "+Hallucinations hypnagogiques", "+Paralysie du sommeil", "Endormissement difficile le soir", "Réveil trop précoce")))
 C(Carte("somm-e3-ppc1", "110-20", "prises-en-charge", "SAHOS : mesures associées", "multiple", 2,
     "SAHOS : mesures associées au traitement ?",
     ["Perte de poids", "Arrêt de l’alcool le soir", "Éviter le décubitus dorsal"],
     ["Sommeil", "Apnées"],
     "Mesures",
     "Traitement du SAHOS : PPC en première intention si IAH ≥ 30 (ou 15-30 avec somnolence sévère ou comorbidité cardiovasculaire), orthèse d’avancée mandibulaire si IAH 15-30 sans comorbidité ou intolérance à la PPC ; mesures associées : perte de poids, arrêt de l’alcool et des sédatifs le soir, traitement positionnel (apnées en décubitus dorsal), prise en charge des facteurs de risque cardiovasculaire ; aptitude à la conduite.",
-    SFRMS, saisie=multiple("+Perte de poids", "+Arrêt de l’alcool le soir", "+Éviter le décubitus dorsal", "Benzodiazépine au coucher", "Sédatifs au coucher")))
+    SFRMS, saisie=multiple("+Perte de poids", "+Arrêt de l’alcool le soir", "+Éviter le décubitus dorsal", "Benzodiazépine au coucher", "Repas copieux le soir")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("somm-f3-sjsr1", "110-05", "maladies", "Jambes sans repos", "multiple", 2,

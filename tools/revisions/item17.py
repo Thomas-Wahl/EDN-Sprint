@@ -170,7 +170,7 @@ C(Carte("tlms-e3-int1", "017-02", "sante-publique", "Télésanté : intérêts",
     ["Distance", "Numérique"],
     "Intérêts",
     "Télésanté (télémédecine et télésoin) : améliorer l’accès aux soins (déserts médicaux, EHPAD, milieu carcéral, patients à mobilité réduite), réduire les déplacements et délais, faciliter le suivi des maladies chroniques (télésurveillance), l’accès à l’expertise (téléexpertise), la coordination ; limites : absence d’examen physique, fracture numérique.",
-    HAS, saisie=multiple("+Accès aux soins en zone sous-dotée", "+Moins de déplacements", "+Accès à l’expertise", "Examen physique complet à distance", "Suppression de l’examen clinique")))
+    HAS, saisie=multiple("+Accès aux soins en zone sous-dotée", "+Moins de déplacements", "+Accès à l’expertise", "Examen physique complet à distance", "Fin du secret médical")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("tlms-j3-def1", "017-01", "sante-publique", "Télésanté : définitions", "match", 2,

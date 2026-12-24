@@ -116,7 +116,7 @@ C(Carte("hca-hpt", "268-07", "biologie", "Hyperparathyroïdie primaire", "multi"
     ["Calciurie normale ou haute", "Adénome unique"],
     "PTH inadaptée",
     "Hyperparathyroïdie primaire : hypercalcémie avec PTH élevée ou normale (inadaptée), phosphatémie basse ou normale basse, calciurie normale ou élevée. Cause : adénome parathyroïdien unique (environ 85 %), hyperplasie (NEM), rarement carcinome. La calciurie basse oriente vers une hypercalcémie hypocalciurique familiale.",
-    SFE, saisie=multiple("+PTH élevée ou normale", "+Phosphatémie basse", "+Calciurie normale ou élevée", "PTH effondrée", "Calciurie effondrée")))
+    SFE, saisie=multiple("+PTH élevée ou normale", "+Phosphatémie basse", "+Calciurie normale ou élevée", "PTH effondrée", "Phosphatémie haute")))
 C(Carte("hca-localisation", "268-07", "imagerie", "Localiser l’adénome", "truefalse", 2,
     "Imagerie de l’hyperparathyroïdie primaire : vrai ou faux ?",
     ["Après le diagnostic biologique, avant la chirurgie"],

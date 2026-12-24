@@ -157,7 +157,7 @@ C(Carte("psag-a-bil1", "070-08", "biologie", "Bilan psychiatrique du sujet âgé
     ["Gériatrie", "Somatique"],
     "Bilan",
     "Bilan : examen clinique complet, recherche de douleur, évaluation de l’état nutritionnel, évaluation cognitive, revue des médicaments, biologie (ionogramme, calcémie, TSH, B12), imagerie cérébrale en cas de premier épisode tardif ; évaluation gériatrique standardisée.",
-    HAS, saisie=multiple("+Revue des médicaments", "+Évaluation cognitive", "+État nutritionnel", "EEG de routine", "Ponction lombaire de routine")))
+    HAS, saisie=multiple("+Revue des médicaments", "+Évaluation cognitive", "+État nutritionnel", "Électroencéphalogramme", "Ponction lombaire")))
 C(Carte("psag-a-bil2", "070-08", "imagerie", "Premier épisode tardif", "unique", 3,
     "Premier épisode psychiatrique après 65 ans : examen à ajouter ?",
     ["Imagerie cérébrale"],
@@ -242,7 +242,7 @@ C(Carte("psag-k3-scpd1", "070-06", "signes", "Symptômes psycho-comportementaux 
     ["Démence", "Comportement"],
     "SPCD",
     "Symptômes psycho-comportementaux des démences, évalués par l’inventaire neuropsychiatrique NPI : apathie (le plus fréquent), dépression, anxiété, idées délirantes de préjudice, hallucinations, agitation et agressivité (perturbateurs), désinhibition, troubles du sommeil ; facteurs déclenchants : douleur, iatrogénie, attitude inadaptée de l’entourage.",
-    HAS, saisie=multiple("+Idées délirantes de préjudice", "+Apathie", "+Troubles du sommeil", "Hyperthermie maligne", "Hypertension intracrânienne")))
+    HAS, saisie=multiple("+Idées délirantes de préjudice", "+Apathie", "+Troubles du sommeil", "Hyperthermie maligne", "Crises convulsives")))
 
 # --- couverture 2026-12 (vague 53) ---
 C(Carte("psag-u3-dep1", "070-02", "sante-publique", "Sujet âgé : dépression", "unique", 2,

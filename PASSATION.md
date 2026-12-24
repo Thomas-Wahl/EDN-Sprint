@@ -162,6 +162,7 @@ Contrôlé par `build_content.py` (le build s'arrête) :
 À contrôler soi-même ou avec les outils :
 
 - **Pas de fuite.** Les indices s'affichent pendant la manche : aucun mot de la réponse, ni synonyme, ni mot qui la distingue des autres options. Le titre de l'item est masqué automatiquement s'il donne la réponse.
+- **Pas de réponse évidente par les mots.** L'énoncé n'écarte pas lui-même un piège (« Hors métastases, quelles tumeurs… » avec « Métastases de mélanome » en piège, signalé par l'auteur le 24 décembre 2026), les pièges ne partagent pas tous un mot absent de la bonne réponse, et inversement. `tools/transparentes.py` en donne la liste.
 - **Pas de mot absolu** (toujours, jamais, seul, aucun, systématique…) dans un piège ou une affirmation fausse : le joueur apprendrait à repérer la forme.
 - **La bonne réponse n'est pas la plus longue** plus souvent que le hasard, environ 25 % avec quatre options. Trop rarement est aussi un biais.
 - **Vrai/faux doublés** : `"V texte vrai | texte faux"`. L'inverse garde les mêmes mots et change le fait décisif.

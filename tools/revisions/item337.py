@@ -716,7 +716,7 @@ C(Carte("tox-x-co3", "337-17", "prises-en-charge", "Oxygénothérapie hyperbare"
     ["Gravité", "Fœtus", "Cerveau", "Cœur"],
     "Indications",
     "Oxygénothérapie hyperbare discutée en cas de grossesse, de perte de connaissance initiale ou de coma, de signes neurologiques objectifs, de signes cardiaques (ischémie myocardique). Sinon oxygène normobare au masque à haut débit.",
-    R2C, saisie=multiple("+Grossesse", "+Perte de connaissance", "+Signes neurologiques", "+Ischémie myocardique", "Céphalées isolées", "Nausées isolées")))
+    R2C, saisie=multiple("+Grossesse", "+Perte de connaissance", "+Signes neurologiques", "+Ischémie myocardique", "Céphalées", "Nausées")))
 C(Carte("tox-x-ch1", "337-07", "signes", "Événement chimique", "multi", 5,
     "Événement chimique de grande ampleur : indices d’alerte ?",
     ["Victimes simultanées sans cause évidente", "Odeur inhabituelle", "Animaux morts", "Irritation oculaire collective"],
@@ -987,7 +987,7 @@ C(Carte("tox-q2-dig1", "337-16", "medicaments", "Intoxication digitalique", "mul
     ["Digoxine", "Antidote"],
     "Antidote",
     "Intoxication digitalique grave : fragments Fab antidigoxine si troubles du rythme ventriculaire, bradycardie sévère résistant à l’atropine, hyperkaliémie > 5 mmol/L, choc, infarctus mésentérique. Bêtabloquants et inhibiteurs calciques : glucagon, insuline-euglycémie, catécholamines ; stabilisants de membrane : sels de sodium.",
-    R2C, saisie=multiple("+Troubles du rythme ventriculaire", "+Hyperkaliémie > 5 mmol/L", "+Bradycardie sévère", "+Infarctus mésentérique", "Nausées isolées", "Dyschromatopsie isolée")))
+    R2C, saisie=multiple("+Troubles du rythme ventriculaire", "+Hyperkaliémie > 5 mmol/L", "+Bradycardie sévère", "+Infarctus mésentérique", "Nausées", "Dyschromatopsie")))
 
 # --- couverture 2026-12 (vague 26) ---
 C(Carte("tox-r2-coc1", "337-22", "signes", "Intoxications aux stimulants et au cannabis", "match", 3,
@@ -1093,7 +1093,7 @@ C(Carte("tox-b3-dig1", "337-16", "medicaments", "Intoxication digitalique : crit
     ["Digoxine", "Antidote"],
     "Fab",
     "Intoxication digitalique grave : fragments Fab antidigoxine si arythmie ventriculaire, bradycardie sévère résistante à l’atropine, kaliémie > 5 mmol/L, choc, infarctus mésentérique ; autres cardiotropes : stabilisants de membrane (bicarbonate molaire), bêtabloquants (glucagon, catécholamines), inhibiteurs calciques (calcium, insuline-euglycémie).",
-    R2C, saisie=multiple("+Kaliémie > 5 mmol/L", "+Arythmie ventriculaire", "+Bradycardie résistante à l’atropine", "Nausées isolées", "Kaliémie à 3,8 mmol/L isolée")))
+    R2C, saisie=multiple("+Kaliémie > 5 mmol/L", "+Arythmie ventriculaire", "+Bradycardie résistante à l’atropine", "Nausées", "Kaliémie à 3,8 mmol/L")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("tox-c3-mult1", "337-21", "prises-en-charge", "Charbon : doses répétées", "unique", 3,

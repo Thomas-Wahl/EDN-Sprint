@@ -213,7 +213,7 @@ C(Carte("ei-atb-urgente", "152-14", "prises-en-charge", "Antibiothérapie probab
     "Antibiothérapie probabiliste",
     "Antibiothérapie immédiate après hémocultures en cas de sepsis ou choc septique, de forte suspicion clinique (surtout avec échographie évocatrice) ou d’indication chirurgicale urgente.",
     PILLY, saisie=multiple("+Sepsis ou choc septique", "+Forte suspicion avec échographie évocatrice",
-                           "+Indication chirurgicale urgente", "Fièvre isolée chez un patient stable", "Souffle connu stable sans fièvre"),
+                           "+Indication chirurgicale urgente", "Fièvre bien tolérée", "Souffle connu sans fièvre"),
     historique="lot-152-14"))
 C(Carte("ei-cloxacilline", "152-15", "medicaments", "Cloxacilline", "treatment", 4,
     "Endocardite à S. aureus sensible à la méticilline : quel antibiotique ?",
@@ -1475,7 +1475,7 @@ C(Carte("v70-152-39", "152-17", "prises-en-charge", "Après une endocardite", "u
     ["Effraction cutanée", "Tatouage aussi"],
     "Prise en charge",
     "Tatouages et piercings sont déconseillés chez les patients à haut risque.",
-    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Déconseillé", "Autorisé sous antibiotique", "Autorisé à l’oreille", "Autorisé après 1 an")))
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Déconseillé", "Autorisé sous antibiotique", "Autorisé à l’oreille", "Permis avec désinfection")))
 C(Carte("v70-152-40", "152-17", "prises-en-charge", "Après une endocardite", "unique", 5,
     "Injections de drogues et antécédent d’endocardite : mesure éducative clé ?",
     ["Matériel stérile à usage unique"],

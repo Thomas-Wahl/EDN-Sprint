@@ -561,7 +561,7 @@ C(Carte("ainf-i-c3g1", "177-08", "medicaments", "C3G injectables", "multiple", 5
     ["Purpura fulminans", "Méningite"],
     "C3G",
     "C3G injectables (ceftriaxone, céfotaxime) : méningites, purpura fulminans, pneumonies graves, PNA. Ceftriaxone : longue demi-vie (1 injection/jour), contre-indiquée en association au calcium IV chez le nouveau-né, lithiase biliaire, encéphalopathie à forte dose. Toutes favorisent la sélection de BLSE.",
-    PILLY, saisie=multiple("+Longue demi-vie", "+Sélection de BLSE", "+Encéphalopathie à forte dose", "+Interdite avec calcium IV chez le nouveau-né", "Activité sur Listeria", "Activité sur les entérocoques")))
+    PILLY, saisie=multiple("+Longue demi-vie", "+Sélection de BLSE", "+Encéphalopathie à forte dose", "+Interdite avec calcium IV chez le nouveau-né", "Activité sur Listeria", "Efficacité sur les entérocoques")))
 C(Carte("ainf-i-c3g2", "177-08", "medicaments", "C3G : indications", "unique", 4,
     "Purpura fulminans au domicile : antibiotique ?",
     ["Ceftriaxone"],
@@ -814,14 +814,14 @@ C(Carte("ainf-c3-cons1", "177-20", "sante-publique", "Antibiorésistance : cons�
     ["Résistance", "Santé publique"],
     "Conséquences",
     "Conséquences de la résistance bactérienne : échecs thérapeutiques, augmentation de la morbidité et de la mortalité (plusieurs milliers de décès par an en France), allongement des hospitalisations, surcoûts, recours à des antibiotiques plus larges (cercle vicieux), bactéries hautement résistantes émergentes ; enjeu de santé publique mondial.",
-    ANSM, saisie=multiple("+Allongement des hospitalisations", "+Surcoûts", "+Surmortalité", "Baisse des infections nosocomiales", "Baisse des coûts")))
+    ANSM, saisie=multiple("+Allongement des hospitalisations", "+Surcoûts", "+Surmortalité", "Baisse des infections nosocomiales", "Dépenses réduites")))
 C(Carte("ainf-c3-bhre1", "177-20", "germes", "BHRe : exemples", "multiple", 3,
     "Bactéries hautement résistantes émergentes ?",
     ["Entérobactéries productrices de carbapénémases", "Entérocoques résistants aux glycopeptides"],
     ["Résistance", "Hôpital"],
     "Exemples",
     "BHRe (bactéries hautement résistantes émergentes) : entérobactéries productrices de carbapénémases (EPC) et Enterococcus faecium résistant aux glycopeptides (ERG) ; risque de diffusion épidémique, mesures complémentaires (dépistage des contacts, personnel dédié) ; distinctes des BMR (SARM, entérobactéries BLSE).",
-    SPILF, saisie=multiple("+Entérobactéries productrices de carbapénémases", "+Entérocoques résistants aux glycopeptides", "Staphylocoque doré sensible à la méticilline", "Streptocoque A")))
+    SPILF, saisie=multiple("+Entérobactéries productrices de carbapénémases", "+Entérocoques résistants aux glycopeptides", "Staphylocoque doré sensible à la méticilline", "Entérobactéries sensibles aux C3G")))
 C(Carte("ainf-c3-enf1", "177-31", "prises-en-charge", "Enfant : antibiotique indiqué", "multiple", 2,
     "Enfant : infections relevant d’une antibiothérapie ?",
     ["Infection urinaire fébrile", "Pneumonie bactérienne", "Angine à TDR positif"],
@@ -930,7 +930,7 @@ C(Carte("ainf-n3-res1", "177-20", "sante-publique", "Résistance bactérienne : 
     ["Bactéries", "Santé publique"],
     "Conséquences",
     "La résistance bactérienne est un enjeu de santé publique mondial : échecs thérapeutiques, augmentation de la morbidité et de la mortalité (plusieurs milliers de décès par an en France), recours à des antibiotiques à plus large spectre (cercle vicieux), risque de diffusion épidémique (bactéries hautement résistantes émergentes) imposant mesures complémentaires et dépistage des contacts, surcoûts.",
-    SPILF, saisie=multiple("+Échecs thérapeutiques", "+Surmortalité", "+Recours à des antibiotiques plus larges", "+Diffusion épidémique", "Baisse des durées d’hospitalisation", "Baisse des coûts de santé")))
+    SPILF, saisie=multiple("+Échecs thérapeutiques", "+Surmortalité", "+Recours à des antibiotiques plus larges", "+Diffusion épidémique", "Baisse des durées d’hospitalisation", "Dépenses de santé réduites")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("ainf-o3-cls1", "177-03", "medicaments", "Antibiotiques : mécanismes d’action", "match", 2,

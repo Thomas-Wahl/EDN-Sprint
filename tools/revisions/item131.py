@@ -89,7 +89,7 @@ C(Carte("tme-bilan-gravite", "131-11", "biologie", "Bilan de gravité après une
     ["Rhabdomyolyse", "Déshydratation"],
     "Bilan de gravité",
     "Après une station au sol prolongée : CPK (rhabdomyolyse), créatinine et ionogramme (insuffisance rénale aiguë, hyperkaliémie, déshydratation), glycémie, NFS, CRP (infection), température (hypothermie), ECG (trouble du rythme, hyperkaliémie), recherche d’escarres et de pneumopathie d’inhalation. Associer le bilan traumatique (imagerie) et le bilan étiologique (ECG, glycémie, hypotension orthostatique).",
-    CNEG, saisie=multiple("+CPK", "+Créatinine et kaliémie", "+Glycémie", "+ECG", "Dosage de la PTH en urgence", "Dosage de la TSH en urgence")))
+    CNEG, saisie=multiple("+CPK", "+Créatinine et kaliémie", "+Glycémie", "+ECG", "PTH", "TSH")))
 C(Carte("tme-post-chute", "131-12", "signes", "Syndrome post-chute", "multi", 1,
     "Quels signes définissent le syndrome post-chute ?",
     ["Rétropulsion, peur de tomber, marche à petits pas"],
@@ -124,7 +124,7 @@ C(Carte("tme-hto-age", "131-16", "mecanismes", "HTO et vieillissement", "multi",
     ["Régulation tensionnelle", "Hydratation"],
     "Facteurs favorisants",
     "Avec l’âge : diminution de la sensibilité du baroréflexe, rigidité artérielle, moindre remplissage ventriculaire (dysfonction diastolique), diminution de la sensation de soif et de la capacité rénale à retenir le sodium (risque de déshydratation), dysautonomie fréquente (diabète, maladie de Parkinson), polymédication (antihypertenseurs, diurétiques, psychotropes), déconditionnement et alitement, période postprandiale (hypotension postprandiale).",
-    CNEG, saisie=multiple("+Baroréflexe moins sensible", "+Rigidité artérielle", "+Diminution de la sensation de soif", "+Polymédication", "Augmentation de la sécrétion de rénine", "Augmentation de la sensibilité du baroréflexe")))
+    CNEG, saisie=multiple("+Baroréflexe moins sensible", "+Rigidité artérielle", "+Diminution de la sensation de soif", "+Polymédication", "Augmentation de la sécrétion de rénine", "Tachycardie compensatrice plus forte")))
 C(Carte("tme-hto-causes", "131-17", "etiologies", "Causes d’hypotension orthostatique", "multi", 1,
     "Quelles causes d’hypotension orthostatique rechercher ?",
     ["Médicaments, hypovolémie, dysautonomie"],
@@ -258,7 +258,7 @@ C(Carte("tme-m-mar2", "131-06", "signes", "Hydrocéphalie à pression normale", 
     ["Adams", "Ventricules"],
     "Triade",
     "Triade d’Adams et Hakim : troubles de la marche (petits pas, difficulté d’initiation), troubles cognitifs sous-corticofrontaux, troubles urinaires (urgences, incontinence).",
-    CEN, saisie=multiple("+Troubles de la marche", "+Troubles cognitifs", "+Troubles urinaires", "Céphalées matinales", "Œdème papillaire")))
+    CEN, saisie=multiple("+Troubles de la marche", "+Troubles cognitifs", "+Troubles urinaires", "Céphalées matinales", "Troubles de la vision")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("tme-r-hto1", "131-18", "prises-en-charge", "Hypotension orthostatique : traitement", "multiple", 4,
@@ -387,7 +387,7 @@ C(Carte("tme-a-mar2", "131-02", "signes", "Posture et âge", "multiple", 3,
     ["Marche", "Sénescence"],
     "Marche",
     "Le vieillissement normal réduit la vitesse et la longueur du pas, le ballant des bras, et entraîne une légère antéflexion du tronc.",
-    CNEG, saisie=multiple("+Diminution du ballant des bras", "+Légère antéflexion du tronc", "+Pas raccourcis", "Marche en fauchage", "Marche talonnante")))
+    CNEG, saisie=multiple("+Diminution du ballant des bras", "+Légère antéflexion du tronc", "+Pas raccourcis", "Fauchage d’un membre", "Talonnement bruyant")))
 C(Carte("tme-a-hto1", "131-16", "mecanismes", "Hypotension orthostatique et âge", "multiple", 3,
     "Hypotension orthostatique du sujet âgé : facteurs favorisants ?",
     ["Baroréflexe émoussé", "Moindre rétention rénale du sodium", "Dysfonction diastolique"],
@@ -456,7 +456,7 @@ C(Carte("tme-x2-hto1", "131-17", "etiologies", "Causes d’hypotension orthostat
     ["Tension", "Gériatrie"],
     "Causes",
     "Causes : médicaments (antihypertenseurs, dérivés nitrés, agonistes dopaminergiques, antidépresseurs tricycliques, alpha-bloquants), hypovolémie, dysautonomie (Parkinson, atrophie multisystématisée, neuropathie diabétique), insuffisance surrénale, alitement prolongé.",
-    CNEG, saisie=multiple("+Dérivés nitrés", "+Atrophie multisystématisée", "+Insuffisance surrénale", "Hyperthyroïdie traitée", "Hypertension artérielle")))
+    CNEG, saisie=multiple("+Dérivés nitrés", "+Atrophie multisystématisée", "+Insuffisance surrénale", "Asthme équilibré", "Hypertension artérielle")))
 C(Carte("tme-x2-hto2", "131-15", "seuils", "Définition de l’hypotension orthostatique", "unique", 2,
     "Hypotension orthostatique : baisse de PAS ?",
     ["≥ 20 mmHg"],
@@ -504,7 +504,7 @@ C(Carte("tme-e3-hto1", "131-15", "signes", "Hypotension orthostatique : mesure",
     ["Pression artérielle", "Chute"],
     "Modalités",
     "Hypotension orthostatique : baisse de la PAS ≥ 20 mmHg et/ou de la PAD ≥ 10 mmHg dans les 3 minutes après le passage en position debout ; mesure : après 5 minutes de repos allongé, puis à 1 et 3 minutes debout, avec fréquence cardiaque (absence d’accélération : dysautonomie) ; rechercher les symptômes.",
-    CNEG, saisie=multiple("+Repos allongé 5 minutes", "+Mesures à 1 et 3 minutes debout", "+Fréquence cardiaque associée", "Mesure assise après effort", "Mesure unique en position assise")))
+    CNEG, saisie=multiple("+Repos allongé 5 minutes", "+Mesures à 1 et 3 minutes debout", "+Fréquence cardiaque associée", "Prise après un effort", "Mesure unique en position assise")))
 C(Carte("tme-e3-img1", "131-10", "imagerie", "Chute : imagerie", "match", 2,
     "Examen d’imagerie après chute et objectif : appariez.",
     ["Appariement"],
@@ -772,11 +772,11 @@ C(Carte("v71-131-14", "131-18", "prises-en-charge", "Sans comprimé", "unique", 
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Lever progressif, contention élastique", "Repos strict, régime sans sel", "Bain chaud, longue sieste", "Marche rapide, petit verre de vin")))
 C(Carte("v71-131-15", "131-04", "signes", "Le pied qui claque", "unique", 5,
     "Paralysie du nerf fibulaire : quelle marche ?",
-    ["Steppage"],
+    ["Marche en steppage"],
     ["Releveurs du pied", "Attelle"],
     "Marche",
     "Le genou monte pour que la pointe ne racle pas.",
-    ("Collège des enseignants de neurologie (CEN) · Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Steppage", "Marche dandinante", "Marche talonnante", "Marche festinante")))
+    ("Collège des enseignants de neurologie (CEN) · Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Marche en steppage", "Marche dandinante", "Marche talonnante", "Marche festinante")))
 C(Carte("v71-131-16", "131-06", "etiologies", "Trois troubles, une dérivation", "unique", 5,
     "Marche magnétique, oubli, fuites urinaires : quelle maladie ?",
     ["Hydrocéphalie à pression normale"],

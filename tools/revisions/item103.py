@@ -465,7 +465,7 @@ C(Carte("vert-m-img1", "103-12", "imagerie", "Imagerie d’un vertige", "multipl
     ["AVC", "Cérébelleux"],
     "Indications",
     "IRM (diffusion, fosse postérieure) si syndrome central, examen HINTS en faveur d’une cause centrale, forme atypique ou résistante, surdité unilatérale ou acouphène (neurinome) ; pas d’imagerie dans le VPPB typique ni la névrite typique.",
-    HINTS, saisie=multiple("+Syndrome central", "+HINTS central", "+Forme atypique", "+Surdité unilatérale", "VPPB typique", "Névrite typique")))
+    HINTS, saisie=multiple("+Syndrome central", "+HINTS central", "+Forme atypique", "+Surdité unilatérale", "VPPB typique", "Névrite vestibulaire isolée")))
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("vert-t-mec1", "103-01", "mecanismes", "Syndrome vestibulaire aigu", "truefalse", 4,
@@ -526,7 +526,7 @@ C(Carte("vert-z2-ps1", "103-02", "signes", "Pseudo-vertiges", "multiple", 2,
     ["Équilibre", "Vestibule"],
     "Faux vertige",
     "Le vertige vrai est une illusion de mouvement, le plus souvent rotatoire, liée à une atteinte vestibulaire. Les sensations de tête vide, de flou visuel, d’instabilité, de malaise ou de lipothymie sont des pseudo-vertiges.",
-    CFORL, saisie=multiple("+Tête vide", "+Instabilité à la marche", "+Lipothymie", "Rotation de la pièce avec nystagmus", "Nystagmus horizontal battant d’un côté")))
+    CFORL, saisie=multiple("+Tête vide", "+Instabilité à la marche", "+Lipothymie", "Rotation de la pièce avec nystagmus", "Surdité brutale unilatérale")))
 C(Carte("vert-z2-dd1", "103-03", "etiologies", "Pseudo-vertiges du sujet âgé", "multiple", 2,
     "Sujet âgé « vertigineux » sans rotation : causes fréquentes ?",
     ["Hypotension orthostatique", "Neuropathie périphérique", "Troubles visuels"],

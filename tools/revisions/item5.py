@@ -78,14 +78,14 @@ C(Carte("rmed-nosocomiale", "5-10", "maladies", "Infection nosocomiale", "multi"
     ["Délai", "Matériel implanté"],
     "Nosocomiale",
     "Infection nosocomiale (aujourd’hui infection associée aux soins en établissement) : infection absente et non en incubation à l’admission, apparue au cours ou au décours d’une prise en charge, classiquement après 48 h d’hospitalisation ; pour une infection du site opératoire, dans les 30 jours après l’intervention, ou dans l’année en cas de prothèse ou d’implant. Responsabilité de plein droit de l’établissement, sauf cause étrangère.",
-    L2002, saisie=multiple("+Absente à l’admission", "+Délai classique de 48 heures", "+Jusqu’à 1 an après pose de prothèse", "Infection présente dès l’entrée", "Délai de 30 jours pour une infection")))
+    L2002, saisie=multiple("+Absente à l’admission", "+Délai classique de 48 heures", "+Jusqu’à 1 an après pose de prothèse", "Présente dès l’entrée", "Délai minimal de 30 jours")))
 C(Carte("rmed-alea", "5-11", "sante-publique", "Aléa thérapeutique", "multi", 1,
     "Conditions d’indemnisation d’un aléa thérapeutique par l’ONIAM ?",
     ["Absence de faute, dommage anormal et grave"],
     ["CCI", "Gravité"],
     "Aléa",
     "Aléa thérapeutique : accident médical non fautif, conséquences anormales au regard de l’état de santé du patient et de son évolution prévisible. Indemnisation par l’ONIAM au titre de la solidarité nationale (loi du 4 mars 2002) si le dommage dépasse un seuil de gravité : atteinte permanente à l’intégrité physique ou psychique > 24 %, ou arrêt des activités professionnelles ou gêne temporaire ≥ 50 % pendant au moins 6 mois sur 12, ou inaptitude définitive à l’activité professionnelle, ou troubles exceptionnellement graves. Saisine gratuite de la commission de conciliation et d’indemnisation (CCI).",
-    L2002, saisie=multiple("+Absence de faute", "+Conséquences anormales au regard de l’évolution prévisible", "+Seuil de gravité atteint", "+Saisine possible de la CCI", "Faute prouvée du médecin", "Indemnisation par l’assureur du médecin")))
+    L2002, saisie=multiple("+Absence de faute", "+Conséquences anormales au regard de l’évolution prévisible", "+Seuil de gravité atteint", "+Saisine possible de la CCI", "Faute prouvée du médecin", "Paiement par l’assureur privé")))
 C(Carte("rmed-contentieux", "5-12", "sante-publique", "Facteurs de contentieux", "multi", 3,
     "Facteurs favorisant une plainte après un accident médical ?",
     ["Défaut d’information, relation dégradée, absence d’annonce"],
@@ -382,7 +382,7 @@ C(Carte("resp-d3-disc1", "005-05", "sante-publique", "Praticien hospitalier : pl
     ["Ordre", "Hôpital"],
     "Saisine",
     "Responsabilité disciplinaire devant l’Ordre (manquement au Code de déontologie) : sanctions de l’avertissement à la radiation, interdiction d’exercice jusqu’à 3 ans maximum ; pour un praticien hospitalier public, pour des actes de sa fonction publique, seules certaines autorités peuvent saisir la chambre (ministre, préfet, directeur de l’ARS, procureur, conseil de l’Ordre), pas le patient directement.",
-    CML, saisie=unique("+Certaines autorités publiques", "Tout patient directement", "L’assureur du patient", "Le juge civil saisi par la famille du patient")))
+    CML, saisie=unique("+Certaines autorités publiques", "Tout patient directement", "L’assureur de l’hôpital", "Le juge civil saisi par la famille")))
 C(Carte("resp-d3-alea1", "005-11", "sante-publique", "Aléa : procédure CCI", "multiple", 2,
     "Procédure amiable en CCI : caractéristiques ?",
     ["Gratuite", "Expertise prise en charge", "Avocat non obligatoire"],

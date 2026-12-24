@@ -1185,11 +1185,11 @@ C(Carte("v71-148-13", "148-13", "complications", "Bosse molle", "unique", 7,
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Ostéite du frontal", "Mastoïdite", "Dacryocystite", "Folliculite")))
 C(Carte("v71-148-14", "148-05", "maladies", "Allergique sans allergie", "unique", 5,
     "Éosinophiles dans le mucus et prick-tests négatifs : quelle rhinite ?",
-    ["NARES"],
+    ["Rhinite de type NARES"],
     ["Sensible aux corticoïdes locaux", "Risque de polypose"],
     "Nom",
     "Elle peut évoluer vers une polypose nasale.",
-    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+NARES", "Rhinite atrophique", "Rhinite vasomotrice", "Rhinite médicamenteuse")))
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Rhinite de type NARES", "Rhinite atrophique", "Rhinite vasomotrice", "Rhinite médicamenteuse")))
 C(Carte("v71-148-15", "148-05", "biologie", "Ce n’est pas un rhume", "unique", 4,
     "Quel marqueur prouve que l’écoulement nasal est du LCR ?",
     ["Bêta-2-transferrine"],

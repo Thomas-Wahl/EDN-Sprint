@@ -42,7 +42,7 @@ C(Carte("plat-conseils", "365-05", "prises-en-charge", "Conseils au porteur d’
     ["Fiche de surveillance", "Ne pas attendre"],
     "Conseils",
     "On remet une fiche de surveillance : surélever le membre, bouger les doigts ou les orteils, ne pas mouiller le plâtre, ne rien glisser dessous, ne pas conduire ; consulter en urgence en cas de douleur croissante ou non calmée, de fourmillements, d’engourdissement, de faiblesse des doigts, de froideur, de pâleur ou de cyanose, d’œdème des extrémités, de plâtre trop serré, de fièvre, d’écoulement ou d’odeur, de douleur du mollet ou d’essoufflement.",
-    SOFCOT, saisie=multiple("+Douleur croissante", "+Fourmillements des doigts", "+Doigts froids et bleutés", "+Douleur du mollet", "Démangeaisons modérées sous le plâtre", "Plâtre légèrement mouillé")))
+    SOFCOT, saisie=multiple("+Douleur croissante", "+Fourmillements des doigts", "+Doigts froids et bleutés", "+Douleur du mollet", "Démangeaisons modérées sous le plâtre", "Légère humidité du bord")))
 C(Carte("plat-depistage", "365-06", "signes", "Dépister une complication sous plâtre", "multi", 1,
     "Comment examiner un patient plâtré qui consulte pour douleur ?",
     ["Coloration, chaleur, pouls capillaire, sensibilité, motricité, étirement passif des extrémités"],
@@ -345,7 +345,7 @@ C(Carte("plat-f3-comp1", "365-07", "complications", "Plâtre : syndrome des loge
     ["Plâtre", "Urgence"],
     "Loges",
     "Complications sous plâtre : compression (douleur croissante, résistante aux antalgiques, augmentée à l’étirement passif des muscles, paresthésies, œdème des extrémités) : fendre le plâtre en urgence ; syndrome des loges : aponévrotomie ; escarres, thrombose veineuse, raideur.",
-    SOFCOT, saisie=multiple("+Douleur croissante malgré antalgiques", "+Douleur à l’étirement passif", "+Paresthésies", "Prurit sous le plâtre", "Plâtre propre et sec")))
+    SOFCOT, saisie=multiple("+Douleur croissante malgré antalgiques", "+Douleur à l’étirement passif", "+Paresthésies", "Prurit isolé", "Doigts chauds et mobiles")))
 
 # --- couverture 2026-12 (vague 45) ---
 C(Carte("plat-m3-urg1", "365-07", "prises-en-charge", "Complication sous plâtre", "order", 2,

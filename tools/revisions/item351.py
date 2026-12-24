@@ -244,7 +244,7 @@ C(Carte("agit-y-de1", "351-05", "etiologies", "Délire aigu psychiatrique", "mul
     ["Humeur", "Accouchement", "Primaire"],
     "Psychiatrie",
     "Syndromes délirants aigus psychiatriques : bouffée délirante aiguë (trouble psychotique bref), épisode maniaque ou dépressif avec caractéristiques psychotiques, entrée dans la schizophrénie, psychose du post-partum.",
-    CNUP, saisie=multiple("+Bouffée délirante aiguë", "+Épisode maniaque", "+Dépression avec caractéristiques psychotiques", "+Psychose du post-partum", "Trouble anxieux généralisé", "Trouble obsessionnel compulsif")))
+    CNUP, saisie=multiple("+Bouffée délirante aiguë", "+Épisode maniaque", "+Dépression avec caractéristiques psychotiques", "+Psychose du post-partum", "Trouble anxieux généralisé", "Phobie sociale")))
 C(Carte("agit-y-de2", "351-05", "etiologies", "Délire aigu d’origine médicale", "multi", 5,
     "Causes médicales d’un délire aigu ?",
     ["Épilepsie temporale", "Tumeur cérébrale", "Encéphalite", "Hyperthyroïdie"],
@@ -1153,7 +1153,7 @@ C(Carte("v71-351-48", "351-02", "maladies", "Une copie parfaite", "unique", 5,
     "Il expose au passage à l’acte contre le proche.",
     ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Syndrome de Capgras", "Syndrome de Cotard", "Syndrome d’Ekbom", "Syndrome de Ganser")))
 C(Carte("v71-351-49", "351-07", "signes", "Un voisin nommé", "unique", 5,
-    "Syndrome délirant : quel élément du thème augmente le risque pour autrui ?",
+    "Syndrome délirant : quel élément augmente le risque pour autrui ?",
     ["Un persécuteur désigné"],
     ["Nom et adresse précis", "Adhésion totale"],
     "Élément",

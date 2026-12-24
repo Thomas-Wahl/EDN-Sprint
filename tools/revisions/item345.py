@@ -28,7 +28,7 @@ C(Carte("mgn-min-causes", "345-03", "etiologies", "Causes de mort inattendue", "
     ["Environnement du sommeil", "Lésions à rechercher"],
     "Enquête",
     "Une cause est retrouvée dans environ la moitié des cas : infections (respiratoires, méningite, sepsis), accidents de couchage (asphyxie, confinement), maltraitance (syndrome du bébé secoué, étouffement), causes cardiaques (troubles du rythme, QT long), métaboliques (déficit de bêta-oxydation des acides gras), neurologiques, malformatives. Les autres restent des morts subites inexpliquées. D’où l’obligation d’adresser tout enfant décédé à un centre de référence MIN, avec autopsie proposée systématiquement.",
-    HAS, saisie=multiple("+Infection", "+Accident de couchage", "+Maltraitance", "+Trouble du rythme cardiaque", "Allergie aux protéines du lait", "Excès de lait maternel")))
+    HAS, saisie=multiple("+Infection", "+Accident de couchage", "+Maltraitance", "+Trouble du rythme cardiaque", "Allergie aux protéines du lait", "Dentition précoce")))
 C(Carte("mgn-malaise-definition", "345-04", "maladies", "Définition du malaise grave", "single", 2,
     "Définition du malaise grave du nourrisson ?",
     ["Événement brutal inquiétant pour l’entourage"],
@@ -232,11 +232,11 @@ C(Carte("mgn-w2-dem1", "345-01", "prises-en-charge", "Démarche après une MIN",
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("mgn-y2-cam1", "345-02", "sante-publique", "Impact du couchage sur le dos", "unique", 2,
     "Campagne « couché sur le dos » : baisse de la mort subite ?",
-    ["Plus de 75 %"],
+    ["Environ 75 %"],
     ["Sommeil", "Nourrisson"],
     "Prévention",
     "La campagne de couchage sur le dos (années 1990) a réduit la mort subite du nourrisson de plus de 75 %.",
-    SFP, saisie=unique("+Plus de 75 %", "Environ 5 %", "Environ 15 %", "Environ 30 %")))
+    SFP, saisie=unique("+Environ 75 %", "Environ 5 %", "Environ 15 %", "Environ 30 %")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("mgn-c3-haut1", "345-06", "signes", "Malaise du nourrisson : haut risque", "multiple", 2,

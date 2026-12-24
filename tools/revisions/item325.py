@@ -24,7 +24,7 @@ C(Carte("iatr-grave", "325-01", "medicaments", "Effet indésirable grave", "mult
     ["Définition réglementaire", "Déclaration"],
     "Grave",
     "Un effet indésirable est grave s’il est létal, met en jeu le pronostic vital, entraîne une hospitalisation ou sa prolongation, une invalidité ou une incapacité importante ou durable, une anomalie ou malformation congénitale, ou est jugé médicalement significatif.",
-    CSP, saisie=multiple("+Décès", "+Mise en jeu du pronostic vital", "+Hospitalisation ou prolongation", "+Anomalie congénitale", "Effet non décrit dans le RCP", "Effet ayant motivé une consultation simple")))
+    CSP, saisie=multiple("+Décès", "+Mise en jeu du pronostic vital", "+Hospitalisation ou prolongation", "+Anomalie congénitale", "Effet non décrit dans le RCP", "Simple consultation médicale")))
 C(Carte("iatr-enjeux", "325-02", "sante-publique", "Enjeux de la iatrogénie", "truefalse", 2,
     "Enjeux du risque iatrogène : vrai ou faux ?",
     ["Cause fréquente d’hospitalisation, surtout chez le sujet âgé, souvent évitable"],
@@ -108,7 +108,7 @@ C(Carte("iatr-declaration", "325-10", "prises-en-charge", "Déclaration d’un e
     ["Imputabilité non requise", "Sans délai"],
     "Déclaration",
     "Tout médecin, chirurgien-dentiste, sage-femme ou pharmacien doit déclarer sans délai tout effet indésirable suspect, grave ou non, attendu ou non, au CRPV ou sur le portail de signalement des événements sanitaires ; les autres professionnels de santé et les patients ou associations peuvent aussi déclarer. La simple suspicion suffit.",
-    ANSM, saisie=multiple("+Obligatoire pour le médecin", "+Possible par le patient", "+Au CRPV ou sur le portail de signalement", "+Une suspicion suffit", "Seulement si l’effet est grave", "Seulement après confirmation de l’imputabilité")))
+    ANSM, saisie=multiple("+Obligatoire pour le médecin", "+Possible par le patient", "+Au CRPV ou sur le portail de signalement", "+Une suspicion suffit", "Réservée aux effets graves", "Seulement après confirmation de l’imputabilité")))
 C(Carte("iatr-addicto", "325-11", "sante-publique", "Addictovigilance", "truefalse", 2,
     "Addictovigilance : vrai ou faux ?",
     ["Surveillance des abus, dépendances, usages détournés de substances psychoactives, CEIP-A"],
@@ -171,7 +171,7 @@ C(Carte("iatr-contrefacon", "325-18", "medicaments", "Contrefaçon de médicamen
     ["Internet", "Pharmacie autorisée"],
     "Falsification",
     "Un médicament falsifié présente une fausse identité (nom, composition, dosage), une fausse origine (fabricant, pays) ou un faux historique de distribution. Il peut ne contenir aucun principe actif, un mauvais dosage ou des substances toxiques. Il se diffuse surtout par des sites internet illégaux.",
-    ANSM, saisie=unique("+Fausse identité ou origine", "Médicament générique", "Médicament sans AMM en essai clinique", "Médicament périmé")))
+    ANSM, saisie=unique("+Médicament à fausse identité ou origine", "Médicament générique", "Médicament sans AMM en essai clinique", "Médicament périmé")))
 C(Carte("iatr-contrefacon-risques", "325-19", "medicaments", "Risques de la contrefaçon", "multi", 2,
     "Risques et prévention de la contrefaçon de médicaments ?",
     ["Inefficacité, toxicité ; achat uniquement en pharmacie ou site autorisé"],
@@ -665,7 +665,7 @@ C(Carte("iatr-c3-amm1", "325-08", "methodologie", "Pharmacovigilance : limites d
     ["Essai", "Population"],
     "Raisons",
     "Pharmacovigilance : surveillance des effets indésirables après AMM (CRPV, ANSM, base EudraVigilance) ; les essais incluent peu de patients, sur une durée courte, et excluent certaines populations (sujets âgés, femmes enceintes, polypathologiques) : les effets rares, retardés ou propres à ces populations apparaissent après l’AMM ; mesures possibles : modification du RCP, restriction, retrait.",
-    ANSM, saisie=multiple("+Effectifs limités des essais", "+Durée courte des essais", "+Populations exclues des essais", "Absence de groupe placebo", "Excès de contrôles réglementaires")))
+    ANSM, saisie=multiple("+Effectifs limités des essais", "+Durée courte des essais", "+Populations exclues des essais", "Absence de groupe placebo", "Durée trop longue des essais")))
 C(Carte("iatr-c3-anticho1", "325-03", "medicaments", "Sujet âgé : anticholinergiques", "multiple", 2,
     "Sujet âgé : médicaments souvent inappropriés ?",
     ["Anticholinergiques", "Benzodiazépines à demi-vie longue", "AINS au long cours"],
@@ -758,7 +758,7 @@ C(Carte("iatr-o3-sa1", "325-07", "medicaments", "Iatrogénie du sujet âgé : fa
     ["Sujet âgé", "Médicaments"],
     "Facteurs",
     "Iatrogénie du sujet âgé : polymédication, insuffisance rénale (la créatininémie sous-estime l’insuffisance rénale car masse musculaire faible : estimer par Cockcroft-Gault pour l’adaptation des doses), hypoalbuminémie, modification de la répartition eau/graisse, erreurs de prise, troubles cognitifs, automédication ; toute modification récente de l’état (chute, confusion, perte d’autonomie) doit faire évoquer un effet indésirable : revue de l’ordonnance.",
-    HASI, saisie=multiple("+Polymédication", "+Baisse du débit de filtration glomérulaire", "+Troubles cognitifs", "+Hypoalbuminémie", "Augmentation de la masse musculaire", "Augmentation de la clairance rénale")))
+    HASI, saisie=multiple("+Polymédication", "+Baisse du débit de filtration glomérulaire", "+Troubles cognitifs", "+Hypoalbuminémie", "Augmentation de la masse musculaire", "Débit rénal plus élevé")))
 C(Carte("iatr-o3-add1", "325-12", "sante-publique", "Addictovigilance : déclaration", "truefalse", 2,
     "Abus et usage détourné de médicaments : déclaration, vrai ou faux ?",
     ["Vrai/Faux"],

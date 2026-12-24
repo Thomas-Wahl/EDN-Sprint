@@ -162,11 +162,11 @@ C(Carte("oedm-w-def", "257-01", "maladies", "Définition", "single", 6,
     CUEN, saisie=unique("+≈ 3 à 5 kg", "≈ 200 g", "≈ 15 kg", "Moins de cinq cents grammes")))
 C(Carte("oedm-w-godet", "257-04", "signes", "Signe du godet", "single", 6,
     "Photographie : dépression persistante après pression du doigt. Signe ?",
-    ["Godet"],
+    ["Signe du godet"],
     ["Prétibial", "Pression", "Empreinte"],
     "Signe clinique",
     "Œdème de rétention hydrosodée : blanc, mou, indolore, symétrique, déclive (chevilles, jambes, lombes si alité), prenant le godet. Lymphœdème : dur, ne prenant pas le godet, signe de Stemmer.",
-    CUEN, saisie=unique("+Godet", "Signe de Stemmer", "Signe de Homans", "Signe du glaçon")))
+    CUEN, saisie=unique("+Signe du godet", "Signe de Stemmer", "Signe de Homans", "Signe du glaçon")))
 C(Carte("oedm-w-man1", "257-05", "signes", "Manifestations cliniques", "single", 6,
     "Patient alité : localisation des œdèmes de rétention hydrosodée ?",
     ["Lombes et sacrum"],

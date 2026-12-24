@@ -405,11 +405,11 @@ C(Carte("v70-008-17", "008-02", "mecanismes", "Discriminations", "unique", 6,
     ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Corticotrope", "Parathyroïdien", "Gonadotrope", "Somatotrope")))
 C(Carte("v70-008-18", "008-03", "sante-publique", "Discriminations en santé", "unique", 6,
     "Douleur thoracique d’un schizophrène attribuée à sa psychose : quel biais ?",
-    ["Masquage diagnostique"],
+    ["Biais de masquage diagnostique"],
     ["Maladie mentale connue", "Retard de prise en charge"],
     "Santé publique",
     "Le symptôme somatique est caché par l’étiquette psychiatrique : retard et surmortalité.",
-    ("Défenseur des droits · Discriminations et refus de soins, rapports 2019-2024", "https://www.defenseurdesdroits.fr"), saisie=unique("+Masquage diagnostique", "Biais d’ancrage", "Biais de rappel", "Biais de disponibilité")))
+    ("Défenseur des droits · Discriminations et refus de soins, rapports 2019-2024", "https://www.defenseurdesdroits.fr"), saisie=unique("+Biais de masquage diagnostique", "Biais d’ancrage", "Biais de rappel", "Biais de disponibilité")))
 
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-008-19", "008-02", "mecanismes", "Discriminations", "unique", 7,
@@ -488,11 +488,11 @@ C(Carte("v71-008-03", "008-02", "sante-publique", "Évitable et injuste", "uniqu
     ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Inégalités sociales de santé", "Variations biologiques normales", "Aléas de l’échantillon", "Effets du climat")))
 C(Carte("v71-008-04", "008-02", "mecanismes", "Peur de confirmer", "unique", 7,
     "Rappeler un préjugé avant un test baisse le score : quel phénomène ?",
-    ["Menace du stéréotype"],
+    ["Effet de menace du stéréotype"],
     ["Anxiété de performance", "Psychologie sociale"],
     "Phénomène",
     "On l’a montré sur les tests de mémoire des aînés.",
-    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Menace du stéréotype", "Effet placebo", "Effet Hawthorne", "Effet de halo")))
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Effet de menace du stéréotype", "Effet placebo", "Effet Hawthorne", "Effet de halo")))
 C(Carte("v71-008-05", "008-01", "mecanismes", "Sans le vouloir", "unique", 3,
     "Douleur moins traitée chez certains patients, sans intention : quel mécanisme cognitif ?",
     ["Biais implicite"],

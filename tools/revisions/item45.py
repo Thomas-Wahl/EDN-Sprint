@@ -76,7 +76,7 @@ C(Carte("gen-retentissement", "45-02", "sante-publique", "Retentissement familia
     "Dimension familiale",
     "Culpabilité des parents transmetteurs, découverte de porteurs parmi les apparentés, conséquences sur les projets de grossesse, remaniements familiaux.",
     ETHIQUE, saisie=multiple("+Culpabilité du parent transmetteur", "+Dépistage proposé aux apparentés",
-                             "+Questions sur les grossesses futures", "Pas de conséquence pour la fratrie", "Aucune conséquence pour les enfants")))
+                             "+Questions sur les grossesses futures", "Absence d’effet sur la fratrie", "Aucune conséquence pour les enfants")))
 
 # Trisomie 21 : dépistage et diagnostic anténatal
 C(Carte("t21-depistage", "45-05", "scores", "Dépistage combiné du premier trimestre", "signs", 5,
@@ -2280,7 +2280,7 @@ C(Carte("v70-045-111", "045-17", "imagerie", "Mucoviscidose", "unique", 7,
     ["Surtout à droite", "Bronches dilatées"],
     "Imagerie",
     "Trappage expiratoire précoce.",
-    ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Lobes supérieurs", "Bases seules", "Hile gauche seul", "Lingula seule")))
+    ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Lobes supérieurs", "Bases pulmonaires", "Hile gauche", "Lingula")))
 C(Carte("v70-045-112", "045-17", "imagerie", "Mucoviscidose", "unique", 7,
     "Mucoviscidose : à quel rythme refaire la radiographie du thorax ?",
     ["Une fois par an"],

@@ -156,7 +156,7 @@ C(Carte("ticr-t-def1", "299-02", "maladies", "Tumeurs primitives du SNC", "multi
     ["Métastases", "Annexes"],
     "Définition",
     "Tumeurs primitives intracrâniennes : développées à partir des cellules du système nerveux central lui-même (gliomes, lymphomes primitifs du SNC) ou de ses annexes (méninges : méningiomes ; nerfs crâniens : schwannomes ; hypophyse). Elles s’opposent aux métastases, d’origine extra-cérébrale.",
-    OMS, saisie=multiple("+Gliomes", "+Méningiomes", "+Lymphomes primitifs du SNC", "+Schwannomes", "Métastases de mélanome", "Métastases de cancer du sein")))
+    OMS, saisie=multiple("+Gliomes", "+Méningiomes", "+Lymphomes primitifs du SNC", "+Schwannomes", "Métastases de mélanome", "Abcès cérébraux")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("ticr-i-htic1", "299-08", "signes", "Tumeur cérébrale : HTIC", "multiple", 4,

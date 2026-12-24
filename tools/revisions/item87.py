@@ -276,7 +276,7 @@ C(Carte("epis-o-img1", "087-05", "imagerie", "Épistaxis et imagerie", "multiple
     ["Fibrome", "Angioscanner"],
     "Indications",
     "L’imagerie n’est pas indiquée en 1re intention. Scanner ou IRM si épistaxis unilatérale récidivante avec obstruction nasale (fibrome nasopharyngien, surtout chez l’adolescent de sexe masculin ; tumeur maligne naso-sinusienne) ; angioscanner ou artériographie avant embolisation ou après traumatisme.",
-    SFORL, saisie=multiple("+Adolescent masculin avec obstruction nasale", "+Suspicion de tumeur naso-sinusienne", "+Avant embolisation", "Première épistaxis antérieure de l’enfant", "Épistaxis sous anticoagulant équilibré")))
+    SFORL, saisie=multiple("+Adolescent masculin avec obstruction nasale", "+Suspicion de tumeur naso-sinusienne", "+Avant embolisation", "Premier saignement antérieur de l’enfant", "Épistaxis sous anticoagulant équilibré")))
 C(Carte("epis-o-eti1", "087-10", "etiologies", "Épistaxis : causes générales", "multiple", 4,
     "Épistaxis : causes générales ?",
     ["Insuffisance hépatique", "Insuffisance rénale", "Intoxication aux raticides", "Fièvre typhoïde"],

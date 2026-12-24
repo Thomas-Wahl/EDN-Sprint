@@ -265,11 +265,11 @@ C(Carte("irb-v-hygiene", "154-18", "sante-publique", "Hygiène en collectivité"
     SPILF, saisie=multiple("+Masque pour la personne qui tousse", "+Aération des locaux", "+Hygiène des mains", "Antibiothérapie préventive collective", "Fermeture des fenêtres")))
 C(Carte("irb-w-bronch-abx", "154-14", "medicaments", "Traitement de la bronchite aiguë", "single", 6,
     "Bronchite aiguë, adulte sain, expectoration purulente : antibiotique ?",
-    ["Non"],
+    ["Pas d’antibiotique"],
     ["Viral", "Couleur", "Abstention"],
     "Origine virale",
     "La bronchite aiguë de l’adulte sain est le plus souvent virale ; une expectoration purulente ne justifie pas d’antibiotique. Traitement symptomatique (antalgique, antipyrétique), sans AINS ni corticoïde.",
-    HASB, saisie=unique("+Non", "Amoxicilline 7 jours", "Macrolide 5 jours", "Amoxicilline-acide clavulanique pendant 10 jours")))
+    HASB, saisie=unique("+Pas d’antibiotique", "Amoxicilline 7 jours", "Macrolide 5 jours", "Amoxicilline-acide clavulanique pendant 10 jours")))
 C(Carte("irb-w-bronch-vf", "154-14", "prises-en-charge", "Traitement de la bronchite aiguë", "truefalse", 6,
     "Bronchite aiguë, traitement et durée : vrai ou faux ?",
     ["Traitement symptomatique"],
@@ -734,7 +734,7 @@ C(Carte("irb-f3-bron1", "154-14", "prises-en-charge", "Bronchite aiguë : signes
     ["Toux", "Poumon"],
     "Pneumonie",
     "Bronchite aiguë de l’adulte sain : virale, traitement symptomatique seul (ni antibiotique, ni AINS, ni corticoïde, ni mucolytique), toux pouvant durer 2-3 semaines ; reconsidérer le diagnostic si fièvre élevée persistante au-delà de 3 jours, polypnée, tachycardie, signes auscultatoires en foyer, altération de l’état général : radiographie thoracique (pneumonie) ; terrain : BPCO (exacerbation).",
-    SPILF, saisie=multiple("+Fièvre persistante au-delà de 3 jours", "+Crépitants en foyer", "+Polypnée", "Expectoration purulente isolée", "Toux sèche isolée")))
+    SPILF, saisie=multiple("+Fièvre persistante au-delà de 3 jours", "+Crépitants en foyer", "+Polypnée", "Expectoration purulente", "Toux sèche")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("irb-h3-tdm1", "154-10", "imagerie", "Infection respiratoire basse : scanner", "multiple", 2,

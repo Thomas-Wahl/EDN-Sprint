@@ -1254,11 +1254,11 @@ C(Carte("v70-213-52", "213-10", "etiologies", "Anémie de l’enfant", "unique",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Lignée rouge", "Lignée plaquettaire", "Lignée lymphoïde", "Lignée granuleuse")))
 C(Carte("v70-213-53", "213-10", "etiologies", "Anémie de l’enfant", "unique", 7,
     "Enfant, pancytopénie, petite taille et anomalie des pouces : quelle maladie ?",
-    ["Anémie de Fanconi"],
+    ["Maladie de Fanconi"],
     ["Taches café au lait", "Cassures chromosomiques"],
     "Étiologie",
     "Risque de leucémie.",
-    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Anémie de Fanconi", "Maladie de Minkowski-Chauffard", "Maladie de Willebrand", "Maladie de Gaucher")))
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Maladie de Fanconi", "Maladie de Minkowski-Chauffard", "Maladie de Willebrand", "Maladie de Gaucher")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-213-54", "213-01", "seuils", "Anémie", "unique", 7,
@@ -1862,7 +1862,7 @@ C(Carte("v71-213-85", "213-06", "medicaments", "Le sang de la dernière chance",
     ["Allo-immunisation anti-D évitée", "Avant les résultats du laboratoire"],
     "Culot",
     "On évite ainsi une immunisation anti-D.",
-    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+O Rhésus négatif", "AB Rhésus positif", "A Rhésus positif", "B Rhésus positif")))
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+O Rhésus négatif", "AB Rhésus positif", "A Rhésus positif", "AB Rhésus négatif")))
 C(Carte("v71-213-86", "213-06", "biologie", "Deux tubes avant la poche", "unique", 1,
     "Avant de commander des culots : quels examens de laboratoire faut-il ?",
     ["Groupe ABO-Rh et RAI"],

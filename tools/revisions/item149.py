@@ -365,7 +365,7 @@ C(Carte("ang-z-atb", "149-11", "medicaments", "Phlegmon péri-amygdalien", "sing
     ["Anaérobies", "Streptocoque", "Collection"],
     "Antibiothérapie",
     "Phlegmon péri-amygdalien : incision-drainage (ou ponction) de la collection et antibiothérapie par amoxicilline-acide clavulanique, actif sur le streptocoque et les anaérobies.",
-    SPILF, saisie=unique("+Amoxicilline-acide clavulanique", "Azithromycine orale pendant 3 jours", "Cotrimoxazole oral pendant 5 jours", "Fluconazole oral pendant 7 jours")))
+    SPILF, saisie=unique("+Amoxicilline-acide clavulanique", "Azithromycine", "Cotrimoxazole", "Fluconazole")))
 C(Carte("ang-z-sympt", "149-11", "complications", "Phlegmon péri-amygdalien", "single", 5,
     "Angine depuis 5 jours, odynophagie unilatérale intense, otalgie réflexe : complication à rechercher ?",
     ["Phlegmon péri-amygdalien"],
@@ -742,7 +742,7 @@ C(Carte("ang-c3-supp1", "149-11", "complications", "Angine : complications suppu
     ["Angine", "Cou"],
     "Suppurées",
     "Complications suppuratives : phlegmon péri-amygdalien (trismus, voussure du pilier, luette déviée, voix étouffée ; incision-drainage de la collection et amoxicilline-acide clavulanique actif sur le streptocoque et les anaérobies, hospitalisation selon gravité), abcès rétropharyngé, cellulite cervicale, syndrome de Lemierre (thrombophlébite jugulaire à Fusobacterium) ; AINS déconseillés.",
-    ORL, saisie=multiple("+Abcès rétropharyngé", "+Cellulite cervicale", "+Syndrome de Lemierre", "Rhumatisme articulaire aigu", "Glomérulonéphrite aiguë")))
+    ORL, saisie=multiple("+Abcès rétropharyngé", "+Cellulite cervicale", "+Syndrome de Lemierre", "Rhumatisme articulaire aigu", "Glomérulonéphrite post-streptococcique")))
 C(Carte("ang-c3-tdr1", "149-06", "biologie", "TDR de l’angine : indication", "unique", 2,
     "Angine érythémato-pultacée : âge à partir duquel le TDR est indiqué ?",
     ["3 ans"],

@@ -83,7 +83,7 @@ C(Carte("pub-precoce-clinique", "49-10", "signes", "Clinique d’une puberté pr
     ["Courbe", "Neurologique"],
     "Interrogatoire et examen",
     "Interrogatoire : âge d’apparition et progression des signes, antécédents familiaux, céphalées, troubles visuels, antécédents neurologiques ou d’irradiation cérébrale, exposition à des estrogènes ou androgènes exogènes (gels, crèmes), pertes vaginales, saignements. Examen : stades de Tanner, courbe de croissance (accélération de la vitesse de croissance), taches café au lait (McCune-Albright, neurofibromatose de type 1), acné, odeur, examen des testicules (volume, asymétrie : tumeur), examen neurologique avec champ visuel et fond d’œil.",
-    SFEDP, saisie=multiple("+Stades de Tanner", "+Accélération de la vitesse de croissance", "+Céphalées et troubles visuels", "+Taches café au lait", "Mesure du périmètre crânien isolée", "Mesure de la pression intraoculaire")))
+    SFEDP, saisie=multiple("+Stades de Tanner", "+Accélération de la vitesse de croissance", "+Céphalées et troubles visuels", "+Taches café au lait", "Périmètre crânien", "Mesure de la pression intraoculaire")))
 C(Carte("pub-courbe", "49-11", "signes", "Interpréter une courbe de croissance", "single", 2,
     "Fille de {5-7} ans, courbe staturale franchissant deux couloirs vers le haut : interprétation ?",
     ["Accélération de croissance, puberté précoce"],
@@ -120,7 +120,7 @@ C(Carte("pub-bilan-precoce", "49-15", "biologie", "Bilan d’une puberté préco
     ["Origine centrale ou périphérique", "Âge osseux"],
     "Bilan biologique",
     "Bilan : âge osseux (radiographie de la main et du poignet gauches), dosage de l’estradiol (fille) ou de la testostérone (garçon), test de stimulation à la LHRH (pic de LH > 5 UI/L et prédominant sur la FSH : origine centrale ; réponse plate : origine périphérique), LH basale (élevée : centrale), échographie pelvienne (fille). Selon l’orientation : 17-OH-progestérone et DHEA-S (surrénale), β-hCG et AFP (garçon), IRM hypothalamo-hypophysaire si origine centrale. Traitement de la forme centrale évolutive : analogues de la GnRH.",
-    SFEDP, saisie=multiple("+Radiographie de la main et du poignet gauches", "+Test de stimulation à la LHRH", "+Estradiol ou testostérone", "+Échographie pelvienne chez la fille", "Dosage de la GH", "Dosage de l’insuline")))
+    SFEDP, saisie=multiple("+Radiographie de la main et du poignet gauches", "+Test de stimulation à la LHRH", "+Estradiol ou testostérone", "+Échographie pelvienne chez la fille", "GH sanguine", "Insulinémie")))
 C(Carte("pub-retard-def", "49-16", "seuils", "Définition du retard pubertaire", "sort", 1,
     "Classez chaque situation : retard pubertaire ou non ?",
     ["Fille sans seins à 13 ans → retard"],

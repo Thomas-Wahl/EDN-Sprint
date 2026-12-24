@@ -357,7 +357,7 @@ C(Carte("anst-b3-obs1", "136-11", "prises-en-charge", "Anesthésie générale de
     ["Grossesse", "Anesthésie"],
     "Risques",
     "Analgésie péridurale obstétricale : technique de référence ; hypotension, rétention urinaire, céphalée post-brèche (blood patch si persistante), rarement toxicité des anesthésiques locaux ; hémostase selon contexte. L’anesthésie générale de la femme enceinte expose à un risque d’intubation difficile et d’inhalation (estomac plein), d’où la préférence pour l’anesthésie locorégionale.",
-    SFAR, saisie=multiple("+Intubation difficile", "+Inhalation du contenu gastrique", "Hyperthermie maligne fréquente", "Allergie au latex fréquente")))
+    SFAR, saisie=multiple("+Intubation difficile", "+Inhalation du contenu gastrique", "Hyperthermie maligne", "Allergie au latex")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("anst-c3-sspi1", "136-03", "prises-en-charge", "Décret anesthésie : SSPI", "multiple", 2,

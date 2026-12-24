@@ -383,7 +383,7 @@ C(Carte("glc-e-hto1", "084-05", "maladies", "Hypertonie oculaire isolée", "sing
     ["Facteur de risque", "Surveillance", "Tonométrie"],
     "Diagnostic",
     "L’hypertonie oculaire isolée (PIO > 21 mmHg sans atteinte du nerf optique ni du champ visuel) n’est pas un glaucome mais un facteur de risque ; dans le glaucome à pression normale, le traitement vise malgré tout à baisser la PIO.",
-    EGS, saisie=unique("+Hypertonie oculaire", "Glaucome chronique", "Glaucome aigu", "Glaucome à pression normale")))
+    EGS, saisie=unique("+Hypertonie oculaire", "Glaucome chronique", "Glaucome aigu", "Cataracte débutante")))
 C(Carte("glc-e-pn1", "084-05", "prises-en-charge", "Glaucome à pression normale : traitement", "single", 6,
     "Glaucome à pression normale : objectif du traitement ?",
     ["Baisser la PIO"],
@@ -556,7 +556,7 @@ C(Carte("glc-i3-crise1", "084-15", "medicaments", "Glaucome aigu : traitement de
     ["Œil", "Urgence"],
     "Crise",
     "Crise de glaucome aigu : acétazolamide IV, agents hyperosmolaires (mannitol), collyres hypotonisants (bêtabloquant, alpha-2 agoniste), puis myotique (pilocarpine) une fois la PIO abaissée ; les mydriatiques sont contre-indiqués ; traitement définitif : iridotomie au laser bilatérale car l’œil adelphe est aussi à risque.",
-    COUF, saisie=multiple("+Acétazolamide IV", "+Agents hyperosmolaires", "+Pilocarpine une fois la PIO abaissée", "Collyre mydriatique", "Atropine collyre")))
+    COUF, saisie=multiple("+Acétazolamide IV", "+Agents hyperosmolaires", "+Pilocarpine une fois la PIO abaissée", "Collyre mydriatique", "Atropine locale")))
 C(Carte("glc-i3-pio1", "084-02", "signes", "PIO et épaisseur cornéenne", "truefalse", 3,
     "Pression intra-oculaire et cornée : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1413,11 +1413,11 @@ C(Carte("v71-084-50", "084-03", "sante-publique", "Fréquent et ignoré", "uniqu
     ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+1 à 2 %", "15 à 20 %", "30 à 35 %", "0,01 à 0,05 %")))
 C(Carte("v71-084-51", "084-03", "sante-publique", "Derrière la cataracte", "unique", 1,
     "Glaucome : quel rang parmi les causes de cécité sur la planète ?",
-    ["Deuxième cause"],
+    ["Deuxième rang"],
     ["Après la cataracte", "Atteinte définitive"],
     "Rang",
     "Contrairement à la cataracte, la perte de vision est définitive.",
-    ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+Deuxième cause", "Dixième rang", "Vingtième rang", "Cinquième rang")))
+    ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+Deuxième rang", "Dixième rang", "Vingtième rang", "Cinquième rang")))
 C(Carte("v71-084-52", "084-03", "signes", "Un voleur silencieux", "unique", 1,
     "Quelle plainte amène un patient à consulter au début d’un glaucome chronique ?",
     ["Rien"],

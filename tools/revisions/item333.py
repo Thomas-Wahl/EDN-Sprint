@@ -133,7 +133,7 @@ C(Carte("ssex-y2-pre1", "333-04", "prises-en-charge", "Médecin témoin d’un a
     ["Afflux", "Victimes"],
     "Intervention",
     "Médecin témoin non intégré au dispositif : alerter, se signaler et se mettre à disposition du directeur des secours médicaux, gestes de sauvetage (hémorragie, libération des voies aériennes, PLS), petite noria vers le point de rassemblement des victimes ; ne pas entreprendre de réanimation prolongée au détriment d’autres victimes. La CUMP prend en charge les impliqués.",
-    SFMU, saisie=multiple("+Se signaler aux secours", "+Gestes de sauvetage", "+Arrêt des hémorragies", "Réanimation prolongée d’une victime", "Évacuation immédiate de toutes les victimes par ses propres moyens")))
+    SFMU, saisie=multiple("+Se signaler aux secours", "+Gestes de sauvetage", "+Arrêt des hémorragies", "Massage cardiaque prolongé devant plusieurs blessés", "Évacuation immédiate de toutes les victimes par ses propres moyens")))
 C(Carte("ssex-y2-cump1", "333-04", "prises-en-charge", "Cellule d’urgence médico-psychologique", "unique", 2,
     "Prise en charge psychologique des impliqués : quelle structure ?",
     ["CUMP"],

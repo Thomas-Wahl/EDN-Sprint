@@ -717,7 +717,7 @@ C(Carte("v71-286-06", "286-09", "mecanismes", "Secteur cellulaire", "unique", 5,
     ["Soif", "Hypernatrémie"],
     "Secteur",
     "Pli cutané et hypotension traduisent, eux, une perte du secteur extracellulaire.",
-    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Intracellulaire", "Extracellulaire seul", "Interstitiel seul", "Plasmatique seul")))
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Intracellulaire", "Extracellulaire", "Interstitiel", "Plasmatique")))
 C(Carte("v71-286-07", "286-09", "medicaments", "Boire ce qu’il faut", "unique", 2,
     "Gastro-entérite à 8 mois : quelle boisson prescrire dès les premières selles ?",
     ["Soluté de réhydratation orale"],

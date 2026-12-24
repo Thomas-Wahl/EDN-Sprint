@@ -314,11 +314,11 @@ C(Carte("hta-w-sec-hyperaldo", "224-08", "etiologies", "HTA secondaire", "single
     SFHTA, saisie=unique("+Hyperaldostéronisme primaire", "Phéochromocytome", "Hypothyroïdie", "Coarctation de l’aorte de l’enfant")))
 C(Carte("hta-w-enf-brassard", "224-22", "methodologie", "Mesure de la PA chez l’enfant", "single", 6,
     "Mesure de la PA de l’enfant : taille du brassard ?",
-    ["Adaptée au bras"],
+    ["Brassard adapté au bras"],
     ["Largeur", "Circonférence", "Surestimation"],
     "Erreur de mesure",
     "Chez l’enfant, le brassard doit couvrir environ 2/3 de la longueur du bras et 80 à 100 % de sa circonférence ; un brassard trop petit surestime la PA. Mesure annuelle dès 3 ans.",
-    PED, saisie=unique("+Adaptée au bras", "Brassard adulte standard", "Brassard de cuisse", "Brassard le plus petit possible pour plus de précision")))
+    PED, saisie=unique("+Brassard adapté au bras", "Brassard adulte standard", "Brassard de cuisse", "Brassard le plus petit possible")))
 C(Carte("hta-w-bio-ecg", "224-06", "imagerie", "Examens de l’HTA", "single", 6,
     "Examen de première intention recherchant une hypertrophie ventriculaire gauche ?",
     ["ECG"],

@@ -502,7 +502,7 @@ C(Carte("anaph-s2-brad1", "338-04", "medicaments", "Angiœdème bradykinique", "
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("anaph-u2-rec1", "338-12", "prises-en-charge", "Prévention de la récidive d’anaphylaxie", "multiple", 2,
     "Après une anaphylaxie : prévention de la récidive ?",
-    ["Stylo d’adrénaline auto-injectable", "Plan d’action écrit", "Bilan allergologique", "Désensibilisation aux venins si indiquée", "Antihistaminique quotidien à vie"],
+    ["Stylo d’adrénaline auto-injectable", "Plan d’action écrit", "Bilan allergologique", "Désensibilisation aux venins si indiquée"],
     ["Allergie", "Récidive"],
     "Prévention",
     "Après une anaphylaxie : éviction de l’allergène, prescription de 2 stylos d’adrénaline auto-injectable, plan d’action écrit, éducation, bilan allergologique, carte d’allergique, immunothérapie au venin d’hyménoptère si indiquée, déclaration de pharmacovigilance pour un médicament.",

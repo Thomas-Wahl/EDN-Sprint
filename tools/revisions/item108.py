@@ -67,7 +67,7 @@ C(Carte("alz-stades", "108-08", "signes", "Manifestations de la maladie d’Alzh
     "Évolution",
     "Troubles de la mémoire épisodique au début, puis syndrome aphaso-apraxo-agnosique, troubles exécutifs, troubles du comportement et perte d’autonomie.",
     ALZ, saisie=multiple("+Troubles de la mémoire récente", "+Aphasie", "+Apraxie", "+Perte d’autonomie",
-                         "Paralysie faciale périphérique", "Paralysie oculomotrice")))
+                         "Paralysie faciale périphérique", "Surdité de perception")))
 C(Carte("alz-mmse", "108-08", "scores", "MMSE", "recall", 2,
     "Test de dépistage cognitif global noté sur 30 ?",
     ["MMSE", "Mini-Mental State Examination", "Mini mental"],
@@ -305,7 +305,7 @@ C(Carte("conf-w-ttt-mesures", "108-06", "prises-en-charge", "Mesures non médica
     ["Orientation", "Sens", "Famille"],
     "Environnement",
     "Mesures non médicamenteuses : chambre calme et éclairée le jour, repères temporels (horloge, calendrier), lunettes et appareils auditifs, présence des proches, hydratation, mobilisation précoce, respect du sommeil.",
-    HAS, saisie=multiple("+Remettre lunettes et appareils auditifs", "+Horloge et calendrier visibles", "+Présence des proches", "Chambre plongée dans le noir la journée", "Changements fréquents de chambre")))
+    HAS, saisie=multiple("+Remettre lunettes et appareils auditifs", "+Horloge et calendrier visibles", "+Présence des proches", "Chambre plongée dans le noir la journée", "Déplacements fréquents dans le service")))
 C(Carte("alz-w-aidant", "108-11", "prises-en-charge", "Aide aux aidants", "single", 5,
     "Maladie d’Alzheimer : structure offrant un répit de quelques heures à l’aidant ?",
     ["Accueil de jour"],
@@ -418,7 +418,7 @@ C(Carte("alz-w-diff-hpn", "108-10", "maladies", "Hydrocéphalie chronique de l�
     ["Ventricules", "Hakim", "Ponction"],
     "Curable",
     "La triade d’Adams et Hakim associe troubles de la marche (marche à petits pas, magnétique), troubles cognitifs sous-corticofrontaux et troubles urinaires (urgenturie). Diagnostic différentiel curable de la maladie d’Alzheimer.",
-    CEN, saisie=multiple("+Troubles de la marche", "+Troubles cognitifs", "+Troubles urinaires", "Hallucinations visuelles", "Tremblement de repos")))
+    CEN, saisie=multiple("+Troubles de la marche", "+Troubles cognitifs", "+Troubles urinaires", "Troubles de la vision", "Tremblement de repos")))
 C(Carte("alz-w-diff-depression", "108-10", "maladies", "Dépression et troubles cognitifs", "truefalse", 6,
     "Dépression du sujet âgé et troubles cognitifs : vrai ou faux ?",
     ["Rappel amélioré par l’indiçage"],
@@ -508,11 +508,11 @@ C(Carte("conf-w-hpn-evans", "108-16", "imagerie", "Hydrocéphalie chronique de l
     CEN, saisie=unique("+Index d’Evans supérieur à 0,3", "Atrophie hippocampique bilatérale isolée", "Hypersignaux FLAIR de la substance blanche", "Atrophie frontotemporale asymétrique")))
 C(Carte("conf2-w-datscan", "108-17", "imagerie", "Médecine nucléaire et démences", "single", 6,
     "Suspicion de démence à corps de Lewy : examen nucléaire utile ?",
-    ["DaTscan"],
+    ["Scintigraphie au DaTscan"],
     ["Dopamine", "Striatum", "Transporteur"],
     "Voie nigrostriée",
     "Le DaTscan (scintigraphie du transporteur de la dopamine) montre une dénervation striatale dans la démence à corps de Lewy, normale dans la maladie d’Alzheimer. La TEP-FDG aide dans les formes atypiques (hypométabolisme topographique).",
-    CEN, saisie=unique("+DaTscan", "Scintigraphie osseuse", "Scintigraphie pulmonaire de ventilation", "Scintigraphie thyroïdienne au technétium")))
+    CEN, saisie=unique("+Scintigraphie au DaTscan", "Scintigraphie osseuse", "Scintigraphie pulmonaire de ventilation", "Scintigraphie thyroïdienne au technétium")))
 
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("alz-y-ph1", "108-08", "signes", "Phases de la maladie d’Alzheimer", "order", 5,
@@ -580,7 +580,7 @@ C(Carte("conf2-h-hpn1", "108-16", "signes", "Hydrocéphalie chronique : triade",
     ["Hakim", "Ponction"],
     "Clinique",
     "Triade d’Adams-Hakim : troubles de la marche, troubles cognitifs sous-cortico-frontaux, troubles urinaires. Imagerie : dilatation tétraventriculaire disproportionnée par rapport à l’atrophie corticale, index d’Evans > 0,3. Test de soustraction de LCS.",
-    CEN, saisie=multiple("+Troubles de la marche", "+Troubles cognitifs", "+Troubles urinaires", "Tremblement de repos", "Hallucinations visuelles")))
+    CEN, saisie=multiple("+Troubles de la marche", "+Troubles cognitifs", "+Troubles urinaires", "Tremblement de repos", "Troubles de la vision")))
 C(Carte("conf2-h-nuc1", "108-17", "imagerie", "Médecine nucléaire : TEP-FDG", "single", 6,
     "Démence atypique : intérêt de la TEP au FDG ?",
     ["Hypométabolisme topographique"],
@@ -1267,11 +1267,11 @@ C(Carte("v70-108-49", "108-05", "imagerie", "Confusion", "unique", 4,
     ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Infarctus indolore", "Épilepsie", "Embolie graisseuse", "Hypercapnie")))
 C(Carte("v70-108-50", "108-08", "signes", "Alzheimer", "unique", 4,
     "Maladie d’Alzheimer : quels souvenirs disparaissent en dernier ?",
-    ["Les plus anciens"],
+    ["Ceux de l’enfance"],
     ["Loi de Ribot", "Gradient temporel"],
     "Sémiologie",
     "Le passé récent s’efface d’abord, l’enfance reste longtemps.",
-    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Les plus anciens", "Ceux de la veille", "Ceux de l’an dernier", "Ceux du matin")))
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Ceux de l’enfance", "Ceux de la veille", "Ceux de l’an dernier", "Ceux du matin")))
 C(Carte("v70-108-51", "108-08", "signes", "Alzheimer", "unique", 6,
     "Patient qui se tourne vers son conjoint à chaque question : quel signe ?",
     ["Signe de la tête tournante"],
@@ -1399,11 +1399,11 @@ C(Carte("v70-108-67", "108-06", "prises-en-charge", "Confusion", "unique", 7,
     ("HAS · Prise en charge de l’agitation", "https://www.has-sante.fr/jcms/c_819557/fr/confusion-aigue-chez-la-personne-agee-prise-en-charge-initiale-de-l-agitation"), saisie=unique("+Forme souvent méconnue", "Forme toujours bénigne", "Signe de guérison", "Effet normal du sommeil")))
 C(Carte("v70-108-68", "108-08", "signes", "Maladie d’Alzheimer", "unique", 7,
     "Alzheimer sévère : quel réflexe archaïque réapparaît ?",
-    ["Préhension forcée"],
+    ["Réflexe de préhension forcée"],
     ["Atteinte frontale tardive", "Main qui agrippe"],
     "Sémiologie",
     "Souvent avec mutisme et rigidité.",
-    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Préhension forcée", "Réflexe photomoteur", "Réflexe cornéen", "Réflexe bulbocaverneux")))
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Réflexe de préhension forcée", "Réflexe photomoteur", "Réflexe cornéen", "Réflexe bulbocaverneux")))
 C(Carte("v70-108-69", "108-09", "mecanismes", "Maladie d’Alzheimer", "unique", 7,
     "Maladie d’Alzheimer : quelle région cérébrale est lésée en premier ?",
     ["Cortex entorhinal"],
@@ -2131,11 +2131,11 @@ C(Carte("v71-108-81", "108-08", "mecanismes", "Des écheveaux dans le neurone", 
     ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Dégénérescences neurofibrillaires", "Corps de Lewy", "Inclusions virales", "Plaques de démyélinisation")))
 C(Carte("v71-108-82", "108-08", "mecanismes", "Le premier jour d’école", "unique", 1,
     "Loi de Ribot : quels souvenirs résistent le plus longtemps à la maladie d’Alzheimer ?",
-    ["Les plus anciens"],
+    ["Ceux de l’enfance"],
     ["Gradient temporel", "Utilisés en ateliers de réminiscence"],
     "Souvenirs",
     "On s’en sert en ateliers de réminiscence.",
-    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Les plus anciens", "Ceux de la veille", "Ceux du trimestre", "Ceux du dernier déménagement")))
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Ceux de l’enfance", "Ceux de la veille", "Ceux du trimestre", "Ceux du dernier déménagement")))
 C(Carte("v71-108-83", "108-08", "signes", "Demande à ma femme", "unique", 1,
     "Quel jour sommes-nous ? Il regarde son épouse avant de parler : quel signe ?",
     ["Signe de la tête tournante"],
@@ -2145,11 +2145,11 @@ C(Carte("v71-108-83", "108-08", "signes", "Demande à ma femme", "unique", 1,
     ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Signe de la tête tournante", "Signe du miroir", "Signe de Lhermitte", "Signe de la main étrangère")))
 C(Carte("v71-108-84", "108-08", "signes", "La main ne lâche plus", "unique", 3,
     "Paume effleurée chez un dément évolué, les doigts se referment : quel réflexe archaïque ?",
-    ["Préhension forcée"],
+    ["Réflexe de préhension forcée"],
     ["Grasping", "Atteinte frontale"],
     "Réflexe",
     "On l’appelle aussi grasping.",
-    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Préhension forcée", "Réflexe de Moro", "Réflexe achilléen", "Réflexe photomoteur")))
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Réflexe de préhension forcée", "Réflexe de Moro", "Réflexe achilléen", "Réflexe photomoteur")))
 C(Carte("v71-108-85", "108-08", "signes", "Quelle date, déjà ?", "unique", 1,
     "Maladie d’Alzheimer au début : quel repère se perd avant l’espace et les visages ?",
     ["Temporel"],
@@ -2240,7 +2240,7 @@ C(Carte("v71-108-97", "108-04", "etiologies", "Il ne s’en plaint pas", "unique
     ["Échelle Algoplus", "Paracétamol systématique"],
     "Facteur",
     "Une hétéroévaluation la repère.",
-    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Douleur mal traitée", "Repas trop légers", "Chambre trop claire", "Visites trop longues")))
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Douleur mal traitée", "Repas trop légers", "Chambre trop claire", "Voisin de chambre bruyant")))
 C(Carte("v71-108-98", "108-04", "biologie", "Un ionogramme avant un scanner", "unique", 1,
     "Désorientation progressive sous ISRS : quel ion vérifier d’abord ?",
     ["Sodium"],
@@ -2352,7 +2352,7 @@ C(Carte("v71-108-113", "108-02", "signes", "Il se débrouille encore", "unique",
     ["Trouble neurocognitif mineur", "Quelques stratégies d’aide"],
     "État",
     "La perte d’indépendance définit le stade majeur.",
-    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Conservée", "Perdue pour la toilette", "Perdue pour les repas", "Perdue pour les transports")))
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Conservée", "Perdue pour la toilette", "Réduite pour les courses", "Réduite aux gestes simples")))
 C(Carte("v71-108-114", "108-02", "signes", "Un crépuscule difficile", "unique", 3,
     "Dément anxieux et déambulant dès le coucher du soleil : quel mot anglais ?",
     ["Sundowning"],
@@ -2362,11 +2362,11 @@ C(Carte("v71-108-114", "108-02", "signes", "Un crépuscule difficile", "unique",
     ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Sundowning", "Jet lag", "Burn-out", "Freezing")))
 C(Carte("v71-108-115", "108-17", "imagerie", "La virgule devient un point", "unique", 2,
     "Alzheimer ou corps de Lewy : quelle scintigraphie aide à trancher ?",
-    ["DaTscan"],
+    ["Scintigraphie au DaTscan"],
     ["Transporteur de la dopamine", "Striatum"],
     "Examen",
     "Il est normal dans la maladie d’Alzheimer.",
-    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+DaTscan", "Scintigraphie osseuse", "Scintigraphie thyroïdienne", "Scintigraphie pulmonaire")))
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Scintigraphie au DaTscan", "Scintigraphie osseuse", "Scintigraphie thyroïdienne", "Scintigraphie pulmonaire")))
 C(Carte("v71-108-116", "108-17", "imagerie", "Là où le glucose manque", "unique", 3,
     "TEP cérébrale d’une démence atypique : quelle information décisive ?",
     ["Hypométabolisme topographique"],

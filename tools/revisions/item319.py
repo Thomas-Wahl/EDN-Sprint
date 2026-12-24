@@ -65,7 +65,7 @@ C(Carte("lymph-lyse-ttt", "319-02", "prises-en-charge", "Prévention de la lyse"
     ["Haut risque", "Pas de potassium"],
     "Hydratation",
     "Les lymphomes à haut risque de lyse (Burkitt, lymphoblastiques, forte masse tumorale, LDH élevées, insuffisance rénale) imposent une hyperhydratation sans potassium, la rasburicase (urate oxydase, contre-indiquée en cas de déficit en G6PD), une surveillance biologique (kaliémie, phosphore, calcium, créatinine, uricémie) plusieurs fois par jour, une préphase de corticoïdes, et l’accès à une épuration extrarénale.",
-    HEMA, saisie=multiple("+Hyperhydratation", "+Rasburicase", "+Surveillance de la kaliémie", "+Préphase de corticoïdes", "Supplémentation potassique", "Diurétiques épargneurs de potassium")))
+    HEMA, saisie=multiple("+Hyperhydratation", "+Rasburicase", "+Surveillance de la kaliémie", "+Préphase de corticoïdes", "Supplémentation potassique", "Restriction hydrique")))
 C(Carte("lymph-compression", "319-02", "prises-en-charge", "Compression médullaire", "order", 2,
     "Ordonne la prise en charge d’une compression médullaire révélant un lymphome.",
     ["IRM en urgence, corticoïdes, biopsie, traitement spécifique"],

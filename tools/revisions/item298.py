@@ -459,11 +459,11 @@ C(Carte("vads-r2-his1", "298-02", "maladies", "Tumeurs ORL : histologie", "match
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("vads-u2-amy1", "298-06", "signes", "Carcinome de l’amygdale", "multiple", 3,
     "Carcinome épidermoïde de l’amygdale : signes évocateurs ?",
-    ["Gêne pharyngée unilatérale persistante", "Otalgie réflexe homolatérale", "Adénopathie sous-digastrique", "Ulcération indurée saignant au contact", "Angine bilatérale fébrile"],
+    ["Gêne pharyngée unilatérale persistante", "Otalgie réflexe homolatérale", "Adénopathie sous-digastrique", "Ulcération indurée saignant au contact"],
     ["Oropharynx", "Tabac"],
     "Unilatéral",
     "Carcinome épidermoïde de l’amygdale : gêne pharyngée unilatérale persistante, otalgie réflexe homolatérale, ulcération ou bourgeon induré saignant au contact, souvent adénopathie sous-digastrique révélatrice. Le diagnostic repose sur la biopsie. Formes HPV+ chez des sujets plus jeunes non fumeurs, de meilleur pronostic.",
-    SFORL, saisie=multiple("+Gêne pharyngée unilatérale persistante", "+Otalgie réflexe homolatérale", "+Adénopathie sous-digastrique", "+Ulcération indurée saignant au contact", "Angine bilatérale fébrile", "Rhinorrhée bilatérale")))
+    SFORL, saisie=multiple("+Gêne pharyngée unilatérale persistante", "+Otalgie réflexe homolatérale", "+Adénopathie sous-digastrique", "+Ulcération indurée saignant au contact", "Angine bilatérale fébrile", "Rhinorrhée claire")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("vads-a3-bois1", "298-02", "etiologies", "Adénocarcinome de l’ethmoïde", "unique", 2,

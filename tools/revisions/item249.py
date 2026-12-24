@@ -163,7 +163,7 @@ C(Carte("mtmv-a-pro1", "249-06", "prises-en-charge", "Promouvoir l’activité p
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("mtmv-u2-ap1", "249-02", "prises-en-charge", "Effets de l’activité physique", "multiple", 2,
     "Effets positifs de l’activité physique dans les maladies chroniques ?",
-    ["Meilleur équilibre glycémique", "Amélioration du profil lipidique", "Augmentation de la capacité cardiorespiratoire", "Gain de densité osseuse", "Hausse de la pression artérielle de repos"],
+    ["Meilleur équilibre glycémique", "Amélioration du profil lipidique", "Augmentation de la capacité cardiorespiratoire", "Gain de densité osseuse"],
     ["Sport", "Prescription"],
     "Bénéfices",
     "Activité physique : améliore l’équilibre glycémique, le profil lipidique, la pression artérielle, la capacité cardiorespiratoire, la force musculaire, la densité osseuse, l’humeur et la qualité de vie, réduit la mortalité. À expliquer au patient en termes concrets ; prescriptible (sport sur ordonnance).",

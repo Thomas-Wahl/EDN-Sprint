@@ -784,7 +784,7 @@ C(Carte("cg-a3-map1", "024-20", "prises-en-charge", "Bilan de MAP : infection", 
     ["Contractions", "Prématurité"],
     "Bilan",
     "Bilan de MAP : échographie endovaginale du col (valeur prédictive négative élevée), enregistrement des contractions et du RCF, ECBU, prélèvement vaginal, NFS-CRP, hémocultures si fièvre.",
-    CNGOF_MAP, saisie=multiple("+Échographie du col", "+ECBU", "+Prélèvement vaginal", "Coloscopie diagnostique", "Amniocentèse diagnostique")))
+    CNGOF_MAP, saisie=multiple("+Échographie du col", "+ECBU", "+Prélèvement vaginal", "Coloscopie diagnostique", "Caryotype des parents")))
 C(Carte("cg-a3-fc1", "024-02", "prises-en-charge", "Fausse couche : contrôle de vacuité", "unique", 2,
     "Fausse couche traitée par misoprostol : but du contrôle à 7-14 jours ?",
     ["Vérifier la vacuité utérine"],
@@ -896,7 +896,7 @@ C(Carte("cg-h3-geu1", "024-03", "prises-en-charge", "GEU : critères du méthotr
     ["Grossesse", "Trompe"],
     "Méthotrexate",
     "GEU : méthotrexate si patiente stable et compliante, β-hCG < 5 000 UI/L, hématosalpinx < 4 cm ; chirurgie en urgence (salpingectomie) si instable ; prévention de l’allo-immunisation Rh.",
-    CNGOF, saisie=multiple("+β-hCG < 5 000 UI/L", "+Hématosalpinx < 4 cm", "+Patiente compliante", "Hémopéritoine de grande abondance", "Hémopéritoine abondant")))
+    CNGOF, saisie=multiple("+β-hCG < 5 000 UI/L", "+Hématosalpinx < 4 cm", "+Patiente compliante", "Hémopéritoine de grande abondance", "Activité cardiaque de l’embryon")))
 C(Carte("cg-h3-geu2", "024-03", "prises-en-charge", "GEU instable : conduite", "unique", 2,
     "GEU avec patiente instable : traitement ?",
     ["Chirurgie en urgence (salpingectomie)"],

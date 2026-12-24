@@ -730,7 +730,7 @@ C(Carte("sep3-w2-pro1", "158-18", "complications", "Pronostic du choc septique",
     ["Sepsis", "Survivant"],
     "Séquelles",
     "Choc septique : mortalité élevée (≈ 30-40 %). Chez les survivants, syndrome post-réanimation : neuromyopathie, troubles cognitifs, dépression, stress post-traumatique, insuffisance rénale chronique, réhospitalisations fréquentes, surmortalité à un an.",
-    SEP3, saisie=multiple("+Neuromyopathie de réanimation", "+Troubles cognitifs", "+Stress post-traumatique", "+Dépression", "Hyperthyroïdie", "Hypertrichose")))
+    SEP3, saisie=multiple("+Neuromyopathie de réanimation", "+Troubles cognitifs", "+Stress post-traumatique", "+Dépression", "Hyperthyroïdie", "Ichtyose")))
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("sep3-z2-pf1", "158-13", "prises-en-charge", "Purpura fulminans : transfert", "truefalse", 2,
@@ -1234,11 +1234,11 @@ C(Carte("v70-158-31", "158-10", "biologie", "Sepsis", "unique", 7,
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Virale", "Bactérienne invasive", "Paludisme grave", "Pyélonéphrite")))
 C(Carte("v70-158-32", "158-14", "medicaments", "Choc septique", "unique", 7,
     "Choc septique : par quelle voie passer la noradrénaline en attendant le cathéter central ?",
-    ["Veine périphérique"],
+    ["Voie veineuse périphérique"],
     ["Gros calibre, surveillance", "Quelques heures"],
     "Traitement",
     "Ne pas retarder le vasopresseur.",
-    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Veine périphérique", "Voie sous-cutanée", "Voie orale", "Voie rectale")))
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Voie veineuse périphérique", "Voie sous-cutanée", "Voie orale", "Voie rectale")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-158-33", "158-09", "biologie", "Sepsis", "unique", 7,

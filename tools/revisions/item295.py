@@ -643,11 +643,11 @@ C(Carte("v71-295-08", "295-01", "sante-publique", "Autour d’une table", "uniqu
     ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Réunion de concertation pluridisciplinaire", "Conseil de l’Ordre", "Commission des usagers", "Comité de protection des personnes")))
 C(Carte("v71-295-09", "295-01", "sante-publique", "Une étude ouverte dans le service", "unique", 2,
     "Un protocole de recherche correspond au profil d’un malade : à quel moment lui en parler ?",
-    ["Quand il en existe un adapté"],
+    ["Dès qu’un essai adapté existe"],
     ["À tout stade", "Refus sans conséquence sur les soins"],
     "Moment",
     "Il se discute à tout stade de la maladie.",
-    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Quand il en existe un adapté", "Seulement en fin de vie", "Seulement après trois échecs", "Seulement à sa demande")))
+    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Dès qu’un essai adapté existe", "En fin de vie, faute de mieux", "Après trois échecs", "Seulement à sa demande")))
 C(Carte("v71-295-10", "295-01", "sante-publique", "La feuille de route", "unique", 1,
     "Traitement expliqué lors de la consultation d’annonce : que remet-on par écrit au malade ?",
     ["Programme personnalisé de soins"],

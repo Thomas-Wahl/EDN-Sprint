@@ -374,7 +374,7 @@ C(Carte("ivg-d3-caus1", "037-02", "sante-publique", "Grossesse non désirée : c
     ["IVG", "Contraception"],
     "Causes",
     "Environ deux IVG sur trois surviennent chez des femmes qui utilisaient une contraception ; malgré une forte couverture contraceptive : oublis de pilule, mauvaise utilisation du préservatif, méthode inadaptée au mode de vie, croyances erronées, difficultés d’accès (coût, contraception d’urgence).",
-    DREES, saisie=multiple("+Oubli de pilule", "+Méthode inadaptée au mode de vie", "+Croyances erronées", "Couverture contraceptive faible en France", "Absence totale d’accès à la contraception")))
+    DREES, saisie=multiple("+Oubli de pilule", "+Méthode inadaptée au mode de vie", "+Croyances erronées", "Fertilité plus élevée sous pilule", "Absence totale d’accès à la contraception")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("ivg-e3-contr1", "037-11", "prises-en-charge", "Contraception après IVG", "multiple", 2,

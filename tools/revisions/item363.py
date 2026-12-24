@@ -436,7 +436,7 @@ C(Carte("frac-a-fem1", "363-11", "complications", "Complications tardives du fé
     ["Âgé", "Ostéosynthèse"],
     "Complications",
     "Démontage du matériel, infection, luxation de prothèse, pseudarthrose et nécrose céphalique (cervicales), escarres, confusion, maladie thromboembolique, perte d’autonomie et institutionnalisation.",
-    SOFCOT, saisie=multiple("+Démontage du matériel", "+Institutionnalisation", "+Escarres", "Syndrome du canal carpien", "Syndrome de Volkmann")))
+    SOFCOT, saisie=multiple("+Démontage du matériel", "+Institutionnalisation", "+Escarres", "Syndrome du canal carpien", "Rupture du tendon d’Achille")))
 C(Carte("frac-a-rad1", "363-19", "complications", "Complications de l’EIR", "match", 3,
     "Délai et complication du poignet : appariez.",
     ["Appariement"],
@@ -669,11 +669,11 @@ C(Carte("v70-363-04", "363-05", "scores", "Fracture de hanche", "unique", 5,
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-363-05", "363-05", "imagerie", "Fracture du col fémoral", "unique", 7,
     "Fracture du col fémoral : quelle ligne se rompt sur la face ?",
-    ["Cintre cervico-obturateur"],
+    ["Ligne cervico-obturatrice"],
     ["Bord inférieur du col", "Arc régulier"],
     "Imagerie",
     "Sa rupture trahit les fractures peu visibles.",
-    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Cintre cervico-obturateur", "Ligne de Klein", "Ligne bi-ischiatique", "Ligne de Blumensaat")))
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Ligne cervico-obturatrice", "Ligne de Klein", "Ligne bi-ischiatique", "Ligne de Blumensaat")))
 C(Carte("v70-363-06", "363-09", "prises-en-charge", "Fracture de l’extrémité supérieure du fémur", "unique", 6,
     "Après prothèse pour fracture de hanche : quand mettre debout ?",
     ["Dès le lendemain"],
@@ -924,11 +924,11 @@ C(Carte("v71-363-16", "363-05", "signes", "Le pied regarde dehors", "unique", 1,
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Raccourcissement et rotation externe", "Allongement et rotation interne", "Flexion et adduction", "Abduction isolée")))
 C(Carte("v71-363-17", "363-05", "imagerie", "Une ligne à suivre", "unique", 2,
     "Quel arc du bassin de face s’interrompt quand le col fémoral est cassé ?",
-    ["Cintre cervico-obturateur"],
+    ["Ligne cervico-obturatrice"],
     ["Fracture peu déplacée", "Comparer les deux côtés"],
     "Repère",
     "Comparer les deux côtés aide à la voir.",
-    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Cintre cervico-obturateur", "Ligne innominée", "Ligne ilio-ischiatique", "Ligne bimalléolaire")))
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Ligne cervico-obturatrice", "Ligne innominée", "Ligne ilio-ischiatique", "Ligne bimalléolaire")))
 C(Carte("v71-363-18", "363-03", "signes", "Un bleu qui arrive tard", "unique", 2,
     "Fracture entre les deux trochanters : que voit-on sur la peau après quelques jours ?",
     ["Ecchymose de hanche"],

@@ -156,7 +156,7 @@ C(Carte("depa-d-cause2", "133-03", "etiologies", "Dépendance iatrogène", "sing
     ["Hospitalisation", "Alitement"],
     "Origine",
     "La dépendance iatrogène hospitalière résulte de l’alitement, des contentions, des sondes et des médicaments ; elle se prévient par la mobilisation précoce.",
-    CNEG, saisie=unique("+Dépendance iatrogène", "Syndrome de glissement", "Syndrome de Diogène", "Syndrome de fragilité robuste")))
+    CNEG, saisie=unique("+Dépendance iatrogène", "Dépendance naturelle", "Syndrome de Diogène", "Syndrome de Korsakoff")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("aut-m-def1", "133-01", "maladies", "Autonomie et dépendance", "match", 4,

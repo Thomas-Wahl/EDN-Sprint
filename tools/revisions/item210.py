@@ -398,7 +398,7 @@ C(Carte("pid-i3-bio1", "210-09", "biologie", "PID : bilan biologique", "multiple
     ["Poumon", "Fibrose"],
     "Biologie",
     "Bilan biologique d’une PID : bilan de base (NFS, CRP, créatinine, bilan hépatique, BNP si insuffisance cardiaque), bilan immunologique de connectivite (anticorps antinucléaires, facteur rhumatoïde, anti-CCP, ANCA, anticorps des myosites) ; précipitines sériques si pneumopathie d’hypersensibilité suspectée ; enzyme de conversion de l’angiotensine si sarcoïdose suspectée.",
-    CEP, saisie=multiple("+Anticorps antinucléaires", "+Précipitines si exposition antigénique", "+Enzyme de conversion si sarcoïdose suspectée", "Sérologie de la toxoplasmose", "Sérologie de Lyme")))
+    CEP, saisie=multiple("+Anticorps antinucléaires", "+Précipitines si exposition antigénique", "+Enzyme de conversion si sarcoïdose suspectée", "Sérologie de la toxoplasmose", "Dosage de la calcitonine")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("pid-j3-fpi1", "210-06", "imagerie", "FPI : scanner", "truefalse", 2,

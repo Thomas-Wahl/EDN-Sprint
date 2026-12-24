@@ -464,7 +464,7 @@ C(Carte("bpco-o-img1", "209-07", "imagerie", "BPCO et scanner thoracique", "mult
     ["Emphysème", "Radiographie"],
     "Imagerie",
     "Radiographie thoracique au diagnostic (diagnostics associés). Scanner thoracique : bilan pré-thérapeutique qui précède une réduction de volume (chirurgicale ou endoscopique), suspicion de cancer bronchique, de bronchectasies ou de pneumopathie interstitielle, dépistage selon les programmes.",
-    HAS, saisie=multiple("+Bilan avant réduction de volume", "+Suspicion de cancer bronchique", "+Bronchectasies suspectées", "Suivi annuel de chaque BPCO", "Diagnostic positif de BPCO")))
+    HAS, saisie=multiple("+Bilan avant réduction de volume", "+Suspicion de cancer bronchique", "+Bronchectasies suspectées", "Suivi annuel de chaque BPCO", "Confirmation du trouble obstructif")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("bpco-i-epi1", "209-09", "sante-publique", "BPCO : épidémiologie", "multiple", 4,

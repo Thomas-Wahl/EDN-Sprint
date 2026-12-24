@@ -250,11 +250,11 @@ C(Carte("pchr-e3-img1", "281-08", "imagerie", "Pancréatite chronique : IRM", "u
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-281-01", "281-05", "complications", "Pancréatite chronique", "unique", 7,
     "Douleurs épigastriques chroniques alcooliques et tabac : quel cancer survient plus souvent ?",
-    ["Adénocarcinome du pancréas"],
+    ["Cancer du pancréas"],
     ["Surtout après 20 ans", "Tabac"],
     "Complication",
     "Altération de l’état général : scanner.",
-    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Adénocarcinome du pancréas", "Cancer de l’estomac", "Cancer du côlon", "Cancer du rein")))
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Cancer du pancréas", "Cancer de l’estomac", "Cancer du côlon", "Cancer du rein")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-281-02", "281-03", "etiologies", "Pancréatite chronique", "unique", 7,

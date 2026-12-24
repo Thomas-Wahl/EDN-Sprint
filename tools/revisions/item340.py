@@ -90,7 +90,7 @@ C(Carte("avc-gravite", "340-08", "signes", "Signes de gravité de l’AVC", "sig
     "Gravité",
     "Troubles de la vigilance, score NIHSS élevé, déficit global, déviation conjuguée du regard, signes d’engagement, infarctus étendu.",
     HAS, saisie=multiple("+Troubles de la vigilance", "+Score NIHSS élevé", "+Déviation conjuguée du regard",
-                         "Paresthésies isolées d’un doigt", "Céphalée modérée isolée"), precisions=[P("Score clinique de sévérité ?", ["NIHSS", "Score NIHSS"])]))
+                         "Paresthésies d’un doigt", "Céphalée modérée"), precisions=[P("Score clinique de sévérité ?", ["NIHSS", "Score NIHSS"])]))
 C(Carte("avc-prev", "340-18", "prises-en-charge", "Prévention secondaire après infarctus cérébral", "signs", 4,
     "Infarctus cérébral athéromateux : quelle prévention secondaire ?",
     ["Antiagrégant, statine, contrôle tensionnel, arrêt du tabac"],
@@ -98,7 +98,7 @@ C(Carte("avc-prev", "340-18", "prises-en-charge", "Prévention secondaire après
     "Récidive",
     "Antiagrégant plaquettaire, statine à forte dose, contrôle de la PA, arrêt du tabac, activité physique ; endartériectomie si sténose carotidienne symptomatique ≥ 70 %.",
     PREV, saisie=multiple("+Antiagrégant plaquettaire", "+Statine", "+Contrôle tensionnel", "+Arrêt du tabac",
-                          "AINS au long cours", "Anticoagulant au long cours systématique")))
+                          "AINS quotidien", "Anticoagulant oral")))
 C(Carte("avc-filiere", "340-15", "prises-en-charge", "Filière de l’AVC", "order", 4,
     "Ordonne la prise en charge d’une suspicion d’AVC.",
     ["Appel du 15 → imagerie cérébrale → revascularisation → unité neurovasculaire"],
@@ -507,7 +507,7 @@ C(Carte("avc-y-gr2", "340-08", "signes", "Infarctus sylvien malin", "multi", 5,
     ["Territoire", "Vigilance", "Engagement"],
     "Malin",
     "Infarctus sylvien malin : infarctus sylvien étendu, déficit global, troubles de vigilance croissants, œdème massif avec risque d’engagement ; chez le sujet de moins de 60 ans, une craniectomie décompressive précoce réduit la mortalité.",
-    ESO, saisie=multiple("+Infarctus sylvien étendu", "+Déficit global", "+Somnolence croissante", "+Œdème massif", "Hémianopsie isolée", "Dysarthrie isolée")))
+    ESO, saisie=multiple("+Infarctus sylvien étendu", "+Déficit global", "+Somnolence croissante", "+Œdème massif", "Hémianopsie", "Dysarthrie")))
 C(Carte("avc-y-gr3", "340-08", "prises-en-charge", "Craniectomie décompressive", "single", 6,
     "Craniectomie décompressive dans l’infarctus sylvien malin : âge où le bénéfice est démontré ?",
     ["Moins de 60 ans"],

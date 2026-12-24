@@ -105,7 +105,7 @@ C(Carte("oeil-secheresse-ttt", "83-11", "medicaments", "Traitement de la sécher
     ["Immunomodulateur local", "Bouchons méatiques"],
     "Sécheresse",
     "Traitement : substituts lacrymaux sans conservateur (larmes artificielles, gels, acide hyaluronique), hygiène palpébrale (compresses chaudes, massages) si dysfonction meibomienne, mesures d’environnement (pauses sur écran, humidification), revue des médicaments ; formes sévères : ciclosporine en collyre, bouchons méatiques, sérum autologue.",
-    COUF, saisie=multiple("+Larmes artificielles sans conservateur", "+Hygiène palpébrale", "+Pauses lors du travail sur écran", "+Ciclosporine en collyre si forme sévère", "Collyre anesthésique au long cours", "Collyre corticoïde au long cours")))
+    COUF, saisie=multiple("+Larmes artificielles sans conservateur", "+Hygiène palpébrale", "+Pauses lors du travail sur écran", "+Ciclosporine en collyre si forme sévère", "Collyre anesthésique", "Collyre corticoïde quotidien")))
 C(Carte("oeil-collyres", "83-12", "medicaments", "Collyres à risque", "match", 1,
     "Associe chaque collyre à sa règle de prescription.",
     ["Anesthésique : jamais prescrit ; corticoïde : seulement après examen ophtalmologique ; antibiotique : conjonctivite bactérienne grave"],
@@ -552,7 +552,7 @@ C(Carte("oeil-i3-sech1", "083-11", "prises-en-charge", "Sécheresse oculaire : t
     ["Œil", "Larmes"],
     "Traitement",
     "Traitement de la sécheresse : substituts lacrymaux sans conservateur (acide hyaluronique), revue des médicaments asséchants, massages des paupières et chaleur en cas de dysfonction meibomienne (fluidifient les sécrétions lipidiques) ; formes sévères : bouchons méatiques (obturent les points lacrymaux), ciclosporine, sérum autologue.",
-    COUF, saisie=multiple("+Substituts sans conservateur", "+Massages palpébraux", "+Bouchons méatiques si forme sévère", "Collyre corticoïde au long cours", "Antibiotique au long cours")))
+    COUF, saisie=multiple("+Substituts sans conservateur", "+Massages palpébraux", "+Bouchons méatiques si forme sévère", "Collyre corticoïde quotidien", "Antibiotique oral")))
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("oeil-k3-sec1", "083-10", "etiologies", "Sécheresse oculaire", "truefalse", 2,

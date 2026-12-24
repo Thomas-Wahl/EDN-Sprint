@@ -739,11 +739,11 @@ C(Carte("v70-013-24", "013-08", "signes", "Vulnérabilité", "unique", 7,
     ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Hématome rétroplacentaire", "Placenta prævia", "Mole", "Pré-éclampsie seule")))
 C(Carte("v70-013-25", "013-10", "sante-publique", "Signalement", "unique", 6,
     "Majeur hors d’état de se protéger : quel accord pour signaler ?",
-    ["Aucun"],
+    ["Celui de personne"],
     ["Personne vulnérable", "Procureur"],
     "Santé publique",
     "Âge, maladie, handicap ou grossesse peuvent rendre vulnérable.",
-    ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Aucun", "Celui du conjoint", "Celui du préfet", "Celui de la CPAM")))
+    ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Celui de personne", "Celui du conjoint", "Celui du préfet", "Celui de la CPAM")))
 C(Carte("v70-013-26", "013-13", "sante-publique", "Mort suspecte", "unique", 7,
     "Décès pendant une intervention médicale : quelle précaution au certificat ?",
     ["Obstacle médico-légal si doute"],
@@ -1011,11 +1011,11 @@ C(Carte("v71-013-26", "013-10", "sante-publique", "À qui écrire", "unique", 1,
     ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Procureur de la République", "Conseil de l’Ordre", "Commissaire aux comptes", "Assurance maladie")))
 C(Carte("v71-013-27", "013-10", "sante-publique", "Trop faible pour consentir", "unique", 1,
     "Aîné dément battu par son aidant : quelle autorisation faut-il avant d’écrire au parquet ?",
-    ["Aucun"],
+    ["Aucun accord"],
     ["Vulnérabilité", "Comme pour un mineur"],
     "Accord",
     "La règle est la même que pour un mineur.",
-    ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Aucun", "L’accord du tuteur", "L’accord de l’aidant", "L’accord de deux proches")))
+    ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Aucun accord", "L’accord du tuteur", "L’accord de l’aidant", "L’accord de deux proches")))
 C(Carte("v71-013-28", "013-10", "sante-publique", "Lever le secret", "unique", 2,
     "Femme sous emprise, menacée de mort, refuse de porter plainte : signaler quand même ?",
     ["Oui, depuis 2020"],

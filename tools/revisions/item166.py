@@ -93,7 +93,7 @@ C(Carte("grip-antiviral", "166-12", "medicaments", "Traitement antiviral", "mult
     ["48 heures", "Neuraminidase"],
     "Traitement spécifique",
     "L’oséltamivir (inhibiteur de la neuraminidase, 75 mg deux fois par jour pendant 5 jours chez l’adulte, adapté au poids chez l’enfant et à la fonction rénale) est indiqué en curatif chez les patients à risque de complications, les femmes enceintes, les formes graves et tous les patients hospitalisés, idéalement dans les 48 heures mais même au-delà pour les formes graves. En prophylaxie post-exposition (75 mg/j pendant 10 jours) chez les sujets à risque contacts, notamment en collectivité. Autres molécules : zanamivir inhalé, baloxavir. L’adulte sain sans facteur de risque n’en a pas besoin.",
-    SPILF, saisie=multiple("+Patient hospitalisé pour grippe", "+Femme enceinte grippée", "+Patient insuffisant cardiaque grippé", "+Forme grave au-delà de 48 heures", "Adulte sain avec grippe simple", "Enfant sain vu au 5e jour sans signe de gravité")))
+    SPILF, saisie=multiple("+Patient hospitalisé pour grippe", "+Femme enceinte grippée", "+Patient insuffisant cardiaque grippé", "+Forme grave au-delà de 48 heures", "Adulte sain avec grippe simple", "Écolier vu au 5e jour sans gravité")))
 C(Carte("grip-transmission-prev", "166-13", "prises-en-charge", "Prévention de la transmission", "multi", 1,
     "Quelles mesures limitent la transmission de la grippe ?",
     ["Masque, hygiène des mains, éviction, précautions gouttelettes"],
@@ -528,7 +528,7 @@ C(Carte("grip-j3-trans1", "166-13", "prises-en-charge", "Grippe : prévention de
     ["Virus", "Hiver"],
     "Transmission",
     "Prévention de la transmission : port du masque, hygiène des mains par solution hydroalcoolique, aération des pièces, limitation des contacts et des visites aux personnes fragiles, arrêt de travail pendant la phase aiguë, prophylaxie post-exposition par oseltamivir chez une personne à risque non protégée, vaccination annuelle.",
-    PILLY, saisie=multiple("+Port du masque", "+Aération des pièces", "+Oseltamivir post-exposition chez une personne à risque", "Antibioprophylaxie de l’entourage", "Vaccination de l’entourage après l’exposition seule")))
+    PILLY, saisie=multiple("+Port du masque", "+Aération des pièces", "+Oseltamivir post-exposition chez une personne à risque", "Antibioprophylaxie de l’entourage", "Vaccination en urgence des proches")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("grip-l3-dd1", "166-07", "maladies", "Grippe : diagnostics différentiels", "multiple", 2,
@@ -537,7 +537,7 @@ C(Carte("grip-l3-dd1", "166-07", "maladies", "Grippe : diagnostics différentiel
     ["Fièvre", "Virus"],
     "Différentiels",
     "Le syndrome grippal n’est pas spécifique : hors période épidémique ou devant une évolution atypique, rechercher d’autres virus respiratoires (COVID-19, VRS), une primo-infection VIH (2 à 6 semaines après l’exposition, syndrome pseudo-grippal avec éruption), un paludisme au retour de zone d’endémie, une légionellose, une pneumonie bactérienne, une leptospirose.",
-    PILLY, saisie=multiple("+Primo-infection VIH", "+Paludisme au retour de voyage", "+COVID-19", "Rhinite allergique", "Conjonctivite allergique")))
+    PILLY, saisie=multiple("+Primo-infection VIH", "+Paludisme au retour de voyage", "+COVID-19", "Rhinite allergique", "Blépharite chronique")))
 
 # --- couverture 2026-12 (vague 45) ---
 C(Carte("grip-m3-dg1", "166-04", "biologie", "Grippe : diagnostic", "truefalse", 2,
@@ -562,7 +562,7 @@ C(Carte("grip-n3-trs1", "166-13", "sante-publique", "Grippe : prévention de la 
     ["Virus", "Entourage"],
     "Transmission",
     "Prévention de la transmission de la grippe : hygiène des mains, masque chirurgical pour le malade, limitation des contacts, arrêt de travail pendant la phase aiguë ; en collectivité : regroupement des cas, précautions gouttelettes ; prophylaxie post-exposition par oseltamivir chez une personne à risque non protégée, à débuter dans les 48 h ; vaccination de l’entourage des personnes à risque.",
-    PILLY, saisie=multiple("+Masque chirurgical pour le malade", "+Hygiène des mains", "+Oseltamivir post-exposition chez un sujet à risque", "+Arrêt de travail", "Antibioprophylaxie de l’entourage", "Vaccination de l’entourage pour l’épisode en cours seulement")))
+    PILLY, saisie=multiple("+Masque chirurgical pour le malade", "+Hygiène des mains", "+Oseltamivir post-exposition chez un sujet à risque", "+Arrêt de travail", "Antibioprophylaxie de l’entourage", "Vaccination en urgence des proches")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("grip-o3-ddx1", "166-07", "etiologies", "Syndrome grippal : diagnostics différentiels", "match", 2,
@@ -623,7 +623,7 @@ C(Carte("v70-166-02", "166-05", "germes", "Complications de la grippe", "unique"
     ["Sujet jeune", "Nécrose du poumon"],
     "Microbiologie",
     "Pneumonie nécrosante gravissime ; associer un antibiotique antitoxinique (clindamycine ou linézolide).",
-    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Staphylocoque à toxine PVL", "Pneumonie à mycoplasme", "Pneumocystose pulmonaire", "Pneumonie à légionelles")))
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Staphylocoque à toxine PVL", "Mycoplasme", "Pneumocystis", "Légionelle")))
 
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-166-03", "166-06", "complications", "Grippe", "unique", 7,

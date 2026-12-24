@@ -548,7 +548,7 @@ C(Carte("allg-c3-prk1", "186-06", "biologie", "Prick-tests : limites", "multiple
     ["Peau", "Test"],
     "Limites",
     "Prick-tests : réalisés en l’absence de contre-indication ; faux négatifs sous antihistaminiques (arrêt préalable de 5-7 jours), corticoïdes locaux sur la zone ; non réalisables en cas de dermatose étendue ou de dermographisme ; une positivité traduit une sensibilisation, à confronter à la clinique.",
-    EAACI, saisie=multiple("+Antihistaminiques", "+Dermatose étendue", "+Dermocorticoïde sur la zone", "Prise de paracétamol", "Prise d’amoxicilline")))
+    EAACI, saisie=multiple("+Antihistaminiques", "+Dermatose étendue", "+Dermocorticoïde sur la zone", "Prise de paracétamol", "Rhinite saisonnière en cours")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("allg-d3-pai1", "186-14", "prises-en-charge", "Adrénaline auto-injectable", "truefalse", 2,

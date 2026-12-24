@@ -681,7 +681,7 @@ C(Carte("acg-f3-bio1", "195-07", "imagerie", "ACG : imagerie", "multiple", 3,
     ["Artère", "Imagerie"],
     "Imagerie",
     "ACG : biologie : syndrome inflammatoire quasi constant (CRP, VS, fibrinogène), anémie inflammatoire, thrombocytose, cholestase anictérique ; confirmation : biopsie d’artère temporale (panartérite granulomateuse) ou échographie-doppler des artères temporales (signe du halo), TEP-scanner ou angioscanner (aortite, atteinte des gros vaisseaux) ; ne pas retarder la corticothérapie.",
-    TAKA, saisie=multiple("+Signe du halo à l’écho-doppler", "+Aortite au TEP-scanner", "+Guidage de la biopsie", "Diagnostic des calcifications cérébrales", "Diagnostic d’un AVC hémorragique")))
+    TAKA, saisie=multiple("+Signe du halo à l’écho-doppler", "+Aortite au TEP-scanner", "+Guidage de la biopsie", "Diagnostic des calcifications cérébrales", "Datation d’un AVC ancien")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("acg-g3-pprdd1", "195-11", "biologie", "PPR : bilan initial", "multiple", 2,
@@ -1214,11 +1214,11 @@ C(Carte("v71-195-17", "195-06", "signes", "Vue double du sujet âgé", "unique",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Diplopie", "Daltonisme", "Presbytie", "Photophobie")))
 C(Carte("v71-195-18", "195-06", "signes", "Papille sans sang", "unique", 7,
     "Quel aspect a la papille dans la neuropathie ischémique du Horton ?",
-    ["Œdème pâle"],
+    ["Papille œdémateuse et pâle"],
     ["Blanc crayeux", "Hémorragies en flammèche"],
     "Aspect",
     "Elle devient atrophique en quelques semaines.",
-    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Œdème pâle", "Papille excavée", "Papille rouge vif", "Papille normale")))
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Papille œdémateuse et pâle", "Papille excavée", "Papille rouge vif", "Papille normale")))
 C(Carte("v71-195-19", "195-06", "signes", "Pupille aveugle", "unique", 6,
     "Œil aveugle par Horton : quelle réponse directe à la lumière ?",
     ["Abolie"],

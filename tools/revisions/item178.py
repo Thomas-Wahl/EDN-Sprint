@@ -31,11 +31,11 @@ C(Carte("remg-agents", "178-03", "germes", "Agents émergents ou réémergents",
     PILLY, saisie=multiple("+SARS-CoV-2", "+Virus mpox", "+Dengue autochtone en métropole", "Variole humaine circulant en 2025", "Peste bubonique en Europe")))
 C(Carte("remg-mht", "178-04", "germes", "Maladie hautement transmissible", "single", 2,
     "Définition d’une maladie infectieuse hautement transmissible ?",
-    ["Transmission interhumaine, forte gravité"],
+    ["Infection grave à transmission interhumaine"],
     ["REB", "Haut niveau de protection"],
     "MIE-REB",
     "Maladie infectieuse hautement transmissible (risque épidémique et biologique, REB) : infection transmissible d’homme à homme, grave (létalité élevée), sans traitement ou vaccin largement disponible, nécessitant des mesures de protection et une prise en charge spécifiques en établissement de santé de référence (ESR). Exemples : fièvres hémorragiques virales (Ebola, Marburg, Lassa, Crimée-Congo), MERS-CoV, grippe aviaire zoonotique, variole.",
-    CDC, saisie=unique("+Transmission interhumaine, forte gravité", "Infection contagieuse banale", "Infection transmise par vecteur", "Infection sans transmission interhumaine")))
+    CDC, saisie=unique("+Infection grave à transmission interhumaine", "Infection contagieuse banale", "Infection transmise par vecteur", "Infection sans transmission interhumaine")))
 C(Carte("remg-mht-agents", "178-05", "germes", "Agents de maladies hautement transmissibles", "multi", 3,
     "Agents responsables de maladies hautement transmissibles ?",
     ["Virus Ebola"],

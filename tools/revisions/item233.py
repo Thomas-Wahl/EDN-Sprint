@@ -112,7 +112,7 @@ C(Carte("valv-indic-chir", "233-10", "prises-en-charge", "Indications opératoir
     ["Retentissement ventriculaire", "Diamètre télésystolique"],
     "Indication",
     "RA serré : intervention si symptômes, ou asymptomatique avec FEVG inférieure à 50 %, épreuve d’effort anormale, RA très serré ou rapidement progressif. IM primaire sévère : chirurgie (plastie) si symptômes, ou asymptomatique avec FEVG inférieure ou égale à 60 %, diamètre télésystolique du VG d’au moins 40 mm, FA ou hypertension pulmonaire. IA sévère : si symptômes, FEVG inférieure ou égale à 50 %, diamètre télésystolique supérieur à 50 mm, ou dilatation de l’aorte ascendante d’au moins 55 mm.",
-    ESC, saisie=multiple("+RA serré avec angor d’effort", "+IM sévère avec FEVG à 55 %", "+IA sévère avec FEVG à 45 %", "+IM sévère avec fibrillation atriale récente", "IM minime asymptomatique", "RA modéré asymptomatique")))
+    ESC, saisie=multiple("+RA serré avec angor d’effort", "+IM sévère avec FEVG à 55 %", "+IA sévère avec FEVG à 45 %", "+IM sévère avec fibrillation atriale récente", "IM minime asymptomatique", "RA modéré découvert par hasard")))
 C(Carte("valv-indic-tavi", "233-11", "prises-en-charge", "TAVI ou chirurgie", "sort", 3,
     "Rétrécissement aortique serré : TAVI ou remplacement chirurgical privilégié ?",
     ["TAVI : âgé ou à haut risque, voie fémorale possible ; chirurgie : jeune, faible risque, bicuspidie"],
@@ -511,7 +511,7 @@ C(Carte("valv-f3-ra1", "233-01", "signes", "RA : signes de gravité", "multiple"
     ["Valve", "Cœur"],
     "Symptômes",
     "Valvulopathies : IM (reflux systolique du VG vers l’OG), RA (obstacle à l’éjection du VG : surface < 1 cm², gradient moyen > 40 mmHg, vitesse > 4 m/s si serré), IA (reflux diastolique de l’aorte vers le VG) ; RA serré symptomatique : angor d’effort, syncope d’effort, dyspnée (insuffisance cardiaque) : indication de remplacement valvulaire (chirurgical ou TAVI).",
-    ESC, saisie=multiple("+Angor d’effort", "+Syncope d’effort", "+Dyspnée d’effort", "Palpitations au repos isolées", "Céphalée")))
+    ESC, saisie=multiple("+Angor d’effort", "+Syncope d’effort", "+Dyspnée d’effort", "Douleur du mollet à l’effort", "Céphalée")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("valv-g3-ri1", "233-06", "imagerie", "Échocardiographie : endocardite", "multiple", 2,
@@ -538,7 +538,7 @@ C(Carte("valv-m3-eto1", "233-06", "imagerie", "Valvulopathies : échocardiograph
     ["Valve", "Échographie"],
     "Échocardiographie",
     "L’échocardiographie a une valeur primordiale : mécanisme (prolapsus, dystrophie, rhumatismal), quantification (surface de l’orifice régurgitant, gradient et surface aortique), retentissement (diamètres et FEVG, PAPS), recherche de thrombus et de végétations (critères de Duke) ; ETO pour l’analyse fine de l’appareil mitral avant plastie et avant chirurgie.",
-    ESC, saisie=multiple("+Surface de l’orifice régurgitant", "+Diamètres et FEVG", "+ETO avant plastie mitrale", "Dosage du BNP", "Dosage de la troponine")))
+    ESC, saisie=multiple("+Surface de l’orifice régurgitant", "+Diamètres et FEVG", "+ETO avant plastie mitrale", "Calcifications coronaires", "Pression artérielle au bras")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("valv-o3-eco1", "233-06", "imagerie", "Valvulopathies : apport de l’échocardiographie", "multiple", 2,
@@ -1051,11 +1051,11 @@ C(Carte("v71-233-36", "233-07", "sante-publique", "Un malaise qui compte", "uniq
     ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+≈ 3 ans", "≈ 3 mois", "≈ 12 ans", "≈ 25 ans")))
 C(Carte("v71-233-37", "233-10", "prises-en-charge", "Le cœur souffre à la marche", "unique", 2,
     "Rétrécissement aortique serré : quelle douleur impose l’intervention ?",
-    ["Un angor d’effort"],
+    ["Une douleur angineuse d’effort"],
     ["Syncope", "Dyspnée"],
     "Douleur",
     "Tout symptôme d’effort change le pronostic.",
-    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Un angor d’effort", "Une douleur au réveil", "Une douleur à la palpation", "Une douleur postprandiale")))
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Une douleur angineuse d’effort", "Une douleur au réveil", "Une douleur à la palpation", "Une douleur postprandiale")))
 C(Carte("v71-233-38", "233-10", "seuils", "La mitrale à l’écho", "unique", 3,
     "Insuffisance mitrale sévère : quelle mesure ventriculaire indique la chirurgie ?",
     ["Diamètre télésystolique ≥ 40 mm"],

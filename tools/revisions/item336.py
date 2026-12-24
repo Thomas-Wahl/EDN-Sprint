@@ -602,7 +602,7 @@ C(Carte("coma-g3-hyp1", "336-14", "prises-en-charge", "Hypoglycémie aux sulfami
     ["Glycémie", "Iatrogénie"],
     "Sulfamides",
     "Coma hypoglycémique : glucosé 30 % IV (adulte) ou 10 % (enfant 2-3 mL/kg), glucagon IM si pas de voie veineuse (inefficace si épuisement du glycogène : alcool, jeûne, et à éviter avec les sulfamides qui stimulent l’insuline) ; sulfamides : hospitalisation, perfusion glucosée prolongée, surveillance ≥ 24-48 h (demi-vie longue).",
-    REA, saisie=multiple("+Surveillance prolongée", "+Perfusion glucosée continue", "+Éviter le glucagon", "Retour à domicile après resucrage", "Sortie après un seul resucrage")))
+    REA, saisie=multiple("+Surveillance prolongée", "+Perfusion glucosée continue", "+Éviter le glucagon", "Retour à domicile après resucrage", "Seconde dose de sulfamide le soir")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("coma-h3-ex1", "336-09", "imagerie", "Coma : examens urgents", "multiple", 3,

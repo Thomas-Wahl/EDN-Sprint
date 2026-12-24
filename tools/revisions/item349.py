@@ -50,7 +50,7 @@ C(Carte("pmol-inoculation", "349-05", "mecanismes", "Mode d’inoculation", "mul
     ["Souvent passé inaperçu", "Direct"],
     "Inoculation",
     "L’inoculation est directe dans la grande majorité des cas : piqûre (épine, aiguille, hameçon), plaie, écharde, morsure, manucure ou arrachage de petites peaux, ongle incarné. Elle passe souvent inaperçue. La diffusion par contiguïté ou par voie hématogène est rare.",
-    SOFCOT, saisie=multiple("+Piqûre d’épine", "+Écharde", "+Manucure", "+Morsure", "Voie hématogène habituelle", "Voie aérienne")))
+    SOFCOT, saisie=multiple("+Piqûre d’épine", "+Écharde", "+Manucure", "+Morsure", "Diffusion par le sang", "Inhalation de poussières")))
 C(Carte("pmol-terrain", "349-06", "etiologies", "Terrains à risque", "multi", 2,
     "Terrains à risque d’infection grave des parties molles ?",
     ["Diabète, immunodépression, artériopathie, alcoolisme, toxicomanie IV"],
@@ -872,7 +872,7 @@ C(Carte("v71-349-13", "349-12", "prises-en-charge", "Une piqûre de rosier", "un
     ["Clostridium", "Rappel à jour"],
     "Contrôle",
     "Des immunoglobulines s’ajoutent si le schéma est incomplet.",
-    ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Vaccination antitétanique", "Vaccination contre la grippe", "Vaccination contre le zona", "Vaccination contre la fièvre jaune")))
+    ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Vaccination antitétanique", "Vaccination contre la grippe", "Groupe sanguin", "Vaccination contre la fièvre jaune")))
 C(Carte("v71-349-14", "349-12", "prises-en-charge", "Revenir après-demain", "unique", 2,
     "Doigt rouge sans pus, bains antiseptiques prescrits : quand contrôler ?",
     ["À 48 heures"],

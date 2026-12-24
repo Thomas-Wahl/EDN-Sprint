@@ -733,7 +733,7 @@ C(Carte("v71-160-29", "160-03", "mecanismes", "Pas de protection de groupe", "un
     ["Spores du sol", "Protection seulement individuelle"],
     "Raison",
     "La contamination vient des spores du sol.",
-    ("HCSP · Prévention du tétanos après une plaie, conduite à tenir, 2013 ; calendrier vaccinal 2026", "https://www.hcsp.fr"), saisie=unique("+Aucune contagion entre humains", "Vaccin trop récent", "Germe trop résistant", "Immunité trop courte")))
+    ("HCSP · Prévention du tétanos après une plaie, conduite à tenir, 2013 ; calendrier vaccinal 2026", "https://www.hcsp.fr"), saisie=unique("+Aucune contagion entre humains", "Vaccin trop récent", "Germe trop résistant", "Mutation annuelle du germe")))
 C(Carte("v71-160-30", "160-03", "seuils", "Deux décennies de recul", "unique", 2,
     "Plaie tellurique à 45 ans : au-delà de quel délai depuis le rappel revaccine-t-on ?",
     ["20 ans"],

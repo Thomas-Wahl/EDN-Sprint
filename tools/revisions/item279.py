@@ -1897,11 +1897,11 @@ C(Carte("v71-279-82", "279-09", "medicaments", "Protéger pendant l’hémorragi
     ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+Oui, ceftriaxone", "Oui, gentamicine", "Non, sauf fièvre", "Non, sauf ascite")))
 C(Carte("v71-279-83", "279-09", "prises-en-charge", "Le dernier verre", "unique", 1,
     "Cirrhose virale guérie : quelle consommation d’alcool conseiller ?",
-    ["Aucune"],
+    ["Zéro verre"],
     ["Abstinence", "Risque de cancer du foie"],
     "Conseil",
     "Même une faible dose accélère la fibrose.",
-    ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+Aucune", "Un verre par jour", "Deux verres le week-end", "Dix verres par semaine")))
+    ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+Zéro verre", "Un verre par jour", "Deux verres le week-end", "Dix verres par semaine")))
 C(Carte("v71-279-84", "279-09", "seuils", "Quand le bêtabloquant devient dangereux", "unique", 2,
     "Ascite réfractaire sous propranolol : sous quelle systolique l’arrêter ?",
     ["< 90 mmHg"],

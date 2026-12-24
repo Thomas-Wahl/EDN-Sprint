@@ -458,7 +458,7 @@ C(Carte("acr-b-cau1", "331-12", "etiologies", "Causes réversibles d’ACR", "mu
     ["4 T", "Recherche"],
     "4 H",
     "Causes réversibles : 4 H (hypoxie, hypovolémie, hypo/hyperkaliémie et troubles métaboliques, hypothermie) et 4 T (thrombose coronaire, thrombose pulmonaire, tamponnade, pneumothorax sous tension, toxiques). EP : thrombolyse puis RCP prolongée 60-90 minutes. Hypothermie : réchauffement (ECMO).",
-    ERC, saisie=multiple("+Hypoxie", "+Hypovolémie", "+Hypo-/hyperkaliémie", "+Hypothermie", "Hypertension", "Hyperthyroïdie")))
+    ERC, saisie=multiple("+Hypoxie", "+Hypovolémie", "+Hypo-/hyperkaliémie", "+Hypothermie", "Hypertension", "Hémochromatose")))
 C(Carte("acr-b-cau2", "331-12", "prises-en-charge", "ACR sur embolie pulmonaire", "single", 5,
     "ACR sur EP, thrombolyse faite : durée de RCP ?",
     ["60 à 90 minutes"],
@@ -1033,7 +1033,7 @@ C(Carte("v70-331-43", "331-08", "medicaments", "Arrêt cardiaque", "unique", 7,
     ["Tracé plat", "Adrénaline d’emblée"],
     "Traitement",
     "Activité sans pouls non plus.",
-    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Asystole", "Fibrillation ventriculaire", "Tachycardie ventriculaire sans pouls", "Flutter ventriculaire")))
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Asystole", "Fibrillation ventriculaire", "Tachycardie ventriculaire sans pouls", "TV polymorphe")))
 C(Carte("v70-331-44", "331-08", "medicaments", "Arrêt cardiaque", "unique", 7,
     "Patient porteur d’un pacemaker : où placer l’électrode du défibrillateur ?",
     ["À 8 cm du boîtier"],

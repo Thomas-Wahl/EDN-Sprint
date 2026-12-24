@@ -621,11 +621,11 @@ C(Carte("hyg-m-ias1", "004-17", "sante-publique", "Infection associée aux soins
     CTINILS, saisie=unique("+90 jours", "48 heures", "7 jours", "1 an")))
 C(Carte("hyg-m-ias2", "004-17", "sante-publique", "IAS ou nosocomiale", "single", 4,
     "Infection nosocomiale : définition ?",
-    ["IAS contractée en établissement"],
+    ["Infection contractée en établissement de soins"],
     ["Hôpital", "Soins"],
     "Définition",
     "L’infection nosocomiale est une IAS contractée en établissement de santé ; les IAS incluent aussi les soins de ville et le médico-social.",
-    CTINILS, saisie=unique("+IAS contractée en établissement", "Infection présente à l’admission", "Infection communautaire grave", "Infection du sujet de plus de 65 ans")))
+    CTINILS, saisie=unique("+Infection contractée en établissement de soins", "Infection présente à l’admission", "Infection communautaire grave", "Infection du sujet de plus de 65 ans")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("qs-r-sig1", "004-42", "sante-publique", "Signalement externe des IAS", "multiple", 5,
@@ -1196,7 +1196,7 @@ C(Carte("v70-004-04", "004-43", "prises-en-charge", "Hygiène hospitalière", "u
     ["Statut infectieux indifférent", "Base des soins"],
     "Prise en charge",
     "Tout patient, quel que soit son statut infectieux.",
-    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+À tous", "Aux infectés seuls", "Aux opérés seuls", "Aux immunodéprimés seuls")))
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+À tous", "Aux porteurs de BMR", "Aux opérés", "Aux immunodéprimés")))
 C(Carte("v70-004-05", "004-45", "prises-en-charge", "Hygiène hospitalière", "unique", 4,
     "Friction hydroalcoolique : durée minimale ?",
     ["30 secondes"],

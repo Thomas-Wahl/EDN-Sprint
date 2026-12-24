@@ -367,7 +367,7 @@ C(Carte("nn-x-ra1", "032-01", "signes", "Réflexes archaïques", "multi", 5,
     ["Bouche", "Jambes", "Mains"],
     "Neurologie",
     "Réflexes archaïques présents à terme : Moro, succion, points cardinaux, grasping, allongement croisé, marche automatique ; leur absence ou leur asymétrie est anormale.",
-    HAS, saisie=multiple("+Points cardinaux", "+Allongement croisé", "+Grasping", "+Marche automatique", "Réflexe de Babinski en flexion", "Réflexe nauséeux aboli")))
+    HAS, saisie=multiple("+Points cardinaux", "+Allongement croisé", "+Grasping", "+Marche automatique", "Réflexe de Babinski en flexion", "Hypotonie des quatre membres")))
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("nn-y-dp1", "032-04", "sante-publique", "Dépistage de la surdité néonatale", "truefalse", 4,
     "Dépistage néonatal de la surdité : vrai ou faux ?",
@@ -403,13 +403,13 @@ C(Carte("nn-y-fe1", "032-08", "maladies", "Fente palatine", "truefalse", 4,
     HAS, saisie=vrai_faux("V Une fente palatine isolée peut passer inaperçue | Une fente palatine isolée est visible sans examen",
                          "V Elles donnent des reflux nasaux de lait | Elles donnent des selles décolorées",
                          "V C’est la malformation faciale la plus fréquente | C’est une malformation exceptionnelle")))
-C(Carte("nn-y-fe2", "032-08", "maladies", "Séquence de Pierre Robin", "single", 6,
+C(Carte("nn-y-fe2", "032-08", "maladies", "Syndrome de Pierre Robin", "single", 6,
     "Fente palatine, rétrognathie et glossoptose : syndrome ?",
-    ["Séquence de Pierre Robin"],
+    ["Syndrome de Pierre Robin"],
     ["Mâchoire", "Langue", "Respiratoire"],
     "Association",
     "Devant une fente palatine, rechercher une séquence de Pierre Robin (rétrognathie, glossoptose, fente) avec risque respiratoire et alimentaire ; orientation vers un centre de compétence.",
-    HAS, saisie=unique("+Séquence de Pierre Robin", "Syndrome de Turner", "Syndrome de Marfan", "Syndrome de Down avec cardiopathie")))
+    HAS, saisie=unique("+Syndrome de Pierre Robin", "Syndrome de Turner", "Syndrome de Marfan", "Syndrome de Down avec cardiopathie")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("nn-s-mat1", "032-02", "signes", "Mamelon", "single", 5,
@@ -1254,7 +1254,7 @@ C(Carte("v71-032-40", "032-06", "mecanismes", "Avant et après la naissance", "u
     ["Effet proportionnel à la dose", "Deux parents concernés"],
     "Exposition",
     "Le tabac du second parent compte aussi.",
-    ("Santé publique France · 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+Anténatal et postnatal", "Préconceptionnel seulement", "Postnatal seulement", "Anténatal seulement")))
+    ("Santé publique France · 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+Anténatal et postnatal", "Pendant la puberté", "Postnatal seulement", "Anténatal seulement")))
 C(Carte("v71-032-41", "032-06", "imagerie", "Du sang en plusieurs endroits", "unique", 2,
     "Secousses violentes d’un nourrisson : que montre l’imagerie cérébrale ?",
     ["Hématome sous-dural plurifocal"],

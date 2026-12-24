@@ -112,7 +112,7 @@ C(Carte("ppsy-l-ant1", "069-04", "signes", "Troubles psychiques anténatals", "m
     ["Grossesse", "Périnatalité"],
     "Spécificités",
     "Spécificités anténatales : anxiété centrée sur la grossesse et le fœtus, ambivalence excessive, déni ou méconnaissance de la grossesse au-delà du premier trimestre, vomissements incoercibles, suivi irrégulier, consommation de substances ; symptômes dépressifs souvent attribués à tort à la grossesse.",
-    ENCMM, saisie=multiple("+Méconnaissance de la grossesse tardive", "+Vomissements incoercibles", "+Consommation de substances", "Nausées du 1er trimestre", "Fatigue du 1er trimestre")))
+    ENCMM, saisie=multiple("+Méconnaissance de la grossesse tardive", "+Vomissements incoercibles", "+Consommation de substances", "Nausées du 1er trimestre", "Fatigue modérée")))
 C(Carte("ppsy-l-ant2", "069-04", "signes", "Ambivalence de la grossesse", "truefalse", 3,
     "Psychiatrie anténatale : vrai ou faux ?",
     ["Évaluer"],

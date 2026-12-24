@@ -427,7 +427,7 @@ C(Carte("mye-c3-hca1", "320-09", "signes", "Hypercalcémie : signes de gravité"
     ["Calcium", "Urgence"],
     "Signes",
     "Hypercalcémie sévère du myélome : signes de gravité : troubles de conscience, troubles du rythme (QT court), insuffisance rénale, déshydratation ; la réhydratation est la première mesure (sérum salé), puis bisphosphonates IV (ou dénosumab si insuffisance rénale sévère), corticoïdes ; les diurétiques de l’anse ne s’ajoutent qu’après réhydratation en cas de surcharge ; dialyse si insuffisance rénale anurique.",
-    SFH, saisie=multiple("+Troubles de conscience", "+Troubles du rythme", "+Insuffisance rénale", "Hypertension intracrânienne", "Hypertension artérielle")))
+    SFH, saisie=multiple("+Troubles de conscience", "+Troubles du rythme", "+Insuffisance rénale", "Hypertension intracrânienne", "Fièvre élevée")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("mye-d3-gam1", "320-07", "biologie", "Gammapathie : examens", "order", 2,
@@ -586,7 +586,7 @@ C(Carte("v71-320-02", "320-08", "biologie", "Une bandelette aveugle", "unique", 
     ["Chaînes légères", "La bandelette ne voit que l’albumine"],
     "Discordance",
     "La bandelette ne détecte que l’albumine.",
-    ("Société française d’hématologie · Référentiel d’hématologie, item 320 Myélome multiple", "https://sfh.hematologie.net"), saisie=unique("+Bandelette négative, protéines élevées", "Bandelette positive, protéines nulles", "Hématurie forte, protéines nulles", "Glycosurie forte, protéines nulles")))
+    ("Société française d’hématologie · Référentiel d’hématologie, item 320 Myélome multiple", "https://sfh.hematologie.net"), saisie=unique("+Bandelette négative, protéines élevées", "Bandelette positive, protéines nulles", "Leucocytes positifs, protéines absentes", "Bandelette positive au glucose")))
 C(Carte("v71-320-03", "320-08", "medicaments", "Couper la source", "unique", 4,
     "IRA révélant un myélome : quel corticoïde débuter sans attendre l’hématologue ?",
     ["Dexaméthasone"],

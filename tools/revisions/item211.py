@@ -439,7 +439,7 @@ C(Carte("sarc-x2-ana1", "211-12", "biologie", "Preuve histologique de la sarcoï
     ["Granulome", "Poumon"],
     "Histologie",
     "Granulome épithélioïde gigantocellulaire sans nécrose caséeuse ; prélèvement le moins invasif (peau, glandes salivaires accessoires, ponction ganglionnaire per-endoscopique bronchique ou œsophagienne à excellent rendement) ; examens microbiologiques systématiques car la tuberculose est le principal diagnostic différentiel. LBA : alvéolite lymphocytaire avec CD4/CD8 élevé. Biopsie chirurgicale en dernier recours.",
-    PNDS, saisie=multiple("+Site le moins invasif d’abord", "+Recherche de mycobactéries sur le prélèvement", "+Ponction ganglionnaire endoscopique", "Biopsie chirurgicale en première intention", "Biopsie hépatique systématique")))
+    PNDS, saisie=multiple("+Site le moins invasif d’abord", "+Recherche de mycobactéries sur le prélèvement", "+Ponction ganglionnaire endoscopique", "Biopsie chirurgicale en première intention", "Ponction hépatique de principe")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("sarc-a3-cas1", "211-01", "maladies", "Sarcoïdose : nécrose caséeuse", "unique", 2,

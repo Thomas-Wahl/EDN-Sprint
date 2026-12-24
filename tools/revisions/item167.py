@@ -1073,7 +1073,7 @@ C(Carte("v70-167-48", "167-06", "biologie", "Hépatite", "unique", 7,
     ["Cuprurie augmentée", "Signes neurologiques"],
     "Biologie",
     "D-pénicillamine ou zinc.",
-    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Céruloplasmine basse", "Ferritine haute", "Alpha-1-antitrypsine haute", "Transferrine haute")))
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Céruloplasmine basse", "Ferritine haute", "Alpha-1-antitrypsine haute", "Transferrine basse")))
 
 # --- questions nouvelles v70, lot 8 ---
 C(Carte("v70-167-49", "167-04", "etiologies", "Cytolyse hépatique", "unique", 7,
@@ -1187,11 +1187,11 @@ C(Carte("v71-167-02", "167-09", "complications", "Hépatite E qui dure", "unique
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Immunodéprimé", "Femme enceinte", "Enfant", "Sportif")))
 C(Carte("v71-167-03", "167-09", "complications", "Virus de l’eau", "unique", 2,
     "Hépatite A : quelle part des malades garde le virus à vie ?",
-    ["Aucune"],
+    ["0 %"],
     ["Immunité à vie", "Transmission féco-orale"],
     "Proportion",
     "Elle guérit, parfois après une rechute. L’hépatite fulminante est rare.",
-    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Aucune", "5 % environ", "50 % environ", "85 % environ")))
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+0 %", "5 %", "50 %", "85 %")))
 C(Carte("v71-167-04", "167-09", "complications", "Foie et années", "unique", 5,
     "Combien d’années sépare une infection C d’une cirrhose ?",
     ["20 à 30 ans"],

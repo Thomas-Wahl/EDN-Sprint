@@ -29,7 +29,7 @@ C(Carte("psor-plaques", "117-03", "signes", "Psoriasis en plaques", "multi", 1,
     ["Zones bastions", "Squames blanches épaisses"],
     "Diagnostic clinique",
     "Le psoriasis en plaques associe des plaques érythémateuses bien limitées, recouvertes de squames blanches épaisses, souvent symétriques, siégeant sur les zones bastions : faces d’extension des coudes et des genoux, région lombosacrée, cuir chevelu (plaques ne dépassant pas la lisière, sans alopécie), ongles. Le prurit est possible. Le diagnostic est clinique ; la biopsie n’est faite qu’en cas de doute.",
-    CEDEF, saisie=multiple("+Plaques érythématosquameuses bien limitées", "+Faces d’extension des coudes et genoux", "+Région lombosacrée", "+Atteinte du cuir chevelu sans alopécie", "Lésions vésiculeuses suintantes des plis de flexion", "Lésions bulleuses")))
+    CEDEF, saisie=multiple("+Plaques érythématosquameuses bien limitées", "+Faces d’extension des coudes et genoux", "+Région lombosacrée", "+Atteinte du cuir chevelu sans alopécie", "Lésions vésiculeuses suintantes des plis de flexion", "Bulles tendues")))
 C(Carte("psor-ongles", "117-03", "signes", "Atteintes particulières", "match", 2,
     "Associe chaque localisation de psoriasis à son aspect.",
     ["Ongles : dépressions en dé à coudre ; plis : psoriasis inversé rouge vernissé ; paumes : kératodermie"],

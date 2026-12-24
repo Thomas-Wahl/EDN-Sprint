@@ -303,7 +303,7 @@ C(Carte("dms-g3-vesi1", "092-02", "complications", "Paraplégie : vessie neurolo
     ["Moelle", "Vessie"],
     "Pelvien",
     "Déficit moteur des membres inférieurs d’origine médullaire : complications : thrombose veineuse, escarres, rétractions et ostéomes, rétention urinaire puis vessie neurologique (infections, lithiases, reflux, insuffisance rénale), constipation, hyperréflexie autonome (lésion haute), dénutrition ; prévention : sondages intermittents, kinésithérapie, anticoagulation préventive.",
-    CEN, saisie=multiple("+Rétention urinaire", "+Infections urinaires récidivantes", "+Lithiase urinaire", "Incontinence d’effort isolée", "Polyurie osmotique")))
+    CEN, saisie=multiple("+Rétention urinaire", "+Infections urinaires récidivantes", "+Lithiase urinaire", "Incontinence urinaire d’effort", "Polyurie osmotique")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("dms-j3-alt1", "092-04", "mecanismes", "Syndrome sensitif alterne", "truefalse", 3,
@@ -328,7 +328,7 @@ C(Carte("dms-l3-cpl1", "092-02", "complications", "Déficit des membres inférie
     ["Jambes", "Décubitus"],
     "Complications",
     "Complications d’un déficit moteur des membres inférieurs (médullaire en particulier) : complications du décubitus (escarres surtout si troubles sensitifs, thrombose veineuse et embolie pulmonaire, rétractions), troubles vésicosphinctériens, douleurs neuropathiques, chutes, perte d’autonomie ; prévention : changements de position, mobilisation, anticoagulation préventive.",
-    CEN, saisie=multiple("+Escarres", "+Embolie pulmonaire", "+Troubles vésicosphinctériens", "Hypertension intracrânienne", "Hyperthyroïdie")))
+    CEN, saisie=multiple("+Escarres", "+Embolie pulmonaire", "+Troubles vésicosphinctériens", "Hypertension intracrânienne", "Cataracte")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("dms-o3-cpl1", "092-02", "complications", "Paraplégie : complications", "match", 2,

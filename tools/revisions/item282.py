@@ -320,7 +320,7 @@ C(Carte("v71-282-02", "282-05", "biologie", "Anticorps de la maladie de Crohn", 
     ["Levure", "Sérologie d’appoint"],
     "Anticorps",
     "ASCA (anti-Saccharomyces cerevisiae) plutôt dans le Crohn, pANCA plutôt dans la RCH. Aide au classement seulement, jamais au diagnostic.",
-    ("ECCO · Consensus guidelines on Crohn’s disease and ulcerative colitis", "https://www.ecco-ibd.eu"), saisie=unique("+ASCA", "Anti-mitochondries", "Anti-LKM1", "Anti-muscle lisse")))
+    ("ECCO · Consensus guidelines on Crohn’s disease and ulcerative colitis", "https://www.ecco-ibd.eu"), saisie=unique("+ASCA", "Anti-mitochondries", "Anti-LKM1", "pANCA isolés")))
 C(Carte("v71-282-03", "282-05", "seuils", "Calprotectine fécale normale", "unique", 6,
     "Calprotectine fécale : au-dessous de quel taux est-elle normale ?",
     ["50 µg/g"],
@@ -334,7 +334,7 @@ C(Carte("v71-282-04", "282-06", "medicaments", "Colite aiguë grave", "unique", 
     ["Hospitalisation", "Truelove et Witts"],
     "Traitement",
     "Corticoïdes IV en hospitalisation (méthylprednisolone), avec bilan infectieux, scanner et avis chirurgical dès l’entrée.",
-    ("ECCO, 2022", "https://doi.org/10.1093/ecco-jcc/jjab177"), saisie=unique("+Corticoïdes intraveineux", "Mésalazine orale", "Azathioprine orale", "Budésonide oral")))
+    ("ECCO, 2022", "https://doi.org/10.1093/ecco-jcc/jjab177"), saisie=unique("+Corticoïdes intraveineux", "Mésalazine orale", "Azathioprine orale", "Métronidazole intraveineux")))
 C(Carte("v71-282-05", "282-06", "seuils", "Réponse aux corticoïdes", "unique", 7,
     "Colite aiguë grave sous corticoïdes IV : quand juger l’échec ?",
     ["Au 3e jour"],

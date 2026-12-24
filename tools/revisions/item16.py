@@ -186,7 +186,7 @@ C(Carte("ssan-i-css2", "016-18", "sante-publique", "Accès à la complémentaire
     ["Inégalités", "Accès"],
     "Accès",
     "Pour réduire les inégalités d’accès : complémentaire santé solidaire (CSS, ex-CMU-C et ACS) sous condition de ressources ; généralisation de la complémentaire d’entreprise financée au moins pour moitié par l’employeur (ANI 2016).",
-    AMELI, saisie=multiple("+Complémentaire santé solidaire", "+Complémentaire d’entreprise généralisée", "Suppression de la PUMa", "Hausse du ticket modérateur")))
+    AMELI, saisie=multiple("+Complémentaire santé solidaire", "+Complémentaire d’entreprise généralisée", "Suppression de la PUMa", "Complémentaire réservée aux salariés")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("ssan-l-dep1", "016-07", "sante-publique", "Missions des conseils départementaux", "multiple", 3,

@@ -77,7 +77,7 @@ C(Carte("dbai-photo-pemphigus", "112-08", "signes", "Photographie de pemphigus v
     ["Bouche", "Clivage intra-épidermique"],
     "Photographie",
     "Aspect typique : érosions post-bulleuses douloureuses de la muqueuse buccale (joues, palais, gencives), parfois génitales, précédant souvent l’atteinte cutanée ; sur la peau, bulles flasques sur peau non inflammatoire, se rompant rapidement en érosions étendues (cuir chevelu, tronc, plis), avec signe de Nikolsky positif (décollement de l’épiderme sain par frottement).",
-    PNDS, saisie=multiple("+Érosions buccales", "+Bulles flasques", "+Érosions cutanées étendues", "+Signe de Nikolsky positif", "Bulles tendues sur plaques urticariennes", "Plaques urticariennes prurigineuses")))
+    PNDS, saisie=multiple("+Érosions buccales", "+Bulles flasques", "+Érosions cutanées étendues", "+Signe de Nikolsky positif", "Bulles tendues sur plaques urticariennes", "Vésicules groupées en bouquet")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -217,7 +217,7 @@ C(Carte("dbai-u-pb2", "112-06", "biologie", "Diagnostic de la pemphigoïde", "mu
     ["Peau", "Jonction", "Sérologie"],
     "Confirmation",
     "Diagnostic : biopsie d’une bulle récente (histologie), immunofluorescence directe en peau péribulleuse (IgG et C3 linéaires à la jonction) et sérologie anti-BP180/BP230.",
-    PNDS, saisie=multiple("+Biopsie cutanée", "+Immunofluorescence directe", "+Anticorps anti-BP180", "Prick-tests", "Patch-tests")))
+    PNDS, saisie=multiple("+Biopsie cutanée", "+Immunofluorescence directe", "+Anticorps anti-BP180", "Dosage des IgE spécifiques", "Patch-tests")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("dbai-g-def1", "112-01", "biologie", "DBAI : diagnostic", "single", 5,
@@ -399,7 +399,7 @@ C(Carte("dbai-l3-bio1", "112-04", "prises-en-charge", "Dermatose bulleuse : biop
     ["Bulle", "Auto-immun"],
     "Prélèvements",
     "Deux biopsies avant tout traitement immunosuppresseur si possible : une bulle récente entière pour l’histologie (formol), une biopsie de peau péri-bulleuse pour l’immunofluorescence directe, non fixée dans le formol (azote liquide, ou sérum physiologique pour un acheminement rapide) ; la peau lésée est mal interprétable en IFD ; l’IFD positive confirme le caractère auto-immun, une IFD négative fait reconsidérer le diagnostic ; sérologie ELISA anti-BP180, anti-desmogléines.",
-    CEDEF, saisie=multiple("+Biopsie avant immunosuppresseur si possible", "+Fragment d’IFD non fixé dans le formol", "+IFD sur peau péri-bulleuse", "IFD sur le toit de la bulle", "Biopsie d’une bulle ancienne surinfectée")))
+    CEDEF, saisie=multiple("+Biopsie avant immunosuppresseur si possible", "+Fragment d’IFD non fixé dans le formol", "+IFD sur peau péri-bulleuse", "IFD au centre de la lésion", "Biopsie d’une bulle ancienne surinfectée")))
 C(Carte("dbai-l3-ac1", "112-01", "mecanismes", "Dermatoses bulleuses : cibles", "single", 2,
     "Pemphigus : cible des autoanticorps ?",
     ["Desmogléines des desmosomes"],

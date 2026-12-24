@@ -142,11 +142,11 @@ C(Carte("choc-v-oligurie", "332-04", "seuils", "Signes d’hypoperfusion", "sing
     CMIR, saisie=unique("+< 0,5 mL/kg/h", "< 1,5 mL/kg/h", "< 2,5 mL/kg/h", "< 3,5 mL/kg/h")))
 C(Carte("choc-v-tamp", "332-05", "maladies", "Orientation étiologique d’un choc", "single", 6,
     "Choc, turgescence jugulaire, poumons clairs, pouls paradoxal ?",
-    ["Tamponnade"],
+    ["Choc obstructif par tamponnade"],
     ["Péricarde", "Échographie", "Adiastolie"],
     "Obstructif",
     "Orientation : turgescence jugulaire et poumons clairs = choc obstructif (tamponnade, embolie pulmonaire, pneumothorax compressif) ; crépitants, cardiopathie = cardiogénique ; fièvre, foyer = septique ; hémorragie, déshydratation = hypovolémique ; urticaire, bronchospasme = anaphylactique. Échographie au lit.",
-    CMIR, saisie=unique("+Tamponnade", "Choc cardiogénique gauche", "Choc septique", "Choc hypovolémique")))
+    CMIR, saisie=unique("+Choc obstructif par tamponnade", "Choc cardiogénique gauche", "Choc septique", "Choc hypovolémique")))
 C(Carte("choc-w-immediat", "332-08", "prises-en-charge", "Prise en charge immédiate d’un choc", "single", 6,
     "État de choc : objectif initial de pression artérielle moyenne ?",
     ["65 mmHg"],

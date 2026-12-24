@@ -21241,7 +21241,7 @@
     ],
     "r61-prov-z-bio": [
       "medicaments",
-      "Bioprothèse"
+      "Prothèse biologique"
     ],
     "r61-prov-z-anticoag": [
       "medicaments",
@@ -79821,7 +79821,7 @@
     ],
     "r61-nn-y-fe2": [
       "maladies",
-      "Séquence de Pierre Robin"
+      "Syndrome de Pierre Robin"
     ],
     "r61-nn-s-mat1": [
       "signes",
@@ -131401,7 +131401,7 @@
     ],
     "r61-lca-healthy-worker": [
       "methodologie",
-      "Effet du travailleur sain"
+      "Biais du travailleur sain"
     ],
     "r61-lca-volontaires": [
       "methodologie",
@@ -131605,7 +131605,7 @@
     ],
     "r61-lca-factoriel": [
       "methodologie",
-      "Plan factoriel"
+      "Essai en plan factoriel"
     ],
     "r61-lca-grappes-limites": [
       "methodologie",
@@ -133361,7 +133361,7 @@
     ],
     "r61-v71-lca-138": [
       "methodologie",
-      "Désirabilité sociale"
+      "Biais de désirabilité sociale"
     ],
     "r61-v71-lca-139": [
       "methodologie",
@@ -135321,7 +135321,7 @@
     ],
     "r61-scz-s-pos1": [
       "signes",
-      "Automatisme mental"
+      "Syndrome d’automatisme mental"
     ],
     "r61-scz-s-pos2": [
       "signes",
@@ -176673,7 +176673,7 @@
     ],
     "r61-dnut-d-ren3": [
       "prises-en-charge",
-      "Thiamine"
+      "Vitamine B1"
     ],
     "r61-dnut-b-voi1": [
       "prises-en-charge",

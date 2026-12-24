@@ -222,7 +222,7 @@ C(Carte("dab-w-et2", "269-02", "etiologies", "Causes de douleur abdominale de l�
     ["Purpura rhumatoïde", "Henoch-Schönlein", "Plaquettes normales"],
     "Cause médicale",
     "Vascularite à IgA (purpura rhumatoïde) : purpura vasculaire déclive, arthralgies, douleurs abdominales (risque d’invagination), atteinte rénale à surveiller (bandelette urinaire).",
-    PED, saisie=unique("+Vascularite à IgA", "Appendicite aiguë", "Leucémie aiguë", "PTI aigu")))
+    PED, saisie=unique("+Vascularite à IgA", "Syndrome hémolytique et urémique", "Leucémie aiguë", "PTI aigu")))
 C(Carte("dab-w-bio1", "269-07", "biologie", "Bilan de la douleur abdominale aiguë", "single", 6,
     "Femme en âge de procréer, douleur abdominale aiguë : dosage biologique indispensable ?",
     ["β-hCG"],
@@ -833,7 +833,7 @@ C(Carte("v70-269-13", "269-01", "signes", "Douleur abdominale de l’enfant", "u
     ["Point de McBurney", "Défense"],
     "Sémiologie",
     "Une fièvre à 38 °C et un psoïtis la complètent.",
-    ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Fosse iliaque droite", "Hypocondre gauche", "Fosse iliaque gauche", "Flanc gauche")))
+    ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Fosse iliaque droite", "Hypocondre gauche", "Fosse iliaque gauche", "Épigastre")))
 C(Carte("v70-269-14", "269-02", "etiologies", "Douleur abdominale de l’enfant", "unique", 5,
     "Nourrisson de 8 mois, cris paroxystiques, pâleur et refus de téter : quelle urgence ?",
     ["Invagination"],

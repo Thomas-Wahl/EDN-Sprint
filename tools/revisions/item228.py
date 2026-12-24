@@ -462,7 +462,7 @@ C(Carte("ulj-s2-def1", "228-01", "maladies", "Ulcère de jambe : définition", "
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("ulj-u2-cpl1", "228-15", "complications", "Complications des ulcères de jambe", "multiple", 2,
     "Complications des ulcères de jambe ?",
-    ["Eczéma de contact (baume du Pérou)", "Dégénérescence en carcinome épidermoïde", "Hémorragie sur varice", "Ankylose de cheville", "Ostéoporose fracturaire"],
+    ["Eczéma de contact (baume du Pérou)", "Dégénérescence en carcinome épidermoïde", "Hémorragie sur varice", "Ankylose de cheville"],
     ["Jambe", "Cicatrisation"],
     "Complications",
     "Complications des ulcères : eczéma de contact (topiques, baume du Pérou, lanoline), infection (érysipèle), hémorragie sur varice, ankylose de cheville, ostéopériostite, transformation maligne (carcinome épidermoïde) : un ulcère ne cicatrisant pas, une absence de cicatrisation ou un bourgeonnement anormal impose des biopsies multiples.",
@@ -598,7 +598,7 @@ C(Carte("ulj-h3-soin1", "228-14", "prises-en-charge", "Ulcère : soins locaux", 
     ["Jambe", "Pansement"],
     "Soins",
     "Ulcère de jambe : pas d’antibiotique local ni général en l’absence d’infection clinique ; éviter les antiseptiques au long cours ; détersion au bistouri après crème lidocaïne-prilocaïne ; hydrogels pour humidifier une nécrose sèche ; interfaces au stade de bourgeonnement ; protection de la peau périlésionnelle.",
-    CEDEF, saisie=multiple("+Crème lidocaïne-prilocaïne avant détersion", "+Interfaces au stade de bourgeonnement", "+Protection de la peau périlésionnelle", "Antiseptiques quotidiens au long cours", "Pommade antibiotique au long cours")))
+    CEDEF, saisie=multiple("+Crème lidocaïne-prilocaïne avant détersion", "+Interfaces au stade de bourgeonnement", "+Protection de la peau périlésionnelle", "Antiseptiques quotidiens au long cours", "Pommade antibiotique sur la plaie")))
 C(Carte("ulj-h3-soin2", "228-14", "prises-en-charge", "Ulcère : nécrose sèche", "unique", 2,
     "Ulcère avec nécrose sèche : pansement adapté ?",
     ["Hydrogel"],
@@ -957,7 +957,7 @@ C(Carte("v71-228-25", "228-01", "complications", "L’épanchement qui bat encor
     ["Rupture contenue", "Collet étroit"],
     "Délai",
     "Il peut se rompre à tout moment.",
-    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+> 1 mois", "> 1 heure", "> 6 heures", "> 24 heures")))
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+> 1 mois", "> 1 heure", "> 1 an", "> 24 heures")))
 C(Carte("v71-228-26", "228-12", "seuils", "Au bout du tapis", "unique", 7,
     "Test de marche et index normal au repos : quelle baisse est pathologique ?",
     ["> 20 %"],

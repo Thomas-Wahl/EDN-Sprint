@@ -503,7 +503,7 @@ C(Carte("polyr-r2-img1", "196-12", "imagerie", "PR : imagerie initiale", "multip
     ["Articulations", "Bilan"],
     "Érosions",
     "Radiographies des mains et des pieds (face) et thorax avant traitement ; érosions présentes chez environ un quart des patients au début, souvent d’abord aux 5es métatarsophalangiennes. Échographie articulaire en cas de doute (synovite, érosions précoces, différentiel), IRM rarement.",
-    COFER, saisie=multiple("+Radiographies des mains", "+Radiographies des pieds", "+Radiographie thoracique", "Scintigraphie osseuse", "Scanner du rachis")))
+    COFER, saisie=multiple("+Radiographies des mains", "+Radiographies des pieds", "+Radiographie thoracique", "Scintigraphie osseuse", "Radiographie du bassin")))
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("polyr-s2-ddx1", "196-07", "maladies", "PR : diagnostic différentiel", "multiple", 3,
@@ -537,7 +537,7 @@ C(Carte("polyr-b3-pied1", "196-09", "signes", "Pied rhumatoïde", "multiple", 2,
     ["PR", "Pied"],
     "Pied",
     "Main rhumatoïde : coup de vent ulnaire, doigt en col de cygne, en boutonnière, pouce en Z, tuméfaction du dos du poignet (ténosynovite des extenseurs) ; IPD épargnées. Pied : avant-pied plat triangulaire, affaissement de l’arche antérieure, hallux valgus, griffes d’orteils, subluxations plantaires des têtes métatarsiennes avec durillons.",
-    COFER, saisie=multiple("+Durillons sous les têtes métatarsiennes", "+Hallux valgus", "+Orteils en griffe", "Pied creux des deux côtés", "Pied plat congénital")))
+    COFER, saisie=multiple("+Durillons sous les têtes métatarsiennes", "+Hallux valgus", "+Orteils en griffe", "Ongle incarné du gros orteil", "Pied plat congénital")))
 C(Carte("polyr-b3-main1", "196-09", "signes", "Main rhumatoïde : articulations épargnées", "unique", 2,
     "Polyarthrite rhumatoïde : articulations de la main habituellement épargnées ?",
     ["Interphalangiennes distales"],
@@ -924,7 +924,7 @@ C(Carte("v71-196-03", "196-12", "complications", "Cou et intubation", "unique", 
     "Le ligament transverse est détruit. Prévenir l’anesthésiste évite une compression de la moelle.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Luxation atlas-axis", "Hernie discale C6", "Torticolis", "Arthrose lombaire")))
 C(Carte("v71-196-04", "196-12", "imagerie", "Encoche osseuse", "unique", 7,
-    "Synovite rongeant l’os hors du cartilage : où regarder l’érosion ?",
+    "Synovite d’une PR débutante : où regarder l’érosion osseuse ?",
     ["Au bord de l’articulation"],
     ["Zone nue", "Érosion marginale"],
     "Endroit",

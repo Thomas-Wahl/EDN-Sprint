@@ -49,7 +49,7 @@ C(Carte("hepm-examen", "276-04", "signes", "Examen d’une hépatomégalie", "mu
     ["Foie cardiaque", "Cirrhose"],
     "Caractériser le foie",
     "Examen : flèche hépatique, consistance (ferme, dure, pierreuse), surface (lisse, nodulaire), bord inférieur (mousse ou tranchant), sensibilité, souffle (CHC), reflux hépatojugulaire et turgescence jugulaire (foie cardiaque), signes d’insuffisance hépatocellulaire (angiomes stellaires, érythrose palmaire) et d’hypertension portale (ascite, circulation collatérale, splénomégalie), ictère, adénopathie de Troisier, état général.",
-    CDU, saisie=multiple("+Consistance et bord inférieur", "+Reflux hépatojugulaire", "+Circulation veineuse collatérale", "Signe de Babinski", "Signe de Lasègue")))
+    CDU, saisie=multiple("+Consistance et bord inférieur", "+Reflux hépatojugulaire", "+Circulation veineuse collatérale", "Réflexe cutané plantaire", "Signe de Lasègue")))
 C(Carte("hepm-interrogatoire", "276-04", "signes", "Interrogatoire d’une masse abdominale", "multi", 2,
     "Éléments d’interrogatoire utiles devant une hépatomégalie ?",
     ["Consommation d’alcool"],
@@ -63,7 +63,7 @@ C(Carte("hepm-examens", "276-05", "imagerie", "Examens de première intention", 
     ["Bilan hépatique", "NFS, TP"],
     "Bilan initial",
     "Première intention : échographie abdominale (taille, homogénéité, lésions focales, dysmorphie, vaisseaux, voies biliaires, ascite, rate) et biologie (bilan hépatique : transaminases, GGT, PAL, bilirubine ; TP et albumine ; NFS-plaquettes ; CRP ; sérologies virales B et C ; ferritine et coefficient de saturation de la transferrine ; alphafœtoprotéine si nodule sur hépatopathie). Puis scanner ou IRM hépatique pour caractériser une lésion focale.",
-    CDU, saisie=multiple("+Échographie abdominale", "+Bilan hépatique complet", "+TP et NFS-plaquettes", "Biopsie hépatique d’emblée", "TEP-scanner d’emblée")))
+    CDU, saisie=multiple("+Échographie abdominale", "+Bilan hépatique complet", "+TP et NFS-plaquettes", "Biopsie hépatique", "TEP-scanner")))
 C(Carte("hepm-pbh-ind", "276-06", "prises-en-charge", "Indications de la biopsie hépatique", "multi", 3,
     "Indications de la biopsie hépatique ?",
     ["Hépatopathie de cause indéterminée"],

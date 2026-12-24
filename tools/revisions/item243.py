@@ -134,7 +134,7 @@ C(Carte("hypot-v-centrale", "243-05", "biologie", "Dosages dans l’hypothyroïd
     ["Rétrocontrôle", "Antéhypophyse", "Piège de la TSH"],
     "Centrale",
     "Hypothyroïdie périphérique : TSH élevée (premier dosage), T4L basse si avérée, normale si fruste. Hypothyroïdie centrale : T4L basse avec TSH normale ou basse, inadaptée : la TSH seule est alors trompeuse, doser la T4L si atteinte hypophysaire connue ou suspectée.",
-    CEEDMM, saisie=unique("+T4L basse, TSH inadaptée", "T4L basse et TSH élevée", "T4L normale et TSH élevée", "T4L élevée et TSH effondrée")))
+    CEEDMM, saisie=unique("+T4L basse, TSH inadaptée", "T4L basse et TSH élevée", "T3 basse isolée", "T4L élevée et TSH effondrée")))
 C(Carte("hypot-v-postpartum", "243-09", "etiologies", "Causes d’hypothyroïdie", "single", 6,
     "Hypothyroïdie transitoire quelques mois après un accouchement ?",
     ["Thyroïdite du post-partum"],

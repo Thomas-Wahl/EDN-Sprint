@@ -362,7 +362,7 @@ C(Carte("ivc-g3-ulc1", "227-08", "prises-en-charge", "Ulcère veineux : traiteme
     ["Veine", "Ulcère"],
     "Traitement",
     "Ulcère veineux : compression veineuse forte (bandes multicouches, 30-40 mmHg) après vérification de l’IPS (> 0,8 pour une compression forte), soins locaux (détersion, pansements adaptés), surélévation des jambes, marche, traitement de la cause (varices : ablation), vaccination antitétanique.",
-    CEMV, saisie=multiple("+Compression veineuse forte", "+Vérifier l’IPS avant compression", "+Vaccination antitétanique à jour", "Antibiothérapie locale prolongée", "Alitement strict prolongé")))
+    CEMV, saisie=multiple("+Compression veineuse forte", "+Vérifier l’IPS avant compression", "+Vaccination antitétanique à jour", "Antibiothérapie locale prolongée", "Repos strict au lit")))
 C(Carte("ivc-g3-ceap1", "227-03", "scores", "Classification CEAP", "match", 3,
     "Des varices à l’ulcère, classe CEAP et signe : appariez.",
     ["Appariement"],

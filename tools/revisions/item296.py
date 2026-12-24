@@ -71,7 +71,7 @@ C(Carte("agra-myelo", "296-06", "biologie", "Indications du myélogramme", "mult
     ["Diagnostic différentiel", "Hémopathie"],
     "Myélogramme",
     "Le myélogramme n’est pas systématique devant une agranulocytose isolée avec médicament suspect. Il est indiqué si une autre lignée est atteinte, si le frottis montre des cellules anormales (blastes), sans médicament imputable, ou si les neutrophiles ne remontent pas une à deux semaines après l’arrêt. Aspect typique : disparition de la lignée granuleuse ou blocage de maturation au stade promyélocyte.",
-    SFH, saisie=multiple("+Thrombopénie associée", "+Blastes au frottis", "+Absence de médicament suspect", "+Pas de remontée après arrêt du médicament", "Neutropénie isolée sous métamizole", "Fièvre isolée")))
+    SFH, saisie=multiple("+Thrombopénie associée", "+Blastes au frottis", "+Absence de médicament suspect", "+Pas de remontée après arrêt du médicament", "Neutropénie sous métamizole", "Fièvre élevée")))
 C(Carte("agra-myelo-aspect", "296-06", "biologie", "Aspect médullaire", "single", 3,
     "Aspect typique du myélogramme dans l’agranulocytose immunoallergique ?",
     ["Blocage de maturation granuleuse"],
@@ -348,7 +348,7 @@ C(Carte("agra-z-pc2", "296-08", "medicaments", "Antibiothérapie", "single", 5,
     ["Pseudomonas", "Veine", "Probabiliste"],
     "Antibiotique",
     "Antibiothérapie probabiliste IV à large spectre active sur Pseudomonas (pipéracilline-tazobactam ou céphalosporine anti-pyocyanique), dans l’heure, après hémocultures.",
-    IDSA, saisie=unique("+β-lactamine IV à large spectre", "Amoxicilline orale", "Fosfomycine-trométamol en dose unique orale", "Métronidazole oral")))
+    IDSA, saisie=unique("+β-lactamine IV à large spectre", "Amoxicilline orale", "Fosfomycine-trométamol en dose unique", "Métronidazole IV")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("agra-g-def1", "296-01", "maladies", "Agranulocytose : mécanisme", "single", 5,
@@ -596,7 +596,7 @@ C(Carte("agra-s3-ger1", "296-04", "etiologies", "Agranulocytose : bactéries en 
     ["Neutrophiles", "Infection"],
     "Bactéries",
     "Infection chez l’agranulocytaire : la réaction inflammatoire locale est faible (foyer pulmonaire peu visible, pas de pus), fièvre souvent isolée ; germes principaux : bacilles à Gram négatif (entérobactéries, Pseudomonas) et cocci à Gram positif (staphylocoques, streptocoques) ; antibiothérapie probabiliste urgente.",
-    SFH, saisie=multiple("+Bacilles à Gram négatif", "+Cocci à Gram positif", "Mycobactéries atypiques", "Bactéries intracellulaires")))
+    SFH, saisie=multiple("+Bacilles à Gram négatif", "+Cocci à Gram positif", "Cocci à Gram négatif", "Bactéries intracellulaires")))
 
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-296-01", "296-03", "prises-en-charge", "Agranulocytose", "unique", 5,
@@ -1033,11 +1033,11 @@ C(Carte("v71-296-34", "296-08", "medicaments", "Large d’emblée", "unique", 2,
     ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+β-lactamine IV à large spectre", "Macrolide oral", "Doxycycline orale", "Vancomycine seule")))
 C(Carte("v71-296-35", "296-08", "prises-en-charge", "Plus jamais ce comprimé", "unique", 1,
     "Agranulocytose due au néomercazole : quelle suite pour ce médicament ?",
-    ["Contre-indiquée définitivement"],
+    ["Reprise contre-indiquée à vie"],
     ["Carte remise au patient", "Pharmacovigilance"],
     "Conduite",
     "Une carte est remise au patient.",
-    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Contre-indiquée définitivement", "Reprise à demi-dose", "Reprise après un mois", "Reprise sous corticoïdes")))
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Reprise contre-indiquée à vie", "Reprise à demi-dose", "Reprise après un mois", "Reprise sous corticoïdes")))
 C(Carte("v71-296-36", "296-08", "seuils", "La moelle se réveille", "unique", 2,
     "Médicament coupable arrêté : en combien de temps les neutrophiles remontent-ils ?",
     ["1 à 3 semaines"],

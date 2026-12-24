@@ -1541,7 +1541,7 @@ C(Carte("v71-278-01", "278-01", "signes", "Date de l’ictère", "unique", 3,
     ["Hémolyse", "Test de Coombs"],
     "Délai",
     "Incompatibilité Rhésus ou ABO en tête.",
-    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Moins de 24 heures", "3 jours", "4 jours", "5 jours")))
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Moins de 24 heures", "3 jours", "48 heures passées", "5 jours")))
 C(Carte("v71-278-02", "278-01", "complications", "Bilirubine et cerveau", "unique", 5,
     "Quelle complication redoute-t-on si la bilirubine libre monte trop ?",
     ["Ictère nucléaire"],
@@ -2279,11 +2279,11 @@ C(Carte("v71-278-106", "278-03", "seuils", "Deux semaines, pas davantage", "uniq
     ("HAS · Atrésie des voies biliaires (2024)", "https://www.has-sante.fr/upload/docs/application/pdf/2024-12/avb_texte_novembre_2024_vf.pdf"), saisie=unique("+Au-delà de 15 jours", "Au-delà de 2 jours", "Au-delà de 5 jours", "Au-delà de 60 jours")))
 C(Carte("v71-278-107", "278-03", "seuils", "Trop tôt pour être banal", "unique", 2,
     "Jaunisse du nouveau-né : quel moment de début signe une hémolyse probable ?",
-    ["Avant 24 h de vie"],
+    ["Au 1er jour"],
     ["Incompatibilité à chercher", "Coombs et groupe"],
     "Moment",
     "L’ictère simple commence après le premier jour.",
-    ("HAS · Atrésie des voies biliaires (2024)", "https://www.has-sante.fr/upload/docs/application/pdf/2024-12/avb_texte_novembre_2024_vf.pdf"), saisie=unique("+Avant 24 h de vie", "Au 3e jour", "Au 5e jour", "Après 10 jours")))
+    ("HAS · Atrésie des voies biliaires (2024)", "https://www.has-sante.fr/upload/docs/application/pdf/2024-12/avb_texte_novembre_2024_vf.pdf"), saisie=unique("+Au 1er jour", "Au 3e jour", "Au 5e jour", "Après 10 jours")))
 C(Carte("v71-278-108", "278-03", "germes", "Un germe dans la couche", "unique", 2,
     "Bilirubine conjuguée élevée, 38,5 °C, 12 jours de vie : quel foyer bactérien chercher ?",
     ["Infection urinaire"],

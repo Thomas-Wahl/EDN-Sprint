@@ -42,7 +42,7 @@ C(Carte("rau-atypique", "347-05", "signes", "Présentations atypiques de RAU", "
     ["Gériatrie", "Incontinence paradoxale"],
     "Formes atypiques",
     "Formes trompeuses : sujet âgé ou dément avec agitation, confusion ou chute inexpliquée ; fuites permanentes par regorgement faisant croire à une incontinence (« fausse incontinence » sur vessie pleine) ; RAU indolore sur vessie neurologique (diabète, lésion médullaire, anesthésie péridurale) ; tableau abdominal pseudo-chirurgical ; patient obèse avec globe non palpable. D’où l’échographie ou le bladder scan au moindre doute, notamment en post-opératoire.",
-    CFU, saisie=multiple("+Confusion chez le sujet âgé", "+Fuites par regorgement", "+Rétention indolore sur vessie neurologique", "+Douleur abdominale pseudo-chirurgicale", "Hématurie massive avec vessie vide", "Polyurie avec vessie vide")))
+    CFU, saisie=multiple("+Confusion chez le sujet âgé", "+Fuites par regorgement", "+Rétention indolore sur vessie neurologique", "+Douleur abdominale pseudo-chirurgicale", "Hématurie massive avec vessie vide", "Polyurie nocturne indolore")))
 C(Carte("rau-anurie", "347-06", "signes", "RAU ou anurie ?", "sort", 1,
     "Classez chaque élément : rétention aiguë d’urine ou anurie ?",
     ["Globe vésical → RAU"],
@@ -58,7 +58,7 @@ C(Carte("rau-bilan", "347-07", "biologie", "Bilan initial d’une RAU", "multi",
     ["Fonction rénale", "Recherche d’infection"],
     "Bilan initial",
     "Bilan initial : créatininémie et ionogramme sanguin (insuffisance rénale obstructive, dyskaliémie), bandelette urinaire puis ECBU (prélevé sur la sonde), NFS, CRP si fièvre, hémocultures si signes infectieux, bilan d’hémostase avant cathéter sus-pubien. Le PSA ne doit pas être dosé en phase aiguë (il est faussement élevé par la rétention, le sondage et une éventuelle prostatite) : le reporter à distance. Imagerie : échographie vésicale (bladder scan), et échographie rénale si insuffisance rénale.",
-    CFU, saisie=multiple("+Créatininémie et ionogramme", "+ECBU", "+Bandelette urinaire", "+Bilan d’hémostase avant cathéter sus-pubien", "Dosage du PSA en urgence", "Cystoscopie en urgence")))
+    CFU, saisie=multiple("+Créatininémie et ionogramme", "+ECBU", "+Bandelette urinaire", "+Bilan d’hémostase avant cathéter sus-pubien", "Dosage du PSA en urgence", "Cystoscopie diagnostique")))
 C(Carte("rau-imagerie", "347-08", "imagerie", "Imagerie en cas de RAU", "truefalse", 2,
     "Imagerie devant une rétention aiguë d’urine : vrai ou faux ?",
     ["Échographie si doute ou insuffisance rénale"],
@@ -369,7 +369,7 @@ C(Carte("rau-x2-aty1", "347-05", "signes", "Rétention aiguë d’urine atypique
     ["Vessie", "Gériatrie"],
     "Piège",
     "Présentations atypiques : fuites permanentes par regorgement faisant croire à une incontinence (« fausse incontinence » sur vessie pleine), confusion ou agitation du sujet âgé, rétention indolore (lésion médullaire, diabète, anesthésie péridurale), notamment en post-opératoire : bladder scan au moindre doute.",
-    CFU, saisie=multiple("+Fuites par regorgement", "+Agitation du sujet âgé", "+Rétention indolore sous péridurale", "Polyurie avec vessie vide", "Hématurie avec vessie vide")))
+    CFU, saisie=multiple("+Fuites par regorgement", "+Agitation du sujet âgé", "+Rétention indolore sous péridurale", "Polyurie nocturne indolore", "Hématurie avec vessie vide")))
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("rau-z2-lev1", "347-09", "complications", "Syndrome de levée d’obstacle", "unique", 2,

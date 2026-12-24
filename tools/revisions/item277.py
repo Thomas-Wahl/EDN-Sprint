@@ -677,7 +677,7 @@ C(Carte("bili-s2-ddx1", "277-07", "maladies", "Colique hépatique : différentie
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("bili-u2-cho1", "277-25", "prises-en-charge", "Angiocholite grave", "multiple", 3,
     "Choc septique sur angiocholite : prise en charge ?",
-    ["Antibiothérapie IV à large spectre dans l’heure", "Remplissage puis noradrénaline si besoin", "Drainage biliaire urgent par CPRE", "Drainage percutané si CPRE impossible", "Cholécystectomie en urgence première"],
+    ["Antibiothérapie IV à large spectre dans l’heure", "Remplissage puis noradrénaline si besoin", "Drainage biliaire urgent par CPRE", "Drainage percutané si CPRE impossible"],
     ["Bile", "Sepsis"],
     "Contrôle de la source",
     "Angiocholite grave avec choc septique : hémocultures, antibiothérapie IV à large spectre dans l’heure, remplissage, noradrénaline si hypotension persistante, et drainage biliaire en urgence par CPRE (sphinctérotomie), à défaut drainage percutané : c’est le contrôle de la source. Cholécystectomie à distance.",

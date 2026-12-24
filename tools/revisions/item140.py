@@ -56,7 +56,7 @@ C(Carte("palc-accompagner", "140-07", "prises-en-charge", "Accompagner le patien
     ["Entourage", "Associations"],
     "Présence",
     "Repères : disponibilité, écoute active, présence, respect du rythme et des valeurs du patient, soins de confort, attention aux besoins spirituels et existentiels, information et soutien des proches (épuisement des aidants, congé de proche aidant et allocation journalière d’accompagnement d’une personne en fin de vie), interventions de bénévoles d’accompagnement, préparation au deuil, accompagnement des enfants, recours aux équipes mobiles de soins palliatifs, prise en compte des souhaits sur le lieu de décès.",
-    CEMP, saisie=multiple("+Disponibilité et écoute", "+Soutien des aidants", "+Bénévoles d’accompagnement", "+Préparation au deuil", "Limiter les visites des proches", "Cacher le diagnostic aux proches")))
+    CEMP, saisie=multiple("+Disponibilité et écoute", "+Soutien des aidants", "+Bénévoles d’accompagnement", "+Préparation au deuil", "Limiter les visites des proches", "Taire le diagnostic à la famille")))
 C(Carte("palc-deliberation", "140-08", "methodologie", "Délibération et décision collégiale", "order", 2,
     "Ordonnez la procédure collégiale de limitation des traitements chez un patient qui ne peut s’exprimer.",
     ["Recueillir la volonté du patient"],

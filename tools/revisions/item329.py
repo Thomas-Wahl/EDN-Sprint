@@ -482,11 +482,11 @@ C(Carte("tf-q-gr1", "329-01", "mecanismes", "Anticorps naturels", "single", 4,
     EFS, saisie=unique("+Anti-A et anti-B", "Anti-A seulement", "Anti-B seulement", "Anti-D")))
 C(Carte("tf-q-gr2", "329-01", "methodologie", "Phénotype étendu", "single", 5,
     "Femme en âge de procréer transfusée : compatibilité à respecter en plus de l’ABO ?",
-    ["Phénotype RH-Kell"],
+    ["Groupes RH et Kell"],
     ["Allo-immunisation", "Grossesse", "Femme jeune"],
     "Compatibilité",
     "Chez la femme en âge de procréer, on respecte le phénotype RH-Kell complet (RH1-5, KEL1) pour prévenir une allo-immunisation responsable de maladie hémolytique du nouveau-né.",
-    EFS, saisie=unique("+Phénotype RH-Kell", "Groupe HLA", "Groupe Duffy et Kidd", "Groupe plaquettaire HPA")))
+    EFS, saisie=unique("+Groupes RH et Kell", "Groupe HLA", "Groupe Duffy et Kidd", "Groupe plaquettaire HPA")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("tf-j-reg1", "329-02", "methodologie", "O positif chez l’homme", "single", 5,
@@ -787,7 +787,7 @@ C(Carte("tf-r3-rai1", "329-09", "biologie", "RAI : validité étendue", "multipl
     ["Immunohématologie", "Anticorps"],
     "RAI",
     "Étapes pré-transfusionnelles : groupage sanguin (deux déterminations), RAI valables 72 heures, délai pouvant être étendu à 21 jours en l’absence de transfusion, de grossesse ou de greffe dans les 6 mois ; information du patient, qui reçoit après la transfusion un document précisant les produits reçus ; traçabilité : chaque produit sanguin transfusé est relié au receveur.",
-    EFS, saisie=multiple("+Transfusion dans les 6 mois", "+Grossesse dans les 6 mois", "+Greffe dans les 6 mois", "Vaccination antigrippale", "Groupe O")))
+    EFS, saisie=multiple("+Transfusion dans les 6 mois", "+Grossesse dans les 6 mois", "+Greffe dans les 6 mois", "Vaccination dans les 6 mois", "Groupe O")))
 
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("tf-s3-abo1", "329-02", "biologie", "Receveur A : CGR compatibles", "unique", 2,

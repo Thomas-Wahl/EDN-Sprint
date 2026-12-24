@@ -141,7 +141,7 @@ C(Carte("crist-hypouricemiant", "198-19", "medicaments", "Règles et traitement 
     ["Treat to target", "Fébuxostat"],
     "Hypouricémiants",
     "Règles hygiénodiététiques : perte de poids, réduction de l’alcool (surtout bière) et des sodas sucrés, limitation des viandes, abats et fruits de mer, hydratation, arrêt d’un diurétique non indispensable. Traitement hypouricémiant indiqué dès le diagnostic de goutte (recommandations françaises 2020), en particulier si crises répétées, tophus, arthropathie, lithiase ou insuffisance rénale : allopurinol en première intention, débuté à faible dose (100 mg/j, moins si insuffisance rénale) et augmenté par paliers jusqu’à atteindre l’uricémie cible < 360 µmol/L (< 300 en cas de tophus) ; fébuxostat en seconde intention ; prophylaxie des crises par colchicine 0,5 à 1 mg/j pendant 6 mois.",
-    SFR, saisie=multiple("+Allopurinol augmenté par paliers", "Uricémie cible supérieure à 500 µmol/L", "+Colchicine préventive pendant 6 mois", "+Réduction de la bière et des sodas", "Allopurinol à dose fixe sans contrôle de l’uricémie", "Arrêt dès normalisation de l’uricémie")))
+    SFR, saisie=multiple("+Allopurinol augmenté par paliers", "Uricémie cible supérieure à 500 µmol/L", "+Colchicine préventive pendant 6 mois", "+Réduction de la bière et des sodas", "Allopurinol à dose fixe sans contrôle", "Arrêt dès que la goutte cède")))
 C(Carte("crist-severe", "198-20", "complications", "Formes sévères de goutte", "multi", 2,
     "Formes sévères de goutte ?",
     ["Goutte tophacée, polyarticulaire, arthropathie destructrice, lithiase urique, néphropathie"],
@@ -592,7 +592,7 @@ C(Carte("crist-c3-sept1", "198-11", "biologie", "Arthrite septique : liquide", "
     ["Ponction", "Germe"],
     "Éléments",
     "Monoarthrite aiguë : ponction articulaire avant tout antibiotique, analyse bactériologique (examen direct, culture dont ensemencement en flacons d’hémoculture) ; un liquide très riche en polynucléaires altérés oriente vers le sepsis ; la présence de cristaux, la fièvre et un syndrome inflammatoire n’excluent pas une crise microcristalline ni un sepsis associé ; chercher une porte d’entrée.",
-    SFR, saisie=multiple("+Présence de cristaux", "+Examen direct négatif", "+Apyrexie", "Culture du liquide stérile", "Culture positive")))
+    SFR, saisie=multiple("+Présence de cristaux", "+Examen direct négatif", "+Apyrexie", "Culture du liquide stérile", "Leucocytes à 300/mm³")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("crist-d3-ccp1", "198-22", "prises-en-charge", "Chondrocalcinose aiguë : traitement", "multiple", 2,

@@ -69,7 +69,7 @@ C(Carte("dysph-corps-etranger", "273-08", "imagerie", "Corps étranger pharyngo-
     ["Objet à risque de brûlure", "Siège habituel"],
     "Corps étranger",
     "Un corps étranger œsophagien se bloque surtout au niveau des rétrécissements physiologiques, en particulier la bouche de l’œsophage (C6). Une pièce de monnaie radio-opaque apparaît de face sous forme d’un disque arrondi en regard de l’œsophage cervical, et de profil sous forme d’une ligne. Une pile bouton se distingue par un double contour (halo) de face : extraction endoscopique en extrême urgence (brûlure caustique en quelques heures). Ne pas faire vomir, ne pas donner à boire, endoscopie rapide ; les corps étrangers radiotransparents (arête, os) nécessitent parfois un scanner.",
-    ORL, saisie=multiple("+Siège fréquent à la bouche de l’œsophage", "+Radiographie de face et de profil", "+Pile bouton : double contour, extraction en urgence", "+Extraction endoscopique", "Faire vomir l’enfant", "Faire boire du vinaigre")))
+    ORL, saisie=multiple("+Siège fréquent à la bouche de l’œsophage", "+Radiographie de face et de profil", "+Pile bouton : double contour, extraction en urgence", "+Extraction endoscopique", "Faire vomir l’enfant", "Donner du vinaigre")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -671,11 +671,11 @@ C(Carte("v71-273-29", "273-02", "etiologies", "Solides d’abord", "unique", 5,
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Une sténose œsophagienne", "Une achalasie", "Une atteinte bulbaire", "Un reflux simple")))
 C(Carte("v71-273-30", "273-02", "etiologies", "Avaler de travers", "unique", 5,
     "Sclérose latérale amyotrophique : quel type de dysphagie provoque-t-elle ?",
-    ["Oropharyngée"],
+    ["Une dysphagie oropharyngée"],
     ["Toux au repas", "Atteinte bulbaire"],
     "Type",
     "Un AVC du tronc donne la même gêne.",
-    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Oropharyngée", "Œsophagienne mécanique", "Œsophagienne motrice", "Œsophagienne inflammatoire")))
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Une dysphagie oropharyngée", "Œsophagienne mécanique", "Œsophagienne motrice", "Œsophagienne inflammatoire")))
 C(Carte("v71-273-31", "273-04", "imagerie", "Voir ne suffit pas", "unique", 6,
     "Sténose de l’œsophage vue au transit baryté : quel examen reste indispensable ?",
     ["L’endoscopie avec biopsies"],

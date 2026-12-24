@@ -114,7 +114,7 @@ C(Carte("nglo-gnrp-gravite", "261-15", "complications", "Gravité d’une GNRP",
     ["Urgence", "Pneumo-rénal"],
     "Facteurs de gravité",
     "La GNRP est une urgence diagnostique et thérapeutique (pronostic rénal lié au délai de traitement). Gravité : syndrome pneumo-rénal avec hémorragie intra-alvéolaire (hémoptysie, anémie, détresse respiratoire), insuffisance rénale sévère oligoanurique, complications de l’IRA (hyperkaliémie, OAP, acidose, nécessité de dialyse), proportion élevée de croissants cellulaires, atteinte multisystémique de la vascularite. Traitement urgent : corticoïdes (bolus), cyclophosphamide ou rituximab, échanges plasmatiques (anti-MBG).",
-    CUEN, saisie=multiple("+Hémorragie intra-alvéolaire", "+Oligoanurie", "+Hyperkaliémie", "+Œdème aigu pulmonaire", "Hématurie microscopique isolée", "Protéinurie modérée isolée")))
+    CUEN, saisie=multiple("+Hémorragie intra-alvéolaire", "+Oligoanurie", "+Hyperkaliémie", "+Œdème aigu pulmonaire", "Hématurie microscopique ancienne", "Protéinurie modérée")))
 C(Carte("nglo-gna", "261-16", "maladies", "Suspecter une GNA post-infectieuse", "multi", 2,
     "Quels éléments évoquent une glomérulonéphrite aiguë post-infectieuse ?",
     ["Intervalle libre, syndrome néphritique aigu"],
@@ -320,7 +320,7 @@ C(Carte("nglo-i-pbr1", "261-05", "biologie", "PBR : indications", "multiple", 5,
     ["Hématome", "Hémostase"],
     "PBR",
     "Indications : syndrome néphrotique de l’adulte, protéinurie > 0,5-1 g/j inexpliquée, insuffisance rénale inexpliquée avec reins de taille normale, atteinte rénale d’une maladie systémique. Pas chez l’enfant avec lésions minimes présumées, ni chez le diabétique typique. Contre-indications : troubles de l’hémostase, antiagrégants/anticoagulants non arrêtés, HTA non contrôlée, rein unique, petits reins.",
-    CUEN, saisie=multiple("+Insuffisance rénale inexpliquée à reins normaux", "+Protéinurie > 0,5-1 g/j inexpliquée", "+Atteinte rénale d’une maladie systémique", "+Syndrome néphrotique de l’adulte", "Syndrome néphrotique typique de l’enfant", "Néphropathie diabétique typique")))
+    CUEN, saisie=multiple("+Insuffisance rénale inexpliquée à reins normaux", "+Protéinurie > 0,5-1 g/j inexpliquée", "+Atteinte rénale d’une maladie systémique", "+Syndrome néphrotique de l’adulte", "Syndrome néphrotique typique de l’enfant", "Kystes multiples des deux reins")))
 C(Carte("nglo-i-pbr2", "261-05", "complications", "PBR : contre-indications", "multiple", 5,
     "PBR : contre-indications ?",
     ["Troubles de l’hémostase", "Antiagrégants non arrêtés", "HTA non contrôlée", "Reins atrophiques"],

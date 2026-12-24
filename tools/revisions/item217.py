@@ -280,7 +280,7 @@ C(Carte("smn-s2-fro1", "217-02", "biologie", "Syndrome mononucléosique : frotti
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("smn-u2-ni1", "217-06", "etiologies", "Syndrome mononucléosique non infectieux", "multiple", 3,
     "Causes non infectieuses de syndrome mononucléosique ?",
-    ["DRESS", "Maladies auto-immunes (lupus)", "Réaction du greffon contre l’hôte", "Lymphome", "Carence martiale"],
+    ["DRESS", "Maladies auto-immunes (lupus)", "Réaction du greffon contre l’hôte", "Lymphome"],
     ["Lymphocytes", "Hyperbasophiles"],
     "Non infectieux",
     "Causes non infectieuses de syndrome mononucléosique : réaction médicamenteuse avec éosinophilie (DRESS : éruption étendue, œdème du visage, fièvre, atteinte viscérale), maladies auto-immunes (lupus), réaction du greffon contre l’hôte, hémopathies (lymphome). Causes infectieuses : EBV, CMV, VIH, toxoplasmose.",

@@ -237,7 +237,7 @@ C(Carte("dtp-n-ir1", "322-05", "medicaments", "Médicaments et insuffisance rén
     ["Clairance", "Cockcroft"],
     "Adaptation",
     "Adapter selon le DFG (CKD-EPI ou Cockcroft-Gault selon le RCP) : AOD, metformine (contre-indiquée sous 30 mL/min), certaines bêtalactamines, aminosides ; éviter les néphrotoxiques (AINS, produits de contraste iodés sans précaution).",
-    CNPM, saisie=multiple("+Anticoagulants oraux directs", "+Metformine", "+Certaines bêtalactamines", "+Aminosides", "Paracétamol à dose usuelle", "Ceftriaxone à dose usuelle")))
+    CNPM, saisie=multiple("+Anticoagulants oraux directs", "+Metformine", "+Certaines bêtalactamines", "+Aminosides", "Salbutamol inhalé", "Ceftriaxone")))
 C(Carte("dtp-n-ir2", "322-05", "seuils", "Metformine et DFG", "single", 5,
     "Metformine : contre-indiquée sous quel DFG ?",
     ["30 mL/min"],

@@ -656,7 +656,7 @@ C(Carte("occ-f3-bio1", "354-05", "biologie", "Occlusion : gravité biologique", 
     ["Intestin", "Occlusion"],
     "Gravité",
     "Occlusion : retentissement : déshydratation extracellulaire (troisième secteur, vomissements), insuffisance rénale fonctionnelle, hypokaliémie, alcalose métabolique (vomissements) ou acidose lactique (ischémie intestinale : signe de souffrance), hyperleucocytose ; lactates élevés : souffrance digestive.",
-    SNFGE, saisie=multiple("+Lactates élevés", "+Insuffisance rénale fonctionnelle", "+Hypokaliémie", "Hyponatrémie de dilution isolée", "Hyperleucocytose isolée à 11 000")))
+    SNFGE, saisie=multiple("+Lactates élevés", "+Insuffisance rénale fonctionnelle", "+Hypokaliémie", "Hyponatrémie modérée", "Hyperleucocytose à 11 000")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("occ-j3-asp1", "354-15", "imagerie", "ASP : occlusion du grêle", "truefalse", 2,
@@ -1245,11 +1245,11 @@ C(Carte("v71-354-08", "354-08", "imagerie", "Cliché dépassé", "unique", 3,
     ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Plus indiqué", "Examen de référence", "Obligatoire avant le scanner", "Utile à l’âge adulte seulement")))
 C(Carte("v71-354-09", "354-08", "imagerie", "Paroi sans sang", "unique", 6,
     "Au scanner d’une occlusion, quel aspect de la paroi alerte sur l’ischémie ?",
-    ["Défaut de rehaussement"],
+    ["Paroi non rehaussée"],
     ["Pneumatose, gaz portal", "Bloc"],
     "Aspect",
     "Il annonce la nécrose et conduit au bloc sans délai.",
-    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Défaut de rehaussement", "Paroi trop rehaussée", "Paroi graisseuse", "Paroi lisse")))
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Paroi non rehaussée", "Paroi trop rehaussée", "Paroi graisseuse", "Paroi lisse")))
 C(Carte("v71-354-10", "354-08", "imagerie", "Contraste et rein", "unique", 6,
     "Occlusion avec ischémie possible et créatinine à 180 : injecte-t-on ?",
     ["Oui"],

@@ -133,7 +133,7 @@ C(Carte("men2-gravite", "151-12", "signes", "Signes de gravité d’une méningi
     ["Glasgow ≤ 11", "Réanimation"],
     "Gravité",
     "Signes de gravité : purpura extensif (fulminans), troubles de conscience (Glasgow ≤ 11), signes de localisation, crises épileptiques, signes de souffrance du tronc, instabilité hémodynamique ou état de choc, défaillance respiratoire. Ils imposent une prise en charge en réanimation.",
-    SPILF, saisie=multiple("+Purpura extensif", "+Coma", "+État de choc", "Céphalée isolée", "Raideur de nuque isolée", "Photophobie isolée")))
+    SPILF, saisie=multiple("+Purpura extensif", "+Coma", "+État de choc", "Céphalées intenses", "Raideur de nuque", "Photophobie")))
 C(Carte("men2-fulminans", "151-14", "medicaments", "Traitement du purpura fulminans", "truefalse", 2,
     "Purpura fulminans avant l’hôpital : vrai ou faux ?",
     ["Ceftriaxone immédiate (1 g adulte, 50 mg/kg enfant), appel du 15"],
@@ -391,7 +391,7 @@ C(Carte("men-w-proph-contacts", "151-19", "prises-en-charge", "Prophylaxie du m�
     ["Rifampicine", "Contacts", "Portage"],
     "Éradiquer le portage",
     "Antibioprophylaxie des contacts proches (dans les 10 jours précédents) : ciprofloxacine en dose unique (ou rifampicine 2 jours, ceftriaxone dose unique). Vaccination si sérogroupe vaccinal. Déclaration obligatoire à l’ARS.",
-    PILLY, saisie=unique("+Ciprofloxacine dose unique", "Amoxicilline pendant 10 jours", "Doxycycline pendant 7 jours", "Pristinamycine pendant 5 jours")))
+    PILLY, saisie=unique("+Ciprofloxacine dose unique", "Amoxicilline dose unique", "Doxycycline pendant 7 jours", "Pristinamycine pendant 5 jours")))
 C(Carte("men-w-gravite-choc", "151-12", "signes", "Gravité d’une méningite", "multi", 5,
     "Méningite : signes de gravité imposant la réanimation ?",
     ["Purpura extensif, coma, choc, état de mal"],
@@ -453,7 +453,7 @@ C(Carte("men-w-herpes-dose", "151-18", "medicaments", "Méningo-encéphalite her
     ["Antiviral", "Rein", "Durée"],
     "Sans attendre la PCR",
     "Aciclovir IV 10 mg/kg toutes les 8 heures (adapté à la fonction rénale, hydratation), débuté dès la suspicion, 14 à 21 jours si confirmé.",
-    PILLY, saisie=unique("+10 mg/kg toutes les 8 h", "5 mg/kg par jour en une prise", "800 mg par voie orale cinq fois par jour", "1 g par jour en intramusculaire")))
+    PILLY, saisie=unique("+10 mg/kg toutes les 8 h", "5 mg/kg toutes les 12 h", "800 mg par voie orale", "1 g par jour en intramusculaire")))
 C(Carte("men-w-germes-clin", "151-04", "germes", "Méningites purulentes : orientations cliniques", "single", 6,
     "Méningite purulente après traumatisme crânien ancien avec rhinorrhée : germe ?",
     ["Pneumocoque"],

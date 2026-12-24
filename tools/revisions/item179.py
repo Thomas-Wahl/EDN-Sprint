@@ -84,7 +84,7 @@ C(Carte("eaux-tiac-prevention", "179-11", "prises-en-charge", "Prévention des T
     ["Traçabilité", "Personnel de cuisine"],
     "Température des aliments",
     "Prévention : hygiène des mains et du personnel (éviction des personnels malades ou porteurs de lésions cutanées infectées), respect de la chaîne du froid et du chaud, cuisson suffisante, séparation des aliments crus et cuits, délai court entre préparation et consommation, refroidissement rapide, conservation de plats témoins pendant 5 jours en restauration collective, méthode HACCP, contrôle vétérinaire et traçabilité, éducation des consommateurs (œufs crus, conserves maison).",
-    SPF, saisie=multiple("+Respect de la chaîne du froid", "+Hygiène des mains", "+Plats témoins en restauration collective", "+Cuisson à cœur", "Réchauffage lent à température ambiante", "Décongélation à température ambiante")))
+    SPF, saisie=multiple("+Respect de la chaîne du froid", "+Hygiène des mains", "+Plats témoins en restauration collective", "+Cuisson à cœur", "Réchauffage lent à température ambiante", "Décongélation sur le plan de travail")))
 
 # --- variantes 2026-12 ---
 # --- couverture 2026-12 (vague 16) ---
@@ -239,7 +239,7 @@ C(Carte("eaux-x2-ali1", "179-06", "sante-publique", "Risques alimentaires", "mul
     ["Aliment", "Prévention"],
     "Populations",
     "Populations à risque : femmes enceintes (listériose, toxoplasmose), jeunes enfants (botulisme infantile : pas de miel avant 1 an ; SHU : viande hachée bien cuite, pas de lait cru), sujets âgés et immunodéprimés.",
-    SPF, saisie=multiple("+Pas de miel avant 1 an", "+Viande hachée bien cuite chez l’enfant", "+Fromages au lait cru évités pendant la grossesse", "Poisson cru recommandé pendant la grossesse", "Miel recommandé avant 6 mois")))
+    SPF, saisie=multiple("+Pas de miel avant 1 an", "+Viande hachée bien cuite chez l’enfant", "+Fromages au lait cru évités pendant la grossesse", "Poisson cru recommandé pendant la grossesse", "Miel possible dès 6 mois")))
 C(Carte("eaux-x2-eau1", "179-03", "sante-publique", "Risques liés à l’eau", "multiple", 2,
     "Risques liés à la consommation d’eau ?",
     ["Virus de l’hépatite A", "Nitrates", "Plomb"],
@@ -264,7 +264,7 @@ C(Carte("eaux-e3-prev1", "179-11", "sante-publique", "TIAC : prévention à domi
     ["Cuisine", "Hygiène"],
     "Prévention",
     "Prévention des TIAC : hygiène des mains, séparation des aliments crus et cuits, cuisson suffisante (viande hachée à cœur, volaille), respect de la chaîne du froid (réfrigérateur ≤ 4 °C), consommation rapide des restes, éviction des cuisiniers malades ; en collectivité : méthode HACCP, plats témoins.",
-    SPF, saisie=multiple("+Cuisson à cœur de la viande hachée", "+Réfrigérateur à 4 °C ou moins", "+Séparation cru et cuit", "Décongélation à température ambiante", "Conserver les restes à température ambiante")))
+    SPF, saisie=multiple("+Cuisson à cœur de la viande hachée", "+Réfrigérateur à 4 °C ou moins", "+Séparation cru et cuit", "Décongélation à température ambiante", "Restes gardés trois jours sur la table")))
 C(Carte("eaux-e3-inv1", "179-10", "sante-publique", "TIAC : enquête", "unique", 2,
     "Investigation de TIAC : type d’enquête épidémiologique ?",
     ["Cohorte rétrospective en population fermée"],
@@ -317,7 +317,7 @@ C(Carte("v70-179-05", "179-09", "sante-publique", "TIAC", "unique", 7,
     ["ARS sans délai", "DDPP"],
     "Acteur",
     "Même sans germe identifié.",
-    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Tout médecin ou responsable d’établissement", "Le laboratoire seul", "Le malade seul", "Le maire seul")))
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Tout médecin ou responsable d’établissement", "Le laboratoire d’analyses", "Le malade lui-même", "Le maire de la commune")))
 C(Carte("v70-179-06", "179-11", "sante-publique", "TIAC", "unique", 7,
     "Restauration collective : combien de temps garder les plats témoins ?",
     ["5 jours"],
@@ -354,7 +354,7 @@ C(Carte("v71-179-03", "179-05", "seuils", "Un ballon trop tiède", "unique", 2,
     ["Prolifération entre 25 et 45 °C", "Risque de brûlure au robinet"],
     "Température",
     "Elles prolifèrent entre 25 et 45 °C.",
-    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Au-dessus de 50 à 55 °C", "Autour de 25 °C", "Autour de 37 °C", "Autour de 42 °C")))
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Au-dessus de 50 à 55 °C", "Autour de 25 °C", "En dessous de 40 °C", "Autour de 42 °C")))
 C(Carte("v71-179-04", "179-05", "biologie", "Une bactérie sentinelle", "unique", 1,
     "Puits de campagne analysé : quelle bactérie prouve un mélange avec des matières fécales ?",
     ["Escherichia coli"],

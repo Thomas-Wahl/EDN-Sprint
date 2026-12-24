@@ -52,7 +52,7 @@ C(Carte("pa-tendon-clin", "361-05", "signes", "Signes d’une tendinopathie", "m
     ["Trois manœuvres", "Mobilité passive conservée"],
     "Triade",
     "Triade de la tendinopathie : douleur à l’étirement passif du tendon, à la contraction contre résistance et à la palpation, avec mobilité passive de l’articulation conservée.",
-    COFER, saisie=multiple("+Douleur à l’étirement passif", "+Douleur à la contraction contrariée", "+Douleur à la palpation", "Limitation des amplitudes passives", "Épanchement articulaire")))
+    COFER, saisie=multiple("+Douleur à l’étirement passif", "+Douleur à la contraction contrariée", "+Douleur à la palpation", "Limitation des amplitudes passives", "Douleur à l’effleurement cutané")))
 C(Carte("pa-luxation", "361-06", "signes", "Luxation antéro-interne de l’épaule", "multi", 1,
     "Signes d’une luxation antéro-interne de l’épaule ?",
     ["Signe de l’épaulette, bras en abduction-rotation externe"],
@@ -66,14 +66,14 @@ C(Carte("pa-luxation-compl", "361-06", "complications", "Complications de la lux
     ["Examiner avant et après réduction", "Âge"],
     "Complications",
     "Atteinte du nerf axillaire (hypoesthésie du moignon de l’épaule, déficit du deltoïde), lésion vasculaire, fractures (tubercule majeur, encoche de Hill-Sachs, Bankart osseux), rupture de coiffe (sujet âgé), récidive (sujet jeune). Acromio-claviculaire : saillie en touche de piano, stades de gravité.",
-    SOFCOT, saisie=multiple("+Hypoesthésie du moignon de l’épaule", "+Fracture du tubercule majeur", "+Rupture de coiffe chez le sujet âgé", "+Récidive chez le sujet jeune", "Paralysie du nerf facial", "Lésion du nerf sciatique")))
+    SOFCOT, saisie=multiple("+Hypoesthésie du moignon de l’épaule", "+Fracture du tubercule majeur", "+Rupture de coiffe chez le sujet âgé", "+Récidive chez le sujet jeune", "Paralysie du nerf facial", "Rupture du ligament croisé")))
 C(Carte("pa-coiffe-urg", "361-07", "prises-en-charge", "Urgences de la coiffe des rotateurs", "multi", 3,
     "Situations urgentes devant une épaule douloureuse ?",
     ["Rupture traumatique du sujet actif, épaule hyperalgique"],
     ["Épaule pseudo-paralytique", "Imagerie rapide"],
     "Urgence",
     "Rupture traumatique aiguë de la coiffe chez un sujet actif (épaule pseudo-paralytique après traumatisme) : imagerie rapide (échographie ou IRM) et avis chirurgical précoce. Épaule hyperalgique par migration d’une calcification : soulager vite (AINS, infiltration, ponction-lavage).",
-    HAS_EP, saisie=multiple("+Rupture traumatique chez un sujet de 45 ans", "+Épaule hyperalgique sur calcification", "+Impossibilité d’élever le bras après une chute", "Tendinopathie chronique stable", "Douleur mécanique ancienne stable")))
+    HAS_EP, saisie=multiple("+Rupture traumatique chez un sujet de 45 ans", "+Épaule hyperalgique sur calcification", "+Impossibilité d’élever le bras après une chute", "Tendinopathie chronique stable", "Douleur mécanique ancienne")))
 C(Carte("pa-coiffe-urg2", "361-07", "signes", "Épaule pseudo-paralytique", "single", 3,
     "Élévation active impossible, passive normale après une chute : diagnostic ?",
     ["Rupture de la coiffe"],
@@ -348,11 +348,11 @@ C(Carte("pa-z-lu1", "361-06", "signes", "Luxation antérieure", "match", 5,
     SOFCOT, saisie=appariement(("Signe de l’épaulette", "Luxation gléno-humérale antérieure"), ("Touche de piano", "Luxation acromio-claviculaire"), ("Tête humérale sous la coracoïde", "Luxation antéro-interne"))))
 C(Carte("pa-z-lu2", "361-06", "imagerie", "Lésion associée", "single", 6,
     "Luxation antérieure de l’épaule : encoche de la tête humérale à la radiographie ?",
-    ["Encoche de Hill-Sachs"],
+    ["Fracture-encoche de Hill-Sachs"],
     ["Tête", "Postérolatérale", "Impaction"],
     "Radiographie",
     "L’encoche de Hill-Sachs est une impaction postérolatérale de la tête humérale contre le rebord glénoïdien antérieur, fréquente après luxation antérieure ; la lésion de Bankart touche le bourrelet glénoïdien.",
-    SOFCOT, saisie=unique("+Encoche de Hill-Sachs", "Fracture de Monteggia", "Fracture de Pouteau-Colles", "Fracture de Maisonneuve")))
+    SOFCOT, saisie=unique("+Fracture-encoche de Hill-Sachs", "Fracture de Monteggia", "Fracture de Pouteau-Colles", "Lésion de Bankart")))
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("pa-u-lca1", "361-10", "signes", "Rupture du LCA", "single", 5,
@@ -608,7 +608,7 @@ C(Carte("pa-q2-img1", "361-13", "imagerie", "Imagerie de l’épaule douloureuse
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("pa-u2-coi1", "361-08", "signes", "Tendinopathie de la coiffe", "multiple", 2,
     "Tendinopathie de la coiffe des rotateurs : éléments du diagnostic ?",
-    ["Douleur nocturne au décubitus sur l’épaule atteinte", "Arc douloureux entre 60° et 120° d’abduction", "Manœuvres de conflit sous-acromial positives", "Échographie ou radiographies si imagerie", "Limitation passive globale de l’épaule"],
+    ["Douleur nocturne au décubitus sur l’épaule atteinte", "Arc douloureux entre 60° et 120° d’abduction", "Manœuvres de conflit sous-acromial positives", "Échographie ou radiographies si imagerie"],
     ["Épaule", "Rotateurs"],
     "Examen",
     "Tendinopathie de la coiffe des rotateurs : douleur de l’épaule à l’élévation, arc douloureux entre 60° et 120° d’abduction, douleur nocturne au décubitus sur l’épaule atteinte, manœuvres de conflit sous-acromial (Neer, Hawkins) et testing des tendons (Jobe). Mobilité passive conservée (une raideur passive évoque une capsulite). Imagerie : radiographies, échographie.",
@@ -1404,11 +1404,11 @@ C(Carte("v71-361-39", "361-19", "signes", "Un coton avant la réduction", "uniqu
     ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Moignon de l’épaule", "Pulpe de l’index", "Bord interne du bras", "Dos de la main")))
 C(Carte("v71-361-40", "361-08", "signes", "Soixante, puis cent vingt", "unique", 1,
     "Gêne entre 60 et 120 degrés d’abduction, puis soulagement : quel signe ?",
-    ["Arc douloureux"],
+    ["Signe de l’arc douloureux"],
     ["Conflit sous l’acromion", "Amplitude passive complète"],
     "Signe",
     "Le tendon supraépineux est comprimé dans cette plage.",
-    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Arc douloureux", "Signe de Lasègue", "Signe du tiroir", "Signe de la touche de piano")))
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Signe de l’arc douloureux", "Signe de Lasègue", "Signe du tiroir", "Signe de la touche de piano")))
 C(Carte("v71-361-41", "361-08", "signes", "Le sommeil écourté", "unique", 1,
     "Coiffe des rotateurs : à quel moment la douleur gêne-t-elle le plus le repos ?",
     ["Nocturne, couché sur l’épaule"],

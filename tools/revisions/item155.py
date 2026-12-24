@@ -576,7 +576,7 @@ C(Carte("icut-t-ttt2", "155-19", "prises-en-charge", "Dermohypodermite nécrosan
     ["Urgence", "Nécrose"],
     "Traitement",
     "Formes nécrosantes : urgence médico-chirurgicale, chirurgie de débridement urgente, antibiothérapie large IV (pénicilline + clindamycine ± aminoside, ou pipéracilline-tazobactam), réanimation.",
-    SPILF, saisie=multiple("+Débridement chirurgical urgent", "+Antibiothérapie large IV", "+Réanimation", "Amoxicilline orale à domicile", "Surveillance à domicile")))
+    SPILF, saisie=multiple("+Débridement chirurgical urgent", "+Antibiothérapie large IV", "+Réanimation", "Amoxicilline orale à domicile", "Simple surveillance en ville")))
 C(Carte("icut-t-myc1", "155-01", "germes", "Agents des mycoses superficielles", "match", 3,
     "Mycose superficielle : agent ?",
     ["Appariement"],
@@ -971,7 +971,7 @@ C(Carte("icut-e3-ecth1", "155-28", "maladies", "Ecthyma : terrain", "unique", 2,
     ["Peau", "Ulcération"],
     "Forme",
     "Formes d’impétigo : croûteux (vésiculo-bulle fragile puis croûtes mélicériques, péri-orificiel), bulleux (S. aureus producteur d’exfoliatine, nourrisson), ecthyma (forme creusante, ulcérée, des membres inférieurs, terrain débilité, diabète, éthylisme), impétiginisation (surinfection d’une dermatose préexistante).",
-    CEDEF, saisie=unique("+Ecthyma", "Impétigo bulleux", "Impétiginisation d’une dermatose", "Impétigo croûteux péri-orificiel")))
+    CEDEF, saisie=unique("+Ecthyma", "Impétigo bulleux", "Érysipèle", "Impétigo croûteux péri-orificiel")))
 C(Carte("icut-e3-pv1", "155-04", "germes", "Pityriasis versicolor : examen", "unique", 2,
     "Pityriasis versicolor : signe simple au grattage ?",
     ["Signe du copeau"],
@@ -1130,7 +1130,7 @@ C(Carte("icut-o3-cel1", "155-41", "complications", "Cellulite faciale grave", "m
     ["Visage", "Dent"],
     "Gravité",
     "Cellulite faciale grave : extension rapide, trismus serré, dysphagie, dyspnée, extension cervicale ou médiastinale, crépitation (cellulite nécrosante), sepsis voire choc septique, altération de l’état général ; facteur aggravant : AINS ; prise en charge : hospitalisation, antibiothérapie IV, drainage chirurgical, traitement de la dent causale.",
-    CMF, saisie=multiple("+Trismus serré", "+Dyspnée", "+Extension cervicale", "+Crépitation", "Tuméfaction jugale isolée sans fièvre", "Douleur dentaire isolée")))
+    CMF, saisie=multiple("+Trismus serré", "+Dyspnée", "+Extension cervicale", "+Crépitation", "Tuméfaction jugale isolée sans fièvre", "Carie douloureuse")))
 
 # --- couverture 2026-12 (vague 48) ---
 C(Carte("icut-p3-fol1", "155-35", "maladies", "Folliculite à Pseudomonas", "truefalse", 2,

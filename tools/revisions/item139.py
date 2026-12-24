@@ -495,11 +495,11 @@ C(Carte("v70-139-11", "139-01", "sante-publique", "Soins palliatifs", "unique", 
     ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+Ni hâter ni retarder", "Raccourcir toujours", "Prolonger à tout prix", "Fixer une échéance")))
 C(Carte("v70-139-12", "139-01", "sante-publique", "Soins palliatifs", "unique", 7,
     "Jusqu’à quand l’accompagnement des proches se poursuit-il ?",
-    ["Après le décès"],
+    ["Jusqu’après le décès"],
     ["Suivi de deuil", "Psychologue ou bénévoles"],
     "Santé publique",
     "Repérer un deuil compliqué.",
-    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+Après le décès", "Jusqu’à l’admission", "Jusqu’au dernier traitement", "Jusqu’à la sédation")))
+    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+Jusqu’après le décès", "Jusqu’à l’admission", "Jusqu’au dernier traitement", "Jusqu’à la sédation")))
 C(Carte("v70-139-13", "139-02", "sante-publique", "Soins palliatifs", "unique", 7,
     "Combien de temps dure au maximum le congé de solidarité familiale ?",
     ["6 mois"],

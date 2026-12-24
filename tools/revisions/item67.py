@@ -147,7 +147,7 @@ C(Carte("tnd-mph-surv", "67-06", "medicaments", "Surveillance du méthylphénida
     ["Carnet de santé", "Effets indésirables"],
     "Croissance",
     "Effets indésirables : baisse de l’appétit et perte de poids, insomnie, céphalées, douleurs abdominales, tachycardie et hausse de la PA, irritabilité, tics, ralentissement de la croissance. Surveillance : poids, taille (courbe), PA et FC, appétit, sommeil, humeur, mésusage. Contre-indications : maladie cardiovasculaire, troubles psychotiques ou bipolaires non contrôlés, hyperthyroïdie, glaucome.",
-    ANSM, saisie=multiple("+Poids et taille", "+Pression artérielle", "+Fréquence cardiaque", "+Sommeil", "Glycémie mensuelle", "Bilan hépatique mensuel")))
+    ANSM, saisie=multiple("+Poids et taille", "+Pression artérielle", "+Fréquence cardiaque", "+Sommeil", "Glycémie", "Bilan hépatique")))
 C(Carte("tnd-mph-ei", "67-06", "complications", "Effets du méthylphénidate", "sort", 2,
     "Range chaque effet : indésirable fréquent du méthylphénidate ou non attendu ?",
     ["Fréquents : anorexie, insomnie ; non attendus : sédation, prise de poids"],
@@ -419,7 +419,7 @@ C(Carte("tnd-c-dsm2", "067-02", "scores", "Deux dimensions du TSA", "multiple", 
     ["Neurodéveloppement", "Dyade"],
     "Dyade",
     "Le DSM-5 retient une dyade : déficits persistants de la communication et des interactions sociales, et comportements, intérêts ou activités restreints et répétitifs.",
-    DSM5, saisie=multiple("+Déficit de communication sociale", "+Comportements restreints et répétitifs", "Retard de langage exigé", "Déficit intellectuel exigé")))
+    DSM5, saisie=multiple("+Déficit de communication sociale", "+Comportements restreints et répétitifs", "Retard de langage", "Déficit intellectuel")))
 C(Carte("tnd-c-dsm3", "067-02", "scores", "Outils d’évaluation du TSA", "unique", 3,
     "TSA : outil standardisé d’observation ?",
     ["ADOS"],

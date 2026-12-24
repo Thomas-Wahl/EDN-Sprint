@@ -36,7 +36,7 @@ C(Carte("dpm-alerte-2-6", "55-04", "signes", "Signes d’alerte entre 2 et 6 ans
     ["Communication", "Jeu"],
     "Repérage des situations anormales du petit enfant",
     "Signes d’alerte (HAS 2020) : à 2 ans, absence d’association de deux mots, de pointage, de jeu de faire-semblant ; à 3 ans, absence de phrase, langage inintelligible pour l’entourage, incapacité à monter les escaliers ou à jouer avec d’autres enfants ; à 4 ans, ne peut pas copier une croix ni dessiner un bonhomme ; à tout âge, régression, difficultés relationnelles, stéréotypies, inquiétude des parents ou de l’école. Ils justifient une consultation dédiée et l’orientation vers une plateforme de coordination et d’orientation (PCO).",
-    HAS, saisie=multiple("+Absence de phrase", "+Langage inintelligible pour l’entourage", "+Absence de jeu avec les autres enfants", "+Perte d’acquisitions", "Ne copie pas encore un losange", "Ne sait pas encore lire")))
+    HAS, saisie=multiple("+Absence de phrase", "+Langage inintelligible pour l’entourage", "+Absence de jeu avec les autres enfants", "+Perte d’acquisitions", "Ne copie pas encore un losange", "Lecture non acquise")))
 C(Carte("dpm-sphincters", "55-05", "seuils", "Contrôle sphinctérien et sommeil", "truefalse", 1,
     "Sommeil, alimentation et propreté de l’enfant : vrai ou faux ?",
     ["Propreté nocturne acquise vers 3-4 ans"],
@@ -99,7 +99,7 @@ C(Carte("dpm-apprentissage", "55-13", "maladies", "Diagnostic d’un trouble des
     ["Résistance à l’intervention", "Exclusion"],
     "Troubles spécifiques",
     "Trouble spécifique des apprentissages (dyslexie, dysorthographie, dyscalculie) : difficultés persistant au moins 6 mois malgré une aide ciblée, performances nettement inférieures à l’attendu pour l’âge, retentissement scolaire, début pendant la scolarité, et non expliquées par un TDI, un déficit sensoriel, un trouble neurologique ou un défaut d’enseignement. Une dyslexie ne se diagnostique qu’après au moins 18 mois d’apprentissage de la lecture (fin de CE1). Bilan orthophonique, audition, vision, voire bilan neuropsychologique.",
-    HAS, saisie=multiple("+Persistance malgré une aide ciblée", "+Absence de déficit sensoriel", "+Absence de trouble du développement intellectuel", "+Retentissement scolaire", "Diagnostic possible dès la grande section de maternelle", "Diagnostic sur un seul trimestre de difficultés")))
+    HAS, saisie=multiple("+Persistance malgré une aide ciblée", "+Absence de déficit sensoriel", "+Absence de trouble du développement intellectuel", "+Retentissement scolaire", "Quotient intellectuel supérieur à 120", "Difficultés depuis un trimestre")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -339,11 +339,11 @@ C(Carte("dpm-l-tnd2", "055-09", "etiologies", "Facteurs de risque des TND", "mul
     HAS, saisie=multiple("+Retard de croissance intra-utérin", "+Encéphalopathie anoxo-ischémique", "+Apparenté du premier degré atteint", "Allaitement maternel", "Naissance par césarienne programmée à terme")))
 C(Carte("dpm-l-tnd3", "055-09", "seuils", "Durée du suivi des enfants à risque", "unique", 3,
     "Enfant à risque de TND : suivi rapproché jusqu’à quel âge ?",
-    ["Au moins 7 ans"],
+    ["Jusqu’à 7 ans au moins"],
     ["Repérage", "Développement"],
     "Durée",
     "Les enfants à risque de TND (grande prématurité, RCIU, encéphalopathie néonatale…) justifient un suivi rapproché du développement jusqu’à au moins 7 ans (HAS).",
-    HAS, saisie=unique("+Au moins 7 ans", "Jusqu’à 6 mois", "Jusqu’à 2 ans", "Jusqu’à 18 ans")))
+    HAS, saisie=unique("+Jusqu’à 7 ans au moins", "Jusqu’à 6 mois", "Jusqu’à 2 ans", "Jusqu’à 18 ans")))
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("dpm-c-som1", "055-06", "signes", "Troubles du sommeil ou de l’alimentation préoccupants", "multiple", 3,

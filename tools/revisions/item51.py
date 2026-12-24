@@ -228,7 +228,7 @@ C(Carte("mict-n3-enq1", "051-01", "signes", "Trouble mictionnel de l’enfant : 
     ["Vessie", "Enfant"],
     "Enquête",
     "L’enquête clinique associe interrogatoire (caractère primaire ou secondaire, calendrier mictionnel, apports hydriques, constipation, infections urinaires, contexte familial, retentissement psychologique) et examen (organes génitaux, fosse lombosacrée à la recherche d’un dysraphisme occulte : touffe de poils, fossette, angiome) avec bandelette urinaire.",
-    CNPU, saisie=multiple("+Calendrier mictionnel", "+Recherche de constipation", "+Examen de la région lombosacrée", "+Bandelette urinaire", "Cystographie rétrograde d’emblée", "Urodynamique d’emblée")))
+    CNPU, saisie=multiple("+Calendrier mictionnel", "+Recherche de constipation", "+Examen de la région lombosacrée", "+Bandelette urinaire", "Cystographie rétrograde", "Bilan urodynamique")))
 C(Carte("mict-n3-ass1", "051-04", "complications", "Troubles mictionnels de l’enfant : associations", "match", 2,
     "Associer chaque trouble associé à son lien avec les troubles mictionnels",
     ["Appariement"],

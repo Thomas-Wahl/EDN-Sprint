@@ -675,7 +675,7 @@ C(Carte("prc-t3-pol1", "059-07", "sante-publique", "Secret et forces de l’ordr
     ["Police", "Patient"],
     "Conduite",
     "Obligation de prise en charge : le code de déontologie impose de soigner avec la même conscience toute personne quelle que soit sa situation (article R.4127-7) ; le secret professionnel s’impose à tous, y compris vis-à-vis des forces de l’ordre, hors dérogations légales.",
-    CNOM, saisie=unique("+Opposer le secret professionnel", "Transmettre le dossier sur simple demande", "Transmettre si le patient est sans papiers", "Transmettre oralement sans écrit")))
+    CNOM, saisie=unique("+Opposer le secret professionnel", "Transmettre le dossier sur simple demande", "Transmettre si le patient est sans papiers", "Prévenir la famille du patient")))
 C(Carte("prc-t3-puma1", "059-11", "sante-publique", "Assurance maladie de base", "unique", 2,
     "Personne résidant régulièrement en France, sans emploi : assurance maladie de base ?",
     ["PUMa"],
@@ -765,7 +765,7 @@ C(Carte("v70-059-01", "059-03", "sante-publique", "Précarité", "unique", 4,
     ["Un seul revenu", "Mère seule surtout"],
     "Santé publique",
     "Environ un tiers des personnes vivant en famille monoparentale sont pauvres.",
-    ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Monoparentale", "Couple sans enfant", "Couple avec un enfant", "Retraités en couple")))
+    ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Monoparentale", "Couple sans enfant", "Famille d’accueil", "Retraités en couple")))
 C(Carte("v70-059-02", "059-06", "scores", "Précarité", "unique", 4,
     "EPICES : combien de questions comporte ce score ?",
     ["11"],

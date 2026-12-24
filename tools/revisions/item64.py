@@ -393,11 +393,11 @@ C(Carte("bip-n-epi1", "064-05", "maladies", "Retard diagnostique", "single", 4,
     CNUP, saisie=unique("+8 à 10 ans", "6 mois", "1 an", "30 ans")))
 C(Carte("bip-n-epi2", "064-05", "maladies", "Sex-ratio du type I", "single", 5,
     "Bipolaire type I : sex-ratio ?",
-    ["Proche de 1"],
+    ["1 femme pour 1 homme"],
     ["Homme", "Femme"],
     "Épidémiologie",
     "Le sex-ratio est proche de 1 pour le type I (prédominance féminine pour le type II et les épisodes dépressifs).",
-    CNUP, saisie=unique("+Proche de 1", "4 femmes pour 1 homme", "4 hommes pour 1 femme", "10 femmes pour 1 homme")))
+    CNUP, saisie=unique("+1 femme pour 1 homme", "4 femmes pour 1 homme", "4 hommes pour 1 femme", "10 femmes pour 1 homme")))
 C(Carte("bip-n-epi3", "064-05", "maladies", "Âge de début", "single", 4,
     "Trouble bipolaire : âge de début typique ?",
     ["15-25 ans"],
@@ -413,7 +413,7 @@ C(Carte("bip-m-som1", "064-16", "prises-en-charge", "Suivi somatique du bipolair
     ["Métabolique", "Généraliste"],
     "Surveillance",
     "Le médecin généraliste, en lien avec le psychiatre, surveille le syndrome métabolique (poids, périmètre abdominal, pression artérielle, glycémie, bilan lipidique sous antipsychotiques), la fonction rénale, thyroïdienne et la calcémie régulièrement sous lithium, le tabac, et le risque suicidaire.",
-    CANMAT, saisie=multiple("+Poids et périmètre abdominal", "+Bilan lipidique", "+Pression artérielle", "+Calcémie sous lithium", "Densitométrie annuelle", "Coloscopie annuelle")))
+    CANMAT, saisie=multiple("+Poids et périmètre abdominal", "+Bilan lipidique", "+Pression artérielle", "+Calcémie sous lithium", "Densitométrie osseuse", "Coloscopie")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("bip-r-edc1", "064-09", "signes", "Épisode dépressif caractérisé", "truefalse", 4,

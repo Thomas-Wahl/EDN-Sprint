@@ -37,7 +37,7 @@ C(Carte("rad-signes", "95-02", "signes", "Caractéristiques d’une radiculalgie
     ["Topographie", "Douleur rachidienne"],
     "Radiculaire",
     "Radiculalgie : douleur à trajet précis dans un dermatome, souvent jusqu’au pied, impulsive à la toux, à l’éternuement ou à la défécation, avec signe de Lasègue (L5, S1) ou de Léri (L3, L4), parfois paresthésies, déficit ou abolition d’un réflexe.",
-    COFER, saisie=multiple("+Trajet dermatomique", "+Impulsivité à la toux", "+Signe de Lasègue", "+Lombalgie associée", "Douleur diffuse des deux membres", "Douleur calmée par la toux")))
+    COFER, saisie=multiple("+Trajet dermatomique", "+Impulsivité à la toux", "+Signe de Lasègue", "+Lombalgie associée", "Douleur diffuse des deux membres", "Soulagement par la toux")))
 C(Carte("rad-plexo", "95-03", "maladies", "Plexopathies", "match", 3,
     "Associe chaque tableau à la plexopathie",
     ["Apex pulmonaire et Horner : Pancoast-Tobias"],
@@ -60,7 +60,7 @@ C(Carte("rad-diff", "95-05", "maladies", "Diagnostics différentiels des radicul
     ["Douleur projetée", "Examen de la hanche"],
     "Différentiel",
     "Différentiels : douleurs projetées non radiculaires (lombalgie avec irradiation sans trajet précis), coxarthrose, sacro-iliite, tendinopathie du moyen fessier, artériopathie (claudication), méralgie paresthésique, neuropathie tronculaire, polyneuropathie.",
-    COFER, saisie=multiple("+Coxarthrose", "+Artériopathie des membres inférieurs", "+Méralgie paresthésique", "+Tendinopathie du moyen fessier", "Hernie discale L5-S1", "Sciatique L5 par hernie discale")))
+    COFER, saisie=multiple("+Coxarthrose", "+Artériopathie des membres inférieurs", "+Méralgie paresthésique", "+Tendinopathie du moyen fessier", "Hernie discale L5-S1", "Syndrome du canal carpien")))
 C(Carte("rad-urg", "95-06", "signes", "Radiculalgies graves", "multi", 1,
     "Situations d’urgence devant une radiculalgie ?",
     ["Queue de cheval, déficit moteur, hyperalgie"],
@@ -97,7 +97,7 @@ C(Carte("rad-cc", "95-10", "signes", "Syndrome du canal carpien", "multi", 1,
     ["Nerf médian", "Geste soulageant"],
     "Médian",
     "Canal carpien : paresthésies nocturnes des trois premiers doigts et de la moitié latérale du 4e, réveillant le patient, soulagées en secouant la main ; signes de Tinel et de Phalen ; puis hypoesthésie, faiblesse du court abducteur et amyotrophie thénarienne latérale.",
-    HAS_CC, saisie=multiple("+Paresthésies nocturnes", "+Trois premiers doigts", "+Signe de Phalen", "+Soulagement en secouant la main", "Atteinte du cinquième doigt", "Atteinte du bord ulnaire de la main")))
+    HAS_CC, saisie=multiple("+Paresthésies nocturnes", "+Trois premiers doigts", "+Signe de Phalen", "+Soulagement en secouant la main", "Atteinte du cinquième doigt", "Douleur du bord ulnaire")))
 C(Carte("rad-cc-exam", "95-11", "biologie", "Examens dans un syndrome canalaire", "truefalse", 2,
     "Vrai ou faux sur les examens d’un syndrome du canal carpien",
     ["Diagnostic clinique ; ENMG si doute, gravité ou avant chirurgie"],
@@ -709,7 +709,7 @@ C(Carte("rad-c3-irm1", "095-07", "imagerie", "Radiculalgie : imagerie urgente", 
     ["Sciatique", "IRM"],
     "Urgence",
     "Radiculalgie commune : pas d’imagerie d’emblée ; IRM indiquée en urgence en cas de forme compliquée (queue de cheval, déficit moteur, hyperalgique), de suspicion de cause symptomatique (drapeaux rouges), et en dehors de l’urgence si un geste est envisagé ou en cas de persistance malgré le traitement après 6-8 semaines ; les radiographies standard n’apportent rien au diagnostic de hernie.",
-    HAS_LOMB, saisie=multiple("+Déficit moteur", "+Troubles sphinctériens", "+Suspicion de cause tumorale", "Sciatique commune de 10 jours", "Lombalgie commune")))
+    HAS_LOMB, saisie=multiple("+Déficit moteur", "+Troubles sphinctériens", "+Suspicion de cause tumorale", "Sciatique commune de 10 jours", "Lumbago après un effort")))
 C(Carte("rad-c3-fib1", "095-15", "signes", "Paralysie fibulaire vs L5", "truefalse", 3,
     "Pied tombant : paralysie fibulaire ou L5, vrai ou faux ?",
     ["Vrai/Faux"],
@@ -803,7 +803,7 @@ C(Carte("rad-i3-sym1", "095-04", "etiologies", "Radiculalgie symptomatique", "mu
     ["Nerf", "Dos"],
     "Symptomatique",
     "Radiculalgie commune : hernie discale du sujet jeune, arthrose zygapophysaire du sujet âgé ; drapeaux rouges (fièvre, AEG, douleur nocturne, trajet non systématisé) imposant de chercher une radiculalgie symptomatique : infection (spondylodiscite, épidurite), tumeur (métastase, neurinome).",
-    COFER, saisie=multiple("+Trajet non systématisé", "+Douleur nocturne", "+Fièvre", "Trajet L5 typique impulsif", "Douleur impulsive à la toux")))
+    COFER, saisie=multiple("+Trajet non systématisé", "+Douleur nocturne", "+Fièvre", "Trajet L5 typique impulsif", "Douleur accrue par la toux")))
 C(Carte("rad-ov2-irm1", "095-19", "imagerie", "Sciatique L5 : hernie en cause", "unique", 3,
     "Sciatique L5 : hernie discale la plus probable en IRM ?",
     ["L4-L5 postéro-latérale"],
@@ -867,7 +867,7 @@ C(Carte("rad-m3-ccc1", "095-14", "etiologies", "Canal carpien : causes", "multip
     ["Main", "Poignet"],
     "Étiologies",
     "Le syndrome du canal carpien est le plus souvent idiopathique chez la femme vers la ménopause ; causes à rechercher : grossesse (souvent régressif après l’accouchement), hypothyroïdie, diabète, acromégalie, amylose (transthyrétine, dialyse), polyarthrite rhumatoïde (ténosynovite), fracture du radius distal, arthrose ; maladie professionnelle (tableau 57, gestes répétés).",
-    COFER, saisie=multiple("+Grossesse", "+Hypothyroïdie", "+Amylose à transthyrétine", "Hyperthyroïdie", "Hypertension artérielle")))
+    COFER, saisie=multiple("+Grossesse", "+Hypothyroïdie", "+Amylose à transthyrétine", "Hyperthyroïdie", "Asthme allergique")))
 
 # --- couverture 2026-12 (vague 46) ---
 C(Carte("rad-n3-can1", "095-10", "signes", "Syndrome du canal carpien", "multiple", 2,
@@ -1386,11 +1386,11 @@ C(Carte("v71-095-31", "095-12", "imagerie", "Un temps qui s’allonge", "unique"
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Latence motrice distale allongée", "Amplitude sensitive augmentée", "Réflexe H aboli", "Fibrillation du biceps")))
 C(Carte("v71-095-32", "095-12", "signes", "Deux doigts repliés", "unique", 2,
     "Interosseux paralysés, 4e et 5e doigts fléchis : quel aspect de la main ?",
-    ["Griffe cubitale"],
+    ["Main en griffe cubitale"],
     ["Signe de Froment", "Gouttière du coude"],
     "Aspect",
     "Le signe de Froment l’accompagne.",
-    ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Griffe cubitale", "Main de singe", "Main tombante", "Main d’accoucheur")))
+    ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Main en griffe cubitale", "Main de singe", "Main tombante", "Main d’accoucheur")))
 C(Carte("v71-095-33", "095-15", "signes", "Le petit juif", "unique", 1,
     "Petit doigt engourdi après des heures d’appui : à quel niveau le nerf ulnaire souffre-t-il ?",
     ["Coude"],

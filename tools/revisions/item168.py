@@ -396,7 +396,7 @@ C(Carte("herp-r-pcr1", "168-14", "biologie", "PCR des herpèsvirus", "multiple",
     ["LCS", "Vésicule"],
     "Diagnostic",
     "Les formes typiques se diagnostiquent cliniquement ; PCR (écouvillonnage d’une vésicule, LCS, humeur aqueuse) si atteinte du système nerveux central, forme atypique ou grave, immunodéprimé, femme enceinte, nouveau-né, atteinte oculaire ; la sérologie n’a pas d’intérêt pour diagnostiquer une récurrence.",
-    PILLY, saisie=multiple("+Atteinte neurologique", "+Forme atypique", "+Femme enceinte", "+Nouveau-né", "Herpès labial typique récurrent", "Zona thoracique typique de l’adulte")))
+    PILLY, saisie=multiple("+Atteinte neurologique", "+Forme atypique", "+Femme enceinte", "+Nouveau-né", "Herpès labial récidivant", "Zona thoracique de l’adulte")))
 C(Carte("herp-r-tr1", "168-01", "mecanismes", "Transmission HSV et VZV", "truefalse", 4,
     "Transmission des herpèsvirus : vrai ou faux ?",
     ["Évaluer"],
@@ -535,7 +535,7 @@ C(Carte("herp-b3-ram1", "168-09", "complications", "Zona auriculaire", "multiple
     ["Zona", "Oreille"],
     "Géniculé",
     "Complications du zona : douleurs post-zostériennes (surtout après 50 ans), zona ophtalmique (kératite, uvéite, rarement nécrose rétinienne), zona auriculaire du ganglion géniculé avec éruption de la zone de Ramsay-Hunt, paralysie faciale périphérique et troubles cochléovestibulaires ; vascularite cérébrale ; formes disséminées de l’immunodéprimé.",
-    PILLY, saisie=multiple("+Paralysie faciale périphérique", "+Vésicules de la conque", "+Surdité ou vertiges", "Ptosis bilatéral", "Mydriase bilatérale")))
+    PILLY, saisie=multiple("+Paralysie faciale périphérique", "+Vésicules de la conque", "+Surdité ou vertiges", "Ptosis", "Mydriase")))
 C(Carte("herp-b3-dpz1", "168-09", "medicaments", "Douleurs post-zostériennes : traitement", "unique", 2,
     "Douleurs post-zostériennes : classe médicamenteuse de fond ?",
     ["Antidépresseur tricyclique"],
@@ -638,7 +638,7 @@ C(Carte("herp-i3-zona1", "168-15", "medicaments", "Zona : antiviral", "multiple"
     ["Virus", "Douleur"],
     "Antiviral",
     "Zona : valaciclovir 1 g trois fois par jour pendant 7 jours, dans les 72 h, chez le sujet de plus de 50 ans pour prévenir les douleurs post-zostériennes, en cas de zona ophtalmique ou d’immunodépression ; soins locaux (toilette au savon doux, antiseptique local si besoin) ; pas d’aspirine chez l’enfant (syndrome de Reye) ; AINS déconseillés (dermohypodermite nécrosante).",
-    PILLY, saisie=multiple("+Sujet de plus de 50 ans", "+Zona ophtalmique", "+Immunodépression", "Zona intercostal de l’enfant sain", "Zona de l’adulte jeune sain vu au 7e jour")))
+    PILLY, saisie=multiple("+Sujet de plus de 50 ans", "+Zona ophtalmique", "+Immunodépression", "Zona intercostal de l’enfant sain", "Zona de l’adulte jeune au 7e jour")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("herp-l3-pi1", "168-11", "signes", "Primo-infection herpétique génitale", "truefalse", 2,

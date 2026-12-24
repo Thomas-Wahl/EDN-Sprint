@@ -85,7 +85,7 @@ C(Carte("frenf-supracondylienne", "364-09", "complications", "Gravité d’une f
     ["Vascularisation", "Nerf interosseux antérieur"],
     "Fracture supracondylienne",
     "La fracture supracondylienne de l’humérus (chute sur la main, coude en extension) est la fracture grave du coude de l’enfant. Signes de gravité à rechercher et noter avant tout geste : ischémie (pouls radial absent, main pâle et froide, temps de recoloration allongé), atteinte nerveuse (nerf interosseux antérieur, branche du médian : impossibilité de faire le signe OK ; nerf radial ; nerf ulnaire), menace ou ouverture cutanée, déplacement important. Après réduction, surveiller le syndrome des loges (douleur croissante à l’extension passive des doigts), risque de syndrome de Volkmann. Séquelle tardive : cubitus varus.",
-    SOFOP, saisie=multiple("+Pouls radial absent", "+Impossibilité de faire le signe OK", "+Menace cutanée", "+Douleur à l’extension passive des doigts", "Ecchymose du pli du coude isolée", "Douleur à la palpation isolée")))
+    SOFOP, saisie=multiple("+Pouls radial absent", "+Impossibilité de faire le signe OK", "+Menace cutanée", "+Douleur à l’extension passive des doigts", "Ecchymose du pli du coude", "Douleur à la palpation")))
 C(Carte("frenf-condyle", "364-10", "imagerie", "Fracture du condyle latéral", "truefalse", 2,
     "Fracture du condyle latéral du coude : vrai ou faux ?",
     ["Articulaire, peu visible, incidences obliques, risque de pseudarthrose"],

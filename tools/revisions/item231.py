@@ -587,11 +587,11 @@ C(Carte("ekg-h-fa1", "231-14", "signes", "FA : trémulation", "truefalse", 5,
                           "F Les intervalles RR sont réguliers | Les intervalles RR sont irréguliers")))
 C(Carte("ekg-h-esv1", "231-18", "signes", "ESV : repos compensateur", "single", 5,
     "Extrasystole ventriculaire : pause qui la suit ?",
-    ["Repos compensateur complet"],
+    ["Pause compensatrice complète"],
     ["QRS large", "Prématuré"],
     "ECG",
     "ESV : QRS prématuré large, non précédé d’une onde P, suivi d’un repos compensateur complet. ESA : onde P prématurée de morphologie différente, QRS fin, repos non compensateur. Rechercher une cardiopathie et une dyskaliémie si ESV nombreuses.",
-    CNEC, saisie=unique("+Repos compensateur complet", "Pause non compensatrice courte", "Pause brève non mesurable", "Pause suivie d’une onde P rétrograde")))
+    CNEC, saisie=unique("+Pause compensatrice complète", "Pause non compensatrice courte", "Pause brève non mesurable", "Pause suivie d’une onde P rétrograde")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("ekg-d-sca1", "231-25", "signes", "Sus-décalage ST", "single", 4,

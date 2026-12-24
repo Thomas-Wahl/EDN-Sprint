@@ -61,7 +61,7 @@ C(Carte("dra-gravite", "359-06", "signes", "Signes de gravité respiratoire", "m
     "Gravité",
     "Signes de lutte (tirage, battement des ailes du nez, balancement thoraco-abdominal), d’épuisement (bradypnée, pauses), et de retentissement (cyanose, sueurs, troubles de conscience, choc).",
     SRLF, saisie=multiple("+Balancement thoraco-abdominal", "+Cyanose", "+Troubles de la conscience", "+Battement des ailes du nez",
-                          "Toux grasse isolée", "Fièvre isolée")))
+                          "Toux grasse", "Fièvre à 38,5 °C")))
 C(Carte("dra-gaz", "359-06", "biologie", "Gaz du sang de gravité", "truefalse", 3,
     "Gaz du sang d’une détresse respiratoire : vrai ou faux ?",
     ["Acidose hypercapnique et hyperlactatémie sont des signes de gravité"],
@@ -839,7 +839,7 @@ C(Carte("dra-m3-gaz1", "359-06", "signes", "Détresse respiratoire : gravité", 
     ["Souffle", "Gravité"],
     "Gravité",
     "Signes de gravité : signes cliniques de lutte (tirage, balancement thoraco-abdominal), signes de retentissement (cyanose, sueurs, tachycardie), signes d’hypercapnie (céphalées, sueurs, astérixis, troubles de conscience), signes d’épuisement (bradypnée) ; gazométrie : hypoxémie profonde malgré l’oxygène, acidose respiratoire pH < 7,35 avec PaCO2 > 45 mmHg ; les troubles de conscience font discuter l’intubation.",
-    SRLF, saisie=multiple("+Respiration abdominale paradoxale", "+Astérixis", "+pH < 7,35 avec PaCO2 > 45 mmHg", "PaO2 à 85 mmHg en air ambiant", "SpO2 à 97 % en air ambiant")))
+    SRLF, saisie=multiple("+Respiration abdominale paradoxale", "+Astérixis", "+pH < 7,35 avec PaCO2 > 45 mmHg", "PaO2 à 85 mmHg en air ambiant", "SpO2 à 97 % sans oxygène")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("dra-o3-grav1", "359-06", "signes", "Détresse respiratoire : signes de gravité", "match", 2,
@@ -938,7 +938,7 @@ C(Carte("dra-ov4-pomp1", "359-04", "mecanismes", "Hypoventilation alvéolaire pu
     ["Hypoventilation alvéolaire", "Poumon sain"],
     "Atteinte de la commande ventilatoire",
     "Le surdosage en opioïdes déprime la commande ventilatoire : hypoventilation alvéolaire pure, avec hypercapnie et hypoxémie proportionnelle, mais gradient alvéolo-artériel en oxygène normal car le poumon est sain. Un gradient élevé oriente au contraire vers une atteinte du parenchyme (shunt, inégalités ventilation-perfusion). Traitement : naloxone, assistance ventilatoire si besoin.",
-    SRLF, saisie=unique("+Hypercapnie, gradient alvéolo-artériel normal", "Hypoxémie pure, gradient alvéolo-artériel élevé", "Hypocapnie, gradient alvéolo-artériel élevé", "Hypercapnie, gradient alvéolo-artériel élevé")))
+    SRLF, saisie=unique("+Hypercapnie, gradient alvéolo-artériel normal", "Hypoxémie pure, gradient alvéolo-artériel élevé", "Hypocapnie, gradient alvéolo-artériel normal", "Hypercapnie, gradient alvéolo-artériel élevé")))
 C(Carte("dra-ov4-sdra1", "359-05", "maladies", "SDRA : sévérité selon PaO2/FiO2, modéré entre 100 et 200", "unique", 6,
     "Pneumonie, opacités bilatérales, cœur normal, ventilé, PaO2/FiO2 à {110-190} : diagnostic ?",
     ["SDRA modéré"],

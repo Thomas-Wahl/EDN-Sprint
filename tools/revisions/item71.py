@@ -69,7 +69,7 @@ C(Carte("am-comorb", "71-07", "maladies", "Comorbidités de l’anorexie", "mult
     "Comorbidités",
     "Dépression, troubles anxieux, TOC, troubles de la personnalité, conduites suicidaires et addictions sont fréquents et à dépister.",
     AESP, saisie=multiple("+Épisode dépressif caractérisé", "+Trouble obsessionnel compulsif", "+Trouble anxieux", "+Idées suicidaires",
-                          "Trouble bipolaire de type 1 constant", "Schizophrénie constante")))
+                          "Trouble bipolaire de type 1", "Schizophrénie")))
 C(Carte("am-evol", "71-08", "complications", "Évolution de l’anorexie mentale", "recall", 4,
     "Proportion approximative de guérison d’une anorexie mentale à long terme ?",
     ["Environ la moitié", "50 %", "Un sur deux"],
@@ -1197,7 +1197,7 @@ C(Carte("am-ov2-psy1", "071-12", "prises-en-charge", "Thérapie familiale : indi
     ["Parents", "Psychothérapie"],
     "Indication",
     "La thérapie familiale est la psychothérapie la plus validée de l’anorexie mentale de l’adolescent ; chez l’adulte, on privilégie des psychothérapies individuelles spécifiques (TCC, MANTRA, thérapies psychodynamiques), en impliquant l’entourage ; la boulimie et l’hyperphagie boulimique relèvent d’abord de la TCC.",
-    HAS, saisie=unique("+Anorexie mentale de l’adolescent", "Boulimie de l’adulte", "Hyperphagie boulimique de l’adulte", "Anorexie mentale de l’adulte")))
+    HAS, saisie=unique("+Anorexie mentale de l’adolescent", "Boulimie de l’adulte", "Hyperphagie boulimique de l’adulte", "Pica de l’enfant")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("am-j3-bou1", "071-23", "prises-en-charge", "Boulimie : hospitalisation", "multiple", 2,
@@ -1361,7 +1361,7 @@ C(Carte("am-o3-bdia1", "071-16", "signes", "Boulimie : démarche diagnostique", 
     ["Digestif", "Crises"],
     "Diagnostic",
     "Démarche : rechercher activement les crises et les comportements compensatoires (vomissements provoqués, usage de laxatifs ou de diurétiques, jeûne, exercice excessif), survenant hors épisode d’anorexie mentale ; poids souvent normal ce qui rend le trouble discret ; examen : érosion de l’émail dentaire liées aux vomissements provoqués, signe de Russell, parotides ; bilan des complications : kaliémie, ECG.",
-    DSM, saisie=multiple("+Recherche de vomissements provoqués", "+Recherche de laxatifs", "+Examen dentaire", "+Kaliémie", "IRM hypophysaire systématique", "Scanner abdominal systématique")))
+    DSM, saisie=multiple("+Recherche de vomissements provoqués", "+Recherche de laxatifs", "+Examen dentaire", "+Kaliémie", "IRM hypophysaire", "Scanner abdominal")))
 
 # --- couverture 2026-12 (vague 48) ---
 C(Carte("am-p3-mer1", "071-34", "seuils", "Mérycisme : durée", "unique", 2,
@@ -1565,7 +1565,7 @@ C(Carte("v70-071-10", "071-21", "biologie", "Boulimie", "unique", 7,
     ["Perte d’acide gastrique", "Chlore bas"],
     "Biologie",
     "Acidose plutôt si laxatifs.",
-    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Alcalose métabolique", "Acidose métabolique", "Acidose respiratoire", "Acidose mixte")))
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Alcalose métabolique", "Acidose métabolique", "Acidose respiratoire", "Alcalose respiratoire")))
 C(Carte("v70-071-11", "071-21", "signes", "Boulimie", "unique", 7,
     "Boulimie : que chercher à l’examen des dents ?",
     ["Érosion de l’émail"],

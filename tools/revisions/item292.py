@@ -50,7 +50,7 @@ C(Carte("dgk-signes-generaux", "292-06", "signes", "Signes généraux en cancér
     ["AEG", "Performance status"],
     "Signes généraux",
     "Signes généraux : altération de l’état général (asthénie, anorexie, amaigrissement), fièvre prolongée inexpliquée, sueurs nocturnes (lymphomes), prurit (lymphome de Hodgkin). L’état général est coté par le performance status OMS/ECOG (0 : activité normale ; 4 : alitement permanent), facteur pronostique et décisionnel majeur.",
-    CNEC, saisie=multiple("+Amaigrissement inexpliqué", "+Fièvre prolongée", "+Sueurs nocturnes", "+Asthénie", "Prise de poids rapide isolée", "Polyurie isolée")))
+    CNEC, saisie=multiple("+Amaigrissement inexpliqué", "+Fièvre prolongée", "+Sueurs nocturnes", "+Asthénie", "Prise de poids rapide", "Polyurie")))
 C(Carte("dgk-biologie", "292-07", "biologie", "Altérations biologiques", "multi", 2,
     "Altérations biologiques fréquentes au cours des cancers ?",
     ["Anémie, syndrome inflammatoire, hypercalcémie, LDH"],
@@ -475,11 +475,11 @@ C(Carte("v70-292-10", "292-08", "biologie", "Marqueurs tumoraux", "unique", 7,
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Aucun", "PSA", "CA 19-9", "ACE")))
 C(Carte("v70-292-11", "292-14", "signes", "TNM", "unique", 7,
     "TNM : que signifie Tis ?",
-    ["Carcinome in situ"],
+    ["Tumeur in situ"],
     ["Membrane basale intacte", "Pas de métastase"],
     "Sémiologie",
     "T0 : pas de tumeur retrouvée.",
-    ("UICC · TNM Classification of Malignant Tumours, 8th edition (2017)", "https://www.uicc.org/resources/tnm"), saisie=unique("+Carcinome in situ", "Tumeur inconnue", "Tumeur inopérable", "Tumeur récidivante")))
+    ("UICC · TNM Classification of Malignant Tumours, 8th edition (2017)", "https://www.uicc.org/resources/tnm"), saisie=unique("+Tumeur in situ", "Tumeur inconnue", "Tumeur inopérable", "Tumeur récidivante")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-292-12", "292-05", "etiologies", "Syndromes paranéoplasiques", "unique", 7,
@@ -526,11 +526,11 @@ C(Carte("v71-292-04", "292-03", "maladies", "La dernière lettre du trio", "uniq
     ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Métastases à distance", "Taille de la tumeur", "Ganglions régionaux", "Grade histologique")))
 C(Carte("v71-292-05", "292-14", "maladies", "Encore derrière la membrane", "unique", 1,
     "Compte rendu de conisation classé pTis : que lire au patient ?",
-    ["Carcinome in situ"],
+    ["Tumeur in situ"],
     ["Membrane basale respectée", "Pas de métastase possible"],
     "Signification",
     "La membrane basale est respectée.",
-    ("UICC · TNM Classification of Malignant Tumours, 8th edition (2017)", "https://www.uicc.org/resources/tnm"), saisie=unique("+Carcinome in situ", "Tumeur invasive débutante", "Tumeur non retrouvée", "Tumeur étendue aux organes voisins")))
+    ("UICC · TNM Classification of Malignant Tumours, 8th edition (2017)", "https://www.uicc.org/resources/tnm"), saisie=unique("+Tumeur in situ", "Tumeur invasive débutante", "Tumeur non retrouvée", "Tumeur étendue aux organes voisins")))
 C(Carte("v71-292-06", "292-03", "scores", "Debout plus que couché", "unique", 2,
     "Patient autonome mais incapable de travailler, OMS 2 : combien de temps passe-t-il au lit ?",
     ["Alité moins d’un demi-jour"],

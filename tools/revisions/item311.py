@@ -109,7 +109,7 @@ C(Carte("rein-meta", "311-04", "complications", "Sites métastatiques", "multi",
     ["Lâchers de ballons", "Métastases osseuses lytiques"],
     "Dissémination hématogène",
     "Le cancer du rein métastase surtout au poumon (nodules en lâcher de ballons), à l’os (lésions lytiques, hypervascularisées), aux ganglions rétropéritonéaux, au foie, aux surrénales et au cerveau. Environ un quart des patients sont métastatiques au diagnostic ou le deviennent.",
-    CFU, saisie=multiple("+Poumon", "+Os", "+Cerveau", "+Surrénale", "Péritoine en premier lieu", "Rate en premier lieu")))
+    CFU, saisie=multiple("+Poumon", "+Os", "+Cerveau", "+Surrénale", "Péritoine", "Rate")))
 C(Carte("rein-thrombus", "311-04", "complications", "Extension veineuse", "truefalse", 3,
     "Extension veineuse du cancer du rein : vrai ou faux ?",
     ["Thrombus de la veine rénale puis cave"],

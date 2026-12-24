@@ -807,11 +807,11 @@ C(Carte("v71-341-08", "341-05", "scores", "Épaisseur de sang", "unique", 6,
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Fisher", "WFNS", "Hunt et Hess", "Glasgow")))
 C(Carte("v71-341-09", "341-05", "imagerie", "Six premières heures", "unique", 5,
     "Scanner à deux heures d’un coup de tonnerre : quelle sensibilité ?",
-    ["Proche de 100 %"],
+    ["Environ 100 %"],
     ["Machine moderne, lecteur entraîné", "Baisse ensuite"],
     "Sensibilité",
     "Passé six heures, on complète par une ponction lombaire.",
-    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Proche de 100 %", "Environ 50 %", "Environ 70 %", "Environ 30 %")))
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Environ 100 %", "Environ 50 %", "Proche de 70 %", "Environ 30 %")))
 C(Carte("v71-341-10", "341-05", "imagerie", "Sang entre les hémisphères", "unique", 7,
     "Sang entre les deux hémisphères : quelle artère porte l’anévrisme ?",
     ["Communicante antérieure"],

@@ -547,7 +547,7 @@ C(Carte("ctr-n-cop1", "036-08", "prises-en-charge", "Pilule de 1re intention", "
     ["2e génération", "Thrombose"],
     "Molécule",
     "En première intention : pilule de 2e génération (lévonorgestrel) avec éthinylestradiol ≤ 30 µg, au moindre risque thromboembolique, après recherche des contre-indications (tabac après 35 ans, antécédent thromboembolique, migraine avec aura, HTA, thrombophilie).",
-    HAS, saisie=unique("+Lévonorgestrel", "Désogestrel associé à l’éthinylestradiol", "Cyprotérone associée à l’éthinylestradiol", "Drospirénone associée à l’éthinylestradiol")))
+    HAS, saisie=unique("+Lévonorgestrel", "Désogestrel", "Cyprotérone", "Drospirénone")))
 C(Carte("ctr-n-cop2", "036-08", "prises-en-charge", "Dose d’estrogène", "single", 5,
     "Pilule de 1re intention : dose d’éthinylestradiol ?",
     ["≤ 30 µg"],
@@ -767,7 +767,7 @@ C(Carte("ctr-c3-avt1", "036-15", "medicaments", "Œstroprogestatif : avantages",
     ["Contraception", "Bénéfices"],
     "Bénéfices",
     "Œstroprogestatif : régularise les cycles, réduit l’acné et les dysménorrhées, diminue le risque de cancer de l’ovaire et de l’endomètre. DIU au lévonorgestrel : indiqué dans les ménorragies fonctionnelles. Implant : saignements irréguliers. DIU au cuivre : sans hormone, longue durée.",
-    HAS, saisie=multiple("+Régularisation des cycles", "+Réduction de l’acné", "+Moins de dysménorrhées", "Prévention des thromboses", "Prévention des IST")))
+    HAS, saisie=multiple("+Régularisation des cycles", "+Réduction de l’acné", "+Moins de dysménorrhées", "Baisse de la tension artérielle", "Protection contre les IST")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("ctr-d3-ci1", "036-08", "medicaments", "Œstroprogestatifs : contre-indications", "multiple", 2,
@@ -790,7 +790,7 @@ C(Carte("ctr-d3-vasc1", "036-18", "medicaments", "Risque vasculaire : contracept
     ["Contraception", "Thrombose"],
     "Possibles",
     "Femme à risque vasculaire (tabac après 35 ans, HTA, diabète compliqué, migraine avec aura, d’antécédent thromboembolique) : préférer une méthode sans estrogène : DIU au cuivre ou au lévonorgestrel, implant, microprogestatif (désogestrel).",
-    HAS, saisie=multiple("+DIU au cuivre", "+Implant à l’étonogestrel", "+Microprogestatif", "Anneau vaginal œstroprogestatif", "Patch œstroprogestatif")))
+    HAS, saisie=multiple("+DIU au cuivre", "+Implant à l’étonogestrel", "+Microprogestatif", "Anneau vaginal", "Patch contraceptif")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("ctr-f3-ipp1", "036-16", "medicaments", "Contraception : contraceptifs et anticonvulsivants", "multiple", 2,
@@ -840,7 +840,7 @@ C(Carte("ctr-i3-vasc1", "036-18", "medicaments", "Contraception et risque vascul
     ["Contraception", "Vaisseaux"],
     "Risque",
     "Femme à risque vasculaire (tabac après 35 ans, HTA non contrôlée, antécédent thromboembolique, diabète compliqué, dyslipidémie, migraine avec aura) : préférer une méthode sans estrogène : DIU au cuivre ou au lévonorgestrel, implant, microprogestatif.",
-    HAS, saisie=multiple("+DIU au cuivre", "+Microprogestatif", "+DIU au lévonorgestrel", "Pilule œstroprogestative de 2e génération", "Patch œstroprogestatif")))
+    HAS, saisie=multiple("+DIU au cuivre", "+Microprogestatif", "+DIU au lévonorgestrel", "Pilule de 2e génération", "Patch contraceptif")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("ctr-j3-av1", "036-15", "medicaments", "Contraceptions : avantages et inconvénients", "match", 3,

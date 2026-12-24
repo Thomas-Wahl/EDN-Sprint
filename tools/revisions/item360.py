@@ -443,7 +443,7 @@ C(Carte("pnx-c3-gal1", "360-03", "signes", "Triade de Galliard", "multiple", 2,
     ["Plèvre", "Examen"],
     "Triade",
     "Pneumothorax : douleur thoracique brutale latérale augmentée par l’inspiration, dyspnée ; examen du côté atteint : triade de Galliard (tympanisme, abolition des vibrations vocales, abolition du murmure vésiculaire), parfois distension de l’hémithorax ; la matité oriente vers un épanchement liquidien.",
-    CEP, saisie=multiple("+Tympanisme", "+Abolition des vibrations vocales", "+Abolition du murmure vésiculaire", "Matité déclive", "Matité")))
+    CEP, saisie=multiple("+Tympanisme", "+Abolition des vibrations vocales", "+Abolition du murmure vésiculaire", "Murmure vésiculaire renforcé", "Matité")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("pnx-d3-dra1", "360-10", "prises-en-charge", "Drainage pleural : technique", "multiple", 2,

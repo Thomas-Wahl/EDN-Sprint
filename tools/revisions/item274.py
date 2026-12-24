@@ -296,7 +296,7 @@ C(Carte("vomi-b3-enf1", "274-02", "etiologies", "Vomissements de l’enfant : ca
     ["Nourrisson", "Urgence"],
     "Graves",
     "Causes de vomissements chez l’enfant : reflux gastro-œsophagien, sténose du pylore, allergie aux protéines du lait de vache (éviction avec hydrolysat poussé), invagination, infections (méningite, pyélonéphrite), hématome sous-dural (maltraitance), insuffisance surrénale (hyperplasie congénitale), erreurs innées du métabolisme.",
-    PED, saisie=multiple("+Hématome sous-dural", "+Insuffisance surrénale", "+Méningite", "Reflux gastro-œsophagien simple", "Gastro-entérite virale")))
+    PED, saisie=multiple("+Hématome sous-dural", "+Insuffisance surrénale", "+Méningite", "Reflux gastro-œsophagien simple", "Rhinopharyngite virale")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("vomi-g3-hyp1", "274-06", "biologie", "Vomissements : bilan biologique", "multiple", 2,

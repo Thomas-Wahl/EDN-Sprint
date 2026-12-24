@@ -71,7 +71,7 @@ C(Carte("opth-atelectasie", "207-08", "imagerie", "Atélectasie", "multi", 2,
     ["Rétraction", "Obstacle bronchique"],
     "Atélectasie",
     "L’atélectasie est un collapsus d’un territoire pulmonaire par obstruction bronchique (tumeur, corps étranger, bouchon muqueux). Elle donne une opacité systématisée, homogène, rétractile : déplacement des scissures vers l’opacité, attraction du médiastin et de la trachée du côté atteint, ascension de la coupole, pincement des espaces intercostaux, sans bronchogramme. La fibroscopie bronchique recherche la cause (chez l’adulte, un cancer jusqu’à preuve du contraire).",
-    CEP, saisie=multiple("+Opacité systématisée rétractile", "+Attraction du médiastin vers l’opacité", "+Ascension de la coupole", "+Déplacement des scissures", "Refoulement du médiastin vers le côté sain", "Hyperclarté avec refoulement des scissures")))
+    CEP, saisie=multiple("+Opacité systématisée rétractile", "+Attraction du médiastin vers l’opacité", "+Ascension de la coupole", "+Déplacement des scissures", "Refoulement du médiastin vers le côté sain", "Hyperclarté avec abaissement de la coupole")))
 C(Carte("opth-rx-urgence", "207-09", "imagerie", "Radiographie thoracique en urgence", "truefalse", 1,
     "Prescription d’une radiographie thoracique en urgence : vrai ou faux ?",
     ["Face, debout, en inspiration ; couché si état instable"],
@@ -339,7 +339,7 @@ C(Carte("opth-l-cot1", "207-02", "imagerie", "Fracture de côte : diagnostic", "
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("opth-u2-alv1", "207-05", "imagerie", "Syndrome alvéolaire", "multiple", 3,
     "Syndrome alvéolaire : caractéristiques radiologiques ?",
-    ["Opacités de densité hydrique mal limitées", "Bronchogramme aérique", "Verre dépoli au scanner", "Évolution rapide", "Lignes septales épaissies"],
+    ["Opacités de densité hydrique mal limitées", "Bronchogramme aérique", "Verre dépoli au scanner", "Évolution rapide"],
     ["Poumon", "Comblement"],
     "Alvéoles",
     "Le syndrome alvéolaire traduit le comblement des alvéoles par du liquide (œdème), du pus (pneumonie), du sang ou des cellules : opacités de densité hydrique, mal limitées, confluentes, avec bronchogramme aérique, systématisées ou non. Le scanner montre un verre dépoli ou une condensation. Il est d’évolution rapide. Les lignes septales relèvent du syndrome interstitiel.",

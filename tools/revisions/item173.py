@@ -88,7 +88,7 @@ C(Carte("zoo-fievre-q", "173-11", "maladies", "Fièvre Q", "multi", 2,
     ["Aérosols", "Placenta"],
     "Fièvre Q",
     "Fièvre Q (Coxiella burnetii) : transmission surtout par inhalation d’aérosols contaminés par les produits de mise bas des ovins et caprins (éleveurs, vétérinaires, voisinage). Forme aiguë : syndrome pseudo-grippal, fièvre prolongée, pneumopathie, hépatite granulomateuse (cytolyse), thrombopénie. Forme persistante : endocardite à hémocultures négatives sur valvulopathie ou prothèse, infection vasculaire. Diagnostic : sérologie (anticorps de phase II dans la forme aiguë, de phase I élevés dans la forme persistante), PCR. Traitement : doxycycline (avec hydroxychloroquine au long cours pour l’endocardite).",
-    PILLY, saisie=multiple("+Exposition à des ovins lors des mises bas", "+Pneumopathie fébrile", "+Hépatite granulomateuse", "+Endocardite à hémocultures négatives", "Transmission par morsure de chien", "Morsure de tique en forêt")))
+    PILLY, saisie=multiple("+Exposition à des ovins lors des mises bas", "+Pneumopathie fébrile", "+Hépatite granulomateuse", "+Endocardite à hémocultures négatives", "Transmission par morsure de chien", "Piqûre de moustique tropical")))
 C(Carte("zoo-rage-transmission", "173-12", "germes", "Transmission de la rage", "multi", 1,
     "Quelles expositions peuvent transmettre la rage ?",
     ["Morsure, griffure, léchage de muqueuse"],
@@ -480,7 +480,7 @@ C(Carte("zoo-x2-fq1", "173-11", "germes", "Fièvre Q", "multiple", 2,
     ["Zoonose", "Ferme"],
     "Bactérie",
     "Fièvre Q : Coxiella burnetii, transmission surtout par inhalation de poussières contaminées (mise bas des ruminants), plus rarement par le lait cru. Formes aiguës : syndrome pseudo-grippal, fièvre prolongée, pneumonie, hépatite. Formes persistantes : endocardite sur valvulopathie, infection vasculaire, traitées par doxycycline avec hydroxychloroquine au long cours.",
-    PILLY, saisie=multiple("+Coxiella burnetii", "+Inhalation de poussières", "+Endocardite possible", "Transmission par moustique", "Transmission par morsure de chat")))
+    PILLY, saisie=multiple("+Coxiella burnetii", "+Inhalation de poussières", "+Endocardite possible", "Transmission par moustique", "Griffade de chat en cause")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("zoo-b3-past1", "173-10", "signes", "Pasteurellose : incubation", "unique", 2,

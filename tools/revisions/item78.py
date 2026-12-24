@@ -101,7 +101,7 @@ C(Carte("adro-depistage", "78-13", "biologie", "Bilan biologique de l’usager",
     ["Infections virales", "Vaccination"],
     "Examens biologiques",
     "Chez tout usager de drogues, surtout par injection ou sniff : sérologies VIH, VHC (puis ARN VHC si positive), VHB (pour vacciner si non immun), syphilis ; bilan hépatique ; test de grossesse si besoin. Les dosages urinaires de toxiques (immunoessais) servent au diagnostic d’intoxication aiguë dans certains contextes et au suivi des TSO ; ils ne sont pas un outil de contrôle punitif et ne mesurent pas la sévérité de l’addiction. Le THC urinaire reste positif plusieurs semaines chez un fumeur régulier.",
-    CUNEA, saisie=multiple("+Sérologie VIH", "+Sérologie VHC", "+Sérologie VHB", "+Bilan hépatique", "Dosage de la morphinémie", "Dosage de la ferritine")))
+    CUNEA, saisie=multiple("+Sérologie VIH", "+Sérologie VHC", "+Sérologie VHB", "+Bilan hépatique", "Morphinémie", "Ferritine")))
 C(Carte("adro-principes-pec", "78-14", "prises-en-charge", "Principes de prise en charge", "multi", 1,
     "Quels principes guident la prise en charge d’une addiction aux drogues ?",
     ["Prise en charge globale, réduction des risques"],
@@ -436,7 +436,7 @@ C(Carte("adro-u2-coc1", "078-12", "complications", "Complications de la cocaïne
     ["Vasoconstriction", "Stimulant"],
     "Psychostimulant",
     "Cocaïne : vasoconstriction et effet prothrombotique (infarctus y compris chez le jeune : ECG systématique devant une douleur thoracique, AVC), troubles du rythme, HTA, « crack lung », perforation de la cloison nasale, complications psychiatriques (paranoïa, dépression avec risque suicidaire à l’arrêt).",
-    HAS, saisie=multiple("+Infarctus du myocarde, même chez le jeune", "+Troubles du rythme", "+Pneumopathie (« crack lung »)", "+Dépression avec risque suicidaire à l’arrêt", "Bradycardie avec hypotension", "Hypotension orthostatique isolée")))
+    HAS, saisie=multiple("+Infarctus du myocarde, même chez le jeune", "+Troubles du rythme", "+Pneumopathie (« crack lung »)", "+Dépression avec risque suicidaire à l’arrêt", "Bradycardie avec hypotension", "Myosis serré")))
 C(Carte("adro-u2-us1", "078-10", "methodologie", "Usage à risque", "match", 2,
     "Associer chaque niveau d’usage à sa définition.",
     ["Appariement"],
@@ -628,11 +628,11 @@ C(Carte("adro-p3-sev1", "078-09", "signes", "Sevrages : signes par produit", "ma
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-078-01", "078-07", "signes", "Cannabis", "unique", 5,
     "Fumeur quotidien de cannabis sans envie ni projet : quel syndrome ?",
-    ["Amotivationnel"],
+    ["Syndrome amotivationnel"],
     ["Désintérêt scolaire", "Réversible à l’arrêt"],
     "Sémiologie",
     "Apathie, repli et baisse des résultats, à distinguer d’une dépression ou d’une psychose débutante.",
-    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Amotivationnel", "Syndrome confusionnel", "Syndrome dissociatif", "Syndrome maniaque")))
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Syndrome amotivationnel", "Syndrome confusionnel", "Syndrome dissociatif", "Syndrome maniaque")))
 
 # --- questions nouvelles v70, lot 6 ---
 C(Carte("v70-078-02", "078-11", "signes", "Addiction", "unique", 7,
@@ -646,11 +646,11 @@ C(Carte("v70-078-02", "078-11", "signes", "Addiction", "unique", 7,
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-078-03", "078-02", "mecanismes", "Cannabis", "unique", 7,
     "Cannabis : sur quels récepteurs agit le THC ?",
-    ["CB1 et CB2"],
+    ["Récepteurs CB1 et CB2"],
     ["Système endocannabinoïde", "Cortex, hippocampe"],
     "Mécanisme",
     "Effet psychoactif : récepteur central.",
-    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+CB1 et CB2", "Récepteurs µ", "Récepteurs GABA-A", "Récepteurs NMDA")))
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Récepteurs CB1 et CB2", "Récepteurs µ", "Récepteurs GABA-A", "Récepteurs NMDA")))
 C(Carte("v70-078-04", "078-02", "maladies", "Cannabis", "unique", 7,
     "Quel extrait du chanvre n’a pas d’effet stupéfiant ?",
     ["Cannabidiol"],

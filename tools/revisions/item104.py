@@ -927,7 +927,7 @@ C(Carte("v70-104-05", "104-04", "biologie", "Névrite optique", "unique", 5,
     ["Latence P100 allongée", "Démyélinisation"],
     "Exploration",
     "L’allongement de la latence P100 persiste après la guérison clinique.",
-    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Potentiels évoqués visuels", "Électroencéphalogramme", "Électromyogramme", "Électronystagmographie")))
+    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Potentiels évoqués visuels", "Électroencéphalogramme", "Électromyogramme", "Potentiels évoqués auditifs")))
 C(Carte("v70-104-06", "104-04", "imagerie", "Névrite optique", "unique", 5,
     "Fond d’œil des mois après une NORB : aspect de la papille ?",
     ["Pâleur temporale"],
@@ -1475,7 +1475,7 @@ C(Carte("v71-104-27", "104-04", "imagerie", "Une trace électrique", "unique", 2
     ["Onde P100 retardée", "Dissémination dans l’espace"],
     "Examen",
     "L’onde P100 est retardée.",
-    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Potentiels évoqués visuels", "Électroencéphalogramme", "Électrorétinogramme", "Électromyogramme")))
+    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Potentiels évoqués visuels", "Électroencéphalogramme", "Électrorétinogramme", "Potentiels évoqués auditifs")))
 C(Carte("v71-104-28", "104-04", "signes", "Un signe qui manque", "unique", 3,
     "Baisse visuelle subaiguë : quel trait fait douter d’une névrite de SEP ?",
     ["Absence de douleur"],

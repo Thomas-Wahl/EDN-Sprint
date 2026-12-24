@@ -284,7 +284,7 @@ C(Carte("iug-o-pna1", "028-11", "prises-en-charge", "Pyélonéphrite gravidique"
     ["Hospitalisation", "Contrôle"],
     "Traitement",
     "Hospitalisation initiale ; C3G parentérale (céfotaxime, ceftriaxone) puis relais oral adapté à l’antibiogramme après 48 h d’apyrexie ; durée 10-14 jours ; ECBU 8-10 jours après la fin puis mensuel jusqu’à l’accouchement. Fluoroquinolones seulement en l’absence d’alternative ; cotrimoxazole à éviter au 1er trimestre.",
-    SPILF, saisie=multiple("+C3G parentérale probabiliste", "+Relais oral selon antibiogramme", "+ECBU 8-10 jours après la fin", "Fluoroquinolone en première intention", "Cotrimoxazole au premier trimestre")))
+    SPILF, saisie=multiple("+C3G parentérale probabiliste", "+Relais oral selon antibiogramme", "+ECBU 8-10 jours après la fin", "Fluoroquinolone orale", "Cotrimoxazole au premier trimestre")))
 C(Carte("iug-o-pna2", "028-11", "medicaments", "Antibiotiques et grossesse", "truefalse", 4,
     "Antibiotiques des infections urinaires gravidiques : vrai ou faux ?",
     ["Évaluer"],

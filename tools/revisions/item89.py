@@ -583,7 +583,7 @@ C(Carte("v71-089-27", "089-02", "imagerie", "L’oreille vieillit", "unique", 4,
     ["Aigus d’abord", "Bilatérale et symétrique"],
     "Courbes",
     "L’absence d’écart définit une surdité de perception.",
-    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Aérienne et osseuse abaissées pareil", "Osseuse normale, aérienne abaissée", "Osseuse abaissée, aérienne normale", "Aérienne normale, osseuse normale")))
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Aérienne et osseuse abaissées pareil", "Osseuse normale, aérienne abaissée", "Osseuse abaissée, aérienne normale", "Osseuse basse, aérienne haute")))
 C(Carte("v71-089-28", "089-01", "seuils", "Où commence la surdité", "unique", 7,
     "Surdité légère : au-delà de quelle perte moyenne débute-t-elle ?",
     ["20 dB"],

@@ -21,7 +21,7 @@ C(Carte("dopg-criteres", "80-02", "methodologie", "Critères d’inscription sur
     ["Dangerosité", "Éthique"],
     "Deux critères sur trois",
     "Une substance ou méthode est inscrite sur la liste de l’AMA si elle remplit au moins deux des trois critères : potentiel d’amélioration de la performance sportive, risque réel ou potentiel pour la santé, contraire à l’esprit sportif ; ou si elle masque l’usage d’autres produits. La liste est mise à jour chaque année (entrée en vigueur le 1er janvier), distinguant les produits interdits en permanence et ceux interdits seulement en compétition, et certains sports.",
-    AMA, saisie=multiple("+Amélioration de la performance", "+Risque pour la santé", "+Contraire à l’esprit sportif", "Prix élevé du produit", "Origine étrangère du produit")))
+    AMA, saisie=multiple("+Amélioration de la performance", "+Risque pour la santé", "+Contraire à l’esprit sportif", "Prix élevé du produit", "Fabrication à l’étranger")))
 C(Carte("dopg-substances", "80-03", "medicaments", "Principales substances dopantes", "sort", 3,
     "Classez chaque produit : interdit en permanence ou seulement en compétition ?",
     ["Permanence : EPO"],
@@ -91,7 +91,7 @@ C(Carte("dopg-prevention", "80-10", "sante-publique", "Prévention du dopage", "
     ["Ligne d’aide", "Entourage"],
     "Prévenir",
     "Prévention : éducation et information des sportifs dès le plus jeune âge et de leur entourage (entraîneurs, parents, médecins), programmes de l’AFLD, numéro d’appel anonyme Écoute Dopage, AMPD, formation des professionnels de santé à la prescription chez le sportif, lutte contre les compléments alimentaires contaminés, promotion des valeurs du sport. Repérage des conduites dopantes en population générale (étudiants, travailleurs).",
-    MS, saisie=multiple("+Éducation des jeunes sportifs", "+Numéro Écoute Dopage", "+Formation des prescripteurs", "Suppression des contrôles", "Promotion des compléments non contrôlés")))
+    MS, saisie=multiple("+Éducation des jeunes sportifs", "+Numéro Écoute Dopage", "+Formation des prescripteurs", "Suppression des contrôles", "Promotion des compléments alimentaires")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -164,7 +164,7 @@ C(Carte("dopg-a-pre4", "080-10", "sante-publique", "Prévention du dopage", "mul
     ["AFLD", "Prévention"],
     "Prévention",
     "Prévention : information des sportifs dès le plus jeune âge, promotion des valeurs du sport, lutte contre les compléments alimentaires contaminés, programmes de l’AFLD, repérage des conduites dopantes en population générale.",
-    MS, saisie=multiple("+Information des jeunes sportifs", "+Lutte contre les compléments contaminés", "+Promotion des valeurs du sport", "Autorisation des compléments sans contrôle", "Suppression des contrôles")))
+    MS, saisie=multiple("+Information des jeunes sportifs", "+Lutte contre les compléments contaminés", "+Promotion des valeurs du sport", "Autorisation des compléments sans contrôle", "Baisse du nombre de tests")))
 C(Carte("dopg-a-pre5", "080-10", "sante-publique", "Compléments alimentaires", "unique", 3,
     "Contrôle positif involontaire chez un sportif : source fréquente ?",
     ["Complément alimentaire contaminé"],

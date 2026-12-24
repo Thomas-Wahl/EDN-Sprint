@@ -29,7 +29,7 @@ C(Carte("dnut-fdr-enfant", "250-03", "etiologies", "Facteurs de risque chez l’
     ["Malabsorption", "Contexte familial"],
     "Facteurs de risque pédiatriques",
     "Chez l’enfant : maladies chroniques (mucoviscidose, cardiopathie congénitale, insuffisance rénale, MICI, cancer, encéphalopathie avec troubles de déglutition), malabsorption (maladie cœliaque), prématurité et pathologies néonatales, troubles de l’oralité, négligence ou maltraitance, précarité, régimes d’exclusion inadaptés, anorexie mentale à l’adolescence.",
-    CEN, saisie=multiple("+Mucoviscidose", "+Maladie cœliaque", "+Négligence parentale", "+Anorexie mentale à l’adolescence", "Allaitement maternel exclusif jusqu’à 6 mois", "Diversification alimentaire à 5 mois")))
+    CEN, saisie=multiple("+Mucoviscidose", "+Maladie cœliaque", "+Négligence parentale", "+Anorexie mentale à l’adolescence", "Allaitement maternel exclusif six mois", "Diversification débutée à 5 mois")))
 C(Carte("dnut-consequences", "250-04", "complications", "Conséquences de la dénutrition", "multi", 1,
     "Quelles sont les conséquences de la dénutrition ?",
     ["Infections, escarres, sarcopénie, chutes, perte d’autonomie, mortalité accrue"],
@@ -245,13 +245,13 @@ C(Carte("dnut-d-ren2", "250-10", "prises-en-charge", "Prévention de la renutrit
     "Apports",
     "Débuter à 10-15 kcal/kg/j, augmenter progressivement, thiamine avant les glucides, surveiller phosphore, potassium, magnésium.",
     HAS19, saisie=unique("+10-15 kcal/kg/j", "40-45 kcal/kg/j", "60 kcal/kg/j", "0 kcal/kg/j")))
-C(Carte("dnut-d-ren3", "250-10", "prises-en-charge", "Thiamine", "single", 5,
+C(Carte("dnut-d-ren3", "250-10", "prises-en-charge", "Vitamine B1", "single", 5,
     "Renutrition à risque : vitamine à donner avant les glucides ?",
-    ["Thiamine"],
+    ["Vitamine B1"],
     ["Gayet-Wernicke", "B1"],
     "Vitamine",
     "La thiamine prévient l’encéphalopathie de Gayet-Wernicke déclenchée par l’apport de glucides.",
-    HAS19, saisie=unique("+Thiamine", "Vitamine D", "Vitamine K", "Vitamine C")))
+    HAS19, saisie=unique("+Vitamine B1", "Vitamine D", "Vitamine K", "Vitamine C")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("dnut-b-voi1", "250-09", "prises-en-charge", "Nutrition entérale", "single", 4,
@@ -340,7 +340,7 @@ C(Carte("dnut-a3-mna1", "250-07", "scores", "Dénutrition : MNA", "unique", 2,
     ["Nutrition", "Âgé"],
     "Rôle",
     "Personne âgée de 70 ans ou plus : diagnostic par ≥ 1 critère phénotypique (perte de poids ≥ 5 % en 1 mois ou ≥ 10 % en 6 mois ou par rapport au poids habituel, IMC < 22, sarcopénie confirmée) et ≥ 1 critère étiologique ; sévère : IMC < 20, perte ≥ 10 % en 1 mois ou 15 % en 6 mois, albumine < 30 g/L. Le MNA reste un outil de dépistage.",
-    HAS21, saisie=unique("+Outil de dépistage", "Critère étiologique", "Critère de sévérité", "Critère phénotypique")))
+    HAS21, saisie=unique("+Outil de dépistage", "Critère étiologique", "Mesure de la masse musculaire", "Critère phénotypique")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("dnut-e3-adu1", "250-02", "etiologies", "Dénutrition de l’adulte : médicaments", "multiple", 2,

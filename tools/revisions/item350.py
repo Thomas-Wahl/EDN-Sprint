@@ -120,7 +120,7 @@ C(Carte("gjr-hosp", "350-08", "prises-en-charge", "Hospitalisation dans l’éry
     ["Ambulatoire sinon", "Réévaluation à 48-72 h"],
     "Hospitaliser",
     "Hospitaliser si signes de gravité locaux ou généraux, suspicion de forme nécrosante, comorbidités décompensées, contexte social défavorable, échec du traitement à 72 h.",
-    SFD, saisie=multiple("+Sepsis", "+Suspicion de nécrose", "+Absence d’amélioration à 72 heures", "+Isolement social", "Fièvre à 38,5 °C le premier jour", "Érythème bien limité sans fièvre")))
+    SFD, saisie=multiple("+Sepsis", "+Suspicion de nécrose", "+Absence d’amélioration à 72 heures", "+Isolement social", "Fièvre à 38,5 °C le premier jour", "Érythème bien limité, bon état général")))
 C(Carte("gjr-recid", "350-08", "prises-en-charge", "Récidives d’érysipèle", "single", 3,
     "Prévention des récidives fréquentes d’érysipèle ?",
     ["Antibioprophylaxie par pénicilline"],
@@ -263,7 +263,7 @@ C(Carte("gjr-w-def1", "350-01", "maladies", "Définition", "single", 6,
     ["Aigu", "Évolution", "Récent"],
     "Rapidité",
     "Grosse jambe rouge aiguë : augmentation de volume d’un membre inférieur, avec érythème et chaleur, d’installation rapide (heures à quelques jours), le plus souvent unilatérale.",
-    CEDEF, saisie=unique("+Quelques heures à jours", "Plusieurs mois", "Plusieurs années", "Plusieurs semaines")))
+    CEDEF, saisie=unique("+Quelques heures à jours", "Plusieurs mois", "Plusieurs années", "Six mois")))
 C(Carte("gjr-w-def2", "350-01", "signes", "Définition", "single", 6,
     "Grosse jambe rouge aiguë infectieuse : caractère habituel de l’atteinte ?",
     ["Unilatérale"],
@@ -519,7 +519,7 @@ C(Carte("gjr-n2-dd1", "350-01", "maladies", "Grosse jambe rouge bilatérale", "u
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("gjr-u2-aut1", "350-04", "etiologies", "Autres causes de grosse jambe rouge", "multiple", 3,
     "Grosse jambe rouge aiguë : causes autres que l’érysipèle ?",
-    ["Ostéoarthropathie neuropathique du diabétique", "Dermohypodermite à staphylocoque", "Piqûre d’insecte", "Eczéma de contact", "Lymphœdème chronique non inflammatoire"],
+    ["Ostéoarthropathie neuropathique du diabétique", "Dermohypodermite à staphylocoque", "Piqûre d’insecte", "Eczéma de contact"],
     ["Membre", "Rougeur"],
     "Diagnostics",
     "Autres causes de grosse jambe rouge aiguë : dermohypodermite à staphylocoque (porte d’entrée, plaie), fasciite nécrosante, ostéoarthropathie neuropathique du diabétique (pied de Charcot), piqûre d’insecte, eczéma de contact, thrombose veineuse, goutte. L’ostéoarthropathie neuropathique aiguë mime une infection.",

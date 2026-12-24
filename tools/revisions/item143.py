@@ -63,11 +63,11 @@ C(Carte("larea-v-obst", "143-02", "sante-publique", "Obstination déraisonnable"
     CSP, saisie=unique("+Obstination déraisonnable", "Sédation profonde et continue", "Euthanasie", "Soins palliatifs de confort")))
 C(Carte("larea-w-proc1", "143-01", "methodologie", "Processus de limitation", "single", 6,
     "Limitation des traitements, patient inconscient : nature de la décision ?",
-    ["Collégiale"],
+    ["Prise après procédure collégiale"],
     ["Équipe", "Consultant extérieur", "Traçabilité"],
     "Mode de décision",
     "Patient hors d’état d’exprimer sa volonté : décision de limitation ou d’arrêt prise par le médecin en charge à l’issue d’une procédure collégiale (équipe soignante et au moins un médecin consultant sans lien hiérarchique), après consultation des directives anticipées, de la personne de confiance ou des proches ; motifs tracés dans le dossier.",
-    CSP, saisie=unique("+Collégiale", "Prise par la famille", "Prise par le directeur", "Prise par l’infirmier de garde")))
+    CSP, saisie=unique("+Prise après procédure collégiale", "Prise par la famille", "Prise par le directeur", "Prise par l’infirmier de garde")))
 C(Carte("larea-w-proc2", "143-01", "prises-en-charge", "Processus de limitation", "single", 6,
     "Après une décision d’arrêt des traitements : soin à maintenir ?",
     ["Soins palliatifs et confort"],
@@ -240,7 +240,7 @@ C(Carte("v70-143-04", "143-01", "sante-publique", "Limitation des traitements", 
     ["Loi de 2016", "Trois critères"],
     "Santé publique",
     "Actes inutiles, disproportionnés ou n’ayant d’autre effet que le seul maintien artificiel de la vie.",
-    ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Maintien artificiel de la vie", "Trop coûteux", "Trop long", "Trop risqué pour l’équipe")))
+    ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Maintien artificiel de la vie", "Trop coûteux", "Refusé par la mutuelle", "Trop risqué pour l’équipe")))
 C(Carte("v70-143-05", "143-01", "medicaments", "Limitation des traitements", "unique", 5,
     "Sédation profonde et continue jusqu’au décès : médicament de choix ?",
     ["Midazolam"],

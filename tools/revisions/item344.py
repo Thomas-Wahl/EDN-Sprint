@@ -1114,11 +1114,11 @@ C(Carte("v71-344-33", "344-01", "medicaments", "Un comprimé le soir", "unique",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Aspirine", "Labétalol", "Héparine à dose curative", "Fer oral")))
 C(Carte("v71-344-34", "344-01", "biologie", "Deux facteurs du placenta", "unique", 5,
     "Doute à 32 SA, tension limite : quel ratio de facteurs angiogéniques doser ?",
-    ["sFlt-1 sur PlGF"],
+    ["Rapport sFlt-1 sur PlGF"],
     ["Un ratio bas rassure pour une semaine", "Seuil à 38"],
     "Dosage",
     "Un ratio inférieur à 38 écarte la maladie à une semaine.",
-    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+sFlt-1 sur PlGF", "Rapport ASAT sur ALAT", "Rapport CA 125 sur hCG", "Rapport albumine sur créatinine")))
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Rapport sFlt-1 sur PlGF", "Rapport ASAT sur ALAT", "Rapport CA 125 sur hCG", "Rapport albumine sur créatinine")))
 C(Carte("v71-344-35", "344-01", "mecanismes", "Un placenta mal ancré", "unique", 4,
     "Placenta ischémique dès le premier trimestre : quel défaut initial ?",
     ["Mauvaise invasion des artères spiralées"],

@@ -497,7 +497,7 @@ C(Carte("colu-w2-end2", "300-14", "imagerie", "Apports de l’IRM pelvienne", "m
     ["Utérus", "Stade"],
     "Invasion",
     "IRM pelvienne : profondeur d’infiltration myométriale (< ou ≥ 50 %), atteinte du col, extension annexielle, adénopathies pelviennes et lomboaortiques. Elle ne cherche pas les métastases à distance (scanner ou TEP-scanner).",
-    CNGOF, saisie=multiple("+Infiltration du myomètre", "+Atteinte du col", "+Adénopathies pelviennes", "Métastases pulmonaires", "Métastases osseuses")))
+    CNGOF, saisie=multiple("+Infiltration du myomètre", "+Atteinte du col", "+Adénopathies pelviennes", "Métastases pulmonaires", "Fractures de fatigue")))
 C(Carte("colu-w2-irm1", "300-08", "imagerie", "Bilan locorégional du cancer du col", "unique", 2,
     "Cancer du col : examen clé du bilan locorégional ?",
     ["IRM pelvienne"],

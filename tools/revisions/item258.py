@@ -78,7 +78,7 @@ C(Carte("crea-fonctionnelle-ex", "258-10", "biologie", "Examens devant une IR pr
     ["Natriurèse", "Hémoconcentration"],
     "Examens",
     "On réalise un ionogramme sanguin (natrémie, kaliémie, bicarbonates), urée et créatinine plasmatiques, protidémie et hématocrite (hémoconcentration), un ionogramme urinaire sur échantillon avec urée et créatinine urinaires pour calculer les index (natriurèse, FENa, U/P urée), une bandelette urinaire, et on évalue la volémie cliniquement (et par échographie cardiaque si besoin). La correction rapide de la créatininémie après remplissage confirme le diagnostic a posteriori.",
-    CUEN, saisie=multiple("+Ionogramme urinaire", "+Urée et créatinine urinaires", "+Protidémie et hématocrite", "+Bandelette urinaire", "Biopsie rénale en première intention", "Artériographie rénale")))
+    CUEN, saisie=multiple("+Ionogramme urinaire", "+Urée et créatinine urinaires", "+Protidémie et hématocrite", "+Bandelette urinaire", "Biopsie rénale en première intention", "Cystoscopie diagnostique")))
 C(Carte("crea-parenchyme", "258-11", "etiologies", "Arguments pour une atteinte parenchymateuse", "match", 1,
     "Associe chaque tableau à l’atteinte parenchymateuse évoquée.",
     ["Protéinurie et hématurie : glomérulaire ; leucocyturie aseptique : interstitielle ; schizocytes : vasculaire"],
@@ -193,7 +193,7 @@ C(Carte("crea-q-irc1", "258-05", "biologie", "Hypocalcémie chronique", "multi",
     ["Durée", "Retentissement", "Antériorité"],
     "Chronicité",
     "Arguments pour la chronicité : créatinine élevée depuis plus de 3 mois, antécédents de maladie rénale, reins de petite taille à l’échographie, anémie normocytaire arégénérative, hypocalcémie ; exceptions : polykystose, diabète, amylose (reins de taille normale ou augmentée) ; une insuffisance aiguë peut se greffer sur une chronique.",
-    KDIGO, saisie=multiple("+Anémie arégénérative", "+Hypocalcémie", "+Créatinine ancienne élevée", "Hyperkaliémie isolée", "Protéinurie isolée")))
+    KDIGO, saisie=multiple("+Anémie arégénérative", "+Hypocalcémie", "+Créatinine ancienne élevée", "Hyperkaliémie", "Protéinurie transitoire")))
 C(Carte("crea-q-irc2", "258-05", "imagerie", "Gros reins et IRC", "single", 6,
     "IRC avec reins de taille normale ou augmentée : cause à évoquer ?",
     ["Polykystose rénale"],
@@ -355,7 +355,7 @@ C(Carte("crea-s2-dfg1", "258-02", "biologie", "Estimation du DFG", "match", 3,
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("crea-u2-fon1", "258-09", "biologie", "Insuffisance rénale fonctionnelle", "multiple", 3,
     "Arguments pour une insuffisance rénale aiguë fonctionnelle ?",
-    ["Natriurèse < 20 mmol/L", "Rapport urée/créatinine plasmatiques élevé", "Urines concentrées", "Contexte d’hypovolémie", "Protéinurie abondante"],
+    ["Natriurèse < 20 mmol/L", "Rapport urée/créatinine plasmatiques élevé", "Urines concentrées", "Contexte d’hypovolémie"],
     ["Hypoperfusion", "Rein"],
     "Prérénale",
     "L’insuffisance rénale fonctionnelle traduit une hypoperfusion rénale avec tubules intacts qui réabsorbent avidement le sodium : natriurèse < 20 mmol/L, FeNa < 1 %, urines concentrées (U/P osmolarité > 2), urée plasmatique proportionnellement plus élevée que la créatinine. Contexte d’hypovolémie, insuffisance cardiaque, cirrhose, AINS ou IEC. Pas de protéinurie ni d’hématurie.",

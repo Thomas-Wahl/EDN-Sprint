@@ -29,7 +29,7 @@ C(Carte("pnut-evaluation", "248-03", "methodologie", "Évaluation du niveau d’
     ["Nombre de pas", "Capteur porté"],
     "Mesurer",
     "Évaluation du niveau d’activité physique : questionnaires (GPAQ de l’OMS, questionnaire de Ricci et Gagnon, IPAQ), podomètre ou applications (nombre de pas, objectif indicatif d’environ 7 000 à 10 000 pas par jour), accéléromètres, cardiofréquencemètres ; évaluation de la condition physique (test de marche de 6 minutes, force de préhension, test du lever de chaise) et du temps de sédentarité (temps d’écran, temps assis).",
-    CEN, saisie=multiple("+Questionnaire GPAQ", "+Podomètre", "+Accéléromètre", "+Test de marche de 6 minutes", "Dosage de la vitamine D", "Dosage de la ferritine")))
+    CEN, saisie=multiple("+Questionnaire GPAQ", "+Podomètre", "+Accéléromètre", "+Test de marche de 6 minutes", "Vitamine D sanguine", "Mesure de l’audition")))
 C(Carte("pnut-entretien", "248-04", "methodologie", "Évaluer l’activité physique à l’entretien", "truefalse", 3,
     "Vrai ou faux sur l’évaluation de l’activité physique en consultation ?",
     ["Explorer déplacements, travail, loisirs et sédentarité"],
@@ -43,7 +43,7 @@ C(Carte("pnut-effets-ap", "248-05", "prises-en-charge", "Effets de l’activité
     ["Oncologie", "Santé mentale"],
     "Bénéfices",
     "En prévention primaire, l’activité physique régulière et une bonne condition physique réduisent la mortalité toutes causes, les maladies cardiovasculaires, l’HTA, le diabète de type 2, l’obésité, certains cancers (côlon, sein, endomètre), l’ostéoporose et les chutes, la dépression et l’anxiété, le déclin cognitif ; elles améliorent le sommeil et la qualité de vie. Chez l’enfant : développement moteur, osseux, cardiorespiratoire et des compétences sociales. Relation dose-effet, bénéfice dès les faibles niveaux.",
-    OMS, saisie=multiple("+Réduction de la mortalité", "+Moins de cancers du côlon", "+Moins de diabète de type 2", "+Moins de dépression", "Augmentation du risque d’ostéoporose", "Augmentation de la pression artérielle de repos")))
+    OMS, saisie=multiple("+Réduction de la mortalité", "+Moins de cancers du côlon", "+Moins de diabète de type 2", "+Moins de dépression", "Augmentation du risque d’ostéoporose", "Tension de repos plus élevée")))
 C(Carte("pnut-effets-alimentation", "248-06", "sante-publique", "Effets de l’alimentation sur la santé", "sort", 2,
     "Facteur alimentaire protecteur ou facteur de risque ?",
     ["Charcuterie : risque"],
@@ -257,7 +257,7 @@ C(Carte("pnut-c-ap2", "248-11", "prises-en-charge", "Renforcement musculaire", "
     ["Muscles", "OMS"],
     "Recommandation",
     "Renforcement musculaire au moins 2 jours par semaine chez l’adulte, en plus de l’activité d’endurance.",
-    OMS, saisie=unique("+Au moins 2 jours par semaine", "Une fois par mois", "Une fois par an", "Deux fois par jour")))
+    OMS, saisie=unique("+Au moins 2 jours par semaine", "Une fois par mois", "Une fois par an", "Chaque jour")))
 C(Carte("pnut-c-ali1", "248-10", "prises-en-charge", "Alimentation de l’enfant", "truefalse", 2,
     "Diversification et récompenses alimentaires : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -280,7 +280,7 @@ C(Carte("pnut-e3-fib1", "248-06", "sante-publique", "Alimentation : fibres", "mu
     ["Alimentation", "Prévention"],
     "Effets",
     "Effets de l’alimentation sur la santé : facteurs protecteurs (fruits et légumes, fibres, céréales complètes, légumineuses, poissons) vs facteurs de risque (charcuterie et viandes rouges en excès : cancer colorectal ; sel : HTA ; sucres et boissons sucrées : obésité, diabète ; alcool) ; fibres : réduction du risque de cancer colorectal, de diabète de type 2, de maladies cardiovasculaires, amélioration du transit.",
-    OMS, saisie=multiple("+Moindre risque de cancer colorectal", "+Moindre risque de diabète de type 2", "+Amélioration du transit", "Hausse du LDL-cholestérol", "Hausse de la glycémie")))
+    OMS, saisie=multiple("+Moindre risque de cancer colorectal", "+Moindre risque de diabète de type 2", "+Amélioration du transit", "Hausse du LDL-cholestérol", "Prise de poids")))
 C(Carte("pnut-e3-frein1", "248-08", "sante-publique", "Changement de comportement : stades", "order", 2,
     "Modèle de Prochaska : stades du changement dans l’ordre ?",
     ["Ordre"],

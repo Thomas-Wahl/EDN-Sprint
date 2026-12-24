@@ -167,7 +167,7 @@ C(Carte("rmm-o-ann2", "001-15", "prises-en-charge", "Dispositif d’annonce", "m
     ["Plan cancer", "Infirmier"],
     "Annonce",
     "Dispositif d’annonce : temps médical (annonce, proposition thérapeutique), temps d’accompagnement soignant (infirmier), accès aux soins de support, articulation avec le médecin traitant.",
-    HAS, saisie=multiple("+Temps médical", "+Temps soignant", "+Accès aux soins de support", "+Lien avec le médecin traitant", "Annonce par courrier", "Annonce par téléphone d’emblée")))
+    HAS, saisie=multiple("+Temps médical", "+Temps soignant", "+Accès aux soins de support", "+Lien avec le médecin traitant", "Envoi du diagnostic par courrier", "Résultats donnés par téléphone")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("rmm-i-rep1", "001-05", "methodologie", "Représentations de la maladie", "truefalse", 3,

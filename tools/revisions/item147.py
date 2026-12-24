@@ -332,7 +332,7 @@ C(Carte("fiev-d-nn2", "147-08", "biologie", "Bilan de la fièvre néonatale", "m
     ["Infection invasive", "Complet"],
     "Bilan",
     "Bilan complet d’emblée : hémogramme, CRP, procalcitonine, hémoculture, ECBU, ponction lombaire.",
-    SFP, saisie=multiple("+Procalcitonine", "+Hémoculture", "+Ponction lombaire", "+ECBU", "Radiographie du crâne", "Radiographie du bassin")))
+    SFP, saisie=multiple("+Procalcitonine", "+Hémoculture", "+Ponction lombaire", "+ECBU", "Radiographie du crâne", "Échographie des hanches")))
 C(Carte("fiev-d-nn3", "147-08", "prises-en-charge", "Herpès néonatal", "single", 5,
     "Fièvre néonatale avec vésicules ou convulsions : traitement à ajouter ?",
     ["Aciclovir IV"],
@@ -444,7 +444,7 @@ C(Carte("fiev-f3-ter1", "147-03", "signes", "Fièvre : terrains à risque", "mul
     ["Fièvre", "Terrain"],
     "Terrains",
     "Démarche devant une fièvre aiguë : gravité (sepsis, purpura, signes neurologiques), terrain (neutropénie, asplénie, immunodépression, grossesse, âges extrêmes, prothèse valvulaire, cirrhose, diabète), anamnèse (voyage, contage, animaux, médicaments, gestes invasifs), examen complet ; terrains à risque : évaluation rapide et antibiothérapie plus précoce.",
-    HAS, saisie=multiple("+Asplénie", "+Neutropénie", "+Nourrisson de moins de 3 mois", "Adulte jeune sans antécédent", "Fièvre chez un adulte vacciné à jour")))
+    HAS, saisie=multiple("+Asplénie", "+Neutropénie", "+Nourrisson de moins de 3 mois", "Adulte jeune sans antécédent", "Femme de 40 ans vaccinée")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("fiev-l3-ex1", "147-04", "biologie", "Fièvre aiguë : examens", "truefalse", 2,

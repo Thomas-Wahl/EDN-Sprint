@@ -956,7 +956,7 @@ C(Carte("syn-s3-ecg1", "342-10", "signes", "Syncope : ECG à haut risque", "mult
     ["Syncope", "ECG"],
     "Haut risque",
     "Syncope : les éléments de haut risque imposent une hospitalisation avec surveillance scopée à la recherche d’un trouble du rythme : syncope d’effort ou en décubitus, sans prodrome, cardiopathie connue, antécédent familial de mort subite ; ECG : BAV de haut degré, bloc de branche alternant, QT long ou court, aspect de Brugada, préexcitation ; échocardiographie.",
-    ESC, saisie=multiple("+Bloc de branche alternant", "+BAV de haut degré", "+QT long", "+Aspect de Brugada", "Arythmie sinusale respiratoire", "Bradycardie sinusale du sportif")))
+    ESC, saisie=multiple("+Bloc de branche alternant", "+BAV de haut degré", "+QT long", "+Aspect de Brugada", "Arythmie sinusale respiratoire", "Repolarisation précoce")))
 C(Carte("syn-s3-cri1", "342-14", "signes", "Syncope ou crise épileptique", "multiple", 2,
     "Perte de connaissance : arguments pour une syncope plutôt qu’une crise ?",
     ["Prodromes (sueurs, vision trouble)", "Récupération rapide", "Clonies brèves"],

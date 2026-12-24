@@ -317,7 +317,7 @@ C(Carte("sii-o3-col1", "284-05", "prises-en-charge", "SII : quand faire une colo
     ["Côlon", "Alarme"],
     "Coloscopie",
     "Signes d’alarme imposant une coloscopie : âge > 50 ans au début ou modification récente des symptômes chez un patient connu, rectorragies, amaigrissement, anémie, syndrome inflammatoire biologique, antécédent familial de cancer colorectal ou de MICI, symptômes nocturnes, masse ; si diarrhée, la coloscopie doit comporter des biopsies coliques étagées même si la muqueuse paraît normale (colite microscopique).",
-    SNFGE, saisie=multiple("+Rectorragies", "+Anémie", "+Début après 50 ans", "+Antécédent familial de cancer colorectal", "Ballonnements soulagés par la défécation", "Douleurs soulagées par l’émission de gaz")))
+    SNFGE, saisie=multiple("+Rectorragies", "+Anémie", "+Début après 50 ans", "+Antécédent familial de cancer colorectal", "Ballonnements soulagés par la défécation", "Gaz après les repas")))
 C(Carte("sii-o3-rom1", "284-01", "maladies", "SII : critères de Rome IV", "truefalse", 2,
     "Critères de Rome IV du SII : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -542,11 +542,11 @@ C(Carte("v71-284-18", "284-02", "signes", "Soulagé en sortant", "unique", 2,
     ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+À la défécation", "À la miction", "À la déglutition", "À la mastication")))
 C(Carte("v71-284-19", "284-06", "seuils", "Un risque à dire", "unique", 6,
     "Information avant une coloscopie sans polype à retirer : quelle probabilité de perforation ?",
-    ["Moins de 1 pour 1 000"],
+    ["Environ 1 pour 2 000"],
     ["Consentement", "Geste diagnostique"],
     "Probabilité",
     "Elle augmente avec la résection de grosses lésions.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 284 Colopathie fonctionnelle", "https://www.snfge.org"), saisie=unique("+Moins de 1 pour 1 000", "Environ 1 pour 10", "Environ 1 pour 100", "Environ 5 pour 100")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 284 Colopathie fonctionnelle", "https://www.snfge.org"), saisie=unique("+Environ 1 pour 2 000", "Environ 1 pour 10", "Environ 1 pour 100", "Environ 5 pour 100")))
 C(Carte("v71-284-20", "284-08", "prises-en-charge", "Une aide pour la tête et le ventre", "unique", 5,
     "Syndrome de l’intestin irritable rebelle : quelle prise en charge non médicamenteuse ?",
     ["Thérapies cognitivo-comportementales"],

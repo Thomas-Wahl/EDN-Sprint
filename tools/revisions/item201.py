@@ -85,7 +85,7 @@ C(Carte("trpl-donneur-vivant", "201-11", "prises-en-charge", "Prise en charge du
     ["Experts", "Paires donneur-receveur"],
     "Encadrement",
     "Donneur vivant : majeur, appartenant au cercle familial élargi ou ayant un lien affectif étroit et stable d’au moins 2 ans avec le receveur, don croisé autorisé (entre deux paires incompatibles). Bilan médical, psychologique et social complet ; information sur les risques ; autorisation par un comité d’experts donneur vivant (sauf parents) ; consentement exprimé devant le président du tribunal judiciaire, révocable à tout moment. Suivi médical à vie (fonction rénale, pression artérielle, protéinurie), prise en charge à 100 % des frais, absence de rémunération.",
-    CSP, saisie=multiple("+Consentement devant le tribunal judiciaire", "+Avis d’un comité d’experts", "+Suivi médical à vie", "+Don croisé possible", "Rémunération forfaitaire du donneur", "Donneur mineur volontaire")))
+    CSP, saisie=multiple("+Consentement devant le tribunal judiciaire", "+Avis d’un comité d’experts", "+Suivi médical à vie", "+Don croisé possible", "Rémunération forfaitaire du donneur", "Mineur volontaire")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {

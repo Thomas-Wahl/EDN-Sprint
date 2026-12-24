@@ -441,11 +441,11 @@ C(Carte("tos-o3-bio2", "307-03", "biologie", "Tumeur osseuse : bilan biologique"
 # --- couverture 2026-12 (vague 49) ---
 C(Carte("tos-q3-res1", "307-05", "prises-en-charge", "Sarcome osseux : réseau de référence", "unique", 2,
     "Tumeur osseuse suspecte de sarcome : réseau national vers lequel orienter ?",
-    ["RESOS / NETSARC"],
+    ["Réseau NETSARC-RESOS"],
     ["Os", "Orientation"],
     "Réseau",
     "Toute tumeur osseuse suspecte de malignité (ostéosarcome, sarcome d’Ewing chez l’adolescent) doit être adressée avant biopsie à un centre du réseau de référence RESOS/NETSARC ; l’IRM de tout l’os est faite avant la biopsie (car la biopsie modifie l’image) ; biopsie au trocart guidé par scanner ou chirurgicale, dans le centre, sur un trajet qui sera réséqué : une biopsie mal faite peut imposer une chirurgie plus large voire une amputation.",
-    INCA, saisie=unique("+RESOS / NETSARC", "Réseau des CRPV", "Réseau des CPias", "Réseau des CRAT")))
+    INCA, saisie=unique("+Réseau NETSARC-RESOS", "Réseau des CRPV", "Réseau des CPias", "Réseau des CRAT")))
 C(Carte("tos-q3-mne1", "307-06", "etiologies", "Métastases osseuses : moyen mnémotechnique", "unique", 2,
     "Cancers ostéophiles : moyen mnémotechnique classique ?",
     ["PPRST"],

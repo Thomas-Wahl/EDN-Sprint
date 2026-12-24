@@ -88,7 +88,7 @@ C(Carte("palu-hospit", "170-07", "prises-en-charge", "Critères d’hospitalisat
     ["Ambulatoire seulement si toutes conditions réunies", "Première prise sur place"],
     "Hospitaliser",
     "Hospitalisation si critère de gravité, vomissements, parasitémie > 2 %, grossesse, enfant (souvent), comorbidités, isolement social ou absence de suivi possible.",
-    SPILF, saisie=multiple("+Grossesse", "+Vomissements", "+Parasitémie à 3 %", "+Patient isolé sans suivi possible", "Adulte jeune sans critère, parasitémie 0,5 %", "Fièvre isolée chez un adulte sain avec parasitémie 0,1 %")))
+    SPILF, saisie=multiple("+Grossesse", "+Vomissements", "+Parasitémie à 3 %", "+Patient isolé sans suivi possible", "Adulte jeune sans critère, parasitémie 0,5 %", "Fièvre isolée, parasitémie 0,1 %")))
 C(Carte("palu-simple", "170-08", "medicaments", "Traitement de l’accès simple", "treatment", 2,
     "Traitement de première intention d’un accès simple à P. falciparum de l’adulte ?",
     ["Combinaison à base d’artémisinine", "ACT", "Artéméther-luméfantrine", "Dihydroartémisinine-pipéraquine"],
@@ -538,7 +538,7 @@ C(Carte("palu-c3-parasit1", "170-10", "biologie", "Paludisme grave : suivi paras
     ["Paludisme", "Suivi"],
     "Surveillance",
     "Surveillance d’un paludisme grave traité : parasitémie quotidienne (frottis) jusqu’à négativation, à J3, J7 et J28 ; glycémie (hypoglycémie), lactates, fonction rénale ; NFS, LDH et haptoglobine pour l’hémolyse retardée post-artésunate.",
-    SPILF, saisie=multiple("+Parasitémie", "+Glycémie", "+Haptoglobine", "Sérologie palustre", "Sérologie du paludisme")))
+    SPILF, saisie=multiple("+Parasitémie", "+Glycémie", "+Haptoglobine", "Sérologie palustre", "Dosage des IgE")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("palu-d3-surv1", "170-09", "prises-en-charge", "Paludisme : échec", "multiple", 2,

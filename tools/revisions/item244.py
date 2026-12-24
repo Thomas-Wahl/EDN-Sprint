@@ -721,7 +721,7 @@ C(Carte("v71-244-01", "244-03", "biologie", "Hormones basses de la femme", "uniq
     ["Œstradiol effondré", "Aménorrhée"],
     "Profil",
     "Dans la ménopause, la même carence en œstradiol s’accompagne d’une FSH haute.",
-    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses", "FSH et LH hautes", "FSH haute isolée", "LH haute isolée")))
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses", "FSH et LH hautes", "FSH haute isolée", "LH basse, FSH haute")))
 C(Carte("v71-244-02", "244-03", "mecanismes", "Potassium préservé", "unique", 7,
     "Quelle hormone surrénalienne échappe au contrôle de l’ACTH ?",
     ["Aldostérone préservée"],
@@ -812,7 +812,7 @@ C(Carte("v71-244-14", "244-03", "biologie", "Gonadotrophines freinées", "unique
     ["Aménorrhée ou impuissance", "Testostérone basse"],
     "Profil",
     "Le même profil s’observe dans l’anorexie mentale.",
-    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses", "FSH et LH hautes", "TSH haute", "ACTH haute")))
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses", "FSH et LH hautes", "FSH basse, LH haute", "ACTH haute")))
 C(Carte("v71-244-15", "244-03", "biologie", "Deux axes, un test", "unique", 7,
     "Quel test stimule à la fois cortisol et hormone de croissance ?",
     ["Hypoglycémie insulinique"],

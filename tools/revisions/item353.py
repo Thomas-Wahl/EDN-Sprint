@@ -487,7 +487,7 @@ C(Carte("sui-s2-prv1", "353-06", "sante-publique", "Suicide : niveaux de préven
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("sui-u2-hos1", "353-09", "prises-en-charge", "Hospitalisation après tentative de suicide", "multiple", 3,
     "Adolescent après tentative de suicide : indications d’hospitalisation ?",
-    ["Danger immédiat", "Épisode psychotique", "Impossibilité d’un suivi rapproché", "Entourage défaillant", "Geste de faible gravité somatique bien entouré"],
+    ["Danger immédiat", "Épisode psychotique", "Impossibilité d’un suivi rapproché", "Entourage défaillant"],
     ["Suicide", "Crise"],
     "Hospitalisation",
     "Hospitalisation après une tentative de suicide si danger immédiat (urgence suicidaire élevée), épisode psychotique ou trouble psychiatrique sévère, intoxication grave ou méthode violente, entourage défaillant, impossibilité d’un suivi rapproché. Sans consentement si besoin : à la demande d’un tiers ou pour péril imminent.",

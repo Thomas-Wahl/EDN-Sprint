@@ -182,7 +182,7 @@ C(Carte("valp-a-org1", "002-04", "sante-publique", "Régulation de la profession
     ["Encadrement", "État"],
     "Régulation",
     "La profession est encadrée par le Code de la santé publique : exercice conditionné par le diplôme et l’inscription à l’Ordre, nombre d’étudiants fixé (numerus apertus), code de déontologie. Elle s’organise en représentations distinctes (Ordre, syndicats, unions régionales des professionnels de santé).",
-    SHS, saisie=multiple("+Exercice conditionné par le diplôme", "+Numerus apertus", "+Code de la santé publique", "Élection des médecins par les patients", "Tarifs fixés par les patients")))
+    SHS, saisie=multiple("+Exercice conditionné par le diplôme", "+Numerus apertus", "+Code de la santé publique", "Élection des médecins par les patients", "Publicité commerciale libre")))
 C(Carte("valp-a-act1", "002-09", "sante-publique", "Acteurs et démocratie sanitaire", "unique", 2,
     "Démocratie sanitaire : loi fondatrice ?",
     ["Loi du 4 mars 2002"],

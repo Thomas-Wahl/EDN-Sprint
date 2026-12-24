@@ -57,7 +57,7 @@ C(Carte("rais-examens", "3-07", "methodologie", "Prescrire un examen complément
     ["Théorème de Bayes", "Utilité"],
     "Examens complémentaires",
     "Un examen complémentaire n’est utile que si son résultat peut modifier la probabilité diagnostique de façon à changer la décision. Il s’interprète selon ses performances (sensibilité, spécificité, rapports de vraisemblance) et selon la probabilité pré-test (prévalence, contexte clinique) : un test positif chez un patient à très faible probabilité donne beaucoup de faux positifs. Tenir compte des risques (irradiation, iatrogénie), du coût, de l’inconfort, des découvertes fortuites (incidentalomes).",
-    SHS, saisie=multiple("+Son résultat doit pouvoir modifier la décision", "+Il s’interprète selon la probabilité pré-test", "+Ses risques et son coût comptent", "+Il expose à des découvertes fortuites", "Plus on prescrit d’examens, meilleure est la prise en charge", "Un examen normal élimine toujours le diagnostic")))
+    SHS, saisie=multiple("+Son résultat doit pouvoir modifier la décision", "+Il s’interprète selon la probabilité pré-test", "+Ses risques et son coût comptent", "+Il expose à des découvertes fortuites", "Prescrire largement améliore la prise en charge", "Un résultat normal exclut le diagnostic")))
 C(Carte("rais-bases", "3-08", "methodologie", "Bases d’information médicale", "match", 2,
     "Associez chaque base d’information à son contenu.",
     ["Cochrane → revues systématiques"],
@@ -355,7 +355,7 @@ C(Carte("rais-l-si1", "003-21", "sante-publique", "Système d’information hosp
     ["Hôpital", "Informatique"],
     "Exigences",
     "Un système d’information hospitalier relie des applications (gestion administrative, dossier patient, prescription, laboratoire, imagerie) ; il exige l’hébergement agréé des données de santé (HDS), la traçabilité des accès, l’interopérabilité par des terminologies communes et la connexion au dossier médical partagé.",
-    CSP, saisie=multiple("+Hébergement agréé des données", "+Traçabilité des accès", "+Terminologies communes", "Accès libre au personnel", "Stockage sur poste personnel")))
+    CSP, saisie=multiple("+Hébergement agréé des données", "+Traçabilité des accès", "+Terminologies communes", "Accès libre des soignants", "Stockage sur poste personnel")))
 C(Carte("rais-l-pc1", "003-13", "sante-publique", "Personne de confiance", "truefalse", 3,
     "Personne de confiance : choix, accès et rôle, vrai ou faux ?",
     ["Évaluer"],
@@ -646,7 +646,7 @@ C(Carte("v71-003-10", "003-15", "sante-publique", "Un regard extérieur", "uniqu
     ["Sans lien hiérarchique", "Examen du dossier"],
     "Avis requis",
     "L’équipe soignante est aussi concertée.",
-    ("Code de la santé publique · Art. L1111-6 (personne de confiance), L1110-5-1 et R4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Médecin consultant indépendant", "Psychologue du service", "Représentant des usagers", "Avocat de l’hôpital")))
+    ("Code de la santé publique · Art. L1111-6 (personne de confiance), L1110-5-1 et R4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Médecin consultant indépendant", "Psychologue de liaison", "Représentant des usagers", "Avocat de l’hôpital")))
 C(Carte("v71-003-11", "003-15", "sante-publique", "Une volonté écrite", "unique", 5,
     "Patient inconscient : quelle trace de sa volonté chercher en premier ?",
     ["Directives anticipées"],

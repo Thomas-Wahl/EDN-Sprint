@@ -432,7 +432,7 @@ C(Carte("alg-s-p3b", "135-07", "medicaments", "Rotation des opioïdes", "single"
     ["Tolérance croisée", "Ratios", "Sécurité"],
     "Rotation",
     "La rotation des opioïdes utilise les ratios d’équianalgésie en réduisant la dose de 25 à 50 % (tolérance croisée incomplète) ; titration par forme à libération immédiate puis libération prolongée toutes les 12 heures avec interdoses.",
-    SFETD, saisie=unique("+Réduire de 25 à 50 %", "Doubler la dose", "Garder exactement la même dose", "Tripler la dose")))
+    SFETD, saisie=unique("+Réduire de 25 à 50 %", "Augmenter de 100 %", "Garder identique", "Augmenter de 200 %")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("alg-q-al1", "135-13", "medicaments", "Intralipide", "single", 6,
@@ -532,7 +532,7 @@ C(Carte("alg-n-nm1", "135-16", "prises-en-charge", "Antalgie non médicamenteuse
     ["Associer", "Chronique"],
     "Moyens",
     "Moyens non médicamenteux : activité physique adaptée, méditation de pleine conscience, TCC, hypnose, distraction, immobilisation en aigu, froid ou chaud, TENS ; ils s’associent aux médicaments, surtout dans la douleur chronique.",
-    SFETD, saisie=multiple("+Activité physique adaptée", "+Pleine conscience", "+Distraction", "+Froid", "Repos strict au lit prolongé", "Arrêt de travail prolongé")))
+    SFETD, saisie=multiple("+Activité physique adaptée", "+Pleine conscience", "+Distraction", "+Froid", "Repos strict au lit prolongé", "Immobilisation du membre")))
 C(Carte("alg-n-etp1", "135-17", "prises-en-charge", "Éducation aux antalgiques", "multiple", 4,
     "Éducation au traitement antalgique : messages ?",
     ["Pas de double paracétamol", "Somnolence = alerte", "Éviter l’alcool", "Carnet de douleur"],
@@ -676,7 +676,7 @@ C(Carte("alg-x2-nm1", "135-16", "prises-en-charge", "Moyens non médicamenteux a
     ["Douleur", "Rééducation"],
     "Moyens",
     "Moyens non médicamenteux : immobilisation en aigu, froid ou chaud, kinésithérapie, neurostimulation transcutanée, hypnose, relaxation, TCC ; ils s’associent aux médicaments, surtout dans la douleur chronique.",
-    DOUL, saisie=multiple("+Neurostimulation transcutanée", "+Hypnose", "+Kinésithérapie", "Repos strict prolongé", "Alitement prolongé")))
+    DOUL, saisie=multiple("+Neurostimulation transcutanée", "+Hypnose", "+Kinésithérapie", "Repos strict prolongé", "Corset porté jour et nuit")))
 C(Carte("alg-x2-pla1", "135-18", "mecanismes", "Effet placebo et nocebo", "truefalse", 2,
     "Effet placebo en douleur : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -692,7 +692,7 @@ C(Carte("alg-z2-dn4", "135-04", "signes", "Items du DN4", "multiple", 2,
     ["Douleur", "Nerf"],
     "Questionnaire",
     "DN4 : 10 items dont 7 à l’interrogatoire (brûlure, froid douloureux, décharges électriques, fourmillements, picotements, engourdissements, démangeaisons) et 3 à l’examen (hypoesthésie au tact, à la piqûre, allodynie au frottement) ; score ≥ 4/10 évocateur. Les AINS sont inefficaces.",
-    NEUPSIG, saisie=multiple("+Froid douloureux", "+Décharges électriques", "+Brûlure", "Douleur à la pression osseuse", "Douleur à la percussion")))
+    NEUPSIG, saisie=multiple("+Froid douloureux", "+Décharges électriques", "+Brûlure", "Douleur à la pression osseuse", "Raideur du matin")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("alg-a3-dose1", "135-13", "seuils", "Lidocaïne : dose maximale", "unique", 3,

@@ -438,7 +438,7 @@ C(Carte("epi-d-ndef2", "105-01", "maladies", "Crise provoquée", "single", 5,
     ["Provoquée", "Facteur métabolique"],
     "Nature",
     "Une crise provoquée par une agression aiguë (hypoglycémie, hyponatrémie, sevrage) est une crise symptomatique aiguë et ne définit pas une maladie épileptique.",
-    ILAE, saisie=unique("+Crise symptomatique aiguë", "Épilepsie généralisée idiopathique", "État de mal épileptique", "Épilepsie focale structurelle")))
+    ILAE, saisie=unique("+Crise symptomatique aiguë", "Épilepsie généralisée idiopathique", "État de mal épileptique", "Syncope convulsivante")))
 C(Carte("epi-d-ndef3", "105-01", "maladies", "Maladie épileptique", "single", 5,
     "Définition ILAE de l’épilepsie : nombre de crises non provoquées ?",
     ["Au moins 2 à plus de 24 h d’intervalle"],
@@ -466,7 +466,7 @@ C(Carte("epi-d-neme3", "105-11", "prises-en-charge", "Deuxième ligne", "multi",
     ["Charge IV", "30 minutes"],
     "Ligne",
     "2e ligne : fosphénytoïne, phénobarbital, valproate ou lévétiracétam IV ; échec : anesthésie générale en réanimation.",
-    SRLF, saisie=multiple("+Fosphénytoïne", "+Phénobarbital", "+Lévétiracétam", "Carbamazépine orale", "Lamotrigine orale")))
+    SRLF, saisie=multiple("+Fosphénytoïne", "+Phénobarbital", "+Lévétiracétam", "Carbamazépine", "Lamotrigine")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("epi-n-cau1", "105-06", "etiologies", "Causes ILAE", "multiple", 4,

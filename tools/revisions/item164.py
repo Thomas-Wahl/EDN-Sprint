@@ -685,11 +685,11 @@ C(Carte("v70-164-07", "164-05", "signes", "Rubéole", "unique", 6,
 # --- questions nouvelles v70, lot 6 ---
 C(Carte("v70-164-08", "164-02", "mecanismes", "Exanthème fébrile", "unique", 8,
     "Fièvre, érythrodermie, choc chez une adolescente sous tampon : quelle toxine ?",
-    ["TSST-1"],
+    ["Toxine TSST-1"],
     ["Superantigène", "Staphylocoque doré"],
     "Mécanisme",
     "Retirer le tampon, antibiotique avec clindamycine.",
-    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+TSST-1", "Toxine tétanique", "Toxine botulique", "Toxine cholérique")))
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Toxine TSST-1", "Toxine tétanique", "Toxine botulique", "Toxine cholérique")))
 C(Carte("v70-164-09", "164-05", "complications", "Rubéole", "unique", 7,
     "Rubéole congénitale : jusqu’à quel âge l’enfant est-il contagieux ?",
     ["1 an environ"],

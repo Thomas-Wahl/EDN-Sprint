@@ -43,7 +43,7 @@ C(Carte("dysl-depistage", "223-04", "sante-publique", "Quand dépister une dysli
     ["Facteur de risque", "Avant une prescription hormonale"],
     "Dépistage",
     "Bilan lipidique (exploration d’une anomalie lipidique) : chez l’homme à partir de 40 ans et la femme à partir de 50 ans ou à la ménopause, en présence de tout facteur de risque cardiovasculaire (tabac, HTA, diabète, obésité, insuffisance rénale), de maladie cardiovasculaire, d’antécédent familial de maladie cardiovasculaire précoce ou de dyslipidémie familiale, avant une contraception œstroprogestative, avant un traitement à risque (corticoïdes, rétinoïdes, antirétroviraux), et chez l’enfant d’un parent atteint d’hypercholestérolémie familiale. Il n’est pas répété si normal sans changement de risque.",
-    HAS, saisie=multiple("+Homme de 42 ans sans facteur de risque", "+Patient hypertendu", "+Avant une contraception œstroprogestative", "+Enfant d’un parent avec hypercholestérolémie familiale", "Contrôle annuel après un bilan normal sans facteur de risque", "Bilan mensuel chez le sujet sain")))
+    HAS, saisie=multiple("+Homme de 42 ans sans facteur de risque", "+Patient hypertendu", "+Avant une contraception œstroprogestative", "+Enfant d’un parent avec hypercholestérolémie familiale", "Contrôle annuel après un résultat normal", "Bilan mensuel chez le sujet sain")))
 C(Carte("dysl-bilan", "223-05", "biologie", "Diagnostic positif", "truefalse", 1,
     "Exploration d’une anomalie lipidique : vrai ou faux ?",
     ["À jeun de 12 h, LDL calculé par Friedewald"],
@@ -716,11 +716,11 @@ C(Carte("v71-223-23", "223-09", "prises-en-charge", "Juger l’effet du comprim�
     ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+8 à 12 semaines après", "2 à 3 jours après", "6 à 9 mois après", "1 à 2 ans après")))
 C(Carte("v71-223-24", "223-04", "prises-en-charge", "Une fois suffit", "unique", 2,
     "LDL, HDL et triglycérides dans les normes : que devient ce bilan les années suivantes ?",
-    ["Non répété"],
+    ["Refait seulement si changement de situation"],
     ["Poids stable", "Aucun facteur de risque nouveau"],
     "Suivi",
     "Un évènement cardiovasculaire ou une prise de poids changerait la donne.",
-    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Non répété", "Refait chaque trimestre", "Refait chaque année", "Refait tous les six mois")))
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Refait seulement si changement de situation", "Refait chaque trimestre", "Refait chaque année", "Refait tous les six mois")))
 C(Carte("v71-223-25", "223-04", "seuils", "Le premier dosage de routine", "unique", 2,
     "Premier bilan lipidique sans facteur de risque : à quel âge selon le sexe ?",
     ["Homme 40 ans, femme 50 ans"],

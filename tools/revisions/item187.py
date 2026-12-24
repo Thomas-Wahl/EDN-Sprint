@@ -76,7 +76,7 @@ C(Carte("da-ttt", "187-12", "medicaments", "Traitement de la dermatite atopique"
     "Traitement continu",
     "Émollients quotidiens, dermocorticoïdes lors des poussées, tacrolimus topique (AMM dès 2 ans à 0,03 %, 0,1 % dès 16 ans), éducation thérapeutique ; dupilumab ou anti-JAK dans les formes sévères.",
     DA, saisie=multiple("+Émollients quotidiens", "+Dermocorticoïdes en poussée", "+Tacrolimus topique",
-                        "Antibiotiques au long cours", "Corticoïdes oraux au long cours")))
+                        "Antibiotiques quotidiens", "Corticoïdes oraux")))
 C(Carte("da-complication", "187-12", "complications", "Pustulose varioliforme de Kaposi-Juliusberg", "recall", 6,
     "Dermatite atopique avec vésiculo-pustules ombiliquées et fièvre : quelle complication ?",
     ["Pustulose de Kaposi-Juliusberg", "Kaposi-Juliusberg", "Surinfection herpétique"],
@@ -1236,11 +1236,11 @@ C(Carte("v70-187-50", "187-18", "sante-publique", "Eczéma de contact", "unique"
 # --- questions nouvelles v70, lot 7 ---
 C(Carte("v70-187-51", "187-03", "signes", "Urticaire", "unique", 7,
     "Urticaire : quel phénomène reproduit une papule par frottement de la peau ?",
-    ["Dermographisme"],
+    ["Signe du dermographisme"],
     ["Urticaire physique la plus fréquente", "Pointe mousse"],
     "Sémiologie",
     "Dure moins de 2 heures.",
-    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Dermographisme", "Signe de Koebner", "Signe d’Auspitz", "Signe de la bougie")))
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Signe du dermographisme", "Signe de Koebner", "Signe d’Auspitz", "Signe de la bougie")))
 C(Carte("v70-187-52", "187-03", "signes", "Urticaire", "unique", 7,
     "Lésion d’urticaire fixe plus de 24 heures avec purpura : quel diagnostic ?",
     ["Vascularite urticarienne"],

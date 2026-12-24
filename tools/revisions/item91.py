@@ -697,11 +697,11 @@ C(Carte("v70-091-07", "091-08", "etiologies", "Déficit récent", "unique", 5,
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-091-08", "091-11", "signes", "Déficit neurologique récent", "unique", 4,
     "Déficit neurologique : quelle heure exacte faut-il connaître ?",
-    ["Dernier moment vu normal"],
+    ["Heure du dernier état normal"],
     ["AVC au réveil", "Thrombolyse"],
     "Sémiologie",
     "L’heure de dernière normalité fixe la fenêtre de thrombolyse.",
-    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Dernier moment vu normal", "Heure d’appel des secours", "Heure d’arrivée à l’hôpital", "Heure du dernier repas")))
+    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Heure du dernier état normal", "Heure d’appel des secours", "Heure d’arrivée à l’hôpital", "Heure du dernier repas")))
 C(Carte("v70-091-09", "091-11", "prises-en-charge", "Déficit neurologique récent", "unique", 4,
     "Déficit moteur ascendant avec gêne à avaler : quel danger ?",
     ["Détresse respiratoire"],
@@ -1180,7 +1180,7 @@ C(Carte("v71-091-45", "091-09", "biologie", "Paralysé après les pâtes", "uniq
     ["Thyrotoxicose", "Homme jeune"],
     "Anomalie",
     "Un repas riche en glucides stimule l’insuline, qui fait entrer l’ion dans la cellule.",
-    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Un potassium bas", "Un sodium haut", "Un calcium haut", "Un magnésium haut")))
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Un potassium bas", "Un sodium haut", "Un chlore bas", "Un magnésium haut")))
 C(Carte("v71-091-46", "091-09", "maladies", "Les paupières du soir", "unique", 6,
     "Faiblesse qui s’aggrave au fil de la journée, dysphonie : quelle maladie ?",
     ["Une myasthénie"],

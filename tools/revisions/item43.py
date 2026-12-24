@@ -412,7 +412,7 @@ C(Carte("hgen-a3-hem1", "043-04", "biologie", "Hémorragie génitale : examens",
     ["Saignement", "Femme"],
     "Bilan",
     "Premiers examens : βhCG systématique en période d’activité génitale (GEU), NFS, groupe-rhésus-RAI, ferritine ; bilan d’hémostase (Willebrand) si antécédents hémorragiques ou ménorragies depuis la ménarche.",
-    CNGOF, saisie=multiple("+βhCG", "+NFS", "+Groupe-rhésus-RAI", "Dosage du CA-125", "Dosage de la prolactine")))
+    CNGOF, saisie=multiple("+βhCG", "+NFS", "+Groupe-rhésus-RAI", "CA-125", "Prolactine")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("hgen-d3-ade1", "043-08", "medicaments", "Adénomyose : traitement", "multiple", 3,

@@ -67,7 +67,7 @@ C(Carte("nfec-n-lt1", "254-06", "prises-en-charge", "Prévention de la toxoplasm
     ["Chat", "Sérologie"],
     "Mesures",
     "Toxoplasmose : viande bien cuite, laver fruits, légumes et herbes aromatiques, se laver les mains, gants pour jardiner et pour la litière du chat ; sérologie mensuelle chez la femme non immunisée. Listériose : éviter fromages au lait cru, charcuterie, poissons fumés, respecter les dates limites.",
-    CNGOF, saisie=multiple("+Viande bien cuite", "+Laver fruits et légumes", "+Gants pour jardiner", "+Se laver les mains", "Éviter le poisson cuit", "Éviter les œufs cuits")))
+    CNGOF, saisie=multiple("+Viande bien cuite", "+Laver fruits et légumes", "+Gants pour jardiner", "+Se laver les mains", "Éviter le poisson cuit", "Se passer d’œufs cuits")))
 C(Carte("nfec-n-lt2", "254-06", "prises-en-charge", "Surveillance de la toxoplasmose", "single", 5,
     "Grossesse, toxoplasmose non immunisée : sérologie ?",
     ["Mensuelle"],
@@ -139,11 +139,11 @@ C(Carte("nfec-c-bes1", "254-01", "seuils", "Besoins énergétiques de la grosses
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("nfec-u2-ris1", "254-04", "sante-publique", "Risque nutritionnel pendant la grossesse", "multiple", 3,
     "Femmes à risque nutritionnel pendant la grossesse ?",
-    ["Adolescentes", "Troubles des conduites alimentaires", "Antécédent de chirurgie bariatrique", "Vomissements graves", "Femme de 30 ans à IMC normal"],
+    ["Adolescentes", "Troubles des conduites alimentaires", "Antécédent de chirurgie bariatrique", "Vomissements graves"],
     ["Carence", "Grossesse"],
     "Populations",
     "Populations à risque : adolescentes, grossesses rapprochées, précarité, régimes restrictifs (végétalien), troubles des conduites alimentaires, chirurgie bariatrique, maladies digestives chroniques, grossesses multiples. Les vomissements graves exposent à une carence en vitamine B1 (Gayet-Wernicke) : supplémenter avant tout apport glucosé. Apports à surveiller : fer, folates, iode, vitamine D, oméga-3.",
-    CNGOF, saisie=multiple("+Adolescentes", "+Troubles des conduites alimentaires", "+Antécédent de chirurgie bariatrique", "+Vomissements graves", "Femme de 30 ans à IMC normal", "Femme de 28 ans multipare sans antécédent")))
+    CNGOF, saisie=multiple("+Adolescentes", "+Troubles des conduites alimentaires", "+Antécédent de chirurgie bariatrique", "+Vomissements graves", "Femme de 30 ans à IMC normal", "Multipare de 28 ans sans antécédent")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("nfec-x2-lis1", "254-06", "prises-en-charge", "Prévention de la listériose", "truefalse", 2,
@@ -237,11 +237,11 @@ C(Carte("v71-254-01", "254-03", "medicaments", "Folates avant la conception", "u
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+400 µg", "40 µg", "5 mg", "50 mg")))
 C(Carte("v71-254-02", "254-04", "complications", "Vitamine avant sucre", "unique", 5,
     "Quelle encéphalopathie prévient la vitamine B1 chez une femme enceinte qui vomit ?",
-    ["Gayet-Wernicke"],
+    ["Encéphalopathie de Gayet-Wernicke"],
     ["Confusion, ataxie, yeux", "Avant le glucose"],
     "Encéphalopathie",
     "On donne la vitamine B1 avant toute perfusion de glucose.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Gayet-Wernicke", "Encéphalopathie hépatique", "Encéphalite herpétique", "Encéphalopathie de Hashimoto")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Encéphalopathie de Gayet-Wernicke", "Encéphalopathie hépatique", "Encéphalite herpétique", "Encéphalopathie de Hashimoto")))
 C(Carte("v71-254-03", "254-05", "medicaments", "L’ampoule du septième mois", "unique", 2,
     "Cholécalciférol 100 000 UI chez la femme enceinte : à quel moment ?",
     ["Dose unique au 3e trimestre"],

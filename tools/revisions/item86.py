@@ -70,7 +70,7 @@ C(Carte("paup-tumeur", "86-09", "signes", "Suspecter une tumeur maligne palpébr
     ["Cils", "Basocellulaire"],
     "Tumeurs malignes",
     "Signes d’alerte : lésion persistante, indurée, ulcérée ou saignante, à bord perlé avec télangiectasies, perte localisée des cils (madarose), déformation du bord libre, chalazion récidivant au même endroit (carcinome sébacé). Le carcinome basocellulaire est la tumeur maligne palpébrale la plus fréquente (paupière inférieure, canthus interne) ; viennent ensuite le carcinome épidermoïde, le carcinome sébacé et le mélanome. Toute lésion suspecte impose une biopsie.",
-    COUF, saisie=multiple("+Madarose localisée", "+Lésion ulcérée persistante", "+Bord perlé avec télangiectasies", "+Chalazion récidivant au même endroit", "Orgelet guéri en 5 jours", "Lésion apparue en 2 jours puis régressive")))
+    COUF, saisie=multiple("+Madarose localisée", "+Lésion ulcérée persistante", "+Bord perlé avec télangiectasies", "+Chalazion récidivant au même endroit", "Orgelet vite guéri", "Lésion apparue en 2 jours puis régressive")))
 C(Carte("paup-chalazion-ttt", "86-10", "prises-en-charge", "Traitement du chalazion", "order", 2,
     "Classe l’escalade thérapeutique d’un chalazion.",
     ["Soins chauds et massages, pommade corticoïde-antibiotique, incision-curetage"],

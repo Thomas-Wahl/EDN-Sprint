@@ -172,11 +172,11 @@ C(Carte("imob-e-pos1", "120-06", "prises-en-charge", "Décubitus : repas", "sing
     CNEG, saisie=unique("+Demi-assise", "Décubitus dorsal", "Trendelenburg", "Décubitus ventral")))
 C(Carte("imob-e-nec1", "120-07", "scores", "Escarre nécrotique : stade", "single", 5,
     "Escarre recouverte de nécrose noire : stade ?",
-    ["Non classable avant détersion"],
+    ["Stade indéterminable avant détersion"],
     ["NPIAP", "Profondeur", "Plaque"],
     "Stade",
     "Une escarre recouverte de nécrose ne peut être stadée avant détersion (non classable) ; stade 4 : perte tissulaire profonde avec exposition de muscle, tendon ou os. Le massage des zones à risque est à proscrire.",
-    NPIAP, saisie=unique("+Non classable avant détersion", "Stade 1", "Stade 2", "Stade 3")))
+    NPIAP, saisie=unique("+Stade indéterminable avant détersion", "Stade 1", "Stade 2", "Stade 3")))
 C(Carte("imob-e-s4", "120-07", "scores", "Escarre stade 4", "single", 4,
     "Escarre avec exposition de muscle ou d’os : stade ?",
     ["Stade 4"],
@@ -249,7 +249,7 @@ C(Carte("imob-l-phy2", "120-05", "mecanismes", "Facteurs mécaniques de l’esca
     ["Alitement", "Perfusion"],
     "Facteurs",
     "L’escarre résulte de la compression prolongée des tissus entre un plan dur et une saillie osseuse (sacrum, talons), au-delà de la pression de perfusion capillaire ; elle est aggravée par les forces de cisaillement (glissement dans le lit), le frottement et la macération.",
-    NPIAP, saisie=multiple("+Pression prolongée", "+Cisaillement", "+Saillie osseuse", "Hyperthermie isolée", "Hypertension artérielle")))
+    NPIAP, saisie=multiple("+Pression prolongée", "+Cisaillement", "+Saillie osseuse", "Exposition au soleil", "Hypertension artérielle")))
 
 # --- couverture 2026-12 (vague 24) ---
 
@@ -519,11 +519,11 @@ C(Carte("v71-120-10", "120-08", "signes", "Assis trop longtemps", "unique", 2,
     ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Ischion", "Occiput", "Talon", "Trochanter")))
 C(Carte("v71-120-11", "120-07", "seuils", "Impossible à noter pour l’instant", "unique", 2,
     "Talon couvert d’une croûte noire et sèche : quel stade d’escarre inscrire ?",
-    ["Non classable avant détersion"],
+    ["Stade indéterminable avant détersion"],
     ["Profondeur invisible", "Nécrose à retirer"],
     "Stade",
     "La profondeur est cachée par la nécrose.",
-    ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Non classable avant détersion", "Stade 1", "Stade 2", "Stade 3")))
+    ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Stade indéterminable avant détersion", "Stade 1", "Stade 2", "Stade 3")))
 C(Carte("v71-120-12", "120-07", "signes", "L’épiderme s’ouvre", "unique", 1,
     "Perte de substance limitée au derme : quel aspect a cette escarre ?",
     ["Phlyctène ou ulcération superficielle"],
@@ -533,11 +533,11 @@ C(Carte("v71-120-12", "120-07", "signes", "L’épiderme s’ouvre", "unique", 1
     ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Phlyctène ou ulcération superficielle", "Rougeur persistante", "Os visible", "Nécrose noire")))
 C(Carte("v71-120-13", "120-02", "maladies", "Le tronc qui recule", "unique", 1,
     "Assis au bord du lit, il part en arrière et se raidit : quel syndrome ?",
-    ["Désadaptation psychomotrice"],
+    ["Syndrome de désadaptation psychomotrice"],
     ["Rétropulsion", "Peur du vide"],
     "Syndrome",
     "Chute, alitement et déshydratation le déclenchent.",
-    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Désadaptation psychomotrice", "Syndrome cérébelleux", "Syndrome vestibulaire", "Syndrome myasthénique")))
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Syndrome de désadaptation psychomotrice", "Syndrome cérébelleux", "Syndrome vestibulaire", "Syndrome myasthénique")))
 C(Carte("v71-120-14", "120-02", "prises-en-charge", "Le lever le plus tôt possible", "unique", 1,
     "Rétropulsion et peur de tomber après une chute : quelle urgence thérapeutique ?",
     ["Rééducation précoce"],

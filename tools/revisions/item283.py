@@ -199,7 +199,7 @@ C(Carte("cnst-r2-sii1", "283-05", "signes", "Constipation : diagnostic différen
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("cnst-u2-rhd1", "283-07", "prises-en-charge", "Constipation de l’enfant : règles hygiénodiététiques", "multiple", 2,
     "Constipation de l’enfant : règles hygiénodiététiques ?",
-    ["Présentation aux toilettes après les repas", "Position avec pieds surélevés", "Apports suffisants en eau et en fibres", "Apprentissage de la propreté sans contrainte", "Suppositoires quotidiens au long cours"],
+    ["Présentation aux toilettes après les repas", "Position avec pieds surélevés", "Apports suffisants en eau et en fibres", "Apprentissage de la propreté sans contrainte"],
     ["Selles", "Enfant"],
     "Habitudes",
     "Règles hygiéno-diététiques : présentation régulière aux toilettes en profitant du réflexe gastro-colique (après les repas), position favorisant l’exonération (pieds surélevés sur un marchepied), apports suffisants en eau et en fibres, activité physique, apprentissage de la propreté sans contrainte. Laxatif osmotique (macrogol) en traitement de fond.",

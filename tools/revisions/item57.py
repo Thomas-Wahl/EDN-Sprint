@@ -23,7 +23,7 @@ C(Carte("bbs-signes", "57-04", "signes", "Signes d’appel du bébé secoué", "
     "Signes d’appel",
     "Signes neurologiques (convulsions, hypotonie, troubles de vigilance), vomissements sans fièvre, malaise, augmentation du périmètre crânien.",
     SBS, saisie=multiple("+Convulsions", "+Vomissements sans fièvre", "+Malaise grave", "+Augmentation du périmètre crânien",
-                         "Exanthème fébrile", "Diarrhée fébrile")))
+                         "Exanthème fébrile", "Gastro-entérite familiale")))
 C(Carte("bbs-bilan", "57-12", "imagerie", "Bilan d’un traumatisme non accidentel", "signs", 5,
     "Suspicion de maltraitance physique chez un nourrisson : quels examens ?",
     ["Imagerie cérébrale, fond d’œil, radiographies du squelette entier, bilan d’hémostase"],
@@ -31,7 +31,7 @@ C(Carte("bbs-bilan", "57-12", "imagerie", "Bilan d’un traumatisme non accident
     "Bilan lésionnel",
     "Scanner ou IRM cérébrale, fond d’œil, radiographies du squelette complet, bilan d’hémostase (diagnostic différentiel), NFS.",
     SBS, saisie=multiple("+Radiographies du squelette entier", "+Fond d’œil", "+Imagerie cérébrale", "+Bilan d’hémostase",
-                         "Électromyogramme", "Électroencéphalogramme systématique")))
+                         "Électromyogramme", "Holter ECG")))
 C(Carte("silverman", "57-10", "maladies", "Syndrome de Silverman", "diagnosis", 4,
     "Fractures multiples d’âges différents chez un nourrisson : quel syndrome ?",
     ["Syndrome de Silverman", "Maltraitance physique"],
@@ -1264,7 +1264,7 @@ C(Carte("v69-057-02", "057-13", "imagerie", "Bilan osseux de maltraitance", "uni
     ["Clichés centrés, segment par segment", "Lésions muettes"],
     "Chercher les fractures cachées",
     "Avant 2 ans, le bilan comprend des clichés de tout le squelette, segment par segment, répétés 10 à 15 jours plus tard ; une scintigraphie peut compléter.",
-    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Squelette entier", "Membre douloureux seul", "Crâne seul", "Thorax de face seul")))
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Squelette entier", "Membre douloureux", "Crâne de face", "Thorax de face")))
 C(Carte("v69-057-03", "057-13", "etiologies", "Fémur du nourrisson", "unique", 4,
     "Fracture diaphysaire du fémur : à quel âge suspecter une maltraitance ?",
     ["Avant la marche"],
@@ -2568,7 +2568,7 @@ C(Carte("v71-057-95", "057-13", "imagerie", "Tout radiographier", "unique", 1,
     ["Clichés centrés segment par segment", "Avant 2 ans"],
     "Étendue",
     "On les répète souvent après une dizaine de jours.",
-    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Squelette entier", "Membre douloureux seul", "Crâne seul", "Rachis cervical seul")))
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Squelette entier", "Membre douloureux", "Crâne de face", "Rachis cervical")))
 C(Carte("v71-057-96", "057-13", "seuils", "Il ne marchait pas encore", "unique", 2,
     "Cuisse cassée chez l’enfant : à quel stade l’accident devient-il peu crédible ?",
     ["Avant la marche"],

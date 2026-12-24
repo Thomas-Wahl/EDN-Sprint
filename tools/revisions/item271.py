@@ -42,7 +42,7 @@ C(Carte("rgoh-endoscopie", "271-05", "imagerie", "Indications de l’endoscopie"
     ["Alarme", "Présentation"],
     "Plus de 50 ans",
     "Endoscopie œsogastroduodénale indiquée : âge supérieur à 50 ans, signes d’alarme (dysphagie, amaigrissement, anémie, hémorragie), symptômes atypiques isolés, récidive ou résistance au traitement. Inutile avant 50 ans en cas de symptômes typiques sans alarme : traitement d’emblée. Une endoscopie normale n’élimine pas un RGO ; la pH-impédancemétrie des 24 heures confirme le reflux (symptômes atypiques, échec des IPP, avant chirurgie). La manométrie précède la chirurgie antireflux.",
-    CDU, saisie=multiple("+Âge supérieur à 50 ans", "+Dysphagie", "+Amaigrissement", "+Symptômes atypiques isolés", "Pyrosis typique à 30 ans", "Pyrosis cédant aux IPP chez un adulte jeune")))
+    CDU, saisie=multiple("+Âge supérieur à 50 ans", "+Dysphagie", "+Amaigrissement", "+Symptômes atypiques isolés", "Pyrosis typique à 30 ans", "Bonne réponse aux IPP avant 40 ans")))
 C(Carte("rgoh-mhd", "271-06", "prises-en-charge", "Mesures non médicamenteuses", "multi", 1,
     "Mesures non médicamenteuses d’efficacité prouvée dans le RGO de l’adulte ?",
     ["Perte de poids"],

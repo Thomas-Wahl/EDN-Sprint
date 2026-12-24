@@ -885,7 +885,7 @@ C(Carte("iu-s3-gro1", "161-15", "medicaments", "Cystite gravidique : probabilist
     ["Grossesse", "Urines"],
     "Probabiliste",
     "Chez la femme enceinte : colonisation et cystite sont traitées ; cystite : fosfomycine monodose en probabiliste puis adaptation selon l’antibiogramme (amoxicilline si sensible) ; ECBU de contrôle et mensuel jusqu’à l’accouchement ; pyélonéphrite à hospitaliser.",
-    PILLY, saisie=unique("+Fosfomycine monodose", "Ciprofloxacine pendant 3 jours", "Cotrimoxazole pendant 5 jours", "Doxycycline pendant 7 jours")))
+    PILLY, saisie=unique("+Fosfomycine monodose", "Ciprofloxacine monodose", "Cotrimoxazole pendant 5 jours", "Doxycycline pendant 7 jours")))
 C(Carte("iu-s3-age1", "161-16", "maladies", "Cystite de la femme de 70 ans", "unique", 2,
     "Cystite d’une femme de {66-74} ans sans critère de fragilité : catégorie ?",
     ["Cystite simple"],

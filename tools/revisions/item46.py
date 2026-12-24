@@ -145,7 +145,7 @@ C(Carte("geno-u2-def1", "046-01", "methodologie", "Médecine génomique", "multi
     ["Séquençage", "Précision"],
     "Plan 2025",
     "La médecine génomique utilise l’analyse du génome (séquençage) pour le diagnostic, le pronostic et le choix des traitements : génétique constitutionnelle d’abord pour les maladies rares, génétique somatique (ADN tumoral) pour orienter les thérapies ciblées, pharmacogénétique. Elle s’inscrit dans la médecine de précision (Plan France Médecine Génomique 2025).",
-    PFMG, saisie=multiple("+Diagnostic des maladies rares", "+Analyse de l’ADN tumoral", "+Choix de thérapies ciblées", "+Prédiction de la réponse aux médicaments", "Mesure de la charge virale", "Mesure de la glycémie")))
+    PFMG, saisie=multiple("+Diagnostic des maladies rares", "+Analyse de l’ADN tumoral", "+Choix de thérapies ciblées", "+Prédiction de la réponse aux médicaments", "Mesure de la charge virale", "Dosage de l’insuline")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("geno-b3-ngs1", "046-02", "biologie", "Diagnostic génétique : panel et interprétation", "order", 2,

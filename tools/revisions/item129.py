@@ -121,7 +121,7 @@ C(Carte("arth-evaluation", "129-16", "scores", "Évaluer une arthrose", "multi",
     ["Kellgren-Lawrence", "Suivi"],
     "Évaluation",
     "L’évaluation porte sur la douleur (échelle visuelle analogique ou numérique), la gêne fonctionnelle (indices algofonctionnels de Lequesne pour la hanche et le genou, WOMAC, périmètre de marche, utilisation d’une canne, escaliers), le retentissement psychologique et social, et l’atteinte radiographique (stades de Kellgren et Lawrence, mesure de l’interligne). Ces éléments guident l’indication chirurgicale (prothèse), qui repose sur la gêne et non sur la radiographie seule.",
-    COFER, saisie=multiple("+Indice algofonctionnel de Lequesne", "+Échelle visuelle analogique de douleur", "+WOMAC", "Score de Silverman", "Score de Glasgow", "Score de Child-Pugh")))
+    COFER, saisie=multiple("+Indice algofonctionnel de Lequesne", "+Échelle visuelle analogique de douleur", "+WOMAC", "Indice d’Apgar", "Score de Glasgow", "Classification de Child-Pugh")))
 C(Carte("arth-liquide", "129-17", "biologie", "Biologie et liquide articulaire", "truefalse", 2,
     "Biologie de l’arthrose : vrai ou faux ?",
     ["VS et CRP normales ; liquide mécanique < 2 000 éléments, sans cristaux, stérile"],
@@ -1137,7 +1137,7 @@ C(Carte("v71-129-40", "129-16", "signes", "Trois pattes", "unique", 1,
     ["Périmètre réduit", "Main opposée"],
     "Aide",
     "Elle compte dans l’indice de Lequesne.",
-    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+L’utilisation d’une canne", "Le port de semelles souples", "Le port de chaussettes", "Le port d’une montre podomètre")))
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+L’utilisation d’une canne", "Le port de semelles souples", "L’usage d’un vélo", "Le port d’une montre podomètre")))
 C(Carte("v71-129-41", "129-05", "etiologies", "Un cotyle trop court", "unique", 2,
     "Coxarthrose avant 50 ans : quelle anomalie architecturale en cause ?",
     ["Une dysplasie de hanche"],

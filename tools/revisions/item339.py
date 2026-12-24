@@ -334,7 +334,7 @@ C(Carte("sca-w-def-ai", "339-02", "maladies", "Angor instable", "single", 6,
     ["Ischémie", "Nécrose absente", "Repos"],
     "Pas de nécrose",
     "L’angor instable est un SCA non ST+ sans élévation de troponine : ischémie sans nécrose. Avec la troponine ultrasensible, il devient rare.",
-    ESC, saisie=unique("+Angor instable", "Infarctus non ST+", "Infarctus ST+", "Infarctus de type 2 sur tachycardie")))
+    ESC, saisie=unique("+Angor instable", "Infarctus non ST+", "Infarctus ST+", "Myocardite")))
 C(Carte("sca-w-epid", "339-03", "sante-publique", "Épidémiologie du SCA", "single", 6,
     "Mortalité hospitalière d’un infarctus ST+ aujourd’hui en France ?",
     ["Environ 5 %"],
@@ -598,7 +598,7 @@ C(Carte("sca-f3-lt1", "339-12", "medicaments", "Post-SCA : traitement au long co
     ["Coronaire", "Prévention"],
     "Traitement",
     "Après SCA : double antiagrégation plaquettaire 12 mois (aspirine + ticagrélor ou prasugrel), statine forte dose (LDL < 0,55 g/L et baisse ≥ 50 %), bêtabloquant si FEVG altérée, IEC, réadaptation cardiaque, arrêt du tabac ; aspirine à vie.",
-    ESC, saisie=multiple("+Aspirine à vie", "+Statine forte dose", "+Réadaptation cardiaque", "Anticoagulant oral au long cours", "AINS au long cours")))
+    ESC, saisie=multiple("+Aspirine à vie", "+Statine forte dose", "+Réadaptation cardiaque", "Anticoagulant oral", "AINS quotidien")))
 C(Carte("sca-f3-rev1", "339-10", "prises-en-charge", "SCA ST+ : délai d’angioplastie", "unique", 3,
     "SCA ST+ : délai maximal diagnostic-ponction pour préférer l’angioplastie ?",
     ["120 minutes"],
@@ -646,7 +646,7 @@ C(Carte("sca-l3-ang1", "339-12", "medicaments", "Angor stable : long cours", "mu
     ["Coronaire", "Chronique"],
     "Long cours",
     "Coronaropathie chronique : contrôle des facteurs de risque (arrêt du tabac, activité physique), aspirine à faible dose (± inhibiteur de P2Y12 selon le contexte après stent, double antiagrégation plaquettaire 6 à 12 mois), statine avec objectif LDL < 0,55 g/L (1,4 mmol/L) au très haut risque selon l’ESC (certains référentiels français retiennent < 0,70 g/L), bêtabloquant ou inhibiteur calcique antiangineux, trinitrine sublinguale en cas de crise.",
-    ESC, saisie=multiple("+Aspirine à faible dose", "+Statine de forte intensité", "+Trinitrine sublinguale en cas de crise", "Anticoagulant oral au long cours", "AINS au long cours")))
+    ESC, saisie=multiple("+Aspirine à faible dose", "+Statine de forte intensité", "+Trinitrine sublinguale en cas de crise", "Anticoagulant oral", "AINS quotidien")))
 
 # --- couverture 2026-12 (vague 45) ---
 C(Carte("sca-m3-ecg1", "339-06", "signes", "SCA ST+ : ECG", "truefalse", 2,

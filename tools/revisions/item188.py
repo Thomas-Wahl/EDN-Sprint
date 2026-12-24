@@ -904,7 +904,7 @@ C(Carte("as-c3-atel1", "188-23", "complications", "Asthme : complications mécan
     ["Asthme", "Poumon"],
     "Complications",
     "Complications de l’asthme : asthme aigu grave, pneumothorax, pneumomédiastin, atélectasie par bouchon muqueux, obstruction bronchique fixée (remodelage) ; effets indésirables des corticoïdes oraux répétés ; retentissement scolaire et professionnel ; décès (≈ 900/an en France), souvent évitables (mauvaise observance, sous-estimation de la gravité).",
-    GINA, saisie=multiple("+Atélectasie par bouchon muqueux", "+Pneumomédiastin", "+Obstruction fixée", "Fibrose pulmonaire idiopathique", "Abcès pulmonaire")))
+    GINA, saisie=multiple("+Atélectasie par bouchon muqueux", "+Pneumomédiastin", "+Obstruction fixée", "Fibrose pulmonaire idiopathique", "Pneumothorax cataménial")))
 C(Carte("as-c3-mort1", "188-23", "sante-publique", "Décès par asthme : facteurs", "multiple", 2,
     "Décès par asthme : facteurs favorisants ?",
     ["Mauvaise observance", "Sous-estimation de la gravité", "Antécédent d’asthme aigu grave"],

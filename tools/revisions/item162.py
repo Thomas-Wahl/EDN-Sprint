@@ -531,11 +531,11 @@ C(Carte("ist-d-igb2", "162-12", "etiologies", "Vaginite", "single", 5,
     PILLY, saisie=unique("+Candida", "Trichomonas vaginalis", "Gardnerella vaginalis", "Chlamydia trachomatis")))
 C(Carte("ist-d-igb3", "162-12", "sante-publique", "Dépistage de Chlamydia", "single", 5,
     "Dépistage de Chlamydia chez la femme : population ciblée ?",
-    ["15 à 25 ans sexuellement actives"],
+    ["Femmes de 15 à 25 ans"],
     ["Asymptomatique", "Jeunes"],
     "Âge",
     "HAS : dépistage systématique des femmes sexuellement actives de 15 à 25 ans, par PCR sur autoprélèvement vaginal.",
-    HAS_CT, saisie=unique("+15 à 25 ans sexuellement actives", "Femmes ménopausées", "Femmes de plus de 40 ans", "Femmes enceintes au 3e trimestre")))
+    HAS_CT, saisie=unique("+Femmes de 15 à 25 ans", "Femmes ménopausées", "Femmes de plus de 40 ans", "Femmes enceintes au 3e trimestre")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("ist-b-ulc1", "162-05", "etiologies", "Ulcération génitale : première cause", "single", 4,
@@ -928,7 +928,7 @@ C(Carte("ist-c3-cegidd1", "162-03", "sante-publique", "CeGIDD : missions", "mult
     ["Centre", "IST"],
     "Missions",
     "CeGIDD (centres gratuits d’information, de dépistage et de diagnostic) : dépistage gratuit et anonyme possible du VIH, des hépatites et des IST, traitement de certaines IST, vaccinations, prescription de PrEP et de TPE, contraception d’urgence ; ils participent à la prévention et à l’information.",
-    CNS, saisie=multiple("+Dépistage gratuit", "+Vaccinations", "+Prescription de PrEP", "Chirurgie des condylomes géants", "Interruption volontaire de grossesse chirurgicale")))
+    CNS, saisie=multiple("+Dépistage gratuit", "+Vaccinations", "+Prescription de PrEP", "Chirurgie des condylomes géants", "Suivi des grossesses à risque")))
 C(Carte("ist-c3-koh1", "162-10", "biologie", "Vaginose : test à la potasse", "unique", 2,
     "Leucorrhées malodorantes, odeur accentuée par la potasse : diagnostic ?",
     ["Vaginose bactérienne"],
@@ -993,7 +993,7 @@ C(Carte("ist-d3-igh1", "162-35", "complications", "IGH : séquelles", "multiple"
     ["Trompe", "Femme"],
     "Séquelles",
     "Conséquences à long terme des infections génitales hautes : infertilité tubaire, grossesse extra-utérine, douleurs pelviennes chroniques, récidives ; le dépistage de Chlamydia chez la femme jeune les prévient.",
-    CNGOF, saisie=multiple("+Infertilité tubaire", "+Grossesse extra-utérine", "+Douleurs pelviennes chroniques", "Cancer de l’ovaire", "Cancer du col utérin")))
+    CNGOF, saisie=multiple("+Infertilité tubaire", "+Grossesse extra-utérine", "+Douleurs pelviennes chroniques", "Ménopause précoce", "Cancer du col utérin")))
 C(Carte("ist-d3-ure1", "162-08", "germes", "Urétrite : germes", "match", 1,
     "Tableau d’urétrite et germe probable : appariez.",
     ["Appariement"],
@@ -1051,7 +1051,7 @@ C(Carte("ist-e3-igh2", "162-13", "etiologies", "Infection génitale haute : circ
     ["Pelvis", "Femme"],
     "Circonstances",
     "Infections génitales hautes : agents des IST (Chlamydia trachomatis, gonocoque, Mycoplasma genitalium) chez la femme jeune ; flore polymicrobienne (entérobactéries, anaérobies, streptocoques) après geste endo-utérin (pose de DIU, IVG, hystéroscopie), post-partum ou post-abortum.",
-    CNGOF, saisie=multiple("+Pose récente de DIU", "+Post-partum", "+IVG récente", "Ménopause sans geste", "Ménopause")))
+    CNGOF, saisie=multiple("+Pose récente de DIU", "+Post-partum", "+IVG récente", "Allaitement prolongé", "Ménopause")))
 C(Carte("ist-e3-hpv1", "162-31", "prises-en-charge", "Condylomes : grossesse", "unique", 3,
     "Condylomes pendant la grossesse : traitement contre-indiqué ?",
     ["Podophyllotoxine"],

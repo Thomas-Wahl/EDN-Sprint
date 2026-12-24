@@ -513,7 +513,7 @@ C(Carte("v71-015-09", "015-05", "sante-publique", "Placé mais pas orphelin", "u
     ["Actes usuels au gardien", "Actes graves : leur accord"],
     "Statut",
     "Les actes importants exigent encore leur accord.",
-    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Autorité parentale conservée", "Aucun droit jusqu’à 18 ans", "Droit de garde la nuit", "Simple droit de regard annuel")))
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Autorité parentale conservée", "Aucun droit jusqu’à 18 ans", "Droit de garde la nuit", "Simple visite annuelle")))
 C(Carte("v71-015-10", "015-05", "sante-publique", "Un regard indépendant", "unique", 3,
     "Mineur placé en psychiatrie par un juge : qui rédige l’avis préalable ?",
     ["Médecin extérieur à l’établissement"],

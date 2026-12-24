@@ -359,11 +359,11 @@ C(Carte("v70-021-10", "021-07", "sante-publique", "Santé de la population", "un
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+≈ 85 à 86 ans", "≈ 75 ans", "≈ 95 ans", "≈ 65 ans")))
 C(Carte("v71-021-01", "021-04", "sante-publique", "Mortalité prématurée", "unique", 5,
     "Décès avant 65 ans en France : quelles maladies arrivent en tête ?",
-    ["Les tumeurs"],
+    ["Les maladies cancéreuses"],
     ["Mortalité prématurée", "Poumon"],
     "Maladies",
     "Le cancer du poumon y pèse lourd. Accidents et suicides dominent chez les plus jeunes.",
-    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Les tumeurs", "Les maladies cardiovasculaires", "Les maladies infectieuses", "Les maladies neurologiques")))
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Les maladies cancéreuses", "Les maladies cardiovasculaires", "Les maladies infectieuses", "Les maladies neurologiques")))
 C(Carte("v71-021-02", "021-04", "sante-publique", "Politique de santé", "unique", 5,
     "Décret du gouvernement énonçant ses grands axes sanitaires pour plusieurs années : quel document ?",
     ["Stratégie nationale de santé"],

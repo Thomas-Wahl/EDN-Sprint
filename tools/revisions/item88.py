@@ -105,7 +105,7 @@ C(Carte("voix-urgence", "88-14", "complications", "Risque vital d’une immobili
     ["Signes de lutte", "Trachéotomie"],
     "Dyspnée laryngée",
     "Une immobilité laryngée bilatérale en fermeture (après thyroïdectomie, intubation prolongée, atteinte neurologique, ankylose crico-aryténoïdienne, cancer) expose à l’asphyxie : dyspnée inspiratoire avec stridor ou cornage, tirage, bradypnée inspiratoire, cyanose, sueurs, agitation. Urgence : position assise, oxygène, corticoïdes, avis ORL et anesthésiste immédiat, intubation ou trachéotomie. Une immobilité en ouverture expose aux fausses routes et aux pneumopathies d’inhalation.",
-    ORL, saisie=multiple("+Stridor inspiratoire", "+Tirage", "+Cyanose", "+Agitation", "Toux productive isolée", "Voix rauque isolée")))
+    ORL, saisie=multiple("+Stridor inspiratoire", "+Tirage", "+Cyanose", "+Agitation", "Toux productive", "Voix rauque")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {

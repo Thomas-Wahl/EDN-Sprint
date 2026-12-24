@@ -59,7 +59,7 @@ C(Carte("dlr-nociception", "134-07", "signes", "Douleur par excès de nociceptio
     ["Horaire", "Lésion"],
     "Douleur par excès de nociception",
     "Douleur nociceptive : liée à une stimulation excessive des nocicepteurs par une lésion tissulaire (traumatisme, inflammation, ischémie, distension). Arguments : lésion identifiée, topographie non neurologique concordante avec la lésion, rythme mécanique (aggravée par le mouvement) ou inflammatoire (nocturne, raideur matinale), examen neurologique normal, réponse aux antalgiques usuels (paliers OMS, AINS). Les douleurs viscérales sont mal localisées, parfois projetées (douleur de l’épaule dans une atteinte diaphragmatique).",
-    CED, saisie=multiple("+Lésion tissulaire identifiée", "+Examen neurologique normal", "+Rythme mécanique ou inflammatoire", "+Réponse aux antalgiques usuels", "Allodynie dans un territoire nerveux", "Décharges électriques dans un territoire nerveux")))
+    CED, saisie=multiple("+Lésion tissulaire identifiée", "+Examen neurologique normal", "+Rythme mécanique ou inflammatoire", "+Réponse aux antalgiques usuels", "Allodynie dans un territoire nerveux", "Décharges électriques")))
 C(Carte("dlr-neuropathique", "134-08", "signes", "Douleur neuropathique", "multi", 1,
     "Quels éléments orientent vers une douleur neuropathique ?",
     ["Brûlure, décharges, allodynie, territoire neurologique"],
@@ -348,7 +348,7 @@ C(Carte("dlr-c3-age1", "134-10", "signes", "Douleur du sujet âgé : obstacles",
     ["Douleur", "Gériatrie"],
     "Obstacles",
     "La douleur du sujet âgé est fréquente, sous-évaluée ; obstacles : troubles cognitifs, troubles sensoriels, troubles de la communication, croyances ; les échelles d’auto-évaluation restent préférables tant que le patient communique (échelle verbale simple) ; sinon rechercher les modifications de comportement et utiliser une hétéro-évaluation (Algoplus en aigu, Doloplus).",
-    HAS, saisie=multiple("+Troubles cognitifs", "+Troubles sensoriels", "+Troubles de la communication", "Absence de douleur liée à l’âge", "Augmentation du seuil de douleur supprimant toute douleur")))
+    HAS, saisie=multiple("+Troubles cognitifs", "+Troubles sensoriels", "+Troubles de la communication", "Insensibilité liée à l’âge", "Troubles de la marche")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("dlr-d3-acc1", "134-09", "signes", "Accès douloureux paroxystique", "multiple", 2,
@@ -402,7 +402,7 @@ C(Carte("dlr-i3-neuro1", "134-08", "signes", "Douleur neuropathique : diagnostic
     ["Nerf", "Douleur"],
     "Neuropathique",
     "Douleur neuropathique : conséquence directe d’une lésion ou d’une maladie du système nerveux somatosensoriel (neuropathie diabétique, radiculopathie, zona) ; descripteurs : brûlure, décharges électriques, fourmillements, picotements, allodynie ; topographie neurologique cohérente ; questionnaire DN4 ≥ 4/10 ; traitement : antidépresseurs tricycliques, gabapentinoïdes.",
-    IASP, saisie=multiple("+Décharges électriques", "+Fourmillements", "+Topographie neurologique cohérente", "Douleur bien calmée par le paracétamol", "Douleur articulaire mécanique")))
+    IASP, saisie=multiple("+Décharges électriques", "+Fourmillements", "+Topographie neurologique cohérente", "Bonne réponse au paracétamol", "Raideur matinale d’une articulation")))
 
 # --- couverture 2026-12 (vague 45) ---
 C(Carte("dlr-m3-noc1", "134-11", "maladies", "Douleur nociplastique", "truefalse", 2,

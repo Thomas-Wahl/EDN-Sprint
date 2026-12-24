@@ -139,7 +139,7 @@ C(Carte("rpro-x-gr1", "029-02", "sante-publique", "Travaux interdits aux femmes 
     ["Code du travail", "CMR", "Pression"],
     "Réglementation",
     "Sont interdits aux femmes enceintes : travail en milieu hyperbare au-delà de 1,2 bar, agents CMR toxiques pour la reproduction, exposition à la rubéole ou à la toxoplasmose en l’absence d’immunité. Allaitantes : certains agents, pas de poste à risque de contamination radioactive interne.",
-    INRS, saisie=multiple("+Milieu hyperbare au-delà de 1,2 bar", "+Agents toxiques pour la reproduction", "+Exposition à la rubéole sans immunité", "Travail sur écran", "Travail de bureau assis")))
+    INRS, saisie=multiple("+Milieu hyperbare au-delà de 1,2 bar", "+Agents toxiques pour la reproduction", "+Exposition à la rubéole sans immunité", "Saisie sur écran", "Poste assis au bureau")))
 C(Carte("rpro-x-gr2", "029-02", "sante-publique", "Rayonnements et grossesse", "truefalse", 5,
     "Rayonnements ionisants et grossesse au travail : vrai ou faux ?",
     ["Vrai"],
@@ -279,7 +279,7 @@ C(Carte("v70-029-06", "029-03", "prises-en-charge", "Travail et grossesse", "uni
     ["Code du travail", "Toxique reprotoxique"],
     "Cadre légal",
     "Le Code du travail interdit aux femmes enceintes ou allaitantes certains travaux : plomb, benzène, agents reprotoxiques 1A/1B, certains pesticides.",
-    ("INRS · Grossesse, maternité et travail (ED 6375) ; Code du travail, articles D4152-1 à D4152-12 et L1225-1 à L1225-16", "https://www.inrs.fr"), saisie=unique("+Affectation interdite", "Port du masque suffisant", "Accord écrit suffisant", "Réduction d’horaire suffisante")))
+    ("INRS · Grossesse, maternité et travail (ED 6375) ; Code du travail, articles D4152-1 à D4152-12 et L1225-1 à L1225-16", "https://www.inrs.fr"), saisie=unique("+Affectation interdite", "Port du masque suffisant", "Prime de risque", "Réduction d’horaire suffisante")))
 C(Carte("v70-029-07", "029-03", "sante-publique", "Travail et grossesse", "unique", 5,
     "Congé pathologique prénatal : durée maximale prescrite ?",
     ["14 jours"],

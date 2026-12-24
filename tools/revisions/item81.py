@@ -66,7 +66,7 @@ C(Carte("vis-rpm", "81-03", "signes", "Réflexe photomoteur", "single", 5,
     ["Réflexe consensuel", "Constriction directe absente"],
     "Arc réflexe",
     "Si le consensuel est conservé mais le direct aboli du même côté, la voie afférente fonctionne : l’atteinte est efférente (III) de l’œil droit.",
-    DMLA, saisie=unique("+Voie efférente droite", "Nerf optique droit", "Nerf optique gauche (II)")))
+    DMLA, saisie=unique("+Voie efférente droite", "Nerf optique droit", "Chiasma optique")))
 C(Carte("vis-diabete", "81-01", "prises-en-charge", "Dépistage de la rétinopathie diabétique", "recall", 3,
     "Diabétique sans rétinopathie : rythme du dépistage par rétinographie ?",
     ["Tous les 1 à 2 ans", "Tous les ans", "Tous les deux ans"],
@@ -318,7 +318,7 @@ C(Carte("vis-y-et1", "081-01", "etiologies", "Causes de baisse chronique", "mult
     ["Cristallin", "Macula", "Nerf optique"],
     "Étiologies",
     "Principales causes : cataracte (opacification du cristallin), DMLA (macula), glaucome chronique (nerf optique), rétinopathie diabétique, troubles de la réfraction dont la presbytie.",
-    COF, saisie=multiple("+Cataracte", "+DMLA", "+Glaucome chronique", "Conjonctivite virale", "Hémorragie sous-conjonctivale")))
+    COF, saisie=multiple("+Cataracte", "+DMLA", "+Glaucome chronique", "Conjonctivite virale", "Orgelet de la paupière")))
 C(Carte("vis-y-et2", "081-01", "prises-en-charge", "Dépistage du glaucome", "single", 5,
     "Dépistage du glaucome chronique : à partir de quel âge ?",
     ["40 ans"],
@@ -495,7 +495,7 @@ C(Carte("vis-c3-mac1", "081-08", "maladies", "Maculopathies : symptômes", "mult
     ["Macula", "Vision"],
     "Symptômes",
     "Pathologies maculaires hors DMLA : membrane épirétinienne (voile fibreux à la surface de la macula), trou maculaire (scotome central), œdème maculaire (diabétique, occlusion veineuse, post-opératoire : syndrome d’Irvine-Gass après cataracte) ; symptômes : baisse d’acuité, métamorphopsies, scotome central ; diagnostic à l’OCT ; vitrectomie pour membrane ou trou.",
-    COF, saisie=multiple("+Métamorphopsies", "+Scotome central", "+Baisse d’acuité", "Phosphènes périphériques", "Rétrécissement du champ visuel périphérique")))
+    COF, saisie=multiple("+Métamorphopsies", "+Scotome central", "+Baisse d’acuité", "Phosphènes périphériques", "Champ visuel rétréci en tunnel")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("vis-f3-mac1", "081-02", "signes", "Syndrome maculaire : scotome", "multiple", 2,

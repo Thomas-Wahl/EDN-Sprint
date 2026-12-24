@@ -63,7 +63,7 @@ C(Carte("palp-sinusale", "237-06", "etiologies", "Causes de tachycardie sinusale
     ["P positive en DII", "Début progressif"],
     "Tachycardie sinusale",
     "Tachycardie sinusale : fréquence > 100/min, onde P sinusale (positive en DI, DII, aVF), début et fin progressifs. Toujours chercher une cause : effort, stress, anxiété, fièvre, anémie, hypovolémie, hypoxie, embolie pulmonaire, insuffisance cardiaque, hyperthyroïdie, phéochromocytome, douleur, grossesse, excitants (café, alcool, cocaïne), médicaments (bêta-2 mimétiques), sevrage en bêtabloquant.",
-    CNEC, saisie=multiple("+Hyperthyroïdie", "+Anémie", "+Embolie pulmonaire", "+Hypovolémie", "Hypothyroïdie", "Hypothermie")))
+    CNEC, saisie=multiple("+Hyperthyroïdie", "+Anémie", "+Embolie pulmonaire", "+Hypovolémie", "Hypothyroïdie", "Traitement par digoxine")))
 C(Carte("palp-jonctionnelle", "237-07", "prises-en-charge", "Tachycardie jonctionnelle", "order", 2,
     "Classe la prise en charge d’une tachycardie jonctionnelle bien tolérée.",
     ["ECG, manœuvres vagales, adénosine IV, ablation par radiofréquence à distance"],
@@ -390,7 +390,7 @@ C(Carte("palp-u2-exa1", "237-04", "biologie", "Bilan initial des palpitations", 
     CNEC, saisie=appariement(("Crises quotidiennes", "Holter 24-48 h"), ("Crises rares et brèves", "Moniteur implantable"), ("Survenue à l’effort", "Épreuve d’effort"))))
 C(Carte("palp-u2-wpw1", "237-08", "maladies", "Wolff-Parkinson-White", "multiple", 3,
     "Syndrome de Wolff-Parkinson-White : caractéristiques ?",
-    ["PR court", "Onde delta", "QRS élargi", "Risque de FA pré-excitée", "Bloc auriculoventriculaire du 1er degré"],
+    ["PR court", "Onde delta", "QRS élargi", "Risque de FA pré-excitée"],
     ["Voie accessoire", "Kent"],
     "Pré-excitation",
     "Le syndrome de WPW associe une pré-excitation ventriculaire à l’ECG (PR court, onde delta, QRS élargi, troubles de repolarisation secondaires) et des tachycardies. Pré-excitation ventriculaire par une voie accessoire (faisceau de Kent). Danger : fibrillation atriale pré-excitée transmise rapidement aux ventricules, avec risque de fibrillation ventriculaire ; éviter les ralentisseurs nodaux qui favorisent la conduction par la voie accessoire.",
@@ -430,7 +430,7 @@ C(Carte("palp-k3-sin1", "237-06", "signes", "Tachycardie sinusale", "multiple", 
     ["ECG", "Pouls"],
     "Sinusale",
     "Tachycardie sinusale : onde P positive en DI, DII, DIII avant chaque QRS, fréquence > 100/min, accélération et ralentissement progressifs ; causes : fièvre, anémie, hypovolémie, douleur, anxiété, hyperthyroïdie, embolie pulmonaire, insuffisance cardiaque, grossesse, phéochromocytome, bêta-2 mimétiques, sevrage en bêtabloquant.",
-    CNEC, saisie=multiple("+Embolie pulmonaire", "+Sevrage en bêtabloquant", "+Phéochromocytome", "Hypothyroïdie profonde", "Hypothermie")))
+    CNEC, saisie=multiple("+Embolie pulmonaire", "+Sevrage en bêtabloquant", "+Phéochromocytome", "Hypothyroïdie profonde", "Traitement par digoxine")))
 C(Carte("palp-k3-jonc1", "237-07", "prises-en-charge", "Tachycardie jonctionnelle : traitement", "order", 2,
     "Tachycardie jonctionnelle bien tolérée : remettre la conduite dans l’ordre",
     ["Ordre"],

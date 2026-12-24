@@ -91,7 +91,7 @@ C(Carte("v71-142-01", "142-02", "sante-publique", "Ce que l’acte n’apporte p
     ["Pas de personnalité juridique", "Loi de 2021"],
     "Effet",
     "Les obsèques restent possibles à la demande des parents.",
-    ("Code civil art. 79-1 (acte d’enfant sans vie) ; loi du 6 décembre 2021 (nom et prénom de l’enfant sans vie)", "https://www.legifrance.gouv.fr"), saisie=unique("+Pas de filiation", "Pas d’obsèques possibles", "Pas de congé maternité possible", "Pas de prénom possible")))
+    ("Code civil art. 79-1 (acte d’enfant sans vie) ; loi du 6 décembre 2021 (nom et prénom de l’enfant sans vie)", "https://www.legifrance.gouv.fr"), saisie=unique("+Pas de filiation", "Pas d’obsèques", "Pas de congé maternité", "Pas de prénom")))
 C(Carte("v71-142-02", "142-02", "seuils", "Une limite internationale", "unique", 2,
     "OMS : quel terme ou quel poids définit la viabilité ?",
     ["22 SA ou 500 g"],

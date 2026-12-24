@@ -561,11 +561,11 @@ C(Carte("gu-m3-bil1", "025-08", "biologie", "GEU : bilan préopératoire", "true
 # --- couverture 2026-12 (vague 50) ---
 C(Carte("gu-r3-dou1", "025-05", "signes", "GEU : signe d’hémopéritoine", "unique", 2,
     "Suspicion de GEU : signe d’examen évocateur d’hémopéritoine ?",
-    ["Cri du Douglas"],
+    ["Signe du cri du Douglas"],
     ["Grossesse", "Hémorragie"],
     "Hémopéritoine",
     "GEU rompue : douleur pelvienne, cri du Douglas au toucher vaginal, défense, scapulalgie (irritation phrénique par l’hémopéritoine), signes de choc ; ils imposent une chirurgie en urgence après mise en condition, même si la patiente paraît stable ; échographie : épanchement dans le Douglas et l’espace de Morison.",
-    CNGOF, saisie=unique("+Cri du Douglas", "Signe de Murphy", "Signe de Rovsing", "Signe du psoas")))
+    CNGOF, saisie=unique("+Signe du cri du Douglas", "Signe de Murphy", "Signe de Rovsing", "Signe du psoas")))
 C(Carte("gu-r3-mtx1", "025-11", "prises-en-charge", "Après méthotrexate : délai de grossesse", "unique", 2,
     "Après méthotrexate pour GEU : délai conseillé avant une nouvelle grossesse ?",
     ["Quelques mois (environ 3)"],
@@ -1274,11 +1274,11 @@ C(Carte("v71-025-34", "025-12", "prises-en-charge", "L’été d’après", "uni
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+S’en protéger", "S’y exposer progressivement", "S’y exposer le matin", "N’en rien changer")))
 C(Carte("v71-025-35", "025-12", "prises-en-charge", "Quand elle le souhaite", "unique", 3,
     "Salpingectomie pour GEU : que répondre sur l’attente avant une nouvelle conception ?",
-    ["Aucun délai imposé"],
+    ["Attendre n’est pas nécessaire"],
     ["Pas de méthotrexate", "Échographie précoce ensuite"],
     "Réponse",
     "L’attente de trois mois ne concerne que le méthotrexate.",
-    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Aucun délai imposé", "Attendre trois mois", "Attendre un an", "Attendre une hystérographie")))
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Attendre n’est pas nécessaire", "Attendre trois mois", "Attendre un an", "Attendre une hystérographie")))
 C(Carte("v71-025-36", "025-06", "imagerie", "Voir le sac", "unique", 1,
     "Quelle imagerie montre un sac dans l’utérus dès 5 SA ?",
     ["Échographie endovaginale"],

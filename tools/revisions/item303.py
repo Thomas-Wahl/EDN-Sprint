@@ -390,7 +390,7 @@ C(Carte("estm-j3-exa1", "303-09", "signes", "Cancer de l’estomac : examen clin
     ["Estomac", "Cancer"],
     "Examen",
     "Examen clinique : évaluer l’état général (perte de poids, performance status), masse épigastrique, hépatomégalie, ascite (carcinose), ganglion de Troisier sus-claviculaire gauche, toucher rectal (carcinose du cul-de-sac de Douglas) et un examen gynécologique (métastase ovarienne, tumeur de Krukenberg).",
-    TNCD, saisie=multiple("+Ganglion sus-claviculaire gauche", "+Examen gynécologique", "+Toucher rectal", "Signe de Murphy", "Signe de Lasègue")))
+    TNCD, saisie=multiple("+Ganglion sus-claviculaire gauche", "+Examen gynécologique", "+Toucher rectal", "Signe de Murphy", "Réflexe achilléen")))
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("estm-k3-endo1", "303-11", "imagerie", "Cancer gastrique : examens", "order", 2,
@@ -536,11 +536,11 @@ C(Carte("v71-303-07", "303-03", "etiologies", "Une bactérie à éradiquer", "un
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+H. pylori", "Virus de l’hépatite C", "Candida albicans", "Clostridioides difficile")))
 C(Carte("v71-303-08", "303-10", "medicaments", "Le facteur intrinsèque a disparu", "unique", 7,
     "Estomac retiré : quelle supplémentation vitaminique prévoir ?",
-    ["B12 injectable"],
+    ["Vitamine B12 injectable"],
     ["Anémie macrocytaire", "Neuropathie"],
     "Supplémentation",
     "Les réserves du foie durent quelques années.",
-    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+B12 injectable", "Vitamine C orale", "Vitamine K orale", "Vitamine A injectable")))
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+Vitamine B12 injectable", "Vitamine C orale", "Vitamine K orale", "Vitamine A injectable")))
 C(Carte("v71-303-09", "303-01", "maladies", "Une bosse sous la muqueuse", "unique", 4,
     "Lésion sous-muqueuse gastrique exprimant c-KIT/CD117 : quelle nature ?",
     ["Tumeur stromale"],

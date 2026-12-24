@@ -685,7 +685,7 @@ C(Carte("v70-100-22", "100-08", "imagerie", "Céphalées secondaires", "unique",
     ["Aggravation récente", "Résistance"],
     "Imagerie",
     "Aussi si signe neurologique.",
-    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+Modification du rythme", "Même crise que d’habitude", "Crise au réveil d’un dimanche", "Crise calmée par triptan")))
+    ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+Modification du rythme", "Même crise que d’habitude", "Crise au réveil d’un dimanche", "Efficacité conservée du triptan")))
 C(Carte("v70-100-23", "100-09", "complications", "Céphalées primaires", "unique", 7,
     "Algie vasculaire de la face : quel traitement de fond en première intention ?",
     ["Vérapamil"],

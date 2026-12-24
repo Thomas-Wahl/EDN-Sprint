@@ -329,7 +329,7 @@ C(Carte("dthx-j-ecg1", "230-07", "signes", "Tamponnade : ECG", "single", 6,
     ["Balancement", "Épanchement", "QRS"],
     "ECG",
     "ECG des urgences thoraciques : SCA ST+ (sus-décalage systématisé avec miroir), EP (tachycardie sinusale surtout, S1Q3, bloc de branche droit), péricardite (ST+ diffus concave sans miroir, sous-décalage de PQ), tamponnade (microvoltage, alternance électrique), dissection aortique (souvent normal, ischémie si atteinte coronaire).",
-    CNEC, saisie=unique("+Alternance électrique", "Onde delta", "Onde J d’Osborn", "Onde epsilon en précordiales droites")))
+    CNEC, saisie=unique("+Alternance électrique", "Onde delta", "Bloc de branche droit", "Onde epsilon en précordiales droites")))
 C(Carte("dthx-j-ecg2", "230-07", "signes", "Dissection : ECG", "single", 5,
     "Dissection aortique : aspect habituel de l’ECG ?",
     ["Souvent normal"],
@@ -583,7 +583,7 @@ C(Carte("dthx-c3-boer1", "230-13", "maladies", "Syndrome de Boerhaave", "multipl
     ["Œsophage", "Vomissements"],
     "Caractéristiques",
     "Hors des quatre urgences cardiovasculaires : causes pleuropulmonaires (pneumothorax, pneumonie, pleurésie), œsophagiennes (syndrome de Boerhaave : rupture après vomissements violents, emphysème sous-cutané, épanchement pleural gauche, médiastinite ; urgence chirurgicale ; diagnostic au scanner avec opacification), pariétales, zona.",
-    CNEC, saisie=multiple("+Épanchement pleural gauche", "+Emphysème sous-cutané", "+Urgence chirurgicale", "Douleur soulagée par la trinitrine", "Douleur calmée par l’alimentation")))
+    CNEC, saisie=multiple("+Épanchement pleural gauche", "+Emphysème sous-cutané", "+Urgence chirurgicale", "Douleur soulagée par la trinitrine", "Soulagement par les repas")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("dthx-f3-dis1", "230-04", "signes", "Dissection aortique : douleur", "multiple", 2,
@@ -592,7 +592,7 @@ C(Carte("dthx-f3-dis1", "230-04", "signes", "Dissection aortique : douleur", "mu
     ["Aorte", "Douleur"],
     "Douleur",
     "Douleur thoracique : quatre urgences cardiovasculaires : syndrome coronarien aigu, embolie pulmonaire, dissection aortique, péricardite avec tamponnade (+ pneumothorax compressif) ; dissection : douleur brutale, intense d’emblée, déchirante, migratrice (dos, lombes), asymétrie tensionnelle, souffle d’insuffisance aortique, déficit neurologique ou ischémie de membre ; terrain : HTA, Marfan.",
-    ESC_AO, saisie=multiple("+Début brutal maximal d’emblée", "+Irradiation dorsale migratrice", "+Asymétrie tensionnelle", "Douleur reproduite à la palpation", "Douleur calmée par la trinitrine")))
+    ESC_AO, saisie=multiple("+Début brutal maximal d’emblée", "+Irradiation dorsale migratrice", "+Asymétrie tensionnelle", "Reproduction à la palpation", "Soulagement par la trinitrine")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("dthx-h3-ext1", "230-14", "etiologies", "Douleur thoracique : causes extrathoraciques", "multiple", 2,
@@ -911,7 +911,7 @@ C(Carte("v71-230-03", "230-07", "imagerie", "Cœur qui balance", "unique", 7,
     ["Tamponnade", "Cœur mobile dans le liquide"],
     "Signe",
     "Le cœur se balance dans l’épanchement. On draine en urgence.",
-    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Alternance électrique", "Onde delta", "Onde epsilon", "Onde J")))
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Alternance électrique", "Onde delta", "Onde epsilon", "Pré-excitation")))
 C(Carte("v71-230-04", "230-07", "imagerie", "Tracé et dissection", "unique", 5,
     "Douleur migratrice, asymétrie tensionnelle : quel ECG attend-on le plus souvent ?",
     ["Normal"],

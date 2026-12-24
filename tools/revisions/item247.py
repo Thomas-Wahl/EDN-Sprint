@@ -191,7 +191,7 @@ C(Carte("bilan-urgence", "247-19", "biologie", "Bilan d’urgence d’un déséq
     ["Kaliémie avant insuline", "Rechercher le facteur déclenchant"],
     "Bilan initial",
     "Glycémie, cétonémie, ionogramme sanguin, gaz du sang, créatinine, ECG (kaliémie), recherche d’un facteur déclenchant.",
-    CRISE, saisie=multiple("+Cétonémie capillaire", "+Ionogramme sanguin", "+Gaz du sang", "+ECG", "Scanner cérébral", "IRM cérébrale")))
+    CRISE, saisie=multiple("+Cétonémie capillaire", "+Ionogramme sanguin", "+Gaz du sang", "+ECG", "Scanner cérébral", "Échographie cardiaque")))
 C(Carte("acd-traitement", "247-29", "prises-en-charge", "Traitement de l’acidocétose", "order", 6,
     "Ordonne la prise en charge de l’acidocétose diabétique.",
     ["Remplissage salé → insuline IV continue → potassium → relais glucosé"],
@@ -405,7 +405,7 @@ C(Carte("dt-v2-autosurv-moments", "247-21", "prises-en-charge", "Moments de l’
     ["Plusieurs fois par jour", "Volant", "Adaptation des doses"],
     "Moments clés",
     "Sans mesure continue, le DT1 mesure sa glycémie au moins 4 fois par jour : avant chaque repas (adaptation de l’insuline rapide), au coucher, avant de conduire, avant et après un effort, devant tout malaise, et en cas de maladie intercurrente (avec cétonémie si glycémie > 2,5 g/L).",
-    SFD, saisie=multiple("+Avant chaque repas", "+Avant de conduire", "+Devant un malaise", "Une fois par semaine", "Une fois par mois")))
+    SFD, saisie=multiple("+Avant chaque repas", "+Avant de conduire", "+Devant un malaise", "Une fois par semaine", "Au bilan mensuel")))
 C(Carte("dt-v2-classes-mecanisme", "247-24", "mecanismes", "Mécanisme des antidiabétiques", "match", 6,
     "Associe chaque antidiabétique à son mécanisme principal.",
     ["Metformine : foie ; sulfamide : sécrétion ; iSGLT2 : rein"],

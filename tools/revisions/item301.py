@@ -245,11 +245,11 @@ C(Carte("ccr-s-dec2", "301-06", "signes", "Découverte", "truefalse", 5,
                             "V Une altération de l’état général peut révéler | L’état général est préservé jusqu’aux métastases")))
 C(Carte("ccr-s-ex1", "301-13", "imagerie", "Test fécal et symptômes", "single", 5,
     "Rectorragies : place du test immunologique fécal ?",
-    ["Aucune : coloscopie d’emblée"],
+    ["Test fécal inutile, coloscopie d’emblée"],
     ["Asymptomatique", "Dépistage", "Symptôme"],
     "Indication",
     "Le test immunologique fécal est un outil de dépistage chez les sujets asymptomatiques ; devant des symptômes évoquant une tumeur colorectale, ou après test positif, coloscopie totale avec biopsies ; bilan d’extension : scanner TAP, ACE ; écho-endoscopie ou IRM pour le bilan locorégional du rectum.",
-    HAS, saisie=unique("+Aucune : coloscopie d’emblée", "Test fécal d’abord", "Test fécal à répéter dans 2 ans", "Test fécal puis échographie abdominale")))
+    HAS, saisie=unique("+Test fécal inutile, coloscopie d’emblée", "Test fécal d’abord", "Test fécal à répéter dans 2 ans", "Test fécal puis échographie abdominale")))
 C(Carte("ccr-s-ex2", "301-13", "imagerie", "Bilan locorégional du rectum", "single", 6,
     "Cancer du rectum : examen de référence du bilan locorégional ?",
     ["IRM pelvienne"],
@@ -485,7 +485,7 @@ C(Carte("ccr-s2-ade1", "301-05", "mecanismes", "Filiation adénome-cancer", "tru
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("ccr-u2-gen1", "301-10", "prises-en-charge", "Cancer colorectal : consultation d’oncogénétique", "multiple", 3,
     "Cancer colorectal : indications de consultation d’oncogénétique ?",
-    ["Tumeur avec perte d’expression MMR (hors méthylation MLH1)", "Deux apparentés au 1er degré avec cancer du spectre de Lynch", "Antécédent personnel d’un autre cancer du spectre", "Polypose adénomateuse", "Un apparenté au 1er degré atteint à 70 ans"],
+    ["Tumeur avec perte d’expression MMR (hors méthylation MLH1)", "Deux apparentés au 1er degré avec cancer du spectre de Lynch", "Antécédent personnel d’un autre cancer du spectre", "Polypose adénomateuse"],
     ["Côlon", "Hérédité"],
     "Oncogénétique",
     "Consultation d’oncogénétique si : tumeur MSI ou perte d’expression MMR (hors hyperméthylation de MLH1 avec BRAF muté), deux apparentés au premier degré atteints de cancer du spectre de Lynch dont un avant 50 ans, antécédent personnel d’un autre cancer du spectre, polypose (≥ 10 adénomes). Un seul apparenté atteint après 50 ans augmente le risque (coloscopie dès 45 ans), mais pas de consultation génétique pour ce seul motif.",

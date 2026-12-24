@@ -1383,7 +1383,7 @@ C(Carte("p66-a-exa1", "066-43", "biologie", "Bilan d’un trouble anxieux", "mul
     ["Organique", "Doute"],
     "Examens",
     "Pas de bilan de routine ; on recherche une cause organique si présentation atypique (début tardif, signes somatiques) : TSH, glycémie, ECG ; un ECG est requis avant clomipramine (tricyclique).",
-    HAS, saisie=multiple("+TSH", "+ECG avant clomipramine", "+Bilan si présentation atypique", "IRM cérébrale de routine", "EEG de routine")))
+    HAS, saisie=multiple("+TSH", "+ECG avant clomipramine", "+Bilan si présentation atypique", "IRM cérébrale", "Électroencéphalogramme")))
 C(Carte("p66-a-dep1", "066-03", "etiologies", "Dépression : facteurs de risque", "multiple", 2,
     "Épisode dépressif caractérisé : facteurs de risque ?",
     ["Sexe féminin", "Antécédents personnels", "Maladie somatique chronique"],
@@ -1627,7 +1627,7 @@ C(Carte("p66-y2-rtms1", "066-16", "prises-en-charge", "Traitements non pharmacol
     ["Humeur", "Résistance"],
     "Neuromodulation",
     "Psychothérapies (TCC, interpersonnelle) ; électroconvulsivothérapie (forme sévère, mélancolique ou psychotique, résistance, mauvaise tolérance des traitements, terrain particulier : grossesse, sujet âgé) ; stimulation magnétique transcrânienne répétitive (rTMS).",
-    HAS, saisie=multiple("+Électroconvulsivothérapie", "+rTMS", "+Thérapie interpersonnelle", "Cure de sommeil prolongée", "Isolement prolongé")))
+    HAS, saisie=multiple("+Électroconvulsivothérapie", "+rTMS", "+Thérapie interpersonnelle", "Cure de sommeil prolongée", "Isolement au calme")))
 C(Carte("p66-y2-anx1", "066-21", "mecanismes", "Étiologie des troubles anxieux", "truefalse", 2,
     "Troubles anxieux, étiologie : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1800,7 +1800,7 @@ C(Carte("p66-e3-tspt1", "066-54", "prises-en-charge", "TSPT : psychothérapies",
     ["Stress", "Psychothérapie"],
     "Psychothérapies",
     "Prise en charge du TSPT : psychothérapies centrées sur le trauma en première intention (TCC centrée sur le trauma, EMDR), ISRS (sertraline, paroxétine) si besoin, traitement des comorbidités (dépression, addictions), éviter les benzodiazépines ; trouble de stress aigu : soutien, pas de débriefing systématique.",
-    NICE_PTSD, saisie=multiple("+TCC centrée sur le trauma", "+EMDR", "+Traitement des comorbidités", "Benzodiazépines au long cours", "Psychanalyse au long cours")))
+    NICE_PTSD, saisie=multiple("+TCC centrée sur le trauma", "+EMDR", "+Traitement des comorbidités", "Benzodiazépines quotidiennes", "Psychanalyse classique")))
 C(Carte("p66-e3-ddedc1", "066-10", "maladies", "EDC : différentiels", "multiple", 2,
     "Épisode dépressif : diagnostics différentiels non psychiatriques ?",
     ["Hypothyroïdie", "Maladie de Parkinson", "Syndrome d’apnées du sommeil"],
@@ -1934,7 +1934,7 @@ C(Carte("p66-i3-emdr1", "066-55", "prises-en-charge", "TSPT : psychothérapies",
     ["Trauma", "Thérapie"],
     "Psychothérapies",
     "TSPT : psychothérapies centrées sur le trauma en première intention : TCC (exposition, restructuration cognitive) et EMDR (Eye Movement Desensitization and Reprocessing : retraitement par les mouvements oculaires), associées si besoin aux médicaments (ISRS).",
-    NICE_PTSD, saisie=multiple("+EMDR", "+TCC avec exposition", "+Restructuration cognitive", "Psychanalyse au long cours", "Benzodiazépines au long cours")))
+    NICE_PTSD, saisie=multiple("+EMDR", "+TCC avec exposition", "+Restructuration cognitive", "Psychanalyse classique", "Benzodiazépines quotidiennes")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("p66-j3-adapt1", "066-69", "prises-en-charge", "Trouble de l’adaptation : traitement", "multiple", 2,
@@ -3285,11 +3285,11 @@ C(Carte("v71-066-110", "066-22", "mecanismes", "S’exposer peu à peu", "unique
     ("NICE CG113 · Anxiété généralisée et trouble panique", "https://www.nice.org.uk/guidance/cg113/resources/generalised-anxiety-disorder-and-panic-disorder-in-adults-management-35109387756997"), saisie=unique("+Évitement", "Ritualisation", "Rumination", "Somatisation")))
 C(Carte("v71-066-111", "066-22", "signes", "Foule, tunnel, avion", "unique", 7,
     "Foule, tunnel, avion : quelle pensée anxieuse ont-ils en commun ?",
-    ["Impossibilité de fuir"],
+    ["Peur de ne pouvoir fuir"],
     ["Issue lointaine", "Secours absents"],
     "Pensée",
     "La peur du jugement signe plutôt la phobie sociale.",
-    ("NICE CG113 · Anxiété généralisée et trouble panique", "https://www.nice.org.uk/guidance/cg113/resources/generalised-anxiety-disorder-and-panic-disorder-in-adults-management-35109387756997"), saisie=unique("+Impossibilité de fuir", "Peur d’être jugé", "Peur d’être contaminé", "Peur de grossir")))
+    ("NICE CG113 · Anxiété généralisée et trouble panique", "https://www.nice.org.uk/guidance/cg113/resources/generalised-anxiety-disorder-and-panic-disorder-in-adults-management-35109387756997"), saisie=unique("+Peur de ne pouvoir fuir", "Peur d’être jugé", "Peur d’être contaminé", "Peur de grossir")))
 C(Carte("v71-066-112", "066-19", "maladies", "Après la première crise au supermarché", "unique", 6,
     "Quel trouble accompagne souvent les attaques de panique à répétition ?",
     ["Agoraphobie"],

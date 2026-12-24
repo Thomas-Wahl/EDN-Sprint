@@ -614,11 +614,11 @@ C(Carte("scrot-b3-bal1", "050-13", "prises-en-charge", "Balanoposthite : traitem
     AFU, saisie=unique("+Antifongique local", "Circoncision en urgence", "Corticoïde oral", "Fluoroquinolone orale")))
 C(Carte("scrot-b3-lic1", "050-17", "medicaments", "Lichen scléreux préputial", "unique", 2,
     "Phimosis par lichen scléreux : traitement de première intention ?",
-    ["Dermocorticoïde fort"],
+    ["Corticoïde local fort"],
     ["Prépuce", "Scléreux"],
     "Traitement",
     "Phimosis acquis de l’adulte avec anneau préputial blanchâtre, parfois blanc nacré : lichen scléreux (balanite xérotique oblitérante), qui relève d’un dermocorticoïde fort, voire d’une posthectomie. Paraphimosis (bourrelet œdémateux en « collier ») : réduction manuelle urgente, sinon incision du collet sous anesthésie.",
-    SFCP, saisie=unique("+Dermocorticoïde fort", "Antifongique local", "Antibiotique local en crème", "Œstrogène local")))
+    SFCP, saisie=unique("+Corticoïde local fort", "Antifongique local", "Antibiotique local en crème", "Œstrogène local")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("scrot-c3-para1", "050-14", "prises-en-charge", "Paraphimosis : réduction", "order", 2,

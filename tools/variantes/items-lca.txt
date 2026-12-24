@@ -662,7 +662,7 @@ x Il mesure la valeur d’un chercheur ⇄ Il ne mesure pas la valeur d’un che
 ~ Que mesure le facteur d’impact ? Vrai ou faux ?
 
 @ r61-lca-factoriel
-= Essai testant aspirine et vitamine E en 2×2 : quel plan ? ⇒ Plan factoriel
+= Essai testant aspirine et vitamine E en 2×2 : quel plan ? ⇒ Essai en plan factoriel
 ~ Deux traitements testés en même temps, seuls ou ensemble : quel plan ?
 ~ Quatre groupes : A, B, A et B, aucun : quel type d’essai ?
 - Essai séquentiel / Essai à bras unique
@@ -732,7 +732,7 @@ x H1 affirme que les traitements sont identiques ⇄ H1 affirme que les traiteme
 ~ Hawthorne, placebo, nocebo : que décrit chacun de ces mots ?
 
 @ r61-lca-healthy-worker
-= Cohorte de travailleurs comparée à la population générale : biais attendu ? ⇒ Effet du travailleur sain
+= Cohorte de travailleurs comparée à la population générale : biais attendu ? ⇒ Biais du travailleur sain
 ~ Salariés en meilleure santé que la population : comment s’appelle ce biais ?
 ~ Mortalité plus basse chez des ouvriers exposés que dans la population : pourquoi ?
 - Effet Hawthorne / Régression à la moyenne
@@ -4370,7 +4370,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Effet du traitement différent selon le sexe, p significatif : de quoi parle-t-on ?
 
 @ r61-v71-lca-138
-= Consommation d’alcool déclarée très en dessous des ventes nationales : quel biais ? ⇒ Désirabilité sociale
+= Consommation d’alcool déclarée très en dessous des ventes nationales : quel biais ? ⇒ Biais de désirabilité sociale
 ~ Pourquoi les patients surestiment-ils leur activité physique dans un questionnaire ?
 ~ « Je prends tous mes comprimés », pilulier plein : quel biais du questionnaire ?
 - Biais d’incorporation / Biais de langue / Biais écologique
@@ -5532,7 +5532,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Critère principal non significatif, secondaire significatif : comment lire ce résultat ?
 
 @ r61-v71-lca-304
-= « Amélioration clinique » sans échelle ni date : quel défaut du critère ? ⇒ Mal défini
+= « Amélioration clinique » sans échelle ni date : quel défaut du critère ? ⇒ Trop vague
 ~ Que reprocher à un critère sans délai ni méthode de mesure ?
 ~ « Évolution favorable selon l’investigateur » : quel défaut du critère ?
 - Trop précis / Trop rare / Trop éthique
@@ -5966,7 +5966,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Recommandation de grade faible : comment choisir pour ce patient ?
 
 @ r61-v71-lca-366
-= Qu’est-ce qui relie deux traitements dans une méta-analyse en réseau ? ⇒ Un bras commun
+= Qu’est-ce qui relie deux traitements dans une méta-analyse en réseau ? ⇒ Un même comparateur
 ~ A contre placebo, B contre placebo : que faut-il pour comparer A et B ?
 ~ Deux anticorps testés chacun contre méthotrexate : par quoi les relie-t-on ?
 - Un prix identique / Un même éditeur / Un protocole secret
@@ -6137,7 +6137,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Maladie incurable : pourquoi un bras inactif est-il admis dans un essai ? ⇒ Aucun traitement efficace connu
 ~ Qu’est-ce qui rend acceptable de ne donner qu’un placebo ?
 ~ Démence rare, toutes les molécules ont échoué : pourquoi accepter un placebo ?
-- Essai privé / Dose trop faible / Maladie contagieuse
+- Coût trop élevé / Dose trop faible / Maladie contagieuse
 ~ Placebo contre médicament : à quelle condition est-ce éthique ?
 
 @ r61-v71-lca-391

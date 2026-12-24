@@ -621,7 +621,7 @@ C(Carte("ioa-g3-pon1", "156-10", "biologie", "Arthrite septique : ponction", "mu
     ["Articulation", "Infection"],
     "Ponction",
     "Arthrite septique : ponction articulaire avant antibiotique : cytologie (liquide inflammatoire, souvent > 50 000 éléments/mm³ à polynucléaires), examen direct et culture (flacons d’hémoculture), recherche de microcristaux ; hémocultures ; antibiothérapie probabiliste IV, lavage articulaire.",
-    PILLY, saisie=multiple("+Cytologie", "+Culture", "+Recherche de microcristaux", "Dosage du facteur rhumatoïde", "Dosage de la TSH")))
+    PILLY, saisie=multiple("+Cytologie", "+Culture", "+Recherche de microcristaux", "Dosage du facteur rhumatoïde", "Électrophorèse des protéines")))
 
 # --- couverture 2026-12 (vague 41) ---
 C(Carte("ioa-i3-cpl1", "156-11", "complications", "Arthrite septique : complications", "multiple", 2,

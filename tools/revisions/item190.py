@@ -194,7 +194,7 @@ C(Carte("fpro-q2-ex1", "190-03", "signes", "Fièvre prolongée : examen", "multi
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("fpro-u2-inf1", "190-04", "etiologies", "Infections de fièvre prolongée", "multiple", 2,
     "Infections responsables de fièvre prolongée ?",
-    ["Endocardite infectieuse", "Tuberculose", "Fièvre Q (Coxiella)", "Abcès profond", "Grippe saisonnière"],
+    ["Endocardite infectieuse", "Tuberculose", "Fièvre Q (Coxiella)", "Abcès profond"],
     ["Fièvre", "Semaines"],
     "Causes infectieuses",
     "Infections de fièvre prolongée : endocardite (y compris à hémocultures négatives : Coxiella, Bartonella), tuberculose, abcès profonds (amœbose hépatique), infections ostéo-articulaires, infections urinaires hautes, VIH, CMV, EBV, leishmaniose viscérale et brucellose (pourtour méditerranéen), fièvre Q.",

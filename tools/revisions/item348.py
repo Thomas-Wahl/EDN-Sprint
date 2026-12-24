@@ -796,7 +796,7 @@ C(Carte("ira-u2-dia1", "348-19", "mecanismes", "Principes de la dialyse", "match
     CUEN, saisie=appariement(("Diffusion", "Gradient de concentration"), ("Ultrafiltration", "Gradient de pression"), ("Dialyse péritonéale", "Membrane naturelle"))))
 C(Carte("ira-u2-ntia1", "348-10", "etiologies", "Néphropathie tubulo-interstitielle aiguë", "multiple", 3,
     "Causes médicamenteuses classiques de NTIA immunoallergique ?",
-    ["Bêtalactamines", "AINS", "Inhibiteurs de la pompe à protons", "Rifampicine", "Paracétamol"],
+    ["Bêtalactamines", "AINS", "Inhibiteurs de la pompe à protons", "Rifampicine"],
     ["Interstitium", "Éosinophiles"],
     "Immunoallergie",
     "Bêtalactamines, AINS, IPP, fluoroquinolones, sulfamides et rifampicine sont les causes classiques de NTIA immunoallergique (fièvre, éruption, éosinophilie, leucocyturie aseptique). Autres causes : infections (pyélonéphrite), sarcoïdose, Sjögren. Traitement : arrêt du médicament ± corticoïdes.",
@@ -848,7 +848,7 @@ C(Carte("ira-b3-avis1", "348-05", "prises-en-charge", "IRA : avis néphrologique
     ["Rein", "Urgence"],
     "Avis",
     "Avis néphrologique rapide : cause non évidente, syndrome glomérulaire (protéinurie, hématurie : GN rapidement progressive, vascularite, GN post-infectieuse), microangiopathie thrombotique, signes extrarénaux, IRA sévère avec indication d’épuration, rein unique, transplanté.",
-    KDIGO, saisie=multiple("+Microangiopathie thrombotique", "+Indication d’épuration", "+Syndrome glomérulaire", "Déshydratation corrigée", "Diarrhée corrigée avec créatinine normalisée")))
+    KDIGO, saisie=multiple("+Microangiopathie thrombotique", "+Indication d’épuration", "+Syndrome glomérulaire", "Déshydratation corrigée", "Gastro-entérite, créatinine normale")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("ira-c3-pci1", "348-12", "medicaments", "Néphrotoxiques : prévention", "multiple", 2,
@@ -871,7 +871,7 @@ C(Carte("ira-c3-suiv1", "348-21", "prises-en-charge", "Après IRA : surveillance
     ["Rein", "Suivi"],
     "Surveillance",
     "Après une IRA parenchymateuse, le risque de MRC persiste même après récupération apparente, même si la récupération semble complète : contrôle de la créatinine à 3 mois, de la protéinurie et de la pression artérielle, prudence avec les néphrotoxiques ; risque cardiovasculaire augmenté.",
-    KDIGO, saisie=multiple("+Créatinine", "+Protéinurie", "+Pression artérielle", "Échographie rénale mensuelle", "Fond d’œil mensuel")))
+    KDIGO, saisie=multiple("+Créatinine", "+Protéinurie", "+Pression artérielle", "Échographie rénale mensuelle", "Fond d’œil")))
 C(Carte("ira-c3-vasc1", "348-11", "etiologies", "IRA vasculaire : causes", "multiple", 2,
     "IRA d’origine vasculaire : causes ?",
     ["HTA maligne", "Dissection des artères rénales", "Microangiopathie thrombotique"],

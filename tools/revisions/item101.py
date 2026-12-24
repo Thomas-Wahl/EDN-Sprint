@@ -640,7 +640,7 @@ C(Carte("pf-t3-nor1", "101-06", "signes", "Paralysie a frigore : examens normaux
     ["Visage", "Nerf"],
     "Examens",
     "Paralysie faciale a frigore : diagnostic d’élimination, installation rapide, douleur rétro-auriculaire possible ; examen otoscopique, examen parotidien et neurologique normaux (absence d’autre atteinte neurologique) ; après une piqûre de tique doit faire rechercher une neuroborréliose ; corticothérapie précoce, protection oculaire.",
-    CFORL, saisie=multiple("+Examen otoscopique", "+Examen parotidien", "+Examen neurologique", "Fond d’œil", "Toucher rectal")))
+    CFORL, saisie=multiple("+Examen otoscopique", "+Examen parotidien", "+Examen neurologique", "Fond d’œil", "Examen du pelvis")))
 
 # --- surapprentissage 2026-12 (S1) ---
 C(Carte("pf-ov1-co", "101-07", "medicaments", "Paralysie faciale a frigore précoce", "unique", 3,
@@ -665,7 +665,7 @@ C(Carte("pf-ov4-oeil1", "101-07", "prises-en-charge", "Lagophtalmie : protéger 
     ["Lagophtalmie", "Kératite d’exposition"],
     "Fermeture palpébrale incomplète",
     "Toute paralysie faciale avec lagophtalmie expose à la kératite d’exposition (œil rouge, douloureux, baisse visuelle) : larmes artificielles et gel le jour, occlusion palpébrale la nuit (pansement ou chambre humide), lunettes de protection ; avis ophtalmologique si l’œil devient rouge ou douloureux. Une tarsorraphie se discute si la paralysie se prolonge. Les collyres anesthésiques sont toxiques pour la cornée.",
-    CFORL, saisie=unique("+Larmes artificielles, occlusion la nuit", "Collyre corticoïde et lunettes de soleil", "Collyre antibiotique au long cours", "Collyre anesthésique à la demande")))
+    CFORL, saisie=unique("+Larmes artificielles, occlusion la nuit", "Collyre corticoïde et lunettes de soleil", "Pommade antibiotique au long cours", "Collyre anesthésique à la demande")))
 C(Carte("pf-ov4-lyme1", "101-05", "biologie", "PFP de l’enfant : penser à Lyme", "unique", 6,
     "Enfant, PFP {en été|en automne}, promenades en forêt : examen ?",
     ["Sérologie de Lyme"],

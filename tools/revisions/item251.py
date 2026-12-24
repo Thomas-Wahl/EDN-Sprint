@@ -89,7 +89,7 @@ C(Carte("amgr-n-dem1", "251-07", "prises-en-charge", "Bilan d’un amaigrissemen
     ["Orientation", "Appétit"],
     "Bilan",
     "Raisonnement : appétit conservé (hyperthyroïdie, diabète, malabsorption) ou diminué (cancer, dépression, infection) ; bilan initial : NFS, CRP, ionogramme, créatinine, glycémie, bilan hépatique, TSH, électrophorèse des protéines, bandelette urinaire, radiographie thoracique ; scanner thoraco-abdomino-pelvien si orientation ; évaluer le retentissement en parallèle.",
-    CDU, saisie=multiple("+NFS et CRP", "+TSH", "+Électrophorèse des protéines", "+Radiographie thoracique", "TEP-scanner d’emblée", "Coloscopie d’emblée")))
+    CDU, saisie=multiple("+NFS et CRP", "+TSH", "+Électrophorèse des protéines", "+Radiographie thoracique", "TEP-scanner", "Coloscopie")))
 C(Carte("amgr-n-dem2", "251-07", "maladies", "Amaigrissement avec appétit conservé", "multiple", 5,
     "Perte de poids malgré un bon appétit : quelles causes évoquer ?",
     ["Hyperthyroïdie", "Diabète", "Malabsorption"],
@@ -171,7 +171,7 @@ C(Carte("amgr-c3-bil1", "251-07", "biologie", "Amaigrissement : bilan initial", 
     ["Poids", "Bilan"],
     "Examens",
     "Raisonnement devant un amaigrissement : confirmer et quantifier, interrogatoire et examen complet, puis bilan de première intention (NFS, CRP, ionogramme, créatinine, glycémie, bilan hépatique, TSH, albumine, bandelette urinaire, radiographie thoracique), scanner thoraco-abdomino-pelvien si orientation ; évaluer le retentissement en parallèle ; causes avec appétit conservé : hyperthyroïdie, diabète, malabsorption (maladie cœliaque, insuffisance pancréatique).",
-    CEN, saisie=multiple("+TSH", "+Bandelette urinaire", "+Glycémie", "TEP-scanner d’emblée", "Coloscopie d’emblée")))
+    CEN, saisie=multiple("+TSH", "+Bandelette urinaire", "+Glycémie", "TEP-scanner", "Coloscopie")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("amgr-e3-dep1", "251-06", "biologie", "Malabsorption : biologie", "multiple", 2,

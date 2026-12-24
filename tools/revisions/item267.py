@@ -132,7 +132,7 @@ C(Carte("ab-regulation", "267-02", "mecanismes", "Régulation de l’équilibre 
     "Trois niveaux de régulation",
     "Tampons (bicarbonate) en quelques secondes, poumon (CO₂) en minutes, rein (réabsorption des bicarbonates, excrétion d’ammonium) en jours.",
     AB, saisie=multiple("+Système tampon bicarbonate", "+Élimination pulmonaire du CO₂",
-                        "+Excrétion rénale d’ammonium", "Sécrétion hépatique de bicarbonates", "Sécrétion pancréatique d’insuline")))
+                        "+Excrétion rénale d’ammonium", "Sécrétion hépatique de bicarbonates", "Libération d’insuline")))
 C(Carte("ab-melange", "267-09", "maladies", "Acidose mixte", "diagnosis", 8,
     "Acidose métabolique avec PaCO₂ supérieure à la valeur attendue : quel trouble ?",
     ["Acidose mixte", "Acidose respiratoire associée", "Acidose métabolique et respiratoire"],
@@ -1652,7 +1652,7 @@ C(Carte("el-b3-gdz1", "267-01", "etiologies", "Éthylène glycol", "multiple", 2
     ["Toxique", "Acidose"],
     "Antigel",
     "Gazométrie artérielle : détresse respiratoire, choc, coma, intoxication, bicarbonates anormaux. Éthylène glycol : acidose métabolique à trou anionique élevé, trou osmolaire, cristaux d’oxalate de calcium urinaires, insuffisance rénale ; antidote fomépizole.",
-    AB, saisie=multiple("+Trou osmolaire", "+Cristaux d’oxalate de calcium", "+Insuffisance rénale", "Alcalose respiratoire isolée", "Hypernatrémie isolée")))
+    AB, saisie=multiple("+Trou osmolaire", "+Cristaux d’oxalate de calcium", "+Insuffisance rénale", "Alcalose respiratoire", "Hypernatrémie")))
 C(Carte("el-b3-fom1", "267-01", "medicaments", "Fomépizole", "unique", 2,
     "Intoxication à l’éthylène glycol : antidote ?",
     ["Fomépizole"],
@@ -1781,7 +1781,7 @@ C(Carte("el-g3-ab1", "267-05", "biologie", "Acidose métabolique : compensation"
     ["Acide-base", "Gazométrie"],
     "Compensation",
     "Acidose métabolique : baisse des bicarbonates, compensation respiratoire par hyperventilation (baisse de la PaCO2, attendue ≈ 1,5 × HCO3 + 8 ± 2) ; polypnée de Kussmaul ; trou anionique augmenté (lactates, cétose, toxiques, insuffisance rénale) ou normal (pertes digestives ou rénales de bicarbonates).",
-    AB, saisie=unique("+Hyperventilation avec baisse de la PaCO2", "Hypoventilation avec hausse de la PaCO2", "Compensation par hausse de la PaCO2 et polypnée", "Hausse des bicarbonates")))
+    AB, saisie=unique("+Hyperventilation avec baisse de la PaCO2", "Hypoventilation avec hausse de la PaCO2", "Respiration lente et superficielle", "Hausse des bicarbonates")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("el-h3-cav1", "267-36", "signes", "Hypocalcémie : signes de Chvostek et Trousseau", "match", 2,
@@ -1804,7 +1804,7 @@ C(Carte("el-h3-ecg1", "267-37", "signes", "Hypocalcémie : ECG", "unique", 2,
     ["Calcium", "ECG"],
     "ECG",
     "Hypocalcémie : allongement du QT (allongement du segment ST), qui expose aux torsades de pointes si sévère.",
-    CA, saisie=unique("+Torsades de pointes", "Bloc sino-atrial de haut degré", "Fibrillation atriale paroxystique", "Flutter atrial à conduction 2/1")))
+    CA, saisie=unique("+Torsades de pointes", "Bloc sino-atrial de haut degré", "Fibrillation atriale paroxystique", "Maladie de Bouveret")))
 
 # --- couverture 2026-12 (vague 41) ---
 C(Carte("el-i3-hypok1", "267-21", "etiologies", "Hypokaliémie : orientation", "match", 3,
@@ -2528,12 +2528,12 @@ C(Carte("v70-267-57", "267-04", "signes", "Acidose", "unique", 7,
     "Bicarbonates à corriger au-dessus de 22 mmol/L.",
     ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Retard de croissance", "Surcroissance d’un membre", "Puberté précoce", "Macrocéphalie")))
 C(Carte("v70-267-58", "267-07", "etiologies", "Acidose respiratoire", "unique", 7,
-    "Hypercapnie chronique sans maladie pulmonaire chez l’obèse : quel syndrome ?",
-    ["Obésité-hypoventilation"],
+    "Hypercapnie chronique sans maladie pulmonaire, IMC à 45 : quel syndrome ?",
+    ["Syndrome obésité-hypoventilation"],
     ["IMC > 30", "PaCO2 diurne > 45 mmHg"],
     "Étiologie",
     "Souvent associé à des apnées du sommeil.",
-    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Obésité-hypoventilation", "Syndrome de Gougerot", "Syndrome des ovaires polykystiques", "Syndrome métabolique")))
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Syndrome obésité-hypoventilation", "Syndrome de Gougerot", "Syndrome des ovaires polykystiques", "Syndrome métabolique")))
 C(Carte("v70-267-59", "267-17", "medicaments", "Hyperkaliémie", "unique", 7,
     "Hyperkaliémie chronique : quel antibiotique l’aggrave ?",
     ["Triméthoprime"],

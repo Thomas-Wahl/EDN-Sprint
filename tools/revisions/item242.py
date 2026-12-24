@@ -432,7 +432,7 @@ C(Carte("thyx-e3-orb1", "242-05", "signes", "Orbitopathie : neuropathie optique"
     ["Œil", "Thyroïde"],
     "Signes",
     "Complications de l’orbitopathie dysthyroïdienne : neuropathie optique compressive (baisse d’acuité, dyschromatopsie, déficit du champ visuel, déficit pupillaire afférent), kératite d’exposition (lagophtalmie), diplopie ; urgence : bolus de corticoïdes, décompression orbitaire si échec ; arrêt du tabac.",
-    CEEDMM, saisie=multiple("+Dyschromatopsie", "+Baisse d’acuité visuelle", "+Déficit pupillaire afférent", "Larmoiement isolé", "Œdème palpébral modéré isolé")))
+    CEEDMM, saisie=multiple("+Dyschromatopsie", "+Baisse d’acuité visuelle", "+Déficit pupillaire afférent", "Larmoiement au vent", "Œdème palpébral modéré")))
 C(Carte("thyx-e3-bio1", "242-07", "biologie", "Basedow : biologie non spécifique", "multiple", 2,
     "Hyperthyroïdie : anomalies biologiques non spécifiques ?",
     ["Leuconeutropénie", "Hypocholestérolémie", "Hypercalcémie modérée"],
@@ -466,7 +466,7 @@ C(Carte("thyx-h3-nod1", "242-11", "imagerie", "Nodule toxique : scintigraphie", 
     ["Thyroïde", "Scintigraphie"],
     "Scintigraphie",
     "Nodule toxique : thyrotoxicose sans orbitopathie, TRAK négatifs, nodule visible à l’échographie ; scintigraphie : nodule hyperfixant (chaud), reste du parenchyme freiné par l’excès d’hormones ; risque de cancer très faible, la cytoponction n’est pas nécessaire ; Basedow : fixation homogène diffuse ; goitre multinodulaire toxique : fixation hétérogène en damier.",
-    SFE, saisie=unique("+Nodule chaud avec parenchyme freiné", "Fixation homogène diffuse", "Fixation hétérogène en damier", "Absence de fixation sur l’ensemble de la glande")))
+    SFE, saisie=unique("+Nodule chaud avec parenchyme freiné", "Fixation homogène diffuse", "Nodule froid avec parenchyme actif", "Absence de fixation sur l’ensemble de la glande")))
 C(Carte("thyx-h3-tsh1", "242-06", "biologie", "Dosages thyroïdiens : interprétation", "truefalse", 2,
     "Interprétation des dosages thyroïdiens : vrai ou faux ?",
     ["Vrai/Faux"],

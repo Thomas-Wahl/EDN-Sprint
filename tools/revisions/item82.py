@@ -99,7 +99,7 @@ C(Carte("avis-aura", "82-11", "signes", "Aura migraineuse visuelle", "multi", 1,
     ["Marche migraineuse", "Phénomènes positifs"],
     "Aura migraineuse",
     "L’aura visuelle typique est un scotome scintillant (phénomène positif, lignes brisées en zigzag) qui débute près du point de fixation et s’étend progressivement en plusieurs minutes (marche migraineuse) vers la périphérie d’un hémichamp, dure 5 à 60 minutes, est binoculaire, réversible, et est suivie (ou non) d’une céphalée. Les antécédents personnels ou familiaux de migraine et la répétition d’épisodes identiques renforcent le diagnostic.",
-    CEN, saisie=multiple("+Scotome scintillant", "+Extension progressive sur plusieurs minutes", "+Durée de 5 à 60 minutes", "+Céphalée dans l’heure suivante", "Début brutal maximal d’emblée", "Perte de vision brutale définitive")))
+    CEN, saisie=multiple("+Scotome scintillant", "+Extension progressive sur plusieurs minutes", "+Durée de 5 à 60 minutes", "+Céphalée dans l’heure suivante", "Début brutal maximal d’emblée", "Cécité définitive d’un œil")))
 C(Carte("avis-aura-dd", "82-12", "maladies", "Diagnostics différentiels de l’aura", "match", 2,
     "Associe chaque diagnostic différentiel à l’élément qui le distingue de l’aura.",
     ["AIT : déficit d’emblée maximal ; crise occipitale : quelques secondes, colorée"],

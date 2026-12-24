@@ -474,7 +474,7 @@ C(Carte("acro-t3-dif1", "239-04", "maladies", "Sclérodermie diffuse : extension
     ["Peau", "Sclérose"],
     "Extension",
     "Signes dermatologiques de la sclérodermie systémique : sclérodactylie, sclérose cutanée remontant au-delà des métacarpophalangiennes avec extension proximale dans la forme diffuse (au-delà des coudes et genoux, tronc), télangiectasies, ulcérations pulpaires, calcinose ; phénomène de Raynaud quasi constant ; anticorps antinucléaires positifs.",
-    ACR, saisie=unique("+Au-delà des coudes et genoux", "Doigts seuls, en aval des métacarpophalangiennes", "Visage seul", "Pieds seuls")))
+    ACR, saisie=unique("+Au-delà des coudes et genoux", "Doigts seuls, en aval des métacarpophalangiennes", "Mains et avant-bras", "Plaque unique du tronc")))
 
 # --- surapprentissage 2026-12 (S4) ---
 C(Carte("acro-ov4-prim1", "239-03", "maladies", "Raynaud de la femme jeune, pouces épargnés, examen normal : forme primitive probable", "unique", 5,

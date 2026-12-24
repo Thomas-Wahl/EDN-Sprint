@@ -538,7 +538,7 @@ C(Carte("rch-p-chr1", "094-01", "complications", "Passage à la chronicité", "m
     ["Rachis", "Pronostic"],
     "Drapeaux jaunes",
     "Facteurs de passage à la chronicité (drapeaux jaunes) : croyances et peur du mouvement, catastrophisme, anxiété, dépression, insatisfaction au travail, conflit, attentes de traitement passif.",
-    HAS, saisie=multiple("+Peur du mouvement", "+Insatisfaction au travail", "+Dépression", "Reprise précoce des activités", "Activité physique régulière")))
+    HAS, saisie=multiple("+Peur du mouvement", "+Insatisfaction au travail", "+Dépression", "Reprise précoce des activités", "Sport régulier")))
 
 # --- couverture 2026-12 (vague 26) ---
 C(Carte("rch-r2-sec1", "094-09", "etiologies", "Rachialgie secondaire : causes", "match", 3,
@@ -556,7 +556,7 @@ C(Carte("rch-s2-int1", "094-03", "signes", "Rachialgie : interrogatoire et exame
     ["Dos", "Examen"],
     "Examen",
     "Interrogatoire : ancienneté, horaire mécanique ou inflammatoire, terrain (cancer, ostéoporose, immunodépression), signes généraux. Examen : rachis, palpation des épineuses, examen neurologique des membres inférieurs (déficit souvent bilatéral en cas de compression, sensibilité, réflexes), rechercher une hypoesthésie périnéale et des troubles sphinctériens, température.",
-    HAS, saisie=multiple("+Hypoesthésie périnéale", "+Déficit moteur des membres inférieurs", "+Réflexes ostéotendineux", "+Fièvre", "Signe de Murphy", "Signe de Lasègue controlatéral au bras")))
+    HAS, saisie=multiple("+Hypoesthésie périnéale", "+Déficit moteur des membres inférieurs", "+Réflexes ostéotendineux", "+Fièvre", "Signe de Murphy", "Souffle carotidien")))
 
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("rch-u2-sac1", "094-15", "etiologies", "Sacralgie", "multiple", 3,
@@ -647,7 +647,7 @@ C(Carte("rch-d3-trt1", "094-13", "prises-en-charge", "Lombalgie chronique : trai
     ["Lombalgie", "Chronique"],
     "Traitements",
     "Lombalgie commune : maintien de l’activité, antalgiques de palier 1 (AINS courte durée), kinésithérapie active en chronique, programmes de restauration fonctionnelle, approche biopsychosociale ; antidépresseurs discutés dans la lombalgie chronique ; corticoïdes généraux et repos au lit non recommandés.",
-    HAS, saisie=multiple("+Kinésithérapie active", "+Restauration fonctionnelle", "+Maintien de l’activité", "Repos au lit prolongé", "Corsets rigides prolongés")))
+    HAS, saisie=multiple("+Kinésithérapie active", "+Restauration fonctionnelle", "+Maintien de l’activité", "Repos au lit prolongé", "Corset rigide permanent")))
 C(Carte("rch-d3-sac1", "094-15", "imagerie", "Sacralgie : imagerie", "unique", 2,
     "Sacralgie de la femme âgée, radiographies normales : examen ?",
     ["IRM du bassin"],

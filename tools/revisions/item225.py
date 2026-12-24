@@ -117,7 +117,7 @@ C(Carte("artm-embolie-thrombose", "225-08", "etiologies", "Embolie ou thrombose"
     "Embolie : cardiopathie emboligène (fibrillation atriale, thrombus post-infarctus, endocardite), début très brutal, pas d’antécédent artériel, pouls controlatéraux présents. Thrombose : sur AOMI connue avec claudication ancienne, début plus progressif, pouls controlatéraux souvent abolis, circulation collatérale.",
     CEMV, saisie=tri("Embolie", "Thrombose", a=["Fibrillation atriale non anticoagulée", "Pouls controlatéraux perçus", "Aucun antécédent de claudication"], b=["Claudication connue depuis 5 ans", "Pouls controlatéraux abolis", "Circulation collatérale développée"])))
 C(Carte("artm-ia-causes", "225-08", "etiologies", "Autres causes d’ischémie aiguë", "multi", 3,
-    "Causes d’ischémie aiguë hors embolie cardiaque et thrombose d’AOMI ?",
+    "Ischémie aiguë, ni arythmie ni athérome : quelles causes chercher ?",
     ["Anévrisme poplité thrombosé, dissection aortique, traumatisme, thrombopénie à l’héparine"],
     ["Rechercher l’autre côté", "Iatrogène"],
     "Causes",

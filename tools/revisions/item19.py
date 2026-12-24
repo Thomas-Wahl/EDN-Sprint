@@ -261,7 +261,7 @@ C(Carte("secu-c3-mis1", "019-09", "sante-publique", "Assurance maladie : mission
     ["Sécurité sociale", "Missions"],
     "Missions",
     "Assurance maladie : prise en charge des soins (prestations en nature) et versement de revenus de remplacement (indemnités journalières, prestations en espèces), négociation des conventions avec les professionnels de santé, gestion du risque, accompagnement des malades chroniques (Sophia), prévention, lutte contre la fraude.",
-    AMELI, saisie=multiple("+Négociation des conventions", "+Indemnités journalières", "+Lutte contre la fraude", "Versement des allocations familiales", "Allocations chômage")))
+    AMELI, saisie=multiple("+Négociation des conventions", "+Indemnités journalières", "+Lutte contre la fraude", "Versement des prestations familiales", "Allocations chômage")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("secu-e3-fin1", "019-04", "sante-publique", "Protection sociale : financement", "match", 2,

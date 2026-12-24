@@ -814,7 +814,7 @@ C(Carte("v70-358-20", "358-08", "complications", "Pancréatite", "unique", 7,
     ["Bulles d’air au scanner", "Fièvre secondaire"],
     "Délai",
     "Drainage retardé vers la 4e semaine.",
-    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Après la 2e semaine", "Première heure", "Premier jour", "Première nuit")))
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Après la 2e semaine", "Première heure", "Premier jour", "Après 6 mois")))
 C(Carte("v70-358-21", "358-12", "medicaments", "Pancréatite aiguë", "unique", 7,
     "Pancréatite aiguë : quel débit de réhydratation initial est préféré ?",
     ["Modéré, 1,5 mL/kg/h"],
@@ -1029,11 +1029,11 @@ C(Carte("v71-358-25", "358-02", "scores", "Pouls, souffle, fièvre, globules bla
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+2", "1", "5", "6")))
 C(Carte("v71-358-26", "358-02", "scores", "L’inflammation qui s’installe", "unique", 3,
     "Troisième jour de pancréatite, tachycardie et polypnée qui durent : quel syndrome prédictif ?",
-    ["SRIS au-delà de 48 h"],
+    ["Syndrome de réponse inflammatoire systémique"],
     ["CRP au-dessus de 150", "Scanner à 72 heures"],
     "Syndrome",
     "La CRP à la 48e heure complète l’évaluation.",
-    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+SRIS au-delà de 48 h", "Syndrome de renutrition", "Syndrome de Mendelson", "Syndrome confusionnel nocturne")))
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Syndrome de réponse inflammatoire systémique", "Syndrome de renutrition", "Syndrome de Mendelson", "Syndrome confusionnel nocturne")))
 C(Carte("v71-358-27", "358-08", "scores", "Onze critères", "unique", 2,
     "Onze critères sur 48 heures pour une pancréatite : quelle valeur aujourd’hui ?",
     ["Plus recommandé"],
@@ -1110,7 +1110,7 @@ C(Carte("v71-358-37", "358-12", "medicaments", "Ni trop ni trop peu", "unique", 
     ["Ringer lactate", "Surcharge évitée"],
     "Débit",
     "Un bolus de 10 mL/kg précède si le patient est hypovolémique.",
-    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Modéré, 1,5 mL/kg/h", "Agressif, 10 mL/kg/h", "Agressif, 5 mL/kg/h", "Agressif, 20 mL/kg/h")))
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Modéré, 1,5 mL/kg/h", "Agressif, 10 mL/kg/h", "Restrictif, 0,2 mL/kg/h", "Agressif, 20 mL/kg/h")))
 C(Carte("v71-358-38", "358-09", "imagerie", "Du gaz au mauvais endroit", "unique", 7,
     "Gaz dans une nécrose pancréatique au quinzième jour : que craindre ?",
     ["Surinfection"],

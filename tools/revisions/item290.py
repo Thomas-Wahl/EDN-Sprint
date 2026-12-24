@@ -942,7 +942,7 @@ C(Carte("kepi-n3-poum1", "290-17", "sante-publique", "Cancer du poumon : facteur
     ["Poumon", "Exposition"],
     "Facteurs",
     "Le tabac (actif et passif) est de loin le premier facteur de risque du cancer du poumon ; autres : amiante, radon, gaz d’échappement diesel, silice, pollution atmosphérique, antécédent d’irradiation thoracique ; les expositions professionnelles ouvrent droit à une reconnaissance en maladie professionnelle ; effet multiplicatif tabac-amiante.",
-    CIRC, saisie=multiple("+Radon", "+Amiante", "+Gaz d’échappement diesel", "+Irradiation thoracique", "Consommation de café", "Consommation de lait")))
+    CIRC, saisie=multiple("+Radon", "+Amiante", "+Gaz d’échappement diesel", "+Irradiation thoracique", "Consommation de café", "Excès de laitages")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("kepi-ov2-alc1", "290-10", "sante-publique", "Cancers attribuables à l’alcool", "unique", 3,
@@ -1555,11 +1555,11 @@ C(Carte("v71-290-58", "290-06", "sante-publique", "Un classement masculin", "uni
     ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Premier", "Deuxième", "Troisième", "Cinquième")))
 C(Carte("v71-290-59", "290-25", "methodologie", "Deux ans de plus sur le papier", "unique", 7,
     "Cancer trouvé plus tôt, décès à la même date : quel biais ?",
-    ["Avance au diagnostic"],
+    ["Biais d’avance au diagnostic"],
     ["Survie allongée", "Mortalité inchangée"],
     "Biais",
     "Seule la mortalité spécifique juge un dépistage.",
-    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Avance au diagnostic", "Biais de mémorisation", "Biais de confusion", "Biais de publication")))
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Biais d’avance au diagnostic", "Biais de mémorisation", "Biais de confusion", "Biais de publication")))
 C(Carte("v71-290-60", "290-26", "imagerie", "Des seins denses à 32 ans", "unique", 5,
     "BRCA2, 32 ans : quel examen annuel est le plus sensible ?",
     ["IRM mammaire"],

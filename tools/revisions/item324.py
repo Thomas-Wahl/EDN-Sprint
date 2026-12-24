@@ -208,7 +208,7 @@ C(Carte("etpo-o-obs1", "324-11", "signes", "Comportements de non-observance", "m
     ["Variable", "Fluctuante"],
     "Formes",
     "Un même patient peut avoir différents comportements : oublis, erreurs de compréhension, arrêt volontaire par crainte des effets indésirables ou par sentiment de guérison, vacances thérapeutiques, observance « de façade » avant la consultation. L’observance n’est pas une caractéristique fixe du patient.",
-    HAS, saisie=multiple("+Arrêt par crainte des effets indésirables", "+Observance de façade avant consultation", "+Vacances thérapeutiques", "+Erreurs de compréhension", "Prise exacte et régulière", "Surdosage volontaire régulier")))
+    HAS, saisie=multiple("+Arrêt par crainte des effets indésirables", "+Observance de façade avant consultation", "+Vacances thérapeutiques", "+Erreurs de compréhension", "Prise exacte et régulière", "Surdosage volontaire")))
 C(Carte("etpo-o-obs2", "324-11", "methodologie", "Nature de l’observance", "truefalse", 3,
     "Observance au fil du temps : vrai ou faux ?",
     ["Évaluer"],
@@ -291,7 +291,7 @@ C(Carte("etpo-a-epi2", "324-07", "sante-publique", "Conséquences de la non-obse
     ["Coût", "Adhésion"],
     "Conséquences",
     "Échecs thérapeutiques, hospitalisations évitables (part notable chez le sujet âgé), coût élevé pour l’assurance maladie, prescriptions inutiles par fausse impression de résistance.",
-    OMS, saisie=multiple("+Hospitalisations évitables", "+Échecs thérapeutiques", "+Escalade de prescriptions", "Baisse des résistances", "Baisse des coûts")))
+    OMS, saisie=multiple("+Hospitalisations évitables", "+Échecs thérapeutiques", "+Escalade de prescriptions", "Baisse des résistances", "Dépenses réduites")))
 C(Carte("etpo-a-per1", "324-21", "prises-en-charge", "Personnaliser la prise en charge", "multiple", 3,
     "Personnaliser une prise en charge : éléments à intégrer ?",
     ["Données de la science", "Expertise clinique", "Contexte social"],
@@ -392,7 +392,7 @@ C(Carte("etpo-e3-obs1", "324-07", "sante-publique", "Observance : déterminants"
     ["Traitement", "Patient"],
     "Facteurs",
     "Non-observance : environ 50 % des patients chroniques observants (OMS) ; facteurs liés au traitement (complexité, nombre de prises, effets indésirables, durée, coût), au patient (croyances, déni, troubles cognitifs, dépression), à la maladie (asymptomatique), à la relation soignant-soigné ; conséquences : échecs, hospitalisations évitables, coûts.",
-    OMS, saisie=multiple("+Nombre de prises élevé", "+Effets indésirables", "+Coût", "Traitement en prise unique", "Traitement bien toléré")))
+    OMS, saisie=multiple("+Nombre de prises élevé", "+Effets indésirables", "+Coût", "Prise unique quotidienne", "Bonne tolérance")))
 C(Carte("etpo-e3-nj1", "324-12", "methodologie", "Non-jugement : formulation", "unique", 2,
     "Évaluer l’observance sans juger : question adaptée ?",
     ["Il arrive souvent d’oublier, combien de fois cette semaine ?"],

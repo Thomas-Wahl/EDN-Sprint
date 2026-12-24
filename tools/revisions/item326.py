@@ -216,7 +216,7 @@ C(Carte("presc-c3-acces1", "326-01", "methodologie", "Accès précoce et compass
     ["AMM", "Dérogation"],
     "Cadres",
     "La prescription se fait normalement dans le cadre de l’AMM ; dérogations : accès précoce (médicament présumé innovant, en attente d’AMM), accès compassionnel (pas de développement prévu, autorisation nominative ou cadre de prescription compassionnelle), pour une durée limitée ; hors AMM possible sans alternative, en motivant au dossier et en informant ; ordonnances sécurisées (28 jours pour la morphine orale).",
-    CSP, saisie=multiple("+Accès précoce", "+Accès compassionnel", "+Durée limitée", "Prescription libre sans information", "Prescription sans traçabilité")))
+    CSP, saisie=multiple("+Accès précoce", "+Accès compassionnel", "+Durée limitée", "Libre choix sans information", "Absence de traçabilité")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("presc-e3-ag1", "326-07", "prises-en-charge", "Sujet âgé : prescription", "multiple", 2,

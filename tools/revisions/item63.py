@@ -107,7 +107,7 @@ C(Carte("scz-diffnp", "63-13", "maladies", "Diagnostics différentiels non psych
     ["Bilan biologique, toxiques, IRM", "Anticorps anti-NMDA"],
     "Organique",
     "Éliminer : toxiques (cannabis, cocaïne, amphétamines, hallucinogènes) et sevrages, médicaments (corticoïdes, L-dopa), épilepsie temporale, tumeur, encéphalite (auto-immune anti-NMDA, herpès), SEP, dysthyroïdie, Cushing, VIH, syphilis, maladie de Wilson. Bilan : examen neurologique, biologie, toxiques urinaires, sérologies, IRM cérébrale.",
-    CNUP, saisie=multiple("+Intoxication aux amphétamines", "+Corticothérapie", "+Encéphalite auto-immune", "+Épilepsie temporale", "Trouble schizo-affectif", "Trouble schizophréniforme")))
+    CNUP, saisie=multiple("+Intoxication aux amphétamines", "+Corticothérapie", "+Encéphalite auto-immune", "+Épilepsie temporale", "Trouble schizo-affectif", "Bouffée délirante aiguë")))
 C(Carte("scz-diffp", "63-14", "maladies", "Diagnostics différentiels psychiatriques", "match", 3,
     "Associe chaque tableau au diagnostic psychiatrique",
     ["Psychose de moins d’un mois : trouble psychotique bref"],
@@ -302,13 +302,13 @@ C(Carte("scz-w-desorg", "063-12", "signes", "Syndrome de désorganisation", "tru
                            "V Les néologismes sont des mots inventés | Les néologismes sont des mots répétés")))
 
 # --- couverture 2026-12 (vague 5) ---
-C(Carte("scz-s-pos1", "063-10", "signes", "Automatisme mental", "single", 5,
+C(Carte("scz-s-pos1", "063-10", "signes", "Syndrome d’automatisme mental", "single", 5,
     "Sentiment que ses pensées sont devinées ou commentées : syndrome ?",
-    ["Automatisme mental"],
+    ["Syndrome d’automatisme mental"],
     ["Écho de la pensée", "Vol", "Imposé"],
     "Syndrome positif",
     "Syndrome positif : idées délirantes et hallucinations (acoustico-verbales : voix commentant les actes, donnant des ordres ; voix intérieures = hallucinations intrapsychiques) et syndrome d’automatisme mental (vol, écho, devinement de la pensée).",
-    CNUP, saisie=unique("+Automatisme mental", "Syndrome dissociatif", "Syndrome négatif", "Syndrome catatonique")))
+    CNUP, saisie=unique("+Syndrome d’automatisme mental", "Syndrome dissociatif", "Syndrome négatif", "Syndrome catatonique")))
 C(Carte("scz-s-pos2", "063-10", "signes", "Hallucinations intrapsychiques", "single", 6,
     "Voix entendues « dans la tête », sans perception sensorielle : type d’hallucination ?",
     ["Intrapsychique"],
@@ -548,7 +548,7 @@ C(Carte("scz-n2-pos1", "063-10", "signes", "Hallucinations acoustico-verbales", 
     ["Psychose", "Hallucinations"],
     "Sémiologie",
     "Hallucinations acoustico-verbales : voix commentant les actes, donnant des ordres, dialoguant. Les hallucinations intrapsychiques n’ont pas de caractère sensoriel. Idées délirantes de référence, d’influence, de persécution.",
-    DSM, saisie=multiple("+Voix commentant les actes", "+Voix donnant des ordres", "Acouphènes pulsatiles", "Hypoacousie brusque")))
+    DSM, saisie=multiple("+Voix commentant les actes", "+Voix donnant des ordres", "Acouphènes pulsatiles", "Voix nasonnée du patient")))
 
 # --- couverture 2026-12 (vague 25) ---
 C(Carte("scz-q2-dim1", "063-03", "signes", "Dimensions de la schizophrénie", "match", 2,
@@ -625,7 +625,7 @@ C(Carte("scz-e3-som1", "063-19", "prises-en-charge", "Schizophrénie : santé so
     ["Psychose", "Médecine générale"],
     "Rôle",
     "Comorbidités non psychiatriques de la schizophrénie : espérance de vie réduite de 15 à 20 ans (maladies cardiovasculaires, métaboliques, tabac, cancers) ; rôle du médecin généraliste : surveillance métabolique sous antipsychotique (poids, PA, glycémie, lipides avant, à 1 et 3 mois puis annuelle), sevrage tabagique, dépistages, vaccinations, soins dentaires, coordination avec le psychiatre.",
-    HAS, saisie=multiple("+Surveillance métabolique", "+Sevrage tabagique", "+Dépistages des cancers", "Adaptation de l’antipsychotique à sa place", "Arrêt de l’antipsychotique")))
+    HAS, saisie=multiple("+Surveillance métabolique", "+Sevrage tabagique", "+Dépistages des cancers", "Adaptation de l’antipsychotique à sa place", "Arrêt du neuroleptique dès l’amélioration")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("scz-g3-dd1", "063-13", "biologie", "Psychose : bilan organique", "multiple", 2,
@@ -634,7 +634,7 @@ C(Carte("scz-g3-dd1", "063-13", "biologie", "Psychose : bilan organique", "multi
     ["Psychose", "Bilan"],
     "Bilan",
     "Premier épisode psychotique : éliminer une cause non psychiatrique : toxiques (cannabis, cocaïne, amphétamines), iatrogénie (corticoïdes, L-dopa), épilepsie temporale, tumeur, encéphalite (auto-immune, virale), Wilson, dysthyroïdie, VIH, syphilis ; bilan : NFS, ionogramme, calcémie, glycémie, TSH, toxiques urinaires, sérologies VIH et syphilis, IRM cérébrale.",
-    CNUP, saisie=multiple("+TSH", "+Calcémie", "+Sérologies VIH et syphilis", "Dosage de la prolactine isolé", "Dosage de la vitamine A")))
+    CNUP, saisie=multiple("+TSH", "+Calcémie", "+Sérologies VIH et syphilis", "Prolactine isolée", "Vitamine A")))
 C(Carte("scz-g3-del1", "063-08", "signes", "Délire : systématisation", "unique", 3,
     "Délire cohérent, logique, organisé autour d’un thème unique : caractère ?",
     ["Systématisé"],
@@ -778,7 +778,7 @@ C(Carte("scz-ov4-dx1", "063-02", "maladies", "Schizophrénie : critère de duré
     ["Durée", "Retentissement"],
     "Plus de 6 mois",
     "DSM-5 : schizophrénie si les troubles durent au moins 6 mois, dont au moins 1 mois de symptômes francs (délire, hallucinations, désorganisation, symptômes négatifs), avec retentissement fonctionnel. Moins d’un mois avec retour à l’état antérieur : trouble psychotique bref ; de 1 à 6 mois : trouble schizophréniforme ; délire isolé sans hallucinations au premier plan : trouble délirant.",
-    DSM, saisie=unique("+Schizophrénie", "Trouble schizophréniforme", "Trouble psychotique bref", "Trouble délirant persistant")))
+    DSM, saisie=unique("+Schizophrénie", "Trouble schizophréniforme", "Trouble psychotique bref", "Épisode maniaque")))
 C(Carte("scz-ov4-sfm1", "063-14", "maladies", "Trouble schizophréniforme", "unique", 5,
     "Délire et hallucinations depuis {6-20} semaines : diagnostic ?",
     ["Trouble schizophréniforme"],
@@ -1315,11 +1315,11 @@ C(Carte("v71-063-34", "063-19", "prises-en-charge", "Un agenda métabolique", "u
     ("HAS · Guide ALD schizophrénies (2007)", "https://www.has-sante.fr"), saisie=unique("+Avant, 1, 3 mois, puis annuel", "Seulement en cas de symptômes", "Tous les cinq ans", "Une fois, après deux ans")))
 C(Carte("v71-063-35", "063-10", "signes", "De Clérambault", "unique", 2,
     "Écho, commentaires des actes, vol des idées : quel syndrome les réunit ?",
-    ["Automatisme mental"],
+    ["Syndrome d’automatisme mental"],
     ["Clérambault", "Vie psychique qui échappe au sujet"],
     "Syndrome",
     "Gaëtan de Clérambault l’a décrit.",
-    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Automatisme mental", "Syndrome dissociatif", "Syndrome catatonique", "Syndrome démentiel")))
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Syndrome d’automatisme mental", "Syndrome dissociatif", "Syndrome catatonique", "Syndrome démentiel")))
 C(Carte("v71-063-36", "063-10", "signes", "Une voix sans son", "unique", 3,
     "« Une pensée étrangère me parle, je ne l’entends pas » : quel type d’hallucination ?",
     ["Intrapsychique"],

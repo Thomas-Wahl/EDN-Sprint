@@ -171,7 +171,7 @@ C(Carte("mai-w-compl", "192-07", "biologie", "Complément", "single", 6,
     ["Consommation", "Complexes immuns", "CH50"],
     "Activité",
     "Lupus actif (surtout rénal) : consommation du complément (C3, C4, CH50 bas) par les complexes immuns, anti-ADN natif élevés. Un déficit constitutionnel en C4 ou C1q favorise le lupus.",
-    ASSIM, saisie=unique("+C3 et C4 bas", "C3 et C4 élevés", "C3 normal et C4 élevé", "CH50 élevé de façon isolée")))
+    ASSIM, saisie=unique("+C3 et C4 bas", "C3 normal, C4 normal", "C3 normal et C4 élevé", "CH50 élevé de façon isolée")))
 C(Carte("mai-w-titre", "192-09", "seuils", "Titre des anticorps antinucléaires", "single", 6,
     "Anticorps antinucléaires à 1/80 chez un sujet âgé : signification ?",
     ["Faible, souvent non pathologique"],
@@ -214,7 +214,7 @@ C(Carte("mai-d-comp1", "192-07", "biologie", "Complément consommé", "single", 
     ["Complexes immuns", "Consommation"],
     "Dosage",
     "Dans les maladies à complexes immuns (lupus actif, cryoglobulinémie), le complément est consommé (C3, C4, CH50 bas). Un déficit congénital en C4, C2 ou C1q prédispose au lupus. Le titre des anti-ADN natifs suit l’activité du lupus.",
-    ASSIM, saisie=unique("+C3 et C4 abaissés", "C3 et C4 augmentés", "C3 normal, C4 augmenté", "CH50 augmenté isolé")))
+    ASSIM, saisie=unique("+C3 et C4 abaissés", "C3 et C4 normaux", "C3 normal, C4 augmenté", "CH50 augmenté isolé")))
 C(Carte("mai-d-comp2", "192-07", "biologie", "Déficit en C1q", "single", 5,
     "Déficit congénital en C1q : maladie favorisée ?",
     ["Lupus"],

@@ -200,7 +200,7 @@ C(Carte("complications", "93-19", "complications", "Complications du blessé mé
     "Déficits et incapacités",
     "Escarres, vessie et intestin neurologiques, infections urinaires, spasticité, maladie thromboembolique, ostéoporose sous-lésionnelle.",
     COLL, saisie=multiple("+Escarres", "+Vessie neurologique", "+Thrombose veineuse profonde", "+Spasticité",
-                          "Hypertension intracrânienne", "Hyperthyroïdie")))
+                          "Hypertension intracrânienne", "Cataracte")))
 C(Carte("autosondage", "93-20", "prises-en-charge", "Autosondages intermittents propres", "action", 5,
     "Vessie neurologique rétentionnelle : quel mode de drainage privilégier au long cours ?",
     ["Autosondages intermittents", "Autosondage intermittent propre", "Sondages intermittents"],
@@ -1496,7 +1496,7 @@ C(Carte("v70-093-47", "093-03", "imagerie", "Compression médullaire", "unique",
     ["Lésions multiples", "Niveau clinique trompeur"],
     "Imagerie",
     "Une métastase sur trois s’accompagne d’une autre localisation.",
-    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Rachis entier", "Un seul étage", "Rachis lombaire seul", "Charnière cervicale seule")))
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Rachis entier", "Un seul étage", "Rachis lombaire", "Charnière cervicale")))
 C(Carte("v70-093-48", "093-05", "imagerie", "Compression médullaire", "unique", 7,
     "Sur l’IRM, que signifie un disque détruit entre deux vertèbres infectées ?",
     ["Spondylodiscite"],
@@ -2319,11 +2319,11 @@ C(Carte("v71-093-91", "093-01", "mecanismes", "Plus de moelle à cet étage", "u
     ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Racines de la queue de cheval", "Cordons postérieurs", "Cône médullaire", "Faisceau pyramidal")))
 C(Carte("v71-093-92", "093-01", "mecanismes", "Un tronc venu de la gauche", "unique", 3,
     "Chirurgie de l’aorte thoracique basse : quelle artère nourricière de la moelle ménager ?",
-    ["Adamkiewicz"],
+    ["Artère d’Adamkiewicz"],
     ["Naît le plus souvent à gauche, T9-L2", "Paraplégie si lésée"],
     "Artère",
     "Sa lésion peut rendre paraplégique.",
-    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Adamkiewicz", "Artère vertébrale", "Artère fémorale", "Artère mésentérique")))
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Artère d’Adamkiewicz", "Artère vertébrale", "Artère fémorale", "Artère mésentérique")))
 C(Carte("v71-093-93", "093-01", "signes", "Moitié haut, moitié bas", "unique", 3,
     "Fracture de L1, Babinski et anesthésie en selle associés : quel syndrome ?",
     ["Cône terminal"],

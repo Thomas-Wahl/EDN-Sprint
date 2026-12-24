@@ -64,7 +64,7 @@ C(Carte("acch-surveillance", "31-08", "prises-en-charge", "Surveillance clinique
     ["Partogramme", "Fœtus"],
     "Surveillance",
     "Surveillance maternelle : pouls, pression artérielle, température, diurèse, douleur et analgésie. Surveillance obstétricale : contractions, toucher vaginal régulier (dilatation, présentation, hauteur et orientation, état de la poche des eaux), aspect du liquide amniotique (clair, teinté, méconial), report sur le partogramme. Surveillance fœtale : rythme cardiaque fœtal (enregistrement continu ou auscultation intermittente selon le niveau de risque).",
-    CNGOF, saisie=multiple("+Rythme cardiaque fœtal", "+Aspect du liquide amniotique", "+Dilatation du col au toucher vaginal", "+Température maternelle", "Glycémie capillaire horaire", "Échographie horaire")))
+    CNGOF, saisie=multiple("+Rythme cardiaque fœtal", "+Aspect du liquide amniotique", "+Dilatation du col au toucher vaginal", "+Température maternelle", "Glycémie capillaire répétée", "Échographie toutes les heures")))
 C(Carte("acch-engagement", "31-09", "signes", "Engagement de la tête fœtale", "single", 2,
     "Signe clinique d’une tête fœtale engagée au toucher vaginal ?",
     ["Signe de Farabeuf"],
@@ -175,7 +175,7 @@ C(Carte("acch-n-sur1", "031-08", "signes", "Surveillance du travail", "multiple"
     ["Partogramme", "Rythme fœtal"],
     "Surveillance",
     "Surveillance maternelle (pouls, pression artérielle, température), obstétricale (contractions, dilatation cervicale, descente de la présentation, état de la poche des eaux et du liquide) et fœtale (rythme cardiaque fœtal, continu ou en auscultation intermittente selon le niveau de risque), avec report sur le partogramme.",
-    CNGOF, saisie=multiple("+Dilatation cervicale", "+Poche des eaux", "+Contractions", "+Pression artérielle", "Glycémie horaire", "Échographie horaire")))
+    CNGOF, saisie=multiple("+Dilatation cervicale", "+Poche des eaux", "+Contractions", "+Pression artérielle", "Glycémie horaire", "Échographie à chaque contraction")))
 C(Carte("acch-n-sur2", "031-08", "signes", "Partogramme", "single", 4,
     "Accouchement : outil de report de la surveillance ?",
     ["Partogramme"],
@@ -348,7 +348,7 @@ C(Carte("acch-w2-ppi1", "031-15", "prises-en-charge", "Post-partum immédiat", "
     ["Accouchement", "Salle de naissance"],
     "Deux heures",
     "Post-partum immédiat (2 h en salle de naissance) : surveillance du globe utérin, des pertes sanguines (hémorragie du post-partum : pertes ≥ 500 mL dans les 24 h suivant l’accouchement, sévère ≥ 1 000 mL), pouls, PA, température, diurèse ; peau à peau et première tétée précoces ; lever précoce, prévention thromboembolique selon les facteurs de risque.",
-    CNGOF, saisie=multiple("+Surveillance du globe utérin et des pertes", "+Pouls et pression artérielle", "+Mise au sein et première tétée précoces", "+Prévention thromboembolique selon les facteurs de risque", "Alitement strict 48 heures", "Bain chaud dès la première heure")))
+    CNGOF, saisie=multiple("+Surveillance du globe utérin et des pertes", "+Pouls et pression artérielle", "+Mise au sein et première tétée précoces", "+Prévention thromboembolique selon les facteurs de risque", "Alitement strict 48 heures", "Bain chaud précoce")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("acch-x2-cra1", "031-02", "signes", "Repères du crâne fœtal", "match", 2,

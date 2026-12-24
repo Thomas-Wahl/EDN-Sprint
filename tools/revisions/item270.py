@@ -93,7 +93,7 @@ C(Carte("lomb-w-imag", "270-05", "imagerie", "Imagerie d’une lombalgie aiguë"
     ["Drapeaux rouges absents", "Moins de 6 semaines", "HAS 2019"],
     "Évolution récente",
     "Lombalgie commune sans drapeau rouge : pas d’imagerie avant 6 semaines (radiographie ou IRM seulement si évolution défavorable ou geste envisagé). Drapeau rouge : IRM, ou scanner selon le contexte.",
-    HAS, saisie=unique("+Aucune imagerie", "Radiographie du rachis lombaire", "Scanner lombaire", "IRM lombaire en urgence avec injection de gadolinium")))
+    HAS, saisie=unique("+Aucune imagerie", "Radiographie du rachis lombaire", "Scintigraphie osseuse", "IRM lombaire en urgence avec injection de gadolinium")))
 C(Carte("lomb-w-bio", "270-06", "biologie", "Bilan biologique lombaire", "single", 6,
     "Lombalgie fébrile après 50 ans : examen biologique de première intention ?",
     ["NFS et CRP"],
@@ -312,7 +312,7 @@ C(Carte("lomb-i3-int1", "270-01", "signes", "Lombalgie aiguë : drapeaux rouges"
     ["Dos", "Urgence"],
     "Drapeaux rouges",
     "Interrogatoire d’une lombalgie aiguë : mode de début, irradiation (radiculaire), horaire ; drapeaux rouges : début après 50 ans, traumatisme, fièvre, altération de l’état général, antécédent de cancer, douleur non mécanique, déficit neurologique ; fissuration d’anévrisme de l’aorte = urgence vitale ; examen : distance doigts-sol, Lasègue.",
-    HAS, saisie=multiple("+Début après 50 ans", "+Altération de l’état général", "+Antécédent de cancer", "Douleur calmée par le repos", "Douleur après port de charge")))
+    HAS, saisie=multiple("+Début après 50 ans", "+Altération de l’état général", "+Antécédent de cancer", "Douleur calmée par le repos", "Port de charge récent")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("lomb-l3-urg1", "270-03", "signes", "Douleur lombaire : urgences", "match", 2,

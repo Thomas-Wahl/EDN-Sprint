@@ -355,7 +355,7 @@ C(Carte("gale-e3-ech1", "171-13", "prises-en-charge", "Pédiculose : échec", "m
     ["Cheveux", "Poux"],
     "Échec",
     "Causes d’échec des traitements de la gale et des pédiculoses : mauvaise observance ou application, absence de 2e application (lentes), contacts et fratrie non traités, linge non traité, résistance aux insecticides (pyréthrinoïdes), recontamination ; prurit post-scabieux possible jusqu’à 4 semaines.",
-    CEDEF, saisie=multiple("+Absence de 2e application", "+Fratrie non traitée", "+Résistance aux pyréthrinoïdes", "Lavage des cheveux quotidien", "Application sur cheveux secs")))
+    CEDEF, saisie=multiple("+Absence de 2e application", "+Fratrie non traitée", "+Résistance aux pyréthrinoïdes", "Lavage des cheveux quotidien", "Produit laissé trop longtemps")))
 C(Carte("gale-e3-derm1", "171-10", "signes", "Dermoscopie de la gale : localisation", "unique", 2,
     "Gale en dermoscopie : où se trouve le sarcopte ?",
     ["À l’extrémité du sillon"],

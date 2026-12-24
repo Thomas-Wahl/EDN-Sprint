@@ -9,11 +9,11 @@ C = LOT.cartes.append
 
 C(Carte("refr-emmetrope", "85-01", "mecanismes", "Œil emmétrope", "single", 1,
     "Définition de l’œil emmétrope ?",
-    ["Image nette sur la rétine sans accommodation"],
+    ["Œil net de loin sans accommodation"],
     ["Infini", "Rétine"],
     "Foyer rétinien",
     "L’œil emmétrope est un œil dont le foyer image se situe exactement sur la rétine lorsqu’il regarde un objet à l’infini sans accommoder : la puissance optique (cornée, environ 43 dioptries, et cristallin, environ 20 dioptries) est adaptée à la longueur axiale (environ 23 mm). Toute discordance entre puissance et longueur définit une amétropie.",
-    COF, saisie=unique("+Image nette sur la rétine sans accommodation", "Œil sans astigmatisme seulement", "Œil d’acuité 10/10 avec lunettes", "Œil dont l’image se forme en avant de la rétine")))
+    COF, saisie=unique("+Œil net de loin sans accommodation", "Œil sans astigmatisme seulement", "Œil d’acuité 10/10 avec lunettes", "Œil dont l’image se forme en avant de la rétine")))
 C(Carte("refr-ametropies", "85-02", "maladies", "Amétropies", "match", 1,
     "Associez chaque amétropie à sa définition optique.",
     ["Myopie → image en avant de la rétine"],
@@ -73,7 +73,7 @@ C(Carte("refr-e-emm1", "085-01", "mecanismes", "Emmétropie : condition", "singl
     ["Foyer", "Infini", "Repos"],
     "Relation",
     "L’œil emmétrope a un foyer image situé exactement sur la rétine pour un objet à l’infini sans accommoder : sa puissance optique est adaptée à sa longueur axiale. Myopie : œil trop long ou trop puissant.",
-    COF, saisie=unique("+Adaptées l’une à l’autre", "Œil trop long", "Œil trop court", "Cornée trop plate")))
+    COF, saisie=unique("+Adaptées l’une à l’autre", "Œil trop long", "Puissance trop faible", "Cornée trop plate")))
 C(Carte("refr-e-ast1", "085-01", "maladies", "Astigmatisme", "single", 3,
     "Focalisation différente selon les méridiens de la cornée : amétropie ?",
     ["Astigmatisme"],

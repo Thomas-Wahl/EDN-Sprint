@@ -30,7 +30,7 @@ C(Carte("toux-gravite", "204-03", "signes", "Signes de gravité d’une toux", "
     ["Sang", "Coqueluche"],
     "Gravité",
     "Signes de gravité : détresse respiratoire (polypnée, tirage, cyanose, SpO2 basse), hémoptysie, altération de l’état général et amaigrissement (cancer, tuberculose), fièvre persistante, syndrome de pénétration (corps étranger), et chez le nourrisson de moins de 3 mois, quintes asphyxiantes avec apnées, cyanose ou bradycardie (coqueluche maligne), difficultés alimentaires. Une toux sèche nocturne isolée chez un enfant en bon état général n’est pas un signe de gravité.",
-    CEP, saisie=multiple("+Hémoptysie", "+Cyanose", "+Amaigrissement", "+Apnées après les quintes chez un nourrisson", "Toux sèche nocturne isolée", "Toux grasse matinale du fumeur stable")))
+    CEP, saisie=multiple("+Hémoptysie", "+Cyanose", "+Amaigrissement", "+Apnées après les quintes chez un nourrisson", "Toux sèche nocturne isolée", "Expectoration matinale du fumeur stable")))
 C(Carte("toux-semio", "204-04", "signes", "Sémiologie de la toux", "match", 1,
     "Associe chaque caractéristique de la toux à l’hypothèse qu’elle évoque.",
     ["Quinteuse : coqueluche ; aboyante : laryngite ; décubitus : RGO ou insuffisance cardiaque"],
@@ -811,8 +811,8 @@ C(Carte("v71-204-35", "204-06", "imagerie", "La première image", "unique", 5,
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Radiographie thoracique", "Scanner cérébral", "Échographie cervicale", "TEP-scanner")))
 C(Carte("v71-204-36", "204-03", "signes", "Un nourrisson qui bleuit", "unique", 6,
     "Toux du nourrisson : quelle forme est un signe de gravité ?",
-    ["La quinte asphyxiante"],
+    ["La toux quinteuse asphyxiante"],
     ["Apnée", "Avant trois mois"],
     "Forme",
     "Elle fait évoquer une coqueluche et hospitaliser.",
-    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+La quinte asphyxiante", "La toux matinale grasse", "La toux du coucher", "La toux après le bain")))
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+La toux quinteuse asphyxiante", "La toux matinale grasse", "La toux du coucher", "La toux après le bain")))
