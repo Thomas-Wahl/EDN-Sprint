@@ -644,3 +644,10 @@ C(Carte("v71-028-16", "028-03", "complications", "Négliger une culture", "uniqu
     "Proportion",
     "C’est ce risque qui justifie le traitement, contrairement à la femme non enceinte.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+20 à 40 % des cas", "1 à 2 % des cas", "80 à 90 % des cas", "5 pour mille cas")))
+C(Carte("v71-028-17", "028-07", "medicaments", "Neuf heures du matin", "unique", 2,
+    "Cystite gravidique : quand débuter l’antibiotique ?",
+    ["Sans attendre l’antibiogramme"],
+    ["Fosfomycine", "ECBU prélevé"],
+    "Moment",
+    "On adapte ensuite selon les résultats.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Sans attendre l’antibiogramme", "Après l’échographie", "Après l’accouchement", "Après deux cultures")))

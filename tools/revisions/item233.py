@@ -1049,3 +1049,17 @@ C(Carte("v71-233-36", "233-07", "sante-publique", "Un malaise qui compte", "uniq
     "Survie",
     "Après un angor, elle est proche de cinq ans.",
     ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+≈ 3 ans", "≈ 3 mois", "≈ 12 ans", "≈ 25 ans")))
+C(Carte("v71-233-37", "233-10", "prises-en-charge", "Le cœur souffre à la marche", "unique", 2,
+    "Rétrécissement aortique serré : quelle douleur impose l’intervention ?",
+    ["Un angor d’effort"],
+    ["Syncope", "Dyspnée"],
+    "Douleur",
+    "Tout symptôme d’effort change le pronostic.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Un angor d’effort", "Une douleur au réveil", "Une douleur à la palpation", "Une douleur postprandiale")))
+C(Carte("v71-233-38", "233-10", "seuils", "La mitrale à l’écho", "unique", 3,
+    "Insuffisance mitrale sévère : quelle mesure ventriculaire indique la chirurgie ?",
+    ["Diamètre télésystolique ≥ 40 mm"],
+    ["FEVG ≤ 60 %", "Patient sans symptôme"],
+    "Mesure",
+    "Pour l’insuffisance aortique, le seuil est de 50 mm.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Diamètre télésystolique ≥ 40 mm", "Diamètre télésystolique ≥ 25 mm", "Épaisseur septale ≥ 9 mm", "Diamètre aortique ≥ 30 mm")))

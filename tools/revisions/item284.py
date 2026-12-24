@@ -526,3 +526,17 @@ C(Carte("v71-284-16", "284-07", "signes", "Ce qui ne colle pas", "unique", 2,
     "Symptôme",
     "C’est un signe d’alarme.",
     ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Réveil nocturne par diarrhée", "Ballonnement après le repas", "Douleur calmée par la selle", "Mucus dans les selles")))
+C(Carte("v71-284-17", "284-02", "signes", "Plus souvent, ou moins", "unique", 2,
+    "SII, critères de Rome IV : quelle modification accompagne la douleur ?",
+    ["Une fréquence des selles modifiée"],
+    ["Un jour par semaine", "Trois mois"],
+    "Critère",
+    "Un aspect différent et le lien à la défécation sont les deux autres.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Une fréquence des selles modifiée", "Une couleur des urines modifiée", "Un goût modifié", "Une tension artérielle modifiée")))
+C(Carte("v71-284-18", "284-02", "signes", "Soulagé en sortant", "unique", 2,
+    "Intestin irritable : à quel acte la douleur est-elle liée selon Rome IV ?",
+    ["À la défécation"],
+    ["Bristol", "Soulagement ou aggravation"],
+    "Acte",
+    "Il faut deux critères sur trois.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+À la défécation", "À la miction", "À la déglutition", "À la mastication")))

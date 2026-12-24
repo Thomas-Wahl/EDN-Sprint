@@ -573,3 +573,17 @@ C(Carte("v71-038-15", "038-09", "scores", "Deux arguments suffisent", "unique", 
     "Nombre",
     "Il faut aussi écarter les autres causes.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+2 sur 3", "1 sur 3", "3 sur 3", "2 sur 5")))
+C(Carte("v71-038-16", "038-03", "sante-publique", "Le temps qui passe", "unique", 2,
+    "Couples en population générale : quel effet de l’âge maternel ?",
+    ["Fertilité en baisse après 35 ans"],
+    ["Réserve ovarienne", "Fausses couches"],
+    "Effet",
+    "L’âge du père compte aussi, plus tardivement.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Fertilité en baisse après 35 ans", "Fertilité stable jusqu’à 45 ans", "Fertilité en hausse après 40 ans", "Fertilité nulle dès 30 ans")))
+C(Carte("v71-038-17", "038-03", "sante-publique", "Un sur quatre", "unique", 2,
+    "Couple jeune en population générale : quelle probabilité de grossesse par cycle ?",
+    ["Environ 25 %"],
+    ["Fécondabilité", "Baisse après 35 ans"],
+    "Probabilité",
+    "Après un an, plus de huit couples sur dix ont conçu.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Environ 25 %", "Environ 75 %", "Environ 50 %", "Environ 5 %")))

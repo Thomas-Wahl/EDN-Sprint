@@ -1885,3 +1885,17 @@ C(Carte("v71-071-40", "071-07", "maladies", "Une dépendance peut en cacher une 
     "Comorbidité",
     "On l’évalue comme la dépression et l’anxiété.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+L’usage de substances", "L’achat compulsif de livres", "La pratique d’un instrument", "Le refus de l’écran")))
+C(Carte("v71-071-41", "071-18", "imagerie", "Des vomissements qui viennent de la tête", "unique", 3,
+    "Boulimie, diagnostics différentiels : quel examen devant des signes neurologiques ?",
+    ["Une IRM cérébrale"],
+    ["Vomissements en jet", "Œdème papillaire"],
+    "Examen",
+    "Une tumeur peut imiter un trouble alimentaire.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une IRM cérébrale", "Une coloscopie", "Une radiographie dentaire", "Un test respiratoire")))
+C(Carte("v71-071-42", "071-18", "signes", "Manger sans vomir après", "unique", 2,
+    "Crises sans vomissements ni laxatifs : quel trouble différent de l’anorexie mentale ?",
+    ["L’hyperphagie boulimique"],
+    ["Crises de prise alimentaire", "Surpoids"],
+    "Diagnostic",
+    "L’obésité y est fréquemment associée.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+L’hyperphagie boulimique", "L’anorexie mentale restrictive", "La potomanie", "Le mérycisme")))

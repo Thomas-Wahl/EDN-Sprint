@@ -911,3 +911,38 @@ C(Carte("v71-243-35", "243-01", "mecanismes", "Une hypophyse très sensible", "u
     "Explication",
     "Une petite baisse de T4 fait bondir la TSH.",
     ("SFE · Consensus sur l’hypothyroïdie fruste de l’adulte, 2019 ; HAS, hypothyroïdies frustes 2007", "https://www.sfendocrino.org"), saisie=unique("+Relation logarithmique", "Relation linéaire", "Erreur de dosage", "Demi-vie de l’iode")))
+C(Carte("v71-243-36", "243-03", "imagerie", "Un tissu sombre et troué", "unique", 3,
+    "Hashimoto : quel aspect prend la glande à l’échographie ?",
+    ["Hypoéchogène hétérogène"],
+    ["Pseudo-nodules", "Vascularisation variable"],
+    "Aspect",
+    "Les anticorps anti-TPO confirment.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Hypoéchogène hétérogène", "Anéchogène homogène", "Hyperéchogène homogène", "Isoéchogène avec un kyste unique")))
+C(Carte("v71-243-37", "243-03", "mecanismes", "Une glande envahie", "unique", 3,
+    "Hashimoto : quel type d’infiltrat voit-on au microscope ?",
+    ["Un infiltrat lymphocytaire"],
+    ["Follicules", "Fibrose"],
+    "Infiltrat",
+    "Il explique le goitre ferme puis l’atrophie.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Un infiltrat lymphocytaire", "Un infiltrat à éosinophiles", "Un infiltrat graisseux", "Un infiltrat de cellules géantes")))
+C(Carte("v71-243-38", "243-10", "medicaments", "Avant le café", "unique", 1,
+    "Lévothyroxine : comment la prendre ?",
+    ["Le matin à jeun"],
+    ["30 minutes", "Absorption"],
+    "Modalité",
+    "Fer et calcium se prennent à distance.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Le matin à jeun", "Au milieu du repas", "Au coucher avec du calcium", "Le soir avec du fer")))
+C(Carte("v71-243-39", "243-10", "biologie", "Laisser passer six semaines", "unique", 2,
+    "Lévothyroxine passée de 75 à 100 µg : quand refaire une TSH ?",
+    ["À 6 à 8 semaines"],
+    ["Demi-vie longue", "Équilibre"],
+    "Délai",
+    "L’équilibre hormonal est lent à s’établir.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+À 6 à 8 semaines", "À 2 à 3 jours", "À 6 à 8 mois", "À 1 semaine")))
+C(Carte("v71-243-40", "243-10", "medicaments", "Le test vient de virer", "unique", 2,
+    "Lévothyroxine et test de grossesse positif : quelle dose ?",
+    ["Une dose augmentée sans attendre"],
+    ["TSH mensuelle", "25 à 30 %"],
+    "Ajustement",
+    "Le fœtus dépend de la thyroxine maternelle au premier trimestre.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Une dose augmentée sans attendre", "Une dose diminuée de moitié", "Une dose arrêtée", "Une dose inchangée")))

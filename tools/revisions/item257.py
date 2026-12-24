@@ -953,3 +953,10 @@ C(Carte("v71-257-39", "257-03", "signes", "La taie d’oreiller imprimée", "uni
     "Origine",
     "Dans l’insuffisance cardiaque, les jugulaires sont turgescentes.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Rénale", "Cardiaque", "Hépatique", "Thyroïdienne")))
+C(Carte("v71-257-40", "257-04", "signes", "La marque reste", "unique", 1,
+    "Œdème par rétention sodée : que laisse la pression prolongée ?",
+    ["Une empreinte du doigt"],
+    ["Blanc, mou, indolore", "Déclive"],
+    "Trace",
+    "Le lymphœdème ancien, lui, ne prend pas le godet.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Une empreinte du doigt", "Une bulle claire", "Une ecchymose", "Une douleur vive")))

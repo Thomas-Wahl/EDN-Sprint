@@ -772,3 +772,24 @@ C(Carte("v71-322-24", "322-11", "medicaments", "Le rein décide du délai", "uni
     "Donnée",
     "Le dabigatran est éliminé à 80 % par le rein.",
     ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+Clairance de la créatinine", "Taux de prothrombine", "Numération plaquettaire", "Bilirubinémie")))
+C(Carte("v71-322-25", "322-13", "medicaments", "L’herbe qui casse les pilules", "unique", 2,
+    "Quelle plante est un inducteur enzymatique du cytochrome P450 ?",
+    ["Le millepertuis"],
+    ["Contraception inefficace", "Humeur"],
+    "Plante",
+    "Rifampicine et carbamazépine sont aussi inductrices.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Le millepertuis", "Le ginkgo", "La camomille", "La valériane")))
+C(Carte("v71-322-26", "322-13", "medicaments", "Le rein garde le lithium", "unique", 2,
+    "Quel antalgique courant augmente la lithémie ?",
+    ["Un AINS"],
+    ["Élimination rénale", "Tremblements"],
+    "Antalgique",
+    "Thiazidiques et IEC font de même.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Un AINS", "Le paracétamol", "Le néfopam", "La codéine")))
+C(Carte("v71-322-27", "322-13", "medicaments", "L’antibiotique qui vide les autres", "unique", 2,
+    "INR qui s’effondre sous warfarine : quel antibiotique accélère son métabolisme ?",
+    ["La rifampicine"],
+    ["Tuberculose", "Urines orangées"],
+    "Antibiotique",
+    "Il faut augmenter les AVK et revoir la contraception.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+La rifampicine", "La clarithromycine", "L’amoxicilline", "La fosfomycine")))

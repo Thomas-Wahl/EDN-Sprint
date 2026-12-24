@@ -1718,3 +1718,17 @@ C(Carte("v71-339-83", "339-01", "imagerie", "Le segment qui ne bouge plus", "uni
     "Signe",
     "Symptômes, modifications ECG ou onde Q peuvent aussi compléter la définition.",
     ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une nouvelle anomalie de contraction", "Une nouvelle calcification de la valve", "Une dilatation de l’aorte", "Une hypertrophie septale ancienne")))
+C(Carte("v71-339-84", "339-01", "biologie", "Deux dosages valent mieux qu’un", "unique", 2,
+    "Infarctus du myocarde, troponine élevée : que faut-il démontrer ?",
+    ["Une cinétique"],
+    ["H0 puis H1 ou H3", "Élévation ou baisse"],
+    "Condition",
+    "Un taux élevé mais fixe oriente vers une atteinte chronique.",
+    ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une cinétique", "Un taux stable", "Une couleur anormale", "Une concordance avec les CPK")))
+C(Carte("v71-339-85", "339-01", "biologie", "Haut mais plat", "unique", 3,
+    "Troponine élevée et inchangée à trois heures : que conclure ?",
+    ["Une atteinte myocardique chronique"],
+    ["Insuffisance rénale", "Insuffisance cardiaque"],
+    "Conclusion",
+    "Une cinétique est nécessaire pour affirmer l’infarctus.",
+    ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une atteinte myocardique chronique", "Un infarctus en cours", "Une erreur du laboratoire", "Une embolie récente")))

@@ -1663,3 +1663,17 @@ C(Carte("v71-264-64", "264-14", "seuils", "Le chiffre de KDIGO", "unique", 3,
     "Objectif",
     "Les recommandations européennes acceptent 120 à 129 mmHg.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+< 120 mmHg", "< 90 mmHg", "< 150 mmHg", "< 160 mmHg")))
+C(Carte("v71-264-65", "264-16", "prises-en-charge", "Pause pendant la gastro", "unique", 1,
+    "IEC dans l’IRC : suspension pour quelle situation aiguë ?",
+    ["Une déshydratation"],
+    ["Vomissements, diarrhée", "Reprise ensuite"],
+    "Situation",
+    "On contrôle créatinine et kaliémie avant la reprise.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Une déshydratation", "Un rhume", "Un voyage en train", "Une vaccination")))
+C(Carte("v71-264-66", "264-16", "etiologies", "Deux artères trop étroites", "unique", 2,
+    "Rein qui se dégrade sous IEC, souffle lombaire : quelle cause ?",
+    ["Une sténose artérielle rénale"],
+    ["Doppler", "Souffle abdominal"],
+    "Cause",
+    "Hypovolémie et AINS sont les autres causes.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Une sténose artérielle rénale", "Une varice rénale", "Une dissection carotidienne", "Une artérite temporale")))

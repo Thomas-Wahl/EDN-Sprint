@@ -2375,3 +2375,17 @@ C(Carte("v71-278-120", "278-13", "imagerie", "Le foie oriente vers l’intestin"
     "Examen",
     "Le risque de cancer colorectal est nettement augmenté.",
     ("EASL 2009 · Maladies cholestatiques du foie", "https://doi.org/10.1016/j.jhep.2009.04.009"), saisie=unique("+Coloscopie", "Vidéocapsule du grêle", "Manométrie anale", "Transit du grêle")))
+C(Carte("v71-278-121", "278-14", "prises-en-charge", "Ouvrir la voie en deux jours", "unique", 2,
+    "Angiocholite : dans quel délai drainer les voies biliaires ?",
+    ["24 à 48 h"],
+    ["CPRE", "Antibiotiques"],
+    "Délai",
+    "En cas de choc, on draine sans attendre.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+24 à 48 h", "7 à 10 jours", "2 à 3 semaines", "5 à 10 minutes")))
+C(Carte("v71-278-122", "278-14", "complications", "La bile passe dans le sang", "unique", 2,
+    "Angiocholite : quel est le risque vital ?",
+    ["Le choc septique"],
+    ["Bacilles Gram négatif", "Insuffisance rénale"],
+    "Risque",
+    "La fièvre précède l’ictère de quelques heures.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Le choc septique", "L’embolie pulmonaire", "L’occlusion du grêle", "L’hémorragie méningée")))

@@ -1612,3 +1612,24 @@ C(Carte("v71-076-55", "076-19", "sante-publique", "Pour ceux qui vivent à côt�
     "Groupe",
     "Alateen s’adresse aux adolescents.",
     ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Al-Anon", "Narcotiques Anonymes", "Weight Watchers", "France Alzheimer")))
+C(Carte("v71-076-56", "076-03", "scores", "Deux cases sur onze", "unique", 2,
+    "Trouble de l’usage selon le DSM-5 : combien de critères au minimum ?",
+    ["2 critères sur 11"],
+    ["Douze mois", "Trois degrés de sévérité"],
+    "Minimum",
+    "Il est sévère à partir de six.",
+    ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+2 critères sur 11", "1 critère sur 3", "5 critères sur 9", "9 critères sur 11")))
+C(Carte("v71-076-57", "076-03", "scores", "Usage nocif d’un côté", "unique", 3,
+    "Quelle classification distingue usage nocif et dépendance ?",
+    ["La CIM-11"],
+    ["OMS", "Trois dimensions"],
+    "Classification",
+    "Le DSM-5 réunit tout dans le trouble de l’usage.",
+    ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+La CIM-11", "Le DSM-5", "L’AUDIT-C", "Le CAGE")))
+C(Carte("v71-076-58", "076-03", "scores", "Tout le reste attend", "unique", 2,
+    "Dépendance selon la CIM-11 : quelle dimension, avec perte de contrôle et tolérance ?",
+    ["La priorité donnée à l’alcool"],
+    ["Famille, travail négligés", "Deux sur trois"],
+    "Dimension",
+    "Deux des trois dimensions suffisent.",
+    ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+La priorité donnée à l’alcool", "Le nombre de verres", "L’âge de début", "La dépense mensuelle")))

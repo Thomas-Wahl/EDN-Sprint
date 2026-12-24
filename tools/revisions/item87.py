@@ -639,3 +639,17 @@ C(Carte("v71-087-09", "087-01", "prises-en-charge", "Pincer sans relâcher", "un
     "Durée",
     "On ne relâche pas pour vérifier.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+10 minutes", "2 minutes", "45 minutes", "1 heure")))
+C(Carte("v71-087-10", "087-10", "etiologies", "Le sachet pour les rats", "unique", 2,
+    "Épistaxis répétées, INR à 9 sans traitement : quelle cause toxique ?",
+    ["Une intoxication aux raticides"],
+    ["Vitamine K", "Demi-vie longue"],
+    "Cause",
+    "Le traitement par vitamine K dure des semaines.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 87 Épistaxis", "https://www.orlfrance.org"), saisie=unique("+Une intoxication aux raticides", "Une intoxication au paracétamol", "Une intoxication au plomb", "Une intoxication au CO")))
+C(Carte("v71-087-11", "087-10", "etiologies", "Le foie ne fabrique plus", "unique", 2,
+    "Épistaxis et TP à 38 % : quelle cause générale ?",
+    ["Une insuffisance hépatique"],
+    ["Facteur V bas", "Thrombopénie"],
+    "Cause",
+    "L’hypersplénisme aggrave le saignement.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 87 Épistaxis", "https://www.orlfrance.org"), saisie=unique("+Une insuffisance hépatique", "Une insuffisance thyroïdienne", "Une hémophilie A", "Une polykystose")))

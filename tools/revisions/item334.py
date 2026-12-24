@@ -2777,3 +2777,17 @@ C(Carte("v71-334-62", "334-47", "signes", "Un signe gênant mais précieux", "un
     "Signe",
     "On présume une lésion du rachis chez tout inconscient.",
     ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Un priapisme", "Un phimosis", "Une hématocèle", "Une hypospadias")))
+C(Carte("v71-334-63", "334-47", "prises-en-charge", "On fait comme si", "unique", 2,
+    "Suspicion devant un traumatisé inconscient : quelle hypothèse pour son rachis ?",
+    ["Une lésion médullaire présumée"],
+    ["Collier, plan dur", "Jusqu’à l’imagerie"],
+    "Hypothèse",
+    "L’immobilisation n’est levée qu’après l’imagerie.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Une lésion médullaire présumée", "Une lésion médullaire exclue", "Une lésion ancienne guérie", "Une lésion purement musculaire")))
+C(Carte("v71-334-64", "334-47", "signes", "Pression basse, pouls lent", "unique", 2,
+    "Suspicion de lésion médullaire : quel couple de signes définit le choc neurogénique ?",
+    ["Hypotension avec bradycardie"],
+    ["Peau chaude", "Au-dessus de T6"],
+    "Signes",
+    "La tachycardie orienterait vers une hémorragie.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Hypotension avec bradycardie", "Hypertension avec tachycardie", "Hypotension avec tachycardie", "Hypertension avec bradycardie")))

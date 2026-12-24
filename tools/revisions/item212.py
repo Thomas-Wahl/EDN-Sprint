@@ -793,3 +793,31 @@ C(Carte("v71-212-26", "212-08", "biologie", "Un chiffre de famille", "unique", 2
     "Neutropénie",
     "Les normes habituelles viennent de populations européennes.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, hémogramme de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Variant ethnique bénin", "Agranulocytose médicamenteuse", "Aplasie débutante", "Neutropénie auto-immune")))
+C(Carte("v71-212-27", "212-01", "biologie", "Moins d’un demi-giga", "unique", 2,
+    "Normes de l’hémogramme de l’adulte : quel chiffre définit l’agranulocytose ?",
+    ["PNN < 0,5 G/L"],
+    ["Urgence infectieuse", "Médicament"],
+    "Seuil",
+    "Une neutropénie débute sous 1,5 G/L.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+PNN < 0,5 G/L", "PNN < 1,5 G/L", "PNN < 4 G/L", "PNN < 5 G/L")))
+C(Carte("v71-212-28", "212-01", "biologie", "La taille du globule", "unique", 1,
+    "Hémogramme adulte, volume globulaire moyen : quelle valeur normale ?",
+    ["80 à 100 fL"],
+    ["Macrocytose au-dessus", "Microcytose en dessous"],
+    "Valeur",
+    "Il guide le diagnostic d’une anémie.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+80 à 100 fL", "60 à 75 fL", "105 à 120 fL", "27 à 32 fL")))
+C(Carte("v71-212-29", "212-01", "biologie", "Bas, même sans saigner", "unique", 2,
+    "Normes de l’hémogramme de l’adulte : que dire de 120 G/L de plaquettes ?",
+    ["Une thrombopénie modérée"],
+    ["Moins de 150", "Tube citraté"],
+    "Interprétation",
+    "On vérifie d’abord l’absence d’amas.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Une thrombopénie modérée", "Une thrombocytose", "Un taux normal", "Une thrombopathie")))
+C(Carte("v71-212-30", "212-01", "biologie", "Une norme différente", "unique", 3,
+    "PNN à 1,3 G/L chez un sujet sain né au Mali : quelle explication ?",
+    ["Une neutropénie ethnique"],
+    ["Duffy négatif", "Aucune infection"],
+    "Explication",
+    "Elle ne demande ni traitement ni myélogramme.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Une neutropénie ethnique", "Une leucémie aiguë", "Une agranulocytose", "Une aplasie médullaire")))

@@ -1248,3 +1248,10 @@ C(Carte("v71-230-51", "230-03", "medicaments", "Le mauvais réflexe", "unique", 
     "Traitement",
     "L’angioscanner passe avant.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Anticoagulant", "Antalgique morphinique", "Bêtabloquant IV", "Oxygène")))
+C(Carte("v71-230-52", "230-01", "sante-publique", "Pas toujours le cœur", "unique", 1,
+    "Douleur thoracique aiguë : quelle première étape du raisonnement ?",
+    ["Éliminer une urgence vitale"],
+    ["PIED", "ECG"],
+    "Étape",
+    "Les causes pariétales et anxieuses sont fréquentes, mais viennent après.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Éliminer une urgence vitale", "Rassurer sur l’anxiété", "Prescrire un antalgique", "Programmer une épreuve d’effort")))

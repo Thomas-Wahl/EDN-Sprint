@@ -3665,3 +3665,17 @@ C(Carte("v71-267-136", "267-28", "etiologies", "Le potassium aussi", "unique", 3
     "Trouble",
     "Sa correction fait elle-même remonter la natrémie.",
     ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Une hypokaliémie associée", "Une hyperphosphatémie associée", "Une hyperuricémie associée", "Une hypochlorémie associée")))
+C(Carte("v71-267-137", "267-07", "etiologies", "Des pupilles minuscules", "unique", 2,
+    "Acidose respiratoire par hypoventilation alvéolaire, myosis : quelle cause ?",
+    ["Un surdosage en opioïdes"],
+    ["Naloxone", "FR à 6"],
+    "Cause",
+    "BPCO et myasthénie en sont d’autres causes.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Un surdosage en opioïdes", "Une embolie pulmonaire", "Une crise d’angoisse", "Une altitude")))
+C(Carte("v71-267-138", "267-07", "etiologies", "Les paupières tombent, puis le souffle", "unique", 2,
+    "Acidose respiratoire et ptosis variable : quelle maladie neuromusculaire ?",
+    ["Une myasthénie en crise"],
+    ["Capacité vitale", "Fausses routes"],
+    "Maladie",
+    "La gazométrie s’altère tardivement.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Une myasthénie en crise", "Une sclérose en plaques", "Une migraine", "Une maladie de Parkinson")))

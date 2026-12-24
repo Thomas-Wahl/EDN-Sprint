@@ -1361,3 +1361,17 @@ C(Carte("v71-156-54", "156-05", "mecanismes", "Près du genou qui grandit", "uni
     "Siège",
     "Chez l’adulte, le rachis et le pied diabétique dominent.",
     ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+La métaphyse fémorale distale", "La diaphyse radiale", "Le corps vertébral", "La voûte du crâne")))
+C(Carte("v71-156-55", "156-05", "signes", "Près du genou, loin du coude", "unique", 2,
+    "Ostéomyélite de l’enfant : quel segment osseux est typiquement atteint ?",
+    ["La métaphyse du fémur distal"],
+    ["Tibia proximal aussi", "Staphylococcus aureus"],
+    "Siège",
+    "Chez l’adulte, on voit surtout la spondylodiscite et le pied diabétique.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+La métaphyse du fémur distal", "La diaphyse de l’humérus", "Les corps vertébraux", "Les os du carpe")))
+C(Carte("v71-156-56", "156-05", "signes", "Le disque et ses voisins", "unique", 2,
+    "Infection osseuse hématogène de l’adulte : quelle localisation typique ?",
+    ["La spondylodiscite"],
+    ["Rachialgie fébrile", "Hémocultures"],
+    "Localisation",
+    "On cherche une endocardite associée.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+La spondylodiscite", "L’ostéomyélite du tibia proximal", "La sacro-iliite axiale", "L’ostéite du radius")))

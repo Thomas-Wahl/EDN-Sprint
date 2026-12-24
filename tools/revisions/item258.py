@@ -776,3 +776,17 @@ C(Carte("v71-258-19", "258-05", "biologie", "Trois mois plus tard", "unique", 2,
     "Argument",
     "Retrouver un ancien dosage est la première démarche.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Créatinine élevée depuis 3 mois", "Urée élevée depuis un jour", "Kaliémie à 6 mmol/L", "Bicarbonates bas au réveil")))
+C(Carte("v71-258-20", "258-12", "imagerie", "Une limite qui s’efface", "unique", 3,
+    "Échographie d’un rein malade depuis longtemps : quel contraste disparaît ?",
+    ["La différenciation corticomédullaire"],
+    ["Taille réduite", "Chronicité"],
+    "Contraste",
+    "Des cavités dilatées orienteraient vers un obstacle.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+La différenciation corticomédullaire", "La capsule de la rate", "La graisse du sinus", "La paroi vésicale")))
+C(Carte("v71-258-21", "258-12", "biologie", "Un myélome derrière le rein", "unique", 3,
+    "IRA inexpliquée après 60 ans, bandelette négative : quel dosage urgent ?",
+    ["Les chaînes légères libres"],
+    ["Cylindres", "Anémie, hypercalcémie"],
+    "Dosage",
+    "La bandelette ne détecte que l’albumine.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Les chaînes légères libres", "Les folates", "La lipase", "Les catécholamines")))

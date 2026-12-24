@@ -809,3 +809,31 @@ C(Carte("v71-205-30", "205-02", "etiologies", "Une boule dans la caverne", "uniq
     "Lésion",
     "Le saignement vient des artères bronchiques de la paroi.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Aspergillome", "Cryptococcome", "Histoplasmome", "Mucormycose rhinocérébrale")))
+C(Carte("v71-205-31", "205-01", "signes", "Ni le poumon ni l’estomac", "unique", 2,
+    "Sang dans le crachoir au réveil, sans toux : quelle origine buccale ?",
+    ["Un saignement gingival"],
+    ["Brossage", "Salive teintée"],
+    "Origine",
+    "Il fait partie des diagnostics différentiels de l’hémoptysie.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Un saignement gingival", "Un saignement œsophagien", "Un saignement alvéolaire", "Un saignement pleural")))
+C(Carte("v71-205-32", "205-01", "signes", "Mousseux et rouge vif", "unique", 1,
+    "Quel aspect du sang oriente vers une hémoptysie ?",
+    ["Un sang aéré lors d’une toux"],
+    ["Rouge vif", "Spumeux"],
+    "Aspect",
+    "Le sang digestif est plus foncé et suit une nausée.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Un sang aéré lors d’une toux", "Un sang noir mêlé d’aliments", "Un sang coagulé dans les selles", "Un sang qui coule du nez")))
+C(Carte("v71-205-33", "205-04", "medicaments", "Boucher par l’intérieur", "unique", 2,
+    "Hémoptysie de grande abondance : quel geste permet l’artériographie bronchique ?",
+    ["Une embolisation"],
+    ["Radiologue", "Microparticules"],
+    "Geste",
+    "La terlipressine peut gêner ce geste.",
+    ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Une embolisation", "Une thrombolyse", "Une angioplastie coronaire", "Une biopsie")))
+C(Carte("v71-205-34", "205-04", "medicaments", "Deux stents en 2022", "unique", 2,
+    "Terlipressine dans l’hémoptysie : quelle maladie est une contre-indication ?",
+    ["Une coronaropathie"],
+    ["Vasoconstricteur", "IDM ancien"],
+    "Contre-indication",
+    "Elle se donne par voie intraveineuse.",
+    ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Une coronaropathie", "Un asthme léger", "Une arthrose", "Un diabète équilibré")))

@@ -612,3 +612,17 @@ C(Carte("v71-003-05", "003-05", "mecanismes", "Un arbre pour décider", "unique"
     "Outil",
     "Il guide, sans remplacer le jugement du clinicien.",
     ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Un algorithme décisionnel", "Un registre de naissances", "Une courbe de survie", "Un photolangage")))
+C(Carte("v71-003-06", "003-19", "methodologie", "La troisième lettre", "unique", 1,
+    "Lettre C de PICO : que signifie-t-elle ?",
+    ["Le comparateur"],
+    ["Placebo", "Traitement de référence"],
+    "Signification",
+    "P désigne la population, I l’intervention.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Le comparateur", "Le consentement", "Le coût", "Le calendrier")))
+C(Carte("v71-003-07", "003-19", "methodologie", "La dernière lettre", "unique", 1,
+    "Lettre O de PICO : que signifie-t-elle ?",
+    ["Le critère de jugement"],
+    ["Outcome", "Mortalité à un an"],
+    "Signification",
+    "I désigne l’intervention étudiée.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Le critère de jugement", "L’opérateur", "L’organisation", "L’origine des fonds")))

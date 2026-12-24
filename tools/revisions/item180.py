@@ -446,3 +446,24 @@ C(Carte("v71-180-19", "180-03", "complications", "Des lunettes au plomb", "uniqu
     "Structure",
     "La cataracte postérieure sous-capsulaire en est la lésion typique.",
     ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Cristallin", "Cornée", "Rétine", "Glande lacrymale")))
+C(Carte("v71-180-20", "180-04", "prises-en-charge", "Un pas en arrière", "unique", 2,
+    "Radioprotection du travailleur : quel effet a un éloignement de deux mètres au lieu d’un ?",
+    ["Une dose divisée par quatre"],
+    ["Inverse du carré", "Source ponctuelle"],
+    "Effet",
+    "Réduire le temps et interposer un écran complètent la mesure.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Une dose divisée par quatre", "Une dose divisée par deux", "Une dose inchangée", "Une dose doublée")))
+C(Carte("v71-180-21", "180-04", "prises-en-charge", "Le tablier du bloc", "unique", 1,
+    "Radioprotection du travailleur : que place-t-on entre la source et lui ?",
+    ["Un écran plombé"],
+    ["Tablier, paravent", "Rayonnement diffusé"],
+    "Protection",
+    "Distance et temps sont les deux autres leviers.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Un écran plombé", "Un rideau de coton", "Un champ stérile", "Un masque chirurgical")))
+C(Carte("v71-180-22", "180-04", "prises-en-charge", "Moins de scopie", "unique", 1,
+    "Radioprotection : quel levier, avec la distance et l’écran ?",
+    ["Réduire le temps d’exposition"],
+    ["Dose proportionnelle", "Scopie pulsée"],
+    "Levier",
+    "Le dosimètre vérifie ensuite la dose reçue.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Réduire le temps d’exposition", "Augmenter l’intensité", "Fermer les yeux", "Boire davantage")))

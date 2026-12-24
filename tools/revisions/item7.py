@@ -750,3 +750,10 @@ C(Carte("v71-007-25", "007-01", "seuils", "Un dossier des archives", "unique", 1
     "Délai",
     "Pour un dossier récent, c’est huit jours.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+2 mois", "8 jours", "6 mois", "1 an")))
+C(Carte("v71-007-26", "007-04", "sante-publique", "Il préfère ne pas savoir", "unique", 2,
+    "Information du patient : quelle limite au refus de savoir ?",
+    ["Un risque pour les tiers"],
+    ["Infection transmissible", "Volonté respectée sinon"],
+    "Exception",
+    "Ce refus est noté dans le dossier.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Un risque pour les tiers", "Un accord de la famille", "Une demande de l’employeur", "Un âge avancé")))

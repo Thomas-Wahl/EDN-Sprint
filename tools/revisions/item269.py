@@ -1311,3 +1311,17 @@ C(Carte("v71-269-53", "269-04", "complications", "Six heures de retard", "unique
     "Conséquence",
     "L’ischémie frappe tout le territoire mésentérique supérieur.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Nécrose étendue du grêle", "Perforation du côlon droit", "Sténose du pylore", "Atrésie du duodénum")))
+C(Carte("v71-269-54", "269-01", "signes", "Trop calme pour un bébé", "unique", 2,
+    "Douleur abdominale intense du nourrisson : quel signe trompeur peut la traduire ?",
+    ["Une atonie"],
+    ["Pâleur", "Invagination"],
+    "Signe",
+    "Un enfant qui ne pleure plus peut souffrir beaucoup.",
+    ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Une atonie", "Une euphorie", "Un appétit accru", "Un babillage")))
+C(Carte("v71-269-55", "269-01", "signes", "Les genoux au menton", "unique", 1,
+    "Douleur abdominale du nourrisson : quelle posture est évocatrice ?",
+    ["Les jambes repliées sur l’abdomen"],
+    ["Pleurs par accès", "Il ne montre pas"],
+    "Posture",
+    "Il ne sait pas localiser sa douleur.",
+    ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Les jambes repliées sur l’abdomen", "Les bras en croix", "La nuque en extension", "Les jambes étendues et souples")))

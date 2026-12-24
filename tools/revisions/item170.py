@@ -1640,3 +1640,38 @@ C(Carte("v71-170-77", "170-01", "sante-publique", "Qui écrit le guide ?", "uniq
     "Instance",
     "Les cartes mondiales viennent, elles, de l’OMS.",
     ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Le HCSP", "La CNAM", "L’Ordre des pharmaciens", "Le ministère du Tourisme")))
+C(Carte("v71-170-78", "170-01", "sante-publique", "Le bulletin de chaque printemps", "unique", 2,
+    "Zones d’endémie du paludisme : qui publie les recommandations françaises aux voyageurs ?",
+    ["Le HCSP"],
+    ["Tous les ans", "BEH"],
+    "Organisme",
+    "L’OMS diffuse aussi des cartes.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Le HCSP", "La HAS", "L’ANSM", "L’Assurance maladie")))
+C(Carte("v71-170-79", "170-01", "sante-publique", "L’édition d’il y a cinq ans", "unique", 2,
+    "Zones d’endémie : à quel rythme sont publiées les recommandations aux voyageurs ?",
+    ["Chaque année"],
+    ["Résistances évolutives", "HCSP"],
+    "Rythme",
+    "L’OMS tient aussi des cartes à jour.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Chaque année", "Chaque semaine", "Tous les dix ans", "Une seule fois")))
+C(Carte("v71-170-80", "170-11", "sante-publique", "Le collier de vitamines", "unique", 1,
+    "Mesures antivectorielles : quelle vitamine est sans efficacité démontrée ?",
+    ["La vitamine B1"],
+    ["Homéopathie aussi", "Moustiques"],
+    "Vitamine",
+    "Bracelets et ultrasons sont également inutiles.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+La vitamine B1", "La vitamine D", "La vitamine K", "La vitamine B12")))
+C(Carte("v71-170-81", "170-11", "sante-publique", "Il siffle, elles piquent", "unique", 1,
+    "Éloigner les moustiques : quel procédé électronique est inutile ?",
+    ["Les ultrasons"],
+    ["Application de téléphone", "Moustiques"],
+    "Appareil",
+    "Moustiquaire et répulsif cutané restent la base.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Les ultrasons", "Les moustiquaires imprégnées", "Le ventilateur", "Le DEET")))
+C(Carte("v71-170-82", "170-11", "sante-publique", "Au poignet seulement", "unique", 2,
+    "Mesures antivectorielles : quel accessoire de mode est sans efficacité ?",
+    ["Les bracelets"],
+    ["Silicone parfumé", "HCSP"],
+    "Accessoire",
+    "Vitamine B1 et ultrasons le sont aussi.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Les bracelets", "Les moustiquaires de berceau", "Les vêtements imprégnés", "Les répulsifs cutanés")))

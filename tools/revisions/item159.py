@@ -1212,3 +1212,24 @@ C(Carte("v71-159-40", "159-09", "biologie", "Trois matins de suite", "unique", 2
     "Nombre",
     "Culture et antibiogramme sont faits, et la sérologie VIH proposée.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Trois prélèvements respiratoires", "Un seul prélèvement respiratoire", "Dix prélèvements en une heure", "Aucun si la radio est typique")))
+C(Carte("v71-159-41", "159-03", "sante-publique", "Né là-bas", "unique", 1,
+    "Tuberculose chez un étudiant arrivé de Dakar : quel facteur d’exposition ?",
+    ["Un séjour en zone d’endémie"],
+    ["Afrique, Asie", "Deux premières années"],
+    "Origine",
+    "Le dépistage concerne aussi les personnes récemment arrivées.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Un séjour en zone d’endémie", "Un séjour en altitude", "Un séjour en Scandinavie", "Un séjour en bord de mer")))
+C(Carte("v71-159-42", "159-03", "medicaments", "Avant l’anticorps, un test", "unique", 2,
+    "Terrains et traitements exposant à la tuberculose : quelle biothérapie ?",
+    ["Un traitement anti-TNF"],
+    ["IGRA avant", "Granulome fragilisé"],
+    "Classe",
+    "On traite d’abord l’infection latente.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Un traitement anti-TNF", "Un traitement antihistaminique", "Un traitement par bêtabloquant", "Un traitement par statine")))
+C(Carte("v71-159-43", "159-03", "signes", "Aux deux bouts de la vie", "unique", 2,
+    "Facteur de progression vers la tuberculose maladie : quel âge ?",
+    ["Un âge inférieur à 5 ans"],
+    ["Méningite, miliaire", "BCG"],
+    "Âge",
+    "Les sujets âgés sont l’autre extrême exposé.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Un âge inférieur à 5 ans", "Un âge de 12 ans", "Un âge de 25 ans", "Un âge de 40 ans")))

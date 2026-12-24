@@ -1148,3 +1148,24 @@ C(Carte("v71-128-51", "128-03", "medicaments", "Bloquer l’ostéoclaste", "uniq
     "Cible",
     "L’arrêt sans relais expose à des fractures vertébrales multiples.",
     ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+RANKL", "Sclérostine", "PTH", "IL-6")))
+C(Carte("v71-128-52", "128-11", "imagerie", "Une bande sous le plateau", "unique", 3,
+    "IRM d’une fracture ostéoporotique récente : quel signal donne l’œdème ?",
+    ["Un hypersignal STIR"],
+    ["Bande sous le plateau", "Graisse conservée"],
+    "Signal",
+    "Un hyposignal T1 de tout le corps ferait craindre une tumeur.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un hypersignal STIR", "Un hyposignal STIR", "Un hypersignal T1", "Une absence de signal")))
+C(Carte("v71-128-53", "128-11", "imagerie", "Le mur qui bombe", "unique", 3,
+    "IRM et nature de la fracture vertébrale : quel signe évoque une tumeur ?",
+    ["Un mur postérieur convexe"],
+    ["Masse épidurale", "Pédicule atteint"],
+    "Aspect",
+    "La fracture ostéoporotique respecte une partie de la graisse.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un mur postérieur convexe", "Un mur postérieur concave", "Une bande d’œdème", "Un plateau enfoncé")))
+C(Carte("v71-128-54", "128-11", "imagerie", "Tout le corps est noir", "unique", 3,
+    "Fracture vertébrale : quel signe IRM évoque une cause maligne ?",
+    ["Un hyposignal T1 diffus"],
+    ["Toute la vertèbre", "Arc postérieur"],
+    "Signe",
+    "Dans l’ostéoporose, une partie de la graisse persiste.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un hyposignal T1 diffus", "Un hypersignal T1 diffus", "Une bande d’œdème", "Un gaz intrasomatique")))

@@ -732,3 +732,17 @@ C(Carte("v71-055-11", "055-05", "prises-en-charge", "Pas avant deux ans, vraimen
     "Moment",
     "Les retarder augmente le risque d’allergie.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+Dès la diversification", "Après 1 an", "Après 3 ans", "À la naissance")))
+C(Carte("v71-055-12", "055-05", "signes", "Encore mouillé à quatre ans", "unique", 1,
+    "Lit mouillé la nuit : à partir de quel âge parle-t-on d’énurésie ?",
+    ["5 ans"],
+    ["Propreté diurne acquise", "Avis médical"],
+    "Âge",
+    "Avant, l’acquisition nocturne est encore en cours.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+5 ans", "18 mois", "2 ans", "9 ans")))
+C(Carte("v71-055-13", "055-05", "signes", "Une culotte pour dormir", "unique", 2,
+    "Sommeil et alimentation de l’enfant : quelle acquisition attend-on vers 3 à 4 ans ?",
+    ["La propreté nocturne"],
+    ["Contrôle sphinctérien", "Après celle du jour"],
+    "Acquisition",
+    "On ne parle d’énurésie qu’après 5 ans.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+La propreté nocturne", "La marche autonome", "La pince fine", "La lecture")))

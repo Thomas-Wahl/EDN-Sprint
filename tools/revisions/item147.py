@@ -868,3 +868,31 @@ C(Carte("v71-147-34", "147-02", "signes", "Il gémit et tient mal sa tête", "un
     "Comportement",
     "Un âge inférieur à trois mois et un purpura en sont d’autres.",
     ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Geignard et hypotonique", "Souriant et joueur", "Affamé et agité", "Bavard et insomniaque")))
+C(Carte("v71-147-35", "147-02", "signes", "Trois secondes et plus", "unique", 2,
+    "Fièvre de l’enfant : quel signe cutané de gravité mesurer à la pulpe ?",
+    ["Un temps de recoloration allongé"],
+    ["Plus de 3 secondes", "Extrémités froides"],
+    "Signe",
+    "Un aspect toxique ou un âge de moins de 3 mois alertent aussi.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Un temps de recoloration allongé", "Une desquamation", "Une sueur", "Une hyperpigmentation")))
+C(Carte("v71-147-36", "147-02", "signes", "Des dessins violets aux genoux", "unique", 1,
+    "Fièvre aiguë : quel signe cutané des genoux témoigne de gravité ?",
+    ["Des marbrures"],
+    ["Hypoperfusion", "Score de 0 à 5"],
+    "Signe",
+    "La tolérance compte plus que le chiffre de température.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Des marbrures", "Des vergetures", "Des taches de Janeway", "Des macules hypochromes")))
+C(Carte("v71-147-37", "147-02", "prises-en-charge", "Le palu d’abord", "unique", 1,
+    "Fièvre aiguë dix jours après un séjour à Lomé : quel prélèvement ?",
+    ["Un frottis-goutte épaisse"],
+    ["Résultat en deux heures", "Plasmodium"],
+    "Examen",
+    "Un premier résultat négatif se répète.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Un frottis-goutte épaisse", "Une coproculture", "Une IDR", "Une radiographie du bassin")))
+C(Carte("v71-147-38", "147-02", "signes", "Sans rate, sans filet", "unique", 2,
+    "Fièvre aiguë : quel antécédent chirurgical abdominal en fait une urgence ?",
+    ["Une splénectomie"],
+    ["Pneumocoque", "Vaccins, carte"],
+    "Antécédent",
+    "L’antibiotique est donné sans attendre.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Une splénectomie", "Une appendicectomie", "Une cholécystectomie", "Une cure de hernie")))

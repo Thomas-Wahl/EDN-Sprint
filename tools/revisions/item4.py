@@ -1532,3 +1532,17 @@ C(Carte("v71-004-29", "004-22", "sante-publique", "Le comprimé de trop", "uniqu
     "Objet",
     "Elle se déroule en équipe, sans recherche de coupable.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Les erreurs médicamenteuses", "Les infections nosocomiales", "Les chutes de patients", "Les pannes de matériel")))
+C(Carte("v71-004-30", "004-19", "sante-publique", "Tout mettre sur la table", "unique", 2,
+    "Sécurité sanitaire : à quoi engage le principe de transparence ?",
+    ["Résultats rendus publics"],
+    ["Liens d’intérêts", "Confiance"],
+    "Engagement",
+    "Les déclarations d’intérêts des experts en font partie.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Résultats rendus publics", "Secret des enquêtes", "Vote à main levée", "Anonymat des agences")))
+C(Carte("v71-004-31", "004-19", "sante-publique", "On ne sait pas encore", "unique", 2,
+    "Principe de précaution : dans quel contexte de connaissances s’applique-t-il ?",
+    ["Une incertitude scientifique"],
+    ["Dommage grave", "Mesures provisoires"],
+    "Contexte",
+    "La prévention s’applique, elle, à un risque avéré.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Une incertitude scientifique", "Un danger démontré", "Une décision de justice", "Une absence de tout risque")))

@@ -2337,3 +2337,17 @@ C(Carte("v71-340-110", "340-05", "signes", "Tout le côté, rien d’autre", "un
     "Tableau",
     "L’hypertension chronique en est la première cause.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Hémiplégie proportionnelle pure", "Monoplégie du pied isolée", "Paraplégie flasque", "Diplégie faciale")))
+C(Carte("v71-340-111", "340-02", "etiologies", "Ronfler et risquer", "unique", 2,
+    "Quel trouble nocturne, souvent oublié, augmente le risque d’AVC ?",
+    ["Les apnées du sommeil"],
+    ["HTA résistante", "Polygraphie"],
+    "Trouble",
+    "Sédentarité et antécédent d’AIT sont aussi à rechercher.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Les apnées du sommeil", "Le somnambulisme", "Les cauchemars", "Le bruxisme")))
+C(Carte("v71-340-112", "340-02", "etiologies", "Trois facteurs qui se multiplient", "unique", 2,
+    "AVC de la femme jeune : quel trio de facteurs de risque est explosif ?",
+    ["Pilule, tabac et migraine"],
+    ["Œstrogènes", "Contre-indication"],
+    "Trio",
+    "Toute contraception œstroprogestative est contre-indiquée en cas d’aura.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Pilule, tabac et migraine", "Grossesse, fer et calcium", "Obésité, sport et café", "Asthme, jeûne et stress")))

@@ -714,3 +714,17 @@ C(Carte("v71-131-06", "131-12", "prises-en-charge", "Debout au plus vite", "uniq
     "Mesure",
     "On apprend aussi au patient à se relever du sol.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Verticalisation", "Contention", "Repos au lit", "Somnifère")))
+C(Carte("v71-131-07", "131-10", "imagerie", "Le trait et la raison", "unique", 2,
+    "Imagerie après une chute du sujet âgé : que cherche une radiographie du bassin ?",
+    ["Les conséquences de la chute"],
+    ["Fracture", "Douleur à l’appui"],
+    "Objectif",
+    "Un ECG, lui, recherche plutôt la cause.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Les conséquences de la chute", "La cause de la chute", "Le risque de récidive", "Le degré d’autonomie")))
+C(Carte("v71-131-08", "131-10", "imagerie", "Pourquoi est-il tombé ?", "unique", 2,
+    "Imagerie après chute avec bras paralysé : quel objectif pour le scanner ?",
+    ["La cause"],
+    ["AVC", "Anticoagulant"],
+    "Objectif",
+    "Il montre aussi un éventuel hématome.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+La cause", "Le degré d’autonomie", "Le stade de fragilité", "Le risque de récidive")))

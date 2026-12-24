@@ -1172,3 +1172,17 @@ C(Carte("v71-241-43", "241-02", "imagerie", "Le tuyau dévié", "unique", 1,
     "Déviation",
     "La courbe débit-volume montre un plateau inspiratoire et expiratoire.",
     ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Trachéale", "Aortique", "Costale", "Rachidienne")))
+C(Carte("v71-241-44", "241-06", "imagerie", "Un score de 1 à 5", "unique", 1,
+    "Goitre : quel examen d’imagerie en première intention ?",
+    ["Une échographie avec EU-TIRADS"],
+    ["Nodules mesurés", "Après la TSH"],
+    "Examen",
+    "La cytoponction dépend du score et de la taille.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Une échographie avec EU-TIRADS", "Une scintigraphie à l’iode", "Une TEP", "Une IRM")))
+C(Carte("v71-241-45", "241-06", "imagerie", "Une boucle aplatie", "unique", 3,
+    "Goitre volumineux compressif : quel examen fonctionnel demander ?",
+    ["Des EFR"],
+    ["Dyspnée en décubitus", "Trachée déviée"],
+    "Examen",
+    "Un scanner sans injection précise la compression.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Des EFR", "Un EEG", "Une audiométrie", "Un ECG d’effort")))

@@ -1284,3 +1284,31 @@ C(Carte("v71-135-38", "135-09", "medicaments", "Vingt-cinq milligrammes le soir"
     "Molécule",
     "Elle donne bouche sèche et constipation.",
     ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Amitriptyline", "Fluoxétine", "Clomipramine à forte dose", "Miansérine")))
+C(Carte("v71-135-39", "135-17", "prises-en-charge", "Dormir trop, un signal", "unique", 2,
+    "Éducation au traitement antalgique : quel symptôme est une alerte ?",
+    ["La somnolence"],
+    ["Surdosage", "Fréquence respiratoire"],
+    "Symptôme",
+    "Elle précède la dépression respiratoire.",
+    ("SFETD 2020 · Recommandations douleur neuropathique", "https://doi.org/10.1016/j.douler.2020.04.003"), saisie=unique("+La somnolence", "La constipation", "La bouche sèche", "La sueur légère")))
+C(Carte("v71-135-40", "135-17", "prises-en-charge", "Deux boîtes, un seul produit", "unique", 1,
+    "Éducation au traitement antalgique : quelle erreur banale abîme le foie ?",
+    ["Le double paracétamol"],
+    ["Dafalgan et codoliprane", "4 g par jour"],
+    "Erreur",
+    "On évite aussi l’alcool.",
+    ("SFETD 2020 · Recommandations douleur neuropathique", "https://doi.org/10.1016/j.douler.2020.04.003"), saisie=unique("+Le double paracétamol", "Le jeûne nocturne", "Le repas tardif", "Le café du matin")))
+C(Carte("v71-135-41", "135-01", "sante-publique", "Écrit dans le Code", "unique", 2,
+    "Où figure le droit d’être soulagé de sa douleur ?",
+    ["Code de la santé publique"],
+    ["Loi de 2002", "Article L.1110-5"],
+    "Texte",
+    "La douleur doit être prévenue, évaluée, prise en compte et traitée.",
+    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Code de la santé publique", "Code du travail", "Code civil", "Code de la route")))
+C(Carte("v71-135-42", "135-01", "sante-publique", "Laisser une trace", "unique", 2,
+    "Douleur d’un patient hospitalisé : que doit devenir son évaluation ?",
+    ["Elle doit être tracée"],
+    ["Dossier", "Indicateur de qualité"],
+    "Obligation",
+    "Elle ne dépend de l’accord d’aucun tiers.",
+    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Elle doit être tracée", "Elle doit être tue", "Elle doit être validée par la famille", "Elle doit être répétée une fois par an")))

@@ -1646,3 +1646,24 @@ C(Carte("v71-024-58", "024-02", "maladies", "Le silence à l’écran", "unique"
     "Diagnostic",
     "Sous 7 mm, on recontrôle avant de conclure.",
     ("CNGOF 2014 · Pertes de grossesse", "https://doi.org/10.1016/j.jgyn.2014.10.004"), saisie=unique("+Grossesse arrêtée", "Grossesse évolutive", "Grossesse molaire", "Grossesse ectopique")))
+C(Carte("v71-024-59", "024-23", "signes", "Une fausse grippe", "unique", 2,
+    "Femme enceinte, syndrome pseudo-grippal sans foyer : quel diagnostic redouter ?",
+    ["Une listériose"],
+    ["Hémocultures", "Amoxicilline"],
+    "Diagnostic",
+    "L’amoxicilline est donnée sans attendre.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Une listériose", "Une toxoplasmose", "Une scarlatine", "Une varicelle")))
+C(Carte("v71-024-60", "024-23", "signes", "Une odeur qui alerte", "unique", 2,
+    "Femme enceinte fébrile, liquide fétide, tachycardie fœtale : quel diagnostic ?",
+    ["Une chorioamniotite"],
+    ["Rupture des membranes", "Naissance rapide"],
+    "Diagnostic",
+    "La tocolyse est contre-indiquée.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Une chorioamniotite", "Une pyélonéphrite", "Une listériose", "Une grippe")))
+C(Carte("v71-024-61", "024-23", "signes", "Le tracé du bébé", "unique", 2,
+    "Femme enceinte fébrile : quel signe fœtal de gravité rechercher ?",
+    ["Des anomalies du rythme cardiaque"],
+    ["Monitoring", "Après 25 SA"],
+    "Signe",
+    "Contractions et marbrures sont des signes maternels de gravité.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Des anomalies du rythme cardiaque", "Un hoquet", "Une présentation céphalique", "Un poids élevé")))

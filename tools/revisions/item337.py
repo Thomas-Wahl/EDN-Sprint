@@ -3189,3 +3189,24 @@ C(Carte("v71-337-153", "337-02", "etiologies", "Un petit rein, un gros taux", "u
     "Facteur",
     "Le surdosage est souvent chronique chez le sujet âgé.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Une insuffisance rénale favorisante", "Une insuffisance pancréatique", "Une insuffisance respiratoire", "Une insuffisance thyréotrope")))
+C(Carte("v71-337-154", "337-17", "prises-en-charge", "Quelqu’un doit venir vérifier", "unique", 2,
+    "Intoxication au CO : que faire de l’appareil de chauffage avant le retour ?",
+    ["Contrôle de l’installation"],
+    ["Professionnel qualifié", "Après signalement"],
+    "Mesure",
+    "L’ARS est prévenue pour l’enquête.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Contrôle de l’installation", "Remise en marche surveillée", "Nettoyage au vinaigre", "Peinture du conduit")))
+C(Carte("v71-337-155", "337-17", "imagerie", "Un tracé malgré l’oxygène", "unique", 2,
+    "Intoxication au CO : pourquoi faire un ECG ?",
+    ["Rechercher une atteinte cardiaque"],
+    ["Douleur thoracique", "Troponine"],
+    "But",
+    "L’oxygène a déjà commencé.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Rechercher une atteinte cardiaque", "Mesurer le taux de CO", "Confirmer l’intoxication", "Prédire les séquelles neurologiques")))
+C(Carte("v71-337-156", "337-17", "prises-en-charge", "Le chauffe-eau du voisin", "unique", 1,
+    "Intoxication au CO : que rechercher parmi les proches ?",
+    ["Les autres occupants exposés"],
+    ["Même logement", "Animaux aussi"],
+    "Recherche",
+    "On coupe l’appareil, on aère, on évacue.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Les autres occupants exposés", "Les porteurs de méningocoque", "Les donneurs de rein", "Les allergiques au latex")))

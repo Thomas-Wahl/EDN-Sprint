@@ -913,3 +913,17 @@ C(Carte("v71-280-50", "280-01", "imagerie", "Invisible au lit du malade", "uniqu
     "Moyen",
     "Au grade 2, la distension devient visible.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+À l’échographie seulement", "À la palpation bimanuelle", "Au signe du flot", "À la mesure du périmètre")))
+C(Carte("v71-280-51", "280-05", "imagerie", "Avant l’aiguille", "unique", 1,
+    "Ascite de faible volume : quel examen la détecte le mieux en premier ?",
+    ["Une échographie abdominale"],
+    ["Guide la ponction", "Foie, veine porte"],
+    "Examen",
+    "La matité des flancs demande plus d’un litre.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Une échographie abdominale", "Une radiographie debout", "Une coloscopie", "Une urographie")))
+C(Carte("v71-280-52", "280-05", "imagerie", "Le flux dans la veine", "unique", 2,
+    "Imagerie de l’ascite : que vérifie le Doppler ?",
+    ["La perméabilité portale"],
+    ["Veines sus-hépatiques", "Thrombose"],
+    "Vérification",
+    "Un Budd-Chiari donne une ascite riche en protides.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+La perméabilité portale", "La vidange gastrique", "La densité osseuse", "Le transit colique")))

@@ -2000,7 +2000,7 @@ C(Carte("v71-342-80", "342-03", "signes", "Combien de temps pour revenir ?", "un
     "Une syncope peut donner quelques clonies, sans épilepsie.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Durée de la confusion", "Couleur des vêtements", "Heure du repas", "Saison")))
 C(Carte("v71-342-81", "342-16", "prises-en-charge", "Ne pas le remettre debout", "unique", 1,
-    "Malaise vagal : quelle erreur commettre le moins possible devant le patient au sol ?",
+    "Malaise vagal : quelle erreur éviter devant le patient au sol ?",
     ["Relever vite le patient"],
     ["Récidive", "Position allongée"],
     "Erreur",
@@ -2020,3 +2020,10 @@ C(Carte("v71-342-83", "342-16", "prises-en-charge", "Éviter la chute", "unique"
     "Manœuvre",
     "Ces manœuvres font remonter la pression artérielle.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Croiser les jambes", "Se lever d’un bond", "Retenir sa respiration", "Fermer les yeux debout")))
+C(Carte("v71-342-84", "342-01", "signes", "Il ne se réveille pas entre deux", "unique", 3,
+    "État de mal épileptique : quelle définition, hors durée de 5 minutes ?",
+    ["Crises sans reprise de conscience"],
+    ["Benzodiazépine", "EEG"],
+    "Définition",
+    "Une crise tonico-clonique qui dure 5 minutes suffit aussi.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Crises sans reprise de conscience", "Crises dix fois par semaine", "Crises avec fièvre", "Crises avec morsure de langue")))

@@ -10291,6 +10291,22 @@
       "sante-publique",
       "Un chiffre sous-estimé"
     ],
+    "r61-v71-012-72": [
+      "prises-en-charge",
+      "Ne pas la laisser seule"
+    ],
+    "r61-v71-012-73": [
+      "medicaments",
+      "Cinq jours, un comprimé"
+    ],
+    "r61-v71-012-74": [
+      "prises-en-charge",
+      "Une piqûre et des comprimés"
+    ],
+    "r61-v71-012-75": [
+      "signes",
+      "Ni sa chambre ni la sienne"
+    ],
     "r61-imob-definition": [
       "maladies",
       "Définition de l’immobilisation"
@@ -10839,6 +10855,14 @@
       "sante-publique",
       "Quand vient le gériatre"
     ],
+    "r61-v71-123-11": [
+      "sante-publique",
+      "Moins de berceaux"
+    ],
+    "r61-v71-123-12": [
+      "sante-publique",
+      "La vague de l’après-guerre"
+    ],
     "r61-meno-def": [
       "maladies",
       "Ménopause et périménopause"
@@ -11238,6 +11262,14 @@
     "r61-v71-124-19": [
       "medicaments",
       "Traiter là où ça gêne"
+    ],
+    "r61-v71-124-20": [
+      "mecanismes",
+      "Trop, puis trop peu"
+    ],
+    "r61-v71-124-21": [
+      "sante-publique",
+      "Un an après le dernier tampon"
     ],
     "r61-incu-sbau": [
       "signes",
@@ -12107,6 +12139,18 @@
       "medicaments",
       "Bloquer l’ostéoclaste"
     ],
+    "r61-v71-128-52": [
+      "imagerie",
+      "Une bande sous le plateau"
+    ],
+    "r61-v71-128-53": [
+      "imagerie",
+      "Le mur qui bombe"
+    ],
+    "r61-v71-128-54": [
+      "imagerie",
+      "Tout le corps est noir"
+    ],
     "r61-arth-def": [
       "maladies",
       "Définition de l’arthrose"
@@ -12706,6 +12750,22 @@
     "r61-v71-129-40": [
       "signes",
       "Trois pattes"
+    ],
+    "r61-v71-129-41": [
+      "etiologies",
+      "Un cotyle trop court"
+    ],
+    "r61-v71-129-42": [
+      "etiologies",
+      "Le trait touchait le cartilage"
+    ],
+    "r61-v71-129-43": [
+      "etiologies",
+      "Le genou opéré à vingt ans"
+    ],
+    "r61-v71-129-44": [
+      "etiologies",
+      "Le tiroir jamais réparé"
     ],
     "r61-cert-regles": [
       "methodologie",
@@ -13787,6 +13847,34 @@
       "scores",
       "Trop, ou pas assez"
     ],
+    "r61-v71-130-33": [
+      "prises-en-charge",
+      "Debout dès le lendemain"
+    ],
+    "r61-v71-130-34": [
+      "mecanismes",
+      "La peur rétrécit la vie"
+    ],
+    "r61-v71-130-35": [
+      "medicaments",
+      "Moins de comprimés"
+    ],
+    "r61-v71-130-36": [
+      "prises-en-charge",
+      "Retirer dès que possible"
+    ],
+    "r61-v71-130-37": [
+      "prises-en-charge",
+      "Le dossier de sortie dès l’entrée"
+    ],
+    "r61-v71-130-38": [
+      "medicaments",
+      "La dose suit le rein"
+    ],
+    "r61-v71-130-39": [
+      "prises-en-charge",
+      "Attaché, il décline"
+    ],
     "r61-tme-systemes": [
       "mecanismes",
       "Systèmes de l’équilibre"
@@ -14154,6 +14242,14 @@
     "r61-v71-131-06": [
       "prises-en-charge",
       "Debout au plus vite"
+    ],
+    "r61-v71-131-07": [
+      "imagerie",
+      "Le trait et la raison"
+    ],
+    "r61-v71-131-08": [
+      "imagerie",
+      "Pourquoi est-il tombé ?"
     ],
     "r61-tnc-def": [
       "maladies",
@@ -14934,6 +15030,18 @@
     "r61-v71-132-57": [
       "scores",
       "Du budget à la toilette"
+    ],
+    "r61-v71-132-58": [
+      "etiologies",
+      "Une chute oubliée"
+    ],
+    "r61-v71-132-59": [
+      "signes",
+      "Des enfants dans le salon"
+    ],
+    "r61-v71-132-60": [
+      "signes",
+      "Un jour oui, un jour non"
     ],
     "r61-depa-definitions": [
       "maladies",
@@ -16142,6 +16250,22 @@
     "r61-v71-135-38": [
       "medicaments",
       "Vingt-cinq milligrammes le soir"
+    ],
+    "r61-v71-135-39": [
+      "prises-en-charge",
+      "Dormir trop, un signal"
+    ],
+    "r61-v71-135-40": [
+      "prises-en-charge",
+      "Deux boîtes, un seul produit"
+    ],
+    "r61-v71-135-41": [
+      "sante-publique",
+      "Écrit dans le Code"
+    ],
+    "r61-v71-135-42": [
+      "sante-publique",
+      "Laisser une trace"
     ],
     "r61-dvul-definition": [
       "signes",
@@ -17751,6 +17875,22 @@
       "signes",
       "Il gémit et tient mal sa tête"
     ],
+    "r61-v71-147-35": [
+      "signes",
+      "Trois secondes et plus"
+    ],
+    "r61-v71-147-36": [
+      "signes",
+      "Des dessins violets aux genoux"
+    ],
+    "r61-v71-147-37": [
+      "prises-en-charge",
+      "Le palu d’abord"
+    ],
+    "r61-v71-147-38": [
+      "signes",
+      "Sans rate, sans filet"
+    ],
     "r61-ang-def": [
       "maladies",
       "Définition de l’angine"
@@ -18486,6 +18626,18 @@
     "r61-v71-149-41": [
       "seuils",
       "Un point en moins"
+    ],
+    "r61-v71-149-42": [
+      "mecanismes",
+      "Trois semaines après l’angine"
+    ],
+    "r61-v71-149-43": [
+      "mecanismes",
+      "La peau rouge du poison"
+    ],
+    "r61-v71-149-44": [
+      "mecanismes",
+      "L’activation en masse"
     ],
     "r61-sdc-principes": [
       "prises-en-charge",
@@ -20190,6 +20342,14 @@
     "r61-v71-151-77": [
       "biologie",
       "Un rapport à deux termes"
+    ],
+    "r61-v71-151-78": [
+      "germes",
+      "Fromage et paralysie du VI"
+    ],
+    "r61-v71-151-79": [
+      "germes",
+      "Le nez qui coule clair"
     ],
     "r61-prov-types": [
       "prises-en-charge",
@@ -21946,6 +22106,14 @@
     "r61-v71-156-54": [
       "mecanismes",
       "Près du genou qui grandit"
+    ],
+    "r61-v71-156-55": [
+      "signes",
+      "Près du genou, loin du coude"
+    ],
+    "r61-v71-156-56": [
+      "signes",
+      "Le disque et ses voisins"
     ],
     "r61-bcm-def": [
       "maladies",
@@ -25119,6 +25287,26 @@
       "germes",
       "Dans la charcuterie"
     ],
+    "r61-v71-167-72": [
+      "sante-publique",
+      "Des poches des années quatre-vingt"
+    ],
+    "r61-v71-167-73": [
+      "sante-publique",
+      "Le virus du porc"
+    ],
+    "r61-v71-167-74": [
+      "sante-publique",
+      "Neuf bébés sur dix"
+    ],
+    "r61-v71-167-75": [
+      "complications",
+      "Sans passer par la cirrhose"
+    ],
+    "r61-v71-167-76": [
+      "complications",
+      "Au bout du chemin"
+    ],
     "r61-tlms-actes": [
       "methodologie",
       "Actes de télémédecine"
@@ -26118,6 +26306,26 @@
     "r61-v71-170-77": [
       "sante-publique",
       "Qui écrit le guide ?"
+    ],
+    "r61-v71-170-78": [
+      "sante-publique",
+      "Le bulletin de chaque printemps"
+    ],
+    "r61-v71-170-79": [
+      "sante-publique",
+      "L’édition d’il y a cinq ans"
+    ],
+    "r61-v71-170-80": [
+      "sante-publique",
+      "Le collier de vitamines"
+    ],
+    "r61-v71-170-81": [
+      "sante-publique",
+      "Il siffle, elles piquent"
+    ],
+    "r61-v71-170-82": [
+      "sante-publique",
+      "Au poignet seulement"
     ],
     "r61-pdig-frequentes": [
       "germes",
@@ -27287,6 +27495,22 @@
       "prises-en-charge",
       "L’avion de mardi"
     ],
+    "r61-v71-176-54": [
+      "signes",
+      "Entre cinq et dix"
+    ],
+    "r61-v71-176-55": [
+      "germes",
+      "Un vaccin en gouttes"
+    ],
+    "r61-v71-176-56": [
+      "germes",
+      "Dix jours de couches liquides"
+    ],
+    "r61-v71-176-57": [
+      "germes",
+      "La salle à manger de la maison de retraite"
+    ],
     "r61-ainf-def": [
       "medicaments",
       "Définition d’un antibiotique"
@@ -28094,6 +28318,26 @@
     "r61-v71-177-46": [
       "prises-en-charge",
       "Six semaines de perfusion"
+    ],
+    "r61-v71-177-47": [
+      "complications",
+      "Le talon qui lâche"
+    ],
+    "r61-v71-177-48": [
+      "prises-en-charge",
+      "Une première fois suffit"
+    ],
+    "r61-v71-177-49": [
+      "mecanismes",
+      "Une fois par jour, très fort"
+    ],
+    "r61-v71-177-50": [
+      "biologie",
+      "Le tube reste clair"
+    ],
+    "r61-v71-177-51": [
+      "mecanismes",
+      "La seringue de vingt-quatre heures"
     ],
     "r61-eaux-parasites-eau": [
       "germes",
@@ -30414,6 +30658,18 @@
     "r61-v71-186-35": [
       "signes",
       "Seulement la bouche"
+    ],
+    "r61-v71-186-36": [
+      "sante-publique",
+      "La salle de bain humide"
+    ],
+    "r61-v71-186-37": [
+      "sante-publique",
+      "Fin août, dans le Rhône"
+    ],
+    "r61-v71-186-38": [
+      "sante-publique",
+      "Le gant du soignant"
     ],
     "r61-fimd-def": [
       "seuils",
@@ -33091,6 +33347,30 @@
       "methodologie",
       "Avez-vous fumé, il y a vingt ans ?"
     ],
+    "r61-v71-020-25": [
+      "methodologie",
+      "Deux fois moins d’écart, quatre fois plus de monde"
+    ],
+    "r61-v71-020-26": [
+      "methodologie",
+      "Avant le premier malade"
+    ],
+    "r61-v71-020-27": [
+      "methodologie",
+      "Quatre-vingt-dix pour cent de chances"
+    ],
+    "r61-v71-020-28": [
+      "methodologie",
+      "La vraie différence passée inaperçue"
+    ],
+    "r61-v71-020-29": [
+      "methodologie",
+      "Vingt tests, une surprise"
+    ],
+    "r61-v71-020-30": [
+      "methodologie",
+      "Si le hasard seul jouait"
+    ],
     "r61-epan-def": [
       "signes",
       "Définition de l’épanchement articulaire"
@@ -35023,6 +35303,18 @@
       "biologie",
       "Une toux qui réveille"
     ],
+    "r61-v71-204-26": [
+      "medicaments",
+      "Changer de lettre"
+    ],
+    "r61-v71-204-27": [
+      "medicaments",
+      "Le spray de chaque jour"
+    ],
+    "r61-v71-204-28": [
+      "medicaments",
+      "Le chant du coq"
+    ],
     "r61-hemo-def": [
       "signes",
       "Définition de l’hémoptysie"
@@ -35442,6 +35734,22 @@
     "r61-v71-205-30": [
       "etiologies",
       "Une boule dans la caverne"
+    ],
+    "r61-v71-205-31": [
+      "signes",
+      "Ni le poumon ni l’estomac"
+    ],
+    "r61-v71-205-32": [
+      "signes",
+      "Mousseux et rouge vif"
+    ],
+    "r61-v71-205-33": [
+      "medicaments",
+      "Boucher par l’intérieur"
+    ],
+    "r61-v71-205-34": [
+      "medicaments",
+      "Deux stents en 2022"
     ],
     "r61-plr-syndrome": [
       "signes",
@@ -37246,6 +37554,26 @@
     "r61-v71-210-22": [
       "maladies",
       "Ne pas confondre avec une fibrose"
+    ],
+    "r61-v71-210-23": [
+      "prises-en-charge",
+      "Raconter toute sa vie de travail"
+    ],
+    "r61-v71-210-24": [
+      "imagerie",
+      "Le tailleur de pierre"
+    ],
+    "r61-v71-210-25": [
+      "imagerie",
+      "Le bas des poumons"
+    ],
+    "r61-v71-210-26": [
+      "imagerie",
+      "Faux cancer du mineur"
+    ],
+    "r61-v71-210-27": [
+      "mecanismes",
+      "Trente ans plus tard"
     ],
     "r61-sarc-def": [
       "maladies",
@@ -41103,6 +41431,10 @@
       "imagerie",
       "Des biopsies même si c’est beau"
     ],
+    "r61-v71-219-43": [
+      "prises-en-charge",
+      "Un accord signé pour l’ADN"
+    ],
     "r61-mrar-definition": [
       "seuils",
       "Définition d’une maladie rare"
@@ -41630,6 +41962,34 @@
     "r61-v71-220-24": [
       "germes",
       "Steak saignant et litière"
+    ],
+    "r61-v71-220-25": [
+      "biologie",
+      "Le grand-père toussait"
+    ],
+    "r61-v71-220-26": [
+      "biologie",
+      "Des joues rouges au soleil"
+    ],
+    "r61-v71-220-27": [
+      "biologie",
+      "Le chat du voisin"
+    ],
+    "r61-v71-220-28": [
+      "imagerie",
+      "L’aiguille suit l’écran"
+    ],
+    "r61-v71-220-29": [
+      "medicaments",
+      "Pas de cortisone avant"
+    ],
+    "r61-v71-220-30": [
+      "imagerie",
+      "Cinq aires, une très brillante"
+    ],
+    "r61-v71-220-31": [
+      "medicaments",
+      "Rouge, chaud, en forme"
     ],
     "r61-athr-definition": [
       "maladies",
@@ -43743,6 +44103,30 @@
       "maladies",
       "Parfaite au cabinet"
     ],
+    "r61-v71-224-52": [
+      "signes",
+      "Un manchon trop grand"
+    ],
+    "r61-v71-224-53": [
+      "mecanismes",
+      "Plus grand, plus haut"
+    ],
+    "r61-v71-224-54": [
+      "biologie",
+      "L’ion de l’aldostérone"
+    ],
+    "r61-v71-224-55": [
+      "biologie",
+      "Le filtre avant les gélules"
+    ],
+    "r61-v71-224-56": [
+      "signes",
+      "Le bras le plus haut"
+    ],
+    "r61-v71-224-57": [
+      "signes",
+      "Tranquille au cabinet, haute chez lui"
+    ],
     "r61-artm-ips": [
       "seuils",
       "Index de pression systolique"
@@ -44334,6 +44718,18 @@
     "r61-v71-225-30": [
       "prises-en-charge",
       "Du sang avant le bistouri"
+    ],
+    "r61-v71-225-31": [
+      "signes",
+      "Ça bat sous la main"
+    ],
+    "r61-v71-225-32": [
+      "prises-en-charge",
+      "Pas trop remplir"
+    ],
+    "r61-v71-225-33": [
+      "prises-en-charge",
+      "Direct au bloc"
     ],
     "r61-ivc-definition": [
       "maladies",
@@ -45819,6 +46215,38 @@
       "prises-en-charge",
       "Une bandelette par mois"
     ],
+    "r61-v71-023-47": [
+      "medicaments",
+      "Le vomissement du premier trimestre"
+    ],
+    "r61-v71-023-48": [
+      "prises-en-charge",
+      "Brûlures en position couchée"
+    ],
+    "r61-v71-023-49": [
+      "medicaments",
+      "La mousse sur l’estomac"
+    ],
+    "r61-v71-023-50": [
+      "medicaments",
+      "Le soir, les chevilles"
+    ],
+    "r61-v71-023-51": [
+      "medicaments",
+      "Avant même le test positif"
+    ],
+    "r61-v71-023-52": [
+      "medicaments",
+      "Interdit au dernier trimestre"
+    ],
+    "r61-v71-023-53": [
+      "imagerie",
+      "À cinq jours près"
+    ],
+    "r61-v71-023-54": [
+      "mecanismes",
+      "Avant même la conception"
+    ],
     "r61-dthx-def": [
       "maladies",
       "Douleur thoracique aiguë"
@@ -46474,6 +46902,10 @@
     "r61-v71-230-51": [
       "medicaments",
       "Le mauvais réflexe"
+    ],
+    "r61-v71-230-52": [
+      "sante-publique",
+      "Pas toujours le cœur"
     ],
     "r61-ekg-indic": [
       "prises-en-charge",
@@ -47447,6 +47879,26 @@
       "imagerie",
       "Le cœur vu de dos"
     ],
+    "r61-v71-231-52": [
+      "signes",
+      "La tachycardie se dévoile"
+    ],
+    "r61-v71-231-53": [
+      "prises-en-charge",
+      "Souffler puis s’allonger"
+    ],
+    "r61-v71-231-54": [
+      "prises-en-charge",
+      "Écouter avant d’appuyer"
+    ],
+    "r61-v71-231-55": [
+      "etiologies",
+      "L’ion qui endort le nœud"
+    ],
+    "r61-v71-231-56": [
+      "etiologies",
+      "Des halos jaunes"
+    ],
     "r61-valv-def": [
       "maladies",
       "Définitions des valvulopathies"
@@ -47994,6 +48446,14 @@
     "r61-v71-233-36": [
       "sante-publique",
       "Un malaise qui compte"
+    ],
+    "r61-v71-233-37": [
+      "prises-en-charge",
+      "Le cœur souffre à la marche"
+    ],
+    "r61-v71-233-38": [
+      "seuils",
+      "La mitrale à l’écho"
     ],
     "r61-ic-fevg": [
       "scores",
@@ -49591,6 +50051,18 @@
       "medicaments",
       "Éviter la rechute"
     ],
+    "r61-v71-235-18": [
+      "prises-en-charge",
+      "Sept jours après"
+    ],
+    "r61-v71-235-19": [
+      "prises-en-charge",
+      "Il rentre chez lui"
+    ],
+    "r61-v71-235-20": [
+      "medicaments",
+      "Le duo de trois mois"
+    ],
     "r61-acro-def": [
       "maladies",
       "Définitions des acrosyndromes"
@@ -51123,6 +51595,18 @@
       "maladies",
       "Le silence à l’écran"
     ],
+    "r61-v71-024-59": [
+      "signes",
+      "Une fausse grippe"
+    ],
+    "r61-v71-024-60": [
+      "signes",
+      "Une odeur qui alerte"
+    ],
+    "r61-v71-024-61": [
+      "signes",
+      "Le tracé du bébé"
+    ],
     "r61-goit-def": [
       "seuils",
       "Définition du goitre"
@@ -51734,6 +52218,14 @@
     "r61-v71-241-43": [
       "imagerie",
       "Le tuyau dévié"
+    ],
+    "r61-v71-241-44": [
+      "imagerie",
+      "Un score de 1 à 5"
+    ],
+    "r61-v71-241-45": [
+      "imagerie",
+      "Une boucle aplatie"
     ],
     "r61-thyx-def": [
       "maladies",
@@ -52598,6 +53090,26 @@
     "r61-v71-243-35": [
       "mecanismes",
       "Une hypophyse très sensible"
+    ],
+    "r61-v71-243-36": [
+      "imagerie",
+      "Un tissu sombre et troué"
+    ],
+    "r61-v71-243-37": [
+      "mecanismes",
+      "Une glande envahie"
+    ],
+    "r61-v71-243-38": [
+      "medicaments",
+      "Avant le café"
+    ],
+    "r61-v71-243-39": [
+      "biologie",
+      "Laisser passer six semaines"
+    ],
+    "r61-v71-243-40": [
+      "medicaments",
+      "Le test vient de virer"
     ],
     "r61-adhy-tumoral": [
       "signes",
@@ -54971,6 +55483,26 @@
       "signes",
       "Le creux avant la remontée"
     ],
+    "r61-v71-253-48": [
+      "signes",
+      "Mou à la naissance, affamé ensuite"
+    ],
+    "r61-v71-253-49": [
+      "signes",
+      "Large, mais petit"
+    ],
+    "r61-v71-253-50": [
+      "signes",
+      "Grand et gros"
+    ],
+    "r61-v71-253-51": [
+      "mecanismes",
+      "Le signal de satiété s’éteint"
+    ],
+    "r61-v71-253-52": [
+      "mecanismes",
+      "L’hormone de la faim"
+    ],
     "r61-dgest-seuils": [
       "seuils",
       "Seuils diagnostiques du diabète gestationnel"
@@ -55671,6 +56203,10 @@
       "signes",
       "La taie d’oreiller imprimée"
     ],
+    "r61-v71-257-40": [
+      "signes",
+      "La marque reste"
+    ],
     "r61-crea-interpretation": [
       "biologie",
       "Interprétation de la créatininémie"
@@ -56058,6 +56594,14 @@
     "r61-v71-258-19": [
       "biologie",
       "Trois mois plus tard"
+    ],
+    "r61-v71-258-20": [
+      "imagerie",
+      "Une limite qui s’efface"
+    ],
+    "r61-v71-258-21": [
+      "biologie",
+      "Un myélome derrière le rein"
     ],
     "r61-snep-physio": [
       "seuils",
@@ -56554,6 +57098,14 @@
     "r61-v71-259-34": [
       "seuils",
       "Le seuil de l’anticoagulant"
+    ],
+    "r61-v71-259-35": [
+      "biologie",
+      "Née dans le tubule"
+    ],
+    "r61-v71-259-36": [
+      "biologie",
+      "La bandelette aveugle"
     ],
     "r61-dage-obstetricales": [
       "etiologies",
@@ -58647,6 +59199,14 @@
       "seuils",
       "Le chiffre de KDIGO"
     ],
+    "r61-v71-264-65": [
+      "prises-en-charge",
+      "Pause pendant la gastro"
+    ],
+    "r61-v71-264-66": [
+      "etiologies",
+      "Deux artères trop étroites"
+    ],
     "r61-lith-def": [
       "maladies",
       "Lithiase et calcul"
@@ -60499,6 +61059,14 @@
       "complications",
       "Six heures de retard"
     ],
+    "r61-v71-269-54": [
+      "signes",
+      "Trop calme pour un bébé"
+    ],
+    "r61-v71-269-55": [
+      "signes",
+      "Les genoux au menton"
+    ],
     "r61-rfoet-imf-def": [
       "maladies",
       "Infection materno-fœtale"
@@ -61858,6 +62426,34 @@
     "r61-v71-272-44": [
       "prises-en-charge",
       "Vider l’estomac"
+    ],
+    "r61-v71-272-45": [
+      "prises-en-charge",
+      "Revoir l’ulcère de l’estomac"
+    ],
+    "r61-v71-272-46": [
+      "medicaments",
+      "Le comprimé contre l’arthrose"
+    ],
+    "r61-v71-272-47": [
+      "medicaments",
+      "Cicatrisé, et ensuite"
+    ],
+    "r61-v71-272-48": [
+      "mecanismes",
+      "Le nom sans l’inflammation"
+    ],
+    "r61-v71-272-49": [
+      "etiologies",
+      "La bile remonte"
+    ],
+    "r61-v71-272-50": [
+      "etiologies",
+      "La mosaïque du cirrhotique"
+    ],
+    "r61-v71-272-51": [
+      "mecanismes",
+      "Plus profond que l’érosion"
     ],
     "r61-dysph-def": [
       "signes",
@@ -63467,6 +64063,14 @@
       "imagerie",
       "Le foie oriente vers l’intestin"
     ],
+    "r61-v71-278-121": [
+      "prises-en-charge",
+      "Ouvrir la voie en deux jours"
+    ],
+    "r61-v71-278-122": [
+      "complications",
+      "La bile passe dans le sang"
+    ],
     "r61-iug-facteurs": [
       "mecanismes",
       "Facteurs favorisants"
@@ -63794,6 +64398,10 @@
     "r61-v71-028-16": [
       "complications",
       "Négliger une culture"
+    ],
+    "r61-v71-028-17": [
+      "medicaments",
+      "Neuf heures du matin"
     ],
     "r61-asci-def": [
       "maladies",
@@ -64283,6 +64891,14 @@
       "imagerie",
       "Invisible au lit du malade"
     ],
+    "r61-v71-280-51": [
+      "imagerie",
+      "Avant l’aiguille"
+    ],
+    "r61-v71-280-52": [
+      "imagerie",
+      "Le flux dans la veine"
+    ],
     "r61-sii-sous-types": [
       "maladies",
       "Sous-types du SII"
@@ -64542,6 +65158,14 @@
     "r61-v71-284-16": [
       "signes",
       "Ce qui ne colle pas"
+    ],
+    "r61-v71-284-17": [
+      "signes",
+      "Plus souvent, ou moins"
+    ],
+    "r61-v71-284-18": [
+      "signes",
+      "Soulagé en sortant"
     ],
     "r61-dch-enfant": [
       "etiologies",
@@ -64958,6 +65582,14 @@
     "r61-v71-285-19": [
       "biologie",
       "Surtout utile quand il est négatif"
+    ],
+    "r61-v71-285-20": [
+      "prises-en-charge",
+      "Une bouchée de trop"
+    ],
+    "r61-v71-285-21": [
+      "complications",
+      "Deux ans après"
     ],
     "r61-diar-def": [
       "signes",
@@ -65394,6 +66026,22 @@
     "r61-v71-286-25": [
       "germes",
       "Le virus des croisières"
+    ],
+    "r61-v71-286-26": [
+      "signes",
+      "Le lange reste sec"
+    ],
+    "r61-v71-286-27": [
+      "signes",
+      "Le regard enfoncé"
+    ],
+    "r61-v71-286-28": [
+      "complications",
+      "Le rein manque d’eau"
+    ],
+    "r61-v71-286-29": [
+      "medicaments",
+      "Cuillère après cuillère"
     ],
     "r61-div-def": [
       "maladies",
@@ -67390,6 +68038,14 @@
     "r61-v71-292-11": [
       "signes",
       "Une horloge déréglée"
+    ],
+    "r61-v71-292-12": [
+      "sante-publique",
+      "Seulement si cela change la suite"
+    ],
+    "r61-v71-292-13": [
+      "mecanismes",
+      "Là où il aime aller"
     ],
     "r61-acp-realisation": [
       "methodologie",
@@ -69435,6 +70091,14 @@
       "mecanismes",
       "Un arbre pour décider"
     ],
+    "r61-v71-003-06": [
+      "methodologie",
+      "La troisième lettre"
+    ],
+    "r61-v71-003-07": [
+      "methodologie",
+      "La dernière lettre"
+    ],
     "r61-prem-inbp": [
       "signes",
       "Infection bactérienne néonatale"
@@ -70846,6 +71510,22 @@
     "r61-v71-302-50": [
       "medicaments",
       "Ramollir la corne"
+    ],
+    "r61-v71-302-51": [
+      "signes",
+      "Un petit bord brillant"
+    ],
+    "r61-v71-302-52": [
+      "signes",
+      "Toucher le cou aussi"
+    ],
+    "r61-v71-302-53": [
+      "etiologies",
+      "Le greffé et sa peau"
+    ],
+    "r61-v71-302-54": [
+      "etiologies",
+      "Cinquante ans plus tard"
     ],
     "r61-tfoie-types": [
       "maladies",
@@ -74579,6 +75259,18 @@
       "medicaments",
       "Ne pas effacer les preuves"
     ],
+    "r61-v71-315-18": [
+      "signes",
+      "Une ombre derrière le sternum"
+    ],
+    "r61-v71-315-19": [
+      "etiologies",
+      "L’âge des petits"
+    ],
+    "r61-v71-315-20": [
+      "biologie",
+      "Un bâtonnet rose"
+    ],
     "r61-llcx-definition": [
       "maladies",
       "Définition de la LLC"
@@ -74766,6 +75458,18 @@
     "r61-v71-318-12": [
       "prises-en-charge",
       "Ne rien presser"
+    ],
+    "r61-v71-318-13": [
+      "biologie",
+      "Un score sur cinq"
+    ],
+    "r61-v71-318-14": [
+      "biologie",
+      "Le bras court du chromosome"
+    ],
+    "r61-v71-318-15": [
+      "biologie",
+      "Présent à la surface"
     ],
     "r61-lymph-adp": [
       "signes",
@@ -76874,6 +77578,18 @@
     "r61-v71-322-24": [
       "medicaments",
       "Le rein décide du délai"
+    ],
+    "r61-v71-322-25": [
+      "medicaments",
+      "L’herbe qui casse les pilules"
+    ],
+    "r61-v71-322-26": [
+      "medicaments",
+      "Le rein garde le lithium"
+    ],
+    "r61-v71-322-27": [
+      "medicaments",
+      "L’antibiotique qui vide les autres"
     ],
     "r61-etpo-etapes": [
       "prises-en-charge",
@@ -80243,6 +80959,14 @@
       "signes",
       "Un signe gênant mais précieux"
     ],
+    "r61-v71-334-63": [
+      "prises-en-charge",
+      "On fait comme si"
+    ],
+    "r61-v71-334-64": [
+      "signes",
+      "Pression basse, pouls lent"
+    ],
     "r61-tf-urgences": [
       "signes",
       "Urgences vitales du traumatisé facial"
@@ -81550,6 +82274,34 @@
     "r61-v71-335-95": [
       "complications",
       "Le palais qui recule"
+    ],
+    "r61-v71-335-96": [
+      "mecanismes",
+      "La graisse tombe dans la cavité"
+    ],
+    "r61-v71-335-97": [
+      "complications",
+      "Un os mal recollé"
+    ],
+    "r61-v71-335-98": [
+      "complications",
+      "De l’eau claire par le nez"
+    ],
+    "r61-v71-335-99": [
+      "complications",
+      "Le pouls chute quand il lève les yeux"
+    ],
+    "r61-v71-335-100": [
+      "complications",
+      "Un muscle trop longtemps coincé"
+    ],
+    "r61-v71-335-101": [
+      "imagerie",
+      "Il suffit de regarder"
+    ],
+    "r61-v71-335-102": [
+      "imagerie",
+      "D’une oreille à l’autre"
     ],
     "r61-coma-def": [
       "signes",
@@ -83926,6 +84678,10 @@
     "r61-v71-342-83": [
       "prises-en-charge",
       "Éviter la chute"
+    ],
+    "r61-v71-342-84": [
+      "signes",
+      "Il ne se réveille pas entre deux"
     ],
     "r61-cfs-def": [
       "maladies",
@@ -86786,6 +87542,14 @@
     "r61-v71-348-78": [
       "mecanismes",
       "Des urines couleur cola"
+    ],
+    "r61-v71-348-79": [
+      "signes",
+      "Le poumon et la peau saignent"
+    ],
+    "r61-v71-348-80": [
+      "signes",
+      "Un greffon ou un rein seul"
     ],
     "r61-pmol-liste": [
       "maladies",
@@ -90755,6 +91519,18 @@
       "complications",
       "Un caillou au mauvais étage"
     ],
+    "r61-v71-354-81": [
+      "signes",
+      "Un ventre de travers"
+    ],
+    "r61-v71-354-82": [
+      "imagerie",
+      "Un caillou et de l’air"
+    ],
+    "r61-v71-354-83": [
+      "etiologies",
+      "Sous le nombril"
+    ],
     "r61-hdig-def": [
       "maladies",
       "Hémorragie digestive haute ou basse"
@@ -91418,6 +92194,30 @@
     "r61-v71-355-46": [
       "mecanismes",
       "Du café sans café"
+    ],
+    "r61-v71-355-47": [
+      "etiologies",
+      "Avalé, pas vomi de là"
+    ],
+    "r61-v71-355-48": [
+      "signes",
+      "Rouge par le bas, mais vient du haut"
+    ],
+    "r61-v71-355-49": [
+      "mecanismes",
+      "Une frontière anatomique"
+    ],
+    "r61-v71-355-50": [
+      "prises-en-charge",
+      "Avant midi"
+    ],
+    "r61-v71-355-51": [
+      "etiologies",
+      "Un vestige du grêle"
+    ],
+    "r61-v71-355-52": [
+      "etiologies",
+      "Le petit prématuré ballonné"
     ],
     "r61-app-def": [
       "maladies",
@@ -92907,6 +93707,18 @@
       "etiologies",
       "Cinq jours après"
     ],
+    "r61-v71-357-50": [
+      "biologie",
+      "Basse, et pourtant"
+    ],
+    "r61-v71-357-51": [
+      "imagerie",
+      "Trois heures du matin"
+    ],
+    "r61-v71-357-52": [
+      "prises-en-charge",
+      "Le ventre a déjà parlé"
+    ],
     "r61-panc-def": [
       "maladies",
       "Définition de la pancréatite aiguë"
@@ -93458,6 +94270,18 @@
     "r61-v71-358-32": [
       "imagerie",
       "Trop d’images nuisent"
+    ],
+    "r61-v71-358-33": [
+      "complications",
+      "Une semaine après, un autre danger"
+    ],
+    "r61-v71-358-34": [
+      "complications",
+      "La première semaine"
+    ],
+    "r61-v71-358-35": [
+      "complications",
+      "Presque toujours guéri"
     ],
     "r61-dra-def": [
       "seuils",
@@ -94406,6 +95230,18 @@
     "r61-v71-359-68": [
       "signes",
       "Une petite plainte"
+    ],
+    "r61-v71-359-69": [
+      "imagerie",
+      "Des petits traits aux bases"
+    ],
+    "r61-v71-359-70": [
+      "imagerie",
+      "De chaque côté du cœur"
+    ],
+    "r61-v71-359-71": [
+      "imagerie",
+      "Le cul-de-sac comblé"
     ],
     "r61-ctr-modal": [
       "medicaments",
@@ -96466,6 +97302,14 @@
     "r61-v71-361-44": [
       "complications",
       "Un petit carré endormi"
+    ],
+    "r61-v71-361-45": [
+      "signes",
+      "Devant la malléole"
+    ],
+    "r61-v71-361-46": [
+      "signes",
+      "Elle a entendu un clac"
     ],
     "r61-prot-def": [
       "prises-en-charge",
@@ -98842,6 +99686,14 @@
     "r61-v71-004-29": [
       "sante-publique",
       "Le comprimé de trop"
+    ],
+    "r61-v71-004-30": [
+      "sante-publique",
+      "Tout mettre sur la table"
+    ],
+    "r61-v71-004-31": [
+      "sante-publique",
+      "On ne sait pas encore"
     ],
     "r61-amen-def": [
       "signes",
@@ -102823,6 +103675,14 @@
       "seuils",
       "La loi dans la voiture"
     ],
+    "r61-v71-047-39": [
+      "sante-publique",
+      "Compter pour surveiller"
+    ],
+    "r61-v71-047-40": [
+      "sante-publique",
+      "Le feuillet qui part"
+    ],
     "r61-nour-lait-choix": [
       "prises-en-charge",
       "Lait adapté à l’âge"
@@ -105783,6 +106643,14 @@
       "prises-en-charge",
       "Pas avant deux ans, vraiment ?"
     ],
+    "r61-v71-055-12": [
+      "signes",
+      "Encore mouillé à quatre ans"
+    ],
+    "r61-v71-055-13": [
+      "signes",
+      "Une culotte pour dormir"
+    ],
     "r61-ehan-definition": [
       "methodologie",
       "Définition du handicap"
@@ -107330,6 +108198,34 @@
     "r61-v71-057-102": [
       "imagerie",
       "Le canapé n’explique pas tout"
+    ],
+    "r61-v71-057-103": [
+      "signes",
+      "La courbe qui décolle"
+    ],
+    "r61-v71-057-104": [
+      "etiologies",
+      "Le cri de trop"
+    ],
+    "r61-v71-057-105": [
+      "prises-en-charge",
+      "Le poser et sortir"
+    ],
+    "r61-v71-057-106": [
+      "mecanismes",
+      "La tête part en tous sens"
+    ],
+    "r61-v71-057-107": [
+      "imagerie",
+      "Le fond d’œil saigne"
+    ],
+    "r61-v71-057-108": [
+      "sante-publique",
+      "Dès la maternité"
+    ],
+    "r61-v71-057-109": [
+      "sante-publique",
+      "Tomber du canapé ne suffit pas"
     ],
     "r61-prc-def": [
       "sante-publique",
@@ -110887,6 +111783,26 @@
       "medicaments",
       "Le vieux tricyclique"
     ],
+    "r61-v71-066-92": [
+      "etiologies",
+      "L’arrêt de la poudre"
+    ],
+    "r61-v71-066-93": [
+      "etiologies",
+      "Le cœur qui bat, la main qui tremble"
+    ],
+    "r61-v71-066-94": [
+      "medicaments",
+      "Plus haut que d’habitude"
+    ],
+    "r61-v71-066-95": [
+      "medicaments",
+      "Le vieux tricyclique"
+    ],
+    "r61-v71-066-96": [
+      "medicaments",
+      "Patience, deux mois"
+    ],
     "r61-tnd-tsa-def": [
       "maladies",
       "Définition du TSA"
@@ -112695,6 +113611,14 @@
       "maladies",
       "Une dépendance peut en cacher une autre"
     ],
+    "r61-v71-071-41": [
+      "imagerie",
+      "Des vomissements qui viennent de la tête"
+    ],
+    "r61-v71-071-42": [
+      "signes",
+      "Manger sans vomir après"
+    ],
     "r61-tsom-definition": [
       "maladies",
       "Définition générale"
@@ -113819,6 +114743,26 @@
       "prises-en-charge",
       "J2 d’un stent"
     ],
+    "r61-v71-075-46": [
+      "medicaments",
+      "Un timbre et une gomme"
+    ],
+    "r61-v71-075-47": [
+      "signes",
+      "Le cœur qui bat sous le timbre"
+    ],
+    "r61-v71-075-48": [
+      "sante-publique",
+      "Pas que le médecin"
+    ],
+    "r61-v71-075-49": [
+      "medicaments",
+      "Changer ses réflexes"
+    ],
+    "r61-v71-075-50": [
+      "signes",
+      "Pas assez de nicotine"
+    ],
     "r61-abzd-definition": [
       "maladies",
       "Addiction aux benzodiazépines"
@@ -114058,6 +115002,18 @@
     "r61-v71-077-12": [
       "medicaments",
       "Elle s’accumule la nuit"
+    ],
+    "r61-v71-077-13": [
+      "prises-en-charge",
+      "Accepter celui qui consomme"
+    ],
+    "r61-v71-077-14": [
+      "prises-en-charge",
+      "Une plaquette à la fois"
+    ],
+    "r61-v71-077-15": [
+      "prises-en-charge",
+      "Toujours la même quantité"
     ],
     "r61-addc-definition": [
       "maladies",
@@ -115959,6 +116915,18 @@
       "medicaments",
       "Attirer l’eau hors de l’œil"
     ],
+    "r61-v71-084-72": [
+      "imagerie",
+      "Regarder le nerf"
+    ],
+    "r61-v71-084-73": [
+      "sante-publique",
+      "Avant les quarante bougies"
+    ],
+    "r61-v71-084-74": [
+      "signes",
+      "Il ne sent rien"
+    ],
     "r61-paup-ectropion": [
       "signes",
       "Ectropion"
@@ -116722,6 +117690,14 @@
     "r61-v71-087-09": [
       "prises-en-charge",
       "Pincer sans relâcher"
+    ],
+    "r61-v71-087-10": [
+      "etiologies",
+      "Le sachet pour les rats"
+    ],
+    "r61-v71-087-11": [
+      "etiologies",
+      "Le foie ne fabrique plus"
     ],
     "r61-ethi-def": [
       "methodologie",
@@ -121894,6 +122870,30 @@
     "r61-v71-095-53": [
       "signes",
       "Il pousse pour uriner"
+    ],
+    "r61-v71-095-54": [
+      "imagerie",
+      "Cou ou poignet ?"
+    ],
+    "r61-v71-095-55": [
+      "biologie",
+      "Le sucre et le nerf"
+    ],
+    "r61-v71-095-56": [
+      "signes",
+      "La boule du pouce fond"
+    ],
+    "r61-v71-095-57": [
+      "etiologies",
+      "Le poignet mal réparé"
+    ],
+    "r61-v71-095-58": [
+      "etiologies",
+      "La synoviale gonflée"
+    ],
+    "r61-v71-095-59": [
+      "etiologies",
+      "Le marteau-piqueur"
     ],
     "r61-npp-classification": [
       "maladies",
@@ -127607,6 +128607,42 @@
       "methodologie",
       "Si personne ne fumait"
     ],
+    "r61-v71-lca-560": [
+      "methodologie",
+      "Déjà en pharmacie"
+    ],
+    "r61-v71-lca-561": [
+      "methodologie",
+      "Le grand match"
+    ],
+    "r61-v71-lca-562": [
+      "methodologie",
+      "Balance déréglée"
+    ],
+    "r61-v71-lca-563": [
+      "methodologie",
+      "Deux qui ne savent pas"
+    ],
+    "r61-v71-lca-564": [
+      "methodologie",
+      "Écrit d’avance"
+    ],
+    "r61-v71-lca-565": [
+      "methodologie",
+      "Combien de patients ?"
+    ],
+    "r61-v71-lca-566": [
+      "methodologie",
+      "Que des essais bien résumés"
+    ],
+    "r61-v71-lca-567": [
+      "methodologie",
+      "Entre guillemets"
+    ],
+    "r61-v71-lca-568": [
+      "methodologie",
+      "Le thème central seulement"
+    ],
     "r61-scz-defs": [
       "signes",
       "Idée délirante et hallucination"
@@ -128634,6 +129670,22 @@
     "r61-v71-145-05": [
       "mecanismes",
       "Passer d’un être à l’autre"
+    ],
+    "r61-v71-145-06": [
+      "prises-en-charge",
+      "Rester à la maison"
+    ],
+    "r61-v71-145-07": [
+      "prises-en-charge",
+      "Le moustique est un maillon"
+    ],
+    "r61-v71-145-08": [
+      "prises-en-charge",
+      "Traiter avant la fièvre"
+    ],
+    "r61-v71-145-09": [
+      "prises-en-charge",
+      "Les yeux aussi"
     ],
     "r61-vacc-types": [
       "medicaments",
@@ -130071,6 +131123,14 @@
       "signes",
       "Un angle qui gonfle"
     ],
+    "r61-v71-148-59": [
+      "signes",
+      "Un seul côté du mouchoir"
+    ],
+    "r61-v71-148-60": [
+      "complications",
+      "Le sinus près du cerveau"
+    ],
     "r61-teta-meca": [
       "mecanismes",
       "Mécanisme du tétanos"
@@ -131247,6 +132307,14 @@
       "germes",
       "Baigné dans le fleuve"
     ],
+    "r61-v71-174-17": [
+      "sante-publique",
+      "Français, mais toujours compté"
+    ],
+    "r61-v71-174-18": [
+      "sante-publique",
+      "Le mot le plus large"
+    ],
     "r61-nfs-normes": [
       "seuils",
       "Valeurs normales de l’hémogramme adulte"
@@ -131654,6 +132722,22 @@
     "r61-v71-212-26": [
       "biologie",
       "Un chiffre de famille"
+    ],
+    "r61-v71-212-27": [
+      "biologie",
+      "Moins d’un demi-giga"
+    ],
+    "r61-v71-212-28": [
+      "biologie",
+      "La taille du globule"
+    ],
+    "r61-v71-212-29": [
+      "biologie",
+      "Bas, même sans saigner"
+    ],
+    "r61-v71-212-30": [
+      "biologie",
+      "Une norme différente"
     ],
     "r61-kepi-methodes": [
       "methodologie",
@@ -132390,6 +133474,30 @@
     "r61-v71-290-37": [
       "etiologies",
       "Hodgkin guéri"
+    ],
+    "r61-v71-290-38": [
+      "etiologies",
+      "Après la ménopause, la graisse fabrique"
+    ],
+    "r61-v71-290-39": [
+      "etiologies",
+      "Pas de grossesse"
+    ],
+    "r61-v71-290-40": [
+      "etiologies",
+      "Bénin, mais à surveiller"
+    ],
+    "r61-v71-290-41": [
+      "sante-publique",
+      "Le parent de 55 ans"
+    ],
+    "r61-v71-290-42": [
+      "sante-publique",
+      "Le kit dans la boîte aux lettres"
+    ],
+    "r61-v71-290-43": [
+      "sante-publique",
+      "Tous les deux ans dès 20-25 ans"
     ],
     "r61-agra-def": [
       "seuils",
@@ -134206,6 +135314,14 @@
     "r61-v71-300-38": [
       "germes",
       "Le second du podium"
+    ],
+    "r61-v71-300-39": [
+      "sante-publique",
+      "Plus rare qu’à l’étage du dessus"
+    ],
+    "r61-v71-300-40": [
+      "sante-publique",
+      "Trois sur cinq seulement"
     ],
     "r61-ei-definition": [
       "maladies",
@@ -139983,6 +141099,18 @@
       "medicaments",
       "Une fausse bonne idée"
     ],
+    "r61-v71-312-127": [
+      "sante-publique",
+      "Chez lui aussi"
+    ],
+    "r61-v71-312-128": [
+      "prises-en-charge",
+      "Les ovaires avant 40 ans"
+    ],
+    "r61-v71-312-129": [
+      "sante-publique",
+      "Très jeune, déjà malade"
+    ],
     "r61-avc-types": [
       "maladies",
       "Classification des AVC"
@@ -141243,6 +142371,14 @@
       "signes",
       "Tout le côté, rien d’autre"
     ],
+    "r61-v71-340-111": [
+      "etiologies",
+      "Ronfler et risquer"
+    ],
+    "r61-v71-340-112": [
+      "etiologies",
+      "Trois facteurs qui se multiplient"
+    ],
     "r61-secs-definition": [
       "sante-publique",
       "Définition de la sécurité sanitaire"
@@ -142278,6 +143414,22 @@
     "r61-v71-277-30": [
       "biologie",
       "Une vitamine perdue"
+    ],
+    "r61-v71-277-31": [
+      "mecanismes",
+      "Marron et infecté"
+    ],
+    "r61-v71-277-32": [
+      "mecanismes",
+      "La bile qui stagne"
+    ],
+    "r61-v71-277-33": [
+      "mecanismes",
+      "Trop chargée, elle cristallise"
+    ],
+    "r61-v71-277-34": [
+      "etiologies",
+      "Nourri par la veine"
     ],
     "r61-ivg-histoire": [
       "sante-publique",
@@ -143634,6 +144786,18 @@
     "r61-v71-232-97": [
       "medicaments",
       "Alléger après un an"
+    ],
+    "r61-v71-232-98": [
+      "imagerie",
+      "Étroits comme avant"
+    ],
+    "r61-v71-232-99": [
+      "imagerie",
+      "Pas de rythme dans les écarts"
+    ],
+    "r61-v71-232-100": [
+      "imagerie",
+      "Une demi-minute"
     ],
     "r61-sep-epid": [
       "sante-publique",
@@ -145519,6 +146683,18 @@
       "signes",
       "Il danse après son comprimé"
     ],
+    "r61-v71-107-21": [
+      "medicaments",
+      "Le cou qui se tord"
+    ],
+    "r61-v71-107-22": [
+      "medicaments",
+      "Il danse malgré lui"
+    ],
+    "r61-v71-107-23": [
+      "medicaments",
+      "Des secousses sous morphine"
+    ],
     "r61-somm-cycles": [
       "mecanismes",
       "Architecture du sommeil"
@@ -146222,6 +147398,26 @@
     "r61-v71-110-36": [
       "scores",
       "Dormir partout"
+    ],
+    "r61-v71-110-37": [
+      "imagerie",
+      "La nuit avec électrodes"
+    ],
+    "r61-v71-110-38": [
+      "scores",
+      "Huit situations, 24 points"
+    ],
+    "r61-v71-110-39": [
+      "imagerie",
+      "Un capteur nasal à domicile"
+    ],
+    "r61-v71-110-40": [
+      "prises-en-charge",
+      "Dans une gigoteuse"
+    ],
+    "r61-v71-110-41": [
+      "prises-en-charge",
+      "À portée de bras"
     ],
     "r61-phan-definitions": [
       "methodologie",
@@ -147666,6 +148862,18 @@
     "r61-v71-137-21": [
       "prises-en-charge",
       "Avant que ça fasse mal"
+    ],
+    "r61-v71-137-22": [
+      "medicaments",
+      "Le masque qui fait rire"
+    ],
+    "r61-v71-137-23": [
+      "medicaments",
+      "Une crème une heure avant"
+    ],
+    "r61-v71-137-24": [
+      "medicaments",
+      "Avant qu’il ne pleure"
     ],
     "r61-irb-cadres": [
       "maladies",
@@ -149234,6 +150442,18 @@
     "r61-v71-159-40": [
       "biologie",
       "Trois matins de suite"
+    ],
+    "r61-v71-159-41": [
+      "sante-publique",
+      "Né là-bas"
+    ],
+    "r61-v71-159-42": [
+      "medicaments",
+      "Avant l’anticorps, un test"
+    ],
+    "r61-v71-159-43": [
+      "signes",
+      "Aux deux bouts de la vie"
     ],
     "r61-iu-ecoli": [
       "germes",
@@ -152647,6 +153867,18 @@
       "signes",
       "Un mois sur deux"
     ],
+    "r61-v71-168-44": [
+      "prises-en-charge",
+      "Le vaccin pour les fragiles"
+    ],
+    "r61-v71-168-45": [
+      "prises-en-charge",
+      "Travailler avec des tout-petits"
+    ],
+    "r61-v71-168-46": [
+      "prises-en-charge",
+      "Deux piqûres après soixante-cinq ans"
+    ],
     "r61-vihi-epid": [
       "sante-publique",
       "Épidémiologie du VIH en France"
@@ -153274,6 +154506,22 @@
     "r61-v71-169-52": [
       "medicaments",
       "Le test, c’est le traitement"
+    ],
+    "r61-v71-169-53": [
+      "signes",
+      "Trois semaines pour s’essouffler"
+    ],
+    "r61-v71-169-54": [
+      "signes",
+      "Un contraste trompeur"
+    ],
+    "r61-v71-169-55": [
+      "signes",
+      "La spatule ne l’enlève pas"
+    ],
+    "r61-v71-169-56": [
+      "signes",
+      "Le blanc qui s’en va"
     ],
     "r61-gale-transmission": [
       "germes",
@@ -154655,6 +155903,14 @@
       "sante-publique",
       "Vos pas valent de l’argent"
     ],
+    "r61-v71-018-07": [
+      "sante-publique",
+      "Pas sur cette application-là"
+    ],
+    "r61-v71-018-08": [
+      "sante-publique",
+      "Reconnaissable, donc interdit"
+    ],
     "r61-radp-sources": [
       "sante-publique",
       "Sources d’exposition aux rayonnements ionisants"
@@ -154886,6 +156142,18 @@
     "r61-v71-180-19": [
       "complications",
       "Des lunettes au plomb"
+    ],
+    "r61-v71-180-20": [
+      "prises-en-charge",
+      "Un pas en arrière"
+    ],
+    "r61-v71-180-21": [
+      "prises-en-charge",
+      "Le tablier du bloc"
+    ],
+    "r61-v71-180-22": [
+      "prises-en-charge",
+      "Moins de scopie"
     ],
     "r61-ur-definition": [
       "maladies",
@@ -159011,6 +160279,14 @@
       "medicaments",
       "Traiter le virus avant tout"
     ],
+    "r61-v71-193-25": [
+      "biologie",
+      "Tremper un bâtonnet"
+    ],
+    "r61-v71-193-26": [
+      "biologie",
+      "Trois virus à éliminer"
+    ],
     "r61-lup-terrain": [
       "maladies",
       "Lupus systémique"
@@ -160778,6 +162054,30 @@
     "r61-v71-195-68": [
       "complications",
       "Surveiller le thorax"
+    ],
+    "r61-v71-195-69": [
+      "signes",
+      "Une heure pour lever les bras"
+    ],
+    "r61-v71-195-70": [
+      "medicaments",
+      "Debout en trois jours"
+    ],
+    "r61-v71-195-71": [
+      "signes",
+      "Épaules et bassin"
+    ],
+    "r61-v71-195-72": [
+      "sante-publique",
+      "Pas avant cinquante ans"
+    ],
+    "r61-v71-195-73": [
+      "sante-publique",
+      "Deux maladies, un patient"
+    ],
+    "r61-v71-195-74": [
+      "sante-publique",
+      "Le gradient nord-sud"
     ],
     "r61-crist-trois": [
       "maladies",
@@ -162762,6 +164062,22 @@
     "r61-v71-213-110": [
       "signes",
       "Appuyer, relâcher, compter"
+    ],
+    "r61-v71-213-111": [
+      "etiologies",
+      "Des règles trop longues"
+    ],
+    "r61-v71-213-112": [
+      "etiologies",
+      "Pour l’arthrose, tous les jours"
+    ],
+    "r61-v71-213-113": [
+      "etiologies",
+      "Le côlon saigne en silence"
+    ],
+    "r61-v71-213-114": [
+      "mecanismes",
+      "Le bébé prend le fer"
     ],
     "r61-abve-types": [
       "prises-en-charge",
@@ -167827,6 +169143,18 @@
       "etiologies",
       "La question qui sauve"
     ],
+    "r61-v71-256-12": [
+      "complications",
+      "Le tibia qui se fissure"
+    ],
+    "r61-v71-256-13": [
+      "sante-publique",
+      "L’os aime les chocs"
+    ],
+    "r61-v71-256-14": [
+      "complications",
+      "Il s’effondre au stade"
+    ],
     "r61-nic-clinique": [
       "signes",
       "Présentation d’une NIC"
@@ -170342,6 +171670,14 @@
     "r61-v71-267-136": [
       "etiologies",
       "Le potassium aussi"
+    ],
+    "r61-v71-267-137": [
+      "etiologies",
+      "Des pupilles minuscules"
+    ],
+    "r61-v71-267-138": [
+      "etiologies",
+      "Les paupières tombent, puis le souffle"
     ],
     "r61-lomb-examen": [
       "signes",
@@ -173686,6 +175022,18 @@
     "r61-v71-311-61": [
       "maladies",
       "Des reins énormes"
+    ],
+    "r61-v71-311-62": [
+      "signes",
+      "Trois signes, trop tard"
+    ],
+    "r61-v71-311-63": [
+      "signes",
+      "Elle ne se vide pas"
+    ],
+    "r61-v71-311-64": [
+      "signes",
+      "Trente-huit cinq chaque soir"
     ],
     "r61-ttes-types": [
       "maladies",
@@ -177847,6 +179195,26 @@
       "medicaments",
       "Après le troisième choc"
     ],
+    "r61-v71-331-66": [
+      "prises-en-charge",
+      "Froid n’est pas mort"
+    ],
+    "r61-v71-331-67": [
+      "prises-en-charge",
+      "Le cœur reste plat"
+    ],
+    "r61-v71-331-68": [
+      "sante-publique",
+      "Il l’avait écrit"
+    ],
+    "r61-v71-331-69": [
+      "prises-en-charge",
+      "Le caillot fond lentement"
+    ],
+    "r61-v71-331-70": [
+      "prises-en-charge",
+      "Personne n’a massé"
+    ],
     "r61-ssex-definition": [
       "sante-publique",
       "Définition d’une SSE"
@@ -179679,6 +181047,18 @@
       "etiologies",
       "Un petit rein, un gros taux"
     ],
+    "r61-v71-337-154": [
+      "prises-en-charge",
+      "Quelqu’un doit venir vérifier"
+    ],
+    "r61-v71-337-155": [
+      "imagerie",
+      "Un tracé malgré l’oxygène"
+    ],
+    "r61-v71-337-156": [
+      "prises-en-charge",
+      "Le chauffe-eau du voisin"
+    ],
     "r61-anaph-phases": [
       "mecanismes",
       "Sensibilisation puis déclenchement"
@@ -181271,6 +182651,14 @@
       "imagerie",
       "Le segment qui ne bouge plus"
     ],
+    "r61-v71-339-84": [
+      "biologie",
+      "Deux dosages valent mieux qu’un"
+    ],
+    "r61-v71-339-85": [
+      "biologie",
+      "Haut mais plat"
+    ],
     "r61-pe-def": [
       "maladies",
       "Définition de la pré-éclampsie"
@@ -182647,6 +184035,22 @@
       "seuils",
       "L’âge des toboggans"
     ],
+    "r61-v71-364-32": [
+      "imagerie",
+      "Des coins arrachés"
+    ],
+    "r61-v71-364-33": [
+      "imagerie",
+      "Près de la colonne"
+    ],
+    "r61-v71-364-34": [
+      "biologie",
+      "Éliminer l’os fragile"
+    ],
+    "r61-v71-364-35": [
+      "sante-publique",
+      "Écrire à la cellule"
+    ],
     "r61-envi-sources": [
       "sante-publique",
       "Sources d’exposition environnementales"
@@ -183078,6 +184482,14 @@
     "r61-v71-038-15": [
       "scores",
       "Deux arguments suffisent"
+    ],
+    "r61-v71-038-16": [
+      "sante-publique",
+      "Le temps qui passe"
+    ],
+    "r61-v71-038-17": [
+      "sante-publique",
+      "Un sur quatre"
     ],
     "r61-ampx-definition": [
       "methodologie",
@@ -185239,6 +186651,10 @@
       "seuils",
       "Un dossier des archives"
     ],
+    "r61-v71-007-26": [
+      "sante-publique",
+      "Il préfère ne pas savoir"
+    ],
     "r61-psag-definition": [
       "maladies",
       "Troubles psychiatriques du sujet âgé"
@@ -186974,6 +188390,18 @@
     "r61-v71-076-55": [
       "sante-publique",
       "Pour ceux qui vivent à côté"
+    ],
+    "r61-v71-076-56": [
+      "scores",
+      "Deux cases sur onze"
+    ],
+    "r61-v71-076-57": [
+      "scores",
+      "Usage nocif d’un côté"
+    ],
+    "r61-v71-076-58": [
+      "scores",
+      "Tout le reste attend"
     ],
     "r61-adro-definition": [
       "maladies",
@@ -189222,6 +190650,18 @@
     "r61-v71-088-06": [
       "signes",
       "Voix perdue, toux sonore"
+    ],
+    "r61-v71-088-07": [
+      "signes",
+      "La voix d’après l’opération"
+    ],
+    "r61-v71-088-08": [
+      "prises-en-charge",
+      "Trois semaines, un miroir"
+    ],
+    "r61-v71-088-09": [
+      "signes",
+      "Toucher le cou"
     ],
     "r61-surd-tonal": [
       "methodologie",

@@ -2042,3 +2042,24 @@ C(Carte("v71-232-97", "232-14", "medicaments", "Alléger après un an", "unique"
     "Traitement",
     "L’essai AFIRE a validé cette simplification.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Anticoagulant oral seul", "Aspirine et clopidogrel", "Anticoagulant et aspirine", "Clopidogrel et héparine")))
+C(Carte("v71-232-98", "232-05", "imagerie", "Étroits comme avant", "unique", 2,
+    "ECG de la fibrillation atriale : quels complexes ventriculaires ?",
+    ["Des QRS généralement fins"],
+    ["Conduction nodale", "Pas de bloc"],
+    "QRS",
+    "Un aspect large évoque un bloc de branche ou une préexcitation.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Des QRS généralement fins", "Des QRS élargis à 160 ms", "Des QRS absents", "Des QRS alternants")))
+C(Carte("v71-232-99", "232-05", "imagerie", "Pas de rythme dans les écarts", "unique", 1,
+    "Ondes P absentes, ligne de base tremblante : que mesure-t-on entre les QRS ?",
+    ["Des intervalles RR irréguliers"],
+    ["Ondes P absentes", "Trémulations"],
+    "Mesure",
+    "Le diagnostic est électrique.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Des intervalles RR irréguliers", "Des intervalles RR constants", "Des intervalles RR allongés par paliers", "Des intervalles RR de 200 ms")))
+C(Carte("v71-232-100", "232-05", "imagerie", "Une demi-minute", "unique", 2,
+    "ECG de la fibrillation atriale : quelle durée de tracé suffit ?",
+    ["Un tracé de 30 secondes"],
+    ["Une seule dérivation possible", "Montre connectée"],
+    "Durée",
+    "Le médecin doit relire le tracé.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Un tracé de 30 secondes", "Un tracé de 3 minutes", "Un tracé de 24 heures", "Un tracé de 3 secondes")))

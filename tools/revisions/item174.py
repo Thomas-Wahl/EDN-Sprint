@@ -335,3 +335,17 @@ C(Carte("v71-174-16", "174-05", "germes", "Baigné dans le fleuve", "unique", 2,
     "Parasitose",
     "On propose aussi une radiographie du thorax et trois sérologies virales.",
     ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+La bilharziose", "La trichinose", "La babésiose", "L’anisakiase")))
+C(Carte("v71-174-17", "174-01", "sante-publique", "Français, mais toujours compté", "unique", 2,
+    "Immigré naturalisé français : que devient son statut selon le HCI ?",
+    ["Un statut conservé"],
+    ["Lieu de naissance", "Nationalité d’origine"],
+    "Statut",
+    "La définition porte sur la naissance, pas sur la nationalité actuelle.",
+    ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Un statut conservé", "Un statut perdu", "Un statut suspendu dix ans", "Un statut transmis aux enfants")))
+C(Carte("v71-174-18", "174-01", "sante-publique", "Le mot le plus large", "unique", 2,
+    "Immigré, réfugié, demandeur d’asile : quel terme les englobe ?",
+    ["Migrant"],
+    ["Hors du lieu habituel", "OMS"],
+    "Terme",
+    "L’immigré est né étranger à l’étranger et réside en France.",
+    ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Migrant", "Apatride", "Étranger", "Expatrié")))

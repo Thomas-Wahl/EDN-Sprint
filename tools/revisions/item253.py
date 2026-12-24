@@ -1244,3 +1244,38 @@ C(Carte("v71-253-47", "253-04", "signes", "Le creux avant la remontée", "unique
     "Évolution",
     "Un rebond avant 6 ans annonce un risque d’obésité.",
     ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+Diminution", "Augmentation régulière", "Plateau", "Oscillations")))
+C(Carte("v71-253-48", "253-09", "signes", "Mou à la naissance, affamé ensuite", "unique", 2,
+    "Obésité très précoce après une hypotonie néonatale : quel syndrome ?",
+    ["Prader-Willi"],
+    ["15q11-q13", "Hyperphagie"],
+    "Syndrome",
+    "Petites mains et retard mental complètent le tableau.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Prader-Willi", "Turner", "Marfan", "Klinefelter")))
+C(Carte("v71-253-49", "253-09", "signes", "Large, mais petit", "unique", 2,
+    "Obésité de l’enfant avec croissance staturale ralentie : quelle cause chercher ?",
+    ["Une cause endocrinienne"],
+    ["Cortisol, TSH", "Taille qui stagne"],
+    "Cause",
+    "Une taille avancée oriente vers une obésité commune.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Une cause endocrinienne", "Une cause alimentaire seule", "Une cause psychologique", "Une cause infectieuse")))
+C(Carte("v71-253-50", "253-09", "signes", "Grand et gros", "unique", 1,
+    "Obésité de l’enfant : quelle taille oriente vers une obésité commune ?",
+    ["Une taille normale ou avancée"],
+    ["Vitesse conservée", "Puberté un peu précoce"],
+    "Taille",
+    "Une croissance ralentie ferait chercher une endocrinopathie.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Une taille normale ou avancée", "Une taille en cassure", "Une taille à −3 DS", "Une taille figée")))
+C(Carte("v71-253-51", "253-03", "mecanismes", "Le signal de satiété s’éteint", "unique", 2,
+    "Après amaigrissement : quel signal du tissu adipeux diminue ?",
+    ["La leptine"],
+    ["Satiété", "Masse grasse"],
+    "Signal",
+    "La ghréline, elle, augmente.",
+    ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+La leptine", "La ghréline", "L’adrénaline", "La gastrine")))
+C(Carte("v71-253-52", "253-03", "mecanismes", "L’hormone de la faim", "unique", 2,
+    "Après amaigrissement : quelle hormone augmente et favorise la reprise ?",
+    ["La ghréline"],
+    ["Estomac", "Appétit"],
+    "Hormone",
+    "La dépense de repos diminue en même temps.",
+    ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+La ghréline", "La leptine", "L’insuline", "Le GLP-1")))

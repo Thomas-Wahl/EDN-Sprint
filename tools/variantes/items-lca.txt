@@ -7322,3 +7322,66 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Même risque relatif dans deux pays inégalement fumeurs : de quoi dépend la part évitable ?
 - De la sensibilité du test / De l’âge du médecin / Du mode de recueil
 ~ Part des cancers évitables sans tabac : quel second paramètre entre dans le calcul ?
+
+@ r61-v71-lca-560
+= Essai de phase IV : à quel moment du médicament se situe-t-il ? ⇒ Après la commercialisation
+~ Pharmacovigilance, vie réelle : à quel moment ?
+~ Un million de patients traités, un effet rare apparaît : quelle période d’étude ?
+- Avant la première dose humaine / Pendant la recherche de dose / Avant le brevet
+~ Surveillance des effets rares d’un médicament : à quelle étape ?
+
+@ r61-v71-lca-561
+= Essai de phase III : quel est l’objectif ? ⇒ L’efficacité comparative
+~ Randomisation, grand effectif : quel objectif ?
+~ 4 000 malades, nouveau produit contre traitement de référence : que veut-on établir ?
+- La demi-vie / La dose maximale / La stabilité du comprimé
+~ Avant l’AMM, dernier essai : que cherche-t-il à démontrer ?
+
+@ r61-v71-lca-562
+= Appareil mal étalonné dans un seul groupe : quel biais ? ⇒ Un biais de classement
+~ Mesure, différentiel : quel biais ?
+~ Tensiomètre faux de 5 mmHg, mais dans le bras traité seulement : quelle erreur ?
+- Un biais de recrutement / Un biais de publication / Un biais de volontariat
+~ Le défaut vient de l’instrument, d’un côté seulement : comment nommer ce biais ?
+
+@ r61-v71-lca-563
+= Essai en double aveugle : qui ignore le traitement ? ⇒ Le patient et les investigateurs
+~ Comprimés identiques, placebo : qui ignore le traitement ?
+~ Ni l’un en avalant, ni l’autre en examinant ne connaît la boîte : qui sont-ils ?
+- Le pharmacien seul / La famille et le voisin / Le comité d’éthique
+~ Double insu : à combien de personnes et lesquelles cache-t-on le bras ?
+
+@ r61-v71-lca-564
+= Objectif principal : quand doit-il être fixé ? ⇒ Avant le début de l’étude
+~ Protocole, registre : à quel moment ?
+~ Il change de question en voyant les tableaux : quelle règle oublie-t-il ?
+- Après le premier résultat / Au dernier patient / Lors du congrès
+~ Question principale d’un essai : à quelle étape l’arrêter ?
+
+@ r61-v71-lca-565
+= Objectif principal d’une étude : que fonde-t-il ? ⇒ Le calcul du nombre de sujets
+~ Effet attendu, puissance : que détermine-t-il ?
+~ Mortalité ou douleur ? Le statisticien attend la réponse : pour faire quoi ?
+- La date du congrès / La couleur des comprimés / La liste des relecteurs
+~ Critère principal choisi : quelle opération devient possible ?
+
+@ r61-v71-lca-566
+= Quelle bibliothèque est la référence des revues systématiques ? ⇒ La Cochrane Library
+~ Méta-analyses, protocoles publiés : quelle base ?
+~ Une synthèse déjà faite sur le zinc et le rhume : où la chercher en premier ?
+- Wikipédia / ORCID / Zotero
+~ Trouver une revue de haute qualité : quelle source consulter en premier ?
+
+@ r61-v71-lca-567
+= PubMed : que cherche-t-on en tapant "heart failure" ? ⇒ L’expression exacte
+~ Guillemets, ordre des mots : que cherche-t-on ?
+~ Trop d’articles parlent de cœur ou d’échec : quel réglage obtient-on ainsi ?
+- Les synonymes / Les traductions / Les articles payants
+~ Des guillemets autour de deux mots : quel effet sur la recherche ?
+
+@ r61-v71-lca-568
+= PubMed : quel réglage du MeSH gagne en spécificité ? ⇒ Restreindre au major topic
+~ [majr], moins de bruit : quel réglage ?
+~ 2 000 références, l’asthme n’est souvent qu’évoqué : comment garder l’essentiel ?
+- Interroger une base de plus / Chercher en texte libre / Étendre aux termes voisins
+~ Trop de résultats hors sujet avec un descripteur : comment resserrer ?

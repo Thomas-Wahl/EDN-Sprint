@@ -681,3 +681,17 @@ C(Carte("v71-193-24", "193-10", "medicaments", "Traiter le virus avant tout", "u
     "Classe",
     "Les corticoïdes sont donnés sur une durée courte.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Antiviral", "Anti-TNF", "Antifongique", "Antipaludéen")))
+C(Carte("v71-193-25", "193-08", "biologie", "Tremper un bâtonnet", "unique", 1,
+    "Suspicion de vascularite : quel examen de l’urine faire au lit du malade ?",
+    ["Une bandelette urinaire"],
+    ["Hématurie, protéinurie", "Rein silencieux"],
+    "Examen",
+    "La créatininémie complète la recherche d’une atteinte rénale.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Une bandelette urinaire", "Un dosage du sodium urinaire", "Un test de grossesse", "Une clairance à l’inuline")))
+C(Carte("v71-193-26", "193-08", "biologie", "Trois virus à éliminer", "unique", 2,
+    "Suspicion de vascularite : quels examens virologiques en première intention ?",
+    ["Sérologies VHB, VHC et VIH"],
+    ["Périartérite noueuse", "Cryoglobulinémie"],
+    "Examens",
+    "Des hémocultures éliminent une endocardite qui peut tout mimer.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Sérologies VHB, VHC et VIH", "Sérologies VHA, VHE et rubéole", "Sérologies grippe et VRS", "Sérologies rougeole et oreillons")))

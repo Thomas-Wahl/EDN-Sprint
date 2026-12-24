@@ -1558,3 +1558,24 @@ C(Carte("v71-084-71", "084-15", "medicaments", "Attirer l’eau hors de l’œil
     "Classe",
     "On vérifie d’abord les fonctions rénale et cardiaque.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Un agent hyperosmolaire", "Un antibiotique", "Un curare", "Un corticoïde inhalé")))
+C(Carte("v71-084-72", "084-09", "imagerie", "Regarder le nerf", "unique", 2,
+    "Dépistage du glaucome chronique : que regarder au fond d’œil ?",
+    ["La papille"],
+    ["Excavation", "Asymétrie"],
+    "Structure",
+    "La PIO seule ne suffit pas.",
+    ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+La papille", "La macula seule", "La cornée", "Le cristallin")))
+C(Carte("v71-084-73", "084-09", "sante-publique", "Avant les quarante bougies", "unique", 2,
+    "Dépistage du glaucome chronique à angle ouvert : quand, si le père est atteint ?",
+    ["Un dépistage avancé, plus tôt"],
+    ["Antécédent familial", "Myopie forte"],
+    "Calendrier",
+    "Dans la population générale, il débute vers 40 ans.",
+    ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+Un dépistage avancé, plus tôt", "Un dépistage retardé à 60 ans", "Aucun dépistage", "Un dépistage après baisse visuelle")))
+C(Carte("v71-084-74", "084-09", "signes", "Il ne sent rien", "unique", 1,
+    "Glaucome chronique à angle ouvert : pourquoi le dépister ?",
+    ["Une maladie longtemps silencieuse"],
+    ["Champ visuel nasal", "Acuité conservée"],
+    "Raison",
+    "Les lésions du nerf optique sont définitives.",
+    ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+Une maladie longtemps silencieuse", "Une maladie très douloureuse", "Une maladie contagieuse", "Une maladie vite réversible")))

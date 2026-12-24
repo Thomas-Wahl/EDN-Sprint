@@ -1478,3 +1478,31 @@ C(Carte("v71-012-71", "012-02", "sante-publique", "Un chiffre sous-estimé", "un
     "Ordre de grandeur",
     "Les chiffres policiers sont très inférieurs.",
     ("MIPROF · Violences faites aux femmes, chiffres clés", "https://arretonslesviolences.gouv.fr"), saisie=unique("+≈ 90 000 à 100 000", "≈ 1 000 à 2 000", "≈ 9 000 à 10 000", "≈ 900 000 à 1 000 000")))
+C(Carte("v71-012-72", "012-09", "prises-en-charge", "Ne pas la laisser seule", "unique", 2,
+    "Après un viol : quel risque psychiatrique évaluer dès la première consultation ?",
+    ["Le risque suicidaire"],
+    ["Isolement", "Culpabilité"],
+    "Risque",
+    "On prévient aussi grossesse, VIH et hépatite B.",
+    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Le risque suicidaire", "Le risque de démence", "Le risque de tics", "Le risque d’addiction au jeu")))
+C(Carte("v71-012-73", "012-09", "medicaments", "Cinq jours, un comprimé", "unique", 2,
+    "Contraception d’urgence : quel comprimé agit jusqu’à 120 heures ?",
+    ["L’ulipristal acétate"],
+    ["Modulateur de la progestérone", "Efficacité stable"],
+    "Comprimé",
+    "Le DIU au cuivre couvre la même durée, avec plus d’efficacité.",
+    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+L’ulipristal acétate", "Le lévonorgestrel", "Le misoprostol", "Le désogestrel")))
+C(Carte("v71-012-74", "012-09", "prises-en-charge", "Une piqûre et des comprimés", "unique", 2,
+    "Après un viol : que donne-t-on en plus de la prophylaxie du VIH ?",
+    ["Un traitement présomptif des IST"],
+    ["Ceftriaxone", "Doxycycline"],
+    "Complément",
+    "Vaccination hépatite B et contraception d’urgence sont discutées.",
+    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Un traitement présomptif des IST", "Un antiviral contre la grippe", "Un vaccin contre la fièvre jaune", "Un antifongique au long cours")))
+C(Carte("v71-012-75", "012-09", "signes", "Ni sa chambre ni la sienne", "unique", 2,
+    "Soumission chimique : où la victime se réveille-t-elle souvent ?",
+    ["Dans un lieu inconnu"],
+    ["Vêtements en désordre", "Trou de mémoire"],
+    "Endroit",
+    "Une somnolence brutale après une boisson est l’autre indice.",
+    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Dans un lieu inconnu", "Dans sa propre voiture au volant", "Dans un service de dialyse", "Dans son bureau")))

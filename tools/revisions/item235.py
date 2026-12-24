@@ -771,3 +771,24 @@ C(Carte("v71-235-17", "235-02", "medicaments", "Éviter la rechute", "unique", 2
     "Durée",
     "En cas de récidive, on poursuit six mois au moins.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+3 mois", "1 semaine", "10 jours", "2 ans")))
+C(Carte("v71-235-18", "235-08", "prises-en-charge", "Sept jours après", "unique", 2,
+    "Péricardite aiguë sans critère de gravité : quand revoir le patient ?",
+    ["Une réévaluation à 1 semaine"],
+    ["Réponse aux AINS", "CRP"],
+    "Date",
+    "Une mauvaise réponse est un critère de gravité.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Une réévaluation à 1 semaine", "Une réévaluation à 6 mois", "Une réévaluation à 1 an", "Une réévaluation à 3 mois")))
+C(Carte("v71-235-19", "235-08", "prises-en-charge", "Il rentre chez lui", "unique", 2,
+    "Péricardite aiguë bien tolérée, patient de 26 ans : où la soigner ?",
+    ["Un traitement en ambulatoire"],
+    ["Troponine normale", "Fièvre < 38 °C"],
+    "Lieu",
+    "Il est revu à une semaine.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Un traitement en ambulatoire", "Un traitement en réanimation", "Un transfert en chirurgie cardiaque", "Un isolement en infectiologie")))
+C(Carte("v71-235-20", "235-08", "medicaments", "Le duo de trois mois", "unique", 2,
+    "Péricardite aiguë sans critère de gravité : quelle association médicamenteuse ?",
+    ["AINS et colchicine"],
+    ["Trois mois", "Récidive prévenue"],
+    "Association",
+    "Le repos sportif s’y ajoute.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+AINS et colchicine", "Furosémide et amiodarone", "Prednisone et héparine", "Digoxine et nitrés")))

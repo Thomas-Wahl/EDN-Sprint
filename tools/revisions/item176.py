@@ -1487,3 +1487,31 @@ C(Carte("v71-176-53", "176-16", "prises-en-charge", "L’avion de mardi", "uniqu
     "Contexte",
     "Tout fébrile qui revient d’une zone d’endémie est un paludisme jusqu’à preuve du contraire.",
     ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Un retour de zone tropicale", "Un repas de famille copieux", "Un changement de lessive", "Un début de régime végétarien")))
+C(Carte("v71-176-54", "176-16", "signes", "Entre cinq et dix", "unique", 2,
+    "Diarrhée du nourrisson : une perte de 7 % du poids correspond à quel degré ?",
+    ["Une déshydratation modérée"],
+    ["SRO", "Muqueuses sèches"],
+    "Degré",
+    "Au-delà de 10 %, l’hospitalisation est immédiate.",
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Une déshydratation modérée", "Une déshydratation légère", "Une déshydratation sévère", "Une simple variation du jour")))
+C(Carte("v71-176-55", "176-05", "germes", "Un vaccin en gouttes", "unique", 1,
+    "Nourrisson déshydraté par une diarrhée en hiver : quel virus ?",
+    ["Le rotavirus"],
+    ["Vaccin oral", "Moins de deux ans"],
+    "Virus",
+    "La vaccination est recommandée dès deux mois.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Le rotavirus", "Le norovirus", "Le VRS", "L’entérovirus 71")))
+C(Carte("v71-176-56", "176-05", "germes", "Dix jours de couches liquides", "unique", 3,
+    "Jeune enfant, diarrhée prolongée, peu de vomissements : quel virus ?",
+    ["L’adénovirus entérique"],
+    ["Sérotypes 40 et 41", "Toute l’année"],
+    "Virus",
+    "La durée dépasse souvent une semaine.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+L’adénovirus entérique", "Le norovirus", "Le rotavirus", "L’astrovirus humain grippal")))
+C(Carte("v71-176-57", "176-05", "germes", "La salle à manger de la maison de retraite", "unique", 1,
+    "Quel virus a pour contexte typique l’EHPAD en épidémie ?",
+    ["Le norovirus"],
+    ["Fruits de mer, contacts", "24 à 48 heures"],
+    "Virus",
+    "Le savon est plus efficace que le gel hydroalcoolique.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Le norovirus", "Le rotavirus", "Le virus de la grippe", "L’adénovirus respiratoire")))

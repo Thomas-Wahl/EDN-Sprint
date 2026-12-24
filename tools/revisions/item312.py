@@ -2763,3 +2763,24 @@ C(Carte("v71-312-126", "312-12", "medicaments", "Une fausse bonne idée", "uniqu
     "Prescription",
     "Il augmente le risque de récidive.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Hypnose", "Activité physique régulière")))
+C(Carte("v71-312-127", "312-03", "sante-publique", "Chez lui aussi", "unique", 2,
+    "Consultation d’oncogénétique : quel sexe atteint d’un cancer du sein la justifie toujours ?",
+    ["Un cancer chez l’homme"],
+    ["BRCA2", "1 % des cas"],
+    "Situation",
+    "Mère et sœur atteintes avant 50 ans la justifient aussi.",
+    ("INCa 2017 · Femmes porteuses d’une mutation BRCA1 ou BRCA2", "https://www.e-cancer.fr"), saisie=unique("+Un cancer chez l’homme", "Un cancer chez la femme âgée", "Un cancer après la ménopause", "Un cancer chez la fumeuse")))
+C(Carte("v71-312-128", "312-03", "prises-en-charge", "Les ovaires avant 40 ans", "unique", 3,
+    "Femme porteuse d’une mutation BRCA1 : quelle chirurgie préventive est recommandée ?",
+    ["Une annexectomie prophylactique"],
+    ["Dès 35 à 40 ans", "Projet parental accompli"],
+    "Chirurgie",
+    "La mastectomie prophylactique peut aussi être proposée.",
+    ("INCa 2017 · Femmes porteuses d’une mutation BRCA1 ou BRCA2", "https://www.e-cancer.fr"), saisie=unique("+Une annexectomie prophylactique", "Une hystérectomie seule", "Une ligature des trompes", "Une splénectomie")))
+C(Carte("v71-312-129", "312-03", "sante-publique", "Très jeune, déjà malade", "unique", 2,
+    "Aucun antécédent familial : quelle patiente adresser malgré tout au généticien ?",
+    ["Un cancer mammaire à 34 ans"],
+    ["BRCA", "Avant 40 ans"],
+    "Âge",
+    "Un cancer de l’ovaire la justifie à tout âge ou presque.",
+    ("INCa 2017 · Femmes porteuses d’une mutation BRCA1 ou BRCA2", "https://www.e-cancer.fr"), saisie=unique("+Un cancer mammaire à 34 ans", "Un cancer mammaire à 62 ans", "Un cancer mammaire à 75 ans", "Un cancer mammaire à 58 ans")))

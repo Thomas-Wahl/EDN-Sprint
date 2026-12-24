@@ -2038,3 +2038,31 @@ C(Carte("v71-213-110", "213-05", "signes", "Appuyer, relâcher, compter", "uniqu
     "Constat",
     "C’est le temps de recoloration cutanée allongé.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Recoloration lente", "Recoloration immédiate", "Bleuissement durable", "Jaunissement")))
+C(Carte("v71-213-111", "213-02", "etiologies", "Des règles trop longues", "unique", 1,
+    "Femme non ménopausée, ferritine basse : quelle cause est la plus fréquente ?",
+    ["Des ménorragies"],
+    ["Score de Higham", "Fibrome"],
+    "Cause",
+    "Chez l’homme, on cherche un saignement digestif.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Des ménorragies", "Une maladie de Crohn", "Un don de sang annuel", "Un régime sans viande")))
+C(Carte("v71-213-112", "213-02", "etiologies", "Pour l’arthrose, tous les jours", "unique", 2,
+    "Carence martiale de l’adulte : quelle cause médicamenteuse est fréquente ?",
+    ["La prise d’AINS"],
+    ["Érosions", "Aspirine aussi"],
+    "Médicament",
+    "L’arrêt ne dispense pas des endoscopies.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+La prise d’AINS", "La prise d’antihistaminiques", "La prise de statines", "La prise de collyres")))
+C(Carte("v71-213-113", "213-02", "etiologies", "Le côlon saigne en silence", "unique", 1,
+    "Carence martiale chez un homme de 60 ans : quelle maladie éliminer avant tout ?",
+    ["Un cancer colorectal"],
+    ["Côlon droit", "Coloscopie"],
+    "Maladie",
+    "Un test immunologique négatif ne dispense pas de l’endoscopie.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Un cancer colorectal", "Une hémochromatose", "Une hépatite A", "Un reflux")))
+C(Carte("v71-213-114", "213-02", "mecanismes", "Le bébé prend le fer", "unique", 1,
+    "Grossesse et carence martiale : quel mécanisme domine ?",
+    ["Des besoins accrus"],
+    ["Placenta et fœtus", "Troisième trimestre"],
+    "Mécanisme",
+    "Des grossesses rapprochées majorent le déficit.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Des besoins accrus", "Une hémolyse", "Une malabsorption", "Un blocage inflammatoire")))

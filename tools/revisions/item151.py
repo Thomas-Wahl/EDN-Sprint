@@ -1970,3 +1970,17 @@ C(Carte("v71-151-77", "151-15", "biologie", "Un rapport à deux termes", "unique
     "Dosage",
     "Un diabétique peut avoir une glycorachie faussement normale.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Glycémie", "Calcémie", "Natrémie", "Ferritinémie")))
+C(Carte("v71-151-78", "151-07", "germes", "Fromage et paralysie du VI", "unique", 2,
+    "Rhombencéphalite d’un sujet âgé fébrile : quel germe ?",
+    ["Listeria"],
+    ["Amoxicilline", "Paires crâniennes"],
+    "Germe",
+    "La céphalosporine de troisième génération est inefficace.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Listeria", "Le pneumocoque", "Haemophilus", "Le méningocoque")))
+C(Carte("v71-151-79", "151-07", "germes", "Le nez qui coule clair", "unique", 2,
+    "Contexte typique de méningite récidivante après un traumatisme facial : quel germe ?",
+    ["Le pneumocoque"],
+    ["Rhinorrhée claire", "Vaccin"],
+    "Germe",
+    "Il est aussi le premier germe du splénectomisé.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Le pneumocoque", "Le méningocoque", "Listeria", "Escherichia coli")))

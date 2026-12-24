@@ -1764,3 +1764,17 @@ C(Carte("v71-047-38", "047-41", "seuils", "La loi dans la voiture", "unique", 1,
     "Âge",
     "Dos à la route est obligatoire jusqu’à 15 mois.",
     ("Santé publique France · Accidents de la vie courante", "https://www.santepubliquefrance.fr"), saisie=unique("+10 ans", "4 ans", "7 ans", "15 ans")))
+C(Carte("v71-047-39", "047-32", "sante-publique", "Compter pour surveiller", "unique", 2,
+    "Certificats obligatoires de l’enfant : à quoi servent-ils pour la collectivité ?",
+    ["Au suivi épidémiologique"],
+    ["8 jours, 9 et 24 mois", "PMI"],
+    "Finalité",
+    "Ils permettent aussi de repérer les enfants à risque.",
+    ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Au suivi épidémiologique", "Au calcul des impôts", "À l’inscription au sport", "Au contrôle des médecins")))
+C(Carte("v71-047-40", "047-32", "sante-publique", "Le feuillet qui part", "unique", 2,
+    "Certificat du neuvième mois : à qui est-il adressé ?",
+    ["Au médecin de PMI"],
+    ["Sous pli confidentiel", "Département"],
+    "Destinataire",
+    "Les examens sont pris en charge à 100 %.",
+    ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Au médecin de PMI", "Au maire", "Au directeur de la crèche", "Au médecin du travail")))

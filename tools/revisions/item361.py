@@ -1437,3 +1437,17 @@ C(Carte("v71-361-44", "361-06", "complications", "Un petit carré endormi", "uni
     "Trouble",
     "On le note par écrit avant toute manœuvre.",
     ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Hypoesthésie du moignon", "Hypoesthésie de la pulpe de l’index", "Hypoesthésie du cou", "Hypoesthésie de l’avant-bras interne")))
+C(Carte("v71-361-45", "361-12", "signes", "Devant la malléole", "unique", 1,
+    "Entorse latérale de cheville : quel œdème est un signe de gravité ?",
+    ["Immédiat, en œuf de pigeon"],
+    ["Craquement", "Appui impossible"],
+    "Œdème",
+    "L’ecchymose étendue va dans le même sens.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Immédiat, en œuf de pigeon", "Tardif et diffus", "Bilatéral et mou", "Absent au départ")))
+C(Carte("v71-361-46", "361-12", "signes", "Elle a entendu un clac", "unique", 1,
+    "« Ça a fait clac » en tombant d’un trottoir : que note-t-on pour la cheville ?",
+    ["Un craquement"],
+    ["Au moment du choc", "Impotence"],
+    "Bruit",
+    "Un appui impossible est aussi un critère d’Ottawa.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Un craquement", "Un souffle", "Un sifflement", "Un frottement")))

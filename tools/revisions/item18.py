@@ -290,3 +290,17 @@ C(Carte("v71-018-06", "018-03", "sante-publique", "Vos pas valent de l’argent"
     "Risque",
     "Le RGPD encadre leur usage.",
     ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Une exploitation commerciale", "Une usure du téléphone", "Une perte de poids", "Une erreur de traduction")))
+C(Carte("v71-018-07", "018-09", "sante-publique", "Pas sur cette application-là", "unique", 2,
+    "Réseaux sociaux et m-santé : que penser de WhatsApp pour un résultat ?",
+    ["Messagerie grand public à éviter"],
+    ["MSSanté", "Hébergement agréé"],
+    "Avis",
+    "On utilise une messagerie sécurisée de santé.",
+    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Messagerie grand public à éviter", "Outil sécurisé recommandé", "Canal obligatoire", "Moyen réservé aux internes")))
+C(Carte("v71-018-08", "018-09", "sante-publique", "Reconnaissable, donc interdit", "unique", 2,
+    "Publier un cas clinique sur un réseau social : quelle règle s’impose ?",
+    ["Le secret médical s’applique"],
+    ["Anonymat réel", "Sanction pénale"],
+    "Règle",
+    "Un tatouage ou une date peuvent suffire à identifier quelqu’un.",
+    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Le secret médical s’applique", "Le droit à l’image suffit", "Le pseudonyme autorise tout", "Le patient décédé n’est plus protégé")))

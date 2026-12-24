@@ -466,3 +466,31 @@ C(Carte("v71-145-05", "145-01", "mecanismes", "Passer d’un être à l’autre"
     "Définition",
     "La voie peut être directe, vectorielle ou environnementale.",
     ("Santé publique France · Maladies à déclaration obligatoire", "https://www.santepubliquefrance.fr"), saisie=unique("+Agent transmis d’un hôte", "Fièvre obligatoire", "Vaccin disponible", "Origine virale")))
+C(Carte("v71-145-06", "145-12", "prises-en-charge", "Rester à la maison", "unique", 1,
+    "Prévention des infections : quelle mesure agit sur le réservoir à l’école ?",
+    ["L’éviction d’un enfant malade"],
+    ["Scarlatine, rougeole", "Durée réglementée"],
+    "Mesure",
+    "La vaccination, elle, protège l’hôte réceptif.",
+    ("HCSP · Guide des conduites à tenir en cas de maladies infectieuses dans une collectivité d’enfants (2012)", "https://www.hcsp.fr"), saisie=unique("+L’éviction d’un enfant malade", "La vaccination des camarades", "Le port de gants par le maître", "Le lavage des tables")))
+C(Carte("v71-145-07", "145-12", "prises-en-charge", "Le moustique est un maillon", "unique", 2,
+    "Chaîne de transmission du chikungunya : quelle mesure la rompt ?",
+    ["La lutte antivectorielle"],
+    ["Eaux stagnantes", "Aedes"],
+    "Mesure",
+    "Le contrôle de l’environnement en est un autre exemple.",
+    ("HCSP · Guide des conduites à tenir en cas de maladies infectieuses dans une collectivité d’enfants (2012)", "https://www.hcsp.fr"), saisie=unique("+La lutte antivectorielle", "L’isolement aérien", "L’éviction scolaire", "La désinfection des selles")))
+C(Carte("v71-145-08", "145-12", "prises-en-charge", "Traiter avant la fièvre", "unique", 2,
+    "Prévention des maladies interhumaines : que proposer autour d’un méningocoque ?",
+    ["La prophylaxie des sujets contacts"],
+    ["Rifampicine", "Moins de dix jours"],
+    "Mesure",
+    "La vaccination la complète selon le sérogroupe.",
+    ("HCSP · Guide des conduites à tenir en cas de maladies infectieuses dans une collectivité d’enfants (2012)", "https://www.hcsp.fr"), saisie=unique("+La prophylaxie des sujets contacts", "La lutte antivectorielle", "La fermeture de l’hôpital", "Un régime alimentaire")))
+C(Carte("v71-145-09", "145-12", "prises-en-charge", "Les yeux aussi", "unique", 1,
+    "Aspiration trachéale en réanimation : quel équipement complète le masque ?",
+    ["Des lunettes en cas de projection"],
+    ["Visage", "Gestes éclaboussants"],
+    "Équipement",
+    "Les excreta et le linge sont aussi gérés avec précaution.",
+    ("HCSP · Guide des conduites à tenir en cas de maladies infectieuses dans une collectivité d’enfants (2012)", "https://www.hcsp.fr"), saisie=unique("+Des lunettes en cas de projection", "Un casque antibruit", "Une blouse stérile", "Des gants plombés")))

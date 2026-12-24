@@ -778,3 +778,17 @@ C(Carte("v71-124-19", "124-08", "medicaments", "Traiter là où ça gêne", "uni
     "Traitement",
     "Un lubrifiant peut suffire dans les formes légères.",
     ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Œstrogène local", "Œstrogène injectable", "Progestatif oral", "Androgène en gel")))
+C(Carte("v71-124-20", "124-01", "mecanismes", "Trop, puis trop peu", "unique", 2,
+    "Périménopause : comment évoluent les œstrogènes ?",
+    ["Hyper- et hypoœstrogénie en alternance"],
+    ["Cycles irréguliers", "Bouffées, mastodynies"],
+    "Évolution",
+    "C’est pourquoi les dosages hormonaux ne servent à rien.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Hyper- et hypoœstrogénie en alternance", "Effondrement en un jour", "Stabilité parfaite", "Augmentation sans arrêt")))
+C(Carte("v71-124-21", "124-01", "sante-publique", "Un an après le dernier tampon", "unique", 2,
+    "Périménopause : jusqu’à quand s’étend-elle ?",
+    ["12 mois après les dernières règles"],
+    ["Diagnostic rétrospectif", "Contraception"],
+    "Fin",
+    "Elle débute avec les premières irrégularités.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+12 mois après les dernières règles", "Le jour des dernières règles", "6 semaines après les règles", "5 ans après la ménopause")))

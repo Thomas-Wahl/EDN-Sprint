@@ -1526,3 +1526,38 @@ C(Carte("v71-331-65", "331-10", "medicaments", "Après le troisième choc", "uni
     "Dose",
     "La lidocaïne est l’autre antiarythmique possible.",
     ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+300 mg IV", "30 mg IV", "1 200 mg IV", "5 mg IV")))
+C(Carte("v71-331-66", "331-13", "prises-en-charge", "Froid n’est pas mort", "unique", 2,
+    "ACR : quelle température justifie de prolonger la réanimation ?",
+    ["Une hypothermie profonde"],
+    ["Avalanche, noyade", "ECMO"],
+    "Situation",
+    "« Pas mort tant que pas réchauffé et mort ».",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Une hypothermie profonde", "Une fièvre à 40 °C", "Une température normale", "Une hyperthermie maligne")))
+C(Carte("v71-331-67", "331-13", "prises-en-charge", "Le cœur reste plat", "unique", 2,
+    "Quel tracé, au-delà de 20 minutes sans cause curable, fait arrêter la réanimation ?",
+    ["Une asystolie persistante"],
+    ["EtCO2 basse", "Équipe d’accord"],
+    "Tracé",
+    "Des mydriases ne suffisent pas à décider.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Une asystolie persistante", "Une fibrillation ventriculaire récidivante", "Une tachycardie ventriculaire", "Un rythme agonique qui s’accélère")))
+C(Carte("v71-331-68", "331-13", "sante-publique", "Il l’avait écrit", "unique", 2,
+    "Arrêt cardiaque en EHPAD : quel document peut faire interrompre les manœuvres ?",
+    ["Des directives anticipées"],
+    ["Refus écrit", "Validité illimitée"],
+    "Document",
+    "Les souhaits exprimés à la personne de confiance comptent aussi.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Des directives anticipées", "Un certificat de naissance", "Une ordonnance de statine", "Un contrat de séjour")))
+C(Carte("v71-331-69", "331-13", "prises-en-charge", "Le caillot fond lentement", "unique", 3,
+    "ACR : quelle cause justifie de prolonger le massage 60 à 90 minutes ?",
+    ["Une embolie pulmonaire thrombolysée"],
+    ["Altéplase", "Ventricule droit dilaté"],
+    "Cause",
+    "Hypothermie et intoxication justifient aussi une réanimation prolongée.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Une embolie pulmonaire thrombolysée", "Une hémorragie digestive massive", "Une hyponatrémie corrigée", "Une péricardite aiguë")))
+C(Carte("v71-331-70", "331-13", "prises-en-charge", "Personne n’a massé", "unique", 2,
+    "ACR : quel délai initial fait discuter l’arrêt de la réanimation ?",
+    ["Un no-flow long"],
+    ["Sans témoin", "Asystolie"],
+    "Délai",
+    "Comorbidités terminales et souhaits exprimés comptent aussi.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Un no-flow long", "Un trajet court", "Un réveil rapide", "Un massage immédiat")))

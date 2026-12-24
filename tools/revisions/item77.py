@@ -482,3 +482,24 @@ C(Carte("v71-077-12", "077-07", "medicaments", "Elle s’accumule la nuit", "uni
     "Caractéristique",
     "Même les plus courtes augmentent le risque de chute et de confusion.",
     ("HAS · Arrêt des benzodiazépines et médicaments apparentés : démarche du médecin traitant en ambulatoire (2015)", "https://www.has-sante.fr"), saisie=unique("+Demi-vie longue", "Forme orodispersible", "Prix élevé", "Nom générique")))
+C(Carte("v71-077-13", "077-08", "prises-en-charge", "Accepter celui qui consomme", "unique", 2,
+    "Réduction des risques et des dommages : quelle exigence n’est pas posée ?",
+    ["L’abstinence"],
+    ["CAARUD", "Sans jugement"],
+    "Exigence",
+    "On informe aussi sur la surdose et on fournit du matériel stérile.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+L’abstinence", "Le respect d’autrui", "La récupération des seringues", "L’information")))
+C(Carte("v71-077-14", "077-08", "prises-en-charge", "Une plaquette à la fois", "unique", 2,
+    "Dépendance aux benzodiazépines : quelle modalité de délivrance réduit les risques ?",
+    ["Délivrance fractionnée en pharmacie"],
+    ["Sept jours", "Officine unique"],
+    "Modalité",
+    "Un seul prescripteur et une dose stabilisée complètent le cadre.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Délivrance fractionnée en pharmacie", "Délivrance de trois mois", "Délivrance sans ordonnance", "Délivrance par correspondance")))
+C(Carte("v71-077-15", "077-08", "prises-en-charge", "Toujours la même quantité", "unique", 3,
+    "Mésusage de benzodiazépines sans projet d’arrêt : que viser en premier ?",
+    ["Stabiliser à une dose fixe"],
+    ["Demi-vie longue", "Pas de pics"],
+    "Objectif",
+    "L’association à un opioïde fait remettre de la naloxone.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Stabiliser à une dose fixe", "Arrêter tout le jour même", "Doubler en cas d’angoisse", "Alterner trois molécules")))

@@ -1498,3 +1498,17 @@ C(Carte("v71-148-58", "148-12", "signes", "Un angle qui gonfle", "unique", 2,
     "Zone",
     "La rougeur gagne ensuite toute la paupière supérieure.",
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+L’angle interne de l’œil", "L’angle externe de l’œil", "Le milieu du front", "Le lobe de l’oreille")))
+C(Carte("v71-148-59", "148-01", "signes", "Un seul côté du mouchoir", "unique", 1,
+    "Sinusite maxillaire bactérienne : quel écoulement est évocateur ?",
+    ["Une rhinorrhée purulente unilatérale"],
+    ["Pus au méat moyen", "Dixième jour"],
+    "Écoulement",
+    "Au moins deux critères majeurs sont nécessaires.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Une rhinorrhée purulente unilatérale", "Une rhinorrhée claire bilatérale", "Une épistaxis bilatérale", "Une larme de sang")))
+C(Carte("v71-148-60", "148-01", "complications", "Le sinus près du cerveau", "unique", 2,
+    "Sinusite aiguë de l’adulte : quelle localisation expose à une thrombose du sinus caverneux ?",
+    ["La sphénoïdite"],
+    ["Céphalée du vertex", "Scanner urgent"],
+    "Localisation",
+    "Elle s’hospitalise souvent.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+La sphénoïdite", "L’ethmoïdite antérieure", "La sinusite maxillaire", "La mastoïdite")))

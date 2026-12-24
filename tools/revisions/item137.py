@@ -444,3 +444,24 @@ C(Carte("v71-137-21", "137-05", "prises-en-charge", "Avant que ça fasse mal", "
     "Mode",
     "La présence des parents aide aussi.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+À horaires fixes", "À la demande des parents", "Au coucher seulement", "Après chaque pleur")))
+C(Carte("v71-137-22", "137-05", "medicaments", "Le masque qui fait rire", "unique", 1,
+    "Soulager la douleur d’un enfant : quel gaz pour les soins ?",
+    ["Le MEOPA"],
+    ["Protoxyde d’azote", "Trois minutes"],
+    "Gaz",
+    "On l’associe à la distraction et aux anesthésiques locaux.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Le MEOPA", "Le CO2", "L’hélium", "Le sévoflurane au lit")))
+C(Carte("v71-137-23", "137-05", "medicaments", "Une crème une heure avant", "unique", 1,
+    "Ponction veineuse chez l’enfant : quel antalgique appliquer sur la peau ?",
+    ["Un anesthésique local"],
+    ["Lidocaïne-prilocaïne", "Pansement occlusif"],
+    "Produit",
+    "Le saccharose aide aussi le nouveau-né.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Un anesthésique local", "Un dermocorticoïde", "Un antiseptique iodé", "Un émollient")))
+C(Carte("v71-137-24", "137-05", "medicaments", "Avant qu’il ne pleure", "unique", 2,
+    "Douleur postopératoire de l’enfant : quel rythme d’antalgique ?",
+    ["Systématique, à heures fixes"],
+    ["48 premières heures", "Paracétamol"],
+    "Rythme",
+    "Attendre la plainte laisse la douleur s’installer.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Systématique, à heures fixes", "À la demande des parents", "Une fois par jour", "Le soir seulement")))

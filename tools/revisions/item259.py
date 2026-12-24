@@ -955,3 +955,17 @@ C(Carte("v71-259-34", "259-07", "seuils", "Le seuil de l’anticoagulant", "uniq
     "Seuil",
     "Mobilisation et correction d’une hypovolémie complètent la prévention.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Inférieure à 20-25 g/L", "Inférieure à 40-45 g/L", "Inférieure à 35-38 g/L", "Inférieure à 5-8 g/L")))
+C(Carte("v71-259-35", "259-01", "biologie", "Née dans le tubule", "unique", 3,
+    "Protéinurie physiologique : de quelle origine est la protéine de Tamm-Horsfall ?",
+    ["Une origine tubulaire"],
+    ["Uromoduline", "Cylindres hyalins"],
+    "Origine",
+    "Elle est la principale protéine urinaire du sujet sain.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Une origine tubulaire", "Une origine glomérulaire", "Une origine plasmatique", "Une origine prostatique")))
+C(Carte("v71-259-36", "259-01", "biologie", "La bandelette aveugle", "unique", 2,
+    "Protéinurie : à quelles protéines la bandelette est-elle insensible ?",
+    ["Les chaînes légères"],
+    ["Myélome", "Électrophorèse urinaire"],
+    "Protéines",
+    "Elle détecte surtout l’albumine.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Les chaînes légères", "L’albumine", "La transferrine", "Les lipoprotéines")))

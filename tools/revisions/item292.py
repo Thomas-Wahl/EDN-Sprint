@@ -573,3 +573,17 @@ C(Carte("v71-292-11", "292-01", "signes", "Une horloge déréglée", "unique", 1
     "Signe",
     "Une altération de l’état général ou un syndrome paranéoplasique sont d’autres alertes.",
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Une modification du transit", "Une aérophagie ancienne", "Une intolérance aux épices", "Une régurgitation après le café")))
+C(Carte("v71-292-12", "292-12", "sante-publique", "Seulement si cela change la suite", "unique", 2,
+    "Bilan d’extension d’un cancer : quels examens faut-il choisir ?",
+    ["Ceux utiles à la décision"],
+    ["Stade présumé", "Sites préférentiels"],
+    "Critère de choix",
+    "Un petit cancer du sein localisé ne demande pas de scintigraphie.",
+    ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Ceux utiles à la décision", "Tous ceux disponibles", "Les plus récents", "Ceux demandés par la famille")))
+C(Carte("v71-292-13", "292-12", "mecanismes", "Là où il aime aller", "unique", 2,
+    "Extension tumorale : qu’est-ce qui guide le choix des examens ?",
+    ["Les sites métastatiques préférentiels"],
+    ["Histoire naturelle", "Stade présumé"],
+    "Guide",
+    "On se limite aux examens utiles à la décision.",
+    ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Les sites métastatiques préférentiels", "L’âge du radiologue", "Le groupe sanguin", "Le sexe du patient seul")))

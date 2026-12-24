@@ -400,3 +400,24 @@ C(Carte("v71-107-20", "107-03", "signes", "Il danse après son comprimé", "uniq
     "Mouvement",
     "On fractionne les prises ou on ajoute de l’amantadine.",
     ("Collège des enseignants de neurologie · Référentiel, item 107 Mouvements anormaux", "https://www.cen-neurologie.fr"), saisie=unique("+Des dyskinésies de milieu de dose", "Des dystonies de début de nuit", "Un tremblement de repos", "Des myoclonies d’endormissement")))
+C(Carte("v71-107-21", "107-03", "medicaments", "Le cou qui se tord", "unique", 2,
+    "Quel mouvement anormal induit le métoclopramide chez un jeune ?",
+    ["Une dystonie aiguë"],
+    ["Torticolis, crise oculogyre", "Anticholinergique"],
+    "Mouvement",
+    "Elle cède en quelques minutes au traitement.",
+    ("Collège des enseignants de neurologie · Référentiel, item 107 Mouvements anormaux", "https://www.cen-neurologie.fr"), saisie=unique("+Une dystonie aiguë", "Un tremblement d’action", "Une chorée de Sydenham", "Un hémiballisme")))
+C(Carte("v71-107-22", "107-03", "medicaments", "Il danse malgré lui", "unique", 2,
+    "Quel mouvement anormal induit la L-dopa au long cours ?",
+    ["Des dyskinésies choréiques"],
+    ["Milieu de dose", "Parkinson évolué"],
+    "Mouvement",
+    "On fractionne les prises.",
+    ("Collège des enseignants de neurologie · Référentiel, item 107 Mouvements anormaux", "https://www.cen-neurologie.fr"), saisie=unique("+Des dyskinésies choréiques", "Une dystonie aiguë", "Des myoclonies d’action", "Un tremblement orthostatique")))
+C(Carte("v71-107-23", "107-03", "medicaments", "Des secousses sous morphine", "unique", 2,
+    "Morphiniques en surdosage : quel mouvement anormal ?",
+    ["Des myoclonies"],
+    ["Somnolence", "Insuffisance rénale"],
+    "Mouvement",
+    "On réduit la dose ou on change d’opioïde.",
+    ("Collège des enseignants de neurologie · Référentiel, item 107 Mouvements anormaux", "https://www.cen-neurologie.fr"), saisie=unique("+Des myoclonies", "Un tremblement de repos", "Une chorée", "Un blépharospasme")))

@@ -499,3 +499,17 @@ C(Carte("v71-123-10", "123-04", "sante-publique", "Quand vient le gériatre", "u
     "Âge",
     "L’OMS retient un seuil plus bas pour la « personne âgée ».",
     ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+Plus de 75 ans", "Plus de 50 ans", "Plus de 95 ans", "Plus de 55 ans")))
+C(Carte("v71-123-11", "123-05", "sante-publique", "Moins de berceaux", "unique", 2,
+    "Vieillissement démographique : quel phénomène y contribue par le bas ?",
+    ["La baisse de la natalité"],
+    ["Base étroite", "Fécondité"],
+    "Phénomène",
+    "L’allongement de la vie agit par le haut.",
+    ("Insee · Bilan démographique annuel", "https://www.insee.fr"), saisie=unique("+La baisse de la natalité", "La hausse des mariages", "L’immigration des jeunes", "La baisse du chômage")))
+C(Carte("v71-123-12", "123-05", "sante-publique", "La vague de l’après-guerre", "unique", 2,
+    "Pyramide des âges française : quelle génération arrive aux grands âges ?",
+    ["Les baby-boomers"],
+    ["Nés entre 1946 et 1973", "Dépendance"],
+    "Génération",
+    "La part des plus de 75 ans va donc croître.",
+    ("Insee · Bilan démographique annuel", "https://www.insee.fr"), saisie=unique("+Les baby-boomers", "Les générations creuses de 1915", "Les milléniaux", "La génération Z")))

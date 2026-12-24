@@ -703,3 +703,24 @@ C(Carte("v71-315-17", "315-09", "medicaments", "Ne pas effacer les preuves", "un
     "Médicament",
     "Ils peuvent aussi déclencher un syndrome de lyse.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Corticoïdes", "Antipaludéens", "Paracétamol", "Fer")))
+C(Carte("v71-315-18", "315-02", "signes", "Une ombre derrière le sternum", "unique", 2,
+    "LAL de forme T : quelle masse voit-on à la radiographie ?",
+    ["Une masse médiastinale"],
+    ["Adolescent", "Syndrome cave"],
+    "Masse",
+    "Elle correspond au thymus.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Une masse médiastinale", "Une masse hépatique", "Une masse surrénale", "Une masse osseuse")))
+C(Carte("v71-315-19", "315-02", "etiologies", "L’âge des petits", "unique", 1,
+    "Quelle leucémie aiguë est la plus fréquente chez l’enfant ?",
+    ["La leucémie aiguë lymphoïde"],
+    ["CD19, CD10", "Guérison fréquente"],
+    "Type",
+    "Après 60 ans, c’est la forme myéloïde.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+La leucémie aiguë lymphoïde", "La leucémie aiguë myéloïde", "La leucémie myéloïde chronique", "La leucémie lymphoïde chronique")))
+C(Carte("v71-315-20", "315-02", "biologie", "Un bâtonnet rose", "unique", 2,
+    "Blastes au myélogramme : quelle inclusion oriente vers une leucémie aiguë myéloïde ?",
+    ["Les corps d’Auer"],
+    ["Blastes", "Cytoplasme"],
+    "Inclusion",
+    "La myéloperoxydase est également positive.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Les corps d’Auer", "Les corps de Howell-Jolly", "Les corps de Heinz", "Les corps de Lewy")))

@@ -2007,3 +2007,17 @@ C(Carte("v71-348-78", "348-12", "mecanismes", "Des urines couleur cola", "unique
     "Protéine",
     "Le remplissage abondant et précoce protège le rein.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Myoglobine", "Albumine", "Haptoglobine", "Ferritine")))
+C(Carte("v71-348-79", "348-05", "signes", "Le poumon et la peau saignent", "unique", 2,
+    "IRA avec purpura et hémoptysie : pourquoi un avis néphrologique rapide ?",
+    ["Une suspicion de vascularite"],
+    ["ANCA", "Biopsie rénale"],
+    "Motif",
+    "Une hématurie avec protéinurie le justifie également.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Une suspicion de vascularite", "Une suspicion de colique", "Une suspicion de cystite", "Une suspicion d’obstacle")))
+C(Carte("v71-348-80", "348-05", "signes", "Un greffon ou un rein seul", "unique", 2,
+    "IRA : quel terrain impose un avis néphrologique d’emblée ?",
+    ["Un patient transplanté"],
+    ["Rejet", "Tacrolimus"],
+    "Terrain",
+    "Le rein unique est l’autre terrain à signaler.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Un patient transplanté", "Un patient myope", "Un patient allergique", "Un patient sportif")))

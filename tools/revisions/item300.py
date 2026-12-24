@@ -1101,3 +1101,17 @@ C(Carte("v71-300-38", "300-07", "germes", "Le second du podium", "unique", 2,
     "Type",
     "Avec le type 16, il cause environ 70 % des cancers du col.",
     ("Collège national des gynécologues et obstétriciens français · Référentiel de gynécologie, item 300", "https://www.cngof.fr"), saisie=unique("+HPV 18", "HPV 6", "HPV 11", "HPV 1")))
+C(Carte("v71-300-39", "300-01", "sante-publique", "Plus rare qu’à l’étage du dessus", "unique", 2,
+    "Cancer du col en France : quel cancer gynécologique est plus fréquent que lui ?",
+    ["Le cancer de l’endomètre"],
+    ["Femme ménopausée", "Métrorragies"],
+    "Cancer",
+    "Le col vient aussi après l’ovaire.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+Le cancer de l’endomètre", "Le cancer de la vulve", "Le cancer du vagin", "Le cancer de la trompe")))
+C(Carte("v71-300-40", "300-01", "sante-publique", "Trois sur cinq seulement", "unique", 2,
+    "Cancer du col en France : quel point faible explique les cas restants ?",
+    ["Un dépistage insuffisamment suivi"],
+    ["Précarité", "Environ 60 %"],
+    "Point faible",
+    "L’incidence a pourtant baissé grâce au dépistage.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+Un dépistage insuffisamment suivi", "Un frottis peu fiable", "Un vaccin retiré", "Un virus plus agressif")))

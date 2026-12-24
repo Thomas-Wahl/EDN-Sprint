@@ -1180,3 +1180,10 @@ C(Carte("v71-219-42", "219-15", "imagerie", "Des biopsies même si c’est beau"
     "Geste",
     "La sérologie anti-transglutaminase oriente avant l’examen.",
     ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Des biopsies duodénales", "Des biopsies œsophagiennes étagées", "Une dilatation du pylore", "Une aspiration biliaire")))
+C(Carte("v71-219-43", "219-16", "prises-en-charge", "Un accord signé pour l’ADN", "unique", 3,
+    "Surcharge en fer, bilan : quelle formalité avant le génotypage HFE ?",
+    ["Un consentement écrit"],
+    ["Génétique", "Conseil familial"],
+    "Formalité",
+    "On le demande si la saturation dépasse 45 %.",
+    ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+Un consentement écrit", "Une autorisation du juge", "Un jeûne de trois jours", "Un avis de l’ARS")))
