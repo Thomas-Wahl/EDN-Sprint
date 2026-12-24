@@ -1819,6 +1819,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quel test, s’il est normal, oriente vers une cause centrale ?
 ~ Vertige depuis huit heures, nystagmus changeant de sens : quel test céphalique faire ?
 - Dix-Hallpike / Romberg / Manœuvre d’Epley
+~ HINTS aux urgences : quelle épreuve reste rassurante à tort dans un AVC cérébelleux ?
 
 @ r61-v70-103-50
 = Neurinome de l’acoustique : quel examen le détecte ? ⇒ IRM des conduits auditifs internes
@@ -2391,6 +2392,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Éléments faisant douter d’une SEP ? ⇒ Début après 50 ans ; Fièvre ; Atteinte du système nerveux périphérique
 ~ Qu’est-ce qui n’est pas en faveur d’une sclérose en plaques ?
 ~ Suspicion de SEP : quels éléments font chercher un autre diagnostic ?
+~ On t’annonce une SEP : quels détails du dossier te feraient douter ?
 
 @ r61-sep-h-pou1
 = Poussée de sclérose en plaques : vrai ou faux ? ⇒ Infection éliminée avant bolus
@@ -2742,6 +2744,7 @@ x Les corticoïdes sont donnés en collyre ⇄ Les corticoïdes sont donnés en 
 = Arguments en faveur d’une SEP ? ⇒ Femme de 30 ans ; Lésions périventriculaires ; Bandes oligoclonales
 ~ Quels éléments plaident pour une sclérose en plaques ?
 ~ Quel profil clinique, IRM et LCS évoque une SEP ?
+~ Névrite optique récente : quels indices rendent la SEP probable ?
 
 @ r61-sep-v2-diag-vf
 = Diagnostic de sclérose en plaques : vrai ou faux ? ⇒ Dissémination spatiale et temporelle
@@ -3006,18 +3009,21 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Quelle cellularité du LCS reste compatible avec une SEP ?
 ~ Ponction lombaire et SEP : à partir de combien de cellules douter ?
 - Plus de 100/mm³ / Entre 200 et 300/mm³ / Polynucléaires seuls
+~ LCS à 120 éléments chez une femme suspecte de SEP : quel plafond est dépassé ?
 
 @ r61-v70-104-11
 = Cécité des deux yeux et myélite étendue sur plus de 3 vertèbres : maladie ? ⇒ Neuromyélite optique
 ~ Myélite longue et cécité, anticorps anti-aquaporine 4 : diagnostic ?
 ~ Quelle maladie imite la SEP mais avec une myélite de plus de 3 segments ?
 - Maladie de Behçet / ADEM / Lupus
+~ Vomissements incoercibles, cécité d’un œil, moelle atteinte sur 5 vertèbres : quelle maladie ?
 
 @ r61-v70-104-12
 = IRM de SEP : siège très évocateur des lésions T2 ? ⇒ Périventriculaire
 ~ Où se trouvent les hypersignaux typiques de la SEP ?
 ~ Doigts de Dawson : autour de quelle structure ?
 - Méninges / Hypophyse / Os du crâne
+~ Taches ovales perpendiculaires au corps calleux : dans quelle région de l’encéphale ?
 
 @ r61-v70-104-13
 = Que signifie une lésion de SEP rehaussée par le gadolinium ? ⇒ Lésion récente
@@ -4420,6 +4426,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Parkinsonien qui voit des gens absents : quel neuroleptique est permis ?
 ~ Hallucinations d’un parkinsonien : quel médicament n’aggrave pas la motricité ?
 - Olanzapine / Cyamémazine
+~ Il parle à son frère mort, sous lévodopa réduite au minimum : quel neuroleptique choisir ?
 
 @ r61-pk-w-contre1
 = Syndrome parkinsonien et chutes dès la 1re année : diagnostic à évoquer ? ⇒ Paralysie supranucléaire progressive
@@ -5654,12 +5661,14 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Patient dément figé après un neuroleptique : quelle démence ?
 ~ Quelle maladie neurocognitive contre-indique presque tous les neuroleptiques ?
 - Korsakoff / Hydrocéphalie / Creutzfeldt-Jakob
+~ Fluctuations, visions d’enfants, raideur sous halopéridol : quel type de démence ?
 
 @ r61-v70-108-28
 = Démence évoluant en quelques semaines avec myoclonies : maladie ? ⇒ Creutzfeldt-Jakob
 ~ Déclin cognitif foudroyant et secousses musculaires : diagnostic ?
 ~ Quelle démence tue en quelques mois ?
 - Huntington / Lewy / Vasculaire
+~ Mutique en trois mois, sursauts, pseudo-périodique à l’EEG : quelle maladie à prion ?
 
 @ r61-v70-108-29
 = Aidant épuisé : quel dispositif accueille le malade quelques semaines ? ⇒ Hébergement temporaire
@@ -6052,12 +6061,14 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quel plan montre le mieux l’atrophie temporale interne ?
 ~ Plainte de mémoire, IRM demandée : quelle séquence pour l’hippocampe ?
 - Coronale osseuse / Axiale angiographique / Sagittale STIR
+~ Pour coter l’échelle de Scheltens : dans quel plan et quelle pondération lire l’IRM ?
 
 @ r61-v70-108-88
 = Troubles cognitifs : quelle séquence IRM cherche les microsaignements ? ⇒ T2*
 ~ Quelle séquence détecte l’hémosidérine ?
 ~ Hématomes lobaires répétés, 76 ans : quelle séquence demander ?
 - T1 gadolinium / Spectroscopie / T2 sagittal
+~ Avant un anticorps anti-amyloïde, compter les microbleeds : sur quelle séquence ?
 
 @ r61-v70-108-89
 = Corps de Lewy : quelle scintigraphie du cœur est anormale ? ⇒ MIBG
@@ -6640,6 +6651,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Amygdales qui se touchent presque : quel grade ?
 ~ Plus des trois quarts de l’oropharynx occupés par les amygdales : quel grade ?
 - Grade 3 / Grade 5
+~ Enfant ronfleur, luette coincée entre deux masses : quel chiffre donner aux amygdales ?
 
 @ r61-somm-w-bilan
 = Insomnie chronique : outil de bilan de première intention ? ⇒ Agenda du sommeil
@@ -7315,12 +7327,14 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Pemphigus : contre quelles protéines sont les anticorps ?
 ~ Bulles flasques et bouche érodée : quels anticorps doser ?
 - Anti-collagène VII / Anti-SSA et anti-SSB
+~ Nikolsky positif et bouche à vif : quelles cibles moléculaires chercher au sérum ?
 
 @ r61-dbai-x-bio
 = Dermatose bulleuse : quelle bulle biopsier pour l’histologie ? ⇒ Bulle récente
 ~ Biopsier une bulle : laquelle choisir ?
 ~ Plusieurs bulles : laquelle donner à l’histologiste ?
 - Bulle percée la veille / Bulle surinfectée
+~ Bulles d’hier, croûtes d’une semaine, érosions : où placer le punch ?
 
 @ r61-dbai-x-dec
 = Pemphigoïde bulleuse : classe médicamenteuse déclenchante à rechercher ? ⇒ Gliptines
@@ -7333,6 +7347,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Associez chaque examen à son résultat typique. ⇒ IFD pemphigoïde : linéaire
 ~ Relie chaque examen de peau à son image.
 ~ Pemphigus ou pemphigoïde : que montre chaque examen ?
+~ Résille ou ligne à l’immunofluorescence : à quelle maladie bulleuse va chaque image ?
 
 @ r61-dbai-x-pb1
 = Pemphigoïde bulleuse : vrai ou faux ? ⇒ Vrai
@@ -7346,6 +7361,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ À {80-90} ans, il se gratte, plaques rouges, pas de bulle : que craindre ?
 ~ Prurit tenace du grand âge avec plaques gonflées : quelle maladie ?
 - Dermatite herpétiforme / Prurit sénile
+~ Insomnie par démangeaisons à 84 ans, placards urticariens fixes : quelle maladie débute ?
 
 @ r61-v70-112-01
 = Pemphigoïde : que montre la recherche du signe de Nikolsky ? ⇒ Négatif
@@ -7927,6 +7943,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Combien de temps après le début d’un médicament l’exanthème apparaît-il ?
 ~ Première prise d’amoxicilline : quand attendre un exanthème maculopapuleux ?
 - Moins d’une heure / 2 à 3 mois
+~ Plaques rouges au neuvième jour d’antibiotique : est-ce dans la fenêtre habituelle ?
 
 @ r61-toxi-w-nec-scorten
 = Score pronostique d’une nécrolyse épidermique toxique ? ⇒ SCORTEN
@@ -9914,6 +9931,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ L’os de l’adulte manque de minéral mais pas de trame : quelle maladie ?
 ~ Équivalent adulte du rachitisme ?
 - Ostéopétrose / Dysplasie fibreuse
+~ Douleurs du bassin, phosphore bas, carence en vitamine D à 40 ans : quelle maladie osseuse ?
 
 @ r61-osp-v-dmo
 = Corticothérapie prévue plus de 3 mois à ≥ 7,5 mg/j. Examen osseux ? ⇒ Ostéodensitométrie
@@ -10240,6 +10258,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quel site se casse le plus tôt après la ménopause ?
 ~ 57 ans, chute de sa hauteur sur la main : quelle fracture annonciatrice ?
 - Fémur / Côte / Bassin
+~ Pouteau-Colles d’une femme de 56 ans : quel site fragile avertit en premier ?
 
 @ r61-v70-128-26
 = Dénosumab : quelle cible ? ⇒ RANKL
@@ -10464,6 +10483,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Épaule arthrosique, tête remontée : quelle lésion en est la cause ?
 ~ Pourquoi la tête de l’humérus monte-t-elle vers l’acromion ?
 - Rupture du long biceps isolée / Paralysie du nerf axillaire
+~ Espace sous l’acromion inférieur à 7 mm sur l’omarthrose : quelle lésion tendineuse ?
 
 @ r61-arth-w-gon
 = Gonarthrose sur genu varum : compartiment pincé ? ⇒ Fémorotibial médial
@@ -10489,6 +10509,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Arthrose : où l’interligne se pince-t-il ?
 ~ Radio d’un genou usé : comment est le pincement ?
 - Absent, même tardivement / Au centre, partout pareil
+~ Condyle et plateau tibial se touchent, mais seulement en dedans : que dit la radio ?
 
 @ r61-arth-w2-dd1
 = Associer chaque localisation arthrosique à un diagnostic différentiel. ⇒ Appariement
@@ -10519,6 +10540,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quel mouvement passif est réduit tôt dans l’arthrose de l’épaule ?
 ~ Épaule raide à 70 ans, craquements : quelle rotation tester coude au corps ?
 - Interne seule / Indifférente / Interne forcée
+~ Elle n’arrive plus à écarter l’avant-bras, coude collé : quelle rotation est perdue ?
 
 @ r61-v70-129-05
 = Gonarthrose fémoropatellaire : quel signe à l’examen ? ⇒ Rabot
@@ -11545,6 +11567,7 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 ~ MMSE normal chez un universitaire qui se plaint : quel autre test ?
 ~ Quel test bref dépiste mieux les troubles légers que le MMSE ?
 - Grille AGGIR / Test de Fagerström
+~ Fonctions exécutives fines, cadre retraité : quel test remplace un MMSE trop facile ?
 
 @ r61-tnc-v-tsh
 = Trouble neurocognitif : dosage hormonal du bilan recommandé ? ⇒ TSH
@@ -11667,6 +11690,7 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 ~ Quel test cognitif courant se note de 0 à 30 ?
 ~ Orientation, trois mots, calcul, dessin : quel test ?
 - Test de l’horloge / Score EVA
+~ « Citron, clé, ballon », puis 100 moins 7 : de quel test sont ces épreuves ?
 
 @ r61-tnc-w-spcd
 = Symptôme psychocomportemental le plus fréquent dans la maladie d’Alzheimer ? ⇒ Apathie
@@ -11903,6 +11927,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quel test rapide combine mots et horloge ?
 ~ Consultation de 15 minutes, plainte de mémoire : quel test court utiliser ?
 - Rorschach / Hamilton / Barthel
+~ Trois mots à retenir, une horloge à dessiner : comment s’appelle ce test éclair ?
 
 @ r61-v70-132-23
 = Bilan de démence : quelle recherche si comportement à risque ? ⇒ Sérologie VIH
@@ -13250,6 +13275,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Enfant figé, sans expression, qui ne réclame rien : que traduit-il ?
 ~ Douleur longue de l’enfant : quel nom pour cette immobilité silencieuse ?
 - Timidité normale / Crise d’absence
+~ Leucémie, enfant qui ne pleure plus et ne bouge plus : quel nom porte ce repli ?
 
 @ r61-dlre-w-soin
 = Nouveau-né, prise de sang au talon : moyen antalgique non médicamenteux ? ⇒ Solution sucrée orale
@@ -13349,6 +13375,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Ventre douloureux sous clozapine : quelle complication digestive craindre ?
 ~ Clozapine et constipation : quel risque grave ?
 - Appendicite / Hépatite médicamenteuse
+~ Schizophrène constipé sous antipsychotique, vomissements : quel accident digestif craindre ?
 
 @ r61-dvul-q-psy2
 = Douleur et trouble psychiatrique : vrai ou faux ? ⇒ Évaluation somatique nécessaire
@@ -13410,6 +13437,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ En psychiatrie, à quel moment évaluer la douleur ?
 ~ Douleur du patient psychiatrique : quel rythme de dépistage ?
 - Uniquement en cas d’agitation / Une seule fois à l’entrée
+~ Unité psychiatrique : une seule évaluation de la douleur suffit-elle pendant le séjour ?
 
 @ r61-dvul-w-dys
 = Sujet âgé dément non communicant : échelle de douleur adaptée ? ⇒ Algoplus
@@ -13423,6 +13451,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Douleur décrite de façon étrange par un schizophrène : quel piège ?
 ~ Plainte corporelle délirante : quelle erreur éviter ?
 - Provoquer une addiction / Vexer la famille
+~ « Un serpent mord mon estomac », dit-il : que risque-t-on en criant au délire ?
 
 @ r61-tsom-m-org2
 = Plainte somatique : éléments orientant vers une cause organique ? ⇒ Signes physiques ; Anomalies biologiques ; Fièvre ; Amaigrissement
@@ -13453,6 +13482,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Quel type d’outil mesure la douleur d’une personne non verbale ?
 ~ Adulte autiste mutique qui se frappe la joue : comment évaluer ?
 - Entretien libre / EVA / Dessin commenté
+~ Il ne parle pas et refuse la réglette : que coter pour estimer sa douleur ?
 
 @ r61-v70-138-05
 = Personnalité borderline et douleur chronique : quelle classe prescrire avec le plus de prudence ? ⇒ Opioïdes
@@ -13473,6 +13503,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Quel passage à l’acte redouter chez un patient douloureux depuis des années ?
 ~ « Je ne tiendrai plus longtemps avec ce dos » : quel risque évaluer ?
 - Fugue dissociative / Autisme / Pyromanie
+~ Lombalgique depuis huit ans, isolé, opioïdes à la maison : que faut-il oser demander ?
 
 @ r61-v70-138-08
 = Nouveau-né piqué au talon : quelle échelle de douleur aiguë ? ⇒ DAN
@@ -15240,12 +15271,14 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Bébé de {5-10} semaines avec 38,6 °C : que faire ?
 ~ Avant 3 mois, une fièvre impose quelle démarche ?
 - Bain tiède et réévaluation à 48 h / Vaccination différée
+~ 39 °C à six semaines de vie, bon teint : peut-il rester chez lui ?
 
 @ r61-fiev-w-urg-vf
 = Fièvre aiguë et urgence : vrai ou faux ? ⇒ Purpura, sepsis, neutropénie
 ~ Fièvre : quand se presser ?
 ~ Urgence fébrile : tri du vrai et du faux.
 + Un nourrisson de moins de 3 mois est examiné sans délai ⇄ Un nourrisson de moins de 3 mois peut attendre 3 jours
+~ Quelles fièvres ne peuvent pas attendre demain ? Trie le vrai du faux.
 
 @ r61-fiev-x-ad1
 = qSOFA : associe chaque critère à son seuil. ⇒ Fréquence respiratoire : ≥ 22/min
@@ -15352,6 +15385,7 @@ x Toute fièvre de 24 heures mérite un antibiotique ⇄ La plupart des fièvres
 ~ Quelle durée de fièvre isolée impose une nouvelle consultation ?
 ~ Enfant de 3 ans à 39 °C depuis lundi, souriant : quel délai donner aux parents ?
 - 6 jours / 2 semaines / 6 heures
+~ Fièvre nue chez un enfant qui joue : au bout de quel délai le revoir ?
 
 @ r61-v70-147-06
 = À partir de quelle température parle-t-on de fièvre ? ⇒ 38 °C
@@ -17081,6 +17115,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Diabétique âgé, oreille douloureuse qui ne guérit pas : quelle imagerie ?
 ~ Otite externe nécrosante possible : quels examens d’image ?
 - IRM cardiaque / Radiographie du crâne
+~ Pseudomonas dans l’oreille d’un diabétique, douleur nocturne : comment voir l’os atteint ?
 
 @ r61-oto-b3-ext1
 = Otite externe aiguë : signes ? ⇒ Douleur à la traction du pavillon ; Douleur à la pression du tragus ; Conduit auditif œdématié
@@ -24824,6 +24859,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Qu’est-ce qui rend dépendant un sujet âgé à l’hôpital ?
 ~ Hospitalisation gériatrique : quelle pratique entraîne une perte de marche ?
 - Repas pris au fauteuil / Visites familiales / Port de lunettes
+~ Entré en marchant, sorti en fauteuil après une pneumonie : quelle erreur de soins ?
 
 @ r61-smit-w-def
 = Épidémie étendue à plusieurs continents : terme ? ⇒ Pandémie
@@ -25986,6 +26022,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que révèle un traceur sucré dans une démence atypique ?
 ~ 58 ans, langage perturbé, IRM normale, TEP demandée : que mesure-t-elle ?
 - Protéine tau / Fer cérébral / Température du cortex
+~ Zones froides pariétales à la TEP : quel carburant du neurone y est moins capté ?
 
 @ r61-v71-108-03
 = Quel score cote de 0 à 4 l’atrophie de l’hippocampe à l’IRM ? ⇒ Scheltens
@@ -26006,12 +26043,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle orientation de coupe montre le mieux les hippocampes ?
 ~ Demande d’IRM pour suspicion d’Alzheimer : quelle coupe préciser ?
 - Tangentiel / Panoramique / Curviligne
+~ Axial, sagittal ou autre : quelle orientation d’IRM pour juger la corne temporale ?
 
 @ r61-v71-108-06
 = Quelle séquence d’IRM révèle de vieux microsaignements ? ⇒ T2*
 ~ Sur quelle séquence l’hémosidérine fait-elle des points noirs ?
 ~ Hématome lobaire à 80 ans, angiopathie amyloïde suspectée : quelle séquence ?
 - T1 sans injection / Tractographie / Spectroscopie
+~ Patient hypertendu, points noirs dans les noyaux gris : sur quelle séquence les vois-tu ?
 
 @ r61-v71-115-02
 = Quel mot désigne une réaction de la peau à un médicament ? ⇒ Toxidermie
@@ -26115,6 +26154,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ À quoi ressemble une interphalangienne rongée en son centre ?
 ~ Doigts rouges et raides, CRP normale, érosions centrales : quelle image ?
 - Oreille de Mickey / Tasse et soucoupe / Verre de montre
+~ Index gonflé par poussées, centre de l’articulation creusé : quelle comparaison animale ?
 
 @ r61-v71-131-03
 = Trois semaines après une chute, un vieillard ralentit : quel saignement chercher ? ⇒ Hématome sous-dural chronique
@@ -26384,6 +26424,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle complication intestinale de la clozapine peut tuer ?
 ~ Schizophrène sous clozapine, ventre ballonné, dix jours sans selles : quelle complication ?
 - Appendicite / Hernie étranglée / Colite à Clostridioides
+~ Pourquoi surveiller le transit de tout patient sous clozapine ?
 
 @ r61-v71-138-02
 = Quel effet indésirable tord le cou au début d’un antipsychotique ? ⇒ Dystonie aiguë
@@ -27381,6 +27422,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Syndrome de Balint progressif, acuité normale : quelle maladie ?
 ~ Il rate la poignée, lit mal, trois paires de lunettes inutiles : quel diagnostic ?
 - Démence à corps de Lewy / Paralysie supranucléaire progressive / Hydrocéphalie chronique
+~ Elle voit bien mais ne trouve plus son verre sur la table : quel diagnostic ?
 
 @ r61-v71-108-22
 = Trouble isolé du langage pendant deux ans : quelle entité dégénérative ? ⇒ Aphasie primaire progressive

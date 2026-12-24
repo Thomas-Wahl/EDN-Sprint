@@ -340,6 +340,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Occlusion colique gauche : quelle portion risque la rupture diastatique ?
 ~ Quel segment du côlon se distend jusqu’à la perforation ?
 - Rectum / Canal anal / Appendice
+~ Loi de Laplace, tumeur sigmoïdienne, valvule étanche : quelle partie du côlon éclate ?
 
 @ r61-v70-301-04
 = Cancer colorectal : quelle aire ganglionnaire palper à distance ? ⇒ Sus-claviculaire gauche
@@ -467,6 +468,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Dans quel délai débuter le traitement adjuvant ?
 ~ Colectomie il y a 10 jours, pT3N1 : quand commencer au plus tard ?
 - 3 jours / 4 mois / 9 mois
+~ Trois ganglions atteints sur la pièce de colectomie : jusqu’à quand débuter le FOLFOX ?
 
 @ r61-v70-301-23
 = Cancer colorectal : combien de nouveaux cas par an en France ? ⇒ ≈ 47 000
@@ -697,6 +699,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Grain de beauté inquiétant : que fait-on en premier ?
 ~ Lésion noire asymétrique : comment la prélever ?
 - Laser puis contrôle / Grattage à la curette
+~ Tache noire de 9 mm qui a changé : biopsier un bout ou faire autrement ?
 
 @ r61-tcut-v-prev-carc
 = Prévention des carcinomes cutanés : vrai ou faux ? ⇒ Photoprotection, surveillance, kératoses
@@ -745,6 +748,7 @@ x Les cabines UV sont sans risque ⇄ Les cabines UV sont cancérogènes
 ~ Lésion de peau douteuse : que faut-il avant de la traiter ?
 ~ Quel examen donne le nom d’une tumeur de la peau ?
 - Dosage du S100 / Crème anticancéreuse d’épreuve
+~ Nodule de la joue qui saigne, crème proposée par un proche : que réclamer d’abord ?
 
 @ r61-tcut-w-prev-car
 = Carcinomes cutanés : principal facteur de risque à réduire ? ⇒ Exposition solaire cumulée
@@ -2883,6 +2887,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 ~ Ganglion du médiastin qui brille au TEP : que faire avant d’opérer ?
 ~ TEP positif au médiastin : que faut-il obtenir en plus ?
 - Chimiothérapie sans attendre / Second TEP immédiat
+~ SUV à 5 en aire 4R, malade opérable : renoncer au bloc ou aller plus loin ?
 
 @ r61-kbp-q-img2
 = Suspicion de cancer bronchique : premier examen d’imagerie en coupe ? ⇒ Scanner thoracique injecté
@@ -2989,6 +2994,7 @@ x L’âge seul interdit l’opération ⇄ L’état général compte plus que 
 ~ Cancer du poumon : comment chercher des métastases du cerveau ?
 ~ Quel examen voit le mieux de petites métastases cérébrales ?
 - Électroencéphalogramme / Ponction lombaire
+~ Bilan avant lobectomie, neurologie normale : quelle imagerie de l’encéphale préférer ?
 
 @ r61-kbp-v-periph
 = Tumeur pulmonaire périphérique hors de portée du fibroscope. Moyen de preuve ? ⇒ Biopsie transthoracique
@@ -3092,6 +3098,7 @@ x Seuls les fumeurs en souffrent ⇄ Un non-fumeur peut en être atteint
 ~ TEP-scanner d’un cancer du poumon : quel intérêt ?
 ~ Que cherche le TEP au FDG dans un cancer bronchique ?
 - Fonction cardiaque / Mutation EGFR
+~ Sucre marqué injecté avant de décider d’une lobectomie : que veut-on savoir ?
 
 @ r61-kbp-w-inv-ebus
 = Adénopathie médiastinale à prélever, sans chirurgie : technique ? ⇒ Écho-endoscopie bronchique
@@ -3938,6 +3945,7 @@ x Le cancer naît surtout au centre de la glande ⇄ Le cancer naît surtout en 
 = Associe chaque présentation du cancer de la prostate à son stade. ⇒ Localisé : asymptomatique ; métastatique : douleurs osseuses
 ~ Prostate : quel signe à quel stade ?
 ~ Relie chaque stade du cancer de la prostate à sa présentation.
+~ PSA isolé, rétention, douleurs osseuses : à quelle étape de la maladie chacun ?
 
 @ r61-pros-v-tr-vf
 = Toucher rectal et cancer de la prostate : vrai ou faux ? ⇒ Nodule dur, irrégulier, indolore
@@ -4182,6 +4190,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Hémospermie répétée chez un homme de {52-68} ans : quel organe explorer ?
 ~ Hémospermie après la cinquantaine : quelle tumeur écarter ?
 - Pénis / Urètre / Côlon
+~ Partenaire inquiète d’un éjaculat rouge, patient de 61 ans : quelle glande examiner ?
 
 @ r61-v69-310-07
 = Cancer de la prostate, jambe gonflée, Doppler normal : quelle cause ? ⇒ Adénopathies pelviennes
@@ -4326,12 +4335,14 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Nodule prostatique dur sans franchissement de capsule : stade T ?
 ~ Quel stade T pour une tumeur palpable intra-prostatique ?
 - T0 / Tx / Tis
+~ Induration d’un lobe au toucher, capsule respectée à l’IRM : quelle cotation locale ?
 
 @ r61-v70-310-18
 = Cancer de la prostate envahissant les vésicules séminales : quel stade ? ⇒ T3b
 ~ IRM : vésicules séminales infiltrées, quel stade T ?
 ~ Quel stade pour une tumeur atteignant une vésicule séminale ?
 - T1a / T0 / T2c
+~ Extension vers les glandes qui surmontent la prostate : quelle cotation locale ?
 
 @ r61-v70-310-19
 = Troubles mictionnels chez un homme de 70 ans : quelle cause d’abord ? ⇒ Hypertrophie bénigne
@@ -4345,24 +4356,28 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Hormonothérapie prostatique prolongée : quelle complication du squelette ?
 ~ Quel effet osseux de la suppression androgénique surveiller ?
 - Pseudarthrose / Ostéopétrose / Ostéite aseptique
+~ Trois ans d’analogue de la LH-RH, douleur vertébrale brutale : quel accident osseux ?
 
 @ r61-v70-310-21
 = Fractures et douleurs osseuses diffuses : quel dosage enzymatique s’élève dans la prostate métastatique ? ⇒ Phosphatases alcalines
 ~ Métastases condensantes : quelle enzyme sanguine est haute ?
 ~ Quel marqueur osseux suit l’extension prostatique ?
 - Créatine kinase / Trypsine / Cholinestérase
+~ Os qui se condensent partout, calcium normal : quelle enzyme grimpe avec les ostéoblastes ?
 
 @ r61-v70-310-22
 = Rectum envahi par un cancer prostatique : quel symptôme ? ⇒ Syndrome rectal
 ~ Faux besoins et cancer de la prostate connu : que craindre ?
 ~ Quel syndrome digestif traduit un stade T4 postérieur ?
 - Hématémèse / Iléus / Reflux
+~ Ténesme, épreintes, glande pierreuse au toucher : quel syndrome d’envahissement ?
 
 @ r61-v70-310-23
 = Compression médullaire d’un cancer prostatique jamais traité : quelle hormonothérapie en urgence ? ⇒ Antagoniste de la LH-RH
 ~ Quel traitement hormonal agit vite sans pic de testostérone ?
 ~ Métastases menaçant la moelle : comment éviter l’effet flare ?
 - Corticoïde inhalé / Œstradiol en patch / Finastéride
+~ Jambes faibles, PSA à 900, aucun traitement : quelle classe castre en trois jours ?
 
 @ r61-v70-310-24
 = Signe général du cancer prostatique métastatique ? ⇒ Asthénie et amaigrissement
@@ -4376,12 +4391,14 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Fièvre et brûlures : comment est la prostate au doigt ?
 ~ Quel toucher rectal oriente vers une infection ?
 - Disparition de la glande / Sillon médian dur / Consistance de bois
+~ Homme de 40 ans, 39 °C, dysurie : que sent le doigt avec prudence ?
 
 @ r61-v70-310-26
 = Cancer prostatique progressant malgré une testostérone effondrée : quel terme ? ⇒ Résistant à la castration
 ~ PSA qui remonte avec testostérone effondrée : comment nommer ce stade ?
 ~ Quel nom porte l’échappement à l’hormonothérapie ?
 - Dépendant des œstrogènes / Guéri biologiquement / Oligosymptomatique
+~ PSA doublé en trois mois, testostérone à 0,2 ng/mL : à quel stade est-on ?
 
 @ r61-v70-310-27
 = PSA : à partir de quelle valeur est-il habituellement anormal ? ⇒ 4 ng/mL
@@ -5871,6 +5888,7 @@ x Une cytologie négative exclut un cancer ⇄ Une cytologie négative n’exclu
 ~ Mammographie de dépistage jugée normale : que se passe-t-il ensuite ?
 ~ Pourquoi le résultat du dépistage du sein arrive-t-il plus tard ?
 - Biopsie de contrôle / IRM systématique
+~ « Rien à signaler » dit la radiologue, clichés envoyés ailleurs : pour quoi faire ?
 
 @ r61-sein-w-dep-surdiag
 = Dépistage : cancer qui ne se serait jamais manifesté du vivant. Terme ? ⇒ Surdiagnostic
@@ -6162,12 +6180,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Femme de 50 ans : qui la convoque pour sa première mammographie ?
 ~ Courrier de dépistage du cancer du sein : quel expéditeur ?
 - Le ministère de l’Éducation / Le pharmacien / Le radiologue
+~ Elle change de région à 55 ans : quel organisme lui adresse désormais l’invitation ?
 
 @ r61-v69-312-06
 = Boule du sein palpée un an après une mammographie normale : que faire ? ⇒ Examen et imagerie sans attendre
 ~ Dépistage normal l’an dernier, nodule récent du sein : quelle conduite ?
 ~ Nodule apparu entre deux mammographies de dépistage : quelle décision ?
 - Avancer le dépistage de six mois / Se fier au résultat précédent / Demander une troisième lecture
+~ « J’attends ma prochaine convocation », dit-elle en montrant une boule : que répondre ?
 
 @ r61-v69-312-07
 = Hyperplasie atypique du sein opérée : quel suivi par mammographie ? ⇒ Chaque année pendant 10 ans
@@ -6188,6 +6208,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Femme de {76-80} ans en forme : comment décider d’une mammographie de dépistage ?
 ~ Fin du dépistage organisé du sein : que propose-t-on ensuite ?
 - Palpation mensuelle imposée / Invitation automatique / Interdiction de mammographie
+~ Plus de courrier depuis ses 75 ans : comment choisir la suite avec elle ?
 
 @ r61-v69-312-10
 = Quel quadrant du sein porte le plus de cancers ? ⇒ Supéro-externe
@@ -6443,12 +6464,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Sur mille mammographies de dépistage : combien de cancers ?
 ~ Quel rendement du dépistage mammaire organisé ?
 - Environ 50 / Environ 300 / Environ 150
+~ Expliquer le dépistage à une patiente : sur 1 000 femmes, combien apprennent un cancer ?
 
 @ r61-v70-312-12
 = Seconde lecture des mammographies : quelle part des cancers rattrape-t-elle ? ⇒ Environ 5 %
 ~ Combien de cancers sont vus seulement au second regard ?
 ~ Quel gain de détection la double lecture apporte-t-elle ?
 - Environ 95 % / Environ 30 % / Environ 70 %
+~ Un autre radiologue relit les clichés normaux : quelle fraction des tumeurs repère-t-il ?
 
 @ r61-v70-312-13
 = Femme de 45 ans sans facteur de risque : quel dépistage mammaire ? ⇒ Examen clinique annuel
@@ -6469,12 +6492,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Mutation BRCA : quelle autre glande féminine est à risque ?
 ~ Porteuse de BRCA2 : quel organe enlever à titre préventif ?
 - Col utérin / Parathyroïde / Côlon droit
+~ Mutée BRCA2, 45 ans, famille constituée : quelle glande discuter de retirer ?
 
 @ r61-v70-312-16
 = Dépistage : que signifie un « cancer de l’intervalle » pour l’évaluation ? ⇒ Limite de sensibilité
 ~ Cancer apparu entre deux dépistages : quelle propriété du test est en cause ?
 ~ Quel indicateur de qualité reflètent les cancers de l’intervalle ?
 - Manque d’invitation / Biais de publication
+~ Tumeur palpée huit mois après des clichés normaux : quelle faiblesse du test révèle-t-elle ?
 
 @ r61-v70-312-17
 = Quelle participation l’Europe recommande-t-elle au dépistage du sein ? ⇒ Plus de 70 %
@@ -6488,6 +6513,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Pourquoi la mammographie 3D voit-elle mieux dans un sein dense ?
 ~ Quel défaut de la mammographie classique corrige la tomosynthèse ?
 - Moins de temps de lecture / Pas de machine / Plus de confort
+~ Coupes fines reconstruites du sein : quel gain par rapport au cliché à plat ?
 
 @ r61-v70-312-19
 = Dépistage du sein : quel taux de réduction de la mortalité attribuée ? ⇒ 15 à 20 %
@@ -7234,11 +7260,13 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ LAM3 probable avec CIVD : que donner tout de suite ?
 ~ Leucémie promyélocytaire suspectée : quel médicament sans attendre ?
 - Imatinib / Rituximab
+~ Corps d’Auer en fagots, fibrinogène à 0,8 g/L : quelle molécule ce soir ?
 
 @ r61-lam-u-grav2
 = Leucémie aiguë : signes de gravité ? ⇒ Choc septique sur neutropénie ; CIVD ; Hyperleucocytose ; Syndrome de lyse
 ~ Leucémie aiguë : quelles situations menacent la vie ?
 ~ Quels signes rendent une leucémie aiguë urgente ?
+~ Blastes à 150 G/L, fièvre, potassium qui monte : quels dangers immédiats ?
 
 @ r61-lam-u-nfs1
 = Hémogramme et leucémie aiguë : vrai ou faux ? ⇒ Leucocytes variables, frottis indispensable
@@ -7286,6 +7314,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Leucémie aiguë : que voit-on sur la peau quand les plaquettes manquent ?
 ~ Quel signe cutané trahit la baisse des plaquettes dans une leucémie ?
 - Ictère / Érythrodermie
+~ Blastes dans la moelle, plaquettes à 9 G/L : que voit-on aux chevilles ?
 
 @ r61-lam-w-nfs
 = Hémogramme : anomalie très évocatrice de leucémie aiguë ? ⇒ Blastes circulants
@@ -7333,6 +7362,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Quelle caractéristique évolutive rend cette anémie gênante dès 8 g/dL ?
 ~ Hb 8 g/dL, essoufflé au premier étage, malade depuis 10 jours : pourquoi ?
 - Macrocytose / Hémolyse chronique / Excès de fer
+~ Même hémoglobine chez un carencé chronique, bien supportée : qu’est-ce qui diffère ici ?
 
 @ r61-v70-315-07
 = Blastes, D-dimères très élevés, fibrinogène à 0,8 g/L : quel type ? ⇒ Promyélocytaire
@@ -7615,12 +7645,14 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ LMC suspectée : quel test l’affirme ?
 ~ Myélémie et basophilie : que chercher en biologie moléculaire ?
 - Mutation CALR / Test de Coombs
+~ Rate à l’ombilic, leucocytes à 120 G/L, tous les stades présents : quel test ?
 
 @ r61-smp-u-bio2
 = Polyglobulie de Vaquez (OMS) : seuil d’hémoglobine chez l’homme ? ⇒ > 16,5 g/dL
 ~ Vaquez chez l’homme : au-dessus de quelle hémoglobine ?
 ~ Polyglobulie masculine selon l’OMS : quel chiffre d’hémoglobine ?
 - > 15 g/dL / > 18,5 g/dL
+~ Homme rougeaud, prurit à la douche : quel chiffre d’hémoglobine fait le critère ?
 
 @ r61-smp-u-def1
 = Syndromes myéloprolifératifs : vrai ou faux ? ⇒ Clonaux, chroniques, avec maturation
@@ -8631,6 +8663,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Néphropathie du myélome : que sais-tu ?
 ~ Néphropathie par cylindres de chaînes légères : tri du vrai et du faux.
 + Les AINS la favorisent ⇄ L’hydratation la favorise
+~ AINS, déshydratation, chaînes légères qui précipitent : trie le vrai du faux.
 
 @ r61-mye-m3-rein1
 = Associer chaque atteinte rénale du myélome à son trait ⇒ Appariement
@@ -8731,6 +8764,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome et rein qui lâche, urines pleines de chaînes légères : quelle lésion ?
 ~ Rein aigu du myélome : quel diagnostic domine ?
 - Nécrose corticale / Thrombose de l’artère rénale
+~ Bandelette pauvre en albumine, protéinurie à 6 g, dos douloureux : quelle lésion rénale ?
 
 @ r61-mye-w-asympt
 = Myélome indolent (smoldering) : définition ? ⇒ Myélome sans atteinte d’organe
@@ -9578,6 +9612,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Erreur de dose et patient malade : où déclarer ?
 ~ Le patient a souffert d’une erreur de médicament : quel centre prévenir ?
 - Assurance maladie / Mairie
+~ Dix fois la dose de méthotrexate, aplasie : à quelle structure notifier l’effet ?
 
 @ r61-iatr-g-bio1
 = Établissement de santé, incident grave sur dispositif médical : à qui le signaler ? ⇒ Correspondant local de matériovigilance
@@ -9815,18 +9850,21 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ Quel dernier élément vérifier avant d’administrer ?
 ~ Ampoule prévue en intramusculaire, seringue branchée sur la perfusion : quel « B » est faux ?
 - Bonne couleur / Bon service / Bon fournisseur
+~ Injection destinée au muscle, passée dans la veine : quelle vérification a manqué ?
 
 @ r61-v70-325-18
 = Potassium concentré injectable : quelle règle de stockage ? ⇒ Hors des chariots, à part
 ~ Où ranger cette ampoule dangereuse dans un service ?
 ~ Ampoules de KCl mêlées au sérum physiologique : quelle correction ?
 - Dans la blouse / Au poste de garde libre / Au chevet du malade
+~ Potassium pris pour du NaCl, accident évité de peu : comment ranger les ampoules ?
 
 @ r61-v70-325-19
 = Effet qui disparaît à l’arrêt du médicament : quel critère d’imputabilité ? ⇒ Chronologique
 ~ À quel groupe de critères appartient l’évolution à l’arrêt ?
 ~ Éruption partie trois jours après l’arrêt de l’allopurinol : quel critère ?
 - Statistique / Pharmacocinétique / Génétique
+~ Guérison en quelques jours après l’arrêt : quel type d’argument en pharmacovigilance ?
 
 @ r61-v70-325-20
 = Quelle commission examine une demande d’indemnisation amiable ? ⇒ CCI
@@ -11268,6 +11306,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Plaquettes divisées par trois et phlébite sous héparine : quel diagnostic ?
 ~ Au {7-10}e jour d’héparine, plaquettes effondrées et caillot : que penser ?
 - Carence en vitamine B12 / Déficit en protéine S
+~ Prothèse de hanche, HBPM depuis neuf jours, 80 G/L et jambe bleue : quel diagnostic ?
 
 @ r61-med-ov3-iec1
 = HTA sous {ramipril|périndopril|énalapril}, test de grossesse positif : conduite ? ⇒ Arrêter l’IEC et le remplacer
@@ -11467,6 +11506,7 @@ x Le vérapamil est conseillé si le cœur est défaillant ⇄ Le vérapamil est
 ~ ISRS : que sais-tu ?
 ~ Sertraline et autres : tri du vrai et du faux.
 + Des troubles sexuels sont possibles ⇄ Une agranulocytose est fréquente
+~ Fluoxétine, sodium, saignement, sexualité : trie le vrai du faux.
 
 @ r61-med-v-paracetamol-vf
 = Bon usage du paracétamol : vrai ou faux ? ⇒ Hépatotoxique en surdosage
@@ -11563,6 +11603,7 @@ x La dose se prend le soir ⇄ La dose se prend le matin
 = Effets indésirables des ISRS ? ⇒ Hyponatrémie ; Nausées ; Troubles sexuels
 ~ ISRS : de quoi le patient peut-il se plaindre ?
 ~ Sertraline : quels effets gênants, dont un sur le sodium ?
+~ Trois semaines d’escitalopram : quels désagréments demander au patient ?
 
 @ r61-med-w-opio-surdose
 = Morphine chez un insuffisant rénal : pourquoi le surdosage est-il favorisé ? ⇒ Accumulation des métabolites actifs
@@ -11590,6 +11631,7 @@ x La dose se prend le soir ⇄ La dose se prend le matin
 ~ Thrombopénie sous héparine : que sais-tu ?
 ~ Plaquettes qui chutent sous héparine : tri du vrai et du faux.
 + L’héparine est arrêtée sans attendre ⇄ L’héparine est poursuivie à demi-dose
+~ Anticorps anti-PF4, plaquettes effondrées : trie le vrai du faux.
 
 @ r61-med-y-ad1
 = Metformine : vrai ou faux ? ⇒ Vrai
@@ -11658,6 +11700,7 @@ x La dose se prend le soir ⇄ La dose se prend le matin
 ~ Insuline et autres produits : quelles interactions ?
 ~ Patient sous insuline : tri du vrai et du faux.
 x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’insuline
+~ Bisoprolol, prednisone, alcool : que changent-ils pour l’insuline ? Vrai ou faux ?
 
 @ r61-med-z-ae1
 = Antiépileptiques chez la femme en âge de procréer : vrai ou faux ? ⇒ Vrai
@@ -11696,6 +11739,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Passer de 5 mg de prednisone à l’hydrocortisone : quelle dose ?
 ~ Équivalence : quelle dose d’hydrocortisone pour 5 mg de prednisone ?
 - 2 mg / 40 mg / 10 mg
+~ Relais d’une corticothérapie faible par l’hormone naturelle : combien de milligrammes ?
 
 @ r61-v70-330-01
 = AINS, IEC et diurétique associés : quel risque ? ⇒ Insuffisance rénale aiguë
@@ -11860,6 +11904,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Sur quelle enzyme agit le célécoxib ?
 ~ Arthrose et antécédent d’ulcère, célécoxib : quelle cible ?
 - Phospholipase A2 / Xanthine oxydase / Transpeptidase
+~ Anti-inflammatoire plus doux pour l’estomac : quelle cible inhibe-t-il presque seule ?
 
 @ r61-v70-330-26
 = Furosémide à forte dose en IV rapide : quelle toxicité ? ⇒ Auditive
@@ -11894,6 +11939,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quel syndrome suit l’interruption brutale d’un antidépresseur ?
 ~ Oubli de venlafaxine deux jours, « chocs » dans la tête : quel diagnostic ?
 - Syndrome vestibulaire / Syndrome extrapyramidal / Syndrome confusionnel
+~ « Zaps » électriques, vertiges, irritabilité après un oubli : comment nommer ce tableau ?
 
 @ r61-v70-330-31
 = Antipsychotique : quel intervalle de l’ECG surveiller ? ⇒ QT
@@ -11935,6 +11981,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Pour quelle héparine cet antidote est-il pleinement efficace ?
 ~ Pompe à héparine déréglée, saignement : pour quel produit la protamine suffit-elle ?
 - Apixaban / Dabigatran / Danaparoïde
+~ HBPM ou perfusion continue surveillée au TCA : laquelle est entièrement antagonisée ?
 
 @ r61-v70-330-37
 = Héparine prolongée : quel trouble ionique surveiller ? ⇒ Hyperkaliémie
@@ -11997,12 +12044,14 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quelle durée d’utilisation après ouverture d’un stylo d’insuline ?
 ~ Stylo ouvert le 1er août, on est en octobre : quelle limite est dépassée ?
 - 3 jours / 3 mois / 1 an
+~ Stylo entamé dans le sac à main : au bout de quel délai le jeter ?
 
 @ r61-v70-330-46
 = Insuline rapide : quel site la résorbe le plus vite ? ⇒ Abdomen
 ~ Où injecter pour une action la plus rapide ?
 ~ Glycémie haute avant le déjeuner : dans quelle zone piquer ?
 - Fesse / Dos / Pied
+~ Cuisse, fesse, bras ou ventre : où l’analogue rapide agit-il en premier ?
 
 @ r61-v70-330-47
 = Gliptine : quelle dermatose peut-elle déclencher ? ⇒ Pemphigoïde bulleuse
@@ -12438,6 +12487,7 @@ x On ventile avant tout chez l’adulte ⇄ On masse d’abord chez l’adulte
 ~ Trois chocs sans succès : combien d’amiodarone injecter ?
 ~ Amiodarone dans l’arrêt cardiaque : quelle première dose ?
 - 30 mg / 3 g
+~ Réanimation en cours, fibrillation après le troisième choc : quel bolus d’antiarythmique ?
 
 @ r61-acr-w-chaine
 = Chaîne de survie : maillon qui suit la RCP précoce ? ⇒ Défibrillation précoce
@@ -13346,6 +13396,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Quelle amine restaure la pression dans la défaillance de pompe ?
 ~ Infarctus antérieur, marbrures, 70/40 : quelle amine pour la pression ?
 - Vasopressine seule / Isoprénaline / Terlipressine
+~ Dobutamine en route mais PAM toujours à 50 : quelle amine ajouter ?
 
 @ r61-v70-332-18
 = Tamponnade : quel médicament éviter ? ⇒ Diurétique
@@ -13438,6 +13489,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Choc sur le ventre : quel organe plein casse le plus ?
 ~ Hémopéritoine traumatique : quel organe en cause d’abord ?
 - Rein / Surrénale
+~ Chute de vélo sur le flanc gauche, douleur à l’épaule : quel organe saigne ?
 
 @ r61-brul-b-prof1
 = Brûlure rouge, douloureuse, avec phlyctènes : profondeur ? ⇒ Superficielle
@@ -13541,6 +13593,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Brûlure d’une jambe entière chez l’adulte : quelle surface ?
 ~ Règle des 9 : que vaut un membre inférieur ?
 - 1 % / 4,5 %
+~ Eau bouillante de la hanche au pied, tout le tour : combien selon Wallace ?
 
 @ r61-mb-a3-ab1
 = Traumatisme abdominal fermé : signes faisant suspecter une lésion ? ⇒ Choc inexpliqué ; Ecchymose de ceinture ; Défense abdominale
@@ -13685,6 +13738,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Hémothorax drainé : associer seuil et décision ⇒ Associer
 ~ Hémothorax : quel débit pour quelle décision ?
 ~ Relie chaque volume drainé à la conduite.
+~ Drain posé : à partir de quel volume ouvrir le thorax, aussitôt ou plus tard ?
 
 @ r61-mb-m-rach1
 = Fracture du rachis et moelle : vrai ou faux ? ⇒ Évaluer
@@ -13858,6 +13912,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Coude cassé chez un enfant : que palper d’abord ?
 ~ Fracture au-dessus du coude chez l’enfant : que contrôler ?
 - Couleur de l’avant-bras opposé / Angle de carrure
+~ Coude déformé à 6 ans, main froide : que chercher du bout des doigts ?
 
 @ r61-mb-z2-bc1
 = Fracture du rocher : signes otologiques ou faciaux ? ⇒ Otorrhée de liquide cérébrospinal ; Paralysie faciale ; Hémotympan
@@ -16953,6 +17008,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Hépatite fulminante toxique : quel produit d’abord ?
 ~ Quel antalgique en vente libre peut détruire le foie ?
 - Codéine / Tramadol / Morphine
+~ 12 g avalés hier soir, pas de symptôme : quel médicament banal menace le foie ?
 
 @ r61-v70-337-03
 = Intoxication à la chloroquine : quelle anomalie ionique accompagne la gravité ? ⇒ Hypokaliémie
@@ -17800,6 +17856,7 @@ x Chercher le dard passe avant l’adrénaline ⇄ L’adrénaline passe avant l
 ~ Lèvres gonflées sans urticaire : quel médicament suspecter ?
 ~ Quel antihypertenseur provoque des angiœdèmes ?
 - Diurétique thiazidique / Spironolactone
+~ Langue qui gonfle chez un hypertendu, adrénaline sans effet : quel comprimé accuser ?
 
 @ r61-anaph-w-diag1
 = Angiœdème histaminique : signe associé fréquent ? ⇒ Urticaire superficielle
@@ -18729,6 +18786,7 @@ x Le patient rejoint l’hôpital en bus ⇄ Le patient part avec le SMUR
 ~ Combien de patients hospitalisés pour un infarctus ST+ meurent à l’hôpital ?
 ~ Pronostic hospitalier d’un infarctus ST+ de nos jours ?
 - Environ 15 à 20 % / Environ 70 %
+~ Angioplastie rapide, unité de soins intensifs : combien de décès sur 100 patients ?
 
 @ r61-sca-w-revasc-fibrino
 = SCA ST+ de 2 h, angioplastie possible en 3 h seulement : stratégie ? ⇒ Fibrinolyse préhospitalière
@@ -19223,6 +19281,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Hématome du cerveau à {25-45} ans, tension normale : quel examen ?
 ~ Sang dans un lobe chez un jeune : comment trouver une malformation ?
 - Doppler des jambes / EEG de sommeil
+~ Étudiant de 24 ans, hématome temporal, pas d’HTA : que cherche-t-on et comment ?
 
 @ r61-avc-gravite
 = Quels signes témoignent de la gravité d’un AVC ? ⇒ Troubles de la vigilance ; Score NIHSS élevé ; Déviation conjuguée du regard
@@ -19549,6 +19608,7 @@ x L’aspirine est inutile après un AIT ⇄ Un antiagrégant est débuté aprè
 ~ AVC sans cause : comment attraper une FA qui va et vient ?
 ~ Rythme normal à l’ECG mais AVC embolique possible : quel examen ?
 - Troponine répétée / Radiographie du thorax
+~ Embolie cérébrale, échographie et artères normales : comment traquer l’arythmie ?
 
 @ r61-avc-w-cause-athero
 = Infarctus sylvien avec sténose carotidienne homolatérale à 80 % : traitement ? ⇒ Endartériectomie
@@ -19670,6 +19730,7 @@ x L’aspirine est inutile après un AIT ⇄ Un antiagrégant est débuté aprè
 ~ Veine du cerveau bouchée avec saignement : que donner ?
 ~ TVC et infarctus qui saigne : faut-il de l’héparine ?
 - Vitamine K / Transfusion de plaquettes
+~ Sinus latéral thrombosé, tache de sang temporale : quel traitement malgré tout ?
 
 @ r61-avc-w-urg-ttemps
 = Infarctus cérébral : neurones perdus approximativement par minute sans reperfusion ? ⇒ Près de 2 millions
@@ -21655,6 +21716,7 @@ x Une déshydratation ne la provoque pas ⇄ Une déshydratation peut la provoqu
 ~ Sentir venir une syncope vagale : quel geste musculaire l’évite ?
 ~ Croiser les jambes et serrer les poings au début d’un malaise : quel nom ?
 - Fermer les yeux en position debout / Retenir sa respiration
+~ Nausée, sueurs, voile noir à l’église : quelle technique apprise utiliser debout ?
 
 @ r61-syn-w-vagal-ttt
 = Prise en charge symptomatique d’un malaise : vrai ou faux ? ⇒ Hypoglycémie : resucrage
@@ -22034,6 +22096,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Que ne faut-il pas faire aussitôt après un évanouissement simple ?
 ~ Pâle, reprend conscience au sol, ses amis le mettent debout : quelle faute ?
 - Parler calmement / Aérer la pièce / Noter la durée
+~ Malaise au soleil, elle revient à elle : que font souvent à tort les témoins ?
 
 @ r61-v70-342-49
 = Syncope d’effort : quelle maladie du cœur jeune redouter ? ⇒ Cardiomyopathie hypertrophique
@@ -22545,11 +22608,13 @@ x La forme hypoactive a un meilleur pronostic ⇄ La forme hypoactive a un prono
 ~ Personne âgée confuse et bandelette négative : faut-il un ECBU ?
 ~ Bandelette sans leucocytes ni nitrites chez un confus : ECBU utile ?
 - Sondage pour ECBU / Antibiotique d’épreuve
+~ 87 ans, désorientée, bandelette vierge : envoyer quand même les urines au laboratoire ?
 
 @ r61-cfs-y-bi2
 = Confusion : examens ajoutés selon le contexte ? ⇒ Alcoolémie ; Recherche de toxiques ; Bilan hépatique ; Gaz du sang
 ~ Confusion inexpliquée : quels examens ajouter au bilan de base ?
 ~ Patient confus : que demander selon le contexte ?
+~ Confus trouvé dans la rue, ionogramme normal : quelles analyses compléter ?
 
 @ r61-cfs-y-bi3
 = Hypercalcémie et confusion : vrai ou faux ? ⇒ Vrai
@@ -22759,6 +22824,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Épileptique traité, somnolent, astérixis : que doser ?
 ~ Quel dosage explique une encéphalopathie au valproate ?
 - Cuivre / Ferritine / Cortisol
+~ Dépakine augmentée la semaine dernière, mains qui battent : quel tube sur glace ?
 
 @ r61-v70-343-22
 = Confusion : quelle classe de médicament supprimer en priorité ? ⇒ Anticholinergiques
@@ -24297,6 +24363,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Vessie bloquée et fièvre : comment vider sans forcer l’urètre ?
 ~ Rétention sur prostatite : quel drainage ?
 - Sonde double J / Massage prostatique
+~ Globe, 39,5 °C, prostate brûlante : par où passer pour vider la vessie ?
 
 @ r61-rau-w2-def1
 = Reconnaître une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
@@ -24920,6 +24987,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 = Associez le stade KDIGO à l’élévation de créatinine. ⇒ Stade 1 : × 1,5-1,9
 ~ Créatinine multipliée par combien pour chaque stade ?
 ~ Relie chaque stade d’IRA à son facteur.
+~ De 80 à 260 µmol/L : quel stade ? Relie chaque multiple à son stade.
 
 @ r61-ira-y-df2
 = Définitions de diurèse : vrai ou faux ? ⇒ Vrai
@@ -24934,6 +25002,7 @@ x La polyurie commence à 1 litre par jour ⇄ La polyurie commence au-delà de 
 ~ Plus une goutte d’urine depuis ce matin : quel premier examen ?
 ~ Anurie soudaine : comment chercher un obstacle ?
 - Urographie intraveineuse / Scanner cérébral
+~ Poche à urine vide depuis huit heures, patient jusque-là sain : quelle image demander ?
 
 @ r61-ira-y-lo1
 = Associez le niveau d’obstacle à la dérivation des urines. ⇒ Sous-vésical : sonde ou cathéter sus-pubien
@@ -25083,6 +25152,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ IRA anurique, gaz du sang très acide : quel seuil de pH ?
 ~ Quel pH impose une épuration malgré les bicarbonates ?
 - 7,45 / 7,28 / 7,38
+~ Bicarbonates inefficaces, respiration de Kussmaul : à partir de quelle acidité dialyser ?
 
 @ r61-v70-348-12
 = IRA et opioïde : lequel éviter ? ⇒ Morphine
@@ -26720,6 +26790,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Plaquettes en baisse à J7 d’héparine : quel score calculer ?
 ~ Quel outil clinique évalue la probabilité d’une TIH ?
 - ISTH / Padoue / Khorana
+~ Délai, thrombose, autre cause, profondeur de la chute : quel score les additionne ?
 
 @ r61-v71-330-07
 = HNF intraveineuse à dose curative : quelle activité anti-Xa viser ? ⇒ 0,3 à 0,7 UI/mL
@@ -33480,6 +33551,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel médicament est inapproprié après 75 ans ?
 ~ Liste de Laroche : quel exemple de médicament à éviter ?
 - Macrogol / Lévothyroxine / Inhibiteur de l’enzyme de conversion
+~ Ordonnance d’une femme de 86 ans qui tombe la nuit : quelle ligne rayer ?
 
 @ r61-pmol-a-mic2
 = Morsure de chat, inflammation très douloureuse en quelques heures : germe ? ⇒ Pasteurella multocida
@@ -33850,12 +33922,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Magnésium intraveineux : quel signe annonce un surdosage ?
 ~ Que contrôler au marteau chez une patiente sous magnésium ?
 - Diamètre pupillaire / Coloration cutanée / Œdèmes
+~ Perfusion de MgSO4 en cours : quel examen neurologique refaire chaque heure ?
 
 @ r61-brul-w-grav
 = Brûlure de l’adulte : surface cutanée brûlée définissant une brûlure grave ? ⇒ > 20 % de la surface corporelle
 ~ À partir de quelle surface totale une brûlure d’adulte est-elle grave ?
 ~ Adulte brûlé : quel pourcentage impose un centre spécialisé ?
 - > 40 % de la surface corporelle / > 2 % de la surface / > 80 % de la surface
+~ Adulte brûlé au second degré : au-delà de quelle étendue appeler un centre ?
 
 @ r61-lam-m-mye2
 = Seuil médullaire de blastes définissant la leucémie aiguë ? ⇒ ≥ 20 %
@@ -34876,6 +34950,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel drainage évite de traverser une prostate infectée ?
 ~ Homme de 58 ans, frissons, prostate très douloureuse, globe : quel drainage ?
 - Sonde double J / Sondages répétés par le patient / Résection en urgence
+~ Sonde urétrale déconseillée devant une prostate infectée : quelle voie choisir ?
 
 @ r61-v71-347-02
 = Adénome, globe douloureux, pas de fièvre : quel drainage au lit ? ⇒ Sonde urétrale
@@ -34889,6 +34964,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi surveiller la diurèse heure par heure après un drainage ?
 ~ Globe de deux litres vidé, créatinine à 600, 8 litres d’urines : quelle complication ?
 - Insuffisance surrénale / Rhabdomyolyse / Fuite urinaire
+~ Vessie vidée hier, il urine 6 litres, sa tension baisse : que se passe-t-il ?
 
 @ r61-v71-348-01
 = Lactates à 18 mmol/L sous biguanide, anurie : quelle intoxication dialyser ? ⇒ Metformine
@@ -37475,6 +37551,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle classe T pour une tumeur ni palpée ni vue ?
 ~ Opéré pour mieux uriner, deux copeaux tumoraux sur cent : quelle classe ?
 - N1 / M1 / T0
+~ Copeaux d’une résection endoscopique, 3 % de tumeur : quelle lettre et quel chiffre ?
 
 @ r61-v71-310-12
 = Pourquoi le toucher rectal détecte-t-il surtout certains cancers ? Quelle zone atteint-il ? ⇒ Zone périphérique
@@ -37502,6 +37579,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ TNM de la prostate : comment coter l’extension séminale ?
 ~ IRM : vésicule gauche en hyposignal, envahie : quelle classe ?
 - T1c / T2a / N1
+~ Prostatectomie : glande séminale envahie au microscope. Quelle classe locale ?
 
 @ r61-v71-310-16
 = Castration chimique prolongée : quelle complication squelettique prévenir ? ⇒ Fracture ostéoporotique
@@ -37571,6 +37649,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Fibrinogène effondré et métastases prostatiques : quel trouble ?
 ~ PSA à 2 000, ecchymoses et gencives en sang : quel trouble biologique ?
 - Déficit en facteur XI / Thrombopathie / Hyperfibrinogénémie
+~ Saignement aux points de ponction, D-dimères énormes, os criblé : quel syndrome ?
 
 @ r61-v71-310-26
 = Début d’un agoniste de la LH-RH : pourquoi ajoute-t-on un antiandrogène quelques semaines ? ⇒ Poussée tumorale

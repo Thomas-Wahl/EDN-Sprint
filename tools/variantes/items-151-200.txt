@@ -3107,6 +3107,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 ~ Alcoolique qui fait des fausses routes, pneumonie à droite : quels germes ?
 ~ Pneumonie d’inhalation : quelles bactéries couvrir ?
 - Virus respiratoires / Mycobactéries
+~ Haleine fétide, chicots, lobe inférieur droit opaque après une ivresse : quels germes ?
 
 @ r61-irb-ov4-crb1
 = {70-85} ans, pneumonie, FR à {30-36}/min, confusion, PA normale : CRB-65 ? ⇒ Score à 3
@@ -3196,6 +3197,7 @@ x Un rhume la justifie ⇄ Un rhume s’en passe
 ~ Pneumonie : pourquoi viser d’abord le pneumocoque ?
 ~ Quelle raison impose de toujours couvrir le pneumocoque ?
 - Le plus facile à voir / Le seul transmissible
+~ Parmi toutes les bactéries du poumon, qu’a le pneumocoque de particulier ?
 
 @ r61-irb-s-g2
 = Pneumonie progressive de l’adulte jeune, toux sèche, contexte épidémique familial : germe ? ⇒ Mycoplasma pneumoniae
@@ -3391,6 +3393,7 @@ x Un âgé sans toux n’a pas de pneumonie ⇄ Un âgé sans toux peut avoir un
 ~ Bronchiolite simple : faut-il une radio du thorax ?
 ~ Bébé avec bronchiolite sans signe de gravité : quelle imagerie ?
 - Scanner thoracique faible dose / Cliché du nez et des sinus
+~ Sifflements à 5 mois, saturation 97 %, tète bien : que penser d’une radio ?
 
 @ r61-irb-w-signes-bronchio
 = Signes d’une bronchiolite du nourrisson ? ⇒ Rhinite initiale ; Sibilants ; Crépitants fins
@@ -3636,6 +3639,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Quel bruit en foyer conduit à demander une imagerie du thorax ?
 ~ Toux et 38,7 °C : quelle anomalie auscultatoire fait imager le thorax ?
 - Voix rauque / Toux grasse / Reniflement
+~ Bronchite probable : quel bruit entendu à une base ferait changer d’avis ?
 
 @ r61-v70-154-29
 = Pneumonie de l’enfant : quand répéter la radiographie ? ⇒ Si l’évolution est mauvaise
@@ -5200,6 +5204,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Staphylocoque doré sensible dans le sang : quelle molécule ?
 ~ Bactériémie à SASM : quel antibiotique est le meilleur choix ?
 - Doxycycline / Ciprofloxacine
+~ Endocardite à staphylocoque doré sans résistance : quelle pénicilline injecter ?
 
 @ r61-bcm-w-hemoc-vol
 = Hémocultures de l’adulte : volume total à prélever ? ⇒ 40 à 60 mL
@@ -5669,6 +5674,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 = Critères du qSOFA ? ⇒ FR ≥ 22/min ; PAS ≤ 100 mmHg ; Confusion
 ~ Au lit du malade, quels trois signes composent le qSOFA ?
 ~ Quick SOFA : que compter ?
+~ Sans aucune prise de sang, quels trois signes comptent pour le score rapide du sepsis ?
 
 @ r61-sep3-j-pct1
 = Biomarqueurs et sepsis : vrai ou faux ? ⇒ Diagnostic clinique
@@ -6093,6 +6099,7 @@ x La voie orale convient ⇄ L’injection se fait par voie veineuse ou musculai
 ~ Choc septique : pourquoi redoser les lactates ?
 ~ Lactates toutes les deux heures : à quoi cela sert-il ?
 - Décider de l’isolement / Adapter la dose d’antibiotique
+~ Lactate à 6 puis à 3 : que règle-t-on grâce à cette baisse ?
 
 @ r61-sep3-y-pf1
 = Purpura fulminans au domicile : vrai ou faux ? ⇒ Vrai
@@ -7466,6 +7473,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 = Range chaque situation : infection urinaire simple ou à risque de complication ? ⇒ Risque de complication : homme, grossesse, uropathie, âge > 65 ans fragile, DFG < 30, immunodépression
 ~ Infection urinaire : simple ou à risque ? Trie.
 ~ Qui a une infection urinaire à risque de complication ?
+~ Classe ces patients infectés : terrain sans risque ou terrain fragile ?
 
 @ r61-iu-colonisation
 = Bactériurie sans aucun symptôme : comment la nomme-t-on ? ⇒ Colonisation urinaire
@@ -7734,6 +7742,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Homme sans fièvre avec une cystite : combien de jours traiter ?
 ~ Brûlures urinaires d’un homme : quelle durée d’antibiotique ?
 - 28 jours / 3 jours
+~ Dysurie d’un homme de 45 ans, prostate indolore, 37 °C : traitement de quelle durée ?
 
 @ r61-iu-q-hom2
 = Prostatite, E. coli résistant aux fluoroquinolones : relais oral à bonne diffusion prostatique ? ⇒ Cotrimoxazole
@@ -7960,6 +7969,7 @@ x Chez l’homme, la bandelette suffit ⇄ Chez l’homme, la bandelette ne suff
 ~ Prostatite : combien de jours d’antibiotique ?
 ~ Infection aiguë de la prostate : quelle durée si le germe est sensible ?
 - 5 jours / 3 mois
+~ Fièvre, toucher rectal douloureux, ciprofloxacine efficace : quand arrête-t-on ?
 
 @ r61-iu-v-pna-grave
 = Pyélonéphrite aiguë : vrai ou faux ? ⇒ Gravité : sepsis, choc, drainage nécessaire
@@ -8059,6 +8069,7 @@ x La fosfomycine monodose suffit ⇄ La fosfomycine monodose ne traite pas le re
 ~ Quelle famille pénètre le mieux la prostate ?
 ~ Germe sensible à tout, prostate infectée : quel antibiotique choisir ?
 - Pénicilline V / Aminoside inhalé
+~ Relais oral d’une prostatite, antibiogramme sans résistance : quelle famille préférer ?
 
 @ r61-iu-w-homme-diag
 = Fièvre, brûlures mictionnelles, toucher rectal très douloureux : diagnostic ? ⇒ Prostatite aiguë
@@ -8882,6 +8893,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Herpès génital : comment les lésions évoluent-elles ?
 ~ Lésions d’herpès génital : quelle succession ?
 - Bulles puis cicatrices / Pustules puis nodules
+~ Bouquet de petites cloques sur le gland, puis ? Quelle est la suite ?
 
 @ r61-ist-w-hpvclin
 = HPV 6 et 11 : manifestation clinique ? ⇒ Condylomes acuminés
@@ -8901,6 +8913,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Gonocoque chez un homme : que proposer à ses partenaires ?
 ~ Partenaires d’un patient atteint de gonococcie : quelle conduite ?
 - Vacciner contre le gonocoque / Rien si le préservatif était utilisé
+~ « Mon amie n’a rien », dit un homme à l’écoulement jaune : que lui proposer ?
 
 @ r61-ist-w-prev1
 = Prévention des IST : moyen le plus efficace lors des rapports ? ⇒ Préservatif
@@ -8972,6 +8985,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Comment le partenaire reçoit-il l’antibiotique dans la stratégie « TAP » ?
 ~ Chlamydia, partenaire qui refuse de consulter : comment le traiter ?
 - Envoyé par la CPAM / Donné par l’école / Injecté d’office
+~ TAP : par quelles mains passe le médicament destiné au partenaire ?
 
 @ r61-v70-162-02
 = Chancre d’une semaine, sérologies négatives : comment prouver la syphilis ? ⇒ PCR de la lésion
@@ -8985,6 +8999,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Sur quelle période rechercher les partenaires d’une chlamydiose ?
 ~ PCR positive découverte par hasard, plusieurs partenaires cette année : quelle période ?
 - 3 ans / 1 mois / 5 ans
+~ Chlamydia sans symptôme : quels partenaires appeler, ceux de combien de mois ?
 
 @ r61-v70-162-04
 = Prévention de la syphilis après un rapport à risque : quel antibiotique est proposé ? ⇒ Doxycycline
@@ -9101,6 +9116,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Quel immunomodulateur local s’utilise à domicile ?
 ~ Crêtes de coq du sillon, refuse l’azote : quelle crème ?
 - Laser / Kétoconazole / Mupirocine
+~ Crème trois soirs par semaine sur des verrues génitales : laquelle ?
 
 @ r61-v70-162-21
 = IGH : après combien de temps une infection à Chlamydia peut-elle monter ? ⇒ Semaines à mois
@@ -9335,6 +9351,7 @@ x Seul le patient décide d’alerter ⇄ Des cas groupés s’annoncent à l’
 ~ Deux cas de coqueluche dans la même école : que faire ?
 ~ Plusieurs coquelucheux dans un établissement : quelle démarche administrative ?
 - Fermeture immédiate de l’école / Information des parents seule
+~ Trois élèves toussent en quintes, PCR positives : quelle démarche en plus du traitement ?
 
 @ r61-coq-w-atb1
 = Coqueluche : antibiotique de première intention ? ⇒ Azithromycine
@@ -9383,12 +9400,14 @@ x Seul le patient décide d’alerter ⇄ Des cas groupés s’annoncent à l’
 ~ Un seul cas de coqueluche : faut-il le déclarer ?
 ~ Coqueluche isolée : la déclaration est-elle obligatoire ?
 - Oui, au maire / Oui, chez l’adulte seulement
+~ Mère coquelucheuse sans autre cas autour : remplir une déclaration obligatoire ?
 
 @ r61-coq-w-notif2
 = Cas groupés de coqueluche en crèche : autorité à prévenir ? ⇒ Agence régionale de santé
 ~ Épidémie de coqueluche dans une crèche : qui alerter ?
 ~ À qui signaler plusieurs coqueluches dans une même collectivité ?
 - Ordre des médecins / Santé scolaire uniquement
+~ Quatre nourrissons à PCR Bordetella dans la même structure : quel organisme appeler ?
 
 @ r61-coq-w-vacc
 = Coqueluche : stratégie actuelle pour protéger le jeune nourrisson ? ⇒ Vaccination de la femme enceinte
@@ -11119,48 +11138,56 @@ x Une seule dose de vaccin suffit ⇄ Plusieurs doses de vaccin sont nécessaire
 ~ Quel signe neurologique transforme une hépatite sévère en fulminante ?
 ~ Astérixis au cours d’une hépatite aiguë : que signe-t-il ?
 - Ascite / Prurit / Hippocratisme
+~ TP à 30 %, ictère, puis il confond jour et nuit : que vient-il d’apparaître ?
 
 @ r61-v70-167-21
 = Hépatite sévère : quel trouble métabolique mortel surveiller toutes les heures ? ⇒ Hypoglycémie
 ~ Insuffisance hépatique aiguë : quelle glycémie craindre ?
 ~ Coma d’une hépatite fulminante : quelle anomalie au dextro ?
 - Hyperglycémie / Hypermagnésémie / Hypertriglycéridémie
+~ Foie qui ne fabrique plus de sucre : que contrôler au doigt toutes les heures ?
 
 @ r61-v70-167-22
 = Hépatite sévère : médicament interdit même pour la fièvre ? ⇒ Paracétamol
 ~ Fièvre pendant une hépatite aiguë grave : quel antipyrétique éviter ?
 ~ Quel antalgique courant aggrave une hépatite aiguë ?
 - Oméprazole / Aciclovir / Ceftriaxone
+~ 38,5 °C, ALAT à 4 000 : quel comprimé de l’armoire à pharmacie jeter ?
 
 @ r61-v70-167-23
 = Première cause d’hépatite fulminante en France ? ⇒ Médicament
 ~ Insuffisance hépatique aiguë : quelle cause domine en Occident ?
 ~ Virus ou toxique : qu’est-ce qui cause le plus d’hépatites fulminantes ?
 - Auto-immunité / Wilson / Hépatite E
+~ En France, avant les virus : quelle origine a la plupart des hépatites fulminantes ?
 
 @ r61-v70-167-24
 = Femme enceinte en Inde, ictère grave au 3e trimestre : virus ? ⇒ VHE
 ~ Quel virus d’hépatite tue surtout les femmes enceintes en Asie ?
 ~ Hépatite fulminante de grossesse au retour du Bangladesh : quel virus ?
 - VHB / Dengue / Rubéole
+~ Eau souillée, 32 SA, encéphalopathie : quel virus hépatotrope suspecter ?
 
 @ r61-v70-167-25
 = Hépatite fulminante sans régression : traitement ? ⇒ Transplantation
 ~ Facteur V effondré et coma hépatique : que discuter ?
 ~ À quoi servent les critères de Clichy : décider quel traitement ?
 - Interféron / Plasmaphérèse seule / Ribavirine
+~ King’s College ou Clichy : quelle décision ces critères préparent-ils ?
 
 @ r61-v70-167-26
 = Hépatite avec TP bas : comment écarter une carence en vitamine K ? ⇒ Doser le facteur V
 ~ TP à 40 % : quel dosage distingue cholestase et insuffisance hépatique ?
 ~ Quel facteur de coagulation reflète la seule fonction du foie ?
 - Doser le facteur XII / Doser les D-dimères / Mesurer le temps de saignement
+~ Vitamine K injectée, TP toujours à 40 % : quel dosage tranche sans attendre ?
 
 @ r61-v70-167-27
 = Transaminases qui chutent mais TP qui baisse encore : pronostic ? ⇒ Aggravation
 ~ Hépatite aiguë : ALAT en baisse et facteur V à 20 %, que penser ?
 ~ Quel sens a une baisse des ALAT si le TP s’effondre ?
 - Guérison / Rechute virale / Cholestase simple
+~ Foie qui rétrécit, ALAT de 5 000 à 400, INR qui monte : quel sens ?
 
 @ r61-v70-167-28
 = Hépatite A : peut-elle devenir chronique ? ⇒ Jamais
@@ -12173,6 +12200,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 ~ VIH traité depuis six mois : quel résultat veut-on ?
 ~ Quel dosage montre qu’une trithérapie marche ?
 - IGRA négatif / Rapport CD4/CD8 supérieur à 3
+~ Comprimé quotidien bien pris depuis l’été : que doit montrer le bilan d’hiver ?
 
 @ r61-vihi-i-ass1
 = Patient VIH à charge virale indétectable : comorbidités à surveiller ? ⇒ Maladies cardiovasculaires ; Cancers de l’anus liés au HPV ; Hépatocarcinome sur co-infection ; Thrombopénie immunologique
@@ -14041,6 +14069,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Nuit en zone de paludisme : quelle protection avant tout ?
 ~ Dormir sans être piqué par l’anophèle : que faut-il ?
 - Bracelet à ultrasons / Bougie à la citronnelle
+~ Case sans climatisation au Bénin : sous quoi dormir pour éviter le paludisme ?
 
 @ r61-voy-w-vacc
 = Vaccination obligatoire pour entrer en Guyane ? ⇒ Fièvre jaune
@@ -14299,6 +14328,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Fièvre et diarrhée {3-5} jours après {du poulet mal cuit|une volaille mal cuite} : quelle bactérie ?
 ~ Volaille mal cuite et diarrhée tardive : quel germe ?
 - Norovirus / Vibrio cholerae
+~ Barbecue de cuisses rosées mercredi, fièvre et colique samedi : quel germe ?
 
 @ r61-dia-ov4-cd1
 = Diarrhée sous {amoxicilline-acide clavulanique|clindamycine|ceftriaxone}, toxines de C. difficile positives : traitement ? ⇒ Vancomycine orale
@@ -14312,6 +14342,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Riz {réchauffé|cantonais} puis vomissements dans les {1-5} h : quel germe ?
 ~ Vomir vite après un plat de riz, sans fièvre : quelle bactérie ?
 - Listeria monocytogenes / Shigella
+~ Reste de riz oublié à température ambiante, nausées deux heures après : quel germe ?
 
 @ r61-dia-ov4-cuis1
 = Prévention du SHU chez le jeune enfant : préparation de la viande hachée ? ⇒ Bien cuite à cœur
@@ -14434,6 +14465,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Repas suspect puis fièvre et diarrhée le lendemain : quel mécanisme ?
 ~ Incubation de 24 à 48 h et fièvre : comment agit le germe ?
 - Réaction allergique / Toxine botulique
+~ Toxine préformée ou envahissement : que suggère une fièvre au lendemain du repas ?
 
 @ r61-dia-u-urg
 = Diarrhée aiguë au retour d’Afrique avec fièvre : diagnostic à éliminer en urgence ? ⇒ Paludisme
@@ -14581,6 +14613,7 @@ x Une toxine fait beaucoup de fièvre ⇄ Une toxine donne peu de fièvre
 ~ Plaquettes basses et reins bloqués après une diarrhée sanglante : quel diagnostic ?
 ~ Quelle complication associe anémie, thrombopénie et oligurie après une diarrhée ?
 - Purpura thrombopénique immunologique / Leucémie aiguë
+~ Steak haché mal cuit, selles rouges, puis enfant blafard qui n’urine plus : que craindre ?
 
 @ r61-dia-w-sro-fractionnee
 = Réhydratation orale d’un nourrisson : vrai ou faux ? ⇒ Petites quantités fréquentes, à volonté
@@ -14766,6 +14799,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 ~ Quel agent est le premier responsable des gastro-entérites en collectivité ?
 ~ Douze résidents vomissent en deux jours : quel virus ?
 - Virus rabique / Adénovirus respiratoire / Papillomavirus
+~ Croisière, vomissements en chaîne en janvier : quel virus résiste au gel hydroalcoolique ?
 
 @ r61-v70-176-20
 = Enfant diarrhéique : quelle boisson déconseiller ? ⇒ Cola
@@ -15636,6 +15670,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Compte rendu de scanner : quel chiffre doit y figurer ?
 ~ Radioprotection : que faut-il écrire dans le compte rendu ?
 - Température de la salle / Numéro de série du tube
+~ PDL ou CTDI : quelle donnée réglementaire est ainsi écrite dans le compte rendu ?
 
 @ r61-radp-w-risk
 = Effet des rayonnements ionisants sans seuil, probabiliste ? ⇒ Cancer radio-induit
@@ -15661,6 +15696,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Quel message donner après un cliché thoracique fait à 5 SA ?
 ~ Apprend sa grossesse le lendemain d’un cliché pulmonaire : que lui dire ?
 - Avortement certain / Trisomie possible / Retard mental attendu
+~ Radio pulmonaire à 5 SA, patiente en larmes : quelle conclusion rassurante donner ?
 
 @ r61-v70-180-03
 = Radiographie de thorax : quelle dose efficace ? ⇒ ≈ 0,05 mSv
@@ -16744,6 +16780,7 @@ x Un malaise au poste est exclu d’office ⇄ Un malaise au poste peut être re
 ~ Qui paie les accidents du travail ?
 ~ Branche AT-MP : d’où vient l’argent ?
 - TVA / Dons privés
+~ Salariés, État ou patrons : qui verse l’argent des rentes d’accident du travail ?
 
 @ r61-atmp-w-trajet
 = Salarié blessé lors d’un détour personnel pour faire ses courses : accident de trajet ? ⇒ Non, en principe
@@ -17112,6 +17149,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ CRP haute {2-4} semaines après une opération du ventre : que chercher ?
 ~ Opéré récent du côlon, inflammation sans explication : quelle cause ?
 - Goutte / Hépatite virale
+~ Sigmoïdectomie il y a trois semaines, CRP à 180, sueurs : que cherche le scanner ?
 
 @ r61-infl-g3-fio1
 = Syndrome inflammatoire inexpliqué : cancers à rechercher ? ⇒ Cancer du rein ; Lymphome ; Cancer du côlon
@@ -17164,6 +17202,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ CRP haute, mal de tête récent à {60-80} ans : quelle maladie ?
 ~ Inflammation et céphalées après 50 ans : que suspecter ?
 - Sinusite chronique / Algie vasculaire
+~ 74 ans, cuir chevelu sensible au peigne, VS à 90 : quelle vascularite ?
 
 @ r61-infl-w-sign
 = Signes locaux cardinaux de l’inflammation ? ⇒ Rougeur, chaleur, tuméfaction, douleur
@@ -17229,6 +17268,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ En combien de temps le taux de cette protéine diminue-t-il de moitié ?
 ~ CRP à 160 lundi, à 70 mardi sous antibiotique : quelle demi-vie explique cette chute ?
 - ≈ 10 jours / ≈ 30 minutes / ≈ 6 semaines
+~ Foyer bactérien drainé : en combien d’heures la CRP peut-elle perdre la moitié ?
 
 @ r61-v70-185-09
 = VS à 100, CRP à 3 : quel examen demander ? ⇒ Électrophorèse des protéines
@@ -17488,6 +17528,7 @@ x La vision baisse nettement ⇄ La vision reste normale
 ~ À quoi sert un test multiallergénique type Phadiatop ?
 ~ Phadiatop : quelle question pose-t-il ?
 - Mesurer la gravité d’un asthme / Doser l’histamine
+~ Rhinite sans cause évidente : que recherche un Phadiatop, positif ou négatif ?
 
 @ r61-allg-w-pai
 = Enfant allergique à l’arachide scolarisé : document à mettre en place ? ⇒ Projet d’accueil individualisé
@@ -17591,18 +17632,21 @@ x La vision baisse nettement ⇄ La vision reste normale
 ~ Quel aliment partage des allergènes avec les gants de caoutchouc ?
 ~ Infirmière qui gonfle des mains sous ses gants, lèvres qui piquent au goûter : quel fruit ?
 - Poire / Orange / Cerise
+~ Allergique aux gants médicaux : quel fruit exotique tester avec prudence ?
 
 @ r61-v70-186-16
 = Suspicion d’allergie chez un eczémateux aux lésions étendues : quel test sanguin ? ⇒ IgE spécifiques
 ~ Quel dosage remplace les tests cutanés quand la peau est malade ?
 ~ Dermographisme majeur, ne peut arrêter la cétirizine : quel dosage demander ?
 - IgA totales / Tryptase / Facteur rhumatoïde
+~ Dos couvert d’eczéma, prick-tests illisibles : que doser dans le sang ?
 
 @ r61-v70-186-17
 = Pic d’asthme aux urgences un soir d’orage : quel allergène ? ⇒ Pollen de graminées
 ~ Quel allergène éclaté par la pluie envahit les bronches ?
 ~ Juin, orage, dix crises en une heure : quel allergène ?
 - Moisissure de cave / Ambroisie en mars / Plumes
+~ Grains brisés par l’humidité sous un orage de juin : quelle origine végétale ?
 
 @ r61-v70-186-18
 = Désensibilisation au venin : combien d’années au minimum ? ⇒ 3 à 5 ans
@@ -17804,6 +17848,7 @@ x Les dermocorticoïdes arrêtent la croissance ⇄ Bien utilisés, les dermocor
 = Associe chaque allergène de contact à sa source typique. ⇒ Nickel : bijoux ; chrome : ciment ; PPD : teinture
 ~ Relie chaque allergène à l’objet qui le contient.
 ~ Bijou, ciment : quel allergène pour chaque objet ?
+~ Coiffeuse, maçon, bijoutière : relie chaque allergène à l’objet en cause.
 
 @ r61-ec-v-ttt-vf
 = Traitement d’un eczéma de contact : vrai ou faux ? ⇒ Éviction de l’allergène et dermocorticoïdes
@@ -17876,18 +17921,21 @@ x On peut reprendre le produit une fois guéri ⇄ Reprendre le produit fait rec
 ~ Chaussures en cuir, pieds irrités : quel allergène ?
 ~ Tannage du cuir et eczéma : quelle substance ?
 - Formaldéhyde des vernis / Colorant bleu
+~ Dos des pieds rouge et vésiculeux depuis des sandales tannées : quel métal ?
 
 @ r61-ec-z-henne
 = Eczéma sur un tatouage temporaire au henné noir : allergène ? ⇒ Paraphénylènediamine (PPD)
 ~ Tatouage noir de plage puis plaques : à quoi est-il allergique ?
 ~ Henné noir : quel additif provoque l’eczéma ?
 - Acide salicylique / Encre de Chine
+~ Dessin brun foncé fait sur une plage, cloques dix jours après : quelle molécule ajoutée ?
 
 @ r61-ec-z-nickel
 = Allergènes de contact : vrai ou faux ? ⇒ Bijoux, boucles, boutons de jean
 ~ Allergie de contact : quel objet, quel produit ?
 ~ Eczéma de contact : tri du vrai et du faux.
 + Les gants en caoutchouc peuvent sensibiliser ⇄ Les gants en vinyle sont l’allergène le plus fréquent
+~ Pantalon, sac, crème parfumée : qui expose à quoi ? Vrai ou faux ?
 
 @ r61-ur-a3-anap1
 = Traitement de l’anaphylaxie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17976,6 +18024,7 @@ x Elle est contagieuse ⇄ Elle n’est pas contagieuse
 ~ Urticaire commune : à quoi la reconnaître ?
 ~ Papules d’urticaire : tri du vrai et du faux.
 + Les lésions changent de place ⇄ Les lésions restent fixes
+~ Des plaques qui grattent et voyagent sur la peau : trie le vrai du faux.
 
 @ r61-ur-l-phy1
 = Urticaire : mécanismes ? ⇒ Activation des mastocytes ; Libération d’histamine ; Vasodilatation et œdème dermique
@@ -18028,6 +18077,7 @@ x Une allergie alimentaire est la première cause ⇄ Une allergie alimentaire e
 ~ Langue gonflée sous IEC, pas de plaques : quel type d’angio-œdème ?
 ~ L’IEC bloque la dégradation d’un peptide : quel mécanisme d’œdème ?
 - Allergique de type IV / Cardiogénique
+~ Icatibant efficace, adrénaline sans effet : quel médiateur gonflait ces lèvres ?
 
 @ r61-ur-ov3-tryp1
 = Choc anaphylactique au bloc, état stabilisé : dosage à 1-2 h ? ⇒ Tryptase sérique
@@ -18193,17 +18243,20 @@ x Les lésions desquament en guérissant ⇄ Les lésions disparaissent sans tra
 = Classe ces caractéristiques : urticaire superficielle ou angio-œdème ? ⇒ Superficielle : prurit, plaques ; profonde : gonflement, tension
 ~ Urticaire simple ou angio-œdème : classe chaque trait.
 ~ Ce signe est-il en surface ou en profondeur ?
+~ Derme superficiel ou hypoderme : à quel niveau va chaque manifestation ?
 
 @ r61-ur-w-anaph-adre
 = Anaphylaxie de l’adulte : dose d’adrénaline intramusculaire ? ⇒ 0,5 mg
 ~ Combien d’adrénaline injecter dans la cuisse d’un adulte ?
 ~ Stylo ou ampoule, anaphylaxie de l’adulte : quelle quantité ?
 - 1 mg toutes les minutes / 0,1 mg
+~ Choc aux arachides à 30 ans : combien de milligrammes dans la face externe de cuisse ?
 
 @ r61-ur-w-anaph-crit
 = Anaphylaxie : atteintes possibles ? ⇒ Bronchospasme ; Hypotension ; Vomissements
 ~ Quels organes touche une anaphylaxie ?
 ~ Hors de la peau, que peut donner une anaphylaxie ?
+~ Piqûre de guêpe, plaques partout : quels signes d’autres organes chercher ?
 
 @ r61-ur-w-ao-bradykinine
 = Angio-œdèmes récidivants sans urticaire sous IEC : mécanisme ? ⇒ Bradykinique
@@ -18448,18 +18501,21 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Quelles sont les phases successives d’un eczéma aigu ?
 ~ Eczéma : après la rougeur, quelles étapes ?
 - Nécrose, escarre, bourgeon / Bulles, fistule, abcès
+~ Bracelet nickelé : raconte l’eczéma du premier au dernier jour.
 
 @ r61-v70-187-21
 = Eczéma de contact : délai entre nouveau contact et lésions ? ⇒ 24 à 72 heures
 ~ Parfum appliqué lundi : quand apparaît l’eczéma ?
 ~ Allergie de contact : combien de temps après le contact ?
 - 30 secondes / 10 jours / 2 mois
+~ Allergie à un déodorant déjà connu, réutilisé ce matin : quand attendre la rechute ?
 
 @ r61-v70-187-22
 = Irritation ou allergie : quel signe pour la dermite d’irritation ? ⇒ Brûlure, limites nettes
 ~ Mains rouges et cuisantes chez toute l’équipe : quels caractères ?
 ~ Dermite des mains au détergent : en quoi diffère-t-elle de l’allergie ?
 - Nodules / Purpura palpable / Adénopathies
+~ Agent d’entretien, mains qui cuisent dès la première heure : quels traits attendre ?
 
 @ r61-v70-187-23
 = Photo : vésicules enchâssées des bords des doigts, prurit. Nom ? ⇒ Dysidrose
@@ -18580,6 +18636,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Quelle durée d’observation après un choc allergique ?
 ~ Choc au poisson corrigé en vingt minutes : jusqu’à quand le garder ?
 - 2 heures / 72 heures / 4 jours
+~ Réaction biphasique possible après un choc allergique : combien de temps l’hospitaliser ?
 
 @ r61-v70-187-42
 = Urticaire au soleil, à l’eau ou à la pression : quel groupe ? ⇒ Inductible
@@ -20687,6 +20744,7 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 = Associer situation d’immunodépression et risque infectieux ⇒ Associer
 ~ Immunité affaiblie : quel terrain, quel germe ?
 ~ Relie chaque déficit au risque infectieux.
+~ CD4 bas, biothérapie, rate absente : à quel risque infectieux mène chaque terrain ?
 
 @ r61-fimd-s3-grv1
 = Neutropénique fébrile : signes de sepsis à rechercher à l’examen ? ⇒ Marbrures ; Troubles de conscience ; Hypotension artérielle
@@ -21257,6 +21315,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Quelle cause mime une vascularite après cathétérisme ?
 ~ Coronarographie il y a dix jours, créatinine doublée, orteils violets : quel mécanisme ?
 - Thrombose veineuse / Lupus / Goutte
+~ Aorte athéromateuse grattée par la sonde, orteils bleus : que voyage-t-il vers le rein ?
 
 @ r61-v70-193-13
 = Périartérite noueuse : quel virus rechercher ? ⇒ VHB
@@ -21970,6 +22029,7 @@ x L’atteinte cérébrale y est constante ⇄ L’atteinte cérébrale y est ra
 = Lupus : examens de dépistage de l’atteinte rénale ? ⇒ Bandelette urinaire ; Rapport protéinurie/créatininurie ; Pression artérielle
 ~ Suivi d’un lupus : comment surveiller les reins ?
 ~ Quels examens simples dépistent une néphrite lupique ?
+~ Lupique qui se sent bien : que contrôler à chaque visite pour ses reins ?
 
 @ r61-lup-x-re3
 = Lupus avec protéinurie à 0,8 g/g de créatinine : examen indiqué ? ⇒ Biopsie rénale
@@ -25881,6 +25941,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 ~ Quelle maladie associe rash saumoné et arthrites ?
 ~ 25 ans, 39,5 °C chaque soir, ferritine à 12 000 : quelle maladie ?
 - Sjögren / Whipple / Gougerot
+~ Fièvre du soir en pic, gorge douloureuse, poussée rose, leucocytes hauts : quelle maladie ?
 
 @ r61-v70-200-13
 = Ponction articulaire : quels trois examens demander ? ⇒ Cytologie, bactériologie, cristaux
@@ -34195,6 +34256,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que sent-on en palpant un chancre syphilitique ?
 ~ Chancre de la syphilis : que donne la palpation ?
 - Souple et prurigineux / Fluctuant et chaud / Friable et hémorragique
+~ Ulcération unique du sillon, trois semaines après un rapport : que perçoit le doigt ganté ?
 
 @ r61-infl-i-cin2
 = Inflammation aiguë : meilleur marqueur de suivi ? ⇒ CRP
@@ -34763,6 +34825,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle vitamine associer à l’isoniazide en cas de dénutrition ?
 ~ Tuberculose chez un patient dépendant à l’alcool, fourmillements des pieds sous traitement : quelle vitamine manque ?
 - Vitamine C / Vitamine B9 / Vitamine A
+~ Fourmillements des orteils après un mois d’antituberculeux : quel comprimé manquait ?
 
 @ r61-v71-173-03
 = Leptospirose : quel animal est le principal réservoir ? ⇒ Rat
@@ -35790,6 +35853,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel pollen éclate sous l’orage et déclenche des crises d’asthme ?
 ~ Rhume des foins en juin, orage, première crise d’asthme : quel pollen ?
 - Platane / Olivier / Armoise
+~ Pourquoi rester fenêtres fermées un soir d’orage en juin : quel pollen redouter ?
 
 @ r61-v71-154-04
 = Dans une pneumonie, qu’est-ce qui mène au scanner après trois jours d’antibiotique ? ⇒ Échec du traitement
