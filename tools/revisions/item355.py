@@ -1222,3 +1222,17 @@ C(Carte("v71-355-39", "355-17", "medicaments", "Faire place nette", "unique", 2,
     "Prokinétique",
     "Il agit sur les récepteurs de la motiline.",
     ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Érythromycine IV", "Lopéramide oral", "Ondansétron IV", "Atropine IV")))
+C(Carte("v71-355-40", "355-07", "prises-en-charge", "Stabiliser puis regarder", "unique", 1,
+    "Méléna et pression rétablie : quand faire la fibroscopie ?",
+    ["Dans les 24 heures"],
+    ["À jeun, après érythromycine", "Plus tôt si varices"],
+    "Délai",
+    "L’érythromycine intraveineuse vide l’estomac de ses caillots.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Dans les 24 heures", "Au bout d’une semaine", "Dans le mois", "Après la sortie")))
+C(Carte("v71-355-41", "355-07", "etiologies", "Le foie derrière le sang", "unique", 1,
+    "Après l’ulcère, quelle grande cause d’hématémèse ?",
+    ["Hypertension portale"],
+    ["Varices œsophagiennes", "Angiomes stellaires"],
+    "Cause",
+    "Un vasoactif et un antibiotique sont débutés avant l’endoscopie.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Hypertension portale", "Œsophagite peptique", "Cancer gastrique", "Syndrome de Mallory-Weiss")))

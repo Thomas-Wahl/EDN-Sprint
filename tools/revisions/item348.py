@@ -1958,3 +1958,17 @@ C(Carte("v71-348-71", "348-09", "maladies", "Des croissants qui pressent", "uniq
     "Tableau",
     "Sans traitement, la dialyse survient en quelques semaines.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Glomérulonéphrite rapidement progressive", "Syndrome néphrotique pur", "Hématurie isolée récidivante", "Nécrose tubulaire aiguë")))
+C(Carte("v71-348-72", "348-19", "mecanismes", "Vers le moins concentré", "unique", 2,
+    "Dialysat à contre-courant du sang : quel principe d’échange entretient-il ?",
+    ["Diffusion"],
+    ["Gradient de concentration", "Petites molécules"],
+    "Principe",
+    "Le contre-courant garde un gradient tout le long du filtre.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Diffusion", "Convection", "Osmose", "Filtration glomérulaire")))
+C(Carte("v71-348-73", "348-19", "mecanismes", "Le filtre du ventre", "unique", 1,
+    "Quelle membrane naturelle épure le sang à domicile ?",
+    ["Péritoine"],
+    ["Cathéter abdominal", "Échanges par poches de glucose"],
+    "Membrane",
+    "La fonction rénale résiduelle est mieux préservée au début.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Péritoine", "Plèvre", "Péricarde", "Méninges")))

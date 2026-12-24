@@ -633,3 +633,17 @@ C(Carte("v71-150-14", "150-08", "medicaments", "Des gouttes sans danger", "uniqu
     "Famille",
     "Les aminosides exposent à une surdité définitive.",
     ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Fluoroquinolone", "Aminoside", "Polymyxine", "Antiseptique alcoolisé")))
+C(Carte("v71-150-15", "150-01", "etiologies", "L’oreille accuse à tort", "unique", 2,
+    "Douleur d’oreille projetée chez un buveur fumeur : quelle tumeur chercher ?",
+    ["Cancer du pharyngolarynx"],
+    ["Nasofibroscopie", "Dysphagie et ganglion"],
+    "Cause",
+    "Les nerfs IX et X expliquent la douleur projetée.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Cancer du pharyngolarynx", "Neurinome de l’acoustique", "Cholestéatome", "Méningiome")))
+C(Carte("v71-150-16", "150-01", "etiologies", "À la descente", "unique", 1,
+    "Avion ou plongée, trompe d’Eustache bouchée : quel type d’otite ?",
+    ["Barotraumatique"],
+    ["Tympan rétracté ou hémorragique", "Rhume au départ"],
+    "Otite",
+    "On déconseille de voler ou de plonger enrhumé.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Barotraumatique", "Externe mycosique", "Séreuse tubaire", "Nécrosante")))

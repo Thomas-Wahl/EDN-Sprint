@@ -1309,3 +1309,24 @@ C(Carte("v71-106-48", "106-06", "medicaments", "Une pompe à la ceinture", "uniq
     "Médicament",
     "Il agit en une dizaine de minutes.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Apomorphine", "Ropinirole", "Bromocriptine", "Rotigotine")))
+C(Carte("v71-106-49", "106-07", "medicaments", "Un neuroleptique sous surveillance", "unique", 2,
+    "Quel antipsychotique n’aggrave pas la rigidité parkinsonienne ?",
+    ["Clozapine"],
+    ["Numération chaque semaine", "Petite dose le soir"],
+    "Antipsychotique",
+    "L’hémogramme est hebdomadaire pendant 18 semaines.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Clozapine", "Halopéridol", "Rispéridone", "Cyamémazine")))
+C(Carte("v71-106-50", "106-07", "sante-publique", "À long terme", "unique", 2,
+    "Parkinson au-delà de quinze ans : combien développent une démence ?",
+    ["Une majorité de patients"],
+    ["Âge élevé", "Hallucinations précoces"],
+    "Proportion",
+    "Les inhibiteurs de cholinestérase, comme la rivastigmine, peuvent aider.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Une majorité de patients", "Moins d’un patient sur vingt", "Aucun patient traité", "Un patient sur dix")))
+C(Carte("v71-106-51", "106-07", "medicaments", "Le médicament du joueur", "unique", 1,
+    "Achats compulsifs et hypersexualité chez un parkinsonien : quels médicaments ?",
+    ["Agonistes dopaminergiques"],
+    ["Ropinirole, pramipexole", "Prévenir l’entourage"],
+    "Classe",
+    "Il faut interroger le patient et ses proches à chaque visite.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Agonistes dopaminergiques", "Anticholinergiques", "Inhibiteurs de la COMT", "Inhibiteurs de la MAO-B")))

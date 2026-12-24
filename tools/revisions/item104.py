@@ -1819,3 +1819,17 @@ C(Carte("v71-104-76", "104-17", "imagerie", "Mesurer l’usure du nerf", "unique
     "Mesure",
     "L’amincissement reflète la perte d’axones.",
     ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Épaisseur des fibres rétiniennes", "Pression intraoculaire", "Courbure cornéenne", "Vitesse sanguine choroïdienne")))
+C(Carte("v71-104-77", "104-19", "imagerie", "Prédire la suite", "unique", 2,
+    "Premier épisode de NORB : quel élément annonce le plus une SEP ?",
+    ["Lésions à l’IRM cérébrale"],
+    ["T2 périventriculaire", "Traitement de fond discuté"],
+    "Facteur",
+    "Les bandes oligoclonales du LCS augmentent aussi le risque.",
+    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Lésions à l’IRM cérébrale", "Douleur à la mobilisation", "Baisse d’acuité profonde", "Œdème papillaire")))
+C(Carte("v71-104-78", "104-19", "sante-publique", "Que dire à la patiente", "unique", 3,
+    "Première NORB, encéphale sans lésion : quel risque de SEP à long terme ?",
+    ["Faible"],
+    ["Un quart des patients à quinze ans", "Surveillance espacée"],
+    "Risque",
+    "Le risque dépasse la moitié si l’IRM montre déjà des lésions.",
+    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Faible", "Quasi certain", "Majeur dès un an", "Identique en cas d’IRM anormale")))

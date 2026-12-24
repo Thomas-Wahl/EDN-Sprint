@@ -820,3 +820,38 @@ C(Carte("v71-086-25", "086-12", "prises-en-charge", "Revenir demain, puis encore
     "Contrôle",
     "Une dilatation secondaire impose l’imagerie en urgence.",
     ("Collège des enseignants de neurologie · Paralysies oculomotrices et ptosis", "https://www.cen-neurologie.fr"), saisie=unique("+Surveillance de la pupille", "Mesure quotidienne du champ visuel", "Audiogramme hebdomadaire", "Dosage des ACAT chaque jour")))
+C(Carte("v71-086-26", "086-01", "signes", "La paupière se retourne", "unique", 1,
+    "Paupière inférieure qui bâille du vieillard : quelle malposition ?",
+    ["Ectropion"],
+    ["Larmoiement", "Conjonctive exposée"],
+    "Malposition",
+    "Le point lacrymal ne recueille plus les larmes.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Ectropion", "Entropion", "Ptosis", "Trichiasis")))
+C(Carte("v71-086-27", "086-01", "etiologies", "Le nerf de l’orbiculaire", "unique", 2,
+    "Orbiculaire sans tonus : quelle maladie neurologique fait tomber la paupière inférieure ?",
+    ["Paralysie faciale"],
+    ["Signe de Charles Bell", "Kératite d’exposition"],
+    "Maladie",
+    "La cornée doit être protégée dès le premier jour.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Paralysie faciale", "Paralysie du III", "Myasthénie", "Syndrome de Claude Bernard-Horner")))
+C(Carte("v71-086-28", "086-01", "prises-en-charge", "Au-delà des larmes artificielles", "unique", 1,
+    "Relâchement sénile de la paupière inférieure : quel traitement durable ?",
+    ["Chirurgie palpébrale"],
+    ["Retend le bord libre", "Anesthésie locale"],
+    "Traitement",
+    "Les gels protègent la cornée en attendant.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Chirurgie palpébrale", "Collyre antibiotique au long cours", "Toxine botulique", "Port de lunettes teintées")))
+C(Carte("v71-086-29", "086-03", "signes", "Le rideau trop bas", "unique", 2,
+    "Paupière supérieure et limbe : à partir de quel recouvrement parle-t-on de ptosis ?",
+    ["Plus de 2 mm"],
+    ["Regard droit devant", "Mesuré au réglet"],
+    "Recouvrement",
+    "La paupière normale couvre 1 à 2 mm du limbe supérieur.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Plus de 2 mm", "Plus de 0,5 mm", "Plus de 5 mm", "Plus de 8 mm")))
+C(Carte("v71-086-30", "086-03", "signes", "La course de la paupière", "unique", 2,
+    "Regard en bas puis en haut : de combien monte une paupière supérieure normale ?",
+    ["≈ 15 mm"],
+    ["Sourcil bloqué par le pouce", "Muscle releveur évalué"],
+    "Amplitude",
+    "Une course très réduite oriente vers une chirurgie de suspension au front.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+≈ 15 mm", "≈ 2 mm", "≈ 5 mm", "≈ 40 mm")))

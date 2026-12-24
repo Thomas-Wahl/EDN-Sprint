@@ -925,3 +925,17 @@ C(Carte("v71-198-14", "198-23", "imagerie", "Le nuage qui s’efface", "unique",
     "Aspect",
     "On compare aux clichés antérieurs.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Calcification floue ou disparue", "Calcification plus dense et nette", "Fracture du trochiter", "Géode de la glène")))
+C(Carte("v71-198-15", "198-08", "signes", "Du calme à la tempête", "unique", 1,
+    "Goutte ou chondrocalcinose : comment s’installe la crise ?",
+    ["Brutal, maximal en quelques heures"],
+    ["Réveil nocturne fréquent", "Contact du drap insupportable"],
+    "Début",
+    "Une arthrite septique peut débuter de la même façon.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Brutal, maximal en quelques heures", "Insidieux, sur plusieurs mois", "Progressif, en trois semaines", "Migrateur, sur un an")))
+C(Carte("v71-198-16", "198-08", "signes", "Même sans colchicine", "unique", 1,
+    "Crise de goutte sans colchicine ni AINS : comment évolue-t-elle ?",
+    ["Résolution spontanée en 1-2 semaines"],
+    ["Desquamation en fin de crise", "Intervalle libre ensuite"],
+    "Évolution",
+    "Sans traitement de fond, les crises se rapprochent.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Résolution spontanée en 1-2 semaines", "Destruction articulaire en quelques jours", "Passage immédiat à la chronicité", "Fistulisation cutanée")))

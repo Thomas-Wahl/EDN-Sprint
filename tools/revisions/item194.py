@@ -1619,3 +1619,38 @@ C(Carte("v71-194-57", "194-08", "medicaments", "Une crème sur les joues", "uniq
     "Topique",
     "Le tacrolimus topique est une autre possibilité.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermocorticoïde", "Antifongique local", "Rétinoïde local", "Antibiotique local")))
+C(Carte("v71-194-58", "194-11", "biologie", "Une consommation", "unique", 2,
+    "Glomérulonéphrite lupique active : que devient le C3 ?",
+    ["Abaissé"],
+    ["Consommé par les complexes immuns", "C4 également"],
+    "Complément",
+    "Il remonte quand le traitement agit.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Abaissé", "Élevé", "Normal", "Fluctuant sans rapport avec la maladie")))
+C(Carte("v71-194-59", "194-11", "complications", "Des anticorps qui passent", "unique", 2,
+    "Anticorps anti-SSA maternels : que redouter chez l’enfant à naître ?",
+    ["Lupus néonatal et BAV congénital"],
+    ["Échographies cardiaques dès 16 SA", "Hydroxychloroquine protectrice"],
+    "Risque",
+    "Les atteintes cutanées disparaissent avec les anticorps maternels.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Lupus néonatal et BAV congénital", "Trisomie 21 et cardiopathie", "Macrosomie et hypoglycémie", "Toxoplasmose et choriorétinite")))
+C(Carte("v71-194-60", "194-11", "biologie", "Deux marqueurs en désaccord", "unique", 2,
+    "Quelle dissociation biologique évoque une poussée plutôt qu’une infection ?",
+    ["VS élevée, CRP normale"],
+    ["Hypergammaglobulinémie", "Sauf sérite associée"],
+    "Profil",
+    "Une CRP très haute doit faire chercher une infection.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+VS élevée, CRP normale", "VS normale, CRP élevée", "VS basse, CRP basse", "VS normale, CRP doublée")))
+C(Carte("v71-194-61", "194-11", "biologie", "Le sérum avant les signes", "unique", 2,
+    "Complément consommé et anti-ADN natif en hausse : que craindre ?",
+    ["Poussée lupique"],
+    ["Protéinurie à vérifier", "Surveillance rapprochée"],
+    "Interprétation",
+    "Ces anomalies peuvent précéder les signes de quelques semaines.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Poussée lupique", "Rémission durable", "Surdosage en hydroxychloroquine", "Infection virale")))
+C(Carte("v71-194-62", "194-11", "mecanismes", "Des plaquettes marquées", "unique", 2,
+    "Pourquoi les plaquettes chutent-elles dans un lupus ?",
+    ["Destruction auto-immune"],
+    ["Anticorps antiplaquettes", "Moelle riche en mégacaryocytes"],
+    "Mécanisme",
+    "Un syndrome des antiphospholipides peut s’y ajouter.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Destruction auto-immune", "Carence en vitamine B12", "Envahissement de la moelle", "Hémodilution")))

@@ -578,3 +578,38 @@ C(Carte("v71-031-08", "031-16", "mecanismes", "Fertile avant de le savoir", "uni
     "Moment",
     "L’ovulation précède le retour de couches.",
     ("HAS · Contraception chez la femme en post-partum (fiche mémo 2013, actualisée 2019)", "https://www.has-sante.fr"), saisie=unique("+Dès le 21e jour", "Dès le 3e jour", "Après 3 mois", "Après 6 mois")))
+C(Carte("v71-031-09", "031-15", "seuils", "Avant de rejoindre la chambre", "unique", 1,
+    "Combien de temps l’accouchée reste-t-elle surveillée en salle de naissance ?",
+    ["2 heures"],
+    ["Globe utérin vérifié", "Pertes mesurées"],
+    "Durée",
+    "La plupart des hémorragies surviennent pendant ce temps.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+2 heures", "20 minutes", "6 heures", "12 heures")))
+C(Carte("v71-031-10", "031-15", "prises-en-charge", "Le gâteau est-il entier ?", "unique", 1,
+    "Délivrance faite : que contrôle la sage-femme sur la table ?",
+    ["Intégrité du placenta"],
+    ["Cotylédons un par un", "Sinon, révision utérine"],
+    "Contrôle",
+    "Un fragment retenu empêche l’utérus de se contracter.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Intégrité du placenta", "Groupe sanguin du cordon", "Volume du liquide amniotique", "Poids des membranes")))
+C(Carte("v71-031-11", "031-15", "seuils", "Lire la poche de recueil", "unique", 1,
+    "Sac de recueil après l’accouchement : quelle perte fait parler d’hémorragie ?",
+    ["≥ 500 mL"],
+    ["Dans les 24 heures", "Quelle que soit la voie"],
+    "Volume",
+    "La forme sévère commence au double de ce volume.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+≥ 500 mL", "≥ 100 mL", "≥ 250 mL", "≥ 2 000 mL")))
+C(Carte("v71-031-12", "031-15", "medicaments", "La seringue des épaules", "unique", 1,
+    "Quelle injection au dégagement des épaules prévient l’hémorragie ?",
+    ["Ocytocine"],
+    ["5 ou 10 UI", "Intraveineuse lente ou intramusculaire"],
+    "Médicament",
+    "Elle renforce la rétraction de l’utérus après la naissance.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Ocytocine", "Vitamine K", "Sulfate de magnésium", "Héparine")))
+C(Carte("v71-031-13", "031-15", "seuils", "Avant de quitter la maternité", "unique", 1,
+    "Kleihauer fait, enfant Rhésus positif : dans quel délai injecter la mère ?",
+    ["72 heures"],
+    ["Dose guidée par le Kleihauer", "Prévient l’immunisation"],
+    "Délai",
+    "Une injection plus tardive garde un intérêt jusqu’à 30 jours.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+72 heures", "6 heures", "7 jours", "28 jours")))

@@ -1033,3 +1033,38 @@ C(Carte("v71-129-25", "129-11", "imagerie", "L’usure par le haut", "unique", 2
     "Forme",
     "Une dysplasie favorise cette localisation.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Coxarthrose supéroexterne", "Coxite rhumatoïde", "Ostéonécrose de la tête", "Coxarthrose postérieure")))
+C(Carte("v71-129-26", "129-15", "biologie", "Jaune et visqueux", "unique", 2,
+    "Genou arthrosique gonflé : quel liquide ramène la ponction ?",
+    ["Mécanique, < 1 000 éléments/mm³"],
+    ["Citrin et filant", "Culture stérile"],
+    "Liquide",
+    "La recherche de cristaux complète l’analyse.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Mécanique, < 1 000 éléments/mm³", "Inflammatoire, > 10 000 éléments/mm³", "Purulent, > 50 000 éléments/mm³", "Hématique, incoagulable")))
+C(Carte("v71-129-27", "129-15", "maladies", "Quand la CRP s’élève", "unique", 1,
+    "Articulation gonflée, CRP à 60, dérouillage d’une heure : quel type d’atteinte ?",
+    ["Arthrite"],
+    ["Ponction indispensable", "Liquide riche en polynucléaires"],
+    "Atteinte",
+    "Une cause infectieuse doit être écartée en premier.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Arthrite", "Tendinite", "Lésion méniscale", "Ostéonécrose")))
+C(Carte("v71-129-28", "129-15", "maladies", "Une ligne blanche", "unique", 1,
+    "Ménisques calcifiés à la radiographie du genou : quelle maladie à cristaux ?",
+    ["Chondrocalcinose"],
+    ["Pyrophosphate de calcium", "Après 65 ans"],
+    "Maladie",
+    "Avant 60 ans, on cherche une hémochromatose ou une hyperparathyroïdie.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Chondrocalcinose", "Goutte", "Maladie de Paget", "Ostéochondromatose")))
+C(Carte("v71-129-29", "129-15", "maladies", "Le genou qui se coince", "unique", 2,
+    "Genou coincé en flexion après un accroupissement : quelle cause ?",
+    ["Lésion méniscale"],
+    ["Interligne interne douloureux", "Signe de McMurray"],
+    "Cause",
+    "L’arthroscopie n’est pas systématique après 50 ans.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Lésion méniscale", "Kyste poplité", "Tendinite rotulienne", "Algodystrophie")))
+C(Carte("v71-129-30", "129-15", "maladies", "Impossible de dormir de ce côté", "unique", 2,
+    "Hanche mobile, douleur vive à la pression du grand trochanter : quelle cause ?",
+    ["Tendinopathie glutéale"],
+    ["Appui monopodal douloureux", "Femme après 50 ans"],
+    "Cause",
+    "La rééducation excentrique est le traitement de fond.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Tendinopathie glutéale", "Coxarthrose", "Fracture du col", "Sciatique S1")))

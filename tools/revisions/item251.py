@@ -287,3 +287,31 @@ C(Carte("v71-251-07", "251-04", "scores", "Jusqu’où va la réglette", "unique
     "Note",
     "Sept ou moins doit alerter.",
     ("Collège des enseignants de nutrition · Référentiel, item 251 Amaigrissement", "https://www.sfnutrition.org"), saisie=unique("+10", "3", "5", "100")))
+C(Carte("v71-251-08", "251-07", "seuils", "La balance mensuelle", "unique", 1,
+    "Poids d’un résident d’EHPAD : quelle perte en un mois définit la dénutrition ?",
+    ["≥ 5 %"],
+    ["Critère phénotypique", "Pesée répétée"],
+    "Perte",
+    "Un seul critère phénotypique et un étiologique suffisent au diagnostic.",
+    ("Collège des enseignants de nutrition · Référentiel, item 251 Amaigrissement", "https://www.sfnutrition.org"), saisie=unique("+≥ 5 %", "≥ 1 %", "≥ 20 %", "≥ 30 %")))
+C(Carte("v71-251-09", "251-07", "medicaments", "Le sucre s’en va", "unique", 2,
+    "Quelle classe fait perdre du glucose dans les urines, et des kilos ?",
+    ["Gliflozine"],
+    ["Mycoses génitales", "Cétose à glycémie peu élevée"],
+    "Classe",
+    "On l’arrête avant une chirurgie ou en cas de jeûne.",
+    ("Collège des enseignants de nutrition · Référentiel, item 251 Amaigrissement", "https://www.sfnutrition.org"), saisie=unique("+Gliflozine", "Sulfamide hypoglycémiant", "Glinide", "Gliptine")))
+C(Carte("v71-251-10", "251-05", "maladies", "La peau trahit le grêle", "unique", 2,
+    "Dermatite herpétiforme et fonte de poids : quelle entéropathie chercher ?",
+    ["Maladie cœliaque"],
+    ["IgA anti-transglutaminase", "Carence en fer"],
+    "Maladie",
+    "La dapsone calme les démangeaisons en quelques jours.",
+    ("CDU-HGE · Malabsorption et maldigestion", "https://www.snfge.org"), saisie=unique("+Maladie cœliaque", "Maladie de Crohn", "Mucoviscidose", "Lambliase chronique")))
+C(Carte("v71-251-11", "251-05", "maladies", "Des articulations puis l’intestin", "unique", 3,
+    "Quelle maladie donne des macrophages PAS positifs à la biopsie du duodénum ?",
+    ["Maladie de Whipple"],
+    ["PCR sur salive et selles", "Antibiotiques prolongés"],
+    "Maladie",
+    "Une atteinte cardiaque ou neurologique est possible.",
+    ("CDU-HGE · Malabsorption et maldigestion", "https://www.snfge.org"), saisie=unique("+Maladie de Whipple", "Maladie de Crohn", "Maladie de Behçet", "Maladie de Waldmann")))

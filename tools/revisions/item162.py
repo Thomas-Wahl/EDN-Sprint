@@ -1683,3 +1683,24 @@ C(Carte("v71-162-34", "162-14", "maladies", "Pustules, poignet et tendon", "uniq
     "Diagnostic",
     "On la traite par ceftriaxone.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Gonococcie disséminée", "Syphilis secondaire", "Herpès génital", "Chancre mou")))
+C(Carte("v71-162-35", "162-05", "germes", "Une spirale sur fond noir", "unique", 1,
+    "Microscope à fond noir : quel germe spiralé dans un chancre ?",
+    ["Treponema pallidum"],
+    ["Incubation de trois semaines", "Non cultivable"],
+    "Germe",
+    "La lésion guérit seule, mais l’infection continue.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Treponema pallidum", "Haemophilus ducreyi", "Herpes simplex", "Klebsiella granulomatis")))
+C(Carte("v71-162-36", "162-05", "maladies", "Une plaie qui ne guérit pas", "unique", 2,
+    "Ulcération génitale bourgeonnante qui dure depuis des mois : quelle tumeur ?",
+    ["Carcinome épidermoïde"],
+    ["Terrain de lichen scléreux", "Biopsie obligatoire"],
+    "Tumeur",
+    "L’infection à HPV est l’autre grande cause.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Carcinome épidermoïde", "Mélanome", "Carcinome basocellulaire", "Kératose séborrhéique")))
+C(Carte("v71-162-37", "162-01", "germes", "La pomme d’arrosoir", "unique", 3,
+    "Rectite et ganglions fistulisés : quel agent de la maladie de Nicolas-Favre ?",
+    ["Chlamydia trachomatis L"],
+    ["Doxycycline 21 jours", "Typage au centre de référence"],
+    "Agent",
+    "Le traitement est trois fois plus long que pour une chlamydiose banale.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Chlamydia trachomatis L", "Neisseria gonorrhoeae", "Mycoplasma genitalium", "Haemophilus ducreyi")))

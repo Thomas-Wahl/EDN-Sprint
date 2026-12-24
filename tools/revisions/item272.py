@@ -1139,3 +1139,24 @@ C(Carte("v71-272-40", "272-05", "prises-en-charge", "Souffler sans comprimé", "
     "Délai",
     "L’IPP rend la bactérie indétectable.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+2 semaines", "2 jours", "12 heures", "6 mois")))
+C(Carte("v71-272-41", "272-08", "complications", "Du noir dans les selles", "unique", 1,
+    "Ulcère bulbaire : quel accident évolutif vient en tête ?",
+    ["Hémorragie digestive"],
+    ["Méléna ou anémie", "Artère gastroduodénale"],
+    "Complication",
+    "L’ulcère de la face postérieure du bulbe est le plus dangereux.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Hémorragie digestive", "Perforation", "Sténose du pylore", "Cancérisation")))
+C(Carte("v71-272-42", "272-08", "medicaments", "Un comprimé pour le dos", "unique", 1,
+    "Quelle famille d’antalgiques perfore et fait saigner les ulcères ?",
+    ["AINS"],
+    ["Inhibition des prostaglandines", "Souvent en automédication"],
+    "Famille",
+    "Un IPP est associé chez le sujet à risque.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+AINS", "Opioïdes", "Triptans", "Antispasmodiques")))
+C(Carte("v71-272-43", "272-08", "scores", "Rentrer chez soi ou rester", "unique", 3,
+    "Urée, hémoglobine, pression, zéro ou un, risque faible : quel score ?",
+    ["Glasgow-Blatchford"],
+    ["Urée, hémoglobine, pression", "Zéro ou un, risque faible"],
+    "Score",
+    "Le score de Rockall complet a besoin de l’endoscopie.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Glasgow-Blatchford", "Child-Pugh", "Forrest", "Balthazar")))

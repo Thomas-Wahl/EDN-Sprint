@@ -1385,3 +1385,17 @@ C(Carte("v71-290-34", "290-11", "seuils", "Le poids des gènes", "unique", 2,
     "Proportion",
     "BRCA et le syndrome de Lynch en sont des exemples.",
     ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+5 à 10 %", "1 pour mille", "30 à 40 %", "60 à 70 %")))
+C(Carte("v71-290-35", "290-20", "sante-publique", "Agir en amont", "unique", 1,
+    "Vaccin contre l’hépatite B et cancer du foie : quel effet de santé publique ?",
+    ["Réduire l’incidence"],
+    ["Agit avant la maladie", "Tabac, alcool, vaccins"],
+    "Effet",
+    "Le dépistage relève, lui, de la prévention secondaire.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Réduire l’incidence", "Réduire la létalité", "Allonger la survie", "Diagnostiquer plus tôt")))
+C(Carte("v71-290-36", "290-17", "etiologies", "Des années ou des paquets", "unique", 2,
+    "Tabac et cancer bronchique : quel paramètre d’exposition compte le plus ?",
+    ["La durée du tabagisme"],
+    ["Commencer jeune aggrave", "Arrêter tôt protège"],
+    "Paramètre",
+    "Doubler la durée multiplie le risque par environ 20.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+La durée du tabagisme", "Le nombre quotidien de cigarettes", "La marque fumée", "Le taux de goudron")))

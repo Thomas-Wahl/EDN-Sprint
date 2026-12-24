@@ -830,3 +830,24 @@ C(Carte("v71-286-22", "286-14", "prises-en-charge", "Une dose, un volume", "uniq
     "Préparation",
     "On le garde au frais, 24 heures au plus.",
     ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Dans 200 mL d’eau", "Dans 50 mL d’eau", "Dans 1 L d’eau", "Dans 200 mL de lait")))
+C(Carte("v71-286-23", "286-04", "mecanismes", "La muqueuse attaquée", "unique", 1,
+    "Shigelle et muqueuse colique : quel mécanisme de diarrhée ?",
+    ["Invasif"],
+    ["Leucocytes dans les selles", "Coproculture utile"],
+    "Mécanisme",
+    "Les bactéries pénètrent dans l’épithélium et le détruisent.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Invasif", "Osmotique", "Moteur", "Sécrétoire par toxine")))
+C(Carte("v71-286-24", "286-04", "mecanismes", "Fuite d’eau sans blessure", "unique", 1,
+    "Choléra : par quel mécanisme l’eau fuit-elle dans l’intestin ?",
+    ["Toxinique"],
+    ["AMP cyclique augmenté", "Muqueuse intacte"],
+    "Mécanisme",
+    "Le risque immédiat est la déshydratation.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Toxinique", "Invasif", "Osmotique", "Moteur")))
+C(Carte("v71-286-25", "286-04", "germes", "Le virus des croisières", "unique", 1,
+    "Quel virus provoque des épidémies de vomissements sur les paquebots ?",
+    ["Norovirus"],
+    ["Très contagieux", "Résiste aux solutions hydroalcooliques"],
+    "Virus",
+    "Le lavage des mains à l’eau et au savon est nécessaire.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Norovirus", "Virus de l’hépatite A", "Cytomégalovirus", "Parvovirus B19")))

@@ -299,3 +299,10 @@ C(Carte("v71-065-06", "065-07", "etiologies", "Toxique et délire", "unique", 5,
     "Toxique",
     "Le délire cède en général à l’arrêt. La toxicologie urinaire aide au diagnostic.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Cocaïne", "Héroïne", "Cannabidiol", "Alcool à faible dose")))
+C(Carte("v71-065-07", "065-04", "signes", "Un message dans le silence", "unique", 1,
+    "Entendre un ordre dans le silence et y croire : quel mécanisme délirant ?",
+    ["Hallucinatoire"],
+    ["Voix, visions, odeurs", "Fréquent dans la schizophrénie"],
+    "Mécanisme",
+    "Les voix peuvent être acoustiques ou purement psychiques.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Hallucinatoire", "Interprétatif", "Imaginatif", "Intuitif")))

@@ -602,3 +602,31 @@ C(Carte("v71-028-10", "028-04", "prises-en-charge", "Ne pas attendre le quatriè
     "Dépistage",
     "On le répète ensuite tous les mois.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+ECBU dès la 1re consultation", "Bandelette au troisième trimestre", "Échographie rénale au 5e mois", "Aucun avant 28 SA")))
+C(Carte("v71-028-11", "028-09", "signes", "Un côté plus exposé", "unique", 1,
+    "Quel uretère l’utérus gravide comprime-t-il surtout ?",
+    ["Droit"],
+    ["Détroit supérieur", "Veine ovarienne dilatée"],
+    "Côté",
+    "L’utérus tourne vers ce côté en montant dans l’abdomen.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Droit", "Gauche", "Aucun des deux", "Les deux également")))
+C(Carte("v71-028-12", "028-09", "signes", "Le rein sous le poing", "unique", 1,
+    "Ébranlement du flanc chez une enceinte fébrile : que cherche-t-on ?",
+    ["Douleur costolombaire"],
+    ["Souvent à droite", "Manœuvre douce du poing"],
+    "Signe",
+    "Elle manque parfois, surtout au début.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Douleur costolombaire", "Matité déclive", "Contraction utérine", "Bruit hydroaérique")))
+C(Carte("v71-028-13", "028-09", "mecanismes", "Le relâchement hormonal", "unique", 1,
+    "Quelle hormone relâche le muscle lisse des voies urinaires gravides ?",
+    ["Progestérone"],
+    ["Péristaltisme ralenti", "Corps jaune puis placenta"],
+    "Hormone",
+    "La stase urinaire favorise la multiplication des bactéries.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Progestérone", "Ocytocine", "Prolactine", "Hormone lactogène placentaire")))
+C(Carte("v71-028-14", "028-09", "prises-en-charge", "Deux tracés sur le papier", "unique", 1,
+    "Fièvre maternelle à 30 SA : quel enregistrement vérifie le bien-être fœtal ?",
+    ["Monitoring cardiaque"],
+    ["Capteurs sur le ventre maternel", "Contractions tracées aussi"],
+    "Enregistrement",
+    "La fièvre maternelle accélère le cœur du fœtus.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Monitoring cardiaque", "Électroencéphalogramme", "Spirométrie", "Holter tensionnel")))

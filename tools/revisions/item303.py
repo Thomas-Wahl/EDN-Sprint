@@ -527,3 +527,10 @@ C(Carte("v71-303-06", "303-08", "imagerie", "Voir et prélever", "unique", 1,
     "Examen",
     "Le bilan d’extension vient ensuite.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Gastroscopie avec biopsies", "Scanner cérébral", "Écho-doppler", "Transit du grêle")))
+C(Carte("v71-303-07", "303-03", "etiologies", "Une bactérie à éradiquer", "unique", 1,
+    "Quelle infection éradicable précède la plupart des cancers gastriques ?",
+    ["H. pylori"],
+    ["Gastrite atrophique", "Test respiratoire à l’urée"],
+    "Infection",
+    "L’éradication est proposée aux apparentés au premier degré.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+H. pylori", "Virus de l’hépatite C", "Candida albicans", "Clostridioides difficile")))

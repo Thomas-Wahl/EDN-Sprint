@@ -1238,3 +1238,10 @@ C(Carte("v71-064-43", "064-16", "complications", "Frileuse et ralentie", "unique
     "Complication",
     "On substitue sans arrêter le thymorégulateur.",
     ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Hypothyroïdie", "Diabète de type 1", "Acromégalie", "Phéochromocytome")))
+C(Carte("v71-064-44", "064-11", "prises-en-charge", "Un début bien tardif", "unique", 2,
+    "Manie inaugurale après 50 ans : quel réflexe avant de parler de bipolarité ?",
+    ["Rechercher une cause organique"],
+    ["TSH, sérologies, IRM", "Corticoïdes parfois responsables"],
+    "Réflexe",
+    "La démence frontotemporale peut débuter par une désinhibition.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Rechercher une cause organique", "Débuter un antidépresseur", "Conclure à une schizophrénie", "Attendre un second accès")))

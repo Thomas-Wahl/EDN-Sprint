@@ -1767,3 +1767,31 @@ C(Carte("v71-359-64", "359-18", "prises-en-charge", "Sauvé, mais pas quitte", "
     "Suite",
     "On cherche une lésion abdominale ou un débris bronchique.",
     ("ERC 2021 · Guidelines for Resuscitation", "https://doi.org/10.1016/j.resuscitation.2021.02.003"), saisie=unique("+Examen médical", "Reprise du repas", "Repos au lit trois jours", "Antibiotique systématique")))
+C(Carte("v71-359-65", "359-02", "signes", "Quand la lutte s’arrête", "unique", 1,
+    "Bébé épuisé par une bronchiolite : quel signe respiratoire craindre ?",
+    ["Apnées"],
+    ["Bradycardie associée", "Réanimation"],
+    "Signe",
+    "Le risque est maximal avant six semaines et chez l’ancien prématuré.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Apnées", "Toux sèche", "Éternuements", "Voix rauque")))
+C(Carte("v71-359-66", "359-02", "scores", "Coter la lutte", "unique", 1,
+    "Cinq signes de lutte cotés de 0 à 2 : chez quel patient ?",
+    ["Nouveau-né"],
+    ["Salle de naissance", "Balancement thoraco-abdominal"],
+    "Patient",
+    "Au-delà de 3 ou 4, une assistance ventilatoire est discutée.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Nouveau-né", "Adulte intubé", "Adolescent asthmatique", "Enfant de 6 ans")))
+C(Carte("v71-359-67", "359-02", "scores", "Le pire score", "unique", 1,
+    "Silverman : quelle cotation traduit la lutte la plus sévère ?",
+    ["10"],
+    ["Cinq critères de 0 à 2", "Zéro si respiration normale"],
+    "Total",
+    "Le score d’Apgar, lui, est meilleur quand il est haut.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+10", "4", "15", "20")))
+C(Carte("v71-359-68", "359-02", "signes", "Une petite plainte", "unique", 1,
+    "Expirer contre une glotte presque fermée : quel signe chez le nouveau-né ?",
+    ["Geignement"],
+    ["Critère de Silverman", "Garde les alvéoles ouvertes"],
+    "Signe",
+    "Il témoigne souvent d’une maladie des membranes hyalines.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Geignement", "Stridor", "Ronflement", "Toux aboyante")))

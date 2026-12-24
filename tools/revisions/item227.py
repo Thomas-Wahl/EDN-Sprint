@@ -560,3 +560,10 @@ C(Carte("v71-227-10", "227-02", "mecanismes", "Le cœur du mollet", "unique", 1,
     "Moteur",
     "Les valvules empêchent le reflux.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Pompe musculaire du mollet", "Contraction des artérioles", "Battement de l’aorte", "Osmose capillaire")))
+C(Carte("v71-227-11", "227-08", "etiologies", "Le terrain des petites artères", "unique", 2,
+    "Angiodermite nécrotique : quelles deux maladies chroniques la favorisent ?",
+    ["HTA et diabète"],
+    ["Femme après 60 ans", "Artérioles cutanées occluses"],
+    "Terrain",
+    "La douleur est disproportionnée par rapport à la taille de l’ulcère.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+HTA et diabète", "Goutte et psoriasis", "Asthme et eczéma", "Cirrhose et hémochromatose")))

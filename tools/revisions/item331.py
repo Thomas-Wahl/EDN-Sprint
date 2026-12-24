@@ -1505,3 +1505,24 @@ C(Carte("v71-331-62", "331-11", "medicaments", "Protéger la membrane", "unique"
     "Antidote",
     "L’insuline et la dialyse abaissent ensuite le potassium.",
     ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Calcium", "Sulfate de magnésium", "Furosémide", "Kayexalate")))
+C(Carte("v71-331-63", "331-10", "medicaments", "Une ampoule entière", "unique", 1,
+    "Arrêt cardiaque de l’adulte : quelle quantité d’adrénaline par injection ?",
+    ["1 mg"],
+    ["Toutes les 3 à 5 minutes", "Voie veineuse ou intra-osseuse"],
+    "Dose",
+    "Chaque injection est suivie d’un flush de sérum salé.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+1 mg", "0,01 mg", "0,1 mg", "10 mg")))
+C(Carte("v71-331-64", "331-10", "medicaments", "Le tracé est plat", "unique", 1,
+    "Voie veineuse posée, asystolie ou AESP : à quel moment l’adrénaline ?",
+    ["Dès que possible"],
+    ["Voie veineuse posée", "Asystolie ou AESP"],
+    "Moment",
+    "Dans une fibrillation ventriculaire, on attend le troisième choc.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Dès que possible", "Après le troisième choc", "Au bout de dix minutes", "Après l’intubation")))
+C(Carte("v71-331-65", "331-10", "medicaments", "Après le troisième choc", "unique", 2,
+    "Bolus dans du glucosé, demi-dose après le cinquième choc : quelle dose d’amiodarone ?",
+    ["300 mg IV"],
+    ["Bolus dans du glucosé", "Demi-dose après le cinquième choc"],
+    "Dose",
+    "La lidocaïne est l’autre antiarythmique possible.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+300 mg IV", "30 mg IV", "1 200 mg IV", "5 mg IV")))

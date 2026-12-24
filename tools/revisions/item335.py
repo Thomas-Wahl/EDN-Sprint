@@ -2403,3 +2403,31 @@ C(Carte("v71-335-90", "335-09", "imagerie", "Toutes les dents sur un film", "uni
     "Cliché",
     "Le scanner le remplace dans les traumatismes complexes.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Panoramique dentaire", "Téléradiographie de profil", "Cliché de Schüller", "Blondeau")))
+C(Carte("v71-335-91", "335-14", "signes", "Du bout du doigt", "unique", 1,
+    "Doigt sur le rebord orbitaire fracturé : quelle sensation ?",
+    ["Marche d’escalier"],
+    ["Joue endormie", "Pommette aplatie"],
+    "Sensation",
+    "Le rebord infra-orbitaire est décalé par la fracture.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Marche d’escalier", "Crépitation neigeuse", "Fluctuation", "Frémissement")))
+C(Carte("v71-335-92", "335-14", "mecanismes", "La bouche coincée", "unique", 2,
+    "Arcade zygomatique enfoncée : pourquoi la bouche s’ouvre-t-elle mal ?",
+    ["Blocage du coroné"],
+    ["Conflit osseux", "Réduction au crochet"],
+    "Explication",
+    "La réduction de l’arcade libère aussitôt l’ouverture.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Blocage du coroné", "Luxation du condyle opposé", "Paralysie du nerf facial", "Fracture du maxillaire")))
+C(Carte("v71-335-93", "335-14", "complications", "Ne pas se moucher", "unique", 1,
+    "Quelle complication craint-on en se mouchant après une fracture orbitaire ?",
+    ["Emphysème sous-cutané"],
+    ["Crépitation neigeuse", "Paupière soudain gonflée"],
+    "Complication",
+    "L’air des sinus passe dans les tissus mous.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Emphysème sous-cutané", "Hématome extradural", "Rhinorrhée allergique", "Thrombose du sinus caverneux")))
+C(Carte("v71-335-94", "335-14", "imagerie", "Voir tous les traits", "unique", 1,
+    "Fracture de la pommette : quelle imagerie avant la réduction ?",
+    ["Scanner du massif facial"],
+    ["Coupes fines osseuses", "Reconstructions coronales"],
+    "Imagerie",
+    "Il montre aussi le plancher de l’orbite.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Scanner du massif facial", "Cliché de Blondeau", "Panoramique dentaire", "Échographie de l’orbite")))

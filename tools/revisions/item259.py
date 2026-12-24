@@ -920,3 +920,24 @@ C(Carte("v71-259-29", "259-10", "imagerie", "La preuve est déjà ailleurs", "un
     "Utilité",
     "Le tissu périphérique suffit s’il permet le typage.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Pas nécessaire", "Obligatoire sous scanner", "À répéter chaque mois", "Urgente avant la dialyse")))
+C(Carte("v71-259-30", "259-09", "medicaments", "Dilater l’artériole de sortie", "unique", 1,
+    "Quels médicaments abaissent la pression intraglomérulaire et la fuite d’albumine ?",
+    ["IEC ou ARA2"],
+    ["Kaliémie à contrôler", "Dose maximale tolérée"],
+    "Classe",
+    "Ils dilatent l’artériole efférente du glomérule.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+IEC ou ARA2", "Inhibiteurs calciques ou alphabloquants", "Thiazidiques ou furosémide", "Bêtabloquants ou clonidine")))
+C(Carte("v71-259-31", "259-09", "prises-en-charge", "Dégonfler sans vider", "unique", 2,
+    "Syndrome néphrotique sous furosémide : quel objectif sur la balance ?",
+    ["Perte de poids progressive"],
+    ["Environ 0,5 à 1 kg par jour", "Sans hypovolémie"],
+    "Objectif",
+    "Une déplétion trop rapide favorise thrombose et insuffisance rénale.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Perte de poids progressive", "Retour au poids sec en un jour", "Poids stable", "Fonte de 4 kg par jour")))
+C(Carte("v71-259-32", "259-09", "seuils", "Le sang qui caille", "unique", 3,
+    "Extramembraneuse et risque de thrombose : sous quelle albuminémie anticoaguler ?",
+    ["< 20-25 g/L"],
+    ["Fuite d’antithrombine", "Thrombose des veines rénales redoutée"],
+    "Albuminémie",
+    "Le risque est le plus grand dans la glomérulonéphrite extramembraneuse.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+< 20-25 g/L", "< 40-45 g/L", "< 30-35 g/L", "< 5-10 g/L")))

@@ -1392,3 +1392,24 @@ C(Carte("v71-149-38", "149-16", "maladies", "Paumes, plantes et langue", "unique
     "Maladie",
     "Une chute des ongles peut suivre.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Syndrome pieds-mains-bouche", "Varicelle", "Gale", "Maladie de Kawasaki")))
+C(Carte("v71-149-39", "149-08", "prises-en-charge", "Retour en classe", "unique", 1,
+    "Streptocoque A de la gorge : après combien de temps l’enfant retourne-t-il en classe ?",
+    ["24 heures d’antibiotique"],
+    ["Contagiosité vite supprimée", "Aucun contrôle nécessaire"],
+    "Délai",
+    "Sans traitement, la contagiosité dure une à trois semaines.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+24 heures d’antibiotique", "7 jours d’antibiotique", "48 heures d’apyrexie", "10 jours d’isolement")))
+C(Carte("v71-149-40", "149-08", "signes", "Guérir tout seul", "unique", 1,
+    "Angine bactérienne non traitée : quand la fièvre tombe-t-elle seule ?",
+    ["3 à 4 jours"],
+    ["Un jour gagné par l’antibiotique", "Complications rares"],
+    "Durée",
+    "L’antibiotique réduit surtout la contagiosité et la durée.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+3 à 4 jours", "12 heures", "3 semaines", "2 mois")))
+C(Carte("v71-149-41", "149-08", "seuils", "Un point en moins", "unique", 2,
+    "Quel âge rend une angine streptococcique improbable au score de Mac Isaac ?",
+    ["45 ans"],
+    ["Point retiré", "TDR souvent inutile"],
+    "Âge",
+    "Entre 3 et 14 ans, on ajoute au contraire un point.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+45 ans", "15 ans", "25 ans", "75 ans")))

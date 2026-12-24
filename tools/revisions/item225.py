@@ -1114,3 +1114,17 @@ C(Carte("v71-225-26", "225-10", "seuils", "Quelques millimètres", "unique", 2,
     "Vitesse",
     "Une croissance de plus de 1 cm par an fait opérer.",
     ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+2 à 3 mm par an", "1 à 2 cm par an", "0,1 mm par an", "5 à 8 mm par mois")))
+C(Carte("v71-225-27", "225-16", "signes", "Douleur hurlante, main rassurée", "unique", 2,
+    "Embolie mésentérique récente : comment est la paroi abdominale malgré la douleur ?",
+    ["Souple"],
+    ["Discordance avec la plainte", "Stade encore réversible"],
+    "Palpation",
+    "La contracture signe la nécrose et la péritonite.",
+    ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Souple", "Contracturée", "En défense généralisée", "Distendue et tympanique")))
+C(Carte("v71-225-28", "225-16", "biologie", "Normal au début, haut trop tard", "unique", 2,
+    "Quel dosage sanguin normal n’écarte pas une ischémie mésentérique débutante ?",
+    ["Lactates"],
+    ["Témoin de l’hypoxie cellulaire", "S’élève avec la nécrose"],
+    "Dosage",
+    "L’angioscanner ne doit pas attendre ce résultat.",
+    ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Lactates", "Acide urique", "Ferritine", "TSH")))

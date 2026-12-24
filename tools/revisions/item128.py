@@ -1064,3 +1064,31 @@ C(Carte("v71-128-39", "128-07", "seuils", "Du blanc de poulet pour le squelette"
     "Apport",
     "La trame de l’os est faite de collagène.",
     ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+≥ 1 g/kg/j", "≥ 0,2 g/kg/j", "≥ 0,5 g/kg/j", "≥ 4 g/kg/j")))
+C(Carte("v71-128-40", "128-01", "seuils", "Un seuil densitométrique", "unique", 1,
+    "DXA du col fémoral : à partir de quel T-score parle-t-on d’ostéoporose ?",
+    ["-2,5"],
+    ["Femme ménopausée", "Écart au pic osseux de l’adulte jeune"],
+    "T-score",
+    "La décision de traiter tient aussi compte des fractures.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+-2,5", "-0,5", "-1", "-4")))
+C(Carte("v71-128-41", "128-01", "maladies", "Un tapis suffit", "unique", 1,
+    "Quelle circonstance fait parler de fracture ostéoporotique ?",
+    ["Faible énergie, chute de sa hauteur"],
+    ["Debout ou assis au départ", "Vertèbre, poignet, fémur"],
+    "Circonstance",
+    "Crâne, face, doigts et orteils ne comptent pas.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Faible énergie, chute de sa hauteur", "Accident de la route", "Chute de trois mètres", "Choc direct violent")))
+C(Carte("v71-128-42", "128-01", "maladies", "Entre deux zones", "unique", 1,
+    "T-score entre -1 et -2,5 : quel mot sur le compte rendu ?",
+    ["Ostéopénie"],
+    ["Avant le seuil de maladie", "Traitement selon le FRAX"],
+    "Terme",
+    "La plupart des fractures surviennent pourtant dans cette zone.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Ostéopénie", "Ostéoporose", "Ostéomalacie", "Ostéopétrose")))
+C(Carte("v71-128-43", "128-01", "methodologie", "L’autre score de la DXA", "unique", 2,
+    "T-score ou Z-score : à qui se rapporte le second ?",
+    ["Au même âge et sexe"],
+    ["Utile avant la ménopause", "Enfant et homme jeune"],
+    "Référence",
+    "Un Z-score très bas fait chercher une cause secondaire.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Au même âge et sexe", "À l’adulte jeune", "À sa propre mère", "À un ancien résultat")))

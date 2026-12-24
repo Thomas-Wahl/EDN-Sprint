@@ -1009,3 +1009,38 @@ C(Carte("v71-244-42", "244-04", "etiologies", "Le rein n’entend plus l’hormo
     "Médicament",
     "L’amiloride peut réduire la polyurie.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Lithium", "Valproate", "Quétiapine", "Lamotrigine")))
+C(Carte("v71-244-43", "244-06", "seuils", "Micro ou macro", "unique", 1,
+    "Adénome hypophysaire : à partir de quelle taille parle-t-on de macroadénome ?",
+    ["10 mm"],
+    ["Diamètre mesuré à l’IRM", "Au-delà, champ visuel à contrôler"],
+    "Taille",
+    "Un macroadénome peut comprimer le chiasma et la glande saine.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+10 mm", "4 mm", "20 mm", "40 mm")))
+C(Carte("v71-244-44", "244-06", "mecanismes", "Le frein coupé", "unique", 3,
+    "Prolactine à 80 ng/mL et volumineuse tumeur non sécrétante : quel mécanisme ?",
+    ["Déconnexion de la tige"],
+    ["Dopamine arrêtée en chemin", "Moins de 200 ng/mL"],
+    "Mécanisme",
+    "Un macroprolactinome donnerait des taux bien plus élevés.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Déconnexion de la tige", "Sécrétion tumorale massive", "Grossesse méconnue", "Défaut d’élimination rénale")))
+C(Carte("v71-244-45", "244-06", "imagerie", "Faire briller la glande", "unique", 1,
+    "Microadénome corticotrope recherché à l’IRM : quel produit de contraste injecter ?",
+    ["Gadolinium"],
+    ["Élimination rénale", "Rehaussement précoce de la glande"],
+    "Produit",
+    "L’adénome se rehausse plus tard que la glande saine.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Gadolinium", "Produit iodé hydrosoluble", "Baryte", "Technétium")))
+C(Carte("v71-244-46", "244-06", "imagerie", "Le point brillant", "unique", 3,
+    "Quel signe IRM disparaît dans un diabète insipide central ?",
+    ["Hypersignal spontané"],
+    ["Vésicules de vasopressine", "Séquence T1 sans injection"],
+    "Aspect",
+    "Il traduit le stock d’hormone antidiurétique de la posthypophyse.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Hypersignal spontané", "Rehaussement méningé", "Prise de contraste annulaire", "Vide de flux")))
+C(Carte("v71-244-47", "244-06", "complications", "Sur les côtés de la selle", "unique", 2,
+    "Nerfs oculomoteurs menacés par un macroadénome : dans quel sinus ?",
+    ["Caverneux"],
+    ["Carotide interne à l’intérieur", "Extension latérale"],
+    "Sinus",
+    "L’envahissement rend l’exérèse complète difficile.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Caverneux", "Sagittal supérieur", "Droit", "Sigmoïde")))

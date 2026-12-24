@@ -1654,3 +1654,17 @@ C(Carte("v71-167-69", "167-11", "mecanismes", "Deux virus d’un coup", "unique"
     "Virus",
     "Il emprunte l’AgHBs pour son enveloppe.",
     ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+Virus delta", "Virus C", "Virus E", "Virus d’Epstein-Barr")))
+C(Carte("v71-167-70", "167-03", "germes", "Un vaccin avant le départ", "unique", 1,
+    "Crudités et eau douteuse en voyage : quelle hépatite un vaccin évite-t-il ?",
+    ["Hépatite A"],
+    ["IgM spécifiques", "Déclaration obligatoire"],
+    "Hépatite",
+    "Une seule dose avant le départ protège déjà.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Hépatite A", "Hépatite C", "Hépatite D", "Hépatite alcoolique")))
+C(Carte("v71-167-71", "167-03", "germes", "Dans la charcuterie", "unique", 1,
+    "Figatelli mal cuit : quel animal transmet ainsi l’hépatite E ?",
+    ["Porc"],
+    ["Foie cru en cause", "Sanglier aussi"],
+    "Animal",
+    "Une cuisson à cœur de 20 minutes à 71 °C détruit le virus.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Porc", "Mouton", "Poulet", "Cheval")))

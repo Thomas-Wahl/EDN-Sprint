@@ -1028,3 +1028,31 @@ C(Carte("v71-301-35", "301-16", "seuils", "Ne pas laisser passer l’été", "un
     "Délai",
     "Au-delà, le bénéfice diminue.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+6 à 8 semaines", "2 à 3 jours", "5 à 6 mois", "10 à 12 mois")))
+C(Carte("v71-301-36", "301-03", "seuils", "Compter pour bien classer", "unique", 2,
+    "Curage d’une colectomie carcinologique : combien de ganglions analyser au moins ?",
+    ["12"],
+    ["Qualité du stade N", "En dessous, risque de sous-classement"],
+    "Nombre",
+    "Un nombre insuffisant est un argument pour discuter une chimiothérapie.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+12", "3", "6", "30")))
+C(Carte("v71-301-37", "301-03", "methodologie", "La lettre R du compte rendu", "unique", 2,
+    "Résections R0, R1 et R2 : que signifie celle du milieu ?",
+    ["Reliquat tumoral microscopique"],
+    ["Marge envahie sur la lame", "Champ opératoire propre"],
+    "Signification",
+    "R0 désigne une exérèse complète, R2 un reliquat visible.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Reliquat tumoral microscopique", "Exérèse complète", "Reliquat visible à l’œil nu", "Récidive à un an")))
+C(Carte("v71-301-38", "301-03", "mecanismes", "Avant de percer la paroi", "unique", 2,
+    "Tumeur qui dépasse la musculeuse colique sans percer le péritoine : quelle couche ?",
+    ["Sous-séreuse"],
+    ["Au-delà de la musculeuse", "Classée T3"],
+    "Couche",
+    "Le T4 perfore le péritoine ou envahit un organe voisin.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Sous-séreuse", "Sous-muqueuse", "Muqueuse", "Organe voisin")))
+C(Carte("v71-301-39", "301-03", "seuils", "Compter les ganglions malades", "unique", 2,
+    "Six ganglions métastatiques sur dix-huit : quelle catégorie ganglionnaire colique ?",
+    ["N2"],
+    ["Stade III", "Quatre atteints au minimum"],
+    "Catégorie",
+    "Un à trois ganglions atteints correspondent au N1.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+N2", "N0", "N1", "M1")))

@@ -2361,3 +2361,17 @@ C(Carte("v71-278-118", "278-06", "maladies", "Jaune quand il saute un repas", "u
     "Diagnostic",
     "Il touche 3 à 10 % de la population.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Syndrome de Gilbert", "Hépatite virale B", "Cirrhose débutante", "Lithiase cholédocienne")))
+C(Carte("v71-278-119", "278-13", "imagerie", "Voir les tout petits cailloux", "unique", 2,
+    "Quel examen voit un calcul cholédocien de 2 mm ?",
+    ["Échoendoscopie biliaire"],
+    ["Sous anesthésie", "Avant une éventuelle CPRE"],
+    "Examen",
+    "La bili-IRM manque souvent les calculs de moins de 5 mm.",
+    ("EASL 2009 · Maladies cholestatiques du foie", "https://doi.org/10.1016/j.jhep.2009.04.009"), saisie=unique("+Échoendoscopie biliaire", "Scanner sans injection", "Cliché d’abdomen sans préparation", "Scintigraphie hépatique")))
+C(Carte("v71-278-120", "278-13", "imagerie", "Le foie oriente vers l’intestin", "unique", 2,
+    "Cholangite sclérosante avec MICI : quel examen de surveillance chaque année ?",
+    ["Coloscopie"],
+    ["MICI souvent silencieuse", "Biopsies étagées"],
+    "Examen",
+    "Le risque de cancer colorectal est nettement augmenté.",
+    ("EASL 2009 · Maladies cholestatiques du foie", "https://doi.org/10.1016/j.jhep.2009.04.009"), saisie=unique("+Coloscopie", "Vidéocapsule du grêle", "Manométrie anale", "Transit du grêle")))

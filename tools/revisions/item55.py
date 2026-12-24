@@ -711,3 +711,10 @@ C(Carte("v71-055-08", "055-03", "seuils", "Les deux pieds quittent le sol", "uni
     "Âge",
     "Il pédale sur un tricycle un peu plus tard.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+2 ans et demi", "12 mois", "18 mois", "5 ans")))
+C(Carte("v71-055-09", "055-04", "signes", "L’équilibre de grande section", "unique", 1,
+    "Équilibre à 5 ans : quelle incapacité est anormale ?",
+    ["Ne tient pas à cloche-pied"],
+    ["Test au cabinet", "Bilan psychomoteur"],
+    "Incapacité",
+    "Un trouble du développement de la coordination peut s’annoncer ainsi.",
+    ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Ne tient pas à cloche-pied", "Ne saute pas à la corde", "Ne roule pas sans petites roues", "Ne jongle pas à trois balles")))

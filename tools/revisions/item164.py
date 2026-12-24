@@ -916,3 +916,24 @@ C(Carte("v71-164-28", "164-02", "germes", "Une toxine de staphylocoque", "unique
     "Toxine",
     "C’est un superantigène.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+TSST-1", "Leucocidine PVL", "Exfoliatine A", "Toxine érythrogène")))
+C(Carte("v71-164-29", "164-05", "signes", "Les ganglions de la rubéole", "unique", 1,
+    "Éruption pâle et fugace de rubéole : quelles adénopathies palper ?",
+    ["Occipitales et cervicales postérieures"],
+    ["Avant l’éruption", "Persistent plusieurs semaines"],
+    "Adénopathies",
+    "Elles précèdent l’éruption d’environ une semaine.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Occipitales et cervicales postérieures", "Axillaires et épitrochléennes", "Inguinales et poplitées", "Sus-claviculaires et hilaires")))
+C(Carte("v71-164-30", "164-05", "seuils", "Le moment le plus fragile", "unique", 2,
+    "Embryopathie rubéolique : à quel terme l’infection maternelle est-elle la plus grave ?",
+    ["Avant 12 SA"],
+    ["Cœur, œil, oreille", "Risque malformatif majeur"],
+    "Terme",
+    "Après 18 SA, le risque devient très faible.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Avant 12 SA", "Après 36 SA", "Entre 24 et 28 SA", "Pendant le travail")))
+C(Carte("v71-164-31", "164-05", "seuils", "Un bébé longtemps contagieux", "unique", 3,
+    "Rubéole in utero : combien de temps le nouveau-né excrète-t-il le virus ?",
+    ["1 an environ"],
+    ["Virus dans les urines et la gorge", "Éviter les femmes enceintes"],
+    "Durée",
+    "Des précautions sont prises à chaque hospitalisation.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+1 an environ", "1 semaine environ", "5 ans environ", "10 jours environ")))

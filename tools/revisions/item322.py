@@ -751,3 +751,24 @@ C(Carte("v71-322-21", "322-08", "mecanismes", "Deux jours sans la boîte", "uniq
     "Phénomène",
     "Un antihypertenseur central se diminue toujours par paliers.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Rebond hypertensif", "Hypotension orthostatique", "Syndrome sérotoninergique", "Effet nocebo")))
+C(Carte("v71-322-22", "322-11", "medicaments", "Pas besoin d’héparine", "unique", 2,
+    "Apixaban et polypectomie prévue : quand faire la dernière prise ?",
+    ["24 à 72 heures"],
+    ["Selon le risque hémorragique", "Sans relais par héparine"],
+    "Délai",
+    "Une anesthésie rachidienne demande le délai le plus long.",
+    ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+24 à 72 heures", "1 à 2 heures", "5 à 7 jours", "10 à 15 jours")))
+C(Carte("v71-322-23", "322-11", "medicaments", "L’exception à la règle", "unique", 2,
+    "Coronarien sous aspirine : quel type d’opération impose l’arrêt ?",
+    ["Chirurgie à haut risque hémorragique"],
+    ["Bloc intracrânien par exemple", "Décision partagée"],
+    "Opération",
+    "L’arrêt dure alors trois à cinq jours.",
+    ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+Chirurgie à haut risque hémorragique", "Chirurgie de la cataracte", "Chirurgie dentaire simple", "Chirurgie cutanée superficielle")))
+C(Carte("v71-322-24", "322-11", "medicaments", "Le rein décide du délai", "unique", 2,
+    "Dabigatran avant chirurgie : quelle donnée allonge le délai d’arrêt ?",
+    ["Clairance de la créatinine"],
+    ["Formule de Cockcroft", "Élimination urinaire"],
+    "Donnée",
+    "Le dabigatran est éliminé à 80 % par le rein.",
+    ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+Clairance de la créatinine", "Taux de prothrombine", "Numération plaquettaire", "Bilirubinémie")))

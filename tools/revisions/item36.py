@@ -1452,3 +1452,10 @@ C(Carte("v71-036-35", "036-04", "medicaments", "Le poids compte", "unique", 2,
     "Méthode",
     "Il assure ensuite une contraception durable.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+DIU au cuivre", "Lévonorgestrel à double dose", "Anneau vaginal", "Pilule œstroprogestative")))
+C(Carte("v71-036-36", "036-08", "seuils", "Minidosée", "unique", 1,
+    "Quelle quantité d’œstrogène contient une pilule minidosée ?",
+    ["≤ 30 µg"],
+    ["Risque thrombotique réduit", "Associée au lévonorgestrel"],
+    "Dose",
+    "Le risque veineux augmente avec la dose d’éthinylestradiol.",
+    ("ANSM · Contraceptifs oraux combinés et risque thromboembolique", "https://ansm.sante.fr"), saisie=unique("+≤ 30 µg", "≥ 50 µg", "≈ 100 µg", "≥ 150 µg")))

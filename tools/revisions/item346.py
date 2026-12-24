@@ -653,3 +653,38 @@ C(Carte("v71-346-20", "346-04", "seuils", "Le chronomètre des parents", "unique
     "Durée",
     "C’est le moment d’administrer la benzodiazépine.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+5 minutes", "30 secondes", "20 minutes", "45 minutes")))
+C(Carte("v71-346-21", "346-02", "seuils", "Simple ou complexe", "unique", 1,
+    "Convulsion fébrile : à partir de quand n’est-elle plus simple ?",
+    ["Durée > 15 minutes"],
+    ["Ou crise focale", "Ou répétition dans la journée"],
+    "Critère",
+    "Au-delà de 5 minutes, on injecte déjà une benzodiazépine.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Durée > 15 minutes", "Durée > 1 minute", "Durée > 60 minutes", "Durée > 5 heures")))
+C(Carte("v71-346-22", "346-02", "sante-publique", "Une fenêtre d’âge", "unique", 1,
+    "Crises fébriles simples : à quelle tranche d’âge les attendre ?",
+    ["6 mois à 5 ans"],
+    ["Cerveau immature", "Pic vers 18 mois"],
+    "Tranche d’âge",
+    "En dehors de cet âge, on cherche une autre cause.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+6 mois à 5 ans", "0 à 3 mois", "6 à 12 ans", "10 à 15 ans")))
+C(Carte("v71-346-23", "346-02", "signes", "Un bras qui ne suit pas", "unique", 2,
+    "Après une crise fébrile, quel constat impose d’explorer ?",
+    ["Déficit focal"],
+    ["Paralysie de Todd", "Imagerie discutée"],
+    "Constat",
+    "Une encéphalite herpétique doit être évoquée.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Déficit focal", "Sommeil de dix minutes", "Pleurs", "Soif")))
+C(Carte("v71-346-24", "346-02", "prises-en-charge", "Trop petit pour être rassuré", "unique", 1,
+    "Fièvre et convulsion à 4 mois : quel examen ne pas différer ?",
+    ["Ponction lombaire"],
+    ["Méningite à éliminer", "Glycorachie"],
+    "Examen",
+    "La raideur de nuque manque souvent à cet âge.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Ponction lombaire", "Électroencéphalogramme", "Échographie abdominale", "Radiographie du crâne")))
+C(Carte("v71-346-25", "346-02", "signes", "Le moment critique", "unique", 1,
+    "Crise fébrile : quand survient-elle par rapport au début de la fièvre ?",
+    ["Premières 24 heures"],
+    ["Montée thermique rapide", "Parfois inaugurale"],
+    "Moment",
+    "Les antipyrétiques n’empêchent pas la crise.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Premières 24 heures", "Cinquième jour", "Convalescence", "Deuxième semaine")))

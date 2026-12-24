@@ -2352,3 +2352,24 @@ C(Carte("v71-093-96", "093-01", "signes", "Ce qui reste après l’infarctus", "
     "Sensibilité",
     "Les cordons postérieurs sont irrigués à part.",
     ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Vibratoire et positionnelle", "Douloureuse", "Thermique", "Aucune")))
+C(Carte("v71-093-97", "093-13", "imagerie", "Le canal plein", "unique", 2,
+    "Queue de cheval d’origine discale : que montre la coupe sagittale de l’IRM ?",
+    ["Volumineuse hernie médiane exclue"],
+    ["Sac dural écrasé", "Souvent en L4-L5"],
+    "Image",
+    "Elle conduit au bloc opératoire dans les heures qui suivent.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Volumineuse hernie médiane exclue", "Petite protrusion foraminale", "Angiome vertébral", "Kyste de Tarlov")))
+C(Carte("v71-093-98", "093-13", "imagerie", "La bonne tranche", "unique", 3,
+    "Disparition du liquide autour des racines : sur quelle coupe d’IRM la juger ?",
+    ["Axiale T2"],
+    ["LCS blanc", "Perpendiculaire au canal"],
+    "Coupe",
+    "Le liquide disparu signe la sténose serrée.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Axiale T2", "Sagittale T1", "Coronale STIR", "Oblique diffusion")))
+C(Carte("v71-093-99", "093-13", "complications", "La vessie muette", "unique", 1,
+    "Queue de cheval opérée trop tard : quelle séquelle impose l’autosondage ?",
+    ["Rétention d’urines"],
+    ["Vessie sans sensation", "Résidu élevé au bladder-scan"],
+    "Séquelle",
+    "Un geste dans les 24 à 48 heures réduit ce risque.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Rétention d’urines", "Polyurie", "Hématurie", "Énurésie nocturne")))

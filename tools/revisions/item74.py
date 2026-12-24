@@ -1329,3 +1329,31 @@ C(Carte("v71-074-45", "074-18", "prises-en-charge", "Moins au lit pour mieux y d
     "Consigne",
     "On élargit la fenêtre quand l’efficience dépasse 85 %.",
     ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+Restriction du temps au lit", "Sieste de compensation", "Grasse matinée", "Coucher plus tôt")))
+C(Carte("v71-074-46", "074-07", "prises-en-charge", "Quand la bouche se ferme", "unique", 1,
+    "Patient violent qui recrache les comprimés : par quelle voie le sédater ?",
+    ["Intramusculaire"],
+    ["Loxapine ou olanzapine", "Surveillance de la conscience"],
+    "Voie",
+    "L’entretien et le cadre passent avant toute injection.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Intramusculaire", "Sous-cutanée", "Rectale", "Transdermique")))
+C(Carte("v71-074-47", "074-07", "prises-en-charge", "Avant la seringue", "unique", 1,
+    "Agité amené par la police : que faire avant de prescrire un sédatif ?",
+    ["Rechercher une cause organique"],
+    ["Glycémie, saturation, température", "Alcool et toxiques"],
+    "Démarche",
+    "Une hypoglycémie peut mimer un accès psychotique.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Rechercher une cause organique", "Appeler le juge", "Attendre l’épuisement", "Isoler sans examen")))
+C(Carte("v71-074-48", "074-07", "medicaments", "Le cocktail interdit", "unique", 3,
+    "Quel produit parentéral ne pas ajouter à l’olanzapine intramusculaire ?",
+    ["Benzodiazépine injectable"],
+    ["Dépression respiratoire", "Hypotension sévère"],
+    "Association",
+    "Un délai d’au moins une heure est demandé entre les deux.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Benzodiazépine injectable", "Paracétamol injectable", "Sérum glucosé", "Vitamine B1 injectable")))
+C(Carte("v71-074-49", "074-07", "prises-en-charge", "Négocier d’abord", "unique", 1,
+    "Agité qui accepte de coopérer : quelle voie proposer pour la loxapine ?",
+    ["Orale"],
+    ["Solution buvable", "Alliance préservée"],
+    "Voie",
+    "L’effet apparaît en une à deux heures.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Orale", "Intraveineuse", "Intramusculaire", "Sous-cutanée")))

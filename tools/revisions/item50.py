@@ -1217,3 +1217,10 @@ C(Carte("v71-050-37", "050-01", "signes", "Chercher la prostate", "unique", 2,
     "Geste",
     "Il se fait avec douceur, sans massage.",
     ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Toucher rectal", "Transillumination", "Percussion lombaire", "Réflexe crémastérien")))
+C(Carte("v71-050-38", "050-12", "complications", "Descendu, mais à surveiller", "unique", 2,
+    "Orchidopexie réussie à 1 an : que devient le risque de cancer testiculaire ?",
+    ["Reste augmenté"],
+    ["Autopalpation enseignée", "Moindre si chirurgie précoce"],
+    "Risque",
+    "Le testicule abaissé devient surtout accessible à la palpation.",
+    ("Société française de chirurgie pédiatrique · Collège", "https://www.chirpediatric.fr"), saisie=unique("+Reste augmenté", "Disparaît après la puberté", "Devient nul aussitôt", "Passe sous celui des autres")))

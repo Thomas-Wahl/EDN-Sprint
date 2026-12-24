@@ -791,3 +791,10 @@ C(Carte("v71-220-21", "220-07", "maladies", "Le cou penché du bébé", "unique"
     "Diagnostic",
     "La kinésithérapie suffit le plus souvent.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Fibromatosis colli", "Kyste branchial", "Lymphangiome", "Abcès cervical")))
+C(Carte("v71-220-22", "220-08", "maladies", "La vascularite à échographier", "unique", 2,
+    "Quelle vascularite du nourrisson menace les artères coronaires ?",
+    ["Maladie de Kawasaki"],
+    ["Langue framboisée", "Desquamation des doigts"],
+    "Vascularite",
+    "Les immunoglobulines réduisent le risque d’anévrisme.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Maladie de Kawasaki", "Purpura rhumatoïde", "Périartérite noueuse", "Artérite de Takayasu")))

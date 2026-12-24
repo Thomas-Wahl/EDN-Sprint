@@ -1034,3 +1034,24 @@ C(Carte("v71-358-26", "358-02", "scores", "L’inflammation qui s’installe", "
     "Syndrome",
     "La CRP à la 48e heure complète l’évaluation.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+SRIS au-delà de 48 h", "Syndrome de renutrition", "Syndrome de Mendelson", "Syndrome confusionnel nocturne")))
+C(Carte("v71-358-27", "358-08", "scores", "Onze critères", "unique", 2,
+    "Onze critères sur 48 heures pour une pancréatite : quelle valeur aujourd’hui ?",
+    ["Plus recommandé"],
+    ["Remplacé par le SIRS", "Calcul trop tardif"],
+    "Valeur",
+    "Un SIRS qui persiste plus de 48 heures suffit à alerter.",
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Plus recommandé", "Score de référence", "Obligatoire à l’admission", "Réservé aux enfants")))
+C(Carte("v71-358-28", "358-08", "scores", "Les coulées au scanner", "unique", 1,
+    "Quel radiologue a donné son nom au score de pancréatite ?",
+    ["Balthazar"],
+    ["Coulées et nécrose", "Stades A à E"],
+    "Score",
+    "Le scanner est fait au mieux après 72 heures.",
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Balthazar", "Forrest", "Bosniak", "Hinchey")))
+C(Carte("v71-358-29", "358-08", "complications", "La fièvre qui revient", "unique", 2,
+    "Nécrose pancréatique : à partir de quand redouter la surinfection ?",
+    ["Après la 2e semaine"],
+    ["Bulles de gaz au scanner", "Ponction parfois utile"],
+    "Période",
+    "Une antibioprophylaxie systématique n’est pas utile.",
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Après la 2e semaine", "Dès la première heure", "Au deuxième jour", "Après un an")))

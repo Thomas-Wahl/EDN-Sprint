@@ -3368,3 +3368,17 @@ C(Carte("v71-045-149", "045-13", "mecanismes", "L’organe qui déborde", "uniqu
     "Organe",
     "Ses canaux sont bouchés dès la vie fœtale.",
     ("Assurance Maladie · Dépistage de la mucoviscidose", "https://www.ameli.fr/assure/sante/themes/mucoviscidose/depistage"), saisie=unique("+Pancréas", "Foie", "Rate", "Rein")))
+C(Carte("v71-045-150", "045-06", "prises-en-charge", "Une aiguille sous échographie", "unique", 1,
+    "Après 15 SA : quel geste prélève des cellules du fœtus ?",
+    ["Amniocentèse"],
+    ["Résultat en deux à trois semaines", "Anti-D si Rhésus négatif"],
+    "Geste",
+    "La biopsie de trophoblaste se fait plus tôt, dès 11 SA.",
+    ("HAS · Dépistage de la trisomie 21", "https://www.has-sante.fr/jcms/pprd_2974260/fr/trisomie-21-les-tests-adn-libre-circulant-integres-dans-le-depistage"), saisie=unique("+Amniocentèse", "Biopsie de trophoblaste", "Cordocentèse", "Fœtoscopie")))
+C(Carte("v71-045-151", "045-06", "sante-publique", "Le prix de la certitude", "unique", 2,
+    "Prélever du liquide amniotique : quelle probabilité de perdre la grossesse ?",
+    ["< 0,5 %"],
+    ["Opérateur entraîné", "Information du couple"],
+    "Risque",
+    "Les études récentes l’estiment même autour de 0,1 %.",
+    ("HAS · Dépistage de la trisomie 21", "https://www.has-sante.fr/jcms/pprd_2974260/fr/trisomie-21-les-tests-adn-libre-circulant-integres-dans-le-depistage"), saisie=unique("+< 0,5 %", "≈ 5 %", "≈ 10 %", "≈ 20 %")))

@@ -772,3 +772,24 @@ C(Carte("v71-212-23", "212-03", "prises-en-charge", "Un rendez-vous régulier au
     "Rythme",
     "Le contrôle devient mensuel après dix-huit semaines.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Hebdomadaire", "Quotidien", "Trimestriel", "Annuel")))
+C(Carte("v71-212-24", "212-08", "seuils", "La norme sans âge", "unique", 1,
+    "Hémogramme d’un enfant de 5 ans : quel intervalle pour les plaquettes ?",
+    ["150 à 450 G/L"],
+    ["Identique à celui de l’adulte", "Dès la naissance"],
+    "Intervalle",
+    "Les globules blancs, eux, varient beaucoup avec l’âge.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, hémogramme de l’enfant", "https://www.cnpu.fr"), saisie=unique("+150 à 450 G/L", "50 à 150 G/L", "450 à 900 G/L", "20 à 80 G/L")))
+C(Carte("v71-212-25", "212-08", "biologie", "Des globules blancs en nombre", "unique", 1,
+    "Hyperleucocytose modérée du premier jour de vie, sans infection : comment la lire ?",
+    ["Normal"],
+    ["Jusqu’à 30 G/L", "Décroît en une semaine"],
+    "Interprétation",
+    "La formule compte alors une majorité de neutrophiles.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, hémogramme de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Normal", "Leucémie congénitale", "Infection bactérienne néonatale", "Erreur d’identité du tube")))
+C(Carte("v71-212-26", "212-08", "biologie", "Un chiffre de famille", "unique", 2,
+    "Quelle neutropénie modérée ne demande ni bilan ni traitement ?",
+    ["Variant ethnique bénin"],
+    ["Phénotype Duffy négatif", "Aucune infection"],
+    "Neutropénie",
+    "Les normes habituelles viennent de populations européennes.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, hémogramme de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Variant ethnique bénin", "Agranulocytose médicamenteuse", "Aplasie débutante", "Neutropénie auto-immune")))

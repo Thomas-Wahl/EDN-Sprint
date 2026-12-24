@@ -1511,3 +1511,10 @@ C(Carte("v71-214-60", "214-10", "medicaments", "Stimuler plutôt que freiner", "
     "Classe",
     "Ils agissent sur le récepteur des mégacaryocytes.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Agonistes de la thrombopoïétine", "Anticorps anti-CD20", "Inhibiteurs de la calcineurine", "Agonistes de l’érythropoïétine")))
+C(Carte("v71-214-61", "214-11", "maladies", "Pas besoin de regarder la moelle", "unique", 2,
+    "Pétéchies brutales après une virose, reste de l’hémogramme normal : quel diagnostic pédiatrique ?",
+    ["PTI typique de l’enfant"],
+    ["Bon état général", "Autres lignées normales"],
+    "Diagnostic",
+    "Une rate palpable ou une anémie remettrait le diagnostic en cause.",
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+PTI typique de l’enfant", "Leucémie aiguë lymphoblastique", "Aplasie médullaire", "Syndrome myélodysplasique")))

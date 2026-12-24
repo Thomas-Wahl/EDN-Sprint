@@ -1457,3 +1457,10 @@ C(Carte("v71-195-52", "195-08", "imagerie", "Le halo s’efface", "unique", 3,
     "Période",
     "Le halo disparaît vite sous traitement.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Première semaine", "Premier semestre", "Première année", "Premier trimestre")))
+C(Carte("v71-195-53", "195-05", "maladies", "Le voile du matin", "unique", 3,
+    "Œdème papillaire en secteur, déficit altitudinal, VS normale : quelle neuropathie ?",
+    ["NOIAA non artéritique"],
+    ["Petite papille sans excavation", "HTA, diabète, apnées"],
+    "Neuropathie",
+    "La corticothérapie n’a pas d’effet démontré.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+NOIAA non artéritique", "Neuropathie de la maladie de Horton", "Névrite optique rétrobulbaire", "Neuropathie toxique")))

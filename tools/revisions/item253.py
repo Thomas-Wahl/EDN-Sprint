@@ -1237,3 +1237,10 @@ C(Carte("v71-253-46", "253-05", "signes", "Des jambes en poteaux", "unique", 3,
     "Détail",
     "Le signe de Stemmer y est négatif.",
     ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Pieds épargnés", "Orteils gonflés", "Atteinte d’un seul côté", "Godet profond")))
+C(Carte("v71-253-47", "253-04", "signes", "Le creux avant la remontée", "unique", 1,
+    "Avant le rebond d’adiposité, comment évolue la corpulence ?",
+    ["Diminution"],
+    ["Enfant qui s’affine", "Jusqu’au rebond de 6 ans"],
+    "Évolution",
+    "Un rebond avant 6 ans annonce un risque d’obésité.",
+    ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+Diminution", "Augmentation régulière", "Plateau", "Oscillations")))

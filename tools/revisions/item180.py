@@ -411,3 +411,38 @@ C(Carte("v71-180-14", "180-02", "seuils", "Moins qu’un vol transatlantique", "
     "Exposition",
     "Cela équivaut à quelques jours d’exposition naturelle.",
     ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+≈ 0,05 mSv", "≈ 5 mSv", "≈ 10 mSv", "≈ 50 mSv")))
+C(Carte("v71-180-15", "180-03", "complications", "Un effet au hasard", "unique", 1,
+    "Quel dommage des rayons peut survenir des décennies après une faible dose ?",
+    ["Cancer radio-induit"],
+    ["Aucune dose seuil admise", "Latence de 10 à 40 ans"],
+    "Effet",
+    "Le principe ALARA découle de cette absence de seuil.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Cancer radio-induit", "Radiodermite aiguë", "Cataracte précoce", "Aplasie médullaire")))
+C(Carte("v71-180-16", "180-03", "mecanismes", "Brûlé par les rayons", "unique", 2,
+    "Radiodermite et stérilité : dans quelle condition ces effets apparaissent-ils ?",
+    ["Au-delà d’un seuil de dose"],
+    ["Gravité croissante ensuite", "Cellules tuées en masse"],
+    "Condition",
+    "Leur délai d’apparition est souvent court.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Au-delà d’un seuil de dose", "Dès la moindre exposition", "Au hasard chez un sujet", "Après plusieurs générations")))
+C(Carte("v71-180-17", "180-03", "mecanismes", "Plus de rayons, et alors ?", "unique", 2,
+    "Effet stochastique : que change une dose plus forte ?",
+    ["Augmente la probabilité"],
+    ["Gravité indépendante", "Relation linéaire sans seuil"],
+    "Effet de la dose",
+    "Un cancer dû à 10 mSv n’est pas moins grave qu’un autre.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Augmente la probabilité", "Augmente la gravité", "Supprime la latence", "Ne change rien")))
+C(Carte("v71-180-18", "180-03", "seuils", "Rassurer avec un chiffre", "unique", 2,
+    "Scanner fait en ignorant la grossesse : à partir de quelle dose s’alarmer ?",
+    ["Environ 100 mGy"],
+    ["Dose à l’utérus", "Rarement atteinte en diagnostic"],
+    "Seuil",
+    "Un scanner du pelvis délivre environ 10 à 25 mGy.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Environ 100 mGy", "Environ 1 mGy", "Environ 5 mGy", "Environ 1 000 mGy")))
+C(Carte("v71-180-19", "180-03", "complications", "Des lunettes au plomb", "unique", 1,
+    "Radiologue interventionnel : quelle partie de l’œil protéger par des lunettes plombées ?",
+    ["Cristallin"],
+    ["Limite de 20 mSv par an", "Opacification progressive"],
+    "Structure",
+    "La cataracte postérieure sous-capsulaire en est la lésion typique.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Cristallin", "Cornée", "Rétine", "Glande lacrymale")))

@@ -548,3 +548,31 @@ C(Carte("v71-026-16", "026-02", "signes", "Un uretère plus comprimé", "unique"
     "Côté",
     "L’utérus tourne de ce côté et comprime l’uretère.",
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Droit", "Gauche", "Les deux à égalité", "Côté du placenta")))
+C(Carte("v71-026-17", "026-01", "maladies", "Cinq lettres à craindre", "unique", 2,
+    "Quelle forme de pré-éclampsie associe hémolyse, cytolyse et thrombopénie ?",
+    ["HELLP syndrome"],
+    ["Schizocytes", "Barre épigastrique"],
+    "Forme",
+    "La seule issue est l’arrêt de la grossesse.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+HELLP syndrome", "Stéatose hépatique aiguë gravidique", "Cholestase gravidique", "Purpura thrombopénique immunologique")))
+C(Carte("v71-026-18", "026-01", "complications", "Le myome étouffe", "unique", 2,
+    "Myome privé de sang pendant la grossesse : quel phénomène douloureux ?",
+    ["Nécrobiose aseptique"],
+    ["Fièvre à 38 °C", "Image en cocarde à l’échographie"],
+    "Phénomène",
+    "Repos et antalgiques suffisent le plus souvent.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Nécrobiose aseptique", "Torsion d’annexe", "Dégénérescence sarcomateuse", "Infection ascendante")))
+C(Carte("v71-026-19", "026-01", "complications", "Avant le choc hémorragique", "unique", 3,
+    "Quelle complication hépatique du HELLP peut se rompre ?",
+    ["Hématome sous-capsulaire du foie"],
+    ["Douleur irradiant à l’épaule", "Échographie en urgence"],
+    "Complication",
+    "La rupture met en jeu la vie de la mère et du fœtus.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Hématome sous-capsulaire du foie", "Abcès à pyogènes", "Adénome hépatocellulaire", "Thrombose de la veine porte")))
+C(Carte("v71-026-20", "026-01", "signes", "Une dilatation sans maladie", "unique", 2,
+    "Utérus gravide et progestérone : quelles cavités se dilatent sans maladie ?",
+    ["Voies urinaires droites"],
+    ["Dextrorotation utérine", "Sans fièvre ni douleur"],
+    "Dilatation",
+    "L’utérus comprime l’uretère au détroit supérieur.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Voies urinaires droites", "Voies biliaires intrahépatiques", "Cavités cardiaques gauches", "Ventricules cérébraux")))

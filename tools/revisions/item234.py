@@ -2237,3 +2237,17 @@ C(Carte("v71-234-90", "234-20", "medicaments", "Le vieux couple de vasodilatateu
     "Association",
     "Elle a été validée surtout chez des patients noirs.",
     ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Hydralazine et dérivé nitré", "Nifédipine et prazosine", "Minoxidil et clonidine", "Vérapamil et diltiazem")))
+C(Carte("v71-234-91", "234-23", "prises-en-charge", "Rouvrir pour sauver", "unique", 2,
+    "Essai SHOCK, quel que soit le délai : quel traitement ?",
+    ["Revascularisation urgente"],
+    ["Essai SHOCK", "Quel que soit le délai"],
+    "Traitement",
+    "Les inotropes ne font que soutenir la circulation en attendant.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Revascularisation urgente", "Contre-pulsion par ballon isolée", "Remplissage de deux litres", "Digoxine intraveineuse")))
+C(Carte("v71-234-92", "234-23", "prises-en-charge", "Le cathéter avant tout", "unique", 2,
+    "Choc cardiogénique au cours d’un infarctus : quelle technique de reperfusion préférer ?",
+    ["Angioplastie coronaire en urgence"],
+    ["Voie radiale ou fémorale", "Lésion coupable traitée d’abord"],
+    "Technique",
+    "Les autres lésions sont traitées dans un second temps.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Angioplastie coronaire en urgence", "Thrombolyse à demi-dose", "Pontage programmé à froid", "Héparine seule")))
