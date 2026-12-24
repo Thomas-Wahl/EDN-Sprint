@@ -44,6 +44,7 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 = Causes d’une paralysie faciale périphérique bilatérale ? ⇒ Maladie de Lyme ; Syndrome de Guillain-Barré ; Sarcoïdose
 ~ Les deux côtés du visage paralysés : quelles maladies rechercher ?
 ~ Diplégie faciale : quelles causes évoquer ?
+~ Visage immobile à droite comme à gauche : quelles affections chercher ?
 
 @ r61-pf-causes
 = Causes de paralysie faciale périphérique à rechercher ? ⇒ Zona auriculaire ; Tumeur parotidienne ; Maladie de Lyme
@@ -181,6 +182,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 = Contexte et cause de paralysie faciale : appariez. ⇒ Appariement
 ~ Paralysie faciale : quelle cause pour quel signe associé ?
 ~ Relie chaque signe d’accompagnement à l’origine de la PFP.
+~ Paralysie faciale périphérique : associe le contexte clinique à l’étiologie.
 
 @ r61-pf-oeil
 = Complication à prévenir systématiquement en cas de lagophtalmie ? ⇒ Kératite d’exposition
@@ -194,6 +196,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 = PFP progressive chez un patient avec otorrhée fétide chronique ? ⇒ Cholestéatome
 ~ Oreille qui coule et sent mauvais, puis visage qui se paralyse : quelle cause ?
 ~ Lésion d’oreille moyenne érodant le canal du nerf facial : laquelle ?
+~ Otite chronique dangereuse et visage dévié peu à peu : quelle lésion opérer ?
 
 @ r61-pf-ov1-co
 = Paralysie faciale a frigore vue à 24 heures, adulte sans contre-indication : traitement ? ⇒ Corticoïdes oraux
@@ -1650,6 +1653,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quel hémicorps ne sent plus le chaud dans un syndrome de Wallenberg ?
 ~ Horner droit, dysphagie, brûlures indolores : quelle moitié du corps est touchée ?
 - Les jambes seules / Les bras seuls / La face seule
+~ Wallenberg : où se situe l’anesthésie au chaud et au froid du corps ?
 
 @ r61-v70-103-37
 = Skew deviation : quel trouble oculaire est-ce ? ⇒ Décalage vertical des yeux
@@ -5855,6 +5859,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Astasie-abasie : étiologies ? ⇒ Lésions vasculaires diffuses ; Atteinte du vermis cérébelleux ; Hydrocéphalie à pression normale
 ~ Il ne sait plus marcher sans être paralysé : quelles lésions ?
 ~ Impossible de tenir debout, force normale : quelles étiologies ?
+~ Rétropulsion et marche impossible, muscles forts : quelles causes chercher ?
 
 @ r61-marc-n-bio1
 = Trouble de la marche : examens biologiques utiles ? ⇒ Vitamine B12 ; TSH ; Glycémie ; Sérologie syphilis
@@ -7156,6 +7161,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Toute la peau est rouge : pourquoi le patient se déshydrate-t-il ?
 ~ Érythrodermie : par où l’eau s’en va-t-elle ?
 - Saignement caché / Perte par les larmes
+~ Peau inflammatoire sur tout le corps : quel mécanisme vide le secteur hydrique ?
 
 @ r61-erd-f-typ1
 = Érythème en nappe sans intervalle de peau saine, desquamation en lambeaux : type ? ⇒ Scarlatiniforme
@@ -8790,6 +8796,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Homme âgé fatigué : quand parle-t-on de déficit en testostérone ?
 ~ Andropause : que faut-il pour la définir ?
 - Baisse de la prostate / Absence d’enfant
+~ Homme de 68 ans, libido en baisse : quels deux critères pour l’andropause ?
 
 @ r61-meno-w-andro-dg
 = Déficit androgénique lié à l’âge : dosage de confirmation ? ⇒ Testostérone totale matinale
@@ -9310,6 +9317,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Vertèbre ostéoporotique tassée : quelle forme de profil ?
 ~ Radiographie de profil : comment s’écrase une vertèbre fragile ?
 - Vertèbre carrée / Disparition d’une épineuse
+~ Fracture vertébrale par fragilité : quel aspect sur le cliché latéral ?
 
 @ r61-osp-d-rx2
 = Ostéoporose : aspect radiographique de la trame vertébrale ? ⇒ Raréfiée, travées verticales accentuées
@@ -10296,12 +10304,14 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Avant de prescrire à {78-90} ans : que calculer ?
 ~ Qu’est-ce qui baisse avec l’âge et impose de réduire les doses ?
 - Débit cardiaque / Audition
+~ Ordonnance d’un octogénaire : que faut-il estimer pour choisir la dose ?
 
 @ r61-pag-q-pec2
 = Prise en charge gériatrique : vrai ou faux ? ⇒ Décision individualisée
 ~ Soigner une personne âgée hospitalisée : que sais-tu ?
 ~ Personne âgée à l’hôpital : tri du vrai et du faux.
 + Le lever précoce évite la perte d’autonomie ⇄ Le repos au lit évite la perte d’autonomie
+~ Patient de 85 ans hospitalisé : quelles affirmations sont exactes ?
 
 @ r61-pag-q-sem1
 = Infarctus du myocarde chez le grand âge : présentation fréquente ? ⇒ Sans douleur thoracique
@@ -10604,6 +10614,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Après une chute : mesures de prévention ? ⇒ Renforcement musculaire ; Aménagement du domicile ; Arrêt des hypotenseurs inutiles ; Vitamine D si carence
 ~ Il est tombé : comment éviter la prochaine fois ?
 ~ Prévenir une nouvelle chute : quelles mesures ?
+~ Chuteur âgé rentré chez lui : quelles actions réduisent le risque de récidive ?
 
 @ r61-tme-r-hto1
 = Hypotension orthostatique : mesures ? ⇒ Corriger la cause ; Contention élastique ; Lever progressif ; Surélévation de la tête du lit
@@ -11172,6 +11183,7 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 ~ Syndrome de type hippocampique : que sais-tu ?
 ~ Le trouble de mémoire de l’Alzheimer : tri du vrai et du faux.
 + Des intrusions sont fréquentes ⇄ Les intrusions sont absentes
+~ Syndrome hippocampique et rappel des mots : quelles affirmations sont exactes ?
 
 @ r61-tnc-y-az2
 = Biomarqueurs du LCR évocateurs de maladie d’Alzheimer ? ⇒ Rapport Aβ42/40 bas ; Protéine tau élevée ; Phospho-tau élevée
@@ -11190,6 +11202,7 @@ x Elle est inutile après 80 ans ⇄ Elle reste utile après 80 ans
 ~ Mémoire qui flanche : quel petit test avec indices faire au cabinet ?
 ~ Quel test rapide de mémoire a été mis au point par Dubois ?
 - Test de l’horloge / Fluence verbale
+~ Rappel libre puis indicé en consultation courte : quelle épreuve de mémoire ?
 
 @ r61-tnc-z-bi1
 = Trouble neurocognitif : examen systématique ou selon le contexte ? ⇒ Systématique : TSH, NFS, ionogramme, calcémie, glycémie, albumine, créatinine ; contexte : B12, folates, bilan hépatique, syphilis, VIH
@@ -12413,6 +12426,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Toxicité systémique des anesthésiques locaux : signes ? ⇒ Goût métallique ; Convulsions ; Troubles du rythme
 ~ Anesthésie locorégionale, malaise dès l’injection : quels signes de toxicité systémique ?
 ~ Surdosage en anesthésique local : que ressent et présente le patient ?
+~ Lidocaïne passée dans le sang : quels signes surveiller ?
 
 @ r61-anst-q-cpa1
 = Consultation d’anesthésie avant une opération : vrai ou faux ? ⇒ Examens selon l’évaluation
@@ -13051,11 +13065,13 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Il est trop las pour bouger la réglette : comment mesurer sa douleur ?
 ~ Nulle, faible, modérée, forte : quel type d’échelle ?
 - Doloplus / Échelle de Norton
+~ Malade épuisé, encore communicant : quelle échelle à mots remplace l’EVA ?
 
 @ r61-pall-u-sympt
 = Phase palliative : symptômes fréquents à rechercher ? ⇒ Bouche sèche ; Troubles du sommeil ; Perte de poids
 ~ Fin de vie : quels inconforts chercher à chaque visite ?
 ~ Que ressent souvent un malade en phase palliative ?
+~ Soins palliatifs : quels symptômes sous-estimés faut-il demander ?
 
 @ r61-pall-u3-nut1
 = Nutrition artificielle en phase terminale : statut juridique ? ⇒ Un traitement
@@ -13366,12 +13382,14 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 = Réanimation : situations pouvant relever de l’obstination déraisonnable ? ⇒ Maladie chronique évoluée sans projet ; Qualité de vie jugée inacceptable ; Traitement inutile ou disproportionné
 ~ Réanimer à tout prix : dans quels cas est-ce trop ?
 ~ Quand la réanimation devient-elle déraisonnable ?
+~ Poursuivre les soins intensifs n’a plus de sens : dans quelles situations ?
 
 @ r61-larea-u-od2
 = Patient non communicant en réanimation : décision d’arrêt des traitements, procédure ? ⇒ Procédure collégiale
 ~ Il ne peut plus parler en réanimation : comment décider d’arrêter ?
 ~ Arrêter les machines d’un patient inconscient : quelle règle ?
 - Vote des infirmiers / Décision du juge dans chaque cas
+~ Limiter les traitements d’un patient inconscient : quelle démarche impose la loi ?
 
 @ r61-larea-v-coll
 = Patient hors d’état de s’exprimer : qui décide l’arrêt des traitements ? ⇒ Médecin, après collégialité
@@ -14560,6 +14578,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 = qSOFA : associe chaque critère à son seuil. ⇒ Fréquence respiratoire : ≥ 22/min
 ~ qSOFA : quels chiffres retenir ?
 ~ Relie chaque signe du qSOFA à sa limite.
+~ Score rapide de sepsis : relie chaque paramètre à sa valeur anormale.
 
 @ r61-fiev-x-ad2
 = Fièvre aiguë de l’adulte : signes de localisation imposant une prise en charge urgente ? ⇒ Cellulite nécrosante ; Syndrome méningé ; Purpura extensif
@@ -14579,17 +14598,20 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Fièvre récente : à quoi mesurer sa gravité ?
 ~ Fièvre et gravité : tri du vrai et du faux.
 + Une confusion inquiète ⇄ Des frissons isolés font hospitaliser
+~ Fébrile depuis deux jours, évaluer le risque : vrai ou faux ?
 
 @ r61-fiev-x-en1
 = Fièvre de l’enfant : signes de gravité ? ⇒ Aspect toxique ; Temps de recoloration allongé ; Âge inférieur à 3 mois
 ~ Enfant qui a de la fièvre : quels signes inquiètent ?
 ~ Fièvre de l’enfant : quand l’envoyer aux urgences ?
+~ Petit fébrile : quels éléments cliniques font craindre une infection sévère ?
 
 @ r61-fiev-x-en2
 = Nourrisson de 6 semaines, fièvre à 38,5 °C, bon état : orientation ? ⇒ Évaluation hospitalière avec bilan
 ~ Six semaines de vie, 38,5 °C, il sourit : où l’envoyer ?
 ~ Fièvre avant 3 mois mais bon état : quelle orientation ?
 - Conseil téléphonique / Ibuprofène et contrôle à 48 h
+~ Fièvre isolée à un mois et demi : quelle prise en charge ?
 
 @ r61-fiev-y-at1
 = Fièvre et purpura extensif au domicile : conduite immédiate ? ⇒ Ceftriaxone avant le transfert
@@ -15594,6 +15616,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 = Angine ulcéreuse ou ulcéro-nécrotique : causes à évoquer ? ⇒ Syphilis ; Leucémie aiguë ; Angine de Vincent
 ~ Ulcère sur une amygdale : à quoi penser ?
 ~ Angine creusée ou nécrosée : quelles causes ?
+~ Amygdale ulcérée : quelles maladies évoquer ?
 
 @ r61-ang-ancien
 = Angine : ancienne règle ou règle actuelle ? ⇒ Actuelle : amoxicilline 6 jours après TDR positif
@@ -15689,12 +15712,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Petites vésicules en été chez un enfant : où les voit-on dans l’herpangine ?
 ~ Herpangine : quelle partie de la bouche est touchée ?
 - Plancher de la bouche / Commissures des lèvres
+~ Infection à coxsackie de l’enfant : où siègent les petites ulcérations ?
 
 @ r61-ang-e-hsv1
 = Primo-infection herpétique buccale : aspect des gencives ? ⇒ Inflammatoires et saignantes
 ~ Premier herpès buccal d’un enfant : comment sont les gencives ?
 ~ Gingivostomatite : que voit-on autour des dents ?
 - Blanches et indolores / Rétractées avec dents déchaussées
+~ HSV-1 chez un enfant de 2 ans : que montrent les gencives ?
 
 @ r61-ang-etio
 = Agents des angines érythémateuses et érythémato-pultacées ? ⇒ Adénovirus ; Streptocoque du groupe A ; Rhinovirus
@@ -15742,6 +15767,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Angine de Vincent : sur quel terrain ?
 ~ Qu’est-ce qui favorise une angine fusospirillaire ?
 - Voyage tropical / Allergie aux pollens
+~ Association fusospirochétienne de l’amygdale : quel terrain chercher en ouvrant la bouche ?
 
 @ r61-ang-j-ulc2
 = Ulcération amygdalienne unilatérale indolore et indurée : diagnostic à évoquer ? ⇒ Chancre syphilitique
@@ -15953,6 +15979,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Associe chaque angine vésiculeuse à sa cause. ⇒ Herpangine : coxsackie ; gingivostomatite : HSV
 ~ Vésicules dans la bouche : quel virus ?
 ~ Bouche couverte de petites vésicules : quel virus selon le tableau ?
+~ Vésicules buccales de l’enfant : relie chaque tableau à son virus.
 
 @ r61-ang-vesic
 = Aspect d’une angine vésiculeuse ? ⇒ Vésicules ; Érosions douloureuses ; Fièvre
@@ -16142,6 +16169,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Primo-infection herpétique buccale avec refus de boire : que faire ?
 ~ Quel traitement hospitalier quand l’herpès buccal empêche l’alimentation ?
 - Bain de bouche seul / Métronidazole / Miconazole en gel
+~ Herpès buccal étendu, enfant déshydraté : quelle prise en charge à l’hôpital ?
 
 @ r61-v70-149-11
 = Photo : amygdales rouges avec enduit gris adhérent débordant le voile : quelle angine ? ⇒ Pseudomembraneuse
@@ -18317,6 +18345,7 @@ x L’antibiotique dure 21 jours ⇄ L’antibiotique dure 6 jours
 ~ Pratique de l’anesthésie en France : vrai ou faux ?
 + La consultation a lieu au moins 48 h avant ⇄ La consultation a lieu au bloc
 + Une visite préanesthésique est faite la veille ou le jour ⇄ La visite préanesthésique est faite par le chirurgien
+~ Anesthésies réalisées chaque année en France : quelles affirmations sont exactes ?
 
 @ r61-toxi-a-pho2
 = Photosensibilité médicamenteuse : vrai ou faux ? ⇒ Évaluer
@@ -20673,16 +20702,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Angine vésiculeuse : agents ? ⇒ Coxsackie A ; HSV-1 ; Entérovirus 71
 ~ Vésicules dans la gorge : quels virus ?
 ~ Angine vésiculeuse : à quoi est-elle due ?
+~ Gorge parsemée de vésicules : quels agents infectieux peuvent en être la cause ?
 
 @ r61-vieil-a-pre1
 = Bien vieillir : actions de prévention ? ⇒ Renforcement musculaire ; Révision régulière des médicaments ; Repérage de la fragilité
 ~ Vieillir en bonne santé : que conseiller ?
 ~ Prévenir la dépendance : quelles actions ?
+~ À 70 ans, conserver son autonomie : quels conseils de prévention ?
 
 @ r61-vieil-prevention
 = Stratégies de prévention du vieillissement pathologique ? ⇒ Activité physique régulière ; Apports protéiques suffisants ; Maintien du lien social ; Correction des déficits auditifs
 ~ Vieillissement pathologique : comment le retarder ?
 ~ Aîné robuste : que faire pour le rester ?
+~ Vieillir sans maladie ni dépendance : quelles mesures y contribuent ?
 
 @ r61-palc-a-com1
 = Annonce du passage en soins palliatifs : repères ? ⇒ Laisser place aux émotions ; Recentrer sur le confort ; Préserver un espoir réaliste
@@ -22844,6 +22876,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Précautions complémentaires air ou gouttelettes ? ⇒ Rougeole : air
 ~ Isolement : précautions air ou gouttelettes ?
 ~ Trie ces infections : précautions air ou gouttelettes.
+~ Transmission par aérosol ou par gouttelettes : classe ces maladies.
 
 @ edn-113-01-v56
 = Classez chaque caractéristique : hémangiome ou malformation vasculaire ? ⇒ Hémangiome : prolifération puis involution
@@ -23214,6 +23247,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Comment évolue le plus souvent une herpangine ?
 ~ Enfant atteint d’herpangine : à quoi s’attendre ?
 - Abcès rétropharyngé / Passage à la méningite bactérienne / Récidives mensuelles
+~ Coxsackie dans la gorge d’un enfant : quel pronostic annoncer aux parents ?
 
 @ r61-erd-i-ebv1
 = Angine traitée par amoxicilline, éruption généralisée à J5 : diagnostic ? ⇒ Mononucléose infectieuse
@@ -26009,6 +26043,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Avant une dose de digoxine à 85 ans, que faut-il évaluer ?
 ~ Femme de 88 ans, gastro-entérite, digoxine et metformine : que contrôler ?
 - Fonction visuelle / Fonction surrénale / Fonction olfactive
+~ Médicaments éliminés par l’urine à 85 ans : que contrôler régulièrement ?
 
 @ r61-v71-136-03
 = Que colmate un blood-patch épidural ? ⇒ Fuite de LCS
@@ -27641,6 +27676,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel degré de Genant désigne une fracture vertébrale sévère ?
 ~ T8 écrasée à 55 % sur le profil : quel degré noter ?
 - Grade 4 / Grade 2 / Grade A
+~ Perte de hauteur vertébrale de plus de 40 % : quel stade de Genant ?
 
 @ r61-v71-146-29
 = Fesse déconseillée chez le bébé : quelle zone reçoit le vaccin hexavalent ? ⇒ Face antérolatérale de cuisse

@@ -148,6 +148,7 @@
 ~ Recommandations de la HAS : que valent-elles pour le médecin ?
 ~ Recommandations médicales : tri du vrai et du faux.
 + Elles s’appuient sur un niveau de preuve ⇄ Elles s’appuient sur l’avis d’un seul expert
+~ S’écarter d’une recommandation de bonne pratique : vrai ou faux ?
 
 @ r61-rais-u3-inc1
 = Incertitude diagnostique persistante : attitude recommandée envers le patient ? ⇒ L’expliquer et décider ensemble
@@ -232,12 +233,14 @@
 = Précautions air : mesures ? ⇒ Masque FFP2 ; Porte fermée ; Pression négative si possible
 ~ Tuberculose bacillifère hospitalisée : quelles précautions ?
 ~ Isolement de type air : que met-on en place ?
+~ Rougeole ou tuberculose en hospitalisation : comment protéger les autres ?
 
 @ r61-hyg-m-pc3
 = C. difficile : hygiène des mains ? ⇒ Lavage au savon puis SHA
 ~ Sortie de chambre d’un patient à C. difficile : comment se laver les mains ?
 ~ Spores de C. difficile sur les mains : quelle technique ?
 - Lingette désinfectante / Rinçage à l’eau claire
+~ Diarrhée à germe sporulé : comment se désinfecter les mains en sortant ?
 
 @ r61-qs-5-indic
 = Indications de l’hygiène des mains (OMS) ? ⇒ Avant de toucher le patient ; Avant un geste aseptique ; Après contact avec l’environnement du patient
@@ -534,6 +537,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = IAS justifiant un signalement externe ? ⇒ Germe inhabituel ; Résistance particulière ; Décès lié à l’infection ; Maladie à déclaration obligatoire
 ~ Infection liée aux soins : quand prévenir l’ARS ?
 ~ Quelles infections nosocomiales sortent de l’hôpital sous forme de déclaration ?
+~ IAS à signaler hors de l’hôpital : selon quels critères ?
 
 @ r61-qs-securite
 = Définition de la sécurité du patient ? ⇒ Réduire le dommage lié aux soins
@@ -635,6 +639,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Diarrhée sous antibiotique : quel germe résiste à la friction alcoolique ?
 ~ Quel germe impose le lavage au savon plutôt que la solution alcoolique ?
 - Klebsiella pneumoniae / Virus grippal / Candida albicans
+~ Solution hydroalcoolique inefficace : quelle bactérie digestive en est la cause ?
 
 @ r61-v70-004-04
 = Précautions standard : à quels patients s’appliquent-elles ? ⇒ À tous
@@ -669,6 +674,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Ordonnances confrontées à une recommandation, critère par critère : quel outil ?
 ~ Quel outil qualité mesure un écart à la recommandation ?
 - Méta-analyse / Brainstorming / Sondage d’opinion
+~ Service qui compare ses dossiers aux recommandations : quelle démarche qualité ?
 
 @ r61-v70-004-09
 = Revue de morbi-mortalité : quel est son but ? ⇒ Tirer des leçons collectives
@@ -760,6 +766,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Que doit porter un infirmier enrhumé auprès de tous les malades ?
 ~ Rhume ce matin, tournée de soins à faire : quel équipement mettre d’emblée ?
 - Charlotte seule / Lunettes seules / Surchaussures
+~ Gouttelettes d’un soignant enrhumé : par quoi les arrêter ?
 
 # --- item 5 ---
 
@@ -1224,17 +1231,20 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Volontés écrites de fin de vie : que sais-tu ?
 ~ Que valent les directives anticipées ? Vrai ou faux ?
 + Elles sont révocables par leur auteur ⇄ Elles deviennent irrévocables après un an
+~ Directives écrites pour la fin de vie, leur portée : vrai ou faux ?
 
 @ r61-droi-y-da2
 = Directives anticipées : conditions de rédaction ? ⇒ Sur papier libre possible ; Datées et signées ; Identité avec date et lieu de naissance
 ~ Comment écrire des directives anticipées valables ?
 ~ Que doivent comporter des directives anticipées ?
+~ Validité des directives anticipées : quelles exigences de forme ?
 
 @ r61-droi-y-da3
 = Quand le médecin doit-il consulter les directives anticipées ? ⇒ Patient hors d’état d’exprimer sa volonté
 ~ Dans quelle situation cherche-t-on les directives anticipées ?
 ~ À quel moment ouvrir les directives anticipées de quelqu’un ?
 - Dès l’entrée à l’hôpital, même conscient / Avant toute anesthésie locale
+~ Directives anticipées rangées depuis des années : quelle situation les rend utiles ?
 
 @ r61-droi-y-da4
 = Majeur sous tutelle souhaitant rédiger des directives anticipées : condition ? ⇒ Autorisation du juge
@@ -1309,18 +1319,21 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Patient lucide qui refuse la dialyse : quel temps de réflexion prévoir ?
 ~ Quel délai légal avant d’acter un refus mettant la vie en danger ?
 - Dix minutes / Deux ans
+~ Entre le premier refus vital et sa réitération : combien de temps selon la loi ?
 
 @ r61-v70-007-09
 = Refus de soins : où le tracer ? ⇒ Dossier médical
 ~ Patient qui refuse une opération : où noter sa décision ?
 ~ Quel document garde la preuve d’un refus éclairé ?
 - Agenda du service / Certificat de décès / Ordonnance
+~ Décision du patient contre l’avis du chirurgien : sur quel support l’inscrire ?
 
 @ r61-v70-007-10
 = Patient qui refuse la chirurgie : quels soins lui doit-on encore ? ⇒ Soulagement et suivi
 ~ Refus d’un traitement curatif : que continue-t-on ?
 ~ Quelle obligation demeure après un refus de traitement ?
 - Une amende / Une expertise / Un transfert forcé
+~ Il ne veut plus de chimiothérapie : que lui doit encore l’équipe ?
 
 @ r61-v70-007-11
 = Litige sur l’information donnée : à qui revient la charge de la preuve ? ⇒ Au professionnel de santé
@@ -1675,12 +1688,14 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Consultation d’un titulaire de la complémentaire solidaire : dépassement permis ?
 ~ Secteur 2 et C2S : un supplément est-il autorisé ?
 - Oui, au-delà de 65 ans / Non, sauf première visite / Oui, sans condition
+~ Honoraires libres devant un assuré à la C2S : le complément est-il possible ?
 
 @ r61-v70-008-15
 = Patient allophone : pourquoi éviter l’enfant comme interprète ? ⇒ Exactitude et confidentialité
 ~ Fille de 10 ans qui traduit une annonce de cancer : quel problème ?
 ~ Quels défauts a une traduction faite par un proche ?
 - Lenteur du soin / Prix du trajet / Absence de remboursement
+~ Proche bilingue au chevet : que perd-on en lui laissant la traduction ?
 
 @ r61-v70-008-16
 = Loi française qui définit les discriminations directe et indirecte : quelle année ? ⇒ 2008
@@ -3326,6 +3341,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 = Range chaque manifestation : lésion tégumentaire ou retentissement psychique ? ⇒ Tégumentaire : ecchymoses de préhension ; psychique : sidération
 ~ Violences : trace sur la peau ou dans la tête ?
 ~ Trie les constats après des violences.
+~ Agression : classe ce qui se voit et ce qui se ressent.
 
 @ r61-vsx-loi
 = Associe chaque victime à la règle de signalement ⇒ Mineur : signalement sans accord
@@ -5326,6 +5342,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Comment calculer la prévalence à partir de l’incidence, maladie stable ?
 ~ Maladie chronique en équilibre : quelle formule pour la prévalence ?
 - P = I² / P = I − guérisons
+~ Maladie stable, incidence connue : par quel calcul trouver la prévalence ?
 
 @ r61-rech-m-org1
 = Recherche impliquant la personne humaine : promoteur ? ⇒ Initiative et gestion
@@ -5345,6 +5362,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Participer à une recherche : quels droits ? Vrai ou faux ?
 ~ Protéger les participants à une étude : que sais-tu ?
 + L’information est donnée par écrit ⇄ L’information reste orale
+~ Loi Jardé et protection des volontaires : vrai ou faux ?
 
 @ r61-rech-observ-forces
 = Avantage de la cohorte ou du cas-témoins ? ⇒ Cohorte : incidence, temporalité ; cas-témoins : maladie rare, rapide
@@ -5401,6 +5419,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Essai avec deux fois plus de patients : que devient la puissance ?
 ~ Recruter plus de patients dans un essai : quel effet sur la puissance ?
 - Elle devient égale au risque alpha / Elle devient imprévisible
+~ Échantillon agrandi : que devient la probabilité de détecter une vraie différence ?
 
 @ r61-v70-020-01
 = Facteur associé à la maladie mais non causal : quel nom ? ⇒ Marqueur de risque
@@ -5604,6 +5623,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ On vit plus longtemps avec la maladie : que devient la prévalence ?
 ~ Trithérapie du VIH : effet sur le nombre de personnes vivant avec le virus ?
 - Oscillation saisonnière / Remise à zéro
+~ Traitement qui allonge la vie des malades chroniques : la prévalence évolue comment ?
 
 @ r61-msp-q2-ind1
 = Indicateur et définition : appariez. ⇒ Appariement
@@ -5642,6 +5662,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Combien de malades aujourd’hui dans la ville : quel indicateur ?
 ~ Photographie des malades un jour donné : quel nom ?
 - Risque relatif / Taux d’attaque
+~ Malades recensés un 1er janvier sur la population totale : quel indicateur ?
 
 @ r61-msp-v-prio
 = Priorités de santé publique en France : vrai ou faux ? ⇒ Cancers, cardiovasculaire, tabac, alcool
@@ -5656,6 +5677,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Combien de nouveaux malades cette année : quel indicateur ?
 ~ Quel indicateur mesure la vitesse d’apparition d’une maladie ?
 - Espérance de vie / Fardeau économique
+~ Cas apparus dans l’année parmi des sujets indemnes : quel indicateur ?
 
 @ r61-msp-w-handi
 = Classification internationale du fonctionnement (CIF) : apport ? ⇒ Rôle de l’environnement
@@ -5726,6 +5748,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Quel calcul corrige l’effet de l’âge sur un taux de mortalité ?
 ~ Plus de décès dans un département de retraités : quel ajustement faire ?
 - Censure / Imputation / Randomisation
+~ Âges différents entre deux pays : comment rendre leurs mortalités comparables ?
 
 @ r61-v70-021-07
 = Quelle agence mène les campagnes nationales de prévention ? ⇒ Santé publique France
@@ -5893,6 +5916,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Enceinte, elle tombe sur le ventre et se sent bien : que faire ?
 ~ Choc sur le ventre pendant la grossesse : quelle conduite ?
 - Radiographie du bassin / Reprise du travail le jour même
+~ Traumatisme abdominal minime d’une femme enceinte : où l’adresser ou que faire ?
 
 @ r61-gn-dg
 = Début de grossesse : qui dépister pour une hyperglycémie gestationnelle ? ⇒ IMC à 29 ; Antécédent de macrosomie ; Mère diabétique de type 2
@@ -6473,6 +6497,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Contractions avant terme : que chercher en premier ?
 ~ Quelle cause ne pas manquer devant une MAP ?
 - Cholestase gravidique / Carence en fer
+~ Contractions à 29 SA : quelle étiologie éliminer d’emblée ?
 
 @ r61-cg-j-map2
 = MAP : longueur cervicale échographique faisant craindre un accouchement imminent ? ⇒ < 15 mm
@@ -6560,6 +6585,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Longueur du col en échographie et risque : appariez. ⇒ Appariement
 ~ Longueur du col et risque : relie-les.
 ~ Col mesuré en échographie : que prédit chaque longueur ?
+~ Échographie endovaginale du col : associe la mesure au pronostic.
 
 @ r61-cg-o-map2
 = MAP : facteurs de risque ? ⇒ Antécédent d’accouchement prématuré ; Grossesse multiple ; Malformation utérine ; Vaginose bactérienne
@@ -6657,12 +6683,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ GEU stable à hCG modérée : quel traitement sans opérer ?
 ~ Grossesse extra-utérine non rompue, patiente fiable : que donner ?
 - Ocytocine en perfusion / Clomifène
+~ Grossesse tubaire stable, hCG basses : quelle alternative à la cœlioscopie ?
 
 @ r61-cg-u-geu2
 = GEU traitée par méthotrexate : vrai ou faux ? ⇒ Suivi hCG, contraception 3 mois
 ~ GEU sous méthotrexate : que sais-tu du suivi ?
 ~ Traiter une GEU par injection : vrai ou faux ?
 + Les hCG sont suivis jusqu’à négativation ⇄ Les hCG sont contrôlés une fois à un mois
+~ Méthotrexate et grossesse tubaire : quelles affirmations sont exactes ?
 
 @ r61-cg-u-t1
 = Rh négatif, métrorragies à 8 SA : délai maximal d’injection des anti-D ? ⇒ 72 heures
@@ -8330,6 +8358,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Enceinte, ça brûle en urinant, pas de fièvre : quel diagnostic ?
 ~ Brûlures urinaires sans mal au dos pendant la grossesse : que retenir ?
 - Vaginose bactérienne / Rupture des membranes
+~ Grossesse, pollakiurie, ECBU positif, température normale : quel diagnostic ?
 
 @ r61-iug-b-cys2
 = Cystite pendant la grossesse : à rechercher à l’examen ? ⇒ Contractions utérines
@@ -9582,6 +9611,7 @@ x Il prédit l’intelligence future ⇄ Il ne prédit pas le développement
 ~ À quel rythme baigner un nouveau-né ?
 ~ Combien de fois laver un nouveau-né dans la baignoire ?
 - Après chaque change / Une fois par mois
+~ Peau fragile du nouveau-né : quelle fréquence de bain conseiller ?
 
 @ r61-nn-x-ex1
 = Associe chaque geste d’examen à l’anomalie recherchée. ⇒ Reflet pupillaire : cataracte
@@ -9592,11 +9622,13 @@ x Il prédit l’intelligence future ⇄ Il ne prédit pas le développement
 = Maternité : mesures favorisant les premiers liens parents-enfant ? ⇒ Peau à peau précoce ; Mise au sein dans l’heure ; Cohabitation mère-enfant ; Valorisation des compétences parentales
 ~ Quelles pratiques aident les parents à créer un lien dès la maternité ?
 ~ Lien précoce parents-bébé : que mettre en place à la maternité ?
+~ Favoriser l’attachement en salle de naissance puis en chambre : quelles pratiques ?
 
 @ r61-nn-x-min1
 = Prévention de la mort inattendue du nourrisson : conseils ? ⇒ Couchage sur le dos ; Propre lit dans la chambre des parents ; Turbulette ; Pas de tabac au domicile
 ~ Comment prévenir la mort inattendue du nourrisson ?
 ~ Sommeil du nourrisson : quels conseils de sécurité donner ?
+~ Sommeil sans danger d’un bébé : que dire avant la sortie de maternité ?
 
 @ r61-nn-x-ms1
 = Associe chaque situation à sa définition. ⇒ PAG : < 10e percentile
@@ -9668,12 +9700,14 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Besoin inné de lien du nourrisson : quel auteur l’a théorisé ?
 ~ Figure d’attachement et base de sécurité : à qui doit-on ces notions ?
 - Ivan Pavlov / Emil Kraepelin / Franz Alexander
+~ Attachement mère-enfant : quel nom associer à cette théorie ?
 
 @ r61-v69-032-02
 = Tête plate du nourrisson couché sur le dos : comment la prévenir ? ⇒ Temps d’éveil sur le ventre
 ~ Éviter l’aplatissement du crâne d’un bébé : quel conseil ?
 ~ Crâne aplati d’un côté : quelle habitude l’évite ?
 - Oreiller ferme / Couchage sur le côté / Transat toute la journée
+~ Plagiocéphalie positionnelle : quel moment de jeu recommander aux parents ?
 
 @ r61-v70-032-01
 = Fréquence cardiaque normale d’un nouveau-né au repos ? ⇒ 120 à 160/min
@@ -9765,18 +9799,21 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ À quel âge la mort inattendue du nourrisson est-elle la plus fréquente ?
 ~ Mort subite pendant le sommeil : quelle tranche d’âge surveiller surtout ?
 - Premier jour de vie / 12 à 18 mois / 3e année
+~ MIN : quelle période de la première année est la plus à risque ?
 
 @ r61-v70-032-15
 = Où faire dormir un nourrisson les 6 premiers mois ? ⇒ Chambre des parents, lit séparé
 ~ Quel lieu de couchage protège le mieux un bébé de 3 mois ?
 ~ Même pièce ou même matelas que l’adulte : que conseiller pour un nourrisson ?
 - Transat au salon / Siège auto / Lit de la fratrie
+~ Partage du lit déconseillé : quelle organisation de nuit proposer ?
 
 @ r61-v70-032-16
 = Quel tabagisme augmente le risque de mort inattendue du nourrisson ? ⇒ Anténatal et postnatal
 ~ Mort inattendue du nourrisson : quand le tabac des parents est-il nocif ?
 ~ Tabac et mort subite du bébé : quelle période d’exposition compte ?
 - Avant la conception / Après 1 an seulement / Aucun
+~ Parents fumeurs et mort inattendue : pendant quelles périodes le risque s’accroît-il ?
 
 @ r61-v70-032-17
 = Nourrisson secoué : lésion intracrânienne caractéristique ? ⇒ Hématome sous-dural plurifocal
@@ -9789,6 +9826,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Théorie de l’attachement : quel rôle joue l’adulte de référence ?
 ~ Que représente la figure d’attachement pour un bébé inquiet ?
 - Un jeu / Un partenaire de langage / Un rival
+~ Bébé effrayé qui rejoint son parent : que trouve-t-il auprès de lui ?
 
 @ r61-v70-032-19
 = « Situation étrange » : qui l’a conçue pour classer l’attachement ? ⇒ Mary Ainsworth
@@ -9807,6 +9845,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Pleurs et humeur changeante après la naissance : à quel moment le baby blues ?
 ~ À quel jour du post-partum apparaît le baby blues ?
 - 6e semaine / 6e mois / 2 heures après la naissance
+~ Accouchée en larmes sans raison, transitoirement : à quelle date s’y attendre ?
 
 @ r61-v70-032-22
 = Autoquestionnaire de dépistage de la dépression du post-partum ? ⇒ EPDS
@@ -9819,6 +9858,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ À quel moment proposer l’entretien postnatal précoce ?
 ~ Deux mois après la naissance : dans quelle fenêtre réaliser l’entretien postnatal ?
 - 2e semaine / 4e mois / 9e mois
+~ Dépister la dépression du post-partum : quand se tient l’entretien obligatoire ?
 
 @ r61-v70-032-24
 = Fente palatine opérée ou non : quelle complication ORL surveiller ? ⇒ Otite séromuqueuse
@@ -11607,6 +11647,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Interruption volontaire de grossesse et droit français : quelles affirmations sont exactes ?
 ~ Droit à l’IVG : que sais-tu ?
 + Une mineure peut se passer de l’accord parental ⇄ Une mineure doit obtenir l’accord du juge
+~ Loi sur l’avortement en France : vrai ou faux ?
 
 @ r61-ivg-m-cond2
 = IVG : délai légal en SA ? ⇒ 16 SA
@@ -11657,6 +11698,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Jusqu’à quel terme une IVG par médicaments est-elle permise en ville ?
 ~ IVG médicamenteuse : limite en semaines d’aménorrhée ?
 - 7 SA + 2 jours / 16 SA / 10 SA + 6 jours
+~ Avortement par comprimés : quel âge de grossesse ne pas dépasser ?
 
 @ r61-v70-037-02
 = IVG instrumentale à l’hôpital : quel professionnel non médecin peut la pratiquer ? ⇒ Sage-femme
@@ -13153,6 +13195,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Au toucher, la masse bouge avec le col : d’où vient-elle ?
 ~ Masse pelvienne solidaire du col au toucher : quelle origine ?
 - Vésicale / Osseuse
+~ Toucher vaginal combiné : masse et col mobiles ensemble, quel organe ?
 
 @ r61-tpel-d-fib2
 = Fibrome sous-séreux volumineux : symptôme le plus habituel ? ⇒ Pesanteur pelvienne
@@ -16408,6 +16451,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Quelle acquisition motrice exiger avant de donner des aliments à saisir ?
 ~ 6 mois, parents qui veulent proposer des bâtonnets de carotte cuite : que vérifier ?
 - Dire deux mots / Avoir un an révolu / Dormir la nuit
+~ Bébé qui mange seul avec les doigts : quel préalable postural ?
 
 @ r61-v70-048-28
 = Diversification : pourquoi donner des morceaux vers 8 mois ? ⇒ Apprendre à mastiquer
@@ -16426,18 +16470,21 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Que verser dans une purée de légumes à 6 mois ?
 ~ Petit pot sans matière grasse, 7 mois : qu’y ajouter ?
 - De la crème sucrée / De la mayonnaise / Une pincée de sel
+~ Purée du commerce sans lipides : que rajouter pour un nourrisson ?
 
 @ r61-v70-048-31
 = Diversification : que faire si l’enfant refuse un légume ? ⇒ Le reproposer plus tard
 ~ Quelle conduite devant une grimace au brocoli ?
 ~ 8 mois, recrache les épinards trois fois : que conseiller ?
 - Remplacer par du lait / Attendre 3 ans / Le cacher sous du miel
+~ Néophobie d’un bébé pour la courgette : quelle attitude des parents ?
 
 @ r61-v70-048-32
 = Nitrates : quels légumes limiter chez le petit nourrisson ? ⇒ Épinards et betteraves
 ~ Quels légumes feuilles et racines peuvent bleuir un bébé ?
 ~ 5 mois, teint gris après une purée gardée deux jours : quels légumes suspecter ?
 - Bananes et abricots / Riz et semoule / Pommes de terre et navets
+~ Méthémoglobinémie du nourrisson : quels légumes riches en nitrates éviter ?
 
 # --- item 49 ---
 
@@ -19031,6 +19078,7 @@ x Une visite est prévue chaque année jusqu’à 18 ans ⇄ Les visites s’esp
 ~ Prélever sur une personne décédée : vrai ou faux ?
 x Une carte de donneur est nécessaire ⇄ Le consentement est présumé
 x L’identité du donneur est révélée ⇄ L’anonymat est respecté
+~ Donneur décédé et greffe : quelles règles sont exactes ?
 
 @ r61-rais-a-dyn1
 = Modèle des dynamiques décisionnelles : vrai ou faux ? ⇒ Évaluer
@@ -19038,6 +19086,7 @@ x L’identité du donneur est révélée ⇄ L’anonymat est respecté
 ~ Décision médicale dans le temps : vrai ou faux ?
 x La décision est un acte isolé ⇄ La décision est un processus
 x Le patient en est absent ⇄ Le patient y participe
+~ Choix thérapeutique revu au fil des consultations : vrai ou faux ?
 
 @ r61-ethi-a-gen1
 = Tests génétiques : vrai ou faux ? ⇒ Évaluer
@@ -19045,6 +19094,7 @@ x Le patient en est absent ⇄ Le patient y participe
 ~ Test génétique, règles : vrai ou faux ?
 x Un test en ligne est légal en France ⇄ Un test en ligne est interdit en France
 x Un mineur sain est testé sur demande ⇄ Un mineur est testé si un bénéfice existe pour lui
+~ Annoncer et partager un résultat génétique : vrai ou faux ?
 
 @ r61-ethi-l-vul2
 = Vulnérabilité en éthique médicale : vrai ou faux ? ⇒ Évaluer
@@ -19052,6 +19102,7 @@ x Un mineur sain est testé sur demande ⇄ Un mineur est testé si un bénéfic
 ~ Fragilité et éthique : vrai ou faux ?
 x Elle prive du droit de décider ⇄ Elle appelle une protection adaptée
 x Elle se limite au handicap ⇄ Elle peut venir de la précarité
+~ Vulnérabilité d’une personne soignée : vrai ou faux ?
 
 @ r61-dage-n2-dou1
 = Douleur abdominale aiguë pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -21581,6 +21632,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Pyélonéphrite aiguë gravidique : examens du bilan initial ? ⇒ ECBU avant antibiotique ; Hémocultures ; NFS, CRP, créatinine avec ionogramme ; Échographie des voies urinaires
 ~ Enceinte avec fièvre et douleur lombaire : quels examens ?
 ~ PNA de la grossesse : que demander à l’arrivée ?
+~ Enceinte, frissons, lombalgie, bandelette positive : quel bilan ?
 
 @ r61-suiv-e3-vis1
 = Nourrisson : signes d’alerte visuelle ? ⇒ Leucocorie ; Nystagmus ; Strabisme persistant après 4 mois
@@ -21744,6 +21796,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Controverse en santé : particularités ? ⇒ Enjeux vitaux individuels ; Conflits d’intérêts réels ; Rôle actif des patients
 ~ Débat public en santé : qu’a-t-il de particulier ?
 ~ Controverses sanitaires : quels traits les distinguent ?
+~ Vaccin, médicament, écran : quand la polémique touche la santé, quelles particularités ?
 
 @ lot-040-03
 = Quels mécanismes expliquent la chronicisation d’une douleur pelvienne ? ⇒ Sensibilisation centrale ; Convergence viscéro-viscérale ; Composante neuropathique ; Facteurs psychologiques
@@ -22749,6 +22802,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Controverses en santé : vrai ou faux ? ⇒ Incertitude, médiatisation, intérêts, patients acteurs
 ~ Les controverses médicales publiques : vrai ou faux ?
 ~ Controverses de santé et réseaux sociaux : vrai ou faux ?
+~ Polémiques sur un vaccin ou un médicament : vrai ou faux ?
 
 @ r61-rfoet-o-vhb2
 = Hépatite B pendant la grossesse : vrai ou faux ? ⇒ Évaluer
@@ -23476,6 +23530,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associer population et définition ⇒ Associer
 ~ Étude clinique : que désigne chaque groupe de sujets ?
 ~ Population cible, population source, échantillon : quelle différence ?
+~ Du groupe visé au groupe étudié : associe chaque terme à son sens.
 
 @ r61-qs-l-eias1
 = Structure et rôle dans les EIAS : appariez. ⇒ Appariement
@@ -24728,36 +24783,42 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quand prévoir la visite de contrôle après une IVG ?
 ~ Après une IVG, dans quel délai revoir la patiente ?
 - 48 heures / 2 mois / 5 jours
+~ Vérifier la réussite d’une IVG : à quelle date revenir ?
 
 @ r61-geno-d-def1
 = Analyse de l’ADN tumoral pour choisir une thérapie ciblée : génétique ? ⇒ Somatique
 ~ Rechercher une mutation dans la tumeur pour cibler le traitement : quelle génétique ?
 ~ Quel type de génétique étudie les mutations acquises de la tumeur ?
 - Germinale / Prénatale / Des populations
+~ Altération présente dans la tumeur seule, absente du sang : quel type de génétique ?
 
 @ r61-ethi-l-vul1
 = Personne vulnérable : définition ? ⇒ Capacité à défendre ses intérêts réduite
 ~ Éthique : qu’est-ce qu’une personne vulnérable ?
 ~ En éthique, à quoi reconnaît-on la vulnérabilité d’une personne ?
 - Personne sans mutuelle / Personne vivant seule / Personne hospitalisée sans consentement
+~ Mineur, malade psychique, grand âge : que partagent ces personnes en éthique ?
 
 @ r61-ethi-n-def1
 = Éthique : définition ? ⇒ Réflexion sur des valeurs en conflit
 ~ Que désigne le mot « éthique » ?
 ~ Comment définir l’éthique par rapport à la morale et au droit ?
 - Sanctions prévues par un ordre professionnel / Croyances religieuses d’un groupe / Traditions transmises en famille
+~ Ni loi ni code : en quoi consiste la démarche éthique ?
 
 @ r61-ethi-n-def2
 = Ensemble des devoirs d’une profession : terme ? ⇒ Déontologie
 ~ Comment nomme-t-on les règles et devoirs propres à une profession ?
 ~ Quel terme désigne les obligations professionnelles du médecin ?
 - Bioéthique / Droit pénal / Épistémologie
+~ Code qui fixe les obligations d’un métier : de quelle notion relève-t-il ?
 
 @ r61-rech-n-nst1
 = Risque 12 % sous placebo, 7 % sous traitement : NST ? ⇒ 20
 ~ Événements : 12 % sous placebo, 7 % sous traitement. Nombre à traiter ?
 ~ Essai : le risque passe de 12 à 7 %. Combien traiter de patients ?
 - 7 / 12 / 100
+~ Différence de risque absolue de 5 % : quel nombre de sujets à traiter ?
 
 @ r61-amen-d-ash1
 = Synéchies utérines après curetage : autre nom ? ⇒ Syndrome d’Asherman
@@ -26598,6 +26659,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle variation due au hasard un grand effectif réduit-il ?
 ~ Sondage répété le même jour, 32 puis 35 % : quelle raison ?
 - Biais de mémorisation / Surajustement / Effet centre
+~ Même enquête, résultats un peu différents à chaque tirage : quelle explication ?
 
 @ r61-v71-049-01
 = Puberté absente à 17 ans, ne sent aucune odeur : quelle structure manque à l’IRM ? ⇒ Bulbes olfactifs
@@ -26909,12 +26971,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle infection de l’œuf suit une rupture prolongée des membranes ?
 ~ 33 SA, liquide teinté depuis trois jours, 38,7 °C, utérus sensible : quel diagnostic ?
 - Toxoplasmose / Placenta praevia / Colique néphrétique
+~ Membranes rompues, utérus douloureux, tachycardie fœtale : quelle infection ?
 
 @ r61-v71-024-19
 = Fièvre isolée chez une femme enceinte : quel prélèvement avant l’amoxicilline ? ⇒ Hémocultures
 ~ Quel examen cherche Listeria chez une femme enceinte fébrile ?
 ~ 22 SA, 38,8 °C, courbatures, rien à l’examen : quel prélèvement sanguin ?
 - Test de Guthrie / RAI / Triple test
+~ Listériose redoutée pendant la grossesse : que prélever ?
 
 @ r61-v71-024-20
 = Fièvre et douleur du flanc droit pendant la grossesse : quel diagnostic ? ⇒ Pyélonéphrite
@@ -27057,6 +27121,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel est le terme maximal de l’IVG par comprimés ?
 ~ Échographie à 8 SA et 2 jours, souhaite des comprimés à domicile : quelle limite ?
 - 4 SA / 14 SA / 24 SA
+~ Mifépristone à domicile : quel est le terme légal extrême ?
 
 @ r61-v71-037-02
 = Quelle association provoque l’IVG médicamenteuse ? ⇒ Mifépristone et misoprostol
@@ -27212,12 +27277,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel intervalle sépare deux injections contraceptives trimestrielles ?
 ~ Injection le 5 janvier, prend son agenda : dans combien de semaines revenir ?
 - 6 semaines / 24 semaines / 40 semaines
+~ Contraception par progestatif injectable : quel rythme de piqûres ?
 
 @ r61-v71-036-02
 = Combien d’heures d’oubli avant de perdre la protection du désogestrel ? ⇒ 12 heures
 ~ Quel retard tolère une pilule au désogestrel ?
 ~ Pilule au désogestrel de 20 h, prise à 6 h le lendemain : quelle limite ?
 - 15 minutes / 36 heures / 72 heures
+~ Microprogestatif au désogestrel oublié : jusqu’à quel décalage reste-t-il efficace ?
 
 @ r61-v71-036-03
 = Quel type de médicament annule l’effet de l’implant ? ⇒ Inducteur enzymatique
@@ -27287,6 +27354,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ De quel côté siège la TVP de la femme enceinte neuf fois sur dix ?
 ~ 30 SA, une cuisse gonflée : de quel côté est-ce le plus probable ?
 - Côté du dos fœtal / Côté dominant / Côté du foie
+~ Grossesse et thrombose veineuse : quel membre inférieur surveiller surtout ?
 
 @ r61-v71-035-01
 = Quel syndrome supprime règles et lait après une hémorragie de la délivrance ? ⇒ Syndrome de Sheehan
@@ -27318,6 +27386,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que demande-t-on au patient qui refuse un traitement vital ?
 ~ Refuse une amputation vitale, lucide, bien informé : que doit-il faire dans quelques jours ?
 - Voir un juge / Prévenir ses enfants / Changer de région
+~ Refus de soins vital : quelle démarche du patient valide sa décision ?
 
 @ r61-v71-007-04
 = Quels soins continue-t-on malgré un refus de traitement ? ⇒ Soulagement et suivi
@@ -27502,6 +27571,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel duo associe une anti-progestérone et une prostaglandine ?
 ~ Femme de 6 SA, choisit une IVG chez elle : quelle association ?
 - Clomifène et hCG / Tamoxifène et zinc / Lévonorgestrel et ulipristal
+~ Interrompre une grossesse sans aspiration : quels deux comprimés prescrire ?
 
 @ r61-v71-048-06
 = Quel nutriment apporte 9 kcal par gramme ? ⇒ Lipides
@@ -27873,6 +27943,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Récit sans émotion, souvenirs en morceaux après un viol : quel phénomène ?
 ~ « J’étais au plafond, je regardais la scène » : quel phénomène décrit-elle ?
 - Mythomanie / Conversion / Idée délirante
+~ Victime comme absente d’elle-même pendant le viol : quel processus défensif ?
 
 @ r61-v71-012-28
 = Après une fellation forcée, que montre l’examen du voile du palais ? ⇒ Pétéchies
@@ -27885,6 +27956,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Victime maintenue de force : quelle zone examiner pour des traces de doigts ?
 ~ « Il me tenait très fort » : quelle zone montrera des marques arrondies ?
 - Paume des mains / Pointe du menton / Dos des pieds
+~ Traces d’empoignade : quelle partie du corps inspecter ?
 
 @ r61-v71-012-30
 = Quel risque évaluer chez toute victime avant le retour à domicile ? ⇒ Risque suicidaire
@@ -27924,12 +27996,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Neuf phlébites sur dix à gauche chez la femme enceinte : quelle explication ?
 ~ 35 SA, cuisse gauche violacée, énorme : quel mécanisme anatomique ?
 - Valvules absentes / Canal inguinal étroit / Muscle psoas hypertrophié
+~ Grossesse avancée : quel obstacle gêne le retour sanguin de la jambe gauche ?
 
 @ r61-v71-034-13
 = Phlébite et allaitement : quelle classe éviter ? ⇒ Anticoagulant oral direct
 ~ Mère qui allaite : quel traitement de la phlébite est déconseillé ?
 ~ TVP à J10, elle donne le sein et refuse les piqûres : que déconseiller ?
 - Danaparoïde / Fondaparinux / Contention veineuse
+~ Allaitement et thrombose veineuse : quelle famille de comprimés éviter ?
 
 @ r61-v71-014-01
 = « Docteur, j’ai peur de mourir » : quelle réponse relationnelle ? ⇒ Écoute active sans fausse réassurance

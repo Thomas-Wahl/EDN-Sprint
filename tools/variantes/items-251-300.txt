@@ -419,33 +419,39 @@
 ~ Obèse, PaCO2 haute en plein jour, poumons sains : quel diagnostic ?
 ~ IMC à 47, respiration trop faible même éveillé : quel syndrome ?
 - Embolie pulmonaire chronique / Paralysie phrénique bilatérale
+~ IMC à 45, PaCO2 élevée au repos éveillé : quel diagnostic respiratoire ?
 
 @ r61-obes-x-co2
 = Obèse ronfleur somnolent : ordonne le dépistage d’apnées du sommeil. ⇒ Questionnaire de dépistage
 ~ Obèse qui ronfle et somnole : quels examens, dans l’ordre ?
 ~ Range les étapes du dépistage des apnées.
+~ Suspicion d’apnées chez un patient obèse : remets les étapes en ordre.
 
 @ r61-obes-x-co3
 = Bilan de l’adulte obèse : vrai ou faux ? ⇒ Faux
 ~ Obésité de l’adulte : quel bilan ?
 ~ Examens chez un obèse : tri du vrai et du faux.
 + Une glycémie à jeun et un bilan lipidique sont faits ⇄ Une IRM hypophysaire est faite
+~ Obésité et examens complémentaires : quelles affirmations sont exactes ?
 
 @ r61-obes-x-co4
 = Adolescent obèse, boiterie et douleur du genou : complication à éliminer ? ⇒ Épiphysiolyse fémorale supérieure
 ~ Ado en surpoids qui boite et se plaint du genou : quelle hanche ?
 ~ Adolescent obèse, pied tourné en dehors : quelle urgence orthopédique ?
 - Rhume de hanche / Maladie de Legg-Calvé-Perthes
+~ Gonalgie d’un garçon obèse de 13 ans, genou normal : que craindre à la hanche ?
 
 @ r61-obes-x-co5
 = Enfant ou adolescent obèse : complications à rechercher ? ⇒ Genu valgum ; Intolérance au glucose ; Puberté avancée ; SOPK chez l’adolescente
 ~ Enfant obèse : quelles complications chercher ?
 ~ Os, hormones, sucre : que surveiller chez un enfant obèse ?
+~ Obésité pédiatrique : quels retentissements dépister à la consultation ?
 
 @ r61-obes-x-co6
 = Range chaque complication de l’obésité selon son domaine. ⇒ Insuffisance cardiaque
 ~ Obésité : cœur ou poumons, où ranger cette complication ?
 ~ Classe chaque complication de l’obésité par organe.
+~ Conséquences de l’excès de poids : cardiovasculaires ou respiratoires, trie.
 
 @ r61-obes-x-ex1
 = Obèse : signes cutanés à rechercher à l’examen ? ⇒ Acanthosis nigricans ; Mycoses des plis ; Vergetures ; Hirsutisme
@@ -534,6 +540,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Quel dépôt adipeux augmente le plus le risque cardiovasculaire ?
 ~ Tour de taille élevé : quelle graisse reflète-t-il ?
 - Fessière / Du dos des mains / Orbitaire
+~ Graisse abdominale profonde ou sous-cutanée : laquelle menace les artères ?
 
 @ r61-v70-253-02
 = Travail de nuit : quel facteur favorise la prise de poids ? ⇒ Dette de sommeil
@@ -1344,6 +1351,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Insuffisant cardiaque œdématié : quelle quantité de sel autoriser ?
 ~ Régime désodé : quel plafond quotidien de NaCl ?
 - Moins de 20 g / Moins de 10 g / Moins de 9 g
+~ Œdèmes et salière : quelle limite de NaCl par jour ?
 
 @ r61-v70-257-06
 = Œdèmes massifs : pourquoi préférer le furosémide IV au comprimé ? ⇒ Absorption intestinale réduite
@@ -1356,6 +1364,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Patient sous furosémide : quel bilan contrôler à une semaine ?
 ~ Quel dosage dépiste les effets indésirables d’un diurétique ?
 - Troponine et BNP / Lipase et amylase / TSH et T4L
+~ Diurétique débuté pour des œdèmes : que vérifier dans le sang ?
 
 @ r61-v70-257-08
 = Œdèmes avec hyponatrémie : quelle mesure ajouter au régime sans sel ? ⇒ Restriction hydrique
@@ -1368,6 +1377,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Chevilles gonflées sous amlodipine : que faire ?
 ~ Œdème iatrogène par vasodilatateur : quelle solution préférer au diurétique ?
 - Doubler la dose / Ajouter un corticoïde / Restreindre l’eau
+~ Dihydropyridine et jambes enflées : quelle est la bonne réponse ?
 
 @ r61-v70-257-10
 = Œdème bilatéral des jambes chez un cirrhotique : quel mécanisme principal ? ⇒ Hypoalbuminémie
@@ -4383,6 +4393,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypokaliémie sévère : quelles règles pour le chlorure de potassium IV ? ⇒ Perfusion lente ; Surveillance ECG continue ; Corriger une hypomagnésémie
 ~ Potassium dans la perfusion : quelles précautions ?
 ~ KCl par voie veineuse : comment éviter l’accident ?
+~ Potassium intraveineux sans danger : quelles consignes à l’infirmier ?
 
 @ edn-267-ileus-k-bas
 = Quels signes cliniques évoquent une hypokaliémie ? ⇒ Faiblesse musculaire ; Iléus paralytique ; Polyurie
@@ -5223,6 +5234,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ KCl intraveineux : que sais-tu ?
 ~ KCl IV : tri du vrai et du faux.
 + Il est dilué avant la perfusion ⇄ Il est injecté pur
+~ Corriger une kaliémie effondrée par perfusion : vrai ou faux ?
 
 @ r61-el-w-acidose-bicar
 = Acidose lactique sur choc septique : traitement prioritaire ? ⇒ Traiter le choc et sa cause
@@ -5451,12 +5463,14 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Le potassium ne remonte pas malgré la perfusion : que manque-t-il ?
 ~ Hypokaliémie qui résiste : quel autre ion doser ?
 - Hyponatrémie / Hyperphosphatémie
+~ Kaliémie basse rebelle aux apports : quel déficit associé corriger ?
 
 @ r61-el-w-kcl-voie
 = Hypokaliémie à 2,2 mmol/L avec ESV : voie d’administration du potassium ? ⇒ IV lente sous scope
 ~ Potassium à {2,0-2,4} et extrasystoles : comment le donner ?
 ~ Hypokaliémie dangereuse : quelle voie, quelle surveillance ?
 - IV rapide en 5 minutes / Intramusculaire
+~ Kaliémie effondrée et ECG anormal : quelle modalité d’apport choisir ?
 
 @ r61-el-w-myelino
 = Hyponatrémie chronique corrigée de 18 mmol/L en 24 h : complication redoutée ? ⇒ Myélinolyse osmotique
@@ -6120,6 +6134,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel débit de chlorure de potassium ne pas dépasser en service ordinaire ?
 ~ Kaliémie à 2,4, perfusion prête, scope branché : quel débit horaire ?
 - 20 g de KCl / 100 g de KCl / 3 g de KCl
+~ Recharge potassique par veine du bras : quel plafond horaire respecter ?
 
 @ r61-v70-267-62
 = Hyponatrémie modérée : quel signe digestif précoce alerte ? ⇒ Nausées
@@ -7209,6 +7224,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Ordonne l’examen physique de l’abdomen. ⇒ Inspection
 ~ Examiner un ventre : dans quel ordre ?
 ~ Remets en ordre les temps de l’examen abdominal.
+~ Patient couché, ventre découvert : dans quel ordre procéder ?
 
 @ r61-dab-x-exa2
 = Associe chaque temps d’examen à sa trouvaille. ⇒ Percussion : tympanisme
@@ -7220,6 +7236,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Défense ou contracture : quelle différence ?
 ~ Pourquoi dit-on que la contracture ne cède pas ?
 - Visible à la radio / Calmée par la main qui insiste
+~ Ventre de bois : quels adjectifs qualifient cette rigidité ?
 
 @ r61-dab-x-exa4
 = Douleur abdominale aiguë : examen extra-abdominal à ne pas omettre ? ⇒ Orifices herniaires ; Organes génitaux externes ; Pouls fémoraux ; Auscultation pulmonaire
@@ -7236,6 +7253,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Constantes à relever devant toute douleur abdominale aiguë ? ⇒ Pression artérielle ; Fréquence cardiaque ; Fréquence respiratoire ; Température
 ~ Mal au ventre aux urgences : quelles constantes prendre ?
 ~ Quels chiffres noter avant de palper un ventre ?
+~ Douleur abdominale à l’accueil : quels paramètres vitaux mesurer ?
 
 @ r61-dab-x-her1
 = Nourrisson, tuméfaction inguinale dure, douloureuse, non réductible : diagnostic ? ⇒ Hernie inguinale étranglée
@@ -7289,16 +7307,19 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Douleur abdominale aiguë : antécédents et traitements à rechercher ? ⇒ Chirurgie abdominale antérieure ; Anticoagulants ; AINS ; Date des dernières règles
 ~ Mal au ventre : que demander au patient ?
 ~ Antécédents, médicaments, règles : que chercher devant une douleur ?
+~ Abdomen douloureux aigu : quels éléments du passé médical comptent ?
 
 @ r61-dab-x-int2
 = Associe chaque caractère de la douleur à la cause évoquée. ⇒ Brutal, en coup de poignard : perforation
 ~ La douleur raconte la cause : relie.
 ~ Coup de poignard, colique, ceinture : quelle maladie ?
+~ Interrogatoire d’un ventre douloureux : associe la description à son origine.
 
 @ r61-dab-x-int3
 = Douleur abdominale aiguë : signes associés à rechercher ? ⇒ Vomissements ; Arrêt des matières ; Signes urinaires ; Hémorragie extériorisée
 ~ Mal au ventre : quels autres signes demander ?
 ~ Douleur abdominale : qu’est-ce qui l’accompagne ?
+~ Ventre douloureux depuis ce matin : quels symptômes accompagnateurs préciser ?
 
 @ r61-dab-x-ped1
 = Range chaque cause selon qu’elle est chirurgicale ou médicale. ⇒ Appendicite aiguë
@@ -7865,12 +7886,14 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = RGO de l’adulte : mesures d’efficacité démontrée ? ⇒ Surélever la tête du lit ; Perte de poids si surpoids ; Éviter un repas copieux avant le coucher
 ~ Reflux de l’adulte : quelles habitudes aident vraiment ?
 ~ Brûlures la nuit : quels conseils sont prouvés ?
+~ Reflux gastro-œsophagien : quelles mesures d’hygiène ont fait leurs preuves ?
 
 @ r61-rgoh-u-mes2
 = RGO du nourrisson gênant malgré épaississement : mesure non médicamenteuse suivante ? ⇒ Essai d’éviction des PLV
 ~ Bébé qui régurgite malgré le lait épaissi : que tenter ensuite ?
 ~ RGO gênant du nourrisson, épaissir n’a pas suffi : quelle étape ?
 - Diète hydrique de 48 heures / Fibroscopie systématique
+~ Nourrisson régurgiteur et irritable, épaississant inefficace : quel test alimentaire ?
 
 @ r61-rgoh-w-cx
 = Métaplasie intestinale de la muqueuse du bas œsophage : nom ? ⇒ Endobrachyœsophage
@@ -7890,6 +7913,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quelle position latérale limite le reflux de la nuit ?
 ~ Pyrosis nocturne : quelle position au lit recommander ?
 - Sur l’épaule droite / Assis au fauteuil seulement / En chien de fusil à droite
+~ Reflux et sommeil : sur quel flanc s’allonger ?
 
 @ r61-v70-271-03
 = Endobrachyœsophage sans dysplasie : quel rythme de surveillance ? ⇒ 3 à 5 ans
@@ -8780,6 +8804,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Cholécystite grave ou perforée : quelle imagerie ?
 ~ Vésicule infectée et doute sur un abcès : que demander ?
 - Transit baryté / Radiographie du bassin
+~ Cholécystite avec sepsis : quel examen cherche perforation ou gangrène ?
 
 @ r61-bili-d-dl1
 = Colique hépatique : durée typique ? ⇒ 15 minutes à quelques heures
@@ -8806,6 +8831,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Calculs vésiculaires découverts par hasard : que surveiller ?
 ~ Calculs de la vésicule sans symptôme : quel suivi ?
 - Traitement dissolvant à vie / Bilan hépatique mensuel
+~ Lithiase vésiculaire muette vue à l’échographie : que prévoir ensuite ?
 
 @ r61-bili-d3-mig1
 = Risque de lithiase de la VBP et conduite : appariez. ⇒ Appariement
@@ -12233,12 +12259,14 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Maladie cœliaque : aliments autorisés ? ⇒ Riz ; Maïs ; Pomme de terre ; Avoine pure
 ~ Régime sans gluten : que peut-on manger ?
 ~ Cœliaque : quels féculents sont permis ?
+~ Courses d’un cœliaque : quels aliments peut-il acheter ?
 
 @ r61-dch-n-rsg2
 = Suspicion de maladie cœliaque : régime sans gluten quand ? ⇒ Après le diagnostic
 ~ Cœliaque possible : à quel moment supprimer le gluten ?
 ~ Arrêter le gluten : avant ou après les examens ?
 - Pendant les examens / Un mois avant la prise de sang
+~ Anti-transglutaminases positifs, biopsies à venir : quand commencer le régime ?
 
 @ r61-dch-r-coe1
 = Maladie cœliaque : manifestations extradigestives ? ⇒ Dermatite herpétiforme ; Hypoplasie de l’émail ; Retard pubertaire ; Anémie ferriprive
@@ -12393,6 +12421,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ Bébé au sein, 6 selles liquides jaunes par jour, il grossit bien : que penser ?
 ~ Selles fréquentes d’un bébé allaité en pleine forme : est-ce une maladie ?
 - Mucoviscidose / Gastroentérite débutante
+~ Mère inquiète des couches de son bébé au sein, courbe parfaite : que dire ?
 
 @ r61-diar-b-def3
 = Diarrhée depuis 3 semaines : terme ? ⇒ Persistante
@@ -14546,6 +14575,7 @@ x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste apr�
 ~ Ouvrier des colorants avec hématurie : quel cancer ?
 ~ Quelle tumeur professionnelle suit l’exposition aux colorants ?
 - Plèvre / Sang / Os
+~ Benzidine et teintures : quel cancer professionnel ?
 
 @ r61-v70-291-07
 = Chlorure de vinyle : quel cancer du foie ? ⇒ Angiosarcome
@@ -17133,12 +17163,14 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Hypertension intracrânienne tumorale : signes ? ⇒ Céphalées matinales ; Vomissements ; Œdème papillaire
 ~ Tumeur et pression dans le crâne : quels signes ?
 ~ HTIC par tumeur : que ressent et présente le patient ?
+~ Processus expansif cérébral : par quels symptômes se manifeste l’hyperpression ?
 
 @ r61-ticr-b-tab2
 = Déficit neurologique d’installation progressive sur semaines : profil ? ⇒ En tache d’huile
 ~ Déficit qui s’étend de semaine en semaine : comment le décrit-on ?
 ~ Tumeur cérébrale : quel mode d’installation du déficit ?
 - Par poussées et rémissions / Brutal, maximal d’emblée
+~ Faiblesse d’une main gagnant peu à peu le bras : quel type d’évolution ?
 
 @ r61-ticr-b-tab3
 = Apathie et désinhibition progressives à 60 ans : localisation tumorale ? ⇒ Frontale
@@ -17151,6 +17183,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Métastase au cerveau, cancer inconnu : que biopsier ?
 ~ Cancer primitif inconnu : où prélever ?
 - Lésion la plus volumineuse / Ganglion sain
+~ Métastases cérébrales et nodule sous-cutané : où piquer pour l’histologie ?
 
 @ r61-ticr-i-htic1
 = HTIC chez un patient avec tumeur cérébrale : signes ? ⇒ Céphalées majorées par la toux ; Vomissements ; Diplopie par atteinte du VI ; Troubles de vigilance
@@ -19169,6 +19202,7 @@ x Fractionner augmente la toxicité ⇄ Fractionner épargne les tissus sains
 ~ Créatinine élevée venant du parenchyme : vrai ou faux ?
 + Une hématurie glomérulaire oriente ⇄ Une hématurie à caillots oriente
 + Un rein unique rend la PBR risquée ⇄ Un diabète rend la PBR impossible
+~ Indications de la ponction-biopsie du rein : vrai ou faux ?
 
 @ r61-tcan-c-cib2
 = Immunothérapie anti-PD-1 ou anti-CTLA-4 : vrai ou faux ? ⇒ Vrai/Faux
@@ -21726,6 +21760,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Lithiase cholestérolique : médicaments favorisants ? ⇒ Fibrates ; Analogues de la somatostatine ; Œstrogènes
 ~ Quels médicaments favorisent les calculs de cholestérol ?
 ~ Calculs biliaires sous traitement : quels médicaments ?
+~ Calculs cholestéroliques : quelles ordonnances en augmentent le risque ?
 
 @ lot-288-07
 = Rectorragies attribuées aux hémorroïdes : quand faire une coloscopie ? ⇒ Âge supérieur à 50 ans ; Anémie ferriprive ; Antécédent familial de cancer colorectal ; Sang mêlé aux selles
@@ -22503,6 +22538,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Radiothérapie interne vectorisée : vrai ou faux ? ⇒ Iode 131 dans le cancer différencié thyroïdien
 ~ La radiothérapie par isotopes injectés : vrai ou faux ?
 ~ Radiothérapie interne : iode 131 et lutétium 177 : vrai ou faux ?
+~ Radiothérapie qui irradie la tumeur de l’intérieur par isotopes : vrai ou faux ?
 
 @ r61-apsp-nutrition-enfant
 = Vrai ou faux sur l’alimentation de l’enfant sportif ? ⇒ Couvrir croissance et activité
@@ -23080,6 +23116,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque mécanisme de diarrhée à son indice ⇒ Appariement
 ~ Diarrhée chronique : quel indice pour chaque mécanisme ?
 ~ Osmotique, sécrétoire, motrice, malabsorption : quel signe pour chacune ?
+~ Physiopathologie des diarrhées chroniques : associe le mécanisme à son signe.
 
 @ r61-vomi-examens
 = Associez chaque suspicion à l’examen de première intention. ⇒ Sténose du pylore → échographie abdominale
@@ -23106,6 +23143,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Toxicité et caractéristique : appariez. ⇒ Appariement
 ~ Toxicité de la radiothérapie : aiguë, tardive ou cancer ?
 ~ Relie chaque effet des rayons à sa description.
+~ Séquelles et effets immédiats de l’irradiation : associe chaque type à sa définition.
 
 @ lot-288-08
 = Associez chaque diagnostic à son élément distinctif. ⇒ Abcès anal → induration rouge fébrile
@@ -24185,30 +24223,35 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Première tumeur gliale maligne primitive de l’adulte ?
 ~ Quelle tumeur maligne naît le plus souvent de la glie chez l’adulte ?
 - Astrocytome pilocytique / Épendymome / Schwannome
+~ Tumeur primitive du cerveau la plus agressive et fréquente à 65 ans : laquelle ?
 
 @ r61-dch-e3-meca1
 = Diarrhée persistant au jeûne, trou osmotique faible : mécanisme ? ⇒ Sécrétoire
 ~ Diarrhée abondante persistant malgré le jeûne : quel mécanisme ?
 ~ Quel type de diarrhée ne cède pas au jeûne, avec trou osmotique faible ?
 - Par fermentation / Volumogénique / Fausse diarrhée du constipé
+~ Selles liquides de deux litres, même sans manger : quel mécanisme ?
 
 @ r61-dch-ov1-lact
 = Ballonnements et diarrhée après les produits laitiers, adulte d’origine asiatique : hypothèse ? ⇒ Intolérance au lactose
 ~ Adulte d’origine asiatique, diarrhée après un verre de lait : diagnostic probable ?
 ~ Quel trouble digestif évoquer quand le lait provoque gaz et diarrhée ?
 - Maladie de Crohn / Giardiose / Allergie au blé
+~ Ventre gonflé et selles liquides après un yaourt ou du lait : quel diagnostic ?
 
 @ r61-irc-b-stg1
 = DFG à 25 mL/min/1,73 m² : stade ? ⇒ G4
 ~ Maladie rénale chronique, DFG à 25 : quel stade KDIGO ?
 ~ Dans quel stade classer un DFG stable à 25 mL/min/1,73 m² ?
 - G2 / G1 / Non classable
+~ Filtration à 25 mL/min depuis six mois : quel stade de maladie rénale ?
 
 @ r61-irc-b-stg2
 = Stade G5 de la MRC : seuil de DFG ? ⇒ < 15
 ~ À partir de quel DFG parle-t-on de stade G5 ?
 ~ MRC stade G5 : limite de débit de filtration ?
 - < 10 / < 20 / < 25
+~ Insuffisance rénale terminale : sous quelle filtration glomérulaire ?
 
 @ r61-vomi-l-exa2
 = Sténose du pylore : trouble acido-basique ? ⇒ Alcalose hypochlorémique hypokaliémique
@@ -24227,6 +24270,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Cholécystite aiguë lithiasique : quand opérer idéalement ?
 ~ Quel est le meilleur créneau pour opérer une cholécystite aiguë ?
 - 3 semaines / 3 mois / 1 an
+~ Vésicule enflammée : combien de temps a le chirurgien pour l’opérer ?
 
 @ r61-hemr-e-ano1
 = Thrombose hémorroïdaire très douloureuse : place de l’anuscopie ? ⇒ Ne pas la forcer
@@ -27313,6 +27357,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Pourquoi demander un ECG devant un mal d’estomac aigu ?
 ~ 70 ans, diabète, nausées et brûlure épigastrique, sueurs : quelle urgence thoracique ?
 - Pneumothorax minime / Fracture de côte / Bronchite
+~ Épigastralgie d’un diabétique : quelle maladie du cœur éliminer ?
 
 @ r61-v71-278-01
 = Quel délai d’apparition rend un ictère du nouveau-né suspect ? ⇒ Moins de 24 heures
@@ -27367,6 +27412,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel signe palpatoire conduit au bloc sans attendre ?
 ~ Coup de poignard épigastrique, ventre figé qui ne respire plus : quel signe palper ?
 - Splénomégalie / Matité mobile / Empâtement
+~ Péritonite : quel signe pariétal trouve la main ?
 
 @ r61-v71-278-09
 = Que note-t-on chaque jour chez le nouveau-né jaune pour penser aux voies biliaires ? ⇒ Couleur des selles
@@ -27930,6 +27976,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel infarctus se cache derrière une « indigestion » du diabétique ?
 ~ Homme de 60 ans, creux de l’estomac serré, sueurs, pouls à 45 : quel infarctus ?
 - Infarctus splénique / Infarctus rénal / Infarctus apical
+~ Épigastralgie et bradycardie sinusale : quel territoire coronaire suspecter ?
 
 @ r61-v71-269-15
 = Quel signe des genoux traduit une mauvaise perfusion ? ⇒ Marbrures
@@ -28143,6 +28190,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que limiter quand l’eau dépasse le sodium retenu ?
 ~ Cirrhose, jambes gonflées, sodium à 124, boit trois litres : quelle mesure ?
 - Jeûne complet / Régime sans potassium / Lait enrichi
+~ Syndrome œdémateux avec hyponatrémie de dilution : que réduire ?
 
 @ r61-v71-257-22
 = Chevilles gonflées sous amlodipine : quelle conduite ? ⇒ Changer de médicament

@@ -822,6 +822,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Père 180, mère 166, un fils : quelle formule pour sa taille attendue ?
 ~ Quelle formule estime la taille génétique d’un garçon ?
 - Moyenne des grands-pères / Taille du père + 13 cm / Taille à 1 an × 2
+~ Taille du père et de la mère connues : quel calcul prédit celle du fils ?
 
 @ r61-v70-053-10
 = Taille de naissance doublée : à quel âge ? ⇒ 4 ans
@@ -1090,6 +1091,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Enfant fébrile qui refuse l’appui : comment voir du liquide dans la hanche ?
 ~ Hanche douloureuse de l’enfant : quel examen simple cherche un épanchement ?
 - Arthroscopie / Densitométrie / Arthrographie
+~ Suspicion d’arthrite de hanche, clichés normaux : quelle imagerie sans rayons ?
 
 @ r61-v70-054-02
 = Adolescent en surpoids qui boite : quelle incidence demander avec le bassin de face ? ⇒ Profil de hanche
@@ -1637,11 +1639,13 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ « Enfant en danger » : un simple risque suffit-il ?
 ~ Enfant en danger : le risque compte-t-il aussi ?
 - Non, il faut deux témoins / Non, il faut un aveu
+~ Protection de l’enfance : un risque sans fait avéré relève-t-il du danger ?
 
 @ r61-mal-b-def3
 = Formes de maltraitance de l’enfant ? ⇒ Négligence ; Violences psychologiques ; Violences sexuelles
 ~ Un enfant peut être maltraité de plusieurs façons : lesquelles ?
 ~ Frapper n’est pas tout : quelles autres maltraitances ?
+~ Outre les coups, quelles formes de mauvais traitements envers un enfant ?
 
 @ r61-mal-c3-def1
 = Enfant en danger : éléments de la définition ? ⇒ Risque de danger inclus ; Conditions d’éducation compromises ; Besoins fondamentaux non assurés
@@ -1803,6 +1807,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Quel service suit gratuitement les jeunes enfants d’une mère en difficulté ?
 ~ Soutien médico-social gratuit d’une mère et de son bébé : vers quel service ?
 - Caisse primaire d’assurance maladie / Centre communal d’action sociale
+~ Consultations gratuites de nourrissons et visites de puéricultrice : quel service ?
 
 @ r61-mal-ov3-req1
 = Officier de police judiciaire demandant d’examiner un enfant victime : document qui oblige le médecin ? ⇒ Réquisition judiciaire
@@ -1880,6 +1885,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 = Signes devant faire évoquer un abus sexuel chez l’enfant ? ⇒ Comportement sexualisé inadapté ; IST chez un enfant ; Énurésie secondaire brutale ; Révélation spontanée
 ~ Quels signes font suspecter des violences sexuelles chez un enfant ?
 ~ Enfant : quels éléments orientent vers un abus sexuel ?
+~ Changement soudain d’un enfant ou lésion génitale : quels signes d’abus sexuel ?
 
 @ r61-mal-v-certificat
 = Certificat médical pour un enfant victime de violences : vrai ou faux ? ⇒ Descriptif, daté, sans désigner l’auteur
@@ -2032,12 +2038,14 @@ x Un enfant battu se plaint en général ⇄ Un enfant battu peut se taire
 ~ Enfant sale, affamé, jamais vacciné : quelle maltraitance ?
 ~ Les parents ne répondent pas aux besoins de base : quel terme ?
 - Exploitation / Surprotection
+~ Enfant laissé sans soins ni repas réguliers : comment qualifier ces faits ?
 
 @ r61-mal-w-pmi
 = Jusqu’à quel âge la PMI suit-elle les enfants ? ⇒ 6 ans
 ~ Âge limite du suivi des enfants par la PMI ?
 ~ PMI : à quel âge l’enfant cesse-t-il d’être suivi ?
 - 3 ans / 15 ans
+~ Suivi par la protection maternelle et infantile : jusqu’à quel anniversaire ?
 
 @ r61-mal-w-procureur
 = Nourrisson aux fractures multiples, parents menaçant de partir : signalement adressé à ? ⇒ Procureur de la République
@@ -4662,6 +4670,7 @@ x Ils traitent l’accès maniaque ⇄ Ils sont arrêtés en cas d’accès mani
 = Épisode dépressif : éléments évocateurs de bipolarité ? ⇒ Début précoce ; Hypersomnie et hyperphagie ; Antécédent familial de bipolarité
 ~ Devant une dépression, qu’est-ce qui fait suspecter un trouble bipolaire ?
 ~ Quels indices orientent vers une dépression bipolaire ?
+~ Déprimé jeune : quels éléments annoncent une bipolarité ?
 
 @ r61-bip-b-dep2
 = Dépression : comment repérer une hypomanie passée ? ⇒ Interroger l’entourage
@@ -5102,6 +5111,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Tristesse et logorrhée le même jour : quel type d’épisode ?
 ~ Quel épisode associe des symptômes des deux polarités ?
 - Mélancolique / Catatonique / Chronique
+~ Signes maniaques et dépressifs mêlés : comment nommer l’épisode ?
 
 @ r61-v70-064-14
 = Manie : comment est le sommeil ? ⇒ Réduit, sans fatigue
@@ -6194,6 +6204,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Rupture, puis angoisse : sous quel délai parler de trouble de l’adaptation ?
 ~ Combien de temps après l’événement débute un trouble de l’adaptation ?
 - Dans la première semaine / Après 6 mois
+~ Stress identifiable puis symptômes : quel intervalle maximal pour un trouble de l’adaptation ?
 
 @ r61-p66-w-semio-anx
 = Peur d’être en public, d’être jugé, avec évitement : trouble ? ⇒ Trouble anxiété sociale
@@ -6325,6 +6336,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quelle réaction au stress le DSM-5 distingue-t-il du deuil habituel ?
 ~ Veuf triste depuis trois semaines, fonctionne bien : quel diagnostic écarter ?
 - Schizophrénie / Démence / Autisme
+~ Chagrin attendu après un décès : à quel diagnostic ne correspond-il pas ?
 
 @ r61-v70-066-05
 = TAG sévère : qui prescrit d’abord en ambulatoire ? ⇒ Le médecin traitant
@@ -7893,6 +7905,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Boulimie : quelle addiction chercher ?
 ~ Quelle consommation à risque accompagne souvent la boulimie ?
 - Trouble de l’usage du café / Trouble bipolaire
+~ Crises de boulimie : quel toxique dépister en consultation ?
 
 @ r61-bou-w-bilan
 = Boulimie avec vomissements fréquents : anomalie ionique à rechercher ? ⇒ Hypokaliémie
@@ -8141,6 +8154,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quel trait de personnalité lie boulimie et addictions ?
 ~ Crises alimentaires, scarifications, alcool en excès : quel trait domine ?
 - Lenteur / Méfiance / Obsessionnalité
+~ Boulimie, achats compulsifs, vols : quel trait de caractère les relie ?
 
 @ r61-v70-071-07
 = Boulimie : quel cahier tient-on en thérapie ? ⇒ Carnet alimentaire
@@ -9016,6 +9030,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 = Produit et caractéristique : appariez. ⇒ Appariement
 ~ Relie chaque produit du tabac à ce qui le caractérise.
 ~ Cigarette, tabac roulé, vapotage : quel produit pour quel trait ?
+~ Façons de consommer du tabac : associe chacune à sa particularité.
 
 @ r61-taba-l-mor1
 = Risque lié au tabac : facteur le plus déterminant ? ⇒ Durée du tabagisme
@@ -9265,6 +9280,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Cesser de fumer après un syndrome coronaire réduit la mortalité de combien ?
 ~ Quel bénéfice sur la survie apporte le sevrage tabagique du coronarien ?
 - ≈ 1 % / ≈ 5 % / ≈ 2 %
+~ Coronarien qui cesse de fumer : de quelle fraction baisse son risque de décès ?
 
 @ r61-v70-075-09
 = Métabolite urinaire de la nicotine, témoin du tabac des derniers jours : lequel ? ⇒ Cotinine
@@ -9311,6 +9327,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Comment le tabac maternel change-t-il le poids du bébé ?
 ~ Mère à quinze cigarettes par jour : quel poids attendre à la naissance ?
 - Macrosomie / Aucun changement / Œdème fœtal
+~ Fumer enceinte : quel effet sur le poids du nouveau-né ?
 
 @ r61-v70-075-16
 = France : combien de décès par an dus au tabac ? ⇒ ≈ 70 000
@@ -15441,6 +15458,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Moitié de moelle coupée : de quel côté perd-on le sens de position ?
 ~ Brown-Séquard : où la proprioception manque-t-elle ?
 - Au visage seulement / Aux deux pieds
+~ Atteinte d’une hémimoelle : dans quel membre la position est-elle mal perçue ?
 
 @ r61-brown-q-t2
 = Paraplégie et anesthésie thermoalgique, proprioception préservée : syndrome ? ⇒ Syndrome médullaire antérieur
@@ -16080,6 +16098,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Suspicion de syndrome de la queue de cheval : examen à réaliser ? ⇒ Sensibilité périnéale ; Tonus anal ; Résidu post-mictionnel
 ~ Que vérifier au lit devant une possible queue de cheval ?
 ~ Queue de cheval suspectée : quels points d’examen sont décisifs ?
+~ Sciatique avec troubles urinaires : quels gestes cliniques faire tout de suite ?
 
 @ r61-qdc-v-pec
 = Suspicion de queue de cheval : ordonner la conduite à tenir ? ⇒ Examen périnéal, IRM urgente, décompression
@@ -16110,12 +16129,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Quand une sciatique fait-elle craindre une queue de cheval ?
 ~ Quel caractère de la douleur radiculaire oriente vers la queue de cheval ?
 - Douleur calmée au lit / Début après un effort de soulèvement
+~ Radiculalgie banale ou queue de cheval : quelle topographie doit alerter ?
 
 @ r61-qdc-w-diag-reflexe
 = Syndrome de la queue de cheval : état des réflexes achilléens ? ⇒ Abolis
 ~ Queue de cheval : que donnent les réflexes à la cheville ?
 ~ Compression des racines sacrées : comment sont les achilléens ?
 - Exagérés d’un seul côté / Diffusés aux adducteurs
+~ Marteau sur le tendon d’Achille, queue de cheval comprimée : quelle réponse ?
 
 @ r61-qdc-w-hernie
 = Syndrome de la queue de cheval : mesure vésicale au lit ? ⇒ Résidu post-mictionnel
@@ -16379,36 +16400,42 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Achilléen aboli : quelle racine est touchée ?
 ~ Quelle racine commande la flexion plantaire et son réflexe ?
 - L3 / S4 / T12
+~ Triceps sural et son réflexe : quelle racine explorer ?
 
 @ r61-v70-093-22
 = Réflexe rotulien : quelle racine surtout ? ⇒ L4
 ~ Rotulien aboli : quelle racine lombaire ?
 ~ Quel niveau radiculaire teste le marteau sous la rotule ?
 - S2 / T12 / L2
+~ Réflexe du quadriceps diminué : quelle racine soupçonner ?
 
 @ r61-v70-093-23
 = Impossible de marcher sur les talons : quelle racine ? ⇒ L5
 ~ Pied tombant et hypoesthésie du gros orteil : quelle racine atteinte ?
 ~ Quelle racine relève le pied ?
 - L3 / L2 / S3
+~ Marche sur les talons ratée : quelle racine lombaire suspecter ?
 
 @ r61-v70-093-24
 = Impossible de marcher sur la pointe : quelle racine ? ⇒ S1
 ~ Flexion plantaire faible : quelle racine en cause ?
 ~ Douleur du bord externe du pied, pointe impossible : quelle racine ?
 - L3 / L2 / T12
+~ Monter sur la pointe d’un pied échoue : quelle racine suspecter ?
 
 @ r61-v70-093-25
 = Racines assurant le contrôle vésical et anal ? ⇒ S2 à S4
 ~ Quelles racines donnent l’anesthésie en selle ?
 ~ Incontinence et périnée insensible : quelles racines ?
 - C5 à C7 / T10 à T12 / L2 à L4
+~ Sphincters et périnée : de quel étage sacré dépendent-ils ?
 
 @ r61-v70-093-26
 = Réflexe testé en pinçant le gland pendant un toucher rectal ? ⇒ Bulbocaverneux
 ~ Contraction de l’anus à la pression du gland : quel réflexe ?
 ~ Quel réflexe sacré explorer en cas de suspicion de queue de cheval ?
 - Oculocéphalique / Achilléen / Palmomentonnier
+~ Doigt dans l’anus, pression sur le gland : quel arc réflexe teste-t-on ?
 
 @ r61-v70-093-27
 = Signe orientant vers le cône terminal plutôt que la queue de cheval ? ⇒ Babinski
@@ -21546,6 +21573,7 @@ x Le nerf en cause est l’hypoglosse ⇄ Le nerf laryngé vient du X
 ~ Pyridostigmine et au-delà : vrai ou faux ?
 x Un bêtabloquant améliore la force ⇄ Un immunosuppresseur épargne les corticoïdes
 x Les anticholinestérasiques modifient l’évolution ⇄ Les anticholinestérasiques traitent les symptômes
+~ Prise en charge d’un patient myasthénique : quelles affirmations sont justes ?
 
 @ r61-psag-i-sem1
 = Dépression et délire du sujet âgé : vrai ou faux ? ⇒ Évaluer
@@ -23079,6 +23107,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Trop de pyridostigmine : quelle crise redouter ?
 ~ Myasthénique qui s’aggrave malgré de fortes doses : quelle cause iatrogène ?
 - Accident vasculaire / Crise d’épilepsie / Hypoglycémie
+~ Myasthénie traitée, sueurs, diarrhée, fasciculations : que craindre d’abord ?
 
 @ r61-p66-o-bio2
 = Trouble panique déjà diagnostiqué, crise typique : examens ? ⇒ Pas de répétition des examens
@@ -24017,6 +24046,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Myasthénie : signes de crise imposant la réanimation ? ⇒ Troubles de déglutition ; Chute de la capacité vitale ; Voix nasonnée ; Toux inefficace
 ~ Myasthénique : quand appeler le réanimateur ?
 ~ Myasthénie : quels signes menacent la vie ?
+~ Myasthénique essoufflé qui avale mal : quels signes annoncent la crise ?
 
 @ r61-sexn-e3-int1
 = Trouble de la sexualité : questions à poser ? ⇒ Caractère situationnel ou généralisé ; Médicaments en cours ; Contexte de couple
@@ -24132,6 +24162,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Imperforation du canal lacrymonasal du nourrisson : signes ? ⇒ Larmoiement chronique ; Reflux à la pression du sac ; Sécrétions sans rougeur oculaire
 ~ Bébé à l’œil qui coule : quels signes d’obstruction lacrymale ?
 ~ Canal lacrymal bouché : comment cela se voit-il ?
+~ Obstruction lacrymonasale congénitale : que constate-t-on à l’examen ?
 
 @ r61-adro-c3-coc1
 = SCA sous cocaïne : traitements à privilégier ? ⇒ Benzodiazépines ; Dérivés nitrés ; Inhibiteurs calciques
@@ -25158,6 +25189,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Imperforation des voies lacrymales du nourrisson : vrai ou faux ? ⇒ Larmoiement clair et sécrétions, guérison spontanée fréquente
 ~ L’imperforation lacrymale du bébé : vrai ou faux ?
 ~ Imperforation lacrymale et œil qui coule : vrai ou faux ?
+~ Obstruction lacrymonasale présente à la naissance : vrai ou faux ?
 
 @ r61-abzd-epidemio
 = Consommation de benzodiazépines en France : vrai ou faux ? ⇒ Forte consommation, surtout femmes âgées
@@ -26346,6 +26378,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Traitement symptomatique ou de fond ? ⇒ Pyridostigmine : symptomatique
 ~ Myasthénie : traitement des symptômes ou de fond ?
 ~ Trie ces traitements de la myasthénie : symptomatiques ou de fond.
+~ Myasthénie : sépare ce qui soulage de ce qui agit sur la maladie.
 
 @ lot-089-03
 = Résultat évocateur d’une surdité de transmission ou de perception ? ⇒ Weber latéralisé du côté sourd : transmission
@@ -26504,6 +26537,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Décès liés au tabac : causes de la plus à la moins fréquente ? ⇒ Cancers
 ~ Tabac : par quelle maladie tue-t-il le plus, puis lesquelles ?
 ~ Range ces causes de décès liés au tabac par fréquence.
+~ Classe les grandes causes de mort des fumeurs, de la première à la dernière.
 
 @ r61-sexn-i-rep1
 = Réponse sexuelle (Masters et Johnson, Kaplan) : phases ? ⇒ Désir
@@ -26835,6 +26869,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Combien de morts le tabac cause-t-il chaque année en France ?
 ~ France : mortalité annuelle liée au tabagisme ?
 - ≈ 25 000 / ≈ 200 000 / ≈ 5 000
+~ Tabac en France : combien de vies perdues par an ?
 
 @ r61-pra-c-pha3
 = Polyradiculonévrite qui s’aggrave au-delà de 8 semaines : diagnostic ? ⇒ PIDC
@@ -29003,6 +29038,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quels verres remplacent l’accommodation perdue ?
 ~ Femme de 48 ans, voit bien de loin, menu illisible : quels verres ?
 - Verres cylindriques / Verres opaques / Verres polarisés
+~ Emmétrope de 50 ans gêné en lecture : quelle correction prescrire ?
 
 @ r61-v71-085-07
 = Presbytie : quelle structure de l’œil ne se bombe plus ? ⇒ Cristallin
@@ -29894,6 +29930,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que peut déclencher la paroxétine chez un bipolaire non connu ?
 ~ Déprimée traitée depuis dix jours, ne dort plus, déborde de projets : que s’est-il passé ?
 - Syndrome d’arrêt / Confusion / Attaque de panique
+~ Bipolaire sous antidépresseur sans thymorégulateur : que redouter ?
 
 @ r61-v71-064-02
 = Qui interroge-t-on pour retrouver une hypomanie passée ? ⇒ L’entourage
@@ -29913,6 +29950,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel diagnostic au long cours se révèle souvent par une psychose puerpérale ?
 ~ Dix jours après la naissance, insomnie, euphorie, idées délirantes : quel trouble chercher ?
 - Trouble panique / Schizophrénie infantile / Démence
+~ Psychose puerpérale : de quel trouble de l’humeur est-elle souvent le début ?
 
 @ r61-v71-086-01
 = Quelle boule indolore de la paupière dure des semaines ? ⇒ Chalazion
@@ -30098,6 +30136,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ À quel moment les prélèvements infectieux ont-ils le meilleur rendement ?
 ~ Genou gonflé fébrile à 2 ans, perfusion prête : quand prélever le sang ?
 - Après la radio de contrôle / À jeun le lendemain / Après la défervescence
+~ Infection ostéoarticulaire de l’enfant : quel moment pour les hémocultures ?
 
 @ r61-v71-057-22
 = Quelle cause évoque un hématome sous-dural plurifocal du nourrisson ? ⇒ Syndrome du bébé secoué
@@ -30144,6 +30183,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel service de légistes établit les constatations pour le procureur ?
 ~ Fille de 11 ans, plainte déposée, prélèvements à faire : quel lieu ?
 - Médecine scolaire / CSAPA / Institut médico-éducatif
+~ Constatations pour la justice chez un mineur victime : dans quelle structure ?
 
 @ r61-v71-095-15
 = Comment nomme-t-on une douleur du rachis ressentie à distance sans lésion nerveuse ? ⇒ Douleur projetée
@@ -31475,6 +31515,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Combien de temps au plus survit un trouble de l’adaptation à sa cause ?
 ~ Conflit réglé en janvier, encore anxieuse en octobre : quel délai est dépassé ?
 - 1 semaine / 2 mois / 1 an
+~ Trouble de l’adaptation : après la fin du stress, quelle durée maximale ?
 
 @ r61-v71-066-43
 = Cadre épuisé en arrêt : quel praticien organise la visite de préreprise ? ⇒ Médecin du travail

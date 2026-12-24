@@ -130,6 +130,7 @@
 = PAF : manifestations extra-coliques ? ⇒ Tumeurs desmoïdes ; Adénomes duodénaux ; Hypertrophie de l’épithélium pigmentaire rétinien
 ~ PAF : que trouve-t-on hors du côlon ?
 ~ Polypose familiale : quels organes surveiller en plus ?
+~ Mutation du gène APC : quelles lésions en dehors du gros intestin ?
 
 @ r61-ccr-m-acp1
 = Pièce de colectomie : éléments du compte rendu ACP ? ⇒ Ganglions examinés ; Emboles vasculaires ; Engainements périnerveux ; Statut MSI
@@ -1279,6 +1280,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Métastases hépatiques hypervasculaires au temps artériel : primitifs ? ⇒ Tumeur neuroendocrine ; Rein ; Mélanome
 ~ Métastases du foie très vascularisées : d’où viennent-elles ?
 ~ Foie : métastases qui brillent au temps artériel. Quels cancers ?
+~ Nodules hépatiques secondaires prenant fort le contraste : quels cancers d’origine ?
 
 @ r61-tfoie-benignes
 = Associe chaque tumeur bénigne à sa caractéristique. ⇒ Angiome : fréquent ; HNF : cicatrice centrale ; adénome : contraception orale, risque hémorragique
@@ -1550,12 +1552,14 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ IRM du foie : quel signe évoque une HNF ?
 ~ Nodule à rehaussement artériel homogène chez une jeune femme : quel détail typique ?
 - Niveau hydro-aérique / Capsule épaisse / Nécrose totale
+~ HNF typique : que voit-on au milieu du nodule ?
 
 @ r61-v70-304-03
 = CHC : quelle proportion survient sur cirrhose en France ? ⇒ Environ 90 %
 ~ Combien de carcinomes hépatocellulaires compliquent une cirrhose ?
 ~ Quelle part des CHC a une cirrhose sous-jacente ?
 - Environ 5 % / Environ 50 % / Environ 20 %
+~ Hépatocarcinome français : dans quelle proportion le foie est-il déjà cirrhotique ?
 
 @ r61-v70-304-04
 = Nodule du foie de moins de 1 cm chez un cirrhotique : que faire ? ⇒ Échographie à 3 mois
@@ -2602,6 +2606,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 ~ Petites cellules bronchiques : que sais-tu ?
 ~ CBPC : vrai ou faux ?
 + Il métastase tôt ⇄ Il métastase tardivement
+~ Cancer neuroendocrine agressif du poumon : vrai ou faux ?
 
 @ r61-kbp-demarche
 = Ordonne la démarche devant une opacité suspecte chez un fumeur ⇒ Scanner, preuve histologique, bilan d’extension, RCP
@@ -3128,6 +3133,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Femme n’ayant jamais fumé, tumeur pulmonaire : quel type ?
 ~ Quel type histologique cherche-t-on à typer pour EGFR ?
 - Tumeur carcinoïde / Sarcome
+~ Tumeur pulmonaire périphérique sans tabac : quelle histologie la plus probable ?
 
 @ r61-v70-309-02
 = Cancer bronchique à petites cellules : quelle proportion des cas ? ⇒ Environ 15 %
@@ -5599,6 +5605,7 @@ x Il s’arrête à 65 ans ⇄ Il va jusqu’à 74 ans
 ~ Cancer du sein T3 N1 : quel examen unique cherche les métastases ?
 ~ Tumeur mammaire localement avancée : quelle imagerie du corps entier ?
 - Radiographies du squelette / IRM du sein controlatéral
+~ Sein localement avancé avec ganglions : quel bilan d’extension en un temps ?
 
 @ r61-sein-w-hist-lobulaire
 = Carcinome infiltrant : type histologique le plus fréquent ? ⇒ Type non spécifique
@@ -6509,6 +6516,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quel type histologique mammaire diffuse vers l’estomac et le péritoine ?
 ~ Ascite dix ans après un cancer du sein : quel type histologique suspecter ?
 - Médullaire / Tubuleux / Phyllode bénin
+~ Carcinome mammaire à cellules indépendantes, métastases digestives : quel type ?
 
 @ r61-v70-312-71
 = Cancer du sein en France : quelle survie nette à 5 ans ? ⇒ Près de 90 %
@@ -6557,12 +6565,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quelle chaîne profonde rétrosternale peut être envahie ?
 ~ Tumeur du quadrant médial, fixation parasternale : quelle chaîne ?
 - Iliaque / Occipitale / Épitrochléenne
+~ Tumeur du sein près du sternum : quels ganglions profonds sont concernés ?
 
 @ r61-v70-312-79
 = Quel cancer du sein métastase souvent au cerveau ? ⇒ HER2 positif ou triple négatif
 ~ Quels sous-types exposent le plus à une métastase cérébrale ?
 ~ Rechute avec crise comitiale à 38 ans : quel sous-type attendre ?
 - Mucineux / Lobulaire luminal / Médullaire bénin
+~ Métastases cérébrales mammaires : quels profils biologiques y exposent ?
 
 @ r61-v70-312-80
 = Cancer du sein à récepteurs négatifs : quand surviennent la plupart des rechutes ? ⇒ Avant 3 ans
@@ -6721,6 +6731,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Nodule intratesticulaire palpé : quelle imagerie demander ?
 ~ Quel examen confirme le siège testiculaire d’une grosseur ?
 - Cystoscopie / Doppler des jambes / Scanner du crâne
+~ Grosse bourse indolore à 28 ans : par quel examen commencer ?
 
 @ r61-v70-313-02
 = Tumeur testiculaire : quel marqueur n’est jamais élevé dans le séminome pur ? ⇒ Alpha-fœtoprotéine
@@ -7030,6 +7041,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 = Causes de dysplasie médullaire réactionnelle à éliminer avant un SMD ? ⇒ Carence en B12 ou folates ; Alcool ; Médicament myélotoxique
 ~ Moelle dysplasique sans SMD : quelles causes ?
 ~ Avant de parler de SMD : quelles causes réversibles écarter ?
+~ Dysplasie des lignées sur la lame : quelles causes non clonales écarter ?
 
 @ r61-smdy-g3-frot1
 = Syndrome myélodysplasique : examen confirmant le diagnostic ? ⇒ Myélogramme avec caryotype
@@ -7112,18 +7124,21 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 = Syndrome myélodysplasique : anomalies morphologiques sur le frottis ? ⇒ Pseudo-Pelger-Huët ; Plaquettes géantes ; Quelques blastes
 ~ SMD au frottis : quelles cellules bizarres ?
 ~ Myélodysplasie : que voit-on au microscope dans le sang ?
+~ Lame de sang d’un syndrome myélodysplasique : quelles anomalies rechercher ?
 
 @ r61-smdy-z-hg2
 = Hémogramme d’un syndrome myélodysplasique : vrai ou faux ? ⇒ Vrai
 ~ NFS d’un SMD : que sais-tu ?
 ~ Cytopénies d’un SMD : vrai ou faux ?
 + Le VGM est souvent augmenté ⇄ Le VGM est souvent diminué
+~ Cytopénie chronique du sujet âgé et myélodysplasie : vrai ou faux ?
 
 @ r61-smdy-z-hg3
 = Anémie macrocytaire arégénérative du sujet âgé : dosages à faire avant d’évoquer un SMD ? ⇒ B12 et folates
 ~ Gros globules rouges chez une personne âgée : que doser d’abord ?
 ~ Avant de parler de myélodysplasie : quelles carences éliminer ?
 - Cuivre et zinc / Vitamine C
+~ Macrocytose du sujet âgé : quelles vitamines doser avant le myélogramme ?
 
 @ r61-smdy-z2-rx1
 = Dysplasie réactionnelle : causes toxiques ou carentielles rares ? ⇒ Carence en cuivre ; Alcoolisme ; Méthotrexate
@@ -7664,6 +7679,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Très peu de CD4 et masse du cerveau : quel lymphome ?
 ~ SIDA : quel lymphome touche le système nerveux ?
 - Lymphome du manteau / Maladie de Waldenström
+~ Lésion de l’encéphale rehaussée, CD4 à 30, PCR EBV positive : quel lymphome ?
 
 @ r61-lymph-d-et2
 = Hépatite C chronique : lymphome associé ? ⇒ Zone marginale
@@ -9104,6 +9120,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Effet indésirable : qui a l’obligation de le signaler ?
 ~ Pharmacovigilance : quels soignants doivent déclarer ?
 - Le patient seul / L’assurance maladie
+~ Déclarer un effet indésirable grave : à quels métiers la loi l’impose-t-elle ?
 
 @ r61-iatr-e-decl2
 = Effet indésirable : un patient peut-il le déclarer lui-même ? ⇒ Oui, sur le portail
@@ -9914,6 +9931,7 @@ x Les plaquettes se congèlent en routine ⇄ Les plaquettes se gardent quelques
 ~ Quel médicament fait moins saigner au bloc et évite des transfusions ?
 ~ Prothèse de hanche : quel antifibrinolytique donner ?
 - Protamine / Clopidogrel
+~ Antifibrinolytique peropératoire : lequel réduit les pertes sanguines ?
 
 @ r61-tf-w-cat-arret
 = Frissons et malaise pendant une transfusion : premier geste ? ⇒ Arrêter la transfusion
@@ -9963,12 +9981,14 @@ x Les plaquettes se congèlent en routine ⇄ Les plaquettes se gardent quelques
 ~ Combien de temps avant une prothèse faut-il chercher une anémie ?
 ~ Chirurgie programmée : quand prescrire la NFS et le bilan du fer ?
 - 48 heures avant / 6 mois avant
+~ Chirurgie orthopédique programmée : quand vérifier l’hémoglobine et le fer ?
 
 @ r61-tf-w-epar-seuil
 = Principe d’épargne transfusionnelle en postopératoire ? ⇒ Seuil transfusionnel restrictif
 ~ Après une opération, quelle règle évite les transfusions inutiles ?
 ~ Opéré stable à 8 g/dL : quel principe suivre ?
 - Transfusion selon l’âge / Une poche par jour
+~ Hémoglobine basse mais bien tolérée après chirurgie : quelle stratégie ?
 
 @ r61-tf-w-etap-rai
 = Après une transfusion : examen à prévoir à distance ? ⇒ RAI à 1 à 3 mois
@@ -10347,12 +10367,14 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ En quoi consiste la technique du « cell saver » ?
 ~ Prothèse de hanche reprise, 1,5 L aspiré au bloc : que fait la machine ?
 - Congélation du plasma / Échange plasmatique / Hémodialyse
+~ Sang épanché au bloc : que fait-on des globules rouges aspirés ?
 
 @ r61-v70-329-39
 = Avant chirurgie, une Hb à 11 g/dL : quel terme anglais désigne le programme d’optimisation ? ⇒ Patient blood management
 ~ Quel concept regroupe ces trois piliers d’épargne ?
 ~ Chirurgien, anesthésiste et labo révisent la carence et les pertes : quel programme ?
 - Disease management / Damage control / Risk sharing
+~ Gestion personnalisée du sang d’un opéré : quelle expression anglaise ?
 
 @ r61-v70-329-40
 = Groupe sanguin : quelle différence de prélèvement exige la double détermination ? ⇒ Deux moments distincts
@@ -10416,6 +10438,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Quel sigle anglais nomme cette stratégie globale ?
 ~ Prothèse de genou, ferritine dosée à J-30, acide tranexamique prévu : quel programme ?
 - HAD / ALD / MSP
+~ Corriger l’anémie, moins saigner, tolérer une hémoglobine basse : quel sigle résume cela ?
 
 @ r61-v70-329-50
 = Avant transfusion : quelle recherche si le patient est polytransfusé ? ⇒ Agglutinines irrégulières
@@ -11046,6 +11069,7 @@ x La dose se prend le soir ⇄ La dose se prend le matin
 ~ Metformine : que sais-tu ?
 ~ Prescrire la metformine : tri du vrai et du faux.
 + Des troubles digestifs sont fréquents au début ⇄ Une prise de poids est fréquente au début
+~ Metformine en pratique quotidienne : vrai ou faux ?
 
 @ r61-med-y-ad2
 = Inhibiteurs de SGLT2 : caractéristiques ? ⇒ Glycosurie ; Bénéfice cardiorénal démontré ; Acidocétose euglycémique possible
@@ -11130,6 +11154,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Trop de morphine, le patient respire à {5-7}/min : que donner ?
 ~ Quel produit réveille une overdose d’opioïde ?
 - Physostigmine / Glucagon
+~ Myosis, coma, respiration lente sous opioïdes : quel médicament injecter ?
 
 @ r61-med-z2-ae1
 = Associer chaque antiépileptique à son mécanisme principal. ⇒ Appariement
@@ -11247,6 +11272,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Zolpidem : combien de temps au plus sur une ordonnance ?
 ~ Insomnie transitoire : quelle limite de durée du traitement ?
 - 8 mois / 16 semaines / Aucune limite
+~ Somnifère pour insomnie : à quelle date faut-il l’avoir arrêté ?
 
 @ r61-v70-330-17
 = Quelle benzodiazépine préférer chez l’insuffisant hépatique ? ⇒ Oxazépam
@@ -12827,6 +12853,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Incendie en milieu clos, suies narinaires, voix rauque : quel syndrome ? ⇒ Syndrome d’inhalation de fumées
 ~ Sorti d’une maison en feu, suie au nez, voix cassée : quel syndrome ?
 ~ Incendie et voix rauque : qu’a subi l’arbre respiratoire ?
+~ Expectoration noire et dyspnée après un incendie : quel diagnostic ?
 
 @ r61-brul-inhal-pec
 = Traitement immédiat de toute victime d’inhalation de fumées ? ⇒ Oxygène à haut débit
@@ -13120,6 +13147,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Traumatisme thoracique : principes de prise en charge ? ⇒ Drainage d’un hémopneumothorax ; Analgésie multimodale ; Kinésithérapie respiratoire ; Thoracotomie si débit hémorragique élevé
 ~ Traumatisme du thorax : quels traitements ?
 ~ Thorax blessé : que faire ?
+~ Contusion pulmonaire et côtes cassées : quelles mesures prendre ?
 
 @ r61-mb-ouverte
 = Mesures urgentes devant une fracture ouverte ? ⇒ Antibioprophylaxie ; Prévention du tétanos ; Parage chirurgical ; Pansement stérile
@@ -13750,6 +13778,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Mâchoire du bas cassée : quelle radio d’abord ?
 ~ Quelle image montre toute la mandibule d’un coup ?
 - Radio du thorax / Tomoscintigraphie
+~ Coup de poing au menton, dents décalées : quel cliché panoramique ?
 
 @ r61-tf-d-mand2
 = Fracture mandibulaire : indication du scanner ? ⇒ Trait mal visible ou condyle
@@ -13779,6 +13808,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Goutte claire du nez et sucre à la bandelette : peut-on s’y fier ?
 ~ Le glucose prouve-t-il que la rhinorrhée est du LCS ?
 - Fiable le premier jour / Fiable si négatif
+~ Bandelette urinaire trempée dans un écoulement nasal : quelle valeur a le résultat ?
 
 @ r61-tf-f-img1
 = Fracture isolée des os du nez : intérêt de la radiographie ? ⇒ Peu utile, diagnostic clinique
@@ -13891,6 +13921,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 = Quels signes imposent une chirurgie urgente d’une fracture du plancher de l’orbite ? ⇒ Limitation douloureuse du regard vertical ; Bradycardie ; Nausées et vomissements
 ~ Plancher de l’orbite : qu’est-ce qui presse d’opérer ?
 ~ Muscle coincé dans l’orbite : quels signes d’urgence ?
+~ Orbite fracturée : quels signes traduisent un muscle piégé ?
 
 @ r61-tf-l-man1
 = Mandibule : panoramique ou scanner, vrai ou faux ? ⇒ Évaluer
@@ -13999,6 +14030,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Liquide clair par le nez après un choc, puis méningite : quel germe ?
 ~ Brèche ostéoméningée et méningite : quelle bactérie d’abord ?
 - Pseudomonas / Streptocoque B
+~ Fuite de LCR ancienne et céphalées fébriles : quelle bactérie redouter ?
 
 @ r61-tf-ov3-rb1
 = Coup de poing, exophtalmie tendue, acuité visuelle effondrée : geste immédiat ? ⇒ Canthotomie latérale
@@ -14160,6 +14192,7 @@ x Un trouble de l’articulé dentaire est banal ⇄ Un trouble de l’articulé
 ~ Enfant qui ne peut plus lever un œil, vomit, pouls lent : que faire ?
 ~ Muscle oculaire piégé chez un enfant : quel délai pour opérer ?
 - Rééducation orthoptique / Antiémétique et retour
+~ Fracture en trappe à 8 ans, malaise vagal en levant les yeux : quelle attitude ?
 
 @ r61-tf-v-mandibule-exam
 = Bilan d’imagerie d’une fracture de la mandibule : vrai ou faux ? ⇒ Panoramique, puis scanner si condyle ou doute
@@ -14212,6 +14245,7 @@ x Un antibiotique au long cours est la règle ⇄ L’antibiotique préventif n�
 ~ Quelle protéine prouve que le nez coule du LCS ?
 ~ Rhinorrhée claire d’un traumatisé : quel marqueur spécifique ?
 - Lactates du mucus / Albumine urinaire
+~ Écoulement nasal suspect après un choc : que rechercher au laboratoire ?
 
 @ r61-tf-w-dent-delai
 = Dent expulsée par un choc : vrai ou faux ? ⇒ Réimplanter au plus vite en tenant la couronne
@@ -14260,6 +14294,7 @@ x L’adulte est le plus touché ⇄ L’enfant est le plus touché
 ~ Œil limité : muscle coincé ou paralysé ? Quel test ?
 ~ Sous anesthésie, on tire le globe avec une pince : quel test ?
 - Test de Hess-Weiss / Test de Tensilon
+~ Diplopie verticale traumatique : comment prouver que le muscle est coincé ?
 
 @ r61-tf-w-incarc-ttt
 = Fracture du plancher avec incarcération du droit inférieur chez l’enfant : délai opératoire ? ⇒ En urgence
@@ -14653,6 +14688,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quel test de morsure aide à écarter une fracture de la mâchoire ?
 ~ Traumatisme du menton : que faire serrer entre les dents ?
 - Avaler de l’eau / Gonfler les joues / Tirer la langue
+~ Mâchoire peut-être cassée : quel petit test avec du bois ?
 
 @ r61-v70-335-18
 = Fracture mandibulaire vue au scanner : où chercher un second trait ? ⇒ Au condyle opposé
@@ -14887,6 +14923,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle image imagée fait saillie sous l’orbite dans le sinus ?
 ~ Œil enfoncé, coupe coronale : petite masse sous l’orbite, à quoi ressemble-t-elle ?
 - Pelure d’oignon / Nid d’abeille / Sablier
+~ Contenu orbitaire tombé dans le maxillaire : quel nom imagé au scanner ?
 
 @ r61-v70-335-54
 = Le Fort III : quelle cavité communique avec l’extérieur ? ⇒ Espace sous-arachnoïdien
@@ -14899,6 +14936,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle vaccination protège du principal germe de la complication infectieuse ?
 ~ Rhinorrhée claire après fracture du sinus frontal : quel vaccin faire ?
 - BCG / Antityphoïdique / Antivaricelleux
+~ Fracture de la base du crâne qui fuit : quelle vaccination de protection ?
 
 @ r61-v70-335-56
 = Hématome extradural de l’enfant : quel signe manque souvent ? ⇒ Intervalle libre typique
@@ -15380,6 +15418,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Charbon activé plusieurs fois : pour quels toxiques ?
 ~ Pourquoi répéter le charbon toutes les 4 heures ?
 - Métaux lourds / Alcools toxiques
+~ Carbamazépine ou théophylline en excès : pourquoi redonner du charbon ?
 
 @ r61-tox-d-alc1
 = Coma éthylique qui ne s’améliore pas avec la baisse de l’alcoolémie : conduite ? ⇒ Chercher une autre cause
@@ -15399,6 +15438,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Enfant ayant avalé des comprimés : sur quoi fonder la surveillance ?
 ~ Comprimés manquants dans la boîte : que calcule-t-on pour décider ?
 - Couleur des comprimés
+~ Petit retrouvé avec une plaquette entamée : quelle estimation guide la conduite ?
 
 @ r61-tox-d-enf2
 = Charbon activé chez l’enfant : condition ? ⇒ Dans l’heure, toxique adsorbable
@@ -15728,6 +15768,7 @@ x Un patient éveillé peut rentrer chez lui ⇄ Un patient éveillé peut s’e
 ~ Tentative de suicide par médicaments : quelle classe en tête ?
 ~ Quels médicaments les adultes prennent-ils le plus en surdose volontaire ?
 - Antihypertenseurs / Contraceptifs oraux
+~ Autolyse médicamenteuse : quelle famille de médicaments arrive en premier ?
 
 @ r61-tox-t-typ1
 = Intoxication : profil ? ⇒ Appariement
@@ -16495,6 +16536,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Soude ingérée : faut-il diluer avec de l’eau ?
 ~ Bouche brûlée par un déboucheur : verre d’eau autorisé ?
 - Oui, du vinaigre / Non, sauf une tisane / Oui, abondamment
+~ Produit corrosif bu : un verre de lait aide-t-il l’enfant ?
 
 @ r61-v70-337-48
 = Charbon activé de l’enfant : quel danger s’il est somnolent ? ⇒ Inhalation
@@ -16507,12 +16549,14 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Comprimés prénataux avalés, vomissements sanglants : quel antidote ?
 ~ Quel antidote capte le métal des comprimés contre l’anémie ?
 - Dimercaprol / Bleu de Prusse / Vitamine K
+~ Intoxication martiale de l’enfant : quelle molécule injecter ?
 
 @ r61-v70-337-50
 = Intoxication de l’enfant : que faire préciser avant l’appel au centre antipoison ? ⇒ Produit, quantité, heure, poids
 ~ Parents affolés : quelles données réunir pour évaluer le risque ?
 ~ Quelles informations demande un toxicologue au téléphone ?
 - Taille et pointure / Goûts alimentaires / Allergies des parents
+~ Appel au centre antipoison pour un petit : quels renseignements avoir sous la main ?
 
 @ r61-v70-337-51
 = Quel dispositif prévient l’intoxication au CO à la maison ? ⇒ Entretien annuel de la chaudière
@@ -16880,6 +16924,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 ~ Gonflement par histamine : que sais-tu ?
 ~ Angiœdème allergique ou histaminique : tri du vrai et du faux.
 x Il est dû à un excès de bradykinine ⇄ Il est dû à une libération d’histamine
+~ Œdème cutané par dégranulation mastocytaire : vrai ou faux ?
 
 @ r61-anaph-l3-aoe1
 = Angiœdème histaminique (œdème de Quincke) : vrai ou faux ? ⇒ Vrai/Faux
@@ -17147,6 +17192,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Œdème des lèvres sous IEC : que donne une injection d’adrénaline ?
 ~ Quel effet des traitements de l’allergie sur un œdème à bradykinine ?
 - Régression en une heure / Effet doublé / Disparition immédiate
+~ Angiœdème héréditaire en crise : que vaut l’adrénaline ?
 
 @ r61-v70-338-02
 = Anaphylaxie du jeune enfant : quel changement de comportement alerte ? ⇒ Léthargie soudaine
@@ -18029,6 +18075,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Patient qui se plaint du thorax à l’accueil : quand enregistrer l’ECG ?
 ~ Quel délai pour lire l’ECG après le premier contact médical ?
 - 1 heure / 24 heures / 2 heures
+~ Suspicion d’infarctus : combien de temps au plus avant le tracé ?
 
 @ r61-v70-339-13
 = Douleur thoracique chez soi : pourquoi ne pas venir en voiture ? ⇒ Risque d’arrêt cardiaque en route
@@ -18451,6 +18498,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ AVC découvert au réveil : à partir de quelle heure compter ?
 ~ AVC du réveil : quel repère horaire utiliser ?
 - Minuit par convention / Heure du scanner
+~ Hémiplégie constatée au lever : sur quel horaire raisonner pour la thrombolyse ?
 
 @ r61-avc-ov3-thb1
 = NIHSS {12-22}, occlusion sylvienne proximale à {1-4} h : traitement ? ⇒ Thrombolyse puis thrombectomie
@@ -18755,12 +18803,14 @@ x L’aspirine est inutile après un AIT ⇄ Un antiagrégant est débuté aprè
 ~ Chaque minute d’AVC non traité : combien de neurones meurent ?
 ~ « Time is brain » : quel ordre de grandeur de neurones détruits par minute ?
 - Près de 200 / Près de 50 milliards
+~ Ischémie cérébrale : que perd le cerveau à chaque minute qui passe ?
 
 @ r61-avc-w-urg-unv
 = Bénéfice démontré de l’hospitalisation en unité neurovasculaire ? ⇒ Moins de décès et de dépendance
 ~ Que gagne un patient à être soigné en unité neurovasculaire ?
 ~ AVC : pourquoi préférer une unité spécialisée ?
 - Mortalité identique, séjour plus court / Moins de récidives seulement
+~ AVC admis en UNV plutôt qu’en médecine : quel bénéfice prouvé ?
 
 @ r61-avc-w-urg-vf
 = Prise en charge initiale d’un AVC : vrai ou faux ? ⇒ Imagerie cérébrale en urgence
@@ -19242,12 +19292,14 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Quelle partie du corps observer en premier selon cette campagne ?
 ~ Affiche de pharmacie : VITE. Par quel signe commence-t-elle ?
 - Vision double / Vertige / Vitesse du pouls
+~ VITE, première lettre : quel signe d’AVC le public doit-il repérer ?
 
 @ r61-v70-340-43
 = AVC aigu : quel geste ne pas faire avant l’imagerie ? ⇒ Donner de l’aspirine
 ~ Quel médicament attendre tant que l’hémorragie n’est pas écartée ?
 ~ Hémiplégie depuis 20 minutes, armoire à pharmacie sous la main : que s’interdire ?
 - Appeler le 15 / Surveiller la conscience / Noter l’heure
+~ Suspicion d’AVC à domicile : quelle fausse bonne idée médicamenteuse éviter ?
 
 @ r61-v70-340-44
 = Infarctus sylvien gauche : quel trouble associe acalculie, agraphie, agnosie digitale ? ⇒ Syndrome de Gerstmann
@@ -19322,6 +19374,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Quel dispositif permet de thrombolyser avec un avis à distance ?
 ~ Petit hôpital rural, déficit depuis 80 minutes, aucun neurologue : quel dispositif ?
 - HAD / Consultation avancée / Garde départementale
+~ Neurologue à distance, scanner partagé : comment nomme-t-on cette organisation ?
 
 @ r61-v70-340-56
 = AVC probable : quels gestes éviter sur le bras paralysé avant l’hôpital ? ⇒ Y poser la perfusion
@@ -19825,6 +19878,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ À quel moment de la vie se rompt le plus souvent un anévrisme cérébral ?
 ~ Registre des ruptures d’anévrisme : autour de quel âge se situe le pic ?
 - Vers 5 ans / Vers 30 ans / Vers 95 ans
+~ Rupture d’anévrisme cérébral : à quel âge en moyenne ?
 
 @ r61-v70-341-13
 = Céphalée brutale, scanner normal avant 6 heures : que vaut ce résultat ? ⇒ Il exclut presque l’hémorragie
@@ -20206,6 +20260,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Un passant convulse depuis moins de 5 minutes : quelle attitude ?
 ~ Témoin d’une crise généralisée qui débute : que faire ?
 - Lui donner à boire / L’asseoir de force
+~ Convulsions généralisées sous vos yeux : quels bons réflexes ?
 
 @ r61-syn-ov3-def2
 = Perte de connaissance brève avec chute, récupération complète immédiate : terme ? ⇒ Syncope
@@ -20940,6 +20995,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Quel facteur déclenche le plus souvent une crise chez un malade déjà traité ?
 ~ Épilepsie stable depuis trois ans, crise ce matin, retour de vacances : quelle cause ?
 - Traumatisme ancien / Grossesse méconnue / Allergie
+~ Épileptique équilibré qui convulse à nouveau : que demander en premier ?
 
 @ r61-v70-342-40
 = Perte de connaissance : quelle question sur les suites distingue crise et syncope ? ⇒ Durée de la confusion
@@ -24794,6 +24850,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Genou arthrosique, claquement au mollet, bleu à la cheville : que s’est-il passé ?
 ~ Fausse phlébite avec ecchymose sous la malléole : cause ?
 - Rupture du tendon d’Achille / Érythème noueux
+~ Mollet douloureux, écho-doppler normal, hématome de la cheville : quel diagnostic ?
 
 @ r61-gjr-ov3-pris1
 = Érysipèle de jambe, allergie grave à la pénicilline : antibiotique ? ⇒ Pristinamycine
@@ -25041,11 +25098,13 @@ x L’absence de fièvre exclut une forme nécrosante ⇄ Une forme nécrosante 
 ~ Soigner un érysipèle de jambe : que sais-tu ?
 ~ Érysipèle et traitement associé : tri du vrai et du faux.
 + Le repos au lit jambe surélevée soulage ⇄ La marche forcée accélère la guérison
+~ Grosse jambe rouge : antalgiques, contention, antibiotique, quelles affirmations sont exactes ?
 
 @ r61-gjr-x-er3
 = Érysipèle : critères d’hospitalisation ? ⇒ Contexte social défavorable ; Échec à 72 h ; Comorbidités décompensées ; Signes de gravité
 ~ Érysipèle : dans quels cas hospitaliser ?
 ~ Soigner un érysipèle à la maison : qu’est-ce qui l’empêche ?
+~ Placard infectieux de jambe : quels motifs imposent un lit à l’hôpital ?
 
 @ r61-gjr-y-ca1
 = Érysipèle : facteur local, facteur général ou non démontré ? ⇒ Local : intertrigo, lymphœdème, insuffisance veineuse ; général : obésité ; non démontré : diabète
@@ -25130,6 +25189,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Nodules rouges douloureux et fièvre : quel siège typique ?
 ~ Quelle topographie évoque un érythème noueux ?
 - Orteils / Fesses / Creux poplités
+~ Nouures sensibles qui changent de couleur comme un bleu : où les chercher ?
 
 @ r61-v70-350-06
 = Érysipèle : quel facteur local expose le plus aux récidives ? ⇒ Lymphœdème
@@ -26849,6 +26909,7 @@ x L’ischémie est hyperdense ⇄ L’ischémie est hypodense
 ~ Trop de paracétamol, l’évolution : vrai ou faux ?
 x Le dosage se fait dès la première heure ⇄ Le dosage se fait à partir de 4 heures
 x Le rein est le premier organe atteint ⇄ Le foie est le premier organe atteint
+~ Paracétamol en excès et foie : quelles affirmations sont exactes ?
 
 @ r61-acr-r2-nch1
 = Adrénaline dans un rythme non choquable : vrai ou faux ? ⇒ Vrai/Faux
@@ -27077,6 +27138,7 @@ x Les cellules sont matures ⇄ Les cellules sont immatures
 ~ Tétraplégie aiguë, les soins : vrai ou faux ?
 x Une bradycardie signe une hémorragie ⇄ Une bradycardie signe un choc spinal
 x Le collier est retiré sur place ⇄ L’axe tête-cou-tronc est maintenu
+~ Traumatisme vertébral avec déficit, les premières heures : vrai ou faux ?
 
 @ r61-presc-o-pro1
 = Prescription et exécution : vrai ou faux ? ⇒ Évaluer
@@ -28264,6 +28326,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ N-acétylcystéine : dans quel délai protège-t-elle le mieux ?
 ~ Surdosage en paracétamol : jusqu’à quand l’antidote est-il pleinement efficace ?
 - 24 premières heures / 2 premières heures / 36 premières heures
+~ Antidote du paracétamol : quelle fenêtre horaire offre le meilleur résultat ?
 
 @ r61-acr-b3-adr1
 = Rythme choquable : moment de la première injection d’adrénaline ? ⇒ Après le 3e choc
@@ -28443,6 +28506,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Fumeur aux urines rouges, polype de vessie : quelle histologie attendre ?
 ~ Quel type de tumeur vésicale trouve-t-on chez un fumeur ?
 - Léiomyome / Métastase / Phéochromocytome vésical
+~ Tumeur de vessie en France : quel type histologique domine ?
 
 @ r61-estm-c3-smj1
 = Nodule de Sœur Marie-Joseph : définition ? ⇒ Métastase ombilicale
@@ -29470,6 +29534,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Syndrome d’inhalation de fumées : composantes ? ⇒ Brûlure thermique des voies aériennes ; Lésions chimiques bronchiques ; Intoxication au CO et aux cyanures
 ~ Fumées inhalées : quelles atteintes ?
 ~ Incendie : que provoquent les fumées sur l’organisme ?
+~ Victime sortie d’un appartement en feu : quelles atteintes associe l’inhalation ?
 
 @ r61-hmen-complic-autres
 = Complications générales d’une hémorragie méningée grave ? ⇒ Hyponatrémie ; Cardiomyopathie de stress ; Œdème pulmonaire neurogénique ; Crises d’épilepsie
@@ -30694,6 +30759,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Lésion et aspect au scanner : appariez. ⇒ Appariement
 ~ Scanner cérébral : quelle image pour quelle lésion ?
 ~ Relie chaque lésion traumatique du crâne à son aspect.
+~ Traumatisme crânien : associe chaque type de lésion à son image.
 
 @ r61-hmen-i-eti1
 = Aspect de l’hémorragie méningée et cause : appariez. ⇒ Appariement
@@ -31620,12 +31686,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Trauma de rate, hémodynamique stable, extravasation de produit de contraste : que faire ?
 ~ Saignement splénique actif au scanner chez un patient stable : quel geste ?
 - Remplissage puis sortie / Laparotomie écourtée / Drainage chirurgical de la loge
+~ Rate fracturée qui saigne, tension conservée : quelle technique évite l’opération ?
 
 @ r61-presc-i-dpc2
 = Développement professionnel continu : périodicité de l’obligation ? ⇒ Triennale
 ~ Tous les combien le médecin doit-il justifier de son DPC ?
 ~ DPC du médecin : durée du cycle d’obligation ?
 - Semestrielle / Quinquennale / Biennale
+~ Formation obligatoire du médecin : quel rythme de contrôle ?
 
 @ r61-presc-o-pro2
 = Ordonnance dangereuse : devoir du pharmacien ? ⇒ Refuser ou contacter le prescripteur
@@ -35094,6 +35162,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle infection fait qu’un nourrisson ne bouge plus une jambe ?
 ~ Bébé de 9 mois, 39 °C, tibia douloureux, radio normale : quelle infection ?
 - Myosite virale / Rhumatisme articulaire / Dermohypodermite
+~ Boiterie fébrile, métaphyse douloureuse, radio muette : quelle infection ?
 
 @ r61-v71-330-25
 = Quel schéma associe insuline lente et rapides aux repas ? ⇒ Basal-bolus
@@ -35331,6 +35400,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel contaminant des céréales mal stockées cause des cancers du foie ?
 ~ Sahel, grenier humide, VHB fréquent, CHC à 35 ans : quel contaminant ?
 - Bisphénol / Mercure / Ricine
+~ Moisissure Aspergillus flavus et foie : quelle toxine est cancérogène ?
 
 @ r61-v71-304-04
 = Quel vaccin a fait reculer le cancer du foie à Taïwan ? ⇒ Vaccin contre l’hépatite B
@@ -35678,6 +35748,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi une première troponine négative ne suffit-elle pas chez un patient vu tôt : que faire ?
 ~ Serrement depuis 50 minutes, ECG normal, troponine à 6 ng/L : quelle suite ?
 - Test génétique / IRM cardiaque d’emblée / Dosage du BNP
+~ Suspicion de NSTEMI, premier résultat bas à une heure du début : et ensuite ?
 
 @ r61-v71-339-31
 = Occlusion coronaire : comment est l’onde T des toutes premières minutes ? ⇒ Ample et pointue
@@ -36548,12 +36619,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel risque tumoral a fait suspendre Actos ?
 ~ Traité par pioglitazone jusqu’en 2011, il a une hématurie : quelle tumeur chercher ?
 - Lymphome / Cancer du testicule / Cancer du pancréas
+~ Pioglitazone : quelle tumeur urinaire lui a été associée ?
 
 @ r61-v71-330-36
 = Vildagliptine chez un sujet âgé : quelle dermatose auto-immune ? ⇒ Pemphigoïde bulleuse
 ~ Inhibiteur de DPP-4 : quel effet indésirable cutané grave ?
 ~ 83 ans, sitagliptine depuis huit mois, bulles tendues prurigineuses : quelle maladie ?
 - Psoriasis pustuleux / Porphyrie cutanée / Eczéma bulleux
+~ Gliptine et prurit avec décollements tendus : quelle maladie de la peau redouter ?
 
 @ r61-v71-330-37
 = Biguanide arrêté avant un scanner : à quel moment le redonner ? ⇒ Après 48 heures
@@ -37119,12 +37192,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Combien de temps maintenir l’ancien opioïde après la pose d’un premier patch ?
 ~ Relais de la morphine orale par patch : quand arrêter les comprimés ?
 - En 5 minutes / En 3 à 4 heures / En 8 à 10 jours
+~ Fentanyl transdermique débuté : au bout de quel délai soulage-t-il ?
 
 @ r61-v71-330-42
 = Agoniste partiel donné deux heures après un agoniste pur : quel effet immédiat ? ⇒ Syndrome de sevrage
 ~ Pourquoi attendre les premiers signes de manque avant la buprénorphine ?
 ~ Subutex pris juste après une injection d’héroïne : que ressent-il ?
 - Euphorie / Delirium tremens / Hallucinations
+~ Buprénorphine chez un patient encore imprégné d’héroïne : que déclenche-t-elle ?
 
 @ r61-v71-330-43
 = Dépendance à une benzodiazépine de longue date : comment l’interrompre ? ⇒ Diminution progressive
@@ -37152,6 +37227,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pour quelles professions déclarer un effet indésirable est-il un devoir ?
 ~ Une infirmière et une officinale notent une urticaire : qui a l’obligation légale ?
 - Kinésithérapeutes, orthoptistes / Vétérinaires, opticiens / Juges, avocats
+~ Effet indésirable constaté : quels métiers sont tenus par la loi d’avertir le CRPV ?
 
 @ r61-v71-331-24
 = Homme inconscient au sol : pendant combien de temps vérifier qu’il ventile ? ⇒ 10 secondes au plus
@@ -37213,6 +37289,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Jusqu’à quand la N-acétylcystéine évite-t-elle presque toute cytolyse ?
 ~ 15 g avalés il y a cinq heures : dans quelle fenêtre d’antidote est-elle ?
 - 2 premières heures / 24 premières heures / 72 premières heures
+~ Paracétamol et foie : avant quelle échéance perfuser la NAC ?
 
 @ r61-v71-337-45
 = Métabolite toxique du paracétamol accumulé : qu’apporte la N-acétylcystéine ? ⇒ Restaure le glutathion
@@ -37780,6 +37857,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelles conditions rendent utile une décontamination digestive ?
 ~ Quatre ans, comprimés d’amlodipine il y a quarante minutes, bien éveillé : pourquoi l’accepter ?
 - Si vomissements répétés / Après un lavement / Sous anesthésie
+~ Charbon activé chez un enfant conscient : dans quelles circonstances est-il indiqué ?
 
 @ r61-v71-337-50
 = Emphysème cervical et fièvre six heures après de l’acide : quelle imagerie ? ⇒ Scanner
@@ -37807,6 +37885,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel antidote colore les urines en rosé ?
 ~ Deux ans, boîte de Tardyferon vide, choc et hématémèse : que perfuser ?
 - Dimercaprol / Fomépizole / Physostigmine
+~ Surcharge aiguë en fer chez l’enfant : quel traitement spécifique ?
 
 @ r61-v71-337-54
 = La mère appelle, affolée : quelles informations réunir pour le toxicologue ? ⇒ Produit, quantité, heure, poids
@@ -37848,6 +37927,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel résultat lit-on sur la courbe de Rumack et Matthew ?
 ~ 14 ans, 10 g avalés à midi, il est 18 heures : que demander ?
 - Taux de prothrombine seul / Taux de lactates / Taux de glycémie
+~ Paracétamol, prise unique, heure connue : sur quel examen décider de la NAC ?
 
 @ r61-v71-320-02
 = IRA et os douloureux, bandelette muette, 5 g/L au laboratoire : quelle discordance ? ⇒ Bandelette négative, protéines élevées
