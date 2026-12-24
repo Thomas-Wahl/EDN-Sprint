@@ -820,6 +820,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Gros bébé et diabète gestationnel : que faire à terme ?
 ~ Accouchement et diabète gestationnel : tri du vrai et du faux.
 + La dystocie des épaules est à craindre ⇄ La petite taille du bébé est à craindre
+~ Diabète gestationnel près du terme : quelles affirmations sont exactes ?
 
 @ r61-dgest-long-terme
 = Après un diabète gestationnel, quels risques à long terme pour la mère ? ⇒ Diabète de type 2 ; Récidive lors d’une grossesse ultérieure ; Maladie cardiovasculaire
@@ -845,6 +846,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Diabète gestationnel : comment suivre la grossesse ?
 ~ Suivi obstétrical d’un DG : tri du vrai et du faux.
 + Un DG sous insuline est suivi de plus près ⇄ Un DG sous insuline est suivi une fois par trimestre
+~ Diabète gestationnel et suivi obstétrical : quelles affirmations sont exactes ?
 
 @ r61-dgest-u2-dep1
 = Dépistage du diabète gestationnel en France : vrai ou faux ? ⇒ Vrai/Faux
@@ -1113,6 +1115,7 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 ~ Peau de l’orteil impossible à plisser : quelle maladie ?
 ~ Signe de Stemmer positif : que conclure ?
 - Œdème veineux débutant / Œdème néphrotique
+~ Base du deuxième orteil, peau épaissie qu’on ne peut soulever : quel diagnostic ?
 
 @ r61-oedm-r2-loc1
 = Associer chaque œdème localisé à sa cause probable. ⇒ Appariement
@@ -1307,6 +1310,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Rechercher un œdème par la pression : quelle zone choisir ?
 ~ Sur quel relief osseux cherche-t-on l’empreinte du doigt ?
 - Plante du pied / Rotule / Triceps sural
+~ Œdème des jambes : à quel endroit presser avec le pouce ?
 
 @ r61-v70-257-02
 = Rétention de sel : poids gagné avant que les œdèmes soient visibles ? ⇒ 3 à 5 kg
@@ -1765,6 +1769,7 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 = Mécanismes biologiques du syndrome néphrotique ? ⇒ Fuite urinaire d’antithrombine ; Augmentation de la synthèse hépatique des lipoprotéines ; Lésion des podocytes ; Hausse du fibrinogène
 ~ Fuite massive de protéines : que se passe-t-il dans le corps ?
 ~ Syndrome néphrotique : quels mécanismes ?
+~ Albumine à 18 g/L par perte rénale : quels mécanismes s’enchaînent ?
 
 @ edn-259-thrombose
 = Complications aiguës du syndrome néphrotique ? ⇒ Thrombose de la veine rénale ; Péritonite à pneumocoque ; Insuffisance rénale aiguë fonctionnelle ; Embolie pulmonaire
@@ -1962,17 +1967,20 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Néphrotique et infections : que sais-tu ?
 ~ Pourquoi un patient néphrotique s’infecte-t-il ?
 x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe même sans corticoïdes
+~ Risque infectieux du syndrome néphrotique : quelles affirmations sont exactes ?
 
 @ r61-snep-y-co2
 = Syndrome néphrotique : facteur majorant le risque de thrombose ? ⇒ Albuminémie très basse
 ~ Néphrose : quel résultat fait craindre une phlébite ?
 ~ Sous quel signe biologique pense-t-on aux anticoagulants dans la néphrose ?
 - Cholestérol à 2 g/L / Natrémie à 138 mmol/L
+~ Syndrome néphrotique et phlébite : quel chiffre biologique sert d’alerte ?
 
 @ r61-snep-y-co3
 = Syndrome néphrotique prolongé : conséquences ? ⇒ Risque cardiovasculaire accru ; Dénutrition ; Retard de croissance chez l’enfant ; Fuite de protéines porteuses
 ~ Néphrose qui dure des mois : que risque-t-on ?
 ~ Perdre des protéines pendant des mois : quelles conséquences ?
+~ Néphrose corticorésistante depuis un an : quelles conséquences ?
 
 @ r61-snep-y-ev1
 = Syndrome néphrotique de l’enfant de 1 à 10 ans : vrai ou faux ? ⇒ Vrai
@@ -3439,6 +3447,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Rein malade : qu’est-ce qui, à table, l’abîme plus vite ?
 ~ Que manger moins quand on a une MRC ?
 - Vitamine C et fer / Glucides lents
+~ Charcuterie et grosses portions de viande : qu’est-ce qui abîme les reins dans ces repas ?
 
 @ r61-irc-s-prog2
 = MRC albuminurique sous IEC : classe ajoutée pour ralentir la progression ? ⇒ iSGLT2
@@ -3560,6 +3569,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Qu’est-ce qui use le rein plus vite ?
 ~ MRC qui s’aggrave : tri du vrai et du faux.
 + L’hypertension est un facteur de progression ⇄ L’hypertension ralentit la progression
+~ Ce qui accélère le déclin rénal : quelles affirmations sont exactes ?
 
 @ r61-irc-vein
 = Mesures de préparation à la suppléance au stade 4 ? ⇒ Préserver les veines du bras non dominant ; Vacciner contre l’hépatite B ; Bilan prégreffe
@@ -3933,12 +3943,14 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ De quoi est fait un calcul du rein ?
 ~ Pierre urinaire : quels composants ?
 - Sels de fer purs / Os
+~ Coupe d’un calcul rénal au microscope : quels deux composants ?
 
 @ r61-lith-e-rec1
 = Lithiase urinaire : objectif de l’enquête étiologique ? ⇒ Prévenir les récidives
 ~ Pourquoi analyser un calcul et doser les urines ?
 ~ Calcul guéri : à quoi sert le bilan de fond ?
 - Prouver la guérison / Fixer la date d’opération
+~ « Il est sorti, pourquoi continuer les examens ? » : que vise le bilan lithiasique ?
 
 @ r61-lith-f-bio1
 = Colique néphrétique : pourquoi doser la créatinine en urgence ? ⇒ Choisir les AINS en sécurité
@@ -4034,6 +4046,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Calcul coincé et fièvre : que faire dans l’heure ?
 ~ Urines infectées au-dessus d’un calcul : quel geste ?
 - Antibiotiques seuls à domicile / Néphrectomie d’emblée
+~ Frissons, 39,5 °C, uretère bouché par une pierre : quel drainage en urgence ?
 
 @ r61-lith-s-comp2
 = Colique néphrétique compliquée : vrai ou faux ? ⇒ Fièvre, anurie, hyperalgie
@@ -4581,11 +4594,13 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Associez le signe d’hypocalcémie à sa description. ⇒ Trousseau : contracture du carpe au brassard
 ~ Chvostek ou Trousseau : qui fait quoi ?
 ~ Relie chaque signe au geste observé.
+~ Hypocalcémie à l’examen : quel geste révèle quel signe ?
 
 @ r61-ca-z-sg2
 = Hypocalcémie : manifestations graves ? ⇒ Laryngospasme ; Convulsions ; Troubles du rythme sur QT long
 ~ Calcium très bas : que craindre ?
 ~ Hypocalcémie sévère : quels accidents ?
+~ Calcémie à 1,5 mmol/L : quels accidents aigus prévenir ?
 
 @ r61-ca-z-sg3
 = Hypocalcémie : localisation typique des paresthésies ? ⇒ Extrémités et région péribuccale
@@ -4731,6 +4746,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Potassium à {6,0-6,4}, tracé normal, prise de sang laborieuse : que faire ?
 ~ Potassium haut isolé, patient en pleine forme : que faire d’abord ?
 - Résine échangeuse au long cours / Salbutamol nébulisé
+~ Prélèvement laborieux, potassium à 6,1, ECG sans anomalie : quelle conduite ?
 
 @ r61-el-f3-hyna1
 = Hyponatrémie : médicaments en cause ? ⇒ Thiazidiques ; ISRS ; Carbamazépine
@@ -5155,6 +5171,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 = Situations justifiant un dosage de la kaliémie ? ⇒ Diurétique thiazidique ; Diarrhée profuse ; Troubles du rythme
 ~ Quand demander un dosage du potassium ?
 ~ Quels patients risquent un potassium anormal ?
+~ Ionogramme sanguin : dans quelles situations la kaliémie est-elle indispensable ?
 
 @ r61-el-v-hypok-signes
 = Signes cliniques de l’hypokaliémie : vrai ou faux ? ⇒ Faiblesse, crampes, constipation, polyurie
@@ -5269,6 +5286,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ À partir de quel potassium l’hyperkaliémie est-elle dite sévère ?
 ~ Seuil biologique de l’hyperkaliémie grave ?
 - Supérieure à 5,5 mmol/L / Supérieure à 9 mmol/L
+~ Ionogramme d’un dialysé : à partir de quel potassium parler de forme sévère ?
 
 @ r61-el-w-hyperk-ir
 = Kaliémie 6,3 mmol/L, prise de sang difficile, ECG normal : premier réflexe ? ⇒ Contrôler sans garrot prolongé
@@ -5346,6 +5364,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ On tapote la joue, la lèvre se contracte : quel signe ?
 ~ Quel signe d’hypocalcémie cherche-t-on en tapant devant l’oreille ?
 - Signe de Kernig / Signe de Tinel
+~ Petit coup de marteau sur la joue, coin de la bouche qui tressaute : quel éponyme ?
 
 @ r61-el-w-hypok-cause
 = Hypokaliémie, HTA, rénine basse, aldostérone élevée : diagnostic ? ⇒ Hyperaldostéronisme primaire
@@ -5394,6 +5413,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ HCTZ débuté il y a deux semaines : que contrôler dans le sang ?
 ~ Quel ion baisse surtout sous thiazidique ?
 - Ferritine / TSH
+~ Hydrochlorothiazide instauré le mois dernier : quel élément de l’ionogramme vérifier ?
 
 @ r61-el-w-kcl-mg
 = Hypokaliémie réfractaire malgré KCl IV : anomalie à corriger en même temps ? ⇒ Hypomagnésémie
@@ -5814,6 +5834,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Hypoparathyroïdie ancienne : que craindre pour le cristallin ?
 ~ Quelle atteinte de l’œil suit une hypocalcémie prolongée ?
 - Uvéite / Ptérygion / Décollement de rétine
+~ Vue qui baisse, calcium bas depuis vingt ans : quelle complication ophtalmologique ?
 
 @ r61-v70-267-22
 = Gluconate de calcium IV : quelle surveillance pendant l’injection ? ⇒ Scope cardiaque
@@ -5832,6 +5853,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quelle contraction des voies aériennes redouter si le calcium s’effondre ?
 ~ Nourrisson carencé en vitamine D, stridor et convulsions : quel spasme ?
 - Spasme du sanglot / Hoquet / Torticolis
+~ Calcium à 1,4 mmol/L, bruit inspiratoire aigu : quel spasme est en cause ?
 
 @ r61-v70-267-25
 = Pancréatite aiguë grave : pourquoi le calcium baisse-t-il ? ⇒ Saponification des graisses
@@ -7655,6 +7677,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = Douleur lombaire : situations d’urgence ? ⇒ Anesthésie en selle ; Déficit moteur bilatéral ; Fissuration d’anévrisme aortique ; Pyélonéphrite obstructive
 ~ Mal de dos : quelles urgences ?
 ~ Lombalgie : quels tableaux envoient aux urgences ?
+~ Lombalgie brutale aux urgences : quels tableaux imposent d’agir dans l’heure ?
 
 @ r61-lomb-w-bio
 = Lombalgie fébrile après 50 ans : examen biologique de première intention ? ⇒ NFS et CRP
@@ -7958,6 +7981,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Il vomit du sang : que faire ?
 ~ Saignement digestif haut : tri du vrai et du faux.
 + Un IPP intraveineux est débuté ⇄ Un AINS est débuté
+~ Hématémèse sur ulcère : quelles affirmations sont exactes ?
 
 @ r61-ugd-transfusion
 = Seuil transfusionnel d’hémoglobine (g/dL) d’une hémorragie ulcéreuse sans coronaropathie ? ⇒ 7
@@ -8123,11 +8147,13 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Fumeur et buveur qui avale mal, oreille douloureuse : que craindre ?
 ~ Dysphagie haute, otalgie, ganglion du cou : quelle maladie ?
 - Candidose œsophagienne / Diverticule de Zenker
+~ Solides qui bloquent en haut, voix étouffée, ganglion dur, tabac : quelle maladie ?
 
 @ r61-dysph-b-phx2
 = Dysphagie oropharyngée : complications à rechercher ? ⇒ Pneumopathie d’inhalation ; Dénutrition ; Déshydratation
 ~ Fausses routes répétées : que craindre ?
 ~ Dysphagie haute : quelles conséquences ?
+~ Après un AVC, toux à chaque gorgée : quelles complications prévenir ?
 
 @ r61-dysph-b-phx3
 = Dysphagie post-AVC : évaluation de la déglutition ? ⇒ Nasofibroscopie et essais alimentaires
@@ -8825,6 +8851,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Diagnostics différentiels à évoquer devant une colique hépatique ? ⇒ Infarctus inférieur ; Ulcère perforé ; Pneumopathie de la base droite
 ~ Ce n’est pas la vésicule : à quoi penser ?
 ~ Douleur biliaire en apparence : quelles autres causes ?
+~ Douleur sous-costale d’allure biliaire, vésicule normale à l’échographie : quels autres diagnostics ?
 
 @ r61-bili-u2-cho1
 = Choc septique sur angiocholite : prise en charge ? ⇒ Antibiothérapie IV à large spectre dans l’heure ; Remplissage puis noradrénaline si besoin ; Drainage biliaire urgent par CPRE ; Drainage percutané si CPRE impossible
@@ -9303,6 +9330,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Jaunisse à urines foncées : que dit l’échographie ? Vrai ou faux ?
 ~ Ictère cholestatique et échographie : que sais-tu ?
 + Voies dilatées : obstacle probable ⇄ Voies dilatées : hépatite probable
+~ Échographie d’un ictère cholestatique : quelles affirmations sont exactes ?
 
 @ r61-ict-r-gil1
 = Gilbert, fréquence et suivi : vrai ou faux ? ⇒ Évaluer
@@ -11783,6 +11811,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Constipation chronique : depuis combien de temps selon Rome IV ?
 ~ Constipé depuis quand pour parler de forme chronique ?
 - 1 semaine / 5 ans
+~ Critères de Rome IV : il y a combien de temps doit avoir débuté la constipation ?
 
 @ r61-cnst-u2-rhd1
 = Constipation de l’enfant : règles hygiénodiététiques ? ⇒ Présentation aux toilettes après les repas ; Position avec pieds surélevés ; Apports suffisants en eau et en fibres ; Apprentissage de la propreté sans contrainte
@@ -12236,6 +12265,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Diarrhée à Clostridioides difficile hospitalière : mesures ? ⇒ Chambre individuelle ; Eau de Javel ; Lavage des mains
 ~ C. difficile à l’hôpital : quelles précautions ?
 ~ Patient porteur de C. difficile : que faire dans la chambre ?
+~ Toxine de Clostridioides difficile positive en gériatrie : quelles mesures d’hygiène ?
 
 @ r61-diar-b-def2
 = Nourrisson allaité, 6 selles molles par jour, bon poids : conclusion ? ⇒ Selles normales
@@ -13116,6 +13146,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Associer type d’hémorroïdes et caractéristique ⇒ Associer
 ~ Hémorroïde interne ou externe ? Relie.
 ~ Relie chaque type d’hémorroïde à son trait.
+~ Anatomie des hémorroïdes : quel caractère pour chaque type ?
 
 @ r61-hemr-m-reg1
 = Hémorroïdes, préambule thérapeutique : vrai ou faux ? ⇒ Évaluer
@@ -13956,6 +13987,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Combien de malades survivent cinq ans après un cancer bronchique ?
 ~ Pronostic du cancer du poumon : quelle survie à cinq ans ?
 - Environ 70 % / Environ 50 % / Environ 90 %
+~ Cancer bronchique, tous stades confondus : quelle proportion en vie à cinq ans ?
 
 @ r61-v70-290-05
 = Dépistages organisés des cancers en France : combien ? ⇒ 3
@@ -16376,12 +16408,14 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Ulcération traumatique de la langue : quand biopsier si elle persiste ?
 ~ Dent agressive retirée : combien de temps avant de biopsier ?
 - 3 mois / 5 semaines / 24 heures
+~ Ulcération de langue, prothèse limée ce jour : à quelle échéance recontrôler avant biopsie ?
 
 @ r61-v70-298-16
 = Quelle partie de la langue est touchée le plus souvent par un carcinome ? ⇒ Bord latéral
 ~ Carcinome de la langue mobile : quel siège préféré ?
 ~ Sur la photo d’un cancer lingual, quelle zone est ulcérée ?
 - Pointe / Pilier antérieur / Dos de la base
+~ Inspection de la langue d’un fumeur : quelle partie examiner avec le plus de soin ?
 
 @ r61-v70-298-17
 = Photographie : plaque blanche qui part au grattage : quel diagnostic ? ⇒ Candidose
@@ -16624,11 +16658,13 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Plaie de la langue disparue en 10 jours : qu’était-ce ?
 ~ Petite ulcération douloureuse à fond jaune et bord rouge : quel diagnostic ?
 - Lichen plan / Tuberculose buccale
+~ Étudiante stressée, minuscule plaie jaune cerclée de rouge sur la langue : quel diagnostic ?
 
 @ r61-vads-b-ulc2
 = Ulcération linguale évocatrice de carcinome ? ⇒ Induration ; Saignement au contact ; Persistance après 2-3 semaines
 ~ Plaie de la langue : quels éléments font craindre un cancer ?
 ~ Quand biopsier une ulcération linguale ?
+~ Ulcère de la langue chez un buveur : quels caractères orientent vers un carcinome ?
 
 @ r61-vads-bilan
 = Examens du bilan d’un carcinome épidermoïde des VADS ? ⇒ Panendoscopie sous anesthésie générale ; Scanner cervico-thoracique injecté ; Panoramique dentaire ; IRM pour la cavité buccale
@@ -16858,6 +16894,7 @@ x Seuls les hommes âgés sont touchés ⇄ Des sujets jeunes sont touchés, don
 = Carcinome épidermoïde de l’amygdale : signes évocateurs ? ⇒ Gêne pharyngée unilatérale persistante ; Otalgie réflexe homolatérale ; Adénopathie sous-digastrique ; Ulcération indurée saignant au contact
 ~ Fumeur, mal à l’oreille et à la gorge du même côté : quels signes chercher ?
 ~ À quoi reconnaître un cancer de l’amygdale ?
+~ Amygdale plus grosse d’un côté chez un fumeur de 60 ans : quels autres signes chercher ?
 
 @ r61-vads-w-amyg
 = Carcinome de l’amygdale palatine : symptôme révélateur fréquent ? ⇒ Odynophagie unilatérale
@@ -17279,17 +17316,20 @@ x Le THM amincit la muqueuse ⇄ Le THM peut épaissir la muqueuse
 ~ Cancer du corps utérin prouvé : quelle imagerie mesure l’invasion du muscle ?
 ~ Quel examen dit si le cancer touche plus de la moitié du myomètre ?
 - Scintigraphie osseuse / Radiographie de l’abdomen
+~ Adénocarcinome de l’endomètre à la biopsie : par quelle imagerie préciser l’extension locale ?
 
 @ r61-colu-y-cl4
 = Biopsie endométriale non contributive, suspicion persistante : examen suivant ? ⇒ Hystéroscopie avec biopsies dirigées
 ~ Biopsie de l’utérus peu parlante mais elle saigne encore : que faire ?
 ~ Prélèvement insuffisant, doute sur l’endomètre : quel examen ?
 - Test HPV / Traitement progestatif à l’aveugle
+~ Métrorragies persistantes à 62 ans, biopsie sans tissu suffisant : quelle étape suivante ?
 
 @ r61-colu-z-cd1
 = Cancer du col avancé : signes possibles ? ⇒ Douleurs pelviennes ; Troubles urinaires ; Œdème d’un membre inférieur
 ~ Cancer du col étendu : que ressent ou montre la patiente ?
 ~ Quels signes trahissent un cancer du col localement avancé ?
+~ Cancer du col négligé, étendu au bassin : quelles manifestations possibles ?
 
 @ r61-colu-z-cd2
 = Circonstances de découverte du cancer du col : vrai ou faux ? ⇒ Vrai
@@ -17331,6 +17371,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Quel âge médian pour un cancer invasif du col utérin ?
 ~ Infection HPV à 20 ans : vers quel âge un cancer invasif ?
 - Environ 15 ans / Environ 25 ans / Environ 90 ans
+~ Cancer invasif du col utérin : âge moyen au diagnostic ?
 
 @ r61-v70-300-06
 = Cancer de l’endomètre : quel facteur de risque métabolique ? ⇒ Obésité
@@ -17357,6 +17398,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Quel dispositif souple prélève l’endomètre au cabinet ?
 ~ Prélever l’endomètre sans bloc opératoire : quel matériel ?
 - Dilatateur de Hegar / Aiguille de Tuohy / Spatule d’Ayre
+~ Saignement après la ménopause, prélèvement endométrial immédiat : que sort-on du tiroir ?
 
 @ r61-v70-300-10
 = Quels HPV causent 70 % des cancers du col ? ⇒ 16 et 18
@@ -17370,6 +17412,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Quel cofacteur évitable aggrave une infection à HPV du col ?
 ~ HPV persistant à 38 ans : quelle habitude faire arrêter ?
 - Sédentarité / Sauna / Lait entier
+~ Lésion HPV du col qui ne régresse pas : quel facteur modifiable aborder en consultation ?
 
 @ r61-v70-300-12
 = Cancer invasif du col : quelle imagerie locale ? ⇒ IRM pelvienne
@@ -20328,6 +20371,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Gros foie douloureux et ascite en quelques jours : quelle veine est bouchée ?
 ~ Thrombose des veines hépatiques : quel syndrome ?
 - Maladie de Wilson / Hépatite E / Kyste hydatique rompu
+~ Femme de 30 ans sous pilule, ventre gonflé en une semaine, foie sensible : quel éponyme ?
 
 @ r61-asci-g3-gr1
 = Gradient d’albumine sérum-ascite ≥ 11 g/L : orientation ? ⇒ Hypertension portale
@@ -20460,6 +20504,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Bébé qui vomit et a la diarrhée en janvier : quelle cause ?
 ~ Rotavirus : quel tableau de nourrisson évoque-t-il ?
 - Appendicite / Maladie cœliaque / Salmonellose invasive
+~ Crèche en janvier, trois bébés aux couches liquides et vomissant : quel diagnostic ?
 
 @ r61-cnst-ov2-fec1
 = Sujet âgé constipé, selles liquides peu abondantes, masse dure au toucher rectal : diagnostic ? ⇒ Fausse diarrhée sur fécalome
@@ -20472,6 +20517,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Scanner : rate qui descend plus bas que le rein. Que conclure ?
 ~ Rate dépassant le pôle rénal : est-ce normal ?
 - Rein ectopique / Ptose du rein / Infarctus splénique
+~ Compte rendu : rate descendant sous le pôle inférieur rénal. Quel terme employer ?
 
 @ lot-293-03
 = Quelles informations doivent figurer sur la fiche de demande d’examen anatomopathologique ? ⇒ Site précis et latéralité ; Heure de mise dans le fixateur ; Hypothèse diagnostique ; Traitements antérieurs comme la radiothérapie
@@ -21466,11 +21512,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quels facteurs sont de mauvais pronostic dans la néphropathie à IgA ? ⇒ Protéinurie persistante supérieure à 1 g/24 h ; HTA ; Insuffisance rénale au diagnostic ; Fibrose interstitielle à la biopsie
 ~ Maladie de Berger : quand craindre l’insuffisance rénale ?
 ~ Néphropathie à IgA : qu’est-ce qui assombrit l’avenir ?
+~ Maladie de Berger tout juste découverte : quels éléments annoncent une évolution défavorable ?
 
 @ r61-hemr-l-fac1
 = Pathologie hémorroïdaire : facteurs favorisants ? ⇒ Station assise prolongée aux toilettes ; Troubles du transit ; Grossesse et post-partum
 ~ Qu’est-ce qui favorise les hémorroïdes ?
 ~ Crises hémorroïdaires : dans quels contextes ?
+~ Poussées hémorroïdaires répétées : quelles habitudes et circonstances rechercher ?
 
 @ edn-266-pression
 = Traitement non spécifique de la polykystose rénale ? ⇒ IEC ou ARA2 contre l’HTA ; Hydratation abondante ; Éviter les AINS
@@ -22708,6 +22756,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Signe clinique et orientation de l’ascite : appariez. ⇒ Appariement
 ~ Ascite : quelle origine pour chaque signe d’examen ?
 ~ Relie chaque signe associé à l’ascite à sa cause.
+~ Ascite : que suggère chaque signe associé à l’inspection et à la palpation ?
 
 @ r61-nglo-j3-eti1
 = Associer chaque glomérulopathie à sa cause ou son contexte ⇒ Appariement
@@ -22773,11 +22822,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associe chaque cause d’œdèmes généralisés à son mécanisme principal. ⇒ Insuffisance cardiaque : baisse du débit, système rénine-angiotensine ; néphrotique : hypoalbuminémie et rétention ; cirrhose : vasodilatation splanchnique
 ~ Œdèmes diffus : quel mécanisme pour chaque maladie ?
 ~ Relie cœur, foie, rein à leur mécanisme d’œdème.
+~ Œdèmes des deux jambes et du dos : quel mécanisme selon la cause ?
 
 @ r61-kepi-pro
 = Associe chaque exposition professionnelle au cancer ⇒ Amiante : mésothéliome
 ~ Travail et cancer : quelle tumeur pour chaque exposition ?
 ~ Amiante, bois, silice : quel cancer pour chacun ?
+~ Cancers professionnels : quelle tumeur attribuer à chaque agent ?
 
 @ r61-cnst-e3-lax1
 = Laxatif et mécanisme : appariez. ⇒ Appariement
@@ -23654,6 +23705,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Ascite : démarche diagnostique ? ⇒ Examen clinique
 ~ Ventre plein de liquide : quelle démarche ?
 ~ Ascite : que faire d’abord, puis ensuite ?
+~ Première ascite : dans quel ordre mener les examens ?
 
 @ r61-cnst-traitement
 = Ordonnez la prise en charge d’une constipation chronique fonctionnelle de l’adulte. ⇒ Règles hygiéno-diététiques d’abord
@@ -26092,6 +26144,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Où les dossiers de cancer sont-ils discutés à plusieurs spécialités ?
 ~ Cancer du sein opéré, faut-il une chimiothérapie : qui en décide collectivement ?
 - CME / Comité d’éthique / Commission des usagers
+~ Oncologue, chirurgien, radiologue et anatomopathologiste autour d’un dossier : quel est cet échange ?
 
 @ r61-v71-295-02
 = Fin des traitements d’un cancer : quel plan organise la surveillance ? ⇒ PPAC
@@ -26534,6 +26587,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle durée d’appui faut-il pour marquer un godet ?
 ~ Externe qui effleure la jambe et note « pas de godet » : combien fallait-il appuyer ?
 - 2 minutes / 3 minutes / 30 minutes
+~ Recherche du godet : combien de temps garder le pouce appuyé ?
 
 @ r61-v71-257-03
 = Comment appelle-t-on le creux laissé par le doigt dans un œdème ? ⇒ Godet
@@ -26929,6 +26983,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle endoscopie cherche une seconde localisation des VADS ?
 ~ Carcinome de l’amygdale prouvé, bilan à faire : quelle endoscopie ?
 - Bronchoscopie virtuelle / Capsule / Arthroscopie
+~ Tabac et cancer ORL : quelle endoscopie sous anesthésie recherche un second cancer ?
 
 @ r61-v71-298-13
 = Quelle lésion blanche de la bouche se retire avec une compresse ? ⇒ Candidose
@@ -27283,6 +27338,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que faire d’un potassium à 6,2 après une prise de sang difficile ?
 ~ Aucun traitement, rein normal, ECG normal, K à 6,4 : que faire d’abord ?
 - Hospitaliser en réanimation / Prescrire de l’insuline / Donner un laxatif
+~ Tube hémolysé signalé par le laboratoire, potassium à 6,3 : quel premier réflexe ?
 
 @ r61-v71-267-30
 = Quelle hormone manque dans l’hyperkaliémie du diabétique sans insuffisance rénale sévère ? ⇒ Aldostérone
@@ -28692,6 +28748,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Coproculture classique d’un patient hospitalisé depuis une semaine : quelle valeur ?
 ~ J6 d’une pneumonie traitée, diarrhée : que vaut la culture standard des selles ?
 - Indispensable avant antibiotique / Réservée aux enfants / Meilleure que la recherche de toxine
+~ Diarrhée nosocomiale : coproculture standard, utile ou non ?
 
 @ r61-v71-288-04
 = Hémorroïdes : à quoi ressemble le saignement décrit par le patient ? ⇒ Sang rouge éclaboussant la cuvette
@@ -28842,6 +28899,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle imagerie démasque une pneumonie qui fait mal au ventre ?
 ~ Vésicule sans calcul, fébrile, douleur à l’inspiration : quel examen ensuite ?
 - Mammographie / Scintigraphie osseuse / Transit baryté
+~ Point de côté droit fébrile pris pour une cholécystite : quel cliché demander ?
 
 @ r61-v71-277-07
 = Douleur en barre soulagée penché en avant, lipase très haute : quelle maladie ? ⇒ Pancréatite aiguë
@@ -28914,6 +28972,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle hormone surrénalienne échange le sodium contre le potassium ?
 ~ Spironolactone et potassium à 6 : quelle hormone est bloquée ?
 - Angiotensinogène / Adrénaline / Calcitonine
+~ Diabétique, rénine basse, potassium qui monte : quelle hormone manque au tube collecteur ?
 
 @ r61-v71-275-15
 = Douleur du flanc gauche, endocardite : quel aspect de la rate au scanner injecté ? ⇒ Triangle hypodense non rehaussé
@@ -29299,18 +29358,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel type de cholestase fait doser les anti-mitochondries ?
 ~ Prurit de grossesse, échographie sans anomalie des canaux : quel mécanisme ?
 - Cholestase lithiasique / Cholestase post-chirurgicale / Hémolyse
+~ Ictère, prurit, voies biliaires non dilatées à l’échographie : quel type de cholestase ?
 
 @ r61-v71-278-80
 = Vésicule et canal principal distendus : à quel niveau est le barrage ? ⇒ Bas cholédoque
 ~ Quel segment est bouché dans un cancer de la tête du pancréas ?
 ~ Amaigrissement, ictère nu, grosse vésicule indolore : où est l’obstacle ?
 - Jéjunum / Canal de Wirsung seul / Convergence supérieure
+~ Vésicule palpable et ictère progressif sans douleur : quel est le niveau de l’obstruction ?
 
 @ r61-v71-278-81
 = Canal principal mesuré à 11 mm avant 60 ans : quelle valeur ne devait-il pas dépasser ? ⇒ ≈ 6 mm
 ~ Quelle largeur du canal principal reste normale à 40 ans ?
 ~ Compte rendu : « canal biliaire principal à 5 mm » : quelle limite respecte-t-il ?
 - ≈ 10 mm / ≈ 1 mm / ≈ 25 mm
+~ Échographie hépatique d’un adulte jeune : diamètre maximal normal de la voie biliaire principale ?
 
 @ r61-v71-278-82
 = Enfant ayant eu 450 µmol/L à J4 : quel déficit sensoriel dépister ? ⇒ Surdité

@@ -71,6 +71,7 @@
 ~ Patient agité et fébrile sans foyer : quel examen envisager ?
 ~ Fièvre et trouble du comportement aigu : comment écarter une méningo-encéphalite ?
 - Fond d’œil isolé / Test allergique
+~ Propos incohérents et 39 °C depuis la veille, scanner normal : quel geste ?
 
 @ r61-agit-d-ssc1
 = Soins à la demande d’un tiers classique : pièces ? ⇒ Demande du tiers + 2 certificats
@@ -367,6 +368,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Causes psychiatriques d’un syndrome délirant aigu ? ⇒ Bouffée délirante aiguë ; Épisode maniaque ; Dépression avec caractéristiques psychotiques ; Psychose du post-partum
 ~ Délire aigu : quelles maladies psychiatriques ?
 ~ Il délire, le bilan médical est normal : à quoi penser ?
+~ Délire apparu en quelques jours à 22 ans, scanner et toxiques négatifs : quelles hypothèses psychiatriques ?
 
 @ r61-agit-y-de2
 = Causes médicales d’un délire aigu ? ⇒ Épilepsie temporale ; Tumeur cérébrale ; Encéphalite ; Hyperthyroïdie
@@ -438,6 +440,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Patient sous halopéridol qui piétine sans pouvoir s’asseoir : quel effet ?
 ~ Fausse agitation due à un antipsychotique : comment la nommer ?
 - Dystonie / Tremblement essentiel / Confusion
+~ Marche sur place, jambes croisées et décroisées, neuroleptique récent : quel effet ?
 
 @ r61-v69-351-02
 = Objet réel perçu de façon déformée : quel terme ? ⇒ Illusion
@@ -472,12 +475,14 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ « On lit et commente mes pensées » : quel syndrome ?
 ~ Quel syndrome regroupe écho et vol de la pensée ?
 - Syndrome d’influence alimentaire / Capgras
+~ Voix intérieures, gestes commandés, pensées devinées : quel syndrome de De Clérambault ?
 
 @ r61-v70-351-05
 = Conviction qu’un proche est remplacé par un sosie : quel syndrome ? ⇒ Capgras
 ~ « Ce n’est pas ma femme, c’est une copie » : quel nom ?
 ~ Quel délire d’identification porte sur les sosies ?
 - Clérambault / Münchhausen / Diogène
+~ Il chasse sa mère, « une actrice qui lui ressemble » : quel éponyme ?
 
 @ r61-v70-351-06
 = Trouble psychotique bref : quelle part évolue vers une schizophrénie ? ⇒ Un tiers
@@ -498,6 +503,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Agitation inaugurale avec goitre : quel dosage hormonal ?
 ~ Quel dosage dépiste une cause endocrine d’agitation ?
 - Aldostérone / Insuline / Calcitonine
+~ Agitée, amaigrie, tremblante, yeux saillants : quelle prise de sang ?
 
 @ r61-v70-351-09
 = Agitation d’un sujet âgé alité : quelle cause locale chercher ? ⇒ Rétention d’urine
@@ -1322,6 +1328,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Combien de tentatives pour un suicide abouti en France ?
 ~ Quel rapport entre gestes suicidaires et décès ?
 - Environ 1 / Environ 100 / Environ 300
+~ Pour un décès par suicide, combien de tentatives estime-t-on ?
 
 @ r61-v70-353-02
 = Suicide abouti en France : quel moyen le plus employé ? ⇒ Pendaison
@@ -3082,6 +3089,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Sang rouge anal et tension à 80 : quelle imagerie ?
 ~ Quel examen localise vite un saignement bas massif ?
 - Lavement baryté / Échographie / Vidéocapsule
+~ Rectorragies abondantes, marbrures, remplissage en cours : quel examen d’imagerie sans attendre ?
 
 @ r61-v70-355-09
 = Hémorragie digestive : quelle classe masque la tachycardie ? ⇒ Bêtabloquant
@@ -3339,6 +3347,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ « Appendicite » après 70 ans : quelle autre maladie écarter ?
 ~ Fosse iliaque droite douloureuse d’un sujet âgé : que craindre ?
 - Maladie de Crohn débutante / Ulcère duodénal
+~ Fièvre et douleur de la fosse iliaque droite à 78 ans, anémie : quelle tumeur évoquer ?
 
 @ r61-app-d-age2
 = Suspicion d’appendicite à 80 ans : imagerie ? ⇒ Scanner
@@ -4210,11 +4219,13 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Péritonite venue de la ville : quels antibiotiques ?
 ~ Appendicite perforée avec péritonite : quelle association ?
 - Pristinamycine orale / Doxycycline seule
+~ Perforation colique d’un patient venu de chez lui : quels deux anti-infectieux ?
 
 @ r61-peri-b-pec2
 = Péritonite secondaire : temps chirurgicaux ? ⇒ Traitement de la cause ; Lavage abondant ; Prélèvements bactériologiques
 ~ Péritonite : que fait le chirurgien ?
 ~ Ventre plein de pus : quels gestes au bloc ?
+~ Laparotomie pour péritonite : quels gestes l’opérateur accomplit-il ?
 
 @ r61-peri-b-pec3
 = Péritonite avec choc septique : délai d’antibiothérapie ? ⇒ Dans l’heure
@@ -4356,12 +4367,14 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Radio du ventre et péritonite : qu’en penser ?
 ~ Faut-il encore un ASP devant une péritonite ?
 - Préféré au scanner / Utile pour choisir l’antibiotique
+~ Externe demandant un cliché d’abdomen debout pour une péritonite : que lui répondre ?
 
 @ r61-peri-s-img2
 = Enfant suspect d’appendicite compliquée : imagerie de première intention ? ⇒ Échographie abdominale
 ~ Appendicite compliquée d’un enfant : quelle image d’abord ?
 ~ Enfant fébrile au ventre dur : quel examen d’imagerie sans rayons ?
 - Scanner abdominal d’emblée / Radiographie de la hanche
+~ Garçon de 7 ans, défense diffuse, vomissements : quelle première imagerie ?
 
 @ r61-peri-s2-cla1
 = Associer chaque type de péritonite à sa définition. ⇒ Appariement
@@ -5757,6 +5770,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ À partir de quel débit passer des lunettes au masque ?
 ~ Oxygène par lunettes nasales : quel plafond de débit ?
 - 20 L/min / 12 L/min / 10 L/min
+~ Oxygène aux lunettes, patient encore à 88 % : jusqu’à quel débit monter avant le masque ?
 
 @ r61-v70-359-01
 = Insuffisance respiratoire aiguë : quel seuil de PaO₂ ? ⇒ < 60 mmHg
@@ -5857,12 +5871,14 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Choc et désaturation : quel débit au masque à réserve ?
 ~ Quel débit d’oxygène garde le ballon réservoir plein ?
 - 0,5 L/min / 5 L/min / 100 L/min
+~ Polytraumatisé, masque à réservoir en place : sur quel débit tourner la molette ?
 
 @ r61-v70-359-17
 = OAP hypercapnique conscient : quel support en premier ? ⇒ Ventilation non invasive
 ~ Détresse sur œdème pulmonaire, patient coopérant : quelle assistance ?
 ~ Quel support par masque évite l’intubation dans l’OAP ?
 - ECMO / Caisson hyperbare / Spirométrie incitative
+~ OAP, PaCO2 à 60, patient calme et conscient : quelle assistance respiratoire ?
 
 @ r61-v70-359-18
 = Pneumonie très hypoxémique non hypercapnique : quel dispositif nasal ? ⇒ Oxygène à haut débit
@@ -8765,6 +8781,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Comment placer le pied pendant la prise d’une botte plâtrée ?
 ~ Entorse grave, bandes prêtes, pied qui tombe : comment le tenir ?
 - En flexion plantaire / En varus / Orteils fléchis
+~ Botte plâtrée pour fracture de malléole : comment positionner la cheville ?
 
 @ r61-v70-365-17
 = Avant de plâtrer un poignet : que retirer ? ⇒ Bagues
@@ -11168,6 +11185,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel examen explore une rectorragie quand le patient est stable ?
 ~ Homme de 70 ans, sang rouge hier, pression normale ce matin : quel examen ?
 - Transit du grêle / Laparotomie / Échographie du pelvis
+~ Hémorragie digestive basse tarie, patient stable : quel examen le lendemain ?
 
 @ r61-v71-355-06
 = Urée à 18 mmol/L, créatinine normale, selles sanglantes : que suggère ce rapport ? ⇒ Saignement haut
@@ -12139,6 +12157,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle méthode reconstitue l’état mental d’une personne décédée par suicide ?
 ~ Un chercheur rencontre la veuve et le médecin traitant d’un suicidé : quelle méthode ?
 - Expertise médico-légale / Débriefing / Psychanalyse
+~ Comprendre un suicide après coup, par entretiens avec les proches : quelle méthode ?
 
 @ r61-v71-353-13
 = Lycéenne qui se taillade les bras pour apaiser une tension : quel comportement ? ⇒ Automutilation non suicidaire

@@ -20,11 +20,13 @@
 ~ LCS : à partir de combien de cellules parle-t-on de méningite ?
 ~ Quel nombre d’éléments rend un LCS anormal ?
 - Plus de 100 éléments/mm³ / Plus de 1 élément/mm³
+~ Compte de cellules du liquide céphalorachidien : quelle limite dépasse une méningite ?
 
 @ r61-men-b-def2
 = Signes d’atteinte encéphalitique ? ⇒ Troubles de conscience ; Déficit focal ; Crises convulsives
 ~ Méningite : quels signes montrent que le cerveau souffre aussi ?
 ~ Quand la méningite devient-elle encéphalite ?
+~ Méningite confirmée : quels signes signent une atteinte du parenchyme cérébral ?
 
 @ r61-men-b-def3
 = Abcès cérébral : cardiopathie favorisante ? ⇒ Cyanogène
@@ -1397,6 +1399,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 = Macules érythémateuses palmo-plantaires indolores au cours d’une endocardite ? ⇒ Érythème de Janeway
 ~ Taches rouges non douloureuses des paumes au cours d’une endocardite : quel nom ?
 ~ Quel signe cutané indolore de la paume évoque une endocardite ?
+~ Souffle, fièvre, macules rouges des paumes, sans douleur : quel éponyme ?
 
 @ r61-ei-l3-atb1
 = Antibiothérapie probabiliste d’une endocardite : vrai ou faux ? ⇒ Vrai/Faux
@@ -1514,12 +1517,14 @@ x Une seule hémoculture suffit avant de traiter ⇄ Trois paires d’hémocultu
 = Signe et mécanisme dans l’endocardite : appariez. ⇒ Appariement
 ~ Peau et endocardite : embole ou immunité ?
 ~ Relie chaque signe périphérique d’endocardite à son mécanisme.
+~ Endocardite et signes cutanés : quel mécanisme pour chaque lésion ?
 
 @ r61-ei-p-cli2
 = Taches de Janeway : caractéristique ? ⇒ Indolores, palmoplantaires
 ~ Érythème de Janeway : à quoi ressemble-t-il ?
 ~ Comment reconnaître des taches de Janeway ?
 - Prurigineuses, dorsales / Bulleuses, muqueuses
+~ Endocardite : quels caractères ont les macules de Janeway ?
 
 @ r61-ei-prophylaxie-dose
 = Antibioprophylaxie de l’endocardite chez l’adulte : dose orale d’amoxicilline ? ⇒ 2 g
@@ -2822,6 +2827,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 ~ Comment protéger un bébé de la bronchiolite en hiver ?
 ~ Épidémie de VRS : quel conseil donner aux parents d’un nourrisson ?
 - Vaccin antigrippal avant 3 mois / Bronchodilatateur préventif
+~ Bébé de 2 mois, pic de bronchiolite : quelle précaution au quotidien ?
 
 @ r61-irb-e-rx1
 = Bronchiolite : situation justifiant une radiographie thoracique ? ⇒ Doute diagnostique
@@ -2997,6 +3003,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = PFLA : éléments typiques ? ⇒ Opacité alvéolaire systématisée ; Bronchogramme aérien ; Début brutal ; Herpès labial
 ~ À quoi reconnaît-on une pneumonie franche à pneumocoque ?
 ~ Pneumonie lobaire aiguë : quels signes cliniques et radiologiques ?
+~ Frisson solennel, point de côté : quels autres éléments signent une PFLA ?
 
 @ r61-irb-reeval
 = Causes d’échec d’une antibiothérapie de PAC à 72 heures ? ⇒ Bactérie atypique non couverte ; Pleurésie purulente ; Obstacle tumoral bronchique ; Embolie pulmonaire méconnue
@@ -3707,6 +3714,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Folliculite : facteurs favorisants ? ⇒ Épilation ; Macération ; Corticoïdes ; Bains bouillonnants
 ~ Folliculite : qu’est-ce qui la favorise ?
 ~ Pustules des poils : quelles causes locales ?
+~ Petites pustules centrées par un poil : quelles circonstances les provoquent ?
 
 @ r61-icut-t-fur2
 = Furoncle : germe responsable ? ⇒ Staphylococcus aureus
@@ -3725,6 +3733,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Mycose superficielle : agent ? ⇒ Appariement
 ~ Relie chaque mycose de peau à son agent.
 ~ Teigne, muguet, taches : quel champignon ?
+~ Champignons de la peau : quel genre répond à chaque description ?
 
 @ r61-icut-t-ttt1
 = Érysipèle de l’adulte : vrai ou faux ? ⇒ Évaluer
@@ -3750,6 +3759,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Quelle protéine de la peau est digérée par les dermatophytes ?
 ~ Quelle protéine absente des muqueuses explique que les dermatophytes les épargnent ?
 - Élastine / Actine / Fibrine
+~ Trichophyton : quel composant des ongles et des cheveux digère-t-il ?
 
 @ r61-v70-155-02
 = Douleur en remontant la face palmaire du doigt, crochet : quelle complication ? ⇒ Phlegmon des gaines
@@ -5355,6 +5365,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Qu’est-ce qu’un sepsis selon la définition de 2016 ?
 ~ Infection qui dérègle l’organisme : que faut-il pour parler de sepsis ?
 - Température au-dessus de 40 °C / Infection d’un organe profond
+~ Pneumonie, puis SOFA qui grimpe de deux points : comment Sepsis-3 définit-il cet état ?
 
 @ r61-sep3-j-def2
 = Critères du qSOFA ? ⇒ FR ≥ 22/min ; PAS ≤ 100 mmHg ; Confusion
@@ -5747,11 +5758,13 @@ x La voie orale convient ⇄ L’injection se fait par voie veineuse ou musculai
 ~ Choc septique : quels critères ?
 ~ Sepsis-3 : tri du vrai et du faux sur le choc.
 + Sa mortalité est supérieure à celle du sepsis ⇄ Sa mortalité est égale à celle du sepsis
+~ Choc septique selon Sepsis-3 : quelles affirmations sont exactes ?
 
 @ r61-sep3-y-ch2
 = Choc septique : signes cliniques d’hypoperfusion ? ⇒ Marbrures ; Temps de recoloration allongé ; Oligurie
 ~ Choc septique : quels signes disent que les organes manquent de sang ?
 ~ Peau, urines : que constate-t-on dans un choc septique ?
+~ Sepsis grave aux urgences : quels signes traduisent une mauvaise perfusion des tissus ?
 
 @ r61-sep3-y-ch3
 = Choc septique : intérêt de doser les lactates à répétition ? ⇒ Guider le remplissage
@@ -7357,6 +7370,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ ECBU : trois bactéries différentes, que penser ?
 ~ Pourquoi refaire un ECBU qui montre plusieurs germes ?
 - Fistule certaine / Infection à anaérobies
+~ Urines recueillies au bassin, culture polymicrobienne : quelle interprétation ?
 
 @ r61-iu-s-ecbu2
 = Infection urinaire masculine à E. coli : seuil de bactériurie significatif ? ⇒ 10³ UFC/mL
@@ -8172,6 +8186,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Syphilis traitée : que doser pour vérifier la guérison ?
 ~ Suivre une syphilis après l’injection : avec quel test ?
 - FTA-abs / PCR sur sang
+~ Contrôles à 3, 6 et 12 mois après une syphilis : quel test répéter ?
 
 @ r61-ist-g-prv1
 = Prévention des IST : vrai ou faux ? ⇒ La PrEP ne protège que du VIH
@@ -8298,6 +8313,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Traiter une syphilis récente : que sais-tu ?
 ~ Syphilis de moins d’un an : vrai ou faux ?
 + La benzathine-pénicilline G est le traitement ⇄ La ciprofloxacine est le traitement
+~ Syphilis précoce et benzathine benzylpénicilline : quelles affirmations sont exactes ?
 
 @ r61-ist-r-hsv1
 = Herpès génital : éléments typiques ? ⇒ Vésicules en bouquet ; Prodromes avant récurrence ; Primo-infection bruyante ; Adénopathies
@@ -8978,6 +8994,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Pourquoi traiter une coqueluche déjà quinteuse ?
 ~ Azithromycine dans la coqueluche : quel bénéfice principal ?
 - Faire baisser la fièvre / Prévenir l’asthme / Guérir en 24 h
+~ Quintes depuis dix jours, macrolide prescrit : que gagne surtout l’entourage ?
 
 @ r61-v70-163-04
 = Antitussif dans la coqueluche du nourrisson ? ⇒ Contre-indiqué
@@ -10403,6 +10420,7 @@ x Une seule dose de vaccin suffit ⇄ Plusieurs doses de vaccin sont nécessaire
 ~ Quel virus des hépatites est défectif ?
 ~ Surinfection grave d’un porteur chronique du VHB : quel virus ?
 - VHG / CMV / EBV
+~ Porteur chronique d’AgHBs, transaminases qui flambent : quel virus satellite rechercher ?
 
 @ r61-v70-167-04
 = ASAT élevées, ALAT normales, CPK à 20 N : origine ? ⇒ Musculaire
@@ -11234,18 +11252,21 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 ~ Rapport à risque : quand un test sanguin combiné devient-il définitif ?
 ~ Délai pour exclure le VIH par ELISA combiné ?
 - 3 jours / 6 mois / 24 heures
+~ Rapport non protégé, test combiné négatif : à quelle date le résultat est-il définitif ?
 
 @ r61-v70-169-04
 = ELISA VIH positif : que faire avant d’annoncer ? ⇒ Confirmer et second prélèvement
 ~ Premier test VIH réactif : quelle étape suivante ?
 ~ Dépistage du VIH réactif : quelle démarche avant l’annonce ?
 - Annoncer par téléphone / Répéter dans 1 an
+~ Laboratoire au téléphone, ELISA VIH réactif : quelles vérifications avant l’annonce ?
 
 @ r61-v70-169-05
 = Primo-infection VIH : premier marqueur sanguin détectable ? ⇒ ARN viral
 ~ Syndrome mononucléosique 12 jours après un risque : quel test demander ?
 ~ Quel marqueur du VIH apparaît le premier ?
 - Western blot / IgM / Lymphocytes CD8
+~ Fièvre et pharyngite dix jours après un rapport à risque, ELISA négatif : que doser ?
 
 @ r61-v70-169-06
 = Sous traitement efficace : que devient la sérologie VIH ? ⇒ Reste positive
@@ -11320,6 +11341,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 ~ Quel accord du patient avant un dépistage du VIH ?
 ~ Interne voulant ajouter le VIH au bilan : que doit-il obtenir ?
 - Accord de l’employeur / Accord du préfet / Accord par notaire
+~ Sérologie VIH d’un hospitalisé : quelle forme d’accord faut-il ?
 
 @ r61-v70-169-18
 = VIH et CD4 bas : quel type de vaccin reste possible ? ⇒ Inactivé
@@ -14335,6 +14357,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Avant quel âge ne pas donner de doxycycline ?
 ~ Dents jaunes et cyclines : quel âge limite ?
 - 3 ans / 18 ans
+~ Doxycycline envisagée chez un enfant : à partir de quel âge l’admet-on ?
 
 @ r61-ainf-r-def1
 = Associer notion et définition ⇒ Associer
@@ -14963,6 +14986,7 @@ x Le médecin traitant prononce l’inaptitude ⇄ Le médecin du travail pronon
 ~ Arrêt depuis des mois : quelle visite avant le retour ?
 ~ Préparer le retour pendant l’arrêt : quelle visite demander ?
 - Visite périodique / Visite de fin de carrière
+~ Maçon arrêté depuis quatre mois pour une lombalgie : quelle visite préparera sa reprise ?
 
 @ r61-hst-u-sp1
 = Audiogramme d’un ouvrier exposé au bruit : aspect débutant typique ? ⇒ Encoche à 4 000 Hz
@@ -16252,6 +16276,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 = Anomalies biologiques d’un syndrome inflammatoire ? ⇒ CRP et fibrinogène élevés ; Élévation des α2-globulines ; Anémie avec ferritine normale ou haute ; Thrombocytose
 ~ Inflammation : que montre la prise de sang ?
 ~ Quels résultats vont avec une inflammation ?
+~ Fièvre et VS accélérée : quelles autres anomalies sanguines vont avec une inflammation ?
 
 @ r61-v70-185-01
 = VS à 100 mm, CRP normale : quelle cause évoquer ? ⇒ Gammapathie monoclonale
@@ -17870,6 +17895,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Infirmière asthmatique au travail : quel produit accuser ?
 ~ Asthme en milieu hospitalier : quel agent courant ?
 - Ciment / Peinture automobile
+~ Aide-soignante qui siffle en nettoyant les chambres : quel produit incriminer ?
 
 @ r61-as-b-rp2
 = Asthme : intérêt principal de la radiographie thoracique ? ⇒ Éliminer un diagnostic différentiel
@@ -17977,6 +18003,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Quels signes définissent une exacerbation d’asthme grave ? ⇒ Parole impossible en phrases ; Fréquence respiratoire > 30/min ; DEP < 50 % de la théorique ; Silence auscultatoire
 ~ Asthme aigu grave : quels signes ?
 ~ Quels éléments font craindre une crise d’asthme grave ?
+~ Asthmatique aux urgences : quels critères classent sa crise en grave ?
 
 @ r61-as-i3-efr1
 = Trouble ventilatoire obstructif aux EFR : vrai ou faux ? ⇒ Vrai/Faux
@@ -18388,6 +18415,7 @@ x Les corticoïdes oraux sont le premier traitement de fond ⇄ Les corticoïdes
 ~ Gants et asthme d’une soignante : quelle matière ?
 ~ Mains qui gonflent sous les gants : quel allergène ?
 - Coton / Persulfates
+~ Rhinite dès l’enfilage des gants, tests cutanés positifs : quel allergène de soignante ?
 
 @ r61-as-w-nc
 = Asthme non contrôlé malgré CSI à dose moyenne : premier point à vérifier ? ⇒ Technique d’inhalation
@@ -18544,6 +18572,7 @@ x L’oxygène monte pendant la crise ⇄ L’oxygène baisse pendant la crise
 ~ Il ne dit qu’un mot à la fois : comment coter sa crise d’asthme ?
 ~ Asthme et parole mot à mot : quelle gravité ?
 - Contrôle partiel / Crise terminée
+~ « Peux… pas… respirer… » : quel degré donner à cette crise d’asthme ?
 
 @ r61-as-y-ur1
 = Traitement de la crise d’asthme : vrai ou faux ? ⇒ Vrai
@@ -18656,6 +18685,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 ~ Farine et asthme : quel métier est en tête ?
 ~ Quel artisan paie le plus lourd tribut à l’asthme au travail ?
 - Jardinier / Plombier / Fleuriste
+~ Rhinite puis sifflements au pétrin, repos le dimanche : quel métier exerce-t-il ?
 
 @ r61-v70-188-07
 = Test de contrôle de l’asthme (ACT) : score de bon contrôle ? ⇒ ≥ 20/25
@@ -19237,6 +19267,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Associer gammaglobulines de l’adulte et interprétation ⇒ Associer
 ~ Gammaglobulines : que signifie chaque taux ?
 ~ Relie le taux à son interprétation.
+~ Électrophorèse d’un adulte : comment lire chaque résultat de gammaglobulines ?
 
 @ r61-dimm-s2-acq1
 = Associer chaque situation au type de déficit immunitaire. ⇒ Appariement
@@ -19941,6 +19972,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Tolérance centrale : comment les clones T dangereux disparaissent-ils ?
 ~ Que subit dans le thymus un lymphocyte T trop affin pour le soi ?
 - Commutation / Phagocytose / Dégranulation
+~ Thymus, lymphocyte reconnaissant trop bien un peptide du soi : quel processus l’élimine ?
 
 @ r61-v70-192-02
 = Cellules T qui freinent l’auto-immunité en périphérie ? ⇒ Régulatrices
@@ -19953,6 +19985,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Auto-immunité : qui est le plus souvent atteint ?
 ~ Dans quel sexe prédominent lupus, Sjögren et Hashimoto ?
 - Enfants des deux sexes / Hommes âgés / Nouveau-nés garçons
+~ Dix patients d’une consultation d’auto-immunité : quel sexe est majoritaire ?
 
 @ r61-v70-192-04
 = Maladie auto-immune systémique avec sécheresse des yeux et de la bouche ? ⇒ Syndrome de Sjögren
@@ -20398,6 +20431,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 = Lupus systémique : atteintes viscérales pronostiques ? ⇒ Glomérulonéphrite proliférative ; Atteinte neurologique centrale ; Atteinte cardiaque
 ~ Lupus : quels organes touchés assombrissent le pronostic ?
 ~ Quelles atteintes rendent un lupus grave ?
+~ Lupus systémique : quelles localisations viscérales engagent la survie ?
 
 @ r61-lup-d-pro2
 = Lupus ancien bien contrôlé : cause majeure de mortalité tardive ? ⇒ Athérome accéléré
@@ -20856,6 +20890,7 @@ x Il est fait de pustules ⇄ Il ne comporte pas de pustules
 ~ Rougeur du centre du visage avec pustules et petits vaisseaux : quel diagnostic ?
 ~ Visage rouge avec papulo-pustules : quelle maladie confondre avec un lupus ?
 - Zona ophtalmique / Eczéma de contact des paupières
+~ Femme de 50 ans, bouffées vasomotrices, joues couperosées et pustules : quelle dermatose ?
 
 @ r61-lup-z2-aan1
 = Anticorps antinucléaires : technique de dépistage ? ⇒ Immunofluorescence indirecte
@@ -21060,24 +21095,28 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ Éruption des joues et du nez du lupus : à quel animal ressemble-t-elle ?
 ~ D’où vient le nom « vespertilio » ?
 - Hibou / Lézard / Serpent
+~ Vespertilio du lupus : quel animal nocturne a donné ce mot ?
 
 @ r61-v70-194-13
 = Érythème du visage touchant les sillons nasogéniens : diagnostic ? ⇒ Dermite séborrhéique
 ~ Rougeur squameuse des plis du nez et des sourcils : quel diagnostic ?
 ~ Quelle dermatose courante atteint les plis nasogéniens que le lupus respecte ?
 - Vitiligo / Psoriasis palmaire / Mélasma
+~ Squames grasses des ailes du nez et des sourcils : quelle dermatose ?
 
 @ r61-v70-194-14
 = Érythème violine des paupières plutôt qu’en ailes de papillon : maladie ? ⇒ Dermatomyosite
 ~ Paupières lilas et faiblesse des cuisses : diagnostic ?
 ~ Quelle maladie donne une rougeur « héliotrope » ?
 - Sclérodermie / Pemphigus / Érysipèle
+~ Rash violacé péri-orbitaire et difficultés à monter les escaliers : quelle maladie ?
 
 @ r61-v70-194-15
 = Lupus cutané aigu localisé : traitement local ? ⇒ Dermocorticoïde
 ~ Rougeur malaire d’un lupus : quelle crème ?
 ~ En plus de l’écran solaire, que mettre sur un vespertilio ?
 - Antifongique / Aciclovir / Métronidazole
+~ Vespertilio isolé chez une patiente lupique : quel topique prescrire ?
 
 @ r61-v70-194-16
 = Livedo physiologique : que fait-il au réchauffement ? ⇒ Disparaît
@@ -21162,6 +21201,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ Quel pli du visage reste sain dans le lupus aigu ?
 ~ Rougeur des joues et du nez après la plage : quelle zone inspecter pour orienter ?
 - Lèvres / Front / Tempes
+~ Éruption lupique en ailes de papillon : quels plis respecte-t-elle ?
 
 @ r61-v70-194-30
 = Livedo physiologique : comment sont les mailles ? ⇒ Fermées et régulières
@@ -21521,6 +21561,7 @@ x Elle débute après 60 ans ⇄ Elle débute en général avant 40 ans
 ~ Artérite temporale : que font les plaquettes ?
 ~ Inflammation des grosses artères : quel compte plaquettaire attendre ?
 - Agrégats plaquettaires artéfactuels / Taux normal bas
+~ Horton : hors CRP, quelle anomalie de l’hémogramme attendre ?
 
 @ r61-acg-s2-exa1
 = Examens diagnostiques de l’artérite à cellules géantes : vrai ou faux ? ⇒ Vrai/Faux
@@ -22000,6 +22041,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ Que montre l’échographie d’une artère temporale enflammée ?
 ~ Quel aspect échographique peut éviter la biopsie dans l’ACG ?
 - Cône d’ombre / Flux inversé / Calcification annulaire
+~ Doppler temporal chez une femme de 76 ans céphalalgique : quelle image cherche-t-on ?
 
 @ r61-v70-195-19
 = PPR sous 15 mg de prednisone : en combien de temps l’amélioration ? ⇒ Quelques jours
@@ -23525,6 +23567,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Hanche douloureuse, SDRC possible : pourquoi une IRM ?
 ~ IRM de hanche dans un SDRC : quelle maladie écarte-t-elle ?
 - Dater le traumatisme / Mesurer la raideur
+~ Hanche douloureuse en fin de grossesse : quelle maladie l’IRM doit-elle écarter ?
 
 @ r61-sdrc-b3-calc1
 = Calcitonine dans le SDRC : raison du retrait de l’indication ? ⇒ Risque de cancer au long cours
@@ -24026,6 +24069,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 ~ IRM du pied en SDRC : quelle anomalie de l’os ?
 ~ Hypersignal T2 diffus du tarse : quelle lésion ?
 - Gaz / Calcification / Métastase
+~ SDRC du pied au troisième mois : que montre la moelle osseuse à l’IRM ?
 
 @ r61-v70-199-23
 = SDRC : traitement physique contre-indiqué ? ⇒ Mobilisation forcée douloureuse
@@ -24292,6 +24336,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 ~ Quelle bactérie infecte le plus les articulations de l’adulte ?
 ~ Arthrite infectieuse à {40-70} ans : quel germe en tête ?
 - Pneumocoque / Kingella kingae
+~ Genou rouge et chaud, liquide purulent, adulte sans contexte : quel germe parier ?
 
 @ r61-epan-r2-cri1
 = Associer chaque cristal à son aspect en lumière polarisée. ⇒ Appariement
@@ -26064,6 +26109,7 @@ x Le lopéramide convient à la dysenterie ⇄ Le lopéramide est à éviter dan
 ~ Furoncles qui reviennent : vrai ou faux ?
 x Le germe est un streptocoque ⇄ Le germe est Staphylococcus aureus
 x Le portage nasal est sans rôle ⇄ Le portage nasal explique des récidives
+~ Furoncles à répétition : quelles affirmations sont exactes ?
 
 @ r61-allg-c-cja1
 = Conjonctivite allergique de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -26440,6 +26486,7 @@ x Le traitement s’arrête dès l’apyrexie ⇄ La durée prescrite est respec
 ~ Synoviale enflammée, les mécanismes : vrai ou faux ?
 + Le tabac favorise les anti-CCP ⇄ L’alcool favorise les anti-CCP
 + Le TNF alpha est une cytokine clé ⇄ L’histamine est une cytokine clé
+~ Origines de la polyarthrite rhumatoïde : quelles affirmations sont exactes ?
 
 @ r61-ei-s2-cpl1
 = Complications de l’endocardite infectieuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -28146,6 +28193,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Combien de malades suffisent pour une TIAC ?
 ~ Repas partagé : à partir de combien de cas déclarer une TIAC ?
 - Trois / Quatre / Huit
+~ Pique-nique et vomissements groupés : quel nombre de malades définit la TIAC ?
 
 @ r61-ist-c3-cegidd1
 = CeGIDD : missions ? ⇒ Dépistage gratuit ; Vaccinations ; Prescription de PrEP
@@ -29144,16 +29192,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quels dispositifs assurent la surveillance de la grippe en France ? ⇒ Réseau Sentinelles ; Santé publique France ; Centre national de référence ; Réseau de l’OMS
 ~ Qui surveille l’épidémie de grippe ?
 ~ Épidémie grippale : quels réseaux la suivent ?
+~ Courbe hebdomadaire des syndromes grippaux : quels organismes la produisent ?
 
 @ r61-voy-fhv
 = Fièvre au retour d’une zone d’épidémie d’Ebola depuis 10 jours : que faire ? ⇒ Isolement immédiat du patient ; Appel du SAMU et de l’infectiologue référent ; Prélèvements en conditions sécurisées ; Recherche du paludisme en parallèle
 ~ Fébrile après un séjour en zone Ebola : quelles mesures ?
 ~ Suspicion d’Ebola : quelle conduite immédiate ?
+~ Humanitaire rentré d’un foyer d’Ebola, 39 °C ce matin : quelles premières mesures ?
 
 @ r61-voy-typhoide
 = Quels éléments orientent vers une typhoïde ? ⇒ Fièvre en plateau à 40 °C ; Tuphos ; Pouls dissocié ; Leuconeutropénie ; Hémocultures positives
 ~ Voyageur fébrile : quand penser à la typhoïde ?
 ~ Fièvre typhoïde : quels indices ?
+~ Retour d’Inde, malade depuis dix jours : quels signes désignent Salmonella Typhi ?
 
 @ edn-198-tophacee
 = Formes sévères de goutte ? ⇒ Goutte tophacée ; Arthropathie destructrice ; Goutte polyarticulaire chronique
@@ -30064,6 +30115,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Allergie aux venins d’hyménoptères : vrai ou faux ? ⇒ Réactions systémiques chez quelques % des adultes, décès rares mais réels
 ~ Piqûres de guêpe et d’abeille, qui réagit ? Vrai ou faux ?
 ~ Fréquence des allergies aux hyménoptères : vrai ou faux ?
+~ Allergie aux guêpes et aux abeilles : quelles données sont exactes ?
 
 @ r61-ioa-epid
 = Épidémiologie des IOA : vrai ou faux ? ⇒ S. aureus en tête, terrain âgé et diabétique
@@ -30780,11 +30832,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque facteur à ce qu’il favorise ⇒ Appariement
 ~ Asthme : quel danger annonce chaque facteur ?
 ~ Relie chaque facteur d’asthme à sa conséquence.
+~ Suivi d’un asthmatique : à quelle conséquence mène chaque facteur ?
 
 @ r61-eaux-w2-tia1
 = Associer chaque tableau de TIAC à son agent probable. ⇒ Appariement
 ~ Intoxication alimentaire : quel agent pour quels signes ?
 ~ Relie chaque tableau après repas à son germe.
+~ Après un banquet : quel agent derrière chaque délai et chaque symptôme ?
 
 @ r61-vihi-io-ttt
 = Associe chaque infection opportuniste à son traitement. ⇒ Pneumocystose : cotrimoxazole ; toxoplasmose : pyriméthamine-sulfadiazine ; cryptococcose : amphotéricine B-flucytosine
@@ -30805,6 +30859,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque parasite à son expression ou son traitement ⇒ Appariement
 ~ Parasites sexuellement transmis : quel trait pour chacun ?
 ~ Relie chaque parasite génital à ce qu’il provoque.
+~ Parasitoses génitales : quelle manifestation ou quel remède pour chacune ?
 
 @ r61-voy-courbe
 = Associez chaque courbe thermique à l’infection qu’elle évoque. ⇒ Plateau à 40 °C, pouls dissocié → typhoïde
@@ -31440,6 +31495,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Classez ces problèmes de santé du voyageur du plus fréquent au moins fréquent. ⇒ Diarrhée, infection respiratoire, dermatose, paludisme
 ~ Voyageurs malades : quel problème est le plus fréquent, puis lesquels ?
 ~ Range ces maladies de voyage par fréquence décroissante.
+~ Consultation du retour de voyage : quel ordre de fréquence pour ces quatre problèmes ?
 
 @ r61-vihi-a-cyc1
 = Cycle de réplication du VIH : étapes ? ⇒ Attachement gp120-CD4
@@ -35401,6 +35457,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que faut-il ajouter au céfotaxime pour couvrir Listeria ?
 ~ Femme de 74 ans, LCS trouble à bacilles Gram positif : quelle molécule manque au céfotaxime ?
 - Doxycycline / Azithromycine / Fidaxomicine
+~ Méningite du sujet immunodéprimé : quelle bêtalactamine ajouter contre Listeria ?
 
 @ r61-v71-151-08
 = Quel carbapénème préfère-t-on dans une infection du système nerveux ? ⇒ Méropénem
@@ -35817,6 +35874,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que faut-il de plus qu’une infection pour parler de sepsis ?
 ~ Pyélonéphrite, créatinine doublée, confusion : qu’est-ce qui fait le sepsis ?
 - Frissons répétés / Douleur vive / CRP au-dessus de 200
+~ Pneumonie avec score SOFA augmenté de deux points : que traduit cette hausse ?
 
 @ r61-v71-158-06
 = Sepsis pédiatrique : quel score a remplacé les anciens critères en 2024 ? ⇒ Phoenix
@@ -36006,6 +36064,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ À quoi ressemblent les macules de Janeway ?
 ~ Fièvre et souffle, taches rouges des paumes, sans gêne : quelle description ?
 - Croûteuses, au visage / Vésiculeuses, au tronc / Bulleuses, aux jambes
+~ Nodules d’Osler douloureux, macules de Janeway : comment sont ces dernières ?
 
 @ r61-v71-152-25
 = Quel diagnostic suspecter devant toute fièvre avec une valve qui fuit soudain ? ⇒ Endocardite infectieuse
@@ -36025,24 +36084,28 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Comment une végétation mitrale provoque-t-elle un AVC ?
 ~ 38,9 °C, prothèse aortique, main droite inerte ce matin : quel mécanisme ?
 - Vasospasme cérébral / Dissection carotidienne / Compression abcédée
+~ Fièvre, souffle, hémiplégie brutale : quel mécanisme relie valve et cerveau ?
 
 @ r61-v71-152-28
 = AVC ischémique sur infection de valve : quelle place pour l’altéplase ? ⇒ Contre-indiquée
 ~ Peut-on injecter un thrombolytique à un patient porteur d’une végétation infectée ?
 ~ AVC de deux heures, fièvre, végétation mitrale : que penser de l’altéplase ?
 - Obligatoire / Préférée à la thrombectomie / Différée de six heures
+~ Endocardite et AVC de moins de 4 h 30 : que faire de la thrombolyse ?
 
 @ r61-v71-152-29
 = Infection valvulaire : quelle anomalie urinaire trahit une atteinte glomérulaire ? ⇒ Hématurie microscopique
 ~ Que montre l’ECBU d’une glomérulonéphrite d’endocardite ?
 ~ Végétation aortique, créatinine à 160, bandelette positive : que confirme l’ECBU ?
 - Cétonurie / Bilirubinurie / Pyurie abactérienne
+~ Endocardite et bandelette urinaire : quelle anomalie confirme le rein touché ?
 
 @ r61-v71-152-30
 = Végétation du cœur droit : quels symptômes occupent le premier plan ? ⇒ Pulmonaires
 ~ Endocardite d’un injecteur : quel tableau domine ?
 ~ Injecteur, 40 °C, points de côté, trois nodules excavés : quels signes dominent ?
 - Ophtalmologiques / Digestifs / Oculomoteurs
+~ Endocardite tricuspide : quels symptômes dominent le tableau ?
 
 @ r61-v71-152-31
 = Quelle douleur rhumatologique peut inaugurer une infection de valve ? ⇒ Lombalgie
@@ -36062,6 +36125,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Le tétanos laisse-t-il une protection durable ?
 ~ Il sort de réanimation après un tétanos, carnet perdu : est-il protégé ?
 - Oui, si forme généralisée / Oui, après sérologie / Oui, pour cinq ans
+~ Tétanos guéri : l’immunité est-elle acquise ?
 
 @ r61-v71-160-03
 = Comment classer au Gram et selon l’oxygène l’agent du tétanos ? ⇒ Bacille Gram positif anaérobie strict
@@ -38768,6 +38832,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel profil d’électrophorèse accompagne une pneumonie franche ?
 ~ CRP à 180, albumine à 29 : quelle anomalie du tracé attendre ?
 - Hypo-bêta / Bande oligoclonale / Tracé normal
+~ Syndrome inflammatoire aigu : quelle bande de l’électrophorèse s’élève ?
 
 @ r61-v71-181-01
 = OGM, ondes, nanoparticules : quel principe invoque-t-on face au doute scientifique ? ⇒ Principe de précaution

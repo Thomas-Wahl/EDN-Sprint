@@ -183,6 +183,7 @@
 = Ordonne la prise en charge d’un strabisme avec amblyopie. ⇒ Correction optique, amblyopie, chirurgie
 ~ Enfant qui louche avec un œil faible : dans quel ordre traiter ?
 ~ Strabisme et amblyopie : remets les traitements en ordre.
+~ Strabisme de la petite enfance avec œil paresseux : quelles étapes successives ?
 
 @ r61-strab-depistage
 = Tests de dépistage d’un strabisme chez un nourrisson ? ⇒ Reflets cornéens ; Test de l’écran ; Lueur pupillaire ; Réaction à l’occlusion alternée
@@ -231,6 +232,7 @@
 ~ Un enfant louche : quelle tumeur chercher au fond d’œil ?
 ~ Strabisme : quel cancer ne pas rater ?
 - Mélanome de la paupière / Lymphome du cou
+~ Nourrisson qui louche, pupille blanche sur les photos : que chercher d’urgence ?
 
 @ r61-strab-q2-fo1
 = Strabisme de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -650,6 +652,7 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 ~ Poids puis taille qui cassent : dans quelle direction chercher ?
 ~ Courbe de poids qui chute la première : quelle famille de causes ?
 - Achondroplasie / Excès de cortisol
+~ Carnet de santé : le poids fléchit six mois avant la taille. Où chercher ?
 
 @ r61-rcsp-q2-ao1
 = Âge de l’enfant et radiographie de l’âge osseux : appariez. ⇒ Appariement
@@ -746,12 +749,14 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Petit, à −2 DS, courbe régulière, parents petits : que conclure ?
 ~ Enfant de parents petits qui suit son couloir : quelle explication ?
 - Syndrome de Turner / Rachitisme
+~ Père 1,62 m, mère 1,50 m, fils petit mais régulier : quelle hypothèse ?
 
 @ r61-rcsp-z-vit
 = Petite taille : élément le plus évocateur d’une cause organique ? ⇒ Cassure de la vitesse de croissance
 ~ Enfant petit : quel signe inquiète le plus ?
 ~ Quand une petite taille cache-t-elle une maladie ?
 - Taille au 10e percentile / Parents de taille moyenne
+~ Deux enfants petits : quel tracé de taille fait explorer l’un et pas l’autre ?
 
 @ r61-rcsp-z2-tc1
 = Taille cible d’un garçon : formule ? ⇒ (Père + mère + 13) / 2
@@ -4055,6 +4060,7 @@ x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
 ~ Décrire un délire : que sais-tu ?
 ~ Délire : thème, mécanisme, adhésion. Tri du vrai et du faux.
 + La persécution est un thème ⇄ La persécution est un mécanisme
+~ Sémiologie du délire : quelles affirmations sont exactes ?
 
 @ r61-scz-g3-dd1
 = Premier épisode psychotique : bilan biologique de base ? ⇒ TSH ; Calcémie ; Sérologies VIH et syphilis
@@ -4319,6 +4325,7 @@ x Une idée obsédante est vécue comme étrangère à soi ⇄ Une idée obséda
 = Associe chaque axe d’analyse d’un délire à un exemple. ⇒ Thème : persécution ; mécanisme : hallucination
 ~ Décrire un délire : quel exemple pour quelle question ?
 ~ Relie chaque caractère du délire à un exemple.
+~ Patient délirant : à quelle dimension correspond chaque observation ?
 
 @ r61-scz-v-desorg
 = Signes du syndrome de désorganisation ? ⇒ Barrages ; Néologismes ; Rires immotivés
@@ -4479,6 +4486,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Se croire aimé d’un inconnu célèbre : quel délire ?
 ~ Quel délire comporte espoir, dépit puis rancune ?
 - Référence / Mysticisme / Hypocondrie
+~ Elle attend chaque soir le présentateur du journal, sûre de son amour : quel délire ?
 
 @ r61-v70-063-11
 = Psychose débutante : délai moyen avant les premiers soins ? ⇒ 1 à 2 ans
@@ -4778,6 +4786,7 @@ x Le retentissement est majeur ⇄ Le retentissement reste limité
 ~ D’où vient la maladie bipolaire ? Vrai ou faux ?
 ~ Causes du trouble bipolaire : que sais-tu ?
 + Le manque de sommeil peut déclencher un épisode ⇄ Le manque de sommeil protège d’un épisode
+~ Origine du trouble bipolaire : quelles affirmations sont exactes ?
 
 @ r61-bip-o-eti2
 = Facteur déclenchant d’un épisode maniaque à surveiller ? ⇒ Privation de sommeil
@@ -8158,6 +8167,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Description et trouble : appariez. ⇒ Appariement
 ~ Plaintes du corps : quel trouble pour quelle description ?
 ~ Relie chaque tableau à son trouble.
+~ Somatisation et diagnostics proches : quel nom pour chaque description ?
 
 @ r61-tsom-non-medic
 = Thérapeutiques non médicamenteuses indiquées ? ⇒ Thérapie cognitivo-comportementale ; Kinésithérapie dans les troubles fonctionnels moteurs ; Activité physique graduée ; Psychoéducation
@@ -11187,6 +11197,7 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 = Médicament et atteinte visuelle : appariez. ⇒ Appariement
 ~ Quel médicament abîme quoi dans l’œil ?
 ~ Relie chaque médicament à son danger pour la vue.
+~ Iatrogénie oculaire : quelle atteinte pour quelle molécule ?
 
 @ r61-vis-r3-aff1
 = Cécité de l’œil droit par atteinte du nerf optique : réflexes de cet œil ? ⇒ Direct aboli, consensuel conservé
@@ -11506,6 +11517,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Maladie de Horton avec cécité d’un œil : que donner sans attendre ?
 ~ Cécité brutale et CRP haute chez un sujet âgé : quel traitement sans délai ?
 - Anticoagulation curative / Laser rétinien
+~ Claudication de la mâchoire puis œil éteint à 78 ans : que débuter immédiatement ?
 
 @ r61-avis-h-aura1
 = Aura migraineuse visuelle : vrai ou faux ? ⇒ Extension progressive en quelques minutes
@@ -11536,6 +11548,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Examen ophtalmologique et indication : appariez. ⇒ Appariement
 ~ Quel examen d’ophtalmologie pour quel usage ?
 ~ Relie chaque examen de l’œil à ce qu’il montre.
+~ Consultation d’ophtalmologie : à quoi sert chaque examen ?
 
 @ r61-avis-j-mono1
 = Diplopie persistant à l’occlusion de l’œil sain : origine ? ⇒ Atteinte du globe
@@ -11569,12 +11582,14 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Profil clinique et neuropathie optique : appariez. ⇒ Appariement
 ~ Nerf optique malade : quel profil pour quelle cause ?
 ~ Relie chaque patient à sa neuropathie optique.
+~ Atteinte du nerf optique : quelle cause évoque chaque tableau ?
 
 @ r61-avis-o-no2
 = NOIA avec papille pâle et céphalées chez un sujet âgé : évoquer ? ⇒ Maladie de Horton
 ~ Papille pâle et gonflée, mal de tête, sujet âgé : à quoi penser ?
 ~ NOIA chez un sujet âgé céphalalgique : quelle artérite ?
 - Artérite de Takayasu / Diabète débutant
+~ Œdème papillaire pâle à 80 ans, cuir chevelu sensible : quelle vascularite traiter d’urgence ?
 
 @ r61-avis-o-rpm1
 = Éclairage de l’œil droit : pas de réaction ; œil gauche : myosis bilatéral. Lésion ? ⇒ Voie afférente droite
@@ -11629,12 +11644,14 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Rétine qui se décolle : que sais-tu ?
 ~ Déchirure puis décollement de la rétine : vrai ou faux ?
 + La forte myopie y expose ⇄ La forte hypermétropie y expose
+~ Décollement de rétine par déchirure : quelles affirmations sont exactes ?
 
 @ r61-avis-u-dr2
 = Myope, éclairs lumineux puis voile noir montant depuis le bas : diagnostic ? ⇒ Décollement de rétine
 ~ Éclairs puis rideau noir chez un myope : que craindre ?
 ~ Un voile monte dans la vue après des flashs : quel diagnostic ?
 - Cataracte / DMLA atrophique
+~ Myope de 55 ans, pluie de suie puis ombre qui gagne : quel diagnostic ?
 
 @ r61-avis-w-aura
 = Aura migraineuse visuelle : durée habituelle ? ⇒ 5 à 60 minutes
@@ -11677,12 +11694,14 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Macula rouge cerise après une perte de vision subite : cause ?
 ~ Rétine pâle à la suite d’une cécité soudaine : quel diagnostic ?
 - Hémorragie du vitré / Névrite optique / Papillite
+~ Œil aveugle depuis une heure, rétine laiteuse, point rouge maculaire : quel accident vasculaire ?
 
 @ r61-v70-082-02
 = Fond d’œil : hémorragies en flammèches diffuses et veines dilatées. Diagnostic ? ⇒ Occlusion de la veine centrale
 ~ Rétine criblée d’hémorragies, veines tortueuses : que s’est-il passé ?
 ~ Baisse de vision au réveil chez un hypertendu, flammèches au fond d’œil : cause ?
 - DMLA sèche / Neuropathie ischémique / Uvéite
+~ Hypertendu, vision floue au réveil, rétine tachée de sang : quel vaisseau est bouché ?
 
 @ r61-v70-082-03
 = Aura visuelle de la migraine : quelle région du cerveau est en cause ? ⇒ Cortex occipital
@@ -12476,6 +12495,7 @@ x On arrête les gouttes quand la vue est bonne ⇄ On garde les gouttes même s
 = Médicaments à risque de déclencher une crise chez un patient à angle étroit ? ⇒ Amitriptyline ; Scopolamine ; Collyre à la tropicamide ; Hydroxyzine
 ~ Hypermétrope à angle fermable : quels médicaments éviter ?
 ~ Quels produits peuvent fermer un angle étroit ?
+~ Chambre antérieure étroite : lesquels de ces produits refuser ?
 
 @ r61-glc-v-def
 = Neuropathie optique progressive, excavation papillaire, angle ouvert ? ⇒ Glaucome chronique
@@ -12633,12 +12653,14 @@ x La vision reste normale ⇄ La vision chute
 ~ Glaucome débutant : quelle zone du champ visuel est touchée d’abord ?
 ~ Champ visuel du glaucome débutant : où commence le déficit ?
 - Centre exact / Moitié supérieure entière / Un œil sur deux
+~ Premier scotome d’un glaucome à angle ouvert : dans quelle zone ?
 
 @ r61-v70-084-02
 = Excavation papillaire : rapport cup/disc suspect ? ⇒ > 0,5
 ~ Papille creusée : à partir de quel rapport excavation/disque s’inquiéter ?
 ~ Quel rapport cup/disc fait évoquer un glaucome ?
 - > 0,3 / > 0,05 / > 2
+~ Fond d’œil de dépistage : quelle excavation de la papille est suspecte ?
 
 @ r61-v70-084-03
 = Particularité cornéenne qui augmente le risque de glaucome ? ⇒ Cornée fine
@@ -12726,12 +12748,14 @@ x La vision reste normale ⇄ La vision chute
 ~ Quelle structure est responsable de l’obstacle dans le glaucome chronique ?
 ~ Où l’écoulement de l’humeur aqueuse est-il freiné, angle ouvert ?
 - Iris / Vitré / Cornée
+~ Glaucome chronique : quelle passoire de l’angle s’encrasse ?
 
 @ r61-v70-084-17
 = Affirmer que l’angle est ouvert : par quel examen ? ⇒ Gonioscopie
 ~ Comment visualiser l’angle iridocornéen ?
 ~ Quel examen distingue angle ouvert et angle fermé ?
 - Champ visuel / Pachymétrie / Tonométrie
+~ Verre de contact à miroir posé sur la cornée : quel examen de l’angle ?
 
 @ r61-v70-084-18
 = Collyre aux prostaglandines : comment baisse-t-il la pression ? ⇒ Écoulement uvéoscléral accru
@@ -12757,6 +12781,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quel fluide de l’œil cause l’hypertonie par défaut d’évacuation ?
 ~ Pression oculaire à 28 mmHg, angle ouvert : quel liquide s’accumule ?
 - Liquide sous-rétinien / Lymphe / Liquide cérébrospinal
+~ Corps ciliaire qui sécrète, angle qui draine mal : quel liquide en cause ?
 
 @ r61-v70-084-22
 = Cécité dans le monde : quelle place pour le glaucome ? ⇒ Deuxième cause
@@ -13274,6 +13299,7 @@ x La vision reste normale ⇄ La vision chute
 = Tamponnement antéropostérieur : risques ? ⇒ Malaise vagal ; Désaturation ; Nécrose narinaire
 ~ Double tamponnement du nez : quels risques ?
 ~ Méchage antérieur et postérieur : que surveiller ?
+~ Patient hospitalisé avec mèches nasales antérieures et postérieures : quelles complications redouter ?
 
 @ r61-epis-n2-trt1
 = Épistaxis : mesures de la prise en charge graduée ? ⇒ Patient assis penché en avant ; Cautérisation au nitrate d’argent ; Correction de l’hémostase
@@ -17189,12 +17215,14 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Radio du dos pour une hernie : quel intérêt ?
 ~ Voir une hernie discale sur des radios : quel apport ?
 - Mesure de sa taille / Repérage de l’étage atteint
+~ « Faites-moi une radio pour ma hernie » : quel apport espérer ?
 
 @ r61-rad-b-ex3
 = Radiculalgie atypique, doute sur une plexopathie : examen ? ⇒ ENMG
 ~ Racine ou plexus ? Quel examen tranche ?
 ~ Douleur de membre atypique : quel examen pour localiser le nerf atteint ?
 - Doppler artériel / Dosage des CPK
+~ Douleur du bras après radiothérapie, plexus ou racine : quel examen électrique ?
 
 @ r61-rad-b3-grav1
 = Canal carpien : signes de gravité ? ⇒ Amyotrophie thénarienne ; Déficit sensitif permanent ; Dénervation à l’ENMG
@@ -17279,6 +17307,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Diagnostics différentiels d’une sciatique ? ⇒ Coxarthrose ; Artériopathie des membres inférieurs ; Méralgie paresthésique ; Tendinopathie du moyen fessier
 ~ Mal de cuisse ou de jambe : qu’est-ce qui imite une sciatique ?
 ~ Fausse sciatique : quelles causes ?
+~ Douleur de jambe sans conflit discal : quels diagnostics envisager ?
 
 @ r61-rad-exam
 = Vrai ou faux sur l’imagerie d’une radiculalgie lombaire ⇒ Pas d’imagerie d’emblée si commune
@@ -17391,6 +17420,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Pied qui tombe : quel signe désigne la racine L5 ?
 ~ L5 ou fibulaire : quel mouvement du pied les départage ?
 - Flexion plantaire déficitaire / Extension du genou déficitaire
+~ Steppage : quel testing oriente vers la racine plutôt que vers le col fibulaire ?
 
 @ r61-rad-n3-can1
 = Syndrome du canal carpien : signes évocateurs ? ⇒ Paresthésies nocturnes des 3 premiers doigts ; Test de Phalen positif ; Amyotrophie thénarienne
@@ -18343,12 +18373,14 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Oreille normale mais douloureuse chez un buveur fumeur : que craindre ?
 ~ Mal d’oreille sans lésion, homme de {50-70} ans qui fume : que redouter ?
 - Maladie de Ménière / Presbyacousie
+~ Douleur d’oreille depuis six semaines, tympan normal, gros fumeur : quelle cause redouter ?
 
 @ r61-avf-u-oreil2
 = Otalgie intense, douleur à la pression du tragus et à la traction du pavillon : diagnostic ? ⇒ Otite externe
 ~ Tirer l’oreille réveille la douleur : quel diagnostic ?
 ~ Baignade puis oreille très douloureuse au toucher : quelle otite ?
 - Mastoïdite / Otospongiose
+~ Vacances à la piscine, tragus exquis, conduit gonflé : quel diagnostic ?
 
 @ r61-cfac-m-den1
 = Rage de dents pulsatile, nocturne, calmée par le froid : diagnostic ? ⇒ Pulpite
@@ -22873,18 +22905,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Attaques de panique connues : faut-il refaire des examens ?
 ~ Nouvelle crise typique d’un trouble panique : quel bilan ?
 - Bilan thyroïdien à chaque crise / Épreuve d’effort annuelle / EEG systématique
+~ Cinquième passage aux urgences pour panique, examen normal : que prescrire comme bilan ?
 
 @ r61-taba-csp
 = Groupe où la prévalence du tabagisme est la plus élevée en France ? ⇒ Personnes au chômage
 ~ Quelle catégorie de Français fume le plus ?
 ~ Tabac : quelle situation professionnelle est la plus touchée ?
 - Agriculteurs / Enseignants / Professions libérales
+~ Inégalités sociales et tabac : dans quel groupe fume-t-on le plus ?
 
 @ r61-abzd-u3-epi1
 = Benzodiazépines en France : problème épidémiologique principal ? ⇒ Durées prolongées au-delà des recommandations
 ~ Que reproche-t-on à l’usage français des benzodiazépines ?
 ~ Benzodiazépines : quel mésusage domine en France ?
 - Vente libre en pharmacie / Usage limité à l’hôpital / Doses trop faibles
+~ Rapport de l’ANSM sur les anxiolytiques : quel mésusage français est pointé ?
 
 @ r61-mig-declench
 = Facteurs déclenchants classiques d’une crise de migraine ? ⇒ Repas sauté ; Règles ; Grasse matinée ; Alcool
@@ -23806,6 +23841,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Trouble de la sexualité : questions à poser ? ⇒ Caractère situationnel ou généralisé ; Médicaments en cours ; Contexte de couple
 ~ Difficulté sexuelle : que demander au patient ?
 ~ Plainte sexuelle : comment conduire l’interrogatoire ?
+~ « Docteur, au lit, ça ne va plus » : quelles questions poser ?
 
 @ r61-psag-psychotropes
 = Règles de prescription des psychotropes chez le sujet âgé ? ⇒ Commencer à faible dose ; Surveiller la natrémie sous ISRS ; Éviter les tricycliques ; Antipsychotique à faible dose et durée courte
@@ -24884,11 +24920,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Évolution du tabagisme en France : vrai ou faux ? ⇒ Baisse nette depuis 2016 ; environ un quart des adultes fument encore
 ~ Fumeurs en France, la tendance : vrai ou faux ?
 ~ Tabagisme français depuis dix ans : vrai ou faux ?
+~ Baromètre de Santé publique France sur le tabac : quelles affirmations sont exactes ?
 
 @ r61-p66-tspt-prev
 = Épidémiologie du TSPT : vrai ou faux ? ⇒ Minorité des exposés ; risque maximal après violence intentionnelle
 ~ Stress post-traumatique : qui est touché ? Vrai ou faux ?
 ~ Fréquence du TSPT après un traumatisme : vrai ou faux ?
+~ État de stress post-traumatique : quelles données épidémiologiques sont exactes ?
 
 @ r61-tdpe-o-dsm1
 = Trouble délirant (DSM-5) : vrai ou faux ? ⇒ Évaluer
@@ -25391,6 +25429,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque diagnostic différentiel d’une sciatique à son indice. ⇒ Appariement
 ~ Sciatique ou pas : quel indice pour chaque diagnostic ?
 ~ Relie chaque fausse sciatique à son signe.
+~ Douleur du membre inférieur : quel détail oriente vers quel diagnostic ?
 
 @ lot-075-04
 = Associe chaque composant de la fumée à sa toxicité principale. ⇒ Nicotine : dépendance ; goudrons : cancers ; CO : hypoxie ; irritants : BPCO
@@ -26231,6 +26270,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Sonde à double ballonnet : étapes ? ⇒ Introduction par la narine
 ~ Épistaxis grave : comment poser une sonde à double ballonnet ?
 ~ Ordonne la mise en place d’un double ballonnet nasal.
+~ Saignement nasal postérieur : quels gestes successifs avec une sonde à deux ballonnets ?
 
 @ r61-pra-c-pha1
 = Syndrome de Guillain-Barré : phases ? ⇒ Extension
@@ -29298,6 +29338,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle action suit un repérage positif chez un buveur non dépendant ?
 ~ AUDIT-C à 6, aucune dépendance, consultation presque finie : que proposer ?
 - Injonction de soins / Hospitalisation / Groupe d’entraide
+~ Cinq à dix minutes de conseils à un buveur excessif : quel nom ?
 
 @ r61-v71-076-07
 = Quel test d’alcool se limite aux questions sur la fréquence et la quantité ? ⇒ AUDIT-C
@@ -29661,6 +29702,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Comment examiner une tuméfaction sous la mandibule ?
 ~ Masse sous-mandibulaire, glande ou adénopathie : quel geste au cabinet ?
 - Diapason / Fibroscopie / Otoscopie
+~ Un doigt dans la bouche, l’autre sous le menton : quel examen ?
 
 @ r61-v71-090-13
 = Que signifie une paralysie faciale avec un nodule de la parotide ? ⇒ Malignité
@@ -30208,12 +30250,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que demander quand une dépression résiste à deux traitements ?
 ~ Sertraline puis venlafaxine, six semaines chacune, toujours alitée : que faire ?
 - Imagerie cérébrale seule / Cure thermale / Benzodiazépine au long cours
+~ Dépression résistante à deux antidépresseurs successifs : que demander ?
 
 @ r61-v71-066-38
 = Déprimé ayant connu dix jours d’euphorie sans sommeil : quel trouble ? ⇒ Trouble bipolaire
 ~ Quel trouble chercher avant toute ordonnance d’antidépresseur ?
 ~ Dépression à 23 ans, mère sous lithium, été très agité : quel trouble ?
 - Trouble délirant / Trouble panique / Trouble obsessionnel
+~ Avant un antidépresseur, épisode d’exaltation retrouvé à l’interrogatoire : quel diagnostic ?
 
 @ r61-v71-066-39
 = Quel trouble mêle soucis permanents, tension musculaire et insomnie ? ⇒ Trouble anxieux généralisé
@@ -30279,6 +30323,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel kyste salivaire soulève un côté du plancher buccal ?
 ~ 15 ans, boule translucide sous la langue, aucune douleur : quel nom ?
 - Kyste dentaire / Lymphangiome / Hémangiome
+~ Tuméfaction bleutée du plancher buccal, d’origine salivaire : quel nom imagé ?
 
 @ r61-v71-090-29
 = Masse de la parotide : quel risque fait éviter la biopsie ouverte ? ⇒ Dissémination tumorale
@@ -30766,6 +30811,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Pourquoi paralyser le muscle ciliaire avant de mesurer la vue ?
 ~ « Pourquoi ces gouttes qui rendent flou ? » demande la mère : que répondre ?
 - Colorer la rétine / Traiter l’amblyopie / Calmer l’enfant
+~ Enfant hypermétrope avant l’examen de la vue : que vise l’instillation de cycloplégique ?
 
 @ r61-v71-052-02
 = Strabisme convergent accommodatif : quel défaut optique corriger ? ⇒ Hypermétropie
@@ -30779,6 +30825,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel est le but du fond d’œil chez l’enfant strabique ?
 ~ 18 mois, louche depuis un mois, dilatation prévue : dans quel but ?
 - Dépister une allergie / Évaluer la vision des couleurs / Mesurer la pression
+~ Œil dévié apparu chez un enfant de 2 ans : à quoi sert la dilatation ?
 
 @ r61-v71-090-31
 = Calcul mobile de 3 mm du canal submandibulaire : quelle technique mini-invasive ? ⇒ Sialendoscopie
@@ -30838,6 +30885,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel examen chiffre l’hypermétropie cachée d’un petit strabique ?
 ~ Fillette de 3 ans, œil qui part en dedans, collyre prescrit : pour quel examen ?
 - Topographie cornéenne / Test de Lang seul / Électrorétinogramme
+~ Collyre à l’atropine cinq jours avant le rendez-vous : pour préparer quel examen ?
 
 @ r61-v71-091-15
 = Ptosis et diplopie variables dans la journée : quel site est atteint ? ⇒ Jonction neuromusculaire
@@ -31795,30 +31843,35 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelles deux maladies de l’œil un collyre à la dexaméthasone peut-il provoquer ?
 ~ Eczéma palpébral, crème puissante chaque soir depuis un an : quels risques oculaires ?
 - Uvéite et sclérite / Presbytie et nystagmus / Orgelet et trichiasis
+~ Corticoïdes en collyre pendant des mois : quelles deux complications de l’œil ?
 
 @ r61-v71-081-16
 = Dépôts de la maladie de Fabry ou de l’amiodarone : quelle structure de l’œil ? ⇒ Cornée
 ~ Quel tissu transparent se charge de dépôts en tourbillon ?
 ~ Halos nocturnes sous un antiarythmique iodé : quelle structure regarder ?
 - Choroïde / Conjonctive / Nerf optique
+~ Amiodarone au long cours : où l’ophtalmologiste voit-il des dépôts ?
 
 @ r61-v71-081-17
 = Test d’Ishihara sous quadrithérapie antituberculeuse : quelle anomalie cherche-t-on ? ⇒ Dyschromatopsie rouge-vert
 ~ Quel trouble des couleurs annonce une névrite optique toxique ?
 ~ Tuberculeux traité, il confond les fils électriques : quelle anomalie ?
 - Scotome scintillant / Héméralopie / Métamorphopsies
+~ Éthambutol depuis deux mois : quel trouble de la vision colorée dépister ?
 
 @ r61-v71-081-18
 = Cyanopsie après un traitement de l’érection : que voit le patient ? ⇒ Vision bleutée
 ~ Inhiber la phosphodiestérase de la rétine : quelle teinte perçoit le patient ?
 ~ Une heure après un comprimé pour l’érection, tout paraît teinté : comment ?
 - Vision déformée / Vision floue de près / Vision nocturne abolie
+~ Sildénafil : quel effet indésirable sur les couleurs ?
 
 @ r61-v71-081-19
 = Maculopathie des antipaludéens de synthèse : quels examens la dépistent ? ⇒ Champ visuel et OCT
 ~ Quels tests ophtalmologiques suivent un lupique traité depuis six ans ?
 ~ Lupus traité depuis 2018, aucune gêne : que fait l’ophtalmologiste chaque année ?
 - Angiographie et tonométrie / Fond d’œil et skiascopie / Test de Schirmer et réfraction
+~ Hydroxychloroquine depuis cinq ans : quels examens de la rétine demander ?
 
 @ r61-v71-067-28
 = Denver, ABA, TEACCH : de quelle famille de soins s’agit-il ? ⇒ Interventions éducatives et comportementales précoces

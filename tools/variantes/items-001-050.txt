@@ -838,6 +838,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Infection attrapée à l’hôpital : dès quel handicap l’ONIAM paie-t-il ?
 ~ Quel taux d’atteinte permanente fait intervenir la solidarité nationale ?
 - 10 % / 100 %
+~ Septicémie nosocomiale : au-delà de quel taux de séquelles l’ONIAM indemnise-t-il ?
 
 @ r61-resp-m-typ1
 = Associer responsabilité et finalité ⇒ Associer
@@ -856,12 +857,14 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Responsabilité administrative du praticien hospitalier : caractéristiques ? ⇒ Recours préalable auprès du directeur ; Tribunal administratif ; Prescription de 10 ans
 ~ Un patient attaque un hôpital public : quelles règles s’appliquent ?
 ~ Hôpital public mis en cause : que faut-il retenir ?
+~ Action en indemnisation contre un CHU : quelles affirmations sont exactes ?
 
 @ r61-resp-r-adm2
 = Praticien hospitalier, faute personnelle d’une extrême gravité : responsabilité ? ⇒ Civile personnelle
 ~ Faute détachable du service : qui paie ?
 ~ Un médecin hospitalier commet une faute inexcusable : quelle responsabilité ?
 - Aucune, l’hôpital couvre tout / Celle du chef de pôle
+~ Chirurgien du CHU opérant ivre : sur quelle responsabilité peut-il être condamné ?
 
 @ r61-resp-w2-noso1
 = Associer chaque situation au délai définissant l’infection nosocomiale. ⇒ Appariement
@@ -1040,6 +1043,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Cancer grave, le patient ne s’oppose pas : que dire au conjoint ?
 ~ Que peut apprendre un proche d’un malade grave ?
 - Le mot de passe du dossier en ligne / L’histoire médicale complète
+~ Mari inquiet dans le couloir, pronostic grave, patiente d’accord : que lui dire ?
 
 @ r61-droi-h-info1
 = Information médicale du patient : vrai ou faux ? ⇒ Risques découverts après l’acte signalés
@@ -1797,6 +1801,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Prélever un organe après un décès : que suppose la loi ?
 ~ Défunt sans refus connu : quelle règle pour le don d’organes ?
 - Inscription obligatoire comme donneur / Autorisation d’un juge
+~ Coordination de prélèvement, famille reçue : sur quel régime légal s’appuie le don ?
 
 @ r61-ethi-b-don2
 = Refus du don exprimé oralement de son vivant : valeur ? ⇒ Valable si un proche en témoigne
@@ -1885,6 +1890,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Quatre principes de l’éthique biomédicale ? ⇒ Autonomie ; Bienfaisance ; Non-malfaisance ; Justice
 ~ Éthique biomédicale : quels sont les grands principes ?
 ~ Beauchamp et Childress : quels principes ?
+~ Dilemme en réunion d’éthique : quels principes met-on en balance ?
 
 @ r61-ethi-m-pri2
 = « Primum non nocere » : principe ? ⇒ Non-malfaisance
@@ -2002,12 +2008,14 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Éthique médicale nord-américaine de 1979 : combien de grands principes ?
 ~ Principisme : quel nombre de principes ?
 - 3 / 6 / 12
+~ Autonomie, justice et les autres : combien de principes au total ?
 
 @ r61-v70-009-02
 = « D’abord ne pas nuire » : quel principe éthique ? ⇒ Non-malfaisance
 ~ Renoncer à un acte plus dangereux qu’utile : quel principe ?
 ~ Quel principe correspond à primum non nocere ?
 - Solidarité / Dignité / Équité
+~ Arrêter une chimiothérapie devenue plus toxique qu’efficace : quel principe éthique ?
 
 @ r61-v70-009-03
 = Personne de confiance : peut-elle consentir à la place du patient ? ⇒ Non, elle témoigne
@@ -4996,6 +5004,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Assurance maladie du régime général : missions ? ⇒ Négociation des conventions ; Indemnités journalières ; Lutte contre la fraude
 ~ Que fait l’Assurance maladie ?
 ~ Régime général : de quoi l’Assurance maladie s’occupe-t-elle ?
+~ Une caisse primaire d’Assurance maladie : quelles tâches lui reviennent ?
 
 @ r61-secu-i3-cpam1
 = Que fait la CPAM, au-delà du remboursement des soins ? ⇒ Négociation des conventions ; Contrôle médical ; Versement des indemnités journalières
@@ -5715,6 +5724,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Combien de temps avant le terme s’arrête-t-on pour un premier enfant ?
 ~ Premier enfant : quand le congé maternité commence-t-il avant le terme ?
 - 10 semaines / 8 semaines
+~ Salariée enceinte de son premier bébé : quelle durée de congé avant la naissance ?
 
 @ r61-gn-b-cs2
 = Grossesse : début de la prise en charge à 100 % de tous les soins ? ⇒ 6e mois
@@ -5739,6 +5749,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Échographie de 30-35 SA : objectifs ? ⇒ Croissance fœtale ; Présentation ; Liquide amniotique
 ~ Que vérifie l’échographie du 3e trimestre ?
 ~ Troisième échographie de grossesse : qu’y évalue-t-on ?
+~ Échographie à 32 SA : quels éléments le compte rendu doit-il préciser ?
 
 @ r61-gn-b-pro1
 = Suivi de grossesse : intervenants possibles ? ⇒ Sage-femme ; PMI ; Tabacologue
@@ -5763,6 +5774,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ À partir de quelle clarté nucale aller directement au prélèvement fœtal ?
 ~ Clarté nucale très épaissie : seuil du caryotype sans attendre les marqueurs ?
 - ≥ 2,5 mm / ≥ 6 mm
+~ Échographie de 12 SA, nuque épaisse : quel chiffre conduit directement au caryotype ?
 
 @ r61-gn-bio
 = Examens obligatoires de la 1re consultation prénatale ? ⇒ Groupe et Rhésus ; Sérologie de la toxoplasmose ; Sérologie de la syphilis
@@ -6126,6 +6138,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Mère RhD négatif : quel examen dit si le fœtus est concerné par l’allo-immunisation ?
 ~ Quel test sur sang maternel dispense d’immunoglobulines anti-D à 28 SA ?
 - Recherche d’agglutinines froides / Dosage des β-hCG / Caryotype maternel
+~ Prise de sang à 15 SA chez une mère RhD négatif : quelle analyse demander ?
 
 @ r61-v70-023-03
 = Risque combiné de trisomie 21 à 1/2 000 : que proposer ? ⇒ Suivi habituel
@@ -6172,6 +6185,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quand la NFS est-elle obligatoirement prescrite chez la femme enceinte ?
 ~ À quel mois dépister l’anémie de façon obligatoire ?
 - 2e mois / 5e mois / 8e mois
+~ Grossesse : numération sanguine réglementaire, à quel mois ?
 
 @ r61-v70-023-10
 = Avant une amniocentèse pour caryotype : que doit signer la patiente ? ⇒ Un consentement écrit
@@ -6702,6 +6716,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Menace d’accouchement à 30 SA : quel produit fait mûrir les poumons du fœtus ?
 ~ Quel corticoïde donner à la mère avant une naissance très prématurée ?
 - Prednisone / Hydrocortisone / Atosiban
+~ Menace d’accouchement prématuré, deux injections à 24 heures d’intervalle : quel produit ?
 
 @ r61-v70-024-04
 = Fièvre, syndrome grippal, consommation de fromage au lait cru chez une femme enceinte : germe ? ⇒ Listeria monocytogenes
@@ -6896,6 +6911,7 @@ x Un stérilet exclut une GEU ⇄ Une GEU peut survenir malgré un stérilet
 = Évolutions naturelles possibles d’une GEU tubaire ? ⇒ Régression spontanée ; Rupture tubaire avec hémopéritoine ; Hématosalpinx
 ~ Une GEU dans la trompe : que peut-elle devenir ?
 ~ Laissée à elle-même, comment évolue une GEU tubaire ?
+~ Embryon implanté dans la trompe, sans traitement : quelles issues possibles ?
 
 @ r61-gu-exam
 = Examens clés devant une suspicion de GEU stable ? ⇒ hCG plasmatique quantitative ; Échographie endovaginale ; Groupe Rhésus
@@ -7273,6 +7289,7 @@ x Un malaise au lever est banal ⇄ Un malaise au lever fait craindre un saignem
 = Évolutions naturelles possibles d’une grossesse extra-utérine ? ⇒ Résorption spontanée ; Avortement tubo-abdominal ; Rupture tubaire avec hémopéritoine ; Hématosalpinx
 ~ Sans traitement, quel avenir pour une GEU ?
 ~ Quelles suites spontanées une GEU peut-elle avoir ?
+~ GEU ignorée de la patiente : que peut-il se passer ?
 
 @ r61-gu-y-in1
 = Information avant cœlioscopie pour grossesse extra-utérine : vrai ou faux ? ⇒ Vrai
@@ -8307,6 +8324,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ ECBU d’une cystite gravidique : combien de leucocytes ?
 ~ Leucocyturie : à partir de quel chiffre chez la femme enceinte ?
 - ≥ 10^3/mL / ≥ 10^5/mL
+~ Brûlures mictionnelles à 20 SA : quelle leucocyturie est significative ?
 
 @ r61-iug-w-colon
 = Colonisation urinaire gravidique : conduite ? ⇒ Antibiotique selon l’antibiogramme
@@ -8728,6 +8746,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Première grossesse compliquée de prééclampsie : que donner à la suivante ?
 ~ Comment prévenir une nouvelle prééclampsie précoce ?
 - Fer au 3e trimestre / Progestérone après 34 SA
+~ Enceinte après une prééclampsie sévère à 28 SA : quelle prévention proposer ?
 
 @ r61-prem-inbp-ancien
 = Ancienne ou actuelle pratique face au risque d’infection néonatale ? ⇒ Surveillance clinique standardisée : actuelle
@@ -8766,12 +8785,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Né à {34|35|36} semaines : quel type de prématurité ?
 ~ Comment classer un enfant né un mois avant le terme ?
 - Naissance à terme / Prématurité extrême
+~ Bébé de 2,4 kg né à 35 SA : quel degré de prématurité ?
 
 @ r61-prem-s-fdr1
 = Principal facteur de risque d’accouchement prématuré spontané ? ⇒ Antécédent d’accouchement prématuré
 ~ Qu’est-ce qui prédit le mieux une naissance prématurée ?
 ~ Quel élément du passé obstétrical expose le plus à la prématurité ?
 - Antécédent d’accouchement après terme / Nausées du 1er trimestre
+~ Première consultation de grossesse : quel événement passé fait craindre une naissance prématurée ?
 
 @ r61-prem-t3-prog1
 = Col court asymptomatique au 2e trimestre : prévention de l’accouchement prématuré ? ⇒ Progestérone vaginale
@@ -8896,12 +8917,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Tous les paramètres fœtaux petits dès 20 SA : origine probable ?
 ~ RCIU symétrique du 2e trimestre : du côté de qui chercher la cause ?
 - Cause placentaire tardive / Diabète gestationnel / Erreur de mesure
+~ Fœtus petit, périmètre crânien, abdomen et fémur également réduits : quelle origine d’abord ?
 
 @ r61-v70-030-02
 = RCIU vasculaire : quel Doppler s’altère en premier dans la surveillance fœtale ? ⇒ Artère ombilicale
 ~ Petit fœtus par insuffisance placentaire : quel vaisseau explorer au Doppler ?
 ~ Flux diastolique nul dans un RCIU : dans quelle artère ?
 - Artère fémorale / Veine porte / Artère carotide
+~ Fœtus au 3e percentile, placenta défaillant : dans quel vaisseau mesurer le flux d’abord ?
 
 @ r61-v70-030-03
 = Naissances prématurées en France : quelle fréquence ? ⇒ ≈ 7 %
@@ -9001,11 +9024,13 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Contractions utérines du travail : caractéristiques ? ⇒ Involontaires ; Douloureuses ; Intensité croissante
 ~ Comment reconnaître de vraies contractions de travail ?
 ~ Contractions de l’accouchement : quels caractères ?
+~ Faux travail ou vrai travail : comment sont les contractions du vrai ?
 
 @ r61-acch-t-etp1
 = Accouchement : ordre des étapes ? ⇒ Dilatation
 ~ Remets en ordre le déroulement d’un accouchement.
 ~ Travail et naissance : quelles étapes, dans quel ordre ?
+~ Salle de naissance : quel déroulement, du début à la fin ?
 
 @ r61-acch-t-mob1
 = Tête bien fléchie : diamètre présenté ? ⇒ Sous-occipito-bregmatique
@@ -9024,6 +9049,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Au bout de combien de temps parle-t-on de rétention placentaire ?
 ~ Placenta non expulsé : à partir de quel délai intervenir ?
 - 2 heures / 90 minutes / 12 heures
+~ Bébé né, cordon clampé, placenta toujours en place : quel délai avant révision utérine ?
 
 @ r61-v70-031-02
 = Engagement du fœtus : quel repère osseux est franchi ? ⇒ Détroit supérieur
@@ -9319,12 +9345,14 @@ x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
 ~ À quoi ressemble le mamelon d’un bébé né à terme ?
 ~ Critère mammaire de maturité du nouveau-né ?
 - À peine visible / Rétracté sans aréole
+~ Examen du sein d’un nouveau-né à 40 SA : quel aspect ?
 
 @ r61-nn-s-mat2
 = Nouveau-né à terme : consistance du pavillon de l’oreille ? ⇒ Cartilagineux ferme
 ~ Maturité du nouveau-né : comment est le pavillon de l’oreille à terme ?
 ~ Au toucher, comment est l’oreille d’un nouveau-né à terme ?
 - Souple, sans relief / Soudé au crâne
+~ Pavillon de l’oreille plié puis relâché à 40 SA : quelle consistance ?
 
 @ r61-nn-salle
 = Ordonne les premiers gestes chez un nouveau-né vigoureux ⇒ Séchage, peau à peau, évaluation, vitamine K
@@ -9598,18 +9626,21 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Terme inconnu à la naissance : quel score utiliser ?
 ~ Quel score additionne critères de peau et de tonus pour estimer le terme ?
 - Score de Glasgow / Score de Finnegan / Score de Manning
+~ Peau, plis plantaires, posture : quel score donne le terme ?
 
 @ r61-v70-032-05
 = Lanugo abondant et peau fine rouge à la naissance : que traduisent-ils ? ⇒ Prématurité
 ~ Nouveau-né couvert de duvet, peau translucide : qu’en déduire sur le terme ?
 ~ Peau gélatineuse et duvet dorsal du nouveau-né : quelle situation ?
 - Macrosomie / Diabète maternel / Trisomie 21
+~ Peau rouge translucide, dos couvert de duvet : que suggère cet aspect ?
 
 @ r61-v70-032-06
 = Peau qui desquame, ongles longs, plus de vernix : quel terme évoquer ? ⇒ Post-terme
 ~ Nouveau-né fripé et desquamant à ongles longs : quel terme ?
 ~ Desquamation et absence de vernix à la naissance : né quand ?
 - 36 SA / Prématurité extrême / Terme exact de 37 SA
+~ Nouveau-né maigre, peau parcheminée, ongles dépassant les doigts : quel terme ?
 
 @ r61-v70-032-07
 = Nouveau-né sans respiration à la naissance : premier geste efficace après stimulation ? ⇒ Ventilation au masque
@@ -10091,17 +10122,20 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Tétées brûlantes, mamelon luisant, muguet du bébé : quelle cause ?
 ~ Quelle infection du mamelon se partage avec la bouche du bébé ?
 - Eczéma du mamelon / Lymphangite
+~ Allaitement douloureux entre les tétées, enduit blanc chez le bébé : quel diagnostic ?
 
 @ r61-allm-y-co3
 = Mastite inflammatoire de l’allaitement : caractéristiques ? ⇒ Fièvre élevée brutale ; Syndrome grippal ; Placard rouge unilatéral ; Poursuite des tétées
 ~ Sein rouge et fièvre sous allaitement, sans pus : que savoir ?
 ~ Lymphangite mammaire : quels signes et quelle conduite ?
+~ Jeune mère fébrile, sein douloureux depuis ce matin : que retenir de cette mastite ?
 
 @ r61-allm-y-co4
 = Signe objectif d’une insuffisance de lait maternel ? ⇒ Prise de poids insuffisante
 ~ Comment savoir qu’un bébé ne boit pas assez de lait maternel ?
 ~ Quel signe mesuré prouve un manque de lait ?
 - Absence de montée de lait ressentie / Tétées fréquentes
+~ Mère persuadée de manquer de lait : quel élément du carnet le confirmerait ?
 
 @ r61-v70-033-01
 = Lait maternel tiré : durée de conservation au réfrigérateur à 4 °C ? ⇒ 48 heures
@@ -10245,6 +10279,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 = Associer infection du post-partum et traitement ⇒ Associer
 ~ Fièvre du post-partum : relie infection et antibiothérapie.
 ~ Suites de couches infectées : quel traitement pour quel tableau ?
+~ Accouchée fébrile : quel antibiotique ou traitement pour quelle infection ?
 
 @ r61-spp-r-thr1
 = Thrombose veineuse du post-partum : vrai ou faux ? ⇒ Évaluer
@@ -10338,6 +10373,7 @@ x La fluindione est l’AVK conseillé ⇄ La fluindione est déconseillée
 = Associer chaque cause d’hémorragie des suites de couches à son traitement. ⇒ Appariement
 ~ Elle saigne après l’accouchement : quelle cause, quel traitement ?
 ~ Relie chaque cause au traitement.
+~ Saignement des suites de couches : à chaque cause, quelle prise en charge ?
 
 @ r61-spp-x-hem1
 = Hémorragie des suites de couches tardive : causes ? ⇒ Rétention placentaire ; Endométrite ; Subinvolution utérine ; Faux anévrysme de l’artère utérine
@@ -11245,12 +11281,14 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Pilule combinée et facteur V Leiden : pourquoi l’interdire ?
 ~ Quelle anomalie du sang interdit les œstrogènes contraceptifs ?
 - Thrombopénie modérée / Hyperferritinémie / Trait thalassémique
+~ Mère et sœur ayant eu une phlébite : quelle anomalie interdirait la pilule combinée ?
 
 @ r61-v70-036-05
 = Tabac ≥ 15 cigarettes par jour : dès quel âge interdit-il la pilule combinée ? ⇒ 35 ans
 ~ Fumeuse sous œstroprogestatif : à quel âge arrêter la pilule ?
 ~ Pilule combinée et tabagisme : quelle limite d’âge ?
 - 18 ans / 40 ans révolus sans tabac / 45 ans
+~ Un paquet par jour et pilule combinée : jusqu’à quel anniversaire tolérer ?
 
 @ r61-v70-036-06
 = Pilule combinée oubliée depuis plus de 12 heures : durée du préservatif ? ⇒ 7 jours
@@ -11277,12 +11315,14 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ IMC à 35, rapport non protégé : quelle contraception d’urgence est la plus fiable ?
 ~ Quelle contraception d’urgence n’est pas affectée par le poids ?
 - Mifépristone / Progestérone vaginale / Anneau
+~ Préservatif déchiré, 95 kg : quelle contraception d’urgence recommander en premier ?
 
 @ r61-v70-036-10
 = Après ulipristal, quand débuter une contraception hormonale ? ⇒ Après 5 jours
 ~ Ulipristal pris hier : quand reprendre la pilule ?
 ~ Délai avant de commencer un progestatif après ulipristal ?
 - Après 12 heures / Après 48 heures / Après 3 mois
+~ Pilule du surlendemain avalée lundi : quand débuter la pilule quotidienne ?
 
 @ r61-v70-036-11
 = Jusqu’à quel âge la contraception est-elle prise à 100 % sans avance de frais ? ⇒ Moins de 26 ans
@@ -11303,6 +11343,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Quelle anomalie des lipides favorise la pilule combinée ?
 ~ Pilule combinée : quel lipide sanguin augmente ?
 - Disparition du HDL / Aucun effet possible
+~ Prise de sang trois mois après une première pilule combinée : quelle anomalie lipidique ?
 
 @ r61-v70-036-14
 = Avant une vasectomie : que proposer pour préserver un projet futur ? ⇒ Conservation de sperme
@@ -11706,6 +11747,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Associer présentation et cause d’infertilité masculine ⇒ Associer
 ~ FSH haute ou basse chez un homme infertile : relie à la cause.
 ~ Infertilité masculine : quel diagnostic pour chaque présentation ?
+~ Homme infertile : quel mécanisme pour chaque profil clinique et hormonal ?
 
 @ r61-ifer-r-spg1
 = Associer paramètre du spermogramme et limite basse (OMS 2021) ⇒ Associer
@@ -12655,6 +12697,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Comment s’appelle l’échographie de la cavité utérine remplie de sérum ?
 ~ Quel examen échographique utilise du sérum physiologique intra-utérin ?
 - Colpohystéroscopie / Échographie de contraste ultrasonore
+~ Suspicion de polype endométrial, sérum injecté sous échographie : quel examen ?
 
 @ r61-hgen-d-img2
 = Métrorragies post-ménopausiques : cancer à éliminer en priorité ? ⇒ Cancer de l’endomètre
@@ -12902,6 +12945,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Ménorragies sans lésion visible : sur quoi repose le diagnostic ?
 ~ Quelle démarche permet de parler de saignement fonctionnel ?
 - Biopsie du col / Mesure de l’AMH / IRM cérébrale
+~ Règles abondantes : à quelle condition les qualifier de fonctionnelles ?
 
 @ r61-v70-043-06
 = Saignement déclenché par les rapports sexuels : quelle origine rechercher ? ⇒ Col de l’utérus
@@ -13205,6 +13249,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Quels signes évoquent un syndrome de l’X fragile chez le garçon ? ⇒ Visage allongé ; Grandes oreilles décollées ; Macroorchidie après la puberté ; Hyperlaxité articulaire
 ~ X fragile : quels signes physiques et articulaires rechercher chez un garçon ?
 ~ À quoi ressemble cliniquement un garçon porteur du syndrome de l’X fragile ?
+~ Garçon de 10 ans, retard et agitation : quels traits évoquent une mutation de FMR1 ?
 
 @ edn-045-fmr1-orientation
 = Première cause héréditaire de déficience intellectuelle chez le garçon ? ⇒ Syndrome de l’X fragile
@@ -13539,6 +13584,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 = Quels retentissements familiaux un diagnostic génétique entraîne-t-il ? ⇒ Culpabilité du parent transmetteur ; Dépistage proposé aux apparentés ; Questions sur les grossesses futures
 ~ Un gène malade dans la famille : quels effets sur les proches ?
 ~ Annonce d’une maladie génétique : que vit la famille ?
+~ Mutation découverte chez un petit garçon : quelles répercussions pour les siens ?
 
 @ r61-gen-w-ad
 = Femme conductrice d’une maladie récessive liée à l’X : risque pour un fils ? ⇒ 50 %
@@ -13557,6 +13603,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 ~ L’enfant a hérité de la maladie : que ressentent souvent les parents ?
 ~ « C’est ma faute » : quel sentiment suit l’annonce génétique ?
 - Soulagement constant / Jalousie
+~ Mère porteuse saine d’une mutation transmise à son fils : quelle émotion la ronge ?
 
 @ r61-gen-w-mineur
 = Test présymptomatique de la maladie de Huntington chez un mineur : réponse ? ⇒ Non, attendre la majorité
@@ -14122,6 +14169,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Fréquence de l’X fragile face aux autres déficiences transmises ?
 ~ Déficience intellectuelle familiale : quelle place occupe l’X fragile ?
 - Cause abandonnée / Quatrième après Huntington / Réservée aux filles
+~ Déficience intellectuelle transmise dans les familles : quel rang pour FMR1 ?
 
 @ r61-v69-045-13
 = Garçon X fragile : quelle particularité des articulations ? ⇒ Hyperlaxité
@@ -14635,12 +14683,14 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Homme avec retard mental et gros testicules : quelle forme du visage ?
 ~ Quelle morphologie faciale évoque une mutation de FMR1 ?
 - Facies lunaire / Facies en masque / Visage d’elfe
+~ Oncle déficient intellectuel sur une photo de famille : quel visage évoque un X fragile ?
 
 @ r61-v70-045-64
 = X fragile : quel trouble du langage est typique ? ⇒ Répétitions et débit rapide
 ~ Garçon qui parle vite et redit les mêmes phrases : quel type de langage dans FMR1 ?
 ~ Quelle anomalie de parole accompagne une mutation FMR1 ?
 - Dysarthrie cérébelleuse / Aphasie de Broca / Voix nasonnée
+~ Bilan orthophonique d’un garçon FMR1 : quelle particularité de la parole ?
 
 @ r61-v70-045-65
 = X fragile : quelle infection ORL se répète chez le petit garçon ? ⇒ Otites
@@ -14690,6 +14740,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Que ressent souvent un apparenté qui n’a pas hérité de la mutation ?
 ~ Test négatif chez une sœur de malade, tristesse inattendue : quel sentiment ?
 - Déni de grossesse / Jalousie amoureuse / Soulagement pur
+~ Seul non porteur d’une fratrie touchée, il dort mal : quel sentiment ?
 
 @ r61-v70-045-73
 = Amniocentèse : quel risque de perte fœtale liée au geste ? ⇒ < 0,5 %
@@ -16300,6 +16351,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Associer cause de retard pubertaire et cadre ⇒ Associer
 ~ Retard pubertaire : la cause est-elle centrale, gonadique ou fonctionnelle ?
 ~ Relie chaque cause de puberté retardée à son mécanisme.
+~ Puberté qui tarde : quelle origine pour chaque maladie ?
 
 @ r61-pub-t-def1
 = Puberté précoce : seuil d’âge ? ⇒ Appariement
@@ -16330,6 +16382,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Impubérisme et gonadotrophines hautes : où est la lésion ?
 ~ FSH à 60 UI/L chez une fille impubère : quel niveau atteint ?
 - Surrénalienne / Thyroïdienne / Nutritionnelle
+~ Fille de 15 ans sans seins, FSH très haute : à quel étage est la panne ?
 
 @ r61-v70-049-02
 = Fille : délai habituel entre premiers bourgeons mammaires et premières règles ? ⇒ ≈ 2 ans
@@ -16867,6 +16920,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Grosse bourse indolore et rénitente : quel geste confirme le liquide ?
 ~ Quel test avec une lampe distingue liquide et tumeur ?
 - Manœuvre de Valsalva / Toucher rectal / Signe du glaçon
+~ Bourse lisse, indolore, liquide présumé : quel geste sans échographie ?
 
 @ r61-v70-050-07
 = Doppler normal mais forte suspicion de torsion : que faire ? ⇒ Opérer sans attendre
@@ -18710,6 +18764,7 @@ x Un traitement hormonal est inutile ⇄ Un traitement hormonal est donné jusqu
 ~ Éruption dentaire, repères : vrai ou faux ?
 x La première dent sort à 18 mois ⇄ La première dent sort vers 6 mois
 x La première molaire définitive sort à 12 ans ⇄ La première molaire définitive sort à 6 ans
+~ Dentition de l’enfant : quelles affirmations sont exactes ?
 
 @ r61-ssan-i-css1
 = Complémentaire santé solidaire : vrai ou faux ? ⇒ Évaluer
@@ -20038,6 +20093,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Sur 100 couples, combien conçoivent en un an ?
 ~ Probabilité de grossesse en 12 mois d’essais : combien ?
 - Environ 40 % / Environ 10 % / Environ 70 %
+~ Fécondité naturelle : quelle part des couples a conçu au bout de douze mois ?
 
 @ r61-ssan-complementaire
 = Dispositif de complémentaire gratuite ou à faible coût selon les ressources ? ⇒ Complémentaire santé solidaire
@@ -20250,6 +20306,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Plainte contre un médecin de l’hôpital public : qui peut saisir l’instance disciplinaire ?
 ~ Médecin hospitalier public : par qui la chambre disciplinaire est-elle saisie ?
 - Un confrère en désaccord / Le conjoint du patient / Une association de quartier
+~ Un patient veut poursuivre un praticien d’hôpital public devant l’Ordre : qui peut saisir la chambre ?
 
 @ r61-gn-c-pmx1
 = Douleur épigastrique en barre au 3e trimestre : diagnostic à éliminer ? ⇒ Prééclampsie
@@ -20393,18 +20450,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quand perce la première dent ?
 ~ Bébé sans dent : à quel âge la première sort-elle d’habitude ?
 - Environ 12 mois / Environ 2 ans / À la naissance
+~ Gencives gonflées, bave abondante : vers quel âge la première dent ?
 
 @ r61-rech-mediane-survie
 = Lecture d’une courbe de Kaplan-Meier : qu’est-ce que la médiane de survie ? ⇒ Délai où la survie atteint 50 %
 ~ Kaplan-Meier : que lit-on à 50 % ?
 ~ Survie médiane : que signifie-t-elle ?
 - Durée de vie du plus vieux patient / Âge moyen au décès / Proportion de guéris
+~ « Médiane de survie : 14 mois » dans un article : comment le comprendre ?
 
 @ r61-ifer-ov2-iop1
 = Femme de {30-38} ans, aménorrhée, bouffées de chaleur, FSH élevée : cause d’infertilité ? ⇒ Insuffisance ovarienne prématurée
 ~ Bouffées de chaleur à 34 ans et FSH haute : quel diagnostic ?
 ~ Infertile, sans règles, FSH élevée : quelle cause ?
 - Endométriose / Obstruction tubaire / Déficit gonadotrope
+~ Cycles arrêtés à 33 ans, sueurs nocturnes, estradiol bas : quel diagnostic ?
 
 @ lot-031-09
 = Signe clinique d’une tête fœtale engagée au toucher vaginal ? ⇒ Signe de Farabeuf
@@ -23068,26 +23128,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque type d’erreur humaine à son exemple. ⇒ Raté → geste mal exécuté par inattention
 ~ Erreurs humaines : quel exemple pour chaque type ?
 ~ Raté, lapsus, méprise, violation : relie chacun à un cas.
+~ Erreur de soin : quelle scène illustre chaque catégorie ?
 
 @ r61-resp-w2-reas1
 = Associer chaque type d’erreur humaine (Reason) à son exemple. ⇒ Appariement
 ~ Selon Reason, comment classer chaque erreur ?
 ~ Relie chaque catégorie d’erreur de Reason à un cas.
+~ Classification de Reason : quel exemple pour quelle erreur ?
 
 @ lot-020-13
 = Associe chaque notion de survie à sa définition. ⇒ Censure : suivi interrompu sans événement ; Kaplan-Meier : courbe ; log-rank : comparaison ; Cox : HR ajusté
 ~ Analyse de survie : que désigne chaque terme ?
 ~ Censure, Kaplan-Meier, log-rank, Cox : à quoi sert chacun ?
+~ Essai de survie en cancérologie : quelle définition pour chaque outil statistique ?
 
 @ lot-038-06
 = Associez chaque contexte à la cause d’infertilité évoquée. ⇒ Agénésie des déférents → mutation CFTR
 ~ Couple infertile : quelle cause pour chaque contexte ?
 ~ Relie chaque indice d’infertilité à son diagnostic.
+~ Consultation d’infertilité : quel diagnostic derrière chaque situation ?
 
 @ r61-ifer-w2-ori1
 = Associer chaque contexte d’infertilité à la cause évoquée. ⇒ Appariement
 ~ Femme infertile : quelle piste pour chaque signe ?
 ~ Relie chaque contexte féminin à la cause d’infertilité.
+~ Désir d’enfant sans succès : quelle cause suggère chaque tableau chez la femme ?
 
 @ r61-ssan-l-eta1
 = Statut et caractéristique : appariez. ⇒ Appariement
@@ -27861,6 +27926,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À partir de quel compte la fréquence des contractions menace-t-elle l’oxygénation fœtale ?
 ~ Perfusion d’ocytocine, utérus sans repos, décélérations : quel compte maximal en dix minutes ?
 - 12 / 8 / 20
+~ Hypercinésie utérine : au-delà de combien de contractions en dix minutes ?
 
 @ r61-v71-036-06
 = Stérilet hormonal : pendant combien d’années protège-t-il ? ⇒ 5 à 8 ans
