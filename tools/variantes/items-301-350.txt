@@ -1390,6 +1390,7 @@ x Le CHC naît surtout sur foie sain ⇄ Le CHC naît surtout sur cirrhose
 ~ Nodule sur cirrhose : que sais-tu ?
 ~ CHC ou non à l’imagerie ? Vrai ou faux ?
 + Une RCP valide le diagnostic ⇄ Une RCP est inutile
+~ Cirrhotique suivi, lésion de 22 mm au scanner : vrai ou faux ?
 
 @ r61-tfoie-v-biliaire
 = Ictère progressif, prurit, vésicule non palpable, dilatation intrahépatique isolée : tumeur ? ⇒ Cholangiocarcinome hilaire
@@ -3833,6 +3834,7 @@ x Le tabac est le facteur dominant ⇄ L’âge est le facteur dominant
 ~ Qu’est-ce qui augmente le plus le risque de cancer de la prostate ?
 ~ Cancer de la prostate rare avant 50 ans : quel facteur domine ?
 - La taille de la prostate / L’alcool
+~ Autopsies d’octogénaires et foyers prostatiques : quel facteur de risque illustrent-elles ?
 
 @ r61-pros-w-fdr-chlordecone
 = Aux Antilles : exposition environnementale associée au cancer de la prostate ? ⇒ Chlordécone
@@ -4054,12 +4056,14 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Mutation MSH2 : quel syndrome associe côlon et prostate ?
 ~ Quel syndrome héréditaire à instabilité microsatellitaire touche aussi la prostate ?
 - Syndrome de Turcot / Syndrome de Peutz-Jeghers / Rectocolite
+~ Cancer colique à 41 ans dans la fratrie : quel syndrome menace aussi la prostate ?
 
 @ r61-v70-310-08
 = Cancer de la prostate lié aux pesticides : quel régime l’indemnise chez l’agriculteur ? ⇒ Maladie professionnelle
 ~ Agriculteur exposé aux pesticides, cancer prostatique : quelle reconnaissance demander ?
 ~ Quel statut reconnaître à ce cancer chez un exploitant agricole ?
 - Affection non exonérante / Accident de trajet / Pension militaire
+~ Vigneron de 68 ans, PSA à 25, vingt ans de traitements phytosanitaires : quelle démarche sociale ?
 
 @ r61-v70-310-09
 = Vasectomie : quel effet sur le risque de cancer de la prostate ? ⇒ Aucun lien établi
@@ -4073,6 +4077,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Mutation BRCA2 chez l’homme : quel pronostic prostatique ?
 ~ Quelle évolution attendre d’une tumeur prostatique sur BRCA2 muté ?
 - Plus lent / Sans métastase / Guéri spontanément
+~ Homme muté BRCA2 : quel comportement attendre de son cancer ?
 
 @ r61-v70-310-11
 = Dépistage organisé du cancer de la prostate en France : existe-t-il ? ⇒ Non, démarche individuelle
@@ -4086,12 +4091,14 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Homme âgé sans symptôme : à partir de quand ne plus doser le PSA ?
 ~ Quelle limite d’âge haute pour la détection individuelle ?
 - 65 ans / 45 ans / 58 ans
+~ Voisin de 79 ans qui réclame un PSA : quelle limite d’âge lui expliquer ?
 
 @ r61-v70-310-13
 = Origine afro-antillaise : combien de fois plus de risque de cancer prostatique ? ⇒ Environ 2 à 3 fois
 ~ Homme martiniquais : de combien son risque prostatique augmente-t-il ?
 ~ Quel sur-risque de cancer de la prostate aux Antilles ?
 - Environ 10 fois / Environ 100 fois / Environ 15 fois
+~ Homme guadeloupéen et risque prostatique : quel multiplicateur retenir ?
 
 @ r61-v70-310-14
 = Métastases vertébrales de la prostate : comment sont-elles à la radiographie ? ⇒ Condensantes
@@ -5787,18 +5794,21 @@ x Une contraception hormonale est conseillée ensuite ⇄ Une contraception horm
 ~ Tumeur phyllode : que sais-tu ?
 ~ Grosse tumeur du sein à croissance rapide : tri du vrai et du faux.
 + Le grade histologique guide le suivi ⇄ Le curage axillaire est la règle
+~ Masse mammaire de 8 cm en trois mois, histologie fibro-épithéliale : vrai ou faux ?
 
 @ r61-sein-z-ty3
 = Nodule mammaire dur apparu après un traumatisme du sein : lésion bénigne à évoquer ? ⇒ Cytostéatonécrose
 ~ Boule dure après un coup sur le sein : quelle lésion bénigne ?
 ~ Nodule qui imite un cancer après un choc : quel diagnostic ?
 - Lipome / Mastopathie fibrokystique
+~ Ceinture de sécurité, ecchymose du sein, puis masse dure : quel diagnostic bénin ?
 
 @ r61-sein-z-ty4
 = Carcinome mammaire : proportion approximative de tumeurs HER2 positives ? ⇒ 10 à 15 %
 ~ Cancer du sein : combien surexpriment HER2 ?
 ~ HER2 positif : quelle part des cancers du sein ?
 - 25 à 35 % / 1 à 2 %
+~ Trastuzumab envisagé : quelle proportion de patientes y est éligible ?
 
 @ r61-sentinelle
 = Associe chaque situation au geste chirurgical adapté. ⇒ Tumorectomie, mastectomie, ganglion sentinelle, curage
@@ -7055,6 +7065,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Que montre la moelle dans une myélodysplasie ?
 ~ Cytopénies avec moelle active mais cellules mal formées : quel aspect décrit-on ?
 - Moelle infiltrée de plasmocytes / Moelle normale
+~ Pancytopénie chez un homme de 76 ans : que voit-on au myélogramme d’une myélodysplasie ?
 
 @ r61-smdy-l3-dd1
 = Anémie macrocytaire arégénérative : bilan avant d’évoquer un syndrome myélodysplasique ? ⇒ Vitamine B12 et folates ; Recherche de médicaments myélotoxiques ; TSH
@@ -7151,6 +7162,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ Quel taux de blastes sépare myélodysplasie et leucémie aiguë ?
 ~ Myélogramme dysplasique : à partir de quel pourcentage de blastes change le diagnostic ?
 - 80 % / 35 % / 2 %
+~ Anémie réfractaire suivie depuis trois ans : quel seuil au myélogramme signe la transformation ?
 
 @ r61-v70-316-02
 = Myélodysplasie : quel âge est typique ? ⇒ Après 70 ans
@@ -8169,6 +8181,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 = Critères CRAB du myélome ? ⇒ Hypercalcémie ; Insuffisance rénale ; Anémie ; Lésions osseuses
 ~ CRAB : que veut dire chaque lettre ?
 ~ Myélome : quelles atteintes d’organe imposent de traiter ?
+~ Pic monoclonal et organes atteints : quels quatre éléments rechercher ?
 
 @ r61-mye-b-crab2
 = Myélome : rapport de chaînes légères libres définissant la maladie ? ⇒ ≥ 100
@@ -8200,6 +8213,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Os troué du myélome : quel aspect à la radio ?
 ~ Lacune myélomateuse : comment sont ses bords ?
 - Lyse avec réaction périostée / Lacune en nid d’abeille
+~ Crâne de profil d’un patient myélomateux : à quoi ressemblent les trous ?
 
 @ r61-mye-d-rx2
 = Myélome : imagerie osseuse de référence actuelle ? ⇒ Scanner corps entier basse dose
@@ -8794,6 +8808,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Éléments d’un résultat cliniquement pertinent ? ⇒ Taille d’effet importante pour le patient ; Critère clinique dur ; Comparateur de référence
 ~ Résultat d’essai : qu’est-ce qui le rend utile au patient ?
 ~ Pertinence clinique d’un essai : que regarder ?
+~ p très petit, mais gain de deux jours : que manque-t-il à ce résultat ?
 
 @ r61-ebm-t-ind1
 = Information industrielle : limites ? ⇒ Critères intermédiaires mis en avant ; Résultats favorables sélectionnés ; Risque relatif plutôt qu’absolu
@@ -11564,6 +11579,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Arrêt par embolie, thrombolyse injectée : combien de temps masser ?
 ~ Thrombolyse injectée pendant le massage : combien de temps continuer ?
 - 3 heures au moins / 2 minutes
+~ Altéplase pendant une RCP : quand a-t-on le droit de s’arrêter ?
 
 @ r61-acr-b-cau3
 = ACR en hypothermie profonde : traitement étiologique ? ⇒ Réchauffement
@@ -12594,6 +12610,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Qu’est-ce qu’un choc ?
 ~ Tissus privés d’oxygène par défaut de circulation : que définit-on ainsi ?
 - Hémorragie extériorisée / Arrêt cardiaque prolongé
+~ Septique, hémorragique, cardiogénique : quel point commun définit ces états ?
 
 @ r61-choc-w-etio-cardio
 = Choc avec turgescence jugulaire et crépitants bilatéraux : mécanisme ? ⇒ Cardiogénique
@@ -12970,6 +12987,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Membre cassé : que vérifier avant de poser l’attelle ?
 ~ Avant d’immobiliser une fracture : quel examen ?
 - Réflexes rotuliens / Température corporelle
+~ Avant-bras déformé sur le terrain : que contrôler au-delà de la fracture ?
 
 @ r61-mb-f-pec1
 = Fracture déplacée de jambe avant transport : technique de réalignement ? ⇒ Traction douce dans l’axe
@@ -13520,6 +13538,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Critères de Vittel liés au terrain ? ⇒ Âge > 65 ans ; Grossesse ; Anticoagulant
 ~ Traumatisé grave : quels terrains comptent dans Vittel ?
 ~ Vittel : quels éléments du patient alertent ?
+~ Accident de la route sans lésion évidente : quels terrains orientent vers un trauma center ?
 
 @ r61-trau-garrot
 = Hémorragie d’un membre non contrôlée par compression directe : quel geste ? ⇒ Garrot
@@ -13568,6 +13587,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Jambe entière brûlée chez l’adulte : quelle surface compter ?
 ~ Quelle surface corporelle attribuer à une jambe et une cuisse ?
 - 1 % / 22 % / 45 %
+~ Brûlure de la hanche aux orteils : quel pourcentage inscrire ?
 
 @ r61-v70-334-03
 = Fracture du rachis cervical : quelle racine tester par l’extension du poignet ? ⇒ C6
@@ -14348,6 +14368,7 @@ x L’adulte est le plus touché ⇄ L’enfant est le plus touché
 = Associe chaque lésion de traumatisme crânien de l’enfant à son signe. ⇒ Extradural : intervalle libre ; embarrure : dépression
 ~ Crâne de l’enfant : quel signe, quelle lésion ?
 ~ Relie chaque lésion crânienne à son signe.
+~ Chute de trampoline : relie chaque signe à la lésion du crâne.
 
 @ r61-tf-w-tc-signes
 = Traumatisme crânien de l’enfant : signes justifiant un scanner ? ⇒ Glasgow à 13 ; Embarrure palpable ; Otorragie
@@ -14824,6 +14845,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle collection crânienne néonatale ne dépasse pas les sutures ?
 ~ Forceps, tuméfaction pariétale bien délimitée au 2e jour : quel diagnostic ?
 - Hématome sous-dural / Caput succedaneum / Kyste dermoïde
+~ Ventouse, bosse ferme au troisième jour d’un seul côté : comment la nommer ?
 
 @ r61-v70-335-38
 = Trauma facial grave : quel risque vital traiter avant l’imagerie ? ⇒ Asphyxie
@@ -15003,6 +15025,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Enfant : à partir de quel Glasgow parle-t-on de coma ?
 ~ Glasgow de l’enfant : quel chiffre définit le coma ?
 - ≤ 13 / ≤ 3
+~ Trauma crânien à six ans : quel score signe le coma ?
 
 @ r61-coma-c-ori1
 = Coma : éléments d’orientation au premier examen ? ⇒ Glycémie capillaire ; Signes de localisation ; Odeur de l’haleine ; Traces d’injection
@@ -16068,6 +16091,7 @@ x L’entourage doit être tenu à l’écart ⇄ L’entourage peut aider si le
 ~ Tentative de suicide par médicaments : quand le psychiatre voit-il le patient ?
 ~ À quel moment évaluer le risque suicidaire d’un patient intoxiqué ?
 - Avant tout soin d’urgence / Un mois plus tard
+~ Intoxiqué encore somnolent aux urgences : à quel moment appeler le psychiatre ?
 
 @ r61-tox-w-serot
 = Sous ISRS et tramadol : agitation, hyperthermie, myoclonies, hyperréflexie. Syndrome ? ⇒ Syndrome sérotoninergique
@@ -16355,6 +16379,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Mélancolique qui exige de sortir après une pendaison ratée : que faire ?
 ~ Quel cadre légal permet de garder un suicidant en danger ?
 - Mise sous curatelle / Garde à vue
+~ « Laissez-moi partir, je recommencerai », dit-elle : quelle décision prendre ?
 
 @ r61-v70-337-21
 = Quel antécédent prédit le mieux un suicide ultérieur ? ⇒ Tentative antérieure
@@ -17293,6 +17318,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Apiculteur ayant fait un choc : quel traitement de fond ?
 ~ Quel traitement protège durablement d’une nouvelle réaction au venin ?
 - Corticoïdes au long cours / Régime sans sucre / Omalizumab seul
+~ Choc après une piqûre d’abeille : que proposer à l’allergologie pour les étés suivants ?
 
 @ r61-v70-338-17
 = Angiœdème héréditaire : quelle protéine manque ? ⇒ C1-inhibiteur
@@ -18906,6 +18932,7 @@ x Il se calcule sur l’IRM ⇄ Il se calcule en examinant le patient
 = Infarctus sylvien malin : éléments évocateurs ? ⇒ Infarctus sylvien étendu ; Déficit global ; Somnolence croissante ; Œdème massif
 ~ Quand craindre un infarctus sylvien malin ?
 ~ AVC étendu avec œdème : quels signes annoncent la forme maligne ?
+~ Hémiplégie complète à 52 ans : quels éléments font appeler le neurochirurgien ?
 
 @ r61-avc-y-gr3
 = Craniectomie décompressive dans l’infarctus sylvien malin : âge où le bénéfice est démontré ? ⇒ Moins de 60 ans
@@ -19100,12 +19127,14 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Grand infarctus sylvien : quels jours surveiller la conscience ?
 ~ Quel délai d’apparition pour l’engagement d’un infarctus étendu ?
 - À J15 / Après 3 semaines / À J30
+~ Infarctus de tout le territoire sylvien ce lundi : pendant quels jours craindre l’engagement ?
 
 @ r61-v70-340-13
 = Infarctus du cervelet : quelle complication opérer en urgence ? ⇒ Hydrocéphalie
 ~ AVC cérébelleux qui devient somnolent : quelle complication ?
 ~ Quel trouble de circulation du LCR menace après un infarctus cérébelleux ?
 - Vasospasme / Hématurie / Pneumocéphalie
+~ Infarctus de fosse postérieure, vomissements puis coma : que traiter par dérivation ?
 
 @ r61-v70-340-14
 = Coma et tétraplégie brutaux : quelle artère est occluse ? ⇒ Tronc basilaire
@@ -19691,6 +19720,7 @@ x Le sang apparaît noir ⇄ Le sang apparaît blanc
 ~ Mal de tête d’une hémorragie méningée : comment commence-t-il ?
 ~ Le « pire mal de tête de ma vie » : quel profil dans le temps ?
 - Par crises d’une heure la nuit / Déclenché par la mastication
+~ « Comme un coup de tonnerre » : quelle est la cinétique de cette céphalée ?
 
 @ r61-hmen-w-lcs
 = Argument pour une hémorragie méningée plutôt qu’une ponction traumatique ? ⇒ Xanthochromie du surnageant
@@ -19833,6 +19863,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Sang de la vallée sylvienne : quel anévrisme ?
 ~ Quelle artère saigne lorsque le sang prédomine latéralement ?
 - Péricalleuse / Cérébelleuse / Choroïdienne antérieure
+~ Caillot latéral sur le scanner d’une hémorragie méningée : quel vaisseau explorer ?
 
 @ r61-v70-341-06
 = LCR hémorragique et rapport globules rouges sur blancs de 700 : que signifie-t-il ? ⇒ Sang seul, sans infection
@@ -19866,6 +19897,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quelle néphropathie génétique s’associe aux anévrismes intracrâniens ?
 ~ Gros reins kystiques et céphalée brutale : quelle affection de fond ?
 - Fabry / Alport / Bartter
+~ Père dialysé, mère sans antécédent, anévrisme cérébral à 40 ans : quelle maladie familiale ?
 
 @ r61-v70-341-11
 = Hémorragie méningée : quel trouble ionique est fréquent les premiers jours ? ⇒ Hyponatrémie
@@ -19921,6 +19953,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quel syndrome associe rupture d’anévrisme et hémorragie de l’œil ?
 ~ Réveil de coma après rupture d’anévrisme, voile rouge des deux yeux : quel syndrome ?
 - Weber / Balint / Ramsay Hunt
+~ Baisse de vision au réveil d’une hémorragie méningée : quel nom propre porte ce syndrome ?
 
 @ r61-v70-341-20
 = Hémorragie méningée diffuse, artériographie normale : quand la refaire ? ⇒ Après 1 à 2 semaines
@@ -20676,12 +20709,14 @@ x Une déshydratation ne la provoque pas ⇄ Une déshydratation peut la provoqu
 ~ Vertige au lever : que sais-tu ?
 ~ Hypotension orthostatique, quels conseils ? Vrai ou faux ?
 + Un repas copieux peut l’aggraver ⇄ Un verre d’eau peut l’aggraver
+~ Bas de contention, lever progressif, sel : vrai ou faux ?
 
 @ r61-syn-w-suivi-ref
 = Syncopes vasovagales récidivantes invalidantes : examen diagnostique ? ⇒ Test d’inclinaison
 ~ Évanouissements à répétition, cœur sain : quel test ?
 ~ Reproduire un malaise vasovagal à l’hôpital : comment ?
 - Test de Schirmer / Test au froid
+~ Lycéenne qui s’évanouit chaque mois, bilan cardiaque normal : quelle épreuve proposer ?
 
 @ r61-syn-w-vagal-diag
 = Syncope vasovagale : vrai ou faux ? ⇒ Prodromes, contexte typique, récupération rapide
@@ -20815,6 +20850,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Souffle râpeux et perte de connaissance en montant : quel examen demander ?
 ~ Quel examen cherche un obstacle à l’éjection après une syncope ?
 - Holter tensionnel / Fibroscopie
+~ Homme de 79 ans, malaise dans l’escalier, B2 aboli : que demander en priorité ?
 
 @ r61-v70-342-12
 = Crise convulsive devant vous : glisser quelque chose entre les dents ? ⇒ Non, rien du tout
@@ -22216,6 +22252,7 @@ x Le rythme cardiaque fœtal est inutile à surveiller ⇄ Le rythme cardiaque f
 = Pré-éclampsie : modalités de mesure de la pression artérielle ? ⇒ Mesures répétées ; Aux deux bras ; Brassard adapté ; Patiente au repos
 ~ Bien prendre la tension d’une femme enceinte : comment ?
 ~ Tension élevée en grossesse : quelles conditions de mesure ?
+~ 142/92 en salle d’attente au septième mois : comment vérifier ce chiffre ?
 
 @ r61-pe-x-cl2
 = Douleur épigastrique en barre au cours d’une pré-éclampsie : vrai ou faux ? ⇒ Vrai
@@ -22230,12 +22267,14 @@ x Un antiacide et le retour suffisent ⇄ L’hospitalisation est nécessaire
 ~ Marteau à réflexes et pré-éclampsie : quel résultat inquiète ?
 ~ Quel signe neurologique précède la crise d’éclampsie ?
 - Hypotonie des membres / Mydriase unilatérale
+~ Percussion du tendon rotulien chez une femme prééclamptique : que redoute-t-on de trouver ?
 
 @ r61-pe-x-cl4
 = Pré-éclampsie, PA à 170/115 mmHg : conduite immédiate ? ⇒ Antihypertenseur IV urgent
 ~ Enceinte à {165-180}/{112-120} mmHg : que faire tout de suite ?
 ~ Pré-éclampsie et PAD au-dessus de 110 mmHg : quel traitement ?
 - Régime sans sel / Bêtabloquant oral et contrôle à 48 h
+~ 33 SA, céphalées, {168-182}/{113-119} mmHg : que perfuser sans délai ?
 
 @ r61-pe-x-co1
 = Range chaque complication : maternelle ou fœtale ? ⇒ HELLP syndrome
@@ -22376,6 +22415,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Pré-éclampsie sondée : quel débit urinaire inquiète ?
 ~ Quel seuil horaire d’urines signe la sévérité ?
 - 50 mL/heure / 80 mL/heure / 150 mL/heure
+~ Prééclampsie en salle de réveil, poche d’urines presque vide : quel débit alerte ?
 
 @ r61-v70-344-10
 = Doppler ombilical : quelle anomalie traduit une insuffisance placentaire grave ? ⇒ Diastole nulle
@@ -23212,12 +23252,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Besoin d’uriner douloureux et impossible : quel volume attendu ?
 ~ Quel volume au bladder scan confirme une rétention aiguë ?
 - Environ 20 mL / Moins de 200 mL / Aucun
+~ Globe douloureux sous l’ombilic : quel volume est typiquement évacué ?
 
 @ r61-v70-347-02
 = Rétention avec fièvre et frissons chez l’homme : quel drainage ? ⇒ Cathéter sus-pubien
 ~ Prostatite aiguë et globe : par quelle voie drainer ?
 ~ Quelle voie évite de traverser une prostate infectée ?
 - Sonde urétérale / Endoscopie / Ponction du rein
+~ Prostate infectée et vessie bloquée : que poser plutôt qu’une sonde urétrale ?
 
 @ r61-v70-347-03
 = Globe vésical : quel bruit à la percussion ? ⇒ Matité
@@ -23447,6 +23489,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = IRA fonctionnelle par déshydratation extracellulaire : mesures ? ⇒ Remplissage par NaCl 0,9 % ; Arrêt de la metformine ; Suspension des IEC ; Surveiller la surcharge
 ~ Rein arrêté par déshydratation : que faire ?
 ~ IRA fonctionnelle : quelles mesures prendre ?
+~ Gastro-entérite chez un diabétique hypertendu traité, créatinine à 280 : que faire ?
 
 @ r61-ira-medic
 = Associe chaque médicament au mécanisme de l’IRA ⇒ Appariement médicaments et mécanisme
@@ -23494,6 +23537,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Rein qui garde son sel (FENa {0,2-0,8} %) : quel type d’IRA ?
 ~ Urines foncées, sodium urinaire effondré, créatinine haute : mécanisme ?
 - Glomérulonéphrite chronique / Rhabdomyolyse
+~ Créatinine doublée, FENa à {0,3-0,7} % : quel type d’insuffisance rénale ?
 
 @ r61-ira-ov3-gen1
 = {Gentamicine|Amikacine} depuis {7-12} jours, créatinine qui monte : mécanisme ? ⇒ Nécrose tubulaire aiguë
@@ -23691,6 +23735,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ IRA, rien à la bandelette, sodium urinaire à {5-15} mmol/L : quel mécanisme ?
 ~ Le rein est sain mais mal perfusé : quel type d’IRA ?
 - Tubulaire toxique / Vasculaire
+~ Vomissements, natriurèse à {6-14} mmol/L, sédiment normal : quel type d’IRA ?
 
 @ r61-ira-w-dec-arret
 = Sujet âgé déshydraté en IRA sous furosémide, ramipril et metformine : conduite ? ⇒ Suspendre les trois
@@ -23992,18 +24037,21 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ EHPAD, veines introuvables : comment perfuser ?
 ~ Quelle voie simple permet de réhydrater à domicile ?
 - Sublinguale / Intradermique / Inhalée
+~ Perfusion impossible au bras d’une dame de 91 ans : où passer le sérum physiologique ?
 
 @ r61-v70-348-19
 = IRA fonctionnelle réhydratée : en combien de temps la créatinine baisse-t-elle ? ⇒ 2 à 3 jours
 ~ Créatinine toujours haute après réhydratation : après quel délai douter ?
 ~ Quel délai de correction confirme le mécanisme fonctionnel ?
 - 3 semaines / 10 minutes / 3 mois
+~ IRA après une canicule, perfusion débutée hier : quand espérer un retour à la normale ?
 
 @ r61-v70-348-20
 = IRA fonctionnelle prolongée : vers quelle lésion évolue-t-elle ? ⇒ Nécrose tubulaire
 ~ Hypoperfusion rénale durable : quelle lésion organique ?
 ~ Quelle atteinte organique suit une déshydratation négligée ?
 - Amylose / Lithiase / Pyélonéphrite
+~ Choc prolongé, diurèse qui ne revient pas malgré le remplissage : quelle lésion ?
 
 @ r61-v70-348-21
 = Reprise de l’IEC après une IRA fonctionnelle : quand ? ⇒ Volémie et créatinine rétablies
@@ -24121,6 +24169,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Que signent des acanthocytes urinaires ?
 ~ Créatinine doublée en 10 jours, urines cola, hématies en « oreilles » : quelle origine ?
 - Vésicale / Urétrale / Lithiasique
+~ Cylindres hématiques et hématies déformées : de quelle partie du rein vient le saignement ?
 
 @ r61-v70-348-40
 = SHU typique de l’enfant : quel médicament est déconseillé ? ⇒ Antibiotique
@@ -24301,6 +24350,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Panaris : portes d’entrée fréquentes ? ⇒ Arrachage de petites peaux ; Ongle incarné ; Piqûre ; Morsure
 ~ Panaris : quels traumatismes minimes ouvrent la voie aux bactéries ?
 ~ Panaris : quelles petites lésions le précèdent ?
+~ Manucure, jardinage, chat : quels gestes finissent en panaris ?
 
 @ r61-pmol-p-cpl1
 = Plaie de la main : complications fréquentes ? ⇒ Infection ; Raideur avec perte de mobilité ; Lésion tendineuse méconnue
@@ -24922,6 +24972,7 @@ x Une crépitation est attendue ⇄ Une crépitation alarme
 = Grosse jambe rouge aiguë : causes autres que l’érysipèle ? ⇒ Ostéoarthropathie neuropathique du diabétique ; Dermohypodermite à staphylocoque ; Piqûre d’insecte ; Eczéma de contact
 ~ Jambe rouge sans érysipèle : quelles causes ?
 ~ Grosse jambe rouge : quels diagnostics hors streptocoque ?
+~ Jambe rouge sans fièvre ni porte d’entrée : à quels autres diagnostics penser ?
 
 @ r61-gjr-v-doppler
 = Érysipèle avec doute sur une thrombose veineuse associée. Examen ? ⇒ Écho-Doppler veineux
@@ -27154,6 +27205,7 @@ x Une ordonnance se passe de signature ⇄ Une ordonnance est datée et signée
 ~ Comment s’infecte une main ? Vrai ou faux ?
 x Le streptocoque B en est le germe type ⇄ S. aureus en est le germe type
 x Le stade collecté se traite par bains ⇄ Le stade collecté se traite au bloc
+~ Piqûre d’épine de rosier et doigt gonflé : vrai ou faux ?
 
 @ r61-iatr-l-cir1
 = Circuit du médicament et erreurs : vrai ou faux ? ⇒ Évaluer
@@ -30623,6 +30675,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque grosse jambe rouge à son indice ⇒ Appariement
 ~ Jambe rouge : quel indice pour chaque diagnostic ?
 ~ Relie chaque imitateur de l’érysipèle à son signe.
+~ Tique, neuropathie, plaie du pied : quel diagnostic se cache derrière chaque jambe rouge ?
 
 @ r61-tc-def
 = Associe chaque Glasgow à la gravité du traumatisme crânien ⇒ Appariement Glasgow et gravité
@@ -31706,6 +31759,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Après un infarctus, quel LDL-cholestérol viser selon l’ESC ?
 ~ Prévention secondaire coronarienne : objectif de LDL ?
 - Moins de 1,00 g/L / Moins de 0,10 g/L / Moins de 1,15 g/L
+~ Stent posé en mars, statine à dose maximale : quelle cible de LDL atteindre ?
 
 @ r61-mye-b-def2
 = Myélome : stade précurseur constant ? ⇒ MGUS
@@ -33102,6 +33156,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Noyé sorti de l’eau en apnée sans pouls : quel premier geste de secouriste entraîné ?
 ~ Pourquoi la noyade change-t-elle le début de la RCP : que faire d’abord ?
 - Position latérale / Compression abdominale / Tapotements du dos
+~ Enfant repêché dans une piscine, inerte : que faire avant le massage ?
 
 @ r61-v71-330-12
 = Colique néphrétique de l’adulte : quelle dose de kétoprofène IV ? ⇒ 100 mg
@@ -35453,6 +35508,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Porteur de BRCA2 : quel profil a son cancer prostatique ?
 ~ Mère et tante mortes d’un cancer du sein, Gleason 9 à 54 ans : quel profil ?
 - Plus localisé / Plus lent / Sans récidive
+~ PSA qui remonte vite chez un homme muté BRCA2 : quel profil tumoral était attendu ?
 
 @ r61-v71-310-03
 = Doser le PSA d’un homme sans symptôme : jusqu’à quel âge au plus ? ⇒ 75 ans
@@ -36023,6 +36079,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Perte de connaissance brève au lit : quelle posture rend le malaise suspect ?
 ~ Il a perdu connaissance dans son lit, réveillé : quelle posture inquiète ?
 - Debout au lever / Assis au repas / À genoux
+~ « J’étais couché quand c’est arrivé » : quelle posture oriente vers le cœur ?
 
 @ r61-v71-312-18
 = Sein d’une femme de 24 ans : quelle tumeur bénigne est la plus fréquente ? ⇒ Fibroadénome
@@ -36043,12 +36100,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel piège radiologique pose le carcinome lobulaire ?
 ~ Sein un peu rétracté, clichés normaux, biopsie lobulaire : comment l’expliquer ?
 - Densité graisseuse typique / Masse calcifiée ronde / Kyste cloisonné
+~ Cellules en file indienne, peu de réaction fibreuse : quelle conséquence pour le dépistage ?
 
 @ r61-v71-342-24
 = Quel contexte postural oriente une syncope vers une arythmie ? ⇒ Position allongée
 ~ Dans quelle posture un malaise n’est-il presque jamais vagal ?
 ~ Syncope pendant la sieste, palpitations juste avant : quel élément alerte ?
 - Foule et chaleur / Vue du sang / Miction nocturne
+~ Facteur de gravité d’une syncope à l’interrogatoire : quelle posture au moment du malaise ?
 
 @ r61-v71-310-07
 = Tumeur prostatique étendue au trigone : comment élève-t-elle la créatinine ? ⇒ Obstacle urétéral bilatéral

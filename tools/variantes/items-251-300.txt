@@ -1333,6 +1333,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Combien de kilos prend-on avant de voir gonfler les chevilles ?
 ~ Prise de poids nécessaire pour qu’un œdème devienne apparent ?
 - 0,5 à 1 kg / 8 à 12 kg / 100 g
+~ Balance avant miroir : quelle prise de poids précède l’œdème des chevilles ?
 
 @ r61-v70-257-03
 = Œdèmes d’origine cardiaque : quel signe les distingue de la cirrhose ? ⇒ Turgescence jugulaire
@@ -1345,6 +1346,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Jambe unique gonflée : quelle cause générale peut-on écarter ?
 ~ Quel mécanisme donne toujours des œdèmes des deux côtés ?
 - Infection cutanée / Thrombose profonde
+~ Mollet gauche seul gonflé : quel mécanisme général est exclu ?
 
 @ r61-v70-257-05
 = Restriction de sel dans les œdèmes : quel apport quotidien viser ? ⇒ Moins de 6 g
@@ -1583,6 +1585,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Calculer un DFG : que sais-tu ?
 ~ Formules du DFG : vrai ou faux ?
 + CKD-EPI utilise l’âge et le sexe ⇄ CKD-EPI utilise le poids
+~ Trois formules pour estimer la filtration : vrai ou faux ?
 
 @ r61-crea-l3-ira1
 = Arguments pour le caractère aigu d’une insuffisance rénale ? ⇒ Créatinine antérieure normale ; Reins de taille normale ; Absence d’anémie
@@ -2868,6 +2871,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Rein interstitiel malade depuis longtemps : quel trouble acide-base ?
 ~ Néphropathie interstitielle chronique : que montre le ionogramme ?
 - Alcalose respiratoire / Acidose à trou anionique très élevé
+~ Reins atrophiés après des années d’analgésiques : quelle anomalie du pH sanguin ?
 
 @ r61-nic-j-cl1
 = Néphropathie interstitielle chronique : éléments évocateurs ? ⇒ Nycturie ; Protéinurie < 1 g/j ; Leucocyturie aseptique
@@ -3135,6 +3139,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Conséquences de l’acidose métabolique chronique de l’IRC ? ⇒ Fonte musculaire ; Hyperkaliémie ; Déminéralisation osseuse ; Progression de la MRC
 ~ Rester en acidose avec des reins malades : quels dégâts ?
 ~ Acidose chronique de l’IRC : que provoque-t-elle ?
+~ Bicarbonates bas depuis des années : que subissent muscles, os et reins ?
 
 @ r61-irc-aggrav
 = Causes d’aggravation aiguë d’une MRC ? ⇒ Gastro-entérite avec déshydratation ; AINS ; Produit de contraste iodé ; Obstacle urinaire
@@ -4616,11 +4621,13 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Calcium bas, phosphore haut, rein sain : quelle glande est en panne ?
 ~ Après une thyroïdectomie, calcium bas et phosphore haut : quel diagnostic ?
 - Maladie de Paget / Ostéomalacie
+~ PTH effondrée, calcémie à 1,8, phosphorémie haute : quel diagnostic ?
 
 @ r61-ca-u-hypo2
 = Hypocalcémie : range chaque cause selon la phosphatémie. ⇒ Phosphore élevé : hypoparathyroïdie, IRC ; bas : vitamine D
 ~ Calcium bas : phosphore haut ou bas ? Trie les causes.
 ~ Quelle cause d’hypocalcémie élève le phosphore ?
+~ Calcémie basse : classe chaque maladie selon le phosphore du sang.
 
 @ r61-ca-vitd
 = Hypocalcémie, phosphore bas et PTH élevée : quelle cause principale ? ⇒ Carence en vitamine D
@@ -5247,6 +5254,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ IRC, bicarbonates à 16 : quelle cible viser ?
 ~ Traiter l’acidose de l’IRC : jusqu’à quelle valeur ?
 - Bicarbonates ≥ 18 mmol/L / Bicarbonates ≥ 30 mmol/L
+~ Gélules de bicarbonate dans l’IRC : quel résultat au contrôle ?
 
 @ r61-el-w-acidose-respi
 = Intoxication aux opiacés, pH 7,22, PaCO2 70 mmHg : mécanisme ? ⇒ Hypoventilation alvéolaire centrale
@@ -5265,6 +5273,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Hyperkaliémie extrême : que devient le tracé ECG juste avant l’arrêt ?
 ~ Ondes larges fusionnées sans P ni ST sur un ECG : quel aspect de l’hyperkaliémie ?
 - Onde J d’Osborn / PR court
+~ Potassium à 9, complexes méconnaissables : quelle forme prend le tracé ?
 
 @ r61-el-w-ecg-k
 = ECG : sous-décalage ST, onde T aplatie, grande onde après T. Anomalie ? ⇒ Hypokaliémie
@@ -5594,6 +5603,7 @@ x L’eau pure se perfuse dans la veine ⇄ L’eau pure ne se perfuse jamais
 = Ordonne les signes ECG d’une hyperkaliémie qui s’aggrave. ⇒ Ondes T pointues → disparition de P → QRS larges → aspect sinusoïdal
 ~ Le potassium monte : comment l’ECG se déforme-t-il ?
 ~ Range les signes ECG de l’hyperkaliémie, du plus précoce au plus grave.
+~ De l’onde T en tente à l’arrêt : remets les anomalies en ordre.
 
 @ r61-k-j-ecg1
 = ECG et hyperkaliémie : vrai ou faux ? ⇒ ECG peu sensible
@@ -5620,6 +5630,7 @@ x L’ECG se fait après le traitement ⇄ L’ECG se fait tout de suite
 ~ Potassium bas mais urines pauvres en potassium : par où fuit-il ?
 ~ Hypokaliémie avec rein qui retient : quelle origine ?
 - Tubulopathie de Gitelman / Vomissements répétés
+~ Kaliémie à 2,8, kaliurie à 10 : quelle fuite chercher à l’interrogatoire ?
 
 @ r61-k-s-cause2
 = Hypokaliémie, HTA, rénine élevée, aldostérone élevée : cause à évoquer ? ⇒ Sténose de l’artère rénale
@@ -5927,6 +5938,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel sort subit l’onde auriculaire quand le potassium monte très haut ?
 ~ Dialysé ayant sauté une séance, QRS larges et lents : que voit-on avant eux ?
 - Elle grandit / Elle devient pointue / Elle suit le QRS
+~ Hyperkaliémie à 8, QRS élargis : quel sort pour l’onde qui les précède ?
 
 @ r61-v70-267-28
 = Choc avec acidose lactique : par quel mécanisme la kaliémie monte-t-elle ? ⇒ Transfert hors des cellules
@@ -6080,6 +6092,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel est l’effet du gluconate de calcium dans l’hyperkaliémie ?
 ~ K+ à 7,4 avant et après l’ampoule, tracé amélioré : qu’a-t-on corrigé ?
 - Le potassium total / La glycémie / La phosphorémie
+~ Gluconate de calcium injecté, kaliémie inchangée : que voit-on s’améliorer ?
 
 @ r61-v70-267-53
 = Hypokaliémie rebelle avec QT long : quel ion doser ? ⇒ Magnésium
@@ -8309,6 +8322,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Œsophage à anneaux chez un allergique : comment prouver la maladie ?
 ~ Quel prélèvement confirme une œsophagite à éosinophiles ?
 - Éosinophiles sanguins / Prick-tests alimentaires
+~ Asthmatique, bouchées de viande bloquées : que prélever, même si la muqueuse paraît normale ?
 
 @ r61-dysph-h3-type1
 = Associer chaque dysphagie à ses caractéristiques ⇒ Appariement
@@ -9150,6 +9164,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Comment la bilirubine abîme-t-elle le cerveau du nouveau-né ?
 ~ Ictère nucléaire : quel dépôt abîme le cerveau ?
 - Fer dans l’hypophyse / Cuivre dans les noyaux gris
+~ Nourrisson hypertonique après un ictère majeur : quel pigment s’est déposé, et où ?
 
 @ r61-ict-b-nn2
 = Ictère néonatal au-dessus du seuil supérieur : traitement ? ⇒ Exsanguino-transfusion
@@ -9162,6 +9177,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Bébé jaune dont les selles sont blanches : que craindre ?
 ~ Selles mastic et ictère du nouveau-né : quelle maladie à opérer vite ?
 - Mucoviscidose / Hépatite A
+~ Trois semaines, urines foncées, selles blanches, gros foie : que faut-il éliminer avant tout ?
 
 @ r61-ict-b3-cpt1
 = Voie biliaire principale : causes d’obstacle hors lithiase ? ⇒ Cholangiocarcinome ; Pancréatite chronique ; Compression ganglionnaire
@@ -9219,6 +9235,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Pourquoi exsanguiner un nouveau-né très ictérique ?
 ~ Exsanguino-transfusion du nouveau-né jaune : quelle complication évite-t-on ?
 - Cirrhose biliaire / Rétinopathie
+~ Échange de sang chez un bébé à 480 µmol/L : pour éviter quelle atteinte ?
 
 @ r61-ict-e-fulm1
 = Hépatite fulminante : délai entre ictère et encéphalopathie ? ⇒ Moins de 2 semaines
@@ -9231,6 +9248,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Comment la lumière bleue fait-elle baisser la bilirubine ?
 ~ Sous photothérapie, que devient la bilirubine ?
 - Réabsorption intestinale / Fixation à l’hémoglobine
+~ Lumière et bilirubine : quelle transformation chimique permet son élimination ?
 
 @ r61-ict-e-tx1
 = Hépatite aiguë avec facteur V à 30 % : démarche urgente ? ⇒ Contacter un centre de transplantation
@@ -9346,6 +9364,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 = Quels éléments rendent un ictère néonatal pathologique ? ⇒ Apparition avant 24 h de vie ; Selles décolorées ; Persistance au-delà de 14 jours
 ~ Jaunisse du nouveau-né : quand n’est-elle plus banale ?
 ~ Quels signes imposent un bilan devant un nouveau-né jaune ?
+~ Maternité, bébé qui jaunit : quels critères interdisent d’attendre ?
 
 @ r61-ict-nn-ttt
 = Prise en charge d’un ictère néonatal à bilirubine libre ? ⇒ Mesure de la bilirubine ; Courbes selon l’âge en heures ; Photothérapie ; Test de Coombs direct
@@ -9357,6 +9376,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 = Complication neurologique d’une hyperbilirubinémie libre néonatale majeure ? ⇒ Ictère nucléaire
 ~ Bilirubine libre trop haute à la naissance : quelle atteinte du cerveau ?
 ~ Séquelle neurologique évitée par la photothérapie : laquelle ?
+~ Bilirubine à 420 µmol/L à J3 : quelle complication cérébrale redoute-t-on ?
 
 @ r61-ict-ov1-gil
 = Bilirubine libre modérément élevée, majorée par le jeûne, sans hémolyse : diagnostic ? ⇒ Syndrome de Gilbert
@@ -9492,6 +9512,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 = Ictère : signes orientant vers une cholestase ? ⇒ Urines foncées ; Selles décolorées ; Prurit
 ~ Patient jaune : quels signes disent que la bile ne s’écoule plus ?
 ~ Ictère à bilirubine conjuguée : quels symptômes associés ?
+~ Lésions de grattage chez un homme ictérique : quels autres signes de bile bloquée ?
 
 @ r61-ict-v2-adulte-def
 = Définition et détection de l’ictère de l’adulte : vrai ou faux ? ⇒ Visible au-delà de 40-50 µmol/L, d’abord aux conjonctives
@@ -9621,6 +9642,7 @@ x Les sédatifs aident le malade agité ⇄ Les sédatifs sont évités
 ~ Où regarder d’abord si l’on soupçonne une jaunisse ?
 ~ Adulte peut-être jaune : quelle partie du corps le confirme tôt ?
 - Ongles / Plis des coudes
+~ Lumière du jour, bilirubine à 50 µmol/L : quelle zone jaunit avant la peau ?
 
 @ r61-ict-w-echo
 = Ictère cholestatique, échographie : voies biliaires intrahépatiques dilatées. Conclusion ? ⇒ Obstacle extrahépatique
@@ -9907,12 +9929,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Bébé jaune : quel comportement fait craindre une atteinte du cerveau ?
 ~ Quels signes précoces annoncent une encéphalopathie bilirubinique ?
 - Sourire aux anges / Réflexe de Moro présent / Sommeil de 16 heures
+~ Nouveau-né très jaune et trop calme : quels signes d’alarme chercher pendant la tétée ?
 
 @ r61-v70-278-06
 = Ictère avant 24 heures de vie : quel mécanisme suspecter d’abord ? ⇒ Hémolyse
 ~ Nouveau-né jaune à 12 heures de vie : quelle cause chercher ?
 ~ Que traduit un ictère très précoce ?
 - Atrésie duodénale / Hypothyroïdie / Allaitement
+~ Jaune dès la première nuit en maternité : quel processus sanguin ?
 
 @ r61-v70-278-07
 = Ictère nucléaire : quelle séquelle sensorielle ? ⇒ Surdité
@@ -9925,6 +9949,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Nouveau-né sous lumière bleue : que protéger ?
 ~ Quel accessoire porte le bébé pendant la photothérapie ?
 - Masque chirurgical / Pyjama épais / Moufles
+~ Avant d’allumer la lampe bleue : quel matériel poser sur le visage ?
 
 @ r61-v70-278-09
 = Ictère cholestatique du nouveau-né fébrile : quelle infection rechercher ? ⇒ Infection urinaire
@@ -9980,6 +10005,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ La destruction des globules rouges libère un pigment : quelle est sa source ?
 ~ Quel composant de l’hémoglobine donne la bilirubine ?
 - Globine / Glucose / Créatine
+~ Rate et macrophages dégradent l’hématie : quelle partie devient pigment jaune ?
 
 @ r61-v70-278-17
 = Ictère avec urines claires et selles normales : quel mécanisme ? ⇒ Hémolyse
@@ -10154,6 +10180,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quelle lumière dégrade la bilirubine à travers la peau ?
 ~ Berceau de photothérapie : quelle longueur d’onde, donc quelle couleur ?
 - Jaune / Infrarouge / Orangée
+~ Lampe de photothérapie, 460 nanomètres : de quelle couleur est-elle ?
 
 @ r61-v70-278-44
 = Ictère familial bénin à bilirubine conjuguée, foie noir : quelle maladie ? ⇒ Dubin-Johnson
@@ -12525,6 +12552,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ C. difficile : combien de temps après l’antibiotique peut-il frapper ?
 ~ Antibiotique fini depuis {4-8} semaines, diarrhée : C. difficile encore possible ?
 - Le premier jour seulement / 48 heures au plus
+~ Diarrhée fébrile après clindamycine : combien de temps après l’arrêt l’incriminer encore ?
 
 @ r61-diar-h-ex1
 = Diarrhée aiguë de l’adulte : vrai ou faux ? ⇒ La plupart ne justifient aucun examen
@@ -13721,6 +13749,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Chercher le HPV sur le col : à quel type de prévention cela appartient-il ?
 ~ Dépister le col : à quel étage de la prévention est-on ?
 - Environnementale / Curative
+~ Prélèvement cervical chez une femme de 42 ans sans symptôme : quel niveau de prévention ?
 
 @ r61-kepi-e-sein1
 = Mammographie du dépistage organisé : prise en charge financière ? ⇒ 100 %
@@ -14107,6 +14136,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Dépistage du sein sur invitation : quel examen, à quel rythme ?
 ~ Femme de {51-73} ans sans risque : comment dépister le sein ?
 - Mammographie tous les 6 mois / Scanner tous les 3 ans
+~ Courrier de dépistage reçu à {52-72} ans : quel examen et quel intervalle ?
 
 @ r61-kepi-w2-ccr1
 = Associer chaque niveau de risque colorectal à son dépistage. ⇒ Appariement
@@ -14446,12 +14476,14 @@ x L’employeur déclare un cancer professionnel ⇄ Le salarié déclare un can
 ~ Première étape d’un cancer, quand l’ADN est abîmé : quel nom ?
 ~ Mutagène et ADN : comment appelle-t-on ce premier temps ?
 - Progression / Dissémination
+~ Mutation fixée à la première division cellulaire : à quel temps de la cancérogenèse sommes-nous ?
 
 @ r61-cgen-s-hist2
 = Pourquoi l’histoire naturelle des cancers permet-elle le dépistage ? ⇒ Longue phase préclinique
 ~ Pourquoi peut-on dépister certains cancers avant les signes ?
 ~ Dépistage : quel trait de l’évolution tumorale le rend possible ?
 - Guérison spontanée fréquente / Transmission entre personnes
+~ Dix ans entre polype et cancer : quel atout pour le dépistage ?
 
 @ r61-cgen-s-pro1
 = Cancer de vessie professionnel : agents classiques ? ⇒ Amines aromatiques
@@ -14993,18 +15025,21 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Fiche de demande d’examen anatomopathologique : informations sur le prélèvement ? ⇒ Nombre de fragments ; Repères d’orientation ; Heure de mise en fixateur ; Médecin préleveur
 ~ Bon d’examen d’une pièce opératoire : que décrire ?
 ~ Prélèvement envoyé au pathologiste : que noter dessus ?
+~ Tumorectomie envoyée au laboratoire : quelles précisions accompagnent le flacon ?
 
 @ r61-acp-x-fi2
 = Pièce opératoire tumorale : durée d’ischémie froide idéale ? ⇒ Moins d’une heure
 ~ Tumeur retirée : combien de temps avant le fixateur ?
 ~ Entre le bloc et le formol : quel délai pour garder l’ADN ?
 - Trois jours / Une nuit au congélateur
+~ ARN et protéines s’altèrent hors du corps : dans quel délai fixer la pièce ?
 
 @ r61-acp-x-fi3
 = Traitements antérieurs sur la fiche ACP : vrai ou faux ? ⇒ Vrai
 ~ Fiche d’ACP : pourquoi noter les traitements passés ? Vrai ou faux ?
 ~ Renseigner le pathologiste : que sais-tu ?
 + Une corticothérapie peut masquer un lymphome ⇄ Une corticothérapie rend un lymphome plus visible
+~ Chimiothérapie avant l’opération, à signaler au pathologiste : vrai ou faux ?
 
 @ r61-acp-x-fi4
 = Pièce d’exérèse tumorale : élément permettant d’évaluer les marges ? ⇒ Repères d’orientation
@@ -16227,26 +16262,31 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Grosse masse du ventre chez un enfant : que sais-tu ?
 ~ Néphroblastome et autres masses : tri du vrai et du faux.
 + L’enfant est adressé sans délai ⇄ L’enfant est revu dans trois mois
+~ Bosse du flanc découverte au bain : vrai ou faux ?
 
 @ r61-kenf-x-abd2
 = Range chaque élément selon qu’il évoque un néphroblastome ou un neuroblastome. ⇒ Bon état général
 ~ Masse du ventre chez un enfant : rein ou surrénale ? Trie.
 ~ Wilms ou neuroblastome : à qui ce signe ?
+~ Calcifications, hématurie, os douloureux : classe chaque élément entre les deux tumeurs.
 
 @ r61-kenf-x-abd3
 = Neuroblastome : manifestations possibles ? ⇒ Claude Bernard-Horner ; Compression médullaire ; Ecchymoses périorbitaires ; Opsomyoclonies
 ~ Neuroblastome : par quels signes se révèle-t-il ?
 ~ Tumeur des ganglions sympathiques : que peut-on voir ?
+~ Neuroblastome à deux ans : quels signes loin de la masse ?
 
 @ r61-kenf-x-abd4
 = Neuroblastome : examens orientant le diagnostic ? ⇒ Acide vanillylmandélique urinaire ; Acide homovanillique urinaire ; Scintigraphie à la MIBG
 ~ Neuroblastome : quels examens le confirment ?
 ~ Quels dosages et quelle scintigraphie pour un neuroblastome ?
+~ Tumeur surrénalienne à deux ans : quels marqueurs, quel examen isotopique ?
 
 @ r61-kenf-x-abd5
 = Ordonne l’imagerie d’une masse abdominale de l’enfant. ⇒ Échographie abdominale
 ~ Masse du ventre d’un enfant : quelle image d’abord ?
 ~ Range les examens d’une masse abdominale de l’enfant.
+~ Abdomen distendu à trois ans : remets les examens dans l’ordre.
 
 @ r61-kenf-x-abd6
 = Tumeur abdominale de l’enfant : circonstances de découverte ? ⇒ Masse découverte au bain ; Augmentation du volume abdominal ; Examen systématique ; Douleurs abdominales
@@ -16259,33 +16299,39 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Enfant, masse du ventre et AFP très haute : quelles tumeurs ?
 ~ AFP à plusieurs milliers chez un enfant : à quoi penser ?
 - Rhabdomyosarcome / Phéochromocytome
+~ Gros foie tumoral à deux ans, marqueur sanguin très élevé : quels diagnostics ?
 
 @ r61-kenf-x-cer1
 = Tumeurs cérébrales de l’enfant : localisation de la moitié d’entre elles ? ⇒ Fosse postérieure
 ~ Tumeur cérébrale de l’enfant : où siège une sur deux ?
 ~ Où se développent souvent les tumeurs cérébrales de l’enfant ?
 - Lobe pariétal / Moelle épinière
+~ Médulloblastome, astrocytome pilocytique : quelle région du crâne partagent-ils ?
 
 @ r61-kenf-x-cer2
 = Enfant : signes d’hypertension intracrânienne évoquant une tumeur ? ⇒ Céphalées réveillant l’enfant ; Vomissements matinaux ; Diplopie ; Œdème papillaire
 ~ Enfant qui a mal à la tête : quels signes imposent une IRM ?
 ~ Pression haute dans le crâne d’un enfant : que voit-on ?
+~ Écolier nauséeux chaque matin depuis un mois : quels autres signes demander ?
 
 @ r61-kenf-x-cer3
 = Associe chaque signe à la localisation tumorale évoquée. ⇒ Ataxie : fosse postérieure
 ~ Relie le signe au siège de la tumeur cérébrale.
 ~ Équilibre, soif, crises : où est la tumeur de l’enfant ?
+~ Ataxie, polyurie, crises focales : quelle région pour chaque signe ?
 
 @ r61-kenf-x-cer4
 = Nourrisson : signes faisant suspecter une tumeur cérébrale ? ⇒ Macrocrânie évolutive ; Fontanelle bombée ; Regard en coucher de soleil ; Régression psychomotrice
 ~ Bébé avec tumeur cérébrale : quels signes ?
 ~ Avant 1 an, qu’est-ce qui fait craindre une tumeur du cerveau ?
+~ PC qui change de couloir à six mois : quels autres signes de tumeur ?
 
 @ r61-kenf-x-cer5
 = Tumeur cérébrale de l’enfant : vrai ou faux ? ⇒ Vrai
 ~ Tumeur du cerveau de l’enfant : que sais-tu ?
 ~ Enfant et tumeur cérébrale : tri du vrai et du faux.
 + Des vomissements du matin alertent ⇄ Une fièvre à 40 °C alerte
+~ Torticolis, chute des notes, céphalées : vrai ou faux ?
 
 @ r61-kenf-x-cer6
 = Enfant, cassure de la courbe de taille, polyurie, baisse visuelle : localisation ? ⇒ Région suprasellaire
@@ -16333,11 +16379,13 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 = Suspicion de tumeur osseuse maligne de l’adolescent : ordre du bilan ? ⇒ Radiographie standard
 ~ Adolescent, os suspect de cancer : quelle image d’abord, que faire à la fin ?
 ~ Range le bilan d’une tumeur osseuse maligne.
+~ Genou douloureux la nuit à 15 ans : ordonne les étapes jusqu’à l’histologie.
 
 @ r61-kenf-y-os3
 = Signes radiographiques d’une tumeur osseuse maligne ? ⇒ Rupture corticale ; Lésion mal limitée ; Réaction périostée
 ~ Radio d’un os : qu’est-ce qui fait craindre un cancer ?
 ~ Quels aspects radiographiques trahissent une tumeur osseuse agressive ?
+~ Fémur d’un adolescent sur le négatoscope : quels détails sont inquiétants ?
 
 @ r61-kenf-y-os4
 = Adolescent, lésion diaphysaire avec volumineuse masse des parties molles : diagnostic ? ⇒ Sarcome d’Ewing
@@ -16358,6 +16406,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Fausse ostéomyélite diaphysaire : quelle tumeur maligne ?
 ~ Quelle tumeur de l’enfant ressemble à une infection de l’os ?
 - Fibrome non ossifiant / Exostose / Myélome
+~ Garçon de 11 ans, tibia gonflé et chaud, bulbe d’oignon : quelle tumeur ?
 
 @ r61-v70-297-03
 = Enfant, ptosis et myosis du même côté : quelle tumeur chercher au thorax ? ⇒ Neuroblastome
@@ -16376,6 +16425,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Quelle tumeur donne des spicules perpendiculaires à l’os ?
 ~ Radiographie du genou, spicules et rupture corticale : quel diagnostic ?
 - Enchondrome / Exostose / Granulome éosinophile
+~ Métaphyse fémorale distale, os produit en rayons de soleil : quelle tumeur ?
 
 @ r61-v70-297-06
 = Tumeur du tronc cérébral de l’enfant : quel signe associé à l’ataxie ? ⇒ Paralysie des nerfs crâniens
@@ -16869,6 +16919,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Cancers de la bouche et de la gorge : que sais-tu ?
 ~ VADS et cancer : tri du vrai et du faux.
 + L’alcool et le tabac multiplient leurs effets ⇄ L’alcool annule l’effet du tabac
+~ Alcool, tabac, papillomavirus et gorge : vrai ou faux ?
 
 @ r61-vads-cavum
 = Signes évocateurs d’un cancer du cavum ? ⇒ Otite séromuqueuse unilatérale de l’adulte ; Adénopathie cervicale haute ; Diplopie ; Épistaxis
@@ -16925,6 +16976,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Cancers des VADS : qui touchent-ils en France ?
 ~ Cancers ORL en France : tri du vrai et du faux.
 + Un second cancer est à rechercher ⇄ Un second cancer est exceptionnel
+~ Sexe, âge, HPV et cancers ORL français : vrai ou faux ?
 
 @ r61-vads-f-amyg1
 = Amygdale unilatérale très augmentée de volume, lisse, non ulcérée : diagnostic à évoquer ? ⇒ Lymphome
@@ -19210,6 +19262,7 @@ x Fractionner augmente la toxicité ⇄ Fractionner épargne les tissus sains
 ~ Immunothérapie du cancer : vrai ou faux ?
 x Une colite est exclue ⇄ Une colite est possible
 x Les corticoïdes aggravent la toxicité ⇄ Les corticoïdes traitent la toxicité
+~ Nivolumab, ipilimumab, colite et thyroïde : vrai ou faux ?
 
 @ r61-pchr-l-def1
 = Évolution d’une pancréatite chronique : vrai ou faux ? ⇒ Évaluer
@@ -21695,6 +21748,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Extravasation de chimiothérapie : conduite ? ⇒ Arrêt immédiat de la perfusion ; Aspiration par le cathéter laissé en place ; Avis spécialisé
 ~ Chimiothérapie passée sous la peau : que faire ?
 ~ Perfusion de cytotoxique hors de la veine : quels gestes ?
+~ Brûlure au bras pendant l’anthracycline : que faire ?
 
 @ lot-282-05
 = Examens du diagnostic positif d’une MICI ? ⇒ Iléocoloscopie avec biopsies ; Entéro-IRM ; Calprotectine fécale ; Recherche de Clostridioides difficile
@@ -21772,6 +21826,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Besoins nutritionnels du sujet âgé : principes ? ⇒ Besoins non diminués ; Protéines augmentées en cas d’agression ; Hydratation malgré une soif diminuée ; Vitamine D supplémentée
 ~ Nourrir un aîné : quels principes ?
 ~ Après 70 ans, quels besoins alimentaires ?
+~ Menu d’un résident de 82 ans : quelles règles suivre ?
 
 @ r61-obes-e3-evo1
 = Après amaigrissement : mécanismes favorisant la reprise pondérale ? ⇒ Baisse de la leptine ; Hausse de la ghréline ; Baisse de la dépense de repos
@@ -22999,6 +23054,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Traitement anticancéreux et complication : appariez. ⇒ Appariement
 ~ Cancer traité : quel organe surveiller avec chaque médicament ?
 ~ Relie cisplatine, anthracyclines et anti-PD-1 à leur toxicité.
+~ Côlon, cœur, rein : quel anticancéreux abîme chacun ?
 
 @ r61-dch-w2-str1
 = Associer chaque mécanisme de diarrhée chronique à l’examen orientant. ⇒ Appariement
@@ -23149,21 +23205,25 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associez chaque diagnostic à son élément distinctif. ⇒ Abcès anal → induration rouge fébrile
 ~ Douleur anale : qu’est-ce qui distingue chaque lésion ?
 ~ Relie chaque diagnostic proctologique à son trait.
+~ Fièvre, douleur à la selle, saignement rouge : quel diagnostic anal pour chaque indice ?
 
 @ r61-hemr-l-dif1
 = Diagnostic et signe : appariez. ⇒ Appariement
 ~ Que voit-on dans chaque lésion anale ?
 ~ Fissure, abcès, marisque, thrombose : quel aspect pour chacun ?
+~ Marge anale dépliée : relie chaque diagnostic à ce que tu vois.
 
 @ r61-tcan-c-cib1
 = Traitement anticancéreux et cible : appariez. ⇒ Appariement
 ~ Anticancéreux : sur quelle cible agit chacun ?
 ~ Relie trastuzumab, osimertinib, pembrolizumab, ipilimumab à leur cible.
+~ Anticorps ou inhibiteur : relie chaque anticancéreux à la molécule visée.
 
 @ r61-div-a-epi1
 = Âge et fréquence de la diverticulose : appariez. ⇒ Appariement
 ~ Diverticules du côlon : quelle fréquence pour chaque situation ?
 ~ Relie chaque âge ou événement à sa fréquence.
+~ Diverticules à 60 puis à 80 ans, complications : quelle fréquence pour chacun ?
 
 @ r61-amgr-e3-sig1
 = Carence de malabsorption et signe : appariez. ⇒ Appariement
@@ -24277,18 +24337,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Faut-il pratiquer une anuscopie sur une thrombose hémorroïdaire hyperalgique ?
 ~ Thrombose hémorroïdaire : que faire de l’anuscopie si la douleur est vive ?
 - La répéter deux fois par jour / La remplacer par une coloscopie en urgence / Après biopsie du nodule
+~ Boule bleutée anale, douleur insupportable au toucher : que décider pour l’anuscope ?
 
 @ r61-tcan-c-cib3
 = Thérapie ciblée : principe ? ⇒ Anomalie moléculaire de la tumeur
 ~ Que vise une thérapie ciblée en oncologie ?
 ~ Sur quoi agit une thérapie ciblée anticancéreuse ?
 - Microbiote intestinal / Coagulation du patient / Osmolarité des cellules
+~ Avant l’osimertinib, il faut un test : que cherche-t-on à bloquer ?
 
 @ r61-dch-t-def3
 = Diarrhée chronique : diagnostic différentiel fréquent ? ⇒ Incontinence anale
 ~ Selles liquides signalées par un patient : quelle situation est souvent confondue ?
 ~ Quel trouble anorectal peut être pris pour une diarrhée chronique ?
 - Prurit anal / Fistule anale / Prolapsus hémorroïdaire
+~ « Diarrhée » depuis un an, petites pertes souillant le linge : quelle confusion possible ?
 
 @ r61-el-c3-hypoca1
 = Hypocalcémie : aspect de l’onde T ? ⇒ Normale
@@ -27070,6 +27133,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel cofacteur évitable aggrave une infection à HPV ?
 ~ HPV 16 depuis deux ans, un paquet par jour : quelle habitude changer ?
 - Thé vert / Bains chauds / Travail de nuit
+~ Lésion cervicale qui ne régresse pas, HPV à haut risque : quel comportement modifier ?
 
 @ r61-v71-280-12
 = De quel côté ponctionne-t-on une ascite ? ⇒ À gauche
@@ -27134,12 +27198,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que cherche-t-on au cou devant des œdèmes des deux jambes ?
 ~ Godet bilatéral, gros foie sensible, essoufflement : quel signe au cou ?
 - Souffle carotidien / Pouls lent / Torticolis
+~ Demi-assis, on regarde les veines du cou : quel signe cherche-t-on ?
 
 @ r61-v71-257-10
 = Quel antidouleur fait gonfler les jambes d’un sujet âgé ? ⇒ AINS
 ~ Quelle classe retient le sel et aggrave une insuffisance cardiaque ?
 ~ 80 ans, arthrose, nouvelle boîte depuis une semaine, chevilles doublées : quelle classe ?
 - Morphiniques / Triptans / Salicylés locaux
+~ Œdèmes récents, créatinine en hausse, genou douloureux : quel médicament suspecter ?
 
 @ r61-v71-257-11
 = Quelle protéine manquante explique en partie les œdèmes du cirrhotique ? ⇒ Albumine
@@ -27957,6 +28023,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Pourquoi le chirurgien pose-t-il des fils sur une tumorectomie ?
 ~ Tumorectomie, fil long en dehors et fil court en haut : dans quel but ?
 - Compter les ganglions / Fixer la tumeur / Mesurer le poids
+~ Encre bleue et noire sur la pièce : qu’est-ce que cela permet au microscope ?
 
 @ r61-v71-294-01
 = Quel examen suit la perte osseuse sous hormonothérapie de prostate ? ⇒ Ostéodensitométrie
@@ -28021,18 +28088,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle anomalie du sang relie cirrhose, dénutrition et œdèmes ?
 ~ Kwashiorkor, ventre gonflé, jambes molles : quelle anomalie sanguine ?
 - Hyperglycémie / Hypercalcémie / Leucocytose
+~ Pression oncotique effondrée : quelle anomalie de l’électrophorèse la traduit ?
 
 @ r61-v71-257-16
 = Quel symptôme oriente un œdème bilatéral vers une origine cardiaque ? ⇒ Orthopnée
 ~ Jambes gonflées : quelle plainte du coucher désigne le cœur ?
 ~ Chevilles gonflées, dort assis depuis dix jours : quel symptôme décrit-il ?
 - Claudication / Pyrosis / Paresthésies
+~ Trois oreillers pour dormir et jambes gonflées : comment s’appelle cette gêne ?
 
 @ r61-v71-257-17
 = Pourquoi un insuffisant cardiaque gonfle-t-il des deux jambes ? ⇒ Rétention rénale de sel
 ~ Quel mécanisme commun aux œdèmes bilatéraux les diurétiques visent-ils ?
 ~ FEVG à 25 %, natriurèse effondrée, chevilles gonflées : quel mécanisme ?
 - Allergie / Compression veineuse / Fuite lymphatique
+~ Œdèmes bilatéraux, mous, blancs : quel dérèglement du rein est commun à leurs causes ?
 
 @ r61-v71-255-07
 = Glycémies trop hautes après dix jours de régime : que prescrire à une femme enceinte ? ⇒ Insuline
@@ -28117,6 +28187,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel germe à uréase fabrique de la struvite ?
 ~ Femme paraplégique, pH urinaire à 8, moule des calices : quel germe ?
 - Candida albicans / Haemophilus influenzae / Listeria
+~ Sonde à demeure, calculs coralliens récidivants : quelle entérobactérie cultiver ?
 
 @ r61-v71-278-27
 = Quel signe des mains révèle une encéphalopathie hépatique débutante ? ⇒ Astérixis
@@ -29632,6 +29703,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle enzyme protège l’hématie du stress oxydant ?
 ~ Oncle maternel malade après des fèves, nouveau-né très jaune : que doser ?
 - Phénylalanine hydroxylase / Lactase / Élastase
+~ Ictère néonatal familial chez les garçons, corps de Heinz : quelle enzyme manque ?
 
 @ r61-v71-278-77
 = Enfant à terme sans facteur de risque : quelle bilirubinémie dépasse tous les seuils ? ⇒ > 350 à 400 µmol/L
@@ -29673,6 +29745,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel déficit accompagne l’athétose des anciens ictères graves ?
 ~ Deux ans, athétose, ne répond pas à son nom, ictère néonatal sévère : quel déficit ?
 - Daltonisme / Nystagmus / Hypoesthésie
+~ Suivi d’un ancien ictère nucléaire : que recherchent les potentiels évoqués auditifs ?
 
 @ r61-v71-278-83
 = Prurit, urines foncées, canaux du foie élargis : que conclure ? ⇒ Obstacle extrahépatique

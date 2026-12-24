@@ -1660,6 +1660,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Que recherche le cover test dans le HINTS ?
 ~ Vertige aigu, un œil plus haut que l’autre : quelle anomalie est-ce ?
 - Strabisme convergent congénital / Nystagmus pendulaire / Exophtalmie
+~ Troisième test du HINTS : quel désalignement recherche-t-on ?
 
 @ r61-v70-103-38
 = HINTS central mais IRM normale à 12 heures : que faire ? ⇒ Répéter l’IRM
@@ -1720,6 +1721,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quelle proportion de vertiges aigus vus aux urgences est vasculaire ?
 ~ Dix patients vertigineux par jour dans un service : combien d’AVC environ sur cent ?
 - Environ 30 % / Environ 65 % / Environ 95 %
+~ Vertige aigu sans autre signe : quelle probabilité approximative d’une cause vasculaire ?
 
 @ r61-v70-103-48
 = Eau froide dans l’oreille droite : vers où bat le nystagmus normal ? ⇒ Gauche
@@ -1934,6 +1936,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Grand vertige évoquant un AVC, IRM très précoce normale : qu’en conclure ?
 ~ IRM négative à la 6e heure d’un vertige central : que faut-il retenir ?
 - Maladie de Ménière affirmée / Retour à domicile sans suivi
+~ Imagerie trop précoce devant un nystagmus vertical : que vaut-elle si elle est normale ?
 
 @ r61-vert-r3-epl1
 = VPPB du canal postérieur : traitement ? ⇒ Manœuvre libératoire
@@ -2061,12 +2064,14 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 ~ Grand vertige continu, réflexe vestibulo-oculaire conservé : que redouter ?
 ~ Vertige aigu : que signifie un test d’impulsion de la tête normal ?
 - Maladie de Ménière / Attaque de panique
+~ Vertige rotatoire depuis dix heures, aucune saccade de rattrapage : que craindre ?
 
 @ r61-vert-w-avc-irm
 = Vertige aigu avec signes centraux : imagerie de choix ? ⇒ IRM cérébrale avec diffusion
 ~ Vertige avec signes cérébelleux : quel examen demander ?
 ~ Suspicion d’AVC de fosse postérieure : quelle imagerie ?
 - Angiographie rétinienne / Scanner des rochers
+~ Ataxie, dysarthrie et vertige brutal : quel examen plutôt que le scanner ?
 
 @ r61-vert-w-ddx-instab
 = Sujet âgé, instabilité à la marche sans rotation, polymédiqué : vertige vrai ? ⇒ Non, faux vertige
@@ -2360,6 +2365,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Complications de la SEP ? ⇒ Infections urinaires ; Escarres ; Rétention urinaire ; Thromboses
 ~ SEP et fauteuil roulant : quels risques surveiller ?
 ~ Handicap de la SEP : quelles complications en découlent ?
+~ SEP évoluée, patient alité : quelles complications prévenir ?
 
 @ r61-sep-n-dis1
 = SEP : dissémination temporelle sur une seule IRM ? ⇒ Lésions rehaussées et non rehaussées
@@ -2379,6 +2385,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ Au début, comment évolue une SEP le plus souvent ?
 ~ Quel type de SEP concerne la plupart des patients au diagnostic ?
 - Bénigne définitive / Progressive avec poussées
+~ Trois épisodes neurologiques régressifs en cinq ans : quelle forme de SEP ?
 
 @ r61-sep-n-evo2
 = SEP progressive primaire : fréquence ? ⇒ ≈ 15 %
@@ -2901,24 +2908,28 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ SEP et images qui bougent : quel trouble oculomoteur ?
 ~ Oscillopsies d’une patiente atteinte de SEP : que voit-on en examinant ses yeux ?
 - Ptosis / Leucocorie / Strabisme divergent
+~ « Tout tremble devant moi », dit-elle dix ans après le diagnostic : quel signe oculaire ?
 
 @ r61-v70-104-15
 = Le côté d’une ophtalmoplégie internucléaire est celui de quel œil ? ⇒ L’œil qui n’adduque pas
 ~ OIN dite droite : à quel œil ce côté se rapporte-t-il ?
 ~ Lésion du faisceau longitudinal médial : quel œil donne son côté à l’OIN ?
 - L’œil qui voit le moins bien / L’œil fermé par ptosis / L’œil le plus saillant
+~ OIN gauche : comment a-t-on choisi le côté ?
 
 @ r61-v70-104-16
 = OIN : la convergence est conservée. Que cela prouve-t-il ? ⇒ Nerf III intact
 ~ Adduction impossible de côté mais possible en convergence : que déduire ?
 ~ Quel nerf est épargné dans une ophtalmoplégie internucléaire ?
 - Nerf optique lésé / Lésion orbitaire / Nerf IV lésé
+~ Regard de près normal malgré une adduction bloquée : quelle structure fonctionne ?
 
 @ r61-v70-104-17
 = Paralysie du VI d’une SEP : quelle plainte ? ⇒ Diplopie horizontale
 ~ SEP, œil qui ne va pas en dehors : quel type de diplopie ?
 ~ Quel dédoublement donne une paralysie du nerf abducens ?
 - Halos / Polyopie / Cécité
+~ Elle voit deux feux côte à côte en regardant à gauche : quel type de trouble ?
 
 @ r61-v70-104-18
 = NORB sévère : corticoïde à éviter en première intention ? ⇒ Prednisone orale 1 mg/kg
@@ -3658,6 +3669,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Après combien de minutes traite-t-on une crise convulsive ?
 ~ Convulsions qui durent : quand administrer du midazolam ?
 - 2 minutes / 15 minutes / 45 minutes
+~ Enfant qui convulse au square, chronomètre lancé : à quel moment donner le midazolam buccal ?
 
 @ r61-v70-105-09
 = Première crise de l’adulte : quel examen biologique immédiat au lit ? ⇒ Glycémie capillaire
@@ -4054,6 +4066,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Débuter le traitement d’un Parkinson : que sais-tu ?
 ~ Parkinson récent : quel médicament pour qui ?
 + Chez le sujet jeune, un agoniste est possible ⇄ Chez le sujet jeune, un neuroleptique est possible
+~ Premier traitement d’un tremblement de repos, à 50 ou 80 ans : vrai ou faux ?
 
 @ r61-pk-l3-iat1
 = Médicaments pourvoyeurs de syndrome parkinsonien ? ⇒ Métoclopramide ; Flunarizine ; Halopéridol
@@ -4368,6 +4381,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Ropinirole : de quel trouble du comportement avertir la famille ?
 ~ Parkinsonien qui se ruine au casino : quelle conséquence du traitement ?
 - Anorexie / TOC de lavage / Catatonie
+~ Pramipexole depuis six mois, tickets à gratter par centaines : quel effet du médicament ?
 
 @ r61-v70-106-09
 = Parkinson débutant : comment se répartissent les signes moteurs ? ⇒ Asymétriques
@@ -5813,6 +5827,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Après une chute, comment se tient la personne âgée assise ?
 ~ Peur de retomber : quelle posture au fauteuil ?
 - Appui sur les avant-bras / Rotation du bassin
+~ Assise, elle glisse vers l’arrière, les talons décollés : quelle anomalie ?
 
 @ r61-marc-d-pc2
 = Syndrome post-chute : prise en charge ? ⇒ Mobilisation précoce ; Kinésithérapie de la marche ; Traiter la cause de la chute
@@ -6235,6 +6250,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Passer moins de temps au lit : comment fixer la durée ?
 ~ Insomnie : que signifie « passer moins de temps au lit » ?
 - Dormir une nuit sur deux / Se lever toutes les trois heures
+~ Neuf heures au lit, cinq heures dormies : que prescrit la restriction ?
 
 @ r61-somm-q-ins2
 = Insomnie : règle concernant l’heure du lever ? ⇒ Heure fixe, même le week-end
@@ -6363,6 +6379,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Insomnie : que faire quand on ne dort toujours pas ?
 ~ Il fixe le plafond depuis 20 minutes : quel conseil ?
 - Compter les heures restantes / Prendre un second somnifère
+~ Associer de nouveau le lit au sommeil : quelle consigne pour les réveils nocturnes ?
 
 @ r61-somm-w-prev
 = Nourrisson : mesure favorisant l’apprentissage du sommeil ? ⇒ Coucher éveillé dans son lit
@@ -6425,6 +6442,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ En combien de temps le taux de caféine baisse-t-il de moitié ?
 ~ Expresso à 17 h, éveil à minuit : quelle demi-vie l’explique ?
 - ≈ 10 min / ≈ 72 h / ≈ 1 h
+~ Dernier café de la journée : quelle durée d’élimination de moitié justifie le conseil ?
 
 @ r61-v70-110-07
 = SAHOS : quel signe urinaire est évocateur la nuit ? ⇒ Nycturie
@@ -6875,6 +6893,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Pemphigus : pourquoi la peau se décolle-t-elle ?
 ~ Que se passe-t-il entre les cellules de l’épiderme dans un pemphigus ?
 - Excès de sébum / Gel de l’eau dans la peau
+~ Anticorps contre la desmogléine 3 : que deviennent les attaches cellulaires ?
 
 @ r61-dbai-photo-pb
 = Sur une photographie de pemphigoïde bulleuse, que voit-on typiquement ? ⇒ Bulles tendues ; Plaques urticariennes ; Face interne des cuisses ; Excoriations de grattage
@@ -8657,6 +8676,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Avant 50 ans, règles irrégulières : que vaut la FSH ?
 ~ Périménopause : que penser d’un dosage de FSH ?
 - À répéter chaque mois / À préférer à l’interrogatoire
+~ Bouffées de chaleur à {46-49} ans, prise de sang réclamée : qu’en penser ?
 
 @ r61-meno-g-hypo1
 = Femme ménopausée : signe clinique d’hypoœstrogénie ? ⇒ Sécheresse vaginale
@@ -11135,12 +11155,14 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 ~ Donépézil et cousins : sont-ils encore remboursés ?
 ~ Médicaments de l’Alzheimer en France : quel statut ?
 - Vendus sans ordonnance / Réservés à l’hôpital
+~ « Pourquoi payer le donépézil de mon mari ? » : que sont devenus ces traitements en 2018 ?
 
 @ r61-tnc-w-pec-iatro
 = Trouble neurocognitif : classe médicamenteuse à réduire en priorité ? ⇒ Anticholinergiques
 ~ Mémoire fragile : quels médicaments retirer d’abord ?
 ~ Quels médicaments embrouillent le plus un cerveau âgé ?
 - Laxatifs / Vitamines B
+~ Oxybutynine et hydroxyzine sur l’ordonnance d’un patient dément : quelle famille supprimer ?
 
 @ r61-tnc-w-psy-aidant
 = Aidant épuisé d’un patient Alzheimer : dispositif de répit ? ⇒ Accueil de jour
@@ -11989,6 +12011,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Indications des antispasmodiques ? ⇒ Colique néphrétique ; Troubles fonctionnels intestinaux ; Douleurs biliaires
 ~ Quand prescrire un antispasmodique ?
 ~ Quelles douleurs calme un médicament qui relâche les muscles lisses ?
+~ Phloroglucinol : dans quelles situations a-t-il sa place ?
 
 @ r61-alg-q-sp2
 = Antispasmodique anticholinergique : contre-indication urologique ? ⇒ Rétention urinaire
@@ -13306,6 +13329,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ En réanimation, quelle force ont les directives anticipées ?
 ~ Quel poids ont les directives anticipées ?
 - Applicables seulement en EHPAD / Caduques après 3 ans
+~ Patient inconscient, ventilation refusée par écrit : que valent ses directives ?
 
 @ r61-larea-b3-cons1
 = Limitation en réanimation : avis requis dans la procédure collégiale ? ⇒ Consultant sans lien hiérarchique
@@ -13706,6 +13730,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Patient sous AVK, INR dans la cible : comment le vacciner en IM ?
 ~ Injection IM et anticoagulant oral : quel geste après la piqûre ?
 - Masser le muscle / Injecter dans la veine / Poser un garrot
+~ Grippe et warfarine, aiguille dans le deltoïde : que faire pendant le retrait et après ?
 
 @ r61-v69-146-03
 = Deux vaccins dans le même muscle : quelle distance entre les piqûres ? ⇒ Au moins 2,5 cm
@@ -13743,6 +13768,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Rappel des 6 ans : où piquer ?
 ~ Quel muscle reçoit le vaccin chez l’adulte ?
 - Mollet / Abdomen / Trapèze
+~ Écolier en CP, carnet à jour à compléter : dans quel muscle injecter ?
 
 @ r61-v70-146-06
 = Deux vaccins vivants non faits le même jour : intervalle à respecter ? ⇒ 4 semaines
@@ -13782,6 +13808,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ DTCaP-Hib-HepB : à quels mois ?
 ~ Primovaccination du nourrisson : quels rendez-vous avec l’hexavalent ?
 - 2, 3 et 4 mois / 4, 8 et 12 mois / 2, 6 et 16 mois
+~ Premier vaccin combiné contre six maladies : à quels trois âges ?
 
 @ r61-v70-146-12
 = Coqueluche pendant la grossesse : quand vacciner la mère ? ⇒ 20 à 36 SA
@@ -14055,6 +14082,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 ~ Quand faire les deux doses de ROR ?
 ~ Rougeole : à quels âges vacciner un jeune enfant ?
 - 6 mois et 24 mois / 3 mois et 5 mois
+~ Rougeole, oreillons, rubéole : quel calendrier avant deux ans ?
 
 @ r61-vacc-grossesse
 = Vaccins recommandés pendant la grossesse ? ⇒ Grippe ; Coqueluche ; VRS en fin de grossesse
@@ -14495,6 +14523,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Bébé fébrile : où prendre la température pour être sûr ?
 ~ Quelle mesure de température fait foi chez un nourrisson ?
 - Voie tympanique / Pli de l’aine
+~ Trois mois, front chaud, thermomètre frontal douteux : quelle voie confirme ?
 
 @ r61-fiev-v-neutro
 = Fièvre à 38,5 °C sous chimiothérapie, PNN à 300/mm³. Conduite ? ⇒ Antibiothérapie IV en urgence
@@ -15079,17 +15108,20 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Sinusite sphénoïdale, fièvre, exophtalmie bilatérale et ophtalmoplégie ? ⇒ Thrombophlébite du sinus caverneux
 ~ Yeux exorbités et immobiles au cours d’une sinusite profonde : quelle complication ?
 ~ Sinusite sphénoïdale compliquée d’une atteinte des deux yeux : laquelle ?
+~ Deux yeux rouges et figés, fièvre élevée, sinusite profonde : quelle complication veineuse ?
 
 @ r61-sin-u-cpl1
 = Sinusite aiguë : signes d’alerte d’une complication ? ⇒ Œdème palpébral ; Céphalée intense ; Raideur de nuque
 ~ Qu’est-ce qui doit alerter chez un patient ayant une sinusite ?
 ~ Sinusite : quels signes imposent un scanner en urgence ?
+~ Sinusite sous traitement : quels signes font revenir aux urgences ?
 
 @ r61-sin-u-cpl2
 = Enfant, fièvre, œdème palpébral supérieur et exophtalmie : diagnostic ? ⇒ Ethmoïdite aiguë compliquée
 ~ Paupière gonflée et œil poussé en avant chez un enfant fébrile : quelle infection ?
 ~ Infection sinusienne de l’enfant qui atteint l’orbite : laquelle ?
 - Mucocèle congénitale / Allergie au pollen
+~ Trois ans, rhume, angle interne de l’œil gonflé, 39,5 °C : quel diagnostic ?
 
 @ r61-sin-u-dg1
 = Sinusite maxillaire aiguë de l’adulte : vrai ou faux ? ⇒ Clinique, scanner si compliquée
@@ -15392,18 +15424,21 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Ophtalmoplégie complète fébrile d’origine sinusienne : quelle veine ?
 ~ Fièvre, chémosis, œil figé après sinusite : complication ?
 - Dacryocystite / Mastoïdite / Glaucome
+~ Paralysie oculomotrice et œdème conjonctival après une sphénoïdite : quel vaisseau est bouché ?
 
 @ r61-v70-148-15
 = Sinusite avec signe neurologique : quelle imagerie d’abord ? ⇒ Scanner cérébral et sinus injecté
 ~ Fièvre, sinusite frontale et somnolence : quel examen ?
 ~ Empyème sous-dural suspecté après sinusite : que demander ?
 - Radiographie de Blondeau / Scintigraphie / Nasofibroscopie seule
+~ Convulsion chez un adolescent ayant une sinusite frontale : quelle imagerie urgente ?
 
 @ r61-v70-148-16
 = Sinusite maxillaire virale : quel traitement ? ⇒ Lavage nasal et antalgiques
 ~ Rhume avec pesanteur des deux joues : quelle ordonnance ?
 ~ Quels soins pour une rhinosinusite non bactérienne ?
 - Vasoconstricteur 1 mois / Ponction du sinus / Ceftriaxone
+~ Nez bouché depuis trois jours, joues lourdes, pas de fièvre : que prescrire ?
 
 @ r61-v70-148-17
 = Céphalée du sommet du crâne, permanente, qui empêche de dormir : quelle sinusite ? ⇒ Sphénoïdale
@@ -16150,6 +16185,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Ulcères de gorge sous antithyroïdien : quel examen immédiat ?
 ~ Quel bilan sanguin recherche une hémopathie devant ces ulcères ?
 - Ionogramme / Bilan lipidique / Ferritine
+~ Gorge noirâtre, gencives qui saignent, grande pâleur : que prélever sur-le-champ ?
 
 @ r61-v70-149-08
 = Angine à streptocoque sans antibiotique : en combien de temps guérit-elle ? ⇒ 3 à 4 jours
@@ -18374,6 +18410,7 @@ x La prolactine est inutile ⇄ La LH précise l’origine
 ~ Trouble fonctionnel de la marche : vrai ou faux ?
 x Le diagnostic est d’élimination pure ⇄ La variabilité à la distraction oriente
 x L’explication au patient est nuisible ⇄ L’explication au patient aide
+~ Démarche variable, améliorée par la distraction : vrai ou faux ?
 
 @ r61-mchr-j3-hand1
 = Handicap et aidants : vrai ou faux ? ⇒ Vrai/Faux
@@ -19590,6 +19627,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Apnées du sommeil : fréquence réelle et repérage ?
 ~ Que dire de l’épidémiologie du SAOS adulte ?
 - Rare mais bien repéré / Limité aux patients obèses / En voie de disparition
+~ Ronfleurs somnolents jamais explorés : que disent les chiffres sur les apnées ?
 
 @ r61-reed-a-aux2
 = Aides techniques et aménagement du domicile : professionnel ? ⇒ Ergothérapeute
@@ -20720,11 +20758,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Annonce du passage en soins palliatifs : repères ? ⇒ Laisser place aux émotions ; Recentrer sur le confort ; Préserver un espoir réaliste
 ~ Dire le passage aux soins palliatifs : comment ?
 ~ Annoncer l’arrêt des traitements curatifs : quelle attitude ?
+~ « Nous arrêtons la chimiothérapie » : comment poursuivre l’entretien ?
 
 @ r61-marc-l-fon2
 = Marche fonctionnelle : signes positifs ? ⇒ Amélioration à la distraction ; Grande dépense d’énergie sans chute ; Variabilité du trouble
 ~ Marche étrange sans lésion : quels signes fonctionnels ?
 ~ Trouble de marche fonctionnel : à quoi le voit-on ?
+~ Genoux qui se dérobent, gestes spectaculaires, IRM normale : quels arguments positifs ?
 
 @ r61-mchr-aidants
 = Ce qu’il faut savoir des proches aidants ? ⇒ Risque d’épuisement ; Solutions de répit ; Congé de proche aidant
@@ -22291,6 +22331,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Parvovirus B19, terrain et complication : appariez. ⇒ Appariement
 ~ Mégalérythème : quelle complication sur chaque terrain ?
 ~ Parvovirus B19 : relie chaque patient à son risque.
+~ Drépanocytaire, femme enceinte, immunodéprimé : que risque chacun avec ce parvovirus ?
 
 @ r61-toxi-a-mec1
 = Toxidermie et mécanisme : appariez. ⇒ Appariement
@@ -25854,6 +25895,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle maladie bulleuse a un signe de Nikolsky positif en peau saine ?
 ~ 50 ans, plaies de la bouche depuis trois mois, bulles molles du tronc : quelle maladie ?
 - Bullose diabétique / Épidermolyse / Impétigo bulleux
+~ Érosions buccales traînantes, peau qui se décolle au frottement : quel diagnostic ?
 
 @ r61-v71-120-01
 = Quelle complication du lit prévient l’héparine à dose faible ? ⇒ Maladie thromboembolique veineuse
@@ -26341,6 +26383,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel médicament prescrire d’abord pour freiner une démence vasculaire ?
 ~ Leucopathie étendue, tension à 165 : que faut-il traiter, avec quoi ?
 - Anticholinestérasique / Corticoïde / Statine seule
+~ Démence par petits infarctus : quelle famille de médicaments freine le mieux l’évolution ?
 
 @ r61-v71-132-12
 = Quelle démence débute par la perte des convenances avant 65 ans ? ⇒ Dégénérescence frontotemporale
@@ -26373,6 +26416,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel diagnostic associe lacunes, ralentissement et marche à petits pas ?
 ~ Hypertendu de 78 ans, trois petits AVC, chaque fois un peu moins vif : quel diagnostic ?
 - Hydrocéphalie / Maladie de Parkinson / Dépression
+~ Marche à petits pas, IRM criblée de lacunes, mémoire en baisse : quel diagnostic ?
 
 @ r61-v71-149-06
 = Angine : quel symptôme fait pencher vers un virus ? ⇒ Toux
@@ -26658,12 +26702,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que montre l’immunofluorescence directe des maladies bulleuses acquises ?
 ~ Bulles, biopsie lue en fluorescence, liseré d’IgG : quel mécanisme ?
 - Toxines du staphylocoque / Déficit en kératine 5 / Dépôts de porphyrines
+~ Bulles tendues ou flasques : quelle anomalie immunitaire partagent ces maladies ?
 
 @ r61-v71-112-10
 = Acantholyse : que se passe-t-il dans l’épiderme ? ⇒ Perte de cohésion entre kératinocytes
 ~ Anti-desmogléine : quelle conséquence sur l’épiderme ?
 ~ Bulles flasques, épiderme qui se détache au frottement : quel mécanisme ?
 - Rupture des fibres d’ancrage / Nécrose du derme profond / Rétention sudorale
+~ Cytodiagnostic de bulle, cellules rondes isolées : quel phénomène ?
 
 @ r61-v71-103-16
 = Dix et Hallpike positif, pas de signe associé : quelle image demander ? ⇒ Pas d’imagerie
@@ -27413,6 +27459,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Qui garantit l’indépendance de la réflexion collégiale ?
 ~ Réanimateur prêt à limiter les soins : à qui demander un avis motivé ?
 - Un magistrat / Un élu local / Un psychologue du travail
+~ Procédure collégiale : quel consultant extérieur au service convoquer ?
 
 @ r61-v71-143-09
 = Malade comateux sans écrit : qu’attend-on de ses proches ? ⇒ Témoigner de sa volonté
@@ -27426,6 +27473,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel critère décrit un traitement qui ne fait que prolonger les fonctions vitales ?
 ~ État végétatif depuis huit ans, seule la sonde nourrit : quel critère discuter ?
 - Coût excessif / Manque de lits / Âge avancé
+~ Obstination déraisonnable : quel critère s’applique à une vie végétative sans espoir ?
 
 @ r61-v71-143-11
 = Sédation profonde maintenue jusqu’à la mort : quel produit perfuser d’abord ? ⇒ Midazolam
@@ -27445,12 +27493,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel bruit d’agonie impressionne plus la famille que le malade ?
 ~ Il respire bruyamment depuis le retrait de la sonde : quel phénomène ?
 - Wheezing / Frottement pleural / Stridor de naissance
+~ Extubation terminale : de quel bruit respiratoire prévenir les proches ?
 
 @ r61-v71-143-14
 = Ne pas intuber ou retirer le tube : que valent ces deux choix éthiquement ? ⇒ Aucune différence
 ~ Retirer un respirateur est-il moralement plus grave que ne pas le mettre ?
 ~ Une infirmière trouve l’extubation « pire » que l’abstention : que dit l’éthique ?
 - L’abstention est illégale / Le retrait est un crime / L’abstention est pire
+~ Abstention et arrêt d’un traitement : quelle distinction morale retenir ?
 
 @ r61-v71-148-29
 = Rhinorrhée purulente et douleur maxillaire pulsatile : quel antibiotique ? ⇒ Amoxicilline
@@ -27478,12 +27528,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle fluoroquinolone active sur le pneumocoque traite un sinus frontal ?
 ~ Anaphylaxie aux bêta-lactamines, pansinusite fébrile : que choisir ?
 - Pristinamycine locale / Cotrimoxazole / Colistine
+~ Sinusite frontale et allergie grave aux bêta-lactamines : quel antibiotique ?
 
 @ r61-v71-148-33
 = Simple éruption sous amoxicilline il y a dix ans, antrite purulente : quel relais oral ? ⇒ Céfuroxime-axétil
 ~ Quelle céphalosporine orale remplace l’amoxicilline dans une antrite ?
 ~ Urticaire bénigne à la pénicilline, sinus maxillaire infecté : que prescrire ?
 - Céfépime / Vancomycine / Aztréonam
+~ Sinusite maxillaire bactérienne, allergie non grave à la pénicilline : quel comprimé ?
 
 @ r61-v71-148-34
 = Douleur faciale intense d’un sinus infecté : que penser de l’ibuprofène ? ⇒ Déconseillé
@@ -27511,6 +27563,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel point du crâne fait mal quand le sinus le plus profond s’infecte ?
 ~ Fièvre, douleur au sommet de la tête, diplopie débutante : quel siège typique ?
 - Menton / Gencive supérieure / Cuir chevelu temporal
+~ Sphénoïdite : où le patient pose-t-il la main sur sa tête ?
 
 @ r61-v71-103-19
 = Acouphène d’un seul côté et audiogramme asymétrique : quelle imagerie demander ? ⇒ IRM des angles pontocérébelleux
@@ -27879,6 +27932,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quels accidents artériels interdisent le romosozumab ?
 ~ 72 ans, deux tassements, stent posé après une nécrose : quel accident gêne le choix ?
 - Migraine ou acouphènes / Embolie ou phlébite / Hypotension ou syncope vagale
+~ Romosozumab envisagé : quel antécédent cardiovasculaire vérifier d’abord ?
 
 @ r61-v71-128-21
 = Avant l’acide zolédronique : quelle carence corriger contre l’hypocalcémie ? ⇒ Vitamine D
@@ -27892,6 +27946,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle complication suit le rebond osseux après un anti-RANKL ?
 ~ Piqûres cessées depuis dix mois, dos bloqué, trois tassements : quel accident ?
 - Ruptures tendineuses / Calculs rénaux / Tumeurs osseuses bénignes
+~ Dénosumab arrêté sans relais par bisphosphonate : quelle complication ?
 
 @ r61-v71-148-38
 = Ethmoïdite avec abcès orbitaire : quelle bactérie couvrir en premier ? ⇒ Staphylocoque doré
