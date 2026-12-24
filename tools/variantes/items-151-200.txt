@@ -4752,6 +4752,7 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 ~ Fièvre et taches noires à la maison : que faire avant l’ambulance ?
 ~ Purpura nécrotique fébrile : quel geste ne supporte aucun délai ?
 - Scanner cérébral en urgence / Corticoïdes en premier
+~ Purpura fulminans au cabinet, SMUR en route : que fait le médecin ?
 
 @ r61-bcm-ov4-sa1
 = Fièvre, un seul flacon positif à Staphylococcus aureus : interprétation ? ⇒ Bactériémie vraie
@@ -4790,6 +4791,7 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 ~ Hémocultures : qu’est-ce qui augmente le plus la chance de trouver ?
 ~ Bien remplir ou bien choisir l’heure ? Quel facteur compte le plus ?
 - Marque des flacons / Pose d’un garrot serré
+~ Deux flacons bien remplis ou à moitié vides : quel paramètre change le rendement ?
 
 @ r61-bcm-r-doc1
 = Associer germe documenté et traitement ⇒ Associer
@@ -5062,6 +5064,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Hémocultures à S. aureus : quelle complication d’organe chercher sans signe ?
 ~ Quel organe faut-il échographier devant ce germe ?
 - Rate seule / Thyroïde / Vessie
+~ Staphylocoque doré dans deux flacons : quel organe examiner par voie transœsophagienne ?
 
 @ r61-v70-157-12
 = Bactériémie à entérocoque fécal : quel antibiotique ? ⇒ Amoxicilline
@@ -5326,6 +5329,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Pneumonie qui mène en réanimation : quels antibiotiques ?
 ~ Pneumocoque et légionelle à couvrir ensemble : quelle association ?
 - Fosfomycine seule / Pénicilline V orale
+~ PAC sous ventilation mécanique : quelle association débuter ?
 
 @ r61-sep3-e-retard1
 = Choc septique : effet de chaque heure de retard aux antibiotiques ? ⇒ Hausse de la mortalité
@@ -5481,6 +5485,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 = Choc septique associé aux soins : principes de l’antibiothérapie probabiliste ? ⇒ Bêta-lactamine à large spectre ; Amikacine associée ; Adaptation à l’écologie locale ; Réévaluation à 48-72 h
 ~ Choc septique acquis à l’hôpital : comment choisir l’antibiotique ?
 ~ Antibiothérapie d’un choc nosocomial : quelles règles ?
+~ Sepsis au quinzième jour d’hospitalisation : quels principes de traitement anti-infectieux ?
 
 @ r61-sep3-qsofa
 = Critères du qSOFA, score de repérage au lit ? ⇒ Fréquence respiratoire ≥ 22/min ; PAS ≤ 100 mmHg ; Altération de la conscience
@@ -6444,6 +6449,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 ~ Combien de temps isoler un tuberculeux à examen direct positif sous traitement ?
 ~ Quand lever l’isolement respiratoire d’une tuberculose sensible ?
 - 3 jours / 2 mois / 1 an
+~ Crachats positifs, quadrithérapie bien prise : après combien de temps ouvrir la porte ?
 
 @ r61-v70-159-05
 = BCG : voie d’injection ? ⇒ Intradermique
@@ -6761,6 +6767,7 @@ x Le tétanos se transmet d’homme à homme ⇄ Le tétanos n’est pas contagi
 = Tétanos généralisé : mesures de réanimation ? ⇒ Ventilation mécanique si besoin ; Prise en charge de la dysautonomie ; Prévention des complications de décubitus
 ~ Tétanos grave : quels soins en réanimation ?
 ~ Quelles mesures de support prévoir pour un tétanos généralisé ?
+~ Spasmes et trachéotomie en réanimation : quels soins pour un tétanos ?
 
 @ r61-teta-x-sg1
 = Tétanos : vrai ou faux ? ⇒ Vrai
@@ -6775,12 +6782,14 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Toucher la gorge d’un tétanique avec un abaisse-langue : que se passe-t-il ?
 ~ En quoi consiste un test de l’abaisse-langue positif ?
 - Il tourne la tête / Il vomit en jet
+~ Test au lit devant un trismus : quelle réaction confirme le tétanos ?
 
 @ r61-teta-x-sg3
 = Contractures généralisées et hyperthermie sous halopéridol : diagnostic différentiel ? ⇒ Syndrome malin des neuroleptiques
 ~ Schizophrène traité, rigide et très fébrile : quel diagnostic autre que le tétanos ?
 ~ Rigidité et fièvre à 40 °C sous halopéridol : que suspecter ?
 - Dystonie aiguë simple / Coup de chaleur
+~ Halopéridol débuté, rigidité en tuyau de plomb, CPK élevées : quel diagnostic ?
 
 @ r61-v69-160-01
 = Immunoglobulines antitétaniques après une plaie : quelle dose ? ⇒ 250 UI
@@ -6894,48 +6903,56 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Spasme tétanique, tête et talons au sol : quel terme ?
 ~ Hyperextension du tronc dans le tétanos : comment la nommer ?
 - Pleurothotonos / Lordose / Trendelenburg
+~ Nuque et dos creusés par la contracture : quel terme médical ?
 
 @ r61-v70-160-13
 = Quel stimulus déclenche les paroxysmes du tétanos ? ⇒ Bruit ou lumière
 ~ Tétanique placé au calme et dans l’obscurité : quel déclencheur évite-t-on ?
 ~ Quel facteur externe provoque un spasme tétanique ?
 - Oxygène / Position assise / Perfusion
+~ Chambre silencieuse aux volets tirés : quelle stimulation cherche-t-on à épargner au tétanique ?
 
 @ r61-v70-160-14
 = Tétanos : fièvre au début ? ⇒ Absente
 ~ Trismus débutant : quelle température attendre dans le tétanos ?
 ~ Comment est la température dans un tétanos débutant ?
 - Hectique / En plateau à 40 °C / Vespérale
+~ Mâchoire serrée depuis hier, plaie de jardin : quelle place a la fièvre ?
 
 @ r61-v70-160-15
 = Trismus fébrile unilatéral avec mal de gorge : diagnostic plutôt que tétanos ? ⇒ Phlegmon périamygdalien
 ~ Bouche bloquée, fièvre, voix de patate chaude : diagnostic ?
 ~ Quelle suppuration de gorge simule le trismus du tétanos ?
 - Rage / Luxation mandibulaire / Syndrome malin
+~ Mâchoire bloquée et amygdale refoulée vers la ligne médiane : quelle infection ?
 
 @ r61-v70-160-16
 = Trismus d’un tétanos ou d’un médicament : lequel donne des contractures ? ⇒ Neuroleptique
 ~ Mâchoire bloquée peu après une prise médicamenteuse : quelle classe ?
 ~ Quel médicament simule un tétanos débutant ?
 - Bêtabloquant / AINS / Statine
+~ Trismus et plafonnement du regard chez un patient psychiatrique : quelle classe en cause ?
 
 @ r61-v70-160-17
 = Tétanos : première cause de décès ? ⇒ Insuffisance respiratoire
 ~ De quoi meurt un tétanique non ventilé ?
 ~ Tétanos généralisé, blocage thoracique : quelle défaillance menace ?
 - Hépatite / Hémorragie / Embolie graisseuse
+~ Spasme laryngé et thorax bloqué : par quelle défaillance le tétanos tue-t-il ?
 
 @ r61-v70-160-18
 = Contractures limitées au membre blessé : quelle forme de tétanos ? ⇒ Localisée
 ~ Spasmes du seul bras porteur de la plaie : quelle forme clinique ?
 ~ Tétanos confiné autour de la plaie : comment l’appelle-t-on ?
 - Fruste diffuse / Suraiguë / Autonome
+~ Raideur d’une seule jambe autour d’une blessure : quelle forme de tétanos ?
 
 @ r61-v70-160-19
 = Tétanos céphalique : quel nerf est paralysé ? ⇒ Facial
 ~ Plaie du cuir chevelu, trismus et visage asymétrique : quel nerf ?
 ~ Tétanos de Rose : quelle paralysie crânienne ?
 - Hypoglosse / Oculomoteur / Accessoire
+~ Plaie de la face, trismus, sourcil immobile : quel nerf crânien ?
 
 @ r61-v70-160-20
 = Tétanos : la maladie se transmet-elle d’une personne à l’autre ? ⇒ Non, jamais
@@ -8990,6 +9007,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ À 25 ans, quelle association vaccinale choisir ?
 ~ Jeune adulte à vacciner contre la coqueluche : quel produit ?
 - HPV / Hexavalent / Zona
+~ Futur père de 25 ans au rendez-vous vaccinal : quel produit injecter ?
 
 @ r61-v70-163-01
 = Nourrisson, toux en quintes, sibilants, hiver : diagnostic plutôt que coqueluche ? ⇒ Bronchiolite
@@ -10425,6 +10443,7 @@ x Une seule dose de vaccin suffit ⇄ Plusieurs doses de vaccin sont nécessaire
 ~ Quel degré de cytolyse fait parler d’hépatite aiguë ?
 ~ ALAT très élevées : quel multiple de la normale signe une hépatite aiguë ?
 - 3 fois la normale / 1,5 fois la normale / 1 000 fois la normale
+~ Cytolyse d’une hépatite virale aiguë : quel multiple minimal des transaminases ?
 
 @ r61-v70-167-02
 = Phase pré-ictérique d’une hépatite virale : symptômes ? ⇒ Syndrome pseudo-grippal
@@ -10887,6 +10906,7 @@ x Une seule dose de vaccin suffit ⇄ Plusieurs doses de vaccin sont nécessaire
 ~ Vésicules en ceinture d’un seul côté : quel diagnostic ?
 ~ Douleur puis bouquets de vésicules sur un dermatome : quelle maladie ?
 - Dermatite herpétiforme / Varicelle
+~ Brûlure intercostale puis bouquets vésiculeux métamériques : quelle dermatose virale ?
 
 @ r61-herp-hsv-diag
 = Associe chaque tableau herpétique à sa forme. ⇒ Gingivostomatite fébrile : primo-infection orale ; vulvovaginite érosive : primo génitale ; bouquet avec prodromes : récurrence
@@ -10966,6 +10986,7 @@ x L’aspirine est le bon antipyrétique ⇄ Le paracétamol est le bon antipyr�
 = Associer antiviral et toxicité ⇒ Associer
 ~ Antiviral : que peut-il abîmer ?
 ~ Relie chaque antiviral à son effet indésirable typique.
+~ Aciclovir, ganciclovir, foscarnet : quelle toxicité surveiller pour chacun ?
 
 @ r61-herp-r-tr1
 = Transmission des herpèsvirus : vrai ou faux ? ⇒ Évaluer
@@ -11134,12 +11155,14 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 ~ Zona disséminé à 35 ans : quel terrain suspecter ?
 ~ Pourquoi proposer une sérologie VIH devant un zona du jeune ?
 - Allergie / Insuffisance veineuse / Carence martiale
+~ Zona nécrotique et étendu : quelle fragilité explorer ?
 
 @ r61-v70-168-05
 = Aciclovir IV : comment prévenir la néphrotoxicité ? ⇒ Hydratation et perfusion lente
 ~ Cristallurie à l’aciclovir : quelle prévention ?
 ~ Encéphalite herpétique traitée : comment protéger le rein ?
 - Alcalinisation seule / Jeûne
+~ Précipitation d’un antiviral dans les tubules : comment l’éviter ?
 
 @ r61-v70-168-06
 = Récurrence herpétique : quelle sensation la précède de quelques heures ? ⇒ Picotements
@@ -12665,6 +12688,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Gale très étendue en maison de retraite : qui traiter ?
 ~ EHPAD : une gale à croûtes chez un pensionnaire. Qui soigner ?
 - La famille proche uniquement / Aucun contact
+~ Forme hyperkératosique en institution : jusqu’où étend-on le traitement ?
 
 @ r61-gale-parasito
 = Indications de l’examen parasitologique dans la gale ? ⇒ Doute diagnostique ; Gale hyperkératosique ; Échec du traitement
@@ -14920,6 +14944,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Retour après une maladie professionnelle : à partir de quand la visite de reprise ?
 ~ Arrêt pour maladie professionnelle : quelle durée rend la visite de reprise obligatoire ?
 - Si arrêt ≥ 90 jours / Jamais
+~ TMS reconnu maladie professionnelle : après combien de jours d’arrêt la visite de reprise ?
 
 @ r61-hst-b-rep3
 = Rendez-vous de liaison : rôle ? ⇒ Informer le salarié pendant l’arrêt
@@ -15164,6 +15189,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 ~ Salariée qui revient après son accouchement : quel rendez-vous de santé au travail ?
 ~ Quel examen suit tout congé maternité ?
 - Visite de fin de carrière / Bilan de la CPAM / Visite d’aptitude à la conduite
+~ Retour au bureau après une naissance : quel rendez-vous avec le médecin du travail ?
 
 @ r61-v70-182-07
 = Eczéma des mains chez un maçon : quel métal du ciment ? ⇒ Chrome
@@ -16634,12 +16660,14 @@ x La vision baisse nettement ⇄ La vision reste normale
 ~ Nourrisson urticarien après un repas : quels aliments suspecter ?
 ~ Quels aliments causent la plupart des allergies avant 3 ans ?
 - Chocolat, banane, carotte / Bœuf, poulet, pain / Raisin, melon, café
+~ Allergie IgE-dépendante avant 3 ans : quel trio alimentaire domine ?
 
 @ r61-v70-186-05
 = Rhinite allergique : fréquence dans la population française ? ⇒ Environ 25 %
 ~ Combien de Français souffrent d’une rhinite allergique ?
 ~ Nez qui coule au pollen : quelle proportion de la population ?
 - Environ 50 % / Environ 0,1 % / Environ 65 %
+~ Éternuements saisonniers : combien de personnes sur cent en France ?
 
 @ r61-v70-186-06
 = Dépistage multiallergénique négatif : que rend-il peu probable ? ⇒ Atopie
@@ -16809,6 +16837,7 @@ x La vision baisse nettement ⇄ La vision reste normale
 = Quels sont les piliers du traitement de la dermatite atopique ? ⇒ Émollients quotidiens ; Dermocorticoïdes en poussée ; Tacrolimus topique
 ~ Eczéma atopique : avec quoi traiter ?
 ~ Que prescrire dans une dermatite atopique ?
+~ Peau sèche et plaques qui grattent : quels traitements de la dermatite atopique ?
 
 @ r61-da-v-evolution
 = Dermatite atopique : vrai ou faux ? ⇒ Début précoce, poussées, amélioration avec l’âge
@@ -17902,6 +17931,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Petit asthmatique de {2-3} ans : comment lui faire inhaler son traitement ?
 ~ Asthme à {2-3} ans : quel matériel ?
 - Nébuliseur portable à chaque prise / Comprimé à croquer
+~ Avant l’âge de l’embout buccal : par quoi passe l’aérosol-doseur ?
 
 @ r61-as-b-inh2
 = Inhalateur de poudre : condition d’efficacité ? ⇒ Débit inspiratoire suffisant
@@ -17914,6 +17944,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Crise d’asthme grave : comment donner le salbutamol ?
 ~ Asthme aigu grave aux urgences : quelle voie pour le salbutamol ?
 - Injection sous-cutanée en premier / Spray buccal seul
+~ Débit de pointe à 25 % : sous quelle forme administrer le bêta-2 mimétique ?
 
 @ r61-as-b-met1
 = Métiers à risque d’asthme professionnel ? ⇒ Boulanger ; Coiffeur ; Agent de nettoyage ; Menuisier
@@ -18409,6 +18440,7 @@ x Le traitement s’arrête dès la première semaine sans gêne ⇄ Le traiteme
 ~ VEMS/CVF à {0,55-0,65} : que conclure ?
 ~ Adulte au rapport de Tiffeneau à {0,50-0,66} : quel trouble ?
 - Hyperinflation isolée / Trouble de diffusion isolé
+~ VEMS plus abaissé que la CVF : quel profil spirométrique ?
 
 @ r61-as-w-exacerb
 = Asthmatique : aggravation des symptômes depuis 3 jours nécessitant un changement de traitement. Définition ? ⇒ Exacerbation
@@ -20644,6 +20676,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 = Lupus : examens du repérage viscéral ? ⇒ Bandelette urinaire ; Radiographie thoracique ; Examen neurologique
 ~ Lupus découvert : quels organes examiner et comment ?
 ~ Bilan initial d’un lupus : que demander ?
+~ Lupus confirmé sans plainte rénale ni cardiaque : quel dépistage des atteintes d’organe ?
 
 @ r61-lup-photo
 = Mesure préventive simple contre les poussées cutanées du lupus ? ⇒ Photoprotection
@@ -23299,18 +23332,21 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Épaule bloquée par une calcification : de quel cristal s’agit-il ?
 ~ Tendon de l’épaule calcifié : quel composé ?
 - Cholestérol / Cystine
+~ Calcification qui migre dans la bourse sous-acromiale : quelle nature chimique ?
 
 @ r61-crist-b-gou1
 = Crise de goutte, uricémie normale : conduite ? ⇒ Recontrôler à distance
 ~ Crise de goutte typique mais uricémie normale : que faire ?
 ~ Uricémie normale pendant la crise : comment réagir ?
 - Retirer la colchicine / Faire une biopsie synoviale
+~ Gros orteil rouge et acide urique à 55 mg/L : quelle suite biologique ?
 
 @ r61-crist-b-gou2
 = Cristaux d’urate : examen du liquide articulaire ? ⇒ Lumière polarisée
 ~ Comment voir les cristaux d’urate au microscope ?
 ~ Liquide de ponction : quelle technique montre l’urate ?
 - Coloration de Ziehl / Microscopie électronique
+~ Aiguilles à biréfringence négative : avec quel éclairage les voit-on ?
 
 @ r61-crist-b-sep1
 = Monoarthrite aiguë fébrile : examen pour éliminer un sepsis articulaire ? ⇒ Ponction avec culture
@@ -23407,12 +23443,14 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Tophus goutteux : caractéristiques ? ⇒ Blanc-jaunâtre ; Pavillon de l’oreille ; Substance crayeuse ; Goutte ancienne
 ~ Tophus : à quoi ressemble-t-il, et où ?
 ~ Boule de la goutte : quels caractères ?
+~ Nodule dur de l’hélix chez un goutteux : quelles caractéristiques attendre ?
 
 @ r61-crist-m-tof2
 = Goutte avec tophus : traitement de fond ? ⇒ Hypo-uricémiant
 ~ Goutte et dépôts d’urate : quel traitement au long cours ?
 ~ Faire disparaître des tophus : quel type de médicament ?
 - Corticoïde à vie / Régime seul
+~ Dépôts d’urate visibles sous la peau : quelle stratégie médicamenteuse durable ?
 
 @ r61-crist-n-ac2
 = Goutte avec tophus : uricémie cible ? ⇒ < 300 µmol/L
@@ -23673,6 +23711,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ SDRC ou ex-algodystrophie : que sais-tu ?
 ~ Le SDRC après un plâtre : vrai ou faux ?
 + Une fracture en est un déclencheur fréquent ⇄ Une infection en est le déclencheur habituel
+~ Fréquence, terrain et mécanisme du SDRC : vrai ou faux ?
 
 @ r61-sdrc-evol
 = Évolution du SDRC : vrai ou faux ? ⇒ Guérison en 12 à 24 mois le plus souvent
@@ -26473,6 +26512,7 @@ x La sérologie est utile ⇄ La dermoscopie est utile
 ~ FDG et fièvre au long cours : vrai ou faux ?
 + Il guide un prélèvement ⇄ Il explore les bactéries circulantes
 + Une hyperglycémie altère l’image ⇄ Une anémie altère l’image
+~ Place du TEP après un bilan initial négatif : vrai ou faux ?
 
 @ r61-zoo-q2-pas1
 = Pasteurellose d’inoculation : vrai ou faux ? ⇒ Vrai/Faux
@@ -26556,6 +26596,7 @@ x Une embolie cérébrale retarde l’antibiotique ⇄ Une végétation > 10 mm 
 ~ Qui fait une arthrite septique ? Vrai ou faux ?
 x Le pneumocoque est le premier germe ⇄ S. aureus est le premier germe
 x Une prothèse diminue le risque ⇄ Une prothèse augmente le risque
+~ Incidence et âges touchés par l’arthrite septique : vrai ou faux ?
 
 @ r61-migr-y2-def1
 = Immigré selon le Haut Conseil à l’intégration : vrai ou faux ? ⇒ Vrai/Faux
@@ -26570,6 +26611,7 @@ x Un Français né à l’étranger est immigré ⇄ Un étranger né en France 
 ~ Fièvre et bandelette positive à 8 mois : vrai ou faux ?
 x Une cystographie suit chaque épisode ⇄ Une échographie rénale est faite
 x La poche à urine est le meilleur recueil ⇄ La poche à urine expose aux contaminations
+~ Pyélonéphrite du nourrisson, sexe, germe et cause : vrai ou faux ?
 
 @ r61-remg-a-def1
 = Infection émergente : vrai ou faux ? ⇒ Évaluer
@@ -30183,6 +30225,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Épidémiologie des IOA : vrai ou faux ? ⇒ S. aureus en tête, terrain âgé et diabétique
 ~ Infections ostéoarticulaires, germes et terrain : vrai ou faux ?
 ~ Ostéites et arthrites septiques : fréquence et germes : vrai ou faux ?
+~ Staphylocoque, prothèse et diabète dans l’infection osseuse : vrai ou faux ?
 
 @ lot-177-23
 = Évaluation de l’activité antibactérienne : vrai ou faux ? ⇒ CMI = plus faible concentration inhibant la croissance visible ; catégorisation S, R
@@ -31547,6 +31590,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Ordonnez l’imagerie devant une fièvre prolongée inexpliquée. ⇒ Radiographie thoracique et échographie d’abord
 ~ Fièvre prolongée : quelle imagerie d’abord, puis lesquelles ?
 ~ Range l’imagerie d’une fièvre inexpliquée, de la première à la dernière.
+~ Fièvre depuis plus de trois semaines : dans quel ordre demander radiographie, scanner, TEP ?
 
 @ r61-ur-o-ecz1
 = Eczéma de contact allergique : étapes physiopathologiques ? ⇒ Pénétration de l’haptène
@@ -31705,6 +31749,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Poussée de lupus rénal : que montre le complément ?
 ~ Néphropathie lupique active : quel complément ?
 - C3 et C4 normaux / C3 bas, C4 augmenté / C1q augmenté isolé
+~ Glomérulonéphrite lupique proliférative : comment évoluent les fractions du complément ?
 
 @ r61-spa-d-asas1
 = Critères ASAS axiaux : âge de début de la lombalgie ? ⇒ Avant 45 ans
@@ -34387,12 +34432,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Comment nomme-t-on les douleurs coliques qui cessent après la selle ?
 ~ Selles glaireuses et sanglantes, douleur du flanc gauche avant chacune : quel mot ?
 - Borborygmes / Ballonnement / Hématémèse
+~ Colique du cadre gauche qui précède l’évacuation : quel terme sémiologique ?
 
 @ r61-v71-176-06
 = Diarrhée par toxine : quelle température attendre ? ⇒ Normale, pas de fièvre
 ~ Le syndrome cholériforme s’accompagne-t-il de fièvre ?
 ~ Voyageur, quinze selles liquides claires, tension basse : quelle température ?
 - Fièvre ondulante / Fièvre en plateau / Fièvre à 39 °C
+~ Diarrhée eau de riz depuis douze heures : quelle température attendre ?
 
 @ r61-v71-176-07
 = Quel virus cause la plupart des gastro-entérites hivernales de l’adulte ? ⇒ Norovirus
@@ -34406,6 +34453,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel mot traduit « j’ai toujours envie, mais rien ne sort » ?
 ~ Rectite hémorragique, vingt passages aux toilettes pour rien : quel terme ?
 - Incontinence / Constipation / Météorisme
+~ Faux besoins avec tension anale : quel mot du syndrome dysentérique ?
 
 @ r61-v71-161-22
 = Combien de sachets de fosfomycine reçoit un homme pour une cystite simple ? ⇒ Trois, à J1, J3, J5
@@ -34736,6 +34784,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle quantité de dermocorticoïde faut-il pour deux paumes d’adulte ?
 ~ Mère qui étale « une pointe » de crème sur tout le bras : quelle mesure lui montrer ?
 - Trois gouttes / Une cuillère à soupe / Un grain de riz
+~ Dose de tube pour deux mains de peau : comment la montrer sur son doigt ?
 
 @ r61-v71-187-05
 = Quelle force de corticoïde local reste permise sur les paupières ? ⇒ Faible à modérée
@@ -34761,6 +34810,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle durée de bain ménage une peau sèche ?
 ~ Petit garçon eczémateux qui adore barboter : combien de temps au plus ?
 - 25 minutes / 1 minute / 40 minutes
+~ Bain tiède d’un enfant à la peau sèche : quelle durée maximale ?
 
 @ r61-v71-187-09
 = Quelle cytokine est la première cible du dupilumab ? ⇒ IL-4
@@ -35359,12 +35409,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que cherche-t-on chaque jour à l’examen d’une infection vertébrale ?
 ~ Spondylodiscite, trébuche depuis ce matin, réflexes vifs : quel signe redouté ?
 - Insomnie / Sueurs / Amaigrissement
+~ Infection d’un disque et épidurite : quel signe d’examen fait appeler le chirurgien ?
 
 @ r61-v71-156-16
 = Quel prélèvement cherche le germe d’une spondylodiscite sans hémoculture positive ? ⇒ Biopsie disco-vertébrale
 ~ Quel geste guidé par scanner identifie la bactérie d’un disque infecté ?
 ~ Mal de dos fébrile, IRM typique, six flacons stériles : quel prélèvement ?
 - Ponction de hanche / Lavage alvéolaire / Biopsie de peau
+~ Disque infecté, hémocultures muettes : quel échantillon obtenir sous contrôle radiologique ?
 
 @ r61-v71-170-10
 = Avec quoi prend-on l’artéméther-luméfantrine ? ⇒ Repas gras
@@ -35888,6 +35940,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel agent des mousses et vernis polyuréthanes sensibilise les bronches ?
 ~ Pose de mousse isolante, toux au bout de deux heures : quel agent ?
 - Aldéhydes / Poussière de bois / Enzymes de lessive
+~ Peinture au pistolet et sifflements retardés : quel composé chimique en cause ?
 
 @ r61-v71-190-10
 = Fièvre depuis trois semaines : que réécouter à chaque visite ? ⇒ Souffle cardiaque nouveau
@@ -36826,6 +36879,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel trouble associe microthromboses et saignements dans un sepsis foudroyant ?
 ~ 40 °C, doigts noirs, fibrinogène à 0,6 g/L, plaquettes à 30 : quel trouble ?
 - Déficit en vitamine K / Maladie de Willebrand / Purpura rhumatoïde
+~ Saignement aux points de ponction pendant un purpura fulminans : quel trouble ?
 
 @ r61-v71-151-22
 = Médecin de garde devant un adulte fébrile et purpurique : quelle injection ? ⇒ Ceftriaxone 1 g IV ou IM
@@ -36853,12 +36907,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Sepsis foudroyant et hypotension réfractaire : quelle glande hémorragique ?
 ~ Méningococcémie, choc sous noradrénaline, hypoglycémie : quelle glande est en cause ?
 - Parathyroïde / Thymus / Ovaire
+~ Collapsus brutal d’une méningococcémie : quel organe endocrine saigne ?
 
 @ r61-v71-151-26
 = Fièvre brutale sans tache visible : où chercher des pétéchies discrètes ? ⇒ Conjonctives et organes génitaux
 ~ Quelles zones cachées inspecter devant un sepsis de l’enfant ?
 ~ 3 ans, 40 °C, tronc et membres sans tache : quelles zones vérifier encore ?
 - Paumes et cheveux / Nombril et dos / Coudes et talons
+~ Enfant septique déshabillé, peau intacte : où regarder ensuite pour le purpura ?
 
 @ r61-v71-182-13
 = Boulanger qui siffle au pétrin et respire l’été : quel diagnostic ? ⇒ Asthme professionnel
@@ -37355,6 +37411,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quand l’algodystrophie est-elle la plus fréquente dans une vie ?
 ~ Femme, poignet cassé puis main raide et douloureuse : quel âge typique ?
 - 10 à 15 ans / 20 à 25 ans / 85 à 100 ans
+~ Algodystrophie après fracture : à quel âge s’y attendre le plus ?
 
 @ r61-v71-160-05
 = Tétanos déclaré en France : à quoi ressemble la patiente type ? ⇒ Femme âgée mal vaccinée
@@ -38081,6 +38138,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle maladie digestive ouvre la porte à ce Clostridium sans plaie ?
 ~ Gaz dans la cuisse sans traumatisme, anémie ferriprive : quelle maladie chercher ?
 - Hémorroïdes / Lithiase vésiculaire / Pancréatite chronique
+~ Clostridium septicum en hémoculture : quelle tumeur chercher ensuite ?
 
 @ r61-v71-157-20
 = Staphylocoque doré dans le sang : où chercher des emboles à l’œil nu ? ⇒ Doigts et conjonctives
@@ -38315,6 +38373,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel délai de transport garde un flacon de sang exploitable ?
 ~ Flacons oubliés sur un chariot depuis hier : quel délai a été dépassé ?
 - Trois minutes / Deux jours / Un mois
+~ Flacon d’hémoculture et automate : combien de temps peut-il attendre à température ambiante ?
 
 @ r61-v71-183-01
 = Supprimer un poste de travail en hauteur plutôt que fournir un harnais : quel principe ? ⇒ Éviter les risques

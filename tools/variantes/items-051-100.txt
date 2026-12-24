@@ -961,6 +961,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Enfant fébrile, liquide dans la hanche : que faire sans attendre ?
 ~ Hanche gonflée et fièvre : comment prouver l’infection ?
 - Radiographie de contrôle à J10 / Infiltration de corticoïdes
+~ Refus d’appui, 39 °C, capsule de hanche distendue : quelle étape diagnostique ?
 
 @ r61-boit-e-sat1
 = Enfant fébrile qui boite : retenir une synovite aiguë transitoire ? ⇒ Non, infection d’abord
@@ -1209,6 +1210,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Vers quel âge un bébé attrape-t-il volontairement un objet ?
 ~ Prise volontaire d’un jouet : à quel âge ?
 - 9-10 mois / 2 mois
+~ Hochet saisi exprès : quel âge a typiquement ce bébé ?
 
 @ r61-dpm-d-nour3
 = Enfant de 2 ans : acquisition de langage attendue ? ⇒ Association de deux mots
@@ -3151,6 +3153,7 @@ x Son nom peut être donné à un centre d’hébergement ⇄ Son nom ne se donn
 ~ Comment une maladie longue appauvrit-elle ?
 ~ Tomber malade puis devenir pauvre : par quel enchaînement ?
 - Départ des enfants / Baisse des loyers
+~ Cancer, arrêt prolongé, dettes : quel maillon mène à la pauvreté ?
 
 @ r61-prc-n2-aid1
 = Aide financière et bénéficiaires : appariez. ⇒ Appariement
@@ -4962,6 +4965,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble bipolaire : composantes de la prise en charge ? ⇒ Évaluation du risque suicidaire ; Thymorégulateur au long cours ; Psychoéducation ; Prise en charge des addictions
 ~ Soigner un trouble bipolaire : de quoi est faite la prise en charge ?
 ~ Bipolarité : sur quoi agir au long cours ?
+~ Après un accès maniaque : que comporte le suivi durable ?
 
 @ r61-bip-y-pc2
 = Associez le thymorégulateur à son usage ou sa limite. ⇒ Lithium : référence au long cours
@@ -7268,6 +7272,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Associer chaque trouble du comportement de l’enfant à sa description. ⇒ Appariement
 ~ Troubles du comportement de l’enfant : que voit-on dans chacun ?
 ~ Opposition, conduites et autres : relie chaque trouble à sa description.
+~ Défi, agression ou rage soudaine : à quel trouble rattacher chaque comportement ?
 
 @ r61-tcea-w-ado
 = Adolescent, conflits avec ses parents, bons résultats et amis : interprétation ? ⇒ Adolescence normale
@@ -8171,6 +8176,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Spécificités chez l’enfant et l’adolescent ? ⇒ Douleurs abdominales récurrentes ; Maintien de la scolarité ; Recherche de maltraitance ou de harcèlement ; Implication de la famille
 ~ Enfant qui a souvent mal sans cause : quelles particularités ?
 ~ Troubles somatiques avant 18 ans : à quoi penser, que faire ?
+~ Enfant qui manque souvent l’école pour des plaintes sans lésion : que penser, que faire ?
 
 @ r61-tsom-n2-sem1
 = Description et trouble : appariez. ⇒ Appariement
@@ -8231,12 +8237,14 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Symptômes réels sans lésion suffisante : quel modèle pour les expliquer ?
 ~ Corps, esprit et entourage : quel modèle explique ces symptômes ?
 - Modèle psychanalytique / Modèle infectieux
+~ Expliquer des symptômes sans opposer corps et tête : quel cadre utiliser ?
 
 @ r61-tsom-q-pec2
 = Trouble à symptomatologie somatique : psychothérapie la mieux validée ? ⇒ Thérapie cognitive et comportementale
 ~ Inquiétude excessive pour des symptômes : quelle psychothérapie ?
 ~ Quel traitement psychologique est prouvé dans les symptômes somatiques persistants ?
 - Thérapie familiale / Relaxation seule
+~ Préoccupation excessive pour ses symptômes : quelle prise en charge psychologique proposer ?
 
 @ r61-tsom-q2-pec1
 = Troubles à symptomatologie somatique : vrai ou faux ? ⇒ Vrai/Faux
@@ -8297,6 +8305,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Fausse douleur pour toucher une indemnité : comment qualifier ?
 ~ Tromperie consciente avec gain matériel : quel mot ?
 - Hypocondrie / Dissociation / Anosognosie
+~ Faux malade qui vise une pension : quel diagnostic, distinct du trouble factice ?
 
 @ r61-v70-072-03
 = Douleurs inexpliquées avec dépression : quel médicament peut aider ? ⇒ Antidépresseur
@@ -8483,6 +8492,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Patient agité : que chercher avant de le calmer ?
 ~ Agitation soudaine : quel réflexe avant le sédatif ?
 - Appel à la police / Lavement évacuateur
+~ Glycémie, température, saturation chez un agité : que cherche-t-on ainsi ?
 
 @ r61-psyt-f-anx1
 = Crise d’angoisse aiguë aux urgences : étape avant tout anxiolytique ? ⇒ Éliminer une cause organique
@@ -9000,6 +9010,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Arrêt du tabac : aides d’efficacité démontrée ? ⇒ Substituts nicotiniques ; Varénicline ; Thérapie cognitivo-comportementale ; Tabac info service
 ~ Aider un fumeur à arrêter : qu’est-ce qui marche ?
 ~ Sevrage tabagique : quelles aides ont fait leurs preuves ?
+~ Vapoter, hypnose, patchs : quelles méthodes ont une preuve solide ?
 
 @ r61-taba-n3-sev1
 = Sevrage en nicotine : signes attendus ? ⇒ Irritabilité ; Augmentation de l’appétit ; Difficultés de concentration
@@ -9176,6 +9187,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Précontemplation puis contemplation : quel modèle ?
 ~ À qui doit-on les stades de motivation à l’arrêt du tabac ?
 - Bowlby et Ainsworth / Watson et Crick / Holmes et Rahe
+~ « Prêt à arrêter ? » : quels psychologues ont décrit ce cycle ?
 
 @ r61-v70-075-04
 = Mois sans tabac en France : quand a-t-il lieu ? ⇒ Novembre
@@ -10499,6 +10511,7 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 = Amphétamines, cathinones : effets recherchés ? ⇒ Hypervigilance ; Diminution de la fatigue ; Euphorie
 ~ Pourquoi prend-on des amphétamines ?
 ~ Psychostimulants : quels effets l’usager cherche-t-il ?
+~ Speed ou méphédrone en soirée : que cherche le consommateur ?
 
 @ r61-adro-w-chron
 = Usager régulier de cannabis, démotivation, troubles de la mémoire : syndrome évoqué ? ⇒ Syndrome amotivationnel
@@ -11591,6 +11604,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Trouble visuel récent : quand une IRM cérébrale ? ⇒ Neuropathie optique inexpliquée ; Œdème papillaire bilatéral ; Hémianopsie latérale homonyme
 ~ La vue baisse : dans quels cas regarder le cerveau ?
 ~ Trouble visuel : qu’est-ce qui impose une IRM ?
+~ Baisse visuelle et fond d’œil peu parlant : quelles situations mènent à l’IRM ?
 
 @ r61-avis-o-no1
 = Profil clinique et neuropathie optique : appariez. ⇒ Appariement
@@ -11814,6 +11828,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Avant toute goutte de corticoïde dans l’œil, que faut-il faire ?
 ~ Collyre corticoïde : quel préalable obligatoire ?
 - Test cutané allergologique / Accord de l’Assurance maladie
+~ Dexaméthasone en collyre : que vérifier auparavant à cause de l’herpès ?
 
 @ r61-oeil-c-ord1
 = Œil rouge sans baisse d’acuité et conduite : appariez. ⇒ Appariement
@@ -11919,6 +11934,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Œil rouge surtout autour de l’iris : quel nom porte ce signe ?
 ~ Rougeur en couronne près de la cornée : comment dit-on ?
 - Hyphéma / Gérontoxon
+~ Kératite, uvéite, glaucome aigu : quel aspect commun de la rougeur ?
 
 @ r61-oeil-l3-uv1
 = Uvéite : éléments diagnostiques exacts ? ⇒ Lampe à fente pour l’uvéite antérieure ; Fond d’œil pour l’uvéite postérieure ; Uvéite antérieure aiguë unilatérale : HLA-B27
@@ -12121,6 +12137,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Lentilles gardées la nuit, douleur et infiltrat blanc : diagnostic ?
 ~ Quelle urgence infectieuse menace les porteurs de lentilles ?
 - Pinguécula / Blépharite / Hémorragie sous-conjonctivale
+~ Hygiène négligée des lentilles : quelle infection de la cornée redouter ?
 
 @ r61-v70-083-04
 = Test au collyre néosynéphrine : que devient une épisclérite ? ⇒ Elle blanchit
@@ -12165,6 +12182,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Première cause infectieuse de cécité dans le monde : quel germe ?
 ~ Trichiasis après des conjonctivites répétées en zone tropicale : quel agent ?
 - Neisseria gonorrhoeae / Herpès simplex / Pseudomonas aeruginosa
+~ Cils frottant la cornée, infection cécitante des pays pauvres : quelle bactérie ?
 
 @ r61-v70-083-11
 = Épisclérite simple : quelle est l’évolution habituelle ? ⇒ Guérison spontanée
@@ -13683,6 +13701,7 @@ x La vision reste normale ⇄ La vision chute
 = Mesures associées à l’antibiotique dans une sialite bactérienne ? ⇒ Réhydratation ; Massages glandulaires ; Soins de bouche
 ~ Infection bactérienne d’une glande salivaire : que faire en plus des antibiotiques ?
 ~ Quels soins aident au drainage d’une sialite bactérienne ?
+~ Parotidite suppurée du sujet âgé : quelles mesures simples en complément ?
 
 @ r61-sal-d3-bgsa1
 = BGSA dans le Sjögren : définition du focus score ≥ 1 ? ⇒ Au moins un foyer de 50 lymphocytes par 4 mm²
@@ -13927,6 +13946,7 @@ x La radiographie montre mieux le calcul ⇄ L’échographie ou le scanner mont
 ~ Absence de ROR, fièvre et parotides douloureuses : quel diagnostic ?
 ~ Enfant sans vaccination, parotidite virale : quelle maladie ?
 - Rougeole / Scarlatine
+~ Joues gonflées des deux côtés dans une école mal vaccinée : quelle maladie ?
 
 @ r61-sal-v2-photo-parot
 = Tuméfaction parotidienne sur une photographie : vrai ou faux ? ⇒ Prétragienne, lobule de l’oreille soulevé
@@ -14157,6 +14177,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Masse devant le tragus : quelle paralysie chercher sur la photo ?
 ~ Tumeur parotidienne sur un cliché : quel nerf crânien peut être atteint ?
 - Nerf optique / Nerf spinal / Nerf glossopharyngien
+~ Tuméfaction prétragienne : quelle mimique tester et pour quel nerf ?
 
 @ r61-v69-090-11
 = Photo : parotide rouge et chaude, pus au Sténon. Quel terrain typique ? ⇒ Sujet âgé déshydraté
@@ -14291,6 +14312,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Creux effacé derrière la mâchoire : quelle glande est augmentée ?
 ~ Quelle structure gonflée comble l’espace derrière la mandibule ?
 - Thyroïde / Sublinguale / Glande lacrymale
+~ Visage élargi sous le lobe de l’oreille : quelle glande a grossi ?
 
 @ r61-v70-090-19
 = Photo : asymétrie faciale, commissure tombante et nodule prétragien. Conclusion ? ⇒ Cancer parotidien
@@ -14322,24 +14344,28 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Homme de 25 ans, oreillons puis douleur des bourses : diagnostic ?
 ~ Oreillons après la puberté : quel organe génital est menacé ?
 - Hernie / Pyélonéphrite / Urétrite
+~ Douleur scrotale une semaine après une parotidite virale : quelle atteinte ?
 
 @ r61-v70-090-24
 = Oreillons : quel organe abdominal peut s’enflammer ? ⇒ Pancréas
 ~ Enfant avec oreillons et douleur épigastrique : quel organe atteint ?
 ~ Quelle glande digestive les oreillons touchent-ils parfois ?
 - Vésicule / Estomac / Rate
+~ Lipase élevée au cours d’une parotidite virale : quel viscère est touché ?
 
 @ r61-v70-090-25
 = Oreillons : séquelle auditive possible ? ⇒ Surdité unilatérale
 ~ Enfant sourd d’une oreille après des oreillons : quel type de séquelle ?
 ~ Quelle séquelle ORL définitive peuvent laisser les oreillons ?
 - Perforation tympanique / Vertige paroxystique / Surdité de transmission
+~ Virus ourlien et cochlée : que craindre définitivement ?
 
 @ r61-v70-090-26
 = Médicaments favorisant une sialite bactérienne ? ⇒ Anticholinergiques
 ~ Quels traitements assèchent la salive et exposent à la parotidite ?
 ~ Parotidite suppurée d’un sujet âgé : quelle classe médicamenteuse chercher ?
 - Statines / Laxatifs / Diurétiques seuls
+~ Bouche sèche et parotidite à staphylocoque : quelle famille de médicaments incriminer ?
 
 @ r61-v70-090-27
 = Oreillons : durée d’incubation ? ⇒ Environ 3 semaines
@@ -14886,18 +14912,21 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ AVC suspecté et pas d’IRM : que faire comme imagerie ?
 ~ Quelle imagerie remplace l’IRM en urgence dans l’AVC ?
 - Radiographie du crâne / Scintigraphie / Artériographie d’emblée
+~ Porteur d’un pacemaker non compatible, déficit de moins de deux heures : quelle imagerie ?
 
 @ r61-v70-091-04
 = Monoparésie d’un membre supérieur avec douleur du cou : quelle imagerie ? ⇒ IRM cervicale
 ~ Main faible et cou douloureux : quel examen demander ?
 ~ Déficit C8 récent : quelle imagerie du rachis ?
 - Scanner thoracique / Radiographie du bassin / Scintigraphie osseuse
+~ Névralgie du bras avec déficit moteur : comment voir la racine ?
 
 @ r61-v70-091-05
 = Mononeuropathie compressive typique : quel examen confirme le siège ? ⇒ Électromyogramme
 ~ Main tombante après sommeil : quel examen localise l’atteinte du nerf ?
 ~ Paralysie du nerf fibulaire : quelle exploration la confirme ?
 - Potentiels visuels / Scanner crânien / Doppler artériel
+~ Compression d’un nerf au bras ou au genou : quel test en précise l’étage ?
 
 @ r61-v70-091-06
 = Déficit focal progressif avec fièvre et céphalées : cause à éliminer vite ? ⇒ Abcès cérébral
@@ -14930,6 +14959,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Fourmillements qui montent de la main à la bouche en 15 min : quel mode évolutif ?
 ~ Quel mode d’extension distingue l’aura de l’AIT ?
 - En un mois / Par paliers annuels / Au réveil uniquement
+~ Symptômes positifs qui marchent puis s’effacent : à quelle vitesse s’installe une aura ?
 
 @ r61-v70-091-11
 = Jambe faible, mais le talon appuie quand on lève l’autre : quel signe ? ⇒ Signe de Hoover
@@ -15144,6 +15174,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Visage paralysé à droite, corps à gauche : où est la lésion ?
 ~ Syndrome alterne : quel étage du système nerveux ?
 - Nerf facial isolé / Cervelet droit
+~ Atteinte d’un nerf crânien d’un côté, des voies longues de l’autre : quel siège ?
 
 @ r61-dms-u-ex1
 = Déficit moteur d’un membre : vrai ou faux ? ⇒ Clinique d’abord, examen selon topographie
@@ -15164,11 +15195,13 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Côté droit paralysé et champ visuel droit perdu : où est la lésion ?
 ~ Déficit et hémianopsie à droite : quelle partie du cerveau ?
 - Nerf optique droit / Tronc cérébral droit
+~ Hémiparésie droite et champ visuel droit amputé : quel côté du cerveau ?
 
 @ r61-dms-u2-med1
 = Associer chaque syndrome médullaire à son tableau. ⇒ Appariement
 ~ Relie chaque syndrome de la moelle à ses signes.
 ~ Moelle : quel tableau pour quel syndrome ?
+~ Hémisection, carence, compression centrale : quels signes pour chaque atteinte médullaire ?
 
 @ r61-dms-v-aphasie
 = Déficit moteur avec aphasie chez un droitier : hémisphère atteint ? ⇒ Gauche
@@ -16129,6 +16162,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Sciatique avec anesthésie du périnée : quelle place pour l’infiltration de corticoïdes ?
 ~ Infiltration épidurale et troubles sphinctériens : quelle indication ?
 - En ambulatoire, avec repos / Dans les 48 heures / Si la douleur est nocturne
+~ Anesthésie en selle et hernie volumineuse : quelle indication d’épidurale ?
 
 @ r61-v69-093-10
 = Queue de cheval suspectée : quelle consigne en attendant l’IRM ? ⇒ Rester à jeun
@@ -16327,6 +16361,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Anesthésie en selle et rétention : quel examen demander sans délai ?
 ~ Quel examen conditionne l’opération d’une queue de cheval ?
 - Échographie lombaire / Scintigraphie / IRM sous 15 jours
+~ Rétention, anesthésie en selle, déficit bilatéral : par quel examen commencer cette nuit ?
 
 @ r61-v70-093-32
 = Queue de cheval opérée tard : séquelle la plus invalidante ? ⇒ Troubles sphinctériens
@@ -16385,6 +16420,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ IRM montrant une grosse hernie L5-S1 et rétention : quel avis ?
 ~ Quel spécialiste décide de la décompression ?
 - Rhumatologue seul / Anesthésiste
+~ Hernie géante comprimant les racines sacrées : à qui adresser le patient cette nuit ?
 
 @ r61-v70-093-41
 = Paraplégie par queue de cheval : quelle prévention médicamenteuse ajouter aux bas ? ⇒ Héparine à dose préventive
@@ -16398,6 +16434,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Vessie toujours paralysée après l’opération : quelle rééducation ?
 ~ Quelle prise en charge suit une atteinte sacrée persistante ?
 - Orthoptique / Cardiaque / De la main
+~ Autosondages à domicile après une décompression tardive : dans quel type de rééducation ?
 
 @ r61-v70-093-43
 = Décharge électrique dans le dos en baissant la tête : quelle région est lésée ? ⇒ Moelle cervicale
@@ -17565,6 +17602,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Associer terme IRM et définition ⇒ Associer
 ~ Hernie à l’IRM : quel mot pour quelle forme ?
 ~ Bombement, protrusion, extrusion, séquestration : relie à la définition.
+~ Le disque déborde : selon l’aspect de sa base, quel terme employer ?
 
 @ r61-rad-r2-def1
 = Nerf, racine, plexus, terme et définition : appariez. ⇒ Appariement
@@ -18809,6 +18847,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Traitement d’une crise de migraine : que sais-tu ?
 ~ Crise migraineuse : quelles règles de traitement ?
 + Un AINS convient en première intention ⇄ Un opioïde convient en première intention
+~ AINS ou triptan, quand et combien ? Vrai ou faux ?
 
 @ r61-mig-z-fond
 = Migraine : délai d’évaluation d’un traitement de fond ? ⇒ 3 mois
@@ -22388,6 +22427,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Mère délirante après l’accouchement : où l’hospitaliser idéalement ?
 ~ Quelle structure soigne la mère sans la séparer du nouveau-né ?
 - Service de pédiatrie / Foyer de l’enfance / Hôpital de jour gériatrique
+~ Hospitaliser une accouchée et son bébé ensemble : dans quelle structure ?
 
 @ r61-oeil-avec-bav
 = Œil rouge douloureux avec baisse d’acuité : conduite ? ⇒ Avis ophtalmologique en urgence
@@ -22806,6 +22846,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Paupière tombante, pupille large et douleur : quelle lésion vasculaire ?
 ~ III complet et douloureux : quelle cause éliminer en urgence ?
 - Dissection vertébrale isolée / Thrombose de la veine ophtalmique / Fistule durale spinale
+~ Atteinte du III incluant la pupille : quelle malformation artérielle suspecter ?
 
 @ r61-defn-c-exa2
 = Déficit après une crise, imagerie normale : examen utile ? ⇒ EEG
@@ -23907,11 +23948,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Schizophrénie : facteurs de risque ? ⇒ Complications obstétricales ; Âge paternel élevé ; Cannabis à l’adolescence
 ~ Qu’est-ce qui augmente le risque de schizophrénie ?
 ~ Schizophrénie : quels antécédents l’ont favorisée ?
+~ Avant la première bouffée délirante : quels éléments de la biographie comptent ?
 
 @ r61-scz-a-pro1
 = Schizophrénie : facteurs de mauvais pronostic ? ⇒ Durée de psychose non traitée longue ; Mauvais niveau prémorbide ; Début insidieux
 ~ Schizophrénie : qu’est-ce qui annonce une évolution difficile ?
 ~ Quels éléments assombrissent l’avenir d’un schizophrène ?
+~ Entrée dans la schizophrénie : quels éléments font craindre un handicap durable ?
 
 @ lot-091-03
 = Arguments positifs pour un déficit moteur fonctionnel ? ⇒ Signe de Hoover ; Lâchage brusque à l’effort ; Inconstance entre deux examens ; Absence de signe de Babinski
@@ -24803,6 +24846,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur la prise en charge des troubles psychiques périnatals ? ⇒ Hospitalisation mère-bébé si possible
 ~ Mère en souffrance psychique : quelle aide ? Vrai ou faux ?
 ~ Soins psychiatriques autour de la naissance : vrai ou faux ?
+~ Lien mère-enfant, médicaments et allaitement en périnatalité : vrai ou faux ?
 
 @ lot-089-11
 = Vrai ou faux sur la surdité de perception ? ⇒ Conductions aérienne et osseuse abaissées
@@ -25391,6 +25435,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = TSO et règle de primo-prescription : appariez. ⇒ Appariement
 ~ Opioïdes : quelle règle pour chaque traitement ?
 ~ Relie buprénorphine, méthadone et naloxone à leur règle ou usage.
+~ Trois médicaments des opioïdes : qui peut les prescrire ou les donner ?
 
 @ r61-epis-e3-cau1
 = Contexte d’épistaxis et cause : appariez. ⇒ Appariement
@@ -25444,11 +25489,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque ptosis à sa cause ⇒ Appariement
 ~ Paupière tombante : quelle cause pour chaque contexte ?
 ~ Relie chaque ptosis à la maladie en cause.
+~ Brutal, fluctuant ou avec myosis : quelle cause de ptosis à chaque fois ?
 
 @ r61-paup-w2-pto1
 = Associer chaque mécanisme de ptosis à son exemple. ⇒ Appariement
 ~ Ptosis : quel exemple pour chaque mécanisme ?
 ~ Relie chaque type de ptosis à un cas.
+~ Tendon, muscle, nerf ou poids : quel cas illustre chaque ptosis ?
 
 @ r61-ehan-e3-aide1
 = Dispositif et rôle pour l’enfant handicapé : appariez. ⇒ Appariement
@@ -26164,6 +26211,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Range chaque élément : pronostic favorable ou défavorable ? ⇒ Défavorable : début insidieux, signes négatifs
 ~ Schizophrénie : cet élément améliore-t-il le pronostic ?
 ~ Trie ces éléments : bon ou mauvais pronostic de la schizophrénie.
+~ Début brutal ou insidieux, signes positifs ou négatifs : quel avenir ?
 
 @ r61-myas-traitement
 = Traitement symptomatique ou de fond ? ⇒ Pyridostigmine : symptomatique
@@ -26520,6 +26568,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Un secteur de psychiatrie adulte couvre combien d’habitants ?
 ~ Psychiatrie publique : quelle population par secteur adulte ?
 - ≈ 20 000 habitants / ≈ 200 000 habitants / ≈ 2 millions d’habitants
+~ Découpage géographique de la psychiatrie publique : combien d’adultes par équipe ?
 
 @ r61-defn-d3-hoov1
 = Signe de Hoover : définition ? ⇒ Extension involontaire de la hanche déficitaire
@@ -29959,6 +30008,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle atteinte neurologique bénigne accompagne souvent les oreillons ?
 ~ Parotidite, nuque raide, LCS à 200 cellules, glucose normal : quelle complication ?
 - Hémorragie méningée / Méningite purulente / Encéphalite herpétique
+~ Céphalées et vomissements au décours des oreillons : quelle atteinte du système nerveux ?
 
 @ r61-v71-090-21
 = Quels médicaments bloquent la salive et dilatent la pupille ? ⇒ Anticholinergiques
@@ -30099,6 +30149,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que vaut un refus soudain de la marche avant 3 ans ?
 ~ 18 mois, marchait hier, réclame les bras ce matin : quelle valeur ?
 - Régression affective / Trouble visuel / Fatigue banale
+~ Enfant de 20 mois qui se remet à quatre pattes : comment l’interpréter ?
 
 @ r61-v71-076-10
 = Quelle alcoolémie ne pas atteindre au volant en France ? ⇒ 0,5 g/L
@@ -31341,12 +31392,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle tumeur bénigne de la parotide touche surtout le fumeur âgé ?
 ~ Deux nodules mous des angles mandibulaires, 40 paquets-années : quelle hypothèse ?
 - Tumeur d’Abrikossoff / Tumeur de Krukenberg / Tumeur de Wilms
+~ Masse bénigne kystique et lymphoïde de la parotide : quel éponyme ?
 
 @ r61-v71-090-52
 = Tumeur du lobe profond de la parotide : quel signe chercher à l’abaisse-langue ? ⇒ Voile refoulé
 ~ Que voit-on à l’examen buccal quand une parotide grossit vers le pharynx ?
 ~ Petite boule prétragienne, voix étouffée, amygdale déplacée : quel autre signe ?
 - Trismus / Plancher bombé / Muguet
+~ Extension parapharyngée d’une tumeur salivaire : que montre l’oropharynx ?
 
 @ r61-v71-090-53
 = Orifice congénital en avant de l’hélix, qui s’infecte parfois : quel nom ? ⇒ Fistule préauriculaire
@@ -31464,6 +31517,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle opération libère les racines sacrées comprimées par une hernie ?
 ~ IRM : disque L5-S1 exclu et géant. Que fait le chirurgien ?
 - Infiltration / Chimionucléolyse / Corset plâtré
+~ Queue de cheval d’origine discale : comment ouvre-t-on et que retire-t-on ?
 
 @ r61-v71-093-29
 = Apixaban ce matin, décompression rachidienne indispensable : quelle attitude ? ⇒ Le réverser sans attendre
@@ -31476,6 +31530,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle complication d’une ponction sous anticoagulant paralyse les jambes ?
 ~ Prothèse de genou sous rachianesthésie, paraplégie au réveil : que craindre ?
 - Bloc prolongé / Fibrome / Hernie cervicale
+~ Anticoagulant, ponction lombaire puis paraparésie douloureuse : quelle complication ?
 
 @ r61-v71-099-07
 = Agité, œil rouge qui pleure, crises à heure fixe la nuit : quelle céphalée ? ⇒ Algie vasculaire de la face
@@ -31510,6 +31565,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle lésion salivaire paralyse le visage ?
 ~ 65 ans, nodule prétragien fixé, œil qui ne ferme plus : quel diagnostic ?
 - Tumeur de Warthin / Sialadénite / Kyste branchial
+~ Nodule prétragien et paralysie faciale : bénin ou malin ?
 
 @ r61-v71-091-22
 = 70 ans, réveil raide des épaules, VS à 80, force normale : quelle maladie ? ⇒ Pseudopolyarthrite rhizomélique
@@ -31702,6 +31758,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel effet neurologique du traitement imite un repli négatif ?
 ~ Patient stabilisé devenu lent et raide depuis l’injection retard : quelle cause ?
 - Sédation par le café / Trouble de l’adaptation / Akathisie
+~ Symptômes négatifs apparents sous halopéridol : quel effet indésirable les explique ?
 
 @ r61-v71-063-22
 = Émoussement, apragmatisme et retrait social : quel syndrome reconnaît-on ? ⇒ Syndrome négatif
@@ -31715,6 +31772,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel neuroleptique de première génération donne le plus de parkinsonisme ?
 ~ Gouttes prescrites aux urgences pour agitation, raideur à J5 : quelle molécule ?
 - Olanzapine / Cariprazine / Sertindole
+~ Syndrome parkinsonien iatrogène : quelle butyrophénone est la plus en cause ?
 
 @ r61-v71-066-46
 = « Je sais que c’est absurde, mais l’idée revient » : comment qualifier cette obsession ? ⇒ Intrusive et égodystone

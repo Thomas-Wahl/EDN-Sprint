@@ -562,6 +562,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Quelle est la prévalence de l’obésité de l’adulte en France ?
 ~ Sur cent adultes en France, combien ont un IMC ≥ 30 ?
 - ≈ 2 % / ≈ 40 % / ≈ 75 %
+~ IMC d’au moins 30 : quelle proportion d’adultes en France ?
 
 @ r61-v70-253-07
 = Vomissements répétés un mois après une sleeve, confusion : quelle vitamine injecter ? ⇒ Vitamine B1
@@ -2582,6 +2583,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Néphropathie à IgA secondaire : affections associées ? ⇒ Cirrhose ; Maladie cœliaque ; Spondyloarthrite
 ~ Dépôts d’IgA rénaux : quelles maladies chercher ?
 ~ Berger secondaire : à quelles maladies ?
+~ Foie, intestin, rachis : quelles affections peuvent donner des dépôts mésangiaux d’IgA ?
 
 @ r61-nglo-g-lgm1
 = Syndrome néphrotique pur de l’enfant de {2-8} ans : biopsie rénale avant corticoïdes ? ⇒ Non
@@ -3681,17 +3683,20 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 = Anémie de l’IRC : ordre de la prise en charge ? ⇒ Corriger la carence martiale
 ~ Anémie du rein : fer, EPO, cible : dans quel ordre ?
 ~ Insuffisant rénal anémique : range les étapes.
+~ Hémoglobine à 9 g/dL au stade 4 : que corriger avant, que donner après ?
 
 @ r61-irc-z-rc2
 = Retentissement clinique de l’IRC : vrai ou faux ? ⇒ Vrai
 ~ Insuffisance rénale chronique : que ressent-on ?
 ~ Insuffisance rénale chronique et symptômes : tri du vrai et du faux.
 + Une fatigue par anémie est fréquente ⇄ Une douleur lombaire est fréquente
+~ Fatigue, prurit et nausées de l’urémie : vrai ou faux ?
 
 @ r61-irc-z-rc3
 = Anémie de l’IRC traitée par EPO : borne haute de la cible d’hémoglobine ? ⇒ 12
 ~ EPO et insuffisance rénale : quelle hémoglobine ne pas dépasser ?
 ~ Sous EPO, quelle limite haute d’hémoglobine ?
+~ Érythropoïétine et risque d’AVC : quel plafond d’hémoglobine en g/dL ?
 
 @ r61-irc-z2-np1
 = Maladie rénale chronique : mesures de néphroprotection ? ⇒ Restriction sodée ; iSGLT2 ; Arrêt du tabac
@@ -4399,6 +4404,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypocalcémie confirmée : quels dosages pour l’enquête étiologique ? ⇒ PTH ; Phosphatémie ; 25-OH vitamine D ; Magnésémie
 ~ Calcium bas : que doser pour comprendre ?
 ~ Hypocalcémie prouvée : quel bilan de cause ?
+~ Calcium corrigé à 1,9 mmol/L : quels tubes ajouter pour l’étiologie ?
 
 @ edn-267-qt-calcium
 = Quelle anomalie ECG donne l’hypocalcémie ? ⇒ Allongement du QT
@@ -4565,6 +4571,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Alcoolique, calcium bas, PTH basse : quel ion manque ?
 ~ Calcium qui refuse de remonter chez un buveur : que doser ?
 - Natrémie / Ferritine
+~ Tétanie résistante au gluconate chez un dénutri alcoolique : quel cation mesurer ?
 
 @ r61-ca-seuil
 = En dessous de quelle calcémie totale parle-t-on d’hypocalcémie ? ⇒ 2,20 mmol/L
@@ -5183,6 +5190,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Potassium bas : que ressent le patient ? Vrai ou faux ?
 ~ Hypokaliémie : que sais-tu des signes ?
 + Une constipation est possible ⇄ Une diarrhée en est la conséquence
+~ Crampes, constipation, faiblesse et kaliémie à 2,3 : vrai ou faux ?
 
 @ r61-el-v-hypona-grave
 = Gravité d’une hyponatrémie : vrai ou faux ? ⇒ Vomissements, confusion, convulsions, coma
@@ -5357,6 +5365,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Calcium bas confirmé : quelle hormone doser d’abord ?
 ~ Hypocalcémie : quel premier test trie les causes ?
 - Aldostérone / Insuline
+~ Calcémie basse contrôlée deux fois : par quel dosage trancher entre les causes ?
 
 @ r61-el-w-hypoca-relais
 = Hypocalcémie par hypoparathyroïdie post-thyroïdectomie : traitement de fond ? ⇒ Calcium et alfacalcidol
@@ -5382,6 +5391,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Potassium effondré : que fait l’intestin ?
 ~ Ventre gonflé et immobile sous diurétique : quel nom ?
 - Reflux acide / Ulcère de stress
+~ Kaliémie à 2,1 mmol/L et arrêt du transit sans obstacle : quel nom ?
 
 @ r61-el-w-hypona-cause
 = Hyponatrémie hypovolémique asymptomatique après diarrhée : traitement ? ⇒ Sérum salé isotonique
@@ -5601,12 +5611,14 @@ x L’ECG se fait après le traitement ⇄ L’ECG se fait tout de suite
 ~ Potassium bas : quelle onde apparaît à l’ECG ?
 ~ Une petite bosse après l’onde T : quelle onde, dans l’hypokaliémie ?
 - Onde P géante / Onde Q
+~ Tracé d’un patient à 2,4 mmol/L de potassium : quelle déflexion surnuméraire ?
 
 @ r61-k-s-hypo2
 = Hypokaliémie chronique : mécanisme de la polyurie ? ⇒ Diabète insipide néphrogénique
 ~ Potassium bas depuis longtemps : pourquoi urine-t-il tant ?
 ~ Hypokaliémie ancienne : le rein n’écoute plus l’ADH. Quel nom ?
 - Fistule urinaire / Hyperaldostéronisme inversé
+~ Urines diluées malgré une ADH normale, laxatifs depuis des années : quel trouble rénal ?
 
 @ r61-k-transfert
 = Quel bronchodilatateur fait baisser la kaliémie par transfert intracellulaire ? ⇒ Salbutamol
@@ -5785,6 +5797,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ K qui baisse : comment évolue l’onde T au début ?
 ~ Premier changement de repolarisation dans l’hypokaliémie ?
 - Doublement / Élévation en dôme / Aucune modification
+~ Diarrhée profuse et ECG : par quoi débute l’altération de la repolarisation ?
 
 @ r61-v70-267-13
 = Hypokaliémie : quel médicament cardiaque devient toxique ? ⇒ Digoxine
@@ -7055,6 +7068,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Enfant, mal en bas à droite, fièvre : quelle image d’abord ?
 ~ Appendicite possible chez l’enfant : quel premier examen d’imagerie ?
 - Scintigraphie / Lavement baryté
+~ Suspicion d’appendicite à 9 ans : quel examen sans irradiation ?
 
 @ r61-dab-w-bio1
 = Femme en âge de procréer, douleur abdominale aiguë : dosage biologique indispensable ? ⇒ β-hCG
@@ -7421,18 +7435,21 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Examens d’un enfant douloureux de l’abdomen : quelles affirmations sont exactes ?
 ~ Imagerie d’un ventre douloureux chez l’enfant : que sais-tu ?
 + L’échographie est l’imagerie de première intention ⇄ Le scanner est l’imagerie de première intention
+~ ASP, bandelette et échographie pédiatriques : vrai ou faux ?
 
 @ r61-dab-z-glyc
 = Enfant, douleur abdominale, polyurie, amaigrissement : examen immédiat ? ⇒ Glycémie capillaire
 ~ Enfant qui maigrit, boit, urine et a mal au ventre : quel test tout de suite ?
 ~ Mal au ventre et soif intense chez l’enfant : que vérifier en une minute ?
 - TSH / Ionogramme urinaire
+~ Enfant déshydraté qui urine beaucoup, abdomen sensible : quel test au doigt ?
 
 @ r61-dab-z-invag
 = Nourrisson, pleurs paroxystiques, refus du biberon, intervalles libres : examen clé ? ⇒ Échographie abdominale
 ~ Bébé qui hurle par crises et refuse de boire : quel examen ?
 ~ Accès de pleurs avec accalmies avant 2 ans : comment confirmer l’invagination ?
 - Scintigraphie au technétium / pH-métrie
+~ Nourrisson de 8 mois pâle entre deux crises de pleurs : quelle imagerie ?
 
 @ r61-dab-z2-ac1
 = Enfant, douleur abdominale, polyurie et amaigrissement : diagnostic à évoquer ? ⇒ Acidocétose diabétique
@@ -8713,6 +8730,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Voies biliaires infectées et choc : comment drainer ?
 ~ Angiocholite grave : quel geste lever l’obstacle ?
 - Dissolution médicamenteuse / Cœlioscopie exploratrice à 6 semaines
+~ Ictère, frissons et pression à 75 mmHg : comment décomprimer la voie biliaire ?
 
 @ r61-bili-d-ang2
 = Angiocholite avec choc septique : antibiothérapie ? ⇒ Pipéracilline-tazobactam + aminoside
@@ -9162,6 +9180,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Facteur V à 30 % au cours d’une hépatite aiguë : qui appeler ?
 ~ Hépatite aiguë grave : quelle décision prendre sans délai ?
 - Prescrire de la vitamine K et revoir / Débuter des corticoïdes à domicile
+~ Paracétamol, ictère et coagulation effondrée : quel service joindre sur-le-champ ?
 
 @ r61-ict-f3-ang1
 = Ictère par hémolyse aiguë : mesures urgentes ? ⇒ Arrêt du médicament en cause ; Évaluation de la tolérance de l’anémie ; Hydratation
@@ -9193,6 +9212,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Femme qui se gratte, PAL haute, bile qui passe : quel anticorps ?
 ~ Cirrhose biliaire primitive possible : que doser ?
 - ANCA / Anti-muscle lisse
+~ Prurit, IgM élevées et échographie biliaire normale : quelle sérologie auto-immune ?
 
 @ r61-ict-g-vbp1
 = Ictère progressif indolore, grosse vésicule palpable, sujet âgé : cause ? ⇒ Cancer de la tête du pancréas
@@ -9229,6 +9249,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Quels signes cliniques évoquent une insuffisance hépatocellulaire ? ⇒ Angiomes stellaires ; Érythrose palmaire ; Astérixis
 ~ Foie qui ne travaille plus : quels signes sur la peau et les mains ?
 ~ Que cherche-t-on à l’examen pour parler d’insuffisance hépatocellulaire ?
+~ Devant un cirrhotique : quels signes cliniques de défaillance hépatocytaire ?
 
 @ r61-ict-l3-cho2
 = Associer chaque situation de cholestase à l’examen de deuxième intention ⇒ Appariement
@@ -9452,6 +9473,7 @@ x Un foie qui rétrécit vite rassure ⇄ Un foie qui rétrécit vite inquiète
 ~ Petite étoile rouge du décolleté chez un cirrhotique : quel nom ?
 ~ Lésion à point central et branches fines, effacée à la pression : comment l’appeler ?
 - Angiokératome / Tache rubis
+~ Tache rouge ramifiée du haut du corps, se recolorant du centre : quel nom ?
 
 @ r61-ict-v2-nn-def
 = Ictère du nouveau-né : vrai ou faux ? ⇒ Fréquent, visible au-delà de 50-70 µmol/L
@@ -9974,6 +9996,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Comment met-on en évidence un flapping tremor ?
 ~ Quelle position des bras révèle une encéphalopathie hépatique ?
 - Yeux fermés debout / Langue tirée / Bras croisés
+~ Chercher une encéphalopathie au lit : quelle consigne donner pour les membres supérieurs ?
 
 @ r61-v70-278-28
 = Encéphalopathie hépatique : premier trouble remarqué par l’entourage ? ⇒ Inversion du rythme du sommeil
@@ -10317,12 +10340,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Cirrhotique qui vomit du sang : que sais-tu ?
 ~ Rupture de varices : vrai ou faux ?
 + Une endoscopie est faite dans les 12 heures ⇄ Une endoscopie est faite dans le mois
+~ Hématémèse et varices, premières heures : vrai ou faux ?
 
 @ r61-cir-c-hem2
 = Hémorragie variqueuse : hémoglobine cible ? ⇒ 7 à 8 g/dL
 ~ Varices qui saignent : quelle hémoglobine viser ?
 ~ Transfuser un cirrhotique qui saigne : jusqu’où ?
 - Plus de 14 g/dL / 9 à 11 g/dL
+~ Pourquoi ne pas trop transfuser une rupture de varices : quelle fourchette viser ?
 
 @ r61-cir-c-pre1
 = Cirrhose avec hypertension portale significative : traitement préventif de la décompensation ? ⇒ Bêtabloquant non cardiosélectif
@@ -10360,6 +10385,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Que voit l’anatomopathologiste dans une cirrhose ?
 ~ Cirrhose : quelle définition microscopique ?
 - Inflammation portale isolée / Thrombose des sinusoïdes
+~ Deux lésions définissent la cirrhose au microscope : lesquelles ?
 
 @ r61-cir-d-def2
 = METAVIR F3 : définition ? ⇒ Nombreux septa sans cirrhose
@@ -10774,6 +10800,7 @@ x Rien ne peut faire régresser la fibrose ⇄ Traiter la cause peut faire régr
 = Range chaque anomalie : insuffisance hépatocellulaire ou hypertension portale ? ⇒ IHC : TP bas, albumine basse ; HTP : thrombopénie
 ~ Anomalie de la cirrhose : par manque de foie ou par pression porte ?
 ~ Trie ces anomalies selon ce qui les explique.
+~ Facteur V, albumine, plaquettes : que traduit chaque chiffre dans la cirrhose ?
 
 @ r61-cir-w-chc-afp
 = Dépistage du carcinome hépatocellulaire chez le cirrhotique : vrai ou faux ? ⇒ Échographie tous les 6 mois
@@ -10935,18 +10962,21 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Test de Koller positif : quel mécanisme explique le TP bas ?
 ~ TP à {45-55} %, facteur V à 95 % : d’où vient l’anomalie ?
 - Hépatite fulminante / Surdosage en héparine / Déficit en facteur V
+~ TP remonté après une injection de vitamine K : quel trouble hépatobiliaire ?
 
 @ r61-v69-279-04
 = Cirrhose avancée : quelle anomalie du sodium sanguin ? ⇒ Hyponatrémie
 ~ Ascite réfractaire : quelle anomalie de la natrémie attendre ?
 ~ Quel trouble ionique aggrave le pronostic d’une cirrhose avec ascite ?
 - Déshydratation intracellulaire / Pseudo-hypernatrémie / Aucune
+~ Rétention d’eau supérieure à celle du sel : quelle natrémie chez le cirrhotique ?
 
 @ r61-v69-279-05
 = Quelles données calculent le FIB-4 ? ⇒ Âge, ASAT, ALAT, plaquettes
 ~ Score de fibrose en soins primaires : quels éléments entrer ?
 ~ FIB-4 d’un diabétique : de quoi a-t-on besoin ?
 - Ferritine, CRP, âge / Créatinine, INR, bilirubine / Tour de taille, HDL, tension
+~ Calculer un FIB-4 en consultation : quelles quatre valeurs ?
 
 @ r61-v69-279-06
 = Doppler : quel flux portal signe une hypertension portale évoluée ? ⇒ Flux hépatofuge
@@ -10966,6 +10996,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Diabétique obèse sans alcool, cirrhose : quelle cause ?
 ~ Quelle maladie du foie suit l’épidémie de surpoids ?
 - Hépatite E / Sarcoïdose / Bilharziose
+~ Épidémie de surpoids et greffes du foie : quelle étiologie de cirrhose monte ?
 
 @ r61-v70-279-03
 = Quelle cellule du foie fabrique la fibrose ? ⇒ Cellule étoilée
@@ -10984,6 +11015,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Stéatose et FIB-4 élevé : quel examen indolore ensuite ?
 ~ Quelle technique évalue la fibrose sans aiguille ?
 - Scintigraphie / Laparoscopie / Radiographie
+~ Sonde posée entre deux côtes, résultat en kilopascals : quelle technique ?
 
 @ r61-v70-279-06
 = Score de Child-Pugh : combien de paramètres ? ⇒ 5
@@ -11068,6 +11100,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Cirrhose avancée : comment évolue le cholestérol sanguin ?
 ~ Quel sens de variation du cholestérol quand le foie ne synthétise plus ?
 - Il s’élève en fin de nuit / Il cristallise / Il se conjugue
+~ Bilan lipidique d’un cirrhotique Child C : que montre-t-il ?
 
 @ r61-v70-279-19
 = Échographie de cirrhose : quel lobe s’atrophie en général ? ⇒ Droit
@@ -11081,6 +11114,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ À partir de quel calibre la veine porte est-elle dilatée ?
 ~ Échographie : quelle largeur de la veine porte est anormale ?
 - > 7 mm / > 1 mm / > 60 mm
+~ Tronc porte mesuré à l’échographie : quel calibre fait parler d’hypertension portale ?
 
 @ r61-v70-279-21
 = Cirrhose : quel aspect des contours du foie à l’échographie ? ⇒ Bosselés
@@ -11094,12 +11128,14 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Transaminases du buveur : comment est le rapport ASAT sur ALAT ?
 ~ Rapport ASAT sur ALAT : que devient-il au stade de cirrhose ?
 - Inférieur à 0,1 / Inférieur à 1
+~ ALAT 40, ASAT 95 chez un buveur : comment décrire le quotient ?
 
 @ r61-v70-279-23
 = Cirrhose : quel dosage vitaminique est souvent abaissé chez le buveur ? ⇒ Vitamine B9
 ~ Macrocytose du buveur : quelle vitamine doser ?
 ~ Quel déficit vitaminique aggrave l’anémie du cirrhotique alcoolique ?
 - Vitamine A en excès / Vitamine B8 / Vitamine K2
+~ Anémie macrocytaire d’un buveur cirrhotique : quelle carence attendre ?
 
 @ r61-v70-279-24
 = FIB-4 : valeur au-dessous de laquelle une fibrose avancée est écartée ? ⇒ 1,3
@@ -11124,6 +11160,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Ponction d’ascite : à partir de combien de polynucléaires traiter ?
 ~ Combien de neutrophiles signent une péritonite spontanée ?
 - 10/mm³ / 2 500/mm³ / 50/mm³
+~ Cytologie d’ascite et fièvre : quelle numération impose l’antibiotique ?
 
 @ r61-v70-279-28
 = Infection du liquide d’ascite : quelle perfusion associer à l’antibiotique ? ⇒ Albumine
@@ -11136,12 +11173,14 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Hématémèse d’un cirrhotique : quel médicament commencer au SAMU ?
 ~ Quel analogue de la somatostatine réduit la pression portale ?
 - Vasopressine inhalée / Desmopressine / Dobutamine
+~ Saignement digestif et angiomes stellaires : quelle perfusion pendant le transport ?
 
 @ r61-v70-279-30
 = Rupture de varices œsophagiennes : quelle prévention infectieuse ? ⇒ Ceftriaxone
 ~ Saignement variqueux : quel antibiotique systématique ?
 ~ Quelle céphalosporine donner à un cirrhotique qui saigne ?
 - Isoniazide / Gentamicine / Doxycycline
+~ Prophylaxie anti-infectieuse après rupture de varices : quelle molécule injectable ?
 
 @ r61-v70-279-31
 = Hémorragie variqueuse : quel objectif d’hémoglobine ? ⇒ 7 à 8 g/dL
@@ -11172,6 +11211,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Cirrhotique confus : quel trouble du transit peut être en cause ?
 ~ Quel ralentissement intestinal augmente l’ammoniémie ?
 - Hernie hiatale / Aérophagie / Dysphagie
+~ Ammoniaque digestif et confusion : quel problème intestinal corriger ?
 
 @ r61-v70-279-36
 = Lactulose préventif : combien de selles par jour viser ? ⇒ 2 à 3
@@ -11979,6 +12019,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 = Critère du SII : Rome III ou Rome IV ? ⇒ Inconfort abdominal : Rome III
 ~ Côlon irritable : quel critère a changé ?
 ~ Trie les critères : ancienne ou nouvelle version de Rome.
+~ Rome III et Rome IV : quel libellé vient de quelle version ?
 
 @ r61-sii-s-clin1
 = Critères de Rome IV : fréquence minimale de la douleur abdominale ? ⇒ 1 jour par semaine
@@ -12082,6 +12123,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ Sans gluten : que sais-tu ?
 ~ Maladie cœliaque et régime : tri du vrai et du faux.
 + Le riz et le maïs sont autorisés ⇄ Le seigle et l’orge sont autorisés
+~ Éviction du blé, de l’orge et du seigle : vrai ou faux ?
 
 @ lot-285-06
 = Associez chaque élément clinique au mécanisme évoqué. ⇒ Débris alimentaires → motrice
@@ -15626,6 +15668,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Fièvre et zéro neutrophile : que faire avant les résultats ?
 ~ Neutrophiles effondrés et 39 °C, examen normal : quelle décision ?
 - G-CSF seul / Attendre les hémocultures
+~ Neutrophiles à 100/mm³ et frissons sans foyer : que faire dans l’heure ?
 
 @ r61-agra-f3-pec1
 = Agranulocytose non fébrile : mesures ? ⇒ Arrêt du médicament ; Surveillance de la température ; Hémogramme jusqu’à correction
@@ -15844,6 +15887,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Neutrophiles effondrés : quel aspect des muqueuses buccales ?
 ~ Quelle lésion de la gorge fait demander une NFS sous antithyroïdien ?
 - Langue noire / Lichen / Aphte unique
+~ Dysphagie fébrile sous carbimazole : que voit-on sur les amygdales ?
 
 @ r61-v70-296-04
 = Abcès chez un patient sans neutrophiles : que manque-t-il ? ⇒ Pus
@@ -16481,6 +16525,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Adénopathie cervicale maligne sans primitif : quel examen fonctionnel ?
 ~ Bilan d’extension d’un cancer ORL avancé : quelle imagerie du corps entier ?
 - Doppler / Radiographie du thorax / Coronarographie
+~ Carcinome épidermoïde stade IV du pharynx : quelle imagerie métabolique demander ?
 
 @ r61-v70-298-20
 = Tabac et alcool ensemble : comment leurs risques se combinent-ils ? ⇒ Ils se multiplient
@@ -16545,6 +16590,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Quelle lésion explique la xérostomie après rayons ?
 ~ Caries multiples un an après des rayons au cou : quel mécanisme ?
 - Carence en vitamine C / Infection à HPV / Trismus
+~ Hyposialie après rayons cervicaux : qu’est-ce qui a été détruit ?
 
 @ r61-v70-298-30
 = Cancer de l’amygdale HPV+ : quel signe révélateur habituel ? ⇒ Adénopathie cervicale
@@ -16699,6 +16745,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Gouttières fluorées après rayons sur la mâchoire : jusqu’à quand ?
 ~ Protéger les dents irradiées : pendant combien de temps ?
 - 2 ans / 3 mois
+~ Prévention des caries après irradiation : combien de temps la poursuivre ?
 
 @ r61-vads-b-ulc1
 = Ulcération linguale à bords nets, halo rouge, guérie en 10 jours : diagnostic ? ⇒ Aphte
@@ -16750,6 +16797,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Que veut dire « leucoplasie » dans la bouche ?
 ~ Comment définir la lésion précancéreuse de la bouche du fumeur ?
 - Aphte géant / Dépôt de nourriture
+~ Tache claire de la joue qui résiste au grattage : quelle définition ?
 
 @ r61-vads-d-leu2
 = Leucoplasie : éléments de risque de transformation ? ⇒ Aspect hétérogène ; Aspect verruqueux ; Siège au plancher buccal
@@ -17054,6 +17102,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = HTIC chez un patient avec tumeur cérébrale : signes ? ⇒ Céphalées majorées par la toux ; Vomissements ; Diplopie par atteinte du VI ; Troubles de vigilance
 ~ Tumeur cérébrale : quels signes de pression trop haute dans le crâne ?
 ~ Une tumeur gonfle le cerveau : de quoi souffre le patient ?
+~ Glioblastome avec œdème : comment se manifeste la surpression ?
 
 @ r61-ticr-t-def1
 = Tumeurs primitives intracrâniennes ? ⇒ Gliomes ; Méningiomes ; Lymphomes primitifs du SNC ; Schwannomes
@@ -19035,6 +19084,7 @@ x Il touche 30 % de la population ⇄ Il touche environ 5 % de la population
 ~ Sérologie cœliaque faussement négative : vrai ou faux ?
 + Les IgG anti-DGP sont alors dosées ⇄ Les IgE anti-blé sont alors dosées
 + Le régime sans gluten négative les anticorps ⇄ Le régime sans gluten positive les anticorps
+~ Sérologie négative malgré une atrophie villositaire : vrai ou faux ?
 
 @ r61-agra-y2-mec1
 = Mécanismes d’une agranulocytose médicamenteuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -21595,11 +21645,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cholécystite aiguë : complications ? ⇒ Perforation ; Iléus biliaire ; Cholécystite gangréneuse
 ~ Cholécystite négligée : que craindre ?
 ~ Vésicule infectée : quelles complications ?
+~ Vésicule laissée sans chirurgie : quelles évolutions graves ?
 
 @ lot-272-16
 = Quelles sont des causes de gastrite ou de gastropathie ? ⇒ Helicobacter pylori ; Auto-immunité ; AINS ; Reflux biliaire ; Maladie de Crohn
 ~ Muqueuse gastrique inflammée : quelles origines ?
 ~ Gastrite : à quoi peut-elle être due ?
+~ Biopsies gastriques inflammatoires : quelles causes passer en revue ?
 
 @ r61-apsp-examen-adulte
 = Éléments de l’examen de non-contre-indication au sport chez l’adulte ? ⇒ Antécédents familiaux de mort subite ; Symptômes à l’effort ; Auscultation cardiaque ; Pression artérielle
@@ -22369,6 +22421,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vrai ou faux sur le diagnostic d’un amaigrissement ? ⇒ Comparer à un poids antérieur documenté
 ~ Perte de poids : comment l’affirmer ? Vrai ou faux ?
 ~ Confirmer un amaigrissement : vrai ou faux ?
+~ Vêtements trop grands, balance et œdèmes : vrai ou faux ?
 
 @ edn-263-shiga
 = Vrai ou faux sur le SHU typique de l’enfant ? ⇒ Diarrhée souvent sanglante quelques jours avant
@@ -22819,16 +22872,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque glomérulopathie à sa cause ou son contexte ⇒ Appariement
 ~ Glomérulopathies : quel contexte pour chacune ?
 ~ Relie chaque tableau rénal à sa maladie ou à sa cause.
+~ Anticorps ou contexte infectieux : à quelle glomérulopathie rattacher chacun ?
 
 @ r61-snep-i3-cau1
 = Associer chaque syndrome néphrotique à son contexte ⇒ Appariement
 ~ Syndrome néphrotique : quel contexte pour chaque cause ?
 ~ Relie chaque amylose ou néphropathie à son terrain.
+~ Diabète, gammapathie, inflammation chronique : quelle néphropathie pour chaque terrain ?
 
 @ r61-snep-s2-eti1
 = Associer chaque glomérulopathie à un contexte évocateur. ⇒ Appariement
 ~ Protéinurie massive : quelle glomérulopathie selon l’indice ?
 ~ Relie chaque glomérulopathie à ce qui la fait évoquer.
+~ Âge, infection, maladie associée : quelle lésion glomérulaire chacun suggère-t-il ?
 
 @ r61-vomi-p-ori1
 = Contexte et cause extradigestive de vomissements : appariez. ⇒ Appariement
@@ -22914,11 +22970,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer le tableau de l’enfant à la cause de vomissements. ⇒ Appariement
 ~ Enfant qui vomit : quelle cause pour chaque tableau ?
 ~ Relie chaque petit patient vomisseur à son diagnostic.
+~ Jet, fontanelle ou fièvre épidémique : quelle cause derrière chaque vomissement ?
 
 @ r61-nvas-l-vas1
 = Néphropathie vasculaire et indice diagnostique : appariez. ⇒ Appariement
 ~ Rein et vaisseaux : quel indice pour chaque néphropathie ?
 ~ Relie chaque néphropathie vasculaire à ce qui l’évoque.
+~ Infarctus, HTA ancienne ou emboles : quel indice pour chaque atteinte rénale ?
 
 @ edn-263-adamts13
 = Associez chaque forme de MAT à sa cause. ⇒ PTT → déficit en ADAMTS13
@@ -23948,18 +24006,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Sérologie cœliaque : à quoi sert le dosage des IgA totales ?
 ~ Anti-transglutaminase négatifs : pourquoi vérifier les IgA totales ?
 - Pour chercher une allergie au blé / Pour confirmer une carence en fer / Pour classer la gravité
+~ Anti-transglutaminase normaux mais atrophie villositaire : pourquoi mesurer aussi l’IgA globale ?
 
 @ r61-cgen-pro-prevalence
 = Part estimée des cancers d’origine professionnelle en France ? ⇒ Environ 4 à 8 %
 ~ Quelle part des cancers vient du travail en France ?
 ~ Cancers professionnels : quelle proportion ?
 - Environ 1 % / Environ 15 à 20 % / Environ 70 %
+~ Expositions au travail et cancer : quel pourcentage de cas ?
 
 @ lot-277-26
 = Délai idéal de la cholécystectomie dans une cholécystite aiguë ? ⇒ Dans les 72 heures
 ~ Cholécystite aiguë : quand opérer au mieux ?
 ~ Quel délai pour retirer une vésicule infectée ?
 - Après 6 semaines / Au-delà du 10e jour / Dans l’heure
+~ Vésicule lithiasique infectée, patient stable : jusqu’à quand programmer le bloc ?
 
 @ r61-tcan-t-ini2
 = Document remis au patient au début du traitement ? ⇒ Programme personnalisé de soins
@@ -26269,6 +26330,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel outil illustré en sept dessins décrit les selles ?
 ~ Patiente qui montre le dessin numéro 1, « des crottes de chèvre » : quel outil ?
 - Échelle de Borg / Score d’Harvey / Échelle de Wong
+~ Consistance des selles cotée de 1 à 7 : quel outil ?
 
 @ r61-v71-284-05
 = Distinguer maladie inflammatoire et trouble fonctionnel : quel marqueur des selles ? ⇒ Calprotectine
@@ -26632,6 +26694,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle est la durée d’éviction du gluten chez un cœliaque ?
 ~ Biopsies normales après deux ans, envie de baguette : que répondre ?
 - Oui, si biopsie normale / Oui, une fois par semaine / Oui, après vaccin
+~ Villosités réparées après deux ans : peut-on réintroduire le blé ?
 
 @ r61-v71-285-07
 = Quel examen mesure la perte osseuse d’un adulte cœliaque ? ⇒ Ostéodensitométrie
@@ -27107,6 +27170,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel aspect a l’angine d’un patient sans neutrophiles ?
 ~ Maladie de Basedow traitée, 40 °C, gorge creusée de plaies grises : quelle lésion ?
 - Aphte unique / Tache de Köplik / Kyste
+~ Gorge d’un patient à 0 neutrophile : quel aspect local ?
 
 @ r61-v71-267-24
 = Quel produit de table contient du potassium à la place du sodium ? ⇒ Sel de régime
@@ -27957,6 +28021,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que faire dès que le facteur V passe sous 50 % ?
 ~ Amanites il y a trois jours, facteur V à 24 %, conscience normale : quelle démarche ?
 - Débuter l’interféron / Attendre l’ictère / Faire une laparoscopie
+~ Atteinte hépatique aiguë sévère : à qui envoyer le dossier dès maintenant ?
 
 @ r61-v71-278-31
 = Cirrhose : quel signe mammaire trahit l’excès d’œstrogènes ? ⇒ Gynécomastie
@@ -28015,18 +28080,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Paraparésie d’un patient cancéreux : quelle perfusion débuter aussitôt ?
 ~ Cancer de prostate, jambes lourdes depuis hier, urines retenues : quoi perfuser ?
 - Antibiothérapie à large spectre / Mannitol en perfusion rapide / Chimiothérapie de rattrapage
+~ Métastase vertébrale et troubles de la marche : que donner avant l’imagerie ?
 
 @ r61-v71-295-04
 = Hypercalcémie maligne sévère : quelle séquence de perfusions ? ⇒ Hydratation puis bisphosphonate
 ~ Dans quel ordre traiter un calcium à 3,6 mmol/L chez un cancéreux ?
 ~ Cancer du sein métastatique, soif, confusion, QT court : que perfuser ?
 - Dialyse puis phosphore oral / Corticoïdes puis digoxine / Bicarbonate puis insuline
+~ Calcémie à 3,8 mmol/L et métastases osseuses : par quoi commencer, que faire ensuite ?
 
 @ r61-v71-295-05
 = Moelle comprimée par un cancer : qu’est-ce qui prédit la reprise de la marche ? ⇒ État neurologique au traitement
 ~ De quoi dépend la récupération motrice d’une compression médullaire tumorale ?
 ~ Métastase T8, il marche encore avec une canne : pourquoi opérer aujourd’hui ?
 - Dose totale de radiothérapie / Taux de marqueurs tumoraux / Délai depuis le cancer primitif
+~ Compression médullaire maligne : quel facteur pronostique fonctionnel domine ?
 
 @ r61-v71-267-46
 = Que perfuse-t-on avec du G30 pour baisser vite une kaliémie ? ⇒ Insuline
@@ -28477,30 +28545,35 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel dispositif à ballonnets comprime une varice en attendant un TIPS ?
 ~ Choc malgré la ligature, TIPS dans quatre heures : que poser ?
 - Sonde JJ / Drain de Redon / Canule de Guedel
+~ Varices toujours hémorragiques après deux endoscopies : quel matériel d’attente ?
 
 @ r61-v71-279-48
 = Ascite à 600 polynucléaires/mm³ : quelle dose d’albumine à J1 ? ⇒ 1,5 g/kg
 ~ Quelle quantité d’albumine associer aux antibiotiques le premier jour d’ISLA ?
 ~ 60 kg, ascite infectée, ceftriaxone débutée : quelle dose d’albumine ?
 - 10 g/kg / 0,01 g/kg / 50 mg/kg
+~ ISLA et prévention du syndrome hépatorénal : quelle première perfusion d’albumine ?
 
 @ r61-v71-279-49
 = Prévention primaire de l’ISLA : sous quel taux de protides d’ascite ? ⇒ < 15 g/L
 ~ Ascite cirrhotique : quel taux de protides témoigne de défenses locales faibles ?
 ~ Première ponction d’ascite, cirrhose Child C : quel chiffre de protides inquiète ?
 - < 60 g/L / < 45 g/L / < 0,5 g/L
+~ Norfloxacine préventive chez un Child C : quel taux de protides du liquide la justifie ?
 
 @ r61-v71-279-50
 = Quel nom porte la pleurésie par passage transdiaphragmatique d’ascite ? ⇒ Hydrothorax hépatique
 ~ Cirrhose décompensée : quelle complication pleurale à droite ?
 ~ Ascite tendue, matité de la base droite, liquide pauvre en protides : quel nom ?
 - Hémothorax / Mésothéliome / Lymphangite
+~ Dyspnée et plèvre droite pleine chez un cirrhotique : quel syndrome ?
 
 @ r61-v71-279-51
 = Quel accident contre-indique la terlipressine chez l’artéritique ? ⇒ Ischémie
 ~ Terlipressine : quel effet indésirable découle de la vasoconstriction ?
 ~ Terlipressine depuis ce matin, orteils violets et ventre douloureux : quel accident ?
 - Convulsion / Allergie / Hépatite
+~ Vasoconstricteur splanchnique chez un coronarien : quel risque redouter ?
 
 @ r61-v71-267-55
 = Kaliémie à 2,6 : quelle onde supplémentaire sur le tracé ? ⇒ Onde U
@@ -28709,12 +28782,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle maladie cachée une GEM secondaire du sujet âgé révèle-t-elle ?
 ~ Fumeur de 72 ans, néphrose, anti-PLA2R absents, poids en baisse : que chercher ?
 - Amygdalite / Polykystose / Allergie
+~ Dépôts extramembraneux après 65 ans : quelle cause secondaire traquer ?
 
 @ r61-v71-259-06
 = Phlébite pendant une néphrose : quel anticoagulant naturel part dans les urines ? ⇒ Antithrombine
 ~ Quelle perte urinaire explique une résistance à l’héparine ?
 ~ Albumine à 14 g/L, thrombose rénale, anti-Xa qui ne monte pas : quelle protéine manque ?
 - Plasminogène / Thrombine / Facteur Willebrand
+~ Hypercoagulabilité de la néphrose : quel inhibiteur de la coagulation fuit ?
 
 @ r61-v71-259-07
 = Avant de ponctionner un rein : quelle image demander ? ⇒ Échographie des reins
@@ -28763,6 +28838,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Glomérulonéphrite post-streptococcique : comment faire fondre la rétention d’eau ?
 ~ 7 ans, urines cola, 135/90, paupières gonflées : que prescrire ?
 - Spironolactone et sel / Eau à volonté et repos / Antihistaminique et régime
+~ Rétention hydrosodée d’un syndrome néphritique de l’enfant : quel traitement, quel régime ?
 
 @ r61-v71-264-23
 = Albumine urinaire positive un lundi chez un coureur : quel facteur l’explique ? ⇒ Effort intense

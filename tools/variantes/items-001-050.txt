@@ -453,6 +453,7 @@ x Une peau sale se désinfecte directement ⇄ Une peau sale se lave d’abord
 ~ Un soin a provoqué un dommage grave : que sais-tu de la déclaration ?
 ~ Déclarer un EIGS : vrai ou faux ?
 + L’ARS reçoit la déclaration ⇄ L’Ordre des médecins reçoit la déclaration
+~ Accident grave lors d’un soin, délais et suites : vrai ou faux ?
 
 @ r61-qs-o-gep1
 = Groupes de pairs et DPC : vrai ou faux ? ⇒ Évaluer
@@ -511,6 +512,7 @@ x Un laboratoire choisit les sujets ⇄ Les participants choisissent les sujets
 = EPP : ordonner la démarche ⇒ Ordonner
 ~ Évaluation des pratiques : dans quel ordre avancer ?
 ~ Remets en ordre les étapes d’une EPP.
+~ Améliorer une pratique de service : par quelles étapes passe l’audit ?
 
 @ r61-qs-r-ps1
 = Gants en précautions standard : vrai ou faux ? ⇒ Évaluer
@@ -2945,6 +2947,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Personne figée pendant l’agression : peut-on parler d’accord ?
 ~ L’absence de résistance vaut-elle accord ?
 - Oui, si elle est majeure / Non, sauf en couple / Oui, sans cris
+~ Sidération pendant une agression sexuelle : que vaut l’absence de réaction ?
 
 @ r61-v70-012-03
 = Mariage : crée-t-il un devoir de relations sexuelles ? ⇒ Non, chaque acte exige un accord
@@ -2983,18 +2986,21 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Enfant en danger immédiat à minuit : quel magistrat joindre ?
 - Mairie / Conseil de l’Ordre / Juge aux affaires familiales
 ~ Garde de pédiatrie à 2 h, enfant battu à protéger : qui appeler au tribunal ?
+~ Signalement un dimanche à l’aube : quel service judiciaire répond ?
 
 @ r61-v70-012-09
 = Médecin qui signale de bonne foi : quelle conséquence disciplinaire ? ⇒ Aucune
 ~ Médecin ayant signalé de bonne foi, enquête sans suite : que risque-t-il ?
 ~ Quelle sanction après un signalement sincère mais infondé ?
 - Suspension d’un mois / Prison / Avertissement public
+~ Signalement fait de bonne foi : quelle mesure l’Ordre peut-il prendre contre l’auteur ?
 
 @ r61-v70-012-10
 = Information préoccupante : à quelle situation correspond-elle ? ⇒ Mineur en risque sans urgence
 ~ Enfant négligé mais non en péril immédiat : quel écrit adresser à la CRIP ?
 ~ Quand adresser une information préoccupante plutôt qu’un signalement ?
 - Adulte endetté / Accident domestique / Litige de garde sans danger
+~ Inquiétude éducative sans péril immédiat : que transmet-on à la cellule départementale ?
 
 @ r61-v70-012-11
 = Viol sur mineur : jusqu’à quel âge la victime peut-elle porter plainte ? ⇒ 48 ans
@@ -3252,11 +3258,13 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ À qui adresser une information préoccupante concernant un mineur ?
 ~ Enfant en risque de danger, pas d’urgence : à qui transmettre l’information ?
 - Procureur de la République en urgence / Maire de la commune
+~ Institutrice inquiète pour un élève, sans urgence : quelle cellule prévenir ?
 
 @ r61-vsx-d-sign2
 = Règles de rédaction d’un signalement au procureur ? ⇒ Dires rapportés entre guillemets ; Faits constatés décrits ; Date et signature
 ~ Comment rédiger un signalement au procureur ?
 ~ Signalement judiciaire : quelles règles d’écriture respecter ?
+~ Lettre au procureur pour un enfant battu : comment la formuler ?
 
 @ r61-vsx-d3-sig1
 = Signalement judiciaire d’une maltraitance : destinataire ? ⇒ Procureur de la République
@@ -3430,6 +3438,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 ~ Violée avant-hier, sans pilule : que lui donner ?
 ~ Viol de moins de 5 jours : comment éviter une grossesse ?
 - Spermicide / Pose d’un implant dans trois semaines
+~ Rapport forcé il y a 48 heures : que prescrire contre une grossesse ?
 
 @ r61-vsx-q-obj2
 = Viol avec pénétration il y a 24 heures : délai maximal du TPE VIH ? ⇒ 48 heures
@@ -3627,34 +3636,40 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 = Après une agression sexuelle : associe chaque contraception d’urgence à son délai maximal. ⇒ Lévonorgestrel : 72 h
 ~ Pilules du lendemain et DIU : jusqu’à quand sont-ils efficaces ?
 ~ Relie chaque contraception d’urgence à son délai.
+~ Trois méthodes de rattrapage après un viol : quel délai limite pour chacune ?
 
 @ r61-vsx-x-ce2
 = Après contraception d’urgence suite à un viol : contrôle biologique ? ⇒ βhCG à 3 semaines
 ~ Pilule du lendemain prise : comment vérifier l’absence de grossesse ?
 ~ Trois semaines après une contraception d’urgence : que contrôler ?
 - Progestérone à J7 / Température au réveil
+~ Rattrapage contraceptif donné aux urgences : quel dosage prévoir, et quand ?
 
 @ r61-vsx-x-ri1
 = Violences sexuelles : risques médicaux à évaluer en urgence ? ⇒ Lésions traumatiques ; Soumission chimique ; Grossesse
 ~ Agression sexuelle : que faut-il chercher tout de suite ?
 ~ Après un viol, quels risques évaluer dès le premier examen ?
+~ Accueil d’une victime de viol : quels dangers pour sa santé passer en revue ?
 
 @ r61-vsx-x-sc1
 = Suspicion de soumission chimique : ordonne les prélèvements. ⇒ Sang et urines au plus tôt
 ~ GHB possible : que prélever d’abord, que prélever plus tard ?
 ~ Range les prélèvements d’une soumission chimique.
+~ Verre drogué en soirée : dans quel ordre recueillir les échantillons ?
 
 @ r61-vsx-x-sc2
 = Soumission chimique : substance éliminée en quelques heures ? ⇒ GHB
 ~ Quelle drogue disparaît du sang et des urines le jour même ?
 ~ Quel toxique impose un prélèvement très rapide ?
 - Cocaïne / Ecstasy
+~ Amnésie après une soirée : quelle substance n’est déjà plus détectable le lendemain ?
 
 @ r61-vsx-x-tp1
 = Traitement post-exposition au VIH après viol : vrai ou faux ? ⇒ Vrai
 ~ Traitement préventif du VIH après un viol : quelles règles ?
 ~ Prévenir le VIH après une agression sexuelle : que sais-tu ?
 + Il dure 28 jours ⇄ Il dure 7 jours
+~ Trithérapie préventive après une agression sexuelle, délais et durée : vrai ou faux ?
 
 @ r61-vsx-z-certif
 = Examen après agression sexuelle : vrai ou faux ? ⇒ Décrire, sans désigner d’auteur
@@ -4549,12 +4564,14 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Enfant en danger immédiat : qui ordonne le placement ?
 ~ Placement en urgence : quel magistrat décide ?
 - Maire de la commune / Médecin de PMI
+~ Nuit de garde, enfant à protéger de ses parents : qui signe le placement provisoire ?
 
 @ r61-sdc-b-opp3
 = Sortie d’un enfant hospitalisé sous OPP : mesure possible ? ⇒ Assistance éducative
 ~ L’enfant placé quitte l’hôpital : quel suivi possible ?
 ~ Après une OPP, quelle aide judiciaire à la maison ?
 - Adoption simple / Garde à vue des parents
+~ Retour à la maison après un placement provisoire : quelle mesure du juge des enfants ?
 
 @ r61-sdc-c-ind1
 = Soins psychiatriques sur décision du représentant de l’État : conditions ? ⇒ Sûreté des personnes compromise ; Atteinte grave à l’ordre public ; Certificat circonstancié
@@ -10013,6 +10030,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Femme allaitante sous traitement : où vérifier la compatibilité ?
 ~ Médicament et allaitement : quelle référence fiable ?
 - Résumé d’une encyclopédie en ligne / Site d’un fabricant de lait
+~ Antibiotique et allaitement au sein : quel site interroger avant de prescrire ?
 
 @ r61-allm-b-vih1
 = Mère VIH sous traitement, charge virale indétectable durable : allaitement (2024) ? ⇒ Possible avec suivi rapproché
@@ -10198,6 +10216,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Combien de temps garder du lait maternel au congélateur ?
 ~ Lait tiré et congelé : à consommer avant quel délai ?
 - 1 semaine / 1 mois / 2 ans
+~ Reprise du travail et réserve de lait congelé : quelle durée maximale de stockage ?
 
 @ r61-v70-033-05
 = Allaitement : pus qui tache la compresse à la pression du sein : quel signe ? ⇒ Signe de Budin
@@ -10217,6 +10236,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Quelle durée de conservation après décongélation du lait de mère ?
 ~ Sachet sorti du congélateur hier matin, encore plein : quelle limite ?
 - 1 semaine / 5 jours / 15 jours
+~ Lait de mère sorti du congélateur et mis au frais : quand le jeter ?
 
 @ r61-v70-033-08
 = Mamelon qui blanchit puis bleuit après la tétée : quelle cause ? ⇒ Vasospasme
@@ -13609,6 +13629,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 = Garçons atteints, mères conductrices, pas de transmission père-fils : quel mode ? ⇒ Récessif lié à l’X
 ~ Maladie touchant les hommes, transmise par des femmes saines : quel mode ?
 ~ Oncles maternels et garçons atteints, aucune transmission par le père : quelle hérédité ?
+~ Arbre généalogique où seuls les hommes sont malades : quelle transmission ?
 
 @ r61-gen-mineur
 = Mineur asymptomatique, maladie de l’adulte sans prévention possible : faut-il le tester ? ⇒ Non, attendre qu’il puisse décider
@@ -14134,12 +14155,14 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Caryotype sanguin d’un patient : que sais-tu ?
 ~ Le caryotype d’une personne : vrai ou faux ?
 + Il montre les anomalies de nombre ⇄ Il montre les mutations ponctuelles
+~ Prélèvement et consentement pour étudier les chromosomes : vrai ou faux ?
 
 @ r61-t21-z-ca2
 = Microdélétion de petite taille : caryotype standard suffisant ? ⇒ Non, ACPA ou FISH
 ~ Très petite délétion : le caryotype la voit-il ?
 ~ Un caryotype normal élimine-t-il une petite délétion ?
 - Oui, s’il est répété / Non, un groupe sanguin suffit
+~ Syndrome de DiGeorge suspecté : l’étude chromosomique classique suffit-elle ?
 
 @ r61-v69-045-01
 = Homme atteint d’une maladie récessive liée à l’X : que seront ses filles ? ⇒ Toutes conductrices
@@ -14685,6 +14708,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Couple porteur de la mucoviscidose : quelle probabilité d’enfant atteint ?
 ~ Quelle probabilité à chaque grossesse pour deux hétérozygotes ?
 - 1 sur 3 / 1 sur 100 / 2 sur 3
+~ Hétérozygotes tous les deux pour CFTR : quel risque à chaque naissance ?
 
 @ r61-v70-045-57
 = Révélation génétique à un patient : qui en informe d’abord la famille ? ⇒ Le patient lui-même
@@ -14723,6 +14747,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Enfant atteint et stable : quel rythme de consultation au CRCM ?
 ~ Quelle fréquence de suivi au centre de ressources ?
 - Chaque semaine / Tous les 5 ans / Une fois par an
+~ CRCM et enfant sans complication : tous les combien le revoir ?
 
 @ r61-v70-045-63
 = X fragile : quel aspect du visage chez l’adulte ? ⇒ Long, grandes oreilles
@@ -15117,6 +15142,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Stratégie de séquençage et cible : appariez. ⇒ Appariement
 ~ Panel, exome, génome : que lit chaque technique ?
 ~ Séquençage : relie chaque stratégie à sa cible.
+~ Du gène isolé à l’ADN entier : que couvre chaque séquençage ?
 
 @ r61-geno-a-tst1
 = Analyse génétique constitutionnelle : cadre légal, vrai ou faux ? ⇒ Évaluer
@@ -15131,6 +15157,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Séquencer tout un génome : que sais-tu ?
 ~ NGS : vrai ou faux ?
 + Beaucoup de variants trouvés sont bénins ⇄ La plupart des variants trouvés sont pathogènes
+~ Variants, consentement et découvertes fortuites en génétique : vrai ou faux ?
 
 @ r61-v70-046-01
 = Compte rendu génétique, variant de classe 3 : comment le lire ? ⇒ Signification inconnue
@@ -16946,6 +16973,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Cryptorchidie : quand abaisser chirurgicalement le testicule ?
 ~ Cryptorchidie palpable à l’aine : quand programmer l’abaissement ?
 - À la naissance / Vers 10 ans / Vers 4 ans
+~ Bourse vide à la naissance et toujours vide ensuite : à quel âge opérer ?
 
 @ r61-v70-050-03
 = Phimosis physiologique : jusqu’à quel âge peut-on attendre sans traiter ? ⇒ Vers 5 à 7 ans
@@ -18658,6 +18686,7 @@ x Un score fait seul le diagnostic ⇄ Un score se lit avec la clinique
 ~ Vomir au début de la grossesse : vrai ou faux ?
 x Une môle est hors de cause ⇄ Une môle ou des jumeaux les aggravent
 x La métoclopramide est le premier choix ⇄ La doxylamine est un premier choix
+~ Hyperémèse gravidique et vomissements banals : vrai ou faux ?
 
 @ r61-geno-h3-diag1
 = Diagnostic d’une maladie génétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18792,6 +18821,7 @@ x La taille finale est augmentée ⇄ La taille finale est réduite
 ~ Ovaires en panne avant 40 ans : vrai ou faux ?
 x Une grossesse spontanée est exclue ⇄ Une grossesse spontanée reste possible
 x Un traitement hormonal est inutile ⇄ Un traitement hormonal est donné jusqu’à 51 ans
+~ Épuisement ovarien d’une femme jeune, critères et causes : vrai ou faux ?
 
 @ r61-suiv-k3-vis1
 = Dépistage des troubles visuels de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -18878,6 +18908,7 @@ x Le mariage est exigé ⇄ Le consentement des membres du couple est exigé
 ~ Ce que retient un malade : vrai ou faux ?
 + Des mots simples aident ⇄ Des termes techniques aident
 + Un support écrit complète l’oral ⇄ Un support écrit remplace l’oral
+~ Mémoire, émotions et vocabulaire dans la relation de soin : vrai ou faux ?
 
 @ r61-rfoet-a-tab1
 = Tabac et grossesse : risques, vrai ou faux ? ⇒ Évaluer
@@ -18885,6 +18916,7 @@ x Le mariage est exigé ⇄ Le consentement des membres du couple est exigé
 ~ Dangers de la cigarette pour le bébé à naître : vrai ou faux ?
 x Le tabac passif est sans effet ⇄ Le tabac passif est nocif
 x La cigarette électronique est validée ⇄ L’accompagnement comportemental est premier
+~ Nicotine, monoxyde de carbone et fœtus : vrai ou faux ?
 
 @ r61-rmm-i-emp2
 = Empathie clinique : vrai ou faux ? ⇒ Évaluer
@@ -20288,12 +20320,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Gros adénome comprimant la tige : pourquoi la prolactine monte-t-elle ?
 ~ Hyperprolactinémie de déconnexion : quel mécanisme ?
 - Prise de neuroleptique associée / Grossesse méconnue / Défaut d’élimination rénale
+~ Tige pituitaire comprimée : quelle explication à une prolactine modérément haute ?
 
 @ r61-amen-e-prl1
 = Hyperprolactinémie chez une femme jeune : premier examen ? ⇒ β-hCG
 ~ Prolactine haute à 28 ans : que vérifier d’abord ?
 ~ Avant l’IRM d’une hyperprolactinémie : quel test ?
 - TRH / Champ visuel / Testostérone
+~ Galactorrhée et aménorrhée à 25 ans : par quel dosage commencer ?
 
 @ r61-rfoet-d3-toxo1
 = Femme enceinte non immunisée contre la toxoplasmose : dernier contrôle sérologique ? ⇒ 2 à 4 semaines après l’accouchement
@@ -20369,6 +20403,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Barre épigastrique à 33 SA : que faut-il écarter ?
 ~ Enceinte de huit mois, mal à l’estomac en barre : quelle urgence ?
 - Hernie hiatale / Candidose œsophagienne / Contractions de Braxton-Hicks
+~ Signe de Chaussier au troisième trimestre : quelle maladie suspecter ?
 
 @ r61-ivg-p-bil1
 = Avant une IVG : examen biologique indispensable ? ⇒ Groupe sanguin rhésus
@@ -20479,6 +20514,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Ménopause précoce : quel dosage répété la confirme ?
 ~ IOP : quel résultat hormonal faut-il ?
 - AMH élevée / Progestérone > 10 ng/mL / TSH < 0,1 mUI/L à deux reprises
+~ Aménorrhée et bouffées de chaleur à 34 ans : quel bilan hormonal confirme ?
 
 @ r61-suiv-x2-str1
 = Test de l’écran : restitution de l’œil découvert ? ⇒ Strabisme manifeste
@@ -21535,26 +21571,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Sur une courbe de croissance, quels éléments évoquent une puberté précoce ? ⇒ Accélération de la vitesse de croissance ; Franchissement de couloirs vers le haut ; Âge osseux avancé de plus de 2 ans ; Risque de taille adulte réduite
 ~ Puberté précoce : que montre la courbe de croissance ?
 ~ Courbe de taille : quand craindre une puberté précoce ?
+~ Fillette de 6 ans, déjà la plus grande de sa classe : que montre sa courbe ?
 
 @ r61-pub-l-the1
 = Prémature thélarche isolée : caractéristiques ? ⇒ Avant 2-3 ans le plus souvent ; Vitesse de croissance normale ; Stabilisation spontanée
 ~ Seins isolés de la petite fille : quels traits ?
 ~ Prémature thélarche : comment évolue-t-elle ?
+~ Bourgeon mammaire à 18 mois, sans autre signe : qu’est-ce qui rassure ?
 
 @ lot-001-06
 = Facteurs influençant l’information délivrée au patient ? ⇒ Souhait du patient de savoir ; État émotionnel ; Niveau de littératie ; Émotions du médecin
 ~ Informer un patient : qu’est-ce qui modifie l’échange ?
 ~ Information du malade : de quoi dépend-elle ?
+~ Même diagnostic, deux explications différentes : qu’est-ce qui guide le choix des mots ?
 
 @ r61-rmm-e3-info1
 = Information du patient : obstacles à la compréhension ? ⇒ Sidération après une annonce ; Faible littératie en santé ; Jargon médical
 ~ Pourquoi un patient ne comprend-il pas ce qu’on lui dit ?
 ~ Information médicale mal comprise : quelles raisons ?
+~ À la sortie du cabinet, il n’a rien retenu : quels obstacles en cause ?
 
 @ r61-rfoet-hsv
 = Quelles mesures préviennent l’herpès néonatal ? ⇒ Valaciclovir à partir de 36 SA si herpès récurrent ; Césarienne si primo-infection récente ; Éviter les électrodes de scalp ; Prélèvement PCR des lésions à l’entrée en travail
 ~ Mère porteuse d’herpès : comment protéger le nouveau-né ?
 ~ Herpès néonatal : comment l’éviter ?
+~ Vésicules génitales en fin de grossesse : quelles précautions pour l’enfant à naître ?
 
 @ r61-rmm-a-acp2
 = Approche centrée sur le patient : dimensions explorées ? ⇒ Émotions ; Attentes ; Retentissement de la maladie
@@ -22600,11 +22641,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Accueil du nouveau-né de mère sous substitution : vrai ou faux ? ⇒ Surveiller le sevrage, favoriser le lien, allaitement possible
 ~ Nouveau-né d’une mère sous méthadone : vrai ou faux ?
 ~ Sevrage néonatal aux opiacés : vrai ou faux ?
+~ Nourrisson trémulant à J2, mère sous buprénorphine : vrai ou faux ?
 
 @ r61-rfoet-tabac-pec
 = Prise en charge d’une femme enceinte fumeuse : vrai ou faux ? ⇒ Arrêt bénéfique à tout terme, substituts nicotiniques autorisés
 ~ Arrêter de fumer pendant la grossesse : vrai ou faux ?
 ~ Sevrage tabagique d’une femme enceinte : vrai ou faux ?
+~ Aider une femme enceinte à écraser sa dernière cigarette : vrai ou faux ?
 
 @ r61-suiv-cert
 = Vrai ou faux sur la rédaction des certificats de santé obligatoires ⇒ Transmis au médecin de PMI
@@ -23058,6 +23101,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Cause d’hyperprolactinémie et mécanisme : appariez. ⇒ Appariement
 ~ Prolactine élevée : quel mécanisme pour chaque cause ?
 ~ Relie chaque cause d’hyperprolactinémie à son explication.
+~ Médicament, tumeur, hypothyroïdie : pourquoi la prolactine s’élève-t-elle dans chaque cas ?
 
 @ r61-ampx-e3-ind1
 = Cause d’infertilité et technique d’AMP : appariez. ⇒ Appariement
@@ -23259,21 +23303,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque voie de transmission à un germe typique. ⇒ Hématogène : Listeria ; ascendante : streptocoque B ; per partum : HSV
 ~ Infection du fœtus : quel germe pour chaque voie ?
 ~ Relie chaque transmission mère-enfant à un germe.
+~ Par le sang, par le col ou à la naissance : quel germe typique ?
 
 @ lot-002-01
 = Associez chaque professionnel à son rôle dans un établissement de santé. ⇒ Cadre de santé → organisation de l’unité de soins
 ~ À l’hôpital : que fait chaque professionnel ?
 ~ Relie chaque métier hospitalier à sa mission.
+~ Cadre, pharmacien, aide-soignant : quelle mission pour chaque métier ?
 
 @ r61-valp-e3-inst1
 = Instance de l’hôpital public et rôle : appariez. ⇒ Appariement
 ~ Hôpital public : que fait chaque instance ?
 ~ Relie chaque instance hospitalière à son rôle.
+~ Gouvernance hospitalière : qui dirige, qui contrôle, qui donne un avis ?
 
 @ r61-hyg-m-ant1
 = Associer terme et cible ⇒ Associer
 ~ Antisepsie, désinfection, stérilisation : sur quoi agit chacune ?
 ~ Relie chaque procédé d’hygiène à ce qu’il traite.
+~ Peau, sol ou instrument : quel procédé d’hygiène pour chacun ?
 
 @ r61-suiv-axe
 = Associe chaque âge à l’axe physiologique des membres inférieurs ⇒ Avant 2 ans : genu varum
@@ -24188,11 +24236,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = FIV : étapes ? ⇒ Stimulation ovarienne
 ~ Fécondation in vitro : quelles étapes se succèdent ?
 ~ Ordonne une tentative de FIV.
+~ De la stimulation au transfert : comment se déroule une FIV ?
 
 @ r61-rmm-o-ann1
 = Protocole SPIKES : ordre des étapes ? ⇒ Préparer l’entretien
 ~ Annoncer une mauvaise nouvelle : quelles étapes du SPIKES ?
 ~ Ordonne une consultation d’annonce selon SPIKES.
+~ SPIKES : par quoi commence-t-on, par quoi finit-on ?
 
 @ r61-rmm-i-chg1
 = Stades du changement (Prochaska) : ordre ? ⇒ Pré-intention
@@ -24481,6 +24531,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ En quoi consiste une insémination intra-utérine ?
 ~ Insémination artificielle : quel geste ?
 - Ponction d’ovocytes sous échographie / Dépôt d’ovocytes dans la trompe / Congélation de sperme avant traitement
+~ Stimulation légère puis cathéter au travers du col : quel est le principe de l’IIU ?
 
 @ r61-iug-t-germ1
 = Bactériurie à SGB pendant la grossesse : conséquence ? ⇒ Antibioprophylaxie per-partum
@@ -26551,6 +26602,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle molécule de contraception d’urgence reste efficace jusqu’au cinquième jour ?
 ~ Agression lundi, plainte déposée vendredi : quel comprimé proposer ?
 - Progestérone / Drospirénone / Misoprostol
+~ Rapport contraint il y a 100 heures, pas de DIU possible : quel comprimé ?
 
 @ r61-v71-012-02
 = Quelle drogue du violeur quitte l’urine en moins de douze heures ? ⇒ GHB
@@ -26658,6 +26710,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle transmission s’arrête chez les hommes atteints ?
 ~ Neuropathie optique : mère, tous ses fils, aucun enfant de ces fils. Quelle hérédité ?
 - Autosomique récessive / Multifactorielle / Pseudo-autosomique
+~ Maladie de Leber et organites du cytoplasme de l’ovule : quel type d’hérédité ?
 
 @ r61-v71-045-06
 = Comment nomme-t-on l’aggravation d’une maladie à triplets de parent en enfant ? ⇒ Anticipation
@@ -26826,6 +26879,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle proportion de victimes connaît l’auteur des violences sexuelles ?
 ~ Formation des internes, idée reçue de « l’inconnu dans un parking » : quel chiffre opposer ?
 - Zéro / Deux / Quatre
+~ Violences sexuelles, dix agresseurs : combien appartiennent à l’entourage ?
 
 @ r61-v71-012-08
 = Avant quel âge un acte sexuel avec un ascendant est-il un viol d’office ? ⇒ 18 ans
@@ -26838,6 +26892,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ L’absence de résistance prouve-t-elle le consentement ?
 ~ « Elle n’a pas crié », dit l’auteur : cela suffit-il ?
 - Oui, si elle avait bu / Oui, si elle est venue / Oui, sans témoin
+~ Victime paralysée par la peur : son immobilité signifie-t-elle un accord ?
 
 @ r61-v71-007-02
 = Devant le juge, qui doit prouver que le patient a été informé ? ⇒ Médecin
@@ -27287,6 +27342,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel est le degré le plus grave d’infraction pénale ?
 ~ Pénétration imposée à une collègue, plainte déposée : quelle catégorie d’infraction ?
 - Incivilité / Manquement / Litige civil
+~ Contravention, délit ou autre : comment la loi qualifie-t-elle le viol ?
 
 @ r61-v71-029-07
 = Quelle période de la grossesse couvre l’organogenèse ? ⇒ Premier trimestre
@@ -27668,6 +27724,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Comment qualifier l’hyperprolactinémie due à un antipsychotique ?
 ~ Aménorrhée depuis l’introduction d’un antiémétique au long cours, prolactine à 55 : quelle origine ?
 - Génétique / Traumatique / Vasculaire
+~ Rispéridone, seins qui coulent, IRM inutile en premier : d’où vient la prolactine haute ?
 
 @ r61-v71-042-02
 = Grosse tumeur non fonctionnelle et prolactine à 70 : comment l’expliquer ? ⇒ Compression de la tige
@@ -28261,6 +28318,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quand suffit-il d’une information préoccupante ?
 ~ Repas sautés, devoirs jamais faits, pas de coups : quel cas de figure ?
 - Bébé secoué / Viol récent / Traite d’enfants
+~ Procureur ou cellule départementale : quand choisir la seconde ?
 
 @ r61-v71-012-40
 = Signalement de bonne foi, classé ensuite : quelle conséquence devant l’Ordre ? ⇒ Aucune
