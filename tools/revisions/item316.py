@@ -533,3 +533,17 @@ C(Carte("v71-316-21", "316-05", "biologie", "Avant de ponctionner", "unique", 6,
     "À éliminer",
     "Une moelle carencée peut simuler une dysplasie.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en B12", "Un déficit en G6PD", "Un manque de zinc", "Une thalassémie")))
+C(Carte("v71-316-22", "316-01", "complications", "Vingt pour cent", "unique", 6,
+    "Myélodysplasie : au-delà de 20 % de blastes, de quoi parle-t-on ?",
+    ["Leucémie aiguë myéloïde"],
+    ["Transformation", "IPSS-R"],
+    "Maladie",
+    "Un tiers environ des malades évoluent ainsi.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Leucémie aiguë myéloïde", "Lymphome de Hodgkin", "Myélome indolent", "Leucémie lymphoïde chronique")))
+C(Carte("v71-316-23", "316-01", "medicaments", "Une injection par semaine", "unique", 6,
+    "Myélodysplasie peu évoluée, hémoglobine à 8,5 : quelle injection hebdomadaire ?",
+    ["Érythropoïétine"],
+    ["Taux sérique bas", "Moins de transfusions"],
+    "Traitement",
+    "Le résultat s’apprécie après huit à douze semaines.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Érythropoïétine", "Vitamine B12", "Immunoglobulines", "Interféron")))

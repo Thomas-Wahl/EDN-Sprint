@@ -1346,3 +1346,10 @@ C(Carte("v71-269-58", "269-03", "imagerie", "Deuxième image", "unique", 5,
     "Examen",
     "L’IRM est une option là où elle est disponible.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Un scanner", "Un transit baryté", "Une coloscopie", "Une scintigraphie")))
+C(Carte("v71-269-59", "269-03", "biologie", "Un tube après la bandelette", "unique", 5,
+    "Enfant au ventre douloureux, leucocytes et nitrites à la bandelette : quel examen ?",
+    ["Un ECBU"],
+    ["Avant l’antibiotique", "Recueil propre"],
+    "Examen",
+    "Une pyélonéphrite peut mimer une urgence chirurgicale.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Un ECBU", "Une coproculture", "Une hémoculture", "Un test respiratoire")))

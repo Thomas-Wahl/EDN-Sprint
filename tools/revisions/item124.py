@@ -834,3 +834,17 @@ C(Carte("v71-124-27", "124-01", "seuils", "Trop tôt pour s’arrêter", "unique
     "Âge",
     "L’os et le cœur souffrent du manque d’œstrogènes.",
     ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Avant 40 ans", "Avant 30 ans", "Avant 50 ans", "Avant 55 ans")))
+C(Carte("v71-124-28", "124-03", "biologie", "Une règle allégée", "unique", 5,
+    "Ménopause précoce : quelle biologie suffit au diagnostic selon l’ESHRE 2024 ?",
+    ["Un seul dosage de FSH"],
+    ["Plus de 25 UI/L", "Cycles troublés quatre mois"],
+    "Critère",
+    "On le répète seulement en cas de doute.",
+    ("ESHRE 2024 · Guideline on premature ovarian insufficiency (actualisation de 2016)", "https://www.eshre.eu"), saisie=unique("+Un seul dosage de FSH", "Deux dosages d’estradiol", "Un test à la progestérone", "Trois mesures de prolactine")))
+C(Carte("v71-124-29", "124-03", "etiologies", "Un oncle, un gène", "unique", 5,
+    "Bilan d’une insuffisance ovarienne prématurée : quelle anomalie génétique est recherchée ?",
+    ["Prémutation FMR1"],
+    ["X fragile", "Conseil génétique"],
+    "Anomalie",
+    "Les descendants sont exposés au syndrome de l’X fragile.",
+    ("ESHRE 2024 · Guideline on premature ovarian insufficiency (actualisation de 2016)", "https://www.eshre.eu"), saisie=unique("+Prémutation FMR1", "Mutation HFE", "Mutation BRCA2", "Mutation CFTR")))

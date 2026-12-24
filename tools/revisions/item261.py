@@ -870,3 +870,17 @@ C(Carte("v71-261-28", "261-01", "mecanismes", "Une protéine qui disparaît", "u
     "Mécanisme",
     "Un C3 qui reste bas conduit à la biopsie.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Consommation du complément", "Défaut de synthèse hépatique", "Fuite urinaire isolée", "Dilution plasmatique")))
+C(Carte("v71-261-29", "261-09", "sante-publique", "Une chance sur combien ?", "unique", 7,
+    "Prednisone chez un néphrotique de 4 ans : quelle probabilité de rémission ?",
+    ["≈ 90 %"],
+    ["Quatre semaines", "Lésions minimes"],
+    "Probabilité",
+    "C’est pourquoi la biopsie n’est pas faite d’emblée.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+≈ 90 %", "≈ 10 %", "≈ 30 %", "≈ 50 %")))
+C(Carte("v71-261-30", "261-12", "maladies", "Le collagène IV", "unique", 7,
+    "Collagène IV muté, lenticône antérieur : quelle maladie ?",
+    ["Syndrome d’Alport"],
+    ["Lié à l’X le plus souvent", "Audiogramme"],
+    "Maladie",
+    "Un bloqueur du système rénine ralentit l’évolution.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Syndrome d’Alport", "Maladie de Fabry", "Cystinose", "Syndrome de Bartter")))

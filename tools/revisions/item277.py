@@ -1347,3 +1347,10 @@ C(Carte("v71-277-36", "277-28", "mecanismes", "Un passage anormal", "unique", 5,
     "Voie",
     "La vésicule adhère puis s’ouvre dans le duodénum.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Fistule bilio-digestive", "Papille dilatée", "Canal de Wirsung", "Diverticule de Meckel")))
+C(Carte("v71-277-37", "277-21", "complications", "Le lendemain d’une CPRE", "unique", 7,
+    "Épigastralgie et lipase à 2 000 après une sphinctérotomie : quelle complication ?",
+    ["Pancréatite aiguë"],
+    ["5 % des cas environ", "AINS rectal préventif"],
+    "Complication",
+    "Un suppositoire d’indométacine en réduit la fréquence.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Pancréatite aiguë", "Perforation colique", "Fistule aortique", "Abcès splénique")))

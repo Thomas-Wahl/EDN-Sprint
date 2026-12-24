@@ -1273,3 +1273,17 @@ C(Carte("v71-222-54", "222-08", "signes", "Des grains jaunes", "unique", 7,
     "Signe",
     "Ils accompagnent des triglycérides au-delà de 10 g/L.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Xanthomes éruptifs", "Xanthomes tendineux", "Xanthélasmas", "Arc cornéen")))
+C(Carte("v71-222-55", "222-11", "prises-en-charge", "Deux rendez-vous par semaine", "unique", 4,
+    "Travail des grands groupes musculaires : à quelle cadence selon l’OMS ?",
+    ["2 jours par semaine"],
+    ["En plus de l’endurance", "Tous les adultes"],
+    "Cadence",
+    "Ces séances s’ajoutent aux 150 minutes d’endurance.",
+    ("OMS 2020 · Lignes directrices sur l’activité physique et la sédentarité", "https://www.who.int"), saisie=unique("+2 jours par semaine", "7 jours par semaine", "1 jour par mois", "1 jour par trimestre")))
+C(Carte("v71-222-56", "222-11", "scores", "Bavarder en marchant", "unique", 4,
+    "Marche rapide : que peut encore faire une personne en effort modéré ?",
+    ["Parler mais pas chanter"],
+    ["Essoufflement léger", "3 à 6 MET"],
+    "Repère",
+    "Au-delà, la conversation devient hachée.",
+    ("OMS 2020 · Lignes directrices sur l’activité physique et la sédentarité", "https://www.who.int"), saisie=unique("+Parler mais pas chanter", "Chanter sans gêne", "Dire deux mots à peine", "Garder le souffle au repos")))

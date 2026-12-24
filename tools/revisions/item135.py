@@ -1347,3 +1347,10 @@ C(Carte("v71-135-47", "135-01", "sante-publique", "Souffrir n’est pas une fata
     "Statut",
     "Le code dit : prévenue, évaluée, prise en compte et traitée.",
     ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Droit du patient", "Faveur du médecin", "Option payante", "Règle de politesse")))
+C(Carte("v71-135-48", "135-08", "medicaments", "Deux portes d’entrée", "unique", 6,
+    "Paracétamol et AINS prescrits ensemble : comment qualifier cette analgésie ?",
+    ["Multimodale"],
+    ["Mécanismes différents", "Épargne morphinique"],
+    "Terme",
+    "Deux AINS ensemble n’apporteraient que des risques.",
+    ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Multimodale", "Préemptive", "Contrôlée par le patient", "Locorégionale")))

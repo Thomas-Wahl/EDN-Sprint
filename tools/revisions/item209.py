@@ -1626,3 +1626,10 @@ C(Carte("v71-209-86", "209-02", "sante-publique", "Mieux vaut tard", "unique", 6
     "Évolution",
     "Le souffle perdu ne revient pas, ou peu.",
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Il ralentit", "Il s’accélère", "Il s’inverse", "Il reste identique")))
+C(Carte("v71-209-87", "209-05", "complications", "Un silence sous le masque", "unique", 6,
+    "BPCO sous VNI, aggravation brutale, silence unilatéral : quelle complication ?",
+    ["Pneumothorax"],
+    ["Barotraumatisme", "Exsufflation"],
+    "Complication",
+    "Une bulle d’emphysème qui se rompt suffit.",
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Pneumothorax", "Atélectasie en bande", "Bronchorrhée", "Épanchement abondant")))

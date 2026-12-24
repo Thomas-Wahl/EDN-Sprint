@@ -1376,3 +1376,24 @@ C(Carte("v71-350-57", "350-02", "etiologies", "La peau se souvient", "unique", 7
     "Nom",
     "Elle peut survenir des mois ou des années après l’irradiation.",
     ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Une dermite de rappel", "Un érysipèle", "Une thrombophlébite", "Un lymphœdème")))
+C(Carte("v71-350-58", "350-08", "prises-en-charge", "Le scalpel sauve", "unique", 5,
+    "Fasciite de jambe, crépitation, choc : quel geste conditionne la survie ?",
+    ["Exérèse chirurgicale des tissus nécrosés"],
+    ["Bloc sans attendre l’imagerie", "Reprises possibles"],
+    "Geste",
+    "L’antibiotique seul ne pénètre pas les tissus morts.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Exérèse chirurgicale des tissus nécrosés", "Ponction à l’aiguille fine", "Oxygénothérapie hyperbare seule", "Contention élastique")))
+C(Carte("v71-350-59", "350-08", "prises-en-charge", "Remettre ses bas", "unique", 5,
+    "Érysipèle de jambe qui s’améliore : quand reprendre la contention veineuse ?",
+    ["Quand la douleur le permet"],
+    ["Prévenir l’œdème", "Prévenir la récidive"],
+    "Moment",
+    "La contention limite l’œdème, principal facteur de rechute.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Quand la douleur le permet", "Après six mois", "Dès les premiers frissons", "À la fin des antibiotiques seulement")))
+C(Carte("v71-350-60", "350-08", "prises-en-charge", "Une raison non médicale", "unique", 5,
+    "Érysipèle sans gravité : quel motif non médical fait hospitaliser ?",
+    ["Contexte social défavorable"],
+    ["Isolement", "Suivi à 48 heures impossible"],
+    "Motif",
+    "Échec à 72 heures et comorbidités décompensées en sont d’autres.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Contexte social défavorable", "Souhait d’un arrêt de travail", "Distance du cabinet dentaire", "Période de vacances")))

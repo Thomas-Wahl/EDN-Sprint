@@ -400,3 +400,10 @@ C(Carte("v71-318-15", "318-05", "biologie", "Présent à la surface", "unique", 
     "Marqueur",
     "Le CD20 est faiblement exprimé.",
     ("iwCLL · Guidelines for diagnosis, indications for treatment of CLL (Hallek 2018), doi:10.1182/blood-2017-09-806398", "https://doi.org/10.1182/blood-2017-09-806398"), saisie=unique("+Le CD5", "Le CD3", "Le CD8", "Le CD4")))
+C(Carte("v71-318-16", "318-03", "signes", "Sous les doigts", "unique", 7,
+    "Hyperlymphocytose à 72 ans : comment sont les adénopathies palpées ?",
+    ["Symétriques, fermes, indolores"],
+    ["LLC", "Classification de Binet"],
+    "Aspect",
+    "Une masse qui grossit vite fait craindre un Richter.",
+    ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Symétriques, fermes, indolores", "Unilatérales, dures, fixées", "Rouges, chaudes, fluctuantes", "Isolées, sus-claviculaires, pierreuses")))

@@ -2354,3 +2354,17 @@ C(Carte("v71-161-132", "161-02", "germes", "Un sachet suffit", "unique", 6,
     "Molécule",
     "Elle ne traite ni la pyélonéphrite ni la prostatite.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+La fosfomycine", "L’amoxicilline", "Le cotrimoxazole", "La ciprofloxacine")))
+C(Carte("v71-161-133", "161-22", "prises-en-charge", "Un geste discuté chez le garçon", "unique", 7,
+    "Garçon avec uropathie, infections urinaires à répétition : quel geste discuter ?",
+    ["Circoncision"],
+    ["Bénéfice surtout à haut risque", "Premiers mois"],
+    "Geste",
+    "Elle ne se propose pas à tous les garçons.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Circoncision", "Néphrectomie", "Cystostomie", "Orchidopexie")))
+C(Carte("v71-161-134", "161-09", "imagerie", "Appeler l’urologue", "unique", 6,
+    "PNA : quelle découverte échographique impose un geste urgent ?",
+    ["Un obstacle à drainer"],
+    ["Pyonéphrose", "Sonde JJ, néphrostomie"],
+    "Découverte",
+    "Fièvre et obstruction peuvent conduire au choc en quelques heures.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Un obstacle à drainer", "Un kyste cortical simple", "Un rein unique sain", "Une vessie vide")))

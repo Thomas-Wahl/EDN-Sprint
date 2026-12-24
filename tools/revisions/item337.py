@@ -3266,3 +3266,31 @@ C(Carte("v71-337-164", "337-10", "prises-en-charge", "Un coma à ne pas ventiler
     "Geste",
     "L’antidote ne dispense jamais de ventiler un malade en apnée.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le resucrage", "Le lavage gastrique", "Le charbon activé", "La dialyse")))
+C(Carte("v71-337-165", "337-19", "medicaments", "Un gaz invisible", "unique", 5,
+    "Intoxication au CO : quelle oxygénation avant l’hôpital ?",
+    ["Haut débit au masque"],
+    ["Avant tout dosage", "SpO2 trompeuse"],
+    "Oxygénation",
+    "L’oxymètre ne distingue pas la carboxyhémoglobine.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Haut débit au masque", "2 L/min aux lunettes", "Air enrichi à 28 %", "Débit selon la saturation")))
+C(Carte("v71-337-166", "337-20", "prises-en-charge", "Se laver avant d’entrer", "unique", 6,
+    "Événement chimique : que fait-on des victimes dans la zone contrôlée ?",
+    ["Décontamination"],
+    ["Déshabillage puis douche", "Équipements protégés"],
+    "Action",
+    "Le déshabillage retire déjà l’essentiel du toxique.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Décontamination", "Chirurgie d’urgence", "Identification judiciaire", "Soutien psychologique")))
+C(Carte("v71-337-167", "337-20", "prises-en-charge", "Hors de danger", "unique", 6,
+    "Événement chimique : quelle fonction a la zone de soutien ?",
+    ["Triage et soins"],
+    ["Personnel sans scaphandre", "Évacuation ensuite"],
+    "Fonction",
+    "Seules les victimes propres y entrent.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Triage et soins", "Extraction des blessés", "Mesure des gaz", "Neutralisation du produit")))
+C(Carte("v71-337-168", "337-19", "signes", "Quelques heures de répit", "unique", 5,
+    "Incendie en espace clos : quel signe laryngé fait intuber tôt ?",
+    ["Raucité de la voix"],
+    ["Œdème qui progresse", "Suies"],
+    "Signe",
+    "L’obstruction peut être complète en quelques heures.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Raucité de la voix", "Hoquet persistant", "Toux grasse matinale", "Reniflement")))

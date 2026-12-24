@@ -1372,3 +1372,24 @@ C(Carte("v71-106-57", "106-12", "medicaments", "Propranolol ou primidone", "uniq
     "Affection",
     "La tête et la voix peuvent être touchées.",
     ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Tremblement essentiel", "Maladie de Parkinson", "Dystonie cervicale", "Chorée de Huntington")))
+C(Carte("v71-106-58", "106-03", "mecanismes", "Une perte silencieuse", "unique", 4,
+    "Substance noire : quelle part de neurones a disparu quand le tremblement apparaît ?",
+    ["≈ 50 à 60 %"],
+    ["Longue phase muette", "Dopamine"],
+    "Part",
+    "Une compensation retarde l’apparition des symptômes.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+≈ 50 à 60 %", "≈ 5 à 10 %", "≈ 15 à 20 %", "≈ 95 à 100 %")))
+C(Carte("v71-106-59", "106-03", "mecanismes", "Le point de départ", "unique", 5,
+    "Parkinson : où commencent les lésions selon Braak ?",
+    ["Tronc et bulbe olfactif"],
+    ["Alpha-synucléine", "Extension ascendante"],
+    "Siège",
+    "D’où une hyposmie des années avant le tremblement.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Tronc et bulbe olfactif", "Cortex frontal et insula", "Cervelet et thalamus", "Hippocampe et amygdale")))
+C(Carte("v71-106-60", "106-10", "medicaments", "Un compagnon obligatoire", "unique", 6,
+    "Bensérazide, carbidopa : à quelle classe appartiennent-ils ?",
+    ["Inhibiteurs de la dopa-décarboxylase"],
+    ["Moins de nausées", "Action périphérique"],
+    "Classe",
+    "Ils laissent plus de lévodopa atteindre le cerveau.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Inhibiteurs de la dopa-décarboxylase", "Agonistes dopaminergiques", "Inhibiteurs de la MAO-B", "Anticholinergiques")))

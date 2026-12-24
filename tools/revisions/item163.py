@@ -1106,3 +1106,10 @@ C(Carte("v71-163-46", "163-08", "sante-publique", "Une toux dans le service", "u
     "Nombre",
     "En ville, on signale plutôt les cas groupés.",
     ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+1", "3", "5", "10")))
+C(Carte("v71-163-47", "163-03", "signes", "Le contaminateur ignoré", "unique", 5,
+    "Coqueluche du quadragénaire : quelle forme trompeuse prend-elle ?",
+    ["Toux prolongée banale"],
+    ["Immunité qui s’efface", "Danger pour le bébé"],
+    "Forme",
+    "C’est souvent lui qui contamine le nourrisson.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Toux prolongée banale", "Fièvre élevée isolée", "Éruption fugace", "Pneumonie lobaire")))

@@ -664,3 +664,10 @@ C(Carte("v71-320-13", "320-03", "complications", "Des bouchons dans les tubes", 
     "Lésion",
     "L’hypercalcémie et l’iode la favorisent.",
     ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+Une tubulopathie à cylindres", "Une néphropathie à IgA", "Une nécrose papillaire", "Une glomérulosclérose")))
+C(Carte("v71-320-14", "320-02", "seuils", "Dix grammes et rien d’autre", "unique", 6,
+    "Pic à 12 g/L sans signe CRAB : quelle plasmocytose garde le diagnostic de MGUS ?",
+    ["< 10 %"],
+    ["Moins de 30 g/L", "Surveillance annuelle"],
+    "Plasmocytose",
+    "Au-dessus, on parle de myélome indolent.",
+    ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+< 10 %", "< 30 %", "< 60 %", "< 1 %")))

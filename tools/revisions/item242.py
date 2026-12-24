@@ -866,3 +866,10 @@ C(Carte("v71-242-28", "242-12", "medicaments", "Un médicament du rythme", "uniq
     "Médicament",
     "L’hyperthyroïdie peut survenir des mois après l’arrêt.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Amiodarone", "Flécaïnide", "Sotalol", "Propafénone")))
+C(Carte("v71-242-29", "242-11", "imagerie", "Une glande au repos", "unique", 6,
+    "Adénome toxique : que devient le reste du parenchyme à la scintigraphie ?",
+    ["Il est éteint"],
+    ["TSH effondrée", "Nodule chaud"],
+    "Aspect",
+    "La TSH effondrée ne stimule plus le tissu sain.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Il est éteint", "Il est en damier", "Il est hyperactif", "Il est inflammatoire")))

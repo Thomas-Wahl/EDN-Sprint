@@ -870,3 +870,31 @@ C(Carte("v71-323-23", "323-22", "methodologie", "Un tirage par tiroir", "unique"
     "Procédé",
     "On garde peu de strates pour rester praticable.",
     ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Stratification", "Appariement a posteriori", "Régression linéaire", "Méta-analyse")))
+C(Carte("v71-323-24", "323-06", "sante-publique", "Un comprimé de sucre", "unique", 7,
+    "Placebo prescrit comme un vrai antalgique : que dit la déontologie ?",
+    ["Contraire à l’information due"],
+    ["Loyauté", "Confiance"],
+    "Jugement",
+    "Dans un essai, le patient sait qu’il peut en recevoir un.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Contraire à l’information due", "Permis après avis du pharmacien", "Conseillé aux anxieux", "Obligatoire avant un opioïde")))
+C(Carte("v71-323-25", "323-15", "methodologie", "Un œil neuf", "unique", 7,
+    "Chirurgien et patient connaissent le bras : qui garder dans l’ignorance ?",
+    ["L’évaluateur du critère"],
+    ["Essai chirurgical", "Méthode PROBE"],
+    "Personne",
+    "Il réduit le biais d’évaluation.",
+    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+L’évaluateur du critère", "Le promoteur", "Le comité d’éthique", "Le statisticien du plan de sondage")))
+C(Carte("v71-323-26", "323-15", "methodologie", "Une gélule et une piqûre", "unique", 7,
+    "Chaque malade reçoit gélule et piqûre, une seule active : quel procédé ?",
+    ["Double placebo"],
+    ["Formes différentes", "Aveugle préservé"],
+    "Procédé",
+    "Chaque bras prend le leurre de l’autre.",
+    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Double placebo", "Tirage au sort par blocs", "Permutation croisée", "Analyse en sous-groupes")))
+C(Carte("v71-323-27", "323-15", "methodologie", "Un pouls trop lent", "unique", 7,
+    "Bradycardie qui trahit le bêtabloquant : quel risque pour l’essai ?",
+    ["Levée de l’aveugle"],
+    ["Biais d’évaluation", "Questionnaire de devinette"],
+    "Risque",
+    "On peut demander aux patients quel traitement ils pensent recevoir.",
+    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Levée de l’aveugle", "Perte de puissance", "Rupture du tirage au sort", "Contamination des bras")))

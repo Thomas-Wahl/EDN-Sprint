@@ -1430,3 +1430,31 @@ C(Carte("v71-110-50", "110-18", "prises-en-charge", "Dégager la gorge", "unique
     "Chirurgie",
     "Un contrôle est prévu si l’enfant est obèse.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Amygdalectomie et adénoïdectomie", "Uvuloplastie et septoplastie", "Trachéotomie et turbinectomie", "Frénotomie et glossectomie")))
+C(Carte("v71-110-51", "110-04", "signes", "Dormir peu par choix", "unique", 4,
+    "Coucher tardif volontaire, lever à 6 h : quel critère d’insomnie manque ?",
+    ["Conditions de sommeil adéquates"],
+    ["Temps au lit suffisant", "Chambre calme"],
+    "Critère",
+    "Se priver de sommeil n’est pas être insomniaque.",
+    ("HAS · Prise en charge du patient adulte se plaignant d’insomnie en médecine générale", "https://www.has-sante.fr"), saisie=unique("+Conditions de sommeil adéquates", "Fatigue dans la journée", "Ancienneté de trois mois", "Trois nuits par semaine")))
+C(Carte("v71-110-52", "110-12", "seuils", "Une réserve à remplir", "unique", 6,
+    "Impatiences des jambes : quel objectif de ferritine sous supplémentation ?",
+    ["Plus de 75 µg/L"],
+    ["Dosage au bilan initial", "Fer oral"],
+    "Objectif",
+    "Le fer cérébral participe à la synthèse de la dopamine.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Plus de 75 µg/L", "Plus de 5 µg/L", "Plus de 15 µg/L", "Plus de 500 µg/L")))
+C(Carte("v71-110-53", "110-12", "complications", "Plus tôt, plus haut, plus fort", "unique", 7,
+    "Ropinirole : symptômes dès midi et gagnant les bras, quel phénomène ?",
+    ["Augmentation"],
+    ["Dose trop forte", "Années de traitement"],
+    "Phénomène",
+    "Monter la dose l’aggrave ; on la réduit ou on change de classe.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Augmentation", "Sevrage", "Allergie", "Effet nocebo")))
+C(Carte("v71-110-54", "110-02", "signes", "En début de nuit", "unique", 4,
+    "Somnambulisme : dans quelle partie de la nuit survient-il ?",
+    ["Le premier tiers"],
+    ["Sommeil lent profond", "Amnésie"],
+    "Partie",
+    "Les cauchemars viennent plutôt en fin de nuit.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Le premier tiers", "Le dernier tiers", "Le petit matin", "La sieste")))

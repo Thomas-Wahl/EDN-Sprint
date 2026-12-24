@@ -1077,3 +1077,10 @@ C(Carte("v71-245-25", "245-15", "prises-en-charge", "Ne pas guetter le laboratoi
     "Conduite",
     "Le retard de traitement peut coûter la vie.",
     ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Traiter sans attendre les résultats", "Traiter si le sodium baisse", "Refaire le test à J1", "Attendre l’avis d’un endocrinologue")))
+C(Carte("v71-245-26", "245-21", "medicaments", "Un jour d’opération", "unique", 7,
+    "Addisonien opéré d’une colectomie : quel schéma d’hydrocortisone IV ?",
+    ["100 mg puis 100-200 mg/24 h"],
+    ["À l’induction", "Continu ou fractionné"],
+    "Schéma",
+    "On revient à la dose habituelle en quelques jours.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+100 mg puis 100-200 mg/24 h", "10 mg puis 5 mg/24 h", "20 mg sans relais", "1 g puis 2 g/24 h")))

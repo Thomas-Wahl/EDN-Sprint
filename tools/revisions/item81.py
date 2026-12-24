@@ -1621,3 +1621,17 @@ C(Carte("v71-081-84", "081-05", "imagerie", "Derrière un rideau blanc", "unique
     "Examen",
     "Le champ visuel, lui, suit le glaucome.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+L’échographie B", "L’OCT", "L’angiographie", "Le champ visuel")))
+C(Carte("v71-081-85", "081-04", "signes", "Éclairer l’œil aveugle", "unique", 6,
+    "Rétine gauche détruite : que se passe-t-il quand on éclaire cet œil ?",
+    ["Aucune pupille ne se contracte"],
+    ["Voie afférente", "Éclairer l’autre œil"],
+    "Réponse",
+    "L’œil sain éclairé, lui, fait réagir les deux côtés.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Aucune pupille ne se contracte", "Les deux pupilles se contractent", "Seule la droite se contracte", "Seule la gauche se contracte")))
+C(Carte("v71-081-86", "081-04", "signes", "Un œil qui répond pour l’autre", "unique", 6,
+    "III droit paralysé, œil droit éclairé : que fait la pupille gauche ?",
+    ["Elle se contracte"],
+    ["Réflexe consensuel", "Voie efférente droite atteinte"],
+    "Réaction",
+    "L’œil droit voit la lumière mais sa pupille ne répond plus.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Elle se contracte", "Elle se dilate", "Elle reste immobile", "Elle devient ovale")))

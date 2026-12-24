@@ -795,3 +795,17 @@ C(Carte("v71-052-36", "052-01", "complications", "L’œil que le cerveau oublie
     "Baisse de vision",
     "Plus la rééducation est tardive, moins elle est efficace.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Amblyopie fonctionnelle", "Cécité corticale", "Presbytie précoce", "Hémianopsie latérale")))
+C(Carte("v71-052-37", "052-02", "signes", "Une lampe à 40 cm", "unique", 6,
+    "Lampe devant les yeux d’un nourrisson : quel aspect est normal ?",
+    ["Reflets cornéens centrés et symétriques"],
+    ["Test de Hirschberg", "Avant 6 mois"],
+    "Aspect",
+    "Un décalage fait suspecter un strabisme.",
+    ("HAS · Propositions portant sur le dépistage individuel chez l’enfant de 28 jours à 6 ans, 2005 ; examens obligatoires de l’enfant", "https://www.has-sante.fr"), saisie=unique("+Reflets cornéens centrés et symétriques", "Reflet décalé vers le nez", "Reflet blanc dans une pupille", "Reflet absent d’un côté")))
+C(Carte("v71-052-38", "052-06", "prises-en-charge", "Des lunettes d’abord", "unique", 5,
+    "Amblyopie strabique : quelle première étape avant l’occlusion ?",
+    ["Correction optique totale"],
+    ["Sous cycloplégique", "Port permanent"],
+    "Étape",
+    "La chirurgie vient en dernier, une fois la vision récupérée.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Correction optique totale", "Chirurgie des muscles", "Toxine botulique", "Rééducation orthoptique seule")))

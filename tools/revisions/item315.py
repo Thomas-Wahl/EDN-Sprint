@@ -731,3 +731,10 @@ C(Carte("v71-315-21", "315-08", "sante-publique", "Une leucémie de l’enfant",
     "Chance",
     "Le pronostic est moins bon avant un an et chez l’adulte.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, leucémies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Environ 90 %", "Environ 30 %", "Environ 50 %", "Environ 10 %")))
+C(Carte("v71-315-22", "315-10", "prises-en-charge", "Une ponction évitable", "unique", 7,
+    "Pétéchies à 4 ans, plaquettes à 12, reste normal : quelle place pour la ponction médullaire ?",
+    ["Inutile"],
+    ["Hémogramme par ailleurs normal", "Pas d’organomégalie"],
+    "Place",
+    "On la fait si une autre lignée est touchée.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, leucémies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Inutile", "Urgente dès l’arrivée", "Systématique à J2", "Obligatoire avant tout conseil")))

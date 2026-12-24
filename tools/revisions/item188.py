@@ -2669,3 +2669,10 @@ C(Carte("v71-188-134", "188-10", "signes", "Un enfant aux épaules levées", "un
     "Signe",
     "Le silence auscultatoire est plus grave encore.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Difficulté à parler", "Voix nasonnée", "Hoquet répété", "Éternuements en salves")))
+C(Carte("v71-188-135", "188-04", "biologie", "Quand la peau ne peut répondre", "unique", 6,
+    "Alternative aux prick-tests dans un eczéma étendu : quel dosage ?",
+    ["IgE spécifiques"],
+    ["Prise de sang", "Sans arrêt du traitement"],
+    "Dosage",
+    "Leur positivité isolée ne prouve pas une allergie.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+IgE spécifiques", "IgG4 alimentaires", "Tryptase", "Histamine urinaire")))

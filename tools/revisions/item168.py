@@ -1198,3 +1198,31 @@ C(Carte("v71-168-52", "168-17", "medicaments", "Des cristaux à éviter", "uniqu
     "Précautions",
     "La posologie s’adapte à la clairance.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Hydratation et perfusion lente", "Furosémide et bolus rapide", "Restriction hydrique et bolus", "Alcalinisation et dose doublée")))
+C(Carte("v71-168-53", "168-08", "signes", "Une frontière nette", "unique", 4,
+    "Zona : quelle limite anatomique l’éruption respecte-t-elle ?",
+    ["La ligne médiane"],
+    ["Un dermatome", "Un seul côté"],
+    "Limite",
+    "Une atteinte des deux côtés fait chercher une cause.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+La ligne médiane", "La ligne mamelonnaire", "Le pli de l’aine", "Le rebord costal")))
+C(Carte("v71-168-54", "168-08", "etiologies", "Un zona qui déborde", "unique", 5,
+    "Zona nécrotique et disséminé à 35 ans : quel terrain rechercher ?",
+    ["Immunodépression"],
+    ["Sérologie VIH", "Hémopathie"],
+    "Terrain",
+    "Le traitement est alors intraveineux.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Immunodépression", "Atopie", "Obésité", "Dyslipidémie")))
+C(Carte("v71-168-55", "168-08", "biologie", "Un diagnostic d’œil", "unique", 5,
+    "Vésicules en bande sur un hémithorax : quel prélèvement demander ?",
+    ["Aucun examen"],
+    ["Clinique suffisante", "Adulte sain"],
+    "Bilan",
+    "La PCR se réserve aux formes atypiques.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Aucun examen", "Une PCR cutanée", "Une sérologie VZV", "Une biopsie de peau")))
+C(Carte("v71-168-56", "168-15", "medicaments", "Une semaine d’antiviral", "unique", 6,
+    "Valaciclovir dans le zona : quelle prise quotidienne pendant sept jours ?",
+    ["1 g trois fois par jour"],
+    ["Avant 72 heures", "Adapter au rein"],
+    "Posologie",
+    "L’herpès demande des doses plus faibles.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+1 g trois fois par jour", "1 g une fois par jour", "500 mg une fois par jour", "200 mg cinq fois par jour")))

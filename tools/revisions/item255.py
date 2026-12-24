@@ -395,3 +395,17 @@ C(Carte("v71-255-15", "255-01", "seuils", "Le rendez-vous d’après", "unique",
     "Moment",
     "Le risque de diabète de type 2 est multiplié par sept environ.",
     ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+6 à 12 semaines après", "6 à 12 heures après", "6 à 12 mois après", "6 à 12 ans après")))
+C(Carte("v71-255-16", "255-06", "prises-en-charge", "Après la naissance", "unique", 7,
+    "Diabète gestationnel : à combien de semaines du post-partum contrôler l’HGPO ?",
+    ["6 à 12 semaines"],
+    ["Puis tous les un à trois ans", "Risque de type 2"],
+    "Délai",
+    "Le dépistage se poursuit pendant au moins 25 ans.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+6 à 12 semaines", "1 à 2 semaines", "30 à 40 semaines", "50 à 60 semaines")))
+C(Carte("v71-255-17", "255-06", "complications", "La tête, puis plus rien", "unique", 7,
+    "Fœtus de 4,6 kg, mère diabétique : que craindre après la sortie de la tête ?",
+    ["Dystocie des épaules"],
+    ["Manœuvre de McRoberts", "Plexus brachial"],
+    "Complication",
+    "La macrosomie en est le principal facteur.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Dystocie des épaules", "Procidence du cordon", "Rupture du sinus de Benckiser", "Inversion utérine")))

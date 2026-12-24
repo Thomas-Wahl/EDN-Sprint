@@ -834,3 +834,10 @@ C(Carte("v71-173-24", "173-14", "biologie", "Deux tubes avant le bloc", "unique"
     "Personnes",
     "Le risque est maximal si le greffon vient d’un sujet immunisé.",
     ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net"), saisie=unique("+Le donneur et le receveur", "Le receveur et son conjoint", "Les soignants du bloc", "Les enfants du receveur")))
+C(Carte("v71-173-25", "173-12", "prises-en-charge", "Quinze jours sous surveillance", "unique", 7,
+    "Griffure par un chat errant capturé : combien de jours l’observer ?",
+    ["15 jours"],
+    ["Trois visites vétérinaires", "Rage"],
+    "Durée",
+    "Un animal resté sain sur cette période n’était pas contagieux.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+15 jours", "3 jours", "40 jours", "180 jours")))

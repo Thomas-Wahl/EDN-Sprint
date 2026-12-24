@@ -1527,3 +1527,17 @@ C(Carte("v71-132-65", "132-07", "signes", "Dix heures dix", "unique", 7,
     "Domaines",
     "Il complète le MMSE, peu sensible à ces atteintes.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Fonctions exécutives et visuospatiales", "Audition et langage parlé", "Humeur et motivation", "Praxies buccales et calcul")))
+C(Carte("v71-132-66", "132-09", "medicaments", "Une vessie, un cerveau", "unique", 4,
+    "Alzheimer et urgenturies : quel médicament vésical supprimer ?",
+    ["Oxybutynine"],
+    ["Effet anticholinergique", "Confusion"],
+    "Médicament",
+    "Il s’oppose au donépézil et brouille la mémoire.",
+    ("HAS · Guide parcours de soins des patients présentant un trouble neurocognitif (2018)", "https://www.has-sante.fr"), saisie=unique("+Oxybutynine", "Alfuzosine", "Finastéride", "Fosfomycine")))
+C(Carte("v71-132-67", "132-09", "prises-en-charge", "Des chèques à des inconnus", "unique", 3,
+    "Alzheimer, dépenses inconsidérées : quelle mesure discuter avec le juge ?",
+    ["Une protection juridique"],
+    ["Curatelle, tutelle", "Certificat circonstancié"],
+    "Mesure",
+    "Le mandat de protection future s’anticipe plus tôt.",
+    ("HAS · Guide parcours de soins des patients présentant un trouble neurocognitif (2018)", "https://www.has-sante.fr"), saisie=unique("+Une protection juridique", "Une hospitalisation sans consentement", "Une expertise pénale", "Une interdiction de visite")))

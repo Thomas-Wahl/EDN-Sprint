@@ -1759,3 +1759,10 @@ C(Carte("v71-194-77", "194-09", "signes", "Des jambes au froid", "unique", 7,
     "Mailles",
     "Un réseau cassé fait chercher une vascularite ou des antiphospholipides.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Fermées et régulières", "Ouvertes et irrégulières", "Isolées et nécrotiques", "Ouvertes et infiltrées")))
+C(Carte("v71-194-78", "194-05", "signes", "Un masque incomplet", "unique", 5,
+    "Lupus en vespertilio : quelle zone du visage reste épargnée ?",
+    ["Les sillons nasogéniens"],
+    ["Photosensible", "Dermatite séborrhéique à écarter"],
+    "Zone",
+    "La dermatite séborrhéique, elle, occupe ces plis.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Les sillons nasogéniens", "Les pommettes", "Le dos du nez", "Le menton")))

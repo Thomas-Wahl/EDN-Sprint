@@ -1192,3 +1192,10 @@ C(Carte("v71-009-31", "009-17", "sante-publique", "Ce que l’on veut, ce que l�
     "Principe",
     "Il encadre la sédation et les antalgiques en fin de vie.",
     ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Double effet", "Justice distributive", "Précaution", "Consentement présumé")))
+C(Carte("v71-009-32", "009-15", "sante-publique", "Qui donne l’agrément ?", "unique", 4,
+    "CPDPN : quelle institution leur donne l’agrément ?",
+    ["L’Agence de la biomédecine"],
+    ["Diagnostic prénatal", "Équipe pluridisciplinaire"],
+    "Institution",
+    "Ils se prononcent sur les demandes d’interruption médicale.",
+    ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+L’Agence de la biomédecine", "La Haute Autorité de santé", "Le Comité national d’éthique", "L’Assurance maladie")))

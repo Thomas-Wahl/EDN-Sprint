@@ -1287,3 +1287,10 @@ C(Carte("v71-064-50", "064-14", "medicaments", "Une alternative au sel", "unique
     "Classe",
     "Un antidépresseur seul expose au virage maniaque.",
     ("CANMAT-ISBD · Recommandations sur le trouble bipolaire, Bipolar Disord 2018", "https://doi.org/10.1111/bdi.12609"), saisie=unique("+Antipsychotique de 2e génération", "Antidépresseur tricyclique", "Benzodiazépine à demi-vie longue", "Psychostimulant")))
+C(Carte("v71-064-51", "064-04", "maladies", "Une forme trompeuse", "unique", 6,
+    "Bipolarité : quelle forme passe des années pour une dépression unipolaire ?",
+    ["Type II"],
+    ["Hypomanies oubliées", "Suicide fréquent"],
+    "Forme",
+    "Les hypomanies sont rarement signalées spontanément.",
+    ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Type II", "Type I", "Forme avec psychose", "Forme avec manie franche")))

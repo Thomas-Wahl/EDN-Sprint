@@ -784,3 +784,17 @@ C(Carte("v71-131-16", "131-06", "etiologies", "Trois troubles, une dérivation",
     "Maladie",
     "La marche est le signe qui répond le mieux à la dérivation.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Hydrocéphalie à pression normale", "Maladie de Parkinson", "Compression médullaire cervicale", "Dégénérescence cortico-basale")))
+C(Carte("v71-131-17", "131-05", "sante-publique", "Tombé sans mal", "unique", 4,
+    "Chute sans blessure après 75 ans : que représente-t-elle ?",
+    ["Un marqueur de fragilité"],
+    ["Évaluation des facteurs", "Risque de récidive"],
+    "Signification",
+    "Elle annonce souvent d’autres chutes.",
+    ("HAS · Évaluation et prise en charge des personnes âgées faisant des chutes répétées (2009)", "https://www.has-sante.fr"), saisie=unique("+Un marqueur de fragilité", "Un accident sans portée", "Un critère de démence", "Un signe de fin de vie")))
+C(Carte("v71-131-18", "131-05", "sante-publique", "Se retrouver au sol", "unique", 4,
+    "OMS et HAS : comment définir une chute ?",
+    ["Position involontaire de niveau inférieur"],
+    ["Sans exiger de blessure", "Sol ou objet plus bas"],
+    "Définition",
+    "Le malaise avec perte de connaissance se classe à part.",
+    ("HAS · Évaluation et prise en charge des personnes âgées faisant des chutes répétées (2009)", "https://www.has-sante.fr"), saisie=unique("+Position involontaire de niveau inférieur", "Perte de connaissance brève", "Faiblesse des deux jambes", "Peur de marcher seul")))

@@ -688,3 +688,17 @@ C(Carte("v71-210-27", "210-02", "mecanismes", "Trente ans plus tard", "unique", 
     "Délai",
     "C’est pourquoi on interroge sur les tout premiers métiers.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Une latence de plusieurs années", "Une incubation de deux jours", "Un intervalle de trois semaines", "Aucun intervalle")))
+C(Carte("v71-210-28", "210-09", "biologie", "Une grange et des pigeons", "unique", 5,
+    "Poumon de fermier : quel dosage confirme le contact avec l’antigène ?",
+    ["Précipitines sériques"],
+    ["Lymphocytose alvéolaire", "Éviction"],
+    "Dosage",
+    "Elles prouvent l’exposition, pas la maladie.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Précipitines sériques", "IgE totales", "Alpha-1-antitrypsine", "Anticorps anti-centromères")))
+C(Carte("v71-210-29", "210-06", "prises-en-charge", "Des images qui suffisent", "unique", 5,
+    "Rayons de miel typiques à 72 ans, sans cause : que penser d’une biopsie pulmonaire ?",
+    ["Non nécessaire"],
+    ["Discussion multidisciplinaire", "Scanner haute résolution"],
+    "Avis",
+    "Le geste peut déclencher une exacerbation.",
+    ("ATS/ERS/JRS/ALAT 2022 · Raghu G et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults. Am J Respir Crit Care Med 2022;205:e18-47", "https://doi.org/10.1164/rccm.202202-0399ST"), saisie=unique("+Non nécessaire", "Indispensable au traitement", "À répéter chaque année", "À faire en urgence")))

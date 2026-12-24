@@ -1412,3 +1412,17 @@ C(Carte("v71-157-68", "157-11", "biologie", "Un bilan fait très tôt", "unique"
     "Conclusion",
     "La CRP monte après six à douze heures.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Pas exclue", "Écartée sans culture", "Prouvée", "Limitée aux virus")))
+C(Carte("v71-157-69", "157-06", "maladies", "Deux heures d’avance", "unique", 4,
+    "Chambre implantable : culture centrale positive 2 h avant la périphérique, diagnostic ?",
+    ["Bactériémie liée au cathéter"],
+    ["Délai différentiel", "Même germe"],
+    "Diagnostic",
+    "Ce délai fait accuser le dispositif sans le retirer.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Bactériémie liée au cathéter", "Pneumopathie d’inhalation", "Endocardite du cœur gauche", "Contamination cutanée")))
+C(Carte("v71-157-70", "157-17", "medicaments", "Un portage connu", "unique", 5,
+    "Choc septique à l’hôpital, portage d’EBLSE connu : quel antibiotique probabiliste ?",
+    ["Carbapénème"],
+    ["Écouvillon rectal", "Désescalade ensuite"],
+    "Antibiotique",
+    "On réduit le spectre dès l’antibiogramme.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Carbapénème", "Ceftriaxone", "Amoxicilline-acide clavulanique", "Ofloxacine")))

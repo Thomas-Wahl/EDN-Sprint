@@ -2450,3 +2450,38 @@ C(Carte("v71-093-110", "093-10", "prises-en-charge", "Une fois l’image lue", "
     "Demande",
     "La décision dépend de la stabilité, de la tumeur et de l’état général.",
     ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Avis neurochirurgical et oncologique", "Ponction lombaire et culture", "Myélogramme et caryotype", "Scintigraphie et marqueurs")))
+C(Carte("v71-093-111", "093-16", "maladies", "Sphincters épargnés", "unique", 6,
+    "Déficit ascendant, réflexes abolis, sphincters intacts : qu’est-ce qui mime une atteinte radiculaire ?",
+    ["Un Guillain-Barré"],
+    ["Protéinorachie élevée", "Épisode infectieux récent"],
+    "Maladie",
+    "Il peut faire croire à une queue de cheval.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Un Guillain-Barré", "Une sclérose latérale", "Une hydrocéphalie", "Une myélite")))
+C(Carte("v71-093-112", "093-16", "signes", "Le niveau d’en dessous", "unique", 6,
+    "Atteinte du cône terminal : quel signe pyramidal peut s’y associer ?",
+    ["Un Babinski"],
+    ["L1-L2", "Syndrome mixte"],
+    "Signe",
+    "Il est absent d’une queue de cheval pure.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Un Babinski", "Un Lasègue", "Un Romberg", "Un Tinel")))
+C(Carte("v71-093-113", "093-18", "imagerie", "Quand l’aimant est interdit", "unique", 6,
+    "Suspicion de queue de cheval, IRM impossible : quel examen la remplace ?",
+    ["Scanner"],
+    ["Au mieux avec myélographie", "Sans délai"],
+    "Examen",
+    "L’IRM reste l’examen de référence quand elle est possible.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Scanner", "Scintigraphie osseuse", "Électromyogramme", "Échographie")))
+C(Carte("v71-093-114", "093-07", "maladies", "Vibrations intactes", "unique", 4,
+    "Paraplégie soudaine, sens vibratoire intact : quelle cause ?",
+    ["Un infarctus médullaire"],
+    ["Après chirurgie aortique", "Douleur dorsale"],
+    "Cause",
+    "L’artère spinale antérieure nourrit les deux tiers antérieurs de la moelle.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Un infarctus médullaire", "Une carence en B12", "Une myélopathie cervicarthrosique", "Une syringomyélie")))
+C(Carte("v71-093-115", "093-11", "mecanismes", "Assis sur du coton", "unique", 5,
+    "Anesthésie en selle : que traduit-elle ?",
+    ["Atteinte des racines sacrées"],
+    ["S2 à S4", "Sphincters menacés"],
+    "Signification",
+    "Toucher le périnée fait partie de l’examen d’une sciatique.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Atteinte des racines sacrées", "Atteinte des racines cervicales", "Atteinte du nerf fémoral", "Atteinte du plexus lombaire")))

@@ -955,3 +955,10 @@ C(Carte("v71-211-41", "211-11", "imagerie", "Un cliché et des chevilles", "uniq
     "Aspect",
     "Ce stade guérit seul dans la majorité des cas.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Adénopathies hilaires seules", "Cliché normal", "Parenchyme seul atteint", "Fibrose rétractile")))
+C(Carte("v71-211-42", "211-03", "mecanismes", "Autour des géantes", "unique", 6,
+    "Sarcoïdose : quelles cellules dérivées des macrophages entourent les géantes ?",
+    ["Cellules épithélioïdes"],
+    ["Sans nécrose caséeuse", "Couronne lymphocytaire"],
+    "Cellules",
+    "Le même granulome avec caséum évoque la tuberculose.",
+    ("Crouser ED et al. Diagnosis and detection of sarcoidosis. An official ATS clinical practice guideline. Am J Respir Crit Care Med 2020;201:e26-51", "https://doi.org/10.1164/rccm.202002-0251ST"), saisie=unique("+Cellules épithélioïdes", "Cellules de Langerhans", "Cellules de Reed-Sternberg", "Cellules mastocytaires")))

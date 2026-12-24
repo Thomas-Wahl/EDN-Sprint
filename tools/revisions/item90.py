@@ -1755,3 +1755,38 @@ C(Carte("v71-090-90", "090-03", "signes", "Pas de lien avec les repas", "unique"
     "Plainte",
     "Une paralysie faciale associée évoque la malignité.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Un nodule permanent", "Un gonflement aux repas", "Une bouche sèche", "Une fièvre avec trismus")))
+C(Carte("v71-090-91", "090-02", "complications", "Vingt ans de sécheresse", "unique", 6,
+    "Gougerot-Sjögren ancien : quelle hémopathie vient parfois le compliquer ?",
+    ["Lymphome du MALT"],
+    ["Parotide durcie", "C4 bas"],
+    "Hémopathie",
+    "Une parotide qui durcit ou gonfle de façon fixe doit alerter.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Lymphome du MALT", "Myélome multiple", "Maladie de Vaquez", "Leucémie myéloïde")))
+C(Carte("v71-090-92", "090-02", "signes", "Des joues qui gonflent", "unique", 6,
+    "Gougerot-Sjögren : que palpe-t-on parfois devant les deux oreilles ?",
+    ["Parotidomégalie bilatérale"],
+    ["Indolore", "Joues élargies"],
+    "Signe",
+    "Elle peut être intermittente.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Parotidomégalie bilatérale", "Goitre plongeant", "Ganglions calcifiés", "Abcès collecté")))
+C(Carte("v71-090-93", "090-02", "maladies", "Un verre d’eau la nuit", "unique", 5,
+    "Sécheresse des yeux et de la bouche, anti-SSA : quelle maladie ?",
+    ["Gougerot-Sjögren"],
+    ["Test de Schirmer", "Biopsie labiale"],
+    "Maladie",
+    "La biopsie montre une sialadénite lymphocytaire.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Gougerot-Sjögren", "Sialolithiase", "Parotidite ourlienne", "Adénome pléomorphe")))
+C(Carte("v71-090-94", "090-07", "sante-publique", "Trois semaines d’attente", "unique", 4,
+    "Contact avec un cas d’oreillons : combien de temps avant les premiers signes ?",
+    ["Environ 3 semaines"],
+    ["Contagieux avant la parotidite", "Vaccin ROR"],
+    "Délai",
+    "La contagion commence quelques jours avant le gonflement.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Environ 3 semaines", "Environ 3 jours", "Environ 6 mois", "Environ 10 semaines")))
+C(Carte("v71-090-95", "090-08", "prises-en-charge", "Au bout du canal", "unique", 6,
+    "Calcul à l’orifice du canal de Wharton : quelle voie d’abord ?",
+    ["Voie endobuccale"],
+    ["Incision du plancher", "Glande conservée"],
+    "Voie",
+    "La sialendoscopie traite les calculs plus profonds.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Voie endobuccale", "Voie cervicale", "Voie temporale", "Voie endonasale")))

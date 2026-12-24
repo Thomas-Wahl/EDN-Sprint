@@ -1585,3 +1585,10 @@ C(Carte("v71-036-54", "036-10", "medicaments", "Un métal sans hormone", "unique
     "Effet",
     "Un dispositif au lévonorgestrel fait l’inverse.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Des règles plus abondantes", "Une aménorrhée durable", "Une prise de poids", "Une acné sévère")))
+C(Carte("v71-036-55", "036-10", "complications", "Une ferritine en chute", "unique", 5,
+    "Carence en fer depuis la pose d’un DIU au cuivre : quelle explication ?",
+    ["Règles plus abondantes"],
+    ["Effet local", "DIU hormonal à proposer"],
+    "Explication",
+    "Le DIU au lévonorgestrel fait l’inverse.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Règles plus abondantes", "Absorption bloquée par le cuivre", "Hémolyse chronique", "Saignement digestif")))

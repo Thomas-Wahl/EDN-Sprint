@@ -939,3 +939,10 @@ C(Carte("v71-260-33", "260-06", "imagerie", "L’image qui bouge", "unique", 7,
     "Aspect",
     "Une lacune fixe impose une urétéroscopie.",
     ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Une lacune qui se déplace", "Une lacune rehaussée", "Une calcification fixe", "Un épaississement de paroi")))
+C(Carte("v71-260-34", "260-10", "maladies", "Un œil sans iris", "unique", 5,
+    "Aniridie ou hémihypertrophie : quelle tumeur rénale dépister ?",
+    ["Néphroblastome"],
+    ["Échographies répétées", "Avant 5 ans"],
+    "Tumeur",
+    "La palpation doit rester douce.",
+    ("AFU · Recommandations du comité de cancérologie, tumeurs de la vessie 2024-2026", "https://www.urofrance.org"), saisie=unique("+Néphroblastome", "Angiomyolipome", "Oncocytome", "Carcinome urothélial")))

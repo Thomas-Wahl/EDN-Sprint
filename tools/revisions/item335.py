@@ -2627,3 +2627,31 @@ C(Carte("v71-335-122", "335-23", "imagerie", "Trois étages du visage", "unique"
     "Trait",
     "Les apophyses ptérygoïdes sont lésées dans les trois types.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Horizontal, au-dessus des dents", "Pyramidal, par le nez", "Vertical, par la symphyse", "Oblique, par le malaire")))
+C(Carte("v71-335-123", "335-19", "signes", "Un nerf vague en éveil", "unique", 6,
+    "Enfant, œil bloqué vers le haut après un choc : quel rythme cardiaque alerte ?",
+    ["Une bradycardie"],
+    ["Vomissements", "Incarcération musculaire"],
+    "Rythme",
+    "Ce réflexe oculocardiaque impose une chirurgie rapide.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Une bradycardie", "Une fibrillation atriale", "Une tachycardie ventriculaire", "Une arythmie complète")))
+C(Carte("v71-335-124", "335-31", "signes", "Le motif du retour", "unique", 6,
+    "Traumatisme crânien léger de l’enfant : quel signe digestif fait reconsulter ?",
+    ["Vomissements répétés"],
+    ["Somnolence inhabituelle", "Céphalées croissantes"],
+    "Signe",
+    "Un épisode isolé juste après le choc est banal.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Vomissements répétés", "Constipation", "Hoquet passager", "Appétit capricieux")))
+C(Carte("v71-335-125", "335-22", "signes", "Tirer sur l’œil", "unique", 8,
+    "Globe saisi à la pince sous anesthésie : que sent-on si le muscle est coincé ?",
+    ["Résistance au mouvement"],
+    ["Duction forcée", "Fracture du plancher"],
+    "Constat",
+    "Une paralysie nerveuse laisserait l’œil bouger librement.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Résistance au mouvement", "Mollesse du globe", "Crépitation gazeuse", "Battement artériel")))
+C(Carte("v71-335-126", "335-31", "prises-en-charge", "Une feuille à emporter", "unique", 6,
+    "Enfant rentré à domicile après un choc à la tête : que remettre aux parents ?",
+    ["Des consignes écrites"],
+    ["Surveillance 24 à 48 heures", "Motifs de retour"],
+    "Document",
+    "Elles listent les signes qui imposent de reconsulter.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Des consignes écrites", "Un collier cervical", "Un antiépileptique", "Une ordonnance de scanner")))

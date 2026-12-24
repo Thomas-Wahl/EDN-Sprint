@@ -3620,3 +3620,10 @@ C(Carte("v71-045-185", "045-20", "signes", "Un aïeul maladroit", "unique", 5,
     "Signe",
     "Une ménopause précoce chez une tante a la même valeur.",
     ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Tremblement-ataxie", "Presbytie", "Calvitie précoce", "Hernie inguinale")))
+C(Carte("v71-045-186", "045-01", "sante-publique", "Un risque caché", "unique", 6,
+    "Achondroplasie de novo, parents sains : que dire pour le prochain enfant ?",
+    ["Risque de récurrence non nul"],
+    ["Mosaïque germinale", "Diagnostic prénatal possible"],
+    "Conseil",
+    "Une partie des gamètes peut porter la mutation.",
+    ("CNEPGM · Polycopié de génétique médicale", "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/genetique-medicale/poly-genetique-medicale.pdf"), saisie=unique("+Risque de récurrence non nul", "Risque de 25 % à chaque grossesse", "Risque de 50 % à chaque grossesse", "Risque limité aux garçons")))

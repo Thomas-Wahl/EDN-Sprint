@@ -2335,3 +2335,24 @@ C(Carte("v71-234-104", "234-04", "mecanismes", "Une pompe en panne", "unique", 6
     "Volémie",
     "Le remplissage aggraverait la congestion.",
     ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Adéquate", "Effondrée", "Captée par les tissus", "Doublée")))
+C(Carte("v71-234-105", "234-07", "imagerie", "Une sonde dans l’artère pulmonaire", "unique", 6,
+    "PAPO à 26 mmHg dans un œdème pulmonaire : que traduit-elle ?",
+    ["Pressions de remplissage élevées"],
+    ["Origine cardiogénique", "Au-dessus de 18 mmHg"],
+    "Signification",
+    "Dans le SDRA, elle reste habituellement normale.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Pressions de remplissage élevées", "Perméabilité capillaire anormale", "Volémie effondrée", "Hypertension précapillaire")))
+C(Carte("v71-234-106", "234-07", "maladies", "Deux diagnostics à la fois", "unique", 6,
+    "Insuffisant cardiaque décompensé, fièvre et foyer franc : que retenir ?",
+    ["Pneumonie et OAP associés"],
+    ["L’un déclenche l’autre", "Antibiotique et diurétique"],
+    "Diagnostics",
+    "L’infection est un facteur déclenchant classique.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Pneumonie et OAP associés", "Embolie et infarctus", "Pleurésie et péricardite", "Asthme et bronchite")))
+C(Carte("v71-234-107", "234-07", "etiologies", "Un agresseur à distance", "unique", 6,
+    "Hypoxémie brutale, opacités bilatérales, lipase à 4 000 : quelle cause de SDRA ?",
+    ["Pancréatite aiguë récente"],
+    ["Cœur normal à l’échographie", "Lésion indirecte"],
+    "Cause",
+    "Sepsis et pneumonie restent les premières causes.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Pancréatite aiguë récente", "Rétrécissement mitral", "Embolie graisseuse", "Poussée hypertensive")))

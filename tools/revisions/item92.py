@@ -585,3 +585,10 @@ C(Carte("v71-092-19", "092-05", "maladies", "Un pied du mésencéphale", "unique
     "Syndrome",
     "La lésion siège du côté du nerf crânien atteint.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Un syndrome de Weber", "Un syndrome de Wallenberg", "Un syndrome de Claude Bernard-Horner", "Un syndrome de Parinaud")))
+C(Carte("v71-092-20", "092-05", "signes", "Face d’un côté, corps de l’autre", "unique", 5,
+    "Syndrome alterne : quelle structure est lésée ?",
+    ["Le tronc cérébral"],
+    ["Nerf crânien du côté de la lésion", "Hémiplégie opposée"],
+    "Structure",
+    "Le niveau dépend du nerf crânien touché.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Le tronc cérébral", "Le cortex moteur", "La moelle cervicale", "Le cervelet")))

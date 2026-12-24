@@ -881,3 +881,31 @@ C(Carte("v71-197-18", "197-11", "scores", "Une ville dans un score", "unique", 5
     "Ville",
     "Les critères ASAS y ont ajouté l’IRM.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+New York", "Berlin", "Amsterdam", "Rome")))
+C(Carte("v71-197-19", "197-05", "signes", "Sous la rotule", "unique", 5,
+    "Spondyloarthrite, douleur osseuse sous la rotule : quelle enthésite ?",
+    ["Tubérosité tibiale antérieure"],
+    ["Insertion patellaire", "Douleur à la pression"],
+    "Localisation",
+    "Chez l’adolescent sportif, penser à Osgood-Schlatter.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Tubérosité tibiale antérieure", "Grand trochanter", "Épicondyle latéral", "Styloïde radiale")))
+C(Carte("v71-197-20", "197-09", "signes", "Derrière la chaussure", "unique", 5,
+    "HLA-B27, douleur du talon au premier pas : quelle enthésite en arrière ?",
+    ["Talalgie achilléenne"],
+    ["Calcanéum", "Rechute à l’arrêt des AINS"],
+    "Enthésite",
+    "Une atteinte des deux côtés est évocatrice.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Talalgie achilléenne", "Pubalgie", "Épicondylalgie", "Gonalgie externe")))
+C(Carte("v71-197-21", "197-05", "signes", "Une horloge particulière", "unique", 5,
+    "Rachialgie inflammatoire : à quel moment réveille-t-elle ?",
+    ["En deuxième partie de nuit"],
+    ["Dérouillage matinal", "Avant 45 ans"],
+    "Moment",
+    "Le patient se lève pour se soulager.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+En deuxième partie de nuit", "Dès l’endormissement", "Au premier changement de position", "Une heure après le coucher")))
+C(Carte("v71-197-22", "197-05", "signes", "Un orteil tout entier", "unique", 5,
+    "Doigt « en saucisse » d’une spondyloarthrite : quel terme médical ?",
+    ["Dactylite"],
+    ["Doigt entier", "Plusieurs structures atteintes"],
+    "Terme",
+    "Elle associe arthrite et ténosynovite.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Dactylite", "Podagre", "Onychomycose", "Hallux valgus")))

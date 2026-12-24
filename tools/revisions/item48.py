@@ -884,3 +884,24 @@ C(Carte("v71-048-39", "048-02", "prises-en-charge", "Le biberon du soir", "uniqu
     "Conseil",
     "L’eau est la seule boisson utile en plus du lait.",
     ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+À éviter", "Un verre par jour", "Seulement au coucher", "À volonté, coupés d’eau")))
+C(Carte("v71-048-40", "048-01", "prises-en-charge", "Un virus sous contrôle", "unique", 6,
+    "Allaiter avec un VIH bien contrôlé : quelle position en France ?",
+    ["Décision partagée si charge indétectable"],
+    ["Traitement bien suivi", "Équipe spécialisée"],
+    "Position",
+    "Le risque de transmission est très faible mais pas nul.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Décision partagée si charge indétectable", "Allaitement sous simple surveillance du poids", "Sevrage dès la première semaine", "Alternance sein et biberon")))
+C(Carte("v71-048-41", "048-01", "etiologies", "Un produit du rayon bio", "unique", 5,
+    "Nourrisson de 5 mois dénutri : quel produit végétal du commerce l’explique ?",
+    ["Boisson à l’amande"],
+    ["Pauvre en protéines", "Pauvre en calcium"],
+    "Produit",
+    "Vendues à côté des laits, ces boissons ne couvrent pas ses besoins.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Boisson à l’amande", "Hydrolysat de protéines de riz", "Préparation infantile au soja", "Préparation épaissie à la caroube")))
+C(Carte("v71-048-42", "048-02", "mecanismes", "Du lait et rien d’autre", "unique", 6,
+    "Lait maternel exclusif à 9 mois : quel problème nutritionnel ?",
+    ["Besoins en fer non couverts"],
+    ["Diversification dès 4 à 6 mois", "Viande, poisson"],
+    "Problème",
+    "Les réserves de la naissance s’épuisent vers 6 mois.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Besoins en fer non couverts", "Excès de protéines", "Surcharge en calcium", "Carence en lactose")))

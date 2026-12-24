@@ -719,3 +719,10 @@ C(Carte("v71-218-20", "218-06", "maladies", "Des sifflements à deux heures du m
     "Syndrome",
     "Les microfilaires sont piégées dans les capillaires pulmonaires.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Poumon éosinophile tropical", "Poumon de fermier", "Syndrome de Churg et Strauss", "Aspergillose allergique")))
+C(Carte("v71-218-21", "218-11", "medicaments", "Un bac à sable", "unique", 7,
+    "Larva migrans viscérale avec forte éosinophilie : quel traitement cinq jours ?",
+    ["Albendazole"],
+    ["Chiens et chats", "Hépatomégalie"],
+    "Traitement",
+    "Les formes sans symptôme ne se traitent pas toujours.",
+    ("ANOFEL · Parasitologie et mycologie médicales, éosinophilies parasitaires", "https://anofel.net"), saisie=unique("+Albendazole", "Praziquantel", "Métronidazole", "Atovaquone")))

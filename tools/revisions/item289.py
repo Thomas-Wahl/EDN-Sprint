@@ -567,3 +567,10 @@ C(Carte("v71-289-23", "289-08", "signes", "Sous la ligne du pli", "unique", 7,
     "Siège",
     "La hernie inguinale, elle, est au-dessus.",
     ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Au-dessous", "Au-dessus", "En pleine ligne", "En dedans du pubis")))
+C(Carte("v71-289-24", "289-06", "signes", "Un côté descend plus tard", "unique", 6,
+    "Hernie par canal péritonéovaginal perméable : de quel côté surtout ?",
+    ["Droit"],
+    ["Garçon", "Prématuré"],
+    "Côté",
+    "Le testicule y descend plus tardivement.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Droit", "Gauche", "Médian", "Bilatéral d’emblée")))

@@ -1399,3 +1399,10 @@ C(Carte("v71-074-55", "074-21", "complications", "Monter sans se presser", "uniq
     "Réaction",
     "Le valproate double la concentration de lamotrigine.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+Syndrome de Lyell", "Syndrome sérotoninergique", "Syndrome malin", "Agranulocytose")))
+C(Carte("v71-074-56", "074-15", "complications", "Un arrêt trop net", "unique", 6,
+    "Alprazolam arrêté net après dix ans : que craindre au troisième jour ?",
+    ["Une crise convulsive"],
+    ["Décroissance sur des semaines", "Anxiété, insomnie"],
+    "Risque",
+    "On réduit les doses par paliers.",
+    ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+Une crise convulsive", "Une hémorragie digestive", "Une pancréatite", "Une cécité")))

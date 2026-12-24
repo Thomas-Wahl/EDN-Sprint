@@ -2629,3 +2629,17 @@ C(Carte("v71-152-127", "152-14", "prises-en-charge", "Quand on n’attend pas", 
     "Situation",
     "Hors urgence, on multiplie les prélèvements avant de traiter.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Un choc septique", "Un souffle ancien", "Une fièvre isolée", "Un purpura des jambes")))
+C(Carte("v71-152-128", "152-01", "etiologies", "Un corps étranger au contact", "unique", 6,
+    "Endocardite sans valve malade : quel matériel peut porter la végétation ?",
+    ["Une sonde de stimulateur"],
+    ["Cœur droit", "Extraction"],
+    "Matériel",
+    "On retire alors tout le système.",
+    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Une sonde de stimulateur", "Un stent coronaire", "Une prothèse de hanche", "Un filtre cave")))
+C(Carte("v71-152-129", "152-01", "sante-publique", "Un visage qui a changé", "unique", 6,
+    "Endocardite : quelle tranche d’âge est devenue la plus touchée ?",
+    ["Plus de 60 ans"],
+    ["Prothèses", "Soins invasifs"],
+    "Tranche d’âge",
+    "Le rhumatisme articulaire aigu a presque disparu en France.",
+    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Plus de 60 ans", "Moins de 5 ans", "15 à 25 ans", "30 à 40 ans")))

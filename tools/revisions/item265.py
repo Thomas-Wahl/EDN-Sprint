@@ -925,3 +925,17 @@ C(Carte("v71-265-36", "265-14", "medicaments", "Aider la descente", "unique", 2,
     "Indication",
     "Les plus petits passent seuls.",
     ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Un calcul distal de 5-10 mm", "Un calcul coralliforme", "Une colique avec fièvre", "Un calcul caliciel asymptomatique")))
+C(Carte("v71-265-37", "265-13", "etiologies", "Rien dans le sang", "unique", 7,
+    "Hypercalciurie familiale, PTH et calcémie normales : quelle étiquette ?",
+    ["Idiopathique"],
+    ["Terrain familial", "Thiazidique possible"],
+    "Étiquette",
+    "C’est la première cause de lithiase calcique.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Lithiase urinaire, bilan métabolique", "https://www.cuen.fr"), saisie=unique("+Idiopathique", "Paranéoplasique", "Médicamenteuse", "Granulomateuse")))
+C(Carte("v71-265-38", "265-13", "prises-en-charge", "Un fromage innocent", "unique", 7,
+    "Lithiase oxalocalcique : que répondre au patient qui supprime les laitages ?",
+    ["En garder un apport normal"],
+    ["Trois portions par jour", "Oxalate absorbé"],
+    "Conseil",
+    "Sans calcium au repas, l’intestin absorbe plus d’oxalate.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Lithiase urinaire, bilan métabolique", "https://www.cuen.fr"), saisie=unique("+En garder un apport normal", "Les remplacer par du sel", "Doubler les épinards", "Boire moins le soir")))

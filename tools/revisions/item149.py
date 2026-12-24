@@ -1490,3 +1490,17 @@ C(Carte("v71-149-52", "149-23", "biologie", "Une amygdale creusée", "unique", 5
     "Sérologie",
     "L’hémogramme cherche une leucémie ou une agranulocytose.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Sérologie syphilis", "Sérologie Lyme", "Sérologie toxocarose", "Sérologie rougeole")))
+C(Carte("v71-149-53", "149-09", "medicaments", "Une demande fréquente", "unique", 4,
+    "Angine très douloureuse : que penser d’une cure courte de prednisolone ?",
+    ["Pas d’indication"],
+    ["Paracétamol", "Rapport bénéfice-risque"],
+    "Avis",
+    "Le paracétamol soulage sans masquer une complication.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Pas d’indication", "Traitement de référence", "Recommandée chez l’enfant", "Réservée au test positif")))
+C(Carte("v71-149-54", "149-12", "maladies", "Une ordonnance révélatrice", "unique", 6,
+    "Angine, amoxicilline, puis éruption diffuse : quelle maladie était en cause ?",
+    ["Mononucléose infectieuse"],
+    ["Splénomégalie", "Lymphocytes hyperbasophiles"],
+    "Maladie",
+    "Ce n’est pas une vraie allergie à la pénicilline.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Mononucléose infectieuse", "Scarlatine", "Rubéole", "Maladie de Kawasaki")))

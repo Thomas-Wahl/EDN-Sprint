@@ -1153,3 +1153,24 @@ C(Carte("v71-358-43", "358-16", "maladies", "Un îlot emporté avec le reste", "
     "Type",
     "L’insuline est presque toujours nécessaire.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Pancréatoprive", "Type 1 auto-immun", "MODY", "Lipoatrophique")))
+C(Carte("v71-358-44", "358-06", "biologie", "Un dosage arrivé trop tard", "unique", 5,
+    "Pancréatite, transaminases normales au troisième jour : que dire d’une origine lithiasique ?",
+    ["Cause biliaire non éliminée"],
+    ["Cytolyse fugace", "Échographie"],
+    "Interprétation",
+    "Le pic survient dans les 48 premières heures.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Cause biliaire non éliminée", "Cause biliaire exclue", "Origine alcoolique prouvée", "Origine génétique certaine")))
+C(Carte("v71-358-45", "358-11", "etiologies", "Un sérum laiteux", "unique", 4,
+    "Pancréatite avec sérum lactescent : quelle cause ?",
+    ["Hypertriglycéridémie"],
+    ["Plus de 10 g/L", "Diabète, alcool"],
+    "Cause",
+    "Un traitement au long cours prévient la récidive.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Hypertriglycéridémie", "Hyperglycémie", "Hyperuricémie", "Hyperbilirubinémie")))
+C(Carte("v71-358-46", "358-11", "etiologies", "Un antiépileptique en cause", "unique", 5,
+    "Épileptique, douleur en barre et lipase élevée : quel traitement suspecter ?",
+    ["Valproate"],
+    ["Arrêt immédiat", "Ammoniémie"],
+    "Médicament",
+    "Azathioprine et didanosine sont aussi classiques.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Valproate", "Lévétiracétam", "Lamotrigine", "Clobazam")))

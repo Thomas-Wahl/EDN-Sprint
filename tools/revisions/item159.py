@@ -1268,3 +1268,10 @@ C(Carte("v71-159-48", "159-02", "germes", "Des semaines d’étuve", "unique", 7
     "Raison",
     "Le colibacille se divise, lui, en vingt minutes.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Une division toutes les 20 heures", "Une division toutes les 20 minutes", "Une division toutes les 2 heures", "Une division tous les 20 jours")))
+C(Carte("v71-159-49", "159-01", "sante-publique", "Un hôte silencieux", "unique", 4,
+    "Tuberculose latente : quelle fraction de l’humanité porte le bacille ?",
+    ["Un quart"],
+    ["Environ deux milliards", "Estimation OMS"],
+    "Fraction",
+    "Seule une minorité développera la maladie.",
+    ("OMS · Rapport mondial sur la tuberculose", "https://www.who.int/teams/global-tuberculosis-programme/tb-reports"), saisie=unique("+Un quart", "Un centième", "Un vingtième", "Les trois quarts")))

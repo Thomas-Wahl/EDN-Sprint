@@ -647,3 +647,10 @@ C(Carte("v71-134-19", "134-10", "signes", "Quand les mots manquent", "unique", 7
     "Indice",
     "Un antalgique d’épreuve aide parfois à conclure.",
     ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Trouble récent du comportement", "Trouble ancien du langage", "Trouble progressif de la mémoire", "Trouble constant de l’équilibre")))
+C(Carte("v71-134-20", "134-03", "signes", "Et la nuit ?", "unique", 6,
+    "« Vous réveille-t-elle ? » : quel aspect de la douleur explore cette question ?",
+    ["Impact sur le sommeil"],
+    ["Retentissement", "Qualité de vie"],
+    "Aspect",
+    "Humeur, travail et loisirs complètent ce volet.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Impact sur le sommeil", "Type de mécanisme", "Siège exact", "Facteur déclenchant")))

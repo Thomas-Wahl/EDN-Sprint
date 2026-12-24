@@ -1909,3 +1909,38 @@ C(Carte("v71-101-97", "101-07", "medicaments", "Un antiviral, oui mais", "unique
     "Délai",
     "L’antiviral seul n’est pas recommandé.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Dans les 72 h", "Dans les 3 semaines", "Dans les 2 mois", "Après l’EMG")))
+C(Carte("v71-101-98", "101-07", "medicaments", "Une ordonnance incomplète", "unique", 6,
+    "Traitement de la paralysie a frigore : que penser d’un antiviral seul ?",
+    ["Non recommandé"],
+    ["Corticoïdes d’abord", "Association discutée"],
+    "Avis",
+    "Dans les formes sévères, il peut s’ajouter à la prednisone.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Non recommandé", "Traitement de référence", "Réservé à l’enfant", "Curatif en dose unique")))
+C(Carte("v71-101-99", "101-07", "prises-en-charge", "Une paupière ouverte", "unique", 5,
+    "Paralysie faciale avec lagophtalmie : que joindre à la prednisone ?",
+    ["Protection oculaire"],
+    ["Larmes artificielles", "Occlusion la nuit"],
+    "Mesure",
+    "Elle évite l’ulcère de cornée.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Protection oculaire", "Toxine botulique", "Antalgique opioïde", "Collier cervical")))
+C(Carte("v71-101-100", "101-07", "medicaments", "Une course contre la montre", "unique", 6,
+    "Paralysie a frigore : quand la prednisone est-elle le plus utile ?",
+    ["Dans les 72 h"],
+    ["1 mg/kg/j", "Dix jours environ"],
+    "Moment",
+    "Plus tard, le bénéfice devient incertain.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Dans les 72 h", "Après une semaine", "Au bout de 15 jours", "Après l’électromyogramme")))
+C(Carte("v71-101-101", "101-12", "signes", "Une oreille encore propre", "unique", 6,
+    "Suspicion de Ramsay Hunt : que dire d’une conque auriculaire intacte ?",
+    ["Vésicules parfois retardées"],
+    ["Otalgie intense", "Réexaminer"],
+    "Interprétation",
+    "L’éruption peut suivre la paralysie de quelques jours.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Vésicules parfois retardées", "Diagnostic éliminé d’emblée", "Lésion parotidienne certaine", "Guérison déjà acquise")))
+C(Carte("v71-101-102", "101-12", "complications", "Le virus face au froid", "unique", 6,
+    "Zona géniculé : quelle évolution par rapport à la paralysie a frigore ?",
+    ["Récupération moins bonne"],
+    ["Séquelles fréquentes", "Traitement précoce"],
+    "Évolution",
+    "Séquelles motrices et douleurs sont plus fréquentes.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Récupération moins bonne", "Guérison plus rapide", "Évolution identique", "Récidive annuelle")))

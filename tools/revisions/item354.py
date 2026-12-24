@@ -1817,3 +1817,10 @@ C(Carte("v71-354-90", "354-05", "biologie", "Une sonde qui se remplit", "unique"
     "Trouble",
     "Des lactates normaux n’éliminent pas une ischémie.",
     ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Une alcalose", "Une hypercapnie primitive", "Une hyperoxie", "Une méthémoglobinémie")))
+C(Carte("v71-354-91", "354-07", "etiologies", "Le doigt trouve la cause", "unique", 6,
+    "Occlusion chez un résident alité : que peut révéler le toucher rectal ?",
+    ["Un fécalome"],
+    ["Opioïdes, faible hydratation", "Fausse diarrhée"],
+    "Cause",
+    "Son extraction suffit parfois à lever l’obstacle.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Un fécalome", "Une fissure", "Une hémorroïde interne", "Un prolapsus")))

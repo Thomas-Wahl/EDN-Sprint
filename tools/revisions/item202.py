@@ -476,3 +476,10 @@ C(Carte("v71-202-15", "202-06", "medicaments", "Avant de baisser les défenses",
     "Délai",
     "Les vaccins inactivés n’imposent pas cette attente.",
     ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+4 semaines", "3 jours", "6 mois", "2 ans")))
+C(Carte("v71-202-16", "202-04", "prises-en-charge", "Une seringue au réfrigérateur", "unique", 6,
+    "Pneumonie sous adalimumab : que faire de la prochaine injection ?",
+    ["Suspension temporaire"],
+    ["Reprise après guérison", "Avis du prescripteur"],
+    "Conduite",
+    "Germes intracellulaires et tuberculose sont à rechercher.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Suspension temporaire", "Dose doublée", "Maintien inchangé", "Passage à l’infliximab")))

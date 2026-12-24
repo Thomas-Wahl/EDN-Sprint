@@ -2980,3 +2980,17 @@ C(Carte("v71-312-157", "312-11", "imagerie", "Un examen en plus", "unique", 5,
     "Situation",
     "Elle sert aussi à évaluer une chimiothérapie première.",
     ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+Seins denses, doute sur l’étendue", "Seins graisseux, lésion nette", "Dans tous les cas", "Prothèse de hanche récente")))
+C(Carte("v71-312-158", "312-04", "sante-publique", "Une surveillance sans fin", "unique", 4,
+    "Cancer du sein hormonodépendant : après combien de temps une rechute reste-t-elle possible ?",
+    ["Plus de 10 ans"],
+    ["Suivi à vie", "Mammographie annuelle"],
+    "Durée",
+    "Les formes triple négatives rechutent surtout avant cinq ans.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Plus de 10 ans", "Moins de 6 mois", "Un an au plus", "Deux ans au plus")))
+C(Carte("v71-312-159", "312-04", "complications", "Là où tout a commencé", "unique", 4,
+    "Sein conservé et irradié : quelle zone surveiller en priorité ?",
+    ["Le même quadrant"],
+    ["Cicatrice", "Mammographie comparative"],
+    "Zone",
+    "Une récidive locale se traite souvent par mastectomie.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Le même quadrant", "Le mamelon opposé", "Le sillon sous-mammaire", "L’aisselle opposée")))

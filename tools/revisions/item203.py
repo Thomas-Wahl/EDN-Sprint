@@ -2202,3 +2202,10 @@ C(Carte("v71-203-108", "203-11", "signes", "Un repas qui tourne mal", "unique", 
     "Signe",
     "Une toux efficace doit être respectée.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Ni parler ni tousser", "Voix rauque et toux forte", "Pleurs bruyants", "Hoquet et salivation")))
+C(Carte("v71-203-109", "203-14", "imagerie", "La sonde au lit du malade", "unique", 5,
+    "Dyspnée aiguë avec crépitants : quel examen évalue la fonction ventriculaire ?",
+    ["Échocardiographie"],
+    ["Fraction d’éjection", "Pressions de remplissage"],
+    "Examen",
+    "Elle montre aussi une valvulopathie aiguë.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Échocardiographie", "Scintigraphie pulmonaire", "Spirométrie", "Gazométrie")))

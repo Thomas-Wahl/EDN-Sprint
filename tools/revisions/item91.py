@@ -1216,3 +1216,10 @@ C(Carte("v71-091-50", "091-06", "biologie", "Des protéines sans cellules", "uni
     "Examen",
     "L’ENMG et la capacité vitale complètent le bilan.",
     ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Ponction lombaire", "Biopsie musculaire", "Électroencéphalogramme", "Scanner cérébral")))
+C(Carte("v71-091-51", "091-07", "etiologies", "Trop jeune pour un AVC", "unique", 6,
+    "Déficit central récent à 28 ans, pas d’ischémie à l’IRM : quelle maladie évoquer ?",
+    ["Une sclérose en plaques"],
+    ["Installation en quelques jours", "Hypersignaux"],
+    "Maladie",
+    "Une hypoglycémie se vérifie d’abord au doigt.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Une sclérose en plaques", "Une maladie de Parkinson", "Une sclérose latérale", "Une myasthénie")))

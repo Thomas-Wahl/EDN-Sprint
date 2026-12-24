@@ -696,3 +696,17 @@ C(Carte("v71-136-20", "136-11", "complications", "Un bloc et des vaisseaux ouver
     "Effet",
     "Le décubitus latéral gauche et le remplissage aident.",
     ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Hypotension artérielle", "Hypertension artérielle", "Embolie pulmonaire", "Fibrillation auriculaire")))
+C(Carte("v71-136-21", "136-05", "mecanismes", "Une résistance qui cède", "unique", 7,
+    "Aiguille de Tuohy, perte de résistance : où se trouve sa pointe ?",
+    ["Entre dure-mère et ligament jaune"],
+    ["Cathéter possible", "Avant l’effraction méningée"],
+    "Position",
+    "Plus loin, elle perforerait la dure-mère.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Entre dure-mère et ligament jaune", "Entre pie-mère et moelle", "Entre peau et aponévrose", "Entre deux corps vertébraux")))
+C(Carte("v71-136-22", "136-12", "prises-en-charge", "Un bloc à 14 h", "unique", 6,
+    "Dernier repas léger avant l’induction : quel délai respecter ?",
+    ["6 heures"],
+    ["Tartine et café au lait", "Risque d’inhalation"],
+    "Délai",
+    "Les liquides clairs sont permis plus longtemps.",
+    ("HAS · Programmes de réhabilitation rapide en chirurgie (RAAC), 2016", "https://www.has-sante.fr"), saisie=unique("+6 heures", "2 heures", "4 heures", "24 heures")))

@@ -628,3 +628,10 @@ C(Carte("v71-185-21", "185-06", "biologie", "Deux tubes à comparer", "unique", 
     "Durée",
     "Elle culmine vers la 48e heure.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+≈ 8 heures", "≈ 30 minutes", "≈ 3 jours", "≈ 1 heure")))
+C(Carte("v71-185-22", "185-09", "biologie", "Une discordance", "unique", 7,
+    "Vitesse de sédimentation élevée sans syndrome inflammatoire : par quel test poursuivre ?",
+    ["Électrophorèse des protéines"],
+    ["Hypergammaglobulinémie", "Anémie, grossesse"],
+    "Test",
+    "Un pic monoclonal est la cause à ne pas manquer.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Électrophorèse des protéines", "Dosage de la procalcitonine", "Fibroscopie gastrique", "Sérologie de Lyme")))

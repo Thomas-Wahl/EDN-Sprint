@@ -2149,3 +2149,31 @@ C(Carte("v71-330-120", "330-11", "biologie", "Une prise de sang annuelle", "uniq
     "Bilan",
     "Le poids se mesure à chaque consultation.",
     ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Bilan lipidique", "Bilan martial", "Bilan d’hémostase", "Bilan des porphyrines")))
+C(Carte("v71-330-121", "330-10", "complications", "Une plainte tue", "unique", 6,
+    "Sertraline depuis trois mois : quel effet indésirable le patient tait-il souvent ?",
+    ["Troubles sexuels"],
+    ["À demander", "Cause d’arrêt"],
+    "Effet",
+    "C’est une cause fréquente d’arrêt.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Troubles sexuels", "Alopécie", "Surdité", "Photosensibilité")))
+C(Carte("v71-330-122", "330-10", "complications", "Deux ordonnances qui se croisent", "unique", 6,
+    "Association d’un ISRS à un AINS : quel danger est majoré ?",
+    ["Risque de saignement"],
+    ["Sérotonine plaquettaire", "Tube digestif"],
+    "Danger",
+    "Un inhibiteur de la pompe à protons se discute.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Risque de saignement", "Risque de cataracte", "Risque de thrombopénie", "Risque d’hypoglycémie")))
+C(Carte("v71-330-123", "330-10", "seuils", "Une patience de semaines", "unique", 6,
+    "ISRS : dans quel délai apparaît l’effet antidépresseur ?",
+    ["Deux à quatre semaines"],
+    ["Effets indésirables d’abord", "Suicide à surveiller"],
+    "Délai",
+    "L’absence d’effet se juge après quatre à huit semaines.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Deux à quatre semaines", "Deux à quatre heures", "Six à neuf mois", "Un à deux jours")))
+C(Carte("v71-330-124", "330-16", "mecanismes", "Refaire le stock", "unique", 5,
+    "N-acétylcystéine : comment protège-t-elle le foie ?",
+    ["Elle reconstitue le glutathion"],
+    ["NAPQI neutralisé", "Avant la huitième heure"],
+    "Mécanisme",
+    "Au-delà, elle reste utile mais moins efficace.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Elle reconstitue le glutathion", "Elle inhibe l’absorption digestive", "Elle accélère la filtration rénale", "Elle bloque le récepteur opioïde")))

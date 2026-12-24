@@ -887,3 +887,31 @@ C(Carte("v71-291-23", "291-01", "mecanismes", "Pas encore un vrai cancer", "uniq
     "Limite",
     "Sans vaisseau dans l’épithélium, elle ne peut pas essaimer.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Membrane basale non franchie", "Capsule de l’organe intacte", "Ganglion sentinelle sain", "Séreuse non perforée")))
+C(Carte("v71-291-24", "291-05", "mecanismes", "L’hypothèse de Knudson", "unique", 7,
+    "Knudson et le rétinoblastome : combien d’événements génétiques faut-il ?",
+    ["Deux"],
+    ["RB1", "Forme héréditaire plus précoce"],
+    "Nombre",
+    "Dans la forme héréditaire, le premier est déjà présent à la naissance.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Deux", "Un", "Cinq", "Dix")))
+C(Carte("v71-291-25", "291-05", "mecanismes", "Le gardien du génome", "unique", 7,
+    "ADN endommagé : que déclenche la protéine p53 ?",
+    ["Arrêt du cycle ou apoptose"],
+    ["Réparation", "Li-Fraumeni"],
+    "Effet",
+    "Sa perte laisse se multiplier des cellules altérées.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Arrêt du cycle ou apoptose", "Division accélérée ou migration", "Fusion des chromosomes", "Angiogenèse et invasion")))
+C(Carte("v71-291-26", "291-09", "complications", "Des saignements qui comptent", "unique", 6,
+    "Métrorragies chez une femme porteuse d’une mutation MLH1 : quel cancer craindre ?",
+    ["Cancer de l’endomètre"],
+    ["Dès 30 à 35 ans", "Biopsie à la pipelle"],
+    "Cancer",
+    "Une hystérectomie préventive se discute après les grossesses.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Cancer de l’endomètre", "Cancer du vagin", "Cancer du sein", "Cancer de la vulve")))
+C(Carte("v71-291-27", "291-07", "sante-publique", "Un point commun à trois noms", "unique", 6,
+    "Lynch, Li-Fraumeni, Cowden : à quelle catégorie appartiennent-ils ?",
+    ["Syndromes de prédisposition"],
+    ["Mutation constitutionnelle", "Consultation d’oncogénétique"],
+    "Catégorie",
+    "Ils expliquent 5 à 10 % des cancers.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Syndromes de prédisposition", "Syndromes paranéoplasiques", "Syndromes de lyse tumorale", "Syndromes carcinoïdes")))

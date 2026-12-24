@@ -909,3 +909,17 @@ C(Carte("v71-240-36", "240-02", "mecanismes", "Se taire d’abord", "unique", 5,
     "Réponse",
     "Dans le diabète de type 1, ce frein n’existe plus.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 240", "https://www.sfendocrino.org"), saisie=unique("+Arrêt de l’insuline", "Sécrétion de glucagon", "Libération de cortisol", "Stockage du glycogène")))
+C(Carte("v71-240-37", "240-01", "seuils", "La triade de Whipple", "unique", 6,
+    "Triade de Whipple : sous quelle glycémie veineuse la retenir ?",
+    ["0,55 g/L"],
+    ["Non-diabétique", "Correction par le sucre"],
+    "Seuil",
+    "Chez le diabétique traité, on retient 0,70 g/L.",
+    ("SFE · Consensus sur l’exploration des hypoglycémies chez l’adulte non diabétique, Ann Endocrinol 2014", "https://www.sfendocrino.org"), saisie=unique("+0,55 g/L", "0,70 g/L", "0,90 g/L", "0,20 g/L")))
+C(Carte("v71-240-38", "240-06", "imagerie", "Huit millimètres", "unique", 6,
+    "Tumeur neuroendocrine de 8 mm invisible au scanner : quel examen la montre ?",
+    ["Écho-endoscopie pancréatique"],
+    ["Petite taille", "Tête bien vue"],
+    "Examen",
+    "Elle repère des lésions de moins de 1 cm.",
+    ("SFE · Consensus sur l’exploration des hypoglycémies chez l’adulte non diabétique, Ann Endocrinol 2014", "https://www.sfendocrino.org"), saisie=unique("+Écho-endoscopie pancréatique", "Coloscopie", "Transit du grêle", "Scintigraphie osseuse")))

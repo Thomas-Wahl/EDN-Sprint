@@ -482,3 +482,10 @@ C(Carte("v71-041-22", "041-06", "imagerie", "Jusqu’où va le nodule", "unique"
     "Examen",
     "L’IRM pelvienne reste l’examen de cartographie.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Écho-endoscopie rectale", "Colposcopie", "Hystérographie", "Fibroscopie gastrique")))
+C(Carte("v71-041-23", "041-05", "sante-publique", "Deux jours par mois", "unique", 7,
+    "Lycéenne aux règles invalidantes : quelle répercussion scolaire rechercher ?",
+    ["Absentéisme"],
+    ["À quantifier", "Qualité de vie"],
+    "Répercussion",
+    "Une douleur qui fait manquer l’école n’est pas normale.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Absentéisme", "Dyslexie", "Hyperactivité", "Précocité")))

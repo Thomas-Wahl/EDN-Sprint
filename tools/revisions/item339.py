@@ -1739,3 +1739,10 @@ C(Carte("v71-339-86", "339-04", "mecanismes", "Une douleur de fin de nuit", "uni
     "Mécanisme",
     "Les bêtabloquants sont déconseillés.",
     ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Spasme coronaire", "Rupture de plaque", "Embolie coronaire", "Dissection aortique")))
+C(Carte("v71-339-87", "339-08", "seuils", "Une salle trop loin", "unique", 5,
+    "STEMI vu en ambulance : au-delà de quel délai prévu d’angioplastie thrombolyser ?",
+    ["120 minutes"],
+    ["Diagnostic ECG comme départ", "Symptômes récents"],
+    "Délai",
+    "La fibrinolyse se fait alors dans les dix minutes.",
+    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+120 minutes", "30 minutes", "60 minutes", "360 minutes")))

@@ -716,3 +716,17 @@ C(Carte("v71-087-20", "087-04", "prises-en-charge", "Un mouchoir taché", "uniqu
     "Analyses",
     "On explore si récidives, antécédent familial ou ecchymoses.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Aucun bilan", "Hémogramme et coagulation", "Scanner des sinus", "Test de Von Willebrand")))
+C(Carte("v71-087-21", "087-11", "prises-en-charge", "Deux ballonnets", "unique", 5,
+    "Sonde à double ballonnet dans une fosse nasale : quel geste réalise-t-elle ?",
+    ["Tamponnement antéropostérieur"],
+    ["Choane et fosse nasale", "Surveillance hospitalière"],
+    "Geste",
+    "On y recourt quand la mèche simple ne suffit pas.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Tamponnement antéropostérieur", "Cautérisation bipolaire", "Drainage sinusien", "Septoplastie")))
+C(Carte("v71-087-22", "087-11", "medicaments", "Une mèche et une ordonnance", "unique", 5,
+    "Mèche nasale retirée le lendemain : des antibiotiques préventifs ?",
+    ["Non, sauf tamponnement prolongé"],
+    ["Moins de 48 heures", "Immunocompétent"],
+    "Réponse",
+    "Elle se discute au-delà de 48 heures ou sur terrain fragile.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Non, sauf tamponnement prolongé", "Oui, pendant sept jours", "Oui, dose unique à la pose", "Oui, en application locale")))

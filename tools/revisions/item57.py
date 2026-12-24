@@ -2793,3 +2793,24 @@ C(Carte("v71-057-127", "057-24", "sante-publique", "L’âge de tous les dangers
     "Âge",
     "L’entourage proche est presque toujours en cause.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Avant 1 an", "Entre 3 et 5 ans", "Entre 6 et 10 ans", "Après 12 ans")))
+C(Carte("v71-057-128", "057-27", "prises-en-charge", "Des os qui parlent", "unique", 4,
+    "Fractures d’âges différents à 3 mois : quelle décision dès les urgences ?",
+    ["Hospitalisation"],
+    ["Mise à l’abri", "Bilan complet"],
+    "Décision",
+    "Elle protège l’enfant et permet le bilan.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Hospitalisation", "Retour avec suivi PMI", "Consultation sous huit jours", "Convocation de la famille")))
+C(Carte("v71-057-129", "057-27", "prises-en-charge", "Élargir le regard", "unique", 5,
+    "Prise en charge d’un enfant suspect de maltraitance : quelle démarche élargir ?",
+    ["Évaluer aussi la fratrie"],
+    ["Protection de l’enfance", "Même toit"],
+    "Démarche",
+    "Les autres enfants partagent le même danger.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Évaluer aussi la fratrie", "Convoquer aussi les voisins", "Vacciner aussi les parents", "Prévenir aussi la mairie")))
+C(Carte("v71-057-130", "057-27", "prises-en-charge", "Les autres enfants du foyer", "unique", 5,
+    "Enfant battu signalé : que faire pour les aînés restés au domicile ?",
+    ["Les examiner aussi"],
+    ["Même foyer", "Mêmes dangers"],
+    "Conduite",
+    "Un second enfant maltraité est fréquent.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Les examiner aussi", "Les interroger par téléphone", "Les peser à l’école", "Les revoir après l’enquête")))

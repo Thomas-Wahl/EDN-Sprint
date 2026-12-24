@@ -544,3 +544,10 @@ C(Carte("v71-270-23", "270-01", "signes", "Vers le genou, par devant", "unique",
     "Trajet",
     "Elle descend jusqu’au bord interne de la jambe.",
     ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+La face antérieure", "La face postérieure", "La face externe", "Le pli fessier")))
+C(Carte("v71-270-24", "270-06", "biologie", "Un dos et une anémie", "unique", 4,
+    "Lombalgie, anémie et VS à 90 à 68 ans : quel examen de sang ?",
+    ["Électrophorèse des protéines sériques"],
+    ["Myélome", "Drapeaux rouges"],
+    "Examen",
+    "On y associe calcémie et créatinine.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Électrophorèse des protéines sériques", "Dosage du facteur rhumatoïde", "Typage HLA-B27", "Dosage de l’acide urique")))

@@ -792,3 +792,10 @@ C(Carte("v71-007-31", "007-10", "sante-publique", "Un papier en règle", "unique
     "Forme",
     "Nom, prénom, date et lieu de naissance y figurent.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Datées et signées", "Tapées et tamponnées", "Lues et enregistrées", "Validées et facturées")))
+C(Carte("v71-007-32", "007-02", "sante-publique", "Unis devant le juge", "unique", 4,
+    "Implants PIP, valproate : que vise l’action collective des usagers ?",
+    ["Dommages sériels d’un produit"],
+    ["Association agréée", "Réparation"],
+    "Objet",
+    "Elle existe en santé depuis la loi de 2016.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Dommages sériels d’un produit", "Conflits d’horaires de service", "Erreurs isolées d’un soignant", "Impayés d’honoraires")))

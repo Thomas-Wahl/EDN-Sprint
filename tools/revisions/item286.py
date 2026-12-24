@@ -935,3 +935,10 @@ C(Carte("v71-286-37", "286-05", "maladies", "Après une boîte de comprimés", "
     "Diagnostic",
     "On cherche C. difficile si fièvre ou selles nombreuses.",
     ("ESCMID 2021 · Update of treatment guidance document for Clostridioides difficile infection. Clin Microbiol Infect 2021;27:S1-21", "https://doi.org/10.1016/j.cmi.2021.09.038"), saisie=unique("+Diarrhée bénigne sans germe identifié", "Colite pseudomembraneuse sévère", "Colite ischémique débutante", "Salmonellose mineure")))
+C(Carte("v71-286-38", "286-11", "prises-en-charge", "Un effet attendu", "unique", 4,
+    "Trois selles molles sous amoxicilline, sans fièvre ni douleur : que faire ?",
+    ["Arrêter l’antibiotique si possible"],
+    ["Bénigne", "Réhydratation"],
+    "Conduite",
+    "La recherche de C. difficile se fait en cas de gravité ou de persistance.",
+    ("ESCMID 2021 · Update of treatment guidance document for Clostridioides difficile infection. Clin Microbiol Infect 2021;27:S1-21", "https://doi.org/10.1016/j.cmi.2021.09.038"), saisie=unique("+Arrêter l’antibiotique si possible", "Ajouter du métronidazole", "Demander une coloscopie", "Prescrire du lopéramide")))

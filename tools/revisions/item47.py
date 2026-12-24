@@ -1820,3 +1820,10 @@ C(Carte("v71-047-46", "047-35", "sante-publique", "Ce que l’école peut voir",
     "Justificatif",
     "Le carnet de santé entier est couvert par le secret.",
     ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Preuve des vaccins", "Courbe de croissance", "Résultat du groupe sanguin", "Compte rendu de naissance")))
+C(Carte("v71-047-47", "047-26", "maladies", "Des poignets noueux", "unique", 7,
+    "Nouures des poignets et chapelet costal : quelle maladie ?",
+    ["Rachitisme"],
+    ["Vitamine D", "Peau foncée, peu de soleil"],
+    "Maladie",
+    "Les phosphatases alcalines sont élevées.",
+    ("HAS · Suivi médical de l’enfant et de l’adolescent", "https://www.has-sante.fr"), saisie=unique("+Rachitisme", "Scorbut", "Achondroplasie", "Maladie de Blount")))

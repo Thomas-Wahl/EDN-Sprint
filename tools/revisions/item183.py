@@ -879,3 +879,24 @@ C(Carte("v71-183-37", "183-04", "etiologies", "Un badge sur la blouse", "unique"
     "Exposition",
     "Amiante, plomb et cancérogènes y ouvrent aussi droit.",
     ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Rayonnements ionisants", "Champs magnétiques faibles", "Ultrasons", "Lumière bleue")))
+C(Carte("v71-183-38", "183-06", "sante-publique", "Avant que l’oreille ne souffre", "unique", 5,
+    "À quoi sert une audiométrie annuelle chez un tôlier ?",
+    ["Détecter une atteinte précoce"],
+    ["Deuxième niveau", "Suivi en santé au travail"],
+    "But",
+    "La réduction du bruit à la source relève du premier niveau.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Détecter une atteinte précoce", "Éviter l’apparition du bruit", "Compenser un handicap installé", "Obtenir une indemnité")))
+C(Carte("v71-183-39", "183-06", "prises-en-charge", "Avant les bouchons d’oreille", "unique", 5,
+    "Atelier bruyant : quelles mesures priment sur les bouchons d’oreille ?",
+    ["Protections collectives"],
+    ["Encoffrement des machines", "À la source"],
+    "Mesures",
+    "Supprimer le risque passe avant tout.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Protections collectives", "Primes de risque", "Visites médicales répétées", "Consignes affichées")))
+C(Carte("v71-183-40", "183-06", "biologie", "Un dosage de fonderie", "unique", 5,
+    "Ouvriers de batteries : quel suivi relève de la prévention secondaire ?",
+    ["Biométrologie de la plombémie"],
+    ["Prise de sang régulière", "Seuils réglementaires"],
+    "Suivi",
+    "Il repère une imprégnation avant les symptômes.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Biométrologie de la plombémie", "Substitution du produit", "Aspiration des poussières", "Reclassement professionnel")))

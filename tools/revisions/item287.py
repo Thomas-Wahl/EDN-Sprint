@@ -822,3 +822,31 @@ C(Carte("v71-287-27", "287-12", "prises-en-charge", "Le bloc sans discuter", "un
     "Situation",
     "Un abcès accessible se draine d’abord par voie percutanée.",
     ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Une péritonite stercorale", "Une première poussée simple", "Une diverticulose découverte par hasard", "Un abcès de 2 cm")))
+C(Carte("v71-287-28", "287-03", "mecanismes", "Une paroi incomplète", "unique", 7,
+    "Sigmoïde : comment nommer une hernie de la muqueuse sans musculeuse ?",
+    ["Faux diverticule"],
+    ["Points d’entrée des vaisseaux", "Pression élevée"],
+    "Terme",
+    "Le diverticule de Meckel, lui, a toutes les couches.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Faux diverticule", "Vrai polype", "Duplication colique", "Volvulus partiel")))
+C(Carte("v71-287-29", "287-06", "signes", "Un ventre de bois", "unique", 4,
+    "Diverticulite perforée : que donne la palpation du ventre ?",
+    ["Défense ou raideur généralisée"],
+    ["Hypotension", "Air extradigestif"],
+    "Signe",
+    "Le stade Hinchey III ou IV impose la chirurgie.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Défense ou raideur généralisée", "Masse pulsatile", "Ventre souple et ballonné", "Douleur limitée au flanc droit")))
+C(Carte("v71-287-30", "287-06", "complications", "Un saignement tari", "unique", 4,
+    "Hémorragie diverticulaire arrêtée seule : que dire de la suite ?",
+    ["Elle peut récidiver"],
+    ["Aspirine et AINS", "Environ un quart"],
+    "Pronostic",
+    "On réévalue l’intérêt des AINS et de l’aspirine.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Elle peut récidiver", "Elle annonce un cancer", "Elle impose une colectomie", "Elle protège d’une autre")))
+C(Carte("v71-287-31", "287-06", "prises-en-charge", "Une fuite au temps artériel", "unique", 5,
+    "Rectorragie abondante, extravasation au scanner : quel geste ?",
+    ["Embolisation radiologique"],
+    ["Avant la chirurgie", "Cathéter sélectif"],
+    "Geste",
+    "La colectomie se discute en cas d’échec.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Embolisation radiologique", "Anuscopie", "Drainage percutané", "Lavement froid")))

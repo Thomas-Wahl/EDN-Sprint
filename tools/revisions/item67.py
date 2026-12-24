@@ -1266,3 +1266,10 @@ C(Carte("v71-067-63", "067-05", "medicaments", "Le carnet du stimulant", "unique
     "Mesures",
     "L’ECG est fait si antécédent cardiaque.",
     ("APA · DSM-5-TR (2022)", "https://www.psychiatry.org"), saisie=unique("+Poids, taille, pression artérielle", "Glycémie, calcémie, ferritine", "Vision, audition, équilibre", "Température, saturation, débit de pointe")))
+C(Carte("v71-067-64", "067-04", "signes", "Sage à la maison", "unique", 6,
+    "Symptômes de TDAH à l’école seulement : quel critère manque ?",
+    ["Présence dans plusieurs milieux"],
+    ["École, famille, loisirs", "Six mois"],
+    "Critère",
+    "Une gêne limitée à la classe fait chercher un trouble des apprentissages.",
+    ("HAS 2024 · TDAH : diagnostic et interventions thérapeutiques auprès des enfants et adolescents", "https://www.has-sante.fr"), saisie=unique("+Présence dans plusieurs milieux", "Début après 12 ans", "Retard mental associé", "Sexe masculin")))

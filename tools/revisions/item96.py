@@ -628,3 +628,10 @@ C(Carte("v71-096-14", "096-10", "mecanismes", "Un gène de la myéline", "unique
     "Gène",
     "Sa duplication donne la maladie de Charcot-Marie-Tooth 1A.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+PMP22", "SMN1", "DMD", "HTT")))
+C(Carte("v71-096-15", "096-03", "signes", "De bas en haut", "unique", 6,
+    "Diabète ancien : comment progresse la perte de sensibilité ?",
+    ["En chaussettes puis en gants"],
+    ["Longueur-dépendante", "Symétrique"],
+    "Progression",
+    "Les fibres les plus longues souffrent les premières.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+En chaussettes puis en gants", "En selle puis en ceinture", "D’un hémicorps à l’autre", "En bande sur le thorax")))

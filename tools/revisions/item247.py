@@ -3260,3 +3260,38 @@ C(Carte("v71-247-140", "247-15", "scores", "Un événement déjà vécu", "uniqu
     "Antécédent",
     "Une atteinte rénale sévère a le même poids.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Antécédent d’infarctus", "Antécédent de zona", "Antécédent de pancréatite", "Antécédent de colique néphrétique")))
+C(Carte("v71-247-141", "247-06", "complications", "Trop vite, trop bas", "unique", 6,
+    "HbA1c passée de 12 à 7 % en trois mois : quel danger pour l’œil ?",
+    ["Aggravation de la rétinopathie"],
+    ["Transitoire", "Fond d’œil rapproché"],
+    "Danger",
+    "Le bénéfice à long terme reste acquis.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Aggravation de la rétinopathie", "Cataracte congénitale", "Glaucome chronique", "Presbytie accélérée")))
+C(Carte("v71-247-142", "247-08", "mecanismes", "Un terrain, pas une fatalité", "unique", 7,
+    "Typage HLA d’un enfant devenu diabétique : que trouve-t-on souvent ?",
+    ["DR3 et DR4"],
+    ["Classe II", "Auto-immunité"],
+    "Groupes",
+    "La plupart des porteurs ne seront jamais malades.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+DR3 et DR4", "B27", "B51", "Cw6")))
+C(Carte("v71-247-143", "247-28", "prises-en-charge", "Ne pas laisser traîner", "unique", 7,
+    "Ulcère plantaire d’un diabétique : sous combien de temps adresser au centre expert ?",
+    ["48 heures"],
+    ["Mise en décharge", "Équipe pluridisciplinaire"],
+    "Délai",
+    "Une plaie infectée grave impose l’hospitalisation le jour même.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+48 heures", "3 semaines", "2 mois", "6 mois")))
+C(Carte("v71-247-144", "247-06", "etiologies", "Neuf mois sous surveillance", "unique", 6,
+    "Quelle situation gynécologique peut aggraver une rétinopathie diabétique ?",
+    ["La grossesse"],
+    ["Fond d’œil chaque trimestre", "Avant la conception"],
+    "Situation",
+    "On traite les lésions menaçantes avant de concevoir.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+La grossesse", "La ménopause", "La contraception par DIU", "L’endométriose")))
+C(Carte("v71-247-145", "247-08", "sante-publique", "Un frère diabétique", "unique", 7,
+    "Fratrie d’un enfant insulinodépendant : quelle probabilité de devenir malade à son tour ?",
+    ["≈ 6 %"],
+    ["Bien au-dessus de la population générale", "Auto-anticorps"],
+    "Risque",
+    "Un vrai jumeau est bien plus exposé.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+≈ 6 %", "≈ 0,4 %", "≈ 25 %", "≈ 50 %")))

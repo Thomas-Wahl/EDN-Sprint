@@ -745,3 +745,10 @@ C(Carte("v71-139-29", "139-08", "sante-publique", "Quitter son poste un moment",
     "Durée",
     "Une allocation journalière en compense une partie.",
     ("Collège national des enseignants pour la formation universitaire en soins palliatifs (CNEFUSP) · Référentiel, items 139-141", "https://www.sfap.org"), saisie=unique("+3 mois", "3 jours", "3 semaines", "2 ans")))
+C(Carte("v71-139-30", "139-04", "scores", "Quand il ne peut dire", "unique", 6,
+    "Algoplus, Doloplus, ECPA : de quel type d’échelles s’agit-il ?",
+    ["Hétéroévaluation"],
+    ["Visage, corps, plaintes", "Patient non communicant"],
+    "Type",
+    "Le soignant cote ce qu’il observe.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Hétéroévaluation", "Autoévaluation", "Dépistage cognitif", "Qualité de vie")))

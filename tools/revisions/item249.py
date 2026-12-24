@@ -317,3 +317,10 @@ C(Carte("v71-249-10", "249-05", "prises-en-charge", "Huile d’olive et poisson"
     "Conseil",
     "L’étude de Lyon et PREDIMED l’ont montré.",
     ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+Le régime méditerranéen", "Le régime cétogène", "Le régime hyposodé strict à vie", "Le régime sans gluten")))
+C(Carte("v71-249-11", "249-06", "prises-en-charge", "Huit heures au bureau", "unique", 4,
+    "Journée passée assis : quelle habitude limite la sédentarité ?",
+    ["Interrompre l’assise toutes les heures"],
+    ["Quelques minutes de marche", "Actifs aussi concernés"],
+    "Habitude",
+    "On peut être actif et sédentaire à la fois.",
+    ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+Interrompre l’assise toutes les heures", "Courir une heure le dimanche", "Dormir dix heures", "Porter un podomètre")))

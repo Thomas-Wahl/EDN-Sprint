@@ -345,3 +345,10 @@ C(Carte("v71-070-10", "070-09", "complications", "Le lever de trois heures", "un
     "Accident",
     "Le risque est maximal les premiers jours du traitement.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : prise en charge des troubles du comportement perturbateurs (2009)", "https://www.has-sante.fr"), saisie=unique("+Chute", "Fausse route", "Brûlure", "Noyade")))
+C(Carte("v71-070-11", "070-06", "medicaments", "Un quart de milligramme", "unique", 7,
+    "Alzheimer agressif : quelle molécule débuter à 0,25 mg deux fois par jour ?",
+    ["Rispéridone"],
+    ["Six semaines au plus", "Risque d’AVC"],
+    "Molécule",
+    "On la réserve à l’échec des mesures non médicamenteuses.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : prise en charge des troubles du comportement perturbateurs (2009)", "https://www.has-sante.fr"), saisie=unique("+Rispéridone", "Halopéridol", "Clozapine", "Lévomépromazine")))

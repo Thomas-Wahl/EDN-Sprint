@@ -514,3 +514,17 @@ C(Carte("v71-054-20", "054-07", "maladies", "Le noyau qui s’écrase", "unique"
     "Maladie",
     "C’est une nécrose de l’épiphyse fémorale supérieure.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Une ostéochondrite de la hanche", "Une épiphysiolyse", "Une luxation congénitale", "Une arthrite septique")))
+C(Carte("v71-054-21", "054-02", "prises-en-charge", "Du liquide dans la hanche", "unique", 5,
+    "Hanche douloureuse et fébrile de l’enfant : quel geste tranche entre arthrite et synovite ?",
+    ["Ponction articulaire"],
+    ["Avant l’antibiotique", "Cytologie, culture"],
+    "Geste",
+    "Une arthrite septique est une urgence chirurgicale.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Ponction articulaire", "Traction cutanée", "Biopsie osseuse", "Infiltration")))
+C(Carte("v71-054-22", "054-02", "maladies", "Un diagnostic par défaut", "unique", 4,
+    "Synovite transitoire avec 39 °C : diagnostic acceptable ?",
+    ["Non, infection d’abord"],
+    ["CRP et ponction", "Urgence"],
+    "Réponse",
+    "La synovite aiguë transitoire se conçoit sans fièvre élevée.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Non, infection d’abord", "Oui, si l’enfant est petit", "Oui, si la radio est normale", "Oui, en période de rhume")))

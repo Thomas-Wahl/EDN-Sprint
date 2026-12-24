@@ -1855,3 +1855,17 @@ C(Carte("v71-226-93", "226-13", "medicaments", "Cinq semaines de comprimés", "u
     "Durée",
     "La prothèse de genou demande dix à quatorze jours.",
     ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Plus longue que pour le genou", "Limitée au premier lever", "Trois jours pour tous", "Six mois pour tous")))
+C(Carte("v71-226-94", "226-09", "signes", "Les veines du cou", "unique", 5,
+    "EP grave : quel signe clinique lit-on aux veines du cou ?",
+    ["Turgescence jugulaire"],
+    ["Cœur droit", "Choc obstructif"],
+    "Signe",
+    "Elle traduit la surcharge du ventricule droit.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Turgescence jugulaire", "Souffle carotidien", "Pouls alternant", "Circulation collatérale")))
+C(Carte("v71-226-95", "226-09", "prises-en-charge", "Un score nul ne suffit pas", "unique", 6,
+    "EP avec sPESI à 0 : quel besoin interdit malgré tout l’ambulatoire ?",
+    ["Hypoxie nécessitant de l’oxygène"],
+    ["Critères de Hestia", "Isolement social aussi"],
+    "Critère",
+    "Les critères de Hestia complètent le score.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Hypoxie nécessitant de l’oxygène", "Prise d’un antalgique simple", "Traitement par anticoagulant oral", "Contrôle à un mois")))

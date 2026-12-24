@@ -1716,3 +1716,17 @@ C(Carte("v71-024-68", "024-12", "seuils", "Des plaquettes consommées", "unique"
     "Taux",
     "La cytolyse et l’hémolyse complètent le HELLP.",
     ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+< 100 G/L", "< 300 G/L", "< 250 G/L", "< 200 G/L")))
+C(Carte("v71-024-69", "024-21", "medicaments", "Un inhibiteur calcique", "unique", 5,
+    "MAP à 30 SA : quel inhibiteur calcique ralentit les contractions ?",
+    ["Nifédipine"],
+    ["Tocolyse", "48 heures au plus"],
+    "Médicament",
+    "Elle laisse le temps aux corticoïdes d’agir.",
+    ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Nifédipine", "Vérapamil", "Diltiazem", "Amlodipine")))
+C(Carte("v71-024-70", "024-21", "medicaments", "Des poumons à mûrir", "unique", 5,
+    "Naissance attendue dans la semaine à 29 SA : quelle injection maternelle prévoir ?",
+    ["Bétaméthasone"],
+    ["Deux doses à 24 heures", "Surfactant"],
+    "Médicament",
+    "Elle réduit aussi les hémorragies cérébrales du prématuré.",
+    ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Bétaméthasone", "Ocytocine", "Insuline", "Vitamine K")))

@@ -1606,3 +1606,10 @@ C(Carte("v71-176-70", "176-12", "prises-en-charge", "Trop de sucre, pas assez de
     "Boisson",
     "Dégazéifié ou non, il ne réhydrate pas.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Cola", "Soluté de réhydratation", "Lait maternel", "Eau de riz salée")))
+C(Carte("v71-176-71", "176-13", "prises-en-charge", "S’abstenir pour protéger le rein", "unique", 6,
+    "Diarrhée sanglante sans fièvre après un steak haché : pourquoi éviter l’antibiotique ?",
+    ["Suspicion d’E. coli entérohémorragique"],
+    ["Syndrome hémolytique et urémique", "Shigatoxine"],
+    "Motif",
+    "L’antibiotique pourrait augmenter la libération de toxine.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Suspicion d’E. coli entérohémorragique", "Suspicion d’amibiase", "Suspicion de choléra", "Suspicion de giardiose")))

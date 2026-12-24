@@ -770,3 +770,10 @@ C(Carte("v71-191-22", "191-06", "medicaments", "Deux boîtes à emporter", "uniq
     "Association",
     "L’un couvre les cocci, l’autre Pseudomonas.",
     ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Amoxicilline-clavulanate et ciprofloxacine", "Métronidazole et cotrimoxazole", "Doxycycline et rifampicine", "Fosfomycine et nitrofurantoïne")))
+C(Carte("v71-191-23", "191-10", "prises-en-charge", "Avant de retirer la rate", "unique", 6,
+    "Splénectomie prévue le 20 du mois : combien de temps avant faut-il vacciner ?",
+    ["≥ 2 semaines"],
+    ["Pneumocoque, méningocoque, Haemophilus", "Réponse meilleure"],
+    "Délai",
+    "En urgence, on vaccine deux semaines après.",
+    ("HCSP 2014 et calendrier vaccinal 2025 · Vaccination des personnes immunodéprimées ou aspléniques", "https://www.hcsp.fr"), saisie=unique("+≥ 2 semaines", "≥ 2 heures", "≥ 1 jour", "≥ 3 jours")))

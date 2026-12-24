@@ -1724,3 +1724,10 @@ C(Carte("v71-170-89", "170-03", "signes", "Un signe cérébral", "unique", 6,
     "Signe",
     "La prostration compte aussi comme signe de gravité.",
     ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Convulsions", "Vertiges positionnels", "Paresthésies des mains", "Tremblement de repos")))
+C(Carte("v71-170-90", "170-04", "medicaments", "Un flacon à la minute", "unique", 6,
+    "Accès palustre grave à falciparum : quel traitement de référence injecter ?",
+    ["Artésunate IV"],
+    ["Surveiller une hémolyse retardée", "Réanimation"],
+    "Traitement",
+    "Il réduit la mortalité par rapport à la quinine.",
+    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Artésunate IV", "Quinine orale", "Chloroquine IM", "Doxycycline IV")))

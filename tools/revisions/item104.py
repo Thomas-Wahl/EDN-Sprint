@@ -1896,3 +1896,10 @@ C(Carte("v71-104-87", "104-18", "signes", "Une lampe qui passe d’un œil à l�
     "Signe",
     "On l’appelle aussi signe de Marcus Gunn.",
     ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Déficit pupillaire afférent relatif", "Myosis bilatéral serré", "Mydriase fixe bilatérale", "Anisocorie à l’obscurité")))
+C(Carte("v71-104-88", "104-03", "signes", "Des fourmis dans les jambes", "unique", 6,
+    "SEP : quel type de symptôme est très souvent révélateur ?",
+    ["Troubles sensitifs"],
+    ["Paresthésies", "Plus de 24 heures"],
+    "Symptôme",
+    "Névrite optique et diplopie sont d’autres débuts classiques.",
+    ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+Troubles sensitifs", "Crises d’épilepsie", "Aphasie", "Tremblement de repos")))

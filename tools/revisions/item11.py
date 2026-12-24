@@ -1374,3 +1374,17 @@ C(Carte("v71-011-71", "011-08", "sante-publique", "Des gestes devenus habituels"
     "Forme",
     "Tutoiement, attente, portes ouvertes en font partie.",
     ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Celles sans intention de nuire", "Celles venues des visiteurs", "Celles commises entre résidents", "Celles qui laissent des traces")))
+C(Carte("v71-011-72", "011-08", "mecanismes", "Faute d’effectifs", "unique", 6,
+    "Négligence passive en EHPAD : qu’est-ce qui la sépare d’une négligence active ?",
+    ["Absence d’intention de nuire"],
+    ["Manque de moyens", "Méconnaissance"],
+    "Différence",
+    "La maltraitance peut naître de l’organisation elle-même.",
+    ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Absence d’intention de nuire", "Absence de témoin direct", "Absence de séquelle visible", "Absence de plainte écrite")))
+C(Carte("v71-011-73", "011-08", "sante-publique", "Sans coup porté", "unique", 6,
+    "Toilettes bâclées par manque de soignants : pourquoi parler malgré tout de violence ?",
+    ["Elle existe sans intention de nuire"],
+    ["Institution", "Signalement possible"],
+    "Argument",
+    "Les soignants peuvent alerter sans attendre une faute individuelle.",
+    ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Elle existe sans intention de nuire", "Elle suppose un geste physique", "Elle exige un dépôt de plainte", "Elle impose une incapacité totale")))

@@ -1184,3 +1184,10 @@ C(Carte("v71-304-56", "304-09", "etiologies", "Une maladie du même terrain", "u
     "Affection",
     "Le risque est de 10 à 15 % sur la vie.",
     ("TNCD · Thésaurus national de cancérologie digestive, CHC et cancers des voies biliaires", "https://www.snfge.org/tncd"), saisie=unique("+Cholangite sclérosante primitive", "Kyste hydatique", "Stéatose hépatique", "Adénome hépatique")))
+C(Carte("v71-304-57", "304-07", "maladies", "Une cirrhose qui bascule", "unique", 6,
+    "Décompensation d’une cirrhose jusque-là stable : quelle tumeur chercher ?",
+    ["Carcinome hépatocellulaire"],
+    ["Thrombose porte", "Alpha-fœtoprotéine"],
+    "Tumeur",
+    "Un scanner injecté à trois phases l’explore.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Carcinome hépatocellulaire", "Angiome du foie", "Lymphome digestif", "Cholangite sclérosante")))

@@ -1360,3 +1360,17 @@ C(Carte("v71-302-58", "302-05", "maladies", "Une perle sur la peau", "unique", 7
     "Risque",
     "Il peut détruire localement les os de la face.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Quasi nul", "Environ 20 %", "Environ 50 %", "Comparable au mélanome")))
+C(Carte("v71-302-59", "302-08", "mecanismes", "Des thèques bien rangées", "unique", 4,
+    "Amas en thèques à la jonction dermo-épidermique : de quelles cellules s’agit-il ?",
+    ["Mélanocytes"],
+    ["Nævus commun", "Bénin"],
+    "Cellules",
+    "Elles viennent de la crête neurale.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Mélanocytes", "Mastocytes", "Fibroblastes", "Kératinocytes")))
+C(Carte("v71-302-60", "302-08", "seuils", "Une grande tache de naissance", "unique", 5,
+    "Plaque pigmentée velue du dos à la naissance : quelle taille adulte la dit géante ?",
+    ["20 cm"],
+    ["Risque de mélanome accru", "Atteinte neurologique possible"],
+    "Taille",
+    "On estime la taille finale dès la naissance.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+20 cm", "2 cm", "6 cm", "60 cm")))

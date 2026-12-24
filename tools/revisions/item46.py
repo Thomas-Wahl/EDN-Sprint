@@ -226,3 +226,10 @@ C(Carte("v71-046-04", "046-03", "biologie", "Une diarrhée évitable", "unique",
     "Gène",
     "Le variant *28 homozygote augmente neutropénies et diarrhées.",
     ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+UGT1A1", "DPYD", "TPMT", "CYP2D6")))
+C(Carte("v71-046-05", "046-04", "methodologie", "Un mot du laboratoire", "unique", 7,
+    "Variation rendue « VUS » par le laboratoire : quel statut a-t-elle ?",
+    ["Signification inconnue"],
+    ["Ni rassurer ni opérer", "À réévaluer"],
+    "Statut",
+    "Elle ne change pas la prise en charge à elle seule.",
+    ("Plan France médecine génomique 2025", "https://pfmg2025.aviesan.fr"), saisie=unique("+Signification inconnue", "Pathogénicité certaine", "Bénignité établie", "Pénétrance complète")))

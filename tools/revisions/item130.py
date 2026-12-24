@@ -961,3 +961,17 @@ C(Carte("v71-130-43", "130-02", "scores", "Trente points pour manger", "unique",
     "Score",
     "Une forme courte en six questions sert au dépistage.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+< 17 sur 30", "< 5 sur 30", "< 24 sur 30", "< 28 sur 30")))
+C(Carte("v71-130-44", "130-11", "sante-publique", "Avant la dépendance", "unique", 6,
+    "Fragilité selon Fried : quel trait la sépare d’une dépendance installée ?",
+    ["Réversibilité"],
+    ["Exercice et nutrition", "Repérage après 70 ans"],
+    "Trait",
+    "C’est ce qui justifie de la repérer tôt.",
+    ("HAS 2013 · Comment repérer la fragilité en soins ambulatoires ? ; Fried, J Gerontol 2001", "https://www.has-sante.fr"), saisie=unique("+Réversibilité", "Gravité", "Ancienneté", "Hérédité")))
+C(Carte("v71-130-45", "130-13", "scores", "Trier aux urgences", "unique", 7,
+    "Patient de 80 ans aux urgences : quel court questionnaire repère le risque ?",
+    ["TRST"],
+    ["Cinq ou six questions", "Équipe mobile de gériatrie"],
+    "Outil",
+    "Un score positif fait appeler l’équipe mobile de gériatrie.",
+    ("HAS 2013 · Comment repérer la fragilité en soins ambulatoires ? ; Fried, J Gerontol 2001", "https://www.has-sante.fr"), saisie=unique("+TRST", "MMSE", "BREF", "NIHSS")))

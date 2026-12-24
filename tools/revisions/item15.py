@@ -633,3 +633,10 @@ C(Carte("v71-015-26", "015-06", "seuils", "Avant le renouvellement d’un mois",
     "Durée",
     "Ensuite, la mesure se renouvelle par périodes d’un mois.",
     ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+15 jours", "48 heures", "72 heures", "2 mois")))
+C(Carte("v71-015-27", "015-06", "sante-publique", "Séparés, mais parents", "unique", 4,
+    "Enfant confié en urgence par le procureur : que devient l’autorité parentale ?",
+    ["Conservée, sauf décision contraire"],
+    ["Juge des enfants sous huit jours", "Assistance éducative"],
+    "Devenir",
+    "Les actes usuels reviennent au service qui l’accueille.",
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Conservée, sauf décision contraire", "Perdue définitivement", "Transférée au médecin", "Transférée au grand-parent")))

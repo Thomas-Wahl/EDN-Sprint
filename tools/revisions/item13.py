@@ -1184,3 +1184,10 @@ C(Carte("v71-013-51", "013-08", "sante-publique", "La phrase qui ouvre", "unique
     "Question",
     "Posée de façon systématique, elle est bien acceptée.",
     ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Vous sentez-vous en sécurité ?", "Avez-vous provoqué la dispute ?", "Pourquoi restez-vous avec lui ?", "Votre mari est-il gentil ?")))
+C(Carte("v71-013-52", "013-02", "sante-publique", "Avant la fin de la semaine", "unique", 6,
+    "Nouveau-né rentré de maternité à J3 : quel document un médecin doit-il remplir ?",
+    ["Certificat de santé du 8e jour"],
+    ["Envoyé à la PMI", "Carnet de santé"],
+    "Document",
+    "Deux autres suivent, aux 9e et 24e mois.",
+    ("Conseil national de l’Ordre des médecins · Certificats médicaux, article R4127-76 du CSP", "https://www.conseil-national.medecin.fr"), saisie=unique("+Certificat de santé du 8e jour", "Certificat d’aptitude à la crèche", "Déclaration de naissance", "Attestation de droits")))

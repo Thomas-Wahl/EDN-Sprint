@@ -1541,3 +1541,10 @@ C(Carte("v71-012-80", "012-09", "medicaments", "La fenêtre des urines", "unique
     "Raison",
     "Passé ce délai, le taux rejoint celui du corps.",
     ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Élimination rapide", "Dégradation à la lumière", "Fixation aux graisses", "Accumulation osseuse")))
+C(Carte("v71-012-81", "012-06", "prises-en-charge", "Un refus à respecter", "unique", 6,
+    "Violences : pour quelle victime le procureur n’est-il pas saisi sans accord ?",
+    ["Majeure capable sans danger immédiat"],
+    ["Information et orientation", "Certificat remis"],
+    "Victime",
+    "Le médecin informe, oriente et remet le certificat.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Majeure capable sans danger immédiat", "Mineure opposée à la démarche", "Majeure sous emprise, péril vital", "Majeure protégée par une tutelle")))

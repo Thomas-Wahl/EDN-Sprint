@@ -1679,3 +1679,10 @@ C(Carte("v71-224-67", "224-17", "medicaments", "Prudence au départ", "unique", 
     "Quantité",
     "On monte ensuite par paliers, sans dépasser trois médicaments.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Demi-dose", "Dose maximale", "Double dose", "Dose pleine de deux molécules")))
+C(Carte("v71-224-68", "224-23", "etiologies", "Une tension de petit", "unique", 4,
+    "HTA à 4 ans : quel type de cause chercher en premier ?",
+    ["Néphropathie"],
+    ["Bandelette, créatinine", "Échographie"],
+    "Cause",
+    "Cicatrices de pyélonéphrite et uropathies dominent.",
+    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Néphropathie", "Phéochromocytome", "Hyperthyroïdie", "Syndrome de Cushing")))

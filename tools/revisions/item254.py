@@ -277,3 +277,10 @@ C(Carte("v71-254-07", "254-07", "seuils", "Tasses comptées", "unique", 7,
     "Plafond",
     "Un excès est associé à un petit poids de naissance.",
     ("Santé publique France · Alimentation pendant la grossesse, 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+200 mg", "20 mg", "600 mg", "1 000 mg")))
+C(Carte("v71-254-08", "254-06", "prises-en-charge", "Un saladier au robinet", "unique", 5,
+    "Enceinte et séronégative pour le toxoplasme : que faire des crudités ?",
+    ["Laver fruits et légumes"],
+    ["Terre souillée", "Cuisson de la viande"],
+    "Précaution",
+    "Les oocystes viennent des déjections de chat.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Laver fruits et légumes", "Congeler le pain", "Peler les œufs", "Tremper le riz")))

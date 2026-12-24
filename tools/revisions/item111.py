@@ -903,3 +903,17 @@ C(Carte("v71-111-25", "111-08", "seuils", "Un feu vert très court", "unique", 8
     "Validité",
     "Passé ce délai, il faut un nouveau test et une nouvelle prescription.",
     ("SFD · Recommandations de prise en charge de l’acné (2015) et ANSM, programme de prévention des grossesses sous isotrétinoïne", "https://www.sfdermato.org"), saisie=unique("+7 jours", "3 jours", "30 jours", "3 mois")))
+C(Carte("v71-111-26", "111-03", "signes", "Le bas du visage", "unique", 7,
+    "Nodules douloureux à 35 ans, poussées prémenstruelles : où siègent-ils surtout ?",
+    ["Mandibule"],
+    ["Rechutes fréquentes", "Tiers inférieur du visage"],
+    "Siège",
+    "Cette topographie n’impose pas de bilan hormonal à elle seule.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Mandibule", "Tempes", "Paupières", "Arête du nez")))
+C(Carte("v71-111-27", "111-03", "signes", "Des ongles trop actifs", "unique", 6,
+    "Jeune femme qui triture ses boutons : que voit-on à la place des comédons ?",
+    ["Croûtes de grattage"],
+    ["Miroir grossissant", "Anxiété"],
+    "Lésions",
+    "Une souffrance psychique est à chercher.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Croûtes de grattage", "Bulles tendues", "Squames blanches", "Placards lichénifiés")))

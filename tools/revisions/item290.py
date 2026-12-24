@@ -1553,3 +1553,17 @@ C(Carte("v71-290-58", "290-06", "sante-publique", "Un classement masculin", "uni
     "Rang",
     "L’incidence dépend beaucoup de l’usage du PSA.",
     ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Premier", "Deuxième", "Troisième", "Cinquième")))
+C(Carte("v71-290-59", "290-25", "methodologie", "Deux ans de plus sur le papier", "unique", 7,
+    "Cancer trouvé plus tôt, décès à la même date : quel biais ?",
+    ["Avance au diagnostic"],
+    ["Survie allongée", "Mortalité inchangée"],
+    "Biais",
+    "Seule la mortalité spécifique juge un dépistage.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Avance au diagnostic", "Biais de mémorisation", "Biais de confusion", "Biais de publication")))
+C(Carte("v71-290-60", "290-26", "imagerie", "Des seins denses à 32 ans", "unique", 5,
+    "BRCA2, 32 ans : quel examen annuel est le plus sensible ?",
+    ["IRM mammaire"],
+    ["Dès 30 ans", "Avec injection"],
+    "Examen",
+    "On la fait avant la mammographie si elles ont lieu ensemble.",
+    ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+IRM mammaire", "Mammographie seule", "Palpation", "Thermographie")))

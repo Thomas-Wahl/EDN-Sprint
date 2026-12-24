@@ -1330,3 +1330,17 @@ C(Carte("v71-325-51", "325-20", "sante-publique", "Sans chiffre ni durée", "uni
     "Critère",
     "Le déficit permanent doit sinon dépasser 24 %.",
     ("ONIAM · Indemnisation des accidents médicaux", "https://www.oniam.fr"), saisie=unique("+Troubles particulièrement graves", "Douleur d’une semaine", "Cicatrice visible", "Séjour prolongé d’un jour")))
+C(Carte("v71-325-52", "325-09", "methodologie", "Le calendrier d’une éruption", "unique", 7,
+    "Éruption dix jours après la prise : quel critère d’imputabilité ce délai renseigne-t-il ?",
+    ["Chronologique"],
+    ["Arrêt, réintroduction", "Méthode française"],
+    "Critère",
+    "Il se combine à la sémiologie et à la littérature.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Chronologique", "Sémiologique", "Bibliographique", "Économique")))
+C(Carte("v71-325-53", "325-02", "sante-publique", "Une pompe en panne", "unique", 7,
+    "Pompe à insuline défaillante : quels produits la matériovigilance couvre-t-elle ?",
+    ["Dispositifs médicaux"],
+    ["Prothèses, stents", "Déclaration ANSM"],
+    "Produits",
+    "Le signalement d’un incident grave est obligatoire.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Dispositifs médicaux", "Produits cosmétiques", "Compléments alimentaires", "Vaccins")))

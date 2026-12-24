@@ -1672,3 +1672,10 @@ C(Carte("v71-004-49", "004-25", "prises-en-charge", "Un appel structuré", "uniq
     "Outil",
     "Culture juste et signalement en sont d’autres éléments.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Méthode SAED", "Échelle de Braden", "Score de Norton", "Matrice SWOT")))
+C(Carte("v71-004-50", "004-33", "signes", "Au quatrième jour de respirateur", "unique", 4,
+    "Patient ventilé, fièvre, aspirations purulentes : quel signe respiratoire plaide pour une pneumopathie ?",
+    ["Aggravation des échanges gazeux"],
+    ["PaO2/FiO2 en baisse", "Nouvel infiltrat"],
+    "Signe",
+    "Les prélèvements profonds précèdent l’antibiotique.",
+    ("Ministère de la santé · Définition des infections associées aux soins (2007)", "https://sante.gouv.fr"), saisie=unique("+Aggravation des échanges gazeux", "Ronflement nocturne", "Hoquet répété", "Toux sèche isolée")))

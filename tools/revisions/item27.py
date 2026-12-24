@@ -1431,3 +1431,10 @@ C(Carte("v71-027-26", "027-39", "signes", "Un visage à reconnaître", "unique",
     "Aspect",
     "Croissance et développement sont aussi touchés.",
     ("HAS · Suivi et orientation des femmes enceintes en fonction des situations à risque identifiées (2016)", "https://www.has-sante.fr"), saisie=unique("+Fine, sillon effacé", "Épaisse, éversée", "Fendue, gencive ouverte", "Courte, dent visible")))
+C(Carte("v71-027-27", "027-09", "complications", "Un mauvais moment", "unique", 5,
+    "Rougeole maternelle : à quelle période le nouveau-né est-il le plus menacé ?",
+    ["Proche du terme"],
+    ["Pas d’anticorps transmis", "Pneumonie"],
+    "Période",
+    "La mère risque surtout la pneumonie.",
+    ("Collège des universitaires de maladies infectieuses et tropicales (CMIT) · ECN.Pilly, infections et grossesse", "https://www.infectiologie.com"), saisie=unique("+Proche du terme", "Au moment de la conception", "À la dixième semaine", "En milieu de grossesse")))

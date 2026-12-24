@@ -1941,3 +1941,17 @@ C(Carte("v71-071-48", "071-01", "mecanismes", "Pourquoi elle, pourquoi lui ?", "
     "Modèle",
     "Les parents ne sont pas la cause du trouble.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Plurifactoriel", "Monogénique", "Purement culturel", "Strictement familial")))
+C(Carte("v71-071-49", "071-19", "signes", "Des traits parallèles", "unique", 5,
+    "Boulimie, cicatrices linéaires aux avant-bras : à quoi penser ?",
+    ["Automutilations"],
+    ["Impulsivité", "Risque suicidaire"],
+    "Cause",
+    "Elles sont plus fréquentes que dans la population générale.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Automutilations", "Toxidermie", "Eczéma gratté", "Vergetures")))
+C(Carte("v71-071-50", "071-28", "mecanismes", "Des crises sans suite", "unique", 6,
+    "Hyperphagie boulimique : pourquoi mène-t-elle souvent à l’obésité ?",
+    ["Absence de compensation"],
+    ["Ni vomissement ni laxatif", "Perte de contrôle"],
+    "Raison",
+    "C’est aussi ce qui la distingue de la boulimie.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Absence de compensation", "Métabolisme ralenti", "Excès de cortisol", "Trouble du goût")))

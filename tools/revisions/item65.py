@@ -327,3 +327,17 @@ C(Carte("v71-065-10", "065-06", "maladies", "À deux dans l’erreur", "unique",
     "Syndrome",
     "Le sujet inducteur est malade, l’induit s’améliore avec l’éloignement.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Une folie à deux", "Une schizophrénie débutante", "Une hystérie collective", "Une mythomanie")))
+C(Carte("v71-065-11", "065-08", "complications", "Avoir raison trop vite", "unique", 7,
+    "Paranoïaque : que risque le médecin qui réfute ses idées point par point ?",
+    ["Rupture de l’alliance"],
+    ["Écoute neutre", "Souffrance reconnue"],
+    "Risque",
+    "On reconnaît la souffrance sans valider l’idée.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Rupture de l’alliance", "Virage maniaque", "État catatonique", "Sédation excessive")))
+C(Carte("v71-065-12", "065-02", "signes", "Des voix discrètes", "unique", 3,
+    "Trouble délirant : à quelles hallucinations peut-on s’attendre ?",
+    ["Rares et liées au thème"],
+    ["Peu intenses", "Fonctionnement préservé"],
+    "Hallucinations",
+    "Si elles dominent, on pense à une schizophrénie.",
+    ("American Psychiatric Association · DSM-5-TR, Delusional disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+Rares et liées au thème", "Permanentes et bizarres", "Visuelles et colorées", "Hypnagogiques et joyeuses")))

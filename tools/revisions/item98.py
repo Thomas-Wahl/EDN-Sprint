@@ -480,3 +480,10 @@ C(Carte("v71-098-06", "098-08", "medicaments", "Deux traitements d’urgence", "
     "Traitement",
     "Les corticoïdes peuvent aggraver au début.",
     ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Immunoglobulines IV ou plasmaphérèse", "Thymectomie immédiate", "Azathioprine", "Rituximab")))
+C(Carte("v71-098-07", "098-07", "medicaments", "Un muscle trop sensible", "unique", 7,
+    "Rocuronium chez un myasthénique : comment l’employer ?",
+    ["Doses réduites, monitorage"],
+    ["Train de quatre", "Sugammadex disponible"],
+    "Mode d’emploi",
+    "La succinylcholine, elle, agit moins bien chez lui.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Doses réduites, monitorage", "Doses doublées, réveil rapide", "Doses habituelles, sans suivi", "Perfusion continue, à l’aveugle")))

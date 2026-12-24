@@ -1538,3 +1538,10 @@ C(Carte("v71-025-72", "025-12", "medicaments", "Une injection à ne pas oublier"
     "Mesure",
     "Une échographie précoce est prévue à la grossesse suivante.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Immunoglobulines anti-D", "Transfusion de plaquettes", "Fer injectable", "Progestérone vaginale")))
+C(Carte("v71-025-73", "025-06", "imagerie", "La preuve à l’écran", "unique", 5,
+    "Échographie : quelle image affirme à elle seule une GEU ?",
+    ["Activité cardiaque hors de l’utérus"],
+    ["Embryon visible", "Rare"],
+    "Image",
+    "L’anneau tubaire est évocateur mais moins certain.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Activité cardiaque hors de l’utérus", "Épanchement minime du Douglas", "Kyste du corps jaune", "Endomètre épaissi")))

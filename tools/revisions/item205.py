@@ -851,3 +851,10 @@ C(Carte("v71-205-36", "205-08", "prises-en-charge", "Du sang dans les bronches",
     "Priorité",
     "L’asphyxie tue avant la spoliation sanguine.",
     ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Protéger les voies aériennes", "Transfuser deux culots", "Opérer le lobe", "Obtenir un crachat")))
+C(Carte("v71-205-37", "205-04", "prises-en-charge", "Protéger le bon poumon", "unique", 6,
+    "Hémoptysie massive venue du poumon droit : comment installer le malade ?",
+    ["Décubitus latéral côté saignant"],
+    ["Oxygène", "Éviter l’inondation controlatérale"],
+    "Position",
+    "Le sang reste ainsi du côté malade.",
+    ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Décubitus latéral côté saignant", "Décubitus dorsal strict", "Tête en bas", "Décubitus ventral")))

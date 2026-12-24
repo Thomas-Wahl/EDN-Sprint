@@ -3847,3 +3847,17 @@ C(Carte("v71-267-162", "267-22", "medicaments", "Une perfusion à risque", "uniq
     "Surveillance",
     "Le potassium ne s’injecte jamais en bolus, même lent.",
     ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Scope recommandé", "Pression veineuse centrale", "Température rectale", "Glycémie horaire")))
+C(Carte("v71-267-163", "267-10", "mecanismes", "Un transfert, pas une perte", "unique", 7,
+    "Insuline intraveineuse : quel mouvement du potassium provoque-t-elle ?",
+    ["Entrée dans les cellules"],
+    ["Pompe Na-K ATPase", "Effet transitoire"],
+    "Mouvement",
+    "Le stock de l’organisme ne change pas.",
+    ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Entrée dans les cellules", "Fuite par le rein", "Dépôt dans l’os", "Passage dans les selles")))
+C(Carte("v71-267-164", "267-30", "etiologies", "Une carafe hors de portée", "unique", 7,
+    "Résident alité, natrémie à 160 en pleine canicule : quel mécanisme ?",
+    ["Manque d’accès à l’eau"],
+    ["Soif émoussée", "Dépendance"],
+    "Mécanisme",
+    "Proposer à boire régulièrement suffit souvent à prévenir.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Manque d’accès à l’eau", "Excès de sel dans l’assiette", "Sécrétion d’ADH exagérée", "Boisson trop abondante")))

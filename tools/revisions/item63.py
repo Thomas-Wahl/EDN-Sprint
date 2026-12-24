@@ -1544,3 +1544,17 @@ C(Carte("v71-063-67", "063-11", "signes", "Un faux syndrome négatif", "unique",
     "Imitation",
     "Une dépression peut aussi donner cet aspect.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Un syndrome extrapyramidal", "Un syndrome cérébelleux", "Un syndrome confusionnel", "Un syndrome vestibulaire")))
+C(Carte("v71-063-68", "063-08", "signes", "Une passion à sens unique", "unique", 5,
+    "Quel délire passionnel porte aussi le nom de syndrome de Clérambault ?",
+    ["Érotomanie"],
+    ["Espoir, dépit, rancune", "Conviction d’être aimé"],
+    "Délire",
+    "La phase de rancune expose au passage à l’acte.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Érotomanie", "Mégalomanie", "Hypocondrie", "Délire de filiation")))
+C(Carte("v71-063-69", "063-09", "sante-publique", "Deux ans de perdus", "unique", 6,
+    "Schizophrénie : que change un traitement retardé de deux ans ?",
+    ["Il aggrave le pronostic"],
+    ["Intervention précoce", "Psychose non traitée"],
+    "Conséquence",
+    "Des équipes dédiées réduisent ce délai.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Il aggrave le pronostic", "Il facilite la rémission", "Il protège des rechutes", "Il réduit les doses utiles")))

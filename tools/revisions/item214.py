@@ -1602,3 +1602,10 @@ C(Carte("v71-214-73", "214-09", "etiologies", "Une cause qui se corrige", "uniqu
     "Cause",
     "Les plaquettes remontent en une à deux semaines.",
     ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+Carence en vitamine B12", "Aplasie médullaire", "Leucémie aiguë", "Envahissement métastatique")))
+C(Carte("v71-214-74", "214-12", "biologie", "Plus d’une lignée", "unique", 6,
+    "Thrombopénie, d’autres lignées sont touchées : quel examen est indiqué ?",
+    ["Un myélogramme"],
+    ["Recherche de blastes", "Origine centrale"],
+    "Examen",
+    "Une thrombopénie isolée typique s’en passe souvent.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Un myélogramme", "Un temps de saignement", "Un test de Coombs seul", "Une échographie rénale")))

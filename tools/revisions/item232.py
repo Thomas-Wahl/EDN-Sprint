@@ -2112,3 +2112,38 @@ C(Carte("v71-232-107", "232-12", "scores", "Ce que l’on peut changer", "unique
     "Usage",
     "Un score élevé fait surveiller de plus près, pas renoncer.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Repérer des facteurs corrigibles", "Interdire l’anticoagulant", "Choisir la cardioversion", "Calculer la dose d’AOD")))
+C(Carte("v71-232-108", "232-13", "medicaments", "Un masque pour le rythme", "unique", 5,
+    "FA récidivante et apnées sévères : quel traitement associer ?",
+    ["Pression positive continue"],
+    ["Chaque nuit", "Moins de rechutes"],
+    "Traitement",
+    "Les apnées non traitées réduisent le succès de l’ablation.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Pression positive continue", "Oxygène nocturne simple", "Orthèse plantaire", "Benzodiazépine au coucher")))
+C(Carte("v71-232-109", "232-13", "etiologies", "Trop de kilomètres", "unique", 5,
+    "FA à 48 ans sur cœur sain, vingt ans d’entraînement : quelle pratique incriminer ?",
+    ["Endurance très intense"],
+    ["Marathon, ultra-trail", "Oreillette dilatée"],
+    "Pratique",
+    "À dose modérée, le sport protège.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Endurance très intense", "Yoga quotidien", "Marche nordique", "Musculation légère")))
+C(Carte("v71-232-110", "232-13", "prises-en-charge", "La première lettre", "unique", 5,
+    "ESC 2024 : que désigne la première lettre du chemin AF-CARE ?",
+    ["Comorbidités et facteurs de risque"],
+    ["HTA, poids, alcool", "Pilier commun"],
+    "Contenu",
+    "Elle concerne tous les patients, avant le rythme.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Comorbidités et facteurs de risque", "Cardioversion et contrôle", "Coagulation et chirurgie", "Consentement et choix")))
+C(Carte("v71-232-111", "232-13", "prises-en-charge", "Dix kilos de moins", "unique", 5,
+    "Après ablation de FA : que gagne un obèse à perdre 10 % de son poids ?",
+    ["Moins de récidives"],
+    ["Oreillette moins dilatée", "Pression abaissée"],
+    "Bénéfice",
+    "Le traitement des apnées a un effet comparable.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Moins de récidives", "Une anticoagulation inutile", "Une guérison certaine", "Un pacemaker évité")))
+C(Carte("v71-232-112", "232-13", "prises-en-charge", "Bouger sans excès", "unique", 5,
+    "FA paroxystique chez un sédentaire : quelle activité physique fait reculer les crises ?",
+    ["Modérée et régulière"],
+    ["150 minutes par semaine", "Perte de poids associée"],
+    "Activité",
+    "L’endurance extrême a l’effet inverse.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Modérée et régulière", "Maximale et fractionnée", "Nulle et prolongée", "Compétitive et annuelle")))

@@ -1774,3 +1774,31 @@ C(Carte("v71-162-47", "162-16", "medicaments", "Un comprimé avant", "unique", 4
     "Mesure",
     "Le préservatif reste conseillé contre les autres infections.",
     ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Proposer la PrEP", "Prescrire du valaciclovir", "Vacciner contre l’hépatite C", "Répéter la pénicilline")))
+C(Carte("v71-162-48", "162-10", "scores", "Compter les lactobacilles", "unique", 7,
+    "Frottis vaginal : quel score compare lactobacilles et Gardnerella ?",
+    ["Score de Nugent"],
+    ["De 0 à 10", "Positif dès 7"],
+    "Score",
+    "Les critères d’Amsel sont, eux, cliniques.",
+    ("CNGOF-SPILF 2019 · Infections génitales hautes", "https://www.cngof.fr"), saisie=unique("+Score de Nugent", "Score de Bishop", "Score de Ferriman", "Score de Manning")))
+C(Carte("v71-162-49", "162-28", "medicaments", "Une date inconnue", "unique", 7,
+    "Syphilis de date inconnue : combien de doses hebdomadaires de benzathine-pénicilline ?",
+    ["3"],
+    ["Plus d’un an", "Voie intramusculaire"],
+    "Nombre",
+    "Une syphilis récente se traite en une seule injection.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+3", "1", "2", "10")))
+C(Carte("v71-162-50", "162-28", "medicaments", "Le soir de l’injection", "unique", 7,
+    "Syphilis traitée ce matin, fièvre et frissons ce soir : que donner ?",
+    ["Paracétamol"],
+    ["Bénin", "Moins de 24 heures"],
+    "Médicament",
+    "Ce n’est pas une allergie : on poursuit le traitement.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Paracétamol", "Adrénaline", "Ceftriaxone", "Antihistaminique")))
+C(Carte("v71-162-51", "162-25", "signes", "Là où l’on regarde peu", "unique", 7,
+    "Syphilis secondaire : quelle localisation des papules est la plus évocatrice ?",
+    ["Paumes et plantes"],
+    ["Collerette de Biett", "Cuivrées"],
+    "Localisation",
+    "TPHA et VDRL confirment le diagnostic.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Paumes et plantes", "Coudes et genoux", "Cuir chevelu et nuque", "Ventre et cuisses")))

@@ -661,3 +661,10 @@ C(Carte("v71-003-12", "003-14", "signes", "La théorie du malade", "unique", 4,
     "Terme",
     "La connaître aide à négocier le traitement.",
     ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Modèle explicatif profane", "Déni de la maladie", "Alliance thérapeutique", "Bénéfice secondaire")))
+C(Carte("v71-003-13", "003-04", "mecanismes", "Une seconde suffit", "unique", 4,
+    "ECG d’infarctus reconnu en une seconde par un expert : quel raisonnement ?",
+    ["Non analytique"],
+    ["Reconnaissance de forme", "Expérience"],
+    "Raisonnement",
+    "Rapide, il expose à la fermeture prématurée.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Non analytique", "Hypothético-déductif", "Bayésien", "Exhaustif")))

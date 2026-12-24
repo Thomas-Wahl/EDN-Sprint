@@ -1176,3 +1176,10 @@ C(Carte("v71-128-55", "128-05", "imagerie", "Deux faisceaux de rayons X", "uniqu
     "Technique",
     "Son résultat s’exprime en T-score.",
     ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+L’absorptiométrie biphotonique", "La scintigraphie au technétium", "L’échographie du talon", "L’arthroscanner")))
+C(Carte("v71-128-56", "128-05", "scores", "Trente-cinq ans et une fracture", "unique", 7,
+    "Densitométrie d’une femme de 35 ans : à qui comparer son résultat ?",
+    ["Sujets du même âge"],
+    ["Z-score", "Cause secondaire si bas"],
+    "Référence",
+    "Après la ménopause, on utilise le T-score.",
+    ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Sujets du même âge", "Adultes jeunes de référence", "Femmes ménopausées", "Hommes de 60 ans")))

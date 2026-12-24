@@ -497,3 +497,10 @@ C(Carte("v71-021-20", "021-06", "sante-publique", "Trois étages d’une classif
     "Niveau",
     "Ne plus marcher relève de l’activité, ne plus travailler de la participation.",
     ("OMS · Classification internationale du fonctionnement, du handicap et de la santé (CIF), 2001", "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"), saisie=unique("+Fonctions et structures corporelles", "Activités de la vie quotidienne", "Participation sociale", "Facteurs environnementaux")))
+C(Carte("v71-021-21", "021-05", "sante-publique", "Pouvoir agir", "unique", 3,
+    "Maladie fréquente et grave : que faut-il encore pour en faire une priorité ?",
+    ["Existence d’interventions efficaces"],
+    ["Coût acceptable", "Faisabilité"],
+    "Critère",
+    "Fréquence, gravité et possibilité d’agir vont ensemble.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Existence d’interventions efficaces", "Existence d’un lobby industriel", "Origine génétique connue", "Intérêt de la presse")))

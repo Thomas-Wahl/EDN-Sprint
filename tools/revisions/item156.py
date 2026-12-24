@@ -1403,3 +1403,10 @@ C(Carte("v71-156-60", "156-10", "etiologies", "Une piqûre dans le genou", "uniq
     "Geste",
     "Le risque est faible, mais la douleur fébrile impose une ponction.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Une infiltration", "Une échographie", "Un massage", "Une radiographie")))
+C(Carte("v71-156-61", "156-02", "signes", "Une fois sur deux", "unique", 7,
+    "Arthrite septique : quelle articulation est en cause près d’une fois sur deux ?",
+    ["Genou"],
+    ["Choc rotulien", "Ponction facile"],
+    "Articulation",
+    "La hanche vient ensuite.",
+    ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Genou", "Cheville", "Épaule", "Poignet")))

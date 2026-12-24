@@ -676,3 +676,10 @@ C(Carte("v71-189-31", "189-04", "mecanismes", "Un arrêt en cours de route", "un
     "Lignée",
     "Les anticorps maternels protègent les six premiers mois.",
     ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Lymphocytes B", "Lymphocytes T", "Neutrophiles", "Monocytes")))
+C(Carte("v71-189-32", "189-06", "biologie", "Peser pour comprendre", "unique", 4,
+    "Hypogammaglobulinémie à l’électrophorèse : quel examen complémentaire est nécessaire ?",
+    ["Dosage pondéral des Ig"],
+    ["IgG, IgA, IgM", "À confirmer"],
+    "Examen",
+    "Il précise les classes touchées.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Dosage pondéral des Ig", "Recherche de cryoglobuline", "Test de Coombs", "Typage HLA")))

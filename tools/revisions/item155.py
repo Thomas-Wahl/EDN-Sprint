@@ -1534,3 +1534,10 @@ C(Carte("v71-155-33", "155-19", "prises-en-charge", "Au bloc cette nuit", "uniqu
     "Acte",
     "Antibiotiques et réanimation l’accompagnent.",
     ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Débridement chirurgical urgent", "Greffe de peau immédiate", "Ponction à l’aiguille", "Pansement gras quotidien")))
+C(Carte("v71-155-34", "155-27", "complications", "Des croûtes puis des urines sombres", "unique", 5,
+    "Impétigo il y a trois semaines, urines bouillon sale : quelle complication ?",
+    ["Glomérulonéphrite aiguë"],
+    ["C3 abaissé", "HTA, œdèmes"],
+    "Complication",
+    "L’évolution est le plus souvent favorable chez l’enfant.",
+    ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Glomérulonéphrite aiguë", "Pyélonéphrite", "Lithiase", "Tubulopathie")))

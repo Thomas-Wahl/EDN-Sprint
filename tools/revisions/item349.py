@@ -1104,3 +1104,10 @@ C(Carte("v71-349-46", "349-13", "prises-en-charge", "Une piqûre au doigt", "uni
     "Traitement",
     "Les AINS sont à éviter.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+D’une chirurgie urgente", "D’une infiltration", "D’une attelle seule", "D’un antifongique")))
+C(Carte("v71-349-47", "349-13", "prises-en-charge", "Un doigt en crochet", "unique", 6,
+    "Phlegmon des fléchisseurs : quelle prise en charge ?",
+    ["Chirurgie urgente"],
+    ["Lavage de la gaine", "Antibiotique après prélèvement"],
+    "Conduite",
+    "Le retard expose à la nécrose des tendons.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Chirurgie urgente", "Infiltration cortisonée", "Attelle seule", "Bains antiseptiques")))

@@ -1733,3 +1733,10 @@ C(Carte("v71-264-74", "264-06", "signes", "Un rein discret", "unique", 6,
     "Retentissement",
     "Les symptômes n’apparaissent guère au-dessus de 30 mL/min.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Rien, elle reste longtemps asymptomatique", "Un prurit féroce, surtout la nuit", "Des crampes et des nausées", "Une soif et une dyspnée")))
+C(Carte("v71-264-75", "264-04", "sante-publique", "Le registre REIN", "unique", 7,
+    "Registre REIN : quel effectif total sous traitement de suppléance ?",
+    ["≈ 95 000"],
+    ["Un peu plus d’une moitié en dialyse", "Prévalence en hausse"],
+    "Effectif",
+    "L’incidence tourne autour de 11 000 par an.",
+    ("Agence de la biomédecine · Rapport REIN", "https://www.agence-biomedecine.fr"), saisie=unique("+≈ 95 000", "≈ 5 000", "≈ 20 000", "≈ 900 000")))

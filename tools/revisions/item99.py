@@ -1324,3 +1324,17 @@ C(Carte("v71-099-43", "099-11", "imagerie", "Une névralgie trop engourdie", "un
     "Type de névralgie",
     "L’examen est normal dans la névralgie essentielle.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Forme secondaire", "Forme familiale", "Forme psychogène", "Forme bénigne du sujet âgé")))
+C(Carte("v71-099-44", "099-07", "signes", "Un seul des deux", "unique", 4,
+    "Céphalée de tension : quel signe associé est admis s’il est isolé ?",
+    ["Une phonophobie"],
+    ["Pas de nausée", "Serrement bilatéral"],
+    "Signe",
+    "Phonophobie et photophobie ensemble orientent vers la migraine.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Une phonophobie", "Des vomissements", "Un scotome", "Un larmoiement")))
+C(Carte("v71-099-45", "099-05", "signes", "Réglée comme une horloge", "unique", 5,
+    "Algie vasculaire de la face : que dire du moment des crises ?",
+    ["Souvent à heure fixe"],
+    ["Nocturnes", "Périodes de quelques semaines"],
+    "Moment",
+    "Cette horloge évoque un rôle de l’hypothalamus.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Souvent à heure fixe", "Surtout au lever du corps", "Surtout pendant les règles", "Seulement à l’effort")))

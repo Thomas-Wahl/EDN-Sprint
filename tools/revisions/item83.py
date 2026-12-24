@@ -999,3 +999,38 @@ C(Carte("v71-083-30", "083-09", "germes", "Trois jours après la naissance", "un
     "Germe",
     "Chlamydia donne une forme plus tardive, vers J5 à J14.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Gonocoque", "Pneumocoque", "Staphylocoque blanc", "Adénovirus")))
+C(Carte("v71-083-31", "083-04", "signes", "Une gêne plus qu’une douleur", "unique", 4,
+    "Conjonctivite : que décrit le patient plutôt qu’une vraie douleur ?",
+    ["Sensation de grains de sable"],
+    ["Paupières collées", "Vision normale"],
+    "Plainte",
+    "Une douleur vive fait chercher une autre cause.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Sensation de grains de sable", "Sensation de voile noir", "Sensation d’éclairs", "Sensation d’œil dur")))
+C(Carte("v71-083-32", "083-04", "germes", "Des mains et un tonomètre", "unique", 4,
+    "Série de kératoconjonctivites en cabinet : quel virus se transmet par les mains ?",
+    ["Adénovirus"],
+    ["Ganglion prétragien", "Très contagieux"],
+    "Virus",
+    "Quelques jours d’éviction limitent la diffusion.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Adénovirus", "Virus herpès simplex", "Virus varicelle-zona", "Cytomégalovirus")))
+C(Carte("v71-083-33", "083-04", "prises-en-charge", "Avant la goutte", "unique", 5,
+    "Œil rouge douloureux à vision trouble : quelle étape avant tout collyre ?",
+    ["Examen ophtalmologique"],
+    ["Lampe à fente", "Fluorescéine"],
+    "Étape",
+    "Un corticoïde sur un herpès peut faire perdre l’œil.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Examen ophtalmologique", "Prélèvement bactériologique", "Test allergologique", "Bilan sanguin")))
+C(Carte("v71-083-34", "083-04", "germes", "Des cils qui rentrent", "unique", 5,
+    "Kératoconjonctivite granuleuse des zones arides : quelle bactérie ?",
+    ["Chlamydia trachomatis"],
+    ["Azithromycine", "Cils retournés"],
+    "Bactérie",
+    "C’est une cause infectieuse majeure de cécité évitable.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Chlamydia trachomatis", "Neisseria gonorrhoeae", "Haemophilus influenzae", "Moraxella lacunata")))
+C(Carte("v71-083-35", "083-01", "maladies", "Une nuit de trop", "unique", 4,
+    "Nuit passée avec ses lentilles, tache blanche cornéenne : quel diagnostic ?",
+    ["Kératite infectieuse"],
+    ["Prélèvement et boîtier", "Baisse de vision"],
+    "Diagnostic",
+    "C’est une urgence : la cornée peut se perforer.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Kératite infectieuse", "Conjonctivite allergique", "Uvéite antérieure", "Ptérygion")))

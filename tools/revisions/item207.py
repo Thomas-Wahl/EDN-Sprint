@@ -853,3 +853,10 @@ C(Carte("v71-207-32", "207-08", "imagerie", "Le S de Golden", "unique", 7,
     "Déplacement",
     "La convexité inférieure correspond à la tumeur.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Petite scissure vers le haut", "Grande scissure vers l’avant", "Coupole vers le bas", "Trachée vers la gauche")))
+C(Carte("v71-207-33", "207-01", "imagerie", "Un bord qui s’efface", "unique", 5,
+    "Bord droit du cœur invisible sur le cliché : que conclure selon la silhouette ?",
+    ["Deux opacités au contact"],
+    ["Lobe moyen", "Même densité"],
+    "Conclusion",
+    "Si le bord reste visible, l’opacité est postérieure.",
+    ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Deux opacités au contact", "Deux opacités à distance", "Un cœur trop petit", "Un cliché surexposé")))
