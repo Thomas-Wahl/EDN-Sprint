@@ -350,7 +350,7 @@
   }
   async function lancer() {
     ouvrirSon();
-    await audio.resume();
+    await holdClock(audio, false);
     const debut = audio.currentTime + 0.12;
     partie = {
       phase: 'lecture',
@@ -922,7 +922,7 @@
     if (!partie || partie.phase === 'bilan' || oui === enPause) return;
     enPause = oui;
     montrerPause(oui);
-    oui ? audio.suspend() : audio.resume();
+    holdClock(audio, oui);
   }
   $('pause').onclick = () => pauser(true);
   function quitter() {

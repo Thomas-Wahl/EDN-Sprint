@@ -22,3 +22,17 @@ function createPauseScreen(scene, { resume, quit }) {
     if (open) resumeButton.focus({ preventScroll: true });
   };
 }
+
+// Arrête ou relance l'horloge du son, un ordre après l'autre : lancés presque
+// ensemble (reprise puis changement d'onglet), Chrome la laisse figée. Un ordre
+// qui ne répond pas ne bloque pas les suivants.
+let clockOrders = Promise.resolve();
+function holdClock(audio, held) {
+  clockOrders = clockOrders.then(() =>
+    Promise.race([
+      (held ? audio.suspend() : audio.resume()).catch(() => {}),
+      new Promise((done) => setTimeout(done, 400)),
+    ]),
+  );
+  return clockOrders;
+}

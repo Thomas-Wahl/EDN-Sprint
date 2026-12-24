@@ -327,7 +327,7 @@
       .map((x) => x[1]);
   async function lancer() {
     ouvrirSon();
-    await audio.resume();
+    await holdClock(audio, false);
     const su = sus() === portes.length;
     const bpm = tempos[sauve.tempo];
     // Sans aide, l’ordre des flacons change et deux intrus s’ajoutent : la place ne donne plus la réponse.
@@ -1632,7 +1632,7 @@
     if (!partie || partie.finie || oui === enPause) return;
     enPause = oui;
     montrerPause(oui);
-    oui ? audio.suspend() : audio.resume();
+    holdClock(audio, oui);
   }
   $('pause').onclick = () => pauser(true);
   function quitter() {

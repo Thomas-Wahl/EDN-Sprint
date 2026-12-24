@@ -8,7 +8,20 @@
 }
 
 .arena {
+  gap: 26px;
   overflow: auto;
+}
+
+.bloc {
+  --accent: hsl(var(--subject-hue) 83% 77%);
+}
+
+.bloc:first-child {
+  margin-top: auto;
+}
+
+.bloc:last-child {
+  margin-bottom: auto;
 }
 
 .theme {
@@ -16,7 +29,6 @@
   grid-template-columns: auto 1fr;
   align-items: center;
   gap: 0 12px;
-  margin-top: auto;
 }
 
 .theme svg {
@@ -55,7 +67,7 @@ h2 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
-  margin-block: 18px auto;
+  margin-top: 16px;
 }
 
 .carte {
@@ -90,7 +102,11 @@ h2 {
   width: 100%;
   border: 1px solid hsl(var(--subject-hue) 46% 30%);
   border-radius: 9px;
-  background: linear-gradient(hsl(87 53% 16%), hsl(87 45% 8%) 80%, hsl(87 50% 13%));
+  background: linear-gradient(
+    hsl(var(--subject-hue) 53% 16%),
+    hsl(var(--subject-hue) 45% 8%) 80%,
+    hsl(var(--subject-hue) 50% 13%)
+  );
   color: var(--accent);
 }
 
@@ -150,7 +166,7 @@ h2 {
   .cartes {
     grid-template-columns: minmax(0, 1fr);
     gap: 10px;
-    margin-block: 12px auto;
+    margin-top: 12px;
   }
 
   .carte {
@@ -187,7 +203,7 @@ h2 {
 
   .cartes {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-block: 8px auto;
+    margin-top: 8px;
   }
 
   .carte {

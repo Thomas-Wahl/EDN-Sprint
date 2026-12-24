@@ -1,0 +1,482 @@
+:root {
+  --subject-hue: 265;
+}
+.dock {
+  margin-top: 12px;
+  padding: 12px;
+  background: #0e1527;
+  border: 1px solid #344362;
+  border-radius: 12px;
+}
+.tete {
+  display: flex;
+  align-items: center;
+  height: 42px;
+  margin-bottom: 8px;
+}
+#dit {
+  color: var(--accent);
+  font-weight: 700;
+  line-height: 1.25;
+}
+#dit.non {
+  color: #ff9b91;
+}
+
+/* L’armoire : huit tiroirs, toujours à la même place. */
+.armoire {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.tiroir {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  height: 66px;
+  padding: 6px 26px 6px 11px;
+  border-radius: 10px;
+  border: 1px solid #8292af66;
+  background: linear-gradient(#17223b, #111a2f);
+  box-shadow: inset 0 -4px 0 #0a1020;
+  color: #e3eaf7;
+  line-height: 1.15;
+  text-align: left;
+}
+.tiroir b {
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+.tiroir .court {
+  display: none;
+}
+.tiroir small {
+  min-height: 14px;
+  font-size: 12px;
+  color: #ffe1a1;
+}
+.tiroir kbd {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  min-width: 1.7em;
+  padding: 1px 4px;
+  border: 1px solid #8292af55;
+  border-radius: 5px;
+  color: #8f9cb6;
+  font: 12px system-ui;
+  text-align: center;
+}
+@media (hover: hover) {
+  .tiroir:hover {
+    border-color: var(--accent);
+  }
+}
+.pastilles {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.pastilles i {
+  width: 8px;
+  height: 8px;
+  border: 1px solid #8292af;
+  border-radius: 50%;
+}
+.pastilles .plein {
+  border-color: #8ff0b2;
+  background: #8ff0b2;
+}
+.tiroir.juste {
+  border-color: #8ff0b2;
+  background: #173a2a;
+  color: #e6fff0;
+  animation: ouvre 0.42s;
+}
+.tiroir.faux {
+  border-color: #ff9b91;
+  background: #3a1a1f;
+  color: #ffe3df;
+  animation: refuse 0.3s;
+}
+.tiroir.juste::after,
+.tiroir.faux::after {
+  position: absolute;
+  right: 11px;
+  bottom: 7px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1;
+}
+.tiroir.juste::after {
+  content: '✓';
+  color: #8ff0b2;
+}
+.tiroir.faux::after {
+  content: '✗';
+  color: #ff9b91;
+}
+@keyframes ouvre {
+  30% {
+    transform: translateY(6px);
+    box-shadow: 0 0 18px #8ff0b2;
+  }
+}
+@keyframes refuse {
+  25% {
+    transform: translateX(-7px);
+  }
+  75% {
+    transform: translateX(7px);
+  }
+}
+
+/* Écran de départ et bilan. */
+.launch-overlay p {
+  margin: 0;
+  max-width: 36em;
+  line-height: 1.45;
+}
+.niveaux {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+.niveaux button {
+  display: grid;
+  align-content: center;
+  gap: 1px;
+  min-width: 9em;
+  max-width: 13em;
+}
+.niveaux button[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, #121c32);
+}
+.niveaux small {
+  font-size: 12px;
+}
+#bilan {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(13px, 2.2vw, 25px);
+  border-radius: 14px;
+  background: #1b2335;
+}
+#bilan > * {
+  width: min(100%, 860px);
+  margin-inline: auto;
+}
+#bilan > :first-child {
+  margin-top: auto;
+}
+#bilan > :last-child {
+  margin-bottom: auto;
+}
+h2 {
+  margin: 0;
+  font-size: clamp(24px, 3.8vw, 38px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-shadow: 0 0 24px var(--accent);
+}
+#texte {
+  margin-block: 8px 0;
+  line-height: 1.5;
+  color: #dfe6f5;
+}
+#revoir {
+  display: grid;
+  gap: 5px;
+  margin-block: 12px 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.35;
+}
+#revoir:empty {
+  display: none;
+}
+#revoir b {
+  color: #ff9b91;
+}
+#carnet {
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 15px;
+}
+#carnet th,
+#carnet td {
+  padding: 6px 0;
+  border-top: 1px solid #35425c;
+  vertical-align: top;
+  line-height: 1.35;
+}
+#carnet th {
+  width: 27%;
+  padding-right: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+#carnet span {
+  display: inline-block;
+  margin-right: 14px;
+}
+.su {
+  color: #8ff0b2;
+}
+.rate {
+  color: #ff9b91;
+}
+.suite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .tiroir {
+    height: 70px;
+    padding-right: 8px;
+  }
+  .tiroir b {
+    font-size: 14px;
+  }
+  .tiroir kbd {
+    display: none;
+  }
+  .tiroir .long {
+    display: none;
+  }
+  .tiroir .court {
+    display: inline;
+  }
+}
+@media (max-width: 700px) {
+  main {
+    padding: 8px 0;
+  }
+  .arena {
+    padding: 10px;
+  }
+  .badge {
+    top: 8px;
+    left: 8px;
+  }
+  .badge span {
+    display: none;
+  }
+  .badge svg {
+    width: 34px;
+  }
+  .metrics {
+    top: 8px;
+    right: 8px;
+    gap: 4px;
+  }
+  .metric {
+    min-width: 0;
+    padding: 4px 7px;
+  }
+  .metric small {
+    font-size: 11px;
+  }
+  .metric b {
+    font-size: 14px;
+  }
+  .dock {
+    margin-top: 8px;
+    padding: 9px;
+  }
+  .tete {
+    height: 56px;
+    margin-bottom: 6px;
+  }
+  #dit {
+    font-size: 15px;
+  }
+  .armoire {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .tiroir {
+    height: 56px;
+    padding: 4px 8px;
+  }
+  .tiroir b {
+    font-size: clamp(12px, 3.3vw, 15px);
+    letter-spacing: -0.02em;
+  }
+  .tiroir small {
+    font-size: 11px;
+  }
+  .tiroir.juste::after,
+  .tiroir.faux::after {
+    right: 6px;
+    top: 5px;
+    font-size: 16px;
+  }
+  .niveaux {
+    flex-wrap: nowrap;
+  }
+  .niveaux button {
+    min-width: 0;
+    padding: 5px 9px;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+  #bravo {
+    font-size: 18px;
+  }
+  #carnet {
+    font-size: 14px;
+  }
+  #carnet th {
+    width: 34%;
+  }
+}
+@media (max-width: 700px) and (max-height: 700px) {
+  .tete {
+    height: 48px;
+  }
+  #dit {
+    font-size: 13.5px;
+    line-height: 1.2;
+  }
+  .tiroir {
+    height: 47px;
+    padding-block: 1px 3px;
+    gap: 1px;
+    line-height: 1.1;
+  }
+  .launch-overlay p,
+  .niveaux button {
+    font-size: 13px;
+  }
+  .niveaux button {
+    padding: 3px 8px;
+  }
+  .launch-overlay {
+    gap: 0.25rem;
+  }
+  .launch-overlay .play-disc {
+    width: 42px;
+    height: 42px;
+  }
+}
+@media (max-width: 500px) and (max-height: 600px) {
+  .game-header,
+  .badge,
+  .metrics {
+    display: none;
+  }
+}
+@media (max-height: 560px) {
+  main {
+    padding: 4px 0;
+  }
+  .game-header {
+    display: none;
+  }
+  .arena {
+    margin-top: 0;
+    padding: 6px 10px;
+  }
+  #type {
+    display: none;
+  }
+  .outils {
+    min-height: 0;
+    position: absolute;
+    right: 18px;
+    top: 20px;
+    z-index: 4;
+  }
+  .icon-control {
+    width: 34px;
+    height: 34px;
+    padding: 6px;
+  }
+  .badge span {
+    display: none;
+  }
+  .metrics {
+    right: 148px;
+  }
+  /* L’éprouvette montre déjà le temps qui reste. */
+  progress,
+  .metric:last-child {
+    display: none;
+  }
+  .dock {
+    margin-top: 5px;
+    padding: 5px 8px;
+  }
+  .tete {
+    height: 32px;
+    margin-bottom: 4px;
+  }
+  #dit {
+    font-size: 13px;
+    line-height: 16px;
+  }
+  .armoire {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .tiroir {
+    height: 44px;
+    padding: 1px 8px 3px;
+    gap: 1px;
+    line-height: 1.1;
+  }
+  .tiroir b {
+    font-size: clamp(11px, 1.6vw, 14px);
+    letter-spacing: -0.02em;
+  }
+  .tiroir small {
+    font-size: 10.5px;
+  }
+  .niveaux button {
+    max-width: none;
+  }
+  .launch-overlay {
+    gap: 0.2rem;
+  }
+  .launch-overlay .play-disc {
+    width: 42px;
+    height: 42px;
+  }
+  .tiroir.juste::after,
+  .tiroir.faux::after {
+    right: 6px;
+    top: 4px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 340px) {
+  .tiroir b,
+  .tiroir small {
+    font-size: 10px;
+  }
+  .tiroir small {
+    letter-spacing: -0.02em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tiroir.juste,
+  .tiroir.faux {
+    animation-timing-function: steps(1);
+  }
+  #bravo.vu {
+    animation-timing-function: steps(1);
+  }
+}

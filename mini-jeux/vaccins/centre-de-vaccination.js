@@ -817,7 +817,7 @@
   const teintes = [200, 268, 322, 176, 232, 300];
   async function lancer() {
     ouvrirSon();
-    await audio.resume();
+    await holdClock(audio, false);
     const bpm = niveau.tempos[sauve.tempo[rang]],
       debut = audio.currentTime + 0.12;
     partie = {
@@ -2188,7 +2188,7 @@
     if (!partie || partie.finie || oui === enPause) return;
     enPause = oui;
     montrerPause(oui);
-    oui ? audio.suspend() : audio.resume();
+    holdClock(audio, oui);
   }
   $('pause').onclick = () => pauser(true);
   function quitter() {

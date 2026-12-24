@@ -15,59 +15,87 @@
         <a class="bouton" href="../index.html">Jeu principal</a>
       </header>
       <section class="arena">
-        <header class="theme">
-          <svg viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M8 25 4 29m3-7 4 4m-1-8 6 6L27 13l-6-6Zm8-11 8 8m0-13 5 5M25 7l4-4" />
-          </svg>
-          <h2>Vaccins</h2>
-          <p>Trois jeux qui se complètent autour du calendrier vaccinal.</p>
-        </header>
-        <nav class="cartes" aria-label="Mini-jeux sur les vaccins">
-          <a class="carte" href="vaccins/une-vie.html" data-jeu="une-vie">
-            <svg viewBox="0 0 240 120" aria-hidden="true">
-              <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-              <path class="porte" d="M176 98V34h38v64M176 46h38" />
-              <g class="trait">
-                <circle cx="40" cy="78" r="9" />
-                <path d="M40 87v11" />
-                <circle cx="78" cy="66" r="11" />
-                <path d="M78 77v21m-9-14 9-4 9 4" />
-                <circle cx="124" cy="52" r="13" />
-                <path d="M124 65v33m-13-22 13-6 13 6" />
-              </g>
-              <path class="lueur" d="m150 60 10-4m-10 14h12m-12 10 10 4" />
+        <section class="bloc">
+          <header class="theme">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M8 25 4 29m3-7 4 4m-1-8 6 6L27 13l-6-6Zm8-11 8 8m0-13 5 5M25 7l4-4" />
             </svg>
-            <strong>Une vie</strong>
-            <span>Un âge approche : lance tous ses vaccins avant la porte, en rythme.</span>
-            <span class="bilan"></span>
-          </a>
-          <a class="carte" href="vaccins/centre-de-vaccination.html" data-jeu="centre-de-vaccination">
-            <svg viewBox="0 0 240 120" aria-hidden="true">
-              <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-              <path class="porte" d="M22 98V34h52v64M96 98V34h52v64M170 98V34h48v64" />
-              <g class="trait">
-                <circle cx="48" cy="58" r="11" />
-                <path d="M48 69v29m-11-19 11-5 11 5" />
-                <circle cx="122" cy="58" r="11" />
-                <path d="M122 69v29m-11-19 11-5 11 5" />
-                <path d="M122 82q12 2 9 12" />
-              </g>
-              <path class="lueur" d="M194 52v24m-12-12h24" />
+            <h2>Vaccins</h2>
+            <p>Trois jeux qui se complètent autour du calendrier vaccinal.</p>
+          </header>
+          <nav class="cartes" aria-label="Mini-jeux sur les vaccins">
+            <a class="carte" href="vaccins/une-vie.html" data-jeu="une-vie">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M176 98V34h38v64M176 46h38" />
+                <g class="trait">
+                  <circle cx="40" cy="78" r="9" />
+                  <path d="M40 87v11" />
+                  <circle cx="78" cy="66" r="11" />
+                  <path d="M78 77v21m-9-14 9-4 9 4" />
+                  <circle cx="124" cy="52" r="13" />
+                  <path d="M124 65v33m-13-22 13-6 13 6" />
+                </g>
+                <path class="lueur" d="m150 60 10-4m-10 14h12m-12 10 10 4" />
+              </svg>
+              <strong>Une vie</strong>
+              <span>Un âge approche : lance tous ses vaccins avant la porte, en rythme.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="vaccins/centre-de-vaccination.html" data-jeu="centre-de-vaccination">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M22 98V34h52v64M96 98V34h52v64M170 98V34h48v64" />
+                <g class="trait">
+                  <circle cx="48" cy="58" r="11" />
+                  <path d="M48 69v29m-11-19 11-5 11 5" />
+                  <circle cx="122" cy="58" r="11" />
+                  <path d="M122 69v29m-11-19 11-5 11 5" />
+                  <path d="M122 82q12 2 9 12" />
+                </g>
+                <path class="lueur" d="M194 52v24m-12-12h24" />
+              </svg>
+              <strong>Le centre de vaccination</strong>
+              <span>Grossesse, dose oubliée, plaie, morsure : décide pour chaque patient.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="vaccins/calendrier-efface.html" data-jeu="calendrier-efface">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <g class="cases" id="cases"></g>
+                <path class="lueur" d="M126 10v100" />
+              </svg>
+              <strong>Le calendrier effacé</strong>
+              <span>La gomme passe : remets chaque dose à son âge et rejoue le morceau.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="bloc" style="--subject-hue: 265">
+          <header class="theme">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M7 26a7 7 0 0 1 0-10l9-9a7 7 0 0 1 10 10l-9 9a7 7 0 0 1-10 0Zm5-15 9 9" />
             </svg>
-            <strong>Le centre de vaccination</strong>
-            <span>Grossesse, dose oubliée, plaie, morsure : décide pour chaque patient.</span>
-            <span class="bilan"></span>
-          </a>
-          <a class="carte" href="vaccins/calendrier-efface.html" data-jeu="calendrier-efface">
-            <svg viewBox="0 0 240 120" aria-hidden="true">
-              <g class="cases" id="cases"></g>
-              <path class="lueur" d="M126 10v100" />
-            </svg>
-            <strong>Le calendrier effacé</strong>
-            <span>La gomme passe : remets chaque dose à son âge et rejoue le morceau.</span>
-            <span class="bilan"></span>
-          </a>
-        </nav>
+            <h2>Médicaments</h2>
+            <p>Tension et cœur : diurétiques, bêtabloquants, IEC, sartans, inhibiteurs calciques.</p>
+          </header>
+          <nav class="cartes" aria-label="Mini-jeux sur les médicaments">
+            <a class="carte" href="medicaments/le-tri.html" data-jeu="le-tri">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M137 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : range-la dans le tiroir de sa classe, en rythme.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
       </section>
     </main>
     <script src="bilans.js?v=20261225" defer></script>
