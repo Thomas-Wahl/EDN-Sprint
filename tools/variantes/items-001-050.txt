@@ -1218,6 +1218,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Adulte revu une dernière fois à l’hôpital : combien d’années garder le dossier ?
 ~ Archives de l’hôpital : quelle durée après la dernière venue ?
 - 10 ans / 50 ans
+~ « Je veux mon dossier d’opération de 2010 » : l’hôpital doit-il encore l’avoir ?
 
 @ r61-droi-w-indiv
 = Droit du patient instauré par la loi du 4 mars 2002 ? ⇒ Accès direct au dossier médical
@@ -4162,6 +4163,7 @@ x Le mari peut servir d’interprète ⇄ Un interprète neutre est préférable
 ~ Certificat de décès : quelle partie sert aux statistiques de mortalité ?
 ~ Causes du décès : sur quelle partie du certificat figurent-elles ?
 - Volet funéraire / Volet d’état civil
+~ Certificat de décès, une moitié cachetée sans nom : de quelle partie s’agit-il ?
 
 @ r61-cert-w-def-mort
 = Mort encéphalique : examen de confirmation possible ? ⇒ Deux EEG nuls et aréactifs
@@ -4194,6 +4196,7 @@ x Le mari peut servir d’interprète ⇄ Un interprète neutre est préférable
 ~ À qui donner un certificat médical ?
 ~ Certificat médical : quel est son destinataire ?
 - Au procureur d’office / À la caisse d’assurance maladie
+~ L’employeur réclame le certificat par téléphone : à qui le donnez-vous ?
 
 @ r61-cert-w-sign
 = Violences conjugales, victime majeure non vulnérable sans danger immédiat : signalement ? ⇒ Avec son accord
@@ -4389,6 +4392,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Quel verbe employer pour rapporter les dires d’un patient ?
 ~ Femme qui raconte sa chute, certificat à rédiger : quel verbe choisir ?
 - « Confirme » / « Établit » / « Reconnaît »
+~ « Il m’a poussée », dit-elle : par quel verbe introduire ses propos ?
 
 @ r61-v70-013-23
 = Sport en club, adulte : quel document remplace souvent le certificat ? ⇒ Questionnaire de santé
@@ -6891,6 +6895,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ hCG à {900-1300} UI/L, trompe intacte, femme stable : que proposer ?
 ~ GEU peu évoluée : quel médicament arrête la grossesse ?
 - Doxycycline / Acide tranexamique
+~ Trompe droite de 2 cm, hCG à 1 200, aucune douleur : quel traitement sans opérer ?
 
 @ r61-cg-w-fbil
 = Fièvre pendant la grossesse : examen bactériologique systématique avec les hémocultures ? ⇒ ECBU
@@ -6916,6 +6921,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Méthotrexate donné pour une GEU : que doser ensuite ?
 ~ Comment savoir si le méthotrexate a guéri la GEU ?
 - CRP chaque jour / CA 125
+~ Une semaine après l’injection pour GEU : quel dosage répéter, et quand l’arrêter ?
 
 @ r61-cg-w-hem1
 = Métrorragies du premier trimestre, Rhésus négatif : mesure préventive ? ⇒ Immunoglobulines anti-D
@@ -7312,12 +7318,14 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ Infection sexuellement transmissible à rechercher après une GEU ?
 ~ Quel germe est le grand responsable des lésions tubaires de GEU ?
 - Treponema pallidum / Trichomonas vaginalis
+~ GEU à 22 ans, jamais dépistée : quelle PCR vaginale demander ?
 
 @ r61-gu-ov3-echo1
 = Antécédent de GEU, test de grossesse positif : examen à 5-6 SA ? ⇒ Échographie précoce
 ~ Femme déjà traitée pour GEU, nouvelle grossesse : quel examen au 2e mois ?
 ~ Nouvelle grossesse après GEU : que faire à 5-6 SA ?
 - Amniocentèse / Scanner pelvien
+~ « J’ai déjà perdu une trompe, je suis enceinte » : quel rendez-vous fixer ?
 
 @ r61-gu-ov3-evg1
 = hCG positive, {douleur pelvienne|métrorragies} à {5-8} SA : imagerie ? ⇒ Échographie endovaginale
@@ -7480,6 +7488,7 @@ x Une GEU protège d’une autre GEU ⇄ Une GEU expose à une autre GEU
 ~ Rhésus négatif et GEU : quand injecter les immunoglobulines anti-D ?
 ~ Allo-immunisation après GEU : dans quel délai la prévenir ?
 - Après 28 jours / Uniquement en cas de chirurgie
+~ GEU opérée ce matin, groupe A négatif : jusqu’à quand injecter Rhophylac ?
 
 @ r61-gu-w-chir-tomie
 = GEU chez une patiente à trompe controlatérale absente, désir de grossesse : geste ? ⇒ Salpingotomie
@@ -7567,6 +7576,7 @@ x Une GEU protège d’une autre GEU ⇄ Une GEU expose à une autre GEU
 ~ Enceinte après une GEU : comment vérifier tôt la localisation ?
 ~ Antécédent de GEU : quel contrôle au début d’une nouvelle grossesse ?
 - Dosage unique d’hCG / Scanner abdominopelvien
+~ Test positif un an après une salpingectomie : quel examen sans attendre 12 SA ?
 
 @ r61-gu-w-urg-echo
 = Suspicion de GEU, échographie : signe d’hémopéritoine abondant ? ⇒ Épanchement dans l’espace de Morison
@@ -8075,6 +8085,7 @@ x Une radiographie du thorax est interdite ⇄ Une radiographie du thorax reste 
 ~ Femme enceinte fébrile, défense à droite : quelle urgence chirurgicale ?
 ~ Fièvre et défense du flanc droit au 3e trimestre : à quoi penser ?
 - Torsion de l’utérus / Syndrome de Lacomme
+~ 26 SA, 38,6 °C, vomissements, douleur haute à droite, ECBU stérile : que craindre ?
 
 @ r61-dage-v-hrp
 = Enceinte, douleur en coup de poignard, utérus de bois, métrorragies noires : conduite ? ⇒ Césarienne en urgence
@@ -8087,6 +8098,7 @@ x Une radiographie du thorax est interdite ⇄ Une radiographie du thorax reste 
 ~ À 30 SA, contractions douloureuses et col qui s’ouvre : quel diagnostic ?
 ~ Le col se modifie trop tôt sous les contractions : quel nom ?
 - Fausse couche précoce / Hématome rétroplacentaire
+~ 29 SA, ventre dur toutes les cinq minutes, col raccourci : quel diagnostic ?
 
 @ r61-dage-w-hellp
 = Enceinte, barre épigastrique, HTA, thrombopénie, cytolyse : diagnostic ? ⇒ HELLP syndrome
@@ -8186,6 +8198,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quelle complication d’un myome donne une douleur localisée enceinte ?
 ~ Myome sensible et fièvre légère au 2e trimestre : que se passe-t-il ?
 - Rupture utérine / Chorioamniotite / Colique hépatique
+~ 19 SA, douleur sur un nodule utérin, bébé en forme : que devient ce myome ?
 
 @ r61-v70-026-04
 = Femme enceinte de 32 SA en malaise couchée sur le dos : quelle position ? ⇒ Décubitus latéral gauche
@@ -8199,6 +8212,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quelle complication obstétricale se cache derrière une douleur de l’estomac ?
 ~ Troisième trimestre, « mal à l’estomac », PA à 165/105 : quel diagnostic ?
 - Ulcère / Hernie hiatale / Reflux
+~ 34 SA, « gastrite » depuis ce matin, mouches devant les yeux : que craindre ?
 
 @ r61-v70-026-06
 = Radiographie faite avant de savoir la grossesse : que dire à la femme ? ⇒ Risque négligeable à cette dose
@@ -8512,6 +8526,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ À quel mois se tient cet entretien obligatoire ?
 ~ Enceinte de 14 SA, fume, seule : quel rendez-vous de repérage programmer maintenant ?
 - Au 8e mois / Au 7e mois / Après la naissance
+~ Déclaration de grossesse faite, sage-femme à voir : à quel moment pour l’entretien précoce ?
 
 @ r61-v70-027-25
 = Radiographie du thorax chez une femme enceinte : quelle conduite ? ⇒ La faire si utile
@@ -9810,12 +9825,14 @@ x Un bébé dort sur le ventre pour éviter la mort subite ⇄ Un bébé dort su
 ~ Combien d’enfants naissent avec une fente labio-palatine ?
 ~ Fentes labio-palatines : quelle est leur incidence à la naissance ?
 - ≈ 1 sur 5 000 / ≈ 1 sur 30 000
+~ Maternité de 3 500 accouchements par an : à quelle fréquence y voir une fente ?
 
 @ r61-nn-w-fente2
 = Fente palatine isolée : geste d’examen pour la dépister ? ⇒ Inspection et palpation du palais
 ~ Comment ne pas manquer une fente palatine à la naissance ?
 ~ Nouveau-né : quel geste dépiste une fente vélaire ?
 - Test au bleu dans la narine / Passage d’une sonde nasale
+~ Lèvre intacte mais lait qui ressort par le nez : quel geste a manqué ?
 
 @ r61-nn-w-mat1
 = Nouveau-né à terme : aspect des plis plantaires ? ⇒ Sur toute la plante
@@ -9978,6 +9995,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Petit menton, langue en arrière et palais fendu : quel diagnostic ?
 ~ Quel nom porte l’association micrognathie, glossoptose et fente palatine ?
 - Syndrome de Noonan / Séquence de Potter
+~ Nouveau-né gêné sur le dos, mieux à plat ventre, menton fuyant : quel diagnostic ?
 
 @ r61-nn-z2-alr1
 = Nouveau-né en maternité : signes imposant un avis pédiatrique ? ⇒ Vomissements bilieux ; Refus de boire ; Hypothermie
@@ -13954,6 +13972,7 @@ x Un buvard positif suffit au diagnostic ⇄ Un buvard positif ne suffit pas au 
 ~ Foie et mucoviscidose : comment le surveiller en routine ?
 ~ Mucoviscidose : quel examen dépiste la cirrhose biliaire ?
 - Alpha-fœtoprotéine hebdomadaire / Laparoscopie tous les 2 ans
+~ Consultation au CRCM, volet hépatique : quel examen prescrire, à quel rythme ?
 
 @ r61-cf-v2-genet
 = Génétique de la mucoviscidose : vrai ou faux ? ⇒ Autosomique récessive, gène CFTR, F508del fréquente
@@ -13967,6 +13986,7 @@ x Le gène est porté par le chromosome X ⇄ Le gène est porté par le chromos
 = Associe chaque atteinte de la mucoviscidose à sa manifestation. ⇒ Pancréas : stéatorrhée ; intestin : iléus méconial
 ~ Mucoviscidose : que donne l’atteinte de chaque organe ?
 ~ Relie chaque organe touché par la mucoviscidose à ses signes.
+~ Pancréas, grêle, déférents : relie chaque atteinte de la mucoviscidose à son signe.
 
 @ r61-cf-v2-radio
 = Imagerie thoracique dans la mucoviscidose : vrai ou faux ? ⇒ Radiographie pour le suivi, TDM pour les bronchectasies
@@ -14010,6 +14030,7 @@ x Le prélèvement se fait à 1 mois ⇄ Le prélèvement se fait vers J3
 ~ Mucoviscidose, grosse rate et plaquettes basses : quel examen explore la cause ?
 ~ Suspicion d’hypertension portale dans une mucoviscidose : premier examen ?
 - Coloscopie totale / TEP-scanner au FDG
+~ 14 ans, mucoviscidose, rate à 16 cm : quelle imagerie du foie ?
 
 @ r61-cf-w-gene
 = Mucoviscidose : mutation la plus fréquente du gène CFTR en France ? ⇒ F508del
@@ -14034,12 +14055,14 @@ x Le prélèvement se fait à 1 mois ⇄ Le prélèvement se fait vers J3
 ~ Sueur et génétique non concluantes pour la mucoviscidose : quel test fonctionnel ?
 ~ Doute diagnostique sur une mucoviscidose : comment explorer la fonction du canal CFTR ?
 - Potentiels évoqués auditifs / Clairance mucociliaire nasale
+~ Chlore à 45 mmol/L, un seul variant, sinusites : quel examen électrique ?
 
 @ r61-cf-w-sel
 = Nourrisson atteint de mucoviscidose, canicule, apathie et natrémie basse : mécanisme ? ⇒ Perte de sel par la sueur
 ~ Mucoviscidose et déshydratation par forte chaleur : quel mécanisme ?
 ~ Pourquoi un enfant atteint de mucoviscidose devient-il hyponatrémique l’été ?
 - Excès d’eau dans les biberons / Vomissements psychogènes
+~ Août, 38 °C, nourrisson au goût salé, natrémie à 124 : que s’est-il passé ?
 
 @ r61-cf-w-staph
 = Mucoviscidose de l’adolescent : bactérie dont la colonisation chronique aggrave le pronostic ? ⇒ Pseudomonas aeruginosa
@@ -14146,6 +14169,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 ~ Maladie génétique de l’adulte, non évitable : faut-il tester un enfant sain ?
 ~ Parents demandant le test d’un enfant sain pour une maladie tardive incurable : réponse ?
 - Oui, si l’enfant ne s’y oppose pas / Oui, sur décision du médecin généraliste
+~ « Testez ma fille de 8 ans pour ma maladie incurable » : que répondre ?
 
 @ r61-gen-mosaique
 = Deux enfants atteints d’une maladie dominante, parents sains et non porteurs au sang : explication ? ⇒ Mosaïque germinale
@@ -14175,6 +14199,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 ~ Patient qui ne veut pas prévenir sa famille d’un risque génétique : que prévoit la loi ?
 ~ Anomalie génétique grave, patient réticent à informer : comment prévenir la famille ?
 - Publication anonyme du résultat / Information par l’Assurance maladie, nom compris
+~ « Je ne dirai rien à mes sœurs », porteuse de BRCA1 : quelle voie légale ?
 
 @ r61-gen-w-culpa
 = Retentissement psychologique fréquent chez des parents après un diagnostic génétique chez l’enfant ? ⇒ Culpabilité
@@ -14188,6 +14213,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 ~ Enfant sain, parent atteint de Huntington : peut-on le tester ?
 ~ Huntington : demande de test chez un adolescent sans symptôme, que répondre ?
 - Oui, avant toute grossesse / Oui, avec l’accord du juge
+~ 15 ans, père choréique, veut « savoir avant le bac » : le test est-il possible ?
 
 @ r61-gen-y-et1
 = Test génétique présymptomatique chez un mineur : vrai ou faux ? ⇒ Vrai
@@ -14641,6 +14667,7 @@ x La langue est en général trop petite ⇄ La langue sort souvent de la bouche
 ~ Trisomie 21 libre chez l’aîné : faut-il un caryotype des parents ?
 ~ Trois chromosomes 21 séparés chez l’enfant : analyser les parents ?
 - Oui, chez tous les cousins / Oui, avant chaque rapport
+~ Caryotype de l’aîné : 47,XY,+21. Faut-il prélever le père et la mère ?
 
 @ r61-t21-w-trophob
 = Caryotype fœtal souhaité à 12 SA : prélèvement possible ? ⇒ Biopsie de trophoblaste
@@ -15124,6 +15151,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Dépistage positif mais diagnostic non conclu : quel sigle ?
 ~ Nourrisson à test de la sueur intermédiaire et génétique incomplète : quelle catégorie ?
 - Syndrome de Shwachman / Bloc surrénalien / Dyskinésie ciliaire
+~ Dépisté à J3, sueur à 45 mmol/L, enfant sans symptôme : quel sigle au dossier ?
 
 @ r61-v70-045-35
 = Bactérie bronchique dominante du nourrisson atteint de mucoviscidose ? ⇒ Staphylococcus aureus
@@ -15136,6 +15164,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Coup de chaleur dans la mucoviscidose : quel trouble hydroélectrolytique ?
 ~ Mucoviscidose et canicule : que montre l’ionogramme ?
 - Hypercalcémie / Acidose hyperchlorémique / Hypermagnésémie
+~ Mucoviscidose, vacances en Espagne, enfant abattu, pli cutané : quel ionogramme ?
 
 @ r61-v70-045-37
 = Mucoviscidose qui s’aggrave, IgE totales très élevées : quelle complication ? ⇒ Aspergillose bronchopulmonaire allergique
@@ -16358,18 +16387,21 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Quel antécédent familial indique une échographie systématique ?
 ~ Fille, mère traitée par coussin d’abduction : quel facteur ?
 - Allergie / Tante diabétique / Grossesse gémellaire
+~ « Moi aussi, j’ai porté un harnais bébé » : quel facteur de luxation est-ce ?
 
 @ r61-v70-047-15
 = Emmaillotage serré jambes tendues : quel effet ? ⇒ Favorise la luxation
 ~ Quelle conséquence pour la hanche a cette pratique ?
 ~ Bébé langé comme une momie, clic à l’examen : quel effet ?
 - Renforce le fémur / Aucun effet / Corrige le varus
+~ Grand-mère qui serre les jambes du bébé dans un linge : quel risque ?
 
 @ r61-v70-047-16
 = Luxation congénitale de hanche non dépistée : à quoi l’expose-t-on à l’âge adulte ? ⇒ Coxarthrose précoce
 ~ Quel avenir articulaire en l’absence de traitement ?
 ~ Boite depuis l’enfance, 38 ans, hanche raide : quelle évolution ?
 - Goutte / Ostéomalacie / Ostéosarcome
+~ Hanche luxée découverte à 6 ans, mal réduite : que craindre avant 40 ans ?
 
 @ r61-v70-047-17
 = Examen de la hanche : jusqu’à quel âge à chaque visite ? ⇒ Acquisition de la marche
@@ -17087,6 +17119,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Il grossit mais ne grandit plus : quelle piste ?
 ~ Taille qui casse, poids conservé : que chercher ?
 - Hyperactivité / Malabsorption
+~ 9 ans, trois couloirs de taille perdus, joues rondes : vers quelle origine s’orienter ?
 
 @ r61-v70-049-01
 = Retard pubertaire avec FSH et LH élevées : origine ? ⇒ Gonadique
@@ -17518,6 +17551,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Bourse gonflée que la lampe traverse : quel diagnostic ?
 ~ Liquide autour du testicule, sans douleur : quel nom ?
 - Hématome du scrotum / Varicocèle
+~ 45 ans, bourse volumineuse qui s’éclaire à la lampe : quel diagnostic ?
 
 @ r61-scrot-w-oe-dg
 = Orchi-épididymite : signe clinique en faveur par rapport à la torsion ? ⇒ Soulagement à l’élévation du testicule
@@ -28090,6 +28124,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel dosage suit-on après un méthotrexate pour grossesse extra-utérine ?
 ~ Utérus en tempête de neige aspiré il y a huit jours : quelle surveillance ?
 - CA 125 / Hystéroscopie / FSH et LH
+~ Môle aspirée en avril, pilule débutée : quel suivi biologique chaque semaine ?
 
 @ r61-v71-012-13
 = Quelle catégorie d’infraction juge une cour criminelle départementale ? ⇒ Crime

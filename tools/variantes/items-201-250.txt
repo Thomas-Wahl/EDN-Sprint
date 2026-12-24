@@ -3418,12 +3418,14 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 ~ Quelle durée quotidienne d’oxygénothérapie prolonge la vie ?
 ~ BPCO, PaO2 à 52 stable, sevré du tabac : combien d’heures prescrire ?
 - 4 heures / 1 heure / 2 heures
+~ Concentrateur livré à domicile pour une PaO2 à 50 : combien d’heures par jour ?
 
 @ r61-v70-208-05
 = Oxygène pur sans correction de la SpO2 : quel mécanisme ? ⇒ Shunt vrai
 ~ Quel mécanisme résiste à une FiO2 de 100 % ?
 ~ Intubé, FiO2 à 100 %, SpO2 à 84 % : quel mécanisme domine ?
 - Baisse de la pression inspirée / Anémie / Trouble de diffusion isolé
+~ SDRA, oxygène au maximum, saturation bloquée : quel mécanisme d’hypoxémie ?
 
 @ r61-v70-208-06
 = Oxygénothérapie de longue durée : combien de gaz du sang pour la prescrire ? ⇒ 2, à 3 semaines d’écart
@@ -5472,6 +5474,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Langue lisse, fourmillements, gros globules rouges de {108-125} fL : quelle maladie ?
 ~ Gastrite atrophique et VGM à {108-125} fL : quel diagnostic ?
 - Maladie cœliaque / Hépatopathie chronique
+~ 70 ans, vitiligo, langue rouge et lisse, VGM à 118 : quel diagnostic ?
 
 @ r61-an-ov3-cmb1
 = Anémie, réticulocytes {200-400} G/L, haptoglobine effondrée : examen suivant ? ⇒ Test de Coombs direct
@@ -5485,6 +5488,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Petits globules rouges ({65-76} fL) et ferritine à {3-12} µg/L : que conclure ?
 ~ VGM {65-76} fL, réserves de fer vides : quelle cause ?
 - Hémochromatose / Carence en cuivre
+~ 45 ans, stérilet au cuivre, VGM à 70, ferritine à 6 : quel diagnostic ?
 
 @ r61-an-ov3-hiv1
 = Urines rouge porto, ictère, haptoglobine effondrée : mécanisme ? ⇒ Hémolyse intravasculaire
@@ -5498,12 +5502,14 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Patient frileux et lent, VGM {100-108} fL, vitamines normales : quelle cause ?
 ~ Macrocytose et bradycardie, B12 correcte : que doser, que craindre ?
 - Hémolyse chronique / Cirrhose
+~ Voix rauque, 50 battements par minute, VGM à 104 : quelle cause d’anémie ?
 
 @ r61-an-ov3-inf1
 = Polyarthrite active, Hb {9-11} g/dL, VGM {78-84}, ferritine {300-600} : type ? ⇒ Anémie inflammatoire
 ~ PR en poussée : Hb {9-11}, VGM {78-84}, ferritine {300-600}. Quelle anémie ?
 ~ Anémie et ferritine à {300-600} chez un patient enflammé : quel type ?
 - Thalassémie mineure / Anémie hémolytique
+~ PR non contrôlée, CRP à 80, Hb à 10, ferritine à 450 : quel diagnostic ?
 
 @ r61-an-ov3-ret1
 = Hb {8-10} g/dL, VGM {84-96} fL : dosage suivant ? ⇒ Réticulocytes
@@ -5668,6 +5674,7 @@ x Boire trop d’eau n’y change rien ⇄ Une hémodilution peut faire croire �
 ~ Femme enceinte à terme, hémoglobine un peu basse, fer normal : pourquoi ?
 ~ Quel mécanisme normal abaisse l’hémoglobine en fin de grossesse ?
 - Hémorragie fœto-maternelle / Insuffisance rénale
+~ 35 SA, 10,8 g/dL d’hémoglobine, bilan normal : pourquoi cette baisse ?
 
 @ r61-an-v2-gravite-profond
 = Hémoglobine à 6,5 g/dL d’installation rapide chez un adulte sans antécédent : gravité ? ⇒ Anémie sévère à risque
@@ -5760,6 +5767,7 @@ x Le contrôle au lit du malade est facultatif en urgence ⇄ Le contrôle au li
 ~ Petits globules rouges et plaquettes augmentées : quelle cause d’anémie ?
 ~ Microcytose avec thrombocytose modérée : que suspecter ?
 - Anémie sidéroblastique / Leucémie aiguë
+~ 32 ans, ménorragies, VGM à 74, plaquettes à 500 : quelle cause ?
 
 @ r61-an-w-diag-retic
 = Anémie normocytaire, réticulocytes 40 G/L : caractère ? ⇒ Arégénérative
@@ -6448,6 +6456,7 @@ x Le PTI de l’enfant devient souvent chronique ⇄ Le PTI de l’enfant guéri
 ~ PTI qui résiste aux corticoïdes : que vérifier ?
 ~ Purpura thrombopénique « immunologique » rebelle : quel examen ?
 - Scintigraphie osseuse / Test à la vitamine K
+~ Plaquettes à 9 G/L après trois semaines de prednisone : quel examen reprendre ?
 
 @ r61-thr-fausse
 = Thrombopénie isolée sans saignement : premier contrôle ? ⇒ Contrôle sur tube citraté
@@ -6767,6 +6776,7 @@ x Le risque de saigner débute sous 140 G/L ⇄ Entre 100 et 140 G/L, le risque 
 ~ Plaquettes, TP et fibrinogène bas, D-dimères très hauts : quel syndrome ?
 ~ Sepsis avec consommation des facteurs et des plaquettes : quel diagnostic ?
 - Hémophilie acquise / Maladie de Willebrand
+~ Choc septique, saignement aux points de piqûre, fibrinogène à 0,6 : quel diagnostic ?
 
 @ r61-thr-w-bulle-score
 = PTI de l’adulte : score évaluant le risque hémorragique et guidant le traitement ? ⇒ Score de Khellaf
@@ -6887,6 +6897,7 @@ x Un AINS soulage sans risque ⇄ Un AINS augmente le saignement
 ~ PTI supposé à {65-80} ans : quel examen avant de traiter ?
 ~ Thrombopénie isolée après 60 ans : que faire avant les corticoïdes ?
 - Échographie thyroïdienne / Fibroscopie gastrique
+~ 74 ans, plaquettes à 15 G/L, VGM à 105 : quel examen avant la prednisone ?
 
 @ r61-thr-w-photo
 = Photographie : petites taches rouges planes, punctiformes, des jambes. Terme ? ⇒ Pétéchies
@@ -9085,6 +9096,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Quel examen dépiste l’atteinte endomyocardique ?
 ~ Éosinophiles à 6 G/L depuis un an, aucun symptôme : quel contrôle du cœur ?
 - Radiographie / Holter seul / Tilt-test
+~ Éosinophilie ancienne, risque de fibrose de l’endocarde : quel examen de suivi ?
 
 @ r61-v70-218-10
 = Retour d’Afrique, œdème migrateur, ver sous la conjonctive : quel parasite ? ⇒ Loa loa
@@ -9435,6 +9447,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ CST à {60-80} % et ferritine haute : quelle maladie génétique ?
 ~ Fatigue, douleurs de la poignée de main, CST élevé : diagnostic ?
 - Hépatite virale C / Anémie inflammatoire
+~ 48 ans, peau grisée, deux doigts douloureux, frère saigné chaque mois : quel diagnostic ?
 
 @ r61-fer-v-ttt
 = Carence martiale traitée par fer oral bien toléré. Durée habituelle ? ⇒ 3 à 6 mois
@@ -9488,6 +9501,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Ferritine haute : quel résultat prouve que le fer est vraiment en excès ?
 ~ Vraie surcharge ou simple inflammation : quel paramètre du fer tranche ?
 - Fer urinaire bas / Hémoglobine basse
+~ Ferritine à 800, buveur en surpoids : quel paramètre confirmerait une vraie surcharge ?
 
 @ r61-fer-w-ttt-iv
 = Carence martiale avec intolérance digestive au fer oral : alternative ? ⇒ Fer injectable
@@ -9597,6 +9611,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Quelle cause métabolique élève la ferritine sans saturer la transferrine ?
 ~ Tour de taille 112 cm, diabète, saturation à 34 % : quelle cause ?
 - Cirrhose biliaire / Porphyrie / Hémolyse
+~ Homme en syndrome métabolique, ferritine à 650, peu de fer à l’IRM : quelle cause ?
 
 @ r61-v70-219-16
 = Inflammation et carence en fer : quel dosage départage ? ⇒ Coefficient de saturation de la transferrine
@@ -9617,6 +9632,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Quel régulateur ferme la porte de l’entérocyte ?
 ~ Surcharge génétique, saturation à 78 % : quelle hormone est insuffisante ?
 - Transferrine / Angiotensinogène / IGF-1
+~ Foie qui « lève le pied » et fer qui entre à flots : quelle hormone manque ?
 
 @ r61-v70-219-19
 = Quelle boisson, prise au repas, freine l’absorption du fer ? ⇒ Thé
@@ -9649,6 +9665,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Quelle cause domine quand la saturation est normale ?
 ~ IMC à 34, triglycérides hauts, ferritine à 620, saturation à 28 % : quelle cause ?
 - Dysérythropoïèse / Porphyrie / Aplasie
+~ « Ma ferritine est à 550 », ventre rond, diabète débutant : quelle cause probable ?
 
 @ r61-v70-219-24
 = Hémochromatose : quelle ferritine viser en entretien ? ⇒ ≤ 50 µg/L
@@ -10133,12 +10150,14 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Quel virus donne des adénopathies cervicales postérieures ?
 ~ 23 ans, fine éruption du visage, doigts douloureux, nuque ganglionnaire : quel virus ?
 - Parvovirus / Coxsackie / Adénovirus
+~ Femme non vaccinée, éruption de trois jours, ganglions derrière les oreilles : quel virus ?
 
 @ r61-v70-220-21
 = Ganglions et prurit après les bains, alcool douloureux : quelle hémopathie ? ⇒ Hodgkin
 ~ Quelle maladie lymphoïde provoque une douleur en buvant ?
 ~ Boit un verre, son cou lui fait mal, 28 ans : quelle hémopathie ?
 - Waldenström / LAL / Mastocytose
+~ Masse sus-claviculaire, se gratte sous la douche, 24 ans : quelle maladie ?
 
 # --- item 221 ---
 
@@ -11596,6 +11615,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ {220-240}/{125-140} mmHg, il est confus et vomit : quel diagnostic ?
 ~ Tension à {220-240} et cerveau qui souffre : comment l’appeler ?
 - Crise de panique / HTA résistante
+~ 235/130, propos décousus, scanner sans saignement : quel nom donner à cet état ?
 
 @ r61-hta-physio
 = Système hormonal ciblé par les principaux antihypertenseurs ? ⇒ Système rénine-angiotensine-aldostérone
@@ -11931,6 +11951,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ {185-200}/{105-115} mmHg mais aucun organe ne souffre : que faire ?
 ~ Tension très haute, examen normal : quelle conduite ?
 - Saignée de 300 mL / Furosémide IV
+~ 192/108 chez le dentiste, aucun symptôme, ECG normal : que proposer ?
 
 @ r61-hta-w2-trs1
 = Associer chaque HTA secondaire à son traitement. ⇒ Appariement
@@ -13213,6 +13234,7 @@ x Il voit le caillot dans le poumon ⇄ Il ne voit pas les artères du poumon
 ~ Phlébite de cuisse sans raison : que faut-il craindre derrière ?
 ~ Thrombose inexpliquée après 50 ans : quelle maladie chercher ?
 - Lithiase biliaire / Goutte
+~ 67 ans, grosse phlébite de cuisse, 6 kg perdus : que chercher ?
 
 @ r61-mtev-w-gravite-signes
 = EP : signes de gravité cliniques ? ⇒ Hypotension artérielle ; Turgescence jugulaire ; Syncope
@@ -14021,6 +14043,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Ulcère couvert de fibrine : que faire localement ?
 ~ Fond jaune et collant : quel soin de la plaie ?
 - Greffe immédiate / Corticoïde local
+~ Curette en main devant un ulcère jaune : quel geste réalise-t-on ?
 
 @ r61-ulj-w-veineux
 = Photographie : ulcère veineux typique. Localisation ? ⇒ Sus-malléolaire interne
@@ -14612,6 +14635,7 @@ x La douleur monte peu à peu ⇄ La douleur est maximale d’emblée
 ~ Choc, thorax qui résonne d’un côté, jugulaires gonflées : quel geste ?
 ~ Pneumothorax compressif : que faire avant la radio ?
 - Intubation d’emblée / Remplissage seul
+~ Chute à scooter, hémithorax sonore, 60 de systolique : quel geste dans la minute ?
 
 @ r61-dthx-v-radio
 = Radiographie thoracique et douleur thoracique : vrai ou faux ? ⇒ Souvent normale ; élimine d’autres causes
@@ -14675,6 +14699,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Choc, jugulaires gonflées, pouls qui disparaît à l’inspiration : quel geste ?
 ~ Tamponnade : quel geste sauve ?
 - Exsufflation pleurale / Contre-choc électrique
+~ Dialysé, bruits du cœur assourdis, 75/50, jugulaires turgescentes : quel geste ?
 
 @ r61-dthx-w-radio-pno
 = Radiographie : élargissement du médiastin supérieur chez un patient douloureux. Urgence évoquée ? ⇒ Dissection aortique
@@ -14777,6 +14802,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Quelle cause est la plus fréquente en médecine générale ?
 ~ Jeune adulte, douleur au toucher d’un cartilage costal : quelle origine ?
 - Péricardique / Œsophagienne perforée / Pleurale maligne
+~ Cabinet de ville, dix douleurs thoraciques : quelle origine est la plus courante ?
 
 @ r61-v70-230-14
 = Douleur thoracique : quel temps de recoloration est anormal ? ⇒ Plus de 3 secondes
@@ -15408,6 +15434,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Quel rapport entre les ondes en V1 évoque une hypertrophie droite ?
 ~ HTP connue, grande onde positive en V1 : quel rapport R/S attendre ?
 - < 0,5 / 0 / Entre 0,3 et 0,6
+~ Rétrécissement pulmonaire ancien, ventricule droit épais : quel rapport R/S en V1 ?
 
 @ r61-v70-231-07
 = Palpitations quotidiennes : quel examen enregistre le rythme sur 24 heures ? ⇒ Holter
@@ -15522,6 +15549,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ FA rapide : le cœur bat à 140, le pouls à 110. Pourquoi ?
 ~ Certains battements ne passent pas jusqu’au poignet : par quel mécanisme ?
 - Sténose de l’artère sous-clavière / Dissociation auriculo-ventriculaire
+~ FA à 150, l’infirmière compte 115 au poignet : comment expliquer l’écart ?
 
 @ r61-fa-flutter
 = Activité atriale en dents de scie à 300/min, sans retour à la ligne isoélectrique ? ⇒ Flutter atrial
@@ -15715,6 +15743,7 @@ x Une coronarographie est faite dès le diagnostic ⇄ La coronarographie n’es
 ~ Après quelle chirurgie la FA est-elle la plus fréquente ?
 ~ FA postopératoire : dans quelle spécialité la voit-on surtout ?
 - Thyroïdectomie / Chirurgie de la main
+~ Palpitations à J3 d’une opération : après quelle chirurgie est-ce le plus fréquent ?
 
 @ r61-fa-v2-declench-vf
 = Facteurs déclenchants d’une fibrillation atriale : vrai ou faux ? ⇒ Hyperthyroïdie, alcool, infection, chirurgie
@@ -15736,6 +15765,7 @@ x Une FA permanente se traite par chocs répétés ⇄ Une FA permanente se trai
 = Classe ces signes ECG : fibrillation atriale ou flutter atrial ? ⇒ FA : RR irréguliers ; flutter : dents de scie
 ~ Tracé : FA ou flutter ?
 ~ Trie : oreillette anarchique ou en dents de scie.
+~ Deux tracés d’arythmie côte à côte : range chaque signe, FA ou flutter.
 
 @ r61-fa-v2-fdr-match
 = Associe chaque facteur de risque de FA à la mesure adaptée. ⇒ Obésité : perte de poids ; SAOS : PPC
@@ -15831,6 +15861,7 @@ x Les oreillettes battent à 100 par minute ⇄ L’activité des oreillettes d�
 ~ Une onde F sur deux conduite : à combien bat le ventricule ?
 ~ Flutter 2/1 : quelle fréquence cardiaque lit-on ?
 - 220 battements par minute / 100 battements par minute
+~ Oreillette à 300, un influx sur deux filtré : que lit le tensiomètre ?
 
 @ r61-fa-w-ecg-vf
 = ECG de la fibrillation atriale : vrai ou faux ? ⇒ RR irréguliers, pas d’onde P
@@ -16064,6 +16095,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ FA, un seul QRS large après une pause : quel phénomène ?
 ~ Séquence long-court en FA avec QRS élargi : comment l’appeler ?
 - Réentrée / Parasystolie / Brugada
+~ Holter d’une FA, un QRS large isolé après un long intervalle : quel nom ?
 
 @ r61-v70-232-13
 = Tachycardie irrégulière avec au moins 3 morphologies d’onde P : diagnostic ? ⇒ Tachycardie atriale multifocale
@@ -16225,12 +16257,14 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Quelle contribution l’oreillette apporte-t-elle au débit cardiaque ?
 ~ Hypertrophie du ventricule gauche, FA récente, œdème pulmonaire : quelle part manque ?
 - ≈ 3 % / ≈ 80 % / ≈ 5 %
+~ Cœur rigide passé en FA hier, OAP : quelle part de débit apportait l’oreillette ?
 
 @ r61-v70-232-37
 = FA : quelle proportion de personnes atteintes après 80 ans ? ⇒ ≈ 1 sur 10
 ~ Quelle est la prévalence de la FA chez l’octogénaire ?
 ~ Dix pensionnaires d’EHPAD : combien auront une FA ?
 - ≈ 1 sur 100 / ≈ 4 sur 5 / ≈ 1 sur 50
+~ Vingt octogénaires au club de bridge : quelle proportion est en FA ?
 
 @ r61-v70-232-38
 = FA : quel ventricule malade faut-il chercher à l’échographie ? ⇒ Ventricule gauche
@@ -17436,6 +17470,7 @@ x Une radio normale exclut toute insuffisance cardiaque ⇄ Une radio normale n�
 ~ OAP : quel examen cherche un infarctus en quelques minutes ?
 ~ Œdème pulmonaire : par quel tracé éliminer un infarctus ?
 - Radiographie du thorax / Scanner coronaire différé
+~ Crépitants, sueurs, douleur dans le bras : quel examen immédiat pendant l’OAP ?
 
 @ r61-ic-w-bilan-vf
 = OAP cardiogénique, bilan initial : vrai ou faux ? ⇒ Échocardiographie précoce
@@ -17988,6 +18023,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Quelle anomalie de l’hémogramme décompense un cœur malade ?
 ~ Insuffisant cardiaque sous AVK, méléna, OAP : quel facteur chercher à la NFS ?
 - Éosinophilie / Neutropénie / Macrocytose isolée
+~ IC stable, OAP après des ménorragies : quelle anomalie sanguine a tout déclenché ?
 
 @ r61-v70-234-44
 = OAP : quelle taille de cœur sur le cliché le plus souvent ? ⇒ Augmentée
@@ -18232,6 +18268,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Péricardite virale : faut-il donner des corticoïdes ?
 ~ Corticoïdes et péricardite aiguë : quelle place ?
 - En bolus dès le premier jour / Si l’ECG est anormal
+~ « Et la cortisone ? », péricardite virale sous aspirine : quelle place ?
 
 @ r61-peric-f3-tamp1
 = Tamponnade : signes échocardiographiques ? ⇒ Collapsus diastolique des cavités droites ; Veine cave inférieure dilatée ; Épanchement circonférentiel
@@ -18534,12 +18571,14 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Syncopes réflexes avec longues pauses : à partir de quel âge un pacemaker ?
 ~ Syncope vasovagale cardio-inhibitrice : quel âge minimal pour stimuler ?
 - 30 ans / 75 ans
+~ Pauses de huit secondes, syncopes réflexes répétées : à partir de quel âge stimuler ?
 
 @ r61-bav-q-pac2
 = Syncope inexpliquée avec bloc de branche : examen guidant la stimulation ? ⇒ Exploration électrophysiologique
 ~ Bloc de branche et syncope sans cause : quel examen cardiaque ?
 ~ Syncope avec bloc de branche : comment tester la conduction ?
 - Coronarographie / Scanner cérébral
+~ Bloc de branche gauche, syncope sans prodrome, FEVG normale : quel examen invasif ?
 
 @ r61-bav-q-urg1
 = BAV complet mal toléré après échec de l’atropine : médicament ? ⇒ Isoprénaline
@@ -18590,6 +18629,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Mobitz 2 sans symptôme : faut-il un pacemaker ?
 ~ Mobitz 2 découvert par hasard : le stimulateur est-il indiqué ?
 - Non, atropine au long cours / Seulement après 80 ans
+~ Visite d’aptitude, Mobitz 2 sans malaise : pose-t-on un stimulateur ?
 
 @ r61-bav-w-tdc1
 = ECG : PR qui s’allonge jusqu’à une onde P bloquée ? ⇒ BAV 2 Mobitz 1
@@ -19538,6 +19578,7 @@ x Il faut un appareil Doppler ⇄ Aucun appareil n’est nécessaire
 ~ Doigts blancs et capillaires géants : quelle maladie ?
 ~ Mégacapillaires au pourtour de l’ongle : que craindre ?
 - Engelures / Raynaud primitif
+~ Raynaud à 50 ans, doigts bouffis, reflux : quelle maladie si les capillaires sont géants ?
 
 @ r61-acro-v-def
 = Extrémités rouges, chaudes et brûlantes, déclenchées par la chaleur ? ⇒ Érythermalgie
@@ -19571,6 +19612,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Avant quel geste teste-t-on la circulation de la main ?
 ~ Gaz du sang au poignet : que teste Allen avant quel geste ?
 - Infiltration du canal carpien / Mesure de la glycémie au doigt
+~ Il serre le poing, vous comprimez son poignet des deux côtés : quel geste préparez-vous ?
 
 @ r61-acro-w-allen-normal
 = Manœuvre d’Allen : résultat normal après relâchement d’une artère ? ⇒ Recoloration rapide
@@ -19584,6 +19626,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Raynaud : quelle prise de sang d’abord ?
 ~ Doigts blancs : quel dosage cherche une connectivite ?
 - Dosage du cortisol / Test au froid sanguin
+~ 25 ans, doigts blancs au froid, examen normal : quelle analyse de dépistage ?
 
 @ r61-acro-w-def-acrocy
 = Mains bleutées, froides, moites, en permanence, indolores, jeune femme mince : diagnostic ? ⇒ Acrocyanose
@@ -19859,6 +19902,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Raynaud et anticorps anticentromères : quel aspect des capillaires de l’ongle ?
 ~ Capillaires géants au pli de l’ongle : quel terme ?
 - Pétéchies du lit de l’ongle / Télangiectasies de la langue / Livedo
+~ Loupe sur le repli de l’ongle, Raynaud suspect : que redoute-t-on de voir ?
 
 @ r61-v70-239-28
 = Manœuvre d’Allen : combien d’artères comprime-t-on au poignet ? ⇒ Deux
@@ -19879,6 +19923,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Que signifie une recoloration rapide de la paume ?
 ~ Avant gaz du sang, paume rose en quelques secondes : que dire de la suppléance ?
 - Raynaud / Embolie digitale / Thrombose radiale
+~ Artère ulnaire relâchée, main rose en 4 secondes : que conclure ?
 
 @ r61-v70-239-31
 = Raynaud, points isolés en nombre fixe sur cellules Hep-2 : quel anticorps ? ⇒ Anti-centromère
@@ -20656,6 +20701,7 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 ~ Goitre qui descend dans le thorax et gêne la respiration : quelle imagerie ?
 ~ Quel examen mesure la compression trachéale d’un goitre plongeant ?
 - TEP-scanner / Transit œsophagien
+~ Pôle inférieur du goitre non palpable, stridor couché : quelle imagerie ?
 
 @ r61-nod-a3-goi1
 = Goitre volumineux : évaluation de la compression ? ⇒ Scanner cervicothoracique sans iode ; Explorations fonctionnelles respiratoires ; Examen laryngé
@@ -20987,6 +21033,7 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Quelle taille impose la cytoponction d’un nodule TIRADS 4 ?
 ~ Nodule modérément hypoéchogène de contours réguliers : quel seuil de ponction ?
 - > 5 mm / > 30 mm / > 60 mm
+~ Nodule EU-TIRADS 4 de 12 mm : quelle taille ferait ponctionner ?
 
 @ r61-v70-241-17
 = Cancer thyroïdien le plus fréquent : lequel ? ⇒ Papillaire
@@ -22195,12 +22242,14 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 ~ Déficit en ACTH ou maladie d’Addison : que montre la peau dans le premier ?
 ~ Quel aspect cutané oriente vers une insuffisance surrénale d’origine haute ?
 - Vitiligo étendu / Hirsutisme
+~ Asthénie, cortisol bas, ACTH basse, teint pâle : quel signe manque ?
 
 @ r61-adhy-w-ia2
 = Insuffisance gonadotrope chez la femme : profil hormonal ? ⇒ Œstradiol bas, FSH et LH basses
 ~ Aménorrhée d’origine hypophysaire : que montrent FSH, LH et œstradiol ?
 ~ Hypogonadisme central féminin : quel profil sanguin ?
 - FSH et LH élevées / Testostérone élevée isolée
+~ Adénome hypophysaire, plus de règles depuis un an : quel trio hormonal ?
 
 @ r61-adhy-w-tum1
 = Macroadénome hypophysaire : céphalées et quel trouble visuel ? ⇒ Hémianopsie bitemporale
@@ -24950,6 +24999,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Après six mois de traitement d’une EP, à combien réduire l’apixaban ?
 ~ EP non provoquée, traitement sans terme fixé : quelle demi-dose d’apixaban ?
 - 5 mg une fois par jour / 10 mg une fois par jour / 1,25 mg deux fois par jour
+~ « Je dois le prendre à vie ? », EP il y a six mois : quelle posologie allégée ?
 
 @ r61-v71-226-04
 = Énoxaparine à dose curative : quelle posologie ? ⇒ 100 UI/kg toutes les 12 heures
@@ -24989,6 +25039,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Phlébite proximale chez une femme enceinte : à quel moment peut-on arrêter le traitement ?
 ~ EP gravidique : quelle fin de traitement prévoir ?
 - Une semaine après l’accouchement / Début du travail / Sortie de maternité
+~ EP à 20 SA sous HBPM : jusqu’à quand poursuivre une fois l’enfant né ?
 
 @ r61-v71-226-10
 = Thrombose sur chambre implantable utile, perméable et non infectée : que faire du cathéter ? ⇒ Le laisser en place
@@ -25009,12 +25060,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Arrêt complet des apports en B12 : au bout de combien de temps apparaît la carence ?
 ~ Combien de temps les stocks de B12 couvrent-ils les besoins ?
 - Deux mois / Une semaine / Vingt-quatre heures
+~ Gastrectomie totale en 2019, B12 oubliée : quand l’anémie apparaît-elle ?
 
 @ r61-v71-213-02
 = Folates : combien de temps durent les réserves de l’organisme ? ⇒ 3 à 4 mois
 ~ En combien de temps apparaît une carence d’apport en vitamine B9 ?
 ~ Combien de temps les stocks de vitamine B9 couvrent-ils les besoins ?
 - 2 à 3 ans / 1 à 2 jours / 6 à 8 ans
+~ Alcoolique privé de légumes depuis l’été : en combien de temps manque la B9 ?
 
 @ r61-v71-213-03
 = Macrocytose sans dosage vitaminique : quel danger à donner l’acide folique isolément ? ⇒ Aggraver des lésions neurologiques
@@ -26915,6 +26968,7 @@ x L’âge est sans effet ⇄ La fréquence augmente avec l’âge
 ~ Soins d’une plaie chronique de jambe : vrai ou faux ?
 + La compression traite la cause veineuse ⇄ Le pansement seul traite la cause veineuse
 + Un émollient protège la peau autour ⇄ Un antibiotique local protège la peau autour
+~ Infirmière libérale devant un ulcère fibrineux : quelles affirmations sont justes ?
 
 @ r61-trpl-a-dca1
 = Donneur à cœur arrêté (Maastricht 3) : vrai ou faux ? ⇒ Évaluer
@@ -31231,24 +31285,28 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Enfant au genou plein de sang, TCA long, TP normal : maladie ?
 ~ Quelle maladie donne des hémarthroses chez le petit garçon ?
 - Déficit en facteur VII / Purpura rhumatoïde / Afibrinogénémie
+~ 2 ans, apprend à marcher, genou gonflé de sang, oncle maternel atteint : quelle maladie ?
 
 @ r61-hem-ov4-ihc1
 = Ictère, TP à {35-45} %, facteur V bas, plaquettes normales : mécanisme ? ⇒ Insuffisance hépatocellulaire
 ~ TP bas et facteur V bas chez un ictérique : quelle cause ?
 ~ Facteur V effondré, plaquettes normales : que traduit-il ?
 - Prise de rivaroxaban / Hémophilie B / Malabsorption des graisses
+~ Paracétamol à dose toxique, facteur V à 20 % : quel mécanisme derrière le TP bas ?
 
 @ r61-hem-ov4-lup1
 = Fausses couches répétées, TCA allongé non corrigé par plasma témoin : cause ? ⇒ Anticoagulant lupique
 ~ TCA long qui ne se corrige pas, pertes fœtales : quel anticorps ?
 ~ Allongement paradoxal du TCA avec fausses couches : quelle anomalie ?
 - Déficit en facteur XII / Excès de fibrinogène / Traitement par vitamine K
+~ Trois fausses couches, une phlébite, TCA à 60 s : quelle anomalie chercher ?
 
 @ r61-hem-ov4-vitk1
 = Ictère cholestatique, TP à {35-45} %, facteur V normal : mécanisme ? ⇒ Déficit en vitamine K
 ~ Cholestase, TP bas, facteur V normal : que manque-t-il ?
 ~ Ictère par obstacle avec TP bas : quel déficit corriger ?
 - Déficit en calcium / Déficit en facteur XIII / Déficit en vitamine C
+~ Ictère par obstacle, bleus, facteur V à 100 % : que manque-t-il ?
 
 @ r61-bav-w-bilan
 = Bradycardie par trouble conductif : dosage biologique de première intention ? ⇒ Kaliémie
@@ -31465,6 +31523,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Par quoi débute la néphropathie diabétique ?
 ~ Quelle anomalie urinaire révèle en premier l’atteinte rénale du diabète ?
 - Leucocyturie / Glycosurie / Oligurie
+~ DT1 depuis dix ans, créatinine normale : quelle anomalie urinaire guetter chaque année ?
 
 @ r61-eos-o-np2
 = Éosinophilie chez un patient en choc : évoquer ? ⇒ Insuffisance surrénale aiguë
@@ -32085,6 +32144,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel traitement ciblé donner dans une leucémie à éosinophiles mutée PDGFRA ?
 ~ Homme splénomégalique, éosinophiles à 12 G/L, PDGFRA réarrangé : quelle molécule ?
 - Ibrutinib / Ruxolitinib / Hydroxyurée
+~ Éosinophiles à 15 G/L, grosse rate, gène de fusion trouvé : quel comprimé ?
 
 @ r61-v71-248-01
 = Sel : quel apport quotidien maximal recommande l’OMS chez l’adulte ? ⇒ 5 g
@@ -32687,6 +32747,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle manœuvre ralentit la conduction du nœud atrioventriculaire ?
 ~ 150/min régulier, onde F douteuse, patient stable : que faire au lit ?
 - Changement de position / Choc électrique / Perfusion de potassium
+~ Avant l’adénosine, tachycardie à 150 bien tolérée : quelle manœuvre essayer ?
 
 @ r61-v71-232-17
 = FA ancienne, ligne de base à peine ondulée : comment qualifier les mailles ? ⇒ Petites mailles
@@ -32973,6 +33034,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel trouble gazeux favorise les œdèmes au cours d’une BPCO ?
 ~ BPCO sous oxygène, chevilles gonflées, PaCO2 à 58 : quel mécanisme ?
 - Argon / Hélium / Protoxyde d’azote
+~ BPCO œdémateux, cœur gauche normal : quel gaz fait retenir le sodium ?
 
 @ r61-v71-208-05
 = Quelle durée quotidienne rend utile l’oxygène de longue durée ? ⇒ 15 heures
@@ -33238,6 +33300,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel profil hormonal distingue panne hypophysaire et ménopause ?
 ~ 34 ans, plus de règles depuis l’accouchement hémorragique, œstradiol bas : quel profil ?
 - FSH normale et LH haute / FSH et LH instables / LH normale et FSH haute
+~ Bouffées absentes, œstradiol effondré, selle turcique vide : que valent FSH et LH ?
 
 @ r61-v71-244-02
 = Quelle hormone surrénalienne échappe au contrôle de l’ACTH ? ⇒ Aldostérone préservée
@@ -33258,6 +33321,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel bilan thyroïdien trahit une insuffisance thyréotrope ?
 ~ Adénome de 3 cm, frilosité, TSH à 1,8 : quel profil attendre ?
 - T4L haute, TSH haute / T4L normale, TSH basse / T3 seule élevée
+~ Selle turcique irradiée en 2015, fatigue, peau sèche : quel couple TSH et T4L ?
 
 @ r61-v71-244-05
 = Quelle teinte de peau évoque une insuffisance antéhypophysaire ? ⇒ Pâle
@@ -33277,6 +33341,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel type d’anémie corrige-t-on en substituant l’hypophyse ?
 ~ Fatigue, Hb à 10,8, VGM à 90, natrémie à 131 : quel type d’anémie ?
 - Drépanocytaire / Sidéroblastique / Spoliative
+~ Panhypopituitarisme, pâleur, fer et B12 normaux : quel type d’anémie ?
 
 @ r61-v71-211-09
 = Érythème noueux, ganglions des hiles et chevilles gonflées : quel syndrome ? ⇒ Löfgren
@@ -34010,6 +34075,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel mécanisme détruit les globules rouges dans une HTA à 240/140 ?
 ~ 240/145, vision floue, créatinine à 390, schizocytes : quel phénomène sanguin ?
 - Hémolyse auto-immune / Hypersplénisme / Carence en folates
+~ HTA maligne, haptoglobine effondrée, plaquettes à 90 : quel phénomène ?
 
 @ r61-v71-224-10
 = Que voit l’ophtalmologiste derrière la pupille d’un patient à 230/140 ? ⇒ Œdème papillaire
@@ -34642,6 +34708,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle forme respecte tronc et racines des membres ?
 ~ Peau épaissie des doigts au poignet seulement, télangiectasies : quelle forme ?
 - Forme en coup de sabre / Forme induite / Forme généralisée
+~ Anticentromères, doigts durs, tronc souple, dyspnée nouvelle : quel type de sclérodermie ?
 
 @ r61-v71-244-14
 = Hyperprolactinémie : que deviennent les gonadotrophines ? ⇒ FSH et LH basses

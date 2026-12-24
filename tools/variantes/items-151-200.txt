@@ -244,6 +244,7 @@
 ~ Du liquide clair coule du nez depuis un choc, puis méningite : quel germe ?
 ~ Brèche de la base du crâne : quelle bactérie passe ?
 - Streptocoque B / Escherichia coli
+~ Motard opéré du crâne, nez qui goutte, raideur de nuque : quel germe ?
 
 @ r61-men-p-age1
 = Méningite bactérienne avant 3 mois : germe principal ? ⇒ Streptocoque B
@@ -287,6 +288,7 @@
 ~ Il a pris un antibiotique, le LCS est trompeur : que craindre ?
 ~ Méningite traitée à moitié : comment la nomme-t-on ?
 - Méningite virale banale / Réaction méningée à un abcès dentaire
+~ Trois jours d’amoxicilline, nuque raide, culture stérile : quelle hypothèse ?
 
 @ r61-men-r-np1
 = Associer méningite lymphocytaire et traitement ⇒ Associer
@@ -428,6 +430,7 @@ x Le LCS doit être limpide pour être analysé ⇄ Un LCS trouble évoque une b
 ~ Méningite à {6-14} jours de vie : quel germe surtout ?
 ~ Bébé de moins d’un mois avec méningite : quelle bactérie domine ?
 - Staphylocoque doré / Entérovirus
+~ 9 jours, geignard, mère au portage vaginal positif : quel germe ?
 
 @ r61-men-v2-imagerie-but
 = Associe chaque situation à l’objectif de l’imagerie. ⇒ Avant PL : engagement ; encéphalite : temporal
@@ -521,6 +524,7 @@ x On attend la salle d’hôpital pour l’antibiotique ⇄ L’antibiotique se 
 ~ Lymphocytes et sucre bas dans le LCS : quels germes ?
 ~ LCS clair, glycorachie effondrée : à quoi penser ?
 - Virus herpès / Borrelia
+~ Méningite traînante, sucre effondré, lymphocytes : quels deux germes retenir ?
 
 @ r61-men-w-gravite-choc
 = Méningite : signes de gravité imposant la réanimation ? ⇒ Purpura extensif ; Glasgow à 7 ; État de choc
@@ -595,6 +599,7 @@ x Il faut 48 heures de culture avant de traiter ⇄ Le traitement précède les 
 ~ Méningite avec atteinte du tronc cérébral : que joindre à la céfotaxime ?
 ~ Risque de listériose dans une méningite : quel antibiotique ajouter ?
 - Azithromycine / Linézolide
+~ Femme enceinte, méningite, paralysie faciale : quel antibiotique joindre à la C3G ?
 
 @ r61-men-w-proph-contacts
 = Infection invasive à méningocoque : antibioprophylaxie des contacts proches ? ⇒ Ciprofloxacine dose unique
@@ -1039,6 +1044,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Quel geste simple permet de suivre l’extension du purpura ?
 ~ Trois pétéchies sur la cuisse, antibiotique injecté : que faire sur la peau ?
 - Les masser / Les couvrir / Les désinfecter
+~ Taches rouges qui s’étendent sous vos yeux : comment suivre leur progression ?
 
 @ r61-v70-151-47
 = Méningite à méningocoque : dès quel moment les proches sont-ils prévenus et traités ? ⇒ Dans les 24 à 48 heures
@@ -4364,6 +4370,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Disque infecté, hémocultures muettes : comment trouver le germe ?
 ~ Patient stable, aucun germe : que faire avant de traiter ?
 - PET-scan de contrôle à 3 mois / Ponction lombaire systématique
+~ Trois séries d’hémocultures stériles, disque L3-L4 abîmé : quel prélèvement ?
 
 @ r61-ioa-v-sd-sig
 = Lombalgie fébrile : signes évocateurs de spondylodiscite ? ⇒ Douleur nocturne inflammatoire ; Raideur segmentaire ; Percussion épineuse douloureuse
@@ -4408,18 +4415,21 @@ x Elle touche surtout plusieurs articulations à la fois ⇄ Elle touche surtout
 ~ Cristaux de goutte dans une ponction : peut-on exclure une infection ?
 ~ Arthrite aiguë : la présence de cristaux élimine-t-elle un sepsis articulaire ?
 - Oui, dans tous les cas / Oui, si la goutte est déjà connue
+~ « Il y a des cristaux, donc rien d’infecté », dit l’interne : a-t-il raison ?
 
 @ r61-ioa-w-sd-endoc
 = Spondylodiscite à streptocoque oral : examen à réaliser ? ⇒ Échocardiographie
 ~ Disque infecté par un streptocoque de la bouche : quel autre organe explorer ?
 ~ Streptocoque oral dans une vertèbre : quel examen cherche une endocardite ?
 - Cystoscopie / Scanner cérébral
+~ S. gallolyticus dans le disque et le sang : quel autre examen ?
 
 @ r61-ioa-w-sd-irm
 = Lombalgie inflammatoire fébrile : examen d’imagerie de référence ? ⇒ IRM rachidienne
 ~ Dos fébrile et douloureux : quelle imagerie voit le disque infecté tôt ?
 ~ Quel examen montre un abcès épidural et un disque infecté ?
 - Densitométrie osseuse / Scanner sans injection
+~ Dos bloqué, fièvre, CRP à 180, radiographie normale : quel examen demander ?
 
 @ r61-ioa-w-sd-sig
 = Signe neurologique imposant une prise en charge urgente d’une spondylodiscite ? ⇒ Déficit neurologique
@@ -4508,6 +4518,7 @@ x Une seule prise d’antibiotique suffit ⇄ Le traitement dure plusieurs semai
 ~ Genou chaud et fébrile, INR dans la cible : que faire pour la ponction ?
 ~ Ponction du genou et AVK bien équilibré : quelle attitude ?
 - Non, corticoïdes d’abord / Oui, après relais par héparine / Non, antibiotique d’essai
+~ Mal au genou, 39 °C, INR à 2,5 : peut-on ponctionner ce soir ?
 
 @ r61-v69-156-02
 = Arthrite de hanche suspectée : comment guider la ponction ? ⇒ Échographie
@@ -5149,6 +5160,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Combien de sang prélever en tout pour des hémocultures ?
 ~ Quatre à six flacons bien remplis : quel volume total ?
 - 15 mL / 120 mL
+~ Infirmière, un seul prélèvement de six flacons : quel volume de sang au total ?
 
 @ r61-bcm-w-orient-germe
 = Bactériémie à Streptococcus gallolyticus : exploration à prévoir ? ⇒ Coloscopie
@@ -5815,6 +5827,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 ~ Patient en sepsis mais CRP à 3 mg/L : que faire ?
 ~ CRP normale et signes de défaillance infectieuse : quelle attitude ?
 - Rassurer et revoir à 48 h / Demander un scanner corps entier avant de traiter
+~ Frissons, 85/50, marbrures, mais CRP à 4 : que faire dans l’heure ?
 
 @ r61-sep3-v-def
 = Sepsis nécessitant des vasopresseurs pour une PAM ≥ 65, lactates > 2 mmol/L ? ⇒ Choc septique
@@ -5849,6 +5862,7 @@ x On attend le germe pour traiter ⇄ On traite avant de connaître le germe
 ~ Antibiotique du sepsis : la CRP est-elle un préalable ?
 ~ Doit-on connaître la CRP avant de traiter un sepsis ?
 - Oui, au-dessus de 100 mg/L / Oui, chez l’enfant
+~ « J’attends la CRP pour piquer », patient en sepsis : a-t-on raison ?
 
 @ r61-sep3-w-def-sofa
 = Sepsis-3 : variation du score SOFA définissant la dysfonction d’organe ? ⇒ 2 points ou plus
@@ -5896,6 +5910,7 @@ x On attend le germe pour traiter ⇄ On traite avant de connaître le germe
 ~ À quoi sert vraiment la procalcitonine dans un sepsis ?
 ~ Suivre la procalcitonine d’un patient septique : dans quel but ?
 - Identifier le germe / Fixer la dose de noradrénaline
+~ Procalcitonine divisée par dix à J6 du sepsis : quelle décision permet-elle ?
 
 @ r61-sep3-w-pec-nad
 = Choc septique : objectif de PAM sous noradrénaline ? ⇒ 65 mmHg
@@ -9081,6 +9096,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Coqueluche et allergie aux macrolides : quel antibiotique ?
 ~ Comment traiter une coqueluche sans macrolide ?
 - Pénicilline G / Métronidazole
+~ Coqueluche, QT long congénital : quel antibiotique sans macrolide ?
 
 @ r61-coq-g-epi1
 = Coqueluche : mode de transmission ? ⇒ Aérienne par gouttelettes
@@ -9230,12 +9246,14 @@ x Seul le patient décide d’alerter ⇄ Des cas groupés s’annoncent à l’
 ~ Quel macrolide court traite la coqueluche ?
 ~ Coqueluche confirmée depuis 5 jours : que prescrire ?
 - Vancomycine / Céfixime
+~ 6 ans, quintes émétisantes, PCR positive : quel antibiotique ?
 
 @ r61-coq-w-atb2
 = Coqueluche : au-delà de quelle durée de toux l’antibiotique n’est plus indiqué ? ⇒ 3 semaines
 ~ Toux de coqueluche : passé quel délai l’antibiotique ne sert-il plus ?
 ~ Jusqu’à combien de temps de toux traite-t-on la coqueluche ?
 - 6 mois / 24 heures
+~ Il tousse depuis 35 jours, PCR coqueluche positive : quelle limite est dépassée ?
 
 @ r61-coq-w-diff1
 = Toux quinteuse prolongée, PCR coqueluche négative : germe à évoquer ? ⇒ Mycoplasma pneumoniae
@@ -9931,6 +9949,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Scarlatine : comment devient la langue ?
 ~ Langue rouge vif à gros grains après l’enduit blanc : quel adjectif ?
 - Fissurée / Lisse et dépapillée
+~ Cinquième jour de scarlatine, l’enduit blanc est parti : quel aspect a la langue ?
 
 @ r61-exan-w-subit
 = Exanthème subit du nourrisson : virus en cause ? ⇒ HHV-6
@@ -10012,6 +10031,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Quel nom porte le renforcement linéaire de l’éruption aux plis ?
 ~ Éruption granitée et traits sombres dans les plis : quel signe ?
 - Signe de Kernig / Signe de Darier / Signe de Nikolsky
+~ Angine, peau granitée, traits rouges dans les aisselles : quel signe ?
 
 @ r61-v70-164-04
 = Éruption bulleuse des mains, des pieds et de la bouche : quel virus ? ⇒ Coxsackie
@@ -10058,6 +10078,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Quelle région reste pâle au milieu d’un visage rouge ?
 ~ Fièvre, joues écarlates, langue rouge : où la peau est-elle pâle ?
 - Front / Menton isolé / Cou
+~ Enfant aux joues écarlates sauf une zone claire : où se trouve-t-elle ?
 
 @ r61-v70-164-11
 = Kawasaki incomplet : à quel âge y penser le plus ? ⇒ Avant 6 mois
@@ -12233,6 +12254,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 ~ Séropositif à 120 CD4/mm³ : quel vaccin refuser ?
 ~ VIH et immunodépression sévère : quel vaccin vivant éviter ?
 - Tétanos / Méningocoque C conjugué
+~ Séropositif à 150 CD4, départ en Guyane : quel vaccin poserait problème ?
 
 @ r61-vihi-x2-tox1
 = Associer chaque image cérébrale du sida à son diagnostic. ⇒ Appariement
@@ -12691,6 +12713,7 @@ x On attend un rendez-vous à la semaine suivante ⇄ On prélève en urgence, l
 ~ Diarrhée fébrile d’un enfant revenu de zone d’endémie : quel diagnostic écarter ?
 ~ Retour d’Afrique, enfant fébrile qui vomit : à quoi penser en premier ?
 - Otite moyenne / Allergie aux protéines du lait
+~ Rentré du Sénégal, 4 ans, « une gastro » avec 40 °C : que ne pas manquer ?
 
 @ r61-palu-w-evoquer-bio
 = Voyageur fébrile : anomalie biologique la plus évocatrice de paludisme ? ⇒ Thrombopénie
@@ -13006,6 +13029,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Quel symptôme digestif fait prendre un accès palustre pour une gastroentérite ?
 ~ Retour du Bénin, 39,5 °C, vomit depuis hier : quel signe égare vers la gastro ?
 - Hématémèse / Hoquet / Ascite
+~ Diagnostic de gastro posé à tort, frottis positif le lendemain : quel symptôme a trompé ?
 
 @ r61-v70-170-39
 = Lecture du frottis : à partir de quelle parasitémie est-ce un accès grave ? ⇒ 4 %
@@ -14632,6 +14656,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 ~ Quelle cellule absorbante est lésée par ce virus ?
 ~ 9 mois, selles liquides, crèche en février : quelle cellule est touchée ?
 - Cellule caliciforme seule / Cellule de Kupffer / Myocyte
+~ Atrophie villositaire après une gastro d’hiver chez un bébé : quelle cellule a souffert ?
 
 @ r61-v70-176-25
 = Diarrhée sanglante : quel gène rechercher par PCR dans les selles ? ⇒ stx
@@ -14673,6 +14698,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 ~ Quel messager intracellulaire augmente dans l’entérocyte ?
 ~ Selles eau de riz, quinze litres par jour, sans fièvre : quel mécanisme ?
 - Apoptose massive / Thrombose capillaire / Hypergastrinémie
+~ Retour du Bangladesh, selles afécales incessantes : quel signal cellulaire est déclenché ?
 
 @ r61-v70-176-31
 = Cryptosporidiose du patient VIH : quel traitement compte le plus ? ⇒ Restaurer l’immunité
@@ -15007,6 +15033,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Levures dans le sang et choc : quel antifongique ?
 ~ Candidémie grave : que perfuser d’abord ?
 - Griséofulvine / Itraconazole oral
+~ Réanimation, cathéter central, Candida au bilan, noradrénaline : quelle classe perfuser ?
 
 @ r61-ainf-w-av
 = Virus disposant d’un traitement antiviral curatif ? ⇒ Hépatite C
@@ -15630,12 +15657,14 @@ x Le médecin traitant prononce l’inaptitude ⇄ Le médecin du travail pronon
 ~ Cancer de la plèvre : quelle fibre a-t-il pu respirer ?
 ~ Ancien calorifugeur, cancer de la plèvre : quel produit en cause ?
 - Chrome / Fibre de verre
+~ Ancien des chantiers navals, pleurésie sanglante, plèvre épaissie : quelle exposition ?
 
 @ r61-hst-v-asthme
 = Asthme qui s’améliore pendant les congés et récidive à la reprise. Évoquer ? ⇒ Asthme professionnel
 ~ Il siffle au travail et respire bien en vacances : que penser ?
 ~ Boulanger dont l’asthme cesse en congé : quel diagnostic ?
 - Asthme d’effort / Aspergillose bronchopulmonaire
+~ Coiffeuse sifflante en semaine, parfaite en août : quel diagnostic ?
 
 @ r61-hst-v-reprise
 = Reprise du travail avec le médecin du travail : vrai ou faux ? ⇒ Pré-reprise pendant, reprise après 60 jours
@@ -15670,6 +15699,7 @@ x La visite de reprise est faite par le médecin traitant ⇄ La visite de repri
 ~ Mieux le dimanche, moins bien le lundi : quelle origine chercher ?
 ~ Symptômes rythmés par la semaine de travail : que suspecter ?
 - Origine alimentaire / Origine hormonale
+~ Eczéma des mains qui guérit en vacances : que soupçonner ?
 
 @ r61-hst-w-preprise
 = Arrêt de plus de 30 jours : visite pour préparer le retour pendant l’arrêt ? ⇒ Visite de pré-reprise
@@ -15690,6 +15720,7 @@ x La visite de reprise est faite par le médecin traitant ⇄ La visite de repri
 ~ Maladie due au métier : sur quelle liste s’appuie la reconnaissance ?
 ~ Quel texte donne la présomption d’origine professionnelle ?
 - Convention collective / Carnet de santé
+~ Affection, délai, travaux listés : quel document le médecin consulte-t-il ?
 
 @ r61-hst-x-cu1
 = Recherche d’une origine professionnelle : éléments du cursus laboris ? ⇒ Tous les postes occupés ; Postes anciens ; Fiches de données de sécurité
@@ -15734,6 +15765,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 ~ Maladie du travail absente des tableaux : qui tranche ?
 ~ Hors tableau, incapacité à {25|30} % : qui examine le dossier ?
 - Tribunal pénal / Conseil départemental
+~ Dépression liée au travail, incapacité estimée à 30 % : qui se prononce ?
 
 @ r61-v69-182-01
 = Salarié déclaré inapte : combien de temps l’employeur a-t-il avant de reprendre le salaire ? ⇒ 1 mois
@@ -15790,6 +15822,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 ~ Quel métal donne le liseré de Burton ?
 ~ Récupérateur de batteries, coliques et anémie : quel toxique ?
 - Nickel / Benzène / Monoxyde de carbone
+~ Fondeur de cristal, ventre douloureux, gencives bordées de gris : quel toxique ?
 
 @ r61-v70-182-09
 = Inaptitude après accident du travail : quelle indemnité de licenciement ? ⇒ Doublée
@@ -16293,6 +16326,7 @@ x Elle a lieu après trois ans de travail ⇄ Elle a lieu dans les 3 mois après
 ~ Par quelle action commence la hiérarchie de la prévention ?
 ~ Atelier au solvant cancérogène, un autre produit existe : par quoi commencer ?
 - Payer une prime / Alterner les équipes / Distribuer des gants
+~ Produit toxique remplaçable par de l’eau savonneuse : quelle étape de prévention ?
 
 @ r61-v70-183-23
 = Document unique : à quel rythme minimal le mettre à jour (11 salariés et plus) ? ⇒ Chaque année
@@ -16306,12 +16340,14 @@ x Elle a lieu après trois ans de travail ⇄ Elle a lieu dans les 3 mois après
 ~ Quel médecin signe l’avis d’aptitude ?
 ~ Embauché pour le désamiantage lundi : quel médecin doit le voir avant ?
 - Inspecteur du travail / Médecin agréé / Médecin-conseil
+~ Grutier embauché la semaine prochaine : qui peut dire s’il est apte ?
 
 @ r61-v70-183-25
 = Nouveau nom des services interentreprises depuis 2022 ? ⇒ SPSTI
 ~ Quel sigle remplace l’ancienne médecine du travail interentreprises ?
 ~ Petite entreprise de 8 salariés : à quel organisme doit-elle adhérer ?
 - DREETS / INRS / MSA
+~ Boulangerie, trois employés, suivi santé à organiser : à quel service adhérer ?
 
 @ r61-v70-183-26
 = Prévention primaire en entreprise : quel exemple ? ⇒ Capoter une machine bruyante
@@ -16325,6 +16361,7 @@ x Elle a lieu après trois ans de travail ⇄ Elle a lieu dans les 3 mois après
 ~ Quelle solution prime sur le masque ?
 ~ Atelier de ponçage, masques distribués, air opaque : que manque-t-il ?
 - Affichage / Formation au sport / Visite annuelle
+~ Scierie bruyante, bouchons d’oreilles fournis : quelle mesure aurait dû passer avant ?
 
 @ r61-v70-183-28
 = Exposition aux rayonnements catégorie A : quel suivi du salarié ? ⇒ Suivi individuel renforcé
@@ -19135,6 +19172,7 @@ x Le traitement s’arrête dès la première semaine sans gêne ⇄ Le traiteme
 ~ Une narine bouchée qui saigne chez l’adulte : que craindre ?
 ~ Nez bouché d’un seul côté et sang : quelle maladie éliminer ?
 - Sinusite dentaire / Rhinite médicamenteuse
+~ Menuisier de 58 ans, narine gauche bouchée, mouchoir rosé : que craindre ?
 
 @ r61-as-w-diag-rev
 = Spirométrie : critère de réversibilité significative chez l’adulte ? ⇒ VEMS + 12 % et + 200 mL
@@ -19309,6 +19347,7 @@ x Les corticoïdes oraux sont le premier traitement de fond ⇄ Les corticoïdes
 ~ Allergie : que valent les tests ?
 ~ Prick-tests et IgE : tri du vrai et du faux.
 + Les antihistaminiques sont arrêtés avant un prick-test ⇄ Les antihistaminiques sont poursuivis pendant un prick-test
+~ « Mon test est positif, donc je suis allergique ? » : démêle le vrai du faux.
 
 @ r61-as-y-dg1
 = Diagnostics différentiels d’un asthme ? ⇒ Corps étranger ; Insuffisance cardiaque ; Dysfonction des cordes vocales
@@ -19649,6 +19688,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 ~ Que reflète une FeNO élevée chez un asthmatique ?
 ~ FeNO à 80 ppb : quel processus bronchique ?
 - Infection virale / Tabagisme actif / Volume résiduel
+~ Souffler dans un petit analyseur, 65 ppb : que mesure-t-on des bronches ?
 
 @ r61-v70-188-37
 = Jeune femme, stridor inspiratoire à l’effort, spirométrie normale : quel diagnostic ? ⇒ Dysfonction des cordes vocales
@@ -19835,6 +19875,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 ~ Quel examen d’imagerie unique accompagne le diagnostic d’asthme ?
 ~ Sibilants récents, spirométrie faite : quelle imagerie compléter ?
 - Abdomen sans préparation / Épaule / Crâne
+~ 24 ans, premier diagnostic d’asthme, jamais radiographié : quel cliché demander ?
 
 @ r61-v70-188-65
 = Contrôle de l’asthme selon le GINA : combien de critères évalue-t-on ? ⇒ 4
@@ -21018,6 +21059,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Quelle vascularite suit un asthme tardif ?
 ~ 44 ans, asthme depuis deux ans, pied tombant, éosinophiles à 5 G/L : quelle vascularite ?
 - Takayasu / Cryoglobulinémie / Kawasaki
+~ Asthme à 40 ans, sinusite, infiltrats, 6 G/L d’éosinophiles : quelle vascularite ?
 
 @ r61-v70-193-12
 = Fragments d’éosinophiles, livedo et rein après une artériographie : quel mécanisme ? ⇒ Embolies de cholestérol
@@ -21068,6 +21110,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Purpura par vascularite : que voit-on dans la bouche ?
 ~ Purpura infiltré des jambes : les muqueuses saignent-elles ?
 - Pétéchies du voile / Ulcères du palais
+~ Purpura palpable des chevilles, bouche examinée : quelle atteinte y attendre ?
 
 @ r61-vasc-f3-anca1
 = Vascularite et ANCA associés : appariez. ⇒ Appariement
@@ -21408,12 +21451,14 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ Suspicion de lupus : quel autoanticorps chercher en premier ?
 ~ Éruption malaire et douleurs articulaires : quel test sanguin de dépistage ?
 - ANCA / Anti-mitochondries
+~ 24 ans, joues rouges, genoux douloureux : quel test sanguin d’abord ?
 
 @ r61-lup-ov3-aan2
 = Polyarthrite, photosensibilité, AAN négatifs : probabilité d’un lupus ? ⇒ Diagnostic très improbable
 ~ Peut-on retenir un lupus avec des anticorps antinucléaires négatifs ?
 ~ Suspicion de lupus et AAN négatifs : que conclure ?
 - Certain si photosensibilité / Lupus débutant à traiter
+~ « Et si c’était un lupus ? », antinucléaires absents deux fois : quelle probabilité ?
 
 @ r61-lup-ov3-cl4
 = Néphropathie lupique, biopsie : prolifération endocapillaire diffuse. Classe ? ⇒ Classe IV
@@ -21563,12 +21608,14 @@ x Le soleil l’améliore ⇄ Le soleil peut l’aggraver
 ~ Antinucléaires élevés : quel anticorps confirme le mieux un lupus ?
 ~ Après des AAN positifs, quel dosage est très spécifique du lupus ?
 - Anti-TPO / Anti-muscle lisse
+~ Antinucléaires à 1/1280 homogènes : quel anticorps demander ensuite ?
 
 @ r61-lup-w-aan-seuil
 = AAN positifs à 1/160 chez une personne sans symptôme : interprétation ? ⇒ Non pathologique en soi
 ~ Sujet sain avec AAN à 1/160 : que lui dire ?
 ~ Faible taux d’antinucléaires découvert par hasard : quelle conclusion ?
 - Biopsie rénale nécessaire / Cancer probable
+~ Bilan de fatigue, AAN à 1/160, examen normal : que dire à la patiente ?
 
 @ r61-lup-w-bio-complement
 = Lupus en poussée rénale : évolution habituelle du complément ? ⇒ Abaissé
@@ -21616,12 +21663,14 @@ x Le soleil l’améliore ⇄ Le soleil peut l’aggraver
 ~ Comment un lupus évolue-t-il dans le temps ?
 ~ Lupus : quelle allure au fil des années ?
 - Une seule poussée dans la vie / Aggravation chaque été seulement
+~ « Vais-je avoir mal tout le temps ? », lupus récent : quelle évolution décrire ?
 
 @ r61-lup-w-histo-ifd
 = Lupus cutané : technique montrant des dépôts à la jonction dermo-épidermique ? ⇒ Immunofluorescence directe
 ~ Biopsie de peau et lupus : comment révèle-t-on les dépôts d’IgG ?
 ~ Quelle technique de biopsie montre une bande lupique ?
 - PCR sur tissu / Coloration de Ziehl
+~ Punch de peau envoyé congelé, soupçon de lupus : quelle technique ?
 
 @ r61-lup-w-livedo
 = Livedo à mailles ouvertes, irrégulières, non infiltré : association à rechercher ? ⇒ Anticorps antiphospholipides
@@ -21681,12 +21730,14 @@ x Le soleil l’améliore ⇄ Le soleil peut l’aggraver
 ~ Rougeur des joues respectant les plis du nez : comment l’appelle-t-on ?
 ~ Éruption en loup du lupus aigu : quel terme ?
 - Héliotrope / Érythrose alcoolique
+~ Rougeur en papillon sur le nez et les joues : quel nom latin ?
 
 @ r61-lup-w-vesp-soleil
 = Vespertilio : facteur déclenchant à éviter ? ⇒ Exposition solaire
 ~ Que doit fuir un patient lupique ayant une éruption du visage ?
 ~ Qu’est-ce qui réveille l’éruption malaire du lupus ?
 - Humidité / Produits laitiers
+~ Lupique de retour de la plage, joues en feu : qu’aurait-elle dû éviter ?
 
 @ r61-lup-w-visc-bu
 = Lupus : examen simple répété pour dépister une atteinte rénale ? ⇒ Bandelette urinaire
@@ -22033,6 +22084,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ IgG, IgA, IgM, C3 et C1q positifs sur un glomérule : quel nom d’aspect ?
 ~ Immunofluorescence d’un glomérule de lupus : que voit-on ?
 - Dépôts d’amylose / Lipides / C3 seul
+~ PBR d’une lupique, tous les marquages positifs : comment nommer cet aspect ?
 
 @ r61-v70-194-22
 = Lupus : quel organe surveiller sous hydroxychloroquine ? ⇒ Rétine
@@ -22591,6 +22643,7 @@ x Une atteinte d’un seul côté écarte le diagnostic ⇄ L’atteinte peut ê
 ~ Suspicion de Horton : quelle infection écarter avant les corticoïdes ?
 ~ Fièvre, CRP élevée, sujet âgé : quelle infection imite un Horton ?
 - Zona / Otite externe
+~ 78 ans, tête douloureuse, fièvre, souffle mitral nouveau : quelle infection écarter ?
 
 @ r61-acg-w-def-age
 = Âge minimal habituel pour évoquer une artérite à cellules géantes ? ⇒ 50 ans
@@ -24544,12 +24597,14 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Quel dépôt donne une arthrite du sujet très âgé alité ?
 ~ Fracture opérée il y a trois jours, poignet rouge, 38 °C : quel cristal attendre ?
 - Cholestérol / Cystine / Phosphate ammoniacal
+~ 88 ans, ménisques opaques à la radiographie, genou gonflé à l’hôpital : quel cristal ?
 
 @ r61-v70-198-11
 = Cristaux d’urate : quelle forme au microscope ? ⇒ Aiguilles à bouts pointus
 ~ Quel aspect ont les cristaux de goutte ?
 ~ Ponction du gros orteil : que voir en lumière polarisée ?
 - Hexagones / Enveloppes / Cubes
+~ Liquide de cheville, cristaux jaunes parallèles à l’axe : quelle forme ont-ils ?
 
 @ r61-v70-198-12
 = Liquide de crise goutteuse : quelle cellularité ? ⇒ > 2 000, à neutrophiles
@@ -33727,6 +33782,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Aplasie fébrile à haut risque : quel antibiotique d’emblée ?
 ~ Neutropénie profonde et fièvre : que perfuser sans attendre ?
 - Macrolide IV / Pénicilline G IV / Antifongique seul
+~ J9 d’une induction de leucémie, 39 °C, aucun foyer : quelle classe perfuser ?
 
 @ r61-gale-w-trt
 = Gale commune de l’adulte : traitement oral ? ⇒ Ivermectine
@@ -33739,6 +33795,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel gaz naturel irradie le plus les Français ?
 ~ Première source naturelle d’exposition aux rayonnements ?
 - Ozone / Uranium des aliments / Argon de l’air
+~ Maison en granit du Limousin, cave mal ventilée : quel rayonnement naturel ?
 
 @ r61-irb-w-reeval-delai
 = Pneumonie traitée en ville : délai de réévaluation clinique ? ⇒ 48 à 72 heures
@@ -34444,6 +34501,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que dépister chez un adulte atteint de dermatomyosite ?
 ~ Papules de Gottron et déficit des ceintures à 62 ans : quel bilan étiologique prioritaire ?
 - Diabète / Hépatite auto-immune / Hyperthyroïdie
+~ Paupières lilas, CPK à 3 000, 66 ans : que chercher par scanner et examens ciblés ?
 
 @ r61-v71-194-01
 = Syndrome des antiphospholipides avec thrombose : quel anticoagulant au long cours ? ⇒ Antivitamine K
@@ -34518,6 +34576,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que mélanger au LCR pour voir un cryptocoque au microscope ?
 ~ VIH à 40 CD4, céphalées fébriles : quelle préparation du LCR demander pour un champignon ?
 - Giemsa / Acide périodique de Schiff / Safranine
+~ Ponction lombaire d’un patient sida, halo clair autour des levures : quel réactif ?
 
 @ r61-v71-178-03
 = Ebola : pendant combien de jours surveiller une personne exposée ? ⇒ 21 jours
@@ -36189,6 +36248,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle méningite se traite pendant trois semaines ?
 ~ 81 ans, paralysie d’un nerf crânien, LCR à lymphocytes, bacille à Gram positif : quel germe ?
 - Streptocoque A / Leptospire / Gonocoque
+~ Greffé, méningite à bacille à Gram positif, trois semaines de perfusion : quel germe ?
 
 @ r61-v71-151-06
 = Quel antibiotique ajoute-t-on au méropénem dans une méningite postopératoire ? ⇒ Vancomycine
@@ -36507,6 +36567,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel métal laisse un liseré bleu-gris sur les gencives ?
 ~ Décapeur de vieilles peintures, douleurs du ventre, anémie, gencives ardoisées : quel métal ?
 - Manganèse / Thallium / Nickel
+~ Céramiste, constipation, anémie à hématies ponctuées : quel métal ?
 
 @ r61-v71-182-07
 = Quelle instance examine une maladie du travail absente des tableaux ? ⇒ Comité régional (CRRMP)

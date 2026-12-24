@@ -1985,6 +1985,7 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Protéines sur créatinine urinaires : jusqu’où est-ce normal ?
 ~ Quel rapport protéinurie/créatininurie ne pas dépasser ?
 - 50 mg/mmol / 100 mg/mmol
+~ Échantillon d’urine rendu à 12 mg/mmol de protéines : quelle limite sert de repère ?
 
 @ r61-snep-w-comp1
 = Syndrome néphrotique : complication thrombotique classique ? ⇒ Thrombose de la veine rénale
@@ -2026,24 +2027,28 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Myélome : quelle protéine urinaire échappe à la bandelette ?
 ~ Bandelette négative mais protéinurie dosée élevée : quelle protéine suspecter ?
 - Fibrinogène / Hémoglobine
+~ Bandelette muette, 4 g par jour au dosage, douleurs osseuses : quelle protéine ?
 
 @ r61-snep-w-meth2
 = Protéinurie : examen qui précise sa nature glomérulaire ou tubulaire ? ⇒ Électrophorèse des protéines urinaires
 ~ Comment savoir si une protéinurie vient du glomérule ou du tubule ?
 ~ Protéinurie confirmée : quel examen en donne la composition ?
 - Cystoscopie / Clairance de l’eau libre
+~ 2 g de protéinurie par jour : quel examen dira si l’albumine domine ?
 
 @ r61-snep-w-path
 = Protéinurie à 0,5 g/24 h sur 2 dosages : signification ? ⇒ Protéinurie pathologique
 ~ Deux dosages à 0,5 g de protéines par jour dans les urines : est-ce normal ?
 ~ Protéinurie confirmée à 0,5 g/24 h : comment la juger ?
 - Protéinurie orthostatique certaine / Insuffisance rénale terminale
+~ 0,5 g de protéines urinaires par jour, deux fois : que conclure ?
 
 @ r61-snep-w-phys
 = Albuminurie physiologique chez l’adulte : limite ? ⇒ < 30 mg/24 h
 ~ Albumine dans les urines : jusqu’où est-ce normal ?
 ~ Albuminurie de 24 heures : quelle limite chez un sujet sain ?
 - < 3 mg/24 h / < 150 mg/24 h
+~ « 18 mg d’albumine par jour, docteur, est-ce grave ? » : quelle limite citer ?
 
 @ r61-snep-y-co1
 = Infections au cours du syndrome néphrotique : vrai ou faux ? ⇒ Vrai
@@ -2154,6 +2159,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Quel recueil normalise une protéinurie liée à la station debout ?
 ~ Lycéen sain, protéines à la visite de l’après-midi : quel échantillon contrôler ?
 - Le dernier du soir / Celui d’après repas / Celui d’après douche froide
+~ 16 ans, protéines le soir après le sport, rien au lit : quel recueil est négatif ?
 
 @ r61-v70-259-10
 = Protéinurie transitoire : quelle situation banale en est la cause ? ⇒ Fièvre ou effort
@@ -3704,6 +3710,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Rein malade au stade 3 : quel organe tue en premier ?
 ~ DFG à {32-55} mL/min : quelle cause de décès domine ?
 - Cancer / Dénutrition
+~ « Finirai-je en dialyse ? », DFG à 40 : de quoi meurt-on plutôt à ce stade ?
 
 @ r61-irc-v2-duree
 = Durée minimale des anomalies pour définir une maladie rénale chronique ? ⇒ 3 mois
@@ -3817,6 +3824,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ DFG à {6-14} mL/min : quel stade ?
 ~ Dernier stade de la MRC : lequel ?
 - Stade 1 / Stade 3a
+~ DFG à 11, nausées, fistule prête : quel stade écrire ?
 
 @ r61-irc-z-ag2
 = MRC sous IEC, diarrhée profuse : conduite vis-à-vis de l’IEC ? ⇒ Suspension temporaire
@@ -4292,6 +4300,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Colique néphrétique : où descend la douleur ?
 ~ Du flanc vers où irradie une colique néphrétique ?
 - Vers la nuque / Vers le mollet
+~ Il se tord de douleur, main sur le flanc : jusqu’où descend-elle ?
 
 @ r61-lith-w-def
 = Colique néphrétique : mécanisme de la douleur ? ⇒ Distension aiguë de la voie excrétrice
@@ -4389,6 +4398,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Quel délai attendre avant le bilan métabolique ?
 ~ Calcul expulsé hier, veut « tout doser tout de suite » : quand recueillir ?
 - Dès la première miction / À jeun de trois jours / Sous perfusion
+~ Troisième calcul en deux ans, crise finie ce matin : pour quand fixer le recueil ?
 
 @ r61-v70-265-12
 = Calculs, hypercalciurie et calcémie normale : quelle cause est la plus fréquente ? ⇒ Idiopathique
@@ -4718,6 +4728,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Acidose hyperchlorémique, trou anionique urinaire négatif : quelle origine ?
 ~ Le rein compense bien, l’acidose vient d’ailleurs : d’où ?
 - Insuffisance rénale terminale / Vomissements abondants
+~ Selles profuses, pH à 7,25, chlore à 115 : d’où vient l’acidose ?
 
 @ r61-ab-s-ta2
 = Acidose métabolique à trou anionique augmenté, éthylisme, troubles visuels : toxique ? ⇒ Méthanol
@@ -4940,6 +4951,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Pourquoi les veines du crâne se déchirent-elles quand le sodium monte vite ?
 ~ Sodium trop haut et saignement sous-dural : par quel mécanisme ?
 - Vasospasme / Hypertension intracrânienne par hydrocéphalie
+~ Na+ passé de 140 à 170 en un jour, veines corticales arrachées : quel mécanisme ?
 
 @ r61-el-f-k1
 = Kaliémie à 6,2 mmol/L, ECG normal, prélèvement difficile : conduite ? ⇒ Recontrôler sans garrot
@@ -5354,6 +5366,7 @@ x Elle vient en général d’un excès de sel mangé ⇄ Elle vient en généra
 ~ Le sodium monte en quelques heures : quel accident cérébral craindre ?
 ~ Cerveau rétracté par l’hypernatrémie : quelle lésion en résulte ?
 - Encéphalite herpétique / Engagement par œdème diffus
+~ Sérum salé hypertonique par erreur, coma : que craindre au scanner ?
 
 @ r61-el-v-hyperna-ttt
 = Hypernatrémie chronique : vitesse maximale de baisse de la natrémie ? ⇒ 10 mmol/L par 24 h
@@ -5534,6 +5547,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Sodium à {150-160}, urines abondantes et très diluées : cause ?
 ~ Il perd de l’eau pure par les reins, urines à {70-130} mOsm/kg : mécanisme ?
 - Diarrhée osmotique / Diurèse au glucose
+~ Opéré de l’hypophyse, 9 L d’urine claire, Na+ à 152 : quel diagnostic ?
 
 @ r61-el-w-hyperna-eau
 = Hypernatrémie chez un patient conscient et stable : voie de réhydratation privilégiée ? ⇒ Eau par voie orale
@@ -5894,6 +5908,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ SIADH probable : quelles maladies endocriniennes écarter avant ?
 ~ Sodium bas sans œdème : quelles pannes hormonales exclure ?
 - Déficit en GH et en prolactine / Hypercorticisme et acromégalie
+~ Natrémie à 124, volémie normale, avant d’écrire « SIADH » : quels dosages hormonaux ?
 
 @ r61-na-q-hypo2
 = Hyponatrémie avec œdèmes : causes à évoquer ? ⇒ Insuffisance cardiaque ; Cirrhose ; Syndrome néphrotique
@@ -6208,6 +6223,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel sens prend l’osmolalité du plasma quand le sodium dépasse 145 mmol/L ?
 ~ Na⁺ 158, vieille dame assoiffée : comment est l’osmolalité du plasma ?
 - Elle est imprévisible / Elle est indosable / Elle suit l’urée seule
+~ Na+ à 160 mmol/L : que montrerait l’osmomètre du laboratoire ?
 
 @ r61-v70-267-41
 = Hypernatrémie, urines à 750 mOsm/kg : quelle origine de la perte d’eau ? ⇒ Extrarénale
@@ -6305,6 +6321,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel mécanisme de protection fait défaut quand la natrémie s’élève longtemps ?
 ~ Résident alité, verre hors de portée, 158 mmol/L : quel signal n’a pu être suivi ?
 - Le sommeil / La faim / La coagulation
+~ Dément, 156 mmol/L de sodium, carafe pleine devant lui : quelle sensation fait défaut ?
 
 @ r61-v70-267-55
 = Gaz du sang : quel test clinique avant la ponction radiale ? ⇒ Test d’Allen
@@ -6808,6 +6825,7 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Corriger une calcémie de 2,70 mmol/L avec 25 g/L d’albumine : quel résultat ?
 ~ Albumine 25 g/L, calcium 2,70 mmol/L : quelle valeur corrigée ?
 - 2,55 mmol/L / 4,20 mmol/L
+~ Dénutri, albumine à 25 g/L, calcium à 2,70 : quelle est sa vraie calcémie ?
 
 @ r61-hca-v-ecg
 = Hypercalcémie sévère : anomalie ECG typique ? ⇒ QT raccourci
@@ -6849,6 +6867,7 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Au-dessus de quelle calcémie parler d’hypercalcémie ?
 ~ Calcium total trop élevé : à partir de combien ?
 - > 2,40 mmol/L / > 3,50 mmol/L
+~ Bilan systématique, « calcium trop haut » : quel seuil le laboratoire applique-t-il ?
 
 @ r61-hca-w-id2
 = Calcémie totale élevée avec albumine très élevée : examen à demander ? ⇒ Calcémie ionisée
@@ -8085,6 +8104,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quelle imagerie envisager quand une lombalgie devient chronique ?
 ~ Mal de dos depuis quatre mois malgré l’exercice : quel examen ?
 - Ostéodensitométrie / PET-scan / Électromyogramme
+~ Lumbago de février, toujours là en juin, rayons X normaux : quelle imagerie ?
 
 @ r61-v70-270-03
 = Lombalgie : quelle radiculalgie part de la racine L4 ? ⇒ Face antérieure de cuisse
@@ -8104,6 +8124,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quelle anomalie du corps vertébral date un tassement ?
 ~ 78 ans, douleur dorsale depuis dix jours, deux tassements : quel signe chercher ?
 - Ostéophyte / Angiome / Pincement
+~ Trois vertèbres tassées, une seule douloureuse : que montre la bonne à l’IRM ?
 
 # --- item 271 ---
 
@@ -13552,6 +13573,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Des poches dans le côlon, aucun symptôme : quel mot ?
 ~ Côlon plein de petits sacs, patient en forme : comment dit-on ?
 - Volvulus / Mégacôlon
+~ Coloscopie de dépistage : douze orifices sigmoïdiens, aucune plainte. Quel terme écrire ?
 
 @ r61-div-w-diag-tdm
 = Suspicion de diverticulite : examen de confirmation recommandé ? ⇒ Scanner abdominopelvien injecté
@@ -13913,6 +13935,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Bébé qui pleure et vomit, boule dure à l’aine : que craindre ?
 ~ Boule inguinale devenue dure chez un nourrisson qui vomit : quel diagnostic ?
 - Abcès de la fesse / Hématome du cordon
+~ 4 mois, ne tète plus depuis midi, aine droite tendue et rouge : quel diagnostic ?
 
 @ r61-hern-h3-etr1
 = Hernie étranglée : signes cliniques ? ⇒ Tuméfaction douloureuse irréductible ; Arrêt des matières et des gaz ; Refus du biberon chez le nourrisson
@@ -15174,12 +15197,14 @@ x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste apr�
 ~ Quelle enzyme rallonge les bouts de chromosomes ?
 ~ Culture tumorale qui se divise sans fin : quelle enzyme est réactivée ?
 - Amylase / Lipase / Caspase
+~ Chromosomes usés mais divisions sans limite : quelle enzyme s’est réveillée ?
 
 @ r61-v70-291-19
 = Effet Warburg : quel métabolisme privilégie la tumeur ? ⇒ Glycolyse
 ~ Quelle voie énergétique explique la fixation du FDG ?
 ~ Nodule très fixant à la TEP : quelle voie est accrue ?
 - Néoglucogenèse / Uréogenèse / Bêta-oxydation
+~ Tumeur gourmande en glucose malgré l’oxygène présent : quelle voie utilise-t-elle ?
 
 @ r61-v70-291-20
 = Gène suppresseur de tumeur : combien d’allèles à inactiver ? ⇒ Deux
@@ -15207,6 +15232,7 @@ x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste apr�
 ~ Quelle famille de médicaments vise ce réarrangement ?
 ~ 41 ans, jamais fumé, métastases cérébrales, ALK positif : quelle famille ?
 - Anti-CD20 / Hormonothérapie / Interféron
+~ Alectinib prescrit pour un adénocarcinome bronchique : à quelle famille appartient-il ?
 
 # --- item 292 ---
 
@@ -15312,12 +15338,14 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Que reste-t-il après une résection classée R1 ?
 ~ Compte rendu : cellules tumorales sur la tranche : quelle signification ?
 - Curage incomplet / Tumeur bénigne / Pièce perdue
+~ « R1 » en gras sur le compte rendu, le patient s’inquiète : que reste-t-il ?
 
 @ r61-v70-292-07
 = Examen extemporané : pendant quel temps le demande-t-on ? ⇒ L’intervention
 ~ À quel moment le pathologiste rend-il cet avis rapide ?
 ~ Nodule ovarien, geste à adapter tout de suite : à quel moment l’analyse ?
 - La biopsie de contrôle / Le dépistage / L’autopsie
+~ Le chirurgien attend, gants aux mains, l’appel du pathologiste : quand a lieu cet examen ?
 
 @ r61-v70-292-08
 = Hippocratisme digital récent : quel cancer chercher ? ⇒ Bronchique
@@ -15336,6 +15364,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Quel dosage sanguin tumoral est recommandé chez tous après 50 ans ?
 ~ Demande « une prise de sang pour tous les cancers » : quel marqueur prescrire ?
 - CA 125 / AFP / CA 15-3
+~ « Mon voisin a fait doser son ACE, moi aussi ? », homme sain : quel marqueur doser ?
 
 @ r61-v70-292-11
 = TNM : que signifie Tis ? ⇒ Carcinome in situ
@@ -16398,6 +16427,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Quel médicament contre la douleur peut faire disparaître les neutrophiles ?
 ~ Neutrophiles à zéro après un antalgique étranger : lequel ?
 - Néfopam / Codéine
+~ Retour d’Espagne, « Nolotil » pris une semaine, angine nécrotique : quelle molécule ?
 
 @ r61-agra-w-def
 = Agranulocytose : seuil de polynucléaires neutrophiles ? ⇒ < 0,5 G/L
@@ -25529,12 +25559,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Coloscopie d’apparence normale pour diarrhée chronique : que prélever ?
 ~ Colite microscopique possible, muqueuse normale : quel geste ?
 - Polypectomie de principe / Recherche de sang occulte / Frottis anal
+~ 68 ans, dix selles liquides, muqueuse rose et lisse : que ne pas oublier ?
 
 @ r61-sii-w-colo
 = Troubles du transit évocateurs de SII : âge imposant une coloscopie ? ⇒ Après 50 ans
 ~ À partir de quel âge explorer le côlon devant un SII récent ?
 ~ SII suspecté : seuil d’âge justifiant une coloscopie ?
 - Après 18 ans / Après 70 ans / Après 25 ans
+~ Ballonnements et diarrhée nouveaux chez un homme de 56 ans : quel âge change la conduite ?
 
 @ r61-irc-w-protid-risque
 = Risque d’une restriction protidique trop stricte dans la MRC ? ⇒ Dénutrition
@@ -25565,12 +25597,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quels types de Bristol dominent dans le SII diarrhéique ?
 ~ SII-D : quelle consistance de selles sur l’échelle de Bristol ?
 - 2-3 / 3-5 / 1 et 7 à parts égales
+~ Planche de sept dessins de selles, SII diarrhéique : lesquels montre-t-il ?
 
 @ r61-sii-w-def
 = SII : définition du sous-type à prédominance diarrhéique (Rome IV) ? ⇒ Selles liquides > 25 % des jours
 ~ Rome IV : comment classer un SII en forme diarrhéique ?
 ~ Sur quel critère de selles repose le SII diarrhéique ?
 - Plus de 10 selles par jour / Selles sanglantes répétées / Selles liquides 1 jour par mois
+~ De la bouillie un jour sur trois dans les toilettes : quel critère de Rome ?
 
 @ r61-snep-e-aco1
 = Syndrome néphrotique de l’adulte : albuminémie faisant discuter une anticoagulation préventive ? ⇒ < 20-25 g/L
@@ -25595,18 +25629,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel syndrome familial favorise côlon et endomètre ?
 ~ Cancer de l’endomètre à 45 ans et cancers coliques familiaux : syndrome ?
 - Syndrome de Peutz-Jeghers / Syndrome de Cowden / Néoplasie endocrinienne multiple
+~ Endomètre à 44 ans, père et oncle opérés du côlon : quel syndrome ?
 
 @ r61-colu-v-tamox
 = Traitement augmentant le risque de cancer de l’endomètre ? ⇒ Tamoxifène
 ~ Quel anti-estrogène du sein stimule l’endomètre ?
 ~ Métrorragies sous traitement d’un cancer du sein : quel médicament en cause ?
 - Trastuzumab / Létrozole / Progestérone micronisée
+~ Sein traité depuis trois ans, un peu de sang au fond de culotte : quel comprimé ?
 
 @ r61-colu-w-endo-fdr
 = Cancer de l’endomètre : facteur de risque principal ? ⇒ Obésité
 ~ Quel terrain favorise le cancer de l’endomètre ?
 ~ Femme ménopausée : principal facteur métabolique de cancer de l’endomètre ?
 - Maigreur / Allaitement prolongé / Ménopause précoce
+~ IMC à 41, ménopausée, muqueuse utérine épaisse : quel facteur a joué ?
 
 @ r61-lith-m-str1
 = Calcul coralliforme de struvite : germe ? ⇒ Proteus
@@ -28810,12 +28847,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel résultat urinaire évite une opération inutile de la parathyroïde ?
 ~ Trois générations à 2,7 mmol/L, aucun calcul : que chercher dans les urines ?
 - Natriurèse nulle / Hématurie / Cristaux de cystine
+~ PTH normale haute, sœur au même bilan sanguin : quel résultat urinaire attendre ?
 
 @ r61-v71-268-05
 = Granulomes et calcium haut : quelle hormone est produite en excès ? ⇒ Calcitriol
 ~ Que fabriquent les macrophages d’une sarcoïdose ?
 ~ Sarcoïdose, retour de plage, calcium à 2,95, PTH basse : quelle hormone en excès ?
 - Cortisol / Rénine / Thyroxine
+~ Ganglions du médiastin, uvéite, calcium élevé après l’été : quelle vitamine active ?
 
 @ r61-v71-265-13
 = Calculs plus fréquents l’été : quelle est l’explication ? ⇒ Déshydratation

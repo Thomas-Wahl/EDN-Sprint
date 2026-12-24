@@ -1303,6 +1303,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ À 8 mois il ne prend qu’avec une main : que penser ?
 ~ Nourrisson qui délaisse une main : comment l’interpréter ?
 - Signe de fatigue / Trait familial bénin
+~ « Il est déjà gaucher à 7 mois », dit fièrement sa mère : que penser ?
 
 @ r61-dpm-s2-ale1
 = Signes d’alerte du développement entre 2 et 6 ans ? ⇒ Pas d’association de deux mots à 2 ans ; Escaliers impossibles à 3 ans ; Difficultés relationnelles ; Régression des acquis
@@ -1341,6 +1342,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Bébé à la tête molle : à partir de quel âge s’inquiéter ?
 ~ Tenue de tête absente : quel âge limite ?
 - 6 semaines / 7 mois
+~ Bébé tiré assis, la tête tombe en arrière : jusqu’à quel âge est-ce admis ?
 
 @ r61-dpm-w-nour
 = Âge habituel de la station assise sans appui ? ⇒ ≈ 9 mois
@@ -1572,6 +1574,7 @@ x Jouer à le faire sauter sur les genoux suffit ⇄ Le jeu habituel ne provoque
 ~ Quelle maladie métabolique peut imiter un bébé secoué ?
 ~ Saignement sous-dural et macrocrânie : quelle maladie métabolique exclure ?
 - Maladie de Wilson / Hémochromatose
+~ Grand périmètre crânien, sous-dural, mouvements dystoniques à 9 mois : quelle maladie écarter ?
 
 @ r61-bbs-v-def
 = Syndrome du bébé secoué : vrai ou faux ? ⇒ Traumatisme crânien par secouement violent
@@ -2864,6 +2867,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quelle conduite d’un enfant doit faire penser à un abus ?
 ~ 5 ans, mime un rapport avec sa poupée et y force un camarade : quel signal ?
 - Ami imaginaire / Question sur les naissances / Refus des légumes
+~ 4 ans, demande à la maîtresse de lui toucher le sexe : quel type de comportement ?
 
 @ r61-v70-057-62
 = Examen d’un enfant suspect de sévices : quelle partie de la bouche inspecter ? ⇒ Frein de lèvre
@@ -4351,6 +4355,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 ~ Il croit que ses pensées passent à la radio : quel signe ?
 ~ Les autres « entendent » ses pensées : quel terme ?
 - Écholalie / Fuite des idées
+~ « Le bus entier lit dans ma tête » : quel signe d’automatisme mental ?
 
 @ r61-scz-ov4-dx1
 = Délire, hallucinations et retrait depuis {7-14} mois : diagnostic ? ⇒ Schizophrénie
@@ -4364,6 +4369,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 ~ Il ne sort plus, ne parle plus, visage éteint : quel syndrome de la schizophrénie ?
 ~ Schizophrénie faite de retrait et de vide : quel syndrome ?
 - Syndrome maniaque / Syndrome confusionnel
+~ 26 ans, reste au lit, répond par oui ou non, visage figé : quel syndrome ?
 
 @ r61-scz-ov4-org1
 = Épisode psychotique aigu, crises convulsives, mouvements anormaux : diagnostic à évoquer ? ⇒ Encéphalite auto-immune
@@ -4420,6 +4426,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 ~ Des voix sans bruit, à l’intérieur de la tête : quel type d’hallucination ?
 ~ Hallucination qui ne passe par aucun sens : quel nom ?
 - Hypnagogique / Tactile
+~ « Ça me parle sans que je l’entende par l’oreille » : quel type d’hallucination ?
 
 @ r61-scz-s3-aki1
 = Syndrome négatif apparent chez un schizophrène traité : cause iatrogène à évoquer ? ⇒ Akinésie sous antipsychotique
@@ -4529,6 +4536,7 @@ x Une idée obsédante est vécue comme étrangère à soi ⇄ Une idée obséda
 ~ Syndrome fait d’apathie, repli et émoussement : que sais-tu ?
 ~ Syndrome déficitaire d’un schizophrène : vrai ou faux ?
 + Une dépression peut lui ressembler ⇄ Une manie peut lui ressembler
+~ « Il ne fait plus rien, rien ne le touche » : démêle le vrai du faux.
 
 @ r61-scz-v-positif-vf
 = Syndrome positif de la schizophrénie : vrai ou faux ? ⇒ Idées délirantes et hallucinations
@@ -4541,6 +4549,7 @@ x Une idée obsédante est vécue comme étrangère à soi ⇄ Une idée obséda
 ~ Patient schizophrène agité : quel médicament ajouter à l’antipsychotique ?
 ~ Agitation psychotique : quelle classe sédative associer ?
 - Inhibiteur de la recapture de la sérotonine / Bêtabloquant
+~ Schizophrène agité malgré la rispéridone, glycémie normale : quelle classe ajouter ?
 
 @ r61-scz-w-debut-aigu
 = Début de la schizophrénie : vrai ou faux ? ⇒ Début insidieux le plus fréquent
@@ -4582,12 +4591,14 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Réponses brèves et vides : quel symptôme négatif ?
 ~ Schizophrénie : le discours se tarit. Quel mot ?
 - Mutisme sélectif / Dysarthrie
+~ « Et votre semaine ? — Bien. — Et vos amis ? — Rien. » : quel signe négatif ?
 
 @ r61-scz-w-positif
 = Voix commentant ses actes, entendues de l’extérieur : type d’hallucination ? ⇒ Acoustico-verbale
 ~ Il entend ses voisins le commenter derrière le mur : quelle hallucination ?
 ~ Voix perçues dans l’espace, comme réelles : quel type ?
 - Gustative / Tactile
+~ Il se bouche les oreilles et insulte le plafond : quelle hallucination supposer ?
 
 @ r61-v69-063-01
 = Entendre ses propres pensées répétées à voix haute : quel symptôme ? ⇒ Écho de la pensée
@@ -4695,6 +4706,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Quel antipsychotique sédatif s’injecte en urgence chez un patient agité ?
 ~ Refus de la voie orale et agitation majeure : quelle injection ?
 - Méthylphénidate IM / Fluoxétine IV / Aripiprazole retard
+~ Aux urgences, il jette le comprimé et la chaise : que préparer dans la seringue ?
 
 @ r61-v70-063-14
 = Sentir des insectes courir sous la peau : quel type d’hallucination ? ⇒ Cénesthésique
@@ -4762,6 +4774,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Quel danger rechercher devant des hallucinations acoustico-verbales injonctives ?
 ~ « Elle me dit de sauter du pont » : que doit évaluer l’interne ?
 - Quotient intellectuel / Acouphènes / Mémoire de travail
+~ « La voix veut que je prenne le couteau » : quelle évaluation prime ?
 
 @ r61-v70-063-24
 = Avant un antipsychotique : quel intervalle de l’ECG mesurer ? ⇒ QT corrigé
@@ -5587,6 +5600,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Dépression qui revient : combien de temps de répit entre deux épisodes ?
 ~ Trouble dépressif récurrent : quelle rémission minimale entre les épisodes ?
 - 1 mois / 6 mois
+~ Deux dépressions en un an, six semaines d’accalmie : quel intervalle exige le diagnostic ?
 
 @ r61-isrs
 = Classe d’antidépresseurs de première intention ? ⇒ ISRS
@@ -6055,6 +6069,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Il se lave les mains des heures par jour : quel diagnostic ?
 ~ Peur des microbes et rituels sans fin : quel trouble ?
 - Hypocondrie / Schizophrénie débutante
+~ Mains fissurées par le savon, craint la poignée de porte : quel diagnostic ?
 
 @ r61-p66-ov3-tspt1
 = Agression il y a {2-6} mois, cauchemars, évitement, hypervigilance : diagnostic ? ⇒ Trouble stress post-traumatique
@@ -6405,6 +6420,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Elle se coupe, craint l’abandon, change d’humeur vite : quelle personnalité ?
 ~ Relations intenses et instables, gestes impulsifs : quelle personnalité ?
 - Paranoïaque / Dépendante
+~ Trois ruptures en un mois, cicatrices aux avant-bras, colère : quelle personnalité ?
 
 @ r61-p66-w-semio-toc
 = Obsessions : caractère vécu par le patient ? ⇒ Intrusif et égodystone
@@ -6682,24 +6698,28 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quelle durée quotidienne des rituels fait le diagnostic ?
 ~ Vérifie le gaz, arrive en retard chaque matin : quelle durée minimale compter ?
 - Plus de 10 minutes / Plus de 6 heures / Plus de 24 heures
+~ « Je vérifie ma porte vingt minutes chaque jour » : quel seuil quotidien retenir ?
 
 @ r61-v70-066-28
 = TOC : quelle compulsion purement mentale ? ⇒ Compter dans sa tête
 ~ Quel rituel ne se voit pas de l’extérieur ?
 ~ Reste figé, répète des chiffres pour qu’il n’arrive rien : quel rituel ?
 - Aligner / Se gratter / Vérifier la porte
+~ Immobile, il murmure des nombres pour protéger sa famille : quelle compulsion ?
 
 @ r61-v70-066-29
 = TOC et personnalité obsessionnelle : quelle différence ? ⇒ Souffrance ressentie
 ~ Quel vécu sépare le trouble du simple perfectionnisme ?
 ~ Perfectionniste fier de l’être, sans rituel : que lui manque-t-il pour un TOC ?
 - Intelligence / Fatigue / Colère
+~ Comptable très ordonné, agacé qu’on parle de maladie : quel élément du TOC est absent ?
 
 @ r61-v70-066-30
 = Trouble obsessionnel compulsif : qu’est-ce qui le distingue de la personnalité obsessionnelle ? ⇒ Symptômes jugés absurdes
 ~ Quel vécu du patient oriente vers un vrai TOC ?
 ~ « Je sais que c’est idiot, mais je revérifie vingt fois » : quel élément distingue ?
 - Goût du rangement / Avarice / Ponctualité
+~ « C’est ridicule, mais sinon j’angoisse » : quel recul a-t-il sur ses gestes ?
 
 @ r61-v70-066-31
 = TSPT : quel antécédent augmente le plus le risque de le développer ? ⇒ Traumatisme antérieur
@@ -6782,6 +6802,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quelle limite d’âge pour la version préscolaire du DSM-5 ?
 ~ Accident il y a deux mois, le rejoue avec ses petites voitures : quelle limite d’âge ?
 - 10 ans / 2 ans / 14 ans
+~ 5 ans, cauchemars depuis l’incendie, grille préscolaire du DSM : quelle limite d’âge ?
 
 @ r61-v70-066-44
 = Après un attentat : quelle pratique immédiate est déconseillée ? ⇒ Débriefing psychologique systématique
@@ -7007,6 +7028,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Répondre avant la fin de la question : quelle dimension du TDAH ?
 ~ Enfant qui agit sans réfléchir et interrompt les autres : quel symptôme ?
 - Anxiété / Dyspraxie
+~ Dans la file du toboggan, il pousse tout le monde : quel symptôme du TDAH ?
 
 @ r61-tnd-v-tdah
 = Trouble déficit de l’attention avec hyperactivité : vrai ou faux ? ⇒ Plusieurs milieux, avant 12 ans
@@ -7021,6 +7043,7 @@ x Une IRM confirme le trouble ⇄ Le trouble se reconnaît à l’entretien
 ~ Nourrisson qui ne pointe pas et ne se retourne pas à son nom : que faire ?
 ~ Signes d’alerte d’autisme à 18 mois : quelle décision ?
 - Traitement par mélatonine / Contrôle à l’entrée en maternelle
+~ 18 mois, évite le regard, trois « oui » au M-CHAT : attendre ou agir ?
 
 @ r61-tnd-w-age
 = Absence de mots à 18 mois : signification ? ⇒ Signe d’alerte
@@ -7053,48 +7076,56 @@ x Une IRM confirme le trouble ⇄ Le trouble se reconnaît à l’entretien
 ~ Autour de quels symptômes s’organise le TDAH ?
 ~ TDAH : quelle triade symptomatique ?
 - Tristesse, repli, insomnie / Obsessions, compulsions, rituels
+~ Rêveur, remuant, coupe la parole : quelles sont les trois dimensions du TDAH ?
 
 @ r61-tnd-w-tdah2
 = TDAH (DSM-5) : âge d’apparition des symptômes ? ⇒ Avant 12 ans
 ~ Avant quel âge les symptômes du TDAH doivent-ils exister ?
 ~ TDAH : quelle borne d’âge pour le début des signes ?
 - Avant 6 mois / Avant 25 ans
+~ Adulte « distrait depuis l’enfance » : quelle limite d’âge pour les premiers signes ?
 
 @ r61-tnd-w-tdah3
 = TDAH : nombre minimal de contextes où les symptômes sont présents ? ⇒ Deux
 ~ TDAH : dans combien de lieux de vie faut-il retrouver les symptômes ?
 ~ Maison, école, loisirs : combien de contextes exige le diagnostic de TDAH ?
 - Cinq / Aucun contexte précis
+~ Intenable en classe et au judo : combien de contextes le DSM exige-t-il ?
 
 @ r61-tnd-w-tsa1
 = TSA : signe d’alerte à 12 mois ? ⇒ Absence de pointage proto-déclaratif
 ~ Quel comportement absent à 1 an doit faire évoquer un autisme ?
 ~ Autisme : que manque-t-il au nourrisson de 12 mois ?
 - Absence de propreté / Absence de phrases
+~ 12 mois, ne montre pas l’avion à sa mère : quel signe d’alerte ?
 
 @ r61-tnd-w-tsa2
 = TSA : signe d’alerte quel que soit l’âge ? ⇒ Régression du langage
 ~ Perdre des mots déjà acquis : quel signal d’alerte d’autisme est-ce ?
 ~ Autisme : quel changement impose une consultation à tout âge ?
 - Énurésie nocturne à 4 ans / Ami imaginaire
+~ 22 mois, disait « maman », ne dit plus rien : quel signe d’alerte ?
 
 @ r61-tnd-w-tsa3
 = TSA : exemple de particularité sensorielle ? ⇒ Hypersensibilité aux bruits
 ~ Comment les troubles sensoriels de l’autisme se manifestent-ils ?
 ~ Quelle réaction sensorielle est typique d’un enfant autiste ?
 - Anosmie congénitale / Diplopie
+~ 5 ans, hurle quand l’aspirateur démarre, autiste : quelle particularité ?
 
 @ r61-tnd-w-tsa4
 = TSA : sex-ratio habituel ? ⇒ ≈ 3 garçons pour 1 fille
 ~ Autisme : combien de garçons pour une fille ?
 ~ Répartition garçons-filles dans l’autisme ?
 - ≈ 1 garçon pour 2 filles / ≈ 30 garçons pour 1 fille
+~ Centre de dépistage de l’autisme, 40 dossiers : quel sex-ratio attendre ?
 
 @ r61-tnd-w-tsa5
 = Suspicion de TSA : examen sensoriel à faire systématiquement ? ⇒ Bilan auditif
 ~ Enfant sans réponse à son prénom : quel examen avant de conclure à l’autisme ?
 ~ Bilan d’un autisme : quel sens faut-il toujours tester ?
 - Épreuves vestibulaires / Test olfactif
+~ 2 ans, ne se retourne pas quand on l’appelle : quel sens vérifier ?
 
 @ r61-tnd-x-td1
 = Critères pour retenir un TDAH : vrai ou faux ? ⇒ Vrai
@@ -7119,6 +7150,7 @@ x Un seul milieu de vie suffit ⇄ Au moins deux milieux de vie sont touchés
 ~ Enfant inattentif chez lui mais jamais à l’école : que rechercher ?
 ~ Agitation limitée à un seul lieu de vie : quelle orientation ?
 - Épilepsie-absences / Hyperthyroïdie
+~ Infernal chez sa mère, attentif en classe et au foot : que chercher ?
 
 @ r61-tnd-x-td5
 = TDAH : durée minimale des symptômes (mois) ? ⇒ 6
@@ -7206,6 +7238,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Garçon autiste et déficient : quel syndrome héréditaire tester ?
 ~ Avec la puce à ADN, quel syndrome recherche-t-on dans un TSA ?
 - Maladie de Marfan / Maladie de Steinert / Hémochromatose
+~ Autisme, oncle maternel déficient, grandes oreilles : quel syndrome tester ?
 
 @ r61-v70-067-01
 = Autisme : comment se présente souvent le contact par le regard ? ⇒ Fuyant
@@ -7330,6 +7363,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quelle est l’héritabilité du TDAH ?
 ~ Dans le TDAH, quel est le poids des gènes ?
 - ≈ 2 % / ≈ 15 % / ≈ 40 %
+~ « Son père était pareil » : quelle part des gènes dans le TDAH ?
 
 @ r61-v70-067-21
 = Enfant qui ne montre rien du doigt : à quel âge est-ce une alerte d’autisme ? ⇒ 18 mois
@@ -8904,6 +8938,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Coma profond par benzodiazépines : quel antidote ?
 ~ Quel produit réveille un surdosage en benzodiazépines ?
 - Hydroxocobalamine / Atropine
+~ 34 ans, Glasgow 5, diazépam seul, pas d’épilepsie : quel antidote discuter ?
 
 @ r61-psyt-w-hyp-bu
 = Prescription de zolpidem : règle réglementaire particulière ? ⇒ Ordonnance sécurisée
@@ -9482,6 +9517,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Que ressent souvent un fumeur qui arrête ?
 ~ Manque de nicotine : quel signe attendre ?
 - Tachycardie permanente / Perte de poids
+~ Troisième jour sans cigarette, il crie sur ses enfants : quel symptôme de sevrage ?
 
 @ r61-taba-w-tis
 = Tabac info service : prestation proposée ? ⇒ Accompagnement par un tabacologue
@@ -9733,6 +9769,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quel neuroleptique voit son taux grimper après le sevrage tabagique ?
 ~ Schizophrène résistant, arrête ses trente cigarettes, somnolent : quel médicament doser ?
 - Aripiprazole / Palipéridone / Lurasidone
+~ Hospitalisé en service non-fumeur, il bave et s’endort : quel psychotrope doser ?
 
 @ r61-v70-075-36
 = Bupropion : quel antécédent le contre-indique ? ⇒ Épilepsie
@@ -9876,6 +9913,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Après arrêt de l’alcool, en combien de temps les GGT se normalisent-elles ?
 ~ Abstinence : quand les gamma-GT reviennent-elles à la normale ?
 - 24 heures / 2 ans
+~ Sevré le 1er janvier, GGT à 300 : quand les revoir normales ?
 
 @ r61-alc-f-rep1
 = Repère de consommation d’alcool pendant la grossesse ? ⇒ Zéro alcool
@@ -10153,12 +10191,14 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 ~ AUDIT-C : que sais-tu ?
 ~ Questionnaire bref sur l’alcool : tri du vrai et du faux.
 + Il porte sur les 12 derniers mois ⇄ Il porte sur les 7 derniers jours
+~ Le médecin vous interroge vite sur vos verres : démêle le vrai du faux.
 
 @ r61-alc-w-categories
 = Consommation au-delà des repères sans dommage actuel : catégorie ? ⇒ Usage à risque
 ~ Boire plus que les repères sans complication : comment nommer cet usage ?
 ~ Consommateur d’alcool encore indemne mais au-dessus des seuils : quel stade ?
 - Abstinence primaire / Usage simple
+~ Quinze verres par semaine, foie et vie sociale intacts : quelle catégorie ?
 
 @ r61-alc-w-cim-nocif
 = Critères CIM-11 de l’alcool : vrai ou faux ? ⇒ Dépendance : perte de contrôle, priorité, signes physiques
@@ -10196,6 +10236,7 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 ~ Quel marqueur sanguin désigne le mieux un excès chronique d’alcool ?
 ~ Alcool : quel dosage est moins souvent faussé par une autre maladie ?
 - Éthanolémie du matin / Ferritinémie
+~ VGM et GGT élevés, traitement antiépileptique en cours : quel marqueur est plus fiable ?
 
 @ r61-alc-w-motiv-reflet
 = Entretien motivationnel en addictologie : vrai ou faux ? ⇒ Questions ouvertes, reflets, valorisation
@@ -10384,6 +10425,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Combien de temps après boire l’éthylglucuronide reste-t-il positif ?
 ~ Fenêtre de détection de l’éthylglucuronide dans les urines ?
 - ≈ 3 mois / ≈ 1 mois / ≈ 6 mois
+~ « Je n’ai pas bu depuis samedi », test urinaire mardi : quelle fenêtre couvre-t-il ?
 
 @ r61-v70-076-13
 = Alcoolisme et dénutrition, nécrose du corps calleux : quelle maladie ? ⇒ Marchiafava-Bignami
@@ -10422,12 +10464,14 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Quel terme englobe toutes les consommations d’alcool problématiques ?
 ~ Trois verres chaque soir, bilan perturbé : dans quel cadre général classer ?
 - Tolérance / Abstinence / Sevrage
+~ Usage à risque, nocif, dépendance : sous quel terme les réunir ?
 
 @ r61-v70-076-19
 = Trouble de l’usage (DSM-5) : combien de critères au total ? ⇒ 11
 ~ Combien de critères compte le trouble de l’usage du DSM-5 ?
 ~ Liste du DSM-5 à cocher en consultation d’addictologie : combien d’items ?
 - 7 / 15 / 4
+~ Six cases cochées sur la grille du DSM-5 pour l’alcool : sur combien ?
 
 @ r61-v70-076-20
 = Alcoolisme : par combien le risque de suicide est-il multiplié ? ⇒ ≈ 10
@@ -10504,6 +10548,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Quelle durée le DSM-5 retient-il pour repérer les critères ?
 ~ Buveur interrogé sur ses habitudes : jusqu’à quand remonter pour coter ?
 - La vie entière / 5 ans / 6 semaines
+~ Buveur repenti depuis deux ans : quelle période le DSM-5 examine-t-il ?
 
 @ r61-v70-076-31
 = CIM-11 : quel signe physiologique appartient à la dépendance ? ⇒ Tolérance
@@ -10531,12 +10576,14 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Sur quels principes repose ce mouvement ?
 ~ Rechute après cure, ne veut pas de psychiatre : quel principe fonde ce groupe ?
 - Hypnose / Punition / Diète
+~ Réunion du soir, jetons, parrain : quel principe unit ce groupe ?
 
 @ r61-v70-076-35
 = Entourage d’un buveur : quel groupe peut-il rejoindre ? ⇒ Al-Anon
 ~ Quel groupe d’entraide accueille les familles ?
 ~ Épouse épuisée, « je ne dors plus » : vers quel groupe ?
 - Vie libre pour enfants / SOS Médecins / Planning familial
+~ Fils d’alcoolique cherchant du soutien pour lui-même : quelle association ?
 
 # --- item 77 ---
 
@@ -10703,12 +10750,14 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 ~ Coma sans agitation ni signe focal, boîte d’anxiolytiques vide : cause ?
 ~ Somnolence, hypotonie, pupilles normales après surdosage : quel toxique ?
 - Intoxication à la cocaïne / Intoxication aux salicylés
+~ 40 ans, ronfle, muscles mous, tension correcte, plaquette vide : quel toxique ?
 
 @ r61-abzd-w-mes
 = Prise de benzodiazépine sans dommage mais avant de conduire : type d’usage ? ⇒ Usage à risque
 ~ Un comprimé de bromazépam puis le volant : quel type d’usage ?
 ~ Aucun dégât mais une situation dangereuse : comment nommer cet usage ?
 - Usage thérapeutique / Abstinence
+~ Chauffeur-livreur, un somnifère avant la tournée, aucun accident : quel usage ?
 
 @ r61-abzd-w-prev
 = Durée maximale de prescription d’une benzodiazépine anxiolytique ? ⇒ 12 semaines
@@ -11691,12 +11740,14 @@ x On attend que le cristallin soit blanc ⇄ On opère quand la gêne le justifi
 ~ Lignes ondulées et voile sur la macula à l’OCT : quelle maladie ?
 ~ Une fine pellicule plisse la macula : quel nom ?
 - Œdème maculaire diabétique / Choriorétinite séreuse centrale
+~ 68 ans, lettres déformées, reflet brillant au pôle postérieur : quel diagnostic ?
 
 @ r61-vis-s-mac2
 = Œdème maculaire : cause vasculaire rétinienne classique en dehors du diabète ? ⇒ Occlusion veineuse rétinienne
 ~ Macula gonflée sans diabète : quelle cause vasculaire ?
 ~ Quelle maladie des vaisseaux rétiniens fait gonfler la macula ?
 - Occlusion de l’artère ciliaire / Neuropathie de Leber
+~ Hypertendu, 3/10 brutal, macula épaissie, hémorragies en flammèches : quelle cause ?
 
 @ r61-vis-v-dpar
 = Test de l’éclairage alterné : la pupille droite se dilate à l’éclairement. Atteinte ? ⇒ Nerf optique droit
@@ -11743,6 +11794,7 @@ x L’angiographie se fait sans injection ⇄ L’angiographie nécessite une in
 ~ Trou maculaire, œdème diabétique : que sais-tu ?
 ~ Maladies de la macula autres que la DMLA : tri du vrai et du faux.
 + Une membrane épirétinienne déforme les lignes ⇄ Une membrane épirétinienne rétrécit le champ visuel périphérique
+~ Trois maculopathies sans drusen : démêle le vrai du faux.
 
 @ r61-vis-v2-rpm-afferent
 = Œil gauche aveugle par névrite optique : éclairé, quelle réponse pupillaire ? ⇒ Aucune pupille ne se contracte
@@ -11799,6 +11851,7 @@ x La vision périphérique disparaît d’abord ⇄ La vision centrale est touch
 ~ Trou au centre de la macula : comment le refermer ?
 ~ Tache noire centrale par trou maculaire : quel traitement ?
 - Injection d’anti-VEGF chaque mois / Laser de la périphérie
+~ « Un point noir au milieu des visages », trou maculaire : que proposer ?
 
 @ r61-vis-w-medic-hcq
 = Hydroxychloroquine au long cours : surveillance ophtalmologique ? ⇒ Champ visuel et OCT
@@ -12466,6 +12519,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Œil rouge vif chez un patient sous warfarine : que contrôler ?
 ~ Tache de sang sur l’œil sous AVK : quel dosage ?
 - D-dimères / Anti-Xa
+~ Fibrillation atriale, warfarine, blanc de l’œil écarlate : que doser ?
 
 @ r61-oeil-v-scler
 = Œil rouge très douloureux, rougeur violacée, polyarthrite rhumatoïde. Diagnostic ? ⇒ Sclérite
@@ -12499,12 +12553,14 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Sang sous la conjonctive à répétition : que mesurer au cabinet ?
 ~ Quelle constante contrôler devant ces taches de sang répétées ?
 - Saturation en oxygène / Température
+~ Troisième « œil rouge » indolore de l’année, 60 ans : quelle mesure faire ?
 
 @ r61-oeil-w-kerat
 = Kératite : test qui révèle les lésions cornéennes ? ⇒ Fluorescéine
 ~ Quel colorant voit une plaie de la cornée ?
 ~ Œil rouge douloureux : quel test fait apparaître un ulcère ?
 - Rose Bengale en prise orale / Test de Schirmer
+~ Porteuse de lentilles, œil larmoyant : quelle goutte avant la lampe bleue ?
 
 @ r61-oeil-w-sans-bav
 = Œil rouge sans baisse d’acuité, douleur modérée : diagnostic le plus fréquent ? ⇒ Conjonctivite
@@ -12622,6 +12678,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Quand le bord arrière d’une hémorragie conjonctivale est invisible, que chercher ?
 ~ Œil rouge de sang après un coup de poing : quelle lésion osseuse suspecter ?
 - Épisclérite / Kératite / Corps étranger
+~ Coup de tête, sang conjonctival sans bord visible en arrière : quelle lésion craindre ?
 
 @ r61-v70-083-10
 = Conjonctivite chronique cécitante des pays pauvres, cils retournés : quel germe ? ⇒ Chlamydia trachomatis
@@ -13060,6 +13117,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Glaucome aigu : quel soluté fait sortir l’eau de l’œil ?
 ~ Quel produit osmotique IV en cas d’angle fermé ?
 - Ringer lactate / Albumine à 4 %
+~ Œil dur à 60 mmHg malgré collyres et acétazolamide : quelle perfusion ?
 
 @ r61-glc-w-gafa-pupille
 = Crise de fermeture de l’angle : aspect de la pupille ? ⇒ Mydriase aréflexique
@@ -13372,12 +13430,14 @@ x La vision reste normale ⇄ La vision chute
 ~ Quelle couche est amincie avant toute gêne visuelle ?
 ~ Hypertonie oculaire, champ visuel normal : quelle épaisseur suivre ?
 - Cornée / Sclère / Photorécepteurs
+~ Excavation papillaire à 0,7, champ visuel intact : quelle couche mesurer à l’OCT ?
 
 @ r61-v70-084-37
 = Glaucome chronique à angle ouvert : quelle origine ethnique expose davantage ? ⇒ Mélanoderme
 ~ Quelle population est plus touchée, et plus jeune ?
 ~ Pression à 24 mmHg, père aveugle, quel terrain aggrave le pronostic ?
 - Méditerranéenne / Océanienne / Slave
+~ Dépistage du glaucome dans une famille antillaise : quel terrain justifie de commencer tôt ?
 
 @ r61-v70-084-38
 = Glaucome chronique : combien de gouttes de prostaglandine par jour ? ⇒ Une le soir
@@ -13670,6 +13730,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Vers où bascule la paupière dans un entropion ?
 ~ 79 ans, sensation de sable, cils invisibles : dans quel sens tourne la paupière ?
 - Vers la tempe / Vers la joue
+~ Cils qui râpent la cornée, bord palpébral disparu : dans quel sens a-t-il tourné ?
 
 @ r61-v70-086-05
 = Ptosis congénital : quel risque chez le nourrisson ? ⇒ Amblyopie
@@ -13932,6 +13993,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Sang rouge mousseux craché en toussant : d’où vient-il ?
 ~ Du sang sort à chaque effort de toux : quel symptôme ?
 - Épistaxis postérieure déglutie / Rectorragie
+~ « Je saigne du nez, docteur », mais le sang vient avec la toux : quel diagnostic ?
 
 @ r61-epis-w-grav
 = Épistaxis : premier élément de gravité à apprécier à l’examen ? ⇒ Retentissement hémodynamique
@@ -13971,6 +14033,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Où chercher le sang quand la narine est sèche ?
 ~ Homme de 72 ans qui avale du sang sans saigner du nez : où regarder ?
 - Trachée / Canal lacrymal / Œsophage seul
+~ Mèches antérieures sèches, il déglutit sans arrêt : où voir le sang couler ?
 
 @ r61-v70-087-05
 = Épistaxis, obstruction nasale unilatérale : quel examen avant l’imagerie ? ⇒ Nasofibroscopie
@@ -14031,6 +14094,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quel geste impose une plaque blanche laryngée ?
 ~ Fumeur, enroué depuis deux mois, lésion blanche à la fibroscopie : quel geste ?
 - Corticoïde oral / Rééducation seule / Contrôle à un an
+~ Leucoplasie d’une corde vocale à la fibroscopie : comment savoir si elle est maligne ?
 
 @ r61-v70-088-04
 = Paralysie bilatérale en adduction asphyxiante : quel geste ? ⇒ Intubation ou trachéotomie
@@ -14126,6 +14190,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quelle fréquence est touchée en premier par le bruit ?
 ~ Chaudronnier, scotome auditif à l’audiogramme : sur quelle fréquence ?
 - 250 Hz / 1 000 Hz / 50 Hz
+~ Chasseur de 40 ans, encoche à l’audiogramme : à quelle fréquence ?
 
 @ r61-v70-089-06
 = Surdité brusque unilatérale : quel traitement et sous quel délai général ? ⇒ Corticoïdes sous 7 jours
@@ -15777,6 +15842,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Face, bras et jambe également paralysés, rien d’autre : où est la lésion ?
 ~ Quelle petite zone, lésée, paralyse tout un côté à égalité ?
 - Corps calleux / Cervelet
+~ Hypertendu, tout le côté gauche inerte, parle et sent normalement : où est l’AVC ?
 
 @ r61-dms-v-compl
 = Complications d’un déficit moteur des membres inférieurs : vrai ou faux ? ⇒ Thrombose, escarres, rétention
@@ -15838,6 +15904,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Quel site explique une fatigabilité musculaire sans signe sensitif ?
 ~ Diplopie du soir, voix nasonnée en fin de repas : quel niveau est atteint ?
 - Moelle / Plexus / Cervelet
+~ Paupière qui tombe au dîner, normale au réveil : quel niveau est en cause ?
 
 @ r61-v70-092-05
 = Déficit des quatre membres et cou douloureux : quelle imagerie ? ⇒ IRM cervicale
@@ -16121,6 +16188,7 @@ x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
 ~ Sensibilité perdue au-dessous du nombril : à quel dermatome cela correspond-il ?
 ~ Quel dermatome passe par l’ombilic ?
 - C8 / S1
+~ Il ne sent plus l’épingle à partir du nombril : quel dermatome noter ?
 
 @ r61-cm-ov3-ret1
 = Syndrome de la queue de cheval : signe urinaire précoce et trompeur ? ⇒ Rétention urinaire indolore
@@ -16134,6 +16202,7 @@ x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
 ~ Babinski des deux côtés sur compression thoracique : de quel syndrome relève-t-il ?
 ~ Moelle comprimée : à quel syndrome rattacher les signes pyramidaux ?
 - Syndrome de la queue de cheval / Syndrome méningé
+~ Métastase de T6, orteils qui montent des deux côtés : quel syndrome médullaire ?
 
 @ r61-cm-ov3-tr1
 = Lombosciatique et troubles mictionnels récents : examen évaluant le sphincter anal ? ⇒ Toucher rectal
@@ -17055,6 +17124,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Pourquoi une atteinte cervicale haute tue-t-elle vite ?
 ~ Compression à C3 : quelle fonction vitale est menacée ?
 - Hémiplégie faciale / Occlusion intestinale / Amaurose
+~ Plongeon, niveau C2, il ne respire plus seul : quel mécanisme ?
 
 @ r61-v70-093-45
 = Paraplégique dont le niveau sensitif remonte des années après : quelle cause ? ⇒ Syringomyélie
@@ -17560,12 +17630,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Mal de dos depuis {4-6} mois : quel stade ?
 ~ Lombalgie de {4-8} mois : comment la qualifier ?
 - Résiduelle / Post-traumatique
+~ Ouvrier arrêté pour mal de dos depuis janvier, vu en juin : quel stade ?
 
 @ r61-rch-v-irm
 = Lombalgie avec fièvre et antécédent de cancer. Imagerie ? ⇒ IRM rachidienne
 ~ Ancien cancéreux fébrile avec mal de dos : quel examen d’imagerie ?
 ~ Lombalgie, fièvre et cancer dans le passé : que demander sans attendre ?
 - Radiographie du thorax / Densitométrie osseuse
+~ Sein opéré en 2020, dos douloureux la nuit, 38,3 °C : quelle imagerie ?
 
 @ r61-rch-v-meta
 = Dorsalgie inflammatoire, AEG, antécédent de cancer du sein : évoquer ? ⇒ Métastase vertébrale
@@ -17585,6 +17657,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ À partir de quand une lombalgie devient-elle chronique ?
 ~ Mal de dos : quel délai fait parler de chronicité ?
 - > 2 semaines / > 2 ans
+~ « Dois-je dire que mon mal de dos est chronique ? » : à partir de quand ?
 
 @ r61-rch-w-etio
 = Femme âgée, dorsalgie brutale après effort minime : cause la plus probable ? ⇒ Fracture vertébrale ostéoporotique
@@ -17612,12 +17685,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Tour de reins depuis {2-6} jours, sans signe d’alerte : quelle imagerie ?
 ~ Lombalgie simple récente : quel examen prescrire ?
 - Scintigraphie osseuse / Échographie rénale
+~ Il exige une radio trois jours après un lumbago simple : que prescrire ?
 
 @ r61-rch-w-img2
 = Lombalgie avec drapeau rouge : imagerie de référence ? ⇒ IRM rachidienne
 ~ Mal de dos avec signe d’alerte : quel examen choisir ?
 ~ Suspicion d’infection ou de tumeur du rachis : quelle imagerie ?
 - Électromyogramme / Radiographie simple de face
+~ Toxicomane, dos douloureux qui réveille, sueurs : quelle imagerie ?
 
 @ r61-rch-w-int1
 = Rachialgie : caractère qui oriente vers une origine inflammatoire ? ⇒ Réveil nocturne en 2e partie de nuit
@@ -17807,6 +17882,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Que traduit un œdème des plateaux vertébraux de type Modic 1 ?
 ~ Lombalgie avec raideur matinale, plateaux en hypersignal T2 : que voit-on ?
 - Kyste / Calcification / Fibrose cicatricielle
+~ Compte rendu : « Modic 1 en L5-S1 ». Quel phénomène dans l’os ?
 
 @ r61-v70-094-11
 = Lombalgie qui irradie vers l’aine, malade agité : quelle origine ? ⇒ Rénale
@@ -17826,6 +17902,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Quelle proportion d’adultes aura mal au dos un jour ?
 ~ Campagne « le bon traitement, c’est le mouvement » : combien d’adultes concernés ?
 - Environ 5 % / Environ 40 % / Environ 100 %
+~ Dix personnes dans un ascenseur : combien auront un jour une lombalgie ?
 
 @ r61-v70-094-14
 = Lombalgie : quelle découverte à l’IRM est banale après 50 ans ? ⇒ Protrusion discale
@@ -18645,6 +18722,7 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ Nerfs touchés l’un après l’autre : quel prélèvement cherche une vascularite ?
 ~ Quelle biopsie prouve une vascularite des nerfs ?
 - Biopsie rénale d’emblée / Biopsie de l’artère temporale
+~ Main tombante puis pied tombant, éosinophiles, asthme : que prélever ?
 
 @ r61-npp-h-diag1
 = Neuropathie périphérique : vrai ou faux ? ⇒ ENMG inutile si polyneuropathie diabétique typique
@@ -18701,6 +18779,7 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Plusieurs nerfs lâchent en quelques jours, amaigrissement : que craindre ?
 ~ Mononeuropathie multiple fébrile : quelle cause presse ?
 - Compression par un plâtre / Carence en folates
+~ Fibulaire lundi, ulnaire vendredi, purpura et fièvre : quelle cause urgente ?
 
 @ r61-npp-w-poly
 = Polyneuropathie : topographie typique des troubles sensitifs ? ⇒ En chaussettes puis en gants
@@ -18725,6 +18804,7 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Quel résultat de l’ENMG n’exclut pas une neuropathie douloureuse ?
 ~ Brûlures des pieds, ENMG sans anomalie : comment l’interpréter ?
 - Une onde géante / Un silence total / Un signal épileptique
+~ Pieds en feu chez un diabétique, biopsie de peau anormale : quel ENMG attendre ?
 
 @ r61-v70-096-03
 = Polyneuropathie longueur-dépendante : où débute-t-elle ? ⇒ Aux pieds
@@ -18749,6 +18829,7 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Quel bilan de première ligne devant des paresthésies en chaussettes ?
 ~ 66 ans, brûlures des pieds, réflexes achilléens absents : quel bilan ?
 - Cuivre, zinc, sélénium / Cortisol, ACTH, FSH / Groupe, RAI, TCA
+~ Fourmis des deux pieds depuis un an : que cocher sur la première ordonnance ?
 
 @ r61-v70-096-07
 = Pied tombant puis main tombante, amaigrissement, purpura : quel groupe de maladies ? ⇒ Vascularites
@@ -18762,12 +18843,14 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Que montre la langue d’une atteinte du motoneurone ?
 ~ 61 ans, voix nasonnée, réflexe masséterin vif : que voir sur la langue ?
 - Leucoplasie / Tremblement régulier / Ulcération
+~ Il avale de travers, bras amaigris, réflexes vifs : que montre sa langue au repos ?
 
 @ r61-v70-096-09
 = SLA : quel médicament prolonge la survie ? ⇒ Riluzole
 ~ Quel traitement de fond prescrire dans la maladie de Charcot ?
 ~ SLA confirmée à l’électromyogramme : quel médicament proposer ?
 - Pyridostigmine / Lévodopa / Interféron
+~ « Y a-t-il un comprimé contre ma maladie de Charcot ? » : lequel citer ?
 
 @ r61-v70-096-10
 = Neuropathie, macroglossie, cardiomyopathie : quelle cause ? ⇒ Amylose AL
@@ -20014,6 +20097,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Pire mal de tête de sa vie, scanner normal après {7-20} h : que faire ?
 ~ Le scanner n’élimine pas une hémorragie méningée : quel geste ?
 - Scanner identique le lendemain / Écho-Doppler cervical
+~ Coup de tonnerre hier soir, scanner ce matin normal : quelle étape ensuite ?
 
 @ r61-ceph-w-aig
 = Céphalée aiguë fébrile avec raideur de nuque : diagnostic ? ⇒ Méningite
@@ -20040,12 +20124,14 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ LCS après une hémorragie méningée : quelle couleur la signe ?
 ~ Quel aspect du LCS centrifugé fait la différence avec une piqûre traumatique ?
 - Lymphocytose isolée / Liquide purulent
+~ Tube centrifugé au laboratoire, surnageant jaune : quel terme ?
 
 @ r61-ceph-w-pl2
 = Céphalée fébrile avec raideur méningée : examen avant la ponction lombaire si signes focaux ? ⇒ Imagerie cérébrale
 ~ Fièvre, raideur de nuque et bras faible : que faire avant de piquer ?
 ~ Signe focal et méningite suspectée : quel examen passe avant ?
 - Doppler transcrânien / Radiographie du rachis
+~ 39 °C, nuque raide, main droite maladroite : quel examen avant l’aiguille ?
 
 @ r61-ceph-w-prog
 = Céphalée progressive matinale avec vomissements en jet : syndrome ? ⇒ Hypertension intracrânienne
@@ -29526,6 +29612,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ En dessous de quel âge le DSM-5 propose-t-il un TSPT « préscolaire » ?
 ~ Enfant de maternelle rejouant sans cesse l’accident : jusqu’à quel âge ces critères adaptés ?
 - 3 ans / 12 ans / 18 ans
+~ Deux frères de 4 et 9 ans, même agression : à quel âge changent les critères ?
 
 @ r61-v71-065-05
 = Délire inaugural à 67 ans : quel examen cherche une lésion ? ⇒ IRM cérébrale
@@ -30206,12 +30293,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle lésion maculaire l’OCT montre-t-il comme un film sur la rétine ?
 ~ 70 ans, carrelage ondulé d’un œil, pas de sang ni de drusen : quelle lésion ?
 - Trou choroïdien / Hyphéma / Kératite
+~ Opérée de la cataracte, un œil voit les poteaux tordus : quel film à l’OCT ?
 
 @ r61-v71-081-11
 = Hors diabète, quelle maladie vasculaire inonde la macula ? ⇒ Occlusion veineuse
 ~ Quelle occlusion rétinienne donne un œdème maculaire ?
 ~ Hypertendu, vision trouble au réveil, hémorragies en rayons : quelle cause d’œdème ?
 - Uvéite antérieure / Kératocône / Neuropathie toxique
+~ Œdème maculaire d’un seul œil, hémorragies en flammèches, glycémie normale : quelle cause ?
 
 @ r61-v71-081-12
 = Quelle maculopathie touche l’homme jeune stressé ou sous corticoïdes ? ⇒ Choriorétinopathie séreuse centrale
@@ -30288,6 +30377,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel dosage spécifique contrôle l’abstinence du permis de conduire ?
 ~ Gamma-GT à 180, stéatose, jure ne plus boire : quel marqueur vérifier ?
 - Ferritine / Triglycérides / Urée
+~ Commission du permis, buveur repenti, GGT hautes par stéatose : quel dosage tranche ?
 
 @ r61-v71-057-12
 = Quelle lésion cérébrale domine le pronostic d’un traumatisme crânien infligé ? ⇒ Ischémie-hypoxie
@@ -30573,6 +30663,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel niveau radiculaire est touché quand le réflexe du triceps manque ?
 ~ Marche raide, réflexes vifs aux jambes, coude sans réflexe postérieur : quel niveau ?
 - C2 / L4 / S1
+~ Extension du coude faible, réflexe du triceps absent : quelle racine ?
 
 @ r61-v71-093-05
 = Quel signe décrit une décharge électrique en fléchissant la nuque ? ⇒ Signe de Lhermitte
@@ -30585,6 +30676,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que perd le côté opposé à la lésion dans le Brown-Séquard ?
 ~ Coup de couteau dorsal, jambe droite paralysée, jambe gauche insensible au chaud : quel déficit ?
 - Tact fin seul / Goût et odorat / Équilibre et audition
+~ Balle dans un côté de la moelle : que ne sent plus la jambe mobile ?
 
 @ r61-v71-093-07
 = Quel muscle ne marche plus après une section de la moelle au-dessus de C4 ? ⇒ Diaphragme

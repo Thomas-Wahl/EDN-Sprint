@@ -345,6 +345,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ SDT : combien de médecins doivent certifier ?
 ~ Demande d’un tiers : combien de certificats au départ ?
 - Aucun / Cinq
+~ Frère signataire, schizophrène délirant : combien de certificats réunir ?
 
 @ r61-agit-x2-ori1
 = Associer chaque élément à l’orientation évoquée devant une agitation. ⇒ Appariement
@@ -2105,6 +2106,7 @@ x Un grêle dilaté mesure moins de 1 cm ⇄ Un grêle dilaté dépasse 2,5 cm
 ~ Occlusion qui sera peut-être opérée : que prélever pour la transfusion ?
 ~ Quel examen de sang permet d’avoir des globules au bloc ?
 - Dosage de l’HbA1c / Sérologie de la syphilis
+~ Bride probable, bloc possible cette nuit : quel tube ajouter au bilan ?
 
 @ r61-occ-w-bio-ionique
 = Occlusion haute avec vomissements abondants : trouble acido-basique attendu ? ⇒ Alcalose métabolique hypochlorémique
@@ -2118,6 +2120,7 @@ x Un grêle dilaté mesure moins de 1 cm ⇄ Un grêle dilaté dépasse 2,5 cm
 ~ L’intestin reste paralysé après l’opération : quel ion vérifier ?
 ~ Quel manque dans le sang endort l’intestin ?
 - Hyperglycémie / Hyperchlorémie
+~ J4 d’une colectomie, ventre plat et muet, diurétiques : quel trouble ionique ?
 
 @ r61-occ-w-card-strang
 = Occlusion avec douleur brutale, intense et continue : mécanisme évoqué ? ⇒ Strangulation
@@ -2191,6 +2194,7 @@ x Une défense est attendue sans gravité ⇄ Une défense fait craindre une sou
 ~ Pourquoi mettre une sonde dans l’estomac d’un patient occlus ?
 ~ Occlusion avec vomissements : à quoi sert la sonde gastrique ?
 - Mesure du pH / Introduction d’une caméra
+~ « Pourquoi ce tuyau dans mon nez ? », patient occlus : que répondre ?
 
 @ r61-occ-w-tdm-asp
 = Place de l’abdomen sans préparation devant une occlusion de l’adulte ? ⇒ Plus indiqué
@@ -2552,6 +2556,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Que traduit une lipase peu élevée au cours d’une occlusion ?
 ~ Anses dilatées au scanner, lipase à 90 pour une norme de 60 : qu’en déduire ?
 - Cholécystite certaine / Insuffisance surrénale / Hépatite aiguë
+~ Bride, scanner avec anses distendues, lipase un peu haute : qu’en penser ?
 
 @ r61-v70-354-43
 = Enfant de 8 mois, vomissements puis selle « gelée de groseille » : quoi ? ⇒ Invagination intestinale
@@ -2863,6 +2868,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Minuscule brèche de l’estomac, artère qui gicle : quel nom ?
 ~ Hémorragie massive par une artère anormale sous une muqueuse presque saine : lésion ?
 - Gastrite d’Helicobacter / Polype de l’estomac
+~ Deux endoscopies muettes, puis un jet artériel sans ulcère visible : quelle lésion ?
 
 @ r61-hdig-h-dg1
 = Hémorragie digestive massive non localisée par l’endoscopie : examen ? ⇒ Angioscanner
@@ -3064,6 +3070,7 @@ x Le groupe sanguin peut attendre le lendemain ⇄ Le groupe sanguin est prélev
 ~ Cirrhotique qui vomit du sang : d’où saigne-t-il d’abord ?
 ~ Hypertension portale et hématémèse : quelle source ?
 - Cancer du rectum / Épistaxis déglutie
+~ Angiomes stellaires, ascite, bassine de sang : quelle source traiter ?
 
 @ r61-hdig-v-diag
 = Éléments du diagnostic d’une hémorragie digestive ? ⇒ Toucher rectal ; Fibroscopie œso-gastro-duodénale ; Recherche de prise d’AINS
@@ -3272,6 +3279,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Quel phénomène fait saigner tardivement un site de polypectomie ?
 ~ Polype retiré la semaine dernière, sang rouge abondant : quelle cause ?
 - Diverticulite / Rectite / Volvulus
+~ Voyage prévu dix jours après l’ablation d’un gros polype : quel saignement craindre ?
 
 @ r61-v70-355-16
 = Hémorragie digestive basse : quel score aide au retour à domicile ? ⇒ Oakland
@@ -3792,6 +3800,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Enceinte, mal à droite, échographie non concluante : quel examen sans rayons ?
 ~ Grossesse et doute sur l’appendice : quelle seconde imagerie ?
 - Scanner injecté systématique / Cystographie
+~ 22 SA, 38 °C, appendice non vu à l’échographie : quel examen maintenant ?
 
 @ r61-app-v-ttt
 = Appendicite non compliquée de l’adulte : traitement de référence ? ⇒ Appendicectomie cœlioscopique
@@ -3810,6 +3819,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Appendice caché derrière le cæcum : où a-t-on mal ?
 ~ Quel tableau donne un appendice rétrocæcal ?
 - Douleur de l’épaule gauche / Rétention d’urine
+~ Il marche plié, cuisse fléchie, mal dans le dos à droite : quel tableau ?
 
 @ r61-app-w-bio-crp
 = Appendicite : intérêt d’une CRP et de leucocytes normaux après 24 h de douleur ? ⇒ Diagnostic moins probable
@@ -3857,12 +3867,14 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Comment débute une appendicite ?
 ~ Quel événement déclenche l’infection de l’appendice ?
 - Allergie alimentaire / Traumatisme abdominal
+~ Stercolithe sur le scanner d’une appendicite : quel mécanisme illustre-t-il ?
 
 @ r61-app-w-enf-gastro
 = Jeune enfant, fièvre, diarrhée, vomissements, altération : piège ? ⇒ Appendicite
 ~ Diarrhée fébrile d’un petit avec mauvais état général : quel diagnostic manque-t-on ?
 ~ Quelle urgence chirurgicale se cache derrière une fausse gastroentérite ?
 - Mucoviscidose / Colique du nourrisson
+~ 2 ans, selles molles, 39 °C, ventre ballonné, geignard : quel diagnostic manqué ?
 
 @ r61-app-w-enf-plastron
 = Jeune enfant : pourquoi la péritonite appendiculaire est-elle plus fréquente ? ⇒ Épiploon court, diagnostic tardif
@@ -3876,6 +3888,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Pourquoi l’appendicite du tout-petit est-elle redoutée ?
 ~ Appendicite à 2 ans : quel stade trouve-t-on souvent au diagnostic ?
 - Appendice normal / Absence de fièvre constante
+~ 30 mois, douleur depuis trois jours : dans quel état trouvera-t-on l’appendice ?
 
 @ r61-app-w-grossesse
 = Appendicite au 3e trimestre de grossesse : localisation de la douleur ? ⇒ Plus haute, flanc droit
@@ -3888,12 +3901,14 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Ventre d’enfant douloureux à droite : quelle première imagerie ?
 ~ Appendicite de l’enfant : quel examen évite les rayons ?
 - IRM sous anesthésie / Transit baryté
+~ 7 ans, mince, fosse iliaque droite sensible : quelle imagerie d’abord ?
 
 @ r61-app-w-img-signe
 = Échographie : diamètre appendiculaire évocateur d’appendicite ? ⇒ Plus de 6 mm
 ~ Appendice trop gros à l’échographie : à partir de combien ?
 ~ Quelle épaisseur d’appendice est anormale ?
 - Plus de 12 mm / Plus de 3 mm
+~ Compte rendu : appendice mesuré à 9 mm. Quelle limite est dépassée ?
 
 @ r61-app-w-lim-scan
 = Limite principale du scanner abdominal chez l’adulte jeune ? ⇒ Irradiation
@@ -4253,6 +4268,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Quel point situé au tiers externe de la ligne ombilic-épine iliaque est sensible ?
 ~ Pression à deux travers de doigt de la crête droite, il sursaute : quel point ?
 - Murphy / Cannon / Erb
+~ Une ligne du nombril à l’épine iliaque droite : quel point cherche l’externe ?
 
 @ r61-v70-356-41
 = Appendicite avec masse douloureuse palpable depuis 5 jours : quelle forme ? ⇒ Plastron
@@ -4653,6 +4669,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Ascite infectée sans organe percé : quel type de péritonite ?
 ~ Comment classer une péritonite sans perforation digestive ?
 - Chimique / Biliaire
+~ Cirrhotique, un seul germe dans l’ascite, aucun gaz au scanner : quelle péritonite ?
 
 @ r61-peri-w-enf-defense
 = Péritonite de l’enfant : signe abdominal plus fréquent que la contracture ? ⇒ Défense
@@ -5248,6 +5265,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Quelle surcharge favorise les formes sévères de pancréatite ?
 ~ Lipase élevée : quel trait morphologique fait craindre une forme grave ?
 - Grossesse / Végétarisme / Atopie
+~ Même lipase, deux patients, IMC de 22 et de 41 : quel terrain inquiète ?
 
 @ r61-v70-358-07
 = Pancréatite aiguë : combien de critères de SIRS au moins annoncent la gravité ? ⇒ 2
@@ -5536,6 +5554,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Enfant qui respire vite, poumons clairs, qui boit et maigrit : quelle cause ?
 ~ Respiration ample de l’enfant, haleine de pomme : quel diagnostic ?
 - Pneumothorax / Méningite
+~ 5 ans, FR à 50, auscultation claire, fait pipi au lit : quelle cause ?
 
 @ r61-dra-l3-adu1
 = Inhalation de corps étranger chez l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -7292,12 +7311,14 @@ x Une radio normale l’exclut ⇄ La radio est souvent normale
 ~ Épaule insupportable en une nuit : que s’est-il passé ?
 ~ Dépôt calcique qui se résorbe et épaule très douloureuse : que se passe-t-il ?
 - Infarctus osseux / Luxation récidivante
+~ Dépôt blanc vu l’an dernier, disparu aujourd’hui, épaule atroce : que s’est-il passé ?
 
 @ r61-pa-w-coiffe-urg
 = Sujet jeune, chute, élévation active impossible : conduite ? ⇒ Imagerie rapide pour réparation
 ~ Jeune tombé, il ne peut plus lever le bras lui-même : que faire ?
 ~ Coiffe arrachée après un choc à {28-45} ans : quelle attitude ?
 - Écharpe 6 semaines / Antalgiques seuls
+~ Rugbyman de 32 ans, bras pseudo-paralysé après un choc : quelle attitude ?
 
 @ r61-pa-w-def-burs
 = Bursopathie : définition ? ⇒ Atteinte d’une bourse séreuse
@@ -9035,6 +9056,7 @@ x On double l’antalgique et on attend ⇄ On contrôle le plâtre sans attendr
 ~ Plâtre de jambe et douleur atroce quand on bouge les orteils : que craindre ?
 ~ Mollet tendu sous plâtre malgré la morphine : quelle urgence ?
 - Fracture de fatigue / Rupture d’Achille
+~ Tibia plâtré, 3 h du matin, morphine sans effet, orteils engourdis : quel diagnostic ?
 
 @ r61-plat-v-princ
 = Confection d’une contention plâtrée ou résine : vrai ou faux ? ⇒ Articulations voisines, matelassage, position
@@ -9056,6 +9078,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Bras plâtré : que faire les premiers jours ?
 ~ Plâtre du poignet : quel conseil contre le gonflement ?
 - Laisser pendre le bras / Resserrer le plâtre avec une bande
+~ Résine posée ce soir à l’avant-bras, retour à domicile : quelle consigne écrire ?
 
 @ r61-plat-w-etio
 = Douleur localisée sous plâtre en regard d’une saillie osseuse après 5 jours : cause ? ⇒ Escarre
@@ -9083,6 +9106,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Avant-bras plâtré, douleur qui monte, doigts impossibles à étendre : quel diagnostic ?
 ~ Quelle complication sous plâtre détruit les muscles en quelques heures ?
 - Raideur articulaire / Infection urinaire
+~ 8 ans, coude plâtré, hurle quand on déplie ses doigts : quel diagnostic ?
 
 @ r61-plat-w-urg
 = Plâtre trop serré avec doigts froids et bleus : premier geste ? ⇒ Fendre le plâtre
@@ -9183,6 +9207,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Quel conseil de position donner après la pose d’un plâtre ?
 ~ Plâtre de poignet posé hier, doigts boudinés sans douleur : que conseiller ?
 - Le laisser pendre / Le chauffer / Le percer
+~ « Ma main a doublé sous le plâtre, mais je bouge tout » : que conseiller d’abord ?
 
 @ r61-v70-365-15
 = Plâtre de jambe : quelle prévention thromboembolique discuter ? ⇒ HBPM
@@ -11992,6 +12017,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel germe contamine le plus la dialyse péritonéale ?
 ~ Dialyse à la maison, effluent trouble, ventre peu douloureux : quel germe d’abord ?
 - Pneumocoque / Klebsiella / Listeria
+~ Poche de dialyse trouble chez un patient autonome : quel germe de la peau suspecter ?
 
 @ r61-v71-357-21
 = Quelle levure ajouter au traitement d’une péritonite qui persiste après deux opérations ? ⇒ Candida
@@ -12316,6 +12342,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Pourquoi l’endoscopie ne suffit-elle pas dans un volvulus droit : que faire ?
 ~ Femme de 45 ans, grosse anse en virgule vers l’hypochondre gauche : quel traitement ?
 - Lavement baryté / Surveillance à domicile / Aspiration seule
+~ Volvulus du cæcum au scanner, coloscopie proposée par l’interne : quel vrai traitement ?
 
 @ r61-v71-354-16
 = Occlusion colique : quel diamètre du cæcum fait craindre la rupture ? ⇒ 12 cm
