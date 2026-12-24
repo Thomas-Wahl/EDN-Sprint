@@ -184,3 +184,31 @@ C(Carte("v71-321-03", "321-01", "sante-publique", "Deux mots à écrire", "uniqu
     "Mention",
     "Le patient doit être informé.",
     ("ANSM · Autorisations de mise sur le marché, accès précoce et compassionnel", "https://ansm.sante.fr"), saisie=unique("+« Hors AMM »", "« Non substituable »", "« Usage compassionnel »", "« Secret »")))
+C(Carte("v71-321-04", "321-02", "seuils", "Attendre cinq demi-vies", "unique", 3,
+    "Digoxine débutée hier : quand un dosage aura-t-il un sens ?",
+    ["À l’état d’équilibre"],
+    ["Cinq demi-vies", "Sauf suspicion de surdosage"],
+    "Moment",
+    "Une suspicion de surdosage fait exception.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 321 Bon usage du médicament", "https://pharmacomedicale.org"), saisie=unique("+À l’état d’équilibre", "À la première heure", "Après une double dose", "Le jour de l’arrêt")))
+C(Carte("v71-321-05", "321-02", "seuils", "Du soir au matin", "unique", 2,
+    "Téralithe pris à 20 heures : à quel intervalle de la prise mesure-t-on le taux ?",
+    ["12 heures"],
+    ["Avant la prise du matin", "24 heures pour la forme LP"],
+    "Intervalle",
+    "Un prélèvement trop précoce surestime le taux.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 321 Bon usage du médicament", "https://pharmacomedicale.org"), saisie=unique("+12 heures", "1 heure", "48 heures", "3 heures")))
+C(Carte("v71-321-06", "321-02", "methodologie", "Un dosage qui sert à quelque chose", "unique", 2,
+    "Vancomycine, ciclosporine, lithium : dans quel but mesure-t-on leur taux sanguin ?",
+    ["Adapter la dose à la concentration"],
+    ["Marge thérapeutique étroite", "Variabilité entre patients"],
+    "But",
+    "Il suppose une relation entre concentration et effet.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 321 Bon usage du médicament", "https://pharmacomedicale.org"), saisie=unique("+Adapter la dose à la concentration", "Vérifier la marque du médicament", "Dépister une allergie", "Mesurer l’efficacité du rein")))
+C(Carte("v71-321-07", "321-02", "prises-en-charge", "Le creux avant la prise", "unique", 1,
+    "Concentration résiduelle du tacrolimus : à quel moment piquer ?",
+    ["Juste avant la dose suivante"],
+    ["C0", "Heure notée sur le tube"],
+    "Moment",
+    "On note l’heure exacte de la prise et du prélèvement.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 321 Bon usage du médicament", "https://pharmacomedicale.org"), saisie=unique("+Juste avant la dose suivante", "Une heure après la prise", "Au milieu de la nuit", "N’importe quand")))

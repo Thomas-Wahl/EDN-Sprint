@@ -592,3 +592,17 @@ C(Carte("v71-273-18", "273-07", "maladies", "Un verre, un paquet, un ganglion", 
     "Maladie",
     "Une deuxième tumeur est cherchée au même moment.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, dysphagie oropharyngée et corps étrangers", "https://www.orlfrance.org"), saisie=unique("+Cancer du pharynx", "Angine virale", "Goitre simple", "Reflux isolé")))
+C(Carte("v71-273-19", "273-05", "imagerie", "Prélever même si tout est beau", "unique", 2,
+    "Jeune allergique avec impactions alimentaires, muqueuse d’aspect normal : que réclamer à l’endoscopiste ?",
+    ["Biopsies étagées"],
+    ["Plus de 15 éosinophiles par champ", "Tout l’œsophage"],
+    "Demande",
+    "Le diagnostic est histologique.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Biopsies étagées", "Dilatation d’emblée", "Coloration vitale seule", "Clip repère")))
+C(Carte("v71-273-20", "273-05", "signes", "Un tuyau sans muscle", "unique", 3,
+    "Syndrome de CREST avec dysphagie et brûlures : que montre la manométrie ?",
+    ["Apéristaltisme, sphincter hypotonique"],
+    ["Reflux sévère", "Raynaud et anti-centromère"],
+    "Tracé",
+    "L’achalasie a, au contraire, un sphincter qui ne se relâche pas.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Apéristaltisme, sphincter hypotonique", "Ondes amples, sphincter hypertonique", "Contractions en marteau-piqueur", "Relaxation absente, sphincter spastique")))

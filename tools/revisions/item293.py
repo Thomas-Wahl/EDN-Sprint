@@ -591,3 +591,24 @@ C(Carte("v71-293-17", "293-07", "prises-en-charge", "Garder une partie pour la l
     "Fixateur",
     "Il préserve l’architecture pour l’immunohistochimie.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Formol tamponné", "Sérum glucosé", "Alcool à 70°", "Eau distillée")))
+C(Carte("v71-293-18", "293-06", "mecanismes", "Pas le temps pour la paraffine", "unique", 1,
+    "Cryostat à −20 °C, lame prête en dix minutes : quelle sorte de coupe ?",
+    ["Congelée"],
+    ["Tissu frais, sans formol", "Morphologie moins fine"],
+    "Coupe",
+    "La morphologie est moins fine qu’en paraffine.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Congelée", "Déparaffinée", "Semi-fine en résine", "Décalcifiée")))
+C(Carte("v71-293-19", "293-06", "methodologie", "Le prix de la curiosité", "unique", 3,
+    "Petite biopsie unique et demande peropératoire non justifiée : quel inconvénient majeur ?",
+    ["Il consomme le tissu"],
+    ["Matériel perdu pour la biologie moléculaire", "Artefacts"],
+    "Inconvénient",
+    "Le fragment congelé peut manquer pour les analyses suivantes.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Il consomme le tissu", "Il retarde la cicatrice", "Il dissémine la tumeur", "Il exige une radiothérapie")))
+C(Carte("v71-293-20", "293-06", "methodologie", "Une réponse avant de refermer", "unique", 2,
+    "Tumeur découverte bloc ouvert, nature inconnue : dans quel but appeler le pathologiste ?",
+    ["Orienter le geste chirurgical en cours"],
+    ["Réponse en vingt minutes", "Marges ou ganglion"],
+    "But",
+    "Le diagnostic définitif vient après inclusion en paraffine.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Orienter le geste chirurgical en cours", "Donner le grade définitif", "Chercher une mutation", "Rassurer la famille")))

@@ -2089,3 +2089,17 @@ C(Carte("v71-187-96", "187-05", "etiologies", "La tique et l’entrecôte", "uni
     "Allergène",
     "C’est un sucre des viandes de mammifères.",
     ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Alpha-gal", "Tropomyosine", "Latex", "Oméga-5-gliadine")))
+C(Carte("v71-187-97", "187-11", "medicaments", "L’urgence sous les croûtes", "unique", 2,
+    "HSV disséminé sur un eczéma : quel antiviral par voie veineuse ?",
+    ["Aciclovir"],
+    ["Kaposi-Juliusberg", "Dermocorticoïdes suspendus"],
+    "Antiviral",
+    "L’hospitalisation est fréquente chez le nourrisson.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Aciclovir", "Oseltamivir", "Ganciclovir", "Ribavirine")))
+C(Carte("v71-187-98", "187-11", "complications", "À force de se frotter les yeux", "unique", 3,
+    "Allergique qui se frotte les yeux depuis l’enfance : quelle déformation cornéenne ?",
+    ["Kératocône"],
+    ["Astigmatisme irrégulier évolutif", "Lentilles rigides"],
+    "Déformation",
+    "La cornée s’amincit et bombe en cône.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Kératocône", "Ptérygion", "Arc sénile", "Synéchies")))

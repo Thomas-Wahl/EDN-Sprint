@@ -1436,3 +1436,24 @@ C(Carte("v71-195-49", "195-15", "imagerie", "Un manchon autour du vaisseau", "un
     "Aspect",
     "L’athérome, lui, est plutôt excentré.",
     ("PNDS Artérite de Takayasu", "https://has-sante.fr/jcms/p_3148994/fr/arterite-de-takayasu"), saisie=unique("+Épaississement circonférentiel", "Plaque calcifiée excentrée", "Paroi amincie", "Ulcération isolée")))
+C(Carte("v71-195-50", "195-08", "imagerie", "Des parois qui captent", "unique", 3,
+    "VS à 100, artères temporales normales après 70 ans : quel examen des gros vaisseaux ?",
+    ["TEP-scanner au FDG"],
+    ["Avant ou tôt sous corticoïdes", "Paroi aortique hypermétabolique"],
+    "Examen",
+    "La fixation baisse vite sous corticoïdes.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+TEP-scanner au FDG", "Scintigraphie osseuse", "Radiographie du thorax", "Capillaroscopie")))
+C(Carte("v71-195-51", "195-08", "imagerie", "La maladie des femmes sans pouls", "unique", 2,
+    "Femme de 25 ans, pouls radial absent et HTA : quelle imagerie demander ?",
+    ["Angio-IRM ou angioscanner de l’aorte"],
+    ["Sténoses sous-clavières", "Épaississement pariétal"],
+    "Imagerie",
+    "L’épaississement pariétal précède la sténose.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Angio-IRM ou angioscanner de l’aorte", "Scanner cérébral sans injection", "Échographie des sinus", "Radiographie des poignets")))
+C(Carte("v71-195-52", "195-08", "imagerie", "Le halo s’efface", "unique", 3,
+    "Corticoïdes débutés pour une ACG : pendant quelle période l’écho-Doppler temporal reste-t-il fiable ?",
+    ["Première semaine"],
+    ["Signe du halo", "Sensibilité qui chute vite"],
+    "Période",
+    "Le halo disparaît vite sous traitement.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Première semaine", "Premier semestre", "Première année", "Premier trimestre")))

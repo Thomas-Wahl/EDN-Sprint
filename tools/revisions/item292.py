@@ -538,3 +538,17 @@ C(Carte("v71-292-06", "292-03", "scores", "Debout plus que couché", "unique", 2
     "Définition",
     "Il prend soin de lui-même.",
     ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Alité moins d’un demi-jour", "Alité en permanence", "Alité plus de la moitié du temps", "Activité professionnelle normale")))
+C(Carte("v71-292-07", "292-06", "scores", "Plus de temps allongé que debout", "unique", 2,
+    "Métastatique levé quelques heures par jour, aide partielle pour la toilette : quel OMS ?",
+    ["3"],
+    ["Chimiothérapie à discuter", "Au lit plus de la moitié du jour"],
+    "Score",
+    "La chimiothérapie devient souvent déraisonnable.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+3", "0", "1", "4")))
+C(Carte("v71-292-08", "292-06", "scores", "Autonome, mais plus au bureau", "unique", 2,
+    "Patiente autonome pour ses soins, souvent debout, sans activité professionnelle : quel OMS ?",
+    ["2"],
+    ["Couchée moins de la moitié du jour", "Traitement souvent possible"],
+    "Score",
+    "Un traitement oncologique reste souvent possible.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+2", "0", "4", "5")))

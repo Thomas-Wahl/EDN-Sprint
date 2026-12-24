@@ -739,3 +739,24 @@ C(Carte("v71-295-22", "295-10", "sante-publique", "Un parcours en étapes", "uni
     "Nombre",
     "Le lien avec la médecine de ville en fait partie.",
     ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+4 temps", "2 temps", "6 temps", "10 temps")))
+C(Carte("v71-295-23", "295-08", "prises-en-charge", "Ça brûle autour de l’aiguille", "unique", 1,
+    "Doxorubicine, douleur et rougeur au point de ponction : quel geste dans la seconde ?",
+    ["Arrêter la perfusion"],
+    ["Laisser l’aiguille pour aspirer", "Dexrazoxane"],
+    "Geste",
+    "On laisse l’aiguille en place pour aspirer.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Arrêter la perfusion", "Accélérer le débit", "Rincer la voie au glucosé", "Masser la zone")))
+C(Carte("v71-295-24", "295-08", "medicaments", "Nauséeuse avant même d’entrer", "unique", 3,
+    "Patiente qui vomit dès le parking de l’hôpital : quelle molécule la veille ?",
+    ["Lorazépam"],
+    ["Conditionnement", "Bien couvrir la première cure"],
+    "Molécule",
+    "La meilleure prévention est de réussir la première cure.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Lorazépam", "Dompéridone seule", "Oméprazole", "Lactulose")))
+C(Carte("v71-295-25", "295-08", "medicaments", "Trois verrous contre les nausées", "unique", 2,
+    "Protocole hautement émétisant : quelles trois classes associer dès J1 ?",
+    ["Sétron, corticoïde, anti-NK1"],
+    ["Olanzapine possible en plus", "Phase retardée jusqu’à J5"],
+    "Association",
+    "L’olanzapine peut s’y ajouter.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Sétron, corticoïde, anti-NK1", "Dompéridone, fer, laxatif", "Morphinique, statine, sétron", "Antihistaminique, antibiotique, fibrate")))

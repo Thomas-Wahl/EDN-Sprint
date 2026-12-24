@@ -581,3 +581,24 @@ C(Carte("v71-028-07", "028-11", "imagerie", "Deux cœurs à surveiller", "unique
     "Enregistrement",
     "On cherche aussi des contractions.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Rythme cardiaque fœtal", "Électroencéphalogramme", "Holter maternel", "Tocométrie seule")))
+C(Carte("v71-028-08", "028-04", "prises-en-charge", "Aucun signe, et pourtant on traite", "unique", 2,
+    "ECBU mensuel positif chez une femme enceinte sans plainte : quelle conduite ?",
+    ["Antibiotique selon l’antibiogramme"],
+    ["Risque de pyélonéphrite", "Contrôle 8 à 10 jours après"],
+    "Conduite",
+    "Hors grossesse, on s’abstiendrait.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Antibiotique selon l’antibiogramme", "Abstention et contrôle après l’accouchement", "Fluoroquinolone d’emblée", "Sonde à demeure")))
+C(Carte("v71-028-09", "028-04", "maladies", "Beaucoup de bactéries, aucune plainte", "unique", 2,
+    "Seuil de culture et clinique muette au cours d’une grossesse : quelle définition retenir ?",
+    ["Bactériurie ≥ 10^5 sans symptôme"],
+    ["Un seul germe", "Deux à dix pour cent des grossesses"],
+    "Définition",
+    "Elle touche 2 à 10 % des grossesses.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Bactériurie ≥ 10^5 sans symptôme", "Leucocyturie isolée sans germe", "Bactériurie ≥ 10^2 avec brûlures", "Nitrites négatifs sans fièvre")))
+C(Carte("v71-028-10", "028-04", "prises-en-charge", "Ne pas attendre le quatrième mois", "unique", 3,
+    "Grossesse et diabète ou cystites à répétition : quel dépistage urinaire, à partir de quand ?",
+    ["ECBU dès la 1re consultation"],
+    ["Puis chaque mois", "Uropathie également"],
+    "Dépistage",
+    "On le répète ensuite tous les mois.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+ECBU dès la 1re consultation", "Bandelette au troisième trimestre", "Échographie rénale au 5e mois", "Aucun avant 28 SA")))

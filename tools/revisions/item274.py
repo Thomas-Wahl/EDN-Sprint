@@ -590,3 +590,24 @@ C(Carte("v71-274-21", "274-04", "prises-en-charge", "Plus épais, moins de rejet
     "Mesure",
     "On rassure les parents sans médicament.",
     ("Collège national des pédiatres universitaires · Pédiatrie, item 274 Vomissements de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Épaississement du lait", "Inhibiteur de la pompe à protons", "Fibroscopie", "Chirurgie antireflux")))
+C(Carte("v71-274-22", "274-07", "maladies", "Il vomit, il respire trop fort", "unique", 2,
+    "Vomissements, haleine de pomme et respiration ample chez un enfant : quelle maladie ?",
+    ["Acidocétose diabétique"],
+    ["Glycémie capillaire immédiate", "Cétonémie"],
+    "Maladie",
+    "Une glycémie capillaire suffit à y penser.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 274 Vomissements de l’adulte", "https://www.snfge.org"), saisie=unique("+Acidocétose diabétique", "Sténose du pylore", "Migraine abdominale", "Reflux simple")))
+C(Carte("v71-274-23", "274-07", "maladies", "Une inspiration bloquée", "unique", 2,
+    "Inspiration coupée par la palpation sous-costale droite, fièvre, vomissements : quelle cause ?",
+    ["Cholécystite aiguë"],
+    ["Signe de Murphy", "Calcul enclavé"],
+    "Cause",
+    "L’échographie montre une paroi épaissie.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 274 Vomissements de l’adulte", "https://www.snfge.org"), saisie=unique("+Cholécystite aiguë", "Gastro-entérite virale", "Colique néphrétique", "Pancréatite chronique")))
+C(Carte("v71-274-24", "274-07", "mecanismes", "Hors de la barrière", "unique", 3,
+    "Opioïdes, digoxine, chimiothérapie : quelle région du quatrième ventricule détecte ces émétisants ?",
+    ["Area postrema"],
+    ["Hors barrière hémato-encéphalique", "Récepteurs D2 et 5-HT3"],
+    "Région",
+    "Elle capte directement les substances du sang.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 274 Vomissements de l’adulte", "https://www.snfge.org"), saisie=unique("+Area postrema", "Substance noire", "Noyau caudé", "Vermis cérébelleux")))

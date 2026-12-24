@@ -591,3 +591,17 @@ C(Carte("v71-015-20", "015-02", "sante-publique", "Avant le douzième jour", "un
     "Magistrat",
     "Il remplace le juge des libertés et de la détention dans ce rôle.",
     ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Juge judiciaire du siège", "Juge administratif", "Procureur général", "Juge des enfants")))
+C(Carte("v71-015-21", "015-01", "prises-en-charge", "Le corps d’abord", "unique", 2,
+    "Admission psychiatrique sous contrainte : quel acte médical est obligatoire dès le premier jour ?",
+    ["Un examen somatique complet"],
+    ["Dans les 24 heures", "Avec un certificat psychiatrique"],
+    "Acte",
+    "Il cherche une cause organique au trouble.",
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Un examen somatique complet", "Une expertise judiciaire", "Un test de personnalité", "Un entretien avec le préfet")))
+C(Carte("v71-015-22", "015-01", "sante-publique", "Personne pour signer", "unique", 2,
+    "Admission sur certificat unique d’un médecin extérieur, sans demande familiale : quelle situation l’autorise ?",
+    ["Aucun tiers disponible"],
+    ["Péril imminent", "Information des proches sous 24 h"],
+    "Situation",
+    "L’établissement informe ensuite les proches.",
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun tiers disponible", "Un patient mineur", "Un refus de soins dentaires", "Un établissement complet")))

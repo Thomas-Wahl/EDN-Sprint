@@ -1469,3 +1469,17 @@ C(Carte("v71-177-34", "177-30", "medicaments", "La bilirubine délogée", "uniqu
     "Antibiotique",
     "Le risque est l’ictère nucléaire.",
     ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Ceftriaxone", "Amoxicilline", "Céfotaxime", "Gentamicine")))
+C(Carte("v71-177-35", "177-04", "mecanismes", "Une usine à protéines bloquée", "unique", 3,
+    "Azithromycine et clindamycine : sur quelle partie du ribosome bactérien se fixent-elles ?",
+    ["50S"],
+    ["ARNr 23S méthylé si résistance", "Bactériostatiques"],
+    "Sous-unité",
+    "La méthylation de l’ARNr 23S confère la résistance.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+50S", "30S", "40S", "60S")))
+C(Carte("v71-177-36", "177-04", "medicaments", "Rester longtemps au-dessus de la CMI", "unique", 2,
+    "Perfusion prolongée ou prises rapprochées : pour quels antibiotiques tueurs est-ce utile ?",
+    ["Bêtalactamines"],
+    ["Temps au-dessus de la CMI", "Paroi bactérienne"],
+    "Famille",
+    "Les aminosides, eux, dépendent de la concentration.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Bêtalactamines", "Aminosides", "Quinolones", "Polymyxines")))

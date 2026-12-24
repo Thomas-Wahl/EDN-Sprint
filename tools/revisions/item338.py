@@ -1258,3 +1258,10 @@ C(Carte("v71-338-52", "338-06", "mecanismes", "Le récepteur qui serre", "unique
     "Effet",
     "Elle dégonfle aussi les muqueuses.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Vasoconstriction", "Bronchodilatation", "Tachycardie", "Lipolyse")))
+C(Carte("v71-338-53", "338-01", "seuils", "Pourquoi il reste en observation", "unique", 2,
+    "Anaphylaxie résolue après adrénaline : pendant combien de temps un second épisode reste-t-il possible ?",
+    ["Jusqu’à 72 heures, souvent 8"],
+    ["Surveillance hospitalière", "Sans nouvelle exposition"],
+    "Délai",
+    "On surveille au moins 6 heures, 24 si le choc était grave.",
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+Jusqu’à 72 heures, souvent 8", "Jusqu’à 30 minutes, souvent 5", "Jusqu’à 3 semaines, souvent 10 jours", "Jusqu’à 6 mois, souvent 2")))

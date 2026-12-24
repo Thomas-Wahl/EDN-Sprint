@@ -796,3 +796,17 @@ C(Carte("v71-285-17", "285-09", "biologie", "Une protéine qui ne se digère pas
     "Test",
     "Il compare le taux des selles à celui du sang.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Clairance de l’alpha-1-antitrypsine", "Dosage de l’élastase fécale", "Test au D-xylose", "Calprotectine fécale")))
+C(Carte("v71-285-18", "285-15", "signes", "La peau aussi dit non au gluten", "unique", 3,
+    "IgA granuleuses au sommet des papilles dermiques, prurit intense des coudes : quelle maladie ?",
+    ["Dermatite herpétiforme"],
+    ["Dapsone", "Atrophie villeuse fréquente"],
+    "Maladie",
+    "La dapsone calme le prurit en quelques jours.",
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Dermatite herpétiforme", "Pemphigus vulgaire", "Pemphigoïde bulleuse", "Dermatite séborrhéique")))
+C(Carte("v71-285-19", "285-15", "biologie", "Surtout utile quand il est négatif", "unique", 3,
+    "Ni DQ2 ni DQ8 chez un patient déjà au régime : que permet ce résultat ?",
+    ["Exclure le diagnostic"],
+    ["Valeur prédictive négative proche de 100 %", "Un tiers de porteurs sains"],
+    "Intérêt",
+    "Un tiers de la population porte ces groupes sans être malade.",
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Exclure le diagnostic", "Affirmer la maladie", "Doser le gluten caché", "Prédire un lymphome")))

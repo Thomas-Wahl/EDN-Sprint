@@ -1295,3 +1295,17 @@ C(Carte("v71-023-35", "023-15", "biologie", "Des démangeaisons qui inquiètent 
     "Dosage",
     "Le risque fœtal augmente au-delà de 100 µmol/L.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Acides biliaires", "Ferritine", "Cortisol", "IgE totales")))
+C(Carte("v71-023-36", "023-01", "seuils", "Le premier hémogramme", "unique", 1,
+    "Hémogramme à 9 SA : au-dessous de quelle valeur parle-t-on d’anémie ?",
+    ["11 g/dL"],
+    ["OMS", "Fer et folates"],
+    "Valeur",
+    "Le même seuil vaut au troisième trimestre.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+11 g/dL", "8 g/dL", "9 g/dL", "13 g/dL")))
+C(Carte("v71-023-37", "023-01", "seuils", "Le sang se dilue", "unique", 3,
+    "Hémodilution maximale de la grossesse : sous quelle hémoglobine y parle-t-on d’anémie ?",
+    ["< 10,5 g/dL"],
+    ["Entre 14 et 28 SA", "Volume plasmatique augmenté"],
+    "Seuil",
+    "Le volume plasmatique augmente plus que la masse globulaire.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+< 10,5 g/dL", "< 12,5 g/dL", "< 8,5 g/dL", "< 13 g/dL")))

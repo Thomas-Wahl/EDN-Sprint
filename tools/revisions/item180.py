@@ -369,3 +369,24 @@ C(Carte("v71-180-08", "180-05", "medicaments", "Une pastille contre un nuage", "
     "Médicament",
     "L’idéal est une prise une heure avant l’exposition.",
     ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Iodure de potassium", "Bleu de Prusse", "Lévothyroxine", "Carbonate de lithium")))
+C(Carte("v71-180-09", "180-06", "imagerie", "Deux sigles sur le compte rendu", "unique", 2,
+    "IDSV et PDL sur un compte rendu de scanner : que renseignent-ils ?",
+    ["Dose délivrée"],
+    ["Mention obligatoire", "mGy et mGy·cm"],
+    "Information",
+    "Ils permettent d’estimer l’exposition du patient.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Dose délivrée", "Qualité du contraste", "Durée de l’examen", "Épaisseur des coupes")))
+C(Carte("v71-180-10", "180-06", "prises-en-charge", "Le biberon peut attendre", "unique", 2,
+    "Produit iodé et lait maternel : quelle conduite pour les tétées ?",
+    ["Ne rien changer"],
+    ["Passage infime", "Même règle pour le gadolinium macrocyclique"],
+    "Conduite",
+    "Moins de 1 % de la dose passe dans le lait.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Ne rien changer", "Suspendre une semaine", "Jeter le lait deux jours", "Sevrer l’enfant")))
+C(Carte("v71-180-11", "180-06", "complications", "Moins qu’un vol transatlantique", "unique", 2,
+    "Radiographie pulmonaire à 6 SA, grossesse ignorée : que répondre à la mère inquiète ?",
+    ["Risque fœtal négligeable"],
+    ["Moins de 0,01 mGy à l’utérus", "Seuil à 100 mGy"],
+    "Réponse",
+    "On est très loin du seuil d’inquiétude.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Risque fœtal négligeable", "Interruption à discuter", "Amniocentèse nécessaire", "Malformation probable")))

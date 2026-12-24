@@ -1145,3 +1145,24 @@ C(Carte("v71-146-51", "146-01", "mecanismes", "Pourquoi pas avant 2 ans", "uniqu
     "Cellule",
     "La conjugaison à une protéine corrige ce défaut.",
     ("CMIT · Pilly étudiant, vaccinations", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Lymphocyte T", "Lymphocyte B", "Macrophage", "Polynucléaire neutrophile")))
+C(Carte("v71-146-52", "146-04", "prises-en-charge", "Un cocon autour du berceau", "unique", 1,
+    "Rappel coquelucheux des parents, grands-parents et nourrice : quel nom donne-t-on à cette stratégie ?",
+    ["Cocooning"],
+    ["Bébé de moins de 6 mois", "Rappel de l’adulte"],
+    "Stratégie",
+    "La vaccination pendant la grossesse la complète.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Cocooning", "Quarantaine", "Rattrapage scolaire", "Vaccination en anneau")))
+C(Carte("v71-146-53", "146-04", "prises-en-charge", "Pas pour tous les bébés", "unique", 2,
+    "BCG en France depuis 2007 : pour quel nouveau-né est-il recommandé ?",
+    ["Exposé à la maladie"],
+    ["Parent d’un pays de forte endémie", "Dès 1 mois"],
+    "Indication",
+    "L’obligation générale a été levée en 2007.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Exposé à la maladie", "Prématuré", "Allaité par sa mère", "Né par césarienne")))
+C(Carte("v71-146-54", "146-04", "seuils", "Plus tôt que les autres", "unique", 3,
+    "Greffé rénal et Shingrix : âge minimal de la recommandation ?",
+    ["18 ans"],
+    ["Deux doses", "65 ans en population générale"],
+    "Âge",
+    "Le vaccin recombinant n’est pas vivant.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+18 ans", "6 ans", "50 ans", "65 ans")))

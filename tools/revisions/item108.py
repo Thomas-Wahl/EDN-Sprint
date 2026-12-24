@@ -2276,3 +2276,31 @@ C(Carte("v71-108-102", "108-04", "etiologies", "Une question oubliée à l’ent
     "Produit",
     "L’interrogatoire de l’entourage est précieux.",
     ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Alcool", "Tabac", "Café", "Cannabis")))
+C(Carte("v71-108-103", "108-12", "imagerie", "Quatre signes, un gyrus", "unique", 3,
+    "Syndrome de Gerstmann complet : quelle région corticale est lésée ?",
+    ["Angulaire gauche"],
+    ["Confusion droite-gauche", "Jonction pariéto-temporale"],
+    "Gyrus",
+    "La confusion droite-gauche complète la tétrade.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Angulaire gauche", "Fusiforme droit", "Précentral droit", "Hippocampique gauche")))
+C(Carte("v71-108-104", "108-12", "imagerie", "Perdu dans sa propre cuisine", "unique", 2,
+    "Copie de cube ratée et apraxie d’habillage : quel lobe est atteint ?",
+    ["Pariétal"],
+    ["Héminégligence si côté droit", "Variante d’Alzheimer"],
+    "Lobe",
+    "À droite, une négligence gauche s’y ajoute.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Pariétal", "Occipital", "Temporal", "Insulaire")))
+C(Carte("v71-108-105", "108-12", "imagerie", "Le chef d’orchestre s’absente", "unique", 1,
+    "Test du tri de cartes échoué, réponses répétées, désinhibition : quel lobe ?",
+    ["Frontal"],
+    ["BREF abaissée", "Grasping"],
+    "Lobe",
+    "La BREF l’explore au lit du malade.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Frontal", "Occipital", "Pariétal", "Temporal")))
+C(Carte("v71-108-106", "108-12", "maladies", "Lent, mais ni aphasique ni agnosique", "unique", 2,
+    "Parkinson et maladie des petits vaisseaux : quel profil de démence partagent-ils ?",
+    ["Sous-corticale"],
+    ["Bradyphrénie", "Indiçage efficace"],
+    "Profil",
+    "L’indiçage améliore le rappel.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Sous-corticale", "Corticale pure", "Hippocampique", "Réversible")))

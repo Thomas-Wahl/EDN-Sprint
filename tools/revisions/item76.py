@@ -1598,3 +1598,17 @@ C(Carte("v71-076-53", "076-16", "prises-en-charge", "Plus on pousse, plus ça r�
     "Attitude à éviter",
     "Mieux vaut rouler avec la résistance.",
     ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+Argumenter", "Écouter", "Reformuler", "Valoriser")))
+C(Carte("v71-076-54", "076-19", "prises-en-charge", "Douze étapes, un café", "unique", 1,
+    "Réunions anonymes en douze étapes : sur quel principe reposent-elles ?",
+    ["Abstinence et entraide"],
+    ["Pairs rétablis", "Gratuité"],
+    "Principe",
+    "L’anonymat et la gratuité en facilitent l’accès.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Abstinence et entraide", "Consommation contrôlée et médicaments", "Isolement et silence", "Substitution et contrôle urinaire")))
+C(Carte("v71-076-55", "076-19", "sante-publique", "Pour ceux qui vivent à côté", "unique", 2,
+    "Épouse d’un homme dépendant de l’alcool, épuisée : quel groupe de parole lui indiquer ?",
+    ["Al-Anon"],
+    ["Familles et amis", "Codépendance"],
+    "Groupe",
+    "Alateen s’adresse aux adolescents.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Al-Anon", "Narcotiques Anonymes", "Weight Watchers", "France Alzheimer")))

@@ -811,3 +811,10 @@ C(Carte("v71-197-08", "197-13", "medicaments", "Bon pour les mains, pas pour le 
     "Résultat",
     "Il garde un intérêt dans les arthrites périphériques.",
     ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Inefficace sur le rachis", "Efficace en deux semaines", "Curatif de l’ankylose", "Équivalent aux AINS")))
+C(Carte("v71-197-09", "197-07", "methodologie", "Fait pour les études", "unique", 3,
+    "Critères de spondyloarthrite de 2009 : dans quel but les a-t-on construits ?",
+    ["Classification"],
+    ["Groupes homogènes pour la recherche", "Diagnostic laissé au clinicien"],
+    "But",
+    "Le diagnostic reste clinique.",
+    ("ASAS · Classification criteria for axial spondyloarthritis, Ann Rheum Dis 2009", "https://doi.org/10.1136/ard.2009.108233"), saisie=unique("+Classification", "Remboursement", "Dépistage de masse", "Pronostic vital")))

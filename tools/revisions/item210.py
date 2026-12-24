@@ -625,3 +625,31 @@ C(Carte("v71-210-18", "210-07", "imagerie", "Des trous d’abeille", "unique", 2
     "Aspect",
     "Des bronchectasies de traction s’y associent.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Rayon de miel basal, sous-pleural", "Verre dépoli des sommets", "Micronodules diffus", "Cavernes apicales")))
+C(Carte("v71-210-19", "210-01", "mecanismes", "Entre l’air et le sang", "unique", 1,
+    "Fibrose, sarcoïdose, lymphangite : quel compartiment du poumon est atteint ?",
+    ["Interstitium"],
+    ["DLCO abaissée", "Réticulations au scanner"],
+    "Compartiment",
+    "Son épaississement gêne la diffusion de l’oxygène.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Interstitium", "Grosses bronches", "Espace pleural", "Lumière alvéolaire seule")))
+C(Carte("v71-210-20", "210-01", "mecanismes", "Une frontière de moins d’un micron", "unique", 3,
+    "Histologie du poumon : que désigne le terme interstitium ?",
+    ["Tissu entre épithélium alvéolaire et capillaires"],
+    ["Fibroblastes, collagène, fibres élastiques", "Trajet des lymphatiques"],
+    "Définition",
+    "Il contient fibroblastes, collagène et lymphatiques.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Tissu entre épithélium alvéolaire et capillaires", "Cartilage entre bronches et trachée", "Liquide entre les deux plèvres", "Muscle autour des bronchioles")))
+C(Carte("v71-210-21", "210-04", "medicaments", "Le site qui recense les poumons abîmés", "unique", 2,
+    "Fibrose sous amiodarone ou nitrofurantoïne : quel site consulter pour l’imputabilité ?",
+    ["Pneumotox"],
+    ["Service de Dijon", "Classement par molécule"],
+    "Site",
+    "Il est tenu par une équipe de Dijon.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Pneumotox", "Orphanet", "Le CRAT", "Theriaque pédiatrique")))
+C(Carte("v71-210-22", "210-04", "maladies", "Ne pas confondre avec une fibrose", "unique", 2,
+    "Verre dépoli diffus, hypoxémie et tacrolimus : quelle infection opportuniste ?",
+    ["Pneumocystose"],
+    ["LBA", "Arrêt du cotrimoxazole préventif"],
+    "Infection",
+    "Le lavage alvéolaire fait le diagnostic.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Pneumocystose", "Candidose bronchique", "Tularémie", "Actinomycose")))

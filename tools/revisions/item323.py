@@ -793,3 +793,31 @@ C(Carte("v71-323-12", "323-24", "methodologie", "Pas moins bon, ou presque", "un
     "Conclusion",
     "La marge est fixée avant l’essai.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Perte d’efficacité acceptable", "Supériorité démontrée", "Équivalence parfaite", "Absence d’effets indésirables")))
+C(Carte("v71-323-13", "323-08", "methodologie", "Synthèse contre article original", "unique", 2,
+    "Méta-analyse et recommandation : à quel type de source appartiennent-elles ?",
+    ["Secondaire"],
+    ["Études déjà publiées", "Niveau de preuve gradé"],
+    "Type",
+    "La source primaire est l’article original.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Secondaire", "Primaire", "Tertiaire", "Grise")))
+C(Carte("v71-323-14", "323-08", "methodologie", "Le RCP en deux clics", "unique", 2,
+    "Posologie, contre-indications, avis de la Transparence : quel site officiel gratuit les réunit ?",
+    ["Base publique des médicaments"],
+    ["ANSM, HAS et Assurance maladie", "RCP et notice"],
+    "Site",
+    "Elle est tenue par l’ANSM avec la HAS et l’Assurance maladie.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Base publique des médicaments", "Dictionnaire Vidal papier", "Forum de patients", "Registre des essais cliniques")))
+C(Carte("v71-323-15", "323-08", "methodologie", "Un logo en forme de graphique", "unique", 2,
+    "Forest plot en logo, revues mises à jour, réseau international : quelle organisation ?",
+    ["Cochrane"],
+    ["Sans financement industriel", "Bibliothèque en ligne"],
+    "Organisation",
+    "Elle refuse les financements industriels.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Cochrane", "Ordre des médecins", "Agence de la biomédecine", "Leem")))
+C(Carte("v71-323-16", "323-20", "methodologie", "Mon malade ressemble-t-il à ceux de l’essai ?", "unique", 2,
+    "Extrapoler un résultat à d’autres patients : quelle validité interroge-t-on ?",
+    ["Externe"],
+    ["Critères d’inclusion", "Applicabilité"],
+    "Validité",
+    "L’interne porte sur les biais de l’étude.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Externe", "Interne", "Statistique", "Psychométrique")))

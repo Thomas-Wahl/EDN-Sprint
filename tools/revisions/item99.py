@@ -1282,3 +1282,17 @@ C(Carte("v71-099-37", "099-10", "maladies", "Après la piscine", "unique", 1,
     "Cause",
     "Un traitement local suffit le plus souvent.",
     ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Otite externe", "Otite moyenne aiguë", "Otite séreuse", "Otospongiose")))
+C(Carte("v71-099-38", "099-01", "sante-publique", "Ni rare, ni universelle", "unique", 2,
+    "Céphalée primaire pulsatile avec nausées : quelle part de la population adulte atteint-elle ?",
+    ["≈ 12 à 15 %"],
+    ["Trois femmes pour un homme", "Début avant 40 ans"],
+    "Fréquence",
+    "C’est la migraine, souvent sous-diagnostiquée.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+≈ 12 à 15 %", "≈ 1 à 2 %", "≈ 30 à 40 %", "≈ 60 à 70 %")))
+C(Carte("v71-099-39", "099-01", "sante-publique", "Un déséquilibre entre les sexes", "unique", 2,
+    "Crises périorbitaires en salves : comment se répartissent-elles entre les sexes ?",
+    ["Hommes 3 à 4 fois plus"],
+    ["Tabagisme fréquent", "Début vers 30 ans"],
+    "Répartition",
+    "La migraine, elle, touche davantage les femmes.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Hommes 3 à 4 fois plus", "Femmes 3 fois plus", "Autant chez les deux", "Femmes 10 fois plus")))

@@ -1371,3 +1371,24 @@ C(Carte("v71-149-35", "149-12", "sante-publique", "De malade à voisin", "unique
     "Transmission",
     "La forme cutanée se transmet, elle, par contact.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Gouttelettes respiratoires", "Eau de boisson souillée", "Piqûre de moustique", "Transfusion de sang")))
+C(Carte("v71-149-36", "149-16", "germes", "Une angine de vacances", "unique", 2,
+    "Herpangine d’août chez un enfant de 4 ans : quel virus ?",
+    ["Coxsackie A"],
+    ["Entérovirus", "Guérison en cinq jours"],
+    "Virus",
+    "Seul un traitement antalgique est utile.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Coxsackie A", "Rhinovirus", "Adénovirus 40", "Parvovirus B19")))
+C(Carte("v71-149-37", "149-16", "germes", "Il refuse son biberon", "unique", 2,
+    "Gingivostomatite aiguë fébrile à 2 ans : quel virus ?",
+    ["HSV-1"],
+    ["Primo-infection", "Aciclovir si vu tôt"],
+    "Virus",
+    "Il reste ensuite latent dans le ganglion trigéminal.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+HSV-1", "VZV", "HHV-8", "Norovirus")))
+C(Carte("v71-149-38", "149-16", "maladies", "Paumes, plantes et langue", "unique", 1,
+    "Petits éléments grisâtres des paumes et aphtes à la crèche : quelle maladie ?",
+    ["Syndrome pieds-mains-bouche"],
+    ["Coxsackie A16", "Contagieux et bénin"],
+    "Maladie",
+    "Une chute des ongles peut suivre.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Syndrome pieds-mains-bouche", "Varicelle", "Gale", "Maladie de Kawasaki")))

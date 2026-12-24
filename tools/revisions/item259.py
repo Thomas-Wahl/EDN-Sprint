@@ -906,3 +906,17 @@ C(Carte("v71-259-27", "259-02", "prises-en-charge", "La veille du bocal", "uniqu
     "Consigne",
     "Le marathonien a souvent une bandelette positive.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Effort intense", "Repas sans viande", "Prise de paracétamol", "Douche très chaude")))
+C(Carte("v71-259-28", "259-10", "imagerie", "Pas d’aiguille chez l’enfant sage", "unique", 2,
+    "Œdèmes et protéinurie à 4 ans, complément normal : faut-il ponctionner le rein ?",
+    ["Non, sauf corticorésistance"],
+    ["Lésions minimes probables", "Prednisone d’abord"],
+    "Réponse",
+    "La réponse aux corticoïdes fait le diagnostic.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Non, sauf corticorésistance", "Oui, avant tout corticoïde", "Oui, dès la première rechute", "Non, même après huit semaines d’échec")))
+C(Carte("v71-259-29", "259-10", "imagerie", "La preuve est déjà ailleurs", "unique", 3,
+    "Dépôts AL déjà typés sur une glande salivaire, néphrose : utilité d’un prélèvement du rein ?",
+    ["Pas nécessaire"],
+    ["Typage déjà fait", "Risque hémorragique"],
+    "Utilité",
+    "Le tissu périphérique suffit s’il permet le typage.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Pas nécessaire", "Obligatoire sous scanner", "À répéter chaque mois", "Urgente avant la dialyse")))

@@ -2375,3 +2375,31 @@ C(Carte("v71-335-86", "335-31", "prises-en-charge", "La salle d’attente comme 
     "Durée",
     "Cette attente évite souvent un scanner.",
     ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+4 à 6 heures", "15 à 30 minutes", "24 à 36 heures", "3 à 4 jours")))
+C(Carte("v71-335-87", "335-09", "complications", "La lèvre qui ne sent plus la tasse", "unique", 2,
+    "Trait de fracture dans le corps mandibulaire : quel nerf traverse cet os ?",
+    ["Nerf alvéolaire inférieur"],
+    ["Branche du V3", "Lèvre et menton insensibles"],
+    "Nerf",
+    "Il sort au foramen mentonnier.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Nerf alvéolaire inférieur", "Nerf lingual", "Nerf facial", "Nerf infra-orbitaire")))
+C(Carte("v71-335-88", "335-09", "complications", "La langue n’est plus tenue", "unique", 3,
+    "Fracture bifocale symphysaire, patient sur le dos : quel accident respiratoire redouter ?",
+    ["Glossoptose avec obstruction"],
+    ["Recul du fragment antérieur", "Subluxation et décubitus latéral"],
+    "Accident",
+    "Il faut tirer la langue et placer le patient sur le côté.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Glossoptose avec obstruction", "Pneumothorax suffocant", "Laryngospasme isolé", "Embolie graisseuse")))
+C(Carte("v71-335-89", "335-09", "maladies", "Les dents ne se rejoignent plus", "unique", 2,
+    "Anesthésie labiomentonnière après un choc : quel segment osseux est rompu ?",
+    ["Branche horizontale de la mandibule"],
+    ["Trouble de l’articulé", "Foyer ouvert en bouche"],
+    "Segment",
+    "Le foyer est souvent ouvert en bouche.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Branche horizontale de la mandibule", "Arcade zygomatique", "Condyle temporal", "Épine nasale antérieure")))
+C(Carte("v71-335-90", "335-09", "imagerie", "Toutes les dents sur un film", "unique", 1,
+    "Cliché unique montrant les deux condyles et toutes les dents : lequel ?",
+    ["Panoramique dentaire"],
+    ["Débrouillage", "Scanner si traits multiples"],
+    "Cliché",
+    "Le scanner le remplace dans les traumatismes complexes.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Panoramique dentaire", "Téléradiographie de profil", "Cliché de Schüller", "Blondeau")))

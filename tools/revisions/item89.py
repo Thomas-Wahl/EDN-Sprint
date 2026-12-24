@@ -528,3 +528,24 @@ C(Carte("v71-089-19", "089-06", "seuils", "Une date butoir pour l’audition", "
     "Délai",
     "Un appareillage est visé avant 6 mois.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Avant 3 mois", "Avant 3 ans", "Avant l’entrée au CP", "Avant 18 mois")))
+C(Carte("v71-089-20", "089-14", "medicaments", "Une semaine pour agir", "unique", 2,
+    "Oreille éteinte au réveil, audiogramme de perception : quel traitement, avant quand ?",
+    ["Corticoïdes sous 7 jours"],
+    ["Trente décibels sur trois fréquences", "IRM à distance"],
+    "Traitement",
+    "Le pronostic baisse au fil des jours.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Corticoïdes sous 7 jours", "Antibiotiques sous 3 semaines", "Appareillage sous 6 mois", "Aspirine sous 2 mois")))
+C(Carte("v71-089-21", "089-14", "complications", "L’ouïe et l’équilibre en danger", "unique", 2,
+    "Amikacine prolongée chez un insuffisant rénal : quelle fonction contrôler en plus du rein ?",
+    ["Audition"],
+    ["Taux résiduel surveillé", "Lésion cochléaire définitive"],
+    "Fonction",
+    "La perte est définitive et débute par les aigus.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Audition", "Olfaction", "Vision des couleurs", "Déglutition")))
+C(Carte("v71-089-22", "089-14", "medicaments", "Il n’entend plus les oiseaux", "unique", 2,
+    "Tumeur germinale guérie, acouphènes et perte des fréquences aiguës : quel anticancéreux en cause ?",
+    ["Cisplatine"],
+    ["Sel de platine", "Hyperhydratation rénale"],
+    "Anticancéreux",
+    "Il est aussi toxique pour le rein.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Cisplatine", "Bléomycine", "Vincristine", "Doxorubicine")))

@@ -1600,3 +1600,38 @@ C(Carte("v71-264-55", "264-10", "complications", "Des litres à compenser", "uni
     "Risque",
     "Les pertes sont compensées en eau et en sel.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Polyurie massive", "Anurie prolongée", "Œdème pulmonaire", "Hypercalcémie")))
+C(Carte("v71-264-56", "264-08", "seuils", "Perdre trop de filtration en un an", "unique", 2,
+    "Deux créatinines à douze mois : quelle perte annuelle de DFG est jugée rapide ?",
+    ["5 mL/min/1,73 m²"],
+    ["Vieillissement normal : environ 1", "Avis spécialisé"],
+    "Perte",
+    "Le vieillissement normal fait perdre environ 1 par an.",
+    ("HAS · Guide du parcours de soins maladie rénale chronique de l’adulte", "https://www.has-sante.fr"), saisie=unique("+5 mL/min/1,73 m²", "0,5 mL/min/1,73 m²", "1 mL/min/1,73 m²", "25 mL/min/1,73 m²")))
+C(Carte("v71-264-57", "264-08", "seuils", "Une pente trop raide", "unique", 3,
+    "Généraliste devant une pente de DFG : au-delà de quelle vitesse adresser au néphrologue ?",
+    ["> 5 mL/min/an"],
+    ["Autre motif : DFG < 30", "Albuminurie élevée aussi"],
+    "Vitesse",
+    "Un DFG sous 30 est un autre motif.",
+    ("HAS · Guide du parcours de soins maladie rénale chronique de l’adulte", "https://www.has-sante.fr"), saisie=unique("+> 5 mL/min/an", "> 0,2 mL/min/an", "> 1 mL/min/an", "> 40 mL/min/an")))
+C(Carte("v71-264-58", "264-08", "scores", "Quatre données, un pourcentage", "unique", 3,
+    "Âge, sexe, DFG et albuminurie dans un calculateur : que prédit l’équation de Tangri ?",
+    ["Risque d’IRC terminale"],
+    ["À 2 et à 5 ans", "KFRE"],
+    "Prédiction",
+    "Elle aide à programmer la suppléance.",
+    ("HAS · Guide du parcours de soins maladie rénale chronique de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Risque d’IRC terminale", "Risque de lithiase", "Clairance exacte de l’urée", "Date de la greffe")))
+C(Carte("v71-264-59", "264-17", "seuils", "Avec la dialyse, tout change", "unique", 2,
+    "Trois séances par semaine et pertes d’acides aminés : quel apport en protéines viser ?",
+    ["1 à 1,2 g/kg/j"],
+    ["Plus qu’avant la dialyse", "Phosphore à contrôler"],
+    "Apport",
+    "Il est plus élevé qu’avant la dialyse.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+1 à 1,2 g/kg/j", "0,3 à 0,4 g/kg/j", "0,6 à 0,8 g/kg/j", "3 à 4 g/kg/j")))
+C(Carte("v71-264-60", "264-17", "complications", "À force de se priver", "unique", 2,
+    "Moins de 0,6 g/kg/j de protéines sans suivi : quel danger chez l’urémique ?",
+    ["Dénutrition"],
+    ["Sarcopénie", "Suivi diététique"],
+    "Danger",
+    "L’apport conseillé est de 0,6 à 0,8 g/kg/j.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Dénutrition", "Hyperuricémie", "Hypertension maligne", "Lithiase calcique")))

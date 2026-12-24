@@ -465,3 +465,10 @@ C(Carte("v71-118-06", "118-05", "scores", "Un frémissement sous le doigt", "uni
     "Cotation",
     "Le tendon se tend sans mouvement.",
     ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 118", "https://www.cofemer.fr"), saisie=unique("+1", "0", "2", "4")))
+C(Carte("v71-118-07", "118-09", "signes", "Le mot est là, la clé manque", "unique", 3,
+    "Maladie de Parkinson ou dépression : quel profil de mémoire aux 16 mots ?",
+    ["Trouble de la récupération"],
+    ["Indices efficaces", "Atteinte sous-cortico-frontale"],
+    "Profil",
+    "L’information est stockée, l’indice la fait ressortir.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 118", "https://www.cofemer.fr"), saisie=unique("+Trouble de la récupération", "Trouble de l’encodage visuel", "Trouble du stockage", "Oubli sémantique isolé")))

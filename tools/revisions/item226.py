@@ -1617,3 +1617,38 @@ C(Carte("v71-226-59", "226-15", "sante-publique", "La tumeur derrière le caillo
     "Fréquence",
     "On se limite à l’examen et aux dépistages à jour.",
     ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+≈ 5 %", "≈ 0,1 %", "≈ 25 %", "≈ 50 %")))
+C(Carte("v71-226-60", "226-13", "prises-en-charge", "Un plâtre, faut-il piquer ?", "unique", 2,
+    "Botte plâtrée pour entorse grave : comment décide-t-on d’une héparine préventive ?",
+    ["Selon le risque individuel"],
+    ["Âge, antécédent, appui possible", "Pas de règle automatique"],
+    "Décision",
+    "L’absence d’appui et un antécédent pèsent lourd.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Selon le risque individuel", "Chez tout le monde", "Chez aucun patient", "Selon la couleur du plâtre")))
+C(Carte("v71-226-61", "226-13", "prises-en-charge", "Quand piquer un malade alité", "unique", 3,
+    "Pneumopathie hospitalisée, 78 ans, insuffisant cardiaque : quel critère fait prescrire l’héparine préventive ?",
+    ["Alitement prolongé avec facteur de risque"],
+    ["Sept à quatorze jours", "HBPM ou fondaparinux"],
+    "Critère",
+    "On la poursuit 7 à 14 jours.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Alitement prolongé avec facteur de risque", "Âge > 40 ans sans autre motif", "Séjour d’une nuit", "Fièvre isolée")))
+C(Carte("v71-226-62", "226-13", "seuils", "Cinq semaines de seringues", "unique", 2,
+    "Arthroplastie de hanche : combien de temps maintenir l’anticoagulant préventif ?",
+    ["35 jours"],
+    ["Dix à quatorze jours pour le genou", "HBPM ou anticoagulant direct"],
+    "Durée",
+    "Pour le genou, 10 à 14 jours suffisent.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+35 jours", "3 jours", "10 jours", "6 mois")))
+C(Carte("v71-226-63", "226-13", "prises-en-charge", "Des bottes qui se gonflent", "unique", 2,
+    "Hémorragie digestive active et alitement : quel moyen mécanique contre la phlébite ?",
+    ["Compression pneumatique intermittente"],
+    ["Anticoagulant contre-indiqué", "Relais dès que possible"],
+    "Moyen",
+    "On passe à l’héparine dès que le saignement cesse.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Compression pneumatique intermittente", "Garrot alterné", "Attelle rigide", "Bandage plâtré")))
+C(Carte("v71-226-64", "226-13", "medicaments", "Une seringue par jour, toujours la même", "unique", 2,
+    "HBPM préventive en médecine : quelle posologie pour un rein normal ?",
+    ["4 000 UI par jour"],
+    ["Sous-cutané", "2 000 à 3 000 si clairance basse"],
+    "Posologie",
+    "On réduit si la clairance est entre 15 et 30.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+4 000 UI par jour", "400 UI par jour", "10 000 UI par jour", "100 UI par kilo deux fois par jour")))

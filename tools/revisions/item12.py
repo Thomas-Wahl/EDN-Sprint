@@ -1394,3 +1394,24 @@ C(Carte("v71-012-59", "012-06", "methodologie", "Rapporter sans affirmer", "uniq
     "Forme",
     "Seuls les constats du médecin s’écrivent à l’indicatif.",
     ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Conditionnel et guillemets", "Présent et style télégraphique", "Passé simple et résumé libre", "Futur et mots techniques")))
+C(Carte("v71-012-60", "012-03", "sante-publique", "Protégé par sa bonne foi", "unique", 2,
+    "Signalement au procureur finalement classé sans suite : que risque le médecin de bonne foi ?",
+    ["Aucune sanction possible"],
+    ["Loi du 5 novembre 2015", "Civil, pénal, disciplinaire"],
+    "Risque",
+    "La protection est civile, pénale et disciplinaire.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucune sanction possible", "Une amende automatique", "Une suspension d’un an", "Une peine pour diffamation")))
+C(Carte("v71-012-61", "012-03", "sante-publique", "Quand la vie prime sur le silence", "unique", 3,
+    "Victime sous emprise, menace de mort imminente, refus de toute démarche : que permet l’article 226-14 ?",
+    ["Possible sans accord (loi de 2020)"],
+    ["Procureur", "Informer la victime"],
+    "Signalement",
+    "Le médecin s’efforce d’obtenir l’accord et l’informe.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Possible sans accord (loi de 2020)", "Interdit sans accord écrit", "Réservé aux mineurs", "Possible après deux refus notariés")))
+C(Carte("v71-012-62", "012-03", "sante-publique", "C’est à elle de décider", "unique", 2,
+    "Adulte autonome agressée sexuellement par un inconnu : le médecin peut-il prévenir le procureur ?",
+    ["Sous réserve de son accord"],
+    ["Ni mineure, ni vulnérable", "Prélèvements conservatoires"],
+    "Condition",
+    "On propose des prélèvements conservatoires sans plainte.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Sous réserve de son accord", "Dans tous les cas", "Jamais, même avec accord", "Après avis du préfet")))

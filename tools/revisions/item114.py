@@ -963,3 +963,24 @@ C(Carte("v71-114-11", "114-17", "maladies", "Des îlots de peau saine", "unique"
     "Dermatose",
     "Les follicules forment des papules râpeuses.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Pityriasis rubra pilaire", "Pityriasis rosé de Gibert", "Pityriasis versicolor", "Lichen plan érosif")))
+C(Carte("v71-114-12", "114-20", "signes", "Rugueux comme du papier de verre", "unique", 1,
+    "Toxine streptococcique et éruption diffuse rouge vif : comment qualifier l’exanthème ?",
+    ["Scarlatiniforme"],
+    ["Peau granitée", "Plis plus rouges"],
+    "Type",
+    "Il n’y a pas d’intervalle de peau saine.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Scarlatiniforme", "Roséoliforme", "Vésiculeux", "Morbilliforme")))
+C(Carte("v71-114-13", "114-20", "signes", "La peau tombe comme un gant", "unique", 2,
+    "Quinzième jour d’une infection à toxine érythrogène : comment pèlent les doigts ?",
+    ["En lambeaux"],
+    ["Mains et pieds", "Deuxième semaine"],
+    "Desquamation",
+    "Celle de la rougeole est fine.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+En lambeaux", "En fine poudre", "En squames grasses", "Sans desquamation")))
+C(Carte("v71-114-14", "114-20", "maladies", "Un tampon oublié", "unique", 2,
+    "Érythrodermie fébrile et collapsus pendant les règles : quelle toxi-infection ?",
+    ["Choc toxique staphylococcique"],
+    ["TSST-1", "Atteinte de plusieurs organes"],
+    "Toxi-infection",
+    "La toxine TSST-1 agit comme superantigène.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Choc toxique staphylococcique", "Lupus aigu", "Syndrome sérotoninergique", "Rubéole compliquée")))

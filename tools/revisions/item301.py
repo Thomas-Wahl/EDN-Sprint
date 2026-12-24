@@ -1007,3 +1007,24 @@ C(Carte("v71-301-32", "301-12", "signes", "Le ganglion de Troisier", "unique", 2
     "Siège",
     "Le canal thoracique s’abouche dans la veine de ce côté.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Sus-claviculaire gauche", "Axillaire droit", "Inguinal gauche", "Sous-maxillaire droit")))
+C(Carte("v71-301-33", "301-16", "methodologie", "Compter pour ne pas se tromper", "unique", 2,
+    "Compte rendu pN0 d’un cancer colique : combien de ganglions au moins pour y croire ?",
+    ["12"],
+    ["Qualité du curage", "Sinon chimiothérapie à discuter"],
+    "Nombre",
+    "En dessous, un stade II peut justifier une chimiothérapie.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+12", "2", "5", "40")))
+C(Carte("v71-301-34", "301-16", "medicaments", "Une tumeur qui fond sans bistouri", "unique", 3,
+    "Instabilité des microsatellites et tumeur rectale : quel traitement peut éviter l’opération ?",
+    ["Immunothérapie"],
+    ["Anti-PD-1", "Réponse complète fréquente"],
+    "Traitement",
+    "Les réponses complètes permettent de surveiller sans opérer.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Immunothérapie", "Hormonothérapie", "Embolisation", "Corticothérapie")))
+C(Carte("v71-301-35", "301-16", "seuils", "Ne pas laisser passer l’été", "unique", 2,
+    "Ganglions envahis après hémicolectomie : dans quel délai débuter l’oxaliplatine ?",
+    ["6 à 8 semaines"],
+    ["Cicatrisation acquise", "Trois ou six mois de cures"],
+    "Délai",
+    "Au-delà, le bénéfice diminue.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+6 à 8 semaines", "2 à 3 jours", "5 à 6 mois", "10 à 12 mois")))

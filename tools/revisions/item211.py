@@ -836,3 +836,24 @@ C(Carte("v71-211-24", "211-06", "complications", "Une soif sans sucre", "unique"
     "Territoire",
     "On cherche aussi un déficit antéhypophysaire.",
     ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Hypothalamo-hypophysaire", "Surrénalien", "Parathyroïdien", "Pancréatique")))
+C(Carte("v71-211-25", "211-09", "maladies", "Le poumon du colombophile", "unique", 2,
+    "Lymphocytose alvéolaire à CD8, pigeons à la maison : quelle granulomatose non sarcoïdosique ?",
+    ["Pneumopathie d’hypersensibilité"],
+    ["Précipitines", "Éviction de l’antigène"],
+    "Maladie",
+    "L’éviction de l’antigène est le vrai traitement.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Pneumopathie d’hypersensibilité", "Granulomatose avec polyangéite", "Silicose", "Tuberculose miliaire")))
+C(Carte("v71-211-26", "211-09", "maladies", "Un anneau autour d’un vide", "unique", 3,
+    "Granulome hépatique « en anneau », contact avec des chèvres : quelle maladie ?",
+    ["Fièvre Q"],
+    ["Coxiella burnetii", "Doxycycline"],
+    "Maladie",
+    "L’endocardite en est la forme chronique redoutée.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Fièvre Q", "Maladie de Lyme", "Tularémie", "Psittacose")))
+C(Carte("v71-211-27", "211-09", "etiologies", "Un alliage pour fusées", "unique", 3,
+    "Tableau de sarcoïdose chez un soudeur d’alliages légers, test lymphocytaire positif : quel métal ?",
+    ["Béryllium"],
+    ["Maladie professionnelle", "Test de prolifération lymphocytaire"],
+    "Métal",
+    "C’est une maladie professionnelle indemnisable.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Béryllium", "Mercure", "Plomb", "Fer")))

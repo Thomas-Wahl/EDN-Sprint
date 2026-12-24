@@ -1167,3 +1167,17 @@ C(Carte("v71-020-16", "020-21", "methodologie", "Cent quarante au lieu de cent",
     "Lecture",
     "L’effet du travailleur sain peut masquer un excès réel.",
     ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+40 % de décès en excès", "4 % de décès en excès", "40 % de décès évités", "60 % de décès en excès")))
+C(Carte("v71-020-17", "020-02", "methodologie", "On attend que la maladie arrive", "unique", 1,
+    "Fumeurs et non-fumeurs indemnes, revus chaque année pendant vingt ans : quel schéma ?",
+    ["Étude de cohorte"],
+    ["Incidence et risque relatif", "Longue et coûteuse"],
+    "Schéma",
+    "Elle permet de calculer un risque relatif.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Étude de cohorte", "Étude de cas isolés", "Essai croisé", "Méta-analyse")))
+C(Carte("v71-020-18", "020-02", "methodologie", "On part de la maladie", "unique", 1,
+    "Vingt patients atteints d’un cancer rare, quarante sujets sains interrogés sur leur passé : quel schéma ?",
+    ["Étude cas-témoins"],
+    ["Odds ratio", "Biais de mémoire"],
+    "Schéma",
+    "Elle donne un odds ratio et souffre du biais de mémoire.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Étude cas-témoins", "Étude avant-après", "Essai en double aveugle", "Registre exhaustif")))

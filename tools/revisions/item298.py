@@ -1276,3 +1276,10 @@ C(Carte("v71-298-54", "298-05", "signes", "Une patate chaude en bouche", "unique
     "Trouble",
     "Le patient avale mal et bave.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Voix empâtée", "Voix rauque", "Voix bitonale", "Voix chuchotée")))
+C(Carte("v71-298-55", "298-03", "sante-publique", "Le cancer d’à côté", "unique", 2,
+    "Tabac et alcool, carcinome ORL guéri : quel risque d’une autre tumeur aérodigestive ?",
+    ["≈ 1 sur 5"],
+    ["Bronches et œsophage exposés", "Surveillance prolongée"],
+    "Risque",
+    "Le même terrain expose tout le carrefour aérodigestif.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+≈ 1 sur 5", "≈ 1 sur 100", "≈ 1 sur 50", "≈ 4 sur 5")))

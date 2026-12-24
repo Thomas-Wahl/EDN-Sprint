@@ -741,3 +741,31 @@ C(Carte("v71-207-16", "207-10", "imagerie", "Il ne pousse personne", "unique", 2
     "Position",
     "C’est un organe souple, qui ne comprime rien.",
     ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Non déviée", "Déviée à droite", "Déviée à gauche", "Écrasée d’avant en arrière")))
+C(Carte("v71-207-17", "207-02", "complications", "Un morceau de thorax qui flotte", "unique", 2,
+    "Portion de paroi thoracique qui s’enfonce à l’inspiration : quel nom ?",
+    ["Volet costal"],
+    ["Trois côtes voisines, deux foyers", "Respiration paradoxale"],
+    "Lésion",
+    "La contusion pulmonaire sous-jacente fait la gravité.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Volet costal", "Thorax en entonnoir", "Emphysème médiastinal", "Pneumothorax ouvert")))
+C(Carte("v71-207-18", "207-02", "complications", "Ce que cachent les côtes 9 à 11", "unique", 2,
+    "Traits sur la 10e et la 11e côte gauches, douleur de l’épaule : quel viscère explorer ?",
+    ["Rate"],
+    ["Échographie en urgence", "Signe de Kehr"],
+    "Organe",
+    "Une rupture peut se révéler en deux temps.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Rate", "Rein droit", "Vésicule", "Appendice")))
+C(Carte("v71-207-19", "207-02", "medicaments", "Pour qu’il ose tousser", "unique", 1,
+    "Deux côtes cassées sans complication : que doit-on assurer pour éviter l’encombrement ?",
+    ["Antalgiques efficaces"],
+    ["Paliers, puis bloc si besoin", "Kinésithérapie"],
+    "Traitement",
+    "Un bandage serré gêne la ventilation.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Antalgiques efficaces", "Bandage thoracique serré", "Alitement strict", "Antibiotique préventif")))
+C(Carte("v71-207-20", "207-02", "signes", "Un point précis sous le doigt", "unique", 1,
+    "Thorax heurté sur une marche : quel signe de palpation évoque la côte cassée ?",
+    ["Douleur exquise"],
+    ["Point localisé", "Radiographie souvent normale"],
+    "Signe",
+    "La radiographie simple passe à côté d’une fracture sur deux.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Douleur exquise", "Matité franche", "Souffle continu", "Frémissement vibratoire")))

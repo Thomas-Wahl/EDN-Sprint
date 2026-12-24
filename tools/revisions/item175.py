@@ -781,3 +781,31 @@ C(Carte("v71-175-12", "175-06", "prises-en-charge", "Boire sans danger", "unique
     "Geste",
     "Une minute à gros bouillons suffit.",
     ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+La faire bouillir", "La mettre au réfrigérateur", "Y ajouter du citron", "La laisser décanter")))
+C(Carte("v71-175-13", "175-13", "biologie", "Le sang avant les selles", "unique", 2,
+    "Retour d’Inde, fièvre en plateau depuis cinq jours : quel prélèvement est le plus rentable ?",
+    ["Hémocultures"],
+    ["Première semaine", "Salmonella Typhi"],
+    "Prélèvement",
+    "La coproculture se positive plus tard.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Hémocultures", "Coproculture", "Sérodiagnostic de Widal", "Goutte épaisse")))
+C(Carte("v71-175-14", "175-13", "complications", "Les plaques de Peyer s’ulcèrent", "unique", 3,
+    "Plaques de Peyer ulcérées par Salmonella Typhi : quelle urgence chirurgicale redouter ?",
+    ["Perforation du grêle"],
+    ["Troisième semaine", "Contracture abdominale"],
+    "Complication",
+    "Elle survient quand la fièvre semblait céder.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Perforation du grêle", "Volvulus du sigmoïde", "Invagination du côlon", "Hernie étranglée")))
+C(Carte("v71-175-15", "175-12", "seuils", "Trois semaines sous thermomètre", "unique", 2,
+    "Soignant exposé à un malade d’Ebola : combien de temps surveiller sa température ?",
+    ["21 jours"],
+    ["Incubation maximale", "Deux mesures quotidiennes"],
+    "Durée",
+    "Au-delà, la contamination est écartée.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+21 jours", "3 jours", "7 jours", "60 jours")))
+C(Carte("v71-175-16", "175-12", "germes", "Le suspect le plus banal", "unique", 1,
+    "Alerte Ebola levée, fièvre après un séjour en Guinée : quelle explication la plus fréquente ?",
+    ["Paludisme"],
+    ["Prophylaxie mal suivie", "Test rapide immédiat"],
+    "Explication",
+    "Son retard de diagnostic tue plus que le virus redouté.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+Paludisme", "Dengue", "Grippe aviaire", "Fièvre jaune")))

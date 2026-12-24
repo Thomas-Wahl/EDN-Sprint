@@ -1294,3 +1294,17 @@ C(Carte("v71-074-40", "074-12", "medicaments", "Inquiet de tout, traité au long
     "Classe",
     "L’effet demande deux à quatre semaines.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+ISRS", "Benzodiazépine au long cours", "Lithium", "Neuroleptique sédatif")))
+C(Carte("v71-074-41", "074-06", "seuils", "Une prise de sang par semaine", "unique", 2,
+    "Clozapine et risque d’agranulocytose : quelle durée de surveillance rapprochée au début ?",
+    ["18 semaines"],
+    ["Puis tous les mois", "Carnet de suivi"],
+    "Durée",
+    "Le rythme devient ensuite mensuel.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+18 semaines", "4 semaines", "6 mois", "2 ans")))
+C(Carte("v71-074-42", "074-06", "complications", "Le cœur s’enflamme en trois semaines", "unique", 3,
+    "Fièvre, douleur thoracique et troponine élevée au 15e jour de clozapine : quelle complication ?",
+    ["Myocardite"],
+    ["CRP et troponine hebdomadaires", "Arrêt définitif"],
+    "Complication",
+    "Elle impose l’arrêt définitif.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Myocardite", "Embolie graisseuse", "Dissection aortique", "Endocardite infectieuse")))

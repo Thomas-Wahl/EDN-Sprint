@@ -901,3 +901,31 @@ C(Carte("v71-083-16", "083-02", "signes", "Un œil spectaculaire mais calme", "u
     "Délai",
     "On vérifie la tension artérielle et l’INR éventuel.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+1 à 3 semaines", "1 à 3 heures", "4 à 6 mois", "1 à 2 ans")))
+C(Carte("v71-083-17", "083-03", "sante-publique", "Le blanc redeviendra blanc", "unique", 1,
+    "Tache rouge vif du blanc de l’œil, sans douleur : que prévoir sans traitement ?",
+    ["Résorption en 2 à 3 semaines"],
+    ["Vision normale", "Contrôle de la tension artérielle"],
+    "Évolution",
+    "Elle jaunit comme un hématome cutané.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Résorption en 2 à 3 semaines", "Extension à la cornée", "Séquelle pigmentée définitive", "Résorption en 6 mois")))
+C(Carte("v71-083-18", "083-03", "complications", "On ne voit pas la fin de la tache", "unique", 3,
+    "Coup de poing, sang sous-conjonctival s’étendant vers l’arrière sans bord visible : quelle lésion osseuse ?",
+    ["Fracture de l’orbite"],
+    ["Limite postérieure invisible", "Scanner du massif facial"],
+    "Lésion",
+    "Le sang vient alors de l’arrière.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Fracture de l’orbite", "Fracture de la mandibule", "Fracture du rocher", "Luxation du cristallin")))
+C(Carte("v71-083-19", "083-03", "etiologies", "Un coup de pression dans les petites veines", "unique", 1,
+    "Œil rouge au lendemain d’une coqueluche ou d’une gastro : quels efforts l’expliquent ?",
+    ["Toux ou vomissements"],
+    ["Manœuvre de Valsalva", "Hypertension artérielle à vérifier"],
+    "Effort",
+    "La pression veineuse monte brutalement.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Toux ou vomissements", "Lecture ou écran", "Marche ou vélo léger", "Bain ou douche")))
+C(Carte("v71-083-20", "083-03", "signes", "Impressionnant, mais il voit bien", "unique", 1,
+    "Ecchymose du blanc de l’œil sans traumatisme : comment est la vision ?",
+    ["Conservée"],
+    ["Cornée claire", "Aucune douleur"],
+    "Vision",
+    "Une baisse ferait chercher une autre cause.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Conservée", "Floue", "Dédoublée", "Abolie")))

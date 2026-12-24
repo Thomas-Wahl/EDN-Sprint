@@ -870,3 +870,38 @@ C(Carte("v71-078-22", "078-04", "prises-en-charge", "Trente secondes d’alcool"
     "Geste",
     "On laisse ensuite sécher.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Désinfecter la peau", "Masser avec une pommade", "Garrotter dix minutes", "Réchauffer à la bougie")))
+C(Carte("v71-078-23", "078-11", "seuils", "Le trouble commence tôt", "unique", 2,
+    "Onze critères du DSM-5 sur un an : combien suffisent pour parler de trouble ?",
+    ["2"],
+    ["Trouble léger", "Sur 12 mois"],
+    "Nombre",
+    "De 2 à 3 critères, le trouble est léger.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+2", "1", "5", "8")))
+C(Carte("v71-078-24", "078-11", "signes", "Le corps s’est habitué", "unique", 2,
+    "Critères pharmacologiques du DSM-5 : quels deux signes traduisent l’adaptation du corps ?",
+    ["Tolérance et sevrage"],
+    ["Non comptés si opioïde prescrit", "Doses croissantes"],
+    "Signes",
+    "Ils ne comptent pas si le produit est prescrit et bien suivi.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Tolérance et sevrage", "Craving et isolement", "Euphorie et honte", "Retards et mensonges")))
+C(Carte("v71-078-25", "078-01", "scores", "Au milieu de l’échelle", "unique", 2,
+    "Cinq critères sur onze réunis pour le cannabis : quelle sévérité ?",
+    ["Modéré"],
+    ["4 à 5 critères", "DSM-5"],
+    "Sévérité",
+    "Léger pour 2 à 3, sévère dès 6.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Modéré", "Léger", "Sévère", "Absent")))
+C(Carte("v71-078-26", "078-01", "signes", "Habituée, mais pas accro", "unique", 2,
+    "Tolérance sous opioïde antalgique bien suivi : trouble de l’usage certain ?",
+    ["Pas forcément"],
+    ["Critères physiques exclus", "Chercher le craving"],
+    "Interprétation",
+    "Le DSM-5 exclut ces critères sous prescription.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Pas forcément", "Oui, dès le premier mois", "Oui, si la dose augmente", "Oui, si le produit est fort")))
+C(Carte("v71-078-27", "078-01", "scores", "La case de trop", "unique", 2,
+    "DSM-5, trouble modéré qui devient sévère : à quel nombre de critères ?",
+    ["6"],
+    ["Onze critères au total", "Sur 12 mois"],
+    "Nombre",
+    "On compte onze critères au total.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+6", "3", "9", "11")))

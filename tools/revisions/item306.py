@@ -309,3 +309,24 @@ C(Carte("v71-306-07", "306-06", "prises-en-charge", "But de la chirurgie", "uniq
     "Objectif",
     "Si ce but est hors d’atteinte, on commence par la chimiothérapie.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Aucun résidu macroscopique", "Un résidu de moins de 5 cm", "Le grand épiploon", "Un ovaire")))
+C(Carte("v71-306-08", "306-05", "prises-en-charge", "Une chirurgie avant la maladie", "unique", 2,
+    "Mutation BRCA1, projet parental accompli : quelle chirurgie de réduction de risque pelvienne ?",
+    ["Annexectomie bilatérale vers 40 ans"],
+    ["Échographie de dépistage inefficace", "Ménopause induite"],
+    "Chirurgie",
+    "Aucun dépistage ovarien n’a prouvé son efficacité.",
+    ("INCa · Cancer de l’ovaire ; CNGOF-FRANCOGYN · Tumeurs de l’ovaire présumées bénignes (2013) et cancers de l’ovaire (2019)", "https://www.e-cancer.fr"), saisie=unique("+Annexectomie bilatérale vers 40 ans", "Hystérectomie seule dès 25 ans", "Ligature des trompes à 30 ans", "Conisation annuelle")))
+C(Carte("v71-306-09", "306-05", "sante-publique", "L’ovaire au repos", "unique", 2,
+    "Cinq ans sans ovuler grâce à la contraception : quel effet sur le cancer ovarien ?",
+    ["Baisse d’environ 50 %"],
+    ["Effet prolongé après l’arrêt", "Moins d’ovulations"],
+    "Effet",
+    "La protection persiste des années après l’arrêt.",
+    ("INCa · Cancer de l’ovaire ; CNGOF-FRANCOGYN · Tumeurs de l’ovaire présumées bénignes (2013) et cancers de l’ovaire (2019)", "https://www.e-cancer.fr"), saisie=unique("+Baisse d’environ 50 %", "Hausse d’environ 50 %", "Aucun effet", "Hausse d’environ 10 %")))
+C(Carte("v71-306-10", "306-05", "sante-publique", "Neuf mois sans ovulation, puis encore", "unique", 2,
+    "Facteurs protecteurs du cancer de l’ovaire : lequel tient à l’histoire obstétricale ?",
+    ["Plusieurs grossesses"],
+    ["Ovulations moins nombreuses", "Allaitement aussi"],
+    "Facteur",
+    "Moins d’ovulations, moins de réparations épithéliales.",
+    ("INCa · Cancer de l’ovaire ; CNGOF-FRANCOGYN · Tumeurs de l’ovaire présumées bénignes (2013) et cancers de l’ovaire (2019)", "https://www.e-cancer.fr"), saisie=unique("+Plusieurs grossesses", "Infertilité primaire", "Puberté précoce", "Ménopause tardive")))

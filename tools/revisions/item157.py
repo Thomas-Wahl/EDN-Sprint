@@ -1251,3 +1251,10 @@ C(Carte("v71-157-45", "157-15", "prises-en-charge", "Trop fragile pour le bloc",
     "Geste",
     "Un drain est posé sous anesthésie locale.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Cholécystostomie", "Cholécystectomie ouverte", "Gastrectomie", "Sphinctérotomie isolée")))
+C(Carte("v71-157-46", "157-16", "seuils", "Le compte à partir des cultures négatives", "unique", 2,
+    "Végétation mitrale et staphylocoque doré dans le sang : combien de temps par voie veineuse ?",
+    ["4 à 6 semaines"],
+    ["Valve native", "Compté depuis la première hémoculture négative"],
+    "Durée",
+    "On compte depuis la première hémoculture négative.",
+    ("ESCMID-IDSA · Bactériémie à Staphylococcus aureus", "https://doi.org/10.1093/cid/ciy1095"), saisie=unique("+4 à 6 semaines", "5 à 7 jours", "10 à 14 jours", "4 à 6 mois")))

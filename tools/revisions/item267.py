@@ -3504,3 +3504,24 @@ C(Carte("v71-267-113", "267-03", "seuils", "La frontière de l’acidose", "uniq
     "pH",
     "La limite haute est 7,42.",
     ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+7,38", "7,10", "7,30", "7,45")))
+C(Carte("v71-267-114", "267-24", "biologie", "Un calcul de tête aux urgences", "unique", 2,
+    "Natrémie 150, glycémie 40 mmol/L : que donne la formule « deux fois 150 plus 40 » ?",
+    ["Osmolalité"],
+    ["mOsm/kg", "Urée exclue du calcul efficace"],
+    "Grandeur",
+    "L’urée, diffusible, n’entre pas dans le calcul efficace.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Osmolalité", "Trou anionique", "Clairance de l’eau libre", "Bicarbonatémie")))
+C(Carte("v71-267-115", "267-24", "mecanismes", "Le cerveau gonfle", "unique", 2,
+    "Œdème cérébral d’une hyponatrémie aiguë : où l’eau s’est-elle déplacée ?",
+    ["Entrée dans les cellules"],
+    ["Plasma hypotonique", "Nausées et confusion"],
+    "Mouvement",
+    "L’eau suit le gradient osmotique.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Entrée dans les cellules", "Sortie des cellules", "Fuite vers les alvéoles", "Passage dans la bile")))
+C(Carte("v71-267-116", "267-24", "seuils", "La constante la mieux gardée", "unique", 2,
+    "Soif et ADH règlent une grandeur plasmatique : dans quel intervalle ?",
+    ["285 à 295 mOsm/kg"],
+    ["Variation de 1 % détectée", "Osmorécepteurs hypothalamiques"],
+    "Intervalle",
+    "Une variation de 1 % suffit à déclencher la soif.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+285 à 295 mOsm/kg", "135 à 145 mOsm/kg", "240 à 250 mOsm/kg", "340 à 350 mOsm/kg")))

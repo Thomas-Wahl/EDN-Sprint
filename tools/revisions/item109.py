@@ -625,3 +625,31 @@ C(Carte("v71-109-11", "109-09", "prises-en-charge", "Dès le lendemain de la chu
     "Professionnel",
     "Chaque jour alité fait perdre du muscle.",
     ("Collège national des enseignants de gériatrie · Référentiel, troubles de la marche et chutes", "https://www.sfgg.org"), saisie=unique("+Kinésithérapeute", "Ergothérapeute", "Orthoptiste", "Diététicien")))
+C(Carte("v71-109-12", "109-12", "imagerie", "Une tête à regarder en trois dimensions", "unique", 2,
+    "Ventricules et substance blanche à voir, avant ponction soustractive : quel examen ?",
+    ["IRM cérébrale"],
+    ["Ventricules et substance blanche", "Avant ponction soustractive"],
+    "Examen",
+    "Elle montre les ventricules et les lésions vasculaires.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+IRM cérébrale", "Radiographie du crâne", "Doppler transcrânien", "Scintigraphie osseuse")))
+C(Carte("v71-109-13", "109-12", "imagerie", "Il marchait ce matin", "unique", 1,
+    "Ataxie ou déficit d’un membre inférieur apparu en une heure : quand faire l’imagerie ?",
+    ["En urgence"],
+    ["AVC ou compression médullaire", "Appel au 15"],
+    "Délai",
+    "Un AVC ou une compression médullaire est possible.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+En urgence", "Dans le mois", "Après un bilan ambulatoire", "Seulement si aggravation")))
+C(Carte("v71-109-14", "109-12", "imagerie", "Il se penche sur le chariot", "unique", 2,
+    "Douleur des deux jambes à la marche, calmée penché en avant : quel examen confirme ?",
+    ["Scanner ou IRM lombaire"],
+    ["Canal rétréci", "Pouls conservés"],
+    "Examen",
+    "Les pouls présents éloignent l’artérite.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Scanner ou IRM lombaire", "Écho-Doppler artériel", "Électrocardiogramme d’effort", "Scintigraphie de perfusion")))
+C(Carte("v71-109-15", "109-12", "imagerie", "De grandes poches au centre", "unique", 2,
+    "Indice d’Evans supérieur à 0,3 : quelle anomalie mesure-t-il ?",
+    ["Dilatation ventriculaire"],
+    ["Sans obstacle visible", "Sillons peu élargis au vertex"],
+    "Anomalie",
+    "Elle est disproportionnée par rapport aux sillons.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Dilatation ventriculaire", "Atrophie du cervelet", "Hématome sous-dural", "Démyélinisation")))

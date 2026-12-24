@@ -711,3 +711,17 @@ C(Carte("v71-172-16", "172-08", "complications", "Une crise venue d’ailleurs",
     "Parasitose",
     "On la traite sous couvert de corticoïde.",
     ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Cysticercose", "Paludisme", "Ascaridiose", "Trichinellose")))
+C(Carte("v71-172-17", "172-06", "biologie", "Colorés en rose sur fond vert", "unique", 3,
+    "Oocystes de 5 µm invisibles à l’examen parasitologique standard : quelle technique demander ?",
+    ["Selles : Ziehl-Neelsen modifiée ou PCR"],
+    ["CD4 effondrés", "À préciser au laboratoire"],
+    "Technique",
+    "Il faut la demander explicitement au laboratoire.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Selles : Ziehl-Neelsen modifiée ou PCR", "Selles : coloration de Gram", "Sang : goutte épaisse", "Urines : filtration sur membrane")))
+C(Carte("v71-172-18", "172-06", "medicaments", "Remonter les CD4 avant tout", "unique", 2,
+    "Cryptosporidiose chronique, CD4 à 30 : quelle mesure guérit réellement la diarrhée ?",
+    ["Trithérapie antirétrovirale"],
+    ["Au-delà de 100 CD4", "Nitazoxanide peu efficace"],
+    "Mesure",
+    "La diarrhée cède quand l’immunité remonte.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Trithérapie antirétrovirale", "Métronidazole prolongé", "Lopéramide à forte dose", "Régime sans gluten")))

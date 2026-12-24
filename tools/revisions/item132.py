@@ -1394,3 +1394,31 @@ C(Carte("v71-132-46", "132-10", "sante-publique", "Une montre qui le suit", "uni
     "Dispositif",
     "La décision est collégiale et réévaluée.",
     ("HAS · Guide parcours de soins des patients présentant un trouble neurocognitif (2018)", "https://www.has-sante.fr"), saisie=unique("+Géolocalisation avec accord", "Contention au fauteuil", "Porte verrouillée en permanence", "Sédatif du soir")))
+C(Carte("v71-132-47", "132-08", "biologie", "Piégée dans les plaques", "unique", 3,
+    "Peptide amyloïde piégé dans le cortex : que devient sa fraction 42 dans le LCS ?",
+    ["Elle diminue"],
+    ["Rapport 42/40 abaissé", "Ponction lombaire"],
+    "Variation",
+    "Le rapport 42/40 est plus robuste.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Elle diminue", "Elle augmente", "Elle reste stable", "Elle disparaît du sang")))
+C(Carte("v71-132-48", "132-08", "biologie", "Des neurones qui se vident", "unique", 3,
+    "Dégénérescence neurofibrillaire : que deviennent les deux protéines tau du liquide cérébrospinal ?",
+    ["Elles augmentent"],
+    ["Forme phosphorylée plus spécifique", "Peptide 42 bas"],
+    "Variation",
+    "La forme phosphorylée est plus spécifique.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Elles augmentent", "Elles diminuent", "Elles sont stables", "Elles sont absentes")))
+C(Carte("v71-132-49", "132-08", "biologie", "Selon l’histoire du patient", "unique", 2,
+    "Troubles cognitifs à 52 ans après des rapports non protégés : quel test compléter ?",
+    ["Sérologie VIH"],
+    ["Avec l’accord du patient", "Syphilis aussi"],
+    "Test",
+    "La syphilis se recherche en même temps.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Sérologie VIH", "Sérologie toxoplasmique", "Sérologie rubéole", "Sérologie EBV")))
+C(Carte("v71-132-50", "132-08", "biologie", "Un ion qui engourdit la pensée", "unique", 2,
+    "Lenteur, constipation et soif chez un patient qui oublie : quel ion doser ?",
+    ["Calcium"],
+    ["Hyperparathyroïdie ou cancer", "Réversible"],
+    "Ion",
+    "Son excès est réversible.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Calcium", "Magnésium", "Zinc", "Chlore")))

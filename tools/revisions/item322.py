@@ -723,3 +723,17 @@ C(Carte("v71-322-17", "322-09", "signes", "Tirer la langue", "unique", 2,
     "Crainte",
     "Le matériel de secours est préparé.",
     ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+Intubation délicate", "Réveil retardé", "Allergie au latex", "Hypotension prolongée")))
+C(Carte("v71-322-18", "322-05", "medicaments", "Une dose banale, un sommeil profond", "unique", 2,
+    "Dérivé 6-glucuronide éliminé par le rein : quel antalgique devient dangereux en cas de clairance basse ?",
+    ["Morphine"],
+    ["Myosis, bradypnée", "Oxycodone à réduire aussi"],
+    "Antalgique",
+    "On préfère fentanyl ou hydromorphone prudente.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Morphine", "Paracétamol", "Néfopam", "Fentanyl")))
+C(Carte("v71-322-19", "322-05", "seuils", "Le rein commande le comprimé", "unique", 2,
+    "Biguanide et insuffisance rénale : au-dessous de quelle filtration l’arrêter ?",
+    ["30 mL/min"],
+    ["Acidose lactique", "Dose réduite avant l’arrêt"],
+    "Filtration",
+    "Entre 30 et 45, la dose est réduite.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+30 mL/min", "90 mL/min", "60 mL/min", "5 mL/min")))

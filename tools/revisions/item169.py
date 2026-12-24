@@ -1077,3 +1077,38 @@ C(Carte("v71-169-38", "169-03", "complications", "Vieillir avec le VIH", "unique
     "Maladies",
     "L’inflammation persistante y contribue.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Maladies cardiovasculaires", "Maladies prostatiques", "Hernies inguinales", "Glaucomes")))
+C(Carte("v71-169-39", "169-06", "seuils", "Le rendez-vous de l’IRM", "unique", 2,
+    "Toxoplasmose cérébrale traitée : quand refaire l’imagerie pour confirmer le diagnostic ?",
+    ["À 10 à 14 jours"],
+    ["Traitement d’épreuve", "Biopsie si échec"],
+    "Délai",
+    "Sans amélioration, on discute une biopsie.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+À 10 à 14 jours", "À 24 heures", "À 3 mois", "À 6 mois")))
+C(Carte("v71-169-40", "169-06", "maladies", "Le virus JC réveillé", "unique", 3,
+    "Virus JC et immunodépression : quelle maladie de la substance blanche ?",
+    ["LEMP"],
+    ["Déficit progressif", "Restauration immunitaire seul traitement"],
+    "Maladie",
+    "Seule la restauration immunitaire la freine.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+LEMP", "Sclérose en plaques", "Toxoplasmose", "Maladie de Creutzfeldt-Jakob")))
+C(Carte("v71-169-41", "169-11", "seuils", "Des corticoïdes sous condition", "unique", 3,
+    "Prednisone associée au cotrimoxazole dans une pneumocystose : pour quelle PaO2 ?",
+    ["< 70 mmHg"],
+    ["Gaz du sang en air ambiant", "Lyse des kystes"],
+    "Seuil",
+    "La lyse des kystes aggrave l’inflammation alvéolaire.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+< 70 mmHg", "< 90 mmHg", "< 100 mmHg", "< 40 mmHg")))
+C(Carte("v71-169-42", "169-11", "biologie", "Le sucre d’une paroi fongique", "unique", 3,
+    "Composant de paroi fongique dosable dans le sang d’une pneumocystose : lequel ?",
+    ["Bêta-D-glucane"],
+    ["Valeur prédictive négative élevée", "LDH souvent hautes"],
+    "Marqueur",
+    "Un dosage négatif rend la maladie peu probable.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Bêta-D-glucane", "Galactomannane", "Procalcitonine", "Antigène polysaccharidique capsulaire")))
+C(Carte("v71-169-43", "169-06", "maladies", "Le virus d’Epstein-Barr s’invite", "unique", 3,
+    "VIH très immunodéprimé, échec du traitement antitoxoplasmique : quelle tumeur évoquer ?",
+    ["Lymphome cérébral"],
+    ["Lésion unique périventriculaire", "Biopsie stéréotaxique"],
+    "Diagnostic",
+    "L’EBV y est presque toujours retrouvé.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Lymphome cérébral", "Abcès à pyogènes", "Neurosyphilis", "Méningiome")))

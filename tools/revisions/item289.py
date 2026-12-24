@@ -518,3 +518,38 @@ C(Carte("v71-289-16", "289-05", "maladies", "Un signe à la cuisse", "unique", 3
     "Type",
     "Le scanner fait le diagnostic.",
     ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Hernie obturatrice", "Hernie de Littré", "Hernie périnéale", "Hernie diaphragmatique")))
+C(Carte("v71-289-17", "289-07", "maladies", "Une bosse qui va et vient", "unique", 1,
+    "Pleurs, tuméfaction de l’aine qui rentre avec un gargouillis : quel diagnostic chez le nourrisson ?",
+    ["Hernie inguinale"],
+    ["Canal péritonéovaginal perméable", "Chirurgie programmée"],
+    "Diagnostic",
+    "La hernie contient surtout du grêle.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Hernie inguinale", "Hydrocèle", "Ectopie testiculaire", "Adénite")))
+C(Carte("v71-289-18", "289-07", "signes", "Deux choses distinctes sous les doigts", "unique", 3,
+    "Bourse gonflée par du contenu intestinal : où est la glande par rapport à la tuméfaction ?",
+    ["Séparé de la masse"],
+    ["Pôle supérieur non palpable", "Transillumination négative"],
+    "Position du testicule",
+    "Dans l’hydrocèle, il est enveloppé par le liquide.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Séparé de la masse", "Noyé dans la masse", "Absent de la bourse", "Remonté dans l’abdomen")))
+C(Carte("v71-289-19", "289-07", "prises-en-charge", "Elle ne rentre plus", "unique", 1,
+    "Tuméfaction de l’aine dure, vomissements, nourrisson inconsolable : quelle décision ?",
+    ["Avis chirurgical urgent"],
+    ["Souffrance du testicule et du grêle", "Réduction sous analgésie"],
+    "Décision",
+    "Le testicule et le grêle peuvent souffrir en quelques heures.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Avis chirurgical urgent", "Bandage et contrôle à un mois", "Antalgique et retour", "Ponction évacuatrice")))
+C(Carte("v71-289-20", "289-07", "complications", "Une olive dans l’aine", "unique", 2,
+    "Hernie de la grande lèvre chez un nourrisson fille : quel organe contient-elle volontiers ?",
+    ["Ovaire"],
+    ["Risque de torsion", "Ne pas forcer la réduction"],
+    "Contenu",
+    "On ne force pas la réduction, on opère vite.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Ovaire", "Vessie", "Appendice", "Rein")))
+C(Carte("v71-289-21", "289-07", "mecanismes", "Un passage resté ouvert", "unique", 2,
+    "Hernie de l’enfant, hydrocèle communicante, kyste du cordon : quelle anomalie commune ?",
+    ["Canal péritonéovaginal perméable"],
+    ["Fermeture habituelle autour de la naissance", "Prématurité"],
+    "Anomalie",
+    "La prématurité augmente donc le risque.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Canal péritonéovaginal perméable", "Faiblesse musculaire acquise", "Anneau ombilical large", "Gubernaculum absent")))
