@@ -841,6 +841,7 @@ x Un enfant instable part au scanner ⇄ On stabilise l’enfant avant tout scan
 ~ Diabétique qui respire vite et fort, haleine de pomme : quelle cause ?
 ~ Respiration de Kussmaul chez un diabétique : que se passe-t-il ?
 - Hyperventilation anxieuse / Alcalose métabolique
+~ Essoufflé sans anomalie pulmonaire, glycémie à 4 g/L : quel trouble métabolique ?
 
 @ r61-dysp-w-etio-pno
 = Causes de dyspnée aiguë : vrai ou faux ? ⇒ Pneumothorax : douleur brutale, tympanisme
@@ -1256,6 +1257,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Quelle imagerie portable oriente en quelques minutes une détresse respiratoire ?
 ~ Patient intransportable à 84 % de SpO2 : quel examen faire sur place ?
 - Scintigraphie / Scanner / Angiographie
+~ Lignes B ou glissement aboli vus en trois minutes : quel examen ?
 
 @ r61-v70-203-43
 = Dyspnée d’effort inexpliquée, soupçon d’HTP : quel examen confirme ? ⇒ Cathétérisme droit
@@ -1303,12 +1305,14 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Quel endoscope retire un corps étranger inhalé chez l’enfant ?
 ~ Piégeage à droite sur le cliché, enfant stable : avec quel matériel intervenir ?
 - Aspiration murale / Sonde gastrique / Cœlioscope
+~ Anesthésie générale pour une arachide inhalée : quel appareil prépare l’ORL ?
 
 @ r61-v70-203-50
 = Piégeage à gauche : vers où part le médiastin à l’expiration ? ⇒ Vers la droite
 ~ De quel côté est refoulé le médiastin si le poumon gauche garde son air ?
 ~ Cliché expiré : poumon gauche noir et gonflé. Où est déplacé le cœur ?
 - Vers le bas / Vers le haut / Vers le côté malade
+~ Corps étranger bronchique gauche faisant clapet : quel déplacement du cœur en expiration ?
 
 @ r61-v70-203-51
 = Dyspnée aggravée en position assise : quel terme ? ⇒ Platypnée
@@ -1336,6 +1340,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Quel cliché simple oriente dans les premières minutes ?
 ~ Arrive essoufflé, 38 °C, crépitants : quelle imagerie d’abord ?
 - Scanner abdominal / Scintigraphie osseuse / Coronarographie
+~ Essoufflement brutal aux urgences, patient transportable : quelle image demander à l’accueil ?
 
 @ r61-v70-203-55
 = Détresse respiratoire : quel mouvement paradoxal annonce l’épuisement ? ⇒ Balancement thoraco-abdominal
@@ -1600,6 +1605,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Enfant qui s’étouffe en jouant puis tousse : quelle cause ?
 ~ Syndrome de pénétration : que faut-il chercher dans les bronches ?
 - Coqueluche / Mucoviscidose
+~ Bambin de 20 mois, quinte soudaine pendant l’apéritif : quelle cause à la toux ?
 
 @ r61-toux-v-grav
 = Signes de gravité devant une toux : vrai ou faux ? ⇒ Détresse, hémoptysie, altération générale
@@ -1762,6 +1768,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Quelle lésion associe paroi épaisse et niveau hydroaérique ?
 ~ Alcoolisme, crachats nauséabonds, 39 °C, image creuse : quelle lésion ?
 - Bulle d’emphysème / Hamartome / Thymome
+~ Cavité à bord irrégulier et vomique fétide après une pneumopathie d’inhalation : quel diagnostic ?
 
 @ r61-v70-204-15
 = Toux par rhinorrhée postérieure : quel traitement d’épreuve ? ⇒ Lavage nasal et corticoïde nasal
@@ -2208,6 +2215,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Quel syndrome associe crachats sanglants et chute d’hémoglobine ?
 ~ Hémoglobine de 13 à 8 g/dL, dyspnée, verre dépoli : quel diagnostic ?
 - Œdème de Quincke / Silicose / Atélectasie
+~ Lavage de plus en plus rosé, sidérophages, dyspnée : quel diagnostic ?
 
 @ r61-v70-205-26
 = Crachat rosé et mousseux, dyspnée couchée : de quoi s’agit-il ? ⇒ OAP
@@ -2388,6 +2396,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 ~ Percuter la base d’un poumon entouré de liquide : quel son ?
 ~ Pleurésie : que trouve-t-on à la percussion ?
 - Sonorité normale / Bruit de cuir neuf
+~ Trépied pleurétique : que perçoit le doigt en frappant la base ?
 
 @ r61-plr-w-etio1
 = Épanchement pleural unilatéral inexpliqué : premier geste étiologique ? ⇒ Ponction pleurale exploratrice
@@ -2594,6 +2603,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 ~ Que doser dans un liquide pleural blanc comme du lait ?
 ~ Pleurésie lactescente après chirurgie de l’œsophage : quel dosage ?
 - LDH / Cholestérol / Hématocrite
+~ Canal thoracique blessé au bloc, drain blanc crémeux : que demander au laboratoire ?
 
 @ r61-v70-206-13
 = Liquide pleural sanglant : quel hématocrite pleural affirme l’hémothorax ? ⇒ > 50 % de celui du sang
@@ -2612,6 +2622,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 ~ De quel côté dort spontanément un pleurétique ?
 ~ Douleur de base droite, essoufflé allongé à gauche : quel côté choisit-il ?
 - Tête en bas / À plat dos / Sur le ventre
+~ Patient couché en chien de fusil, douleur pleurale : sur quel flanc ?
 
 @ r61-v70-206-16
 = Ponction évacuatrice : quel volume ne pas dépasser en une fois ? ⇒ 1,5 L
@@ -3011,6 +3022,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 ~ Quelle cause évoque un liquide pleural cloisonné ?
 ~ Pneumonie qui traîne, liquide en logettes à la sonde : que craindre ?
 - Une cirrhose / Un excès de remplissage / Une grossesse
+~ Épanchement en nid d’abeille, CRP à 280 : quelle origine suspecter ?
 
 @ r61-v70-207-14
 = Quelle suspicion justifie un cliché en expiration ? ⇒ Corps étranger bronchique
@@ -3714,12 +3726,14 @@ x Un VEMS bas suffit au diagnostic ⇄ Un VEMS bas seul ne suffit pas au diagnos
 ~ À partir de quel pH parle-t-on d’acidose respiratoire dans une BPCO ?
 ~ Exacerbation de BPCO hypercapnique : sous quel pH est-elle décompensée ?
 - < 7,40 / < 6,80
+~ Gaz du sang d’un BPCO aggravé : sous quelle valeur s’inquiéter de l’acidose ?
 
 @ r61-bpco-v-vni
 = Exacerbation de BPCO, pH 7,28, PaCO2 62 mmHg, patient conscient. Traitement ? ⇒ Ventilation non invasive
 ~ BPCO vigilant mais acidose hypercapnique : quel support respiratoire ?
 ~ pH 7,28 et PaCO2 62 mmHg chez un BPCO : que mettre en route ?
 - Trachéotomie d’emblée / Oxygène à 15 L/min
+~ BPCO en échec du traitement médical bien conduit, acidose persistante, éveillé : quel support ?
 
 @ r61-bpco-vni
 = Indication principale de la VNI dans une exacerbation de BPCO ? ⇒ Acidose respiratoire
@@ -3801,12 +3815,14 @@ x Un VEMS bas suffit au diagnostic ⇄ Un VEMS bas seul ne suffit pas au diagnos
 ~ BPCO aggravée avec palpitations : quel examen demander ?
 ~ Comment repérer une fibrillation atriale lors d’une exacerbation de BPCO ?
 - Test d’effort / Spirométrie
+~ Pouls irrégulier à 130 chez un BPCO qui étouffe : quel tracé demander ?
 
 @ r61-bpco-w-para-gds
 = Exacerbation de BPCO : anomalie gazométrique de gravité ? ⇒ Acidose respiratoire
 ~ Gaz du sang d’une exacerbation de BPCO : quel résultat est grave ?
 ~ Quelle anomalie du pH et de la PaCO2 fait craindre une exacerbation sévère ?
 - Alcalose respiratoire / PaO2 à 85 mmHg
+~ BPCO somnolent aux urgences : quel résultat artériel fait appeler le réanimateur ?
 
 @ r61-bpco-w-precip
 = Cause la plus fréquente d’exacerbation de BPCO ? ⇒ Infection respiratoire
@@ -3825,18 +3841,21 @@ x Un VEMS bas suffit au diagnostic ⇄ Un VEMS bas seul ne suffit pas au diagnos
 ~ BPCO brusquement plus essoufflé : quel médicament nébuliser d’abord ?
 ~ Traitement bronchique immédiat d’une exacerbation de BPCO ?
 - Montélukast / Omalizumab
+~ Aérosol propulsé à l’air chez un BPCO en crise : que contient-il ?
 
 @ r61-bpco-w-urg-o2
 = Exacerbation de BPCO : objectif de SpO2 sous oxygène ? ⇒ 88 à 92 %
 ~ BPCO en exacerbation : quelle saturation viser sous oxygène ?
 ~ Oxygène chez un BPCO hypercapnique : dans quelle fourchette régler la SpO2 ?
 - 94 à 98 % / 80 à 84 %
+~ Lunettes à 1 L/min chez un BPCO : quel chiffre lire sur l’oxymètre ?
 
 @ r61-bpco-w-urg-vni
 = Exacerbation de BPCO, pH 7,28 et PaCO2 65 mmHg : traitement ventilatoire ? ⇒ Ventilation non invasive
 ~ Exacerbation avec pH 7,28 et hypercapnie : quelle assistance respiratoire ?
 ~ BPCO acidosique malgré les nébulisations : quelle étape suivante ?
 - Bicarbonate de sodium / Corticoïdes inhalés seuls
+~ Éviter l’intubation chez un BPCO acidosique : quelle technique au masque ?
 
 @ r61-bpco-x-ex1
 = Définition de l’exacerbation de BPCO : vrai ou faux ? ⇒ Vrai
@@ -4148,6 +4167,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Quel délai avant de juger l’efficacité de la ventilation au masque ?
 ~ VNI commencée à 14 h, pH 7,29 : quand refaire le prélèvement ?
 - Après 12 heures / À la sortie / Après 5 minutes
+~ Masque facial toléré par un BPCO acidosique : à quel moment juger l’échec ?
 
 @ r61-v70-209-41
 = Après une exacerbation hospitalisée de BPCO : quand revoir le patient ? ⇒ Dans le mois
@@ -5110,18 +5130,21 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 = Hémogramme : associe chaque anomalie à une cause fréquente. ⇒ Polynucléose : bactérie ; éosinophilie : parasite ; lymphocytose : virus
 ~ Quelle anomalie de la NFS pour quelle cause banale ?
 ~ Neutrophiles, éosinophiles, lymphocytes : relie à la cause.
+~ Quelle cause banale derrière un excès de neutrophiles, d’éosinophiles ou de lymphocytes ?
 
 @ r61-nfs-w-urg-neutro
 = Fièvre sous chimiothérapie : examen à demander en urgence ? ⇒ Hémogramme
 ~ Il est fébrile dix jours après une chimiothérapie : quel examen d’abord ?
 ~ Chimiothérapie et 38,5 °C : comment savoir s’il est en aplasie ?
 - Marqueurs tumoraux / Fibrinogène seul
+~ Frissons à la maison après une cure de docétaxel : quelle analyse sans attendre ?
 
 @ r61-nfs-w-urg-vf
 = Demander un hémogramme en urgence : vrai ou faux ? ⇒ Purpura : plaquettes en urgence
 ~ NFS : quand la demander tout de suite ?
 ~ Quand demander une NFS sans attendre : quelles affirmations sont exactes ?
 + Une fièvre après chimiothérapie est une indication urgente ⇄ Une fatigue ancienne est une indication urgente
+~ Purpura, pâleur mal tolérée, fièvre : quelles situations imposent une NFS le jour même ?
 
 @ r61-v69-212-01
 = Frottis : hématies en cible. Quelle maladie de l’hémoglobine ? ⇒ Thalassémie
@@ -5240,6 +5263,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Quelle complication vasculaire menace une leucémie très hyperleucocytaire ?
 ~ Blastes à 200 G/L, confusion, SpO2 à 88 % : quel mécanisme ?
 - Agranulocytose / Aplasie / Hémolyse
+~ Leucémie aiguë à 180 G/L, détresse respiratoire : que se passe-t-il au poumon ?
 
 @ r61-v70-212-17
 = TCMH : quelles valeurs normales ? ⇒ 27 à 32 pg
@@ -7168,6 +7192,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Quel saignement fait craindre pour la vie ?
 ~ Plaquettes à 4 G/L, céphalées, bulles buccales : quel accident redouter ?
 - Hémarthrose / Épistaxis / Hématurie
+~ PTI sévère : quel accident rare justifie un traitement immédiat ?
 
 # --- item 215 ---
 
@@ -7431,12 +7456,14 @@ x Une CRP normale exclut un purpura fulminans ⇄ Une CRP normale au début n’
 ~ Tache rouge : comment savoir si c’est un purpura ?
 ~ Appuyer avec un verre sur la peau : comment nomme-t-on ce geste ?
 - Grattage à la curette / Lampe de Wood
+~ Test du verre devant une tache rouge : quel est son nom médical ?
 
 @ r61-purp-w-ex2
 = Enfant fébrile avec purpura : geste d’examen indispensable ? ⇒ Déshabillage complet
 ~ Enfant chaud avec des taches : quel geste ne jamais oublier ?
 ~ Fièvre et purpura possible : comment examiner la peau ?
 - Pesée / Percussion des sinus
+~ Bébé brûlant dans sa turbulette : par quoi commencer l’examen ?
 
 @ r61-purp-w-fulm
 = Fièvre, purpura extensif avec élément nécrotique : diagnostic à évoquer ? ⇒ Purpura fulminans
@@ -7719,6 +7746,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Quelle immunité innée manque en cas d’infections à Neisseria récidivantes ?
 ~ Deuxième méningococcie à 19 ans, CH50 effondré : quel système est en cause ?
 - IgE / Mastocytes / Hémoglobine
+~ Éléments C5 à C9 absents, méningocoque à répétition : quel système déficient ?
 
 @ r61-v70-215-25
 = Purpura vasculaire de l’adulte : quel dosage complète la bandelette urinaire ? ⇒ Créatininémie
@@ -7750,12 +7778,14 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Quel symptôme digestif alarme au cours d’un purpura rhumatoïde ?
 ~ Purpura des jambes à 6 ans, plié en deux, selles sanglantes : quel signe inquiète ?
 - Douleur d’épaule / Douleur d’oreille / Prurit anal
+~ Invagination possible au cours d’un purpura rhumatoïde : quelle plainte y fait penser ?
 
 @ r61-v70-215-30
 = Purpura nécrotique des jambes avec livedo après une angiographie : quelle cause ? ⇒ Emboles de cholestérol
 ~ Quelle maladie embolique suit un cathétérisme aortique ?
 ~ Coronarographie il y a dix jours, créatinine doublée, orteils violets : quelle cause ?
 - Cryoglobuline / Pemphigoïde / Érysipèle
+~ Livedo, éosinophilie et insuffisance rénale après une artériographie : quel mécanisme ?
 
 @ r61-v70-215-31
 = Purpura : que rechercher en palpant l’abdomen ? ⇒ Splénomégalie
@@ -7783,6 +7813,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Quel geste simple évite de manquer des taches débutantes ?
 ~ Nourrisson à 39,8 °C, geignard, en pyjama : quel premier geste d’examen ?
 - Prendre la taille / Peser la couche / Tester les réflexes
+~ Tache cachée sous la couche d’un bébé fébrile : quel réflexe l’aurait montrée ?
 
 # --- item 216 ---
 
@@ -8058,6 +8089,7 @@ x Des bleus sans choc sont en général normaux ⇄ Des bleus sans choc font che
 ~ Quelle fourchette de fibrinogène est normale ?
 ~ Résultat du fibrinogène : quelles valeurs attend-on chez un adulte sain ?
 - 20 à 40 g/L / 0,1 à 0,2 g/L
+~ Dosage de Clauss avant une opération : quel intervalle est rassurant ?
 
 @ r61-hem-w-hemarthr
 = Hémarthrose spontanée : type de trouble de l’hémostase évoqué ? ⇒ Trouble de la coagulation
@@ -8071,6 +8103,7 @@ x Des bleus sans choc sont en général normaux ⇄ Des bleus sans choc font che
 ~ À partir de combien de plaquettes le patient risque-t-il peu de saigner seul ?
 ~ Seuil plaquettaire rassurant hors chirurgie ?
 - 2 G/L / 250 G/L
+~ Thrombopénie découverte par hasard : au-dessus de quel chiffre peut-on souffler ?
 
 @ r61-hem-w-purpura
 = Purpura pétéchial et gingivorragies : anomalie d’hémostase suspectée ? ⇒ Hémostase primaire
@@ -8091,6 +8124,7 @@ x Des bleus sans choc sont en général normaux ⇄ Des bleus sans choc font che
 ~ TCA : à partir de quel ratio peut-on saigner sans traumatisme ?
 ~ Quel allongement du TCA devient dangereux ?
 - > 1,5 fois le témoin / > 10 fois le témoin
+~ Hémophile sans traumatisme : à quel allongement du TCA redouter l’hématome ?
 
 @ r61-hem-w-thrpath
 = Saignements cutanéomuqueux, plaquettes normales : diagnostic évoqué ? ⇒ Thrombopathie ou maladie de Willebrand
@@ -8104,6 +8138,7 @@ x Des bleus sans choc sont en général normaux ⇄ Des bleus sans choc font che
 ~ Sous quel TP un saignement spontané est-il à craindre ?
 ~ TP abaissé : quel pourcentage devient dangereux ?
 - < 50 % / < 80 %
+~ Cirrhose avancée : au-dessous de quel TP redouter une hémorragie sans choc ?
 
 @ r61-hem-x-ex1
 = Syndrome hémorragique avec circulation collatérale abdominale : cause évoquée ? ⇒ Hépatopathie chronique
@@ -8228,12 +8263,14 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Thrombopénie et méningite suspectée : quel taux de plaquettes rassure avant l’aiguille ?
 ~ Quel seuil de plaquettes retient-on pour une ponction lombaire ?
 - 10 G/L / 200 G/L / 400 G/L
+~ PTI et céphalées fébriles : quel chiffre plaquettaire autorise le prélèvement du LCS ?
 
 @ r61-v69-216-14
 = Chirurgie du cerveau : combien de plaquettes au minimum ? ⇒ 100 G/L
 ~ Avant une craniotomie : quel taux de plaquettes viser ?
 ~ Neurochirurgie programmée chez un thrombopénique : quel seuil ?
 - 30 G/L / 15 G/L / 5 G/L
+~ Méningiome à opérer, plaquettes à 70 G/L : jusqu’où transfuser ?
 
 @ r61-v69-216-15
 = Facteur VIII inférieur à 1 % : quelle hémophilie ? ⇒ Sévère
@@ -10108,6 +10145,7 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Quelle structure prédispose à la rupture d’une plaque ?
 ~ Infarctus sur une sténose de 40 % : quelle plaque imaginer ?
 - Média hypertrophiée / Adventice fibreuse / Paroi dilatée
+~ Lésion coronaire peu serrée mais meurtrière : que montrerait l’histologie ?
 
 @ r61-v70-221-05
 = France : première cause de mortalité, tous sexes confondus ? ⇒ Cancers
@@ -10515,6 +10553,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 ~ Au très haut risque, d’où viennent deux cibles différentes de LDL ?
 ~ Pourquoi lit-on parfois 0,70 et parfois 0,55 g/L comme cible de LDL ?
 - Deux types de cholestérol / Avec ou sans statine
+~ LDL sous 0,70 dans un texte, sous 0,55 dans l’autre : pourquoi ?
 
 @ r61-v70-222-01
 = Réadaptation cardiaque après infarctus : niveau de prévention ? ⇒ Tertiaire
@@ -10737,6 +10776,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 ~ Quel volume hebdomadaire de marche rapide viser ?
 ~ Sédentaire de 50 ans, prêt à marcher : combien par semaine ?
 - 60 à 90 minutes / 400 à 500 minutes / 20 à 40 minutes
+~ Repère de l’OMS pour bouger à intensité modérée : combien chaque semaine ?
 
 @ r61-v70-222-35
 = Polypill (statine, aspirine, IEC) : quel effet principal en prévention secondaire ? ⇒ Meilleure observance
@@ -11042,6 +11082,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 ~ LDL en hausse, patient frileux qui grossit : quelle cause ?
 ~ Cholestérol qui monte sans raison : quelle maladie endocrinienne chercher ?
 - Acromégalie / Diabète insipide
+~ TSH prescrite avant une statine devant un LDL très haut : pour dépister quoi ?
 
 @ r61-dysl-w-trt
 = LDL-c non à l’objectif sous statine à dose maximale tolérée : ajout recommandé ? ⇒ Ézétimibe
@@ -11980,6 +12021,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Quel sartan favorise l’élimination de l’acide urique ?
 ~ HTA, deux crises de l’orteil cette année sous thiazide : par quoi remplacer ?
 - Hydrochlorothiazide / Propranolol / Bumétanide
+~ Sartan uricosurique chez un hypertendu goutteux : lequel ?
 
 @ r61-v70-224-30
 = Crise de phéochromocytome : quel médicament est dangereux seul ? ⇒ Bêtabloquant
@@ -11992,6 +12034,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Quelle prise en charge d’abord pour un rétrécissement rénal du fumeur âgé ?
 ~ 71 ans, artériopathe, sténose rénale de 60 %, HTA contrôlée : que proposer ?
 - Pontage aorto-rénal / Autotransplantation / Embolisation
+~ Essai CORAL, sténose de l’ostium rénal, reins stables : stent ou autre choix ?
 
 @ r61-v70-224-32
 = HTA : parmi les patients traités, quelle proportion est contrôlée ? ⇒ Environ 1 sur 2
@@ -12011,6 +12054,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Quelle classe est obligatoire avant de parler de résistance ?
 ~ Ramipril, amlodipine, bisoprolol, 162/96 : quelle classe manque ?
 - Dérivé nitré / Statine / Ivabradine
+~ Trois antihypertenseurs, aucun ne fait uriner : que manque-t-il avant de dire « résistante » ?
 
 @ r61-v70-224-35
 = HTA maligne : quel stade au fond d’œil ? ⇒ III ou IV
@@ -12324,6 +12368,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 ~ Crampe du mollet à la marche : quel test au cabinet ?
 ~ Comment confirmer simplement une AOMI ?
 - Doppler veineux / Épreuve d’effort cardiaque
+~ Brassard à la cheville puis au bras : que calcule-t-on ?
 
 @ r61-artm-w-iia
 = Ischémie intestinale chronique : symptôme typique ? ⇒ Angor mésentérique postprandial
@@ -12442,6 +12487,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 ~ Quel nerf récurrent souffre d’une dilatation de la crosse ?
 ~ Fumeur, voix cassée depuis trois mois, crosse à 60 mm : quel nerf ?
 - Hypoglosse / Grand dentelé / Glossopharyngien
+~ Corde vocale immobile et bouton aortique élargi : quel nerf est étiré ?
 
 @ r61-v70-225-17
 = Anévrisme rompu contenu : quelle triade ? ⇒ Douleur, masse, hypotension
@@ -12455,6 +12501,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 ~ Quel signe des pieds révèle une poche aortique ?
 ~ Pouls pédieux présents, extrémités violacées et douloureuses : quelle complication ?
 - Hippocratisme / Hygroma / Érythème noueux
+~ Thrombus mural d’une aorte abdominale dilatée : que voit-on au bout des pieds ?
 
 @ r61-v70-225-19
 = Anévrisme rompu instable : quelle tension viser avant l’opération ? ⇒ 80 à 90 mmHg
@@ -16227,6 +16274,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Quelle fréquence d’échographie pour une fuite aortique modérée ?
 ~ IA modérée stable découverte à 50 ans : quand revoir le patient en échographie ?
 - Tous les mois / Tous les 7 ans / Tous les 10 ans
+~ Insuffisance aortique modérée, asymptomatique : quel calendrier d’ETT ?
 
 @ r61-v70-233-14
 = RA serré : quelle surface indexée ? ⇒ Moins de 0,6 cm²/m²
@@ -16288,6 +16336,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ À partir de quel âge une bioprothèse aortique est-elle privilégiée ?
 ~ 72 ans, refuse les prises de sang d’INR, valve à changer : quel repère d’âge ?
 - Après 40 ans / Avant 20 ans / Avant 60 ans
+~ Choix d’une prothèse aortique sans AVK à vie : au-delà de quel âge ?
 
 @ r61-v70-233-23
 = Avant un TAVI : quel examen mesure l’anneau et les accès ? ⇒ Angioscanner
@@ -16301,6 +16350,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ À partir de quelle racine aortique opère-t-on un Marfan ?
 ~ 28 ans, longiligne, sinus de Valsalva mesurés à 51 mm : quel seuil est franchi ?
 - 25 mm / 65 mm / 80 mm
+~ Mutation FBN1, aorte ascendante surveillée chaque année : à quelle taille opérer ?
 
 @ r61-v70-233-25
 = Insuffisance aortique importante : que devient la pression différentielle ? ⇒ Elle s’élargit
@@ -16598,12 +16648,14 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ Valve aortique : sous quelle surface est-elle serrée ?
 ~ Orifice aortique : quel chiffre fait dire RA serré ?
 - < 4 cm² / < 1,8 cm²
+~ Vmax à 4,5 m/s, sigmoïdes calcifiées : quelle aire confirme la sévérité ?
 
 @ r61-valv-w-eco2
 = IM : examen précisant le mécanisme quand l’ETT est insuffisante ? ⇒ Échographie transœsophagienne
 ~ Fuite mitrale mal vue à l’écho : quel examen ensuite ?
 ~ Voir de près les feuillets mitraux : par quelle voie ?
 - ECG d’effort / Radio du thorax
+~ Prolapsus de P2 à préciser avant une plastie : quel examen ?
 
 @ r61-valv-w-etio1
 = Rétrécissement aortique du sujet de plus de 70 ans : étiologie principale ? ⇒ Dégénérative calcifiante
@@ -16655,6 +16707,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ Fuite mitrale brutale, feuillet qui flotte : que s’est-il cassé ?
 ~ OAP soudain et valve mitrale en drapeau : quelle cause ?
 - Embolie pulmonaire / Myxome
+~ Souffle en jet de vapeur apparu cette nuit, OAP : quel appareil sous-valvulaire a cédé ?
 
 @ r61-valv-x-ra1
 = Critères échographiques du rétrécissement aortique serré : vrai ou faux ? ⇒ Vrai
@@ -17160,6 +17213,7 @@ x Le sel est autorisé sans limite ⇄ L’excès de sel est à éviter
 ~ Cœur gauche défaillant : quelle pression monte d’abord dans l’OAP ?
 ~ OAP du cardiaque : quel est le primum movens ?
 - Pression artérielle systémique basse / Pression pleurale négative
+~ Dysfonction ventriculaire gauche aiguë : quelle anomalie en amont inonde les alvéoles ?
 
 @ r61-ic-v2-radio-stades
 = Ordonne les signes radiographiques selon la pression capillaire croissante. ⇒ Redistribution → Kerley → alvéolaire
@@ -18049,6 +18103,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Péricardite en Europe : quelle cause le plus souvent ?
 ~ Péricardite aiguë en France : quelle origine domine ?
 - Auto-immune / Urémique
+~ Frottement chez un étudiant grippé il y a dix jours : quelle origine probable ?
 
 @ r61-peric-w-hosp
 = Péricardite aiguë : critère majeur imposant l’hospitalisation ? ⇒ Fièvre > 38 °C
@@ -18104,6 +18159,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Combien d’étapes décrit la classification de Holzmann ?
 ~ ECG de J1 à J30 d’une péricardite : en combien d’étapes évolue-t-il ?
 - 2 / 9 / 6
+~ Holzmann : quel nombre de phases électrocardiographiques ?
 
 @ r61-v70-235-06
 = Ponction péricardique non urgente : quelle voie ? ⇒ Sous-xiphoïdienne échoguidée
@@ -19335,30 +19391,35 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Comment un patient calme-t-il une crise d’érythermalgie ?
 ~ Quelle température soulage l’érythermalgie ?
 - Un bain chaud / Une couverture chauffante
+~ Pieds plongés dans la bassine la nuit, rouges et brûlants : que recherche ce malade ?
 
 @ r61-acro-w-eryth-smp
 = Érythermalgie avec plaquettes à 900 G/L : cause à rechercher ? ⇒ Syndrome myéloprolifératif
 ~ Pieds brûlants et plaquettes à 900 G/L : que suspecter ?
 ~ Érythermalgie avec thrombocytose majeure : quelle maladie de fond ?
 - Purpura thrombopénique immunologique / Cirrhose
+~ Paumes brûlantes calmées par l’aspirine, thrombocytose : quelle hémopathie ?
 
 @ r61-acro-w-photo-delim
 = Phase syncopale du Raynaud : aspect de la limite entre zone blanche et peau saine ? ⇒ Nette
 ~ Raynaud : comment la zone blanche se sépare-t-elle de la peau normale ?
 ~ Doigt en phase blanche : à quoi ressemble la frontière avec la peau rose ?
 - Bulleuse / En mailles
+~ Photographie d’un doigt exsangue : comment est la limite de la zone pâle ?
 
 @ r61-acro-w-photo-duree
 = Durée habituelle de la phase syncopale d’un Raynaud ? ⇒ Quelques minutes
 ~ Combien de temps le doigt reste-t-il blanc dans un Raynaud ?
 ~ Phase blanche du Raynaud : quelle durée typique ?
 - Une fraction de seconde / Un mois
+~ Doigt « mort » au rayon surgelés : au bout de combien de temps se recolore-t-il ?
 
 @ r61-acro-w-raynaud-phases
 = Troisième phase du phénomène de Raynaud ? ⇒ Hyperhémique
 ~ Raynaud : de quel type est la phase rouge ?
 ~ Après le blanc et le bleu, quelle phase termine un Raynaud ?
 - Ischémique définitive / Sclérosante
+~ Doigts rouges et douloureux au réchauffement : quelle phase du Raynaud ?
 
 @ r61-acro-w-sclero-tel
 = Sclérodermie systémique : lésions vasculaires cutanées du visage et des mains ? ⇒ Télangiectasies
@@ -19371,18 +19432,21 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Quel médicament cardiologique donne des doigts blancs ?
 ~ Raynaud nouveau après une ordonnance : quelle classe incriminer ?
 - Statine / Dérivé nitré
+~ Collyre au timolol ou propranolol, doigts blancs : quelle famille arrêter ?
 
 @ r61-acro-w-sec-pouce
 = Phénomène de Raynaud : élément évoquant une forme secondaire ? ⇒ Atteinte des pouces
 ~ Raynaud : quel doigt touché fait suspecter une maladie sous-jacente ?
 ~ Quel détail topographique d’un Raynaud inquiète ?
 - Atteinte des orteils au ski / Symétrie des deux mains
+~ Raynaud bénin limité aux quatre derniers doigts : quelle extension ferait douter ?
 
 @ r61-acro-w-sec-vibr
 = Raynaud unilatéral chez un utilisateur de marteau-piqueur : cause ? ⇒ Maladie des vibrations
 ~ Ouvrier au marteau-piqueur, doigts blancs d’un côté : quelle cause ?
 ~ Quel Raynaud est indemnisable comme lié au travail ?
 - Allergie aux gants / Syndrome de Buerger
+~ Tronçonneuse depuis quinze ans, index blanc à droite : quelle cause professionnelle ?
 
 @ r61-acro-z2-ray1
 = Phénomène de Raynaud : phase indispensable au diagnostic ? ⇒ Phase syncopale
@@ -20739,6 +20803,7 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Quel aspect de la boucle débit-volume signe une gêne trachéale haute ?
 ~ Goitre de 120 g, gêne à l’effort : que chercher sur la spirométrie ?
 - Nulle / Dents de scie / Courbe inversée
+~ Trachée réduite par un goitre plongeant : que dessine la courbe débit-volume ?
 
 @ r61-v70-241-24
 = Nodules à l’échographie après 60 ans : quelle fréquence chez la femme ? ⇒ ≈ 1 sur 2
@@ -20764,6 +20829,7 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Quelles tranches d’âge rendent un nodule plus suspect ?
 ~ Garçon de 13 ans, nodule de 2 cm : que dire de son âge ?
 - 30 à 40 ans / 25 à 35 ans / 45 à 55 ans
+~ Âge et risque de cancer d’un nodule thyroïdien : quelles bornes retenir ?
 
 @ r61-v70-241-28
 = Nodule thyroïdien de l’enfant : quel risque de cancer ? ⇒ Environ 25 %
@@ -20818,6 +20884,7 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Quelle échelle clinique gradue le volume du cou ?
 ~ Lobes palpables, visibles seulement cou tendu : sur quelle échelle classer ?
 - 0 à 10 / Bethesda / EU-TIRADS
+~ Dépistage de la carence iodée dans une école : comment grader les goitres ?
 
 @ r61-v70-241-36
 = EU-TIRADS : à quel score ponctionner un nodule de 12 mm ? ⇒ 5
@@ -20831,12 +20898,14 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Quel mouvement confirme l’origine thyroïdienne ?
 ~ Boule au bas du cou, on fait boire un verre d’eau : que voit-on ?
 - Il tourne / Il double de taille / Il devient bleu
+~ Nodule du cou : que constate-t-on quand le patient avale ?
 
 @ r61-v70-241-38
 = Diarrhée, flush et nodule : quelle cellule tumorale ? ⇒ Cellule C
 ~ Quelle cellule sécrète la calcitonine dans ce cancer ?
 ~ Père opéré d’un phéochromocytome, nodule du cou : quelle cellule en cause ?
 - Cellule de Hürthle / Mastocyte / Cellule de Sertoli
+~ Cancer médullaire et RET muté : de quelle cellule naît-il ?
 
 @ r61-v70-241-39
 = Quelle prévention après un accident nucléaire pour la thyroïde ? ⇒ Iode stable en comprimés
@@ -21108,6 +21177,7 @@ x La peau est froide et sèche ⇄ La peau est chaude et moite
 ~ Basedow opéré la veille, {39,5-41} °C, délire, cœur à {150-170} : quelle urgence ?
 ~ Tempête d’hormones thyroïdiennes : quel nom français ?
 - Myxœdème / Phéochromocytome
+~ Maladie de Basedow non traitée, infection, 40 °C, coma agité : quel diagnostic ?
 
 @ r61-thyx-v-fruste
 = TSH effondrée, T4L et T3L normales ? ⇒ Hyperthyroïdie fruste
@@ -21127,6 +21197,7 @@ x La peau est froide et sèche ⇄ La peau est chaude et moite
 ~ Fièvre, confusion, FA rapide et TSH effondrée : diagnostic ?
 ~ Urgence vitale d’une hyperthyroïdie non contrôlée : laquelle ?
 - Encéphalite herpétique / Delirium tremens
+~ Score de Burch et Wartofsky à 60 : quelle urgence endocrinienne ?
 
 @ r61-thyx-w-def-thyrotox
 = Thyrotoxicose par prise excessive de lévothyroxine : hyperthyroïdie ? ⇒ Non
@@ -22424,6 +22495,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Cétonémie capillaire retenue pour l’acidocétose diabétique ? ⇒ 3 mmol/L
 ~ Lecteur de cétones : à partir de quelle valeur parler d’acidocétose ?
 ~ Quel taux de corps cétoniques capillaires signe une acidocétose ?
+~ Vomissements chez un DT1, bandelette de sang au doigt : quel seuil inquiète ?
 
 @ r61-classification
 = Associe chaque type de diabète à son mécanisme. ⇒ DT1 auto-immun ; DT2 insulinorésistance ; MODY monogénique ; secondaire
@@ -22684,6 +22756,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Où le capteur de glucose fait-il sa mesure ?
 ~ Pourquoi un capteur est-il en retard sur le doigt : que mesure-t-il ?
 - Lymphe / Urine
+~ Capteur sous-cutané de glucose : dans quel milieu plonge son filament ?
 
 @ r61-dt-ov3-hba1
 = DT1 sans hypoglycémie sévère : cible d’HbA1c habituelle ? ⇒ ≤ 7 %
@@ -23123,6 +23196,7 @@ x L’aspirine est donnée dès le diagnostic ⇄ L’aspirine n’est pas syst�
 ~ Acidocétose : quel examen montre au lit un trouble du potassium ?
 ~ Avant même l’ionogramme, comment voir une kaliémie dangereuse ?
 - Bandelette urinaire / Échographie rénale
+~ Acidocétose : que brancher tout de suite pour voir une onde T pointue ?
 
 @ r61-dt-w-urg-gaz
 = DT1, glycémie 4 g/L, cétonémie 4 mmol/L : examen pour confirmer l’acidose ? ⇒ Gaz du sang
@@ -23653,6 +23727,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ En dessous de quel potassium différer l’insuline ?
 ~ Acidocétose avec onde U à l’ECG : quel seuil de potassium pour attendre ?
 - < 5 mmol/L / < 7 mmol/L / < 4,8 mmol/L
+~ Insuline retardée dans une acidocétose : au-dessous de quelle kaliémie ?
 
 @ r61-v70-247-40
 = Insuline analogue ultrarapide : quand l’injecter ? ⇒ Juste avant le repas
@@ -23843,6 +23918,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Que traduit ce symbole affiché à côté du chiffre ?
 ~ 1,10 g/L avant le sport, flèche descendante : que comprendre ?
 - Glucose stable / Erreur de mesure / Repas oublié
+~ Symbole orienté vers le sol sur le lecteur d’un diabétique : que faut-il anticiper ?
 
 @ r61-v70-247-69
 = Initier un agoniste du GLP-1 : quel antécédent fait hésiter ? ⇒ Pancréatite
@@ -23870,12 +23946,14 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Quel conseil donner devant une boule sous-cutanée au site d’insuline ?
 ~ Glycémies en montagnes russes, bourrelet ferme près de l’ombilic : quelle consigne ?
 - Doubler la dose / Refroidir l’aiguille / Injecter dans la boule
+~ Pique toujours au même endroit du ventre, peau épaissie : que lui demander ?
 
 @ r61-v70-247-73
 = Aiguille de stylo à insuline : combien d’utilisations ? ⇒ Une seule
 ~ Après combien d’injections jeter l’aiguille ?
 ~ « Je la change le dimanche » : combien d’usages sont admis ?
 - Dix / Cinq / Un mois d’usage
+~ Pointe émoussée, douleur à la piqûre d’insuline : combien de fois la même aiguille ?
 
 @ r61-v70-247-74
 = Diabète de type 1 : que faire de l’insuline avant un footing prévu ? ⇒ Réduire la rapide précédente
@@ -23952,6 +24030,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Quelle imagerie en coupe quantifie l’épaississement de la macula ?
 ~ Diabétique, lit moins bien, exsudats près de la fovéa : quel examen ?
 - Gonioscopie / Angiographie au baryum / Électro-oculogramme
+~ Avant une injection intravitréenne chez un diabétique : quel examen mesure la macula ?
 
 @ r61-v70-247-86
 = Diabétique : quel nerf crânien est le plus souvent paralysé ? ⇒ Oculomoteur III
@@ -24018,6 +24097,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Quel trouble du transit survient au début du traitement ?
 ~ HbA1c 7,8 %, comprimés arrêtés après une semaine : à cause de quel trouble ?
 - Hoquet / Pyrosis / Ictère
+~ Prise au milieu du repas et doses progressives de metformine : pour limiter quoi ?
 
 @ r61-v70-247-96
 = Hypoglycémies répétées : pourquoi le patient ne les sent-il plus ? ⇒ Seuil adrénergique abaissé
@@ -24134,6 +24214,7 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 ~ Quel nombre de parts de végétaux conseiller par jour ?
 ~ Mange une pomme par jour, demande un repère : combien de portions viser ?
 - 3 portions / 8 portions / 10 portions
+~ Affiche du Programme national nutrition santé, stand des primeurs : quel chiffre par jour ?
 
 @ r61-v70-249-05
 = Sédentarité : tous les combien se lever quand on travaille assis ? ⇒ 30 à 60 minutes
@@ -24279,6 +24360,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Après 70 ans, quelle albumine signe une dénutrition grave ?
 ~ Personne âgée : albuminémie de dénutrition sévère ?
 - < 35 g/L / < 20 g/L
+~ Résidente de 86 ans, CRP normale : sous quelle albumine parler de forme sévère ?
 
 @ r61-dnut-v-csq
 = Conséquence musculaire de la dénutrition chez la personne âgée ? ⇒ Sarcopénie
@@ -24310,12 +24392,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Après 70 ans, quelle albumine signe une dénutrition modérée ?
 ~ Personne âgée : albuminémie de dénutrition modérée ?
 - 35 à 38 g/L / 20 à 25 g/L
+~ Dénutrition gériatrique sans gravité : dans quelle fourchette se situe l’albumine ?
 
 @ r61-dnut-w-age-imc
 = Après 70 ans : IMC définissant une dénutrition sévère ? ⇒ < 20
 ~ Après 70 ans, quel IMC signe une dénutrition grave ?
 ~ Personne âgée : IMC de dénutrition sévère ?
 - < 21 / < 24
+~ Homme de 81 ans très amaigri : quel IMC fait passer au stade sévère ?
 
 @ r61-dnut-w-cno
 = Tube digestif fonctionnel, apports oraux insuffisants malgré CNO : nutrition à choisir ? ⇒ Nutrition entérale
@@ -32165,6 +32249,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle vitamine déconseille-t-on en cas de sarcoïdose avec hypercalcémie ?
 ~ Sarcoïdose, calcémie à 2,9 au retour de la plage : quelle vitamine en cause ?
 - Vitamine E / Vitamine B6 / Vitamine A
+~ Macrophages riches en 1-alpha-hydroxylase : quelle vitamine transforment-ils ?
 
 @ r61-v71-232-11
 = Cathéter dans l’oreillette gauche pour une FA : que veut-on isoler ? ⇒ Veines pulmonaires
@@ -33567,6 +33652,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle hormone de synthèse aide dans la maladie de Willebrand de type 1 ?
 ~ Willebrand type 1, dent à extraire demain : quel médicament ?
 - Ocytocine / Terlipressine / Danazol
+~ Spray nasal avant une extraction chez un hémophile A mineur : quelle molécule ?
 
 @ r61-v71-216-03
 = Que donne-t-on pour neutraliser l’héparine non fractionnée ? ⇒ Protamine
@@ -33580,6 +33666,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel concentré de facteurs utilise-t-on si un anti-Xa oral fait saigner ?
 ~ Rivaroxaban ce matin, hématome cérébral à midi : quel produit ?
 - Fibrinogène / Fer / Plasma cryodesséché seul
+~ Anticoagulant oral direct, choc hémorragique, aucun antidote en stock : que perfuser ?
 
 @ r61-v71-216-05
 = Combien de plaquettes faut-il avant une neurochirurgie ? ⇒ 100 G/L
@@ -33899,6 +33986,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel syndrome myéloprolifératif rougit le visage et démange après le bain ?
 ~ Homme de 63 ans, hémoglobine à 19,5, visage pourpre, prurit au bain : quelle maladie ?
 - Maladie de Gaucher / Maladie de Waldenström / Aplasie médullaire
+~ Érythrose du visage, splénomégalie, EPO basse : quelle maladie ?
 
 @ r61-v71-212-06
 = Quelle maladie vient d’une synthèse insuffisante des chaînes de globine ? ⇒ Thalassémie
@@ -33911,6 +33999,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Moelle pleine mais sang pauvre : à quelle maladie clonale penser ?
 ~ Homme de 79 ans, trois lignées basses, moelle riche dysplasique : quelle hémopathie ?
 - Purpura thrombopénique immunologique / Myélome / Thalassémie
+~ Anémie macrocytaire réfractaire et sidéroblastes en couronne à 80 ans : quelle hémopathie ?
 
 @ r61-v71-226-15
 = Quel test sanguin dépiste la mutation du facteur V Leiden ? ⇒ Résistance à la protéine C activée

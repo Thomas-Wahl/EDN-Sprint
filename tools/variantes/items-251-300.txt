@@ -200,6 +200,7 @@
 ~ Il se relève la nuit pour manger : quel trouble ?
 ~ La moitié des calories après le dîner, avec réveils : quel nom ?
 - Somnambulisme / Boulimie
+~ Pas faim au petit déjeuner, réfrigérateur ouvert à 3 h chaque nuit : quel trouble ?
 
 @ r61-obes-g3-tt1
 = Tour de taille définissant l’obésité abdominale chez l’homme (IDF) ? ⇒ ≥ 94 cm
@@ -364,6 +365,7 @@
 ~ Comment savoir ce qu’un patient mange vraiment ?
 ~ Quel support note repas, heures et envies pendant une semaine ?
 - Impédancemétrie / Questionnaire de qualité de vie
+~ « Je ne mange presque rien, docteur » : quel outil lui confier jusqu’au prochain rendez-vous ?
 
 @ r61-obes-w-comp
 = Obèse, ronflements et somnolence diurne : complication à rechercher ? ⇒ Syndrome d’apnées du sommeil
@@ -390,6 +392,7 @@
 ~ Graisse du ventre : comment la mesurer simplement ?
 ~ Quel geste de mètre ruban évalue le risque métabolique ?
 - Tour de cuisse / Tour de poignet
+~ IMC identique, risques différents : quelle mesure à mi-distance entre côte et crête ?
 
 @ r61-obes-w-obj1
 = Obésité de l’adulte : objectif pondéral initial réaliste ? ⇒ Perte de 5 à 15 %
@@ -933,6 +936,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Quelle fréquence de contrôle glycémique après ce type de grossesse ?
 ~ HGPO normale à trois mois du post-partum : quand recontrôler ?
 - Chaque semaine / Tous les 10 ans / À 60 ans
+~ Mère redevenue normoglycémique après un diabète gestationnel : quel calendrier de dépistage ensuite ?
 
 @ r61-v70-255-06
 = Après un diabète gestationnel : quand contrôler la glycémie ? ⇒ 6 à 12 semaines après
@@ -952,6 +956,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Quelle cause d’anovulation accroît ce risque ?
 ~ Cycles longs, pilosité, enfin enceinte : quel syndrome expose au diabète ?
 - Turner / Sheehan / Fitz-Hugh-Curtis
+~ Insulinorésistance avant même la grossesse, ovaires multifolliculaires : quel terrain à risque ?
 
 @ r61-v70-255-09
 = Après un diabète gestationnel : quand refaire une HGPO ? ⇒ 6 à 12 semaines
@@ -1220,12 +1225,14 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Gonflé de partout : que chercher dans les urines ?
 ~ Œdèmes diffus : quelle anomalie urinaire fait penser au rein ?
 - Cristaux d’oxalate / Myoglobinurie
+~ Paupières gonflées au réveil, bandelette à portée de main : que chercher d’abord ?
 
 @ r61-oedm-w-bio2
 = Œdèmes, NT-proBNP très élevé : cause orientée ? ⇒ Insuffisance cardiaque
 ~ Jambes gonflées et NT-proBNP très haut : quel organe ?
 ~ NT-proBNP à {3 000|5 000|8 000} et œdèmes : quelle cause ?
 - Dénutrition / Lymphœdème
+~ Dyspnée, œdèmes et peptide natriurétique dix fois la norme : quelle maladie ?
 
 @ r61-oedm-w-def
 = Œdème : prise de poids hydrosodée avant visibilité clinique ? ⇒ ≈ 3 à 5 kg
@@ -2425,6 +2432,7 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 ~ Il urine des caillots puis plus rien, vessie tendue : quel geste ?
 ~ Vessie pleine de caillots : comment la vider ?
 - Alphabloquant seul / Urétéroscopie sous anesthésie
+~ Caillotage vésical : quel matériel l’infirmière prépare-t-elle pour l’urologue ?
 
 @ r61-hemu-v-diag
 = Affirmer une hématurie : vrai ou faux ? ⇒ ≥ 10/mm³, confirmation cytologique
@@ -2451,6 +2459,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Urines à caillots : quel signe impose un geste immédiat ?
 ~ Quand une hématurie devient-elle une urgence urologique ?
 - Urines foncées le matin / Leucocyturie isolée
+~ Sang et caillots, puis envie sans miction, ventre tendu : que s’est-il produit ?
 
 @ r61-hemu-w-def
 = Hématurie : définition ? ⇒ Présence anormale de sang dans l’urine
@@ -3105,6 +3114,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quelle lésion de la médullaire complique la falciformation ?
 ~ Hématurie indolore chez un homme SS, « anneau » dans un calice : quelle lésion ?
 - Kyste simple / Infarctus surrénalien / Pyonéphrose
+~ Anémie SS, colique et fragment de tissu dans les urines : quelle lésion rénale ?
 
 @ r61-v70-262-10
 = Néphropathie interstitielle et vertiges après des herbes chinoises : quel cancer surveiller ? ⇒ Urothélial
@@ -3172,6 +3182,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quelle maladie non athéromateuse donne des sténoses et dilatations successives ?
 ~ 32 ans, HTA récente, souffle lombaire, artère « en perles » : quelle cause ?
 - Embolie de cholestérol / Néphroangiosclérose / Drépanocytose
+~ Femme jeune, sténose du tiers moyen de l’artère rénale : quelle maladie de la paroi ?
 
 @ r61-v70-263-03
 = Sténose athéromateuse rénale : où siège-t-elle ? ⇒ Ostium et tiers proximal
@@ -3485,6 +3496,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ MRC avancée : quel vaccin prévoir avant la dialyse ?
 ~ Préparer un patient à la dialyse : quelle prévention ?
 - Vacciner contre la fièvre jaune / Supplémenter en potassium
+~ DFG à 18, fistule prévue dans l’année : quelle injection prévoir à l’infirmier ?
 
 @ r61-irc-p-cv1
 = Maladie rénale chronique : complications cardiovasculaires ? ⇒ Hypertrophie ventriculaire gauche ; Péricardite urémique ; Calcifications valvulaires ; Troubles du rythme
@@ -3725,6 +3737,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Homme qui urine mal et créatinine élevée : quel examen simple ?
 ~ Comment dépister une hydronéphrose chez un homme âgé ?
 - Urographie intraveineuse / Cystographie rétrograde
+~ Bassinets dilatés et résidu après miction : par quel examen les voir sans contraste ?
 
 @ r61-irc-w-parench-echo
 = Échographie d’une MRC parenchymateuse évoluée : aspect des reins ? ⇒ Petits et dédifférenciés
@@ -3750,6 +3763,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ RAC à {8-22} mg/mmol : quelle catégorie d’albuminurie ?
 ~ Albuminurie modérément augmentée : quelle classe KDIGO ?
 - G3a / A4
+~ Diabétique au RAC à 12 mg/mmol sur deux échantillons : quelle case KDIGO ?
 
 @ r61-irc-w-risque-irct
 = DFG inférieur à 15 mL/min/1,73 m² : stade ? ⇒ Stade 5
@@ -3839,6 +3853,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quel syndrome suit le drainage d’une rétention chronique ?
 ~ Globe drainé, 600 mL par heure d’urines : que redouter ?
 - Occlusion / Oligurie prolongée / Calcul récidivant
+~ Deux sondes urétérales posées, 8 litres d’urines en une journée : quel danger ?
 
 @ r61-v70-264-07
 = MRC, phosphatémie haute malgré le régime : quel médicament ? ⇒ Sévélamer
@@ -3877,6 +3892,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quelle circonstance augmente transitoirement l’albumine urinaire ?
 ~ Diabétique, marathon dimanche, urines lundi : pourquoi répéter ?
 - Prise de paracétamol / Voyage en train / Vaccin ancien
+~ RAC à 9 puis normal une semaine après un trail : quelle explication ?
 
 @ r61-v70-264-13
 = IRC avancée : quelle plainte cutanée ? ⇒ Prurit
@@ -4233,6 +4249,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Colique néphrétique : d’où vient la douleur ?
 ~ Pourquoi un calcul bloqué fait-il si mal ?
 - Irritation du péritoine / Spasme de la vessie
+~ AINS efficaces parce qu’ils abaissent la pression du bassinet : quel mécanisme douloureux ?
 
 @ r61-lith-w-fdr
 = Colique néphrétique : facteur favorisant environnemental classique ? ⇒ Déshydratation
@@ -6166,6 +6183,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Avec quel traitement du cœur le gluconate IV est-il dangereux ?
 ~ Tétanie, malade en FA ralentie de longue date : quel médicament rechercher ?
 - Furosémide / Clopidogrel / Trinitrine
+~ Gluconate sous scope très lent chez un patient en arythmie traitée : à cause de quoi ?
 
 @ r61-v70-267-47
 = Gaz du sang veineux : quelle valeur est ininterprétable ? ⇒ PO2
@@ -6327,6 +6345,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel « hungry » syndrome consomme le calcium après chirurgie ?
 ~ Dialysée opérée des parathyroïdes, calcium à 1,6 malgré les perfusions : quel syndrome ?
 - Fanconi / DiGeorge / Bartter
+~ Phosphore et magnésium effondrés aussi, après l’ablation d’un adénome parathyroïdien : quel syndrome ?
 
 @ r61-v70-267-71
 = Hyponatrémie : quel signe impose le sérum salé hypertonique ? ⇒ Coma ou convulsion
@@ -6370,6 +6389,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel anticorps anti-RANKL fait chuter la calcémie ?
 ~ Dialysée, fourmillements dix jours après une piqûre semestrielle : quel médicament ?
 - Calcitonine / Strontium / Œstradiol
+~ Prolia chez une insuffisante rénale carencée, tétanie : quelle molécule ?
 
 @ r61-v70-267-78
 = Trou anionique : quelle correction pour 10 g/L d’albumine en moins ? ⇒ Ajouter 2,5 au calcul
@@ -6715,12 +6735,14 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Calcium très haut : que fait le QT ?
 ~ ECG d’une hypercalcémie : quel changement ?
 - Onde T pointue / Onde delta
+~ Myélome, 3,6 mmol/L de calcium : quelle modification du tracé cardiaque ?
 
 @ r61-hca-w-cli1
 = Hypercalcémie : signe digestif ? ⇒ Constipation
 ~ Trop de calcium : que devient le transit ?
 ~ Quel trouble intestinal fait penser à une hypercalcémie ?
 - Méléna / Stéatorrhée
+~ Soif, confusion et ventre bloqué depuis huit jours, calcium haut : quel signe digestif ?
 
 @ r61-hca-w-cli2
 = Hypercalcémie : mécanisme du syndrome polyuro-polydipsique ? ⇒ Diabète insipide néphrogénique
@@ -7271,12 +7293,14 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Mal au ventre chez une femme de {18-45} ans : que doser toujours ?
 ~ Quel dosage élimine une grossesse extra-utérine ?
 - TSH / Estradiol
+~ Avant tout scanner abdominal chez une femme jeune : quel dosage demander ?
 
 @ r61-dab-w-bio2
 = Douleur épigastrique transfixiante : dosage biologique confirmant une pancréatite aiguë ? ⇒ Lipasémie
 ~ Douleur en barre irradiant dans le dos : que doser ?
 ~ Quel dosage à plus de 3 fois la normale signe une pancréatite ?
 - Bilirubine / Calcémie
+~ Alcool, vomissements, position en chien de fusil : quelle enzyme doser aux urgences ?
 
 @ r61-dab-w-et1
 = Enfant, fièvre, toux, douleur abdominale, crépitants à droite : diagnostic ? ⇒ Pneumopathie de la base droite
@@ -8624,6 +8648,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Dix ans de reflux, puis blocage des solides : quelle lésion non cancéreuse ?
 ~ Dysphagie progressive après un long reflux, biopsies bénignes : quel diagnostic ?
 - Hernie inguinale / Candidose / Myasthénie
+~ Rétrécissement court du bas œsophage, œsophagite ancienne : quel diagnostic ?
 
 @ r61-v70-273-01
 = Dysphagie : quel signe général associé fait craindre un cancer ? ⇒ Amaigrissement
@@ -8661,6 +8686,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Quelle lésion provoque un comprimé resté collé à l’œsophage ?
 ~ Acné traitée, avale sa gélule au lit, brûlure rétrosternale : quelle cause ?
 - Hernie hiatale / Candidose / Achalasie
+~ Alendronate avalé sans eau, odynophagie intense : que montre l’endoscopie ?
 
 @ r61-v70-273-07
 = Achalasie : quelle image au transit baryté ? ⇒ Bec d’oiseau
@@ -10379,12 +10405,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quelle attitude en arrière trahit la toxicité cérébrale de la bilirubine ?
 ~ Nouveau-né très jaune, dos arqué, cri perçant : quelle posture est-ce ?
 - Asymétrie du cou / Décortication / Main bote
+~ Ictère nucléaire débutant, muscles extenseurs contractés : comment nommer cette attitude ?
 
 @ r61-v70-278-48
 = Quelle enzyme érythrocytaire déficitaire peut causer un ictère nucléaire chez un garçon ? ⇒ G6PD
 ~ Quel déficit enzymatique lié à l’X expose le nouveau-né à une hémolyse grave ?
 ~ Garçon d’origine sarde, ictère intense à J2, Coombs négatif : quelle enzyme doser ?
 - Hexokinase / Aldolase / Transaminase
+~ Ictère sévère après une exposition à la naphtaline, garçon : quel déficit ?
 
 @ r61-v70-278-49
 = Sur quel graphique lire l’indication de photothérapie ? ⇒ Bilirubine selon l’âge en heures
@@ -10417,6 +10445,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Au-delà de quelle concentration craint-on une encéphalopathie ?
 ~ J4, terme, jaune jusqu’aux pieds, somnolent : quel chiffre redouter ?
 - > 150 µmol/L / > 20 µmol/L / > 180 µmol/L
+~ Courbe d’indication à 39 SA : quel chiffre menace le cerveau ?
 
 @ r61-v70-278-54
 = Ictère cholestatique : pourquoi les selles sont-elles blanches ? ⇒ Absence de stercobiline
@@ -10565,12 +10594,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quelle chimiothérapie s’élimine mal si l’UGT1A1 est peu active ?
 ~ Bilirubine libre à 35 depuis toujours, cancer colique : quel produit réduire ?
 - Méthotrexate / Cisplatine / Rituximab
+~ Folfiri chez un patient atteint de Gilbert : quelle molécule risque l’aplasie ?
 
 @ r61-v70-278-76
 = Encéphalopathie bilirubinique aiguë : quel cri chez le nouveau-né ? ⇒ Cri aigu
 ~ Quel type de pleurs signe la souffrance cérébrale ?
 ~ Cinq jours, jaune jusqu’aux pieds, se cambre en arrière : quel cri attendre ?
 - Gémissement expiratoire / Toux aboyante / Cri étouffé
+~ Ictère majeur, bébé hypertonique qu’on entend du couloir : comment sont ses pleurs ?
 
 @ r61-v70-278-77
 = Ictère indolore, grosse vésicule, IgG4 élevées : quelle maladie simule un cancer ? ⇒ Pancréatite auto-immune
@@ -11550,12 +11581,14 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Quel déficit héréditaire associe atteinte du foie et emphysème ?
 ~ Non-fumeur de 45 ans, dyspnée, foie nodulaire : quelle protéine doser ?
 - Transferrine / Albumine / Céramidase
+~ Électrophorèse avec premier pic effacé, foie et poumons malades : quel déficit ?
 
 @ r61-v70-279-44
 = Femme de 50 ans, prurit, PAL haute, IgM hautes : quel autoanticorps ? ⇒ Anti-mitochondries
 ~ Quel anticorps signe la cholangite biliaire primitive ?
 ~ Sécheresse de la bouche, grattage, cholestase anictérique : quel anticorps doser ?
 - Anti-CCP / Anti-SLA
+~ Cholangite des petits canaux chez une quinquagénaire : quelle sérologie auto-immune ?
 
 @ r61-v70-279-45
 = Ascite sous spironolactone, seins douloureux chez l’homme : quel relais ? ⇒ Amiloride
@@ -12060,12 +12093,14 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Quelle origine évoque une ascite riche en protides avec hypertension portale ?
 ~ Jugulaires turgescentes, ascite à 35 g/L de protides : quelle origine ?
 - Rénale / Pancréatique / Gynécologique
+~ Péricardite constrictive et gros ventre : quelle catégorie d’ascite ?
 
 @ r61-v70-280-21
 = Ascite soudain sanglante chez un cirrhotique : quelle cause ? ⇒ CHC rompu
 ~ Quelle complication tumorale explique une ascite hémorragique ?
 ~ Cirrhose C connue, douleur, tension basse, ponction rouge : quelle cause ?
 - Péricardite / Lymphome chyleux / Insuffisance cardiaque
+~ Cirrhotique, douleur brutale de l’hypochondre, liquide péritonéal hémorragique : que s’est-il passé ?
 
 @ r61-v70-280-22
 = Ascite de grade 1 : comment est-elle découverte ? ⇒ À l’échographie seulement
@@ -13001,6 +13036,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Quelle voie d’apport du SRO choisir quand l’enfant ne garde rien ?
 ~ Fille de 9 mois, perte de 7 %, bien éveillée, vomit tout : comment réhydrater ?
 - Gastrostomie / Artérielle / Rectale
+~ Nourrisson déshydraté qui vomit chaque cuillère, sans choc : par où passer le soluté ?
 
 @ r61-v70-286-06
 = Gastro-entérite du nourrisson : quelle boisson sucrée proscrire ? ⇒ Soda
@@ -14921,6 +14957,7 @@ x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste apr�
 ~ Quel élément échappe à un seul prélèvement tumoral ?
 ~ Récidive résistante, mutation absente de la première biopsie : qu’avait-on manqué ?
 - L’organe d’origine / Le groupe sanguin / L’âge de la tumeur
+~ Hétérogénéité intratumorale : quel risque court-on avec un seul prélèvement ?
 
 @ r61-v70-291-15
 = Tumeur sans vaisseaux propres : quelle taille ne peut-elle dépasser ? ⇒ 1 à 2 mm
@@ -15493,12 +15530,14 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ À quel moment discuter en réunion un cancer opéré en urgence ?
 ~ Colectomie de nuit pour occlusion tumorale : quand la réunion a-t-elle lieu ?
 - À la récidive seulement / Au décès / Après 5 ans
+~ Tumeur perforée opérée un dimanche, sans avis collégial : quand régulariser en RCP ?
 
 @ r61-v70-294-05
 = Personne âgée atteinte d’un cancer : quel outil oriente vers l’oncogériatre ? ⇒ Score G8
 ~ Quel questionnaire court dépiste la fragilité avant une chimiothérapie ?
 ~ 81 ans, cancer du côlon, RCP mercredi : quel questionnaire remplir ?
 - Score de Norton / Score de Wells / Score de Breslow
+~ Dix minutes, huit rubriques, seuil à 14 : quel outil avant une chimiothérapie ?
 
 @ r61-v70-294-06
 = Radiothérapie stéréotaxique : quel schéma de dose ? ⇒ Fortes doses, peu de séances
@@ -15900,6 +15939,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Quel plan écrit relie l’équipe spécialisée et le généraliste après les soins ?
 ~ Dernière séance de radiothérapie hier, « et maintenant ? » : quel document attendre ?
 - Bulletin d’hospitalisation / Ordonnance bizone / Consentement éclairé
+~ Cinquième année sans récidive, relais au médecin traitant : quel document remis au départ ?
 
 @ r61-v70-295-12
 = RCP : combien de spécialités différentes au minimum ? ⇒ 3
@@ -15948,6 +15988,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ En combien d’étapes se déroule l’annonce organisée ?
 ~ Diagnostic donné ce matin, infirmière demain : combien de temps prévus au total ?
 - 7 / 12 / 15
+~ Annonce, proposition, soutien, lien avec la ville : combien de temps dans ce dispositif ?
 
 # --- item 296 ---
 
@@ -16156,6 +16197,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Agranulocytose : sous combien de neutrophiles ?
 ~ Quel chiffre de neutrophiles définit l’agranulocytose ?
 - < 1 G/L / < 2 G/L
+~ Carbimazole, angine, hémogramme en urgence : sous quel chiffre parler d’agranulocytose ?
 
 @ r61-agra-w-inf
 = Agranulocytose : caractéristique des infections ? ⇒ Peu de signes inflammatoires locaux
@@ -16180,12 +16222,14 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Zéro neutrophile et fièvre : combien de temps pour l’antibiotique ?
 ~ Fièvre en agranulocytose : en combien de temps perfuser ?
 - Dans la semaine / Le lendemain matin
+~ Agranulocytose et 39 °C à l’accueil des urgences : à quelle échéance la première perfusion ?
 
 @ r61-agra-w-pec2
 = Agranulocytose médicamenteuse : mesure administrative obligatoire ? ⇒ Déclaration de pharmacovigilance
 ~ Médicament qui a détruit les neutrophiles : que doit-on déclarer ?
 ~ Agranulocytose sous clozapine : quelle démarche officielle ?
 - Certificat au maire / Plainte
+~ Neutrophiles disparus sous antithyroïdien : quelle obligation envers le CRPV ?
 
 @ r61-agra-y-ci1
 = Antithyroïdiens de synthèse et agranulocytose : vrai ou faux ? ⇒ Vrai
@@ -17453,6 +17497,7 @@ x Seuls les hommes âgés sont touchés ⇄ Des sujets jeunes sont touchés, don
 ~ Bouche, gorge, larynx : quel cancer au microscope ?
 ~ Tabac et alcool : quel type de cancer de la gorge ?
 - Sarcome / Carcinome à petites cellules
+~ Biopsie d’un ulcère de la langue chez un fumeur : quel résultat attendre ?
 
 @ r61-vads-w-langue1
 = Ulcération de la langue : signe de malignité à la palpation ? ⇒ Induration
@@ -17477,12 +17522,14 @@ x Seuls les hommes âgés sont touchés ⇄ Des sujets jeunes sont touchés, don
 ~ Qu’est-ce qui cause la plupart des cancers de la gorge et de la bouche ?
 ~ Prévenir les cancers ORL : sur quelles consommations agir ?
 - Sel et sucre / Reflux et épices
+~ Synergie multiplicative bien connue en cancérologie ORL : entre quels deux toxiques ?
 
 @ r61-vads-w-prev2
 = Cancer des VADS traité : risque à surveiller à long terme ? ⇒ Second cancer
 ~ Fumeur guéri d’un cancer ORL : que redouter des années plus tard ?
 ~ Pourquoi suivre longtemps un ancien cancer ORL ?
 - Hépatite virale / Lymphome
+~ Même muqueuse exposée au tabac, larynx déjà traité : quel événement guetter ?
 
 @ r61-vads-y-pv1
 = Cancers des VADS : prévention primaire, secondaire ou tertiaire ? ⇒ Primaire : tabac, alcool, HPV ; secondaire : examen buccal, ORL si symptôme ; tertiaire : sevrage après traitement
@@ -18014,6 +18061,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Quel aspect a le col lors d’un cancer du corps utérin débutant ?
 ~ Saignement à 68 ans, tumeur limitée au corps : que voit-on au spéculum ?
 - Un polype géant / Des vésicules / Un col absent
+~ Métrorragies ménopausiques, endomètre de 18 mm : quel aspect cervical à l’examen ?
 
 @ r61-v70-300-21
 = Femme sous tamoxifène : quel signe doit la faire consulter ? ⇒ Métrorragie
@@ -25985,6 +26033,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Barrett, deux lectures concordantes de haut grade : que proposer ?
 ~ Dysplasie sévère sur muqueuse de Barrett : quelle stratégie ?
 - Fundoplicature / Chimiothérapie seule / Dilatation au ballonnet
+~ Barrett avec haut grade relu par un second pathologiste : que faire plutôt qu’une œsophagectomie ?
 
 @ r61-v71-271-03
 = Endobrachyœsophage : à partir de quelle longueur parle-t-on de segment long ? ⇒ 3 cm
@@ -26242,6 +26291,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ HTA maligne d’une sclérodermie diffuse : quel antihypertenseur sauve le rein ?
 ~ Quel traitement ne pas interrompre dans la crise sclérodermique malgré la créatinine ?
 - Alpha-bloquant / Antihypertenseur central / Dérivé nitré
+~ Sclérodermie diffuse, tension à 220, schizocytes : quelle famille de médicaments sans attendre ?
 
 @ r61-v71-263-03
 = Sténose athéromateuse de l’artère rénale : quelle situation fait revasculariser ? ⇒ OAP flash récidivants
@@ -26389,6 +26439,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel traitement de la rectocolite surveille-t-on par la créatinine ?
 ~ RCH en rémission sous 5-ASA, DFG qui baisse, leucocyturie stérile : quelle cause ?
 - Ustékinumab / Védolizumab / Fer oral
+~ Pentasa depuis deux ans, tubulopathie et créatinine à 180 : quelle molécule arrêter ?
 
 @ r61-v71-262-03
 = Néphrite interstitielle aiguë et uvéite chez une adolescente : quel syndrome ? ⇒ Syndrome TINU

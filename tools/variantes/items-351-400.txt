@@ -767,6 +767,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Angoisse et cœur qui bat vite : quel examen simple faire ?
 ~ Attaque de panique : comment ne pas rater une cause cardiaque ?
 - Polysomnographie / Échographie abdominale
+~ Attaque de panique aux urgences, pouls à 170 : que faire avant de rassurer ?
 
 @ r61-panq-v-diag
 = Diagnostic d’une attaque de panique : vrai ou faux ? ⇒ Clinique, pic en minutes, éliminer l’organique
@@ -799,6 +800,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Première « attaque de panique » à {52-68} ans : que craindre ?
 ~ Angoisse brutale avec oppression après 50 ans : quel diagnostic écarter ?
 - Reflux gastrique / Arthrose cervicale
+~ Homme de 58 ans fumeur, premier « accès de panique » : quel diagnostic d’abord ?
 
 @ r61-panq-z2-ap1
 = Attaque de panique : modalité d’une benzodiazépine si besoin ? ⇒ Voie orale, prise unique
@@ -3390,6 +3392,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Quel macrolide sert de prokinétique ?
 ~ Caillots gastriques probables, fibroscopie dans une heure : quel médicament ?
 - Spiramycine / Neostigmine / Morphine
+~ Agoniste de la motiline avant une fibroscopie d’hémorragie haute : lequel ?
 
 @ r61-v70-355-39
 = Hémorragie digestive haute : quelle mortalité ? ⇒ ≈ 5 à 10 %
@@ -4312,6 +4315,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Quel aspect prend la graisse autour d’un appendice enflammé ?
 ~ 9 ans, douleur iliaque droite, sonde douloureuse : quel aspect de la graisse ?
 - Pulsatile / Kystique / Aérique
+~ Mésoappendice « blanc » et épaissi autour d’une structure borgne : comment qualifier cet écho ?
 
 # --- item 357 ---
 
@@ -4542,6 +4546,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Péritonite : examens biologiques avant le bloc ? ⇒ Groupe, Rhésus, RAI ; Lactates ; Hémocultures
 ~ Péritonite : que prélever avant d’opérer ?
 ~ Bilan sanguin préopératoire d’une péritonite : que demander ?
+~ Ventre de bois, bloc dans une heure : quels tubes partent au laboratoire ?
 
 @ r61-peri-v-causes
 = Péritonite à 70 ans, fièvre, douleur initiale en fosse iliaque gauche. Cause ? ⇒ Sigmoïdite perforée
@@ -4580,6 +4585,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Ventre aigu : quel dosage écarte le pancréas ?
 ~ Péritonite ou pancréatite : quelle enzyme doser ?
 - LDH / Haptoglobine
+~ Contracture ou simple défense épigastrique : quel dosage enzymatique aide à trancher ?
 
 @ r61-peri-w-cause-ulc
 = Douleur épigastrique brutale en coup de poignard, contracture, sous AINS : cause ? ⇒ Ulcère perforé
@@ -5601,6 +5607,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Jeune femme sous pilule, essoufflée d’un coup, poumons clairs : que craindre ?
 ~ Dyspnée soudaine et auscultation normale : quelle cause vasculaire ?
 - Pneumonie / Bronchite
+~ Fumeuse sous contraceptif oral, malaise et tachycardie, radiographie normale : quel diagnostic ?
 
 @ r61-dra-ov4-gr1
 = FR à {34-40}/min, l’abdomen se creuse à l’inspiration : signification ? ⇒ Épuisement du diaphragme
@@ -6122,6 +6129,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Quel site de compression remplace Heimlich pendant la grossesse ?
 ~ Enceinte de 30 SA, toux inefficace, claques sans effet : où comprimer ?
 - Côtes latérales / Épaules / Bassin
+~ Bouchée de viande coincée chez une femme à terme : sur quelle partie du corps appuyer ?
 
 @ r61-v70-359-26
 = Après une manœuvre de Heimlich réussie : que faire ? ⇒ Examen médical
@@ -7159,6 +7167,7 @@ x Toute lésion se retire au bloc ⇄ Une lésion dégénérative se traite d’
 ~ Là où le tendon s’accroche à l’os : comment nommer la maladie ?
 ~ Douleur à l’attache d’un ligament sur l’os : quel terme ?
 - Ostéopathie / Périostite
+~ Zone d’ancrage du tendon sur l’os inflammée : quel mot ?
 
 @ r61-pa-v-echo
 = Épaule douloureuse chronique, radiographies normales. Imagerie suivante ? ⇒ Échographie
@@ -7217,12 +7226,14 @@ x Une radio normale l’exclut ⇄ La radio est souvent normale
 ~ Bursopathie : quelle structure est malade ?
 ~ Hygroma du coude : dans quelle famille de lésions ?
 - Atteinte du corps du tendon / Atteinte du nerf
+~ Poche de glissement gonflée devant l’olécrane : à quoi correspond une bursopathie ?
 
 @ r61-pa-w-genou-lca
 = Test clinique de référence d’une rupture du LCA ? ⇒ Test de Lachman
 ~ Quel test fait avancer le tibia genou fléchi à 20° ?
 ~ Entorse grave du genou : quel test clinique est le plus fiable ?
 - Test de Phalen / Test de Jobe
+~ Craquement au ski, genou gonflé en deux heures : quelle manœuvre, à 20° de flexion ?
 
 @ r61-pa-w-lux-ac
 = Signe clinique d’une luxation acromio-claviculaire ? ⇒ Touche de piano
@@ -7441,6 +7452,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Quelle lésion microscopique explique une douleur tendineuse durable ?
 ~ Coureur, tendon d’Achille épaissi depuis 8 mois : qu’y a-t-il dans le tendon ?
 - Amylose / Cristaux d’urate / Tissu tumoral
+~ Prélèvement d’un tendon d’Achille douloureux, peu de cellules inflammatoires : quelle lésion ?
 
 @ r61-v70-361-24
 = Coiffe des rotateurs : quel test explore le supraépineux ? ⇒ Jobe
@@ -8243,6 +8255,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Quel paramètre biologique suivre après une fracture extracapsulaire ?
 ~ Homme de 88 ans sous apixaban, hanche fracturée, pâle : quel dosage répéter ?
 - Glycosurie / Bilirubine / Ferritine
+~ Gros hématome de cuisse après une fracture trochantérienne : quel chiffre contrôler demain ?
 
 @ r61-v70-363-14
 = Fracture du col : quelle classification mesure l’angle du trait ? ⇒ Pauwels
@@ -8468,6 +8481,7 @@ x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’
 ~ Avant-bras d’enfant douloureux après une chute : que radiographier ?
 ~ Fracture de l’avant-bras d’un enfant : que doit voir le cliché ?
 - Épaule et main seules / Côté sain uniquement
+~ Radius fracturé à 7 ans : quelles articulations et quels plans le cliché doit-il inclure ?
 
 @ r61-frenf-v-maltr
 = Nourrisson, fracture du fémur, mécanisme flou : évoquer ? ⇒ Maltraitance
@@ -8493,6 +8507,7 @@ x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’
 ~ Radio d’un os d’enfant : combien d’incidences et lesquelles ?
 ~ Enfant tombé, poignet gonflé : quels clichés demander ?
 - Trois quarts isolé / Profil sans face
+~ Trait visible sur une seule des deux images : lesquelles faut-il toujours prescrire ?
 
 @ r61-frenf-w-maltr
 = Fracture évocatrice de maltraitance chez le nourrisson ? ⇒ Fracture métaphysaire en coin
@@ -8666,6 +8681,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Quelle fragilité osseuse héréditaire discuter devant des fractures répétées ?
 ~ Nourrisson, 3 fractures, yeux bleutés, oncle sourd : quelle maladie ?
 - Dysplasie de hanche / Hémophilie / Syndrome d’Alport
+~ Os wormiens, dents translucides, fractures en série chez un petit : quelle maladie ?
 
 @ r61-v70-364-16
 = Fracture supracondylienne déplacée avec perte de contact osseux : quel stade ? ⇒ Lagrange IV
@@ -8714,6 +8730,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Quel délai entre l’accident et la venue éveille le doute ?
 ~ Cuisse gonflée depuis trois jours, « on pensait que ça passerait » : quel signal ?
 - Demande d’antalgique / Refus d’arrêt de travail / Question sur le plâtre
+~ Brûlure du mardi montrée le samedi sans raison : quel signe d’alerte ?
 
 @ r61-v70-364-23
 = Traumatisme de la cheville : quelle règle guide la radiographie ? ⇒ Ottawa
@@ -9295,6 +9312,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Piqûre avec du sang : quel virus se transmet le plus facilement ?
 ~ VIH, VHC ou VHB : lequel est le plus contagieux par une aiguille ?
 - Virus de la grippe / HTLV-1
+~ Règle des trois : 30 %, 3 %, 0,3 %. Quel virus occupe la première place ?
 
 @ r61-aes-vhb-delai
 = Délai pour injecter les immunoglobulines anti-HBs après un AES ? ⇒ Dans les 72 heures
@@ -9308,6 +9326,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Piqûre et hépatite C : combien de risque ?
 ~ Aiguille souillée par du VHC : quelle probabilité d’infection ?
 - ≈ 15 % / ≈ 90 %
+~ Patient source à ARN C positif, aiguille creuse : quel risque annoncer au soignant ?
 
 @ r61-aes-w-def
 = Situation qui constitue un AES ? ⇒ Projection de sang sur une muqueuse
