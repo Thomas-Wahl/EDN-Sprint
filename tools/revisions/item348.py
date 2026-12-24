@@ -1944,3 +1944,17 @@ C(Carte("v71-348-69", "348-22", "complications", "Une dette bien effacée", "uni
     "Évolution",
     "Un suivi reste utile, des séquelles sont possibles.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Récupération complète", "Dialyse définitive", "Greffe dans l’année", "Hypertension maligne")))
+C(Carte("v71-348-70", "348-09", "imagerie", "Une aiguille avant le week-end", "unique", 2,
+    "Immunofluorescence, contrôle préalable de la pression artérielle : quel examen ?",
+    ["Biopsie rénale"],
+    ["Immunofluorescence", "Contrôle préalable de la pression artérielle"],
+    "Examen",
+    "L’immunofluorescence sépare dépôts linéaires, granuleux ou absents.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Biopsie rénale", "Uroscanner", "Scintigraphie", "Cystoscopie")))
+C(Carte("v71-348-71", "348-09", "maladies", "Des croissants qui pressent", "unique", 2,
+    "Croissants épithéliaux dans la majorité des floculus : quel tableau clinique ?",
+    ["Glomérulonéphrite rapidement progressive"],
+    ["Créatinine doublée en semaines", "Corticoïdes sans attendre"],
+    "Tableau",
+    "Sans traitement, la dialyse survient en quelques semaines.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Glomérulonéphrite rapidement progressive", "Syndrome néphrotique pur", "Hématurie isolée récidivante", "Nécrose tubulaire aiguë")))

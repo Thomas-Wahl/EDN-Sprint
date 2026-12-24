@@ -33565,3 +33565,199 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Test positif hier, quatre infections urinaires l’an dernier : quel examen prescrire aussitôt ?
 - Uroscanner au premier trimestre / Cytologie urinaire mensuelle / Dosage de la créatinurie
 ~ Femme enceinte à haut risque d’infection urinaire : par quoi commencer ?
+
+@ r61-v71-033-01
+= À quel âge l’OMS conseille-t-elle d’ajouter des aliments au lait de mère ? ⇒ 6 mois
+~ Fer alimentaire à couvrir, poursuite du sein jusqu’à deux ans : quel âge ?
+~ Bébé allaité qui tend la main vers la purée : à quel âge commencer ?
+- 3 semaines / 18 mois / 2 ans
+~ Diversification alimentaire d’un enfant nourri au sein : quel repère de l’OMS ?
+
+@ r61-v71-033-02
+= Moins de cycles grâce aux tétées : quel organe pelvien risque moins un cancer ? ⇒ Ovaire
+~ Moins d’ovulations, effet croissant avec la durée : quel organe pelvien ?
+~ Trois enfants nourris un an chacun : quel cancer pelvien la menace moins ?
+- Vulve / Urètre / Côlon sigmoïde
+~ Allaiter longtemps protège le sein maternel : quel second organe en profite ?
+
+@ r61-v71-043-22
+= Autoquestionnaire illustré de tampons et de serviettes : quel outil ? ⇒ Score de Higham
+~ Rempli pendant les règles, points selon l’imprégnation : quel outil ?
+~ « Je change toutes les deux heures » : quel tableau lui confier pour objectiver cela ?
+- Score de Manning / Score de Nugent / Score de Tanner
+~ Chiffrer des règles trop abondantes à domicile : par quel tableau ?
+
+@ r61-v71-043-23
+= Quel total du tableau de Higham fait demander ferritine et échographie pelvienne ? ⇒ > 100
+~ Carence en fer à chercher, fibrome ou polype : quel total ?
+~ Son tableau affiche 145 points ce mois-ci : quelle limite est franchie ?
+- > 15 / > 25 / > 45
+~ Tableau de Higham : à partir de combien de points explorer ?
+
+@ r61-v71-043-24
+= Règles trop abondantes : quel volume perdu par cycle les définit ? ⇒ > 80 mL
+~ Anémie ferriprive fréquente, normale autour de 35 : quel volume ?
+~ Caillots, protection doublée la nuit, ferritine à 6 : quel volume dépasse-t-elle ?
+- > 5 mL / > 10 mL / > 1 L
+~ Ménorragies : quelle quantité minimale de sang à chaque cycle ?
+
+@ r61-v71-043-25
+= Tache rouge sur la protection : quelles deux fausses métrorragies éliminer ? ⇒ Hématurie et rectorragie
+~ Spéculum, toucher anorectal et bandelette : quelles deux origines écarter ?
+~ Jeune femme sûre de ses dates, sang vu dans la cuvette : que vérifier ?
+- Purpura et pétéchies / Hématome et ecchymose / Lochies et colostrum
+~ Saignement génital apparent : quels deux orifices voisins peuvent tromper ?
+
+@ r61-v71-005-05
+= Reason : action bien prévue mais mal exécutée par inattention. Quelle catégorie ? ⇒ Raté
+~ Interruption de tâche, geste routinier : quelle catégorie de Reason ?
+~ Infirmière appelée au téléphone, seringue posée au mauvais endroit : quelle catégorie ?
+- Fraude / Sabotage / Aléa thérapeutique
+~ Le savoir est là, l’attention manque : quelle erreur au sens de Reason ?
+
+@ r61-v71-005-06
+= Check-list sautée volontairement pour gagner du temps : quelle catégorie de Reason ? ⇒ Violation
+~ Intention présente, dérive collective possible : quelle catégorie ?
+~ « On la cochera après, tout le monde fait ainsi » : comment qualifier cela ?
+- Panne matérielle / Lapsus / Coïncidence
+~ Protocole contourné en connaissance de cause : quel nom selon Reason ?
+
+@ r61-v71-005-07
+= Mauvais raisonnement suivi avec application : quelle catégorie de Reason ? ⇒ Faute
+~ Plan inadapté dès le départ, formation et recours à un senior : quelle catégorie ?
+~ Interne qui traite une embolie comme un asthme, avec soin : quelle catégorie ?
+- Lapsus / Étourderie / Panne
+~ Plan mal conçu, exécution impeccable : comment Reason nomme-t-il cela ?
+
+@ r61-v71-009-12
+= Personne de confiance : quelle formalité rend sa désignation valable ? ⇒ Un écrit révocable cosigné
+~ Signée par les deux, modifiable à tout moment : quelle formalité ?
+~ « C’est ma sœur, notez-le » : que faut-il de plus que cette phrase ?
+- Un tirage au sort / Une déclaration en mairie / Un avis du maire
+~ Désigner sa personne de confiance à l’hôpital : comment procède-t-on ?
+
+@ r61-v71-009-13
+= Patient inconscient : la personne de confiance décide-t-elle du traitement ? ⇒ Non, elle témoigne
+~ Avis prépondérant sur les proches, décision médicale : décide-t-elle à sa place ?
+~ Réanimation, épouse désignée par écrit, « je refuse la trachéotomie » : est-ce une décision ?
+- Oui, si mariée / Oui, après 48 heures / Oui, comme un tuteur
+~ Personne de confiance : a-t-elle un pouvoir de décision médicale ?
+
+@ r61-v71-009-14
+= Personne de confiance qui réclame seule le compte rendu : le lui remet-on ? ⇒ Non, pas sans l’accord du patient
+~ Secret professionnel, présence possible aux entretiens : lui remet-on le compte rendu ?
+~ Frère désigné, patient conscient et absent, guichet des archives : cède-t-on ?
+- Oui, avec sa carte d’identité / Oui, par courriel / Oui, en version résumée
+~ Désignée par écrit, a-t-elle un droit d’accès propre aux archives médicales ?
+
+@ r61-v71-009-15
+= Personne de confiance : combien de noms inscrire sur le formulaire ? ⇒ Un seul
+~ Parent, proche ou médecin traitant, changement possible : combien de noms ?
+~ « Mettez mes deux filles, sinon elles se fâcheront » : combien en accepter ?
+- Quatre / Un par service / Six
+~ Hésitation entre plusieurs proches à désigner : quelle limite rappeler au patient ?
+
+@ r61-v71-039-08
+= Loi de bioéthique de 2021 : âge minimal d’une femme pour congeler ses ovocytes ? ⇒ 29 ans
+~ Sans indication médicale, jusqu’au trente-septième anniversaire : quel âge minimal ?
+~ Avocate célibataire de 26 ans qui veut « garder ses chances » : à quel âge revenir ?
+- 21 ans / 40 ans / 32 ans
+~ Vitrification d’ovocytes de convenance : quand la loi française l’autorise-t-elle d’abord ?
+
+@ r61-v71-032-64
+= Naissance ni prématurée ni post-terme : quelles bornes en semaines d’aménorrhée ? ⇒ 37 à 41 SA
+~ Avant : prématuré, après 42 : post-terme. Quelles bornes ?
+~ Faire-part du 15 juin, dernières règles le 10 septembre : dans quelle fourchette naît-il ?
+- 28 à 31 SA / 42 à 45 SA / 33 à 38 SA
+~ Durée normale d’une grossesse : entre quelles semaines l’enfant est-il attendu ?
+
+@ r61-v71-032-65
+= Tonus passif d’un bébé mature couché sur le dos : quelle attitude spontanée ? ⇒ Flexion des quatre membres
+~ Tonus passif, retour rapide après étirement : quelle attitude ?
+~ On déplie ses bras, ils reviennent aussitôt contre lui : quelle posture normale ?
+- Bras en chandelier / Hémicorps étendu / Cou rejeté en arrière
+~ Allongé tranquille à H2 de vie : comment se tient un nouveau-né mature ?
+
+@ r61-v71-032-66
+= Examen morphologique à 40 SA : à quoi ressemble la région mammaire ? ⇒ Saillant avec aréole
+~ Nodule palpable d’un centimètre, critère de Farr : quel aspect du mamelon ?
+~ Sage-femme qui palpe un petit bourgeon sous le téton : quel aspect à terme ?
+- Ombiliqué / Dépigmenté / Punctiforme
+~ Mamelon et maturité : quel aspect attendre à 39 semaines ?
+
+@ r61-v71-032-67
+= Oreille repliée du nouveau-né puis relâchée : quelle consistance prouve sa maturité ? ⇒ Cartilagineux ferme
+~ Retour immédiat en place, bord bien ourlé : quelle consistance ?
+~ Bébé de 40 SA, pavillon plié du doigt : que sent-on, que voit-on ?
+- Gélatineux / Calcifié / Kystique
+~ Pavillon auriculaire d’un enfant mature : comment est-il au toucher ?
+
+@ r61-v71-032-68
+= Maturité du nouveau-né : quelle longueur ont les ongles ? ⇒ Dépassent l’extrémité des doigts
+~ Petites griffures du visage, plus longs encore en post-maturité : quelle longueur ?
+~ Moufles mises à la maternité pour protéger ses joues : pourquoi ?
+- Décollés du lit / Enroulés en tuile / Fendus au milieu
+~ Phanères d’un enfant né à 40 SA : quel aspect sur les mains ?
+
+@ r61-v71-032-69
+= Maturité à la naissance : comment sont répartis les sillons du pied ? ⇒ Sur toute la plante
+~ Critère morphologique de Farr, lisse chez le grand prématuré : quelle répartition ?
+~ Empreinte encrée d’un bébé de 39 semaines : que montre-t-elle ?
+- Sous les orteils uniquement / Un seul trait médian / Sur le bord externe seulement
+~ Plis du pied : quelle étendue confirme une naissance à terme ?
+
+@ r61-v71-032-70
+= Grossesse non suivie, terme inconnu : quel score remplir à la naissance ? ⇒ Score de Ballard
+~ Six critères physiques, six neuromusculaires, précis à deux semaines : quel score ?
+~ Bébé né d’un déni de grossesse : quelle grille estime son terme ?
+- Score de Manning / Score de Finnegan / Score de Denver
+~ Peau, plis, tonus et angles du poignet : quel score les additionne ?
+
+@ r61-v71-032-71
+= Duvet du dos et peau translucide : quelle immaturité cela signe-t-il ? ⇒ Prématurité
+~ Veines visibles, tonus faible : quel état du nouveau-né ?
+~ 1 300 g, vaisseaux visibles sous la peau, oreilles molles : de quoi parle-t-on ?
+- Hydramnios / Postdatisme / Ichtyose
+~ Peau gélatineuse et duvet abondant : quelle situation néonatale ?
+
+@ r61-v71-032-72
+= Peau fripée et sèche, liquide teinté, naissance à 42 SA passées : quel terme ? ⇒ Post-terme
+~ Placenta vieillissant, déclenchement proposé avant : quel terme ?
+~ Date dépassée de deux semaines, bébé maigre au regard vif : quel mot ?
+- Retard de naissance / Hydrops / Anasarque
+~ Desquamation « en lambeaux » à la naissance : quelle durée de grossesse évoquer ?
+
+@ r61-v71-032-73
+= Substance blanchâtre des plis du nouveau-né, à ne pas frotter : son nom ? ⇒ Vernix caseosa
+~ Protège et hydrate, rare après le terme : quel nom ?
+~ Père qui veut essuyer ce « fromage blanc » du dos : quel nom lui donner ?
+- Érythème toxique / Milium / Sclérème
+~ Sébum et cellules mortes sur la peau fœtale : comment appelle-t-on ce mélange ?
+
+@ r61-v71-032-74
+= Signe du foulard : quelle position du coude confirme la maturité ? ⇒ Coude n’atteignant pas la ligne médiane
+~ Tonus passif des épaules, résistance nette : quelle position du coude ?
+~ On tire la main du bébé vers son cou, le bras résiste : où s’arrête-t-il ?
+- Coude dépassant le menton / Coude au contact du nez / Coude sous l’aisselle opposée
+~ Manœuvre du foulard à 40 SA : jusqu’où va le bras ?
+
+@ r61-v71-032-75
+= Vulve d’une fille de 40 SA : que font les replis externes ? ⇒ Recouvrent les petites lèvres
+~ Critère de Farr, clitoris saillant chez la prématurée : quel aspect ?
+~ Vulve fermée d’une fillette de 39 semaines : comment la décrire ?
+- Laissent voir le clitoris / Sont soudés au périnée / Sont ulcérés
+~ Examen néonatal d’une fille : quel aspect vulvaire plaide pour le terme ?
+
+@ r61-v71-013-32
+= Autopsie scientifique ou diagnostique : où vérifier l’absence d’opposition du défunt ? ⇒ Registre national des refus
+~ Agence de la biomédecine, inscription dès treize ans : où vérifier ?
+~ Mort inexpliquée en médecine interne, pathologiste prêt, famille injoignable : que consulter ?
+- Registre d’état civil / Registre des tutelles / Registre des vaccinations
+~ Même fichier pour les greffes et l’autopsie médicale : lequel ?
+
+@ r61-v71-013-33
+= Mort suspecte, autopsie ordonnée par la justice : qui a le droit de refuser ? ⇒ Personne
+~ Procureur ou juge d’instruction, religion du défunt respectée si possible : qui peut refuser ?
+~ Fils furieux devant l’institut médico-légal, réquisition signée : qui peut arrêter l’examen ?
+- Le maire / Le notaire / L’aumônier
+~ Autopsie judiciaire : quel poids a l’opposition de la famille ?

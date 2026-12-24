@@ -931,3 +931,10 @@ C(Carte("v71-115-36", "115-07", "mecanismes", "Sans anticorps, dès la première
     "Mécanisme",
     "Morphiniques et curares font de même.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Histaminolibération directe", "Réaction à IgE anticipée", "Excès de bradykinine", "Complexes immuns circulants")))
+C(Carte("v71-115-37", "115-04", "medicaments", "Le gel et le soleil", "unique", 2,
+    "Gel anti-inflammatoire sur le genou puis eczéma à la plage : quel produit ?",
+    ["Kétoprofène"],
+    ["Interdit de soleil quinze jours après", "Tube mal rangé contaminant"],
+    "Produit",
+    "Il faut se protéger du soleil deux semaines après l’arrêt.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Kétoprofène", "Diclofénac", "Paracétamol", "Lidocaïne")))

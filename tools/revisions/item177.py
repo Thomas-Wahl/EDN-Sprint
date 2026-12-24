@@ -1483,3 +1483,10 @@ C(Carte("v71-177-36", "177-04", "medicaments", "Rester longtemps au-dessus de la
     "Famille",
     "Les aminosides, eux, dépendent de la concentration.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Bêtalactamines", "Aminosides", "Quinolones", "Polymyxines")))
+C(Carte("v71-177-37", "177-20", "sante-publique", "Des morts évitables", "unique", 3,
+    "Bactéries résistantes : quelle mortalité annuelle leur attribue-t-on en France ?",
+    ["≈ 5 000"],
+    ["Plus que la route", "Environ 125 000 infections"],
+    "Mortalité",
+    "Environ 125 000 infections à germe résistant surviennent par an.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+≈ 5 000", "≈ 50", "≈ 300", "≈ 100 000")))

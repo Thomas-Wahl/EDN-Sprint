@@ -232,3 +232,17 @@ C(Carte("v71-178-04", "178-05", "germes", "Réservoir du MERS", "unique", 7,
     "Animal",
     "Ce coronavirus circule dans la péninsule arabique. Isolement air et contact, PCR sur prélèvement respiratoire profond.",
     ("CDC · Bioterrorism agents/diseases by category ; HCSP-COREB · Prise en charge des patients suspects de maladie infectieuse émergente", "https://www.coreb.infectiologie.com"), saisie=unique("+Dromadaire", "Pangolin", "Civette", "Vison")))
+C(Carte("v71-178-05", "178-07", "maladies", "De la poudre dans le courrier", "unique", 2,
+    "Bacille à Gram positif sporulé inhalé, médiastin élargi : quelle maladie ?",
+    ["Charbon d’inhalation"],
+    ["Ciprofloxacine soixante jours", "Hémocultures positives"],
+    "Maladie",
+    "Les spores germent dans les ganglions du médiastin.",
+    ("CDC · Bioterrorism agents/diseases by category ; HCSP-COREB · Prise en charge des patients suspects de maladie infectieuse émergente", "https://www.coreb.infectiologie.com"), saisie=unique("+Charbon d’inhalation", "Peste pulmonaire", "Légionellose", "Psittacose")))
+C(Carte("v71-178-06", "178-07", "germes", "La menace de demain", "unique", 3,
+    "Classification américaine du bioterrorisme : que regroupe la catégorie C ?",
+    ["Agents émergents manipulables"],
+    ["Hantavirus et Nipah", "Disponibles et modifiables"],
+    "Contenu",
+    "Ils pourraient être produits et diffusés plus tard.",
+    ("CDC · Bioterrorism agents/diseases by category ; HCSP-COREB · Prise en charge des patients suspects de maladie infectieuse émergente", "https://www.coreb.infectiologie.com"), saisie=unique("+Agents émergents manipulables", "Agents déjà éradiqués", "Toxines végétales", "Agents à forte mortalité immédiate")))

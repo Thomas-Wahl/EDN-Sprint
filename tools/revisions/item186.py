@@ -978,3 +978,38 @@ C(Carte("v71-186-27", "186-03", "sante-publique", "Une allergie qui passe", "uni
     "Âge",
     "On réintroduit sous surveillance.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Avant 3 à 5 ans", "Après 18 ans", "Vers 12 ans", "Vers 30 ans")))
+C(Carte("v71-186-28", "186-10", "etiologies", "Il reste dans la peau", "unique", 1,
+    "Aiguillon barbelé laissé sur place : quel hyménoptère a piqué ?",
+    ["Abeille"],
+    ["Retirer sans presser le sac", "Venin sans phospholipase A1"],
+    "Insecte",
+    "On retire le dard en grattant, sans le pincer.",
+    ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+Abeille", "Guêpe", "Frelon", "Fourmi rouge")))
+C(Carte("v71-186-29", "186-10", "biologie", "Laisser les anticorps revenir", "unique", 3,
+    "Période réfractaire, IgE spécifiques : quel délai pour les tests cutanés ?",
+    ["4 à 6 semaines après"],
+    ["Période réfractaire", "IgE spécifiques"],
+    "Délai",
+    "Trop tôt, les tests peuvent être faussement négatifs.",
+    ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+4 à 6 semaines après", "Le lendemain", "3 à 4 jours après", "2 ans après")))
+C(Carte("v71-186-30", "186-10", "sante-publique", "Presque tous protégés", "unique", 2,
+    "Immunothérapie au venin de guêpe : quel taux de protection espérer ?",
+    ["≈ 95 %"],
+    ["Meilleur résultat de l’allergologie", "Réservée aux réactions générales"],
+    "Taux",
+    "C’est la désensibilisation la plus efficace.",
+    ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+≈ 95 %", "≈ 10 %", "≈ 35 %", "≈ 50 %")))
+C(Carte("v71-186-31", "186-10", "medicaments", "Un rendez-vous par mois, longtemps", "unique", 2,
+    "Immunothérapie au venin : pendant combien de temps la poursuivre ?",
+    ["3 à 5 ans"],
+    ["Doses d’entretien mensuelles", "Plus longue en cas de mastocytose"],
+    "Durée",
+    "Elle peut être prolongée à vie en cas de mastocytose.",
+    ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+3 à 5 ans", "3 à 5 jours", "2 à 3 mois", "15 à 20 ans")))
+C(Carte("v71-186-32", "186-10", "biologie", "Un mastocyte trop nombreux ?", "unique", 3,
+    "Après un choc à une guêpe, quel dosage de repos dépiste une mastocytose ?",
+    ["Tryptase"],
+    ["Au moins 24 heures après", "Plus de 20 µg/L"],
+    "Dosage",
+    "Un taux de base élevé alourdit le pronostic.",
+    ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+Tryptase", "Histamine urinaire", "IgG4", "Bradykinine")))

@@ -557,3 +557,17 @@ C(Carte("v71-092-15", "092-03", "imagerie", "Quadriparésie et nuque", "unique",
     "Image",
     "Une compression médullaire se traite en heures.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+IRM cervicale", "Radiographie lombaire", "Scanner abdominal", "Échographie des carotides")))
+C(Carte("v71-092-16", "092-04", "mecanismes", "Croisée dès la moelle", "unique", 3,
+    "Quel trajet explique une perte thermoalgique controlatérale dans une lésion bulbaire ?",
+    ["Faisceau spinothalamique déjà croisé"],
+    ["Décussation à l’étage médullaire", "Hémicorps opposé"],
+    "Trajet",
+    "La voie de la douleur change de côté dès son entrée médullaire.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Faisceau spinothalamique déjà croisé", "Cordons postérieurs non croisés", "Faisceau pyramidal décussé", "Nerf trijumeau périphérique")))
+C(Carte("v71-092-17", "092-04", "imagerie", "Un visage et un corps en désaccord", "unique", 3,
+    "Sensibilité douloureuse perdue à gauche au visage, à droite au corps : quel siège ?",
+    ["Bulbe latéral"],
+    ["Artère cérébelleuse postéro-inférieure", "Troubles de la déglutition"],
+    "Siège",
+    "C’est le syndrome de Wallenberg.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Bulbe latéral", "Thalamus droit", "Moelle cervicale", "Pont ventral")))

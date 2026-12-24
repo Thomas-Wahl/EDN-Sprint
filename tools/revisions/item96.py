@@ -586,3 +586,38 @@ C(Carte("v71-096-08", "096-05", "medicaments", "Quelques mois gagnés", "unique"
     "Médicament",
     "Les transaminases se surveillent.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Riluzole", "Mémantine", "Baclofène", "Pyridostigmine")))
+C(Carte("v71-096-09", "096-02", "imagerie", "Des aiguilles et des chocs brefs", "unique", 1,
+    "Axonal ou démyélinisant : quel examen classe une neuropathie périphérique ?",
+    ["Électroneuromyogramme"],
+    ["Vitesses de conduction", "Amplitudes motrices et sensitives"],
+    "Examen",
+    "Il précise aussi la topographie et la sévérité.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Électroneuromyogramme", "Potentiels évoqués auditifs", "IRM cérébrale", "Électroencéphalogramme")))
+C(Carte("v71-096-10", "096-02", "mecanismes", "Le diapason ne vibre plus", "unique", 2,
+    "Ataxie, aréflexie et sens vibratoire perdu : quelles fibres souffrent ?",
+    ["Grosses fibres myélinisées"],
+    ["Signe de Romberg", "ENMG perturbé"],
+    "Fibres",
+    "La proprioception et la vibration empruntent la même voie.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Grosses fibres myélinisées", "Petites fibres amyéliniques", "Fibres sympathiques", "Fibres pyramidales")))
+C(Carte("v71-096-11", "096-02", "imagerie", "Un résultat qui ne rassure pas", "unique", 3,
+    "Brûlures des pieds et biopsie cutanée anormale : que montrait l’ENMG ?",
+    ["Un tracé normal"],
+    ["Fibres trop fines pour être enregistrées", "Peau étudiée"],
+    "Résultat",
+    "L’examen explore uniquement les fibres de gros calibre.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Un tracé normal", "Un bloc de conduction", "Une dénervation diffuse", "Des potentiels polyphasiques")))
+C(Carte("v71-096-12", "096-02", "biologie", "Quatre tubes pour commencer", "unique", 2,
+    "Paresthésies symétriques des pieds sans cause évidente : quel bilan sanguin initial ?",
+    ["Glycémie, TSH, B12, électrophorèse"],
+    ["Causes carentielles et métaboliques", "Sérologies selon le contexte"],
+    "Bilan",
+    "L’alcool et les toxiques se cherchent à l’interrogatoire.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Glycémie, TSH, B12, électrophorèse", "Troponine, BNP, D-dimères, lactate", "PSA, ACE, CA 19-9, AFP", "Cortisol, ACTH, LH, FSH")))
+C(Carte("v71-096-13", "096-07", "etiologies", "Un nerf, puis un autre, puis tous", "unique", 3,
+    "Atteintes asymétriques de plusieurs troncs nerveux, fièvre et purpura : quelle cause ?",
+    ["Vascularite"],
+    ["Biopsie neuromusculaire", "Corticoïdes rapidement"],
+    "Cause",
+    "Les vaisseaux des nerfs sont occlus par l’inflammation.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Vascularite", "Carence en B12", "Canal étroit", "Botulisme")))

@@ -1402,3 +1402,17 @@ C(Carte("v71-361-39", "361-19", "signes", "Un coton avant la réduction", "uniqu
     "Zone",
     "Le résultat est noté avant et après la réduction.",
     ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Moignon de l’épaule", "Pulpe de l’index", "Bord interne du bras", "Dos de la main")))
+C(Carte("v71-361-40", "361-08", "signes", "Soixante, puis cent vingt", "unique", 1,
+    "Gêne entre 60 et 120 degrés d’abduction, puis soulagement : quel signe ?",
+    ["Arc douloureux"],
+    ["Conflit sous l’acromion", "Amplitude passive complète"],
+    "Signe",
+    "Le tendon supraépineux est comprimé dans cette plage.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Arc douloureux", "Signe de Lasègue", "Signe du tiroir", "Signe de la touche de piano")))
+C(Carte("v71-361-41", "361-08", "signes", "Le sommeil écourté", "unique", 1,
+    "Coiffe des rotateurs : à quel moment la douleur gêne-t-elle le plus le repos ?",
+    ["Nocturne, couché sur l’épaule"],
+    ["Décubitus latéral mal toléré", "Mobilité passive conservée"],
+    "Moment",
+    "Cet horaire ne signifie pas toujours une inflammation articulaire.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Nocturne, couché sur l’épaule", "Après les repas", "Au premier pas", "En apnée")))

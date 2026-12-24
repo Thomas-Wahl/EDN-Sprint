@@ -2042,3 +2042,17 @@ C(Carte("v71-279-103", "279-07", "mecanismes", "Un déficit, deux organes", "uni
     "Protéine",
     "Elle neutralise l’élastase des neutrophiles.",
     ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Alpha-1-antitrypsine", "Céruléoplasmine", "Haptoglobine", "Thyroglobuline")))
+C(Carte("v71-279-104", "279-02", "sante-publique", "Chaque année en France", "unique", 3,
+    "Mortalité annuelle par cirrhose en France : quel ordre de grandeur ?",
+    ["10 000 à 15 000"],
+    ["Hommes plus touchés", "Alcool en tête"],
+    "Ordre de grandeur",
+    "L’hémorragie, l’infection et le cancer en sont les causes.",
+    ("AFEF · Recommandations et données sur les maladies du foie", "https://afef.asso.fr"), saisie=unique("+10 000 à 15 000", "500 à 1 000", "2 000 à 3 000", "60 000 à 80 000")))
+C(Carte("v71-279-105", "279-02", "etiologies", "Encore et toujours elle", "unique", 2,
+    "Quelle part des cirrhoses françaises l’alcool explique-t-il ?",
+    ["La majorité, environ 60 %"],
+    ["Facteur métabolique souvent associé", "Sevrage toujours utile"],
+    "Part",
+    "Le surpoids associé accélère la fibrose.",
+    ("AFEF · Recommandations et données sur les maladies du foie", "https://afef.asso.fr"), saisie=unique("+La majorité, environ 60 %", "Une minorité, environ 5 %", "Le quart, environ 25 %", "La totalité")))

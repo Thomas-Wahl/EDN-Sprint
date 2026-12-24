@@ -377,3 +377,31 @@ C(Carte("v71-051-12", "051-06", "prises-en-charge", "Un verre de trop", "unique"
     "Conseil",
     "Une intoxication à l’eau peut faire convulser.",
     ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Limiter les boissons du soir", "Saler davantage le dîner", "Doubler la dose", "Prendre un diurétique")))
+C(Carte("v71-051-13", "051-05", "signes", "Le petit rat qui se fige", "unique", 2,
+    "Fillette accroupie d’un coup pour retenir ses urines : quelle posture décrit-on ?",
+    ["Talon sur le périnée"],
+    ["Signe de Vincent", "Urgences diurnes"],
+    "Posture",
+    "C’est le signe de Vincent.",
+    ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Talon sur le périnée", "Main sur la nuque", "Marche sur les pointes", "Genou contre le thorax")))
+C(Carte("v71-051-14", "051-05", "maladies", "Des envies qui n’attendent pas", "unique", 1,
+    "Écolier qui court aux toilettes dix fois par jour : quel trouble mictionnel ?",
+    ["Hyperactivité vésicale"],
+    ["Constipation à chercher", "Calendrier mictionnel"],
+    "Trouble",
+    "On traite d’abord la constipation associée.",
+    ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Hyperactivité vésicale", "Énurésie nocturne isolée", "Vessie paresseuse", "Phimosis")))
+C(Carte("v71-051-15", "051-05", "medicaments", "Calmer le détrusor", "unique", 2,
+    "Urgenturie de l’enfant malgré les règles d’hygiène : quel médicament ?",
+    ["Oxybutynine"],
+    ["Dès cinq ans", "Bouche sèche et joues rouges"],
+    "Médicament",
+    "Il s’emploie après échec des mesures comportementales.",
+    ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Oxybutynine", "Desmopressine", "Tamsulosine", "Alfuzosine")))
+C(Carte("v71-051-16", "051-05", "medicaments", "Un remède qui ralentit tout", "unique", 2,
+    "Anticholinergique vésical chez l’enfant : quel effet digestif entretient le trouble urinaire ?",
+    ["Constipation"],
+    ["Macrogol associé", "Rectum plein contre la vessie"],
+    "Effet",
+    "Un rectum plein aggrave l’instabilité vésicale.",
+    ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Constipation", "Diarrhée", "Hématémèse", "Hypersialorrhée")))

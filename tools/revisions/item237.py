@@ -943,3 +943,17 @@ C(Carte("v71-237-38", "237-07", "medicaments", "Quand la tension s’effondre", 
     "Geste",
     "Il est synchronisé, sous sédation brève.",
     ("ESC 2019 Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J 2020;41:655-720", "https://doi.org/10.1093/eurheartj/ehz467"), saisie=unique("+Choc électrique externe", "Compression carotidienne répétée", "Bêtabloquant oral", "Pose d’un défibrillateur implantable")))
+C(Carte("v71-237-39", "237-04", "imagerie", "L’attraper sur le fait", "unique", 1,
+    "Palpitations : quel tracé a la plus grande valeur diagnostique ?",
+    ["Celui pris pendant la crise"],
+    ["Corrélation avec les symptômes", "Montre connectée possible"],
+    "Tracé",
+    "Un tracé normal entre les accès n’élimine rien.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Celui pris pendant la crise", "Celui pris au repos", "Celui pris le lendemain", "Celui pris à jeun")))
+C(Carte("v71-237-40", "237-04", "imagerie", "Un accès par mois", "unique", 2,
+    "Accès brefs une fois par mois, Holter muet : quel dispositif prêter au patient ?",
+    ["Enregistreur d’événements"],
+    ["Déclenché par le malade", "Gardé plusieurs semaines"],
+    "Dispositif",
+    "Le malade déclenche lui-même l’enregistrement.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Enregistreur d’événements", "Brassard de MAPA", "Oxymètre nocturne", "Podomètre")))

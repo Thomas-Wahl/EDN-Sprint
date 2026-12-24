@@ -311,3 +311,17 @@ C(Carte("v71-252-03", "252-04", "biologie", "Une protéine en baisse", "unique",
     "Seuil",
     "La CRP aide à l’interpréter.",
     ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+< 30 g/L", "< 45 g/L", "< 40 g/L", "< 10 g/L")))
+C(Carte("v71-252-04", "252-09", "seuils", "Refaire du muscle à 85 ans", "unique", 2,
+    "Renutrition d’un aîné : quelle ration protéique quotidienne viser ?",
+    ["1,2 à 1,5 g/kg/j"],
+    ["30 à 40 kcal/kg chaque jour", "Exercice contre résistance"],
+    "Ration",
+    "L’apport énergétique visé est de 30 à 40 kcal/kg/j.",
+    ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+1,2 à 1,5 g/kg/j", "0,3 à 0,5 g/kg/j", "0,6 à 0,8 g/kg/j", "3 à 4 g/kg/j")))
+C(Carte("v71-252-05", "252-09", "prises-en-charge", "Un goûter, pas un dessert", "unique", 1,
+    "CNO : comment les placer dans la journée sans couper l’appétit ?",
+    ["À distance des repas"],
+    ["Deux heures d’écart", "Frais et en petites gorgées"],
+    "Moment",
+    "On vise au moins 400 kcal par jour en plus.",
+    ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+À distance des repas", "En remplacement du dîner", "Juste avant le déjeuner", "Au réveil seulement")))

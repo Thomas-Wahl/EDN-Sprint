@@ -2256,3 +2256,17 @@ C(Carte("v71-161-118", "161-16", "sante-publique", "Un étage entier testé", "u
     "Proportion",
     "C’est pourquoi on ne dépiste pas.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Jusqu’à la moitié", "Moins d’une sur cent", "Environ une sur vingt", "Presque la totalité")))
+C(Carte("v71-161-119", "161-04", "imagerie", "Trois jours et toujours 39", "unique", 1,
+    "Pyélonéphrite bien traitée, germe sensible, fièvre persistante au troisième jour : quel examen ?",
+    ["Uroscanner"],
+    ["Abcès ou obstacle", "Refaire l’ECBU"],
+    "Examen",
+    "On cherche un abcès ou un obstacle.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Uroscanner", "Cystoscopie", "ASP", "Scintigraphie osseuse")))
+C(Carte("v71-161-120", "161-04", "imagerie", "La marque laissée par la fièvre", "unique", 3,
+    "À distance de l’infection, défaut de fixation : quel examen ?",
+    ["Scintigraphie rénale au DMSA"],
+    ["À distance de l’infection", "Défaut de fixation"],
+    "Examen",
+    "Elle se fait au moins six mois après l’épisode.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Scintigraphie rénale au DMSA", "Cystographie rétrograde", "Urographie", "ASP")))

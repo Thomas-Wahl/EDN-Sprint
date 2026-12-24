@@ -3022,3 +3022,31 @@ C(Carte("v71-247-106", "247-04", "seuils", "L’anniversaire qui compte", "uniqu
     "Âge",
     "Sans facteur de risque, on ne dépiste pas.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+45 ans", "18 ans", "65 ans", "75 ans")))
+C(Carte("v71-247-107", "247-31", "prises-en-charge", "Les dents du sucre", "unique", 1,
+    "Parodontite et diabète s’aggravent mutuellement : à quel rythme contrôler ?",
+    ["Annuelle, au minimum"],
+    ["Tabac à arrêter", "Glycémie améliorée par les soins"],
+    "Rythme",
+    "Traiter les gencives améliore aussi l’équilibre glycémique.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Annuelle, au minimum", "Tous les cinq ans", "Seulement si douleur", "À la ménopause")))
+C(Carte("v71-247-108", "247-31", "prises-en-charge", "Des mains expertes pour ses pieds", "unique", 1,
+    "Pied diabétique de grade 2 : qui assure les soins remboursés ?",
+    ["Pédicure-podologue"],
+    ["Cinq séances par an ou plus", "Prescription médicale"],
+    "Professionnel",
+    "Le nombre de séances dépend du grade.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Pédicure-podologue", "Orthoptiste", "Ergothérapeute", "Psychomotricien")))
+C(Carte("v71-247-109", "247-31", "prises-en-charge", "Bouche oubliée", "unique", 2,
+    "Bilan annuel d’un diabétique : quel rendez-vous s’ajoute à l’ophtalmologiste ?",
+    ["Consultation dentaire"],
+    ["Dépister une parodontite", "Mâcher sans douleur"],
+    "Rendez-vous",
+    "La parodontite déséquilibre la glycémie.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Consultation dentaire", "Consultation d’audiologie", "Consultation d’allergologie", "Consultation de génétique")))
+C(Carte("v71-247-110", "247-31", "sante-publique", "Un accompagnement par la caisse", "unique", 2,
+    "Quel service gratuit de l’Assurance maladie soutient les malades chroniques ?",
+    ["Sophia"],
+    ["Infirmiers conseillers au téléphone", "Diabète et asthme"],
+    "Service",
+    "Il s’adresse aussi aux patients asthmatiques.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Sophia", "Mon espace santé", "VigilanS", "Pharos")))

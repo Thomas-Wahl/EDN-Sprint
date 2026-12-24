@@ -1523,3 +1523,38 @@ C(Carte("v71-081-70", "081-02", "prises-en-charge", "Un test sur le frigo", "uni
     "Usage",
     "Tout changement impose une consultation rapide.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Autosurveillance de la DMLA", "Dépistage du glaucome", "Mesure de l’acuité", "Rééducation du strabisme")))
+C(Carte("v71-081-71", "081-07", "sante-publique", "Un village entier de malvoyants", "unique", 2,
+    "Dégénérescence maculaire en France, toutes formes : combien de patients ?",
+    ["Plus d’un million"],
+    ["Première cause de malvoyance après cinquante ans", "Fréquence qui double chaque décennie"],
+    "Nombre",
+    "La fréquence augmente fortement après 75 ans.",
+    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Plus d’un million", "Environ cinquante mille", "Environ deux cent mille", "Plus de dix millions")))
+C(Carte("v71-081-72", "081-07", "prises-en-charge", "Nourrir sa macula", "unique", 1,
+    "Prévention de la DMLA : quels aliments riches en oméga 3 et lutéine ?",
+    ["Poissons gras et légumes verts"],
+    ["Régime méditerranéen", "Tabac à arrêter"],
+    "Aliments",
+    "Le sevrage du tabac reste la mesure la plus efficace.",
+    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Poissons gras et légumes verts", "Fromages et beurre", "Viandes rouges et sel", "Pain blanc et confiture")))
+C(Carte("v71-081-73", "081-10", "sante-publique", "La lumière à portée de scalpel", "unique", 1,
+    "Quelle affection oculaire opérable prive le plus d’humains de la vue ?",
+    ["Cataracte"],
+    ["Pays à faible accès au bloc", "Quelques minutes d’opération"],
+    "Affection",
+    "L’accès à la chirurgie reste très inégal.",
+    ("Assurance Maladie · Cataracte", "https://www.ameli.fr/assure/sante/themes/cataracte/comprendre-cataracte"), saisie=unique("+Cataracte", "Trachome", "Glaucome", "Rétinopathie diabétique")))
+C(Carte("v71-081-74", "081-10", "etiologies", "Le cristallin et l’ordonnance", "unique", 2,
+    "Opacité sous-capsulaire postérieure à 35 ans : quel médicament rechercher ?",
+    ["Corticoïdes"],
+    ["Même inhalés ou en collyre", "Éblouissement au soleil"],
+    "Médicament",
+    "Toutes les voies d’administration sont concernées.",
+    ("Assurance Maladie · Cataracte", "https://www.ameli.fr/assure/sante/themes/cataracte/comprendre-cataracte"), saisie=unique("+Corticoïdes", "Statines", "Metformine", "Lévothyroxine")))
+C(Carte("v71-081-75", "081-10", "maladies", "Il ne lâche pas la poignée", "unique", 3,
+    "Cristallin opaque à 40 ans et main lente à s’ouvrir : quelle maladie ?",
+    ["Myotonie de Steinert"],
+    ["Transmission dominante", "ECG chaque année"],
+    "Maladie",
+    "L’atteinte cardiaque conditionne le pronostic.",
+    ("Assurance Maladie · Cataracte", "https://www.ameli.fr/assure/sante/themes/cataracte/comprendre-cataracte"), saisie=unique("+Myotonie de Steinert", "Maladie de Wilson", "Myasthénie", "Maladie de Fabry")))

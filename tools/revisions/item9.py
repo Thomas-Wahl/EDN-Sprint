@@ -1052,3 +1052,31 @@ C(Carte("v71-009-11", "009-23", "sante-publique", "Il l’avait dit à table", "
     "Valeur",
     "L’équipe retranscrit ce témoignage par écrit.",
     ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Valable si un proche en témoigne", "Nulle sans acte notarié", "Nulle après 18 ans", "Valable pour le cœur seulement")))
+C(Carte("v71-009-12", "009-08", "methodologie", "Deux signatures sur un papier", "unique", 1,
+    "Personne de confiance : quelle formalité rend sa désignation valable ?",
+    ["Un écrit révocable cosigné"],
+    ["Signée par les deux", "Modifiable à tout moment"],
+    "Formalité",
+    "Le patient peut changer d’avis quand il veut.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Un écrit révocable cosigné", "Un acte notarié", "Un accord oral", "Un jugement")))
+C(Carte("v71-009-13", "009-08", "methodologie", "Une voix, pas une signature", "unique", 2,
+    "Patient inconscient : la personne de confiance décide-t-elle du traitement ?",
+    ["Non, elle témoigne"],
+    ["Avis prépondérant sur les proches", "Décision médicale"],
+    "Rôle",
+    "Elle rapporte la volonté du malade, le médecin décide.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, elle témoigne", "Oui, elle signe", "Oui, sauf en urgence", "Oui, avec le juge")))
+C(Carte("v71-009-14", "009-08", "methodologie", "Le classeur reste fermé", "unique", 2,
+    "Personne de confiance qui réclame seule le compte rendu : le lui remet-on ?",
+    ["Non, pas sans l’accord du patient"],
+    ["Secret professionnel", "Présence possible aux entretiens"],
+    "Réponse",
+    "Elle peut assister aux entretiens si le malade le souhaite.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, pas sans l’accord du patient", "Oui, de plein droit", "Oui, après huit jours", "Oui, si elle paie")))
+C(Carte("v71-009-15", "009-08", "methodologie", "Choisir entre ses filles", "unique", 1,
+    "Personne de confiance : combien de noms inscrire sur le formulaire ?",
+    ["Un seul"],
+    ["Parent, proche ou médecin traitant", "Changement possible"],
+    "Nombre",
+    "Une nouvelle désignation annule la précédente.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Un seul", "Deux", "Trois", "Autant que voulu")))

@@ -266,3 +266,24 @@ C(Carte("v71-251-04", "251-06", "biologie", "Mal digérer, mal coaguler", "uniqu
     "Bilan",
     "Les vitamines A, D et E manquent aussi.",
     ("CDU-HGE · Malabsorption et maldigestion", "https://www.snfge.org"), saisie=unique("+TP bas, facteur V normal", "TP normal, TCA très long", "TP bas, fibrinogène nul", "TP normal, plaquettes basses")))
+C(Carte("v71-251-05", "251-04", "scores", "Une assiette sur dix", "unique", 2,
+    "Combien mangez-vous de 0 à 10 : quel outil est-ce là ?",
+    ["Échelle visuelle analogique"],
+    ["Seuil d’alerte à sept", "Une minute au lit"],
+    "Outil",
+    "Une note inférieure à sept fait craindre une dénutrition.",
+    ("Collège des enseignants de nutrition · Référentiel, item 251 Amaigrissement", "https://www.sfnutrition.org"), saisie=unique("+Échelle visuelle analogique", "Mini-Cog", "Bilan calorique pesé", "Impédancemétrie")))
+C(Carte("v71-251-06", "251-04", "maladies", "Il n’ose plus se mettre à table", "unique", 2,
+    "Athérome diffus, 12 kg perdus, repas redoutés : quelle maladie digestive vasculaire ?",
+    ["Ischémie mésentérique chronique"],
+    ["Souffle abdominal", "Angioscanner"],
+    "Maladie",
+    "Deux troncs digestifs sur trois sont souvent atteints.",
+    ("Collège des enseignants de nutrition · Référentiel, item 251 Amaigrissement", "https://www.sfnutrition.org"), saisie=unique("+Ischémie mésentérique chronique", "Maladie cœliaque", "Ulcère duodénal", "Pancréatite auto-immune")))
+C(Carte("v71-251-07", "251-04", "scores", "Jusqu’où va la réglette", "unique", 1,
+    "Score d’évaluation de la prise alimentaire : quelle note correspond à des apports complets ?",
+    ["10"],
+    ["Mange comme d’habitude", "Sous sept : dénutrition probable"],
+    "Note",
+    "Sept ou moins doit alerter.",
+    ("Collège des enseignants de nutrition · Référentiel, item 251 Amaigrissement", "https://www.sfnutrition.org"), saisie=unique("+10", "3", "5", "100")))

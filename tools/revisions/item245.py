@@ -1042,3 +1042,17 @@ C(Carte("v71-245-20", "245-11", "mecanismes", "Le corticoïde du sel", "unique",
     "Stéroïde",
     "Il est inutile si la cause est hypophysaire.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Fludrocortisone", "Dexaméthasone", "Bétaméthasone", "Méthylprednisolone")))
+C(Carte("v71-245-21", "245-02", "biologie", "Un ion reste sage", "unique", 2,
+    "Addison ou déficit en ACTH : quelle différence sur l’ionogramme du second ?",
+    ["Pas d’hyperkaliémie"],
+    ["Système rénine intact", "Peau pâle"],
+    "Différence",
+    "La sécrétion d’aldostérone est conservée.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Pas d’hyperkaliémie", "Pas d’hyponatrémie", "Hypernatrémie franche", "Hyperchlorémie")))
+C(Carte("v71-245-22", "245-02", "biologie", "L’eau retenue par excès d’ADH", "unique", 3,
+    "Déficit en cortisol d’origine hypophysaire : quel trouble du sodium ?",
+    ["Hyponatrémie"],
+    ["Clairance de l’eau diminuée", "Corrigé par l’hydrocortisone"],
+    "Trouble",
+    "L’hydrocortisone corrige rapidement ce trouble.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Hyponatrémie", "Hypernatrémie", "Natriurie nulle", "Aucun trouble possible")))

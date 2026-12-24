@@ -1422,3 +1422,17 @@ C(Carte("v71-132-50", "132-08", "biologie", "Un ion qui engourdit la pensée", "
     "Ion",
     "Son excès est réversible.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Calcium", "Magnésium", "Zinc", "Chlore")))
+C(Carte("v71-132-51", "132-04", "maladies", "Des visiteurs qu’il est seul à voir", "unique", 2,
+    "Démence avec parkinsonisme et chutes, sensible aux neuroleptiques : laquelle ?",
+    ["Maladie à corps de Lewy"],
+    ["Sommeil paradoxal agité", "Journées bonnes et mauvaises"],
+    "Démence",
+    "Un neuroleptique peut provoquer une aggravation mortelle.",
+    ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+Maladie à corps de Lewy", "Maladie d’Alzheimer", "Dégénérescence frontotemporale", "Maladie de Creutzfeldt-Jakob")))
+C(Carte("v71-132-52", "132-04", "imagerie", "La dopamine en image", "unique", 2,
+    "Doute entre deux démences, parkinsonisme discret : quel examen de médecine nucléaire ?",
+    ["DaTscan"],
+    ["Ioflupane", "Biomarqueur indicatif"],
+    "Examen",
+    "Il sépare bien Lewy et Alzheimer.",
+    ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+DaTscan", "TEP au gallium", "Scintigraphie de perfusion", "Cisternographie")))

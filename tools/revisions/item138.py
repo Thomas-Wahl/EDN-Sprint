@@ -356,3 +356,17 @@ C(Carte("v71-138-10", "138-03", "complications", "Souffrir à en mourir", "uniqu
     "Danger",
     "La dépression touche un malade sur trois environ.",
     ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Suicide", "Schizophrénie", "Kleptomanie", "Trouble bipolaire")))
+C(Carte("v71-138-11", "138-04", "scores", "Deux cases cochées", "unique", 1,
+    "Douleur aiguë d’un aîné non communicant : à combien de points traiter ?",
+    ["≥ 2 sur 5"],
+    ["Visage, regard, plaintes, corps, comportement", "Moins d’une minute"],
+    "Total",
+    "On réévalue après l’antalgique.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+≥ 2 sur 5", "≥ 1 sur 100", "≥ 5 sur 5", "≥ 4 sur 5")))
+C(Carte("v71-138-12", "138-04", "methodologie", "Lui demander d’abord, à sa façon", "unique", 2,
+    "Aphasie de Broca et fracture : comment coter la douleur avant toute grille d’observation ?",
+    ["Tenter une autoévaluation adaptée"],
+    ["Échelle de visages ou réglette", "Compréhension conservée"],
+    "Démarche",
+    "L’hétéroévaluation vient en cas d’échec.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Tenter une autoévaluation adaptée", "Demander seulement à la famille", "Se fier à la tension", "Attendre la rééducation")))

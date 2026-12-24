@@ -687,3 +687,10 @@ C(Carte("v71-124-06", "124-14", "seuils", "Une muqueuse trop épaisse", "unique"
     "Seuil",
     "En dessous, le risque de cancer est inférieur à 1 %.",
     ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+> 4 mm", "> 1 mm", "> 15 mm", "> 25 mm")))
+C(Carte("v71-124-07", "124-09", "medicaments", "Plus d’endomètre à protéger", "unique", 2,
+    "Ménopause et utérus retiré : quelle hormone n’a plus d’utilité ?",
+    ["Le progestatif"],
+    ["Œstrogène seul", "Risque mammaire moindre"],
+    "Hormone",
+    "Son seul rôle était de protéger l’endomètre.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Le progestatif", "L’œstradiol", "La lévothyroxine", "L’insuline")))

@@ -778,3 +778,31 @@ C(Carte("v71-173-16", "173-13", "prises-en-charge", "Le robinet avant le vaccin"
     "Geste",
     "Le savon inactive l’enveloppe du virus.",
     ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Laver 15 minutes au savon", "Suturer la plaie", "Poser un garrot", "Cautériser au fer")))
+C(Carte("v71-173-17", "173-16", "biologie", "Une rencontre qui n’est pas d’hier", "unique", 3,
+    "Femme enceinte, IgM anti-toxoplasme, avidité forte : que conclure ?",
+    ["Infection de plus de 4 mois"],
+    ["IgM parfois persistantes", "Terme de la grossesse à comparer"],
+    "Conclusion",
+    "Les IgM peuvent persister plus d’un an.",
+    ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net"), saisie=unique("+Infection de plus de 4 mois", "Infection de la semaine", "Absence d’immunité", "Réaction vaccinale")))
+C(Carte("v71-173-18", "173-16", "medicaments", "Deux antifoliques contre un abcès", "unique", 2,
+    "Abcès cérébraux en cocarde, moins de 100 CD4 : quelle association débuter ?",
+    ["Pyriméthamine et sulfadiazine"],
+    ["Acide folinique", "Réponse en deux semaines"],
+    "Association",
+    "On ajoute de l’acide folinique contre la cytopénie.",
+    ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net"), saisie=unique("+Pyriméthamine et sulfadiazine", "Isoniazide et rifampicine", "Amphotéricine et flucytosine", "Ceftriaxone et métronidazole")))
+C(Carte("v71-173-19", "173-05", "imagerie", "Des étoiles dans le ganglion", "unique", 3,
+    "Bartonellose ganglionnaire : que décrit l’anatomopathologiste ?",
+    ["Granulome avec micro-abcès"],
+    ["Coloration argentique", "Aspect stellaire"],
+    "Aspect",
+    "La PCR du tissu confirme le germe.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Granulome avec micro-abcès", "Cellules de Reed-Sternberg", "Nécrose caséeuse", "Hyperplasie folliculaire simple")))
+C(Carte("v71-173-20", "173-05", "sante-publique", "Patience plutôt qu’antibiotique", "unique", 2,
+    "Lymphadénite à Bartonella d’un adulte sain : quelle évolution sans traitement ?",
+    ["Spontanément favorable"],
+    ["Guérison en deux à quatre mois", "Azithromycine facultative"],
+    "Évolution",
+    "L’azithromycine accélère la fonte du ganglion.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Spontanément favorable", "Fistule constante", "Lymphome secondaire", "Septicémie mortelle")))

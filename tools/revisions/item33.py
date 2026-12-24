@@ -403,3 +403,17 @@ C(Carte("v70-033-12", "033-06", "sante-publique", "Allaitement", "unique", 7,
     "Santé publique",
     "Tirer son lait n’accélère pas l’élimination.",
     ("CRAT · Centre de référence sur les agents tératogènes, médicaments et allaitement", "https://www.lecrat.fr"), saisie=unique("+Attendre 2 heures", "Sevrer", "Tirer et donner aussitôt", "Attendre 2 jours")))
+C(Carte("v71-033-01", "033-01", "seuils", "La première cuillère", "unique", 1,
+    "À quel âge l’OMS conseille-t-elle d’ajouter des aliments au lait de mère ?",
+    ["6 mois"],
+    ["Fer alimentaire à couvrir", "Poursuite du sein jusqu’à deux ans"],
+    "Âge",
+    "L’OMS conseille de poursuivre le sein jusqu’à deux ans ou plus.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+6 mois", "2 mois", "9 mois", "12 mois")))
+C(Carte("v71-033-02", "033-01", "sante-publique", "Un bénéfice pour la mère", "unique", 2,
+    "Moins de cycles grâce aux tétées : quel organe pelvien risque moins un cancer ?",
+    ["Ovaire"],
+    ["Moins d’ovulations", "Effet croissant avec la durée"],
+    "Organe",
+    "Le sein est l’autre organe mieux protégé.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Ovaire", "Vessie", "Col utérin", "Rectum")))

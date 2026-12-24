@@ -737,3 +737,17 @@ C(Carte("v71-322-19", "322-05", "seuils", "Le rein commande le comprimé", "uniq
     "Filtration",
     "Entre 30 et 45, la dose est réduite.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+30 mL/min", "90 mL/min", "60 mL/min", "5 mL/min")))
+C(Carte("v71-322-20", "322-08", "complications", "Le comprimé qui ne reste pas", "unique", 2,
+    "Prednisone au long cours, comprimés vomis depuis deux jours : quelle complication redouter ?",
+    ["Insuffisance surrénale aiguë"],
+    ["Hypotension et glycémie basse", "Hydrocortisone en urgence"],
+    "Complication",
+    "L’hydrocortisone injectable remplace alors les prises manquées.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Insuffisance surrénale aiguë", "Ulcère gastrique perforé", "Syndrome de Cushing", "Hypercalcémie aiguë")))
+C(Carte("v71-322-21", "322-08", "mecanismes", "Deux jours sans la boîte", "unique", 2,
+    "Antihypertenseur central, prises oubliées, céphalée et palpitations : quel phénomène ?",
+    ["Rebond hypertensif"],
+    ["Décharge de catécholamines", "Diminution par paliers"],
+    "Phénomène",
+    "Un antihypertenseur central se diminue toujours par paliers.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Rebond hypertensif", "Hypotension orthostatique", "Syndrome sérotoninergique", "Effet nocebo")))

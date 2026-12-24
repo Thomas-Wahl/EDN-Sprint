@@ -429,3 +429,10 @@ C(Carte("v70-123-05", "123-14", "signes", "Fragilité", "unique", 7,
     "Seuil",
     "Autres : marche, poignée, activité, épuisement.",
     ("Fried LP et al. · Frailty in older adults: evidence for a phenotype (2001), doi:10.1093/gerona/56.3.M146", "https://doi.org/10.1093/gerona/56.3.M146"), saisie=unique("+≥ 4,5 kg", "≥ 1 kg", "≥ 10 kg", "≥ 20 kg")))
+C(Carte("v71-123-01", "123-08", "sante-publique", "Trop vieux pour ça ?", "unique", 1,
+    "Refuser un soin au seul motif des années vécues : quelle attitude est-ce là ?",
+    ["Discrimination fondée sur l’âge"],
+    ["Âgisme", "Stéréotypes négatifs"],
+    "Attitude",
+    "On l’appelle âgisme.",
+    ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+Discrimination fondée sur l’âge", "Discrimination fondée sur l’origine", "Discrimination fondée sur le sexe", "Discrimination fondée sur le revenu")))

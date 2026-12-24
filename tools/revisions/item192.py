@@ -778,3 +778,10 @@ C(Carte("v71-192-33", "192-02", "sante-publique", "L’exception masculine", "un
     "Rhumatisme",
     "Il est lié au HLA-B27.",
     ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Spondyloarthrite axiale", "Polyarthrite rhumatoïde", "Syndrome de Sjögren", "Sclérodermie systémique")))
+C(Carte("v71-192-34", "192-07", "maladies", "Des débris non ramassés", "unique", 3,
+    "Déficit héréditaire en C1q, C2 ou C4 : quelle maladie auto-immune redouter ?",
+    ["Lupus"],
+    ["Début précoce", "Corps apoptotiques mal éliminés"],
+    "Maladie",
+    "Les complexes immuns et les débris cellulaires s’accumulent.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Lupus", "Maladie de Basedow", "Psoriasis", "Diabète de type 1")))

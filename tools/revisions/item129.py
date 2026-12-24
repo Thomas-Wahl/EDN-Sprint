@@ -1026,3 +1026,10 @@ C(Carte("v71-129-24", "129-09", "imagerie", "Le diagnostic est dans la main", "u
     "Imagerie",
     "La radiographie se discute en cas de doute.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Aucune", "Une IRM des mains", "Un scanner bilatéral", "Une scintigraphie")))
+C(Carte("v71-129-25", "129-11", "imagerie", "L’usure par le haut", "unique", 2,
+    "Forme radiologique la plus commune d’arthrose de hanche : laquelle ?",
+    ["Coxarthrose supéroexterne"],
+    ["Interligne pincé", "Condensation du toit"],
+    "Forme",
+    "Une dysplasie favorise cette localisation.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Coxarthrose supéroexterne", "Coxite rhumatoïde", "Ostéonécrose de la tête", "Coxarthrose postérieure")))

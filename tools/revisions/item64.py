@@ -1224,3 +1224,17 @@ C(Carte("v71-064-41", "064-09", "signes", "Trop dormir, trop manger", "unique", 
     "Troubles",
     "Une bipolarité est à rechercher.",
     ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Hypersomnie et hyperphagie", "Insomnie et anorexie", "Insomnie et boulimie vomitive", "Somnambulisme et pica")))
+C(Carte("v71-064-42", "064-16", "biologie", "Deux organes à ménager", "unique", 1,
+    "Lithium : quels deux dosages complètent la lithiémie au long cours ?",
+    ["Créatinine et TSH"],
+    ["Rein et thyroïde", "Au moins tous les six mois"],
+    "Dosages",
+    "La calcémie est aussi contrôlée une fois par an.",
+    ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Créatinine et TSH", "Ferritine et CRP", "Lipase et INR", "Troponine et BNP")))
+C(Carte("v71-064-43", "064-16", "complications", "Frileuse et ralentie", "unique", 1,
+    "Prise de poids, frilosité, ralentissement sous lithium : quelle complication ?",
+    ["Hypothyroïdie"],
+    ["TSH élevée", "Traitement poursuivi avec substitution"],
+    "Complication",
+    "On substitue sans arrêter le thymorégulateur.",
+    ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Hypothyroïdie", "Diabète de type 1", "Acromégalie", "Phéochromocytome")))

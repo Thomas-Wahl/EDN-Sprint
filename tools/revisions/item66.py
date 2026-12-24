@@ -3080,3 +3080,10 @@ C(Carte("v71-066-81", "066-54", "prises-en-charge", "Laisser parler, sans forcer
     "Pratique",
     "Un soutien pragmatique est préféré.",
     ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Débriefing psychologique systématique", "Premiers secours psychologiques", "Information sur les réactions possibles", "Contact avec les proches")))
+C(Carte("v71-066-82", "066-46", "prises-en-charge", "Résister à l’envie de laver", "unique", 2,
+    "Enfant qui se lave les mains vingt fois : quelle psychothérapie d’abord ?",
+    ["TCC avec exposition"],
+    ["Prévention de la réponse", "Parents associés"],
+    "Psychothérapie",
+    "Un ISRS s’ajoute si la forme est sévère.",
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+TCC avec exposition", "Psychanalyse", "Hypnose", "Musicothérapie")))

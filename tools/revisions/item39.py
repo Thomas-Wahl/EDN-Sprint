@@ -413,3 +413,10 @@ C(Carte("v71-039-07", "039-07", "seuils", "Un âge limite légal", "unique", 2,
     "Limite",
     "Pour la ponction d’ovocytes, la limite est de 43 ans.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 39 Assistance médicale à la procréation", "https://www.cngof.fr"), saisie=unique("+45 ans", "38 ans", "50 ans", "55 ans")))
+C(Carte("v71-039-08", "039-10", "sante-publique", "Mettre du temps de côté", "unique", 2,
+    "Loi de bioéthique de 2021 : âge minimal d’une femme pour congeler ses ovocytes ?",
+    ["29 ans"],
+    ["Sans indication médicale", "Jusqu’au trente-septième anniversaire"],
+    "Âge",
+    "La ponction est possible jusqu’au 37e anniversaire.",
+    ("Agence de la biomédecine · Rapport médical et scientifique, assistance médicale à la procréation", "https://www.agence-biomedecine.fr"), saisie=unique("+29 ans", "18 ans", "25 ans", "35 ans")))

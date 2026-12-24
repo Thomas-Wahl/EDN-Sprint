@@ -767,3 +767,38 @@ C(Carte("v71-183-21", "183-01", "sante-publique", "Une cotisation patronale", "u
     "Financeur",
     "Le salarié ne paie rien.",
     ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Employeurs", "Salariés", "Assurance maladie", "Mutuelles")))
+C(Carte("v71-183-22", "183-07", "methodologie", "À qui de tenir le stylo", "unique", 1,
+    "DUERP : qui a l’obligation légale de l’établir ?",
+    ["L’employeur"],
+    ["Mise à jour annuelle dès onze salariés", "Salariés consultés"],
+    "Responsable",
+    "Le service de santé au travail peut l’aider.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+L’employeur", "Le médecin du travail", "L’inspecteur du travail", "Le délégué syndical")))
+C(Carte("v71-183-23", "183-07", "methodologie", "Même la plus petite entreprise", "unique", 2,
+    "Artisan avec un seul apprenti : à partir de quel effectif le DUERP s’impose-t-il ?",
+    ["1"],
+    ["Aucune exception de taille", "Intérimaire compris"],
+    "Effectif",
+    "Toutes les entreprises qui emploient sont concernées.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+1", "11", "20", "50")))
+C(Carte("v71-183-24", "183-07", "methodologie", "Des archives pour une vie de travail", "unique", 3,
+    "Versions successives du DUERP : combien de temps les garder ?",
+    ["40 ans"],
+    ["Loi santé au travail de 2021", "Maladies à longue latence"],
+    "Durée",
+    "Un ancien salarié peut les consulter.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+40 ans", "2 ans", "5 ans", "10 ans")))
+C(Carte("v71-183-25", "183-07", "prises-en-charge", "Le meilleur risque est celui qui n’existe plus", "unique", 2,
+    "Solvant cancérogène dans un atelier : quelle action vient avant toutes les autres ?",
+    ["Supprimer le danger"],
+    ["Substitution si impossible", "Principes généraux de prévention"],
+    "Action",
+    "Le code du travail hiérarchise neuf principes.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Supprimer le danger", "Distribuer des masques", "Former les salariés", "Afficher une consigne")))
+C(Carte("v71-183-26", "183-07", "prises-en-charge", "Une hotte avant un masque", "unique", 2,
+    "Poussières de bois : quel type de mesure prime sur le masque FFP2 ?",
+    ["Protection collective"],
+    ["Aspiration à la source", "Protège tout le monde"],
+    "Mesure",
+    "Un équipement individuel ne protège que son porteur.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Protection collective", "Protection auditive", "Surveillance radiologique", "Rotation des salariés")))

@@ -447,3 +447,31 @@ C(Carte("v71-077-07", "077-05", "complications", "Deux calmants, un silence", "u
     "Accident",
     "Les effets sédatifs s’additionnent.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Dépression respiratoire", "Crise hypertensive", "Hépatite fulminante", "Insuffisance rénale")))
+C(Carte("v71-077-08", "077-02", "maladies", "Endormi, mais pupilles et réflexes calmes", "unique", 1,
+    "Quelle intoxication donne un coma calme, hypotonique, à ECG normal ?",
+    ["Intoxication aux benzodiazépines"],
+    ["Réflexes diminués", "Dépression respiratoire modérée"],
+    "Intoxication",
+    "Le pronostic est bon si la ventilation est assurée.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Intoxication aux benzodiazépines", "Intoxication à la cocaïne", "Intoxication aux tricycliques", "Intoxication au méthanol")))
+C(Carte("v71-077-09", "077-02", "medicaments", "L’antidote qui fait convulser", "unique", 3,
+    "Pourquoi rechercher des QRS larges avant d’injecter du flumazénil ?",
+    ["Co-intoxication aux tricycliques"],
+    ["Risque de convulsions", "Tachycardie et bouche sèche"],
+    "Raison",
+    "Le flumazénil lève l’effet protecteur contre les convulsions.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Co-intoxication aux tricycliques", "Allergie au soja", "Grossesse débutante", "Insuffisance surrénale")))
+C(Carte("v71-077-10", "077-02", "prises-en-charge", "Attendre en sécurité", "unique", 1,
+    "Traitement symptomatique, réveil spontané en heures : quelle prise en charge ?",
+    ["Assistance respiratoire"],
+    ["Traitement symptomatique", "Réveil spontané en heures"],
+    "Traitement",
+    "Le flumazénil n’est pas utilisé de façon systématique.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Assistance respiratoire", "Lavage gastrique", "Dialyse", "Diurèse forcée")))
+C(Carte("v71-077-11", "077-02", "medicaments", "L’inverse du but recherché", "unique", 2,
+    "Agressivité et excitation après du clorazépate chez un aîné : quel effet ?",
+    ["Effet paradoxal"],
+    ["Désinhibition", "Ne pas augmenter la dose"],
+    "Effet",
+    "Il faut arrêter le produit et non augmenter la dose.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Effet paradoxal", "Effet rebond", "Effet placebo", "Effet antabuse")))

@@ -390,3 +390,24 @@ C(Carte("v71-180-11", "180-06", "complications", "Moins qu’un vol transatlanti
     "Réponse",
     "On est très loin du seuil d’inquiétude.",
     ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Risque fœtal négligeable", "Interruption à discuter", "Amniocentèse nécessaire", "Malformation probable")))
+C(Carte("v71-180-12", "180-02", "seuils", "Quelques années de soleil et de roches", "unique", 2,
+    "TDM de l’abdomen et du pelvis : quel équivalent de dose ?",
+    ["≈ 10 mSv"],
+    ["Environ trois ans de rayonnement naturel", "Protocole à optimiser"],
+    "Dose",
+    "L’irradiation naturelle annuelle est d’environ 3 mSv.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+≈ 10 mSv", "≈ 0,1 mSv", "≈ 100 mSv", "≈ 1 Sv")))
+C(Carte("v71-180-13", "180-02", "mecanismes", "Un joule quelque part", "unique", 2,
+    "Que quantifie une dose absorbée, exprimée en gray ?",
+    ["Énergie déposée par kilogramme"],
+    ["Un joule", "Indépendante du type de tissu"],
+    "Grandeur",
+    "Le sievert tient compte du rayonnement et de l’organe.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Énergie déposée par kilogramme", "Risque de cancer induit", "Nombre de désintégrations", "Tension du tube")))
+C(Carte("v71-180-14", "180-02", "seuils", "Moins qu’un vol transatlantique", "unique", 2,
+    "Cliché du thorax de face : quelle exposition pour le patient ?",
+    ["≈ 0,05 mSv"],
+    ["Quelques jours d’irradiation naturelle", "Comparable à un vol long"],
+    "Exposition",
+    "Cela équivaut à quelques jours d’exposition naturelle.",
+    ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+≈ 0,05 mSv", "≈ 5 mSv", "≈ 10 mSv", "≈ 50 mSv")))

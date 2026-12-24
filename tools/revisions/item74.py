@@ -1308,3 +1308,24 @@ C(Carte("v71-074-42", "074-06", "complications", "Le cœur s’enflamme en trois
     "Complication",
     "Elle impose l’arrêt définitif.",
     ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Myocardite", "Embolie graisseuse", "Dissection aortique", "Endocardite infectieuse")))
+C(Carte("v71-074-43", "074-18", "prises-en-charge", "Mieux dormir sans comprimé", "unique", 1,
+    "Mauvais sommeil depuis des mois : quelle prise en charge avant tout médicament ?",
+    ["TCC de l’insomnie"],
+    ["Six à huit séances", "Effet durable"],
+    "Prise en charge",
+    "Son effet dure plus longtemps que celui des hypnotiques.",
+    ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+TCC de l’insomnie", "Benzodiazépine au long cours", "Mélatonine à vie", "Sieste prolongée")))
+C(Carte("v71-074-44", "074-18", "medicaments", "Quelques nuits seulement", "unique", 2,
+    "Zolpidem : dans quelle situation sa prescription se justifie-t-elle ?",
+    ["Insomnie occasionnelle sévère"],
+    ["Durée la plus courte", "Moins de quatre semaines"],
+    "Situation",
+    "La durée ne dépasse jamais quatre semaines.",
+    ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+Insomnie occasionnelle sévère", "Insomnie chronique légère", "Apnées du sommeil", "Jambes sans repos")))
+C(Carte("v71-074-45", "074-18", "prises-en-charge", "Moins au lit pour mieux y dormir", "unique", 3,
+    "Insomniaque neuf heures au lit, cinq de sommeil : quelle consigne en thérapie ?",
+    ["Restriction du temps au lit"],
+    ["Agenda du sommeil", "Efficience à remonter"],
+    "Consigne",
+    "On élargit la fenêtre quand l’efficience dépasse 85 %.",
+    ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+Restriction du temps au lit", "Sieste de compensation", "Grasse matinée", "Coucher plus tôt")))

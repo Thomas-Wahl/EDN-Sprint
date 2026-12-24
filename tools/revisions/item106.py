@@ -1295,3 +1295,17 @@ C(Carte("v71-106-46", "106-01", "signes", "L’humeur avant la main", "unique", 
     "Trouble",
     "Elle reste fréquente pendant toute l’évolution.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Dépression", "Euphorie", "Phobie sociale", "Personnalité dépendante")))
+C(Carte("v71-106-47", "106-06", "complications", "Il danse sans le vouloir", "unique", 1,
+    "Parkinson traité : comment nomme-t-on les mouvements choréiques une heure après la prise ?",
+    ["Dyskinésies"],
+    ["Pic de dose", "Fractionner la lévodopa"],
+    "Mouvements",
+    "On fractionne les doses de lévodopa.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Dyskinésies", "Fasciculations", "Myoclonies négatives", "Blocages")))
+C(Carte("v71-106-48", "106-06", "medicaments", "Une pompe à la ceinture", "unique", 2,
+    "Agoniste dopaminergique injectable de la maladie de Parkinson : lequel ?",
+    ["Apomorphine"],
+    ["Stylo ou débit continu", "Nodules cutanés"],
+    "Médicament",
+    "Il agit en une dizaine de minutes.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Apomorphine", "Ropinirole", "Bromocriptine", "Rotigotine")))

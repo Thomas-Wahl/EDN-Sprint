@@ -1471,3 +1471,10 @@ C(Carte("v71-155-24", "155-18", "prises-en-charge", "Un trait au feutre", "uniqu
     "Repérage",
     "La rougeur peut encore s’étendre un peu le premier jour.",
     ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Suivre l’extension", "Compter les bulles", "Mesurer la température locale", "Photographier l’autre jambe")))
+C(Carte("v71-155-25", "155-33", "germes", "Le rasoir et les petits boutons", "unique", 1,
+    "Pustules centrées par un poil après rasage : quelle bactérie ?",
+    ["S. aureus"],
+    ["Portage nasal", "Antiseptique local"],
+    "Bactérie",
+    "L’épilation et le rasage favorisent l’inoculation.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+S. aureus", "P. aeruginosa", "S. pyogenes", "E. coli")))

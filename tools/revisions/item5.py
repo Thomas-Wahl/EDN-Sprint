@@ -482,3 +482,24 @@ C(Carte("v71-005-04", "005-10", "sante-publique", "Prouver la faute, ou pas", "u
     "Régime",
     "La clinique s’exonère en prouvant une cause étrangère.",
     ("Loi n° 2002-303 du 4 mars 2002 relative aux droits des malades (art. L. 1142-1 et suivants CSP)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171028"), saisie=unique("+De plein droit", "Pour faute prouvée", "Pour risque pénal", "Pour défaut d’assurance")))
+C(Carte("v71-005-05", "005-13", "methodologie", "L’automatisme dérape", "unique", 2,
+    "Reason : action bien prévue mais mal exécutée par inattention. Quelle catégorie ?",
+    ["Raté"],
+    ["Interruption de tâche", "Geste routinier"],
+    "Catégorie",
+    "Limiter les interruptions réduit ce type d’erreur.",
+    ("HAS · Gestion des risques et sécurité du patient : erreur humaine, barrières, culture de sécurité", "https://www.has-sante.fr"), saisie=unique("+Raté", "Violation", "Faute", "Erreur latente")))
+C(Carte("v71-005-06", "005-13", "methodologie", "Pour aller plus vite", "unique", 2,
+    "Check-list sautée volontairement pour gagner du temps : quelle catégorie de Reason ?",
+    ["Violation"],
+    ["Intention présente", "Dérive collective possible"],
+    "Catégorie",
+    "Une dérive tolérée devient vite la norme du service.",
+    ("HAS · Gestion des risques et sécurité du patient : erreur humaine, barrières, culture de sécurité", "https://www.has-sante.fr"), saisie=unique("+Violation", "Raté", "Oubli", "Erreur de diagnostic")))
+C(Carte("v71-005-07", "005-13", "methodologie", "Sûr de lui, mais à tort", "unique", 3,
+    "Mauvais raisonnement suivi avec application : quelle catégorie de Reason ?",
+    ["Faute"],
+    ["Plan inadapté dès le départ", "Formation et recours à un senior"],
+    "Catégorie",
+    "Le plan était mauvais alors que son exécution était correcte.",
+    ("HAS · Gestion des risques et sécurité du patient : erreur humaine, barrières, culture de sécurité", "https://www.has-sante.fr"), saisie=unique("+Faute", "Raté", "Violation", "Oubli")))

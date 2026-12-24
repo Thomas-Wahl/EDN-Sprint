@@ -987,3 +987,17 @@ C(Carte("v71-360-32", "360-09", "prises-en-charge", "Une fuite qui dure", "uniqu
     "Étape",
     "Le chirurgien résèque les bulles et accole la plèvre.",
     ("SPLF, SFMU, SRLF, SFAR, SFCTCV · Prise en charge du pneumothorax spontané, recommandations 2023", "https://splf.fr"), saisie=unique("+Avis chirurgical", "Avis psychiatrique", "Kinésithérapie seule", "Oxygène hyperbare")))
+C(Carte("v71-360-33", "360-11", "sante-publique", "Pas de seconde chance là-haut", "unique", 2,
+    "Variations de pression en cabine : quel professionnel opère-t-on tôt d’un pneumothorax ?",
+    ["Pilote d’avion"],
+    ["Avis d’aptitude spécialisé", "Symphyse discutée d’emblée"],
+    "Métier",
+    "Le plongeur professionnel relève de la même prudence.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Pilote d’avion", "Boulanger", "Chauffeur routier", "Maçon")))
+C(Carte("v71-360-34", "360-11", "etiologies", "Retenir sa bouffée", "unique", 2,
+    "Bouffée profonde puis apnée volontaire : quel produit favorise bulles et pneumothorax ?",
+    ["Cannabis"],
+    ["Bulles des sommets", "À demander chez tout jeune"],
+    "Produit",
+    "Le tabac associé aggrave encore les lésions.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Cannabis", "Protoxyde d’azote", "Cocaïne prisée", "Alcool")))

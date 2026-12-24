@@ -393,3 +393,10 @@ C(Carte("v71-126-12", "126-07", "medicaments", "L’injection intime", "unique",
     "Produit",
     "Une érection de plus de quatre heures impose les urgences.",
     ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Alprostadil", "Misoprostol vaginal", "Dinoprostone", "Iloprost")))
+C(Carte("v71-126-13", "126-03", "scores", "Cinq questions, une note", "unique", 2,
+    "IIEF-5 : quelle note minimale écarte une dysfonction érectile ?",
+    ["22 sur 25"],
+    ["Cinq questions", "Six derniers mois"],
+    "Note",
+    "En dessous, on parle de trouble léger puis modéré.",
+    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+22 sur 25", "8 sur 25", "12 sur 25", "17 sur 25")))

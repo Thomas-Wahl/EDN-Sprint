@@ -377,3 +377,31 @@ C(Carte("v71-345-07", "345-08", "prises-en-charge", "Un petit bouchon utile", "u
     "Objet",
     "Il est inutile de la remettre pendant la nuit.",
     ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+La sucette", "La couverture", "Le doudou volumineux", "Le biberon d’eau")))
+C(Carte("v71-345-08", "345-03", "sante-publique", "Quand le bilan reste muet", "unique", 2,
+    "Après autopsie et bilan complet, quelle part des MIN reste inexpliquée ?",
+    ["Environ la moitié"],
+    ["Enquête et bilan systématiques", "Annonce délicate aux parents"],
+    "Proportion",
+    "Une enquête complète est indispensable pour toutes.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+Environ la moitié", "Environ un dixième", "Environ neuf dixièmes", "La quasi-totalité")))
+C(Carte("v71-345-09", "345-03", "sante-publique", "Une campagne qui a tout changé", "unique", 1,
+    "Années 1990 : quelle habitude de couchage combattue a fait chuter la MIN ?",
+    ["Sommeil sur le ventre"],
+    ["Matelas ferme", "Division des décès par trois"],
+    "Habitude",
+    "Le dos est la seule position conseillée.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+Sommeil sur le ventre", "Sommeil en turbulette", "Sommeil dans la chambre parentale", "Sommeil avec une tétine")))
+C(Carte("v71-345-10", "345-03", "prises-en-charge", "Une porte ouverte aux parents", "unique", 2,
+    "Après une MIN, qui propose l’autopsie et revoit les parents ?",
+    ["Centre de référence régional"],
+    ["Transport par le SMUR", "Suivi de la grossesse suivante"],
+    "Structure",
+    "Il coordonne le bilan puis le suivi familial.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+Centre de référence régional", "Médecin de PMI", "Institut médico-légal", "Crèche d’accueil")))
+C(Carte("v71-345-11", "345-03", "etiologies", "Un tracé pour toute la famille", "unique", 3,
+    "Décès inexpliqué d’un nourrisson : que cherche-t-on sur l’ECG des parents ?",
+    ["QT long congénital"],
+    ["Canal ionique muté", "Fratrie à dépister"],
+    "Anomalie",
+    "Un bêtabloquant peut protéger les apparentés porteurs.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+QT long congénital", "Péricardite", "Hypertrophie atriale", "Séquelle d’infarctus")))

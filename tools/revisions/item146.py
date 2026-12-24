@@ -1166,3 +1166,17 @@ C(Carte("v71-146-54", "146-04", "seuils", "Plus tôt que les autres", "unique", 
     "Âge",
     "Le vaccin recombinant n’est pas vivant.",
     ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+18 ans", "6 ans", "50 ans", "65 ans")))
+C(Carte("v71-146-55", "146-08", "seuils", "À partir de quand s’abstenir", "unique", 3,
+    "Prednisone au long cours et rougeole-oreillons-rubéole : quelle posologie interdit l’injection ?",
+    ["10 mg/j plus de 2 semaines"],
+    ["Risque d’infection par la souche atténuée", "Attendre trois mois"],
+    "Posologie",
+    "On attend au moins trois mois après l’arrêt.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+10 mg/j plus de 2 semaines", "1 mg/j une journée", "2 mg/j trois jours", "5 mg/j une semaine")))
+C(Carte("v71-146-56", "146-08", "seuils", "Né trop tôt, protégé plus fort", "unique", 2,
+    "Né à 30 semaines : quel schéma contre le pneumocoque ?",
+    ["Quatre doses"],
+    ["Première à deux mois d’âge réel", "Rappel avant un an et demi"],
+    "Schéma",
+    "La primovaccination comporte une injection de plus.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Quatre doses", "Une dose", "Deux doses", "Aucune dose")))

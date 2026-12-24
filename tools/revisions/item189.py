@@ -655,3 +655,17 @@ C(Carte("v71-189-28", "189-05", "biologie", "Les ganglions du greffé", "unique"
     "Virus",
     "On allège d’abord l’immunosuppression.",
     ("CMIT · E. Pilly, Infections chez l’immunodéprimé", "https://www.infectiologie.com"), saisie=unique("+Virus d’Epstein-Barr", "Virus de la grippe", "Virus du sida", "Virus de la rougeole")))
+C(Carte("v71-189-29", "189-07", "biologie", "Le carnet de santé en laboratoire", "unique", 3,
+    "Immunité humorale : comment vérifier que les anticorps produits sont efficaces ?",
+    ["Réponses aux vaccins"],
+    ["Avant puis un mois après le rappel", "Tétanos et pneumocoque"],
+    "Test",
+    "On compare les titres avant et après un rappel.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Réponses aux vaccins", "Test tuberculinique", "Phagocytose du latex", "Caryotype médullaire")))
+C(Carte("v71-189-30", "189-07", "mecanismes", "Il avale mais ne tue pas", "unique", 3,
+    "Phagocyte qui ingère les bactéries sans les détruire : quelle fonction manque ?",
+    ["Explosion oxydative"],
+    ["NADPH oxydase", "Test à la dihydrorhodamine"],
+    "Fonction",
+    "Le gène muté est le plus souvent porté par l’X.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Explosion oxydative", "Chimiotactisme", "Adhésion", "Dégranulation histaminique")))

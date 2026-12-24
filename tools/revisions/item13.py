@@ -1044,3 +1044,17 @@ C(Carte("v71-013-31", "013-04", "mecanismes", "Un sillon qui ne remonte pas", "u
     "Mécanisme",
     "Dans la pendaison, le sillon est oblique et interrompu.",
     ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+Strangulation au lien", "Pendaison typique", "Suffocation par sac", "Noyade")))
+C(Carte("v71-013-32", "013-17", "methodologie", "Un registre à interroger", "unique", 2,
+    "Autopsie scientifique ou diagnostique : où vérifier l’absence d’opposition du défunt ?",
+    ["Registre national des refus"],
+    ["Agence de la biomédecine", "Inscription dès treize ans"],
+    "Lieu",
+    "On interroge aussi les proches.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+Registre national des refus", "Registre des mains courantes", "Registre des cancers", "Registre du commerce")))
+C(Carte("v71-013-33", "013-17", "methodologie", "Le procureur a tranché", "unique", 2,
+    "Mort suspecte, autopsie ordonnée par la justice : qui a le droit de refuser ?",
+    ["Personne"],
+    ["Procureur ou juge d’instruction", "Religion du défunt respectée si possible"],
+    "Réponse",
+    "La décision s’impose à la famille.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+Personne", "Le conjoint", "Les enfants majeurs", "Le médecin traitant")))

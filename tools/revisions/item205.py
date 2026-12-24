@@ -739,3 +739,38 @@ C(Carte("v71-205-20", "205-07", "maladies", "Du sang plein les alvéoles", "uniq
     "Diagnostic",
     "Le lavage alvéolaire montre des sidérophages.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Hémorragie intra-alvéolaire", "Œdème aigu lésionnel", "Pneumopathie à éosinophiles", "Embolie graisseuse")))
+C(Carte("v71-205-21", "205-02", "imagerie", "Voir les artères bronchiques", "unique", 1,
+    "Saignement bronchique modéré : quelle imagerie montre lésion et artère responsable ?",
+    ["Angioscanner thoracique"],
+    ["Temps artériel", "Prépare l’embolisation"],
+    "Imagerie",
+    "Il guide aussi le radiologue interventionnel.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Angioscanner thoracique", "Radiographie de profil", "Échographie cardiaque", "IRM du médiastin")))
+C(Carte("v71-205-22", "205-02", "signes", "Ça gratte juste avant", "unique", 1,
+    "Prodrome typique d’un saignement bronchique, au contraire d’une hématémèse : lequel ?",
+    ["Chatouillement laryngé"],
+    ["Chaleur rétrosternale", "Goût métallique"],
+    "Prodrome",
+    "Une nausée oriente plutôt vers l’estomac.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Chatouillement laryngé", "Nausée", "Crampe épigastrique", "Vertige")))
+C(Carte("v71-205-23", "205-02", "imagerie", "Trouver de quel côté ça vient", "unique", 2,
+    "Fibroscopie pendant une hémoptysie : quelle information est attendue avant tout ?",
+    ["Localiser le saignement"],
+    ["Avant embolisation", "Adrénaline locale possible"],
+    "Information",
+    "Elle permet aussi des gestes hémostatiques locaux.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Localiser le saignement", "Mesurer la capacité pulmonaire", "Doser les gaz du sang", "Dater la lésion")))
+C(Carte("v71-205-24", "205-02", "signes", "Rouge vif et plein de bulles", "unique", 1,
+    "Sang mêlé d’air rejeté par la toux : de quel appareil provient-il ?",
+    ["Voies respiratoires"],
+    ["Rouge et spumeux", "pH alcalin"],
+    "Origine",
+    "Le sang digestif est noirâtre et mêlé d’aliments.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Voies respiratoires", "Estomac", "Fosses nasales", "Œsophage")))
+C(Carte("v71-205-25", "205-02", "signes", "Du rouge vers le brun", "unique", 2,
+    "Saignement bronchique arrêté : comment nomme-t-on les crachats foncés des jours suivants ?",
+    ["Queue de l’hémoptysie"],
+    ["De moins en moins abondants", "Argument contre une hématémèse"],
+    "Nom",
+    "Elle dure quelques jours et aide au diagnostic.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Queue de l’hémoptysie", "Vomique", "Récidive précoce", "Expectoration rouillée")))

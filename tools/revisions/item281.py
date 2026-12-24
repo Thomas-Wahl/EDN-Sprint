@@ -348,3 +348,17 @@ C(Carte("v71-281-11", "281-03", "etiologies", "Douleurs de famille", "unique", 3
     "Gène",
     "Il code le trypsinogène.",
     ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+PRSS1", "HFE", "ATP7B", "BRCA1")))
+C(Carte("v71-281-12", "281-10", "complications", "Plus d’insuline, plus de glucagon", "unique", 3,
+    "Diabète pancréatoprive : pourquoi l’insuline s’y manie-t-elle avec prudence ?",
+    ["Hypoglycémie sévère"],
+    ["Glucagon absent", "Repas sautés et alcool"],
+    "Risque",
+    "Les cellules alpha sont détruites avec les cellules bêta.",
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Hypoglycémie sévère", "Allergie immédiate", "Cétose constante", "Hypertension artérielle")))
+C(Carte("v71-281-13", "281-10", "medicaments", "Des gélules au milieu du repas", "unique", 2,
+    "Stéatorrhée pancréatique : quelle quantité de lipase apporter à chaque repas principal ?",
+    ["40 000 à 50 000 unités"],
+    ["Pendant le repas", "Moitié pour une collation"],
+    "Quantité",
+    "On ajoute un inhibiteur de la pompe à protons si échec.",
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+40 000 à 50 000 unités", "400 à 500 unités", "1 000 à 2 000 unités", "2 à 3 millions d’unités")))

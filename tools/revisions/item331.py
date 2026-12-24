@@ -1484,3 +1484,24 @@ C(Carte("v71-331-59", "331-16", "prises-en-charge", "Trop lent pour irriguer", "
     "Geste",
     "Le débit cardiaque ne suffit plus.",
     ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Masser", "Attendre l’avis du cardiologue", "Injecter du salbutamol", "Le verticaliser")))
+C(Carte("v71-331-60", "331-11", "medicaments", "La seringue toutes les deux boucles", "unique", 1,
+    "Asystolie : à quel rythme répéter 1 mg d’adrénaline ?",
+    ["3 à 5 minutes"],
+    ["Dès la voie posée", "Un cycle sur deux"],
+    "Rythme",
+    "Cela correspond à un cycle de deux minutes sur deux.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+3 à 5 minutes", "30 à 60 secondes", "10 à 15 minutes", "20 à 30 minutes")))
+C(Carte("v71-331-61", "331-11", "medicaments", "Le remplaçant de l’amiodarone", "unique", 2,
+    "Fibrillation ventriculaire rebelle après trois chocs : quelle alternative à l’amiodarone ?",
+    ["Lidocaïne"],
+    ["Bloqueur sodique", "Bolus de 100 mg"],
+    "Alternative",
+    "Elle est une alternative reconnue par l’ERC.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Lidocaïne", "Atropine", "Digoxine", "Adénosine")))
+C(Carte("v71-331-62", "331-11", "medicaments", "Protéger la membrane", "unique", 2,
+    "Dialysé en arrêt, potassium à 8,2 : quel antidote agit en une minute ?",
+    ["Calcium"],
+    ["Stabilise la membrane cardiaque", "Suivi d’insuline et glucose"],
+    "Antidote",
+    "L’insuline et la dialyse abaissent ensuite le potassium.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Calcium", "Sulfate de magnésium", "Furosémide", "Kayexalate")))

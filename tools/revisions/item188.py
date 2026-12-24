@@ -2557,3 +2557,31 @@ C(Carte("v71-188-118", "188-06", "sante-publique", "Levé avant l’aube, le nez
     "Métier",
     "La rhinite précède souvent l’asthme.",
     ("INRS · Tableau 66 du régime général (affections respiratoires allergiques)", "https://www.inrs.fr"), saisie=unique("+Boulanger", "Menuisier", "Peintre en bâtiment", "Soudeur")))
+C(Carte("v71-188-119", "188-13", "biologie", "Positif, et alors ?", "unique", 2,
+    "Papule aux acariens chez un patient qui ne se plaint de rien : quel terme ?",
+    ["Sensibilisation sans allergie"],
+    ["IgE spécifiques présentes", "Aucune éviction utile"],
+    "Terme",
+    "On traite des symptômes, jamais un test isolé.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+Sensibilisation sans allergie", "Allergie sévère", "Anergie", "Choc différé")))
+C(Carte("v71-188-120", "188-13", "biologie", "Vérifier que la peau répond", "unique", 1,
+    "Tests cutanés allergologiques : quelle substance sert de témoin positif ?",
+    ["Histamine"],
+    ["Papule attendue", "Négatif sous antihistaminique"],
+    "Témoin",
+    "Sans réaction au témoin, le test n’est pas interprétable.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+Histamine", "Sérum physiologique", "Glycérine", "Lidocaïne")))
+C(Carte("v71-188-121", "188-13", "biologie", "La peau n’a plus de place", "unique", 2,
+    "Quelle dermatose impose un dosage sanguin plutôt que des prick-tests ?",
+    ["Eczéma étendu"],
+    ["Aucune zone saine sur les avant-bras", "IgE spécifiques"],
+    "Dermatose",
+    "Un dermographisme rend aussi les tests ininterprétables.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+Eczéma étendu", "Vitiligo", "Acné modérée", "Mycose des orteils")))
+C(Carte("v71-188-122", "188-13", "medicaments", "Laver le corps de ses comprimés", "unique", 2,
+    "Cétirizine et tests cutanés : quelle durée d’arrêt prévoir ?",
+    ["≈ 5 à 7 jours"],
+    ["Faux négatif sinon", "Corticoïde inhalé à poursuivre"],
+    "Durée",
+    "Les traitements inhalés de l’asthme sont maintenus.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+≈ 5 à 7 jours", "≈ 6 à 12 heures", "≈ 4 semaines", "≈ 3 mois")))

@@ -307,3 +307,10 @@ C(Carte("v71-314-06", "314-02", "sante-publique", "Un cas sur deux", "unique", 2
     "Part",
     "Les amines aromatiques viennent ensuite.",
     ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Environ la moitié", "Environ un dixième", "Presque la totalité", "Environ un vingtième")))
+C(Carte("v71-314-07", "314-04", "etiologies", "Une dette contractée à l’atelier", "unique", 3,
+    "Tumeur urothéliale d’un ancien teinturier : combien d’années après l’exposition ?",
+    ["20 à 30 ans"],
+    ["Amines aromatiques", "Interroger toute la carrière"],
+    "Délai",
+    "Une déclaration en maladie professionnelle reste possible.",
+    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+20 à 30 ans", "1 à 2 ans", "3 à 5 ans", "60 à 70 ans")))
