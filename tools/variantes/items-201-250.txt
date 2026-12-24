@@ -251,6 +251,7 @@
 ~ Laryngite aiguë de l’enfant : quel médicament donner ?
 ~ Toux aboyante et stridor la nuit chez l’enfant : que prescrire ?
 - Sirop antitussif / Adénoïdectomie
+~ Deux ans, voix cassée, bruit à l’inspiration à minuit : quel médicament ?
 
 @ r61-dysp-b-rar1
 = Dyspnée aiguë avec ptosis fluctuant : cause ? ⇒ Myasthénie
@@ -2399,6 +2400,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 = Signes fonctionnels d’un épanchement pleural ? ⇒ Douleur augmentée à l’inspiration ; Toux sèche aux changements de position ; Dyspnée
 ~ Que ressent un patient ayant une pleurésie ?
 ~ Pleurésie : quels symptômes à l’interrogatoire ?
+~ Il se couche du côté malade pour respirer : quels symptômes décrire dans une pleurésie ?
 
 @ r61-plr-z-dg2
 = Épanchement pleural suspecté : ordre de l’imagerie ? ⇒ Radiographie de face
@@ -3289,11 +3291,13 @@ x L’ECBC est demandé d’emblée en ville ⇄ L’ECBC n’est pas systémati
 ~ Emphysème des bases avant 45 ans : quelle maladie génétique ?
 ~ Quelle maladie héréditaire détruit les alvéoles d’un sujet jeune ?
 - Syndrome de Turner / Hémochromatose
+~ Emphysème à 38 ans, père cirrhotique, peu de tabac : quelle maladie héréditaire ?
 
 @ r61-bpco-b-fdr2
 = Comorbidités fréquentes de la BPCO ? ⇒ Insuffisance cardiaque ; Dysfonction musculaire ; Ostéoporose ; Dépression
 ~ Quelles maladies accompagnent souvent une BPCO ?
 ~ Patient BPCO : que dépister en dehors du poumon ?
+~ Bilan annuel d’un BPCO de 68 ans : quelles maladies associées passer en revue ?
 
 @ r61-bpco-b-gaz1
 = Exacerbation de BPCO : gaz du sang imposant la VNI ? ⇒ pH < 7,35, PaCO2 > 45
@@ -6575,6 +6579,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Thrombopénie profonde : signes de gravité hémorragique ? ⇒ Purpura muqueux (bulles hémorragiques buccales) ; Hémorragies rétiniennes au fond d’œil ; Signes neurologiques ; Épistaxis abondante
 ~ Plaquettes effondrées : quels signes annoncent une hémorragie grave ?
 ~ Thrombopénie profonde : que chercher à l’examen ?
+~ Plaquettes à 6 G/L : quels signes font redouter un saignement cérébral ?
 
 @ r61-thr-z-myelo
 = Thrombopénie : examen qui distingue origine centrale et périphérique ? ⇒ Myélogramme
@@ -6600,6 +6605,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Plaquettes à {8-18} G/L : quelle zone de peau inspecter d’abord ?
 ~ Purpura discret d’une thrombopénie : où regarder ?
 - Paupières / Coudes / Oreilles
+~ Purpura par manque de plaquettes, malade debout toute la journée : quelle zone regarder ?
 
 @ r61-v70-214-01
 = Durée de vie normale d’une plaquette ? ⇒ 7 à 10 jours
@@ -6747,12 +6753,14 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Purpura et bulles violacées des joues : quelle complication vitale craindre ?
 ~ Quel accident grave annonce une atteinte muqueuse du purpura ?
 - Anaphylaxie / Nécrose digestive / Infection dentaire
+~ Bulles rouge sombre sur la langue, plaquettes à 5 : quel accident redouter ?
 
 @ r61-v70-214-25
 = En dessous de quel chiffre une thrombopénie saigne-t-elle spontanément ? ⇒ 20 G/L
 ~ Quel seuil de plaquettes expose à un saignement sans choc ?
 ~ Purpura sans traumatisme : quelle numération plaquettaire attendre ?
 - 150 G/L / 120 G/L / 200 G/L
+~ À quel niveau de plaquettes voit-on des bleus sans aucun coup ?
 
 @ r61-v70-214-26
 = Quel examen urgent distingue microangiopathie et destruction immunologique ? ⇒ Frottis (schizocytes)
@@ -10843,6 +10851,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ Hypertendu de {71-85} ans : quel outil pour le risque à 10 ans ?
 ~ Quelle version de SCORE utiliser chez le sujet âgé ?
 - SCORE2-Diabetes / Score de Khellaf
+~ Hypertendue de 78 ans sans maladie cardiaque : quel score européen remplir ?
 
 @ r61-hta-d-eval2
 = HTA : examens du bilan initial ? ⇒ Kaliémie ; Créatininémie ; ECG
@@ -11707,6 +11716,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ La main passe entre les côtes et la masse battante : que conclure ?
 ~ Masse battante dont on sent le bord supérieur : quel siège ?
 - Hernie ombilicale / Tumeur du foie
+~ Le tranchant de la main se glisse au-dessus d’une masse pulsatile : que déduire ?
 
 @ r61-artm-c3-rup1
 = Homme âgé, « colique néphrétique » gauche brutale : diagnostic à éliminer ? ⇒ Fissuration d’anévrisme aortique
@@ -11787,6 +11797,7 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 ~ Aorte du ventre dilatée : que sais-tu ?
 ~ AAA : vrai ou faux ?
 + Le tabac est le premier facteur de risque ⇄ Le diabète est le premier facteur de risque
+~ Fumeur de 70 ans, masse battante : quelles affirmations sur l’anévrisme sont exactes ?
 
 @ r61-artm-n2-ips1
 = IPS cheville/bras et interprétation : appariez. ⇒ Appariement
@@ -12208,6 +12219,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 = TVS sur veine saine : conduite ? ⇒ Écho-doppler veineux ; Rechercher une cause ; Anticoagulation si ≥ 5 cm de long ; Recherche d’une TVP associée
 ~ Cordon rouge et dur sur la jambe, sans varice : que faire ?
 ~ Veine superficielle bouchée : quelles étapes ?
+~ Inflammation d’une veine sous-cutanée normale jusque-là : quelle prise en charge ?
 
 @ r61-mtev-j-ctr1
 = Antécédent de TVP : contraception à éviter parmi les progestatifs ? ⇒ Macroprogestatifs
@@ -12974,6 +12986,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associer terme et définition ⇒ Associer
 ~ Relie chaque mot des veines malades à son sens.
 ~ Varice, télangiectasie, IVC : que veut dire chacun ?
+~ Vocabulaire des jambes lourdes : relie chaque terme à ce qu’il désigne.
 
 @ r61-ivc-r-tt1
 = Insuffisance veineuse chronique : vrai ou faux ? ⇒ Évaluer
@@ -14292,6 +14305,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Associe chaque aspect au trouble conductif ⇒ Axe < −45° : hémibloc antérieur gauche
 ~ Relie chaque axe du cœur au bloc correspondant.
 ~ ECG : quel hémibloc pour quel axe ?
+~ Axe dévié sans élargissement franc du QRS : relie chaque tracé au faisceau atteint.
 
 @ r61-ekg-holter
 = Indications d’un Holter ECG des 24 heures ? ⇒ Palpitations quotidiennes ; Recherche de FA après AVC ; Évaluation de la fréquence en FA
@@ -14535,6 +14549,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Effet des manœuvres vagales ou de l’adénosine : range chaque tachycardie ⇒ Arrêt : réentrée nodale ; ralentissement : flutter, FA
 ~ Adénosine ou Valsalva : la tachycardie cesse-t-elle ou ralentit-elle ?
 ~ Trie les tachycardies selon leur réponse à l’adénosine.
+~ Massage carotidien : pour chaque tachycardie, arrêt ou simple ralentissement ?
 
 @ r61-ekg-w-esv
 = Extrasystole ventriculaire : aspect du QRS ? ⇒ Large, prématuré
@@ -15784,6 +15799,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Valve en métal : quel anticoagulant à vie ?
 ~ Prothèse mécanique : avec quoi éviter le caillot ?
 - Dabigatran / Clopidogrel
+~ Elle entend le clic de sa valve : quel anticoagulant prendra-t-elle toute sa vie ?
 
 @ r61-valv-d-chir2
 = Situations faisant préférer une bioprothèse ? ⇒ Sujet âgé ; Risque hémorragique élevé ; Désir de grossesse
@@ -21881,6 +21897,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Antidiabétique et effet indésirable ou atout : appariez. ⇒ Appariement
 ~ Quel inconvénient ou avantage pour quel antidiabétique ?
 ~ Relie chaque antidiabétique à sa particularité.
+~ Trois médicaments du diabète, trois particularités : relie-les.
 
 @ r61-dt-p-ado2
 = Inhibiteurs de SGLT2 : vrai ou faux ? ⇒ Vrai/Faux
@@ -25254,6 +25271,7 @@ x La digoxine est le premier choix en FA ⇄ La digoxine est dangereuse en FA
 ~ Éosinophiles élevés d’origine parasitaire : vrai ou faux ?
 x L’amibiase intestinale en donne une forte ⇄ L’ascaridiose en donne une forte
 x L’oxyurose en donne une majeure ⇄ La distomatose en donne une majeure
+~ Éosinophiles très élevés au retour d’Afrique : quelles affirmations sont exactes ?
 
 @ r61-dt-u2-neu1
 = Neuropathie diabétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -25329,6 +25347,7 @@ x L’éosinophilie sanguine est typique ⇄ Des signes surviennent 4 à 8 h apr
 ~ Teint brun diffus, quelle cause ? Vrai ou faux ?
 + Une maladie d’Addison est possible ⇄ Une maladie de Basedow est la cause type
 + Les plis palmaires foncent dans l’Addison ⇄ Les plis palmaires foncent dans l’hémochromatose
+~ Bronzé en hiver, diabétique et fatigué : la mélanodermie, vrai ou faux ?
 
 @ r61-peric-m-eti1
 = Étiologie de la péricardite aiguë : vrai ou faux ? ⇒ Évaluer
@@ -26651,12 +26670,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Photo : peau brun-gris d’un diabétique aux mains douloureuses. Quelle maladie ?
 ~ Photo : teint gris ardoisé et cirrhose. Que doser et suspecter ?
 - Ictère / Maladie de Wilson / Carence en vitamine B12
+~ Photo : homme de 55 ans au teint gris, foie gros, diabète. Quelle maladie ?
 
 @ r61-fer-x2-mel1
 = Mélanodermie avec pigmentation des muqueuses : diagnostic ? ⇒ Insuffisance surrénale primaire
 ~ Bouche et plis bruns : quelle maladie hormonale ?
 ~ Taches brunes des gencives et fatigue : à quoi penser ?
 - Hyperthyroïdie / Diabète / Hypoparathyroïdie
+~ Elle bronze sans soleil, gencives ardoisées, tension basse : quel diagnostic ?
 
 @ r61-dt-a3-ips1
 = Diabétique, IPS à 1,45 : interprétation ? ⇒ Non interprétable (médiacalcose)
@@ -27303,11 +27324,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Quelles causes évoquer en priorité devant une tamponnade ? ⇒ Péricardite néoplasique ; Dissection aortique de type A ; Rupture de la paroi libre post-infarctus ; Perforation lors d’une procédure cardiaque
 ~ Cœur comprimé par du liquide : quelles causes graves ?
 ~ Tamponnade : d’où vient-elle le plus souvent ?
+~ Turgescence jugulaire, bruits assourdis, choc : quelles maladies ont comprimé le cœur ?
 
 @ edn-235-tuberculose
 = Quelles causes moins fréquentes de péricardite faut-il savoir rechercher ? ⇒ Tuberculose ; Lupus systémique ; Insuffisance rénale terminale ; Métastases d’un cancer bronchique
 ~ Péricardite non virale : quelles étiologies chercher ?
 ~ Péricardite récidivante ou traînante : quelles causes plus rares ?
+~ Épanchement péricardique qui traîne chez un migrant amaigri : quelles origines explorer ?
 
 @ edn-246-palpation
 = Signes d’une gynécomastie à la palpation ? ⇒ Disque rétro-aréolaire ferme ; Centré sur le mamelon ; Examen des testicules associé
@@ -28324,6 +28347,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Helminthose et mode de contamination : appariez. ⇒ Appariement
 ~ Helminthoses : comment se contamine-t-on ?
 ~ Relie chaque ver à la situation qui l’a transmis.
+~ Viande, baignade, chiens ou marche pieds nus : relie chaque ver à sa contamination.
 
 @ r61-isur-e3-cort1
 = Contexte et cause d’insuffisance corticotrope : appariez. ⇒ Appariement
@@ -28365,11 +28389,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Contexte et cause de péricardite : appariez. ⇒ Appariement
 ~ Péricardite : quelle cause pour chaque contexte ?
 ~ Relie chaque patient à l’origine de sa péricardite.
+~ Dialyse, infarctus récent, cancer : relie chaque contexte à sa péricardite.
 
 @ r61-bioth-mecanismes
 = Associez chaque molécule à son mécanisme d’action. ⇒ Abatacept → blocage de la costimulation
 ~ Biothérapies : comment agit chacune ?
 ~ Relie chaque traitement immunologique à son mode d’action.
+~ Lymphocyte T, lymphocyte B, cytokine : que vise chaque biothérapie ?
 
 @ r61-fa2-formes
 = Associe chaque forme inhabituelle de FA à son mode de révélation. ⇒ AVC, insuffisance cardiaque, bradycardie-tachycardie, pré-excitation
@@ -28830,6 +28856,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classez chaque caractéristique : péricardite précoce ou syndrome de Dressler ? ⇒ Premiers jours de l’infarctus → précoce
 ~ Péricardite après infarctus : précoce ou Dressler ?
 ~ À quelle péricardite post-infarctus appartient chaque trait ?
+~ Troisième jour ou troisième semaine après l’infarctus : à quelle péricardite rattacher chaque trait ?
 
 @ edn-208-rapport
 = Classez chaque résultat : restriction parenchymateuse ou neuromusculaire ? ⇒ DLCO effondrée → parenchymateuse
@@ -29052,16 +29079,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Péricardite aiguë : stades ECG dans l’ordre ? ⇒ Ordre
 ~ ECG de péricardite : quelle anomalie d’abord, puis lesquelles ?
 ~ Ordonne l’évolution électrique d’une péricardite aiguë.
+~ Quatre semaines de tracés d’une péricardite virale : remets-les dans l’ordre.
 
 @ r61-ekg-j3-peri1
 = Péricardite aiguë : remettre les stades ECG dans l’ordre ⇒ Ordre
 ~ Péricardite : comment change l’ECG au fil des jours ?
 ~ Ordonne les tracés successifs d’une péricardite.
+~ Tracés mélangés d’un même patient en péricardite : lequel vient avant l’autre ?
 
 @ r61-ekg-n3-peri1
 = Classer les 4 stades ECG successifs de la péricardite ⇒ Ordre
 ~ Du sus-décalage à la normalisation : ordonne l’ECG de péricardite.
 ~ Péricardite : quels sont les quatre stades électriques ?
+~ Étudiant en péricardite revu chaque semaine : dans quel ordre l’ECG se modifie-t-il ?
 
 @ r61-pid-b3-str1
 = PID : ordonner la démarche diagnostique initiale. ⇒ Ordre
@@ -30945,12 +30975,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment nommer un poids qui quitte son couloir vers le bas ?
 ~ Garçon de 3 ans, trois pesées, couloirs descendus : quel signe ?
 - Puberté précoce / Microcéphalie / Avance pubertaire
+~ Courbe de poids qui coupe deux couloirs vers le bas : comment nommer cette anomalie ?
 
 @ r61-v71-250-03
 = Repérer une dénutrition en consultation de routine : quel document du carnet de santé ? ⇒ Courbes de croissance
 ~ Où voit-on le mieux un enfant qui ne grossit plus ?
 ~ Enfant chétif, parents rassurés : quelles pages ouvrir dans le carnet ?
 - Bilan dentaire / Groupe sanguin / Page des allergies
+~ Un enfant maigre depuis quand ? Que feuilleter dans le carnet pour répondre ?
 
 @ r61-v71-250-04
 = Ruban autour du bras et de la tête, rapport sous 0,30 : quel dépistage ? ⇒ Dénutrition
@@ -31531,6 +31563,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel trouble du potassium fait doser aldostérone et rénine ?
 ~ HTA à 38 ans sans diurétique, crampes, K à 3,1 : quelle anomalie ?
 - Hyperphosphatémie / Hypernatrémie isolée / Hypermagnésémie
+~ Adénome de Conn : quelle anomalie de l’ionogramme a donné l’alerte ?
 
 @ r61-v71-224-07
 = Quelle hypertension justifie un fond d’œil au premier bilan ? ⇒ HTA sévère
@@ -31724,6 +31757,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que propose-t-on avant les compléments nutritionnels oraux ?
 ~ 3 ans, petit mangeur, courbe qui fléchit : quel premier conseil ?
 - Jeûne / Sonde d’emblée / Régime sans lait
+~ Beurre, crème et fromage ajoutés à la purée : comment nomme-t-on cette mesure ?
 
 @ r61-v71-244-01
 = Ovaires sains, hypophyse défaillante : que valent les gonadotrophines ? ⇒ FSH et LH basses
@@ -32707,6 +32741,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle fragilité du squelette menace un malade atteint de BPCO ?
 ~ BPCO, cinq cures de prednisone, fracture du poignet après une chute simple : quelle maladie ?
 - Ostéonécrose / Chondrocalcinose / Arthrose
+~ Tabac, corticoïdes et sédentarité d’un BPCO : quelle fragilité osseuse dépister ?
 
 @ r61-v71-209-21
 = Quel produit fumé donne de l’emphysème bulleux avant 45 ans ? ⇒ Cannabis
@@ -34247,6 +34282,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Sténose après intubation prolongée : quel conduit est rétréci ?
 ~ Sorti de réanimation il y a deux mois, bruit aux deux temps : où est l’obstacle ?
 - Pharynx / Plèvre / Bronche lobaire
+~ Sibilance des deux temps respiratoires, non soulagée par le salbutamol : quel conduit est rétréci ?
 
 @ r61-v71-220-11
 = Ganglion cervical froid qui fistulise à la peau : quelle infection ? ⇒ Tuberculose
@@ -35506,12 +35542,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel saignement trahit un défaut d’hémostase primaire ?
 ~ Gencives qui saignent dès le brossage, plaquettes effondrées : quel profil hémorragique ?
 - Profond et tardif / Articulaire / Rétropéritonéal
+~ Thrombopénique chez le dentiste : quand et où voit-on le saignement ?
 
 @ r61-v71-214-39
 = PTI, urines rouges depuis ce matin : est-ce un signe de gravité ? ⇒ Oui, saignement viscéral
 ~ Une hématurie macroscopique change-t-elle la gravité d’un PTI ?
 ~ Plaquettes à 8 G/L, hématurie et méléna : la situation est-elle grave ?
 - Non, cystite banale / Non, signe tardif bénin / Non, sauf douleur
+~ Plaquettes effondrées et selles noires : faut-il parler de forme sévère ?
 
 @ r61-v71-214-40
 = PTI avec céphalées inhabituelles et plaquettes à 5 G/L : quelle complication craindre ? ⇒ Hémorragie cérébrale
@@ -35546,12 +35584,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel effet hépatique de l’éthanol fait baisser le glucose sanguin ?
 ~ Diabétique retrouvé inconscient après un réveillon sans dîner : quel mécanisme hépatique ?
 - Hyperinsulinisme / Malabsorption / Insulinorésistance
+~ Vodka sans dîner sous insuline : que se passe-t-il dans le foie ?
 
 @ r61-v71-240-12
 = Gliclazide et infection urinaire : quel anti-infectieux risque de provoquer un malaise ? ⇒ Cotrimoxazole
 ~ Quel antibiotique urinaire potentialise les sulfamides hypoglycémiants ?
 ~ 80 ans sous glimépiride, prostatite traitée depuis trois jours, sueurs : quel coupable ?
 - Nitrofurantoïne / Ceftriaxone / Josamycine
+~ Glibenclamide et cystite : quelle association antibactérienne éviter ?
 
 @ r61-v71-222-20
 = Huile d’olive, noix, légumes et poisson : quel régime préventif reconnaît-on ? ⇒ Méditerranéen
@@ -35744,6 +35784,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel tableau distal signe des emboles venus d’un anévrisme ?
 ~ Aorte de 48 mm, taches violettes sous les deux pieds : quel syndrome ?
 - Pied d’athlète / Engelures / Goutte
+~ Livedo des pieds après une artériographie, pouls bien perçus : quel syndrome ?
 
 @ r61-v71-234-48
 = Infarctus antérieur, 78/50 mmHg : par quel mécanisme les tissus manquent-ils d’oxygène ? ⇒ Baisse du débit cardiaque
@@ -35955,12 +35996,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que fait la sitagliptine à l’hormone intestinale du repas ?
 ~ Vildagliptine prescrite à 80 ans : que change-t-elle après le repas ?
 - Imite l’amyline / Épuise l’insuline / Freine l’absorption des graisses
+~ Une gliptine empêche la dégradation d’une hormone intestinale : quelle conséquence ?
 
 @ r61-v71-247-42
 = Dapagliflozine : quelle infection nécrosante rare faut-il connaître ? ⇒ Gangrène de Fournier
 ~ Glycosurie provoquée par un traitement : quelle infection périnéale grave ?
 ~ Diabétique sous empagliflozine, scrotum violacé et crépitant : quelle urgence ?
 - Pyoderma de Crohn / Abcès de Bartholin / Cellulite de Ludwig
+~ Sous gliflozine, douleur intense entre bourses et anus, fièvre : quel diagnostic redouter ?
 
 @ r61-v71-247-43
 = Gliclazide : quelle action sur la cellule bêta du pancréas ? ⇒ Stimule la sécrétion d’insuline
@@ -35974,6 +36017,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle tumeur sécrétant la calcitonine fait renoncer au sémaglutide ?
 ~ Sa sœur a une mutation RET : quelle tumeur interroger avant un agoniste injectable ?
 - Phéochromocytome bilatéral / Lymphome thyroïdien / Paragangliome du cou
+~ Avant un analogue du GLP-1 : quelle tumeur familiale faire préciser ?
 
 @ r61-v71-247-45
 = Vildagliptine, saxagliptine : quelle classe ? ⇒ Inhibiteur de la DPP-4

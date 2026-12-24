@@ -32,6 +32,7 @@
 = Contexte d’agitation et cause : appariez. ⇒ Appariement
 ~ Agité : quel contexte pour quelle cause ?
 ~ Relie chaque contexte à la cause d’agitation.
+~ Il crie et se débat : relie chaque indice à l’origine de l’agitation.
 
 @ r61-agit-c-eti2
 = Agitation brutale : premier examen ? ⇒ Glycémie capillaire
@@ -1910,6 +1911,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Signes scanographiques de souffrance intestinale ? ⇒ Défaut de rehaussement de la paroi ; Pneumatose pariétale ; Aéroportie ; Infiltration du mésentère
 ~ Intestin qui souffre : que voit le scanner ?
 ~ Occlusion : quels signes au scanner font opérer vite ?
+~ Grêle dilaté au scanner : quels aspects annoncent une nécrose ?
 
 @ r61-occ-u-enf1
 = Sténose hypertrophique du pylore : trouble acido-basique attendu ? ⇒ Alcalose hypochlorémique
@@ -3076,6 +3078,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Cirrhotique qui saigne avec pouls à 70 : quel médicament trompe ?
 ~ Quel traitement empêche d’interpréter la fréquence cardiaque ?
 - Diurétique / Statine / Corticoïde
+~ Hématémèse, 85/50, pouls à 72 : quel traitement habituel fausse la lecture ?
 
 @ r61-v70-355-10
 = Classification de Forrest : que décrit-elle ? ⇒ Aspect endoscopique de l’ulcère
@@ -3554,11 +3557,13 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Échographie d’une appendicite : que sais-tu ?
 ~ Imager une appendicite : vrai ou faux ?
 + Un diamètre > 6 mm est anormal ⇄ Un diamètre > 3 mm est anormal
+~ Sonde sur la fosse iliaque droite d’un fébrile : quelles affirmations sont exactes ?
 
 @ r61-app-t-img2
 = Appendicite à l’échographie : signes ? ⇒ Diamètre > 6 mm ; Non compressible ; Stercolithe
 ~ Écho d’une appendicite : que voit-on ?
 ~ Appendice malade : quels critères à l’échographie ?
+~ Structure borgne douloureuse sous la sonde : quels critères la disent inflammée ?
 
 @ r61-app-u-abces
 = Appendicite, douleur fixe de FID, fièvre oscillante, collection au scanner : complication ? ⇒ Abcès appendiculaire
@@ -3921,12 +3926,14 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Patient qui préfère l’antibiotique au bloc : quel risque de récidive à un an ?
 ~ Quelle proportion d’échecs à un an sans chirurgie ?
 - Environ 5 % / Environ 70 % / Moins de 2 %
+~ Amoxicilline-acide clavulanique plutôt que bloc : quelle probabilité d’être opéré avant un an ?
 
 @ r61-v70-356-21
 = Antibiotique seul dans l’appendicite : quel élément le contre-indique ? ⇒ Stercolithe
 ~ Appendicite non compliquée avec concrétion : quel frein au traitement médical ?
 ~ Quel signe du scanner fait refuser le traitement sans chirurgie ?
 - Sexe masculin / Taille de 1,80 m / Diverticule
+~ Il refuse le bloc, scanner sans perforation : quelle image fait insister pour opérer ?
 
 @ r61-v70-356-22
 = Appendicectomie : première complication pariétale ? ⇒ Abcès de paroi
@@ -4164,6 +4171,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Terrains favorisant une péritonite asthénique, sans contracture ? ⇒ Âge de 90 ans ; Corticothérapie au long cours ; Chimiothérapie en cours ; Patient sédaté en réanimation
 ~ Péritonite au ventre souple : chez qui ?
 ~ Quels patients font une péritonite sans contracture ?
+~ Perforation sans ventre de bois : quels malades sont concernés ?
 
 @ lot-357-08
 = Critères de gravité d’une péritonite ? ⇒ Hypotension malgré le remplissage ; Lactates à 5 mmol/L ; Péritonite postopératoire ; Péritonite stercorale
@@ -4301,6 +4309,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Début de la douleur et cause de péritonite : appariez. ⇒ Appariement
 ~ Péritonite : où la douleur a-t-elle commencé ?
 ~ Relie chaque début de douleur à la cause de péritonite.
+~ « Ça a commencé là », montre le malade au ventre de bois : quelle origine pour chacun ?
 
 @ r61-peri-p-gra1
 = Péritonite : facteurs de gravité ? ⇒ Choc septique ; Délai de prise en charge > 24 h ; Troubles de coagulation ; Détresse respiratoire
@@ -5675,6 +5684,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Nouveau-né qui respire mal : quelle image d’abord ?
 ~ Détresse respiratoire à la naissance : quel cliché demander ?
 - Échographie abdominale / Radiographie du crâne
+~ Geignement et tirage à une heure de vie : quel cliché au lit ?
 
 @ r61-dra-z-ce
 = Enfant, toux brutale pendant un repas puis détresse respiratoire : geste spécialisé ? ⇒ Bronchoscopie rigide
@@ -7748,6 +7758,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Hanche opérée chez une personne âgée : quand remarcher ?
 ~ Après un clou ou une prothèse de hanche : quelle consigne d’appui ?
 - Interdite pendant un an / À partir du 45e jour
+~ Kinésithérapeute au lendemain d’un clou de hanche : quand la mettre debout ?
 
 @ r61-frac-u-urg2
 = Fracture du fémur proximal du sujet âgé : vrai ou faux ? ⇒ Chirurgie rapide, appui précoce
@@ -10604,6 +10615,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Traitement orthopédique ou chirurgical en première intention ? ⇒ Orthopédique : la majorité ; chirurgical : fractures articulaires déplacées, ouvertes, instables
 ~ Fracture de l’enfant : plâtre ou chirurgie ?
 ~ Quel traitement d’abord : orthopédique ou chirurgical ?
+~ Fracture de l’avant-bras ou du coude chez l’enfant : plâtre ou bloc ?
 
 @ edn-367-01-v58
 = Source d’exposition de l’air intérieur ou de l’air extérieur ? ⇒ Radon : intérieur
@@ -10615,6 +10627,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Fracture du col ou fracture trochantérienne ? ⇒ Col : intracapsulaire, ostéonécrose ; trochantérienne : extracapsulaire, saignement, consolide bien
 ~ Hanche cassée : col du fémur ou massif trochantérien ?
 ~ À quelle fracture du fémur proximal appartient chaque trait ?
+~ Dans la capsule ou en dehors : à quelle fracture de hanche rattacher chaque trait ?
 
 @ r61-occ-meca
 = Range chaque cause : occlusion par strangulation ou par obstruction ? ⇒ Strangulation : bride, volvulus, hernie étranglée ; obstruction : tumeur, iléus biliaire
@@ -11518,6 +11531,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle maladie montre une cocarde à l’échographie d’un nourrisson ?
 ~ Bébé de 8 mois, pleurs par accès, pâleur, léthargie : quelle urgence ?
 - Hernie étranglée / Mucoviscidose / Reflux
+~ Boudin palpé dans le flanc d’un nourrisson pâle qui vomit : quel diagnostic ?
 
 @ r61-v71-355-13
 = Quel reste du canal omphalomésentérique peut saigner ? ⇒ Diverticule de Meckel
@@ -12151,6 +12165,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel score inclut âge, hémoglobine et toucher rectal ?
 ~ Saignement de diverticule arrêté, Hb à 15 : quel score calculer avant de le renvoyer ?
 - Ranson / Alvarado / Truelove
+~ Équivalent du Glasgow-Blatchford pour le bas du tube digestif : lequel ?
 
 @ r61-v71-358-09
 = Autodigestion enzymatique de la glande : quelle maladie définit-elle ? ⇒ Inflammation aiguë du pancréas
@@ -12362,6 +12377,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Pneumothorax spontané avec pâleur et niveau horizontal : quelle lésion associée ?
 ~ 20 ans, décollement complet, FC à 130, base droite opaque : que craindre ?
 - Pleurésie tuberculeuse / Abcès du poumon / Œdème pulmonaire
+~ Décollement de la plèvre et chute de l’hémoglobine : quel liquide s’accumule ?
 
 @ r61-v71-360-08
 = Blebs opérés, il veut reprendre ses loisirs : lequel lui interdire ? ⇒ Plongée en bouteille

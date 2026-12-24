@@ -1635,6 +1635,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Où trouve-t-on des enfants maltraités ?
 ~ Maltraitance : une question de milieu social ?
 - Familles nombreuses / Familles recomposées
+~ « Pas chez des cadres, tout de même ! » : quelles familles la maltraitance touche-t-elle ?
 
 @ r61-mal-epidemio
 = En France, combien de jours en moyenne entre deux décès d’enfants par maltraitance intrafamiliale ? ⇒ 5 jours
@@ -2061,6 +2062,7 @@ x Un enfant battu se plaint en général ⇄ Un enfant battu peut se taire
 = Diagnostics différentiels de lésions évocatrices de maltraitance ? ⇒ Taches mongoloïdes ; Troubles de l’hémostase ; Ostéogenèse imparfaite
 ~ Bleus ou fractures d’un enfant : quelles causes médicales écarter ?
 ~ Qu’est-ce qui peut imiter des coups chez un enfant ?
+~ Ecchymoses inexpliquées à 2 ans : quelles maladies éliminer avant d’accuser ?
 
 @ r61-mal-z-or1
 = Enfant en danger : signalement au procureur ou information préoccupante à la CRIP ? ⇒ Procureur : danger grave et immédiat ; CRIP : risque de danger sans gravité immédiate
@@ -2144,6 +2146,7 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 = Facteurs de risque de secousse chez un nourrisson ? ⇒ Pleurs prolongés ; Prématurité ; Âge de 2 mois ; Épuisement parental
 ~ Quels bébés risquent d’être secoués ?
 ~ Bébé secoué : quels facteurs exposent ?
+~ Pédiatre inquiet pour un nourrisson : quelles situations font craindre des secousses ?
 
 @ r61-mal2-sbs-lesions
 = Lésions associées au syndrome du bébé secoué ? ⇒ Hématome sous-dural ; Hémorragies rétiniennes étendues ; Fractures costales postérieures ; Ecchymoses de préhension
@@ -6685,6 +6688,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Associe chaque symptôme associé au TSA à son traitement. ⇒ Irritabilité sévère : rispéridone ; insomnie : mélatonine
 ~ Autisme : quel médicament pour quel symptôme ?
 ~ Relie chaque symptôme associé à l’autisme à son traitement.
+~ Enfant autiste qui dort mal ou qui se frappe : relie symptôme et molécule.
 
 @ r61-tnd-tsa-signes
 = Signes évocateurs de TSA chez un enfant de 2 ans ? ⇒ Absence de pointage ; Pas de réponse au prénom ; Battements des mains ; Absence de jeu de faire semblant
@@ -6828,6 +6832,7 @@ x Un seul milieu de vie suffit ⇄ Au moins deux milieux de vie sont touchés
 = Associez l’âge au signe d’alerte du langage. ⇒ 12 mois : pas de babillage
 ~ Langage : quel silence à quel âge doit alerter ?
 ~ Relie chaque âge au retard de langage inquiétant.
+~ Un enfant ne parle pas comme prévu : relie chaque âge à son signe d’alerte.
 
 @ r61-tnd-y-cr4
 = Bilan avant un traitement du TDAH : vrai ou faux ? ⇒ Vrai
@@ -7012,6 +7017,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Absence de pointage : à partir de quel âge s’inquiéter ?
 ~ Quand un enfant doit-il désigner du doigt pour partager un intérêt ?
 - 6 mois / 3 ans / 5 ans
+~ Il tire la main de sa mère mais ne pointe jamais : dès quel âge consulter ?
 
 @ r61-v70-067-22
 = Enfant sous méthylphénidate : que reporter sur une courbe à chaque visite ? ⇒ Taille et poids
@@ -7984,6 +7990,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Parmi les TCA, lequel est le plus répandu ?
 ~ Quel trouble alimentaire a la plus forte prévalence ?
 - Anorexie-boulimie mixte / Mérycisme
+~ Parmi tous les TCA, lequel arrive en tête par sa fréquence ?
 
 @ r61-tca-q-hbc1
 = Hyperphagie boulimique : complications somatiques associées ? ⇒ Obésité ; Diabète de type 2 ; Apnées du sommeil
@@ -8310,6 +8317,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Molécules commercialisées comme hypnotiques en France ? ⇒ Zolpidem ; Zopiclone ; Mélatonine à libération prolongée ; Lormétazépam
 ~ Quels médicaments pour dormir existent en France ?
 ~ Somnifères vendus en France : lesquels ?
+~ Ordonnance pour une insomnie : quelles molécules hypnotiques trouve-t-on en pharmacie ?
 
 @ lot-074-20
 = Effets indésirables des hypnotiques : vrai ou faux ? ⇒ Somnolence le matin, chutes, comportements automatiques nocturnes, dépendance
@@ -8839,6 +8847,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 = Fumeur : comorbidités psychiatriques et addictives fréquentes ? ⇒ Schizophrénie ; Trouble bipolaire ; Troubles anxieux ; Usage de cannabis
 ~ Fumeur : quels troubles psychiques ou autres drogues chercher ?
 ~ Tabac et santé mentale : quelles maladies vont souvent ensemble ?
+~ Deux paquets par jour : quelles comorbidités mentales et addictives rechercher ?
 
 @ r61-taba-i-rec2
 = Prise de poids moyenne après arrêt du tabac ? ⇒ ≈ 4 à 5 kg
@@ -8975,6 +8984,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Dernière cigarette fumée : quand le manque apparaît-il ?
 ~ Manque de nicotine : au bout de combien de temps ?
 - Après trois jours / Dans les 5 minutes
+~ Dernière cigarette à minuit : quand attendre irritabilité et envie de fumer ?
 
 @ r61-taba-q-sev2
 = Signes de sevrage tabagique : durée habituelle avant atténuation ? ⇒ 2 à 4 semaines
@@ -9143,6 +9153,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quel dosage urinaire détecte un tabagisme récent ?
 ~ Femme enceinte exposée au tabac : quel marqueur urinaire ?
 - Urée / Éthylglucuronide / Porphyrines
+~ « J’ai arrêté de fumer lundi » : quel dosage dans les urines le vérifie ?
 
 @ r61-v70-075-10
 = Tabagisme féminin : quel effet sur l’âge de la ménopause ? ⇒ Plus précoce
@@ -9345,6 +9356,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Usage nocif : entre simple risque et addiction, comment le définir ?
 ~ CIM-11 : que veut dire « usage nocif » d’alcool ?
 - Craving permanent / Tolérance avec perte de contrôle
+~ Transaminases élevées par le vin, arrêt sans difficulté : que recouvre « usage nocif » ?
 
 @ r61-alc-b-cim2
 = Dépendance (CIM-11) : nombre de dimensions requises ? ⇒ 2 sur 3
@@ -9357,6 +9369,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Où soigner gratuitement une addiction, avec médecin, psychologue et assistant social ?
 ~ Quel centre suit gratuitement les patients dépendants ?
 - CMP / CLAT
+~ Cannabis et précarité, il veut arrêter sans avancer d’argent : quelle structure ?
 
 @ r61-alc-b-soc2
 = CAARUD : mission ? ⇒ Réduction des risques
@@ -9836,6 +9849,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 = Range ces caractéristiques : dépendance CIM-11 ou trouble de l’usage DSM-5 ? ⇒ CIM-11 : catégoriel ; DSM-5 : dimensionnel avec sévérité
 ~ Alcool : ce critère vient-il de la CIM-11 ou du DSM-5 ?
 ~ Deux classifications de l’alcool : trie leurs traits.
+~ Seuils de critères ou usage nocif : à quelle classification rattacher chaque trait ?
 
 @ r61-alc2-comorb
 = Comorbidités fréquentes du mésusage d’alcool ? ⇒ Tabagisme ; Dépression ; Mésusage de benzodiazépines ; Trouble bipolaire
@@ -10155,6 +10169,7 @@ x La tolérance n’apparaît qu’après plusieurs années ⇄ La tolérance ap
 ~ Somnifère de type benzodiazépine : combien de semaines au plus ?
 ~ Hypnotique : quelle durée légale maximale ?
 - 8 semaines / 2 semaines renouvelables sans limite
+~ Lormétazépam prescrit ce soir : quelle durée maximale inscrire ?
 
 @ r61-abzd-q-pre2
 = Sujet âgé : benzodiazépines à éviter en priorité ? ⇒ Demi-vie longue
@@ -13573,6 +13588,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Sjögren : que compte-t-on pour coter au moins 1 ?
 ~ Biopsie de lèvre : que signifie un focus score de 1 ?
 - Une fibrose de plus de 50 % / Un éosinophile par champ
+~ Compte rendu de glande salivaire : focus score à 1, qu’a vu le pathologiste ?
 
 @ r61-sal-differencier
 = Range chaque argument : lithiase ou tumeur ? ⇒ Lithiase : prandiale, douloureuse ; tumeur : permanente, indolore
@@ -15362,6 +15378,7 @@ x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
 = Tableau médullaire et diagnostic : appariez. ⇒ Appariement
 ~ Relie chaque tableau de moelle à sa cause.
 ~ Début, sensibilité, sang : quelle maladie de la moelle ?
+~ Paraplégies et niveaux sensitifs : rattache chaque présentation à son diagnostic.
 
 @ r61-cm-ov3-cen1
 = Rétention urinaire, Babinski bilatéral, réflexes vifs : localisation de l’atteinte ? ⇒ Moelle épinière
@@ -20479,6 +20496,7 @@ x Une neuropathie diabétique en est une cause ⇄ Une épidurite métastatique 
 ~ Prescrire un somnifère : vrai ou faux ?
 x Le zolpidem se prescrit sur ordonnance simple ⇄ Le zolpidem se prescrit sur ordonnance sécurisée
 x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
+~ « Docteur, quelque chose pour dormir » : quelles affirmations sont exactes ?
 
 @ r61-defn-q3-eeg1
 = Déficit neurologique récent : place de l’EEG et de la PL, vrai ou faux ? ⇒ Vrai/Faux
@@ -20854,6 +20872,7 @@ x Le fond d’œil est superflu ⇄ Le fond d’œil cherche des hémorragies
 ~ Le TDI d’un enfant : vrai ou faux ?
 x Il débute à l’âge adulte ⇄ Il débute pendant le développement
 x Le QI seul définit la sévérité ⇄ Le fonctionnement adaptatif définit la sévérité
+~ Critères et bilan d’un TDI à 7 ans : quelles affirmations sont exactes ?
 
 @ r61-dms-j3-age1
 = Déficit moteur chez le sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -21041,6 +21060,7 @@ x Le suicide est une cause de décès négligeable ⇄ Le suicide est une cause 
 ~ Aliments qui remontent en bouche : vrai ou faux ?
 + Les aliments sont remastiqués ⇄ Les aliments sont acides et vomis
 + Le nourrisson peut être atteint ⇄ Le nourrisson en est exempt
+~ Mérycisme d’une adolescente qui remâche son repas : quelles affirmations sont exactes ?
 
 @ r61-p66-i3-tocag1
 = TOC chez la personne âgée : vrai ou faux ? ⇒ Vrai/Faux
@@ -22596,6 +22616,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Enfant qui s’accroupit sur son talon : que trahit ce geste ?
 ~ Quelle posture d’enfant fait suspecter une vessie hyperactive ?
 - Marche sur la pointe des pieds / Douleur lombaire à la miction / Attente prolongée avant le jet
+~ Fillette pressée d’uriner qui se tortille puis s’accroupit : que fait-elle pour se retenir ?
 
 @ r61-avis-oedeme-papillaire
 = Œdème papillaire bilatéral, acuité visuelle normale, céphalées : hypothèse ? ⇒ Hypertension intracrânienne
@@ -22713,18 +22734,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Étouffe après une opération de la thyroïde : que faire ?
 ~ Stridor postopératoire du cou : quel réflexe ?
 - Aérosol de sérum salé et attente / Bronchodilatateur inhalé et sortie / Radiographie du cou le lendemain
+~ Salle de réveil, goitre retiré, bruit aigu à l’inspiration : quel est le premier réflexe ?
 
 @ r61-mig-o-int2
 = Algie vasculaire de la face : durée d’une crise ? ⇒ 15 à 180 minutes
 ~ Combien de temps dure une crise d’algie vasculaire ?
 ~ Algie vasculaire de la face : quelle durée typique ?
 - 1 à 2 secondes / 12 à 24 heures / 6 à 8 heures
+~ Œil larmoyant, douleur atroce chaque nuit à 2 h : combien de temps avant l’accalmie ?
 
 @ r61-p66-d3-emdr1
 = EMDR : signification ? ⇒ Retraitement par mouvements oculaires
 ~ EMDR : quel est le principe ?
 ~ Quelle thérapie du psychotraumatisme utilise des mouvements des yeux ?
 - Stimulation magnétique du cortex / Thérapie par la lumière / Réalité virtuelle en équipe
+~ Suivre du regard un doigt en évoquant un viol ancien : comment agit cette méthode ?
 
 @ r61-p66-o-dsm1
 = Stress post-traumatique (DSM-5) : durée des symptômes ? ⇒ Plus d’un mois
@@ -23433,11 +23457,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Quels éléments font partie du diagnostic d’un trouble du développement intellectuel ? ⇒ QI inférieur à 70 aux tests standardisés ; Déficit du fonctionnement adaptatif ; Début pendant la période de développement ; Analyse chromosomique sur puce à ADN
 ~ TDI : sur quels éléments le diagnostiquer ?
 ~ Déficience intellectuelle : quels critères ?
+~ Apprentissages très lents depuis la petite enfance : que faut-il réunir pour parler de TDI ?
 
 @ r61-dpm-j3-tdi1
 = Trouble du développement intellectuel : bilan étiologique ? ⇒ Recherche d’X fragile ; Mesure du périmètre crânien ; ACPA puce
 ~ Enfant avec TDI : quels examens pour la cause ?
 ~ Déficience intellectuelle : par quel bilan en chercher l’origine ?
+~ Garçon de 5 ans, retard global sans cause connue : quels examens demander ?
 
 @ r61-dms-d3-ag1
 = Sujet âgé, faiblesse de plusieurs membres : causes souvent intriquées ? ⇒ État lacunaire ; Myélopathie cervicarthrosique ; Carence en B12
@@ -23455,6 +23481,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Causes organiques de dysfonctions sexuelles ? ⇒ Diabète ; Antidépresseurs ISRS ; Hyperprolactinémie ; Atrophie vulvo-vaginale de la ménopause
 ~ Trouble sexuel : quelles causes physiques ?
 ~ Dysfonction sexuelle : quelles maladies ou traitements en cause ?
+~ Panne de désir ou douleur : quelles maladies et quels médicaments passer en revue ?
 
 @ r61-rch-d3-cpl1
 = Rachialgie compliquée : complications neurologiques ? ⇒ Syndrome de la queue de cheval ; Myélopathie cervicale ; Radiculopathie déficitaire
@@ -23611,31 +23638,37 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Quels facteurs de risque de trouble du neurodéveloppement justifient une surveillance renforcée ? ⇒ Naissance avant 32 SA ; Exposition prénatale à l’alcool ; Exposition in utero au valproate ; TND chez un frère
 ~ Quels nourrissons surveiller pour leur neurodéveloppement ?
 ~ TND : quels antécédents imposent un suivi rapproché ?
+~ Sortie de néonatologie : quels antécédents font inscrire l’enfant dans un réseau de suivi ?
 
 @ r61-voix-j3-imm1
 = Immobilité laryngée : situations menaçant le pronostic vital ? ⇒ Paralysie récurrentielle bilatérale après thyroïdectomie ; Ankylose crico-aryténoïdienne après intubation prolongée ; Immobilité bilatérale en fermeture
 ~ Cordes vocales immobiles : quand la vie est-elle en jeu ?
 ~ Paralysie laryngée : quelles situations sont des urgences ?
+~ Larynx figé : dans quels cas préparer une trachéotomie ?
 
 @ r61-voix-urgence
 = Signes de gravité d’une immobilité laryngée bilatérale ? ⇒ Stridor inspiratoire ; Tirage ; Cyanose ; Agitation
 ~ Deux cordes vocales immobiles : quels signes graves ?
 ~ Paralysie laryngée bilatérale : qu’est-ce qui alerte ?
+~ Nerfs récurrents lésés des deux côtés : quels signes font appeler le réanimateur ?
 
 @ r61-p66-i3-emdr1
 = TSPT : psychothérapies recommandées ? ⇒ EMDR ; TCC avec exposition ; Restructuration cognitive
 ~ TSPT : quelles thérapies par la parole ?
 ~ Après un traumatisme psychique durable, quelle psychothérapie ?
+~ Cauchemars six mois après un attentat : quelles psychothérapies conseiller ?
 
 @ r61-p66-tspt-psy
 = Psychothérapies recommandées dans le TSPT ? ⇒ TCC centrée sur le traumatisme ; EMDR
 ~ Stress post-traumatique : quelles psychothérapies ont fait leurs preuves ?
 ~ Quelle thérapie proposer dans un TSPT ?
+~ Pompier hanté par un incendie depuis un an : quelles psychothérapies ont des preuves ?
 
 @ r61-p66-x2-tsp1
 = Trouble de stress post-traumatique : psychothérapies de première intention ? ⇒ TCC centrée sur le trauma ; EMDR
 ~ TSPT : par quelle psychothérapie débuter ?
 ~ Flash-back après agression : quelles psychothérapies ?
+~ Évitement et reviviscences après un accident de la route : que proposer en premier ?
 
 @ r61-mict-associes
 = Troubles fréquemment associés aux troubles mictionnels de l’enfant ? ⇒ Constipation ; Infections urinaires récidivantes ; TDAH ; Apnées du sommeil
@@ -25315,6 +25348,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque immobilité laryngée à son risque principal ⇒ Appariement
 ~ Cordes vocales immobiles : quel danger ou quelle cause ?
 ~ Relie chaque paralysie laryngée à ce qu’il faut craindre.
+~ Étouffer ou avaler de travers : relie chaque paralysie du larynx à son risque.
 
 @ r61-sexn-i3-org1
 = Associer chaque cause organique de dysfonction sexuelle à sa catégorie ⇒ Appariement
@@ -25326,6 +25360,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque comportement pendant la crise à la céphalée ⇒ Appariement
 ~ Pendant la crise : comment se comporte chaque patient ?
 ~ Relie chaque céphalée ou névralgie à l’attitude du patient.
+~ Figé, agité ou allongé : à quelle douleur de la tête rattacher chaque attitude ?
 
 @ r61-am-s2-pic1
 = Associer chaque trouble alimentaire à sa définition. ⇒ Appariement
@@ -25336,11 +25371,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Opioïdes et signe : appariez. ⇒ Appariement
 ~ Sevrage ou intoxication : quel signe pour chacun ?
 ~ Relie chaque état lié aux produits à son signe.
+~ Myosis, delirium ou mydriase : relie chaque état lié aux drogues à son signe.
 
 @ r61-p66-n3-npt1
 = Associer chaque psychothérapie à son indication principale ⇒ Appariement
 ~ Psychothérapies : quelle technique pour quel trouble ?
 ~ Relie chaque problème psychique à sa technique.
+~ Exposition, EMDR et autres techniques : relie chacune à son trouble.
 
 @ r61-mict-n3-ass1
 = Associer chaque trouble associé à son lien avec les troubles mictionnels ⇒ Appariement
@@ -28857,6 +28894,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel est le nombre total de critères du trouble de l’usage ?
 ~ Questionnaire rempli en consultation d’addictologie : combien de cases ?
 - 5 / 16 / 21
+~ Deux cases cochées suffisent au diagnostic d’addiction : sur combien au total ?
 
 @ r61-v71-076-05
 = Combien de temps d’usage quotidien suffit à la CIM-11 pour parler de dépendance ? ⇒ 3 mois
@@ -29371,6 +29409,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel document suit l’appel au procureur ?
 ~ Appel passé à 23 h, enfant hospitalisée : que rédiger ensuite ?
 - Ordonnance / Certificat de scolarité / Arrêt de travail
+~ Procureur prévenu oralement cette nuit : que lui faire parvenir au matin ?
 
 @ r61-v71-071-07
 = Quelle glande gonfle à force de vomissements provoqués ? ⇒ Parotide
@@ -30144,12 +30183,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle couverture demander pour un étranger sans titre de séjour ?
 ~ Cuisinier sans titre arrivé au printemps, diabète découvert à la PASS : quelle demande ?
 - Revenu de solidarité active / Mutuelle d’entreprise / Assurance volontaire
+~ Étranger sans titre, revenus nuls, présent depuis plus de trois mois : quelle couverture ?
 
 @ r61-v71-059-12
 = Petits revenus : quel dispositif remplace la mutuelle ? ⇒ C2S
 ~ Quel sigle désigne la complémentaire réservée aux faibles ressources ?
 ~ Étudiante boursière, lunettes et dentiste à payer : quel droit ouvrir ?
 - AAH / RSA / APA
+~ Au RSA, il renonce à ses lunettes : quelle aide couvre la part complémentaire ?
 
 @ r61-v71-059-13
 = Combien de temps faut-il avoir vécu en France pour demander l’AME ? ⇒ 3 mois
@@ -30174,6 +30215,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Combien verse un assuré C2S en sortant du cabinet ?
 ~ Il tend sa carte Vitale avec C2S à jour : que régler ?
 - La moitié du tarif / Deux euros de participation / Le tarif entier
+~ Secrétaire devant une attestation de C2S : quelle somme demander au patient ?
 
 @ r61-v71-094-08
 = Au-delà de trois mois, comment qualifie-t-on une lombalgie ? ⇒ Chronique
@@ -30237,6 +30279,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Euphorie et insomnie sous paroxétine : quelle décision pour la paroxétine ?
 ~ Sertraline depuis un mois, dort deux heures, dépense tout : que faire du comprimé ?
 - Le donner le soir / Le fractionner en deux prises / Le poursuivre avec un hypnotique
+~ Escitalopram, puis exaltation et achats fous : que devient l’ordonnance ?
 
 @ r61-v71-064-08
 = Épisode dépressif d’un bipolaire : quelle molécule antipsychotique choisir ? ⇒ Quétiapine
@@ -30495,12 +30538,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Radiculopathie déficitaire : par quelle image confirmer ?
 ~ Steppage et mal de fesse irradiant au gros orteil : quelle image ?
 - Scanner du bassin / Artériographie / Scintigraphie osseuse
+~ Sciatique avec pied qui tombe : quelle imagerie avant le chirurgien ?
 
 @ r61-v71-092-11
 = Atteinte d’un seul tronc nerveux : quel examen situe la lésion ? ⇒ Électroneuromyogramme
 ~ Quel test mesure la vitesse de conduction d’un nerf ?
 ~ Doigts 4 et 5 engourdis, main maigre : quel examen localise la compression ?
 - Ponction lombaire / IRM médullaire / Test d’effort musculaire
+~ Main tombante après une nuit sur l’accoudoir : quel examen localise le blocage ?
 
 @ r61-v71-092-12
 = Fibrillations à l’aiguille : combien de temps après la lésion apparaissent-elles ? ⇒ 3 semaines
@@ -30513,6 +30558,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle vitamine doser devant des pieds engourdis et une macrocytose ?
 ~ Végétalien, chaussettes de fourmillements, réflexes absents : que doser ?
 - Vitamine A / Zinc / Iode
+~ Opéré de l’estomac il y a huit ans, pieds cotonneux : que doser ?
 
 @ r61-v71-092-14
 = Lésion d’une moitié de la moelle : de quel côté perd-on chaud et froid ? ⇒ Côté opposé
@@ -30538,6 +30584,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle image explore une moelle comprimée au cou ?
 ~ Mains maladroites, jambes raides, mal à la nuque depuis un mois : quelle image ?
 - IRM lombaire / IRM du plexus brachial / Myélographie dorsale
+~ Signe de Lhermitte et réflexes vifs aux quatre membres : par quelle image explorer ?
 
 @ r61-v71-076-12
 = Combien de temps la GGT reste-t-elle haute chez l’abstinent ? ⇒ 4 à 10 semaines
@@ -30838,6 +30885,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Qui peut ordonner un placement provisoire en urgence ?
 ~ Dimanche soir, bébé secoué, parents qui veulent repartir : qui appeler ?
 - Rectorat / Assurance maladie / Notaire de garde
+~ Médecin de garde, enfant à protéger tout de suite : quelle autorité joindre ?
 
 @ r61-v71-064-14
 = Épisode mélancolique délirant de l’accouchée : quel moment évoque un trouble bipolaire ? ⇒ Post-partum
@@ -31274,6 +31322,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle lésion osseuse du petit marcheur reste invisible au début ?
 ~ 22 mois, toboggan hier, refuse de poser le pied, cliché normal : quelle lésion ?
 - Fracture de la rotule / Entorse de cheville / Fracture du col fémoral
+~ Il boite depuis ce matin, 20 mois, jambe douloureuse en torsion : quelle lésion ?
 
 @ r61-v71-074-19
 = Olanzapine débutée en janvier : à quel rythme refaire glycémie et lipides ? ⇒ 3 mois puis chaque année
@@ -31602,6 +31651,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel nerf donne les branches plantaires ?
 ~ Coureur de fond, plante du pied engourdie après l’effort : quel nerf est coincé ?
 - Fémoral / Obturateur / Sciatique
+~ Équivalent du canal carpien, mais à la cheville : quel nerf y passe ?
 
 @ r61-v71-052-06
 = Ville de 1 000 enfants : quelle proportion voit mal d’un œil malgré des yeux sains ? ⇒ 2 à 3 %
@@ -31680,12 +31730,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que peut-on attendre des psychotropes dans un TSA ?
 ~ Automutilations sévères à 10 ans malgré l’éducatif : que vise le neuroleptique ?
 - Interactions sociales / Intérêts restreints / Développement intellectuel
+~ « Ce comprimé va-t-il guérir son autisme ? » : sur quoi agit la rispéridone ?
 
 @ r61-v71-067-32
 = Enveloppement dans des draps humides et froids : quel nom porte cette pratique ? ⇒ Packing
 ~ Quelle pratique d’enveloppement la HAS a-t-elle rejetée dans l’autisme ?
 ~ Une famille se voit proposer des enveloppements glacés pour son fils : quelle pratique refuser ?
 - Rebirthing / Watsu / Shiatsu
+~ Linges mouillés à 10 °C autour d’un enfant autiste : quelle pratique condamnée ?
 
 @ r61-v71-067-33
 = Quelle structure pluridisciplinaire accueille les enfants de 0 à 6 ans ? ⇒ CAMSP

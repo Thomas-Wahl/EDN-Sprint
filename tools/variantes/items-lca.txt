@@ -3611,6 +3611,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle hypothèse porte le modèle à effets fixes ?
 ~ Six essais presque identiques, I² nul, modèle à effets fixes : quelle hypothèse a-t-on faite ?
 - Une marge d’équivalence / Un effet par patient / Un risque alpha nul
+~ Effets fixes plutôt qu’aléatoires : quelle vérité unique ce modèle postule-t-il ?
 
 @ r61-v71-lca-30
 = Méta-analyse : de quoi dépend le poids d’une étude ? ⇒ De sa précision
@@ -3631,12 +3632,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel vide laisse le biais de publication dans l’entonnoir ?
 ~ Points absents en bas, du côté « sans effet » : quelles études n’ont pas été publiées ?
 - Études très précises / Études européennes / Études sur l’animal
+~ Entonnoir amputé d’un côté : quels travaux sont restés dans les tiroirs ?
 
 @ r61-v71-lca-33
 = Méta-analyse : que recherche le test d’Egger ? ⇒ Un biais de publication
 ~ Quel test statistique accompagne l’entonnoir ?
 ~ « Test d’Egger : p = 0,01 » sous un funnel plot : que faut-il craindre ?
 - Une erreur de tirage / Un risque compétitif / Une perte de vue
+~ Egger, p à 0,02, vingt études combinées : que soupçonner ?
 
 @ r61-v71-lca-34
 = I² égal à 0 % : comment l’interpréter ? ⇒ Pas d’hétérogénéité détectée
@@ -3650,24 +3653,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que rassemble une « umbrella review » ?
 ~ Article résumant vingt méta-analyses sur le café : que synthétise ce type de revue ?
 - Des données brutes / Des protocoles / Des congrès
+~ « An umbrella review of screen time » : quels travaux y sont résumés ?
 
 @ r61-v71-lca-36
 = Revue de portée (« scoping review ») : quel est son but ? ⇒ Cartographier les connaissances
 ~ Dresser l’inventaire d’un champ encore flou : à quoi sert cette revue ?
 ~ Télésurveillance : quels thèmes ont été étudiés et lesquels non ? Quel but poursuit la revue ?
 - Valider un test / Calculer un NNT / Classer des hôpitaux
+~ Une équipe recense tout ce qui existe sur un sujet neuf : que cherche-t-elle à faire ?
 
 @ r61-v71-lca-37
 = Revue rapide : que sacrifie-t-elle pour aller vite ? ⇒ L’exhaustivité
 ~ Quel compromis fait une synthèse menée en trois semaines ?
 ~ Pandémie, réponse attendue sous quinze jours : quel défaut accepte-t-on dans la revue ?
 - L’honnêteté / Les références / Le titre
+~ Synthèse bouclée en un mois pour le ministère : à quoi a-t-on renoncé ?
 
 @ r61-v71-lca-38
 = Revue systématique « vivante » : quelle particularité ? ⇒ Mise à jour en continu
 ~ En quoi une « living review » diffère-t-elle d’une revue classique ?
 ~ Synthèse sur un nouveau virus réactualisée chaque mois : quel trait la définit ?
 - Fondée sur l’animal / Écrite sans méthode / Réservée aux abonnés
+~ Qu’a de spécial une revue systématique dite « vivante » ?
 
 @ r61-v71-lca-39
 = GRADE : quel niveau de certitude au départ pour un essai randomisé ? ⇒ Élevé
@@ -3688,30 +3695,35 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment traduire une recommandation forte pour les malades ?
 ~ « Nous recommandons » en gras dans un texte GRADE : que choisiraient les personnes concernées ?
 - Ils hésiteraient / Aucune ne suivrait / Ils changeraient de médecin
+~ Conseil coté « fort » par les experts : quelle réaction attendre de malades bien informés ?
 
 @ r61-v71-lca-42
 = Recommandation « conditionnelle » : quelle attitude avec le patient ? ⇒ Décider avec lui
 ~ Balance incertaine selon les experts : comment appliquer leur conseil ?
 ~ « Il est suggéré de proposer » : que fait le médecin en consultation ?
 - Tirer au sort / Prescrire à tous / S’abstenir pour tous
+~ Conseil coté « faible » par les experts : comment en parler au malade devant soi ?
 
 @ r61-v71-lca-43
 = Méta-analyse : quand standardiser les moyennes ? ⇒ Échelles de mesure différentes
 ~ Combiner des essais qui notent la dépression avec trois questionnaires : qu’est-ce qui impose ce calcul ?
 ~ Douleur sur 10 ici, sur 100 là : qu’est-ce qui justifie de standardiser ?
 - Mortalité identique / Événements rares / Placebo absent
+~ Pourquoi exprimer un effet en écarts-types plutôt qu’en points ?
 
 @ r61-v71-lca-44
 = Différence standardisée de 0,2 : comment qualifier l’effet ? ⇒ Faible
 ~ Taille d’effet de 0,2 : quel adjectif selon Cohen ?
 ~ Antidépresseur contre placebo, différence de 0,2 écart-type : quelle ampleur ?
 - Très fort / Majeur / Inverse
+~ Selon les repères de Cohen, que vaut un effet de 0,2 écart-type ?
 
 @ r61-v71-lca-45
 = Médicaments A et B jamais opposés : quel intermédiaire pour les départager ? ⇒ Un bras commun
 ~ Méta-analyse en réseau : qu’est-ce qui relie deux traitements sans face-à-face ?
 ~ Aucun essai n’oppose l’apixaban au dabigatran : par quoi les relier ?
 - Un même auteur / Un même prix / Un même laboratoire
+~ Deux biothérapies testées chacune contre placebo : quel lien autorise leur comparaison ?
 
 @ r61-v71-lca-46
 = Risque de 8 % sous placebo, 6 % sous traitement : quel NNT ? ⇒ 50
@@ -3725,24 +3737,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Cinq événements évités pour mille traités : quel nombre à traiter ?
 ~ Prévention primaire, risque abaissé de 1,5 à 1 % : combien traiter pour un bénéfice ?
 - 100 / 500 / 2 000
+~ Fractures : 2,5 % sous placebo, 2 % sous traitement. Quel NNT ?
 
 @ r61-v71-lca-48
 = Risque relatif 0,75, risque de base 20 % : quel risque sous traitement ? ⇒ 15 %
 ~ Vingt pour cent d’événements sans traitement, rapport à 0,75 : combien avec ?
 ~ Patient à 20 % de risque, médicament au RR de 0,75 : quel risque final ?
 - 12 % / 19 % / 10 %
+~ Un quart d’événements en moins, sur 20 % au départ : quel risque reste-t-il ?
 
 @ r61-v71-lca-49
 = Risque relatif 0,5, risque de base 2 % : quel NNT ? ⇒ 100
 ~ Risque divisé par deux, mais de 2 % seulement au départ : combien traiter ?
 ~ Femme à 2 % de risque, traitement réduisant le risque de moitié : quel nombre à traiter ?
 - 10 / 20 / 500
+~ De 2 % à 1 % de décès : combien traiter pour en éviter un ?
 
 @ r61-v71-lca-50
 = NNT annoncé sans précision de temps : que manque-t-il ? ⇒ La durée de suivi
 ~ « NNT = 30 » : quelle information indispensable réclamer ?
 ~ NNT de 40 dans un essai, 60 dans l’autre : que vérifier avant de comparer ?
 - Le facteur d’impact / Le nombre de pages / Le pays
+~ Traiter combien de personnes, certes, mais avec quelle autre donnée à côté ?
 
 @ r61-v71-lca-51
 = Risque relatif de 1,3 : comment le traduire en pourcentage ? ⇒ Risque augmenté de 30 %
@@ -3756,6 +3772,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un risque triplé, c’est combien de plus en pourcentage ?
 ~ « Trois fois plus de phlébites » : quelle augmentation relative écrire ?
 - 100 % / 33 % / 150 %
+~ RR = 3 chez les exposés : quelle hausse du risque, en pourcentage ?
 
 @ r61-v71-lca-53
 = Expliquer un risque de 4 % à un patient : quel support visuel choisir ? ⇒ Cent pictogrammes, dont quatre colorés
@@ -3790,24 +3807,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Additionner des essais qui ne se ressemblent pas : quel défaut ?
 ~ Statines en prévention primaire et après infarctus dans un même calcul : quel reproche ?
 - Biais d’attrition / Excès de puissance / Aveugle rompu
+~ Dialysés, sportifs et nourrissons dans une même méta-analyse : quelle critique ?
 
 @ r61-v71-lca-58
 = GRADE, critère « imprécision » : quel signe le révèle ? ⇒ Intervalle de confiance large
 ~ Preuve dégradée pour imprécision : qu’a-t-on vu dans les résultats ?
 ~ RR 0,8, IC de 0,3 à 2,1 : quel constat abaisse la certitude ?
 - Population différente / Critère indirect / Conflit d’intérêts
+~ Peu d’événements, estimation floue : quel signe conduit GRADE à baisser la note ?
 
 @ r61-v71-lca-59
 = Même essai publié deux fois : quel danger pour une méta-analyse ? ⇒ Compter deux fois les patients
 ~ Pourquoi traquer les publications en double avant de combiner ?
 ~ Deux articles, mêmes centres, mêmes dates, 312 patients chacun : que craindre ?
 - Oublier un traitement / Élargir l’intervalle / Changer d’hypothèse
+~ Un essai dupliqué sous deux titres gonfle le losange : par quel mécanisme ?
 
 @ r61-v71-lca-60
 = Ne retenir que les articles en anglais : quel biais ? ⇒ Biais de langue
 ~ Revue limitée aux publications anglophones : que lui reprocher ?
 ~ Vingt articles chinois et allemands écartés d’emblée : quel biais ?
 - Biais d’incorporation / Biais de spectre / Biais d’attrition
+~ Recherche bibliographique sans traducteur : quel biais de sélection en découle ?
 
 @ r61-v71-lca-61
 = Enveloppes opaques, scellées et numérotées : que garantissent-elles ? ⇒ Dissimulation de l’allocation
@@ -4969,24 +4990,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel modèle donne plus de poids aux petites études ?
 ~ I² à 70 %, populations très différentes : quel modèle retenir ?
 - Modèle additif / Modèle logistique / Modèle de Markov
+~ Hétérogénéité forte entre les études regroupées : quel modèle statistique choisir ?
 
 @ r61-v71-lca-227
 = Méta-analyse : quel intervalle prédit l’effet d’un futur essai ? ⇒ Intervalle de prédiction
 ~ Quel intervalle tient compte de la dispersion entre les études ?
 ~ Effet moyen favorable, mais dans certains hôpitaux ce serait l’inverse : quel intervalle le montre ?
 - Intervalle de tolérance / Intervalle de crédibilité a priori / Intervalle de normalité
+~ Que peut attendre un nouveau centre du traitement ? Quel intervalle consulter ?
 
 @ r61-v71-lca-228
 = Titre triomphal, critère principal non significatif : quel procédé ? ⇒ Spin
 ~ Quel mot anglais désigne une présentation flatteuse d’un essai négatif ?
 ~ « Tendance prometteuse », p = 0,21, conclusion enthousiaste : quel procédé ?
 - Peer review / Data sharing / Crossover
+~ Résumé embelli alors que le résultat principal est nul : comment nomme-t-on cela ?
 
 @ r61-v71-lca-229
 = Mauvaise observance diluant la différence, bénéfice pourtant prouvé : quel effet sur la conclusion ? ⇒ Conclusion renforcée
 ~ Que devient un résultat positif obtenu malgré un biais contraire ?
 ~ Des témoins ont pris le médicament en cachette, la différence reste nette : qu’en conclure ?
 - Essai à jeter / Effet dû au hasard / Effet surestimé
+~ Biais qui jouait contre le traitement, résultat positif quand même : quel effet sur la preuve ?
 
 @ r61-v71-lca-230
 = Trois cohortes et un mécanisme connu vont dans le même sens : quel argument ? ⇒ Cohérence externe
@@ -5007,12 +5032,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ À quoi sert une analyse de sensibilité ?
 ~ Un essai très favorable retiré, l’effet disparaît : que manquait-il à la conclusion ?
 - Originalité du résultat / Aveugle du statisticien / Taille du texte
+~ Conclusion inchangée après exclusion des essais en ouvert : quelle qualité démontrée ?
 
 @ r61-v71-lca-233
 = Âge et effet du traitement : quel type de méta-analyse l’étudie bien ? ⇒ Sur données individuelles
 ~ Quelle méta-analyse réclame les fichiers bruts de chaque essai ?
 ~ Équipe demandant à dix investigateurs leurs bases de patients : quelle méta-analyse prépare-t-elle ?
 - Sur titres et résumés / Sur avis d’experts / À effet fixe
+~ Tous les patients de quinze essais dans un seul fichier : quel type de méta-analyse ?
 
 @ r61-v71-lca-234
 = Résultats d’hommes appliqués tels quels aux femmes enceintes : quel reproche ? ⇒ Extrapolation abusive
@@ -5026,6 +5053,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi ne pas juger un dépistage sur la survie : quel critère la remplace ?
 ~ « Survie de 90 % grâce au dépistage » : quel critère demander à la place ?
 - Taille moyenne des tumeurs / Participation / Taux de rappel
+~ Avance au diagnostic et surdiagnostic : quel critère y échappe le mieux ?
 
 @ r61-v71-lca-236
 = Risque de 5 % ramené à 4 % : quelle réduction relative ? ⇒ 20 %
@@ -5074,6 +5102,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle analyse relie l’effet de chaque étude à une de ses caractéristiques ?
 ~ I² à 80 %, doses de 5 à 80 mg selon les essais : quelle analyse ?
 - Régression de Poisson / Imputation multiple / Analyse intermédiaire
+~ Taille d’effet tracée contre l’âge moyen de chaque essai : quelle analyse ?
 
 @ r61-v71-lca-243
 = Grade AE d’une recommandation : sur quoi repose-t-elle ? ⇒ Accord d’experts
@@ -5101,12 +5130,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Dans un essai randomisé, que reflète une différence avant traitement ?
 ~ Lecteur inquiet de p = 0,04 sur le tabac au tableau 1 : d’où vient l’écart ?
 - Du promoteur / Du suivi / De l’aveugle
+~ Tableau 1 d’un essai bien randomisé, groupes un peu différents : à quoi est-ce dû ?
 
 @ r61-v71-lca-247
 = Événement touchant la moitié des patients : que vaut un odds ratio de 3 ? ⇒ Il exagère le risque relatif
 ~ Pourquoi se méfier d’un odds ratio lu comme un risque, si l’événement est banal ?
 ~ Guérison de 80 contre 57 %, odds ratio de 3 : que fait-il au risque relatif ?
 - Il l’annule / Il l’inverse / Il le divise par deux
+~ Odds ratio lu comme un RR, événement fréquent : quelle déformation ?
 
 @ r61-v71-lca-248
 = Une année vécue à moitié en santé vaut 0,5 : quelle unité ? ⇒ QALY
@@ -5127,84 +5158,98 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel indice compte les événements qui feraient perdre la significativité ?
 ~ Indice de 1, douze perdus de vue : de quel indice parle-t-on ?
 - Indice d’hétérogénéité / Indice de Charlson / Indice de Rand
+~ Résultat à p = 0,049 qui tient à un seul patient : quel indice le dit ?
 
 @ r61-v71-lca-251
 = Ajouter les essais un par un, dans l’ordre des années : quelle analyse ? ⇒ Analyse cumulative
 ~ Quelle méta-analyse montre à partir de quand l’effet était établi ?
 ~ Streptokinase et infarctus : preuve acquise dès 1973, démontrée après coup. Quelle analyse ?
 - Analyse en composantes / Analyse hiérarchique / Analyse par grappes
+~ Forest plot où chaque ligne intègre toutes les études précédentes : quelle analyse ?
 
 @ r61-v71-lca-252
 = Mammographies de 1 000 femmes pour un décès évité : quel indicateur ? ⇒ Nombre de sujets à dépister
 ~ Quel indicateur donne l’effort de mammographie nécessaire pour sauver une femme ?
 ~ « 800 scanners de fumeurs pour un décès évité » : quel indicateur ?
 - Taux de détection / Taux de participation / Délai d’avance
+~ Équivalent du NNT quand on invite des personnes saines : quel indicateur ?
 
 @ r61-v71-lca-253
 = Méta-analyse où seul le hasard sépare les résultats : quel modèle ? ⇒ Modèle à effet fixe
 ~ Quel modèle suppose que toutes les études mesurent la même chose ?
 ~ Quatre essais jumeaux, même dose, I² nul : quel modèle convient ?
 - Modèle multiplicatif / Modèle bayésien naïf / Modèle à risques compétitifs
+~ Même vérité supposée dans toutes les études : quel modèle de méta-analyse ?
 
 @ r61-v71-lca-254
 = Coin vide en bas du funnel plot, côté défavorable : quelles études manquent ? ⇒ Petites études négatives
 ~ Quelles études restent le plus souvent au fond d’un tiroir ?
 ~ Essai de 40 patients sans effet, refusé par trois revues : quel type d’études disparaît ainsi ?
 - Études multicentriques / Études de cohorte / Grandes études négatives
+~ Quels travaux un entonnoir asymétrique fait-il croire non publiés ?
 
 @ r61-v71-lca-255
 = Quel test statistique cherche l’asymétrie d’un funnel plot ? ⇒ Test d’Egger
 ~ Quel test complète la lecture d’un entonnoir douteux ?
 ~ Vingt études, entonnoir de travers, soupçon de résultats cachés : quel test ?
 - Test de Wilcoxon / Test de Levene / Test de Friedman
+~ Biais de publication suspecté sur le graphique : quel test le chiffre ?
 
 @ r61-v71-lca-256
 = Réunir dix revues systématiques sur l’exercice physique : quel type de revue ? ⇒ Revue parapluie
 ~ Quelle revue a pour matériau d’autres revues systématiques ?
 ~ Titre : « an umbrella review ». Que contient-elle ?
 - Revue de portée / Revue de cas / Revue de presse
+~ Synthèse de synthèses, un étage au-dessus de la méta-analyse : quel nom ?
 
 @ r61-v71-lca-257
 = Sujet nouveau et flou, inventaire des études existantes : quel type de revue ? ⇒ Revue de portée
 ~ Quelle revue dresse la carte des connaissances ?
 ~ Titre : « a scoping review ». Quel type de travail ?
 - Revue de pairs / Revue systématique vivante / Revue critique d’un article
+~ Avant de poser une question précise, on recense ce qui existe : quel type de revue ?
 
 @ r61-v71-lca-258
 = Traitements du Covid-19 : quelle revue était actualisée chaque semaine ? ⇒ Revue systématique vivante
 ~ Quelle revue intègre chaque nouvel essai dès sa parution ?
 ~ Site d’une équipe : « dernière mise à jour hier, 214 essais inclus » : quelle revue ?
 - Revue scolaire / Revue historique / Revue rapide
+~ Synthèse remise à jour à chaque nouvelle publication : comment la nomme-t-on ?
 
 @ r61-v71-lca-259
 = Élevé, modéré, faible, très faible : quelle méthode utilise ces niveaux ? ⇒ GRADE
 ~ Quelle méthode note la certitude des preuves en quatre niveaux ?
 ~ Tableau « certainty of evidence: low » dans une recommandation : quelle méthode ?
 - STARD / CARE / STROBE
+~ Quel système de cotation classe la confiance dans les preuves d’une recommandation ?
 
 @ r61-v71-lca-260
 = Presque tous les patients informés diraient oui : quelle force de recommandation ? ⇒ Forte
 ~ Quelle force donner quand le bénéfice dépasse clairement les risques ?
 ~ Vaccin efficace, presque sans risque, bon marché : quelle force de recommandation ?
 - Optionnelle / Provisoire / Négative
+~ « Nous recommandons », sans condition : quelle force ces mots traduisent-ils ?
 
 @ r61-v71-lca-261
 = Bénéfices et risques proches, choix selon les valeurs du patient : quelle recommandation ? ⇒ Conditionnelle
 ~ Quelle force de recommandation appelle une décision partagée ?
 ~ Dépistage de la prostate à 60 ans, avis partagés : quelle force attendre ?
 - Absolue / Systématique / Réglementaire
+~ « Nous suggérons » : quelle force ces mots traduisent-ils ?
 
 @ r61-v71-lca-262
 = Dépression mesurée par trois échelles selon les essais : quelle mesure commune ? ⇒ Différence moyenne standardisée
 ~ Quelle mesure permet de combiner des échelles différentes ?
 ~ Douleur cotée sur 10, sur 100 ou en cinq mots : comment combiner ?
 - Médiane des médianes / Hazard ratio / Moyenne géométrique
+~ Qualité de vie cotée autrement dans chaque essai : quel indicateur sans unité ?
 
 @ r61-v71-lca-263
 = Deux anticoagulants chacun comparé à la warfarine : quelle méta-analyse les compare ? ⇒ Méta-analyse en réseau
 ~ Quelle méta-analyse compare des traitements jamais opposés ?
 ~ A contre placebo, B contre placebo, jamais A contre B : quelle méta-analyse ?
 - Méta-analyse sur un seul essai / Analyse de médiation / Méta-analyse d’animaux
+~ Quinze antidépresseurs classés entre eux, peu d’essais face à face : quelle méthode ?
 
 @ r61-v71-lca-264
 = Risque de 5 % contre 3 % : combien de patients à traiter ? ⇒ 50
@@ -5225,12 +5270,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un point de réduction absolue : combien traiter pour éviter un événement ?
 ~ Risque de 6 % ramené à 5 % : quel NNT ?
 - 1 / 17 / 1 000
+~ Infarctus chez 3 % des témoins et 2 % des traités : quel NNT ?
 
 @ r61-v71-lca-267
 = NNT de 20 : quelle précision change toute sa portée ? ⇒ La durée de suivi
 ~ Quelle précision doit accompagner tout nombre de sujets à traiter ?
 ~ Deux NNT de 30, à six mois et à cinq ans : quel élément les sépare ?
 - La couleur du comprimé / La revue / Le statisticien
+~ « Il faut en traiter 40 », dit la publicité : quelle précision exiger aussitôt ?
 
 @ r61-v71-lca-268
 = Cohorte bien menée : pourquoi écrire « associé à » et non « provoque » ? ⇒ Confusion résiduelle possible
@@ -5244,18 +5291,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Bénéfice grave et fréquent, risque bénin et rare : quelle balance ?
 ~ 20 décès évités pour un seul malaise passager : quelle balance ?
 - Neutre / Inversée / Négligeable
+~ AVC évités par dizaines, au prix de quelques nausées : comment juger le rapport ?
 
 @ r61-v71-lca-270
 = Même essai paru en 2018 et 2020 sous deux titres : quel danger en méta-analyse ? ⇒ Patients comptés deux fois
 ~ Pourquoi traquer les publications redondantes avant une méta-analyse ?
 ~ NCT identique dans deux articles « différents » : quel danger ?
 - Langue faussée / Erreur d’unité / Durée réduite
+~ Mêmes malades dans deux articles inclus : que fait la méta-analyse à tort ?
 
 @ r61-v71-lca-271
 = Revue limitée à PubMed et à l’anglais : quel biais ? ⇒ Biais de langue
 ~ Quel biais naît d’une sélection des seules publications anglophones ?
 ~ Essais chinois et allemands écartés sans être lus : quel biais ?
 - Biais de classement / Biais d’avance / Biais d’indication
+~ Critère d’inclusion : « articles en anglais seulement ». Quelle critique ?
 
 @ r61-v71-lca-272
 = Cas rares mais témoins faciles à trouver : jusqu’à combien par cas ? ⇒ 4
@@ -5899,6 +5949,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel calcul cherche un effet « petites études » dans une méta-analyse ?
 ~ Entonnoir vide en bas à gauche, quinze essais : quel test demander ?
 - Test de Shapiro / Test de McNemar / Test exact de Fisher
+~ Graphique en entonnoir bancal : quelle régression confirme l’impression de l’œil ?
 
 @ r61-v71-lca-364
 = Quelle méthode abaisse la certitude pour imprécision ou incohérence ? ⇒ GRADE
@@ -5919,6 +5970,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ A contre placebo, B contre placebo : que faut-il pour comparer A et B ?
 ~ Deux anticorps testés chacun contre méthotrexate : par quoi les relie-t-on ?
 - Un prix identique / Un même éditeur / Un protocole secret
+~ Comparaison indirecte de deux statines : quel élément partagé exige-t-elle ?
 
 @ r61-v71-lca-367
 = Quel équivalent du NNT s’applique à une campagne de mammographies ? ⇒ Nombre de sujets à dépister
@@ -5932,18 +5984,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle méthode montre l’effet se préciser essai après essai ?
 ~ Le losange cesse de croiser 1 au huitième essai, en 1977 : quelle méthode ?
 - Analyse de sensibilité / Analyse multivariée / Analyse par grappes
+~ Losange recalculé à chaque nouvel essai publié : comment s’appelle cette méthode ?
 
 @ r61-v71-lca-369
 = Quel outil juge la solidité d’un p à 0,04 ? ⇒ Indice de fragilité
 ~ Combien de patients feraient basculer un essai positif : quel outil le dit ?
 ~ Essai positif, 3 événements d’écart, 20 perdus de vue : que calculer ?
 - Indice de masse / Test de Student / Rapport de cotes
+~ Un seul décès de plus et l’essai n’est plus significatif : quel outil le montre ?
 
 @ r61-v71-lca-370
 = « SMD » dans un forest plot : de quelle mesure s’agit-il ? ⇒ Différence moyenne standardisée
 ~ Échelles de douleur variées selon les essais : quelle mesure les réunit ?
 ~ Forest plot sans unité, valeur de -0,5 : quelle mesure lit-on ?
 - Taux d’incidence / Coefficient de corrélation / Risque attribuable
+~ Essais aux questionnaires variés réunis sur un même graphique : quelle mesure d’effet ?
 
 @ r61-v71-lca-371
 = Preuves faibles et choix personnels : de quelle force est la recommandation ? ⇒ Conditionnelle
@@ -5957,6 +6012,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que laisse derrière lui un modèle multivarié bien construit ?
 ~ Vitamine D et mortalité, ajusté sur l’âge et le poids : quel doute demeure ?
 - Erreur de calcul / Effet plafond / Biais de mémorisation
+~ Cohorte de buveurs de thé, modèle à douze facteurs : quelle réserve garder ?
 
 @ r61-v71-lca-373
 = Quelle synthèse inventorie un sujet sans estimer d’effet global ? ⇒ Revue de portée

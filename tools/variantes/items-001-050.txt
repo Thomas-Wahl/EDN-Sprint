@@ -44,6 +44,7 @@
 = Régulation étatique de la profession médicale : éléments ? ⇒ Exercice conditionné par le diplôme ; Numerus apertus ; Code de la santé publique
 ~ Comment l’État encadre-t-il l’exercice des médecins ?
 ~ Quels outils de l’État régulent la profession médicale ?
+~ De la faculté au cabinet : comment l’État cadre-t-il le métier de médecin ?
 
 # --- item 3 ---
 
@@ -100,6 +101,7 @@
 = Raisonnement et description : appariez. ⇒ Appariement
 ~ Raisonner devant un malade : quel type, quelle démarche ?
 ~ Relie chaque façon de raisonner à son principe.
+~ Hypothèse précoce ou calcul de probabilité : relie chaque raisonnement à sa description.
 
 @ r61-rais-l-pc1
 = Personne de confiance : choix, accès et rôle, vrai ou faux ? ⇒ Évaluer
@@ -137,6 +139,7 @@
 = Décision médicale : éléments intégrés ? ⇒ Données de la science ; Expertise du médecin ; Préférences du patient ; Contraintes du contexte
 ~ Sur quoi repose une décision médicale ?
 ~ Que faut-il intégrer avant de décider d’un traitement ?
+~ Choisir un traitement avec un malade précis : quels éléments mettre dans la balance ?
 
 @ r61-rais-r-rec1
 = Recommandations de bonne pratique : vrai ou faux ? ⇒ Évaluer
@@ -169,6 +172,7 @@
 ~ Comment qualifie-t-on le raisonnement par reconnaissance de forme ?
 ~ Dermatologue qui nomme l’éruption en deux secondes : quel mode de pensée ?
 - Algorithmique / Statistique / Par élimination
+~ Vésicules en bande thoracique nommées sans réfléchir : quel type de raisonnement ?
 
 @ r61-v70-003-04
 = Médecin qui décide seul « pour le bien » du malade : quel modèle ? ⇒ Paternaliste
@@ -182,6 +186,7 @@
 ~ Quelle forme prend la désignation d’une personne de confiance ?
 ~ Patiente hospitalisée qui choisit sa sœur pour l’aider : quelle formalité ?
 - Par simple appel / Par arrêté / Par la mairie
+~ Mari choisi pour témoigner de ses volontés : comment rendre ce choix valable ?
 
 @ r61-v70-003-06
 = Logiciel qui aide au diagnostic : quelle certification est obligatoire ? ⇒ Marquage CE
@@ -392,6 +397,7 @@
 = Préparation cutanée et terrain avant chirurgie : mesures utiles ? ⇒ Tondeuse si dépilation ; Équilibre glycémique ; Sevrage tabagique
 ~ Avant une opération : comment réduire le risque infectieux ?
 ~ Que préparer chez l’opéré pour éviter une infection du site ?
+~ Veille d’une prothèse de genou : quelles précautions limitent l’infection ?
 
 @ r61-qs-mesures
 = Mesures associées aux précautions complémentaires ? ⇒ Chambre individuelle ; Signalisation dans le dossier ; Matériel dédié ; Information du service receveur
@@ -608,6 +614,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Peau sale avant une ponction : quelle étape d’abord ?
 ~ Quelle action mécanique et chimique enlève les salissures ?
 - Stérilisation / Friction alcoolique / Vaccination
+~ Genou plein de gravillons : que faire avant de badigeonner la peau ?
 
 @ r61-v70-004-02
 = Pince qui franchit la peau au bloc : quel traitement entre deux patients ? ⇒ Stérilisation
@@ -1100,6 +1107,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 = Devoirs du patient hospitalisé ? ⇒ Identité exacte ; Respect du personnel ; Interdiction de fumer ; Respect des autres patients
 ~ À l’hôpital, quelles obligations pour le patient ?
 ~ Que doit respecter un patient hospitalisé ?
+~ Livret d’accueil de l’hôpital, page des obligations : que lit le malade ?
 
 @ r61-droi-r-ref1
 = Refus de soins, patient et médecin : vrai ou faux ? ⇒ Évaluer
@@ -1119,12 +1127,14 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 = Droits collectifs des usagers : dispositifs ? ⇒ Représentants des usagers ; Action de groupe ; France Assos Santé
 ~ Comment les usagers défendent-ils leurs droits collectivement ?
 ~ Droits collectifs en santé : quels moyens existent ?
+~ Des patients unis pour peser sur les décisions : par quelles voies ?
 
 @ r61-droi-t-col2
 = Action de groupe en santé : objet ? ⇒ Dommages sériels d’un produit
 ~ À quoi sert une action de groupe en santé ?
 ~ Dans quel cas des patients peuvent-ils agir en justice ensemble ?
 - Erreur de facturation / Conflit avec un secrétariat médical
+~ Même prothèse défectueuse chez des centaines de femmes : que fait réparer l’action de groupe ?
 
 @ r61-droi-v-da
 = Directives anticipées : durée de validité ? ⇒ Illimitée
@@ -2205,6 +2215,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Parent âgé sale et amaigri malgré un aidant : quels signes de négligence ?
 ~ Quels signes physiques trahissent des soins non donnés ?
 - Cataracte / Bradycardie / Lentigos
+~ Mère de 88 ans laissée seule au lit chez son fils : quels signes chercher ?
 
 @ r61-v70-011-10
 = Maltraitance d’une personne âgée ou handicapée : quel numéro ? ⇒ 3977
@@ -2341,6 +2352,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Quel outil de dépistage explore la relation de couple et les violences ?
 ~ Quel auto-questionnaire oriente vers des violences conjugales ?
 - CAGE / GDS / PCL-5
+~ Huit questions sur les tensions du couple, à remplir seule : quel test ?
 
 @ r61-v70-011-31
 = Victime toujours menacée malgré une interdiction d’approcher : quel appareil lui confier ? ⇒ Téléphone grave danger
@@ -2707,6 +2719,7 @@ x Elle suppose une intention de nuire ⇄ Elle peut survenir sans intention de n
 ~ Consultations fréquentes, compagnon omniprésent qui parle pour elle : que suspecter ?
 ~ Conjoint qui refuse de quitter la consultation et répond à tout : hypothèse ?
 - Trouble de la personnalité dépendante / Trouble anxieux généralisé
+~ Quatrième visite pour maux de ventre, compagnon qui répond : que faut-il évoquer ?
 
 @ r61-vio-v-instit
 = Coucher imposé à 18 h en EHPAD faute de personnel ? ⇒ Violence institutionnelle
@@ -2842,6 +2855,7 @@ x Poser la question choque la plupart des femmes ⇄ La question est en généra
 = Victime de violences conjugales : rôle du médecin ? ⇒ Évaluer le danger ; Élaborer un scénario de protection ; Orienter vers une unité médico-judiciaire
 ~ Que doit faire le médecin face à une victime de violences conjugales ?
 ~ Violences conjugales révélées en consultation : actions adaptées du médecin ?
+~ Elle avoue enfin que son mari la frappe : que faire avant qu’elle reparte ?
 
 @ r61-vio-x-dp4
 = Signalement de violences conjugales par le médecin : vrai ou faux ? ⇒ Vrai
@@ -2856,6 +2870,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Effondrement scolaire récent chez un adolescent : que faut-il penser à rechercher ?
 ~ Décrochage scolaire brutal : quelle cause grave évoquer ?
 - Précocité intellectuelle / Allergie saisonnière
+~ De 15 à 6 de moyenne en un trimestre, collégienne mutique : que craindre ?
 
 # --- item 12 ---
 
@@ -4610,6 +4625,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Délire et menaces de mort envers autrui, soins refusés : quelle mesure demander ?
 ~ Trouble mental menaçant la sûreté d’autrui, refus de soins : quelle procédure ?
 - Placement en garde à vue sans suite médicale / Mise sous curatelle renforcée en urgence
+~ Il brandit un couteau, entend des ordres, refuse l’hôpital : quel mode de soins ?
 
 @ r61-sdc-w-def
 = Ordonnance de placement provisoire : définition ? ⇒ Mesure judiciaire de protection
@@ -4696,6 +4712,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Schizophrène stabilisé mais sans insight : quelle alternative à l’internement ?
 ~ Quel cadre impose un suivi ambulatoire après une hospitalisation contrainte ?
 - Curatelle médicale / Hospitalisation libre / Contention à domicile
+~ Sorti d’hospitalisation sous contrainte, injection mensuelle imposée : que permet ce cadre ?
 
 @ r61-v70-015-04
 = Péril imminent sans tiers : combien de certificats à l’admission ? ⇒ Un seul
@@ -6520,6 +6537,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Après une prééclampsie : risques à long terme ? ⇒ Hypertension chronique ; Maladie rénale chronique ; Événements cardiovasculaires
 ~ Des années après une prééclampsie : que surveiller ?
 ~ Antécédent de prééclampsie : quelles maladies guettent ?
+~ Prééclampsie à 28 ans : que prévenir à 50 ans ?
 
 @ r61-cg-u-fiev1
 = Femme enceinte fébrile, rupture des membranes, utérus douloureux : diagnostic ? ⇒ Chorioamniotite
@@ -6940,6 +6958,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ Utérus vide alors que l’hCG dépasse le seuil : que suspecter ?
 ~ hCG élevée sans sac intra-utérin visible : quelle orientation ?
 - Grossesse gémellaire / Kyste fonctionnel seul
+~ hCG à 3 000 UI/L et cavité utérine vide : quel diagnostic craindre ?
 
 @ r61-gu-n-hcg2
 = Grossesse de localisation indéterminée : hCG qui baisse à 48 h ? ⇒ Arrêt de grossesse
@@ -7337,12 +7356,14 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Utérus trop gros, hCG > 100 000 UI/L et image floconneuse : diagnostic ?
 ~ Quelle anomalie du trophoblaste donne des hCG excessives et des images en grappe ?
 - Grossesse triple / Fibrome sous-muqueux / Kyste dermoïde
+~ Vomissements sévères, métrorragies, utérus trop grand pour le terme : quel diagnostic ?
 
 @ r61-v70-025-12
 = Grossesse de localisation indéterminée, patiente stable : quand recontrôler les hCG ? ⇒ À 48 heures
 ~ Utérus vide, hCG à 400 UI/L, patiente stable : délai du prochain dosage ?
 ~ Quel intervalle entre deux dosages d’hCG quand la grossesse n’est pas localisée ?
 - À 24 jours / À un mois / À 3 heures
+~ Test positif, rien à l’échographie, aucune douleur : quand refaire la prise de sang ?
 
 @ r61-v70-025-13
 = Traitement chirurgical conservateur de la trompe dans la GEU : quel nom ? ⇒ Salpingotomie
@@ -8885,6 +8906,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Suites de couches normales : vrais énoncés ? ⇒ Utérus pelvien en 10 à 15 jours ; Montée laiteuse vers J3 ; Lochies pendant plusieurs semaines ; Baby blues transitoire
 ~ Que se passe-t-il dans les semaines après l’accouchement ?
 ~ Suites normales : que constate-t-on chez la mère ?
+~ Sage-femme à domicile, dixième jour : quelles constatations sont normales ?
 
 @ r61-acch-b-ppi1
 = Post-partum immédiat : durée de surveillance en salle de naissance ? ⇒ 2 heures
@@ -9096,6 +9118,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Associe chaque anomalie à sa méthode de dépistage ⇒ Luxation de hanche : Barlow et Ortolani
 ~ Dépistage néonatal : relie chaque anomalie au moyen de la trouver.
 ~ Quel examen dépiste quoi chez le nouveau-né ?
+~ Hanches, yeux, cœur et teint du nouveau-né : relie chaque anomalie à son dépistage.
 
 @ r61-nn-b3-dep1
 = Examen du nouveau-né : anomalies dépistées cliniquement ? ⇒ Fente palatine ; Cryptorchidie ; Cataracte congénitale
@@ -9178,6 +9201,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Indications d’une échographie de hanche à 1 mois ? ⇒ Présentation du siège ; Antécédent familial au premier degré ; Examen clinique douteux
 ~ Quels nourrissons doivent avoir une échographie des hanches ?
 ~ Luxation congénitale de hanche : qui échographier à 1 mois ?
+~ Fille dont la mère a porté un harnais bébé : quels critères font prescrire l’échographie ?
 
 @ r61-nn-j-risq3
 = Nouveau-né à terme : délai au-delà duquel l’absence de méconium alerte ? ⇒ 48 heures
@@ -10657,12 +10681,14 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Allaiter protège d’une grossesse : jusqu’à quel âge du bébé ?
 ~ MAMA : au bout de combien de temps ne plus compter dessus ?
 - 18 mois / 1 mois
+~ Allaitement exclusif, pas de règles : à quel âge du bébé la protection cesse-t-elle ?
 
 @ r61-ctr-d-ster1
 = Vasectomie : contrôle avant de considérer la contraception efficace ? ⇒ Spermogramme à 3 mois
 ~ Opéré d’une vasectomie : comment savoir qu’elle marche ?
 ~ Quel contrôle confirme l’absence de spermatozoïdes ?
 - Test de Hühner / Dosage de la FSH
+~ Canaux déférents sectionnés hier : quel examen autorise à abandonner le préservatif ?
 
 @ r61-ctr-d-ster2
 = Stérilisation contraceptive : vrai ou faux ? ⇒ Loi de 2001
@@ -11243,6 +11269,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Quelle précaution de fertilité offrir à un homme qui veut une vasectomie ?
 ~ Homme demandant une vasectomie : quel recueil préalable proposer ?
 - Greffe de testicule / Vitamine E / Caryotype
+~ Vasectomie à 32 ans, sans enfant : que lui proposer de mettre à l’abri ?
 
 @ r61-v70-036-15
 = Méningiome découvert : quelle contraception arrêter ? ⇒ Progestative
@@ -11786,11 +11813,13 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Douleur pelvienne aiguë : éléments clés de l’interrogatoire ? ⇒ Date des dernières règles ; Facteur déclenchant ; Caractéristiques de la douleur
 ~ Femme au ventre douloureux : quelles questions poser ?
 ~ Mal pelvien récent : que demander à la patiente ?
+~ Urgences gynécologiques, bas-ventre douloureux : que demander avant d’examiner ?
 
 @ r61-algp-c-cli4
 = Torsion d’annexe : arguments cliniques ? ⇒ Début brutal ; Effort déclenchant ; Nausées et vomissements
 ~ Ovaire tordu : qu’est-ce qui le fait suspecter ?
 ~ Quels éléments plaident pour une torsion de l’ovaire ?
+~ Coup de poignard dans la fosse iliaque pendant le sport : quels arguments pour l’annexe ?
 
 @ r61-algp-c3-nong1
 = Douleurs pelviennes chroniques : causes non gynécologiques ? ⇒ Syndrome de l’intestin irritable ; Cystite interstitielle ; Névralgie pudendale
@@ -15985,6 +16014,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Nourrisson de 5 mois : quel acquis moteur permet la cuillère ?
 ~ Quel signe de maturité précède la diversification ?
 - Dit deux mots / Rampe / Saisit entre pouce et index
+~ Avant la première cuillère de purée : que doit savoir faire le bébé ?
 
 @ r61-v70-048-08
 = Pourquoi introduire des acides gras à longue chaîne chez le nourrisson ? ⇒ Développement cérébral
@@ -16060,6 +16090,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Bébé de 5 mois qui commence les légumes : quel rythme de nouveautés ?
 ~ Quelle règle permet de repérer un aliment mal toléré ?
 - Quatre / Dix / Sept
+~ Carotte lundi, puis panais ou fraise : combien de nouveautés à la fois ?
 
 @ r61-v70-048-20
 = Enfant de 2 à 3 ans qui refuse tout mets inconnu : quel phénomène ? ⇒ Néophobie alimentaire
@@ -18287,6 +18318,7 @@ x La codéine est sûre ⇄ La codéine est à éviter
 ~ Koplik et grossesse : vrai ou faux ?
 + Une pneumonie maternelle est à craindre ⇄ Une surdité fœtale est à craindre
 + Une prématurité est possible ⇄ Une macrosomie est possible
+~ Virus de la rougeole et femme enceinte : prévenir et reconnaître, vrai ou faux ?
 
 @ r61-rfoet-j3-rub1
 = Femme enceinte non immunisée exposée à la rougeole : vrai ou faux ? ⇒ Vrai/Faux
@@ -18294,6 +18326,7 @@ x La codéine est sûre ⇄ La codéine est à éviter
 ~ Rougeole dans l’entourage d’une femme enceinte : vrai ou faux ?
 + Une IgG présente rassure ⇄ Une IgG présente impose l’isolement
 + La déclaration est obligatoire ⇄ La déclaration est facultative
+~ Crèche touchée par la rougeole, employée enceinte non vaccinée : vrai ou faux ?
 
 @ r61-rfoet-j3-toxo1
 = Femme enceinte séronégative pour la toxoplasmose : vrai ou faux ? ⇒ Vrai/Faux
@@ -18309,6 +18342,7 @@ x La codéine est sûre ⇄ La codéine est à éviter
 ~ Se protéger de la rougeole avant et pendant la grossesse : vrai ou faux ?
 + Une contraception d’un mois suit le vaccin ⇄ Une contraception d’un an suit le vaccin
 + L’entourage est vacciné ⇄ L’entourage reçoit de l’aciclovir
+~ Vaccin, contage et nouveau-né : la rougeole côté prévention, vrai ou faux ?
 
 @ r61-rfoet-x2-tox1
 = Femme enceinte non immunisée contre la toxoplasmose : vrai ou faux ? ⇒ Vrai/Faux
@@ -18483,6 +18517,7 @@ x Le baby blues dure un mois ⇄ Le baby blues dure moins de 2 semaines
 ~ Infection pulmonaire nosocomiale : vrai ou faux ?
 x Le décubitus à plat la prévient ⇄ La tête surélevée la prévient
 x Le pneumocoque domine après 3 semaines ⇄ Les bacilles à Gram négatif dominent après 5 jours
+~ Pneumopathie nosocomiale, définition et preuves : quelles affirmations sont exactes ?
 
 @ r61-cg-t-map1
 = MAP : vrai ou faux ? ⇒ Évaluer
@@ -18490,6 +18525,7 @@ x Le pneumocoque domine après 3 semaines ⇄ Les bacilles à Gram négatif domi
 ~ Risque d’accoucher à 29 SA : vrai ou faux ?
 x Un col long de 35 mm l’affirme ⇄ Un col < 25 mm l’appuie
 x La tocolyse dure 2 semaines ⇄ La tocolyse dure 48 heures
+~ Col qui se raccourcit à 30 SA, contractions : quelles affirmations sont exactes ?
 
 @ r61-rfoet-i-rou1
 = Rougeole pendant la grossesse : vrai ou faux ? ⇒ Évaluer
@@ -18497,6 +18533,7 @@ x La tocolyse dure 2 semaines ⇄ La tocolyse dure 48 heures
 ~ Rougeole maternelle, conséquences : vrai ou faux ?
 x Le nouveau-né en reste indemne ⇄ Le nouveau-né peut avoir une forme grave
 x Un avortement tardif est exclu ⇄ Une mort fœtale est possible
+~ Fièvre, Koplik et ventre rond : quelles affirmations sur la rougeole sont exactes ?
 
 @ r61-qs-l-tra2
 = Principe de transparence : vrai ou faux ? ⇒ Évaluer
@@ -18504,6 +18541,7 @@ x Un avortement tardif est exclu ⇄ Une mort fœtale est possible
 ~ Informer ouvertement les usagers : vrai ou faux ?
 x Le site QualiScope est réservé aux médecins ⇄ Le site QualiScope est ouvert à tous
 x Les avantages versés par l’industrie restent secrets ⇄ Les avantages versés par l’industrie sont publiés
+~ Transparence due à l’usager : quelles affirmations sont exactes ?
 
 @ r61-valp-l-nor1
 = Normes et valeurs professionnelles : vrai ou faux ? ⇒ Évaluer
@@ -18511,6 +18549,7 @@ x Les avantages versés par l’industrie restent secrets ⇄ Les avantages vers
 ~ Se conduire en professionnel : vrai ou faux ?
 x Les valeurs sont écrites dans la loi ⇄ Les valeurs sont des idéaux
 x La rentabilité est une valeur du soin ⇄ L’altruisme est une valeur du soin
+~ Règle écrite ou qualité morale du soignant : vrai ou faux ?
 
 @ r61-ivg-a-cpl1
 = Complications de l’IVG : vrai ou faux ? ⇒ Évaluer
@@ -18518,6 +18557,7 @@ x La rentabilité est une valeur du soin ⇄ L’altruisme est une valeur du soi
 ~ Suites d’une IVG : vrai ou faux ?
 x Un risque de cancer du sein existe ⇄ Un risque hémorragique existe
 x Le contrôle est inutile ⇄ Un contrôle se fait vers le 15e jour
+~ « Pourrai-je encore avoir des enfants ? », après une IVG : vrai ou faux ?
 
 @ r61-cg-t-hta2
 = Suivi après HTA gravidique : vrai ou faux ? ⇒ Évaluer
@@ -18525,6 +18565,7 @@ x Le contrôle est inutile ⇄ Un contrôle se fait vers le 15e jour
 ~ Mère hypertendue, l’avenir : vrai ou faux ?
 x Le risque cardiovasculaire est normal ⇄ Le risque cardiovasculaire est augmenté
 x La tension se contrôle après 5 ans ⇄ La tension se contrôle à 3 mois
+~ Tension montée pendant la grossesse, et ensuite ? Vrai ou faux ?
 
 @ r61-suiv-j3-cert1
 = Certificats de santé obligatoires de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -20064,6 +20105,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Enceinte, non vaccinée, rougeole côtoyée il y a 3 jours : que faire ?
 ~ Contage de rougeole pendant la grossesse : quelle protection ?
 - Ribavirine préventive / Vitamine A seule / Vaccin ROR après 6 jours
+~ Enceinte de 20 SA, neveu rougeoleux dimanche, sérologie négative : quel geste mercredi ?
 
 @ r61-suiv-o-cer1
 = Examens donnant lieu à un certificat de santé obligatoire ? ⇒ 8e jour, 9e mois, 24e mois
@@ -20172,36 +20214,42 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Expert sollicité par la HAS : quel document doit-il remplir ?
 ~ Comment rend-on visibles les conflits d’intérêts d’un expert ?
 - Attestation d’assurance / Charte de laïcité / Bulletin de casier judiciaire
+~ Expert payé par un laboratoire : par quel document le sait-on ?
 
 @ r61-qs-l-iso1
 = Antibioprophylaxie : moment d’injection ? ⇒ 30 à 60 min avant l’incision
 ~ Antibioprophylaxie : quand piquer avant l’incision ?
 ~ Prévenir l’infection du site opératoire : à quel moment donner l’antibiotique ?
 - Six heures avant l’incision / Deux heures après l’incision / Le lendemain matin
+~ Céfazoline et prothèse de hanche : à quel moment l’injecter ?
 
 @ r61-qs-l-tra1
 = Résultats qualité des établissements : site public ? ⇒ Qualiscope
 ~ Où comparer la qualité des hôpitaux ?
 ~ Quel site de la HAS affiche les résultats des établissements ?
 - Légifrance / Santé publique France / Annuaire de l’Ordre
+~ Patient qui hésite entre deux cliniques : quel site officiel lui montrer ?
 
 @ r61-suiv-o-han1
 = Échographie de hanche du nourrisson : quand ? ⇒ Vers 4-6 semaines si facteur de risque
 ~ Bébé né en siège : quand faire l’échographie de hanches ?
 ~ Dépister une luxation de hanche : à quel âge l’échographie ?
 - Vers 6 mois chez tous / Avant la sortie de maternité / Vers 1 an si boiterie
+~ Grand-mère opérée d’une luxation, nouveau-née : quand programmer l’échographie des hanches ?
 
 @ r61-algp-c-cli2
 = Douleur à la mobilisation utérine : orientation ? ⇒ Infection génitale haute
 ~ Toucher vaginal : bouger l’utérus fait très mal. Que penser ?
 ~ Fièvre et utérus douloureux à la mobilisation : quel diagnostic ?
 - Colique néphrétique / Constipation / Adénomyose sans fièvre
+~ Leucorrhées, 38,7 °C, col très sensible au toucher : quel diagnostic ?
 
 @ r61-algp-z2-tor1
 = Suspicion de torsion d’annexe, Doppler normal : conclusion ? ⇒ N’élimine pas la torsion
 ~ Flux ovarien normal au Doppler : peut-on écarter une torsion ?
 ~ Torsion suspectée mais Doppler rassurant : que conclure ?
 - Affirme un kyste fonctionnel / Autorise un suivi à un mois / Prouve une salpingite
+~ Kyste de 8 cm, douleur brutale, Doppler conservé : faut-il se rassurer ?
 
 @ r61-suiv-d3-fdi1
 = Numérotation FDI : quadrants des dents temporaires ? ⇒ 5 à 8
@@ -21198,11 +21246,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Événements indésirables graves liés aux soins : trois grandes causes ? ⇒ Médicaments ; Actes invasifs ; Infections associées aux soins
 ~ À quoi sont dus la plupart des EIG ?
 ~ Accidents graves de soins : quels trois domaines ?
+~ Accidents graves à l’hôpital : quelles origines principales citer dans un rapport ?
 
 @ r61-qs-trois-causes
 = Trois grandes causes d’EIG liés aux soins (ENEIS) ? ⇒ Actes invasifs et chirurgie ; Produits de santé ; Infections associées aux soins
 ~ ENEIS : quelles sont les principales sources d’EIG ?
 ~ Quels trois domaines génèrent les événements graves de soins ?
+~ Enquête nationale ENEIS : quels types de soins concentrent les accidents graves ?
 
 @ lot-044-09
 = Complications des kystes ovariens ? ⇒ Torsion d’annexe ; Hémorragie intrakystique ; Rupture ; Compression vésicale
@@ -21368,6 +21418,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = IVG : prévenir une récidive ? ⇒ Contraception efficace dès l’IVG ; Repérage des violences ; Dépistage des IST
 ~ Après une IVG, comment éviter une nouvelle grossesse non voulue ?
 ~ Consultation d’IVG : quelles actions de prévention ?
+~ Deuxième IVG en un an : que mettre en place avant la sortie ?
 
 @ r61-qs-ilc-diag
 = Critères de bactériémie liée au cathéter veineux central ? ⇒ Culture du cathéter ≥ 10³ UFC/mL au même germe ; Délai différentiel de positivité ≥ 2 heures ; Pus à l’émergence au même germe
@@ -22309,11 +22360,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Transparence en qualité des soins : vrai ou faux ? ⇒ Résultats publics, information du patient
 ~ Rendre publics les résultats d’un hôpital : vrai ou faux ?
 ~ Transparence envers les patients : vrai ou faux ?
+~ La transparence dans un hôpital : quelles affirmations sont exactes ?
 
 @ lot-002-04
 = Vrai ou faux sur l’organisation de la profession médicale ? ⇒ Inscription à l’Ordre obligatoire pour exercer
 ~ Ordre des médecins et syndicats : vrai ou faux ?
 ~ Qui encadre la profession médicale ? Vrai ou faux ?
+~ L’Ordre et la représentation des médecins en France : quelles affirmations sont exactes ?
 
 @ lot-038-03
 = Fertilité des couples en population générale : vrai ou faux ? ⇒ Environ 85 % de grossesses en 1 an
@@ -22857,11 +22910,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque principe de sécurité sanitaire à sa traduction. ⇒ Évaluation, précaution, indépendance, transparence
 ~ Évaluation, précaution, indépendance, transparence : en pratique ?
 ~ Relie chaque principe sanitaire à son geste concret.
+~ Quatre principes de la sécurité sanitaire : que fait-on concrètement pour chacun ?
 
 @ r61-suiv-lch-img
 = Associe chaque situation à l’imagerie adaptée ⇒ Facteur de risque : échographie à 1 mois
 ~ Hanche du nourrisson : quelle imagerie, et quand ?
 ~ Relie chaque suspicion de luxation à l’examen adapté.
+~ Nourrisson de 1 mois ou de 5 mois, hanche douteuse : relie situation et imagerie.
 
 @ r61-qs-iso-diag
 = Associe chaque type d’ISO à sa définition. ⇒ Superficielle, profonde, organe ou espace
@@ -23590,6 +23645,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Norme ou valeur professionnelle ? ⇒ Secret médical codifié : norme
 ~ Médecin : est-ce une norme ou une valeur ?
 ~ Trie ces repères du soin : normes ou valeurs professionnelles.
+~ Le code l’impose ou la conscience l’inspire : classe ces repères du médecin.
 
 @ lot-031-16
 = Contraception possible ou à éviter dans les 6 semaines du post-partum ? ⇒ Œstroprogestatif : à éviter
@@ -26666,6 +26722,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle carence menace si la diversification tarde ?
 ~ Neuf mois, allaité, refuse tout solide, pâle : quelle carence ?
 - Vitamine C / Iode / Potassium
+~ Lait maternel exclusif à 8 mois : quelle réserve s’épuise ?
 
 @ r61-v71-048-03
 = Pourquoi n’ajoute-t-on pas de sel dans la purée d’un bébé ? ⇒ Reins immatures
@@ -26679,6 +26736,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle quantité de lait au minimum pour un bébé de dix mois ?
 ~ Dix mois, trois purées et un seul biberon de 180 mL : quelle quantité viser ?
 - 80 mL / 220 mL / 3 L
+~ Bébé de 9 mois qui adore les purées : quel volume de lait conserver ?
 
 @ r61-v71-048-05
 = Quel nutriment ne restreint-on pas avant trois ans ? ⇒ Lipides
@@ -26833,6 +26891,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle étape précède l’antisepsie d’une peau sale ?
 ~ Genou écorché dans un champ, gravier visible : quelle étape d’abord ?
 - Anesthésie / Vaccination / Pansement gras
+~ Savon puis rinçage sur une coupure terreuse : comment nomme-t-on ce temps ?
 
 @ r61-v71-007-03
 = Quelle étape exige la loi quand la vie est en jeu et le soin refusé ? ⇒ Réitérer son refus
@@ -27052,12 +27111,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle prolifération du placenta fait vomir et saigner au premier trimestre ?
 ~ 9 SA, utérus à l’ombilic, hCG à 400 000 : quel diagnostic ?
 - Placenta prævia / Fibrome / Hydramnios
+~ Aspiration à 10 SA, grappes translucides dans le bocal : quel diagnostic ?
 
 @ r61-v71-025-08
 = Quel tissu de l’œuf formera le placenta ? ⇒ Trophoblaste
 ~ D’où vient l’hormone que détecte un test de grossesse ?
 ~ Choriocarcinome après un accouchement : de quel tissu naît-il ?
 - Amnios / Ovaire / Notochorde
+~ Quel tissu fœtal envahit l’endomètre lors de la nidation ?
 
 @ r61-v71-025-09
 = Comment appelle-t-on l’ablation d’une trompe ? ⇒ Salpingectomie
@@ -27090,24 +27151,28 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel événement précède souvent un féminicide ?
 ~ Elle a trouvé un appartement et part lundi : pourquoi ce moment est-il risqué ?
 - Déménagement commun / Naissance d’un neveu / Changement d’emploi
+~ Conjoint violent : quelle étape de la rupture multiplie le risque de meurtre ?
 
 @ r61-v71-013-07
 = Enfant qui assiste aux coups entre ses parents : quel est son statut ? ⇒ Victime
 ~ Comment la loi considère-t-elle l’enfant du couple violent ?
 ~ Garçon de 6 ans, énurésie, père violent avec la mère : quel statut lui donner ?
 - Tuteur / Mineur émancipé / Auteur
+~ Fillette cachée derrière la porte pendant les coups : simple témoin, selon la loi ?
 
 @ r61-v71-013-08
 = Quel comportement du conjoint alerte pendant une consultation ? ⇒ Refuse de la laisser seule
 ~ Que fait souvent un mari violent au cabinet ?
 ~ Ecchymoses, il parle pour elle et reste pendant l’examen : quel signe d’alerte ?
 - Arrive en retard / Prend des notes / Demande un certificat
+~ Femme au bras bleu, mari collé à sa chaise : quelle attitude est suspecte ?
 
 @ r61-v71-013-09
 = Pendant quelle période les violences conjugales débutent-elles ou s’aggravent-elles souvent ? ⇒ Grossesse
 ~ Quelle période de la vie d’une femme augmente ce risque ?
 ~ Test positif, première gifle, elle n’ose rien dire : quelle période à risque ?
 - Reprise d’études / Vacances / Deuil
+~ Sept consultations obligatoires en neuf mois : quelle période pour dépister les violences ?
 
 @ r61-v71-023-15
 = Remplir le formulaire « vie maternité » : quel intérêt pour la femme ? ⇒ Ouverture des droits
@@ -27141,6 +27206,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel but poursuit la sécurité du patient ?
 ~ Erreur de seringue rattrapée, réunion d’équipe : que cherche-t-on ?
 - Sanctionner l’infirmier / Informer la presse / Recruter un médecin
+~ Équipe qui analyse ses décès et ses presque-accidents : dans quel but ?
 
 @ r61-v71-004-15
 = Accident selon Reason : que laisse passer chaque tranche trouée ? ⇒ Défenses défaillantes
@@ -27250,6 +27316,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel gaz donne au cadavre une teinte carmin ?
 ~ Poêle à bois, deux corps à la peau vermeille, chat mort : quel gaz ?
 - Argon / Ammoniac / Protoxyde d’azote
+~ Chaudière mal réglée, cadavre au teint rose vif : quelle intoxication ?
 
 @ r61-v71-012-14
 = Quelle date demander à la victime pour interpréter une trace d’ADN étranger ? ⇒ Date du dernier rapport consenti
@@ -28114,6 +28181,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle autorisation protège une personne vulnérable contre une stérilisation imposée ?
 ~ Déficience intellectuelle, famille demandant une contraception définitive : qui tranche ?
 - Vote de la famille / Accord du médecin traitant / Accord de la mairie
+~ Femme protégée par la loi, ligature envisagée par ses parents : qui doit autoriser ?
 
 @ r61-v71-050-18
 = Garçon de 3 ans, bille liquidienne au-dessus d’un testicule normal : quelle lésion ? ⇒ Kyste du cordon
@@ -28373,6 +28441,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle atteinte d’organe fait hospitaliser une grippe pendant la grossesse ?
 ~ 30 SA, vésicules depuis trois jours, toux et désaturation : quelle complication ?
 - Arthrite / Néphrite / Thyroïdite
+~ Varicelle à 32 SA chez une fumeuse qui s’essouffle : que montre la radio ?
 
 @ r61-v71-038-06
 = Azoospermie obstructive congénitale : quelle maladie héréditaire ? ⇒ Mucoviscidose

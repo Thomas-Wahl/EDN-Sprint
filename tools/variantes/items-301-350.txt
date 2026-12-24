@@ -4728,6 +4728,7 @@ x Une varicocèle récente à gauche est sans valeur ⇄ Une varicocèle récent
 = Rehaussement d’une masse rénale solide suspect au scanner (UH) ? ⇒ 15 à 20
 ~ Combien d’UH gagne au moins une masse rénale suspecte après injection ?
 ~ Scanner du rein : à partir de quelle hausse de densité parler de prise de contraste ?
+~ Densité avant puis après injection d’une masse du rein : quel écart est suspect ?
 
 @ r61-rein-x-ex7
 = Bilan d’une tumeur du rein : vrai ou faux ? ⇒ Vrai
@@ -4742,6 +4743,7 @@ x Le scanner du thorax est inutile ⇄ Le scanner du thorax cherche des métasta
 ~ Fumeur aux urines rouges : quel examen des urines recherche des cellules tumorales ?
 ~ Tumeur de vessie suspectée : quel test urinaire compléter à la cystoscopie ?
 - Bandelette aux nitrites / pH urinaire
+~ Chimiste retraité, urines rouges, cystoscopie prévue : quel prélèvement urinaire associer ?
 
 @ r61-rein-y-cl1
 = Cancer du rein : signes évoquant une extension veineuse ? ⇒ Varicocèle gauche récente ; Œdèmes des membres inférieurs ; Circulation collatérale abdominale
@@ -4866,12 +4868,14 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Kyste rénal à paroi épaisse rehaussée : quel type justifie la chirurgie ?
 ~ Quel stade de Bosniak fait passer de la surveillance à l’exérèse ?
 - 0 / I / II
+~ Cloisons épaisses qui prennent le contraste dans un kyste : quel Bosniak mène au bloc ?
 
 @ r61-v70-311-16
 = Kyste rénal Bosniak IIF : quelle conduite ? ⇒ Surveiller par imagerie
 ~ Kyste avec cloisons fines nombreuses, classé IIF : que proposer ?
 ~ Que signifie le F de Bosniak IIF en pratique ?
 - Drainer / Emboliser / Biopsier chaque mois
+~ Bosniak IIF au compte rendu : que programmer pour ce patient sans symptôme ?
 
 @ r61-v70-311-17
 = Tumeur du rein : pourquoi doser la créatinine avant la chirurgie ? ⇒ Prévoir la fonction résiduelle
@@ -4892,30 +4896,35 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Sujet de 84 ans, tumeur rénale de 2 cm : quelle alternative à la chirurgie ?
 ~ Quelle technique détruit une petite tumeur du rein à travers la peau ?
 - Lithotritie / Hormonothérapie / Drainage
+~ Radiofréquence ou cryothérapie d’un nodule rénal : quelle famille de traitement ?
 
 @ r61-v70-311-20
 = Cancer du rein métastatique : quels traitements systémiques ? ⇒ Immunothérapie et antiangiogénique
 ~ Cancer rénal disséminé et chimiorésistant : que donner ?
 ~ Quelle association traite un cancer rénal à cellules claires métastatique ?
 - Hormonothérapie / Corticoïdes / Tamoxifène et LH-RH
+~ Métastases pulmonaires d’un carcinome à cellules claires : quelle combinaison en première ligne ?
 
 @ r61-v70-311-21
 = Thrombus cave d’un cancer rénal : quel examen précise sa limite haute ? ⇒ IRM
 ~ Bourgeon veineux jusqu’au foie : quel examen avant chirurgie ?
 ~ Comment repérer l’extrémité supérieure d’un thrombus cave tumoral ?
 - Cystoscopie / Radiographie du thorax / TEP cérébral
+~ Tumeur du rein qui pousse dans la veine cave : quelle imagerie avant d’opérer ?
 
 @ r61-v70-311-22
 = Cancer du rein : quand faire une imagerie cérébrale ? ⇒ Si signes neurologiques
 ~ Tumeur rénale localisée sans céphalée : quand scanner la tête ?
 ~ Quelle situation justifie une IRM cérébrale dans ce bilan ?
 - Après 40 ans / Au dépistage
+~ Masse du rein découverte par hasard : dans quel cas imager aussi le cerveau ?
 
 @ r61-v70-311-23
 = TEP au FDG et cancer du rein : quelle place dans le bilan initial ? ⇒ Aucune en routine
 ~ FDG peu fixé par ce cancer rénal : quelle place pour le TEP ?
 ~ Bilan d’un cancer rénal : que dire du TEP-scanner ?
 - Premier examen / Une fois par mois / Réservée aux enfants
+~ « Pourquoi pas de TEP, docteur ? », tumeur du rein découverte hier : quelle est sa place ?
 
 @ r61-v70-311-24
 = Kyste simple du rein : quel aspect derrière le kyste en échographie ? ⇒ Renforcement postérieur
@@ -7046,6 +7055,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ Anémie macrocytaire réfractaire : quel terrain d’âge ?
 ~ À quelle période de la vie surviennent les myélodysplasies ?
 - Avant 10 ans / À la naissance / À la puberté
+~ Cytopénies et blastes à 4 % : à quel âge rencontre-t-on ces malades ?
 
 @ r61-v70-316-03
 = Myélodysplasie : quel score guide le pronostic ? ⇒ IPSS-R
@@ -11354,11 +11364,13 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Éléments qui orientent vers l’arrêt de la réanimation ? ⇒ Asystolie persistante plus de 20 minutes ; Absence de cause réversible ; Directives anticipées refusant la réanimation
 ~ Massage cardiaque : quand accepter de s’arrêter ?
 ~ Arrêt cardiaque : qu’est-ce qui plaide pour ne plus continuer ?
+~ Massage prolongé sans retour du pouls : quels arguments pour cesser ?
 
 @ r61-acr-b-cau1
 = Causes réversibles d’arrêt cardiaque (4 H) ? ⇒ Hypoxie ; Hypovolémie ; Hypo-/hyperkaliémie ; Hypothermie
 ~ Arrêt cardiaque : que cachent les 4 H ?
 ~ Quelles causes en H peut-on corriger pendant le massage ?
+~ Massage en cours, tracé plat : quelles causes en H passer en revue ?
 
 @ r61-acr-b-cau2
 = ACR sur EP, thrombolyse faite : durée de RCP ? ⇒ 60 à 90 minutes
@@ -11371,6 +11383,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Arrêt dans la neige, corps à {22-27} °C : quel traitement de la cause ?
 ~ Noyé dans une eau glacée, cœur arrêté : que faut-il corriger ?
 - Dialyse / Antidote
+~ Alpiniste sous une avalanche, 25 °C, asystolie : que faire avant de le déclarer mort ?
 
 @ r61-acr-b3-ped1
 = RCP de l’enfant : fréquence des compressions ? ⇒ 100 à 120 par minute
@@ -11397,6 +11410,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Arrêt cardiaque : l’adrénaline se redonne tous les combien ?
 ~ Adrénaline 1 mg pendant un massage : quel rythme ?
 - Toutes les 10 secondes / 45 minutes
+~ Asystolie, première ampoule d’adrénaline à 10 h 04 : quand préparer la suivante ?
 
 @ r61-acr-e-hum1
 = Voie intra-osseuse chez l’adulte : site possible ? ⇒ Humérus proximal
@@ -12892,6 +12906,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Signes évoquant une lésion médullaire chez un traumatisé ? ⇒ Hypotension avec bradycardie ; Béance anale ; Priapisme ; Respiration abdominale
 ~ Traumatisé : quels signes disent que la moelle est touchée ?
 ~ Moelle épinière blessée : que voit-on à l’examen ?
+~ Plongeon en eau peu profonde : quels signes trahissent une atteinte de la moelle ?
 
 @ r61-mb-n2-tc1
 = Traumatisme crânien léger de l’adulte : indications de scanner ? ⇒ Anticoagulant ; Suspicion de fracture du crâne ; Vomissements répétés ; Amnésie > 30 min
@@ -13910,6 +13925,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 = Fracture du zygoma : signes cliniques ? ⇒ Hémorragie sous-conjonctivale externe ; Ecchymose vestibulaire supérieure ; Hypoesthésie sous-orbitaire ; Limitation de l’ouverture buccale
 ~ Pommette cassée : quels signes ?
 ~ Coup sur la joue : que voit-on si le zygoma cède ?
+~ Pommette aplatie après une bagarre : quels signes chercher ?
 
 @ r61-tf-urgences
 = Quelles urgences vitales rechercher d’emblée chez un traumatisé facial ? ⇒ Obstruction des voies aériennes ; Hémorragie abondante ; Lésion du rachis cervical
@@ -14270,6 +14286,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Fracture du zygoma : quelles attaches osseuses sont rompues ? ⇒ Suture fronto-zygomatique ; Arcade zygomatique ; Rebord orbitaire inférieur ; Grande aile du sphénoïde
 ~ Pommette cassée : où sont les traits ?
 ~ Zygoma fracturé : quelles jonctions cèdent ?
+~ Pommette enfoncée au scanner : à quels endroits l’os est-il désolidarisé ?
 
 @ r61-tfac-m-lef1
 = Associer fracture de Le Fort et trait ⇒ Associer
@@ -14722,12 +14739,14 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Bras qui se plient de façon stéréotypée à la douleur : quel score M ?
 ~ Décortication : combien de points moteurs ?
 - M1 / M6
+~ Coudes fléchis, poings serrés au pincement : quelle cotation motrice ?
 
 @ r61-coma-b-gcs2
 = Glasgow : extension stéréotypée (décérébration) ? ⇒ M2
 ~ Bras en extension et pronation à la douleur : quel score M ?
 ~ Décérébration : combien de points moteurs ?
 - M5 / M6
+~ Bras raides, poignets enroulés au pincement : quelle cotation motrice ?
 
 @ r61-coma-b-gcs3
 = Glasgow pédiatrique : seuil de coma ? ⇒ ≤ 8
@@ -15611,6 +15630,7 @@ x Le patient sort dès que les toxiques sont éliminés ⇄ Le patient voit un p
 = Intoxication grave : ordonne les premiers gestes symptomatiques. ⇒ Voies aériennes → ventilation → circulation → glycémie
 ~ Intoxiqué dans le coma : que fais-tu en premier, puis ensuite ?
 ~ Range les gestes devant une intoxication grave.
+~ Boîtes vides près du lit, malade gris qui ronfle : dans quel ordre agir ?
 
 @ r61-tox-v2-sympto-vf
 = Traitement symptomatique initial d’une intoxication : vrai ou faux ? ⇒ Priorité aux fonctions vitales
@@ -15763,6 +15783,7 @@ x On fait vomir à la maison ⇄ On ne fait pas vomir
 ~ Intoxiqué endormi mais qui respire : comment l’installer ?
 ~ En attendant le SAMU, quelle position pour un comateux ?
 - Assis penché en avant / À plat ventre
+~ Jeune ivre qui ne répond pas mais respire bien : comment le placer ?
 
 @ r61-tox-w-prev
 = Mesure la plus efficace pour prévenir les intoxications domestiques du jeune enfant ? ⇒ Ranger produits et médicaments en hauteur
@@ -16029,6 +16050,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ QRS à 140 ms après amitriptyline : que perfuser ?
 ~ Quel sel de sodium corrige l’effet stabilisant de membrane ?
 - Lidocaïne / Digoxine / Potassium
+~ Clomipramine en quantité, complexes larges, PAS à 75 : quelle perfusion ?
 
 @ r61-v70-337-16
 = Lavage gastrique : dans quel délai garde-t-il un intérêt ? ⇒ Moins d’une heure
@@ -16042,18 +16064,21 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Salicylates élevés : quelle modification du pH urinaire ?
 ~ Quel procédé piège le salicylate dans les urines ?
 - Restreindre l’eau / Bloquer la diurèse / Réchauffer
+~ Acouphènes et hyperventilation après deux boîtes d’aspirine : comment en hâter l’excrétion ?
 
 @ r61-v70-337-18
 = Intoxication volontaire peu grave : hospitaliser pour l’évaluation ? ⇒ Oui, même sans gravité somatique
 ~ Quelques comprimés avalés, examen normal : garder le patient ?
 ~ Suicidant stable sur le plan médical : une hospitalisation se justifie-t-elle ?
 - Non, un appel suffit / Oui, seulement après 60 ans / Non, s’il travaille
+~ « Il n’a pris que quatre comprimés, il peut rentrer » : faut-il le garder ?
 
 @ r61-v70-337-19
 = Après une tentative : quel élément du geste évoque une forte intentionnalité ? ⇒ Précautions pour ne pas être trouvé
 ~ Quel fait montre qu’un suicidant voulait vraiment mourir ?
 ~ Quel comportement signe la volonté réelle de mourir ?
 - Alcool associé / Dispute récente
+~ Chambre d’hôtel sous un faux nom, téléphone éteint : quel fait marque la détermination ?
 
 @ r61-v70-337-20
 = Suicidant qui refuse les soins avec risque imminent : quelle mesure ? ⇒ Hospitalisation sans consentement
@@ -16066,24 +16091,28 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Risque suicidaire : quel antécédent personnel pèse le plus ?
 ~ Quel élément du passé rechercher en premier chez un suicidant ?
 - Appendicectomie / Allergie / Chômage bref
+~ Parmi ses antécédents, lequel pèse le plus sur le risque de suicide ?
 
 @ r61-v70-337-22
 = Retour à domicile d’un suicidant : que faire des médicaments ? ⇒ En limiter l’accès
 ~ Sortie après intoxication volontaire : quelle consigne pour la pharmacie familiale ?
 ~ Quelle précaution sur les traitements au domicile d’un suicidant ?
 - En cacher l’existence / Prescrire trois mois / Changer de marque
+~ « Où rangez-vous les boîtes ? », demande-t-on à la mère d’un suicidant : dans quel but ?
 
 @ r61-v70-337-23
 = Suicidant : comment poser la question des idées de mort ? ⇒ Directement
 ~ Crainte d’inciter au suicide : de quelle façon aborder le sujet ?
 ~ Quelle manière d’interroger sur les idées suicidaires ?
 - En plaisantant / Par sous-entendus / Après un mois
+~ « Pensez-vous à vous tuer ? » : comment cette question est-elle posée ?
 
 @ r61-v70-337-24
 = Adolescent suicidant : où le prendre en charge au départ ? ⇒ À l’hôpital
 ~ Jeune de 15 ans, intoxication volontaire bénigne : quel lieu de soins ?
 ~ Quel lieu de prise en charge recommande-t-on après un geste d’adolescent ?
 - En maison d’arrêt / Chez un ami / En cure thermale
+~ Collégienne, dix comprimés de paracétamol, bilan normal : où passe-t-elle la nuit ?
 
 @ r61-v70-337-25
 = Intoxication au CO : quelle triade initiale ? ⇒ Céphalées, vertiges, nausées
@@ -18046,6 +18075,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Quels signes témoignent de la gravité d’un AVC ? ⇒ Troubles de la vigilance ; Score NIHSS élevé ; Déviation conjuguée du regard
 ~ AVC : quels signes font craindre une évolution grave ?
 ~ Devant un AVC, qu’est-ce qui alarme à l’examen ?
+~ Hémiplégie depuis une heure : quels éléments cliniques annoncent un pronostic sombre ?
 
 @ r61-avc-hemorragie
 = Première cause d’hémorragie intraparenchymateuse ? ⇒ Hypertension artérielle
@@ -18777,6 +18807,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ AVC du tronc cérébral : quel rythme respiratoire observe-t-on ?
 ~ Quelle respiration anormale fait craindre une lésion du tronc ?
 - Tachypnée d’effort / Bâillements isolés / Stridor
+~ Occlusion basilaire : comment le malade respire-t-il ?
 
 @ r61-v70-340-17
 = Foramen ovale perméable et AVC du sujet jeune : quel traitement discuter ? ⇒ Fermeture percutanée
@@ -19453,6 +19484,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Saignement sous-arachnoïdien, angioscanner négatif : que faire ?
 ~ Quel examen de référence trouve un petit anévrisme ?
 - TEP cérébrale / Fond d’œil / Écho-Doppler cervical
+~ Sang autour du tronc, premier scanner injecté sans anomalie : que demander ensuite ?
 
 @ r61-v70-341-03
 = Ponction lombaire après scanner normal : à quel délai du début pour la xanthochromie ? ⇒ 12 heures
@@ -20394,6 +20426,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Malaise au lever : durée du test debout ?
 ~ Recherche d’une chute tensionnelle : jusqu’à quand mesurer debout ?
 - 20 minutes / 1 heure / 5 secondes
+~ Tensiomètre au bras, patient qui se lève : jusqu’à quand le surveiller ?
 
 @ r61-v70-342-06
 = Malaise du diabétique : quelle glycémie définit l’hypoglycémie ? ⇒ < 0,70 g/L
@@ -21260,6 +21293,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Patient confus qui se lève sans cesse : quel accident prévenir ?
 ~ Quel accident menace une confusion agitée ?
 - Hypothermie / Surdité / Thrombose
+~ Il enjambe les barrières du lit la nuit : quel accident craindre en premier ?
 
 @ r61-v70-343-10
 = Forme hypoactive de confusion : quelle complication pulmonaire ? ⇒ Inhalation
@@ -21291,6 +21325,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Confusion variable : à quelle heure attendre l’agitation ?
 ~ Quel moment de la journée aggrave une confusion mixte ?
 - À midi / Au petit-déjeuner / Après la sieste
+~ Somnolent au déjeuner, déchaîné plus tard : quand renforcer la surveillance ?
 
 @ r61-v70-343-15
 = Confusion et ophtalmoplégie chez un dénutri : quelle urgence ? ⇒ Gayet-Wernicke
@@ -21678,6 +21713,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Ordonne la cascade physiopathologique de la pré-éclampsie. ⇒ Placentation anormale, ischémie, facteurs antiangiogéniques, atteinte endothéliale
 ~ Prééclampsie : dans quel ordre s’enchaînent les anomalies ?
 ~ Remets en ordre les mécanismes de la prééclampsie.
+~ Mécanismes de la prééclampsie, du placenta aux vaisseaux maternels : quel ordre ?
 
 @ r61-pe-prev-cx
 = Associe chaque mesure à la complication qu’elle prévient. ⇒ MgSO₄, antihypertenseur, corticoïdes, restriction des apports
@@ -22160,6 +22196,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Malaise du nourrisson : éléments de haut risque ? ⇒ Stimulation vigoureuse nécessaire ; Âge < 2 mois ; Épisodes répétés ; Lésion du frein de langue
 ~ Nourrisson après un malaise : qu’est-ce qui inquiète ?
 ~ Malaise d’un bébé : quels éléments classent à haut risque ?
+~ Bébé rétabli après un malaise, parents pressés de rentrer : quels éléments l’interdisent ?
 
 @ r61-mgn-t-prev1
 = Couchage sûr du nourrisson ? ⇒ Sur le dos ; Matelas ferme ; Chambre à 18-20 °C ; Lit à barreaux
@@ -22618,6 +22655,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Rétention aiguë d’urine chez la femme : causes ? ⇒ Sclérose en plaques ; Post-partum ; Masse pelvienne compressive
 ~ Femme qui n’urine plus : quelles causes ?
 ~ RAU féminine : à quoi penser ?
+~ Globe vésical chez une femme de 35 ans : quelles origines explorer ?
 
 @ r61-rau-g3-sond1
 = Drainage d’une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
@@ -26029,6 +26067,7 @@ x Le risque de myélome est de 20 % par an ⇄ Le risque de myélome est de 1 % 
 ~ Trauma crânien léger, quelle image ? Vrai ou faux ?
 x L’IRM est demandée d’emblée ⇄ L’IRM est réservée à une discordance
 x Un vomissement répété rassure ⇄ Un vomissement répété justifie un scanner
+~ Choc léger à la tête et choix de l’imagerie : quelles affirmations sont exactes ?
 
 @ r61-mb-w2-ima1
 = Imagerie des traumatismes des membres et du bassin : vrai ou faux ? ⇒ Vrai/Faux
@@ -26549,6 +26588,7 @@ x L’adulte de 30 ans est typique ⇄ Le sujet de 70 ans est typique
 ~ Fracture de jambe et douleur anormale : vrai ou faux ?
 x La glace et l’attente suffisent ⇄ Le plâtre est fendu d’emblée
 x Les nerfs résistent 24 heures ⇄ Les lésions sont irréversibles après 6 heures environ
+~ Syndrome des loges sous un plâtre : quelles affirmations sont exactes ?
 
 @ r61-mgn-s2-idt1
 = Identifier un malaise du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
@@ -26556,6 +26596,7 @@ x Les nerfs résistent 24 heures ⇄ Les lésions sont irréversibles après 6 h
 ~ Malaise d’un bébé de 6 semaines : vrai ou faux ?
 x Un âge de moins de 2 mois rassure ⇄ Un âge de moins de 2 mois est à risque
 x L’ECG est inutile ⇄ L’ECG est fait
+~ « Il est devenu tout mou dans mes bras » : quelles affirmations sont exactes ?
 
 @ r61-tf-j3-plan1
 = Fracture du plancher de l’orbite : vrai ou faux ? ⇒ Vrai/Faux
@@ -26563,6 +26604,7 @@ x L’ECG est inutile ⇄ L’ECG est fait
 ~ Coup de poing sur l’œil, lire le scanner : vrai ou faux ?
 + La forme en trappe est une urgence ⇄ La forme en trappe se surveille
 + Le mouchage est déconseillé ⇄ Le mouchage est conseillé
+~ Balle de tennis dans l’œil, diplopie : quelles affirmations sont exactes ?
 
 @ r61-tf-i3-mors1
 = Morsure de chien : obligations, vrai ou faux ? ⇒ Vrai/Faux
@@ -26570,6 +26612,7 @@ x L’ECG est inutile ⇄ L’ECG est fait
 ~ Après une morsure, démarches et rage : vrai ou faux ?
 + Le centre antirabique décide du vaccin ⇄ La gendarmerie décide du vaccin
 + Le tétanos est vérifié ⇄ La coqueluche est vérifiée
+~ Le berger allemand du voisin a mordu : que doit faire son maître ? Vrai ou faux ?
 
 @ r61-rau-n2-bil1
 = Bilan d’une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
@@ -27872,12 +27915,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Panaris : à quel signe sait-on que le pus est là ?
 ~ Doigt infecté qui empêche de dormir : que signifie ce symptôme ?
 - Chute de l’ongle / Fourmillements / Crevasse
+~ Bord de l’ongle infecté depuis quatre jours : quel symptôme fait opérer ?
 
 @ r61-pmol-y2-ph2
 = Panaris collecté : traitement ? ⇒ Excision chirurgicale
 ~ Panaris avec pus : que faire ?
 ~ Doigt pulsatile et insomniant : quel traitement ?
 - Pommade antibiotique seule / Infiltration de corticoïde / Attelle et repos
+~ Doigt qui bat au rythme du cœur, nuit blanche : que faire ce matin ?
 
 @ r61-etpo-u3-eva1
 = Programme d’éducation thérapeutique : objet de l’évaluation individuelle ? ⇒ Compétences acquises par le patient
@@ -27904,6 +27949,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Tumeur de vessie : quelle histologie domine ?
 ~ De quel tissu naissent la plupart des cancers de vessie ?
 - À petites cellules / Lymphome / Mélanome
+~ Résection de vessie chez un fumeur : quel compte rendu histologique attendre ?
 
 @ r61-iatr-c3-vinc1
 = Vincristine : erreur d’administration mortelle classique ? ⇒ Injection intrathécale
@@ -27924,6 +27970,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Polytraumatisé : où le conduire ?
 ~ Accident grave : quel établissement viser ?
 - Maison médicale de garde / Centre de rééducation / Hôpital de jour
+~ Chute de six mètres, Glasgow 9, SpO₂ à 88 % : où le SMUR le conduit-il ?
 
 @ r61-tf-e3-zyg2
 = Fracture du zygoma : mécanisme d’une diplopie ? ⇒ Atteinte du plancher orbitaire
@@ -27958,6 +28005,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ À quoi sert le SMR ?
 ~ SMR important : quelle conséquence pour le patient ?
 - Mention sur l’ordonnance sécurisée / Droit de publicité / Choix du nom de la molécule
+~ Médicament au service rendu jugé faible : qu’est-ce que cela change pour l’assuré ?
 
 @ r61-coma-c-ori2
 = Coma avec hémiplégie : orientation ? ⇒ Lésion structurelle cérébrale
@@ -27976,24 +28024,28 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Enfant, plancher de l’orbite en trappe : quel muscle est piégé ?
 ~ Fracture en trappe : que craindre pour l’œil ?
 - Section du droit supérieur / Luxation du cristallin / Glaucome par fermeture
+~ Garçon qui vomit et ne lève plus l’œil après un coup : que craint-on ?
 
 @ r61-tf2-plancher-tdm
 = Image en goutte sous l’orbite en coupe coronale : interprétation ? ⇒ Hernie orbitaire intrasinusienne
 ~ Scanner : goutte pendant dans le sinus maxillaire. Que voit-on ?
 ~ Signe de la goutte : que traduit-il ?
 - Kyste dentaire / Sinusite fongique / Corps étranger métallique
+~ Radiologue montrant une larme au plafond du sinus maxillaire : de quoi s’agit-il ?
 
 @ r61-bonu-ov2-li1
 = Lithium : délai entre la dernière prise et le prélèvement de la lithémie ? ⇒ 12 heures
 ~ Lithémie : combien d’heures après la dernière prise ?
 ~ Quand prélever le lithium sanguin ?
 - 1 heure / 36 heures / 4 heures
+~ Dernier comprimé de lithium à 20 h : quel intervalle avant la prise de sang ?
 
 @ r61-mb-g3-brl1
 = Brûlure étendue de l’adulte : formule de remplissage des 24 premières heures ? ⇒ Baxter
 ~ Quelle formule calcule le remplissage d’un brûlé ?
 ~ Brûlé de plus de 20 % : quelle règle guide la perfusion ?
 - Cockcroft / Lorentz / Friedewald
+~ 4 mL par kilo et par pourcentage de surface atteinte : de qui est cette formule ?
 
 @ r61-mgn-y2-cam1
 = Campagne « couché sur le dos » : baisse de la mort subite ? ⇒ Plus de 75 %
@@ -28210,6 +28262,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = TC léger : indications du scanner immédiat ? ⇒ Vomissements répétés ; Fracture suspectée de la base ; Glasgow 14 à 2 heures
 ~ Choc à la tête : quand scanner tout de suite ?
 ~ TC léger : quels critères imposent une imagerie immédiate ?
+~ Chute d’escalier, bref oubli : quels éléments envoient sans délai au scanner ?
 
 @ r61-lam-f3-enf1
 = Enfant : signes évocateurs de leucémie aiguë ? ⇒ Douleurs osseuses ; Purpura ; Hépatosplénomégalie
@@ -28873,6 +28926,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Facteurs de risque de l’adénocarcinome du pancréas ? ⇒ Tabac ; Pancréatite chronique ; Mutation BRCA2 ; Obésité
 ~ Qui risque un cancer du pancréas ?
 ~ Cancer pancréatique : quels facteurs de risque ?
+~ Ictère nu et amaigrissement à 65 ans : quels antécédents favorisaient cette tumeur ?
 
 @ r61-mgn-k3-fdr1
 = Mort inattendue du nourrisson : facteurs de risque ? ⇒ Couchage en décubitus ventral ; Tabagisme maternel pendant la grossesse ; Petit poids de naissance
@@ -29934,6 +29988,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque cancer cutané à sa part approximative. ⇒ CBC 70 %, CE 20 %, mélanome 10 %
 ~ Cancers de la peau : quelle part pour chacun ?
 ~ Relie chaque cancer cutané à sa fréquence.
+~ Sur cent cancers cutanés, combien de chaque type ? Relie-les.
 
 @ r61-dtp-d3-int1
 = Médicament et rôle dans les interactions : appariez. ⇒ Appariement
@@ -30087,6 +30142,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associez chaque indice à son rôle. ⇒ ASMR → progrès par rapport à l’existant
 ~ SMR, ASMR, AMM : à quoi sert chacun ?
 ~ Évaluation du médicament : relie chaque terme à son rôle.
+~ Trois sigles sur la fiche d’un médicament : relie chacun à ce qu’il décide.
 
 @ r61-gjr-i3-dd1
 = Associer chaque grosse jambe rouge à son indice ⇒ Appariement
@@ -30609,6 +30665,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Range chaque complication : immédiate ou secondaire-tardive ? ⇒ Immédiate : vasculaire, nerveuse, ouverture ; tardive : pseudarthrose, cal vicieux
 ~ Fracture : complication immédiate, ou secondaire et tardive ?
 ~ Trie ces complications de fracture selon leur moment.
+~ Dès l’accident ou des semaines plus tard : range chaque complication d’une fracture.
 
 @ lot-324-09
 = Facteur lié au traitement ou à la maladie ? ⇒ Maladie asymptomatique : maladie
@@ -33560,6 +33617,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment traiter le rachis de tout traumatisé inconscient ?
 ~ Motard, Glasgow 6, intubation nécessaire : que faire du rachis pendant le geste ?
 - Massage / Rotation prudente / Mise en flexion
+~ Cycliste renversé qui ne répond plus : quelle mesure pour ses cervicales ?
 
 @ r61-v71-338-06
 = Combien de temps après le début d’une anaphylaxie prélever la tryptase ? ⇒ 30 minutes à 2 heures
@@ -34041,6 +34099,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel matériel traite la mort subite de l’infarctus ?
 ~ Cabinet de campagne, ECG alarmant, SMUR à vingt minutes : quel appareil rapprocher ?
 - Spiromètre / Doppler / Otoscope
+~ Fibrillation ventriculaire possible à tout moment : quel appareil au pied du lit ?
 
 @ r61-v71-339-14
 = Quelle maladie rend l’infarctus peu douloureux ? ⇒ Diabète
@@ -34895,6 +34954,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que surveille l’échographie d’une prééclampsie chez l’enfant ?
 ~ 31 SA, tension à 160, fœtus au 3e percentile : quelle complication ?
 - Malformation cardiaque / Hydramnios / Anasarque
+~ Doppler utérins pathologiques et prééclampsie : quel retentissement sur les biométries ?
 
 @ r61-v71-341-06
 = Hématome temporal et sang sylvien : sur quelle artère siège l’anévrisme ? ⇒ Cérébrale moyenne
@@ -34982,24 +35042,28 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi faire venir une équipe plutôt qu’aller vite à l’hôpital ?
 ~ « On habite à dix minutes » dit sa femme : quel danger lui expliquer ?
 - Risque de vomissement / Risque d’allergie / Risque d’amende
+~ Douleur thoracique au volant : quel accident brutal fait appeler le 15 ?
 
 @ r61-v71-339-24
 = Quelle maladie chronique masque la douleur de l’infarctus ? ⇒ Diabète
 ~ Pourquoi certains infarctus sont-ils découverts par hasard sur un ECG : quelle maladie ?
 ~ HbA1c à 9 %, sueurs et nausées sans douleur : quelle maladie explique ce silence ?
 - Goutte / Migraine / Ostéoporose
+~ Neuropathie des nerfs du cœur, infarctus sans douleur : due à quelle maladie ?
 
 @ r61-v71-334-19
 = Fracture de jambe : quelles deux articulations l’attelle doit-elle bloquer ? ⇒ Genou et cheville
 ~ Jusqu’où monte et descend une attelle de tibia ?
 ~ Motard, tibia cassé, pied chaud : quelles articulations immobiliser ?
 - Poignet et coude / Cou et nuque / Cheville seule
+~ Attelle posée sur une jambe cassée : quelles jointures doit-elle prendre ?
 
 @ r61-v71-334-20
 = Fracture ouverte : que poser sur la plaie avant d’immobiliser ? ⇒ Pansement stérile
 ~ Par quoi couvrir un foyer osseux exposé sur le lieu de l’accident ?
 ~ Chute de moto, os visible, saignement modéré : que mettre sur la plaie ?
 - Bande plâtrée / Glace directe / Colle cutanée
+~ Tibia à nu dans le fossé, attelle prête : que mettre d’abord sur la plaie ?
 
 @ r61-v71-341-11
 = Une semaine après une rupture d’anévrisme, l’aphasie apparaît : quelle complication ? ⇒ Vasospasme
@@ -35852,6 +35916,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Lentigo malin étendu du visage : quel geste permet le diagnostic ?
 ~ 84 ans, tache brune de 5 cm de la tempe : que faire d’abord ?
 - Peeling / Exérèse large d’emblée / Radiothérapie
+~ Tache étendue du front, exérèse complète mutilante : quel prélèvement avant de décider ?
 
 @ r61-v71-302-09
 = Reprise d’un mélanome à 1 ou 2 cm : quel paramètre tranche ? ⇒ Indice de Breslow
@@ -35871,12 +35936,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle procédure repère le premier relais lymphatique d’une tumeur ?
 ~ Breslow à 1,8 mm, échographie de l’aine normale : que proposer avec la reprise ?
 - Lymphographie bipodale / Chimiothérapie isolée du membre / Échographie cardiaque
+~ Colorant bleu et traceur injectés autour d’une cicatrice de mélanome : que cherche-t-on ?
 
 @ r61-v71-302-12
 = Que conseiller aux parents au premier degré d’un patient atteint de mélanome ? ⇒ Examen annuel de la peau
 ~ Apparentés d’un patient atteint de mélanome : quelle surveillance ?
 ~ « Mon frère vient d’être opéré d’un mélanome » : que lui proposer ?
 - Test BRAF sanguin / Coloscopie dès 40 ans / Vaccination antitumorale
+~ Fille d’une patiente opérée d’un mélanome : quel suivi programmer ?
 
 @ r61-v71-307-13
 = Douleur osseuse nocturne d’un adolescent : quelle imagerie d’abord ? ⇒ Radiographie standard
@@ -36080,6 +36147,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle séquence de contraste signe un carcinome du foie malade ?
 ~ Scanner triphasique, nodule de 3 cm, foie bosselé : quelle séquence attendre ?
 - Rehaussement tardif isolé / Isodensité à tous les temps / Prise de contraste centrale en étoile
+~ Quel comportement au produit de contraste suffit au diagnostic d’un CHC sur cirrhose ?
 
 @ r61-v71-304-09
 = Femme de 35 ans en bonne santé, nodule hépatique découvert par hasard : quelle nature ? ⇒ Lésion bénigne
@@ -36093,6 +36161,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel nodule hépatique peut saigner et dégénérer chez une femme jeune ?
 ~ 32 ans, pilule depuis quinze ans, douleur brutale et hémopéritoine : quelle lésion ?
 - Hamartome biliaire / Fibrome / Tératome
+~ Nodule de 6 cm chez une femme sous œstroprogestatifs : quelle lésion fait arrêter la pilule ?
 
 @ r61-v71-304-11
 = Cirrhose, lésion de 7 mm à l’échographie : quelle suite ? ⇒ Échographie à 3 mois
@@ -36123,6 +36192,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Child-Pugh, taille, OMS : quelle classification les réunit ?
 ~ RCP d’un nodule de 4 cm sur cirrhose : quel système classe le malade ?
 - METAVIR / Okuda seul / LI-RADS
+~ Stades 0, A, B, C et D d’un cancer sur cirrhose : quelle classification ?
 
 @ r61-v71-304-16
 = Quel phénomène complète l’hypervascularisation d’un CHC ? ⇒ Lavage (wash-out)
@@ -36348,12 +36418,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que faire des lambeaux d’épiderme avant de mettre un tulle ?
 ~ Eau bouillante sur la main, cloques percées : quel soin local ?
 - Glace en continu / Colorant local / Compression serrée
+~ Bouillon renversé, bulles crevées sur le poignet : quel soin local avant le pansement gras ?
 
 @ r61-v71-334-26
 = Brûlure du 3e degré autour d’un membre, pouls faibles : quel geste ? ⇒ Incisions de décharge
 ~ Comment libérer un membre étranglé par une peau cartonnée ?
 ~ Flammes, avant-bras blanc et insensible tout autour, main froide : quel geste ?
 - Botte plâtrée / Amputation / Greffe immédiate
+~ Peau cartonnée circulaire du bras, doigts bleus : quel geste avant le transfert ?
 
 @ r61-v71-336-01
 = Glycémie qui chute : quel signe mouille le front du diabétique ? ⇒ Sueurs
@@ -37074,12 +37146,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle complication musculaire naît d’une lutte prolongée contre les liens ?
 ~ Confusion furieuse, CPK à 12 000, K+ à 6 : quelle complication ?
 - Compression de nerf / Myasthénie / Ostéolyse
+~ Il tire sur ses liens depuis la veille, urines couleur thé : que redouter ?
 
 @ r61-v71-343-08
 = Opéré de hanche à J1, silencieux et somnolent : quelle erreur commet l’équipe ? ⇒ Fatigue postopératoire
 ~ Quelle étiquette banale retarde le diagnostic de confusion silencieuse ?
 ~ « Il récupère de l’anesthésie », écrit-on à J3 : quel faux diagnostic ?
 - Sevrage en opioïdes / Démence sévère / Aphasie
+~ Opérée du côlon, muette et ralentie : quelle explication rassurante mais fausse ?
 
 @ r61-v71-343-09
 = Confuse à 87 ans, sans fièvre, leucocytes et nitrites absents : envoyer des urines ? ⇒ Non indiqué
