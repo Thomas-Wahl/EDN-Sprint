@@ -2077,3 +2077,10 @@ C(Carte("v71-232-102", "232-02", "mecanismes", "Un cercle vicieux", "unique", 3,
     "Mécanisme",
     "Plus la FA dure, plus le retour en rythme sinusal est difficile.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Un remodelage qui entretient l’arythmie", "Une allergie au potassium", "Une infection silencieuse", "Une fatigue du nœud AV")))
+C(Carte("v71-232-103", "232-01", "seuils", "Plus d’un an en arythmie", "unique", 6,
+    "FA continue depuis plus d’un an, rythme sinusal voulu : quel type ?",
+    ["Persistante de longue durée"],
+    ["Ablation possible", "Oreillette dilatée"],
+    "Type",
+    "On dit permanente quand on renonce au rythme sinusal.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Persistante de longue durée", "Paroxystique", "Permanente acceptée", "Postopératoire")))

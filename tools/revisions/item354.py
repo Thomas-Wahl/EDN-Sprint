@@ -1782,3 +1782,10 @@ C(Carte("v71-354-85", "354-08", "imagerie", "Opérer ce soir ou demain", "unique
     "Apport",
     "Il confirme aussi l’occlusion et en précise la cause.",
     ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Rechercher une souffrance pariétale", "Compter les anses", "Mesurer l’épaisseur du foie", "Chercher des calculs rénaux")))
+C(Carte("v71-354-86", "354-15", "imagerie", "Une anse géante", "unique", 7,
+    "ASP du volvulus sigmoïdien : quelle image, faite d’une anse unique ?",
+    ["Grain de café"],
+    ["Arceau à deux jambages", "Vieillard constipé"],
+    "Image",
+    "On détord par endoscopie en l’absence de gravité.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Grain de café", "Double bulle", "Pavage colique", "Trognon de pomme")))

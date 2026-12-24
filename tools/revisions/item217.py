@@ -510,3 +510,10 @@ C(Carte("v71-217-16", "217-05", "germes", "La maladie du baiser", "unique", 1,
     "Virus",
     "Il se transmet par la salive.",
     ("CMIT · E. Pilly, infections à EBV, CMV, primo-infection VIH, toxoplasmose", "https://www.infectiologie.com"), saisie=unique("+Virus d’Epstein-Barr", "Cytomégalovirus", "Virus de l’herpès simplex", "Adénovirus")))
+C(Carte("v71-217-17", "217-02", "signes", "Des cellules bleues et variées", "unique", 6,
+    "Cellules de Downey : comment les décrire ?",
+    ["Polymorphes, hyperbasophiles"],
+    ["Lymphocytes T activés", "Cytoplasme abondant"],
+    "Description",
+    "Leur variété s’oppose à la monotonie d’une leucémie.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Polymorphes, hyperbasophiles", "Monomorphes, à chromatine mottée", "Chevelues, à villosités", "Petites, à noyau encoché")))

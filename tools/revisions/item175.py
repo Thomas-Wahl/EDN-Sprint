@@ -837,3 +837,17 @@ C(Carte("v71-175-20", "175-14", "medicaments", "L’antibiotique usé en Asie", 
     "Classe",
     "L’azithromycine est le traitement de choix.",
     ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Fluoroquinolones", "Macrolides", "Aminosides", "Carbapénèmes")))
+C(Carte("v71-175-21", "175-05", "medicaments", "Un certificat pour le visa", "unique", 7,
+    "Hadj : quel vaccin conjugué l’Arabie saoudite réclame-t-elle ?",
+    ["Méningocoque ACYW"],
+    ["Dix jours avant l’arrivée", "Carnet international"],
+    "Vaccin",
+    "Des épidémies ont suivi des pèlerinages.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+Méningocoque ACYW", "Pneumocoque", "Haemophilus influenzae b", "Typhoïde")))
+C(Carte("v71-175-22", "175-05", "medicaments", "Déjà vacciné, puis mordu", "unique", 7,
+    "Voyageur vacciné contre la rage puis mordu : que n’injecte-t-on pas ?",
+    ["Les immunoglobulines"],
+    ["J0 et J3", "Mémoire immunitaire"],
+    "Produit",
+    "Deux doses de rappel suffisent.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+Les immunoglobulines", "Le rappel antirabique", "Le rappel antitétanique", "Les deux doses de vaccin")))

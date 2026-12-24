@@ -1395,3 +1395,31 @@ C(Carte("v71-110-45", "110-10", "prises-en-charge", "Moins au lit pour mieux dor
     "Proposition",
     "On rallonge ensuite par paliers quand l’efficacité dépasse 85 %.",
     ("HAS · Prise en charge du patient adulte se plaignant d’insomnie en médecine générale", "https://www.has-sante.fr"), saisie=unique("+Limiter au temps de sommeil réel", "Allonger la nuit", "Fractionner en deux siestes", "Se coucher plus tôt")))
+C(Carte("v71-110-46", "110-02", "seuils", "Le jour et la nuit s’installent", "unique", 6,
+    "Quand le rythme veille-sommeil se cale-t-il sur la nuit ?",
+    ["Entre 3 et 6 mois"],
+    ["Mélatonine endogène", "Rituel du coucher"],
+    "Âge",
+    "Avant, les réveils sont physiologiques.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Entre 3 et 6 mois", "Dès la naissance", "Vers 18 mois", "Vers 3 ans")))
+C(Carte("v71-110-47", "110-06", "medicaments", "Une à deux heures avant le lit", "unique", 7,
+    "Circadin : quelle dose par prise ?",
+    ["2 mg"],
+    ["Libération prolongée", "Treize semaines au plus"],
+    "Dose",
+    "Le bénéfice est modeste mais le risque de dépendance faible.",
+    ("HAS · Prise en charge du patient adulte se plaignant d’insomnie en médecine générale", "https://www.has-sante.fr"), saisie=unique("+2 mg", "0,1 mg", "10 mg", "50 mg")))
+C(Carte("v71-110-48", "110-16", "seuils", "La carte de la machine", "unique", 7,
+    "Permis et apnées du sommeil : quelle utilisation de la PPC exige-t-on ?",
+    ["4 heures"],
+    ["Par nuit", "Relevé télétransmis"],
+    "Utilisation",
+    "Un test de maintien d’éveil est demandé aux professionnels.",
+    ("Arrêté du 28 mars 2022 · Affections médicales incompatibles avec la conduite", "https://www.legifrance.gouv.fr"), saisie=unique("+4 heures", "30 minutes", "1 heure", "10 heures")))
+C(Carte("v71-110-49", "110-20", "complications", "Des dents pour la tenir", "unique", 7,
+    "Orthèse nocturne pour apnées : quel état buccal l’interdit ?",
+    ["Parodontite sévère"],
+    ["Dents mobiles", "Dix dents par arcade"],
+    "État",
+    "L’articulation temporomandibulaire est examinée aussi.",
+    ("HAS · Évaluation clinique et économique des dispositifs de traitement du SAHOS, 2014", "https://www.has-sante.fr"), saisie=unique("+Parodontite sévère", "Dents blanchies", "Langue géographique", "Carie soignée")))

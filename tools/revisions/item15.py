@@ -626,3 +626,10 @@ C(Carte("v71-015-25", "015-03", "maladies", "Quand le préfet signe", "unique", 
     "Motif",
     "Un certificat circonstancié d’un médecin est joint.",
     ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Une atteinte grave à l’ordre public", "Un refus de payer", "Une plainte du voisinage", "Un tiers introuvable")))
+C(Carte("v71-015-26", "015-06", "seuils", "Avant le renouvellement d’un mois", "unique", 6,
+    "Juge des enfants et hospitalisation en psychiatrie : quel premier plafond de temps ?",
+    ["15 jours"],
+    ["Article 375-9", "Avis médical circonstancié"],
+    "Durée",
+    "Ensuite, la mesure se renouvelle par périodes d’un mois.",
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+15 jours", "48 heures", "72 heures", "2 mois")))

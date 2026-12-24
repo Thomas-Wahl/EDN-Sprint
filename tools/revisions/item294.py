@@ -861,3 +861,10 @@ C(Carte("v71-294-17", "294-01", "scores", "Au microscope, sept sur douze", "uniq
     "Atteinte",
     "Le « p » signifie analyse par le pathologiste.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Atteinte des ganglions", "Taille de la tumeur", "Atteinte des organes à distance", "Atteinte des marges")))
+C(Carte("v71-294-18", "294-08", "biologie", "Le feu vert de la chimiothérapie", "unique", 7,
+    "Hémogramme de la veille : quel taux de neutrophiles permet la chimiothérapie ?",
+    ["1 à 1,5 G/L"],
+    ["Plaquettes au-dessus de 100 G/L", "Report d’une semaine"],
+    "Taux",
+    "Le seuil varie selon le protocole.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+1 à 1,5 G/L", "0,1 à 0,2 G/L", "4 à 5 G/L", "7 à 7,5 G/L")))

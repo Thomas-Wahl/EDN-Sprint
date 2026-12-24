@@ -1302,3 +1302,17 @@ C(Carte("v71-325-47", "325-16", "sante-publique", "Ouf, rattrapé", "unique", 6,
     "Classement",
     "Il est très utile à analyser, car plus fréquent que l’accident.",
     ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+En presque accident", "En événement indésirable grave", "En aléa thérapeutique", "En infection associée aux soins")))
+C(Carte("v71-325-48", "325-11", "sante-publique", "Un registre de médecins légistes", "unique", 9,
+    "Enquête des toxicologues experts, sigle DRAMES : quel sujet ?",
+    ["Décès liés aux drogues"],
+    ["Réseau d’addictovigilance", "Méthadone"],
+    "Sujet",
+    "Elle repose sur le volontariat des laboratoires.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Décès liés aux drogues", "Ventes de psychotropes", "Ordonnances falsifiées", "Accidents domestiques de l’enfant")))
+C(Carte("v71-325-49", "325-11", "sante-publique", "Un nom de théâtre", "unique", 8,
+    "Overdoses mortelles : quel dispositif français collecte les résultats des toxicologues ?",
+    ["DRAMES"],
+    ["CEIP de Grenoble", "Experts judiciaires"],
+    "Dispositif",
+    "Les opioïdes, la cocaïne et la méthadone y dominent.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+DRAMES", "OPPIDUM", "OSIAP", "SINTES")))

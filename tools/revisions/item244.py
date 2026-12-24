@@ -1051,3 +1051,10 @@ C(Carte("v71-244-48", "244-03", "medicaments", "L’ordre des hormones", "unique
     "Ordre",
     "On double la dose d’hydrocortisone en cas de stress.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Le cortisol, avant la thyroxine", "La thyroxine, avant le cortisol", "La GH, avant tout", "La testostérone, avant tout")))
+C(Carte("v71-244-49", "244-03", "seuils", "Le premier domino", "unique", 7,
+    "À quelle valeur matinale du cortisol se passer du test au Synacthène ?",
+    ["< 30 à 50 µg/L"],
+    ["Substituer sans attendre", "ACTH non élevée"],
+    "Seuil",
+    "Entre deux, on fait un test dynamique.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+< 30 à 50 µg/L", "< 200 à 250 µg/L", "< 300 à 350 µg/L", "< 400 à 450 µg/L")))

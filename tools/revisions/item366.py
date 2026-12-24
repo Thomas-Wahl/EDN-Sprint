@@ -923,3 +923,38 @@ C(Carte("v71-366-30", "366-08", "prises-en-charge", "Déjà protégée", "unique
     "Situation",
     "Le risque VIH et VHC reste à évaluer.",
     ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+La victime vaccinée répondeuse", "La victime jamais vaccinée", "La victime non répondeuse", "La victime au statut inconnu")))
+C(Carte("v71-366-31", "366-04", "mecanismes", "Une goutte oubliée", "unique", 7,
+    "VHB hors de l’organisme : combien de temps reste-t-il infectant ?",
+    ["7 jours"],
+    ["Surface tachée", "Virus très résistant"],
+    "Durée",
+    "Le VIH y survit beaucoup moins bien.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+7 jours", "7 minutes", "7 heures", "7 mois")))
+C(Carte("v71-366-32", "366-08", "seuils", "Un contrôle après le vaccin", "unique", 7,
+    "Élève infirmier, troisième dose faite : quand contrôler les anti-HBs ?",
+    ["1 à 2 mois"],
+    ["Seuil de 10 UI/L", "Une seule fois"],
+    "Délai",
+    "Un taux protecteur dispense de tout rappel.",
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+1 à 2 mois", "1 à 2 jours", "1 à 2 ans", "5 à 10 ans")))
+C(Carte("v71-366-33", "366-08", "prises-en-charge", "Une victime déjà protégée", "unique", 6,
+    "Répondeur vacciné, patient source AgHBs positif : quel geste contre le VHB ?",
+    ["Rien"],
+    ["Anti-HBs à 150 UI/L", "Mémoire immunitaire"],
+    "Conduite",
+    "Le VIH et le VHC restent à évaluer.",
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+Rien", "Rappel vaccinal", "Immunoglobulines", "Ténofovir pendant un mois")))
+C(Carte("v71-366-34", "366-08", "seuils", "Le chiffre qui protège", "unique", 6,
+    "Vaccin contre l’hépatite B : quel taux d’anticorps prouve la protection ?",
+    ["> 10 UI/L"],
+    ["Une fois dans la vie", "Dix doses au plus"],
+    "Taux",
+    "En dessous, on propose des doses supplémentaires.",
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+> 10 UI/L", "> 1 UI/L", "> 500 UI/L", "> 1 000 UI/L")))
+C(Carte("v71-366-35", "366-08", "medicaments", "Pas de pilule du lendemain", "unique", 6,
+    "Piqûre, source à ARN VHC positif : quel traitement préventif ?",
+    ["Aucun"],
+    ["PCR à six semaines", "Guérison sous antiviraux directs"],
+    "Prévention",
+    "On traite l’infection si elle survient.",
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+Aucun", "Ribavirine un mois", "Interféron trois mois", "Sofosbuvir sept jours")))

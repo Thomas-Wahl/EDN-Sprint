@@ -951,3 +951,10 @@ C(Carte("v71-228-24", "228-02", "maladies", "Le trou sur l’orteil", "unique", 
     "Cause",
     "La compression y est contre-indiquée.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Un ulcère artériel", "Un ulcère variqueux", "Un mal perforant plantaire", "Un ecthyma")))
+C(Carte("v71-228-25", "228-01", "complications", "L’épanchement qui bat encore", "unique", 6,
+    "Hémopéricarde après infarctus : au-delà de quel délai un faux anévrisme ?",
+    ["> 1 mois"],
+    ["Rupture contenue", "Collet étroit"],
+    "Délai",
+    "Il peut se rompre à tout moment.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+> 1 mois", "> 1 heure", "> 6 heures", "> 24 heures")))

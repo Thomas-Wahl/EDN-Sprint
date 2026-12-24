@@ -917,3 +917,10 @@ C(Carte("v71-147-41", "147-02", "signes", "Les taches gagnent du terrain", "uniq
     "Signe",
     "Il impose l’antibiotique immédiat.",
     ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Un purpura extensif", "Un exanthème pâle", "Une sudation", "Un érythème solaire")))
+C(Carte("v71-147-42", "147-01", "mecanismes", "Un pic en fin de journée", "unique", 6,
+    "Rythme circadien : quand la température corporelle est-elle la plus haute ?",
+    ["En fin d’après-midi"],
+    ["Variation de 0,5 °C", "Minimum vers 4 h"],
+    "Moment",
+    "37,8 °C le soir peut donc rester normal.",
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+En fin d’après-midi", "Au milieu de la nuit", "Au réveil", "En milieu de matinée")))

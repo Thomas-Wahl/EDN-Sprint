@@ -1592,3 +1592,17 @@ C(Carte("v71-176-68", "176-17", "seuils", "Vingt par kilo", "unique", 7,
     "Volume",
     "À renouveler selon la réponse clinique.",
     ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+20 mL/kg", "5 mL/kg", "40 mL/kg", "60 mL/kg")))
+C(Carte("v71-176-69", "176-12", "medicaments", "Ne pas freiner la fuite", "unique", 6,
+    "Quel ralentisseur du transit écarter devant du sang dans les selles ?",
+    ["Lopéramide"],
+    ["Opioïde périphérique", "Mégacôlon"],
+    "Médicament",
+    "Il favorise la stase des bactéries invasives.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Lopéramide", "Racécadotril", "Diosmectite", "Phloroglucinol")))
+C(Carte("v71-176-70", "176-12", "prises-en-charge", "Trop de sucre, pas assez de sel", "unique", 6,
+    "Boisson très sucrée et pauvre en sel : laquelle éviter en cas de diarrhée ?",
+    ["Cola"],
+    ["Osmolarité élevée", "Aggrave la fuite"],
+    "Boisson",
+    "Dégazéifié ou non, il ne réhydrate pas.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Cola", "Soluté de réhydratation", "Lait maternel", "Eau de riz salée")))

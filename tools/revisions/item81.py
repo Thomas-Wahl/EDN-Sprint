@@ -1579,3 +1579,24 @@ C(Carte("v71-081-78", "081-05", "imagerie", "D’avant en arrière", "unique", 7
     "Dimension",
     "Une erreur de 1 mm change la réfraction d’environ 3 dioptries.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+La longueur axiale", "Le diamètre pupillaire", "La largeur palpébrale", "L’épaisseur de la conjonctive")))
+C(Carte("v71-081-79", "081-03", "mecanismes", "Entre rétine et Edinger-Westphal", "unique", 7,
+    "Quel noyau relie la rétine aux deux noyaux d’Edinger-Westphal ?",
+    ["Noyau prétectal"],
+    ["Mésencéphale dorsal", "Projection bilatérale"],
+    "Noyau",
+    "Ses fibres croisées expliquent le réflexe consensuel.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Noyau prétectal", "Noyau caudé", "Noyau rouge", "Noyau cochléaire")))
+C(Carte("v71-081-80", "081-04", "signes", "Un œil sans rétine", "unique", 7,
+    "Cécité rétinienne complète : que devient la réponse directe à l’éclairage ?",
+    ["Abolie"],
+    ["Voie afférente", "Consensuel conservé en face"],
+    "Réponse",
+    "L’œil aveugle se contracte encore si l’on éclaire l’autre.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Abolie", "Exagérée", "Normale", "Inversée")))
+C(Carte("v71-081-81", "081-04", "signes", "La lampe qui passe d’un œil à l’autre", "unique", 7,
+    "Marcus Gunn en éclairant l’œil gauche : quel nerf est malade ?",
+    ["Optique gauche"],
+    ["Afférence diminuée", "Pupilles égales"],
+    "Nerf",
+    "Les deux pupilles se dilatent quand la lumière passe du côté malade.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Optique gauche", "Optique droit", "Oculomoteur gauche", "Trochléaire gauche")))

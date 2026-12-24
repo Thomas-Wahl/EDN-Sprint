@@ -688,3 +688,10 @@ C(Carte("v71-087-16", "087-11", "prises-en-charge", "Libérer les fosses nasales
     "Geste",
     "La compression bidigitale dure ensuite dix minutes, tête en avant.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Se moucher", "Pencher la tête en arrière", "S’allonger", "Avaler de l’eau glacée")))
+C(Carte("v71-087-17", "087-06", "mecanismes", "En amont du sphénopalatin", "unique", 7,
+    "De quelle artère naît la sphénopalatine ?",
+    ["Maxillaire interne"],
+    ["Carotide externe", "Fosse ptérygopalatine"],
+    "Artère",
+    "C’est le territoire principal des épistaxis postérieures.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Maxillaire interne", "Carotide interne", "Faciale", "Ophtalmique")))

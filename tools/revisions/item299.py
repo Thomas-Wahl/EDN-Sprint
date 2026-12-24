@@ -401,3 +401,10 @@ C(Carte("v71-299-15", "299-02", "prises-en-charge", "Une tache calcifiée sans h
     "Attitude",
     "La plupart grossissent très lentement.",
     ("OMS · Classification des tumeurs du système nerveux central, 5e édition (Louis 2021), doi:10.1093/neuonc/noab106", "https://doi.org/10.1093/neuonc/noab106"), saisie=unique("+Surveillance par IRM", "Exérèse en urgence", "Radiothérapie de tout l’encéphale", "Chimiothérapie orale")))
+C(Carte("v71-299-16", "299-08", "signes", "De la main vers le bras", "unique", 7,
+    "Secousses gagnant la main, le bras puis la face : quelle crise ?",
+    ["Bravais-jacksonienne"],
+    ["Marche motrice", "Gyrus précentral"],
+    "Crise",
+    "Elle révèle volontiers une lésion corticale.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Bravais-jacksonienne", "Absence typique", "Myoclonique juvénile", "Temporale interne")))

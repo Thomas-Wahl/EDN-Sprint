@@ -534,3 +534,10 @@ C(Carte("v71-303-07", "303-03", "etiologies", "Une bactérie à éradiquer", "un
     "Infection",
     "L’éradication est proposée aux apparentés au premier degré.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+H. pylori", "Virus de l’hépatite C", "Candida albicans", "Clostridioides difficile")))
+C(Carte("v71-303-08", "303-10", "medicaments", "Le facteur intrinsèque a disparu", "unique", 7,
+    "Estomac retiré : quelle supplémentation vitaminique prévoir ?",
+    ["B12 injectable"],
+    ["Anémie macrocytaire", "Neuropathie"],
+    "Supplémentation",
+    "Les réserves du foie durent quelques années.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+B12 injectable", "Vitamine C orale", "Vitamine K orale", "Vitamine A injectable")))

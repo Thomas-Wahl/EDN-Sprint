@@ -1756,3 +1756,10 @@ C(Carte("v71-154-76", "154-02", "germes", "Une haleine qui oriente", "unique", 2
     "Germes",
     "L’acide clavulanique étend le spectre à ces germes.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Anaérobies buccaux", "Bactéries intracellulaires", "Entérocoques digestifs", "Mycobactéries atypiques")))
+C(Carte("v71-154-77", "154-06", "scores", "Trois lettres sur quatre", "unique", 7,
+    "Confusion, FR à 34, PA à 80/50 avant 60 ans : quel CRB-65 ?",
+    ["Score à 3"],
+    ["Hôpital", "Sans prise de sang"],
+    "Total",
+    "L’âge ne rapporte de point qu’à partir de 65 ans.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Score à 3", "Score à 1", "Score à 2", "Score à 4")))

@@ -467,3 +467,24 @@ C(Carte("v71-133-04", "133-07", "prises-en-charge", "Souffler quinze jours", "un
     "Formule",
     "L’APA finance un droit spécifique pour l’aidant.",
     ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Hébergement de répit", "Tutelle d’urgence", "Hospitalisation sous contrainte", "Arrêt des soins")))
+C(Carte("v71-133-05", "133-04", "scores", "Six items pour la journée", "unique", 7,
+    "Katz et ses six items : que cotent-ils ?",
+    ["Actes de la vie quotidienne"],
+    ["Toilette", "Transferts"],
+    "Contenu",
+    "Un score sur 6 inférieur à 3 traduit une dépendance lourde.",
+    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Actes de la vie quotidienne", "Mémoire et langage", "Humeur et sommeil", "Marche et équilibre")))
+C(Carte("v71-133-06", "133-04", "scores", "La tâche la plus risquée", "unique", 7,
+    "Quelle tâche instrumentale expose le plus à un accident iatrogène ?",
+    ["Gestion des médicaments"],
+    ["Pilulier", "Passage infirmier"],
+    "Tâche",
+    "C’est souvent la première aide professionnelle à mettre en place.",
+    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Gestion des médicaments", "Gestion du budget", "Usage du téléphone", "Ménage")))
+C(Carte("v71-133-07", "133-04", "scores", "Dix-huit items, sept niveaux", "unique", 7,
+    "Dix-huit items cotés de 1 à 7 : quel domaine la MIF explore-t-elle ?",
+    ["Autonomie motrice et cognitive"],
+    ["Rééducation", "Total sur 126"],
+    "Domaine",
+    "Elle inclut la communication et la mémoire.",
+    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Autonomie motrice et cognitive", "Douleur et humeur", "Force et sensibilité", "Nutrition et poids")))

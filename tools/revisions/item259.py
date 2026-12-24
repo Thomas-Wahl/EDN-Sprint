@@ -969,3 +969,10 @@ C(Carte("v71-259-36", "259-01", "biologie", "La bandelette aveugle", "unique", 2
     "Protéines",
     "Elle détecte surtout l’albumine.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Les chaînes légères", "L’albumine", "La transferrine", "Les lipoprotéines")))
+C(Carte("v71-259-37", "259-08", "signes", "La trace qui reste", "unique", 7,
+    "Rétention sodée d’origine rénale : comment sont les œdèmes à la palpation ?",
+    ["Mous, prenant le godet"],
+    ["Indolores", "Symétriques"],
+    "Consistance",
+    "Un lymphœdème ancien est au contraire induré.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Mous, prenant le godet", "Durs, sans godet", "Chauds et rouges", "Crépitants et tendus")))

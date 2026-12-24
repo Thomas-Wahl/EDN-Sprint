@@ -1455,3 +1455,24 @@ C(Carte("v71-149-47", "149-15", "medicaments", "Laisser passer l’été", "uniq
     "Ordonnance",
     "Guérison spontanée en moins d’une semaine.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Un traitement symptomatique", "Un antibiotique", "Un antiviral", "Un antifongique")))
+C(Carte("v71-149-48", "149-05", "seuils", "Un sur sept", "unique", 6,
+    "Angine de l’adulte : quelle proportion de tests rapides reviennent positifs ?",
+    ["Environ 15 %"],
+    ["Streptocoque", "Deux fois plus chez l’enfant"],
+    "Proportion",
+    "La plupart des angines sont donc virales.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Environ 15 %", "Environ 1 %", "Environ 50 %", "Environ 80 %")))
+C(Carte("v71-149-49", "149-07", "medicaments", "Six jours, deux prises", "unique", 7,
+    "Traitement de six jours d’une angine pédiatrique à SGA : quelle dose quotidienne ?",
+    ["50 mg/kg"],
+    ["Deux prises", "Sans dépasser 2 g"],
+    "Dose",
+    "L’amoxicilline seule suffit, sans acide clavulanique.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+50 mg/kg", "10 mg/kg", "200 mg/kg", "300 mg/kg")))
+C(Carte("v71-149-50", "149-20", "etiologies", "Une gorge nécrotique, un frottis", "unique", 6,
+    "Angine nécrotique et purpura : quelle cause l’hémogramme cherche-t-il ?",
+    ["Hémopathie"],
+    ["Neutropénie", "Blastes"],
+    "Cause",
+    "Une leucémie aiguë peut débuter ainsi.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Hémopathie", "Mononucléose", "Diphtérie", "Syphilis")))

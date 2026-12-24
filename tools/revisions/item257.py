@@ -981,3 +981,10 @@ C(Carte("v71-257-43", "257-07", "etiologies", "Un claquement au mollet", "unique
     "Cause",
     "L’échographie élimine une thrombose veineuse.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Une déchirure musculaire", "Un lymphœdème", "Une dermohypodermite", "Un syndrome néphrotique")))
+C(Carte("v71-257-44", "257-07", "signes", "Gonflées dès la naissance", "unique", 7,
+    "Maladie de Milroy : quel territoire est œdématié ?",
+    ["Membres inférieurs"],
+    ["Congénital", "Gène VEGFR3"],
+    "Territoire",
+    "Le lymphœdème primitif touche surtout les femmes.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Membres inférieurs", "Membres supérieurs", "Face", "Paroi abdominale")))

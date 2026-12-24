@@ -980,3 +980,10 @@ C(Carte("v71-100-41", "100-07", "biologie", "Laisser jaunir le LCR", "unique", 3
     "Moment",
     "Trop tôt, on ne distingue pas une piqûre traumatique.",
     ("SFEMC · Recommandations pour la prise en charge de la migraine de l’adulte, Rev Neurol 2021", "https://doi.org/10.1016/j.neurol.2021.07.001"), saisie=unique("+6 à 12 h après", "Dans la première demi-heure", "3 à 4 semaines après", "2 mois après")))
+C(Carte("v71-100-42", "100-06", "seuils", "Le jaune a besoin de temps", "unique", 7,
+    "Scanner normal, hémorragie méningée possible : quel moment pour ponctionner ?",
+    ["Après 6 à 12 heures"],
+    ["Bilirubine", "Spectrophotométrie"],
+    "Moment",
+    "Trop tôt, on ne distingue pas saignement et piqûre traumatique.",
+    ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Après 6 à 12 heures", "Dans les 10 premières minutes", "Après 3 semaines", "Après 2 mois")))

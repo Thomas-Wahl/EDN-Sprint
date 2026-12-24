@@ -1729,3 +1729,24 @@ C(Carte("v71-356-84", "356-09", "mecanismes", "Quand on retire la main", "unique
     "Signification",
     "La défense apparaît quand l’inflammation s’étend.",
     ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Une irritation péritonéale", "Une occlusion du grêle", "Une torsion ovarienne", "Une colique néphrétique")))
+C(Carte("v71-356-85", "356-17", "medicaments", "L’antibiotique s’arrête au bloc", "unique", 7,
+    "Appendice non perforé, péritoine propre : que prescrire comme antibiotique après le bloc ?",
+    ["Aucun"],
+    ["Dose unique à l’induction", "Forme simple"],
+    "Prescription",
+    "Une péritonite change tout.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Aucun", "Cinq jours d’amoxicilline", "Dix jours de C3G", "Trois semaines de quinolone")))
+C(Carte("v71-356-86", "356-17", "seuils", "Vérifier que ça marche", "unique", 7,
+    "Appendicite non opérée sous antibiotique : à quelle échéance juger l’évolution ?",
+    ["À 24-48 heures"],
+    ["Échec : chirurgie", "Sans stercolithe"],
+    "Échéance",
+    "Un quart à un tiers seront opérés dans l’année.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+À 24-48 heures", "À 2 heures", "À 7 jours", "À 1 mois")))
+C(Carte("v71-356-87", "356-16", "imagerie", "L’épreuve de la sonde", "unique", 7,
+    "Fosse iliaque droite, pression de la sonde : quel aspect confirme l’inflammation ?",
+    ["Appendice incompressible"],
+    ["Diamètre supérieur à 6 mm", "Graisse hyperéchogène"],
+    "Aspect",
+    "Un organe sain s’aplatit sous la pression.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Appendice incompressible", "Appendice vide d’air", "Cæcum collabé", "Iléon contractile")))

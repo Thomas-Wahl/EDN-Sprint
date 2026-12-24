@@ -1695,3 +1695,10 @@ C(Carte("v71-309-83", "309-02", "sante-publique", "Un diagnostic qui arrive tard
     "Proportion",
     "D’où l’intérêt étudié du scanner faible dose.",
     ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Environ la moitié", "Environ un vingtième", "Environ un dixième", "Environ neuf sur dix")))
+C(Carte("v71-309-84", "309-07", "prises-en-charge", "Une fixation à prouver", "unique", 7,
+    "Nodule surrénalien fixant, seul obstacle à la chirurgie pulmonaire : quel geste ?",
+    ["Biopsie de la surrénale"],
+    ["Adénome possible", "M1 à confirmer"],
+    "Geste",
+    "Une métastase isolée peut encore relever d’un traitement local.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Biopsie de la surrénale", "Chimiothérapie palliative", "Surrénalectomie bilatérale", "Surveillance de six mois")))

@@ -1506,3 +1506,10 @@ C(Carte("v71-132-62", "132-02", "prises-en-charge", "Dire le mot", "unique", 6,
     "Annonceur",
     "La personne malade est informée en premier, avec son accord pour les proches.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Au médecin spécialiste", "À la secrétaire", "Au pharmacien", "À l’aidant principal")))
+C(Carte("v71-132-63", "132-12", "prises-en-charge", "Avant tout psychotrope", "unique", 6,
+    "Agitation brutale d’un malade d’Alzheimer : que faire avant tout psychotrope ?",
+    ["Rechercher une cause somatique"],
+    ["Douleur", "Globe vésical"],
+    "Étape",
+    "Fécalome, infection et iatrogénie sont les coupables habituels.",
+    ("HAS · Maladie d’Alzheimer et troubles du comportement perturbateurs (2009)", "https://www.has-sante.fr"), saisie=unique("+Rechercher une cause somatique", "Augmenter le donépézil", "Prescrire un neuroleptique", "Organiser un placement")))

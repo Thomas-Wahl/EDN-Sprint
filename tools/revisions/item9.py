@@ -1171,3 +1171,24 @@ C(Carte("v71-009-28", "009-21", "sante-publique", "Qui porte le fardeau ?", "uni
     "Principe",
     "Charges et bénéfices de la recherche se répartissent équitablement.",
     ("Collège des enseignants de médecine légale et de santé publique · Item 9, éthique médicale", "https://www.uness.fr"), saisie=unique("+La justice", "L’autonomie", "La bienfaisance", "La confidentialité")))
+C(Carte("v71-009-29", "009-02", "sante-publique", "Des avis, pas des lois", "unique", 7,
+    "Quelle instance publie des avis sur la fin de vie ou la procréation assistée ?",
+    ["CCNE"],
+    ["Créée en 1983", "États généraux"],
+    "Sigle",
+    "Elle organise les états généraux avant chaque révision de loi.",
+    ("Collège des enseignants de médecine légale et de santé publique · Item 9, éthique médicale", "https://www.uness.fr"), saisie=unique("+CCNE", "HAS", "CNIL", "ANSM")))
+C(Carte("v71-009-30", "009-05", "sante-publique", "Le prix ou la dignité", "unique", 6,
+    "Qui oppose ce qui a un prix à ce qui a une dignité ?",
+    ["Kant"],
+    ["Impératif", "Devoir"],
+    "Auteur",
+    "Une chose s’échange, une personne ne se remplace pas.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Kant", "Aristote", "John Stuart Mill", "Hans Jonas")))
+C(Carte("v71-009-31", "009-17", "sante-publique", "Ce que l’on veut, ce que l’on prévoit", "unique", 6,
+    "Quel principe sépare l’intention de soulager d’une conséquence prévue mais non voulue ?",
+    ["Double effet"],
+    ["Intention", "Loi Leonetti"],
+    "Principe",
+    "Il encadre la sédation et les antalgiques en fin de vie.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Double effet", "Justice distributive", "Précaution", "Consentement présumé")))

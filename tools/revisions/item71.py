@@ -1927,3 +1927,10 @@ C(Carte("v71-071-46", "071-32", "prises-en-charge", "Changer les pensées", "uni
     "Approche",
     "L’intervention guidée d’auto-support en est la première marche.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Une thérapie comportementale et cognitive", "Une cure de jeûne", "Une hypnose isolée", "Une psychanalyse classique")))
+C(Carte("v71-071-47", "071-32", "prises-en-charge", "Le poids viendra après", "unique", 6,
+    "Accès hyperphagiques sans vomissements : par quel objectif débuter les soins ?",
+    ["Réduction des crises"],
+    ["TCC", "Repas réguliers"],
+    "Objectif",
+    "Un régime restrictif entretient les accès.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Réduction des crises", "Restriction calorique", "Chirurgie rapide", "Perte de 10 kg")))

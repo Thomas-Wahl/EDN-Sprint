@@ -476,3 +476,17 @@ C(Carte("v71-021-17", "021-02", "methodologie", "À âge égal", "unique", 6,
     "Correction",
     "La standardisation directe ou indirecte neutralise la structure par âge.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+La standardisation sur l’âge", "L’appariement sur le sexe", "Le tirage au sort", "L’analyse en intention de traiter")))
+C(Carte("v71-021-18", "021-01", "sante-publique", "Longtemps, mais comment ?", "unique", 6,
+    "Quel indicateur combine mortalité et limitations d’activité déclarées ?",
+    ["Espérance de vie sans incapacité"],
+    ["Enquête européenne", "Vers 65 ans"],
+    "Indicateur",
+    "Il peut stagner alors que la longévité augmente.",
+    ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+Espérance de vie sans incapacité", "Taux de mortalité standardisé", "Années potentielles de vie perdues", "Taux de létalité")))
+C(Carte("v71-021-19", "021-01", "sante-publique", "Quatre-vingt-cinq ans pour elles", "unique", 6,
+    "Espérance de vie de 85 ans chez les Françaises : que représente ce nombre ?",
+    ["Durée de vie moyenne théorique"],
+    ["Génération fictive", "Taux du moment"],
+    "Sens",
+    "Personne ne vivra exactement avec les taux d’une seule année.",
+    ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+Durée de vie moyenne théorique", "Âge médian de la population", "Âge maximal atteint", "Âge moyen des retraitées")))

@@ -1492,3 +1492,17 @@ C(Carte("v71-155-27", "155-05", "biologie", "On peut s’en passer", "unique", 2
     "Situation",
     "Une récidive ou un échec le rendrait utile.",
     ("ANOFEL · Association française des enseignants de parasitologie et mycologie", "https://anofel.net"), saisie=unique("+Premier épisode typique de vulvovaginite", "Ongle épaissi avant terbinafine", "Teigne du cuir chevelu", "Échec du traitement local")))
+C(Carte("v71-155-28", "155-11", "signes", "La neige sous les doigts", "unique", 7,
+    "Gaz dans les tissus mous : quel signe sous les doigts ?",
+    ["Crépitation"],
+    ["Anaérobies", "Bulles à la radiographie"],
+    "Signe",
+    "Il impose le chirurgien sans attendre.",
+    ("SFD-SPILF · Érysipèle et fasciite nécrosante, conférence de consensus 2000", "https://www.infectiologie.com"), saisie=unique("+Crépitation", "Godet", "Fluctuation", "Frémissement")))
+C(Carte("v71-155-29", "155-14", "signes", "Avant la plaque", "unique", 7,
+    "Dermohypodermite streptococcique : quel début, quelques heures avant le placard ?",
+    ["Fièvre et frissons brusques"],
+    ["39 à 40 °C", "Unilatéral"],
+    "Début",
+    "On croit d’abord à une grippe.",
+    ("SFD-SPILF · Érysipèle et fasciite nécrosante, conférence de consensus 2000", "https://www.infectiologie.com"), saisie=unique("+Fièvre et frissons brusques", "Prurit et vésicules", "Œdème indolore", "Toux et rhinite")))

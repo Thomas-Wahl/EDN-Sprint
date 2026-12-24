@@ -1392,3 +1392,10 @@ C(Carte("v71-074-54", "074-24", "biologie", "Avant, pendant, après", "unique", 
     "Mesures",
     "L’appétit coupé peut freiner la croissance.",
     ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Pression, pouls, poids et taille", "Glycémie, sodium, calcium et TSH", "Vue, ouïe, odorat et goût", "Température, SpO2, débit de pointe et VEMS")))
+C(Carte("v71-074-55", "074-21", "complications", "Monter sans se presser", "unique", 7,
+    "Titration trop rapide de la lamotrigine : quelle réaction redouter ?",
+    ["Syndrome de Lyell"],
+    ["Valproate associé", "Muqueuses"],
+    "Réaction",
+    "Le valproate double la concentration de lamotrigine.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+Syndrome de Lyell", "Syndrome sérotoninergique", "Syndrome malin", "Agranulocytose")))

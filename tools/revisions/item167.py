@@ -1710,3 +1710,17 @@ C(Carte("v71-167-77", "167-09", "complications", "Quand l’hépatite E s’inst
     "Terrain",
     "Chez la femme enceinte, elle peut être fulminante.",
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Chez le transplanté", "Chez le nouveau-né", "Chez le sportif", "Chez le voyageur")))
+C(Carte("v71-167-78", "167-05", "biologie", "Anticorps muets", "unique", 7,
+    "Sérologie VHE négative sous immunosuppresseurs : quel test de relais ?",
+    ["PCR virale sang et selles"],
+    ["Greffé d’organe", "Passage à la chronicité"],
+    "Test",
+    "Une virémie de plus de trois mois définit la forme chronique.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+PCR virale sang et selles", "Dosage des IgE", "Ponction-biopsie d’emblée", "Culture du virus")))
+C(Carte("v71-167-79", "167-10", "prises-en-charge", "Laisser le foie tranquille", "unique", 6,
+    "Cytolyse virale aiguë : quels produits suspendre jusqu’à la guérison ?",
+    ["Alcool et hépatotoxiques"],
+    ["Paracétamol compris", "Pas de régime strict"],
+    "Consigne",
+    "Le repos est adapté à la fatigue.",
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Alcool et hépatotoxiques", "Sel et eau", "Œufs et laitages", "Fruits et légumes")))

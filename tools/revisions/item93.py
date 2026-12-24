@@ -2401,3 +2401,10 @@ C(Carte("v71-093-103", "093-08", "signes", "Le bon côté du diapason", "unique"
     "Côté",
     "La sensibilité thermoalgique est perdue de l’autre côté.",
     ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Homolatéral à la lésion", "Controlatéral à la section", "Présent des deux côtés", "Situé au-dessus du niveau")))
+C(Carte("v71-093-104", "093-04", "imagerie", "Ne pas s’arrêter à un étage", "unique", 6,
+    "Cancer de prostate, déficit des jambes : quelle hauteur de colonne imager ?",
+    ["Rachis entier"],
+    ["Localisations multiples", "Urgence"],
+    "Hauteur",
+    "Un tiers des patients ont plusieurs étages atteints.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Rachis entier", "Rachis lombaire seul", "Rachis cervical seul", "Charnière thoracolombaire")))

@@ -2012,3 +2012,24 @@ C(Carte("v71-151-83", "151-17", "medicaments", "La tique et le nerf facial", "un
     "Antibiotique",
     "La durée est de 14 jours.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+La doxycycline", "La clindamycine", "La ciprofloxacine", "Le métronidazole")))
+C(Carte("v71-151-84", "151-16", "seuils", "Une des plus courtes durées", "unique", 7,
+    "Méningite bactérienne simple : quelle durée pour le germe le plus vite stérilisé ?",
+    ["5 jours"],
+    ["Neisseria", "Ceftriaxone"],
+    "Durée",
+    "Le pneumocoque demande plus longtemps.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+5 jours", "1 jour", "21 jours", "42 jours")))
+C(Carte("v71-151-85", "151-19", "sante-publique", "Un échange de salive", "unique", 7,
+    "Pharynx colonisé par le méningocoque : quel contact ponctuel suffit à transmettre ?",
+    ["Baiser intime"],
+    ["Gouttelettes", "Dix jours avant l’hospitalisation"],
+    "Contact",
+    "La chimioprophylaxie se donne dans les 24 à 48 heures.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Baiser intime", "Bise sur la joue", "Poignée de main", "Piscine commune")))
+C(Carte("v71-151-86", "151-04", "biologie", "Une ponction qui fait penser au bacille", "unique", 7,
+    "Méningite d’évolution lente chez un migrant : quelle formule du LCS suggère le BK ?",
+    ["Lymphocytaire hypoglycorachique"],
+    ["Hyponatrémie", "Atteinte des nerfs crâniens"],
+    "Formule",
+    "La Listeria peut donner un profil voisin.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Lymphocytaire hypoglycorachique", "Panachée normoglycorachique", "Purulente normoglycorachique", "Éosinophile hypoprotéinorachique")))

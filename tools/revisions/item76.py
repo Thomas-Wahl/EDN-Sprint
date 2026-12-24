@@ -1661,3 +1661,17 @@ C(Carte("v71-076-62", "076-14", "prises-en-charge", "Pas besoin d’un centre sp
     "Lieu",
     "L’attitude reste empathique et sans jugement.",
     ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+En soins primaires", "En réanimation", "En cure thermale", "En prison seulement")))
+C(Carte("v71-076-63", "076-06", "scores", "Quarante points au plus", "unique", 7,
+    "AUDIT sur 40 points : quel seuil masculin oriente vers l’alcoolodépendance ?",
+    ["13 chez l’homme"],
+    ["Dix questions", "Seuil féminin plus bas"],
+    "Seuil",
+    "Entre 7 et 12, on parle plutôt de mésusage.",
+    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+13 chez l’homme", "3 chez l’homme", "7 chez l’homme", "25 chez l’homme")))
+C(Carte("v71-076-64", "076-05", "scores", "Trois critères, deux suffisent", "unique", 6,
+    "CIM-11, envie irrépressible et tolérance à la boisson : quel diagnostic ?",
+    ["Dépendance à l’alcool"],
+    ["Douze mois", "Craving"],
+    "Diagnostic",
+    "Deux critères sur trois suffisent.",
+    ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+Dépendance à l’alcool", "Usage simple", "Intoxication aiguë", "Usage à risque")))

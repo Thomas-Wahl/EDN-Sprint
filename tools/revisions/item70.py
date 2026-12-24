@@ -338,3 +338,10 @@ C(Carte("v71-070-09", "070-05", "prises-en-charge", "Sous anesthésie, plusieurs
     "Traitement",
     "L’âge n’est pas une contre-indication.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 70 Troubles psychiques du sujet âgé", "https://www.asso-aesp.fr"), saisie=unique("+Électroconvulsivothérapie", "Psychanalyse", "Luminothérapie", "Lithium seul")))
+C(Carte("v71-070-10", "070-09", "complications", "Le lever de trois heures", "unique", 7,
+    "Quel accident explique les fractures du col sous somnifère ?",
+    ["Chute"],
+    ["Sujet âgé", "Lever nocturne"],
+    "Accident",
+    "Le risque est maximal les premiers jours du traitement.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : prise en charge des troubles du comportement perturbateurs (2009)", "https://www.has-sante.fr"), saisie=unique("+Chute", "Fausse route", "Brûlure", "Noyade")))

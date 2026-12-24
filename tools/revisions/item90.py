@@ -1720,3 +1720,10 @@ C(Carte("v71-090-85", "090-07", "prises-en-charge", "Du dos vers l’avant", "un
     "Geste",
     "Le pus sort alors par l’orifice du canal de Sténon.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Des massages de la glande", "Une ligature du canal", "Un pansement compressif", "Une irradiation")))
+C(Carte("v71-090-86", "090-07", "germes", "Une bouche sèche infectée", "unique", 6,
+    "Pus sortant du canal de Sténon chez un patient âgé : quel germe ?",
+    ["Staphylococcus aureus"],
+    ["Déshydratation", "Hygiène buccale"],
+    "Germe",
+    "L’hydratation fait partie du traitement.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Staphylococcus aureus", "Streptococcus pneumoniae", "Escherichia coli", "Haemophilus influenzae")))

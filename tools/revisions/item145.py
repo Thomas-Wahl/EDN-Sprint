@@ -494,3 +494,10 @@ C(Carte("v71-145-09", "145-12", "prises-en-charge", "Les yeux aussi", "unique", 
     "Équipement",
     "Les excreta et le linge sont aussi gérés avec précaution.",
     ("HCSP · Guide des conduites à tenir en cas de maladies infectieuses dans une collectivité d’enfants (2012)", "https://www.hcsp.fr"), saisie=unique("+Des lunettes en cas de projection", "Un casque antibruit", "Une blouse stérile", "Des gants plombés")))
+C(Carte("v71-145-10", "145-08", "prises-en-charge", "Des vésicules partout chez un greffé", "unique", 7,
+    "Zona disséminé de l’immunodéprimé : quelles précautions complémentaires ?",
+    ["Air et contact"],
+    ["Chambre à pression négative", "Masque FFP2"],
+    "Précautions",
+    "Le soignant non immunisé n’entre pas.",
+    ("CMIT · ECN Pilly, item 145 Surveillance des maladies infectieuses transmissibles", "https://www.infectiologie.com"), saisie=unique("+Air et contact", "Gouttelettes seules", "Contact seul", "Aucune en plus des précautions standard")))

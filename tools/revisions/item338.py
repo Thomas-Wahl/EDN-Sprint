@@ -1286,3 +1286,17 @@ C(Carte("v71-338-56", "338-05", "signes", "Au bout du fil", "unique", 1,
     "Signe",
     "L’hypersialorrhée est aussi un signe d’alarme.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Une voix rauque", "Un hoquet", "Un bégaiement", "Un rire nerveux")))
+C(Carte("v71-338-57", "338-05", "complications", "Une voix qui change", "unique", 7,
+    "Angiœdème avec dysphonie : quelle localisation redouter ?",
+    ["Larynx"],
+    ["Dysphagie", "Asphyxie"],
+    "Localisation",
+    "Le patient s’installe assis, adrénaline prête.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Larynx", "Paupière", "Dos de la main", "Lèvre inférieure")))
+C(Carte("v71-338-58", "338-10", "medicaments", "Bloquer la bradykinine", "unique", 7,
+    "Quel antagoniste des récepteurs B2 de la bradykinine traite l’angiœdème ?",
+    ["Icatibant"],
+    ["Injection dans l’abdomen", "Échec de l’adrénaline"],
+    "Médicament",
+    "Le concentré de C1-inhibiteur est l’autre option.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Icatibant", "Omalizumab", "Ranitidine", "Montélukast")))

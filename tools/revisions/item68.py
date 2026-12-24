@@ -288,3 +288,10 @@ C(Carte("v71-068-11", "068-02", "signes", "Toujours prêt à se disputer", "uniq
     "Attitude",
     "L’humeur est colérique, sans violation grave des droits d’autrui.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Un comportement querelleur", "Un mutisme sélectif", "Une indifférence affective", "Une obéissance excessive")))
+C(Carte("v71-068-12", "068-04", "signes", "Avant dix ans, sans remords", "unique", 7,
+    "Trouble des conduites grave : quel acte précoce inquiète le plus ?",
+    ["Cruauté envers les animaux"],
+    ["Insensibilité", "Début avant 10 ans"],
+    "Acte",
+    "Le manque de remords aggrave le pronostic.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Cruauté envers les animaux", "Mensonge isolé", "Refus des devoirs", "Dispute avec la fratrie")))

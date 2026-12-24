@@ -1254,3 +1254,17 @@ C(Carte("v71-159-46", "159-03", "etiologies", "Le bébé et l’aïeul", "unique
     "Facteur",
     "Immunosuppresseurs et insuffisance rénale comptent aussi.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Les âges extrêmes", "Le nom de famille", "Le rang de naissance", "Le mois de naissance")))
+C(Carte("v71-159-47", "159-02", "germes", "Le Gram ne le voit pas", "unique", 7,
+    "Pourquoi la coloration de Gram révèle-t-elle mal le BK ?",
+    ["Paroi riche en acides mycoliques"],
+    ["Cireuse", "Auramine"],
+    "Raison",
+    "On utilise l’auramine puis le Ziehl-Neelsen.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Paroi riche en acides mycoliques", "Absence de paroi", "Capsule très épaisse", "Spore résistante")))
+C(Carte("v71-159-48", "159-02", "germes", "Des semaines d’étuve", "unique", 7,
+    "Pourquoi la culture du BK dure-t-elle des semaines ?",
+    ["Une division toutes les 20 heures"],
+    ["Milieu liquide", "Négatif rendu à J42"],
+    "Raison",
+    "Le colibacille se divise, lui, en vingt minutes.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Une division toutes les 20 heures", "Une division toutes les 20 minutes", "Une division toutes les 2 heures", "Une division tous les 20 jours")))

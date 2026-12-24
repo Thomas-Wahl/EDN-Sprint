@@ -1726,3 +1726,17 @@ C(Carte("v71-158-62", "158-07", "seuils", "Le premier flacon gagne", "unique", 7
     "Avance",
     "Prélevés en même temps et en même volume.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Plus de 2 heures", "Plus de 5 minutes", "Plus de 24 heures", "Plus de 5 jours")))
+C(Carte("v71-158-63", "158-14", "medicaments", "Pas de temps à perdre", "unique", 7,
+    "Noradrénaline diluée : quelle voie est admise au tout début ?",
+    ["Veine périphérique"],
+    ["Gros tronc du bras", "Surveillance de l’extravasation"],
+    "Voie",
+    "On relaie par une voie centrale dès que possible.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Veine périphérique", "Voie sous-cutanée", "Voie intramusculaire", "Sonde gastrique")))
+C(Carte("v71-158-64", "158-17", "medicaments", "L’enzyme qui casse les C3G", "unique", 7,
+    "Méropénem, imipénem : quelle classe résiste aux BLSE ?",
+    ["Carbapénème"],
+    ["Réserver aux cas graves", "Désescalade"],
+    "Classe",
+    "On désescalade dès l’antibiogramme.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Carbapénème", "Aminopénicilline", "C3G", "Monobactame")))

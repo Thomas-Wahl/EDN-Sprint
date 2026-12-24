@@ -1097,3 +1097,17 @@ C(Carte("v71-358-35", "358-15", "complications", "Presque toujours guéri", "uni
     "Mortalité",
     "La forme sévère, elle, tue 20 à 30 % des patients.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Moins de 2 % de décès", "20 à 30 % de décès", "10 à 15 % de décès", "Plus de 50 % de décès")))
+C(Carte("v71-358-36", "358-12", "prises-en-charge", "Manger sans attendre la lipase", "unique", 7,
+    "Pancréatite bénigne : quel moment choisir pour réalimenter ?",
+    ["Dès que la douleur cède"],
+    ["Régime léger d’emblée", "Lipase inutile"],
+    "Moment",
+    "Une alimentation précoce raccourcit le séjour.",
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Dès que la douleur cède", "Dès que la lipase est normale", "Après 7 jours de jeûne", "Après une IRM de contrôle")))
+C(Carte("v71-358-37", "358-12", "medicaments", "Ni trop ni trop peu", "unique", 7,
+    "WATERFALL, pancréatite aiguë : quel débit de perfusion est sorti gagnant ?",
+    ["Modéré, 1,5 mL/kg/h"],
+    ["Ringer lactate", "Surcharge évitée"],
+    "Débit",
+    "Un bolus de 10 mL/kg précède si le patient est hypovolémique.",
+    ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Modéré, 1,5 mL/kg/h", "Agressif, 10 mL/kg/h", "Agressif, 5 mL/kg/h", "Agressif, 20 mL/kg/h")))

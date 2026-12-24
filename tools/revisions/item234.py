@@ -2293,3 +2293,17 @@ C(Carte("v71-234-98", "234-22", "scores", "Cinq lettres du choc", "unique", 7,
     "Échelle",
     "Le stade C est le choc constitué.",
     ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+La classification SCAI", "La classification NYHA", "La classification de Killip", "La classification de Forrester")))
+C(Carte("v71-234-99", "234-03", "biologie", "Cœur ou poumon, plèvre pareille", "unique", 7,
+    "Insuffisance cardiaque : quelle nature a l’épanchement pleural ?",
+    ["Un liquide de type transsudat"],
+    ["Pauvre en protéines", "Souvent bilatéral"],
+    "Nature",
+    "Les diurétiques peuvent en élever les protéines.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Un liquide de type transsudat", "Un liquide de type exsudat", "Un liquide lactescent", "Un liquide hémorragique")))
+C(Carte("v71-234-100", "234-06", "seuils", "Un mot venu du cathéter", "unique", 7,
+    "Swan-Ganz : quelle PAPO oriente vers un œdème non cardiogénique ?",
+    ["≤ 18 mmHg"],
+    ["Cathétérisme droit", "Cœur gauche hors de cause"],
+    "Seuil",
+    "Au-delà, l’œdème est plutôt hémodynamique.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+≤ 18 mmHg", "≤ 28 mmHg", "≤ 38 mmHg", "≤ 48 mmHg")))

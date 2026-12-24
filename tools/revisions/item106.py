@@ -1365,3 +1365,10 @@ C(Carte("v71-106-56", "106-10", "medicaments", "Un repas concurrent", "unique", 
     "Conseil",
     "Les acides aminés partagent son transporteur intestinal.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+À distance des protéines", "Au milieu du dîner", "Avec un produit laitier", "Juste après le dessert")))
+C(Carte("v71-106-57", "106-12", "medicaments", "Propranolol ou primidone", "unique", 7,
+    "Propranolol ou primidone : quelle affection du mouvement traitent-ils ?",
+    ["Tremblement essentiel"],
+    ["Autosomique dominant", "Attitude et action"],
+    "Affection",
+    "La tête et la voix peuvent être touchées.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Tremblement essentiel", "Maladie de Parkinson", "Dystonie cervicale", "Chorée de Huntington")))

@@ -2606,3 +2606,17 @@ C(Carte("v71-188-125", "188-17", "medicaments", "En amont de tout", "unique", 8,
     "Molécule",
     "Il agit même quand les éosinophiles et les IgE sont bas.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Le tézépélumab", "Le tralokinumab", "Le bénralizumab", "L’omalizumab")))
+C(Carte("v71-188-126", "188-18", "medicaments", "Le quart d’heure qui protège", "unique", 7,
+    "Prévention de l’asthme d’effort : quel délai entre l’inhalation et le départ ?",
+    ["15 minutes avant"],
+    ["Bêta-2 de courte durée", "Échauffement"],
+    "Délai",
+    "Un échauffement progressif aide aussi.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+15 minutes avant", "3 heures avant", "12 heures avant", "Juste après")))
+C(Carte("v71-188-127", "188-18", "seuils", "Le tiroir plein de sprays bleus", "unique", 7,
+    "GINA : à partir de combien de sprays de secours annuels le risque monte-t-il ?",
+    ["3 ou plus"],
+    ["Consommation excessive", "Corticoïde inhalé absent"],
+    "Nombre",
+    "Au-delà de douze, le risque de décès augmente.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+3 ou plus", "8 ou plus", "15 ou plus", "25 ou plus")))

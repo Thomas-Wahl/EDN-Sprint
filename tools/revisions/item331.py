@@ -1575,3 +1575,17 @@ C(Carte("v71-331-72", "331-16", "medicaments", "L’antiarythmique attend son to
     "Moment",
     "Une seconde dose suit le cinquième choc.",
     ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Après le troisième choc", "Avant le premier choc", "Après le premier choc", "Après le dixième choc")))
+C(Carte("v71-331-73", "331-03", "sante-publique", "Chaque année en France", "unique", 7,
+    "Registre RéAC : combien d’arrêts cardiaques hors de l’hôpital chaque année ?",
+    ["≈ 46 000"],
+    ["Soit un toutes les douze minutes environ", "Survie sous 10 %"],
+    "Nombre",
+    "Un témoin est présent dans sept cas sur dix.",
+    ("ERC 2021 · Épidémiologie de l’arrêt cardiaque en Europe", "https://doi.org/10.1016/j.resuscitation.2021.02.007"), saisie=unique("+≈ 46 000", "≈ 4 600", "≈ 12 000", "≈ 460 000")))
+C(Carte("v71-331-74", "331-05", "seuils", "Le temps sans massage", "unique", 7,
+    "Arrêt sans massage ni choc : après quelle durée la survie devient-elle exceptionnelle ?",
+    ["10 minutes"],
+    ["No-flow", "Lésions cérébrales"],
+    "Durée",
+    "Chaque minute coûte environ 10 % de survie.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+10 minutes", "1 minute", "30 minutes", "60 minutes")))

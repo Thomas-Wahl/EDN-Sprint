@@ -791,3 +791,17 @@ C(Carte("v71-043-25", "043-01", "signes", "Le sang vient-il bien de là ?", "uni
     "Origines",
     "L’examen au spéculum confirme la provenance utérine.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Hématurie et rectorragie", "Épistaxis et gingivorragie", "Leucorrhée et glaire", "Hémoptysie et méléna")))
+C(Carte("v71-043-26", "043-06", "prises-en-charge", "Une canule fine au cabinet", "unique", 6,
+    "Muqueuse utérine épaissie après la ménopause : quel geste de consultation ?",
+    ["Biopsie à la pipelle"],
+    ["Sans anesthésie", "Faux négatifs"],
+    "Geste",
+    "Une hystéroscopie complète un résultat négatif.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Biopsie à la pipelle", "Frottis cervical", "Colposcopie", "Cœlioscopie")))
+C(Carte("v71-043-27", "043-06", "mecanismes", "Sans œstrogènes", "unique", 6,
+    "Carence hormonale prolongée : que devient la muqueuse utérine ?",
+    ["Atrophie"],
+    ["Moins de 4 mm", "Cause fréquente de saignement"],
+    "Évolution",
+    "C’est la première cause de saignement après 60 ans.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Atrophie", "Hyperplasie", "Décidualisation", "Ossification")))

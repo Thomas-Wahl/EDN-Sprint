@@ -1732,3 +1732,10 @@ C(Carte("v71-339-85", "339-01", "biologie", "Haut mais plat", "unique", 3,
     "Conclusion",
     "Une cinétique est nécessaire pour affirmer l’infarctus.",
     ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une atteinte myocardique chronique", "Un infarctus en cours", "Une erreur du laboratoire", "Une embolie récente")))
+C(Carte("v71-339-86", "339-04", "mecanismes", "Une douleur de fin de nuit", "unique", 6,
+    "Sus-décalage régressif sous trinitrine, artères saines : quel mécanisme ?",
+    ["Spasme coronaire"],
+    ["Tabac", "Inhibiteurs calciques"],
+    "Mécanisme",
+    "Les bêtabloquants sont déconseillés.",
+    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Spasme coronaire", "Rupture de plaque", "Embolie coronaire", "Dissection aortique")))

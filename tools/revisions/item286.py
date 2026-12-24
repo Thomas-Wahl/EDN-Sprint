@@ -893,3 +893,24 @@ C(Carte("v71-286-31", "286-11", "medicaments", "Par les deux bouts", "unique", 7
     "Administration",
     "La chirurgie se discute en l’absence d’amélioration.",
     ("ESCMID 2021 · Update of treatment guidance document for Clostridioides difficile infection. Clin Microbiol Infect 2021;27:S1-21", "https://doi.org/10.1016/j.cmi.2021.09.038"), saisie=unique("+Par voies orale et rectale", "Par voie intraveineuse seule", "Par voie sous-cutanée", "Par voie inhalée")))
+C(Carte("v71-286-32", "286-08", "germes", "Des pupilles et des bocaux", "unique", 7,
+    "Paralysie descendante sans fièvre après un repas : quelle bactérie ?",
+    ["Clostridium botulinum"],
+    ["Mydriase", "Jambon artisanal"],
+    "Bactérie",
+    "L’antitoxine se demande au centre antipoison.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Clostridium botulinum", "Clostridium perfringens", "Listeria monocytogenes", "Campylobacter jejuni")))
+C(Carte("v71-286-33", "286-08", "germes", "La cantine du lendemain", "unique", 7,
+    "Coliques et diarrhée 12 h après un repas : quel plat accuser ?",
+    ["Viande en sauce réchauffée"],
+    ["Clostridium perfringens", "Grande marmite"],
+    "Plat",
+    "Le refroidissement lent laisse les spores germer.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Viande en sauce réchauffée", "Mayonnaise maison", "Huîtres crues", "Riz frit")))
+C(Carte("v71-286-34", "286-08", "mecanismes", "Un poisson mal réfrigéré", "unique", 7,
+    "Maquereau mal conservé, visage rouge en quelques minutes : quelle amine ?",
+    ["Histamine"],
+    ["Fausse allergie", "Goût poivré"],
+    "Substance",
+    "Un antihistaminique suffit le plus souvent.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Histamine", "Sérotonine", "Dopamine", "Tyramine")))

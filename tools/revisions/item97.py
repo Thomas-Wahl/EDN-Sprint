@@ -664,3 +664,10 @@ C(Carte("v71-097-22", "097-08", "seuils", "Avant l’épuisement", "unique", 7,
     "Seuil",
     "Les gaz du sang s’altèrent trop tard pour guider la décision.",
     ("EAN/PNS 2023 · van Doorn PA et al. Guideline on diagnosis and treatment of Guillain-Barré syndrome. Eur J Neurol 2023;30:3646-74", "https://doi.org/10.1111/ene.16073"), saisie=unique("+< 15 à 20 mL/kg", "< 60 à 70 mL/kg", "< 45 à 50 mL/kg", "< 1 à 2 mL/kg")))
+C(Carte("v71-097-23", "097-04", "sante-publique", "Quinze jours après la gastro", "unique", 7,
+    "Polyradiculonévrite aiguë : combien de malades rapportent un épisode infectieux préalable ?",
+    ["Deux tiers"],
+    ["Campylobacter", "CMV"],
+    "Proportion",
+    "L’infection précède le déficit d’une à trois semaines.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Deux tiers", "Un dixième", "Un quart", "La totalité")))

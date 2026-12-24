@@ -610,3 +610,10 @@ C(Carte("v71-365-17", "365-01", "prises-en-charge", "Protéger avant de poser", 
     "Précaution",
     "Un plâtre trop serré expose au syndrome des loges.",
     ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Les reliefs osseux sont matelassés", "La peau est huilée", "Le plâtre est percé", "Le membre est rasé")))
+C(Carte("v71-365-18", "365-04", "seuils", "Un plâtre de la veille", "unique", 7,
+    "Avant-bras plâtré aux urgences : quel jour fixer le premier contrôle ?",
+    ["Le lendemain"],
+    ["Doigts chauds et mobiles", "Compression"],
+    "Échéance",
+    "La surveillance porte sur la douleur et la sensibilité.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Le lendemain", "Au dixième jour", "À trois semaines", "À six semaines")))

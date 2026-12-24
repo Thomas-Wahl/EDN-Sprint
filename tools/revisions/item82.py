@@ -834,3 +834,17 @@ C(Carte("v71-082-17", "082-07", "medicaments", "Quatre heures et demie", "unique
     "Traitement",
     "Le niveau de preuve reste limité, la décision est collégiale.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Une thrombolyse intraveineuse", "Une vitrectomie", "Une injection d’anti-VEGF", "Une photocoagulation")))
+C(Carte("v71-082-18", "082-08", "imagerie", "Voir l’adénome", "unique", 7,
+    "Quel examen confirme un macroadénome responsable d’un trouble du champ visuel ?",
+    ["IRM hypophysaire"],
+    ["Coupes coronales", "Gadolinium"],
+    "Examen",
+    "Elle précise le rapport entre la tumeur et le chiasma.",
+    ("Collège des enseignants de neurologie · Référentiel, troubles visuels d’origine neurologique", "https://www.cen-neurologie.fr"), saisie=unique("+IRM hypophysaire", "Scanner des sinus", "Échographie orbitaire", "Angiographie rétinienne")))
+C(Carte("v71-082-19", "082-11", "mecanismes", "Des éclairs et des couleurs", "unique", 6,
+    "Hallucinations visuelles élémentaires après un infarctus postérieur : quelle région ?",
+    ["Cortex occipital"],
+    ["Artère cérébrale postérieure", "Phosphènes"],
+    "Région",
+    "Les images complexes viennent plutôt du lobe temporal.",
+    ("Collège des enseignants de neurologie · Référentiel, troubles visuels d’origine neurologique", "https://www.cen-neurologie.fr"), saisie=unique("+Cortex occipital", "Cortex frontal", "Cortex pariétal", "Cervelet")))

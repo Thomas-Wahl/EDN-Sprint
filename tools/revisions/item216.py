@@ -1335,3 +1335,24 @@ C(Carte("v71-216-54", "216-09", "biologie", "Le caillot se défait", "unique", 1
     "Anomalie",
     "Thrombopénie et fibrinogène bas traduisent la consommation.",
     ("ISTH · Score de CIVD", "https://doi.org/10.1055/s-0037-1616068"), saisie=unique("+Des D-dimères élevés", "Un fibrinogène haut", "Des plaquettes hautes", "Un facteur V élevé")))
+C(Carte("v71-216-55", "216-04", "biologie", "Un tube pour compter", "unique", 6,
+    "Quel tube sert à la numération mais fausse le TP et le TCA ?",
+    ["Tube EDTA"],
+    ["Bouchon violet", "Calcium chélaté"],
+    "Tube",
+    "Le citrate sert à l’hémostase, dilué au dixième.",
+    ("GFHT · Groupe français d’études sur l’hémostase et la thrombose", "https://site.geht.org"), saisie=unique("+Tube EDTA", "Tube citraté", "Tube sec", "Tube fluoré")))
+C(Carte("v71-216-56", "216-05", "seuils", "Un volume pour neuf", "unique", 7,
+    "Un volume de citrate pour neuf de sang : quel facteur de correction ?",
+    ["1,1"],
+    ["Dilution", "Fausse thrombopénie"],
+    "Facteur",
+    "On compte alors 200 G/L pour 182 lus.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+1,1", "0,5", "2", "10")))
+C(Carte("v71-216-57", "216-05", "seuils", "Rare, mais on y pense", "unique", 7,
+    "Pseudo-thrombopénie à l’EDTA : combien de personnes touchées ?",
+    ["Environ 1 pour 1 000"],
+    ["Fréquence stable", "Sans maladie"],
+    "Fréquence",
+    "Contrôler avant tout myélogramme.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Environ 1 pour 1 000", "Environ 1 pour 10", "Environ 1 pour 50", "Environ 1 pour 1 million")))

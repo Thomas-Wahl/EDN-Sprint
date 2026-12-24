@@ -451,3 +451,10 @@ C(Carte("v71-088-09", "088-05", "signes", "Toucher le cou", "unique", 2,
     "Geste",
     "L’examen du larynx reste indispensable.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+La palpation cervicale", "La percussion du thorax", "La palpation des mollets", "Le toucher rectal")))
+C(Carte("v71-088-10", "088-13", "prises-en-charge", "Un bout de tissu avant tout", "unique", 7,
+    "Leucoplasie laryngée du fumeur : quel geste s’impose ?",
+    ["Biopsie"],
+    ["Laryngoscopie en suspension", "Dysplasie"],
+    "Geste",
+    "On retire la lésion entière si elle est petite.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+Biopsie", "Corticoïdes inhalés", "Rééducation vocale", "Antifongique")))

@@ -426,3 +426,10 @@ C(Carte("v71-051-19", "051-03", "prises-en-charge", "Une montre pour la vessie",
     "Mesure",
     "L’oxybutynine ne vient qu’en cas d’échec.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Mictions à heures fixes", "Restriction hydrique sévère", "Sondage quotidien", "Couches de jour")))
+C(Carte("v71-051-20", "051-02", "imagerie", "Il se tortille et se retient", "unique", 7,
+    "Troubles mictionnels de l’enfant : que mesurer après passage aux toilettes ?",
+    ["Résidu et paroi vésicale épaissie"],
+    ["Vessie de lutte", "Constipation associée"],
+    "Mesure",
+    "Un calendrier mictionnel est la base du traitement.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Résidu et paroi vésicale épaissie", "Taille des surrénales", "Débit rénal", "Volume testiculaire")))

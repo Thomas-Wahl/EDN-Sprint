@@ -2791,3 +2791,17 @@ C(Carte("v71-334-64", "334-47", "signes", "Pression basse, pouls lent", "unique"
     "Signes",
     "La tachycardie orienterait vers une hémorragie.",
     ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Hypotension avec bradycardie", "Hypertension avec tachycardie", "Hypotension avec tachycardie", "Hypertension avec bradycardie")))
+C(Carte("v71-334-65", "334-03", "prises-en-charge", "Cinq lettres dans l’ordre", "unique", 6,
+    "Salle de déchocage : quelle séquence l’équipe suit-elle au bilan primaire ?",
+    ["ABCDE"],
+    ["Airway puis breathing", "Réévaluation"],
+    "Séquence",
+    "On traite chaque menace avant de passer à la suivante.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+ABCDE", "SAMPLE", "FAST", "PQRST")))
+C(Carte("v71-334-66", "334-55", "imagerie", "Un choc léger sous AOD", "unique", 6,
+    "Glasgow 15 après un choc crânien sous AOD : quel examen ?",
+    ["Scanner cérébral"],
+    ["Dans les 8 heures", "Sans injection"],
+    "Examen",
+    "Le dosage de S100B ne dispense pas ici.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Scanner cérébral", "IRM cérébrale", "EEG", "Radiographie du crâne")))

@@ -7004,6 +7004,62 @@ C(Carte("v71-lca-581", "jo2023-lca-06", "methodologie", "Deux ratios qui diverge
     "Condition",
     "L’odds ratio surestime alors l’effet.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Si l’événement est fréquent", "Si l’étude est multicentrique", "Si l’échantillon est grand", "Si le suivi est court")))
+C(Carte("v71-lca-582", "jo2023-lca-02", "methodologie", "Un forest plot en logo", "unique", 1,
+    "Revues systématiques des soins de santé : quelle source consulter d’abord ?",
+    ["La Cochrane Library"],
+    ["Mise à jour régulière", "Groupe international"],
+    "Source",
+    "PubMed, lui, recense surtout des articles isolés.",
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+La Cochrane Library", "Le journal Le Monde", "Wikipédia", "Le Vidal")))
+C(Carte("v71-lca-583", "jo2023-lca-03", "methodologie", "Le même dosage partout", "unique", 3,
+    "Pourquoi tirer au sort séparément dans chaque hôpital ?",
+    ["Pour l’équilibre d’un facteur pronostique"],
+    ["Strates", "Prise en charge variable"],
+    "But",
+    "Les patients d’un centre expert guérissent parfois mieux.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Pour l’équilibre d’un facteur pronostique", "Pour lever l’aveugle", "Pour réduire le nombre de sujets", "Pour changer le critère")))
+C(Carte("v71-lca-584", "jo2023-lca-03", "methodologie", "Une balance qui triche", "unique", 3,
+    "Mesure fausse chez les seuls malades d’une étude : quel type de biais ?",
+    ["Un biais de classement"],
+    ["Instrument", "Différentiel"],
+    "Type",
+    "On parle aussi de biais d’information.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un biais de classement", "Un biais de sélection", "Un biais de confusion", "Un biais de publication")))
+C(Carte("v71-lca-585", "jo2023-lca-04", "methodologie", "Inutile de poursuivre", "unique", 3,
+    "Analyse à mi-parcours, puissance conditionnelle à 2 % : quel verdict du comité ?",
+    ["Un arrêt pour futilité"],
+    ["Comité indépendant", "Règle prévue d’avance"],
+    "Verdict",
+    "Il évite d’exposer des patients pour rien.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un arrêt pour futilité", "Un arrêt pour toxicité", "Un arrêt pour efficacité", "Une prolongation")))
+C(Carte("v71-lca-586", "jo2023-lca-06", "methodologie", "À huit mois, un sur deux", "unique", 2,
+    "Survie sans progression médiane de 8 mois : que s’est-il passé à cette date ?",
+    ["50 % ont progressé"],
+    ["Kaplan-Meier", "Progression ou décès"],
+    "Lecture",
+    "La médiane ne dit rien du temps vécu par chacun.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+50 % ont progressé", "8 % ont progressé", "80 % ont progressé", "20 % ont progressé")))
+C(Carte("v71-lca-587", "jo2023-lca-06", "methodologie", "Ne laisser passer aucun malade", "unique", 2,
+    "Dépistage néonatal d’une maladie grave et traitable : quelle qualité du test avant tout ?",
+    ["La sensibilité"],
+    ["Faux négatifs rares", "Test de confirmation"],
+    "Qualité",
+    "Un second test corrige les faux positifs.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+La sensibilité", "La spécificité", "Le faible coût", "La rapidité")))
+C(Carte("v71-lca-588", "jo2023-lca-06", "methodologie", "Plus sûr, donc plus flou", "unique", 2,
+    "Passer d’une confiance de 95 % à 99 % : quel effet sur l’intervalle ?",
+    ["Il s’élargit"],
+    ["Risque alpha plus petit", "Même échantillon"],
+    "Effet",
+    "Un échantillon plus grand a l’effet inverse.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Il s’élargit", "Il se resserre", "Il se décale vers zéro", "Il reste identique")))
+C(Carte("v71-lca-589", "jo2023-lca-06", "methodologie", "Une phrase à ne pas dire", "unique", 3,
+    "« p = 0,01 » : quelle lecture erronée entend-on souvent ?",
+    ["1 % de chances d’inefficacité"],
+    ["Probabilité de l’hypothèse", "Erreur classique"],
+    "Lecture",
+    "p suppose que H0 est vraie, il ne la mesure pas.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+1 % de chances d’inefficacité", "Résultat significatif au seuil de 5 %", "Données peu compatibles avec H0", "Risque alpha de 5 % respecté")))
 
 
 LOT.combos = [('Construire un essai', ['pico', 'critere-principal']), ('Construire un essai', ['critere-principal', 'composite']), ('Construire un essai', ['composite', 'substitut']), ('Construire un essai', ['substitut', 'comparateur']), ('Construire un essai', ['comparateur', 'eligibilite']), ('Construire un essai', ['eligibilite', 'ripH']), ('Construire un essai', ['ripH', 'estimand']), ('Chercher la littérature', ['mesh', 'booleens']), ('Chercher la littérature', ['booleens', 'registre']), ('Chercher la littérature', ['registre', 'litterature-grise']), ('Chercher la littérature', ['litterature-grise', 'citations']), ('Calculer l’effectif', ['h0', 'alpha']), ('Calculer l’effectif', ['alpha', 'beta']), ('Calculer l’effectif', ['beta', 'puissance']), ('Calculer l’effectif', ['puissance', 'effectif']), ('Randomiser correctement', ['randomisation-qualites', 'dissimulation']), ('Randomiser correctement', ['dissimulation', 'performance']), ('Randomiser correctement', ['performance', 'mesure']), ('Randomiser correctement', ['mesure', 'attrition']), ('Randomiser correctement', ['attrition', 'itt']), ('Randomiser correctement', ['itt', 'per-protocole']), ('Les plans d’étude', ['plans', 'cas-temoins']), ('Les plans d’étude', ['cas-temoins', 'memorisation']), ('Les plans d’étude', ['memorisation', 'or']), ('Les plans d’étude', ['or', 'transversale']), ('Les plans d’étude', ['transversale', 'cohorte-prono']), ('Débusquer les biais', ['validite-interne', 'types-biais']), ('Débusquer les biais', ['types-biais', 'confusion']), ('Débusquer les biais', ['confusion', 'confusion-indication']), ('Débusquer les biais', ['confusion-indication', 'temps-immortel']), ('Débusquer les biais', ['temps-immortel', 'reporting']), ('Évaluer un test', ['reference', 'se']), ('Évaluer un test', ['se', 'sp']), ('Évaluer un test', ['sp', 'vpp']), ('Évaluer un test', ['vpp', 'vpn']), ('Évaluer un test', ['vpn', 'prevalence-vp']), ('Évaluer un test', ['prevalence-vp', 'rv']), ('Évaluer un test', ['rv', 'roc']), ('Lire les résultats', ['ic', 'valeur-nulle']), ('Lire les résultats', ['valeur-nulle', 'p']), ('Lire les résultats', ['p', 'multiplicite']), ('Lire les résultats', ['multiplicite', 'interaction']), ('Lire les résultats', ['interaction', 'pertinence']), ('Mesurer l’effet', ['mesures-effet', 'hr']), ('Mesurer l’effet', ['hr', 'kaplan']), ('Mesurer l’effet', ['kaplan', 'mediane']), ('Du relatif à l’absolu', ['rar', 'rrr-base']), ('Du relatif à l’absolu', ['rrr-base', 'nnt']), ('Du relatif à l’absolu', ['nnt', 'nnt-calcul']), ('Non-infériorité', ['non-inferiorite', 'ni-interpretation']), ('Non-infériorité', ['ni-interpretation', 'equivalence']), ('Méta-analyse', ['niveaux-preuve', 'forest']), ('Méta-analyse', ['forest', 'heterogeneite']), ('Méta-analyse', ['heterogeneite', 'effets-aleatoires']), ('Méta-analyse', ['effets-aleatoires', 'prediction']), ('Méta-analyse', ['prediction', 'funnel']), ('Méta-analyse', ['funnel', 'publication']), ('Conclure', ['grade', 'indirect']), ('Conclure', ['indirect', 'validite-externe']), ('Conclure', ['validite-externe', 'abstract']), ('Biais diagnostique', ['verification', 'reference'])]

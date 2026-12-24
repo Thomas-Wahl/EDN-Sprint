@@ -1339,3 +1339,10 @@ C(Carte("v71-302-55", "302-08", "mecanismes", "Un bleu d’optique", "unique", 7
     "Origine",
     "La même mélanine paraît brune dans l’épiderme.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+À un pigment profond", "À un vaisseau dilaté", "À un dépôt d’argent", "À une encre exogène")))
+C(Carte("v71-302-56", "302-12", "seuils", "Le relais du premier ganglion", "unique", 7,
+    "Ganglion sentinelle du mélanome : quelle épaisseur de tumeur le justifie ?",
+    ["0,8 à 1 mm"],
+    ["Breslow", "Stade T1b"],
+    "Épaisseur",
+    "Une ulcération abaisse le seuil.",
+    ("AJCC Cancer Staging Manual, 8e édition · Mélanome", "https://doi.org/10.3322/caac.21409"), saisie=unique("+0,8 à 1 mm", "0,1 à 0,2 mm", "3 à 4 mm", "5 à 6 mm")))

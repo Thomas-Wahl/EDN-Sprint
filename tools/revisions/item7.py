@@ -764,3 +764,10 @@ C(Carte("v71-007-27", "007-06", "sante-publique", "Sans rien demander", "unique"
     "Création",
     "L’usager peut s’y opposer ou le fermer à tout moment.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Automatiquement, par l’Assurance maladie", "À l’initiative du médecin traitant", "Sur dossier déposé en mairie", "Lors d’une hospitalisation")))
+C(Carte("v71-007-28", "007-06", "sante-publique", "Le dossier circule", "unique", 6,
+    "Kinésithérapeute et médecin d’un même service : à quoi tient le secret partagé ?",
+    ["Patient informé, sans opposition"],
+    ["Loi de 2016", "Même équipe"],
+    "Condition",
+    "Hors de l’équipe, il faut recueillir son consentement.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Patient informé, sans opposition", "Accord écrit du directeur", "Autorisation du juge", "Avis de l’assurance")))

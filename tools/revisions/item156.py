@@ -1382,3 +1382,10 @@ C(Carte("v71-156-57", "156-05", "etiologies", "Près du genou", "unique", 2,
     "Localisation",
     "Le fémur distal est l’autre siège classique.",
     ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+Ostéomyélite du tibia proximal", "Ostéite du gros orteil", "Arthrite de cheville sur prothèse", "Ostéite du talon par escarre")))
+C(Carte("v71-156-58", "156-16", "seuils", "L’aiguille après les flacons", "unique", 7,
+    "Ponction guidée du disque : quel délai la culture sanguine impose-t-elle ?",
+    ["Après 2 à 3 jours"],
+    ["Sans antibiotique", "Patient stable"],
+    "Délai",
+    "Un déficit neurologique supprime cette attente.",
+    ("SPILF 2022 · Spondylodiscites infectieuses", "https://www.infectiologie.com"), saisie=unique("+Après 2 à 3 jours", "Dans l’heure", "Après 3 semaines", "Après 2 mois")))

@@ -863,3 +863,24 @@ C(Carte("v71-048-36", "048-02", "mecanismes", "Des morceaux assez tôt", "unique
     "Bénéfice",
     "Passé 10 mois, le refus est plus fréquent.",
     ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+L’acceptation des textures", "La poussée dentaire", "La digestion du gluten", "Le sommeil profond")))
+C(Carte("v71-048-37", "048-02", "sante-publique", "Avant le premier cri", "unique", 7,
+    "Quelle fenêtre concentre les effets de l’environnement sur la santé future ?",
+    ["De la conception à 2 ans"],
+    ["Épigénétique", "Mille jours"],
+    "Fenêtre",
+    "Le programme français porte ce nom de mille jours.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+De la conception à 2 ans", "De 3 à 6 ans", "De 6 à 11 ans", "De 12 à 18 ans")))
+C(Carte("v71-048-38", "048-02", "sante-publique", "Le bon moment pour les morceaux", "unique", 7,
+    "Fenêtre de 8 à 10 mois : quelle étape alimentaire ne pas manquer ?",
+    ["Apprendre à mastiquer"],
+    ["Textures", "Gencives solides"],
+    "Étape",
+    "Un retard favorise ensuite les refus de textures.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Apprendre à mastiquer", "Boire du lait de vache", "Couper sa viande", "Prendre trois goûters")))
+C(Carte("v71-048-39", "048-02", "prises-en-charge", "Le biberon du soir", "unique", 7,
+    "Sodas et eau sucrée avant trois ans : quel conseil ?",
+    ["À éviter"],
+    ["Caries", "Surpoids"],
+    "Conseil",
+    "L’eau est la seule boisson utile en plus du lait.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+À éviter", "Un verre par jour", "Seulement au coucher", "À volonté, coupés d’eau")))

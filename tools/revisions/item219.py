@@ -1229,3 +1229,17 @@ C(Carte("v71-219-49", "219-13", "etiologies", "La poche généreuse", "unique", 
     "Cause",
     "Chaque don retire environ 200 à 250 mg.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en fer", "Une hémolyse", "Une aplasie", "Une carence en B12")))
+C(Carte("v71-219-50", "219-05", "complications", "Ce que perd l’écolier", "unique", 6,
+    "Carence martiale prolongée du jeune enfant : quel domaine scolaire en pâtit ?",
+    ["Apprentissages"],
+    ["Attention", "Développement cognitif"],
+    "Domaine",
+    "Un traitement précoce limite ces effets.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Apprentissages", "Audition", "Vision des couleurs", "Croissance des dents")))
+C(Carte("v71-219-51", "219-05", "maladies", "Fer, gorge et membrane", "unique", 7,
+    "Quel syndrome lié au manque de fer expose au carcinome œsophagien ?",
+    ["Syndrome de Plummer-Vinson"],
+    ["Femme", "Anneau cervical"],
+    "Syndrome",
+    "On surveille l’œsophage après correction du fer.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Syndrome de Plummer-Vinson", "Syndrome de Boerhaave", "Syndrome de Mallory-Weiss", "Syndrome de Zollinger-Ellison")))

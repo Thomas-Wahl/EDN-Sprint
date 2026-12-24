@@ -537,3 +537,10 @@ C(Carte("v71-153-17", "153-02", "imagerie", "Compter les battements d’ailettes
     "Examen",
     "L’ETO précise ensuite thrombus et pannus.",
     ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Le radiocinéma de valve", "La scintigraphie osseuse", "L’IRM de stress", "Le doppler cervical")))
+C(Carte("v71-153-18", "153-02", "mecanismes", "Pourquoi l’âge compte", "unique", 6,
+    "Pourquoi éviter une valve biologique chez un sujet jeune ?",
+    ["Dégénérescence"],
+    ["Dix à quinze ans", "Réintervention"],
+    "Raison",
+    "Le tissu se calcifie plus vite avant 60 ans.",
+    ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Dégénérescence", "Hémolyse", "Thrombose massive", "Rejet immunitaire aigu")))

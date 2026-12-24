@@ -1156,3 +1156,31 @@ C(Carte("v71-168-46", "168-18", "prises-en-charge", "Deux piqûres après soixan
     "Règle",
     "L’ancien vaccin vivant est abandonné.",
     ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+Vaccin recombinant en deux doses", "Vaccin vivant atténué en dose unique", "Aciclovir au long cours", "Immunoglobulines annuelles")))
+C(Carte("v71-168-47", "168-08", "seuils", "La douleur en avance", "unique", 6,
+    "Douleur en bande sans lésion visible : quand les vésicules du zona suivent-elles ?",
+    ["Quelques jours après"],
+    ["Prodrome", "Diagnostic trompeur"],
+    "Délai",
+    "On évoque alors à tort une colique ou un infarctus.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Quelques jours après", "Quelques minutes après", "Quelques mois après", "Quelques années après")))
+C(Carte("v71-168-48", "168-13", "complications", "Le nez prévient l’œil", "unique", 6,
+    "Nerf nasociliaire touché par le zona : que faut-il craindre ?",
+    ["Risque d’atteinte oculaire"],
+    ["Aile du nez", "Kératite"],
+    "Risque",
+    "L’avis ophtalmologique est alors urgent.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Risque d’atteinte oculaire", "Risque de surdité", "Risque de paralysie linguale", "Risque d’anosmie")))
+C(Carte("v71-168-49", "168-13", "mecanismes", "Première division", "unique", 6,
+    "Quelle branche du trijumeau innerve le front et la cornée ?",
+    ["Nerf ophtalmique"],
+    ["Fissure orbitaire supérieure", "Réflexe cornéen"],
+    "Branche",
+    "C’est la plus souvent atteinte par le zona de la face.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Nerf ophtalmique", "Nerf mandibulaire", "Nerf maxillaire", "Nerf massétérin")))
+C(Carte("v71-168-50", "168-14", "medicaments", "Avant le résultat du laboratoire", "unique", 7,
+    "Méningo-encéphalite de l’adulte : quel antiviral associer d’emblée à l’amoxicilline ?",
+    ["Aciclovir IV"],
+    ["10 mg/kg toutes les 8 h", "Hydratation"],
+    "Antiviral",
+    "Le retard de traitement aggrave les séquelles.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Aciclovir IV", "Ganciclovir IV", "Oseltamivir", "Ribavirine")))

@@ -806,3 +806,10 @@ C(Carte("v71-173-20", "173-05", "sante-publique", "Patience plutôt qu’antibio
     "Évolution",
     "L’azithromycine accélère la fonte du ganglion.",
     ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Spontanément favorable", "Fistule constante", "Lymphome secondaire", "Septicémie mortelle")))
+C(Carte("v71-173-21", "173-08", "complications", "Une peau en papier à cigarette", "unique", 7,
+    "Borrelia afzelii : quelle dermatose tardive des membres ?",
+    ["Acrodermatite chronique atrophiante"],
+    ["Mois ou années", "IgG très élevées"],
+    "Dermatose",
+    "Elle se traite par un mois de doxycycline.",
+    ("SPILF 2019 · Recommandations Borréliose de Lyme et autres maladies vectorielles à tiques. Med Mal Infect 2019;49:318-34", "https://doi.org/10.1016/j.medmal.2019.04.381"), saisie=unique("+Acrodermatite chronique atrophiante", "Érythème migrant", "Lymphocytome borrélien", "Dermatite herpétiforme")))

@@ -270,3 +270,10 @@ C(Carte("v71-254-06", "254-03", "prises-en-charge", "Un tout petit comprimé", "
     "Dose",
     "Les légumes verts ne suffisent pas à couvrir ce besoin.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+400 µg", "40 µg", "100 µg", "4 000 µg")))
+C(Carte("v71-254-07", "254-07", "seuils", "Tasses comptées", "unique", 7,
+    "Caféine et grossesse : quel plafond quotidien retient l’EFSA ?",
+    ["200 mg"],
+    ["Deux tasses de filtre", "Thé et sodas compris"],
+    "Plafond",
+    "Un excès est associé à un petit poids de naissance.",
+    ("Santé publique France · Alimentation pendant la grossesse, 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+200 mg", "20 mg", "600 mg", "1 000 mg")))

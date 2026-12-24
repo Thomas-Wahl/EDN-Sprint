@@ -503,3 +503,24 @@ C(Carte("v71-171-06", "171-13", "signes", "Gratte encore, mais guéri", "unique"
     "Explication",
     "Des émollients et dermocorticoïdes suffisent.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Prurit post-scabieux", "Résistance à l’ivermectine", "Réinfestation certaine", "Allergie au savon")))
+C(Carte("v71-171-07", "171-07", "seuils", "Le temps que les œufs éclosent", "unique", 7,
+    "Poux : quel intervalle correspond à l’éclosion des lentes ?",
+    ["7 à 10 jours"],
+    ["Seconde application", "Cheveux secs"],
+    "Intervalle",
+    "La seconde application tue les poux nouvellement éclos.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+7 à 10 jours", "1 à 2 jours", "21 à 28 jours", "40 à 60 jours")))
+C(Carte("v71-171-08", "171-12", "prises-en-charge", "Tous le même soir", "unique", 6,
+    "Conjoint et enfants d’un galeux : que prévoir sans démangeaison ?",
+    ["Traités en même temps"],
+    ["Même jour", "Linge à 60 °C"],
+    "Conduite",
+    "L’incubation silencieuse dure environ trois semaines.",
+    ("HCSP · Recommandations relatives à la conduite à tenir devant un cas de gale (2012)", "https://www.hcsp.fr"), saisie=unique("+Traités en même temps", "Surveillés un mois", "Traités si prurit", "Isolés à domicile")))
+C(Carte("v71-171-09", "171-08", "mecanismes", "Pourquoi une IST", "unique", 7,
+    "Pourquoi la gale est-elle classée parmi les infections sexuellement transmissibles ?",
+    ["Contact peau à peau prolongé"],
+    ["Nuit partagée", "Dépistage associé"],
+    "Raison",
+    "On propose donc un dépistage des autres IST.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Contact peau à peau prolongé", "Passage par le sperme", "Passage par le sang", "Gouttelettes de salive")))

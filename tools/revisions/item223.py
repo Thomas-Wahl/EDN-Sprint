@@ -798,3 +798,10 @@ C(Carte("v71-223-35", "223-02", "mecanismes", "Le monter ne sert à rien", "uniq
     "Place",
     "Aucun médicament qui l’élève n’a réduit les événements.",
     ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Un marqueur de risque", "Une cible thérapeutique", "Une contre-indication aux statines", "Un critère de diagnostic d’AVC")))
+C(Carte("v71-223-36", "223-07", "etiologies", "Une cause à écarter d’abord", "unique", 7,
+    "TSH dosée avant une statine : quelle cause de dyslipidémie cherche-t-on ?",
+    ["Hypothyroïdie"],
+    ["Myalgies sous statine", "Cause réversible"],
+    "Cause",
+    "La traiter peut suffire à normaliser le LDL.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 223 Dyslipidémies", "https://www.sfendocrino.org"), saisie=unique("+Hypothyroïdie", "Hyperparathyroïdie", "Insuffisance surrénale", "Acromégalie")))

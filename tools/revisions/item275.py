@@ -509,3 +509,10 @@ C(Carte("v71-275-22", "275-10", "germes", "Dans la gueule du chien", "unique", 3
     "Bacille",
     "Purpura, choc et gangrène des extrémités peuvent suivre une simple morsure.",
     ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Capnocytophaga canimorsus", "Pasteurella multocida", "Bartonella henselae", "Eikenella corrodens")))
+C(Carte("v71-275-23", "275-02", "signes", "Deux mains pour un organe", "unique", 6,
+    "Gros rein ou grosse rate : quel signe palpatoire oriente vers le rein ?",
+    ["Contact lombaire"],
+    ["Palpation bimanuelle", "Ballottement"],
+    "Signe",
+    "La rate, plus superficielle, ne le donne pas.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Contact lombaire", "Bord crénelé", "Matité jusqu’au thorax", "Mobilité oblique vers l’ombilic")))

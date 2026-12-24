@@ -1738,3 +1738,10 @@ C(Carte("v71-194-74", "194-13", "medicaments", "En comprimés plutôt qu’en pe
     "Immunosuppresseur",
     "Il est tératogène : on le remplace par l’azathioprine avant une grossesse.",
     ("PNDS Lupus 2024", "https://www.sfndt.org/sites/www.sfndt.org/files/medias/documents/2024-03/PNDS%20Lupus%202024.pdf"), saisie=unique("+Mycophénolate", "Cyclophosphamide", "Chlorambucil", "Méthotrexate")))
+C(Carte("v71-194-75", "194-14", "complications", "La corticothérapie a son prix", "unique", 7,
+    "Lupus sous immunosuppresseurs : quelle complication sévère redouter à toute fièvre ?",
+    ["Infection"],
+    ["CRP élevée", "Germes opportunistes"],
+    "Complication",
+    "Une poussée simple élève peu la CRP.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Infection", "Fracture", "Goutte", "Glaucome")))

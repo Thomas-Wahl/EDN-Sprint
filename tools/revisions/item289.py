@@ -560,3 +560,10 @@ C(Carte("v71-289-22", "289-06", "prises-en-charge", "Pas de temps d’observatio
     "Moment",
     "La hernie ombilicale, elle, s’observe jusqu’à 4 ans environ.",
     ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Dès le diagnostic", "À l’âge de 2 ans", "À la puberté", "À la première douleur")))
+C(Carte("v71-289-23", "289-08", "signes", "Sous la ligne du pli", "unique", 7,
+    "Ligne de Malgaigne : où siège une tuméfaction fémorale ?",
+    ["Au-dessous"],
+    ["Femme maigre", "Étranglement fréquent"],
+    "Siège",
+    "La hernie inguinale, elle, est au-dessus.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Au-dessous", "Au-dessus", "En pleine ligne", "En dedans du pubis")))

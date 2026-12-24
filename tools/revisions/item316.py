@@ -505,3 +505,17 @@ C(Carte("v71-316-17", "316-01", "scores", "Blastes, caryotype, cytopénies", "un
     "Index",
     "Une version moléculaire intègre désormais les mutations.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+L’IPSS-R", "L’ISS", "Le FLIPI", "Le score de Sokal")))
+C(Carte("v71-316-18", "316-04", "mecanismes", "Un gène d’épissage", "unique", 7,
+    "Luspatercept : quelle mutation annonce une bonne réponse ?",
+    ["SF3B1"],
+    ["Épissage de l’ARN", "Coloration de Perls"],
+    "Gène",
+    "Le pronostic est plutôt favorable.",
+    ("Khoury JD et al. The 5th edition of the WHO Classification of Haematolymphoid Tumours: myeloid neoplasms. Leukemia 2022;36:1703-19", "https://doi.org/10.1038/s41375-022-01613-1"), saisie=unique("+SF3B1", "JAK2", "BCR::ABL1", "FLT3")))
+C(Carte("v71-316-19", "316-05", "etiologies", "Avant la moelle", "unique", 6,
+    "Macrocytose, pancytopénie modérée : quelle carence écarter avant de parler de myélodysplasie ?",
+    ["Une carence en B12"],
+    ["Mégaloblastes", "Homocystéine"],
+    "Carence",
+    "Elle peut mimer une dysplasie à la ponction médullaire.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en B12", "Une carence en fer", "Une carence en vitamine C", "Une carence en iode")))

@@ -924,3 +924,17 @@ C(Carte("v71-220-40", "220-03", "signes", "Derrière la tête", "unique", 6,
     "Région",
     "La rubéole donne aussi des ganglions à cet endroit.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Le cuir chevelu", "Les pieds", "Le périnée", "Les avant-bras")))
+C(Carte("v71-220-41", "220-05", "germes", "Une éruption et des nuques gonflées", "unique", 6,
+    "Ganglions occipitaux et éruption fugace : quel virus évoquer ?",
+    ["Rubéole"],
+    ["Vaccination incomplète", "Arthralgies"],
+    "Infection",
+    "Elle est redoutée au premier trimestre de grossesse.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Rubéole", "Oreillons", "Hépatite B", "Rage")))
+C(Carte("v71-220-42", "220-05", "maladies", "Un ganglion au retour des vacances", "unique", 6,
+    "Adénopathie sus-claviculaire et prurit du sujet jeune : quel lymphome redouter ?",
+    ["Hodgkin"],
+    ["Sueurs nocturnes", "Masse médiastinale"],
+    "Lymphome",
+    "On demande une biopsie-exérèse du ganglion.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Hodgkin", "Waldenström", "Burkitt", "Mycosis fongoïde")))

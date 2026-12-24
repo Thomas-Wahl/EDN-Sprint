@@ -313,3 +313,17 @@ C(Carte("v71-367-03", "367-04", "sante-publique", "Assez fines pour descendre", 
     "Particules",
     "Les plus grosses restent dans le nez et les bronches.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+PM2,5", "PM10", "PM40", "PM100")))
+C(Carte("v71-367-04", "367-05", "seuils", "Une journée de travail", "unique", 7,
+    "VLEP : sur quelle durée s’en fait la moyenne ?",
+    ["8 heures"],
+    ["Poste de travail", "Court terme à part"],
+    "Durée",
+    "La valeur de court terme porte sur 15 minutes.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+8 heures", "15 secondes", "24 heures", "1 mois")))
+C(Carte("v71-367-05", "367-05", "biologie", "Un micro sur l’épaule", "unique", 7,
+    "Mesure individuelle du bruit sur un poste entier : quel instrument ?",
+    ["Exposimètre"],
+    ["85 dB(A)", "Fixé près de l’oreille"],
+    "Instrument",
+    "Le sonomètre, lui, mesure un instant et un lieu.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Exposimètre", "Audiomètre", "Spiromètre", "Luxmètre")))

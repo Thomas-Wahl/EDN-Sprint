@@ -1503,3 +1503,10 @@ C(Carte("v71-025-67", "025-07", "biologie", "Le sommet puis la pente", "unique",
     "Période",
     "Le taux décroît ensuite jusqu’à un plateau.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Vers 8 à 10 SA", "Vers 4 à 5 SA", "Vers 18 à 20 SA", "Vers 28 à 30 SA")))
+C(Carte("v71-025-68", "025-09", "complications", "Une grossesse dans la corne", "unique", 7,
+    "Grossesse dans la portion utérine de la trompe : que redouter en cas de rupture ?",
+    ["Hémorragie cataclysmique"],
+    ["Rupture tardive", "Myomètre très vascularisé"],
+    "Risque",
+    "Elle peut se rompre plus tard qu’une grossesse ampullaire.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Hémorragie cataclysmique", "Infection pelvienne lente", "Occlusion du grêle", "Fistule urinaire")))

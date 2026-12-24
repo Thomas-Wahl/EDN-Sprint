@@ -1001,3 +1001,10 @@ C(Carte("v71-341-36", "341-03", "etiologies", "Des kystes et des artères", "uni
     "Maladie",
     "Un dépistage par IRM se propose en cas d’antécédent familial de rupture.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Une polykystose rénale", "Une néphropathie diabétique", "Un syndrome d’Alport", "Une néphronophtise")))
+C(Carte("v71-341-37", "341-06", "biologie", "Un liquide enrichi par le sang", "unique", 7,
+    "Sang dans l’espace sous-arachnoïdien : comment évoluent les protéines du LCR ?",
+    ["Élevées"],
+    ["Xanthochromie", "Pression haute"],
+    "Protéinorachie",
+    "La glycorachie reste normale.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Élevées", "Abaissées", "Nulles", "Normales")))

@@ -1644,3 +1644,24 @@ C(Carte("v71-310-77", "310-03", "sante-publique", "Un cancer de l’âge", "uniq
     "Âge",
     "Il est rare avant cinquante ans.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Environ 69 ans", "Environ 45 ans", "Environ 54 ans", "Environ 85 ans")))
+C(Carte("v71-310-78", "310-01", "scores", "Un peu de grade 4", "unique", 7,
+    "Grade ISUP d’un adénocarcinome prostatique à contingent minoritaire de grade 4 ?",
+    ["2"],
+    ["Pronostic intermédiaire", "Gleason 3 majoritaire"],
+    "Grade",
+    "Le 4 + 3 passe au grade supérieur.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+2", "1", "3", "5")))
+C(Carte("v71-310-79", "310-01", "mecanismes", "Une géographie trompeuse", "unique", 7,
+    "Cancer prostatique débutant sans gêne urinaire : où pousse-t-il ?",
+    ["Loin de l’urètre"],
+    ["Zone périphérique", "Toucher rectal"],
+    "Siège",
+    "L’adénome, lui, comprime vite le canal.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Loin de l’urètre", "Dans la vessie", "Au col vésical", "Dans la lumière urétrale")))
+C(Carte("v71-310-80", "310-01", "mecanismes", "Deux zones, deux maladies", "unique", 7,
+    "Résection d’un adénome : pourquoi ne protège-t-elle pas du cancer ?",
+    ["Deux lésions indépendantes"],
+    ["Zone de transition", "Zone périphérique"],
+    "Raison",
+    "Elles coexistent souvent chez l’homme âgé.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Deux lésions indépendantes", "Fragments laissés en place", "Chirurgie trop tardive", "PSA resté élevé")))

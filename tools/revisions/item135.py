@@ -1312,3 +1312,17 @@ C(Carte("v71-135-42", "135-01", "sante-publique", "Laisser une trace", "unique",
     "Obligation",
     "Elle ne dépend de l’accord d’aucun tiers.",
     ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Elle doit être tracée", "Elle doit être tue", "Elle doit être validée par la famille", "Elle doit être répétée une fois par an")))
+C(Carte("v71-135-43", "135-03", "seuils", "Un sixième de la dose", "unique", 7,
+    "Morphine à 60 mg par jour dans un cancer : quelle dose de secours ?",
+    ["10 mg"],
+    ["Libération immédiate", "Un dixième à un sixième"],
+    "Dose",
+    "Plus de quatre prises par jour font augmenter le fond.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+10 mg", "1 mg", "25 mg", "40 mg")))
+C(Carte("v71-135-44", "135-13", "medicaments", "Le flacon blanc du bloc", "unique", 6,
+    "Convulsion juste après un bloc nerveux : quel antidote garder dans la salle ?",
+    ["Émulsion lipidique"],
+    ["Bolus de 1,5 mL/kg", "Concentration de 20 %"],
+    "Antidote",
+    "Il capte l’anesthésique hors du myocarde.",
+    ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Émulsion lipidique", "Naloxone", "Flumazénil", "Sugammadex")))

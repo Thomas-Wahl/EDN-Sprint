@@ -2132,3 +2132,31 @@ C(Carte("v71-203-98", "203-04", "mecanismes", "Trop pâle pour bleuir", "unique"
     "Raison",
     "À l’inverse, le polyglobulique bleuit très tôt.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Trop peu d’hémoglobine réduite", "Trop de carboxyhémoglobine", "Trop de plasma", "Trop de fer sérique")))
+C(Carte("v71-203-99", "203-04", "signes", "Le cou parle du cœur droit", "unique", 6,
+    "Détresse respiratoire : quel signe traduit un cœur droit dépassé ?",
+    ["Turgescence jugulaire"],
+    ["Position demi-assise", "Hépatalgie"],
+    "Signe",
+    "Il oriente vers embolie, tamponnade ou pneumothorax compressif.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Turgescence jugulaire", "Astérixis", "Balancement thoraco-abdominal", "Agitation")))
+C(Carte("v71-203-100", "203-04", "mecanismes", "Entre l’oreille et la clavicule", "unique", 6,
+    "Quels muscles du cou soulèvent le sternum lors d’un tirage ?",
+    ["Sterno-cléido-mastoïdiens"],
+    ["Inspiration forcée", "Corde tendue"],
+    "Muscles",
+    "Les scalènes travaillent avec eux.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Sterno-cléido-mastoïdiens", "Grands dorsaux", "Masséters", "Platysmas")))
+C(Carte("v71-203-101", "203-04", "signes", "Trop de CO2", "unique", 6,
+    "Carbonarcose débutante : quel trio clinique ?",
+    ["Sueurs, HTA, astérixis"],
+    ["Vasodilatation cutanée", "Somnolence ensuite"],
+    "Trio",
+    "Le coma suit si l’on ne ventile pas.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Sueurs, HTA, astérixis", "Frissons, hypotension, purpura", "Prurit, urticaire, toux", "Soif, polyurie, crampes")))
+C(Carte("v71-203-102", "203-12", "imagerie", "Une sonde plutôt qu’un cliché couché", "unique", 7,
+    "Lignes B, glissement pleural : quel examen les montre ?",
+    ["Échographie pleuropulmonaire"],
+    ["Quelques minutes", "Sans déplacement"],
+    "Examen",
+    "Elle fait mieux que la radiographie au lit pour le pneumothorax.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Échographie pleuropulmonaire", "Radiographie au lit", "Scanner spiralé", "Scintigraphie")))

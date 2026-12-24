@@ -570,3 +570,17 @@ C(Carte("v71-037-07", "037-05", "medicaments", "À la maison ou ailleurs", "uniq
     "Technique",
     "Elle représente plus de trois quarts des IVG.",
     ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+La méthode médicamenteuse", "L’aspiration sous anesthésie locale", "Le curetage", "L’aspiration sous anesthésie générale")))
+C(Carte("v71-037-08", "037-08", "prises-en-charge", "Une canule et du vide", "unique", 7,
+    "IVG instrumentale sous anesthésie locale : quel geste vide l’utérus ?",
+    ["Aspiration"],
+    ["Canule souple", "Dilatation du col"],
+    "Geste",
+    "Une échographie peut vérifier la vacuité.",
+    ("CNGOF · Recommandations pour la pratique clinique : interruption volontaire de grossesse (2016) ; référentiel du Collège, item 37", "https://www.cngof.fr"), saisie=unique("+Aspiration", "Curetage tranchant", "Hystérotomie", "Lavage au sérum")))
+C(Carte("v71-037-09", "037-06", "sante-publique", "Où aspirer", "unique", 7,
+    "Aspiration endo-utérine demandée pour une IVG : quels lieux la pratiquent ?",
+    ["Hôpitaux et centres autorisés"],
+    ["Convention signée", "Sages-femmes formées"],
+    "Lieux",
+    "Des centres de santé la proposent sous anesthésie locale.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Hôpitaux et centres autorisés", "Officines de pharmacie", "Domicile de la patiente", "Cabinets infirmiers")))

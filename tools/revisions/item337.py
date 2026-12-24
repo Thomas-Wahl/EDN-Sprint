@@ -3224,3 +3224,31 @@ C(Carte("v71-337-158", "337-12", "medicaments", "Le réveil ne dure pas", "uniqu
     "Crainte",
     "Il est contre-indiqué en cas de prise associée de tricycliques.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Une resédation possible", "Une hyperglycémie", "Une fièvre", "Une surdité")))
+C(Carte("v71-337-159", "337-11", "signes", "Trois signes et un antidote", "unique", 7,
+    "Surdose de fentanyl : quels signes associés ?",
+    ["Coma, myosis, bradypnée"],
+    ["Naloxone", "Cyanose"],
+    "Triade",
+    "On titre l’antidote sur la fréquence respiratoire.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Coma, myosis, bradypnée", "Agitation, mydriase, sueurs", "Convulsions, tachycardie, fièvre", "Coma, mydriase, tachycardie")))
+C(Carte("v71-337-160", "337-11", "medicaments", "Un kit pour les proches", "unique", 7,
+    "Kit de naloxone remis à un usager : quelle voie pour son entourage ?",
+    ["Nasale"],
+    ["Spray", "Appeler le 15"],
+    "Voie",
+    "Une forme intramusculaire prête à l’emploi existe aussi.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Nasale", "Rectale", "Intraveineuse", "Orale")))
+C(Carte("v71-337-161", "337-12", "signes", "Des yeux ordinaires", "unique", 7,
+    "Coma calme et hypotonique aux benzodiazépines : quel est l’aspect des pupilles ?",
+    ["Normales"],
+    ["Flumazénil", "Hyporéflexie"],
+    "Pupilles",
+    "Un myosis serré ferait chercher un opioïde.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Normales", "En tête d’épingle", "Dilatées et fixes", "Inégales")))
+C(Carte("v71-337-162", "337-16", "medicaments", "Nourrir un cœur empoisonné", "unique", 7,
+    "Choc au vérapamil : quel traitement métabolique améliore la contractilité ?",
+    ["Insuline à forte dose"],
+    ["Glucose associé", "Surveillance du potassium"],
+    "Traitement",
+    "L’assistance circulatoire est l’ultime recours.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Insuline à forte dose", "Corticoïde à forte dose", "Hormone thyroïdienne", "Vitamine B6")))

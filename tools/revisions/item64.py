@@ -1273,3 +1273,10 @@ C(Carte("v71-064-48", "064-03", "etiologies", "Trop tôt pour être simple", "un
     "Argument",
     "Récurrences nombreuses et formes psychotiques orientent aussi.",
     ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Début avant 25 ans", "Sexe masculin", "Absence d’antécédent", "Durée de deux semaines")))
+C(Carte("v71-064-49", "064-01", "seuils", "Une semaine entière", "unique", 6,
+    "Manie traitée à domicile : quelle durée retient le DSM-5 ?",
+    ["7 jours"],
+    ["Hypomanie : 4 jours", "Sans durée si hospitalisé"],
+    "Durée",
+    "Une hospitalisation suffit, quelle que soit la durée.",
+    ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+7 jours", "1 jour", "14 jours", "30 jours")))

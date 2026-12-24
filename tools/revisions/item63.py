@@ -1523,3 +1523,10 @@ C(Carte("v71-063-64", "063-08", "signes", "Tous contre lui", "unique", 6,
     "Thème",
     "La jalousie et l’érotomanie en sont d’autres formes.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+La persécution", "La grossesse", "La ruine", "La négation d’organes")))
+C(Carte("v71-063-65", "063-04", "maladies", "L’humeur est neutre, le délire reste", "unique", 7,
+    "Délire persistant deux semaines, humeur neutre : quel diagnostic recule ?",
+    ["Trouble bipolaire psychotique"],
+    ["Congruence", "Chronologie"],
+    "Diagnostic",
+    "Les symptômes psychotiques y suivent les épisodes de l’humeur.",
+    ("American Psychiatric Association · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Trouble bipolaire psychotique", "Trouble schizoaffectif", "Schizophrénie", "Trouble délirant persistant")))

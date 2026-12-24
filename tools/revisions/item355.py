@@ -1327,3 +1327,31 @@ C(Carte("v71-355-54", "355-06", "etiologies", "Des accès qui reviennent", "uniq
     "Tableau",
     "Le sang est un signe tardif.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Pleurs et selles gelée de groseille", "Constipation et sang sur la selle", "Prurit et glaires", "Fièvre et diarrhée verte")))
+C(Carte("v71-355-55", "355-01", "scores", "Au-dessus de l’angle de Treitz", "unique", 6,
+    "Rupture de varices œsophagiennes : quel étage hémorragique ?",
+    ["Haute"],
+    ["Hématémèse", "Méléna"],
+    "Étage",
+    "La limite est l’angle duodénojéjunal.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Haute", "Basse", "Grêlique", "Anorectale")))
+C(Carte("v71-355-56", "355-01", "etiologies", "Un repas qui trompe", "unique", 6,
+    "Selles noires sans méléna vrai : quel mets riche en sang interroger ?",
+    ["Boudin noir"],
+    ["Selles moulées", "Sans odeur"],
+    "Mets",
+    "Le fer et le bismuth donnent la même couleur.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Boudin noir", "Betterave", "Épinards", "Carotte")))
+C(Carte("v71-355-57", "355-12", "complications", "Une invagination de grand enfant", "unique", 8,
+    "Purpura rhumatoïde et invagination : quelle forme anatomique ?",
+    ["Iléo-iléale"],
+    ["Lavement inefficace", "Hématome pariétal"],
+    "Forme",
+    "Elle est souvent hors de portée du lavement.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Iléo-iléale", "Iléo-colique", "Colo-colique", "Gastro-duodénale")))
+C(Carte("v71-355-58", "355-16", "maladies", "Un petit saignement sans douleur", "unique", 7,
+    "Rectorragie indolore du petit enfant : quelle lésion colique bénigne ?",
+    ["Polype juvénile"],
+    ["Pédiculé", "Hamartome"],
+    "Lésion",
+    "On le résèque par endoscopie.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Polype juvénile", "Angiodysplasie", "Diverticule sigmoïdien", "Adénocarcinome")))

@@ -671,3 +671,17 @@ C(Carte("v71-040-18", "040-09", "imagerie", "À côté de l’ovaire", "unique",
     "Image",
     "Un épanchement du Douglas renforce la suspicion.",
     ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Une masse latéro-utérine", "Un sac intra-utérin", "Un kyste folliculaire", "Un stérilet en place")))
+C(Carte("v71-040-19", "040-05", "biologie", "Le bon écouvillon", "unique", 7,
+    "PCR gonocoque et chlamydia chez une femme symptomatique : quel site prélever au spéculum ?",
+    ["Endocol"],
+    ["Cellules cylindriques", "Écouvillon tourné sur place"],
+    "Site",
+    "L’autoprélèvement vaginal suffit au dépistage.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Endocol", "Exocol", "Vessie", "Trompe")))
+C(Carte("v71-040-20", "040-09", "imagerie", "Une roue sur l’écran", "unique", 6,
+    "Trompe distendue à franges épaissies, douleur fébrile : quelle infection ?",
+    ["Salpingite"],
+    ["Roue dentée", "Pyosalpinx"],
+    "Infection",
+    "Une image normale ne l’élimine pas.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Salpingite", "Cystite", "Vaginose", "Bartholinite")))

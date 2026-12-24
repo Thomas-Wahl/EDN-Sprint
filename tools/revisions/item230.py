@@ -1276,3 +1276,24 @@ C(Carte("v71-230-55", "230-01", "prises-en-charge", "Avant de chercher la cause 
     "Priorité",
     "Péricardite, infarctus, embolie et dissection sont à passer en revue.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Une urgence vitale", "Une anxiété", "Une fracture de côte", "Un reflux")))
+C(Carte("v71-230-56", "230-08", "imagerie", "Un cliché décevant", "unique", 6,
+    "Infarctus sans insuffisance cardiaque : que montre la radiographie de thorax ?",
+    ["Rien d’anormal"],
+    ["Cliché au lit", "Ne retarde pas"],
+    "Résultat",
+    "Elle sert surtout à écarter un autre diagnostic.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Rien d’anormal", "Épanchement bilatéral", "Élargissement du médiastin", "Pneumopéritoine")))
+C(Carte("v71-230-57", "230-08", "imagerie", "Un bouton qui déborde", "unique", 6,
+    "Médiastin élargi, douleur migratrice : quel diagnostic redouter ?",
+    ["Dissection aortique"],
+    ["Asymétrie tensionnelle", "Double contour"],
+    "Diagnostic",
+    "Un cliché normal ne l’élimine pas.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Dissection aortique", "Péricardite virale", "Embolie pulmonaire", "Angor stable")))
+C(Carte("v71-230-58", "230-08", "complications", "Du sang du mauvais côté", "unique", 6,
+    "Dissection aortique, matité de la base gauche : quel épanchement ?",
+    ["Hémothorax"],
+    ["Rupture", "Choc"],
+    "Épanchement",
+    "Il annonce une rupture dans la plèvre.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Hémothorax", "Chylothorax", "Pyothorax", "Pneumothorax")))

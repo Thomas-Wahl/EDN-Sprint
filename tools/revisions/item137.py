@@ -472,3 +472,10 @@ C(Carte("v71-137-25", "137-05", "prises-en-charge", "Avant l’aiguille", "uniqu
     "Précaution",
     "La distraction s’y associe.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Des anesthésiques locaux", "Un jeûne de six heures", "Une contention ferme", "Un sirop de codéine")))
+C(Carte("v71-137-26", "137-01", "mecanismes", "Quatre sur dix", "unique", 6,
+    "DN4 supérieur ou égal à 4 : quel mécanisme de douleur ?",
+    ["Neuropathique"],
+    ["Brosse", "Hypoesthésie"],
+    "Mécanisme",
+    "Les antalgiques usuels y sont peu efficaces.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Neuropathique", "Nociceptif", "Inflammatoire", "Nociplastique")))

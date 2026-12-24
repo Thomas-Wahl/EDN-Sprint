@@ -1695,3 +1695,24 @@ C(Carte("v71-024-65", "024-03", "prises-en-charge", "Quand ça descend tout seul
     "Conduite",
     "Les hCG sont contrôlées jusqu’à la négativation.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+L’abstention surveillée", "Le méthotrexate", "La cœlioscopie", "La laparotomie")))
+C(Carte("v71-024-66", "024-01", "medicaments", "Des hématies de l’enfant chez la mère", "unique", 6,
+    "Kleihauer positif chez une mère RhD négatif : quelle injection ?",
+    ["Immunoglobulines anti-D"],
+    ["Dans les 72 heures", "Dose selon le test"],
+    "Injection",
+    "La dose dépend du volume de sang fœtal passé.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Immunoglobulines anti-D", "Immunoglobulines anti-HBs", "Fer injectable", "Corticoïde")))
+C(Carte("v71-024-67", "024-12", "signes", "Le marteau qui alerte", "unique", 7,
+    "Hyperexcitabilité neurologique de la prééclampsie : comment sont les réflexes rotuliens ?",
+    ["Vifs et diffusés"],
+    ["Céphalées en casque", "Phosphènes"],
+    "Réflexes",
+    "Le sulfate de magnésium prévient la convulsion.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Vifs et diffusés", "Abolis et asymétriques", "Pendulaires", "Normaux et symétriques")))
+C(Carte("v71-024-68", "024-12", "seuils", "Des plaquettes consommées", "unique", 7,
+    "Critère de sévérité biologique de la prééclampsie : quel taux de plaquettes ?",
+    ["< 100 G/L"],
+    ["HELLP", "Hémolyse"],
+    "Taux",
+    "La cytolyse et l’hémolyse complètent le HELLP.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+< 100 G/L", "< 300 G/L", "< 250 G/L", "< 200 G/L")))

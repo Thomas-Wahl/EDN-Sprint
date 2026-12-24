@@ -314,3 +314,10 @@ C(Carte("v71-314-07", "314-04", "etiologies", "Une dette contractée à l’atel
     "Délai",
     "Une déclaration en maladie professionnelle reste possible.",
     ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+20 à 30 ans", "1 à 2 ans", "3 à 5 ans", "60 à 70 ans")))
+C(Carte("v71-314-08", "314-05", "signes", "Le premier signe", "unique", 7,
+    "Cancers vésicaux : quelle part se révèle par du sang dans les urines ?",
+    ["Dans 80 % des cas"],
+    ["Macroscopique, terminale", "Indolore"],
+    "Fréquence",
+    "Toute hématurie du fumeur fait explorer la vessie.",
+    ("CFU · Référentiel d’urologie, item 314 Tumeurs vésicales", "https://www.urofrance.org"), saisie=unique("+Dans 80 % des cas", "Dans 5 % des cas", "Dans 20 % des cas", "Dans 40 % des cas")))

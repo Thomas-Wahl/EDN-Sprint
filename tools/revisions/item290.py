@@ -1504,3 +1504,10 @@ C(Carte("v71-290-51", "290-26", "sante-publique", "Tous les deux ans", "unique",
     "Proposition",
     "Un examen clinique est fait le même jour.",
     ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+Une mammographie tous les deux ans", "Une IRM chaque année", "Une échographie tous les six mois", "Un frottis tous les cinq ans")))
+C(Carte("v71-290-52", "290-19", "sante-publique", "Classée cancérogène par le CIRC", "unique", 6,
+    "Aliments et cancer du côlon : lesquels limiter à 500 g et 150 g ?",
+    ["Viande rouge et charcuterie"],
+    ["Groupes 2A et 1", "Fer héminique"],
+    "Aliments",
+    "Les fibres et les laitages sont plutôt protecteurs.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+Viande rouge et charcuterie", "Poisson gras et volaille", "Lait et fromage", "Pain et légumes secs")))

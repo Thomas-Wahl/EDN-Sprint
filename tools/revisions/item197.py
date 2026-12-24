@@ -846,3 +846,10 @@ C(Carte("v71-197-13", "197-12", "imagerie", "Des deux côtés", "unique", 8,
     "Stade",
     "D’un seul côté, il faut un grade 3 ou 4.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Un grade 2 bilatéral", "Un grade 1 unilatéral", "Un grade 1 bilatéral", "Un grade 2 unilatéral")))
+C(Carte("v71-197-14", "197-14", "complications", "Une racine qui s’élargit", "unique", 7,
+    "HLA-B27 et cœur : quelle valve se dégrade avec les années ?",
+    ["Aortique"],
+    ["Fuite", "Bloc auriculoventriculaire"],
+    "Valve",
+    "Le tissu de conduction voisin peut aussi être touché.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Aortique", "Mitrale", "Tricuspide", "Pulmonaire")))

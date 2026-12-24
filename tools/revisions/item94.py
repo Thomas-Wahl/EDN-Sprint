@@ -1328,3 +1328,10 @@ C(Carte("v71-094-41", "094-05", "mecanismes", "Le pire est à venir", "unique", 
     "Facteur",
     "Peur-évitement et insatisfaction au travail sont les autres drapeaux jaunes.",
     ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Le catastrophisme", "Le perfectionnisme", "Le déni", "Le fatalisme religieux")))
+C(Carte("v71-094-42", "094-13", "scores", "Trois niveaux de risque", "unique", 7,
+    "Neuf questions classent le lombalgique en trois risques : quel outil ?",
+    ["STarT Back"],
+    ["Risque faible, moyen, élevé", "Kinésithérapie adaptée"],
+    "Outil",
+    "L’intensité de la prise en charge suit le niveau de risque.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+STarT Back", "EIFEL", "Oswestry", "DN4")))

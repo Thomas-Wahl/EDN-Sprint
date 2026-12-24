@@ -1553,3 +1553,17 @@ C(Carte("v71-214-66", "214-01", "seuils", "Un plancher rassurant", "unique", 2,
     "Niveau",
     "Au-dessous, une cause immunologique ou une prééclampsie est à chercher.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Au-dessus de 70-80 G/L", "Au-dessous de 20 G/L", "Autour de 30 G/L", "Entre 5 et 10 G/L")))
+C(Carte("v71-214-67", "214-02", "mecanismes", "Un anticorps de laboratoire", "unique", 7,
+    "Anticorps actifs à froid sur EDTA : quel artefact produisent-ils ?",
+    ["Agglutination dans le tube"],
+    ["Amas au frottis", "Tube citraté"],
+    "Artefact",
+    "Le patient ne saigne pas.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Agglutination dans le tube", "Hémolyse dans le tube", "Dilution du sang", "Coagulation du sérum")))
+C(Carte("v71-214-68", "214-05", "signes", "Moins de trois millimètres", "unique", 6,
+    "Lésions purpuriques punctiformes de moins de 3 mm : quel nom ?",
+    ["Pétéchies"],
+    ["Vitropression négative", "Zones déclives"],
+    "Nom",
+    "Leur présence dans la bouche est un signe de gravité.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Pétéchies", "Ecchymoses", "Vibices", "Télangiectasies")))

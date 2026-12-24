@@ -838,3 +838,10 @@ C(Carte("v71-242-24", "242-06", "biologie", "L’hormone oubliée", "unique", 6,
     "Dosage",
     "Une élévation isolée traduit une sécrétion préférentielle.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+La T3 libre", "La thyroglobuline", "La calcitonine", "La parathormone")))
+C(Carte("v71-242-25", "242-08", "maladies", "Un cou douloureux après un rhume", "unique", 7,
+    "Cou douloureux, fièvre, scintigraphie blanche : quelle thyroïdite ?",
+    ["Thyroïdite subaiguë"],
+    ["De Quervain", "VS très élevée"],
+    "Thyroïdite",
+    "Les AINS ou la corticothérapie calment la douleur.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Thyroïdite subaiguë", "Thyroïdite de Hashimoto", "Thyroïdite du post-partum", "Thyroïdite de Riedel")))

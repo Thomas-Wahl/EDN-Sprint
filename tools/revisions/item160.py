@@ -804,3 +804,17 @@ C(Carte("v71-160-39", "160-04", "signes", "La mâchoire ne cède pas", "unique",
     "Caractère",
     "Elle s’étend ensuite au visage, au cou et au tronc.",
     ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Permanente et invincible", "Intermittente et indolore", "Fatigable à l’effort", "Limitée au sommeil")))
+C(Carte("v71-160-40", "160-04", "signes", "Spasme ou convulsion ?", "unique", 6,
+    "Quel état de vigilance distingue le tétanos d’une crise convulsive ?",
+    ["Conscience conservée"],
+    ["Douleur ressentie", "Stimuli déclenchants"],
+    "État",
+    "C’est ce qui rend la maladie si éprouvante.",
+    ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Conscience conservée", "Coma profond", "Confusion", "Somnolence")))
+C(Carte("v71-160-41", "160-04", "mecanismes", "Une mâchoire qui ne cède pas", "unique", 6,
+    "Trismus du tétanos : par quel mécanisme la mâchoire se ferme-t-elle ?",
+    ["Contracture réflexe des masséters"],
+    ["Toxine", "Levée d’inhibition"],
+    "Mécanisme",
+    "La toxine bloque les interneurones inhibiteurs.",
+    ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Contracture réflexe des masséters", "Luxation des condyles", "Paralysie du nerf facial", "Abcès amygdalien")))

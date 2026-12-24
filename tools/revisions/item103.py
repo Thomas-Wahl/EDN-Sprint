@@ -1597,3 +1597,17 @@ C(Carte("v71-103-65", "103-11", "imagerie", "Voir le cervelet", "unique", 6,
     "Imagerie",
     "Le scanner voit mal les infarctus cérébelleux récents.",
     ("HINTS (Kattah 2009)", "https://doi.org/10.1161/STROKEAHA.109.551234"), saisie=unique("+Une IRM cérébrale de diffusion", "Un scanner des sinus", "Un scanner du rocher", "Une radiographie du rachis cervical")))
+C(Carte("v71-103-66", "103-06", "signes", "Dix-Hallpike à droite", "unique", 6,
+    "Dix-Hallpike positif, nystagmus vertical et rotatoire : quel canal ?",
+    ["Postérieur"],
+    ["Le plus déclive", "Manœuvre de Semont"],
+    "Canal",
+    "Les otolithes y tombent par gravité.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Postérieur", "Supérieur", "Latéral", "Cochléaire")))
+C(Carte("v71-103-67", "103-06", "signes", "Dans le noir, d’un côté à l’autre", "unique", 6,
+    "Canalolithiase : quelle action nocturne provoque le vertige ?",
+    ["Se tourner au lit"],
+    ["Quelques secondes", "Fatigable"],
+    "Action",
+    "Lever la tête vers une étagère le déclenche aussi.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Se tourner au lit", "Lire à la lampe", "Respirer fort", "Avaler sa salive")))

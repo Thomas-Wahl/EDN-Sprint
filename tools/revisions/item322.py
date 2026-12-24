@@ -800,3 +800,17 @@ C(Carte("v71-322-28", "322-13", "medicaments", "Pas avec un verre de lait", "uni
     "Exemple",
     "Une interaction pharmacodynamique joue sur l’effet, pas sur la concentration.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Calcium diminuant l’absorption de la ciprofloxacine", "IEC et spironolactone hyperkaliémiants", "Tramadol et ISRS", "Deux médicaments du QT")))
+C(Carte("v71-322-29", "322-01", "mecanismes", "Stocké dans la graisse", "unique", 7,
+    "Diazépam chez l’obèse : comment change le volume de distribution ?",
+    ["Augmenté"],
+    ["Lipophile", "Demi-vie allongée"],
+    "Volume",
+    "La dose de charge suit le poids réel, l’entretien non.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Augmenté", "Diminué", "Inchangé", "Nul")))
+C(Carte("v71-322-30", "322-01", "biologie", "Au-delà des abaques", "unique", 7,
+    "Énoxaparine chez un obèse sévère : quel contrôle biologique proposer ?",
+    ["Activité anti-Xa"],
+    ["Quatre heures après l’injection", "État d’équilibre"],
+    "Contrôle",
+    "On le demande aussi en cas d’insuffisance rénale modérée.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Activité anti-Xa", "TCA", "INR", "Temps de thrombine")))

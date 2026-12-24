@@ -900,3 +900,24 @@ C(Carte("v71-332-34", "332-04", "mecanismes", "Un pouls qui se resserre", "uniqu
     "Signification",
     "Elle précède souvent la chute de la systolique.",
     ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Une baisse du volume d’éjection", "Une vasoplégie", "Une rigidité artérielle", "Une fuite aortique")))
+C(Carte("v71-332-35", "332-04", "mecanismes", "Le sang quitte la peau", "unique", 6,
+    "Genoux marbrés du choc : quel mécanisme ?",
+    ["Vasoconstriction cutanée"],
+    ["Tonus sympathique", "Extrémités froides"],
+    "Mécanisme",
+    "Le sang est redistribué vers le cœur et le cerveau.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Vasoconstriction cutanée", "Vasodilatation cutanée", "Hémolyse sous-cutanée", "Thrombose veineuse profonde")))
+C(Carte("v71-332-36", "332-07", "biologie", "Le premier à manquer", "unique", 6,
+    "Facteur de coagulation à garder au-dessus de 1,5 g/L pendant une hémorragie ?",
+    ["Fibrinogène"],
+    ["Hémorragie du post-partum", "Concentré"],
+    "Facteur",
+    "Son taux tombe avant les autres.",
+    ("European guideline on management of major bleeding and coagulopathy following trauma, 6th ed. Crit Care 2023;27:80", "https://doi.org/10.1186/s13054-023-04327-7"), saisie=unique("+Fibrinogène", "Facteur VII", "Prothrombine", "Antithrombine")))
+C(Carte("v71-332-37", "332-04", "seuils", "Le rein se tait", "unique", 6,
+    "Oligurie du choc : quel débit urinaire horaire ?",
+    ["< 0,5 mL/kg/h"],
+    ["Sonde vésicale", "Hypoperfusion rénale"],
+    "Débit",
+    "Soit moins de 35 mL par heure pour 70 kg.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+< 0,5 mL/kg/h", "< 2 mL/kg/h", "< 3 mL/kg/h", "< 5 mL/kg/h")))

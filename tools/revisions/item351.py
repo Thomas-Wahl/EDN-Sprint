@@ -1117,3 +1117,10 @@ C(Carte("v71-351-43", "351-02", "signes", "Voir ce qui n’est pas là", "unique
     "Phénomène",
     "L’illusion, elle, part d’un objet réel.",
     ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Une perception sans objet", "Une déformation d’un objet réel", "Une croyance fausse", "Un souvenir intrusif")))
+C(Carte("v71-351-44", "351-09", "etiologies", "Deux jours sans boire", "unique", 7,
+    "Delirium tremens : quelle situation le déclenche ?",
+    ["Sevrage alcoolique"],
+    ["48 à 72 heures", "Zoopsies"],
+    "Situation",
+    "Vitamine B1 et hydratation accompagnent la benzodiazépine.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 351", "https://www.asso-aesp.fr"), saisie=unique("+Sevrage alcoolique", "Ivresse aiguë", "Sevrage tabagique", "Surdosage en benzodiazépines")))

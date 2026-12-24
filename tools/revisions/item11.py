@@ -1339,3 +1339,10 @@ C(Carte("v71-011-66", "011-01", "signes", "Oser la question", "unique", 6,
     "Question",
     "Une question directe, posée à toutes, est bien acceptée.",
     ("OMS · Rapport mondial sur la violence et la santé", "https://www.who.int"), saisie=unique("+Avez-vous déjà subi des violences ?", "Pourquoi restez-vous avec lui ?", "Avez-vous provoqué cette dispute ?", "Êtes-vous bien sûre de vous ?")))
+C(Carte("v71-011-67", "011-07", "sante-publique", "« Mais non, ce n’est rien »", "unique", 7,
+    "Quel mot désigne le fait de nier la plainte d’un patient ?",
+    ["Invalidation"],
+    ["Rupture de confiance", "Errance"],
+    "Terme",
+    "Elle retarde souvent le diagnostic d’endométriose.",
+    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+Invalidation", "Empathie", "Reformulation", "Transfert")))

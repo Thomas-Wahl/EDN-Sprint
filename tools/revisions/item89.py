@@ -570,3 +570,10 @@ C(Carte("v71-089-25", "089-10", "prises-en-charge", "Un petit piston dans l’or
     "Opération",
     "L’appareil auditif est une alternative.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Stapédotomie", "Myringoplastie", "Mastoïdectomie", "Pose de drains")))
+C(Carte("v71-089-26", "089-07", "seuils", "L’écart entre deux courbes", "unique", 7,
+    "Audiogramme : quel écart maximal sépare conduction osseuse et conduction aérienne ?",
+    ["60 dB"],
+    ["Rinne audiométrique", "Oreille moyenne"],
+    "Écart",
+    "Au-delà, l’oreille interne participe à la perte.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+60 dB", "20 dB", "35 dB", "110 dB")))

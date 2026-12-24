@@ -846,3 +846,10 @@ C(Carte("v71-207-31", "207-04", "imagerie", "Ça bouge, donc ça va", "unique", 
     "Signe",
     "La conclusion ne vaut que sous la sonde.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Un glissement pleural présent", "Une ligne A isolée", "Un point poumon", "Un code-barres")))
+C(Carte("v71-207-32", "207-08", "imagerie", "Le S de Golden", "unique", 7,
+    "Signe du S de Golden : quelle ligne se déplace ?",
+    ["Petite scissure vers le haut"],
+    ["Tumeur hilaire", "Lobe rétracté"],
+    "Déplacement",
+    "La convexité inférieure correspond à la tumeur.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Petite scissure vers le haut", "Grande scissure vers l’avant", "Coupole vers le bas", "Trachée vers la gauche")))

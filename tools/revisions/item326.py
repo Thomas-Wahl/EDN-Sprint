@@ -446,3 +446,17 @@ C(Carte("v71-326-18", "326-05", "methodologie", "Le rapport des deux", "unique",
     "Nombre",
     "On divise le NNH par le NNT.",
     ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+10", "2", "40", "220")))
+C(Carte("v71-326-19", "326-05", "methodologie", "Deux plateaux d’une balance", "unique", 6,
+    "Balance d’un médicament : que soustrait-on pour juger son intérêt réel ?",
+    ["Bénéfice moins les risques"],
+    ["NNT", "NNH"],
+    "Calcul",
+    "Il dépend du risque de base du patient.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Bénéfice moins les risques", "Prix moins le remboursement", "Dose moins l’élimination", "Placebo moins la guérison")))
+C(Carte("v71-326-20", "326-05", "methodologie", "Compter les évités", "unique", 6,
+    "200 patients traités, NNT à 40 : combien d’événements évités ?",
+    ["5"],
+    ["Division", "Durée de l’essai"],
+    "Nombre",
+    "Il faut toujours citer la durée avec le NNT.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+5", "20", "40", "160")))

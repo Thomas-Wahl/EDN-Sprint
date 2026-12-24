@@ -2126,3 +2126,24 @@ C(Carte("v71-279-115", "279-13", "prises-en-charge", "Le virus part, le risque r
     "Décision",
     "Le risque de carcinome baisse, mais ne s’annule pas.",
     ("EASL 2025 · Carcinome hépatocellulaire", "https://doi.org/10.1016/j.jhep.2024.08.028"), saisie=unique("+Le poursuivre", "L’arrêter", "L’espacer à cinq ans", "Le remplacer par une prise de sang")))
+C(Carte("v71-279-116", "279-03", "scores", "Un score pour une liste", "unique", 7,
+    "À quoi sert le MELD chez un cirrhotique décompensé ?",
+    ["Prioriser la greffe"],
+    ["Bilirubine, INR, créatinine", "Agence de la biomédecine"],
+    "Usage",
+    "Il va de 6 à 40.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Prioriser la greffe", "Prédire les varices", "Doser le lactulose", "Dater la cirrhose")))
+C(Carte("v71-279-117", "279-05", "seuils", "Un foie dur comme du bois", "unique", 6,
+    "Baveno VII : quelle élasticité rend une cirrhose compensée très probable ?",
+    ["Plus de 15 kPa"],
+    ["FibroScan", "Asymptomatique"],
+    "Seuil",
+    "Les zones intermédiaires demandent un second test.",
+    ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+Plus de 15 kPa", "Plus de 2 kPa", "Plus de 5 kPa", "Plus de 8 kPa")))
+C(Carte("v71-279-118", "279-05", "seuils", "Rassurer par l’élasticité", "unique", 6,
+    "Baveno VII, sans autre signe : sous combien de kPa écarter une cirrhose ?",
+    ["10 kPa"],
+    ["Règle des cinq", "Jeûne de 3 heures"],
+    "Seuil",
+    "On compte par paliers : 10, 15, 20, 25 kPa.",
+    ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+10 kPa", "25 kPa", "40 kPa", "75 kPa")))

@@ -436,3 +436,10 @@ C(Carte("v71-221-04", "221-07", "etiologies", "Un souffle à l’ombilic", "uniq
     "Artère",
     "L’angioplastie se discute dans ces formes instables.",
     ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+L’artère rénale", "L’artère mésentérique", "L’artère sous-clavière", "L’artère carotide")))
+C(Carte("v71-221-05", "221-02", "signes", "Où l’athérome bouche le plus", "unique", 7,
+    "AOMI : quel territoire touche-t-elle par définition ?",
+    ["Membres inférieurs"],
+    ["Claudication", "IPS"],
+    "Territoire",
+    "Le tabac en est le premier facteur.",
+    ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Membres inférieurs", "Membres supérieurs", "Mésentère", "Cou")))

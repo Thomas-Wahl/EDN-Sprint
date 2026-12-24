@@ -985,3 +985,10 @@ C(Carte("v71-083-28", "083-05", "signes", "On voit au travers", "unique", 2,
     "Couleur",
     "Une teinte semblable se voit dans l’ostéogenèse imparfaite.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Bleutée", "Jaune citron", "Vert pomme", "Brun foncé")))
+C(Carte("v71-083-29", "083-04", "etiologies", "Des pavés sous la paupière", "unique", 6,
+    "Papilles géantes sous la paupière et atopie : quelle origine de conjonctivite ?",
+    ["Allergique"],
+    ["Enfant", "Printemps"],
+    "Origine",
+    "La forme printanière touche surtout le garçon.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Allergique", "Bactérienne", "Virale", "Traumatique")))

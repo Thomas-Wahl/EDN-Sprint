@@ -489,3 +489,10 @@ C(Carte("v71-282-26", "282-06", "complications", "Des selles grasses aux reins",
     "Lithiase",
     "Le calcium capté par les graisses laisse l’oxalate s’absorber.",
     ("ECCO · Consensus guidelines on Crohn’s disease and ulcerative colitis", "https://www.ecco-ibd.eu"), saisie=unique("+Oxalate de calcium", "Struvite", "Cystine", "Xanthine")))
+C(Carte("v71-282-27", "282-01", "maladies", "Des îlots de muqueuse saine", "unique", 7,
+    "Lésions segmentaires et transmurales : quelle maladie inflammatoire ?",
+    ["Maladie de Crohn"],
+    ["Fistules", "Granulome"],
+    "Maladie",
+    "Le rectum est souvent épargné.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 282 MICI", "https://www.snfge.org"), saisie=unique("+Maladie de Crohn", "Rectocolite hémorragique", "Colite collagène", "Colite ischémique")))

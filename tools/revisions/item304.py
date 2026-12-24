@@ -1156,3 +1156,10 @@ C(Carte("v71-304-52", "304-01", "maladies", "Un adénocarcinome des canaux", "un
     "Tumeur",
     "Le rehaussement est progressif et tardif au scanner.",
     ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 304", "https://www.cdu-hge.fr"), saisie=unique("+Un cholangiocarcinome", "Un carcinome hépatocellulaire", "Un hémangiome", "Une métastase colique")))
+C(Carte("v71-304-53", "304-11", "prises-en-charge", "Une cicatrice au centre", "unique", 6,
+    "Nodule hépatique à cicatrice centrale, HNF certaine : quel suivi ?",
+    ["Aucune surveillance"],
+    ["Bénin", "Pilule autorisée"],
+    "Suivi",
+    "Elle ne dégénère pas et ne saigne guère.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Aucune surveillance", "IRM tous les 6 mois", "Biopsie annuelle", "AFP trimestrielle")))

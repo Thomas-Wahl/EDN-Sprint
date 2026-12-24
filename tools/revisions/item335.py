@@ -2571,3 +2571,10 @@ C(Carte("v71-335-114", "335-28", "prises-en-charge", "Surtout ne pas souffler", 
     "Interdiction",
     "Beaucoup de brèches se tarissent spontanément.",
     ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Le mouchage", "La marche", "La lecture", "La mastication lente")))
+C(Carte("v71-335-115", "335-03", "imagerie", "Le visage et ce qu’il cache", "unique", 7,
+    "Fracture de mandibule et Glasgow à 13 : quels territoires explorer au scanner ?",
+    ["Cérébral et massif facial"],
+    ["Coupes fines", "Reconstructions osseuses"],
+    "Territoires",
+    "Le rachis cervical s’ajoute au moindre doute.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Cérébral et massif facial", "Thorax et bassin seuls", "Rachis lombaire seul", "Orbites seules")))

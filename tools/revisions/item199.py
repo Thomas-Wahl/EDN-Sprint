@@ -1183,3 +1183,17 @@ C(Carte("v71-199-55", "199-01", "signes", "Mouillée d’un seul côté", "uniqu
     "Signe",
     "L’allodynie relève de la catégorie sensitive.",
     ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Une hypersudation", "Une allodynie", "Une raideur", "Une pâleur")))
+C(Carte("v71-199-56", "199-04", "imagerie", "L’os imbibé", "unique", 6,
+    "SDRC débutant : quelle anomalie précoce l’IRM peut-elle montrer ?",
+    ["Un œdème osseux"],
+    ["Hypersignal T2", "Mal limité"],
+    "Anomalie",
+    "Une IRM normale n’écarte pas le diagnostic.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Un œdème osseux", "Une fracture déplacée", "Une tumeur", "Une infection du disque")))
+C(Carte("v71-199-57", "199-04", "mecanismes", "La causalgie", "unique", 6,
+    "Causalgie : quelle condition la sépare des autres SDRC ?",
+    ["Une lésion nerveuse identifiée"],
+    ["Type 2", "Nerf médian"],
+    "Condition",
+    "Silas Weir Mitchell l’a décrite chez des blessés de guerre.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Une lésion nerveuse identifiée", "Une fièvre", "Une fracture ouverte", "Une atteinte bilatérale")))

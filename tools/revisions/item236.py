@@ -723,3 +723,10 @@ C(Carte("v71-236-19", "236-03", "maladies", "La poigne qui colle", "unique", 7,
     "Maladie",
     "La mort subite rythmique impose un suivi cardiologique.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+La maladie de Steinert", "La maladie de Duchenne", "La maladie de Charcot", "La maladie de Pompe")))
+C(Carte("v71-236-20", "236-05", "signes", "L’atropine répond", "unique", 7,
+    "BAV corrigé par l’atropine : où siège le bloc ?",
+    ["Un BAV nodal"],
+    ["QRS fins", "Infarctus inférieur"],
+    "Siège",
+    "Plus bas, l’atropine n’agit guère.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Un BAV nodal", "Un BAV infrahissien", "Un bloc de branche", "Un bloc sino-auriculaire")))

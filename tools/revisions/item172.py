@@ -725,3 +725,17 @@ C(Carte("v71-172-18", "172-06", "medicaments", "Remonter les CD4 avant tout", "u
     "Mesure",
     "La diarrhée cède quand l’immunité remonte.",
     ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Trithérapie antirétrovirale", "Métronidazole prolongé", "Lopéramide à forte dose", "Régime sans gluten")))
+C(Carte("v71-172-19", "172-10", "germes", "La muqueuse plutôt que les selles", "unique", 7,
+    "Schistosoma mansoni : quel prélèvement de muqueuse montre les œufs ?",
+    ["Biopsie rectale"],
+    ["Hypertension portale", "Selles répétées négatives"],
+    "Prélèvement",
+    "L’œuf porte un éperon latéral.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Biopsie rectale", "Biopsie gastrique", "Biopsie cutanée", "Biopsie labiale")))
+C(Carte("v71-172-20", "172-10", "biologie", "La cellophane du réveil", "unique", 7,
+    "Cellophane adhésive à l’anus : quel moment est rentable ?",
+    ["Le matin avant la toilette"],
+    ["Ponte nocturne", "Trois jours de suite"],
+    "Moment",
+    "La femelle pond la nuit sur les plis de l’anus.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Le matin avant la toilette", "Le soir au coucher", "Après le bain", "Après une selle")))

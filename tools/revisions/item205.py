@@ -837,3 +837,10 @@ C(Carte("v71-205-34", "205-04", "medicaments", "Deux stents en 2022", "unique", 
     "Contre-indication",
     "Elle se donne par voie intraveineuse.",
     ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Une coronaropathie", "Un asthme léger", "Une arthrose", "Un diabète équilibré")))
+C(Carte("v71-205-35", "205-05", "biologie", "Avant l’endoscopie", "unique", 6,
+    "Crachats hémoptoïques : que prélever avant l’endoscopie et l’embolisation ?",
+    ["NFS, hémostase, groupe-rhésus"],
+    ["Transfusion possible", "Geste invasif"],
+    "Bilan",
+    "Les gaz du sang complètent en cas de gêne respiratoire.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+NFS, hémostase, groupe-rhésus", "Lipase, CRP, calcémie", "TSH, ferritine, B12", "Cortisol, ACTH, prolactine")))

@@ -928,3 +928,10 @@ C(Carte("v71-364-36", "364-07", "imagerie", "Face et profil", "unique", 1,
     "Clichés",
     "Les clichés comparatifs ne sont pas systématiques.",
     ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Deux incidences orthogonales", "Une face seule", "Un cliché du côté sain", "Un corps entier")))
+C(Carte("v71-364-37", "364-07", "imagerie", "Une douleur sans image", "unique", 7,
+    "Salter I non déplacé : que voit-on sur le cliché ?",
+    ["Un os normal"],
+    ["Douleur sur la physe", "Gonflement"],
+    "Résultat",
+    "On immobilise sur la seule clinique.",
+    ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Un os normal", "Un trait métaphysaire", "Un arrachement épiphysaire", "Une encoche en motte de beurre")))

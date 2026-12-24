@@ -1571,3 +1571,17 @@ C(Carte("v71-059-62", "059-02", "sante-publique", "Quand tout s’additionne", "
     "Seuil",
     "Il faut plusieurs insécurités, qui compromettent la reprise de ses droits.",
     ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+Quand des précarités durables se cumulent", "Quand le loyer dépasse un tiers du revenu", "Quand un emploi est perdu", "Quand la famille s’agrandit")))
+C(Carte("v71-059-63", "059-09", "sante-publique", "Ce qui ne s’écrit pas sur l’ordonnance", "unique", 6,
+    "Revenu, emploi, éducation : comment nomme-t-on leur influence sur la santé ?",
+    ["Déterminant social"],
+    ["Gradient", "Hors du soin"],
+    "Terme",
+    "Le système de soins n’explique qu’une part des écarts de santé.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Déterminant social", "Facteur génétique", "Comportement individuel", "Biais de sélection")))
+C(Carte("v71-059-64", "059-15", "germes", "La maladie des soldats", "unique", 7,
+    "Fièvre des tranchées : quelle bactérie ?",
+    ["Bartonella quintana"],
+    ["Pou de corps", "Endocardite"],
+    "Bactérie",
+    "Elle réapparaît chez les personnes sans abri.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Bartonella quintana", "Rickettsia prowazekii", "Borrelia recurrentis", "Coxiella burnetii")))

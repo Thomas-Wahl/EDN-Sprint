@@ -377,3 +377,10 @@ C(Carte("v71-138-13", "138-06", "medicaments", "Un soulagement à risque", "uniq
     "Antalgiques",
     "Prescription courte, un seul prescripteur et délivrance fractionnée.",
     ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Les opioïdes", "Les anti-inflammatoires topiques", "Le paracétamol", "La neurostimulation")))
+C(Carte("v71-138-14", "138-01", "scores", "Observer celui qui ne parle pas", "unique", 7,
+    "Patient dément mutique : quelles sous-échelles additionner pour coter sa douleur ?",
+    ["Somatique, psychomoteur, psychosocial"],
+    ["Dix items", "Seuil de 5 sur 30"],
+    "Volets",
+    "On la remplit à plusieurs et on la répète.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Somatique, psychomoteur, psychosocial", "Visuel, auditif, tactile", "Moteur, verbal, oculaire", "Cardiaque, digestif, urinaire")))

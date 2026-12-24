@@ -381,3 +381,24 @@ C(Carte("v71-030-06", "030-02", "signes", "Des extrémités bleues", "unique", 1
     "Siège",
     "C’est l’acrocyanose, banale quelques jours.",
     ("Collège national des pédiatres universitaires · Pédiatrie, items 30 et 40", "https://www.sfpediatrie.com"), saisie=unique("+Mains et pieds", "Lèvres et langue", "Tronc et abdomen", "Visage entier")))
+C(Carte("v71-030-07", "030-03", "sante-publique", "Deux cents grammes de moins", "unique", 6,
+    "Quelle habitude maternelle réduit le poids de naissance d’environ 200 g ?",
+    ["Tabagisme"],
+    ["Dose-dépendant", "Vasoconstriction placentaire"],
+    "Habitude",
+    "L’arrêt avant 15 semaines efface une grande partie du risque.",
+    ("CNGOF · Recommandations pour la pratique clinique : retard de croissance intra-utérin (2013), prévention de la prématurité spontanée (2016)", "https://www.cngof.fr"), saisie=unique("+Tabagisme", "Sédentarité", "Végétarisme", "Travail de bureau")))
+C(Carte("v71-030-08", "030-04", "complications", "Deux bébés, un terme écourté", "unique", 6,
+    "Grossesse gémellaire : quelle complication est la plus fréquente ?",
+    ["Prématurité avant 37 SA"],
+    ["Près d’une sur deux", "Utérus distendu"],
+    "Complication",
+    "Le suivi est donc rapproché dès le deuxième trimestre.",
+    ("CNGOF · Recommandations pour la pratique clinique : retard de croissance intra-utérin (2013), prévention de la prématurité spontanée (2016)", "https://www.cngof.fr"), saisie=unique("+Prématurité avant 37 SA", "Dépassement de terme", "Macrosomie", "Oligoamnios isolé")))
+C(Carte("v71-030-09", "030-04", "seuils", "Ce que l’on retire au calendrier", "unique", 6,
+    "Né huit semaines trop tôt : combien retirer à son âge civil ?",
+    ["2 mois"],
+    ["Terme théorique", "Développement"],
+    "Durée",
+    "On applique cette correction pour juger les acquisitions.",
+    ("CNGOF · Recommandations pour la pratique clinique : retard de croissance intra-utérin (2013), prévention de la prématurité spontanée (2016)", "https://www.cngof.fr"), saisie=unique("+2 mois", "1 mois", "3 mois", "6 mois")))

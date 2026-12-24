@@ -760,3 +760,17 @@ C(Carte("v71-052-31", "052-01", "signes", "Deux points brillants", "unique", 6,
     "Repère",
     "Un décalage nasal traduit une divergence, temporal une convergence.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Le reflet cornéen", "La taille des pupilles", "La couleur de l’iris", "La tension oculaire")))
+C(Carte("v71-052-32", "052-06", "imagerie", "Un œil qui ne va plus dehors", "unique", 6,
+    "Paralysie acquise du VI chez l’enfant : quel examen ?",
+    ["IRM cérébrale"],
+    ["Tumeur du tronc", "HTIC"],
+    "Examen",
+    "Un gliome du tronc peut débuter ainsi.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+IRM cérébrale", "Scanner des sinus", "Échographie oculaire", "Électrorétinogramme")))
+C(Carte("v71-052-33", "052-06", "signes", "Après les gouttes qui dilatent", "unique", 6,
+    "Quel examen dilaté recherche un rétinoblastome derrière un strabisme ?",
+    ["Fond d’œil"],
+    ["Rétine", "Reflet blanc"],
+    "Examen",
+    "Il est obligatoire devant tout strabisme de l’enfant.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Fond d’œil", "Champ visuel", "Tonométrie", "Test des couleurs")))

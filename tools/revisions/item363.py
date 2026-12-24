@@ -985,3 +985,38 @@ C(Carte("v71-363-25", "363-18", "maladies", "Le poignet à l’envers", "unique"
     "Éponyme",
     "Elle est instable et souvent opérée.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Goyrand-Smith", "Pouteau-Colles", "Bennett", "Galeazzi")))
+C(Carte("v71-363-26", "363-04", "scores", "L’angle avec l’horizontale", "unique", 7,
+    "Risque de cisaillement d’un col fémoral cassé : quelle classification l’estime ?",
+    ["Pauwels"],
+    ["Trait vertical", "Sujet jeune"],
+    "Classification",
+    "Un angle au-delà de 50° est instable.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Pauwels", "Garden", "Vancouver", "Neer")))
+C(Carte("v71-363-27", "363-04", "scores", "Le stade le plus rassurant", "unique", 7,
+    "Travées redressées, trait cervical impacté : que décrit ce stade I ?",
+    ["Coxa valga engrenée"],
+    ["Vissage en place", "Marche parfois possible"],
+    "Description",
+    "Le risque de nécrose y est faible.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Coxa valga engrenée", "Coxa vara engrenée", "Fracture sans déplacement", "Rotation complète de la tête")))
+C(Carte("v71-363-28", "363-04", "imagerie", "Deux vues de l’épaule", "unique", 6,
+    "Humérus proximal fracturé : quels clichés de départ ?",
+    ["Face et profil de Lamy"],
+    ["Scanner si articulaire", "Neer"],
+    "Clichés",
+    "Le profil axillaire est souvent trop douloureux.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Face et profil de Lamy", "Rétroalvéolaire et panoramique", "Trois quarts et assis", "Face et profil du coude")))
+C(Carte("v71-363-29", "363-16", "signes", "Le dos de la fourchette", "unique", 6,
+    "Dos de fourchette du poignet : vers où part l’épiphyse ?",
+    ["Postérieur"],
+    ["Chute en extension", "Bascule sagittale"],
+    "Déplacement",
+    "S’y ajoutent une impaction et une bascule radiale.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Postérieur", "Antérieur", "Médial", "Distal pur")))
+C(Carte("v71-363-30", "363-20", "medicaments", "Un poignet qui glisse en avant", "unique", 7,
+    "Barton palmaire : quel montage empêche le carpe de glisser ?",
+    ["Plaque antérieure"],
+    ["Vis épiphysaires", "Voie de Henry"],
+    "Montage",
+    "Le plâtre seul laisserait la luxation se reproduire.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Plaque antérieure", "Broches de Kapandji", "Clou centromédullaire", "Attelle dorsale")))

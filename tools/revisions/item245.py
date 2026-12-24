@@ -1070,3 +1070,10 @@ C(Carte("v71-245-24", "245-13", "prises-en-charge", "Une carte dans la poche", "
     "Document",
     "Elle guide les secours si le patient ne peut pas parler.",
     ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Une carte d’insuffisant surrénalien", "Un carnet de vaccination", "Une carte de groupe sanguin", "Un certificat d’aptitude")))
+C(Carte("v71-245-25", "245-15", "prises-en-charge", "Ne pas guetter le laboratoire", "unique", 6,
+    "Suspicion de crise surrénalienne, tubes partis au laboratoire : quelle conduite ?",
+    ["Traiter sans attendre les résultats"],
+    ["Cortisol et ACTH", "Hydrocortisone 100 mg"],
+    "Conduite",
+    "Le retard de traitement peut coûter la vie.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Traiter sans attendre les résultats", "Traiter si le sodium baisse", "Refaire le test à J1", "Attendre l’avis d’un endocrinologue")))

@@ -7476,3 +7476,59 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ OR à 4, RR à 2 : quelle caractéristique du critère explique l’écart ?
 - Si l’exposition est ancienne / Si les groupes sont égaux / Si l’analyse est ajustée
 ~ Cas où lire l’odds ratio comme un risque relatif trompe : lequel ?
+
+@ r61-v71-lca-582
+= Revues systématiques des soins de santé : quelle source consulter d’abord ? ⇒ La Cochrane Library
+~ Mise à jour régulière, groupe international : quelle source ?
+~ Interne cherchant une méta-analyse sur les corticoïdes du prématuré : quel site ouvrir ?
+- Le Quotidien du médecin / Améli / Doctissimo
+~ Synthèses méthodiques d’essais, protocole publié d’avance : quelle bibliothèque ?
+
+@ r61-v71-lca-583
+= Pourquoi tirer au sort séparément dans chaque hôpital ? ⇒ Pour l’équilibre d’un facteur pronostique
+~ Strates, prise en charge variable : quel but ?
+~ Dix centres, l’un reçoit les cas graves : à quoi sert une liste par centre ?
+- Pour aller plus vite / Pour choisir les patients / Pour masquer les résultats
+~ Randomisation stratifiée sur l’âge ou le stade : dans quel but ?
+
+@ r61-v71-lca-584
+= Mesure fausse chez les seuls malades d’une étude : quel type de biais ? ⇒ Un biais de classement
+~ Instrument, différentiel : quel type de biais ?
+~ Tensiomètre déréglé dans la salle des traités, neuf chez les témoins : que craindre ?
+- Un biais de langue / Un biais de survie / Un biais de recrutement
+~ Enquêteur qui interroge davantage les cas que les témoins : quel biais ?
+
+@ r61-v71-lca-585
+= Analyse à mi-parcours, puissance conditionnelle à 2 % : quel verdict du comité ? ⇒ Un arrêt pour futilité
+~ Comité indépendant, règle prévue d’avance : quel verdict ?
+~ Aucune différence à mi-chemin, courbes superposées : que recommande le comité de surveillance ?
+- Une levée d’aveugle générale / Un arrêt pour fraude / Un changement de critère
+~ Essai qui n’a presque plus de chance d’aboutir : quel type d’arrêt ?
+
+@ r61-v71-lca-586
+= Survie sans progression médiane de 8 mois : que s’est-il passé à cette date ? ⇒ 50 % ont progressé
+~ Kaplan-Meier, progression ou décès : quelle lecture de la médiane ?
+~ « Médiane de huit mois : il me reste huit mois ? », demande le patient : que signifie-t-elle ?
+- 10 % ont progressé / 95 % ont progressé / 100 % ont progressé
+~ Point où la courbe de survie sans progression croise la moitié : que lit-on ?
+
+@ r61-v71-lca-587
+= Dépistage néonatal d’une maladie grave et traitable : quelle qualité du test avant tout ? ⇒ La sensibilité
+~ Faux négatifs rares, test de confirmation : quelle qualité ?
+~ Hypothyroïdie congénitale : un bébé manqué serait gravement atteint. Que privilégier ?
+- La valeur prédictive positive / Le confort / La reproductibilité
+~ Éliminer une maladie sur un résultat négatif : quelle qualité faut-il au test ?
+
+@ r61-v71-lca-588
+= Passer d’une confiance de 95 % à 99 % : quel effet sur l’intervalle ? ⇒ Il s’élargit
+~ Risque alpha plus petit, même échantillon : quel effet sur l’intervalle ?
+~ Même essai, l’auteur passe d’un IC 95 % à un IC 99 % : que voit-on ?
+- Il devient nul / Il double exactement / Il change de signe
+~ Exiger plus de certitude sans ajouter de patients : que devient l’intervalle ?
+
+@ r61-v71-lca-589
+= « p = 0,01 » : quelle lecture erronée entend-on souvent ? ⇒ 1 % de chances d’inefficacité
+~ Probabilité de l’hypothèse, erreur classique : quelle lecture de p = 0,01 ?
+~ Visiteur médical : « avec p = 0,01, il est efficace à 99 % ». Quelle confusion fait-il ?
+- Effet peu dû au hasard / Test bilatéral possible / H0 rejetée au seuil fixé
+~ Petit p confondu avec la probabilité que le traitement ne marche pas : quel énoncé faux ?

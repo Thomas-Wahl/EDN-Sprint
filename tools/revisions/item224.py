@@ -1616,3 +1616,31 @@ C(Carte("v71-224-58", "224-04", "prises-en-charge", "Trop petit, trop haut", "un
     "Matériel",
     "Trop étroit, il surestime la pression.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Brassard adapté au périmètre du bras", "Brassard unique pour tous", "Brassard de poignet", "Brassard par-dessus la manche")))
+C(Carte("v71-224-59", "224-05", "signes", "L’autre pouls de l’enfant", "unique", 7,
+    "Garçon hypertendu : quel pouls palper pour une coarctation ?",
+    ["Fémoral"],
+    ["Souffle dans le dos", "Gradient bras-jambe"],
+    "Pouls",
+    "Un retard sur le pouls radial est évocateur.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Fémoral", "Temporal", "Carotidien", "Axillaire")))
+C(Carte("v71-224-60", "224-13", "sante-publique", "Ce que le patient doit connaître", "unique", 6,
+    "Premier message éducatif chez un hypertendu : que doit-il connaître ?",
+    ["Risques et objectifs tensionnels"],
+    ["Automesure", "Observance"],
+    "Message",
+    "L’adhésion baisse souvent dès les premiers mois.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Risques et objectifs tensionnels", "Formule sanguine et ferritine", "Pharmacocinétique des sartans", "Anatomie des coronaires")))
+C(Carte("v71-224-61", "224-17", "signes", "Avant d’alourdir l’ordonnance", "unique", 7,
+    "Hypertendu de plus de 80 ans : quelle mesure faire à chaque visite ?",
+    ["Mesurer la PA debout"],
+    ["Chutes", "Hypotension orthostatique"],
+    "Mesure",
+    "Une chute de 20 mmHg de la systolique est significative.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Mesurer la PA debout", "Mesurer la PA à l’effort", "Mesurer la PA à la cheville", "Mesurer la PA la nuit")))
+C(Carte("v71-224-62", "224-17", "medicaments", "Commencer bas", "unique", 7,
+    "HTA après 80 ans : par quel schéma débuter ?",
+    ["Monothérapie à faible dose"],
+    ["Paliers lents", "Trois molécules au plus"],
+    "Schéma",
+    "La cible est une systolique sous 150 mmHg.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Monothérapie à faible dose", "Trithérapie d’emblée", "Bithérapie à pleine dose", "Diurétique de l’anse seul")))

@@ -653,3 +653,10 @@ C(Carte("v71-026-31", "026-05", "prises-en-charge", "Un cliché, pas un drame", 
     "Message",
     "En dessous de 100 mGy au fœtus, aucun effet malformatif n’est attendu.",
     ("SFR-CIRTACI · Imagerie et grossesse : irradiation et produits de contraste (guide du bon usage des examens d’imagerie)", "https://gbu.radiologie.fr"), saisie=unique("+Un risque négligeable", "Une malformation probable", "Une fausse couche certaine", "Un retard mental attendu")))
+C(Carte("v71-026-32", "026-05", "imagerie", "Sans rayons ni contraste", "unique", 6,
+    "Fosse iliaque droite d’une femme enceinte, échographie douteuse : quelle imagerie ?",
+    ["IRM sans gadolinium"],
+    ["Appendicite", "Sans irradiation"],
+    "Imagerie",
+    "Le scanner reste possible si elle n’est pas disponible.",
+    ("SFR-CIRTACI · Imagerie et grossesse : irradiation et produits de contraste (guide du bon usage des examens d’imagerie)", "https://gbu.radiologie.fr"), saisie=unique("+IRM sans gadolinium", "IRM avec gadolinium", "Scanner pelvien en premier", "Radiographie d’abdomen")))

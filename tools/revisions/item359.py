@@ -1816,3 +1816,24 @@ C(Carte("v71-359-71", "359-13", "imagerie", "Le cul-de-sac comblé", "unique", 2
     "Épanchements",
     "Le droit prédomine souvent.",
     ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Des épanchements pleuraux bilatéraux", "Des épanchements péritonéaux", "Des épanchements articulaires", "Des épanchements gazeux")))
+C(Carte("v71-359-72", "359-14", "imagerie", "La silhouette qui disparaît", "unique", 7,
+    "Foyer du sommet droit : quelle limite n’est plus visible sur le cliché ?",
+    ["Bord médiastinal supérieur"],
+    ["Signe de la silhouette", "Segment antérieur"],
+    "Limite",
+    "Le lobe moyen efface, lui, le bord du cœur.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Bord médiastinal supérieur", "Bord droit du cœur", "Coupole gauche", "Bouton aortique")))
+C(Carte("v71-359-73", "359-14", "germes", "Une boule sur la radio", "unique", 7,
+    "Foyer pulmonaire arrondi de l’enfant : quel germe ?",
+    ["Pneumocoque"],
+    ["Début brutal", "Amoxicilline"],
+    "Germe",
+    "Un contrôle radiographique vérifie qu’elle a disparu.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Pneumocoque", "Mycoplasme", "VRS", "Coqueluche")))
+C(Carte("v71-359-74", "359-19", "medicaments", "Chasser le gaz", "unique", 7,
+    "Monoxyde de carbone suspecté à domicile : que donner avant l’hôpital ?",
+    ["100 % au masque à réservoir"],
+    ["12 à 15 L/min", "Hyperbare si grossesse"],
+    "Traitement",
+    "La demi-vie de la HbCO tombe alors à 80 minutes.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+100 % au masque à réservoir", "Air enrichi aux lunettes", "Aérosol de salbutamol", "Air ambiant")))

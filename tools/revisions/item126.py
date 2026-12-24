@@ -407,3 +407,10 @@ C(Carte("v71-126-14", "126-04", "maladies", "Il s’est courbé avec l’âge", 
     "Différence",
     "La chirurgie attend la phase stable.",
     ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Une courbure acquise", "Une courbure ventrale congénitale", "Un hypospadias", "Un frein court")))
+C(Carte("v71-126-15", "126-05", "prises-en-charge", "Avant la fibrose", "unique", 6,
+    "Priapisme ischémique : vers quelle prise en charge orienter ?",
+    ["Urgence urologique"],
+    ["Ponction des corps caverneux", "Avant 6 heures"],
+    "Orientation",
+    "Au-delà, l’impuissance définitive menace.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Urgence urologique", "Consultation de sexologie", "Avis psychiatrique différé", "Téléconsultation")))

@@ -376,3 +376,10 @@ C(Carte("v71-179-06", "179-03", "complications", "Un bébé bleu-gris", "unique"
     "Maladie",
     "Les nitrates sont réduits en nitrites.",
     ("CMIT · ECN Pilly, item 179 Risques sanitaires liés à l’eau et à l’alimentation", "https://www.infectiologie.com"), saisie=unique("+Méthémoglobinémie", "Bronchiolite", "Cardiopathie cyanogène", "Mucoviscidose")))
+C(Carte("v71-179-07", "179-11", "seuils", "Un échantillon au froid", "unique", 7,
+    "Repas témoin d’une cantine : combien de temps le conserver au froid ?",
+    ["5 jours"],
+    ["Entre 0 et 3 °C", "80 à 100 g"],
+    "Durée",
+    "Il sert à l’enquête en cas de toxi-infection.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+5 jours", "12 heures", "24 heures", "30 jours")))

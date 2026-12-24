@@ -651,3 +651,10 @@ C(Carte("v71-028-17", "028-07", "medicaments", "Neuf heures du matin", "unique",
     "Moment",
     "On adapte ensuite selon les résultats.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Sans attendre l’antibiogramme", "Après l’échographie", "Après l’accouchement", "Après deux cultures")))
+C(Carte("v71-028-18", "028-06", "complications", "Des bactéries silencieuses", "unique", 7,
+    "Traiter une colonisation urinaire muette de la grossesse : que veut-on éviter ?",
+    ["Pyélonéphrite"],
+    ["ECBU mensuel", "Accouchement prématuré"],
+    "Risque",
+    "On traite donc sans attendre de symptôme.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Pyélonéphrite", "Glomérulonéphrite", "Lithiase coralliforme", "Cancer de vessie")))

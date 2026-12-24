@@ -621,3 +621,10 @@ C(Carte("v71-096-13", "096-07", "etiologies", "Un nerf, puis un autre, puis tous
     "Cause",
     "Les vaisseaux des nerfs sont occlus par l’inflammation.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Vascularite", "Carence en B12", "Canal étroit", "Botulisme")))
+C(Carte("v71-096-14", "096-10", "mecanismes", "Un gène de la myéline", "unique", 7,
+    "Neuropathie par hypersensibilité à la pression : quel gène est délété ?",
+    ["PMP22"],
+    ["Chromosome 17", "Transmission dominante"],
+    "Gène",
+    "Sa duplication donne la maladie de Charcot-Marie-Tooth 1A.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+PMP22", "SMN1", "DMD", "HTT")))

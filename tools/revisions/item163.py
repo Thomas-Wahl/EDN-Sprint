@@ -1092,3 +1092,10 @@ C(Carte("v71-163-44", "163-04", "biologie", "Une formule inversée", "unique", 6
     "Élévation",
     "Au-delà de 50 G/L, il faut craindre une forme maligne.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Les lymphocytes", "Les éosinophiles", "Les basophiles", "Les réticulocytes")))
+C(Carte("v71-163-45", "163-10", "complications", "Un cœur épuisé par la toux", "unique", 7,
+    "Coqueluche gravissime avant trois mois : quelles anomalies cardiovasculaires ?",
+    ["Tachycardie, HTA pulmonaire"],
+    ["Hyperlymphocytose majeure", "Réanimation"],
+    "Anomalies",
+    "Elles précèdent la défaillance multiviscérale.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Tachycardie, HTA pulmonaire", "Bradycardie, péricardite", "Souffle aortique, HTA systémique", "Bloc complet, endocardite")))

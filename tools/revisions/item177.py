@@ -1595,3 +1595,17 @@ C(Carte("v71-177-52", "177-21", "biologie", "Le gène de la résistance", "uniqu
     "Gène",
     "Il rend inefficaces presque toutes les bêtalactamines.",
     ("ANSM · Liste des antibiotiques critiques, 2015", "https://ansm.sante.fr"), saisie=unique("+mecA", "vanA", "KPC", "OXA-48")))
+C(Carte("v71-177-53", "177-02", "germes", "Là où l’oxygène manque", "unique", 7,
+    "Clindamycine et métronidazole : quelle famille de germes en commun ?",
+    ["Anaérobies"],
+    ["Bacteroides", "Pus fétide"],
+    "Famille",
+    "La clindamycine perd du terrain sur Bacteroides.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Anaérobies", "Entérobactéries", "Mycoplasmes", "Mycobactéries")))
+C(Carte("v71-177-54", "177-31", "medicaments", "Des cartilages à protéger", "unique", 6,
+    "Cartilages de conjugaison : quelle famille d’antibiotiques leur est toxique ?",
+    ["Fluoroquinolones"],
+    ["Animal jeune", "Tendons"],
+    "Famille",
+    "On les garde pour les impasses thérapeutiques.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Fluoroquinolones", "Céphalosporines", "Macrolides", "Pénicillines")))

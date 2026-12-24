@@ -1302,3 +1302,10 @@ C(Carte("v71-311-71", "311-05", "scores", "Quatre grades de nucléoles", "unique
     "Gradation",
     "Le grade 4 comporte des cellules sarcomatoïdes ou rhabdoïdes.",
     ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Le grade ISUP", "Le score de Gleason", "Le score de Nottingham", "Le grade de Edmondson")))
+C(Carte("v71-311-72", "311-04", "scores", "Grosse, mais contenue", "unique", 7,
+    "Masse rénale entre 7 et 10 cm, limitée au rein : quel stade T ?",
+    ["T2"],
+    ["Capsule respectée", "TNM"],
+    "Stade",
+    "Au-delà de 10 cm, on parle de T2b.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+T2", "T1", "T3", "T4")))

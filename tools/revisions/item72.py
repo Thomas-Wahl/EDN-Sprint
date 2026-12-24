@@ -479,3 +479,17 @@ C(Carte("v71-072-11", "072-11", "prises-en-charge", "Parler plutôt que prescrir
     "Soin",
     "Les examens répétés entretiennent le trouble.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Une thérapie cognitive", "Un antalgique de palier 3", "Une chirurgie exploratrice", "Un arrêt prolongé")))
+C(Carte("v71-072-12", "072-07", "prises-en-charge", "La phrase qui blesse", "unique", 6,
+    "Trouble somatoforme : quelle formule rompt l’alliance ?",
+    ["« Vous n’avez rien »"],
+    ["Déni de la plainte", "Nomadisme"],
+    "Formule",
+    "Il vaut mieux nommer le trouble et l’expliquer.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+« Vous n’avez rien »", "« Je vous crois »", "« Voyons-nous dans un mois »", "« Vos symptômes sont réels »")))
+C(Carte("v71-072-13", "072-10", "prises-en-charge", "Avant qu’il ne le demande", "unique", 7,
+    "Trouble à symptomatologie somatique : comment organiser le suivi ?",
+    ["Rendez-vous fixes et rapprochés"],
+    ["Médecin unique", "Examens limités"],
+    "Organisation",
+    "La plainte ne conditionne plus l’accès au médecin.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Rendez-vous fixes et rapprochés", "Rendez-vous à la demande", "Suivi par les urgences", "Suivi par trois spécialistes")))

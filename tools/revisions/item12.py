@@ -1520,3 +1520,17 @@ C(Carte("v71-012-77", "012-01", "sante-publique", "Pas en état de dire oui", "u
     "Situation",
     "Le consentement peut aussi être retiré à tout moment.",
     ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Une personne sous l’effet de substances", "Une personne célibataire", "Une personne de 40 ans", "Une personne déjà mariée")))
+C(Carte("v71-012-78", "012-01", "sante-publique", "Rarement un inconnu", "unique", 7,
+    "Viol : quelle part des victimes connaissait déjà l’agresseur ?",
+    ["Environ 9 fois sur 10"],
+    ["Conjoint ou proche", "Enquête CVS"],
+    "Proportion",
+    "Le domicile est un lieu fréquent des faits.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Environ 9 fois sur 10", "Environ 1 fois sur 10", "Environ 3 fois sur 10", "Environ 5 fois sur 10")))
+C(Carte("v71-012-79", "012-01", "sante-publique", "Une blague de trop", "unique", 7,
+    "Harcèlement sexuel : quel caractère sépare-t-il d’un outrage isolé ?",
+    ["Répété et imposé"],
+    ["Dignité", "Situation hostile"],
+    "Caractère",
+    "Une pression grave, même unique, y est assimilée.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Répété et imposé", "Public et filmé", "Écrit et signé", "Nocturne et anonyme")))

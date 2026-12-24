@@ -901,3 +901,10 @@ C(Carte("v71-206-43", "206-06", "imagerie", "Une lentille entre deux peaux", "un
     "Signe",
     "L’abcès garde une paroi épaisse et irrégulière.",
     ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Le clivage des feuillets rehaussés", "Un nodule cavitaire", "Un arbre en bourgeon", "Un verre dépoli")))
+C(Carte("v71-206-44", "206-05", "seuils", "Un sucre dévoré", "unique", 7,
+    "Épanchement parapneumonique : quel glucose pleural impose le drain ?",
+    ["< 2,2 mmol/L"],
+    ["pH bas", "LDH élevées"],
+    "Seuil",
+    "Bactéries et neutrophiles consomment le sucre.",
+    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+< 2,2 mmol/L", "< 12 mmol/L", "< 8 mmol/L", "< 6 mmol/L")))

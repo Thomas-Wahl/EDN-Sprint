@@ -1076,3 +1076,17 @@ C(Carte("v71-186-41", "186-09", "prises-en-charge", "Deux dans la poche", "uniqu
     "Contenu",
     "Il est conseillé d’avoir deux dispositifs.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Un stylo d’adrénaline", "Un collyre antiallergique", "Un sirop de corticoïde seul", "Un spray nasal décongestionnant")))
+C(Carte("v71-186-42", "186-06", "biologie", "Une peau qui réagit pour rien", "unique", 6,
+    "Prick-test positif au bouleau sans aucun symptôme : que manque-t-il pour parler d’allergie ?",
+    ["Une histoire clinique concordante"],
+    ["Sensibilisation", "Exposition"],
+    "Élément manquant",
+    "La sensibilisation seule ne se traite pas.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Une histoire clinique concordante", "Une biopsie nasale", "Une éosinophilie sanguine", "Un test de l’effort")))
+C(Carte("v71-186-43", "186-06", "medicaments", "La peau rendue muette", "unique", 6,
+    "Quels médicaments faut-il arrêter avant des prick-tests ?",
+    ["Les antihistaminiques"],
+    ["Trois à sept jours", "Témoin positif absent"],
+    "Médicaments",
+    "Le témoin à l’histamine vérifie leur élimination.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Les antihistaminiques", "Les antihypertenseurs", "Les statines", "Les contraceptifs")))

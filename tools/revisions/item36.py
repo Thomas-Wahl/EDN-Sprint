@@ -1529,3 +1529,10 @@ C(Carte("v71-036-46", "036-19", "medicaments", "Sans y penser", "unique", 6,
     "Méthodes",
     "Leur efficacité ne dépend pas de la prise quotidienne.",
     ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+Implant et DIU", "Pilule et patch", "Anneau et préservatif", "Spermicide et diaphragme")))
+C(Carte("v71-036-47", "036-12", "medicaments", "Le comprimé oublié", "unique", 6,
+    "Pilule œstroprogestative oubliée plus de douze heures : quelle précaution ajouter ?",
+    ["Préservatif 7 jours"],
+    ["Comprimé pris aussitôt", "Protection relais"],
+    "Précaution",
+    "S’il y a eu rapport récent, on discute la contraception d’urgence.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Préservatif 7 jours", "Préservatif 1 jour", "Arrêt de la plaquette", "Bain de siège")))

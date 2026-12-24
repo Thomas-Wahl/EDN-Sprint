@@ -2319,3 +2319,17 @@ C(Carte("v71-161-127", "161-10", "medicaments", "Matin et soir, trois jours", "u
     "Posologie",
     "La durée passe à sept jours en cas de risque de complication.",
     ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+400 mg deux fois par jour", "100 mg une fois par jour", "1 g trois fois par jour", "3 g en une prise")))
+C(Carte("v71-161-128", "161-10", "biologie", "Ça brûle encore", "unique", 6,
+    "Brûlures inchangées quatre jours après la fosfomycine : quel examen ?",
+    ["ECBU avec antibiogramme"],
+    ["Résistance", "Pas de contrôle si guérison"],
+    "Examen",
+    "On adapte ensuite à la sensibilité du germe.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+ECBU avec antibiogramme", "Nouvelle bandelette seule", "Uroscanner", "Cystoscopie")))
+C(Carte("v71-161-129", "161-10", "germes", "Une baie anti-adhérence", "unique", 6,
+    "Proanthocyanidines A : quelle bactérie empêchent-elles d’adhérer à la vessie ?",
+    ["Escherichia coli"],
+    ["Fimbriae P", "36 mg par jour"],
+    "Bactérie",
+    "L’effet n’est pas démontré sur les autres germes.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Escherichia coli", "Staphylococcus saprophyticus", "Proteus mirabilis", "Enterococcus faecalis")))

@@ -2751,3 +2751,31 @@ C(Carte("v71-057-121", "057-30", "sante-publique", "Avant la fin du premier trim
     "Rendez-vous",
     "Il repère besoins, fragilités et projet de naissance.",
     ("Code de l’action sociale et des familles · Protection de l’enfance", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000006157594"), saisie=unique("+L’entretien prénatal précoce", "La visite de reprise", "La consultation d’anesthésie", "Le staff de parentalité")))
+C(Carte("v71-057-122", "057-07", "sante-publique", "Rarement une seule fois", "unique", 7,
+    "Nourrisson secoué : que montrent les aveux sur la répétition des gestes ?",
+    ["Fréquente, plus d’un cas sur 2"],
+    ["Enquêtes judiciaires", "Pleurs"],
+    "Constat",
+    "Le soulagement par le silence pousse à recommencer.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Fréquente, plus d’un cas sur 2", "Exceptionnelle, un cas sur 100", "Nulle, épisode unique", "Rare, un cas sur 20")))
+C(Carte("v71-057-123", "057-29", "mecanismes", "Au passage de la naissance", "unique", 7,
+    "HPV rencontré dans la filière génitale : quelle contamination du nouveau-né ?",
+    ["De la mère à l’enfant"],
+    ["Latence de plusieurs mois", "Verrues"],
+    "Contamination",
+    "Cette voie est admise pour des lésions apparues avant 2 ans.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+De la mère à l’enfant", "Par le lait maternisé", "Par la salive d’un frère", "Par le vaccin")))
+C(Carte("v71-057-124", "057-29", "signes", "Le carnet de notes", "unique", 7,
+    "Quel signal scolaire brutal doit faire parler seul à seul avec l’enfant ?",
+    ["Chute des résultats"],
+    ["Changement soudain", "Repli"],
+    "Signal",
+    "Il s’associe souvent à des troubles du sommeil.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Chute des résultats", "Bavardages en classe", "Oubli du cahier", "Nouvel ami")))
+C(Carte("v71-057-125", "057-29", "sante-publique", "L’inconnu du parc", "unique", 7,
+    "Agresseur d’un mineur : inconnu ou autre, que montrent les enquêtes ?",
+    ["Un proche"],
+    ["Famille", "Secret imposé"],
+    "Auteur",
+    "Le lien affectif explique le silence de l’enfant.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Un proche", "Un passant", "Un inconnu", "Un contact en ligne")))

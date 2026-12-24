@@ -1594,3 +1594,10 @@ C(Carte("v71-095-61", "095-07", "signes", "Sur le ventre, on plie", "unique", 6,
     "Manœuvre",
     "Le genou fléchi puis la hanche étendue tendent le nerf fémoral.",
     ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Le signe de Léri", "Le signe de Lasègue", "Le signe de Phalen", "Le signe de Tinel")))
+C(Carte("v71-095-62", "095-07", "imagerie", "Le disque et la racine", "unique", 6,
+    "Quel examen montre le mieux un conflit entre disque et racine ?",
+    ["IRM lombaire"],
+    ["Sans irradiation", "Avant un geste"],
+    "Examen",
+    "Elle est inutile dans les premières semaines sans gravité.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+IRM lombaire", "Radiographie standard", "Scintigraphie osseuse", "Électromyogramme")))

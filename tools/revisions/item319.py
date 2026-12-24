@@ -898,3 +898,10 @@ C(Carte("v71-319-33", "319-05", "biologie", "Vérifier les méninges", "unique",
     "Prélèvement",
     "La sérologie VHB est indispensable avant rituximab.",
     ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Une ponction lombaire", "Une ponction pleurale", "Une ponction d’ascite", "Une ponction sternale")))
+C(Carte("v71-319-34", "319-05", "imagerie", "La TEP très tôt", "unique", 7,
+    "Score de Deauville au début d’un ABVD : après quel nombre de cures ?",
+    ["Deux"],
+    ["TEP négative", "Désescalade"],
+    "Nombre",
+    "Une TEP négative permet d’alléger la suite.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Deux", "Une", "Quatre", "Huit")))

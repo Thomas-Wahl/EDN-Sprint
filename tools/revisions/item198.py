@@ -946,3 +946,10 @@ C(Carte("v71-198-17", "198-02", "etiologies", "La pilule qui fait uriner", "uniq
     "Antihypertenseur",
     "Le losartan a au contraire un effet uricosurique modeste.",
     ("EULAR · Recommendations for the management of calcium pyrophosphate deposition, 2023 ; gout 2016", "https://www.eular.org"), saisie=unique("+Le diurétique thiazidique", "Le losartan", "L’amlodipine", "Le périndopril")))
+C(Carte("v71-198-18", "198-15", "biologie", "Trouble, mais sans bactérie", "unique", 7,
+    "Arthrite microcristalline : quelle formule a le liquide ?",
+    ["> 2 000, à neutrophiles"],
+    ["Culture stérile", "Cristaux intracellulaires"],
+    "Formule",
+    "Un liquide mécanique contient moins de 1 000 éléments.",
+    ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+> 2 000, à neutrophiles", "< 500, à lymphocytes", "< 1 000, à monocytes", "< 200, sans cellule")))

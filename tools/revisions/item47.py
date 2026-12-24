@@ -1792,3 +1792,10 @@ C(Carte("v71-047-42", "047-18", "seuils", "Derrière les dents de lait", "unique
     "Âge",
     "Elle sort derrière les dents lactéales, sans en remplacer.",
     ("UFSBD · Prévention bucco-dentaire de l’enfant", "https://www.ufsbd.fr"), saisie=unique("+6 ans", "3 ans", "9 ans", "12 ans")))
+C(Carte("v71-047-43", "047-40", "seuils", "Un indicateur qui stagne", "unique", 7,
+    "Environ 2 700 décès de nourrissons par an en France : quel taux ?",
+    ["≈ 4 ‰"],
+    ["Naissances vivantes", "Moitié la première semaine"],
+    "Taux",
+    "La Suède et le Japon font mieux, autour de 2 ‰.",
+    ("INSEE · Mortalité infantile", "https://www.insee.fr"), saisie=unique("+≈ 4 ‰", "≈ 1 ‰", "≈ 12 ‰", "≈ 40 ‰")))

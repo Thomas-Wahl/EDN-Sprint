@@ -1480,3 +1480,17 @@ C(Carte("v71-353-64", "353-05", "prises-en-charge", "Quand, où, comment", "uniq
     "Question",
     "L’accès au moyen se demande dans la foulée.",
     ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Avez-vous fixé un moment ?", "Votre mère est-elle au courant ?", "Dormez-vous bien ?", "Avez-vous déjà consulté ?")))
+C(Carte("v71-353-65", "353-06", "sante-publique", "Le deuxième passage aux urgences", "unique", 7,
+    "VigilanS, patient non primosuicidant : quelle fenêtre pour l’appel ?",
+    ["Entre J10 et J21"],
+    ["Carte avec un numéro", "Six mois de veille"],
+    "Fenêtre",
+    "Le primosuicidant reçoit seulement la carte, puis un appel à six mois.",
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Entre J10 et J21", "Entre J1 et J2", "Entre J60 et J90", "Entre J150 et J180")))
+C(Carte("v71-353-66", "353-10", "sante-publique", "Tentatives et décès", "unique", 7,
+    "Hospitalisations pour geste auto-infligé à 15 ans : quel groupe domine ?",
+    ["Les filles"],
+    ["Hausse depuis 2021", "Voie médicamenteuse"],
+    "Groupe",
+    "Les décès concernent davantage l’autre groupe.",
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Les filles", "Les garçons", "Les deux à égalité", "Les élèves internes")))

@@ -3232,3 +3232,17 @@ C(Carte("v71-247-136", "247-07", "etiologies", "Un bouclier perdu", "unique", 7,
     "Avantage",
     "Le risque relatif d’infarctus est plus élevé que chez l’homme diabétique.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Il disparaît", "Il double", "Il persiste jusqu’à 60 ans", "Il augmente avec l’âge")))
+C(Carte("v71-247-137", "247-29", "medicaments", "Selon le poids", "unique", 6,
+    "Seringue électrique d’insuline rapide en acidocétose : quel débit horaire ?",
+    ["0,1 UI/kg/h"],
+    ["Voie veineuse", "Sans bolus obligatoire"],
+    "Débit",
+    "Soit environ sept unités par heure pour 70 kg.",
+    ("Consensus ADA/EASD · Crises hyperglycémiques (2024)", "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf"), saisie=unique("+0,1 UI/kg/h", "1 UI/kg/h", "5 UI/kg/h", "10 UI/kg/h")))
+C(Carte("v71-247-138", "247-29", "prises-en-charge", "Avant de brancher la pompe", "unique", 6,
+    "Kaliémie sous 3,3 mmol/L en acidocétose : que faire en premier ?",
+    ["Corriger le potassium d’abord"],
+    ["Insuline retardée", "ECG"],
+    "Priorité",
+    "L’insuline ferait encore chuter la kaliémie.",
+    ("Consensus ADA/EASD · Crises hyperglycémiques (2024)", "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf"), saisie=unique("+Corriger le potassium d’abord", "Débuter l’insuline d’abord", "Injecter du calcium d’abord", "Donner du bicarbonate d’abord")))

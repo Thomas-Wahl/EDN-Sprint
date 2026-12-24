@@ -1245,3 +1245,10 @@ C(Carte("v71-222-50", "222-09", "signes", "Le mètre ruban", "unique", 2,
     "Signification",
     "Le seuil féminin est plus bas.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Une obésité abdominale", "Une corpulence normale", "Une dénutrition", "Une ascite certaine")))
+C(Carte("v71-222-51", "222-11", "seuils", "Courir coûte cher", "unique", 7,
+    "Jogging : quel coût énergétique en MET ?",
+    ["Plus de 6"],
+    ["Intense", "Conversation impossible"],
+    "Coût",
+    "Le repos assis vaut 1 MET.",
+    ("OMS 2020 · Lignes directrices sur l’activité physique et la sédentarité", "https://www.who.int"), saisie=unique("+Plus de 6", "1 à 2", "2 à 3", "3 à 4")))

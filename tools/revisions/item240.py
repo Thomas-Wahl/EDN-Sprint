@@ -895,3 +895,10 @@ C(Carte("v71-240-34", "240-06", "etiologies", "Un pancréas, une hypophyse, une 
     "Maladie",
     "Les parathyroïdes sont touchées en premier.",
     ("SFE · Consensus sur l’exploration des hypoglycémies chez l’adulte non diabétique, Ann Endocrinol 2014", "https://www.sfendocrino.org"), saisie=unique("+NEM 1", "NEM 2", "Maladie de von Hippel-Lindau", "Neurofibromatose de type 2")))
+C(Carte("v71-240-35", "240-03", "biologie", "De l’insuline qui vient d’ailleurs", "unique", 7,
+    "Injection cachée d’insuline : quel dosage la trahit ?",
+    ["Un peptide C bas"],
+    ["Insulinémie élevée", "Soignant"],
+    "Dosage",
+    "Sous sulfamide pris en cachette, il est élevé.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Un peptide C bas", "Une proinsuline haute", "Un cortisol effondré", "Un glucagon haut")))

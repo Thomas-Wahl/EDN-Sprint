@@ -2559,3 +2559,24 @@ C(Carte("v71-152-117", "152-04", "germes", "Cinq lettres de la bouche", "unique"
     "Point commun",
     "La ceftriaxone en est le traitement habituel.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Des bacilles à Gram négatif oropharyngés", "Des cocci à Gram positif cutanés", "Des anaérobies coliques", "Des levures vaginales")))
+C(Carte("v71-152-118", "152-03", "medicaments", "Une heure avant la gencive", "unique", 7,
+    "Prothèse valvulaire et détartrage : quelle prise unique ?",
+    ["Amoxicilline 2 g avant le geste"],
+    ["Prise unique", "Haut risque"],
+    "Prise",
+    "L’allergique reçoit de l’azithromycine.",
+    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Amoxicilline 2 g avant le geste", "Amoxicilline 1 g pendant 7 jours", "Azithromycine 3 jours après", "Bain de bouche seul")))
+C(Carte("v71-152-119", "152-07", "scores", "La sonde dans l’œsophage", "unique", 7,
+    "Quel critère majeur de Duke l’ETO recherche-t-elle ?",
+    ["Végétation ou abcès"],
+    ["Fuite nouvelle", "TEP sur prothèse"],
+    "Critère",
+    "Une désinsertion de prothèse compte aussi.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Végétation ou abcès", "Dilatation de l’oreillette", "Épanchement péricardique", "Hypertrophie du septum")))
+C(Carte("v71-152-120", "152-07", "scores", "Deux flacons, même germe", "unique", 7,
+    "Bactériémie prouvée deux fois : à quelle condition pèse-t-elle lourd pour diagnostiquer une endocardite ?",
+    ["Hémocultures positives à germe typique"],
+    ["Deux prélèvements distincts", "Coxiella à part"],
+    "Critère",
+    "Une seule sérologie Coxiella très élevée suffit.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Hémocultures positives à germe typique", "CRP supérieure à 100", "Facteur rhumatoïde", "Hyperleucocytose")))

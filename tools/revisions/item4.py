@@ -1553,3 +1553,17 @@ C(Carte("v71-004-32", "004-51", "methodologie", "Entre confrères", "unique", 6,
     "Participants",
     "Chacun expose à son tour des dossiers choisis au hasard.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Des médecins de même spécialité", "Des délégués de l’Assurance maladie", "Des experts de la HAS", "Des représentants d’usagers")))
+C(Carte("v71-004-33", "004-14", "medicaments", "Une gamme, une seule", "unique", 6,
+    "Pourquoi garder la même famille d’antiseptique du lavage à la pose du cathéter ?",
+    ["Inactivation mutuelle"],
+    ["Rinçage", "Gamme unique"],
+    "Risque",
+    "Mélanger deux familles annule une partie de leur effet.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Inactivation mutuelle", "Colonisation croisée", "Coloration des tissus", "Séchage trop lent")))
+C(Carte("v71-004-34", "004-14", "medicaments", "Une glande sous la peau fine", "unique", 6,
+    "Quel antiseptique expose le nouveau-né à une hypothyroïdie ?",
+    ["Povidone iodée"],
+    ["Passage transcutané", "Avant un mois"],
+    "Produit",
+    "La peau immature laisse passer l’iode.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Povidone iodée", "Chlorhexidine alcoolique", "Hypochlorite de sodium", "Eau oxygénée")))
