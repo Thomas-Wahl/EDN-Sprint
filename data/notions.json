@@ -913,7 +913,7 @@
     ],
     "r61-palc-a-acc2": [
       "prises-en-charge",
-      "Équipe mobile de soins palliatifs"
+      "EMSP"
     ],
     "r61-palc-a-com1": [
       "methodologie",
@@ -9957,7 +9957,7 @@
     ],
     "r61-vsx-q-obj1": [
       "medicaments",
-      "Contraception d’urgence"
+      "Lévonorgestrel ou ulipristal"
     ],
     "r61-vsx-q-obj2": [
       "medicaments",
@@ -31665,7 +31665,7 @@
     ],
     "r61-allg-c-cja3": [
       "medicaments",
-      "Immunothérapie allergénique"
+      "Désensibilisation"
     ],
     "r61-allg-p-ali1": [
       "germes",
@@ -36637,7 +36637,7 @@
     ],
     "r61-toux-z-vas": [
       "maladies",
-      "Écoulement nasal postérieur"
+      "Rhinorrhée postérieure"
     ],
     "r61-toux-z-prod": [
       "maladies",
@@ -49429,7 +49429,7 @@
     ],
     "r61-ekg-s-qt3": [
       "etiologies",
-      "QT long congénital"
+      "Canalopathie congénitale"
     ],
     "r61-ekg-q-hvg1": [
       "signes",
@@ -49609,7 +49609,7 @@
     ],
     "r61-ekg-p-qt2": [
       "maladies",
-      "QT long congénital"
+      "Syndrome du QT long congénital"
     ],
     "r61-ekg-q2-esv1": [
       "signes",
@@ -54845,7 +54845,7 @@
     ],
     "r61-thyx-w-crise": [
       "signes",
-      "Crise aiguë thyrotoxique"
+      "Décompensation thyroïdienne aiguë"
     ],
     "r61-thyx-w-signes": [
       "signes",
@@ -71189,7 +71189,7 @@
     ],
     "r61-dgk-y2-st1": [
       "signes",
-      "Syndrome tumoral"
+      "Effets physiques de la masse"
     ],
     "r61-dgk-d3-dem1": [
       "methodologie",
@@ -76005,7 +76005,7 @@
     ],
     "r61-tos-s-rx1": [
       "imagerie",
-      "Lésion bénigne"
+      "Nature bénigne"
     ],
     "r61-tos-s-rx2": [
       "signes",
@@ -86637,7 +86637,7 @@
     ],
     "r61-coma-z2-cus1": [
       "signes",
-      "Réaction de Cushing"
+      "Triade de Cushing"
     ],
     "r61-coma-a3-pup1": [
       "signes",
@@ -89197,7 +89197,7 @@
     ],
     "r61-cfs-z2-ns1": [
       "signes",
-      "État de mal non convulsif"
+      "État de mal non moteur"
     ],
     "r61-cfs-z2-cam1": [
       "signes",
@@ -91137,7 +91137,7 @@
     ],
     "r61-ira-b-vas2": [
       "etiologies",
-      "Microangiopathie thrombotique"
+      "SHU (microangiopathie)"
     ],
     "r61-ira-m-fct1": [
       "prises-en-charge",
@@ -93077,7 +93077,7 @@
     ],
     "r61-gjr-d-diff2": [
       "maladies",
-      "Pied de Charcot"
+      "Neuro-ostéoarthropathie de Charcot"
     ],
     "r61-gjr-d-fn1": [
       "maladies",
@@ -104969,7 +104969,7 @@
     ],
     "r61-amen-d-ash2": [
       "etiologies",
-      "Sténose cervicale"
+      "Sténose de l’orifice utérin"
     ],
     "r61-amen-d-gona1": [
       "etiologies",
@@ -110341,7 +110341,7 @@
     ],
     "r61-scrot-kyste-cordon": [
       "maladies",
-      "Kyste du cordon"
+      "Kyste"
     ],
     "r61-scrot-hydrocele-enfant": [
       "prises-en-charge",
@@ -125565,7 +125565,7 @@
     ],
     "r61-defn-u-isch": [
       "maladies",
-      "Ischémie aiguë de membre"
+      "Occlusion artérielle aiguë"
     ],
     "r61-defn-u-ecg": [
       "biologie",
@@ -136061,7 +136061,7 @@
     ],
     "r61-smit-e-pep1": [
       "prises-en-charge",
-      "Vaccination post-exposition"
+      "Injection de ROR"
     ],
     "r61-smit-n-r01": [
       "seuils",
@@ -157653,7 +157653,7 @@
     ],
     "r61-tbc-i-tdm2": [
       "imagerie",
-      "Miliaire tuberculeuse"
+      "Tuberculose disséminée"
     ],
     "r61-tbc-l-adm1": [
       "medicaments",
@@ -165321,7 +165321,7 @@
     ],
     "r61-as-v2-rhinite-ait": [
       "medicaments",
-      "Immunothérapie allergénique"
+      "Désensibilisation"
     ],
     "r61-as-v2-suivi": [
       "prises-en-charge",
@@ -177153,7 +177153,7 @@
     ],
     "r61-dnsa-o-sri1": [
       "complications",
-      "Syndrome de renutrition inappropriée"
+      "Syndrome de réalimentation"
     ],
     "r61-dnsa-i-bes1": [
       "sante-publique",
@@ -182805,7 +182805,7 @@
     ],
     "r61-tpan-s-cli2": [
       "maladies",
-      "Insulinome"
+      "Adénome des cellules bêta"
     ],
     "r61-tpan-f-ty1": [
       "maladies",
@@ -186569,7 +186569,7 @@
     ],
     "r61-med-ov3-hep1": [
       "complications",
-      "Thrombopénie induite par l’héparine"
+      "TIH de type II"
     ],
     "r61-med-ov3-aod1": [
       "medicaments",

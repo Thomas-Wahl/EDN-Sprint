@@ -211,7 +211,7 @@ C(Carte("tfoie-w-meta", "304-06", "methodologie", "Métastases hépatiques", "si
     ["Histologie", "Immunohistochimie", "Primitif"],
     "Diagnostic positif",
     "Métastases hépatiques : diagnostic évoqué en imagerie (lésions multiples) ; sans cancer connu, biopsie hépatique guidée (histologie et immunohistochimie orientant le primitif), bilan d’extension et recherche du primitif (côlon, pancréas, sein, poumon).",
-    CDU, saisie=unique("+Biopsie hépatique", "Dosage d’alpha-fœtoprotéine", "Scintigraphie", "Échographie de contraste de contrôle à trois mois")))
+    CDU, saisie=unique("+Biopsie hépatique", "Dosage d’alpha-fœtoprotéine", "Scintigraphie", "IRM hépatique")))
 C(Carte("tfoie-w-strat", "304-05", "imagerie", "Stratégie d’exploration", "single", 6,
     "Nodule > 1 cm sur cirrhose : imagerie pour un diagnostic non invasif ?",
     ["Scanner ou IRM multiphasique"],
@@ -868,7 +868,7 @@ C(Carte("v71-304-11", "304-04", "prises-en-charge", "Trop petit pour trancher", 
     ["Taille sous le centimètre", "Caractérisation impossible"],
     "Suite",
     "Une croissance impose une imagerie injectée.",
-    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Échographie à 3 mois", "Biopsie sans délai", "Résection chirurgicale", "Contrôle à 2 ans")))
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Échographie à 3 mois", "Biopsie sous échographie", "Résection chirurgicale", "Contrôle à 2 ans")))
 C(Carte("v71-304-12", "304-04", "imagerie", "Très blanc sur l’IRM", "unique", 4,
     "Angiome du foie : quel aspect en pondération T2 ?",
     ["Hypersignal intense"],

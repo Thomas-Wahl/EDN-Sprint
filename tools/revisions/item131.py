@@ -401,7 +401,7 @@ C(Carte("tme-a-hto2", "131-16", "etiologies", "Dysautonomie", "unique", 3,
     ["Dysautonomie", "Système nerveux"],
     "Étiologie",
     "La dysautonomie (maladie de Parkinson, diabète, atrophie multisystématisée) entraîne une hypotension orthostatique sans accélération cardiaque.",
-    CNEG, saisie=unique("+Maladie de Parkinson", "Hyperthyroïdie", "Asthme", "Goutte")))
+    CNEG, saisie=unique("+Maladie de Parkinson", "Maladie d’Alzheimer", "Asthme", "Goutte")))
 C(Carte("tme-a-hto3", "131-16", "mecanismes", "Rein âgé et sodium", "truefalse", 3,
     "Rein âgé et orthostatisme : vrai ou faux ?",
     ["Évaluer"],

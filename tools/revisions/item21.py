@@ -260,7 +260,7 @@ C(Carte("msp-e3-smr1", "021-03", "methodologie", "SMR : interprétation", "uniqu
     ["Mortalité", "Taux"],
     "Interprétation",
     "Le ratio standardisé de mortalité (SMR) = décès observés / décès attendus si la population étudiée avait les taux de la population de référence (standardisation indirecte) ; SMR = 1,3 : surmortalité de 30 % par rapport à la référence, à structure d’âge égale.",
-    INSEE, saisie=unique("+Surmortalité de 30 % à âge égal", "Mortalité de 1,3 décès pour 1 000", "Sous-mortalité de 30 %", "Mortalité identique à la référence")))
+    INSEE, saisie=unique("+Surmortalité de 30 % à âge égal", "Mortalité de 1,3 décès pour 1 000", "Sous-mortalité de 30 % à âge égal", "Mortalité identique à la référence")))
 
 # --- couverture 2026-12 (vague 41) ---
 C(Carte("msp-i3-prio1", "021-05", "sante-publique", "Priorité de santé publique : critères", "multiple", 2,

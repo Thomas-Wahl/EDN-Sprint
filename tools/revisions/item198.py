@@ -238,7 +238,7 @@ C(Carte("crist-w-avis", "198-10", "signes", "Diagnostic de la goutte", "single",
     ["Tophus", "Sévère", "Échec"],
     "Forme sévère",
     "Avis spécialisé : goutte tophacée, polyarticulaire, récidivante malgré le traitement, insuffisance rénale sévère, intolérance ou échec des hypo-uricémiants, doute diagnostique, sujet jeune (cause génétique).",
-    SFR, saisie=unique("+Goutte tophacée", "Première crise typique", "Hyperuricémie isolée", "Crise résolutive sous colchicine")))
+    SFR, saisie=unique("+Goutte tophacée", "Première crise de goutte typique", "Hyperuricémie isolée", "Crise résolutive sous colchicine")))
 C(Carte("crist-w-bio", "198-15", "biologie", "Examens biologiques de la goutte", "single", 6,
     "Goutte : examen biologique de certitude du diagnostic ?",
     ["Cristaux d’urate dans le liquide"],
@@ -574,11 +574,11 @@ C(Carte("crist-w2-uri1", "198-02", "seuils", "Seuil d’hyperuricémie", "match"
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("crist-c3-mtp1", "198-08", "signes", "Goutte : localisation", "unique", 1,
     "Première crise de goutte : localisation la plus fréquente ?",
-    ["Première métatarsophalangienne"],
+    ["Métatarsophalangienne du gros orteil"],
     ["Goutte", "Pied"],
     "Localisation",
     "Accès goutteux : début brutal souvent nocturne, douleur maximale en quelques heures, le contact du drap est insupportable ; peau rouge luisante, tuméfaction ; la première métatarsophalangienne est touchée dans la majorité des premières crises, puis cheville, genou ; répond rapidement à la colchicine ; récidives fréquentes.",
-    COFER, saisie=unique("+Première métatarsophalangienne", "Articulation sacro-iliaque", "Interphalangienne distale de la main", "Hanche")))
+    COFER, saisie=unique("+Métatarsophalangienne du gros orteil", "Articulation sacro-iliaque", "Première interphalangienne de la main", "Hanche")))
 C(Carte("crist-c3-echo1", "198-10", "imagerie", "Goutte : imagerie", "multiple", 3,
     "Goutte : apports de l’imagerie ?",
     ["Double contour échographique", "Scanner double énergie", "Tophus visible"],
@@ -627,11 +627,11 @@ C(Carte("crist-e3-rx1", "198-06", "imagerie", "Chondrocalcinose : localisations"
     SFR, saisie=multiple("+Ménisques du genou", "+Symphyse pubienne", "+Ligament triangulaire du carpe", "Articulations interphalangiennes distales", "Rachis cervical isolé")))
 C(Carte("crist-e3-echo1", "198-05", "imagerie", "Cristaux : échographie", "unique", 3,
     "Échographie : liseré hyperéchogène à la surface du cartilage ?",
-    ["Double contour de la goutte"],
+    ["Double contour"],
     ["Cristaux", "Échographie"],
     "Signe",
     "Échographie des arthropathies microcristallines : goutte : signe du double contour (liseré hyperéchogène à la surface du cartilage), tophus ; chondrocalcinose : dépôts hyperéchogènes intracartilagineux (dans l’épaisseur du cartilage hyalin) et dans les ménisques.",
-    EULAR, saisie=unique("+Double contour de la goutte", "Chondrocalcinose intracartilagineuse", "Tophus calcifié sous-cutané", "Épanchement anéchogène simple")))
+    EULAR, saisie=unique("+Double contour", "Chondrocalcinose intracartilagineuse", "Tophus calcifié sous-cutané", "Épanchement anéchogène simple")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("crist-g3-chc1", "198-08", "maladies", "Chondrocalcinose : accès aigu", "multiple", 2,
@@ -702,11 +702,11 @@ C(Carte("crist-m3-ppc1", "198-22", "prises-en-charge", "Accès à pyrophosphate 
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("crist-t3-pe1", "198-11", "signes", "Arthrite septique : porte d’entrée", "unique", 2,
     "Monoarthrite aiguë suspecte d’être septique : élément clinique à rechercher ?",
-    ["Porte d’entrée infectieuse"],
+    ["Porte d’entrée cutanée"],
     ["Articulation", "Fièvre"],
     "Recherche",
     "Exclusion d’une arthrite septique devant une monoarthrite aiguë : ponction articulaire avec analyse bactériologique (examen direct, culture) même si des cristaux sont trouvés, hémocultures ; chercher une porte d’entrée (cutanée, urinaire, dentaire, geste local).",
-    COFER, saisie=unique("+Porte d’entrée infectieuse", "Tophus goutteux", "Antécédent familial de goutte", "Psoriasis unguéal")))
+    COFER, saisie=unique("+Porte d’entrée cutanée", "Tophus goutteux", "Antécédent familial de goutte", "Psoriasis unguéal")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-198-01", "198-18", "medicaments", "Crise de goutte", "unique", 6,

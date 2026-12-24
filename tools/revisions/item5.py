@@ -188,7 +188,7 @@ C(Carte("resp-m-pen2", "005-02", "sante-publique", "Pénal et employeur", "singl
     ["Personnelle", "Substitution"],
     "Titulaire",
     "La responsabilité pénale est personnelle : pas de substitution par l’employeur, à la différence de l’indemnisation.",
-    CML, saisie=unique("+Le médecin lui-même", "L’hôpital employeur", "L’ONIAM", "L’assureur du patient")))
+    CML, saisie=unique("+Le médecin lui-même", "L’hôpital employeur du médecin", "L’ONIAM", "L’assureur du patient")))
 C(Carte("resp-m-dis1", "005-05", "sante-publique", "Juridictions disciplinaires", "order", 5,
     "Plainte ordinale : ordre des instances",
     ["Ordre"],
@@ -256,11 +256,11 @@ C(Carte("resp-r-adm1", "005-04", "sante-publique", "Responsabilité administrati
     HASR, saisie=multiple("+Recours préalable auprès du directeur", "+Tribunal administratif", "+Prescription de 10 ans", "Tribunal correctionnel", "Prescription de 3 mois")))
 C(Carte("resp-r-adm2", "005-04", "sante-publique", "Faute détachable", "single", 5,
     "Praticien hospitalier, faute personnelle d’une extrême gravité : responsabilité ?",
-    ["Civile personnelle"],
+    ["Civile, sur ses propres deniers"],
     ["Détachable", "Intentionnelle"],
     "Exception",
     "Faute détachable du service (extrême gravité, intentionnelle) : responsabilité civile personnelle du praticien devant le juge judiciaire, et non de l’établissement.",
-    CML, saisie=unique("+Civile personnelle", "Administrative de l’hôpital", "Ordinale", "Contractuelle de l’ARS")))
+    CML, saisie=unique("+Civile, sur ses propres deniers", "Administrative de l’hôpital", "Ordinale", "Contractuelle de l’ARS")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("resp-l-civ1", "005-03", "sante-publique", "Responsabilité civile", "truefalse", 3,
@@ -428,11 +428,11 @@ C(Carte("resp-n3-ale1", "005-11", "sante-publique", "Aléa thérapeutique", "tru
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-005-01", "005-07", "maladies", "Responsabilité médicale", "unique", 4,
     "Diagnostic erroné malgré des moyens adaptés : est-ce une faute ?",
-    ["Non, erreur sans négligence"],
+    ["Non, faute à prouver"],
     ["Obligation de moyens", "Données acquises"],
     "Principe",
     "L’erreur n’est fautive que si les moyens nécessaires n’ont pas été mis en œuvre.",
-    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, erreur sans négligence", "Non, sauf si le patient se plaint", "Oui, dans tous les cas", "Oui, si le patient décède")))
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, faute à prouver", "Non, sauf si le patient se plaint", "Oui, dans tous les cas", "Oui, si le patient décède")))
 C(Carte("v70-005-02", "005-07", "maladies", "Responsabilité médicale", "unique", 4,
     "Quelle juridiction juge la faute au sein de l’Ordre ?",
     ["Disciplinaire"],

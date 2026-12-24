@@ -149,7 +149,7 @@ C(Carte("sexn-l-gen2", "058-01", "sante-publique", "Transidentité et CIM-11", "
     ["Dépathologisation", "OMS"],
     "Classification",
     "Dans la CIM-11 (OMS), la transidentité a été retirée des troubles mentaux : l’incongruence de genre figure dans le chapitre de la santé sexuelle. L’homosexualité avait été retirée des classifications des maladies mentales (DSM 1973, OMS 1990).",
-    CNUP, saisie=unique("+Chapitre de la santé sexuelle", "Troubles de la personnalité", "Maladies endocriniennes", "Troubles du neurodéveloppement")))
+    CNUP, saisie=unique("+Chapitre de la santé sexuelle", "Chapitre des troubles mentaux", "Maladies endocriniennes", "Troubles du neurodéveloppement")))
 
 # --- couverture 2026-12 (vague 30) ---
 
@@ -219,11 +219,11 @@ C(Carte("sexn-q3-rel1", "058-05", "signes", "Sexualité : composante relationnel
 # --- couverture 2026-12 (vague 53) ---
 C(Carte("sexn-u3-ori1", "058-08", "prises-en-charge", "Trouble sexuel : orientation", "unique", 2,
     "Dysfonction sexuelle sans cause organique, retentissement sur le couple : orientation ?",
-    ["Sexothérapie ou thérapie de couple"],
+    ["Sexothérapie"],
     ["Couple", "Sexualité"],
     "Orientation",
     "Orienter un couple : rechercher une cause organique ou iatrogène, impliquer le partenaire si possible, information et conseils ; adresser à un sexologue ou à une thérapie de couple en cas de composante relationnelle ou psychologique ; traitement médicamenteux si indiqué (IPDE5 pour une dysfonction érectile).",
-    CNUP, saisie=unique("+Sexothérapie ou thérapie de couple", "Hospitalisation en psychiatrie", "Abstention et réassurance seule", "Bilan hormonal complet répété chaque trimestre")))
+    CNUP, saisie=unique("+Sexothérapie", "Hospitalisation en psychiatrie", "Abstention et réassurance seule", "Bilan hormonal complet répété chaque trimestre")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-058-01", "058-03", "signes", "Dysfonctions sexuelles", "unique", 7,

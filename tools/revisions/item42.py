@@ -159,7 +159,7 @@ C(Carte("amen-w-uterin", "042-05", "etiologies", "Causes utérines d’aménorrh
     ["Asherman", "Hystéroscopie", "Accolement"],
     "Après geste endocavitaire",
     "Causes utérines d’aménorrhée secondaire : synéchies (syndrome d’Asherman, après curetage ou infection) et sténose cervicale (après conisation). Bilan hormonal normal.",
-    COLL, saisie=unique("+Synéchie utérine", "Insuffisance ovarienne prématurée", "Hyperprolactinémie", "Syndrome des ovaires polykystiques")))
+    COLL, saisie=unique("+Synéchie utérine", "Atrophie utérine congénitale", "Hyperprolactinémie", "Syndrome des ovaires polykystiques")))
 C(Carte("amen-w-iop", "042-06", "etiologies", "Causes d’insuffisance ovarienne", "single", 6,
     "Insuffisance ovarienne prématurée : cause iatrogène fréquente ?",
     ["Chimiothérapie"],
@@ -176,11 +176,11 @@ C(Carte("amen-w-gona", "042-07", "etiologies", "Causes d’insuffisance gonadotr
     CEEDMM, saisie=unique("+Syndrome de Kallmann", "Syndrome de Turner", "Syndrome de Sheehan", "Syndrome des ovaires polykystiques")))
 C(Carte("amen-w-andro", "042-08", "etiologies", "Aménorrhée avec hyperandrogénie", "single", 6,
     "Aménorrhée, hirsutisme d’installation rapide, testostérone très élevée : cause à éliminer ?",
-    ["Tumeur virilisante"],
+    ["Tumeur surrénalienne ou ovarienne"],
     ["Ovaire", "Surrénale", "Virilisation"],
     "Cause tumorale",
     "Aménorrhée avec hyperandrogénie : SOPK (le plus fréquent), bloc en 21-hydroxylase non classique, tumeur ovarienne ou surrénalienne (installation rapide, virilisation, testostérone très élevée), Cushing.",
-    CEEDMM, saisie=unique("+Tumeur virilisante", "Anorexie mentale", "Synéchie utérine", "Insuffisance ovarienne prématurée idiopathique")))
+    CEEDMM, saisie=unique("+Tumeur surrénalienne ou ovarienne", "Anorexie mentale", "Synéchie utérine", "Insuffisance ovarienne prématurée idiopathique")))
 C(Carte("amen-w-ahf", "042-09", "etiologies", "Aménorrhée hypothalamique fonctionnelle", "single", 6,
     "Aménorrhée hypothalamique fonctionnelle : profil hormonal ?",
     ["FSH et LH basses ou normales"],
@@ -230,7 +230,7 @@ C(Carte("amen-x-se3", "042-03", "imagerie", "Aménorrhée secondaire", "single",
     ["Cause haute", "Selle turcique", "Imagerie"],
     "Insuffisance gonadotrope",
     "Une insuffisance gonadotrope (FSH et LH basses ou normales, œstradiol bas) impose une IRM hypothalamo-hypophysaire, sauf contexte évident d’aménorrhée hypothalamique fonctionnelle (amaigrissement, sport intensif, stress).",
-    CEEDMM, saisie=unique("+IRM hypothalamo-hypophysaire", "Caryotype", "Échographie thyroïdienne", "Cœlioscopie diagnostique avec biopsies ovariennes")))
+    CEEDMM, saisie=unique("+IRM hypothalamo-hypophysaire", "Caryotype", "Radiographie de la selle turcique", "Cœlioscopie diagnostique avec biopsies ovariennes")))
 C(Carte("amen-x-se4", "042-03", "biologie", "Aménorrhée secondaire", "truefalse", 5,
     "Démarche devant une aménorrhée secondaire : vrai ou faux ?",
     ["Vrai"],
@@ -302,13 +302,13 @@ C(Carte("amen-d-ash1", "042-05", "maladies", "Syndrome d’Asherman", "single", 
     "Éponyme",
     "Aménorrhée secondaire avec bilan hormonal normal : cause utérine. Synéchies (syndrome d’Asherman) : accolement des parois après curetage ou tuberculose génitale, parfois douleurs cycliques par rétention. Sténose cervicale après conisation. Diagnostic par échographie, hystéroscopie.",
     COLL, saisie=unique("+Syndrome d’Asherman", "Syndrome de Sheehan", "Syndrome de Turner", "Syndrome de Kallmann")))
-C(Carte("amen-d-ash2", "042-05", "etiologies", "Sténose cervicale", "single", 5,
+C(Carte("amen-d-ash2", "042-05", "etiologies", "Sténose de l’orifice utérin", "single", 5,
     "Aménorrhée avec douleurs pelviennes cycliques après conisation : diagnostic ?",
-    ["Sténose cervicale"],
+    ["Sténose de l’orifice utérin"],
     ["Col", "Rétention"],
     "Col",
     "Les deux causes utérines d’aménorrhée secondaire : synéchies (après curetage, tuberculose génitale) et sténose cervicale (après conisation), avec rétention menstruelle douloureuse. Bilan hormonal normal.",
-    COLL, saisie=unique("+Sténose cervicale", "Grossesse", "Insuffisance ovarienne", "Adénomyose")))
+    COLL, saisie=unique("+Sténose de l’orifice utérin", "Grossesse", "Insuffisance ovarienne", "Adénomyose")))
 C(Carte("amen-d-gona1", "042-07", "etiologies", "Hypogonadisme fonctionnel", "single", 4,
     "Cause la plus fréquente d’insuffisance gonadotrope de la jeune femme ?",
     ["Aménorrhée hypothalamique fonctionnelle"],

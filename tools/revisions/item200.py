@@ -14,7 +14,7 @@ C(Carte("epan-def", "200-01", "signes", "Définition de l’épanchement articul
     ["Liquide synovial", "Ponction"],
     "Définition",
     "Un épanchement articulaire est la présence de liquide en quantité anormale dans la cavité articulaire : liquide synovial (mécanique ou inflammatoire), pus (arthrite septique) ou sang (hémarthrose). Seule la ponction permet de le caractériser.",
-    COFER, saisie=unique("+Excès de liquide dans la cavité articulaire", "Inflammation de la bourse séreuse", "Œdème des parties molles périarticulaires", "Épaississement de la membrane synoviale sans liquide")))
+    COFER, saisie=unique("+Excès de liquide dans la cavité articulaire", "Inflammation de la capsule articulaire", "Œdème des parties molles périarticulaires", "Épaississement de la membrane synoviale sans liquide")))
 C(Carte("epan-arthrite-def", "200-02", "signes", "Définition de l’arthrite", "single", 1,
     "Qu’est-ce qu’une arthrite ?",
     ["Inflammation de la membrane synoviale"],
@@ -178,7 +178,7 @@ C(Carte("epan-w-def", "200-01", "signes", "Définition d’un épanchement artic
     ["Cavité synoviale", "Hydarthrose", "Volume"],
     "Anomalie",
     "Épanchement articulaire : présence d’une quantité anormale de liquide dans la cavité articulaire ; analyse par ponction : mécanique, inflammatoire ou hémorragique.",
-    COFER, saisie=unique("+Liquide en excès dans l’articulation", "Inflammation du tendon", "Œdème sous-cutané", "Kyste osseux sous-chondral visible à la radiographie")))
+    COFER, saisie=unique("+Liquide en excès dans l’articulation", "Inflammation de la synoviale articulaire", "Œdème sous-cutané", "Kyste osseux sous-chondral visible à la radiographie")))
 C(Carte("epan-w-arthdef", "200-02", "signes", "Définition d’une arthrite", "single", 6,
     "Arthrite aiguë : définition ?",
     ["Inflammation articulaire récente"],
@@ -236,7 +236,7 @@ C(Carte("epan-g-ddx1", "200-05", "signes", "Épanchement vs périarticulaire", "
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("epan-f-mec1", "200-09", "maladies", "Épanchement mécanique : adolescent", "single", 6,
-    "Adolescent, épanchement mécanique du genou, fragment ostéochondral du condyle : diagnostic ?",
+    "Adolescent, épanchement mécanique du genou, fragment détaché du condyle interne : diagnostic ?",
     ["Ostéochondrite disséquante"],
     ["Condyle", "Fragment"],
     "Étiologie",
@@ -248,7 +248,7 @@ C(Carte("epan-f-hem1", "200-11", "etiologies", "Hémarthrose traumatique : luxat
     ["Patella", "Externe"],
     "Cause",
     "Les deux grandes causes d’hémarthrose sont traumatiques (rupture du LCA, luxation de la rotule, fracture articulaire) et les troubles de l’hémostase (hémophilie, anticoagulants) ; plus rarement synovite villonodulaire.",
-    COFER, saisie=unique("+Luxation de la rotule", "Lésion méniscale", "Rupture du LCP", "Entorse du LLI")))
+    COFER, saisie=unique("+Luxation de la rotule", "Fracture transversale de la rotule", "Rupture du LCP", "Entorse du LLI")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("epan-e-sept1", "200-13", "seuils", "Arthrite septique : cellularité", "single", 4,
@@ -271,7 +271,7 @@ C(Carte("epan-e-noct1", "200-03", "signes", "Douleur inflammatoire : horaire", "
     ["Dérouillage", "Matin", "Repos"],
     "Moment",
     "Douleur inflammatoire : réveils nocturnes, en particulier en seconde partie de nuit, et dérouillage matinal prolongé ; douleur mécanique : apparaît à l’effort, calmée par le repos, sans réveil nocturne sauf aux changements de position.",
-    COFER, saisie=unique("+Seconde partie de nuit", "Endormissement", "Après le repas", "Fin d’après-midi")))
+    COFER, saisie=unique("+Seconde partie de nuit", "Première partie de nuit", "Après le repas", "Fin d’après-midi")))
 C(Carte("epan-e-goutte1", "200-10", "biologie", "Cristaux d’urate", "single", 4,
     "Cristaux en aiguilles fortement biréfringents négatifs : nature ?",
     ["Urate de sodium"],
@@ -706,7 +706,7 @@ C(Carte("v71-200-06", "200-08", "maladies", "Un souvenir de forêt", "unique", 2
     ["Sérologie ELISA puis western blot", "Doxycycline un mois"],
     "Cause",
     "La doxycycline se donne un mois.",
-    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Maladie de Lyme", "Brucellose", "Tuberculose", "Bartonellose")))
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Maladie de Lyme", "Maladie des griffes du chat", "Tuberculose", "Bartonellose")))
 C(Carte("v71-200-07", "200-08", "maladies", "Trois signes, bon pronostic", "unique", 2,
     "Femme de 30 ans, chevilles gonflées, nouures des jambes, hiles élargis : quel syndrome ?",
     ["Syndrome de Löfgren"],

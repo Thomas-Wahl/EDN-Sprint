@@ -353,11 +353,11 @@ C(Carte("gn-s-terme1", "023-03", "prises-en-charge", "Terme théorique", "single
     CNGOF, saisie=unique("+41 SA", "38 SA", "40 SA", "42 SA")))
 C(Carte("gn-s-terme2", "023-03", "prises-en-charge", "Datation", "single", 5,
     "Date des règles et datation échographique au 1er trimestre discordantes : référence ?",
-    ["Datation échographique"],
+    ["Longueur craniocaudale mesurée"],
     ["Longueur cranio-caudale", "Correction", "Début de grossesse"],
     "Datation",
     "La datation échographique du 1er trimestre (longueur cranio-caudale entre 11 et 13 SA + 6 j) fixe la date de début de grossesse, même si elle diffère de la date des dernières règles.",
-    CNGOF, saisie=unique("+Datation échographique", "Date des dernières règles", "Moyenne des deux dates", "Dosage de l’hCG")))
+    CNGOF, saisie=unique("+Longueur craniocaudale mesurée", "Date des dernières règles", "Moyenne des deux dates", "Dosage de l’hCG")))
 C(Carte("gn-s-maux1", "023-13", "signes", "Petits maux et alerte", "single", 5,
     "Enceinte de 33 SA, « brûlures d’estomac » épigastriques brutales : diagnostic à éliminer ?",
     ["Prééclampsie"],
@@ -367,11 +367,11 @@ C(Carte("gn-s-maux1", "023-13", "signes", "Petits maux et alerte", "single", 5,
     CNGOF, saisie=unique("+Prééclampsie", "Reflux gastro-œsophagien banal", "Gastrite à Helicobacter", "Ulcère gastrique")))
 C(Carte("gn-s-maux2", "023-13", "signes", "Jambes lourdes", "single", 5,
     "Grossesse : période habituelle des jambes lourdes ?",
-    ["Fin de grossesse"],
+    ["Troisième trimestre"],
     ["Veines", "Compression", "Chaleur"],
     "Chronologie",
     "Nausées au 1er trimestre ; pyrosis, crampes, jambes lourdes et lombalgies plutôt en fin de grossesse ; tout signe atypique fait éliminer une cause grave (thrombose veineuse, prééclampsie).",
-    CNGOF, saisie=unique("+Fin de grossesse", "Premier trimestre", "Post-partum immédiat", "Avant la conception")))
+    CNGOF, saisie=unique("+Troisième trimestre", "Premier trimestre", "Post-partum immédiat", "Avant la conception")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("gn-q-maux1", "023-14", "medicaments", "AINS et grossesse", "single", 5,
@@ -902,7 +902,7 @@ C(Carte("v70-023-07", "023-06", "sante-publique", "Suivi de grossesse", "unique"
     ["Avant 15 SA", "Médecin ou sage-femme"],
     "Exploration",
     "1er examen prénatal avant la fin du 3e mois, puis déclaration.",
-    ("Assurance maladie · Grossesse et maternité", "https://www.ameli.fr"), saisie=unique("+Premier examen prénatal", "Échographie du 2e trimestre", "Amniocentèse", "Test de O’Sullivan")))
+    ("Assurance maladie · Grossesse et maternité", "https://www.ameli.fr"), saisie=unique("+Premier examen prénatal", "Échographie du 2e trimestre", "Amniocentèse", "Examen de O’Sullivan")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-023-08", "023-06", "sante-publique", "Suivi de grossesse", "unique", 4,

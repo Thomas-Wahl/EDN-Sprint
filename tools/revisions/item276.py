@@ -14,7 +14,7 @@ C(Carte("hepm-definition", "276-01", "signes", "Définition d’une masse abdomi
     ["Palpation", "Organe ou tumeur"],
     "Examen clinique",
     "Masse abdominale : tuméfaction perçue à la palpation (ou visible) de l’abdomen, persistante, correspondant à une augmentation de volume d’un organe (foie, rate, rein, vessie, utérus) ou à une formation tumorale, kystique ou inflammatoire. Hépatomégalie : flèche hépatique > 12 cm sur la ligne médioclaviculaire, ou bord inférieur palpable sous le rebord costal en l’absence de ptose (distension thoracique).",
-    CDU, saisie=unique("+Masse intra-abdominale palpable", "Météorisme abdominal", "Ascite de moyenne abondance", "Douleur abdominale localisée")))
+    CDU, saisie=unique("+Tuméfaction palpable du ventre", "Météorisme abdominal", "Ascite de moyenne abondance", "Douleur abdominale localisée")))
 C(Carte("hepm-fleche", "276-01", "seuils", "Flèche hépatique", "slider", 2,
     "Flèche hépatique au-delà de laquelle on parle d’hépatomégalie ?",
     ["12 cm"],
@@ -91,7 +91,7 @@ C(Carte("hepm-metastases", "276-08", "imagerie", "Scanner de métastases hépati
     ["Multiples", "Rehaussement périphérique"],
     "Primitif connu",
     "Métastases hépatiques au scanner : lésions multiples, de tailles variées, hypodenses au temps portal avec rehaussement périphérique annulaire (aspect en cible) pour les métastases de cancer colorectal ; hypervasculaires pour les tumeurs neuroendocrines, le rein, le mélanome, le sein. Ce sont les tumeurs malignes du foie les plus fréquentes, devant le CHC. Primitifs fréquents : côlon-rectum, pancréas, sein, poumon.",
-    CDU, saisie=unique("+Métastases hépatiques", "Kystes biliaires", "Angiomes typiques", "Stéatose focale")))
+    CDU, saisie=unique("+Métastases hépatiques", "Kystes biliaires", "Angiomes hépatiques typiques", "Stéatose focale")))
 C(Carte("hepm-kyste", "276-09", "imagerie", "Kyste hépatique typique", "multi", 2,
     "Aspect scanner d’un kyste biliaire simple ?",
     ["Hypodense liquidien homogène"],
@@ -162,7 +162,7 @@ C(Carte("hepm-a-mts2", "276-08", "imagerie", "Aspect en cible", "unique", 3,
     ["Portal", "Multiples"],
     "Imagerie",
     "Des lésions multiples, de tailles variées, hypodenses au temps portal avec rehaussement périphérique annulaire (cible) évoquent des métastases.",
-    AFEF, saisie=unique("+Métastases hépatiques", "Kystes biliaires simples", "Hémangiomes typiques", "Stéatose focale")))
+    AFEF, saisie=unique("+Métastases hépatiques", "Kystes biliaires simples", "Hémangiomes typiques", "Stéatose hépatique focale")))
 C(Carte("hepm-a-dem1", "276-03", "methodologie", "Démarche devant une masse abdominale", "order", 3,
     "Masse de l’abdomen palpée : ordre de la démarche ?",
     ["Confirmer la masse", "Écarter un globe vésical", "Organe d’origine", "Preuve histologique"],
@@ -218,7 +218,7 @@ C(Carte("hepm-a-cau2", "276-02", "etiologies", "Signe de Courvoisier-Terrier", "
     ["Obstruction", "Biliaire"],
     "Étiologie",
     "Le signe de Courvoisier-Terrier (grosse vésicule palpable et ictère) évoque une obstruction tumorale de la voie biliaire principale, typiquement un cancer de la tête du pancréas.",
-    CDU, saisie=unique("+Cancer de la tête du pancréas", "Lithiase cholédocienne", "Hépatite virale aiguë", "Cholécystite aiguë")))
+    CDU, saisie=unique("+Cancer de la tête du pancréas", "Cancer colique droit", "Hépatite virale aiguë", "Cholécystite aiguë")))
 C(Carte("hepm-a-cau3", "276-02", "etiologies", "Hépatomégalie homogène", "multiple", 3,
     "Hépatomégalie homogène : causes ?",
     ["Stéatose", "Foie cardiaque", "Hémopathie infiltrante"],
@@ -239,11 +239,11 @@ C(Carte("hepm-e3-ex1", "276-04", "signes", "Hépatomégalie : cardiaque", "uniqu
     CDU, saisie=unique("+Insuffisance cardiaque droite", "Cirrhose alcoolique compensée", "Stéatose hépatique isolée", "Kyste biliaire simple")))
 C(Carte("hepm-e3-dem1", "276-03", "imagerie", "Masse abdominale : imagerie", "unique", 2,
     "Masse abdominale palpée : premier examen d’imagerie ?",
-    ["Échographie abdominale"],
+    ["Échographie"],
     ["Abdomen", "Masse"],
     "Imagerie",
     "Démarche devant une hépatomégalie ou une masse abdominale : interrogatoire, examen clinique (confirmer la masse, organe d’origine), biologie orientée, échographie abdominale en première intention puis scanner ou IRM ; biopsie si le diagnostic non invasif est impossible (CHC sur cirrhose : diagnostic non invasif possible).",
-    AFEF, saisie=unique("+Échographie abdominale", "Coloscopie", "Scintigraphie osseuse corps entier", "TEP-scanner")))
+    AFEF, saisie=unique("+Échographie", "Coloscopie", "Radiographie d’abdomen sans préparation", "TEP-scanner")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-276-01", "276-06", "sante-publique", "Biopsie hépatique", "unique", 7,

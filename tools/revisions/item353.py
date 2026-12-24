@@ -329,7 +329,7 @@ C(Carte("sui-w-hospit", "353-09", "prises-en-charge", "Indications d’hospitali
     ["Tiers", "Péril imminent", "Psychiatrie"],
     "Hospitalisation contrainte",
     "En cas d’urgence élevée avec refus de soins et troubles rendant le consentement impossible, une hospitalisation en soins psychiatriques sans consentement (à la demande d’un tiers ou pour péril imminent) est indiquée.",
-    CRISE, saisie=unique("+Soins sans consentement", "Retour au domicile avec ordonnance", "Consultation dans un mois", "Hospitalisation en médecine sans surveillance")))
+    CRISE, saisie=unique("+Soins sans consentement", "Retour au domicile avec ordonnance", "Consultation dans un mois", "Soins libres en psychiatrie")))
 C(Carte("sui-w-agee-letal", "353-11", "sante-publique", "Suicide du sujet âgé", "truefalse", 6,
     "Risque suicidaire chez une personne âgée : vrai ou faux ?",
     ["Taux de suicide le plus élevé chez l’homme âgé"],
@@ -414,11 +414,11 @@ C(Carte("sui-e-hosp1", "353-09", "prises-en-charge", "Hospitalisation : suivi im
     CRISE, saisie=unique("+Hospitalisation", "Retour à domicile", "Rendez-vous dans 3 mois", "Téléconsultation")))
 C(Carte("sui-e-ado1", "353-04", "sante-publique", "Suicide des 15-24 ans", "single", 3,
     "Suicide chez les 15-24 ans : rang parmi les causes de mortalité ?",
-    ["Parmi les premières causes"],
+    ["Deuxième cause"],
     ["Adolescent", "Accidents", "Prévention"],
     "Rang",
     "Le suicide est l’une des premières causes de mortalité des 15-24 ans (2e après les accidents) ; chez l’adolescent, passages à l’acte impulsifs, possibles après une contrariété.",
-    SPF, saisie=unique("+Parmi les premières causes", "Cause rare", "Cause exceptionnelle", "Dernière cause")))
+    SPF, saisie=unique("+Deuxième cause", "Cause rare", "Cause exceptionnelle", "Dernière cause")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("sui-n-ent2", "353-07", "scores", "Évaluation RUD", "match", 5,

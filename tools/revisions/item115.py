@@ -262,16 +262,16 @@ C(Carte("toxi-h-def1", "115-01", "maladies", "Toxidermie : voie", "single", 5,
     ["Topique", "Systémique"],
     "Définition",
     "Toxidermie : réaction cutanée ou muqueuse due à un médicament administré par voie systémique. Les réactions aux topiques appliqués sur la peau relèvent de l’eczéma de contact. Toute réaction grave ou inattendue doit être déclarée au centre régional de pharmacovigilance.",
-    CEDEF, saisie=unique("+Eczéma de contact", "Toxidermie", "Urticaire chronique", "Psoriasis induit")))
+    CEDEF, saisie=unique("+Eczéma de contact", "Toxidermie", "Urticaire chronique", "Eczéma atopique")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("toxi-g-urt1", "115-07", "methodologie", "Urticaire médicamenteuse : étiquette", "single", 5,
     "Urticaire sous amoxicilline guérie : pourquoi un bilan allergologique ?",
-    ["Éviter une étiquette d’allergie abusive"],
+    ["Éviter une étiquette abusive"],
     ["Tests cutanés", "Réintroduction"],
     "Suivi",
     "Urticaire médicamenteuse : papules œdémateuses érythémateuses fugaces ; arrêt du médicament suspect ; adrénaline si signes d’anaphylaxie (hypotension, dyspnée). Bilan allergologique à distance pour confirmer ou exclure l’allergie et éviter une étiquette d’allergie abusive.",
-    CEDEF, saisie=unique("+Éviter une étiquette d’allergie abusive", "Doser les IgE totales", "Prescrire un antihistaminique à vie", "Contre-indiquer définitivement les céphalosporines")))
+    CEDEF, saisie=unique("+Éviter une étiquette abusive", "Doser les IgE totales", "Prescrire un antihistaminique à vie", "Contre-indiquer définitivement les céphalosporines")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("toxi-e-adr1", "115-08", "medicaments", "Adrénaline IM : dose", "single", 4,
@@ -386,11 +386,11 @@ C(Carte("toxi-q2-urt1", "115-07", "prises-en-charge", "Urticaire médicamenteuse
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("toxi-z2-def1", "115-01", "medicaments", "Toxidermie et voie d’administration", "unique", 2,
     "Eczéma après crème médicamenteuse : est-ce une toxidermie ?",
-    ["Non, eczéma de contact"],
+    ["Non, allergie de contact"],
     ["Peau", "Médicament"],
     "Voie",
     "Toxidermie : effet indésirable cutanéomuqueux d’un médicament administré par voie systémique ; les réactions aux topiques appliqués sur la peau relèvent de l’eczéma de contact. Toute toxidermie grave ou inattendue doit être déclarée au centre régional de pharmacovigilance ; contre-indication définitive à la molécule.",
-    CEDEF, saisie=unique("+Non, eczéma de contact", "Oui, toxidermie grave", "Oui, DRESS", "Non, infection cutanée")))
+    CEDEF, saisie=unique("+Non, allergie de contact", "Oui, toxidermie grave", "Oui, DRESS", "Non, infection cutanée")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("toxi-a3-dress1", "115-11", "medicaments", "DRESS : médicaments responsables", "multiple", 2,

@@ -51,7 +51,7 @@ C(Carte("hern-enfant", "289-06", "signes", "Hernie inguinale de l’enfant", "tr
     "Chez l’enfant, la hernie inguinale est due à la persistance du canal péritonéo-vaginal. Signe typique : tuméfaction inguino-scrotale (garçon) ou de la grande lèvre (fille, souvent contenant l’ovaire), intermittente, apparaissant lors des pleurs ou des efforts, indolore et réductible. La transillumination est négative (positive dans l’hydrocèle). Indication opératoire systématique, rapidement, sans attendre (risque d’étranglement maximal avant 1 an) ; pas de bandage.",
     CFCD, saisie=vrai_faux("V Elle apparaît lors des pleurs | Elle disparaît lors des pleurs", "V Elle est due à un canal péritonéo-vaginal perméable | Elle est due à une faiblesse du fascia transversalis", "F La transillumination est positive | La transillumination est négative", "F On surveille jusqu’à 5 ans avant d’opérer | On opère sans attendre l’âge de 5 ans")))
 C(Carte("hern-photo", "289-07", "imagerie", "Aspect d’une hernie inguinale du garçon", "single", 2,
-    "Garçon, tuméfaction inguino-scrotale réductible, transillumination négative : diagnostic ?",
+    "Garçon, tuméfaction du scrotum réductible, transillumination négative : diagnostic ?",
     ["Hernie inguinale"],
     ["Inguino-scrotale", "Lampe"],
     "Transillumination",

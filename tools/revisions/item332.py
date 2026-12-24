@@ -195,7 +195,7 @@ C(Carte("choc-w-def", "332-01", "maladies", "Définition de l’état de choc", 
     ["Oxygène", "Tissus", "Inadéquation"],
     "Hypoxie tissulaire",
     "L’état de choc est une insuffisance circulatoire aiguë entraînant une inadéquation entre apports et besoins tissulaires en oxygène, avec hypoperfusion et dysfonction d’organes.",
-    CMIR, saisie=unique("+Insuffisance circulatoire aiguë", "Hypotension isolée", "Malaise vagal", "Perte de connaissance brève avec reprise rapide")))
+    CMIR, saisie=unique("+Insuffisance circulatoire aiguë", "Hypotension artérielle isolée", "Malaise vagal", "Perte de connaissance brève avec reprise rapide")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("choc-s-sig1", "332-04", "biologie", "Lactates", "single", 5,

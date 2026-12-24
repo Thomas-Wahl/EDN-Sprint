@@ -315,7 +315,7 @@ C(Carte("am-w-ddx", "71-06", "maladies", "Diagnostics différentiels de l’anor
     ["MICI", "Calprotectine", "Inflammation"],
     "Cause digestive",
     "Différentiels de l’anorexie mentale : MICI, maladie cœliaque, hyperthyroïdie, diabète de type 1, tumeur cérébrale, cancer ; dépression, schizophrénie, trouble obsessionnel compulsif.",
-    HAS, saisie=unique("+Maladie de Crohn", "Syndrome de l’intestin irritable", "Gastroentérite", "Constipation fonctionnelle de l’adolescent")))
+    HAS, saisie=unique("+Maladie de Crohn", "Syndrome de l’intestin irritable", "Maladie de Whipple", "Constipation fonctionnelle de l’adolescent")))
 C(Carte("am-w-asso", "71-07", "maladies", "Troubles associés à l’anorexie mentale", "single", 6,
     "Anorexie mentale : trouble psychiatrique associé le plus fréquent ?",
     ["Épisode dépressif"],
@@ -336,7 +336,7 @@ C(Carte("bou-w-clin", "71-17", "signes", "Clinique de la boulimie", "single", 6,
     ["Doigts", "Incisives", "Frottement"],
     "Signe cutané",
     "Vomissements provoqués : signe de Russell (callosités du dos de la main), hypertrophie parotidienne, érosions dentaires, hypokaliémie, œsophagite. Poids le plus souvent normal.",
-    HASB, saisie=unique("+Callosités du dos de la main", "Ongles bombés", "Érythème palmaire", "Ecchymoses")))
+    HASB, saisie=unique("+Callosités du dos de la main", "Ongles bombés", "Mains froides et cyanosées", "Ecchymoses")))
 C(Carte("bou-w-ddx", "71-18", "maladies", "Diagnostics différentiels de la boulimie", "single", 6,
     "Accès hyperphagiques, hypersomnie, adolescent masculin : diagnostic différentiel rare ?",
     ["Syndrome de Kleine-Levin"],
@@ -366,7 +366,7 @@ C(Carte("hb-w-clin", "71-29", "signes", "Clinique de l’hyperphagie boulimique"
     "Crises d’hyperphagie : manger plus vite que la normale, jusqu’à inconfort, sans faim, seul par gêne, avec dégoût de soi, culpabilité ou tristesse après la crise.",
     DSM, saisie=unique("+Manger seul, par honte", "Repas pris en groupe", "Sensation de satiété précoce", "Plaisir sans culpabilité après la crise")))
 C(Carte("hb-w-ddx", "71-30", "maladies", "Diagnostics différentiels de l’hyperphagie boulimique", "single", 6,
-    "Hyperphagie, prise de poids sous olanzapine : diagnostic différentiel ?",
+    "Appétit et poids qui montent sous olanzapine : diagnostic différentiel ?",
     ["Hyperphagie médicamenteuse"],
     ["Antipsychotique", "Appétit", "Iatrogénie"],
     "Cause iatrogène",
@@ -636,11 +636,11 @@ C(Carte("tca-d-pica2", "071-33", "maladies", "Durée du pica", "single", 5,
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("am-b-evo1", "071-08", "complications", "Anorexie : mortalité", "single", 4,
     "Anorexie mentale : particularité de la mortalité ?",
-    ["La plus élevée des troubles psychiatriques"],
+    ["La plus élevée de toutes"],
     ["Dénutrition", "Suicide"],
     "Pronostic",
     "Anorexie mentale : environ 50 % de guérisons, 30 % d’améliorations partielles, 20 % de formes chroniques ; mortalité la plus élevée des troubles psychiatriques (≈ 5 %/10 ans, dénutrition et suicide) ; la prise en charge précoce améliore le pronostic.",
-    HAS, saisie=unique("+La plus élevée des troubles psychiatriques", "Nulle chez l’adolescente", "Inférieure à la population générale", "Liée aux traitements")))
+    HAS, saisie=unique("+La plus élevée de toutes", "Nulle chez l’adolescente", "Inférieure à la population générale", "Liée aux traitements")))
 C(Carte("am-b-evo2", "071-08", "complications", "Anorexie : chronicité", "single", 5,
     "Anorexie mentale : part de formes chroniques ?",
     ["≈ 20 %"],
@@ -846,11 +846,11 @@ C(Carte("am-p-hyp1", "071-29", "signes", "Hyperphagie boulimique", "multiple", 3
     DSM, saisie=multiple("+Manger jusqu’à l’inconfort", "+Manger sans faim", "+Honte après la crise", "Vomissements provoqués réguliers", "Restriction avec IMC très bas")))
 C(Carte("am-p-hyp2", "071-29", "complications", "Complications de l’hyperphagie boulimique", "unique", 3,
     "Hyperphagie boulimique : complication somatique principale ?",
-    ["Obésité et ses complications"],
+    ["Obésité avec syndrome métabolique"],
     ["Comportement alimentaire", "Poids"],
     "Somatique",
     "Sans comportement compensatoire, l’hyperphagie boulimique conduit à l’obésité et à ses complications : diabète, HTA, SAOS, arthrose.",
-    DSM, saisie=unique("+Obésité et ses complications", "Hypokaliémie par vomissements", "Aménorrhée par dénutrition", "Hypertrophie parotidienne isolée")))
+    DSM, saisie=unique("+Obésité avec syndrome métabolique", "Hypokaliémie par vomissements", "Aménorrhée par dénutrition", "Hypertrophie parotidienne isolée")))
 C(Carte("am-p-bou2", "071-22", "prises-en-charge", "Régulariser l’alimentation", "unique", 3,
     "Boulimie : rythme alimentaire recommandé ?",
     ["3 repas et 2 collations"],
@@ -1292,11 +1292,11 @@ C(Carte("am-n3-com1", "071-07", "complications", "Anorexie mentale : comorbidit�
     HAS, saisie=multiple("+Épisode dépressif", "+Trouble obsessionnel compulsif", "+Risque suicidaire", "+Troubles anxieux", "Schizophrénie fréquente", "Trouble bipolaire de type I systématique")))
 C(Carte("am-n3-mer1", "071-34", "maladies", "Mérycisme", "unique", 2,
     "Mérycisme : de quoi s’agit-il ?",
-    ["Régurgitations répétées d’aliments remâchés"],
+    ["Régurgitations répétées après les repas"],
     ["Alimentation", "Enfant"],
     "Définition",
     "Mérycisme (rumination) : régurgitations répétées d’aliments récemment ingérés, remâchés, ravalés ou recrachés pendant ≥ 1 mois, sans cause digestive ni organique et hors autre trouble alimentaire ; fréquent en cas de déficience intellectuelle ; risque de dénutrition et de troubles hydroélectrolytiques.",
-    DSM, saisie=unique("+Régurgitations répétées d’aliments remâchés", "Ingestion de substances non nutritives", "Restriction alimentaire avec peur de grossir", "Crises de boulimie suivies de vomissements")))
+    DSM, saisie=unique("+Régurgitations répétées après les repas", "Ingestion de substances non nutritives", "Restriction alimentaire avec peur de grossir", "Crises de boulimie suivies de vomissements")))
 C(Carte("am-n3-hyp1", "071-29", "signes", "Hyperphagie boulimique", "multiple", 2,
     "Hyperphagie boulimique : caractéristiques des crises et complications ?",
     ["Manger plus vite que la normale", "Culpabilité après la crise", "Diabète de type 2"],

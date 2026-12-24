@@ -665,7 +665,7 @@ C(Carte("v70-265-14", "265-02", "sante-publique", "Lithiase urinaire", "unique",
     ["Boire la nuit aussi", "Urines claires"],
     "Durée",
     "Apports ≈ 2,5 L.",
-    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+2 L par jour", "500 mL", "1 L", "5 L")))
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+2 L par jour", "500 mL par jour", "1 L", "5 L")))
 C(Carte("v70-265-15", "265-04", "mecanismes", "Lithiase urinaire", "unique", 7,
     "Quel régime favorise paradoxalement les calculs d’oxalate ?",
     ["Pauvre en calcium"],

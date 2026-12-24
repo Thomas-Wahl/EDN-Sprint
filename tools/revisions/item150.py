@@ -116,7 +116,7 @@ C(Carte("oto-v-diag", "150-04", "signes", "Diagnostic de l’OMA", "single", 5,
     ["Otoscopie", "Purulence", "Virale"],
     "Sans antibiotique",
     "Le diagnostic d’OMA purulente repose sur l’otoscopie : tympan bombant ou opaque (épanchement rétrotympanique) ou otorrhée purulente, avec signes fonctionnels ou généraux. Un tympan simplement congestif (rouge, transparence conservée) traduit une otite congestive, souvent virale, sans indication d’antibiotique.",
-    ORL, saisie=unique("+Otite congestive", "Otite moyenne aiguë purulente", "Otite séromuqueuse chronique", "Otite externe bactérienne")))
+    ORL, saisie=unique("+Otite congestive", "Otite moyenne aiguë collectée", "Otite séromuqueuse chronique", "Otite externe bactérienne")))
 C(Carte("oto-w-diag", "150-04", "signes", "Diagnostic de l’OMA", "single", 6,
     "OMA purulente : signe otoscopique ?",
     ["Tympan bombant"],
@@ -160,7 +160,7 @@ C(Carte("oto-w-dg", "150-08", "signes", "Diagnostic de l’otite externe et sér
     "OSM : tympan mat, ambré ou bleuté, parfois rétracté, avec niveau liquidien ou bulles, sans signe inflammatoire ; hypoacousie de transmission (tympanogramme plat).",
     ORL, saisie=unique("+Mat, avec niveau liquidien", "Rouge, bombant et douloureux", "Perforé avec otorrhée", "Strictement normal avec triangle lumineux")))
 C(Carte("oto-w-def", "150-01", "signes", "Définitions des otites", "single", 6,
-    "Otalgie avec otoscopie normale : nom de cette otalgie ?",
+    "Oreille douloureuse, otoscopie normale : quel nom ?",
     ["Otalgie réflexe"],
     ["Projetée", "Pharynx", "Larynx"],
     "Origine extra-otologique",

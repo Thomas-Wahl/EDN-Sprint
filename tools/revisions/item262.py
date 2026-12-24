@@ -107,11 +107,11 @@ C(Carte("nic-w-hta", "262-01", "signes", "Clinique de la NIC", "single", 6,
     CUEN, saisie=unique("+Tardive", "Précoce et sévère", "Maligne d’emblée", "Présente dès le diagnostic avec œdèmes")))
 C(Carte("nic-w-cause", "262-04", "etiologies", "Causes de NIC", "single", 6,
     "Cause métabolique de néphropathie interstitielle chronique ?",
-    ["Hypercalcémie chronique"],
+    ["Hypercalcémie prolongée"],
     ["Néphrocalcinose", "Métabolisme", "Calcium"],
     "Désordre métabolique",
     "NIC métaboliques : hypercalcémie (néphrocalcinose), hyperuricémie, hypokaliémie chronique, oxalose. Médicamenteuses : lithium, anticalcineurines, analgésiques. Urologiques : reflux, obstacle.",
-    CUEN, saisie=unique("+Hypercalcémie chronique", "Lithium", "Ciclosporine", "Reflux vésico-urétéral")))
+    CUEN, saisie=unique("+Hypercalcémie prolongée", "Lithium", "Ciclosporine", "Reflux vésico-urétéral")))
 
 # --- couverture 2026-12 (vague 3) ---
 C(Carte("nic-z-me1", "262-03", "etiologies", "Mécanismes de NIC", "multi", 5,
@@ -136,7 +136,7 @@ C(Carte("nic-z-me3", "262-03", "mecanismes", "Lésions finales", "single", 5,
     ["Cicatrice", "Tubules", "Interstitium"],
     "Histologie",
     "Quel que soit le mécanisme, les NIC aboutissent à une fibrose interstitielle avec atrophie tubulaire.",
-    CUEN, saisie=unique("+Fibrose interstitielle", "Prolifération mésangiale", "Croissants extracapillaires", "Dépôts sous-épithéliaux")))
+    CUEN, saisie=unique("+Fibrose interstitielle", "Nécrose interstitielle hémorragique", "Croissants extracapillaires", "Dépôts sous-épithéliaux")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("nic-j-cl1", "262-01", "signes", "NIC : infections", "multi", 5,
@@ -207,11 +207,11 @@ C(Carte("nic-z2-dif1", "262-02", "biologie", "NIC : opposition glomérulaire", "
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("nic-b3-fib1", "262-03", "mecanismes", "NIC : lésion commune", "unique", 2,
     "Néphropathies interstitielles chroniques : aboutissement histologique commun ?",
-    ["Fibrose interstitielle et atrophie tubulaire"],
+    ["Fibrose et atrophie tubulaire"],
     ["Rein", "Histologie"],
     "Lésion",
     "Principaux mécanismes de NIC : obstruction chronique (hypertrophie prostatique, vessie neurologique), reflux vésico-urétéral, infections, toxiques et médicaments (lithium, analgésiques, anticalcineurines), causes métaboliques (hypercalcémie, hyperuricémie), immunologiques (sarcoïdose, Sjögren), causes héréditaires ; quel que soit le mécanisme, les NIC aboutissent à une fibrose interstitielle avec atrophie tubulaire.",
-    CUEN, saisie=unique("+Fibrose interstitielle et atrophie tubulaire", "Prolifération mésangiale", "Croissants glomérulaires", "Dépôts sous-épithéliaux d’immuns complexes et de complément")))
+    CUEN, saisie=unique("+Fibrose et atrophie tubulaire", "Prolifération mésangiale", "Croissants glomérulaires", "Dépôts sous-épithéliaux d’immuns complexes et de complément")))
 C(Carte("nic-b3-mec1", "262-03", "etiologies", "NIC : causes immunologiques", "multiple", 3,
     "Néphropathie interstitielle chronique : causes immunologiques ou métaboliques ?",
     ["Sarcoïdose", "Syndrome de Sjögren", "Hypercalcémie chronique"],

@@ -574,11 +574,11 @@ C(Carte("fer-c3-dose1", "219-18", "medicaments", "Fer oral : modalités", "multi
     HASF, saisie=multiple("+Un jour sur deux", "+À distance des repas", "+Plusieurs mois", "Avec du thé pour la tolérance", "Arrêt dès normalisation de l’hémoglobine")))
 C(Carte("fer-c3-trans1", "219-18", "prises-en-charge", "Carence martiale : transfusion", "unique", 2,
     "Anémie ferriprive : indication de la transfusion ?",
-    ["Anémie mal tolérée"],
+    ["Mauvaise tolérance clinique"],
     ["Fer", "Hémoglobine"],
     "Indication",
     "Traitement de la carence martiale : traiter la cause, fer oral (ou IV si intolérance, malabsorption, besoin de correction rapide) ; transfusion seulement si anémie mal tolérée (angor, insuffisance cardiaque, signes de choc), quel que soit le taux d’hémoglobine.",
-    HASF, saisie=unique("+Anémie mal tolérée", "Hémoglobine inférieure à 10 g/dL", "Ferritine indosable", "Échec du fer oral à J7")))
+    HASF, saisie=unique("+Mauvaise tolérance clinique", "Hémoglobine inférieure à 10 g/dL", "Ferritine indosable", "Échec du fer oral à J7")))
 C(Carte("fer-c3-enf1", "219-07", "etiologies", "Carence martiale de l’enfant : terrain", "multiple", 2,
     "Enfant : situations à risque de carence martiale ?",
     ["Petit poids de naissance", "Gémellité", "Lait de vache en excès"],

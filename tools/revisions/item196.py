@@ -394,11 +394,11 @@ C(Carte("polyr-u-nod1", "196-11", "signes", "Nodules rhumatoïdes", "truefalse",
                             "V Le méthotrexate peut les favoriser | Le méthotrexate les fait disparaître dans la majorité des cas")))
 C(Carte("polyr-u-nod2", "196-11", "medicaments", "Nodulose sous méthotrexate", "single", 6,
     "PR sous méthotrexate, apparition de multiples nodules des doigts : explication ?",
-    ["Nodulose induite par le méthotrexate"],
+    ["Nodulose médicamenteuse"],
     ["Paradoxe", "Traitement", "Zones d’appui"],
     "Effet paradoxal",
     "Le méthotrexate peut paradoxalement favoriser une nodulose rhumatoïde, malgré le contrôle de la maladie articulaire.",
-    COFER, saisie=unique("+Nodulose induite par le méthotrexate", "Tophus goutteux secondaires à l’hyperuricémie", "Xanthomes par hyperlipidémie", "Kystes synoviaux infectés")))
+    COFER, saisie=unique("+Nodulose médicamenteuse", "Tophus goutteux secondaires à l’hyperuricémie", "Xanthomes par hyperlipidémie", "Kystes synoviaux infectés")))
 C(Carte("polyr-u-main", "196-09", "signes", "Main rhumatoïde", "multi", 5,
     "Polyarthrite rhumatoïde évoluée : déformations de la main et du pied ?",
     ["Coup de vent ulnaire", "Touche de piano", "Durillons plantaires"],
@@ -698,7 +698,7 @@ C(Carte("v70-196-02", "196-03", "signes", "Polyarthrite rhumatoïde", "unique", 
     ["Synovite débutante", "Transverse"],
     "Exploration",
     "La douleur à la compression transversale des MCP ou MTP oriente vers une PR.",
-    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Squeeze test", "Tinel", "Phalen", "Finkelstein")))
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Squeeze test", "Test de Tinel", "Phalen", "Finkelstein")))
 C(Carte("v70-196-03", "196-03", "maladies", "Polyarthrite rhumatoïde", "unique", 5,
     "Polyarthrite aiguë après contact avec un enfant fébrile : diagnostic différentiel de PR ?",
     ["Parvovirus B19"],

@@ -459,7 +459,7 @@ C(Carte("rech-w-pop", "20-17", "methodologie", "Population cible et échantillon
     "Population cible : celle visée par les conclusions. Population source : celle où les sujets sont recrutés. Échantillon : sujets effectivement étudiés, idéalement tirés au sort.",
     CIMES, saisie=unique("+Population cible", "Population source", "Échantillon", "Population d’analyse en intention de traiter")))
 C(Carte("rech-w-puiss", "20-24", "methodologie", "Puissance d’une étude", "single", 6,
-    "Augmenter le nombre de sujets inclus : effet sur la puissance ?",
+    "Inclure plus de sujets : effet sur la puissance ?",
     ["Elle augmente"],
     ["Effectif", "Risque β", "Nombre de sujets nécessaire"],
     "Taille d’échantillon",
@@ -487,7 +487,7 @@ C(Carte("rech-d-meth1", "020-02", "methodologie", "Types d’études", "single",
     ["Rétrospective", "Témoins"],
     "Sens",
     "Cohorte : sujets classés selon l’exposition puis suivis (incidence). Cas-témoins : exposition recherchée a posteriori chez des malades et des non-malades. Essai : exposition attribuée par l’investigateur.",
-    CIMES, saisie=unique("+Étude cas-témoins", "Cohorte prospective", "Essai randomisé", "Étude transversale")))
+    CIMES, saisie=unique("+Étude cas-témoins", "Cohorte prospective", "Essai randomisé", "Étude transversale avec témoins")))
 C(Carte("rech-d-meth2", "020-02", "methodologie", "Avant de commencer", "multi", 5,
     "Éléments fixés dans le protocole avant de commencer une recherche ?",
     ["Critère principal, population, nombre de sujets, plan d’analyse"],
@@ -835,7 +835,7 @@ C(Carte("rech-w2-nst1", "020-22", "seuils", "Nombre de sujets à traiter", "uniq
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("rech-b3-nsn1", "020-25", "methodologie", "Nombre de sujets : effet de la puissance", "unique", 2,
-    "Augmenter la puissance d’un essai : effet sur le nombre de sujets nécessaire ?",
+    "Vouloir plus de puissance : quel effet sur le nombre de sujets nécessaire ?",
     ["Il augmente"],
     ["Essai", "Calcul"],
     "Effet",
@@ -861,13 +861,13 @@ C(Carte("rech-c3-hill1", "020-30", "methodologie", "Bradford Hill : réversibili
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("rech-d3-nnh1", "020-22", "biologie", "NST et NNH", "unique", 2,
     "Nombre de sujets à traiter : à quoi le comparer ?",
-    ["Nombre de sujets à traiter pour nuire"],
+    ["NNH"],
     ["Essai", "Bénéfice"],
     "Comparaison",
     "Mesures d’association : risque relatif, RRR, réduction absolue du risque (RAR = risque témoin − risque traité) ; NST = 1 / RAR (= 1 / 0,05 = 20 patients à traiter pendant la durée de l’étude pour éviter un événement) ; il se compare au nombre de sujets à traiter pour nuire (NNH) ; RAR et NST dépendent du risque de base et mesurent mieux le bénéfice réel.",
-    CIMES, saisie=unique("+Nombre de sujets à traiter pour nuire", "Risque relatif", "Odds ratio", "Puissance statistique de l’étude calculée a priori")))
+    CIMES, saisie=unique("+NNH", "Risque relatif", "Odds ratio", "Puissance statistique de l’étude calculée a priori")))
 C(Carte("rech-d3-pop1", "020-17", "methodologie", "Population source", "unique", 2,
-    "Essai sur des diabétiques de 30 centres : population source ?",
+    "Essai sur des diabétiques de 30 hôpitaux : population source ?",
     ["Patients des centres participants"],
     ["Échantillon", "Étude"],
     "Source",

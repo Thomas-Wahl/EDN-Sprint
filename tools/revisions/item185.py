@@ -302,7 +302,7 @@ C(Carte("infl-c3-cyto1", "185-03", "mecanismes", "Inflammation : signes généra
     ["Inflammation", "Fièvre"],
     "Médiateurs",
     "Les signes généraux de l’inflammation (fièvre, asthénie, anorexie, amaigrissement) sont liés aux cytokines pro-inflammatoires (IL-1, IL-6, TNF-α) ; l’IL-6 induit la synthèse hépatique des protéines de l’inflammation (CRP, fibrinogène) et de l’hepcidine (anémie inflammatoire).",
-    CFR, saisie=unique("+Cytokines pro-inflammatoires", "Immunoglobulines E circulantes", "Hormones thyroïdiennes", "Catécholamines surrénaliennes")))
+    CFR, saisie=unique("+Cytokines pro-inflammatoires", "Protéines inflammatoires (CRP, SAA)", "Hormones thyroïdiennes", "Catécholamines surrénaliennes")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("infl-e3-cpl1", "185-10", "complications", "Inflammation prolongée : anémie", "unique", 2,

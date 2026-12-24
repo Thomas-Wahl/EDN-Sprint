@@ -485,11 +485,11 @@ C(Carte("med-y-ad2", "330-15", "medicaments", "Inhibiteurs de SGLT2", "multi", 5
     HAS, saisie=multiple("+Glycosurie", "+Bénéfice cardiorénal démontré", "+Acidocétose euglycémique possible", "Prise de poids marquée", "Hypoglycémies fréquentes en monothérapie")))
 C(Carte("med-y-ad3", "330-15", "medicaments", "Sulfamides hypoglycémiants", "single", 5,
     "Antidiabétique oral exposant à l’hypoglycémie et à la prise de poids ?",
-    ["Sulfamide hypoglycémiant"],
+    ["Sulfonylurée"],
     ["Insulinosécréteur", "Glicazide", "Sujet âgé"],
     "Hypoglycémie",
     "Sulfamides hypoglycémiants (insulinosécréteurs) : hypoglycémies, surtout chez le sujet âgé ou l’insuffisant rénal, et prise de poids.",
-    VIDAL, saisie=unique("+Sulfamide hypoglycémiant", "Metformine", "Inhibiteur de la DPP-4 (gliptine)", "Agoniste du récepteur du GLP-1")))
+    VIDAL, saisie=unique("+Sulfonylurée", "Metformine", "Inhibiteur de la DPP-4 (gliptine)", "Agoniste du récepteur du GLP-1")))
 C(Carte("med-y-ad4", "330-15", "medicaments", "Agonistes du GLP-1", "truefalse", 5,
     "Agonistes du récepteur du GLP-1 : vrai ou faux ?",
     ["Vrai"],
@@ -560,11 +560,11 @@ C(Carte("med-s-sra1", "330-04", "medicaments", "Contrôle biologique", "single",
     HAS, saisie=unique("+1 à 2 semaines", "6 mois", "1 an", "24 heures")))
 C(Carte("med-s-sra2", "330-04", "medicaments", "Mécanisme des IEC", "single", 5,
     "Toux sous IEC : mécanisme ?",
-    ["Accumulation de bradykinine"],
+    ["Bradykinine"],
     ["Kininase", "Dégradation", "Angio-œdème"],
     "Mécanisme",
     "L’enzyme de conversion dégrade aussi la bradykinine : son inhibition entraîne une accumulation de bradykinine, responsable de la toux sèche et de l’angio-œdème ; les ARA2 en sont dépourvus.",
-    VIDAL, saisie=unique("+Accumulation de bradykinine", "Excès d’angiotensine II circulante", "Hyperkaliémie", "Allergie IgE au principe actif")))
+    VIDAL, saisie=unique("+Bradykinine", "Excès d’angiotensine II circulante", "Hyperkaliémie", "Allergie IgE au principe actif")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("med-q-isrs1", "330-10", "complications", "Risque hémorragique", "single", 5,
@@ -856,13 +856,13 @@ C(Carte("med-ov3-iec1", "330-04", "medicaments", "IEC et grossesse", "unique", 6
     "Contre-indication",
     "IEC et ARA2 : contre-indiqués aux 2e et 3e trimestres (fœtotoxicité rénale : oligoamnios, insuffisance rénale néonatale) et déconseillés au 1er : arrêt dès la grossesse connue et relais par un antihypertenseur compatible (labétalol, nifédipine, alpha-méthyldopa).",
     ANSM, saisie=unique("+Arrêter l’IEC et le remplacer", "Poursuivre l’IEC", "Remplacer par un ARA2", "Associer un diurétique thiazidique")))
-C(Carte("med-ov3-hep1", "330-07", "complications", "Thrombopénie induite par l’héparine", "unique", 6,
+C(Carte("med-ov3-hep1", "330-07", "complications", "TIH de type II", "unique", 6,
     "Héparine depuis {6-12} jours, plaquettes de {250-350} à {70-110} G/L, thrombose : diagnostic ?",
-    ["Thrombopénie induite par l’héparine"],
+    ["TIH de type II"],
     ["Baisse > 40 %", "Anticorps anti-PF4"],
     "5e au 21e jour",
     "Thrombopénie induite par l’héparine (type 2, immunologique) : baisse des plaquettes > 40 % ou < 100 G/L entre J5 et J21, paradoxalement thrombosante ; arrêt de toute héparine, anticoagulant non hépariné (argatroban, danaparoïde, fondaparinux), recherche des anticorps anti-PF4 ; contre-indication définitive des héparines.",
-    ANSM, saisie=unique("+Thrombopénie induite par l’héparine", "Coagulation intravasculaire disséminée", "Purpura thrombopénique immunologique", "Thrombopénie de dilution")))
+    ANSM, saisie=unique("+TIH de type II", "Coagulation intravasculaire disséminée", "Purpura thrombopénique immunologique", "Thrombopénie de dilution")))
 C(Carte("med-ov3-aod1", "330-08", "medicaments", "AOD et insuffisance rénale", "unique", 6,
     "FA, clairance de la créatinine à {16-29} mL/min : AOD contre-indiqué ?",
     ["Dabigatran"],
@@ -890,7 +890,7 @@ C(Carte("med-ov3-met1", "330-15", "medicaments", "Metformine et produit de contr
     ["Acidose lactique", "Produit de contraste iodé"],
     "48 heures",
     "Metformine et injection de produit de contraste iodé : suspendre la metformine le jour de l’examen et pendant 48 heures si le DFG est < 45 mL/min (ou en cas d’insuffisance rénale aiguë), reprise après contrôle de la créatinine ; contre-indiquée si DFG < 30 mL/min (risque d’acidose lactique).",
-    HAS, saisie=unique("+Suspendre la metformine", "Poursuivre sans changement", "Remplacer par un sulfamide", "Annuler l’examen")))
+    HAS, saisie=unique("+Suspendre la metformine", "Poursuivre sans changement", "Doubler la metformine", "Annuler l’examen")))
 C(Carte("med-ov3-bzd1", "330-09", "prises-en-charge", "Arrêt des benzodiazépines du sujet âgé", "unique", 6,
     "Sujet âgé sous {lorazépam|bromazépam|alprazolam} depuis {3-10} ans, chutes et somnolence : conduite ?",
     ["Diminution progressive"],

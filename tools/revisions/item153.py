@@ -96,7 +96,7 @@ C(Carte("prov-w-comp", "153-02", "complications", "Complications", "single", 6,
     ["Blocage", "Échocardiographie", "Urgence"],
     "Complication thrombotique",
     "Complications des prothèses : thrombose (disparition des bruits de clic, dyspnée, choc), embolies, hémorragies sous AVK, endocardite, désinsertion (fuite paraprothétique, hémolyse), dégénérescence des bioprothèses.",
-    ESC, saisie=unique("+Thrombose de prothèse", "Péricardite", "Endocardite", "Bioprothèse usée")))
+    ESC, saisie=unique("+Thrombose de prothèse", "Péricardite", "Endocardite", "Désinsertion de prothèse")))
 C(Carte("prov-w-ei1", "153-04", "prises-en-charge", "Risque infectieux", "single", 6,
     "Porteur de prothèse valvulaire : soin dentaire nécessitant une antibioprophylaxie ?",
     ["Geste gingival ou périapical"],
@@ -251,7 +251,7 @@ C(Carte("prov-m-cpl2", "153-02", "signes", "Thrombose de prothèse", "single", 5
     ["Anticoagulation", "INR"],
     "Diagnostic",
     "La disparition des clics d’une valve mécanique avec dyspnée évoque une thrombose de valve, souvent sur anticoagulation insuffisante : échographie, scopie.",
-    ESC_EI, saisie=unique("+Thrombose de valve", "Endocardite fongique", "Péricardite aiguë", "Pneumopathie")))
+    ESC_EI, saisie=unique("+Thrombose de valve", "Désinsertion de valve", "Péricardite aiguë", "Pneumopathie")))
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("prov-s2-inr1", "153-05", "seuils", "INR cible des prothèses mécaniques", "match", 4,
@@ -314,7 +314,7 @@ C(Carte("v70-153-01", "153-02", "biologie", "Prothèses valvulaires", "unique", 
     ["Schizocytes", "Fuite paraprothétique"],
     "Biologie",
     "Une fuite paraprothétique fracture les hématies : schizocytes, LDH élevées.",
-    ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Hémolyse mécanique", "Thrombose", "Endocardite", "Carence martiale")))
+    ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Hémolyse mécanique", "Thrombose", "Hémodilution mécanique", "Carence martiale")))
 C(Carte("v70-153-02", "153-03", "prises-en-charge", "Prothèses valvulaires", "unique", 5,
     "Porteur de bioprothèse : durée de l’AVK après la chirurgie, sans FA ?",
     ["3 mois"],

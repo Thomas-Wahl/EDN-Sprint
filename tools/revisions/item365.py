@@ -118,7 +118,7 @@ C(Carte("plat-v-hbpm", "365-03", "medicaments", "Prévention sous contention", "
     ["Thrombose", "Immobilisation", "Sous-cutané"],
     "Selon le risque",
     "Prévention des complications à la pose : surélévation du membre, mobilisation des extrémités, consignes de surveillance (douleur, couleur, sensibilité), prévention thromboembolique par anticoagulant (HBPM) en cas d’immobilisation du membre inférieur sans appui selon les facteurs de risque.",
-    SFAR, saisie=unique("+HBPM préventive", "Aspirine à dose antalgique", "Antibiotique prophylactique", "AINS")))
+    SFAR, saisie=unique("+HBPM préventive", "Aspirine à dose antalgique", "Antibiotique prophylactique", "AINS à titre préventif")))
 C(Carte("plat-v-urg", "365-07", "prises-en-charge", "Urgence sous plâtre", "single", 6,
     "Douleur et troubles sensitifs sous un plâtre. Premier geste ?",
     ["Fendre le plâtre"],
@@ -158,11 +158,11 @@ C(Carte("plat-w-prev-tvp", "365-03", "medicaments", "Prévention des complicatio
     SFAR, saisie=unique("+Anticoagulation préventive", "Antibiothérapie prophylactique", "Corticothérapie", "Aspirine à forte dose pendant trois mois")))
 C(Carte("plat-w-urg", "365-07", "prises-en-charge", "Complication sous plâtre en urgence", "single", 6,
     "Plâtre trop serré avec doigts froids et bleus : premier geste ?",
-    ["Fendre le plâtre"],
+    ["L’ouvrir sur toute sa longueur"],
     ["Bivalve", "Décompression", "Circulation"],
     "Libérer la compression",
     "Devant une compression sous plâtre (doigts froids, cyanosés, douloureux), le plâtre est fendu sur toute sa longueur jusqu’à la peau, puis réévaluation ; chirurgie si syndrome des loges.",
-    SOFCOT, saisie=unique("+Fendre le plâtre", "Antalgiques et surveillance", "Surélever et attendre", "Prescrire un AINS et revoir à 48 heures")))
+    SOFCOT, saisie=unique("+L’ouvrir sur toute sa longueur", "Antalgiques et surveillance", "Surélever et attendre", "Prescrire un AINS et revoir à 48 heures")))
 C(Carte("plat-w-etio", "365-02", "etiologies", "Douleurs sous plâtre", "single", 6,
     "Douleur localisée sous plâtre en regard d’une saillie osseuse après 5 jours : cause ?",
     ["Escarre"],
@@ -176,7 +176,7 @@ C(Carte("plat-w-conseils", "365-05", "prises-en-charge", "Conseils au porteur d�
     ["Œdème", "Doigts", "Mobiliser"],
     "Prévention de l’œdème",
     "Conseils : surélever le membre, mobiliser les doigts ou orteils, ne pas mouiller ni glisser d’objet, consulter en urgence en cas de douleur croissante, doigts froids, bleus ou insensibles.",
-    SOFCOT, saisie=unique("+Surélever le membre", "Mouiller le plâtre", "Glisser un objet dessous", "Immobiliser les doigts")))
+    SOFCOT, saisie=unique("+Surélever le membre", "Mouiller le plâtre", "Glisser un objet dessous", "Garder le membre pendant")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("plat-s-urg1", "365-07", "prises-en-charge", "Après ouverture", "single", 5,
@@ -213,11 +213,11 @@ C(Carte("plat-d-dl1", "365-02", "complications", "Douleur sous plâtre", "single
     SOFCOT, saisie=unique("+Complication jusqu’à preuve du contraire", "Douleur banale de consolidation", "Effet normal du plâtre neuf", "Anxiété à rassurer par téléphone")))
 C(Carte("plat-d-dl2", "365-02", "complications", "Escarre sous plâtre", "single", 5,
     "Douleur localisée sous plâtre en regard d’une malléole : cause ?",
-    ["Compression d’une saillie osseuse"],
+    ["Compression d’une saillie"],
     ["Escarre", "Fenêtre"],
     "Cause",
     "Douleur localisée en regard d’une saillie osseuse : escarre débutante ; fenêtre ou réfection du plâtre.",
-    SOFCOT, saisie=unique("+Compression d’une saillie osseuse", "Syndrome des loges diffus", "Thrombose veineuse distale", "Algodystrophie tardive")))
+    SOFCOT, saisie=unique("+Compression d’une saillie", "Syndrome des loges diffus", "Thrombose veineuse distale", "Algodystrophie tardive")))
 C(Carte("plat-d-cons1", "365-05", "prises-en-charge", "Conseils au porteur de plâtre", "multi", 4,
     "Plâtre : consignes au patient ?",
     ["Surélever, mobiliser les orteils, ne pas mouiller, consulter si douleur"],
@@ -307,11 +307,11 @@ C(Carte("plat-p-urg1", "365-07", "prises-en-charge", "Syndrome des loges sous pl
     SOFCOT, saisie=ordre("Fendre le plâtre et le matelassage", "Réexaminer après quelques minutes", "Mesure des pressions des loges", "Aponévrotomie si confirmé")))
 C(Carte("plat-p-urg2", "365-07", "medicaments", "Thromboprophylaxie sous plâtre", "unique", 3,
     "Immobilisation plâtrée du membre inférieur : prévention à discuter ?",
-    ["Anticoagulation préventive"],
+    ["Anticoagulation"],
     ["Immobilisation", "Veines"],
     "Prévention",
     "Une immobilisation du membre inférieur expose à la thrombose veineuse : anticoagulation préventive selon le risque (HBPM), mobilisation des orteils.",
-    SFAR, saisie=unique("+Anticoagulation préventive", "Aspirine à forte dose", "Antibioprophylaxie", "Corticothérapie courte")))
+    SFAR, saisie=unique("+Anticoagulation", "Aspirine à forte dose", "Antibioprophylaxie", "Corticothérapie courte")))
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("plat-w2-isc1", "365-08", "prises-en-charge", "Ischémie sous plâtre", "order", 2,

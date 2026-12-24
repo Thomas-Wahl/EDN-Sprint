@@ -1146,7 +1146,7 @@ C(Carte("v71-344-38", "344-04", "maladies", "Foie, sang et plaquettes", "unique"
     ["Schizocytes", "Naissance à organiser"],
     "Syndrome",
     "La naissance est le seul traitement étiologique.",
-    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+HELLP syndrome", "Stéatose gravidique aiguë", "Cholestase gravidique", "Hépatite E")))
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+HELLP syndrome", "Stéatose gravidique aiguë", "Cholestase gravidique", "Syndrome de Budd-Chiari")))
 C(Carte("v71-344-39", "344-04", "complications", "Trop de remplissage", "unique", 3,
     "HTA gravidique sévère, 2 litres de perfusion, SpO2 à 88 % : quelle complication ?",
     ["Œdème aigu du poumon"],

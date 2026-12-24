@@ -71,7 +71,7 @@ C(Carte("ivc-echodoppler", "227-09", "imagerie", "Diagnostic de l’IVC", "singl
     ["Reflux", "Cartographie"],
     "Examen",
     "Le diagnostic est clinique (examen debout), complété par l’écho-Doppler veineux des membres inférieurs, examen de référence : cartographie des reflux superficiels et profonds (reflux pathologique > 0,5 s en superficiel, > 1 s en fémoro-poplité), séquelles de thrombose, perforantes. Mesure de l’IPS systématique pour éliminer une artériopathie associée. Phlébographie et angioscanner seulement en préthérapeutique (obstruction iliaque).",
-    CEMV, saisie=unique("+Écho-Doppler veineux", "Phlébographie", "Angioscanner", "Pléthysmographie", "D-dimères")))
+    CEMV, saisie=unique("+Écho-Doppler veineux", "Phlébographie veineuse", "Angioscanner", "Pléthysmographie", "D-dimères")))
 C(Carte("ivc-traitement", "227-10", "prises-en-charge", "Traitement de l’IVC", "multi", 2,
     "Prise en charge de l’insuffisance veineuse chronique ?",
     ["Compression, hygiène de vie, traitement des varices"],
@@ -116,7 +116,7 @@ C(Carte("ivc-w-dg", "227-09", "imagerie", "Méthodes diagnostiques de l’IVC", 
     ["Reflux", "Cartographie", "Perforantes"],
     "Examen de référence",
     "Écho-Doppler veineux : reflux superficiel ou profond, cartographie des varices, séquelles de thrombose, obstruction. Mesurer l’IPS si ulcère ou compression envisagée (élimine une AOMI).",
-    CEMV, saisie=unique("+Écho-Doppler veineux", "Phlébographie", "Angioscanner", "Pléthysmographie")))
+    CEMV, saisie=unique("+Écho-Doppler veineux", "Phlébographie veineuse", "Angioscanner", "Pléthysmographie")))
 C(Carte("ivc-w-fdr", "227-05", "etiologies", "Facteurs favorisant l’IVC", "single", 6,
     "IVC : facteur de risque principal ?",
     ["Hérédité"],

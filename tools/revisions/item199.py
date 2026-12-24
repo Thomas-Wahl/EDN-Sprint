@@ -368,7 +368,7 @@ C(Carte("sdrc-m-for2", "199-05", "maladies", "Ostéoporose transitoire de grosse
     ["Algodystrophie", "IRM"],
     "Diagnostic",
     "L’ostéoporose transitoire de hanche est une forme de SDRC de la femme enceinte au 3e trimestre ; risque de fracture du col.",
-    COFER, saisie=unique("+Ostéoporose transitoire de hanche", "Arthrite septique", "Coxarthrose", "Ostéonécrose drépanocytaire")))
+    COFER, saisie=unique("+Ostéoporose transitoire de hanche", "Coxite infectieuse de hanche", "Coxarthrose", "Ostéonécrose drépanocytaire")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("sdrc-i-epi1", "199-02", "mecanismes", "SDRC : physiopathologie", "multiple", 4,
@@ -414,11 +414,11 @@ C(Carte("sdrc-b3-calc1", "199-07", "medicaments", "SDRC : calcitonine", "unique"
 # --- couverture 2026-12 (vague 50) ---
 C(Carte("sdrc-r3-dg1", "199-04", "imagerie", "SDRC typique : examens", "unique", 2,
     "SDRC de tableau typique : examen complémentaire indispensable au diagnostic ?",
-    ["Aucun (diagnostic clinique)"],
+    ["Aucun, la clinique suffit"],
     ["Douleur", "Membre"],
     "Diagnostic",
     "Le diagnostic de SDRC est clinique (critères de Budapest : douleur continue disproportionnée à l’événement initial, symptômes dans au moins 3 des 4 catégories, signes dans au moins 2, absence d’autre diagnostic expliquant mieux le tableau) ; l’imagerie n’est pas indispensable si le tableau est typique ; la biologie est normale (CRP normale).",
-    COFER, saisie=unique("+Aucun (diagnostic clinique)", "Scintigraphie osseuse systématique", "IRM du membre atteint", "Électromyogramme")))
+    COFER, saisie=unique("+Aucun, la clinique suffit", "Scintigraphie osseuse systématique", "IRM du membre atteint", "Électromyogramme")))
 C(Carte("sdrc-r3-fav1", "199-03", "etiologies", "SDRC : facteurs favorisants", "truefalse", 2,
     "SDRC : immobilisation, vitamine C et causes neurologiques, vrai ou faux ?",
     ["Vrai/Faux"],
@@ -473,7 +473,7 @@ C(Carte("sdrc-ov4-avc1", "199-03", "maladies", "SDRC du membre parétique après
     "Après un AVC, le membre supérieur parétique peut développer un SDRC de type 1 (syndrome épaule-main) : épaule douloureuse et enraidie, main œdématiée, chaude puis froide, troubles vasomoteurs. Éliminer une thrombose veineuse et une subluxation de l’épaule ; prévention par le positionnement du bras et une mobilisation douce précoce.",
     SFETD, saisie=unique("+SDRC de type 1", "Capsulite rétractile", "Subluxation gléno-humérale", "Thrombose veineuse profonde")))
 C(Carte("sdrc-ov4-froid1", "199-05", "maladies", "SDRC : forme froide tardive", "unique", 5,
-    "SDRC {6-12} mois après fracture de cheville, pied froid, cyanosé : présentation ?",
+    "SDRC {6-12} mois après fracture de cheville, pied glacé, cyanosé : présentation ?",
     ["Forme froide"],
     ["Phase dystrophique", "Évolution tardive"],
     "Troubles trophiques",

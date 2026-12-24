@@ -140,13 +140,13 @@ C(Carte("smit-e-gant1", "145-12", "prises-en-charge", "Précautions standard : g
     "Indication",
     "Précautions standard : hygiène des mains, gants si contact avec liquides biologiques ou peau lésée, masque et lunettes si risque de projection ; elles agissent sur la chaîne de transmission.",
     HCSP, saisie=unique("+Contact avec liquides biologiques", "Contact avec peau saine", "Prise de tension", "Distribution des repas")))
-C(Carte("smit-e-pep1", "145-12", "prises-en-charge", "Vaccination post-exposition", "single", 5,
+C(Carte("smit-e-pep1", "145-12", "prises-en-charge", "Injection de ROR", "single", 5,
     "Prévention après contact avec un cas de rougeole chez un non-vacciné : mesure ?",
-    ["Vaccination post-exposition"],
+    ["Injection de ROR"],
     ["72 heures", "Contage", "ROR"],
     "Mesure",
     "Mesures de prévention : sur la source (isolement, traitement), la transmission (hygiène, précautions complémentaires) et l’hôte (vaccination, y compris post-exposition, prophylaxie antibiotique).",
-    HCSP, saisie=unique("+Vaccination post-exposition", "Antibioprophylaxie", "Corticothérapie", "Surveillance clinique")))
+    HCSP, saisie=unique("+Injection de ROR", "Antibioprophylaxie", "Corticothérapie", "Surveillance clinique")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("smit-n-r01", "145-01", "seuils", "Nombre de reproduction de base", "single", 5,
@@ -158,11 +158,11 @@ C(Carte("smit-n-r01", "145-01", "seuils", "Nombre de reproduction de base", "sin
     SPF, saisie=unique("+Extension", "Régression de l’épidémie", "Stabilité endémique", "Immunité de groupe acquise")))
 C(Carte("smit-n-def1", "145-01", "maladies", "Maladie transmissible", "single", 4,
     "Maladie infectieuse transmissible : définition ?",
-    ["Agent transmis d’un hôte"],
+    ["Passage d’un agent entre hôtes"],
     ["Contagion", "Réservoir"],
     "Définition",
     "Maladie infectieuse transmissible : due à un agent infectieux transmis d’un hôte (humain, animal) ou d’un réservoir environnemental à un autre hôte.",
-    SPF, saisie=unique("+Agent transmis d’un hôte", "Maladie due à une prédisposition génétique héréditaire", "Infection par la flore commensale du patient", "Intoxication par une toxine alimentaire préformée")))
+    SPF, saisie=unique("+Passage d’un agent entre hôtes", "Maladie due à une prédisposition génétique héréditaire", "Infection par la flore commensale du patient", "Intoxication par une toxine alimentaire préformée")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("smit-r-tr1", "145-08", "mecanismes", "Modes de transmission", "match", 4,

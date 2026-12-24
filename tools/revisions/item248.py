@@ -241,7 +241,7 @@ C(Carte("pnut-a-fre2", "248-08", "prises-en-charge", "Leviers du changement", "u
     ["Motivation", "Ambivalence"],
     "Leviers",
     "L’entretien motivationnel explore l’ambivalence et renforce la motivation ; il s’associe à des objectifs progressifs et réalistes.",
-    SPF, saisie=unique("+Entretien motivationnel", "Injonction autoritaire", "Régime strict imposé", "Menace de complications")))
+    SPF, saisie=unique("+Entretien motivationnel", "Entretien directif", "Régime strict imposé", "Menace de complications")))
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("pnut-c-ap1", "248-11", "prises-en-charge", "Activité physique selon l’âge", "match", 3,

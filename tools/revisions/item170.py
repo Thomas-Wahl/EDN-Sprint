@@ -314,11 +314,11 @@ C(Carte("palu-w-chimio-vf", "170-12", "medicaments", "Chimioprophylaxie", "truef
                           "V Le choix dépend de la zone visitée | Le choix est identique pour chaque zone")))
 C(Carte("palu-w-evoquer-delai", "170-02", "maladies", "Circonstances de recherche", "single", 6,
     "Fièvre 2 mois après un retour de Côte d’Ivoire : paludisme à falciparum possible ?",
-    ["Oui, le plus souvent dans les 2 mois"],
+    ["Oui, délai encore compatible"],
     ["Incubation", "Délai", "Retour"],
     "Fenêtre de survenue",
     "Le paludisme à falciparum survient le plus souvent dans les 2 mois suivant le retour (rarement jusqu’à 6 mois) ; vivax et ovale peuvent survenir des années après. Toute fièvre au retour de zone d’endémie impose une recherche.",
-    SPILF, saisie=unique("+Oui, le plus souvent dans les 2 mois", "Non, l’incubation dépasse 1 an", "Non, il survient dans les 24 h", "Oui, jusqu’à 10 ans après")))
+    SPILF, saisie=unique("+Oui, délai encore compatible", "Non, l’incubation dépasse 1 an", "Non, il survient dans les 24 h", "Oui, jusqu’à 10 ans après")))
 C(Carte("palu-w-evoquer-bio", "170-02", "biologie", "Circonstances de recherche", "single", 6,
     "Voyageur fébrile : anomalie biologique la plus évocatrice de paludisme ?",
     ["Thrombopénie"],

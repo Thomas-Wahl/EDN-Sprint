@@ -86,7 +86,7 @@ C(Carte("boit-v-perthes", "054-05", "maladies", "Arbre diagnostique de la boiter
     ["Ostéochondrite", "Tête fémorale", "Nécrose"],
     "Selon l’âge",
     "Orientation selon l’âge et la fièvre : avant 3 ans (fracture, IOA, maltraitance), 3-8 ans (synovite aiguë transitoire, ostéochondrite primitive de hanche : Legg-Perthes-Calvé), après 10 ans (épiphysiolyse fémorale supérieure). Toute fièvre fait évoquer une IOA.",
-    PED, saisie=unique("+Maladie de Legg-Perthes-Calvé", "Synovite aiguë transitoire", "Arthrite septique", "Épiphysiolyse fémorale supérieure")))
+    PED, saisie=unique("+Maladie de Legg-Perthes-Calvé", "Synovite aiguë transitoire", "Arthrite septique", "Maladie de Scheuermann")))
 C(Carte("boit-v-septic", "054-06", "signes", "Arguments pour une IOA de l’enfant", "truefalse", 6,
     "Arthrite septique de hanche de l’enfant : vrai ou faux ?",
     ["Fièvre, refus d’appui, CRP, épanchement"],

@@ -96,7 +96,7 @@ C(Carte("dfac-rosacee-forme", "111-12", "signes", "Reconnaître une rosacée", "
     ["Nez", "Homme"],
     "Complication tardive",
     "Le rhinophyma est une hypertrophie fibreuse et glandulaire du nez, d’aspect bosselé, rouge, aux orifices folliculaires dilatés, qui complique une rosacée ancienne, presque exclusivement chez l’homme. Il n’est pas lié à l’alcoolisme, contrairement à une idée reçue (l’alcool est un simple facteur déclenchant des flushs). Traitement : laser, chirurgie. Les autres présentations à reconnaître : érythrocouperose centrofaciale, rosacée papulopustuleuse.",
-    CEDEF, saisie=unique("+Rhinophyma compliquant une rosacée", "Carcinome basocellulaire nodulaire", "Lupus tuberculeux", "Acné conglobata")))
+    CEDEF, saisie=unique("+Rhinophyma", "Carcinome basocellulaire nodulaire", "Lupus tuberculeux", "Acné conglobata")))
 C(Carte("dfac-ds-physio", "111-13", "mecanismes", "Physiopathologie de la dermatite séborrhéique", "single", 2,
     "Quel micro-organisme intervient dans la dermatite séborrhéique ?",
     ["Malassezia"],
@@ -188,11 +188,11 @@ C(Carte("dfac-s-ds1", "111-14", "maladies", "Dermatite séborrhéique et Parkins
     CEDEF, saisie=unique("+Maladie de Parkinson", "Sclérose en plaques rémittente", "Myasthénie auto-immune", "Épilepsie")))
 C(Carte("dfac-s-ds2", "111-14", "signes", "Topographie", "single", 5,
     "Dermatite séborrhéique : localisation typique du cuir chevelu ?",
-    ["Lisière du cuir chevelu"],
+    ["Lisière frontale"],
     ["Front", "Squames", "Racine"],
     "Topographie",
     "Topographie de la dermatite séborrhéique : sillons nasogéniens, sourcils, glabelle, lisière du cuir chevelu, conduits auditifs, région présternale.",
-    CEDEF, saisie=unique("+Lisière du cuir chevelu", "Paumes", "Plis inguinaux", "Ongles")))
+    CEDEF, saisie=unique("+Lisière frontale", "Paumes", "Plis inguinaux", "Ongles")))
 C(Carte("dfac-s-ds3", "111-14", "maladies", "Diagnostic", "truefalse", 5,
     "Dermatite séborrhéique : vrai ou faux ?",
     ["Clinique, squames grasses, VIH si sévère"],
@@ -546,7 +546,7 @@ C(Carte("dfac-e3-dd1", "111-16", "maladies", "Dermatoses faciales", "match", 2,
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("dfac-f3-ds1", "111-14", "maladies", "Dermatite séborrhéique du nourrisson", "unique", 2,
-    "Nourrisson : croûtes jaunâtres grasses du cuir chevelu ?",
+    "Nourrisson : squames jaunâtres et grasses du cuir chevelu, quel nom ?",
     ["Croûtes de lait"],
     ["Nourrisson", "Cuir chevelu"],
     "Diagnostic",

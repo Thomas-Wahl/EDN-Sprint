@@ -423,7 +423,7 @@ C(Carte("marc-d3-claud1", "109-05", "signes", "Claudication neurogène", "multip
     "Une claudication intermittente impose de distinguer l’origine artérielle (crampe du mollet, calmée à l’arrêt debout, pouls abolis) de l’origine neurogène (canal lombaire étroit : paresthésies des deux membres, douleurs radiculaires, soulagées par la position assise ou la flexion du tronc, aggravées par l’extension) ; l’examen de la hanche ; boiterie par inégalité de longueur.",
     CEN, saisie=multiple("+Paresthésies des membres inférieurs", "+Soulagée par la flexion du tronc", "+Soulagée assis", "Calmée à l’arrêt en restant debout", "Pouls distaux abolis")))
 C(Carte("marc-d3-tap1", "109-13", "biologie", "HPN : test de soustraction", "unique", 2,
-    "Hydrocéphalie à pression normale : principe du test de soustraction ?",
+    "Hydrocéphalie à pression normale : en quoi consiste le test au LCS ?",
     ["Soustraction de LCS puis réévaluation de la marche"],
     ["LCS", "Hydrocéphalie"],
     "Principe",

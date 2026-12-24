@@ -247,11 +247,11 @@ C(Carte("dysph-o-2i1", "273-05", "imagerie", "Dysphagie : examens de deuxième i
     CDU, saisie=appariement(("Manométrie haute résolution", "Défaut de relaxation du sphincter"), ("Transit œsogastroduodénal", "Morphologie de l’achalasie"), ("Scanner thoracique", "Compression extrinsèque"), ("Écho-endoscopie", "Extension pariétale"))))
 C(Carte("dysph-o-2i2", "273-05", "maladies", "Pseudo-achalasie", "unique", 4,
     "Achalasie d’apparition rapide après 60 ans avec amaigrissement : craindre ?",
-    ["Pseudo-achalasie tumorale"],
+    ["Tumeur du cardia"],
     ["Cardia", "Scanner"],
     "Piège",
     "Un tableau d’achalasie récent chez un sujet âgé avec amaigrissement rapide doit faire craindre une pseudo-achalasie (cancer du cardia, compression) : scanner thoracique et écho-endoscopie.",
-    CDU, saisie=unique("+Pseudo-achalasie tumorale", "Œsophagite à éosinophiles", "Spasme diffus", "Reflux gastro-œsophagien")))
+    CDU, saisie=unique("+Tumeur du cardia", "Œsophagite à éosinophiles", "Spasme diffus", "Reflux gastro-œsophagien")))
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("dysph-c-eti1", "273-06", "etiologies", "Causes de dysphagie", "match", 3,
@@ -324,7 +324,7 @@ C(Carte("dysph-b3-endo1", "273-04", "imagerie", "Dysphagie : endoscopie normale"
     ["Œsophage", "Motricité"],
     "Suite",
     "Dysphagie œsophagienne : endoscopie avec biopsies en premier temps (elle recherche un cancer, une sténose peptique, une œsophagite à éosinophiles) ; une endoscopie normale oriente vers un trouble moteur : manométrie œsophagienne haute résolution. En cas de dysphagie haute : examen ORL et vidéofluoroscopie.",
-    CDU, saisie=unique("+Manométrie œsophagienne", "Coloscopie", "Scintigraphie thyroïdienne", "pH-métrie de 24 heures")))
+    CDU, saisie=unique("+Manométrie œsophagienne", "Coloscopie", "Scintigraphie thyroïdienne", "pH-métrie œsophagienne")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("dysph-g3-tog1", "273-04", "imagerie", "Dysphagie : TOGD", "unique", 3,
@@ -671,11 +671,11 @@ C(Carte("v71-273-29", "273-02", "etiologies", "Solides d’abord", "unique", 5,
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Une sténose œsophagienne", "Une achalasie", "Une atteinte bulbaire", "Un reflux simple")))
 C(Carte("v71-273-30", "273-02", "etiologies", "Avaler de travers", "unique", 5,
     "Sclérose latérale amyotrophique : quel type de dysphagie provoque-t-elle ?",
-    ["Une dysphagie oropharyngée"],
+    ["Oropharyngée"],
     ["Toux au repas", "Atteinte bulbaire"],
     "Type",
     "Un AVC du tronc donne la même gêne.",
-    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Une dysphagie oropharyngée", "Œsophagienne mécanique", "Œsophagienne motrice", "Œsophagienne inflammatoire")))
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Oropharyngée", "Œsophagienne mécanique", "Œsophagienne motrice", "Œsophagienne inflammatoire")))
 C(Carte("v71-273-31", "273-04", "imagerie", "Voir ne suffit pas", "unique", 6,
     "Sténose de l’œsophage vue au transit baryté : quel examen reste indispensable ?",
     ["L’endoscopie avec biopsies"],

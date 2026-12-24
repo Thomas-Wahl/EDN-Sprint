@@ -291,7 +291,7 @@ C(Carte("alg-w-spasm", "135-12", "medicaments", "Antispasmodiques", "single", 6,
     ["Atropinique", "Rétention", "Œil"],
     "Contre-indication",
     "Antispasmodiques : musculotropes (phloroglucinol, sans effet atropinique, utilisable largement) ou anticholinergiques (tiémonium, scopolamine) contre-indiqués en cas de glaucome à angle fermé et d’obstacle urétroprostatique.",
-    ANSM, saisie=unique("+Antispasmodique anticholinergique", "Phloroglucinol", "Paracétamol", "Trimébutine en solution buvable chez l’adulte")))
+    ANSM, saisie=unique("+Antispasmodique anticholinergique", "Phloroglucinol", "Paracétamol", "Antispasmodique musculotrope")))
 C(Carte("alg-w-eval", "135-02", "scores", "Évaluation d’un antalgique", "single", 6,
     "Échelle d’évaluation de la douleur de l’adulte communicant ?",
     ["Échelle numérique"],
@@ -564,7 +564,7 @@ C(Carte("alg-t-alr2", "135-14", "medicaments", "Bloc iliofascial", "single", 4,
     ["Épargne morphinique", "Urgences"],
     "Anesthésie locorégionale",
     "Bloc iliofascial dès les urgences : analgésie efficace avec épargne morphinique, moins de confusion chez le sujet âgé.",
-    SFAR, saisie=unique("+Bloc iliofascial", "Morphine IV", "AINS forte dose", "Rachianesthésie")))
+    SFAR, saisie=unique("+Bloc iliofascial", "Morphine IV", "AINS forte dose", "Bloc interscalénique")))
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("alg-o-ad1", "135-09", "medicaments", "Amitriptyline antalgique", "multiple", 4,
@@ -840,25 +840,25 @@ C(Carte("alg-r3-dn4e1", "135-04", "signes", "DN4 : items d’examen", "multiple"
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("alg-t3-sdc1", "135-01", "sante-publique", "Douleur chronique : recours", "unique", 2,
     "Douleur chronique rebelle : structure spécialisée de recours ?",
-    ["Structure douleur chronique"],
+    ["Centre pluridisciplinaire labellisé (SDC)"],
     ["Douleur", "Recours"],
     "Structure",
     "Droit à être soulagé de sa douleur (code de la santé publique) : obligation de moyens ; CLUD dans les établissements ; la traçabilité de l’évaluation est un indicateur de qualité ; structures douleur chronique (consultations et centres labellisés, 2016) pour les douleurs rebelles.",
-    SFETD, saisie=unique("+Structure douleur chronique", "CLUD de l’établissement", "Service d’urgence", "Centre antipoison et de toxicovigilance")))
+    SFETD, saisie=unique("+Centre pluridisciplinaire labellisé (SDC)", "Structure d’hospitalisation à domicile", "Service d’urgence", "Centre antipoison et de toxicovigilance")))
 C(Carte("alg-t3-cod1", "135-06", "medicaments", "Codéine : contre-indication", "unique", 2,
     "Codéine : contre-indication chez l’enfant ?",
     ["Après amygdalectomie avant 18 ans"],
     ["Enfant", "Opioïde"],
     "Contre-indication",
     "Antalgiques de palier 2 : codéine (contre-indiquée avant 12 ans et après amygdalectomie ou adénoïdectomie avant 18 ans, métaboliseurs ultrarapides), tramadol (opioïde faible avec une action inhibitrice de la recapture de la sérotonine et de la noradrénaline : syndrome sérotoninergique, convulsions, hypoglycémie) ; effets indésirables opioïdes ; ANSM 2020 (tramadol : prescription limitée).",
-    ANSM, saisie=unique("+Après amygdalectomie avant 18 ans", "Enfant de plus de 12 ans avec otite", "Fièvre isolée", "Asthme léger")))
+    ANSM, saisie=unique("+Après amygdalectomie avant 18 ans", "Amygdalite sans opération", "Fièvre isolée", "Asthme léger")))
 C(Carte("alg-t3-nal1", "135-07", "complications", "Naloxone : risque après réveil", "unique", 2,
     "Surdosage morphinique traité par naloxone : risque après la reprise respiratoire ?",
-    ["Récidive de la dépression respiratoire"],
+    ["Nouvelle bradypnée"],
     ["Morphine", "Antidote"],
     "Risque",
     "Palier 3 : la somnolence apparaît en début de traitement et précède la dépression respiratoire ; surdosage : naloxone IV titrée par petits bolus jusqu’à la reprise d’une fréquence respiratoire correcte, puis relais en perfusion et surveillance, car sa durée d’action courte expose à une récidive de la dépression respiratoire.",
-    ANSM, saisie=unique("+Récidive de la dépression respiratoire", "Hypertension artérielle maligne retardée", "Allergie croisée", "Syndrome sérotoninergique")))
+    ANSM, saisie=unique("+Nouvelle bradypnée", "Hypertension artérielle maligne retardée", "Allergie croisée", "Syndrome sérotoninergique")))
 C(Carte("alg-t3-lido1", "135-08", "medicaments", "Multimodale : adjuvant IV", "unique", 2,
     "Analgésie multimodale postopératoire : adjuvant intraveineux possible ?",
     ["Lidocaïne IV"],

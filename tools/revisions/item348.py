@@ -612,11 +612,11 @@ C(Carte("ira-d-dia2", "348-19", "prises-en-charge", "Convection", "single", 5,
     KDIGO, saisie=unique("+Convection", "Diffusion", "Chélation", "Échange d’ions")))
 C(Carte("ira-d-dia3", "348-19", "prises-en-charge", "Dialyse péritonéale", "single", 5,
     "Dialyse péritonéale : membrane utilisée ?",
-    ["Péritoine"],
+    ["Séreuse abdominale"],
     ["Cathéter", "Dialysat"],
     "Membrane",
     "Le péritoine sert de membrane d’échange entre le sang des capillaires et le dialysat intrapéritonéal.",
-    KDIGO, saisie=unique("+Péritoine", "Capillaire glomérulaire", "Membrane synthétique de polysulfone", "Muqueuse intestinale")))
+    KDIGO, saisie=unique("+Séreuse abdominale", "Capillaire glomérulaire", "Membrane synthétique de polysulfone", "Muqueuse intestinale")))
 C(Carte("ira-d-urg1", "348-20", "prises-en-charge", "Dialyse en urgence", "multi", 4,
     "IRA : indications de dialyse en urgence ?",
     ["Hyperkaliémie, OAP, acidose, complication urémique"],
@@ -637,7 +637,7 @@ C(Carte("ira-d-card1", "348-18", "prises-en-charge", "Syndrome cardiorénal", "s
     ["Débit", "Diurétiques"],
     "Piège",
     "IRA fonctionnelle liée à une insuffisance cardiaque (syndrome cardiorénal) : optimisation hémodynamique, diurétiques, traitement de la cause et l’amélioration du débit ; un remplissage aggrave la congestion.",
-    KDIGO, saisie=unique("+Non, aggrave la congestion", "Oui, 1 litre en 30 minutes", "Non, sauf si la créatinine double", "Oui, cristalloïdes jusqu’à diurèse")))
+    KDIGO, saisie=unique("+Non, aggrave la congestion", "Oui, 1 litre en 30 minutes", "Non, sauf si la créatinine double", "Oui, sans risque de congestion")))
 C(Carte("ira-d-card2", "348-18", "prises-en-charge", "Traitement cardiorénal", "single", 5,
     "Syndrome cardiorénal congestif : traitement ?",
     ["Diurétiques et amélioration du débit"],
@@ -696,13 +696,13 @@ C(Carte("ira-b-vas1", "348-11", "etiologies", "Emboles de cholestérol", "single
     "Diagnostic",
     "Causes vasculaires d’IRA : emboles de cholestérol (après geste endovasculaire ou sous un anticoagulant : orteils pourpres, livedo, éosinophilie), microangiopathie thrombotique (SHU), thrombose ou dissection des artères rénales, sclérodermie.",
     CUEN, saisie=unique("+Emboles de cholestérol", "Néphropathie aux produits de contraste", "Glomérulonéphrite post-infectieuse", "Nécrose tubulaire aiguë")))
-C(Carte("ira-b-vas2", "348-11", "etiologies", "Microangiopathie thrombotique", "single", 5,
+C(Carte("ira-b-vas2", "348-11", "etiologies", "SHU (microangiopathie)", "single", 5,
     "IRA avec anémie hémolytique à schizocytes et thrombopénie : cause ?",
-    ["Microangiopathie thrombotique"],
+    ["SHU (microangiopathie)"],
     ["SHU", "Schizocytes"],
     "Cause",
     "La triade IRA, anémie hémolytique mécanique (schizocytes) et thrombopénie définit la microangiopathie thrombotique (SHU).",
-    SHU, saisie=unique("+Microangiopathie thrombotique", "CIVD", "PTI", "Myélome")))
+    SHU, saisie=unique("+SHU (microangiopathie)", "CIVD", "PTI", "Myélome")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("ira-m-fct1", "348-17", "prises-en-charge", "IRA fonctionnelle par déshydratation", "multiple", 4,
@@ -1045,7 +1045,7 @@ C(Carte("ira-ov3-lev1", "348-16", "complications", "Syndrome de levée d’obsta
     ["Polyurie après drainage", "Pertes hydroélectrolytiques"],
     "Défaut de concentration tubulaire",
     "Syndrome de levée d’obstacle : polyurie parfois massive après drainage d’un obstacle (sonde, néphrostomie, sonde JJ), par défaut transitoire de concentration tubulaire et élimination de la surcharge ; risque de déshydratation, hyponatrémie, hypokaliémie → compenser une partie des pertes, surveiller poids, diurèse et ionogramme rapprochés.",
-    CUEN, saisie=unique("+Syndrome de levée d’obstacle", "Diabète insipide central", "Potomanie", "Polyurie osmotique")))
+    CUEN, saisie=unique("+Syndrome de levée d’obstacle", "Syndrome polyuro-polydipsique d’origine centrale", "Potomanie", "Polyurie osmotique")))
 C(Carte("ira-ov3-sal1", "348-17", "prises-en-charge", "IRA fonctionnelle : remplissage salé", "unique", 7,
     "Vomissements, pli cutané, créatinine {160-260} µmol/L : soluté ?",
     ["Sérum salé isotonique"],
@@ -1635,7 +1635,7 @@ C(Carte("v71-348-25", "348-21", "maladies", "Trois mois d’anomalie", "unique",
     ["DFG sous 60 ou albuminurie", "Suivi annuel"],
     "Maladie",
     "Une agression aiguë, même guérie, en augmente le risque.",
-    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Maladie rénale chronique", "Glomérulonéphrite rapidement progressive", "Nécrose tubulaire aiguë", "Colique néphrétique")))
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Maladie rénale chronique", "Glomérulonéphrite rapidement progressive", "Maladie de Berger", "Colique néphrétique")))
 C(Carte("v71-348-26", "348-21", "medicaments", "Rein à ménager", "unique", 3,
     "Quels antalgiques réduisent la perfusion du glomérule ?",
     ["AINS"],

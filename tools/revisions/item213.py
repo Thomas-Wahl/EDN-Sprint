@@ -388,7 +388,7 @@ C(Carte("an-w-types-hemol", "213-09", "maladies", "Types d’anémie", "single",
     ["Anticorps", "Chaud", "Sphérocytes"],
     "Immunologique",
     "Anémie hémolytique auto-immune à anticorps chauds (IgG) : idiopathique, lupus, hémopathie lymphoïde, médicaments ; corticothérapie en première ligne. Les agglutinines froides (IgM, complément) évoquent mycoplasme ou lymphome.",
-    HEMATO, saisie=unique("+Anémie hémolytique auto-immune", "Carence martiale", "Sphérocytose héréditaire", "Déficit en G6PD après prise de fèves")))
+    HEMATO, saisie=unique("+Anémie hémolytique auto-immune", "Carence martiale", "Sphérocytose héréditaire", "Anémie de Biermer")))
 C(Carte("an-w-types-ira", "213-09", "maladies", "Types d’anémie", "single", 5,
     "Insuffisance rénale chronique stade 4, anémie normocytaire arégénérative : mécanisme principal ?",
     ["Défaut d’érythropoïétine"],
@@ -589,11 +589,11 @@ C(Carte("an-u-urg2", "213-08", "biologie", "Hémolyse aiguë", "multi", 5,
     HEMATO, saisie=multiple("+Bilirubine libre élevée", "+Haptoglobine effondrée", "LDH effondrées", "+Réticulocytes élevés", "Ferritine effondrée", "VGM bas")))
 C(Carte("an-u-urg3", "213-08", "prises-en-charge", "Réaction transfusionnelle", "single", 5,
     "Fièvre, frissons et douleurs lombaires pendant une transfusion : premier geste ?",
-    ["Arrêt immédiat de la transfusion"],
+    ["Clamper la poche, garder la voie"],
     ["Incompatibilité", "Hémolyse", "Poche"],
     "Urgence transfusionnelle",
     "Devant une suspicion d’accident hémolytique transfusionnel, on arrête immédiatement la transfusion, on garde la poche, on surveille l’hémodynamique et la diurèse et on déclare l’événement (hémovigilance).",
-    HEMATO, saisie=unique("+Arrêt immédiat de la transfusion", "Ralentir le débit de moitié et surveiller", "Paracétamol puis poursuite", "Ajouter une seconde poche")))
+    HEMATO, saisie=unique("+Clamper la poche, garder la voie", "Ralentir le débit de moitié et surveiller", "Paracétamol puis poursuite", "Ajouter une seconde poche")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("an-s-prem1", "213-02", "etiologies", "Carence martiale", "single", 5,
@@ -714,7 +714,7 @@ C(Carte("an-z2-sch1", "213-08", "biologie", "Schizocytes et anémie hémolytique
     ["Hémolyse", "Plaquettes"],
     "Urgence",
     "Anémie hémolytique avec schizocytes et thrombopénie : penser à la microangiopathie thrombotique (PTT, SHU), urgence diagnostique et thérapeutique (dosage ADAMTS13, échanges plasmatiques).",
-    HEMATO, saisie=unique("+Microangiopathie thrombotique", "Sphérocytose héréditaire", "Thalassémie mineure hétérozygote ancienne", "Carence en folates")))
+    HEMATO, saisie=unique("+Microangiopathie thrombotique", "Sphérocytose héréditaire", "Purpura thrombopénique immunologique", "Carence en folates")))
 C(Carte("an-z2-gro1", "213-04", "seuils", "Anémie de la femme enceinte", "unique", 2,
     "Seuil d’anémie au 2e trimestre de grossesse ?",
     ["10,5 g/dL"],
@@ -845,7 +845,7 @@ C(Carte("an-ov3-cmb1", "213-07", "biologie", "Hémolyse : test de Coombs", "uniq
     ["Auto-anticorps fixés", "Hémolyse immunologique"],
     "Anticorps anti-érythrocytaires",
     "Anémie régénérative avec haptoglobine effondrée (± LDH et bilirubine libre élevées) = hémolyse → test de Coombs direct : positif = hémolyse immunologique (auto-immune, allo-immune, médicamenteuse) ; négatif = causes corpusculaires (sphérocytose, G6PD, hémoglobinopathies) ou extracorpusculaires (microangiopathie, infection).",
-    HEMATO, saisie=unique("+Test de Coombs direct", "Myélogramme", "Endoscopies digestives", "Électrophorèse de l’hémoglobine")))
+    HEMATO, saisie=unique("+Test de Coombs direct", "Myélogramme", "Endoscopies digestives", "Test de falciformation")))
 C(Carte("an-ov3-fer1", "213-09", "maladies", "Carence martiale de l’adulte", "unique", 7,
     "Anémie, VGM {65-76} fL, ferritine {3-12} µg/L : diagnostic ?",
     ["Carence martiale"],

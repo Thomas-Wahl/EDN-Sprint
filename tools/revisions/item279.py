@@ -401,11 +401,11 @@ C(Carte("cir-w-elasto-seuil", "279-05", "seuils", "Élastométrie et fibrose", "
     BAVENO, saisie=curseur("Élasticité (kPa)", 10, 2, 30, 1, "kPa")))
 C(Carte("cir-w-comp-ascite", "279-08", "complications", "Infection du liquide d’ascite", "single", 5,
     "Cirrhotique avec ascite et fièvre : examen à faire en premier ?",
-    ["Ponction d’ascite exploratrice"],
+    ["Ponction exploratrice"],
     ["Polynucléaires", "Liquide", "Ensemencement"],
     "250 par mm³",
     "Toute ascite chez un cirrhotique fébrile, douloureux, encéphalopathe ou hospitalisé impose une ponction exploratrice : polynucléaires neutrophiles ≥ 250/mm³ = infection, ensemencement en flacons d’hémoculture.",
-    EASL, saisie=unique("+Ponction d’ascite exploratrice", "Scanner abdominal injecté en urgence", "Échographie hépatique avec doppler", "Antibiothérapie probabiliste sans prélèvement")))
+    EASL, saisie=unique("+Ponction exploratrice", "Dosage de l’alpha-fœtoprotéine", "Échographie hépatique avec doppler", "Antibiothérapie probabiliste sans prélèvement")))
 C(Carte("cir-w-comp-chc", "279-08", "complications", "Complications sévères de la cirrhose", "truefalse", 5,
     "Complications sévères de la cirrhose : vrai ou faux ?",
     ["Hémorragie, encéphalopathie, ascite infectée, CHC"],
@@ -467,18 +467,18 @@ C(Carte("cir-z-co1", "279-08", "complications", "Syndrome hépatorénal", "truef
                            "V Les diurétiques sont arrêtés | Les diurétiques sont augmentés")))
 C(Carte("cir-z-co2", "279-08", "complications", "Ascite et insuffisance rénale", "single", 5,
     "Cirrhotique avec ascite et insuffisance rénale aiguë, sans fièvre : geste à faire ?",
-    ["Ponction d’ascite exploratrice"],
+    ["Ponction exploratrice"],
     ["Infection", "Polynucléaires", "Liquide"],
     "Réflexe",
     "Toute ascite en cas de fièvre, d’encéphalopathie, d’hémorragie ou d’insuffisance rénale doit être ponctionnée : l’infection du liquide d’ascite (PNN > 250/mm³, même si la culture est négative) peut être pauci-symptomatique.",
-    EASL, saisie=unique("+Ponction d’ascite exploratrice", "Augmentation des diurétiques", "Scanner cérébral sans injection en urgence", "Coloscopie")))
+    EASL, saisie=unique("+Ponction exploratrice", "Augmentation des diurétiques", "Scanner cérébral sans injection en urgence", "Coloscopie")))
 C(Carte("cir-z-co3", "279-08", "complications", "Encéphalopathie", "single", 5,
     "Encéphalopathie hépatique : premier temps du traitement ?",
-    ["Traiter le facteur déclenchant"],
+    ["Corriger le facteur déclenchant"],
     ["Cause", "Infection", "Hémorragie"],
     "Traitement",
     "Le traitement de l’encéphalopathie hépatique repose sur la recherche et le traitement du facteur déclenchant (infection, hémorragie, constipation, sédatifs, troubles hydroélectrolytiques) et le lactulose.",
-    EASL, saisie=unique("+Traiter le facteur déclenchant", "Restreindre les protéines à zéro", "Benzodiazépine sédative", "Augmenter les diurétiques")))
+    EASL, saisie=unique("+Corriger le facteur déclenchant", "Restreindre les protéines à zéro", "Benzodiazépine sédative", "Augmenter les diurétiques")))
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("cir-u-asc1", "279-11", "prises-en-charge", "Traitement de l’ascite", "truefalse", 5,
@@ -1290,7 +1290,7 @@ C(Carte("v70-279-65", "279-10", "signes", "Cirrhose", "unique", 7,
     "Grade 1 de West Haven.",
     ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Trouble du tracé", "Écriture agrandie", "Cécité", "Mutisme")))
 C(Carte("v70-279-66", "279-12", "sante-publique", "Encéphalopathie hépatique", "unique", 7,
-    "Cirrhose : quel apport en protéines pour prévenir l’encéphalopathie ?",
+    "Cirrhose : combien de protéines pour prévenir l’encéphalopathie ?",
     ["Apport maintenu"],
     ["1,2 à 1,5 g/kg/j", "Dénutrition délétère"],
     "Biologie",
@@ -1691,7 +1691,7 @@ C(Carte("v71-279-53", "279-04", "signes", "Un doigt qui ne s’étend plus", "un
     ["Cordes palmaires", "Diabète aussi"],
     "Diagnostic",
     "Le tabac et le diabète y exposent également.",
-    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Maladie de Dupuytren", "Doigt à ressaut", "Rupture d’un extenseur", "Syndrome de Volkmann")))
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Maladie de Dupuytren", "Maladie de De Quervain", "Rupture d’un extenseur", "Syndrome de Volkmann")))
 C(Carte("v71-279-54", "279-04", "maladies", "Une étoile sur le décolleté", "unique", 2,
     "Hypogonadisme, ongles blancs et foie dur : quelle maladie ?",
     ["Cirrhose"],

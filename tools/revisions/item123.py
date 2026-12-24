@@ -421,7 +421,7 @@ C(Carte("v70-123-04", "123-12", "mecanismes", "Vieillissement", "unique", 7,
     ["Pression pulsée élargie", "Onde de pouls rapide"],
     "Mécanisme",
     "Diastolique normale ou basse.",
-    ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+Rigidité des grosses artères", "Sténose rénale", "Vasospasme", "Anémie")))
+    ("Collège national des enseignants de gériatrie · Référentiel, item 123 Vieillissement normal", "https://www.cneg-geriatrie.fr"), saisie=unique("+Rigidité des grosses artères", "Sténose d’une artère rénale", "Vasospasme", "Anémie")))
 C(Carte("v70-123-05", "123-14", "signes", "Fragilité", "unique", 7,
     "Fried : quelle perte de poids sur un an compte ?",
     ["≥ 4,5 kg"],

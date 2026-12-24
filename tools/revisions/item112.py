@@ -356,7 +356,7 @@ C(Carte("dbai-a3-ifd1", "112-04", "biologie", "Biopsie pour immunofluorescence d
     ["Bulle", "Auto-immun"],
     "Site",
     "Biopsies avant tout immunosuppresseur si possible : bulle récente entière pour l’histologie (formol) ; peau péribulleuse saine pour l’IFD, sans formol (congelée ou sérum physiologique pour un acheminement rapide) ; l’IFD sur peau lésée est mal interprétable ; une IFD positive confirme le caractère auto-immun.",
-    CEDEF, saisie=unique("+Peau périlésionnelle saine", "Bulle récente entière", "Érosion post-bulleuse fraîche du tronc", "Cicatrice ancienne")))
+    CEDEF, saisie=unique("+Peau périlésionnelle saine", "Peau de la bulle récente", "Érosion post-bulleuse fraîche du tronc", "Cicatrice ancienne")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("dbai-b3-pb1", "112-01", "maladies", "Pemphigoïde bulleuse : clinique", "unique", 2,
@@ -636,7 +636,7 @@ C(Carte("v71-112-13", "112-02", "imagerie", "Choisir la bonne lésion", "unique"
     ["Moins de 48 heures", "Formol"],
     "Lésion",
     "Une lésion ancienne est réépithélialisée et trompeuse.",
-    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Bulle récente", "Croûte ancienne", "Érosion surinfectée", "Cicatrice")))
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Bulle récente", "Bulle ancienne croûteuse", "Érosion surinfectée", "Cicatrice")))
 C(Carte("v71-112-14", "112-02", "etiologies", "Un antidiabétique suspect", "unique", 2,
     "Diabétique octogénaire, bulles tendues : quelle classe récemment ajoutée suspecter ?",
     ["Gliptines"],

@@ -68,11 +68,11 @@ C(Carte("mtmv-w-ap", "249-02", "prises-en-charge", "Activité physique et maladi
     HAS, saisie=unique("+Meilleure sensibilité à l’insuline", "Hausse de l’HbA1c", "Baisse du HDL", "Néoglucogenèse accrue")))
 C(Carte("mtmv-w-alim", "249-01", "signes", "Évaluer le comportement alimentaire", "single", 6,
     "Outil simple pour évaluer le comportement alimentaire en consultation ?",
-    ["Journal alimentaire"],
+    ["Carnet de repas sur quelques jours"],
     ["Plusieurs jours", "Horaires", "Grignotage"],
     "Recueil écrit",
     "Évaluer le comportement alimentaire : journal alimentaire sur plusieurs jours (prises, horaires, contexte), rythme des repas, grignotage, compulsions, restriction cognitive, sensations de faim et satiété.",
-    CEN, saisie=unique("+Journal alimentaire", "Impédancemétrie", "Bilan lipidique", "Calorimétrie")))
+    CEN, saisie=unique("+Carnet de repas sur quelques jours", "Impédancemétrie", "Questionnaire de fréquence sur un an", "Calorimétrie")))
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("mtmv-h-ap1", "249-02", "methodologie", "Activité physique et cancer", "truefalse", 5,

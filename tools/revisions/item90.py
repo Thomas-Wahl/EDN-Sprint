@@ -363,7 +363,7 @@ C(Carte("sal-w-sialite-photo", "090-06", "signes", "Iconographie d’une sialite
     ["Ostium", "Joue", "Suppuration"],
     "Infection",
     "Un pus à la pression de la glande, sourdant par l’ostium du canal de Sténon (face interne de la joue, en regard de la 2e molaire supérieure), signe une parotidite bactérienne.",
-    CFORL, saisie=unique("+Parotidite bactérienne", "Oreillons", "Adénome pléomorphe", "Syndrome de Gougerot-Sjögren primitif")))
+    CFORL, saisie=unique("+Parotidite bactérienne", "Oreillons", "Lithiase parotidienne simple", "Syndrome de Gougerot-Sjögren primitif")))
 C(Carte("sal-w-histo", "090-11", "maladies", "Types histologiques des tumeurs salivaires", "single", 6,
     "Tumeur bénigne parotidienne la plus fréquente ?",
     ["Adénome pléomorphe"],
@@ -414,11 +414,11 @@ C(Carte("sal-j-img1", "090-04", "imagerie", "Échographie salivaire", "single", 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("sal-g-hist1", "090-11", "maladies", "Tumeurs salivaires : Warthin", "single", 6,
     "Tumeur parotidienne bilatérale chez un homme fumeur : diagnostic probable ?",
-    ["Tumeur de Warthin"],
+    ["Cystadénolymphome (Warthin)"],
     ["Tabac", "Bénin"],
     "Histologie",
     "Deux principaux types bénins : adénome pléomorphe (le plus fréquent, risque de récidive et de transformation, exérèse avec marges) et cystadénolymphome ou tumeur de Warthin (homme fumeur, parfois bilatéral).",
-    CFORL, saisie=unique("+Tumeur de Warthin", "Adénome pléomorphe", "Carcinome adénoïde kystique", "Parotidite ourlienne")))
+    CFORL, saisie=unique("+Cystadénolymphome (Warthin)", "Adénome pléomorphe", "Carcinome adénoïde kystique", "Parotidite ourlienne")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("sal-f-sia1", "090-06", "signes", "Sialite : ostium de Sténon", "single", 5,

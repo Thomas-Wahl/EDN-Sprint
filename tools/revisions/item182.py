@@ -87,11 +87,11 @@ C(Carte("hst-v-tpt", "182-04", "sante-publique", "Maintien dans l’emploi", "si
     CIMT, saisie=unique("+Temps partiel thérapeutique", "Licenciement", "Invalidité", "Congé sans solde")))
 C(Carte("hst-w-tableau", "182-01", "sante-publique", "Pathologies professionnelles", "single", 6,
     "Reconnaissance d’une maladie professionnelle : document de référence ?",
-    ["Tableaux de maladies professionnelles"],
+    ["Tableaux du régime général"],
     ["Sécurité sociale", "Présomption", "Délai de prise en charge"],
     "Système de présomption",
     "Maladie professionnelle : présomption d’origine si elle figure dans un tableau (désignation, délai de prise en charge, liste des travaux). Hors tableau : comité régional (CRRMP). Déclaration par le salarié avec un certificat médical initial.",
-    INRS, saisie=unique("+Tableaux de maladies professionnelles", "Dossier médical partagé", "Fiche d’aptitude", "Avis du médecin traitant")))
+    INRS, saisie=unique("+Tableaux du régime général", "Dossier médical partagé", "Fiche d’aptitude", "Liste des affections de longue durée")))
 C(Carte("hst-w-orient", "182-01", "sante-publique", "Pathologies professionnelles", "single", 6,
     "Symptômes améliorés le week-end et en congés : évoquer ?",
     ["Origine professionnelle"],
@@ -215,11 +215,11 @@ C(Carte("hst-s-me2", "182-04", "sante-publique", "Visite de préreprise", "singl
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("hst-b-rep2", "182-02", "sante-publique", "Reprise après maladie professionnelle", "single", 4,
     "Maladie professionnelle : visite de reprise selon la durée d’arrêt ?",
-    ["Quelle que soit la durée"],
+    ["Sans condition de jours"],
     ["Code du travail", "Reprise"],
     "Règle",
     "Après une maladie professionnelle, la visite de reprise est obligatoire quelle que soit la durée de l’arrêt.",
-    LEGI, saisie=unique("+Quelle que soit la durée", "Si arrêt ≥ 30 jours", "Si arrêt ≥ 60 jours", "Sur demande du salarié")))
+    LEGI, saisie=unique("+Sans condition de jours", "Si arrêt ≥ 30 jours", "Si arrêt ≥ 60 jours", "Sur demande du salarié")))
 C(Carte("hst-b-rep3", "182-02", "sante-publique", "Rendez-vous de liaison", "single", 5,
     "Rendez-vous de liaison : rôle ?",
     ["Informer le salarié pendant l’arrêt"],

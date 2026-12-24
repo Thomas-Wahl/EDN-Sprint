@@ -160,13 +160,13 @@ C(Carte("thyx-v-nod", "242-11", "imagerie", "Nodule hypersécrétant", "truefals
     CEEDMM, saisie=vrai_faux("V La scintigraphie montre un nodule hyperfixant | La scintigraphie montre un nodule hypofixant",
                              "V Le reste du parenchyme est éteint | Le reste du parenchyme est hyperfixant",
                              "F La TSH est élevée dans l’adénome toxique | La TSH est effondrée dans l’adénome toxique")))
-C(Carte("thyx-w-crise", "242-04", "signes", "Crise aiguë thyrotoxique", "single", 6,
+C(Carte("thyx-w-crise", "242-04", "signes", "Décompensation thyroïdienne aiguë", "single", 6,
     "Thyrotoxicose avec fièvre à 40 °C, confusion et fibrillation atriale rapide : diagnostic ?",
-    ["Crise aiguë thyrotoxique"],
+    ["Décompensation thyroïdienne aiguë"],
     ["Défaillance", "Hyperthermie", "Réanimation"],
     "Urgence endocrinienne",
     "La crise aiguë thyrotoxique associe hyperthermie, troubles neuropsychiques, défaillance cardiaque ou arythmie, troubles digestifs, souvent après un facteur déclenchant (chirurgie, infection, iode) : réanimation.",
-    CEEDMM, saisie=unique("+Crise aiguë thyrotoxique", "Sepsis urinaire simple", "Coup de chaleur", "Syndrome malin des neuroleptiques")))
+    CEEDMM, saisie=unique("+Décompensation thyroïdienne aiguë", "Sepsis urinaire simple", "Coup de chaleur", "Syndrome malin des neuroleptiques")))
 C(Carte("thyx-w-signes", "242-03", "signes", "Signes d’hyperthyroïdie", "single", 6,
     "Signe cardiovasculaire le plus fréquent de l’hyperthyroïdie ?",
     ["Tachycardie sinusale"],
@@ -194,14 +194,14 @@ C(Carte("thyx-w-nodule-scinti", "242-11", "imagerie", "Nodule hypersécrétant",
     ["Fixation", "Iode", "Extinction"],
     "Nodule chaud",
     "Un nodule toxique apparaît hyperfixant (chaud) à la scintigraphie, avec extinction du reste du parenchyme ; un nodule chaud est presque toujours bénin, sans cytoponction nécessaire.",
-    SFE, saisie=unique("+Scintigraphie thyroïdienne", "Cytoponction", "IRM cervicale", "Échographie Doppler des artères carotides")))
+    SFE, saisie=unique("+Scintigraphie thyroïdienne", "Cytoponction", "IRM thyroïdienne", "Échographie Doppler des artères carotides")))
 C(Carte("thyx-w-etio-gmnt", "242-09", "etiologies", "Causes d’hyperthyroïdie", "single", 6,
     "Femme âgée, goitre ancien nodulaire, hyperthyroïdie progressive : cause ?",
     ["Goitre multinodulaire toxique"],
     ["Nodules", "Âge", "Scintigraphie"],
     "Hyperfonctionnement nodulaire",
     "Les trois causes les plus fréquentes : maladie de Basedow (femme jeune), goitre multinodulaire toxique (sujet âgé), adénome toxique ; puis thyroïdites et causes iatrogènes (iode, amiodarone).",
-    CEEDMM, saisie=unique("+Goitre multinodulaire toxique", "Maladie de Basedow", "Thyroïdite du post-partum", "Adénome hypophysaire sécrétant de la TSH")))
+    CEEDMM, saisie=unique("+Goitre multinodulaire toxique", "Maladie de Basedow", "Thyroïdite du post-partum", "Goitre diffus basedowien")))
 C(Carte("thyx-w-def-thyrotox", "242-01", "maladies", "Thyrotoxicose et hyperthyroïdie", "single", 6,
     "Thyrotoxicose par prise excessive de lévothyroxine : hyperthyroïdie ?",
     ["Non"],
@@ -660,7 +660,7 @@ C(Carte("v70-242-14", "242-08", "imagerie", "Hyperthyroïdie", "unique", 7,
     ["De Quervain", "Après une virose"],
     "Imagerie",
     "AINS ou corticoïdes.",
-    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Thyroïdite subaiguë", "Cancer anaplasique", "Adénome toxique", "Goitre multinodulaire")))
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Thyroïdite subaiguë", "Cancer anaplasique", "Adénome toxique", "Thyroïdite d’Hashimoto")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-242-15", "242-02", "sante-publique", "Hyperthyroïdie", "unique", 7,
@@ -879,7 +879,7 @@ C(Carte("v71-242-30", "242-09", "etiologies", "Un examen à l’origine", "uniqu
     ["Quelques semaines après", "TSH à contrôler"],
     "Cause",
     "L’amiodarone apporte aussi beaucoup d’iode.",
-    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Un produit de contraste iodé", "Un vaccin vivant", "Un sérum salé", "Un anesthésique local")))
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Un produit de contraste iodé", "Un vaccin vivant", "Un sérum salé", "Un produit anesthésique local")))
 C(Carte("v71-242-31", "242-09", "etiologies", "Une gélule de trop", "unique", 3,
     "TSH basse, thyroglobuline effondrée : quelle cause médicamenteuse évoquer ?",
     ["Un surdosage en lévothyroxine"],

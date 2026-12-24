@@ -525,11 +525,11 @@ C(Carte("tox-w-enf-buprenor", "337-24", "signes", "Urgences des intoxications de
     R2C, saisie=unique("+Intoxication aux opioïdes", "Méningite bactérienne", "Hypoglycémie cétotique", "Intoxication au monoxyde de carbone")))
 C(Carte("tox-w-enf-hypogly", "337-24", "biologie", "Urgences des intoxications de l’enfant", "single", 6,
     "Enfant ayant ingéré un comprimé de sulfamide hypoglycémiant : risque principal ?",
-    ["Hypoglycémie retardée"],
+    ["Chute retardée de la glycémie"],
     ["Délai", "Glycémie", "Surveillance"],
     "Plusieurs heures",
     "Un seul comprimé de sulfamide hypoglycémiant peut provoquer chez l’enfant une hypoglycémie grave et retardée : hospitalisation avec glycémies répétées pendant au moins 24 h, apports glucidiques, octréotide en cas de récidive.",
-    R2C, saisie=unique("+Hypoglycémie retardée", "Hyperglycémie avec cétose", "Insuffisance hépatique aiguë", "Hypokaliémie sévère")))
+    R2C, saisie=unique("+Chute retardée de la glycémie", "Hyperglycémie avec cétose", "Insuffisance hépatique aiguë", "Hypokaliémie sévère")))
 C(Carte("tox-w-alc-coma", "337-18", "prises-en-charge", "Intoxication alcoolique aiguë", "single", 5,
     "Ivresse aiguë avec coma : premier examen pour éliminer une autre cause ?",
     ["Glycémie capillaire"],
@@ -606,7 +606,7 @@ C(Carte("tox-w-fumees", "337-19", "medicaments", "Intoxication aux fumées d’i
     ["CO", "Débit", "FiO2"],
     "Maximal",
     "Fumées d’incendie : oxygène à haut débit au masque (CO), recherche de brûlures des voies aériennes ; hydroxocobalamine si suspicion d’intoxication cyanhydrique (coma, collapsus, lactates > 8 mmol/L).",
-    R2C, saisie=unique("+Haut débit au masque", "2 L/min aux lunettes", "Après la gazométrie seulement", "Sans oxygène si SpO2 normale")))
+    R2C, saisie=unique("+Haut débit au masque", "Bas débit de 2 L/min", "Après la gazométrie seulement", "Sans oxygène si SpO2 normale")))
 C(Carte("tox-w-charbon", "337-21", "prises-en-charge", "Décontamination digestive", "single", 6,
     "Charbon activé : contre-indication ?",
     ["Troubles de conscience sans intubation"],
@@ -773,7 +773,7 @@ C(Carte("tox-g-drog1", "337-22", "signes", "Intoxication : cannabis", "single", 
     ["Bain chaud", "Usage chronique"],
     "Diagnostic",
     "Cannabis : ivresse, tachycardie, hyperhémie conjonctivale, attaque de panique, psychose ; chronique : hyperémèse (vomissements cycliques soulagés par l’eau chaude). Cocaïne : SCA, AVC, hyperthermie ; MDMA : hyperthermie, hyponatrémie.",
-    R2C, saisie=unique("+Syndrome d’hyperémèse cannabinoïde", "Gastroparésie diabétique sévère", "Occlusion du grêle sur bride postopératoire", "Migraine abdominale de l’adulte")))
+    R2C, saisie=unique("+Syndrome d’hyperémèse cannabinoïde", "Gastroparésie diabétique sévère", "Occlusion du grêle sur bride postopératoire", "Syndrome de sevrage du cannabis")))
 C(Carte("tox-g-toxi1", "337-06", "signes", "Toxidrome cholinergique", "single", 5,
     "Myosis, hypersalivation, bradycardie, bronchorrhée après exposition à un pesticide : toxidrome ?",
     ["Cholinergique"],
@@ -1874,7 +1874,7 @@ C(Carte("v70-337-55", "337-21", "medicaments", "Intoxication", "unique", 6,
     "Les métaux et les alcools se fixent mal.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Lithium", "Carbamazépine", "Amitriptyline", "Phénobarbital")))
 C(Carte("v70-337-56", "337-26", "prises-en-charge", "Intoxication de l’enfant", "unique", 5,
-    "Enfant ayant avalé un déboucheur caustique : que ne faut-il pas faire ?",
+    "Enfant ayant avalé un déboucheur caustique : quel geste éviter ?",
     ["Faire vomir"],
     ["Second passage œsophagien", "Endoscopie"],
     "Prise en charge",
@@ -1884,11 +1884,11 @@ C(Carte("v70-337-56", "337-26", "prises-en-charge", "Intoxication de l’enfant"
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-337-57", "337-26", "sante-publique", "Prévention des intoxications", "unique", 6,
     "Enfant ayant bu un produit inconnu : que garder pour les secours ?",
-    ["L’emballage du produit"],
+    ["Le flacon ou l’emballage"],
     ["Composition", "Heure de la prise"],
     "Santé publique",
     "Ne pas faire vomir ni donner à boire.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+L’emballage du produit", "Les vêtements propres", "Le carnet scolaire", "Le repas du jour")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le flacon ou l’emballage", "Les vêtements propres", "Le carnet scolaire", "Le repas du jour")))
 C(Carte("v70-337-58", "337-26", "sante-publique", "Prévention des intoxications", "unique", 7,
     "Monoxyde de carbone : quel appareil avertit la famille endormie ?",
     ["Détecteur de CO"],

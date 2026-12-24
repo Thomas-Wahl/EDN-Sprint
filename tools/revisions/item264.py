@@ -489,7 +489,7 @@ C(Carte("irc-j-prot1", "264-03", "biologie", "Bandelette : rôle", "single", 4,
     ["Quantification", "Échantillon", "Dépistage"],
     "Quantification",
     "La bandelette ne sert qu’au dépistage ; la protéinurie se quantifie par le rapport protéinurie (ou albuminurie) sur créatininurie sur échantillon : A1 < 3, A2 3 à 30, A3 > 30 mg/mmol.",
-    KDIGO, saisie=unique("+Rapport protéinurie/créatininurie", "Nouvelle bandelette", "Échographie rénale", "Biopsie rénale percutanée d’emblée")))
+    KDIGO, saisie=unique("+Rapport protéinurie/créatininurie", "Électrophorèse des protéines sériques", "Échographie rénale", "Biopsie rénale percutanée d’emblée")))
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("irc-h-pca1", "264-19", "biologie", "IRC : FGF23", "single", 6,

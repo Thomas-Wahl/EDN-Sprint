@@ -68,11 +68,11 @@ C(Carte("vio-couple", "11-04", "mecanismes", "Cycle de la violence conjugale", "
     HAS_VC, saisie=ordre("Tension", "Agression", "Justification", "Lune de miel")))
 C(Carte("vio-couple2", "11-04", "sante-publique", "Signalement des violences conjugales", "single", 3,
     "Majeure sous emprise, danger immédiat, refuse le signalement : conduite ?",
-    ["Signaler au procureur en l’informant"],
+    ["Avertir le procureur en l’informant"],
     ["Article 226-14 (loi de 2020)", "Accord recherché"],
     "Danger et emprise",
     "Depuis la loi de 2020, le médecin peut signaler au procureur des violences conjugales sans l’accord d’une victime majeure s’il estime que sa vie est en danger immédiat et qu’elle est sous emprise ; il doit s’efforcer d’obtenir son accord et l’informer du signalement. Hors de ces conditions, l’accord est requis.",
-    CP, saisie=unique("+Signaler au procureur en l’informant", "Ne rien faire sans son accord", "Prévenir le conjoint", "Attendre la prochaine consultation")))
+    CP, saisie=unique("+Avertir le procureur en l’informant", "Ne rien faire sans son accord", "Prévenir le conjoint", "Attendre la prochaine consultation")))
 C(Carte("vio-msf", "11-05", "maladies", "Mutilations sexuelles féminines", "truefalse", 3,
     "Vrai ou faux sur les mutilations sexuelles féminines",
     ["Crime en France, même commis à l’étranger"],
@@ -230,11 +230,11 @@ C(Carte("vio-w-dep-danger", "011-03", "prises-en-charge", "Violences conjugales"
     CP, saisie=unique("+Possible au procureur", "Interdit par le secret", "Au commissariat de police", "Au conjoint pour médiation")))
 C(Carte("vio-w-soin-consent", "011-07", "sante-publique", "Violences liées au soin", "single", 6,
     "Examen gynécologique : la patiente demande d’arrêter pendant le geste. Conduite ?",
-    ["Arrêter l’examen"],
+    ["S’interrompre immédiatement"],
     ["Retrait", "Respect", "Écoute"],
     "Consentement continu",
     "Le consentement est recueilli avant chaque examen intime et peut être retiré à tout moment : le médecin arrête le geste, explique et propose de le reporter.",
-    CNGOF, saisie=unique("+Arrêter l’examen", "Terminer rapidement", "Rassurer et poursuivre", "Demander l’accord de l’accompagnant présent")))
+    CNGOF, saisie=unique("+S’interrompre immédiatement", "Terminer rapidement", "Rassurer et poursuivre", "Demander l’accord de l’accompagnant présent")))
 C(Carte("vio-w-soin-douleur", "011-07", "sante-publique", "Violences liées au soin", "single", 6,
     "Douleur exprimée par un patient non prise en compte lors d’un soin : qualification ?",
     ["Violence liée au soin"],
@@ -654,7 +654,7 @@ C(Carte("v70-011-20", "011-07", "prises-en-charge", "Violences dans les soins", 
     ["Mémoire de la douleur", "Évitement"],
     "Prise en charge",
     "La contention forte favorise phobie et évitement des soins.",
-    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+Phobie des soins", "Meilleure tolérance", "Oubli complet", "Croissance ralentie")))
+    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+Phobie des soins", "Meilleure tolérance", "Oubli complet du soin", "Croissance ralentie")))
 C(Carte("v70-011-21", "011-08", "maladies", "Violences institutionnelles", "unique", 4,
     "EHPAD : changes rationnés à deux par jour : quel type de violence ?",
     ["Institutionnelle"],

@@ -242,7 +242,7 @@ C(Carte("spp-n-sur4", "034-01", "complications", "Prééclampsie du post-partum"
     ["Tension", "Éclampsie"],
     "Diagnostic",
     "La prééclampsie peut survenir ou s’aggraver dans le post-partum : surveillance tensionnelle quotidienne.",
-    CNGOF, saisie=unique("+Prééclampsie du post-partum", "Migraine", "Baby blues", "Anémie")))
+    CNGOF, saisie=unique("+Prééclampsie du post-partum", "Migraine", "Thrombose veineuse cérébrale du post-partum", "Anémie")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("spp-r-inf1", "034-03", "medicaments", "Fièvre du post-partum : traitement", "match", 5,
@@ -408,7 +408,7 @@ C(Carte("v70-034-12", "034-06", "medicaments", "Thrombose du post-partum", "uniq
     ["Passage dans le lait mal connu", "HBPM préférée"],
     "Traitement",
     "Durée : au moins 6 semaines après.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Anticoagulant oral direct", "Énoxaparine", "Warfarine", "Tinzaparine")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Anticoagulant oral direct", "Paracétamol oral", "Warfarine", "Tinzaparine")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-034-13", "034-02", "maladies", "Post-partum", "unique", 7,

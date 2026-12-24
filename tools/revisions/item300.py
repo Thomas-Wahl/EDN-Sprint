@@ -214,11 +214,11 @@ C(Carte("colu-w-endo-fdr", "300-10", "etiologies", "Facteurs de risque", "single
     CNGOF, saisie=unique("+Obésité", "Multiparité", "Contraception œstroprogestative", "Tabagisme actif")))
 C(Carte("colu-w-endo-clin", "300-13", "methodologie", "Cancer de l’endomètre", "single", 6,
     "Cancer de l’endomètre suspecté : examen de preuve ?",
-    ["Biopsie de l’endomètre"],
+    ["Biopsie à la pipelle"],
     ["Histologie", "Pipelle", "Hystéroscopie"],
     "Diagnostic positif",
     "Diagnostic : échographie endovaginale (épaisseur endométriale), puis biopsie de l’endomètre (pipelle de Cornier, ou hystéroscopie avec biopsies dirigées). Bilan locorégional par IRM pelvienne.",
-    CNGOF, saisie=unique("+Biopsie de l’endomètre", "Frottis cervico-utérin", "CA-125", "Échographie abdominale par voie sus-pubienne")))
+    CNGOF, saisie=unique("+Biopsie à la pipelle", "Frottis cervico-utérin", "CA-125", "Échographie abdominale par voie sus-pubienne")))
 C(Carte("colu-w-vacc", "300-04", "sante-publique", "Prévention", "single", 6,
     "Vaccin HPV : génotypes ciblés par le Gardasil 9 ?",
     ["Neuf, dont 16 et 18"],
@@ -253,11 +253,11 @@ C(Carte("colu-y-cl3", "300-13", "imagerie", "Bilan locorégional", "single", 5,
     ESGO, saisie=unique("+IRM pelvienne", "Échographie mammaire bilatérale", "Hystérosalpingographie", "Colposcopie avec biopsie du col")))
 C(Carte("colu-y-cl4", "300-13", "prises-en-charge", "Biopsie non contributive", "single", 5,
     "Biopsie endométriale non contributive, suspicion persistante : examen suivant ?",
-    ["Hystéroscopie avec biopsies dirigées"],
+    ["Hystéroscopie avec prélèvements dirigés"],
     ["Cavité", "Vision directe", "Optique"],
     "Recours",
     "Si la biopsie à la pipelle est non contributive et que la suspicion persiste, on réalise une hystéroscopie avec biopsies dirigées (ou curetage).",
-    CNGOF, saisie=unique("+Hystéroscopie avec biopsies dirigées", "Simple surveillance clinique à un an", "Frottis cervico-utérin de dépistage", "Dosage du CA 125 sérique")))
+    CNGOF, saisie=unique("+Hystéroscopie avec prélèvements dirigés", "Simple surveillance clinique à un an", "Frottis cervico-utérin de dépistage", "Dosage du CA 125 sérique")))
 
 # --- couverture 2026-12 (vague 3) ---
 C(Carte("colu-z-cd1", "300-06", "signes", "Stade avancé", "multi", 5,
@@ -426,7 +426,7 @@ C(Carte("colu-i-his2", "300-11", "maladies", "Cancer de l’endomètre le plus f
     ["Estrogénodépendant", "Hyperplasie"],
     "Fréquence",
     "L’adénocarcinome endométrioïde représente environ 80 % des cancers de l’endomètre ; il survient sur hyperplasie atypique, favorisé par l’hyperestrogénie (obésité, nulliparité, tamoxifène).",
-    ESGO, saisie=unique("+Adénocarcinome endométrioïde", "Carcinome séreux", "Carcinosarcome", "Carcinome épidermoïde à cellules claires")))
+    ESGO, saisie=unique("+Adénocarcinome endométrioïde", "Carcinome séreux", "Sarcome du stroma endométrial", "Carcinome épidermoïde à cellules claires")))
 C(Carte("colu-i-his3", "300-11", "maladies", "Classification moléculaire", "vrai_faux", 5,
     "Cancer de l’endomètre : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -640,7 +640,7 @@ C(Carte("v70-300-02", "300-05", "prises-en-charge", "Dépistage du col", "unique
     ["Portage souvent transitoire", "Contrôle"],
     "Prise en charge",
     "HPV positif et cytologie normale : nouveau test HPV à 12 mois ; colposcopie s’il persiste.",
-    ("HAS · Évolution des recommandations de dépistage du cancer du col de l’utérus, 2019", "https://www.has-sante.fr"), saisie=unique("+Refaire le test HPV à 1 an", "Hystérectomie d’emblée", "Colposcopie dans la semaine", "Reprendre à 5 ans")))
+    ("HAS · Évolution des recommandations de dépistage du cancer du col de l’utérus, 2019", "https://www.has-sante.fr"), saisie=unique("+Refaire le test HPV à 1 an", "Hystérectomie d’emblée", "Colposcopie dans la semaine", "Refaire le test à 5 ans")))
 C(Carte("v70-300-03", "300-06", "signes", "Cancer du col", "unique", 4,
     "Cancer du col évolué : quelle complication urinaire le révèle ?",
     ["Insuffisance rénale obstructive"],

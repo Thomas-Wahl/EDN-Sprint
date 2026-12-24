@@ -223,11 +223,11 @@ C(Carte("crea-f-int1", "258-01", "medicaments", "Créatinine : sécrétion tubul
     CUEN, saisie=unique("+Triméthoprime", "Paracétamol", "Amoxicilline", "Oméprazole")))
 C(Carte("crea-f-par1", "258-11", "biologie", "IRA : microangiopathie", "single", 6,
     "IRA avec anémie hémolytique à schizocytes et thrombopénie : atteinte ?",
-    ["Microangiopathie thrombotique"],
+    ["Microangiopathie rénale"],
     ["Hémolyse", "Vaisseaux"],
     "Atteinte vasculaire",
     "Arguments d’atteinte parenchymateuse : glomérulaire (protéinurie abondante, hématurie avec cylindres hématiques), interstitielle (leucocyturie aseptique, protéinurie de faible débit), vasculaire (HTA sévère, microangiopathie thrombotique avec anémie hémolytique à schizocytes), tubulaire (contexte de choc ou toxique).",
-    CUEN, saisie=unique("+Microangiopathie thrombotique", "Néphrite interstitielle aiguë", "Nécrose tubulaire aiguë", "Insuffisance rénale fonctionnelle")))
+    CUEN, saisie=unique("+Microangiopathie rénale", "Néphrite interstitielle aiguë", "Nécrose tubulaire aiguë", "Insuffisance rénale fonctionnelle")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("crea-e-obs1", "258-07", "prises-en-charge", "Insuffisance rénale : obstacle", "single", 3,

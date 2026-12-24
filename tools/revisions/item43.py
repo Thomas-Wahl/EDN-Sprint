@@ -199,11 +199,11 @@ C(Carte("hgen-w-pec", "043-09", "prises-en-charge", "Prise en charge", "single",
     CNGOF, saisie=unique("+Acide tranexamique", "Héparine", "Œstrogènes sans progestatif au long cours", "Vitamine K injectable à forte dose")))
 C(Carte("hgen-w-histo", "043-06", "methodologie", "Prélèvements", "single", 6,
     "Femme de {48-60} ans, métrorragies : prélèvement endométrial de première intention ?",
-    ["Biopsie de l’endomètre à la pipelle"],
+    ["Aspiration à la pipelle"],
     ["Ambulatoire", "Cavité", "Histologie"],
     "Geste simple au cabinet",
     "Prélèvements : frottis cervico-utérin (dépistage, pas diagnostic d’un saignement), biopsie de l’endomètre à la pipelle de Cornier en consultation, hystéroscopie avec biopsies dirigées ou curetage si lésion focale ou biopsie non contributive.",
-    CNGOF, saisie=unique("+Biopsie de l’endomètre à la pipelle", "Frottis cervico-utérin", "Cœlioscopie", "Ponction de liquide péritonéal sous échographie")))
+    CNGOF, saisie=unique("+Aspiration à la pipelle", "Frottis cervico-utérin", "Résection chirurgicale de l’endomètre", "Ponction de liquide péritonéal sous échographie")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("hgen-x-sp1", "043-01", "signes", "Examen d’une hémorragie génitale", "match", 5,
     "Associe chaque temps d’examen à ce qu’il établit.",
@@ -248,7 +248,7 @@ C(Carte("hgen-x-bi1", "043-04", "biologie", "Bilan d’une hémorragie génitale
     ["Hémostase", "Puberté", "Facteur"],
     "Trouble de l’hémostase",
     "Des ménorragies dès la ménarche ou des antécédents hémorragiques font rechercher un trouble de l’hémostase, maladie de Willebrand en tête (TCA, dosage du facteur Willebrand et du facteur VIII).",
-    CNGOF, saisie=unique("+Maladie de Willebrand", "Hémophilie A", "Thrombopénie immunologique chronique", "Déficit en facteur XII")))
+    CNGOF, saisie=unique("+Maladie de Willebrand", "Maladie de Glanzmann", "Thrombopénie immunologique chronique", "Déficit en facteur XII")))
 C(Carte("hgen-x-bi2", "043-04", "biologie", "Bilan d’une hémorragie génitale", "sort", 5,
     "Range chaque examen : systématique ou selon le contexte ?",
     ["β-hCG"],
@@ -469,11 +469,11 @@ C(Carte("hgen-s3-hcg1", "043-04", "biologie", "Hémorragie génitale : dosage sy
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("hgen-t3-spe1", "043-02", "signes", "Saignement génital : examen", "unique", 2,
     "Saignement génital : examen clinique indispensable pour en préciser l’origine ?",
-    ["Examen au spéculum"],
+    ["Mise en place du spéculum"],
     ["Utérus", "Saignement"],
     "Examen",
     "Hémorragie génitale : éliminer d’abord une grossesse, puis rechercher une cause organique (polype, fibrome, cancer, infection), enfin une cause fonctionnelle ; examen au spéculum (origine cervicale ou endo-utérine) et toucher vaginal ; des ménorragies dès la ménarche font rechercher un trouble de l’hémostase.",
-    CNGOF, saisie=unique("+Examen au spéculum", "Échographie abdominale seule", "Toucher rectal", "Palpation mammaire")))
+    CNGOF, saisie=unique("+Mise en place du spéculum", "Échographie abdominale seule", "Toucher rectal", "Palpation mammaire")))
 
 # --- surapprentissage 2026-12 (S1) ---
 C(Carte("hgen-ov1-surv", "043-07", "prises-en-charge", "Myome asymptomatique", "unique", 3,

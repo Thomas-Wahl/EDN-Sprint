@@ -134,7 +134,7 @@ C(Carte("discr-w-eff1", "008-02", "sante-publique", "Effets sur la santé", "sin
     ["Stress", "Dépression", "Anxiété"],
     "Effet direct",
     "Effets des discriminations : stress chronique, troubles anxio-dépressifs, comportements à risque, renoncement et retard aux soins, moindre qualité des soins reçus ; elles contribuent aux inégalités sociales de santé.",
-    COLL, saisie=unique("+Dégradation de la santé mentale", "Amélioration du recours aux soins", "Baisse de la pression artérielle", "Augmentation de l’espérance de vie")))
+    COLL, saisie=unique("+Dégradation de la santé mentale", "Amélioration du recours aux soins", "Baisse de la pression artérielle", "Meilleure santé cardiovasculaire")))
 C(Carte("discr-w-eff2", "008-02", "sante-publique", "Effets sur la santé", "single", 6,
     "Discrimination vécue dans le soin : conséquence fréquente ?",
     ["Renoncement aux soins"],
@@ -266,11 +266,11 @@ C(Carte("discr-n2-eff1", "008-02", "sante-publique", "Intersectionnalité et dis
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("discr-a3-sm1", "008-03", "sante-publique", "Syndrome méditerranéen", "unique", 2,
     "« Syndrome méditerranéen » : de quoi s’agit-il ?",
-    ["Préjugé : douleur jugée exagérée"],
+    ["Préjugé culturel sur la douleur"],
     ["Stéréotype", "Origine"],
     "Biais",
     "Le « syndrome méditerranéen » désigne le préjugé selon lequel certains patients exagéreraient leur douleur selon leur origine supposée ; il expose à une sous-estimation de la douleur et à des retards diagnostiques. L’interprétariat professionnel fait partie des remèdes.",
-    COLL, saisie=unique("+Préjugé : douleur jugée exagérée", "Maladie génétique du bassin méditerranéen", "Fièvre récurrente héréditaire autosomique", "Intolérance digestive au gluten méconnue")))
+    COLL, saisie=unique("+Préjugé culturel sur la douleur", "Maladie génétique du bassin méditerranéen", "Fièvre récurrente héréditaire autosomique", "Intolérance digestive au gluten méconnue")))
 
 # --- couverture 2026-12 (vague 50) ---
 C(Carte("discr-r3-ame1", "008-03", "sante-publique", "AME : discrimination", "unique", 2,
@@ -434,7 +434,7 @@ C(Carte("v70-008-21", "008-02", "sante-publique", "Discriminations", "unique", 7
     ["Gradient", "Logement, revenu, école"],
     "Repère",
     "Elles existent avant même le contact avec les soins.",
-    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Inégalités sociales de santé", "Variabilité biologique", "Aléa thérapeutique", "Transition épidémiologique")))
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Inégalités sociales de santé", "Variabilité biologique", "Disparités naturelles de santé", "Transition épidémiologique")))
 C(Carte("v70-008-22", "008-03", "methodologie", "Discriminations", "unique", 7,
     "Patient victime d’un refus de soins : quelle instance professionnelle saisir ?",
     ["Conseil départemental de l’Ordre"],

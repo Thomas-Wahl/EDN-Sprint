@@ -350,7 +350,7 @@ C(Carte("osp-f-mal1", "128-12", "etiologies", "Ostéomalacie : phosphate", "sing
     ["Tumeur", "Fuite rénale"],
     "Cause rare",
     "Ostéomalacie : accumulation de tissu ostéoïde non minéralisé, surtout par carence en vitamine D ; plus rarement fuite rénale de phosphate (tubulopathie, ostéomalacie oncogénique par sécrétion tumorale de FGF23, rachitisme hypophosphatémique).",
-    COFER, saisie=unique("+Ostéomalacie oncogénique", "Hyperparathyroïdie primaire", "Ostéoporose cortisonique", "Maladie de Paget")))
+    COFER, saisie=unique("+Ostéomalacie oncogénique", "Hyperparathyroïdie primaire", "Ostéoporose cortisonique", "Ostéomalacie carentielle")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("osp-e-poids1", "128-07", "prises-en-charge", "Ostéoporose : poids", "single", 4,

@@ -50,7 +50,7 @@ C(Carte("trpl-me-definition", "201-06", "maladies", "Définition de la mort enc�
     ["Tronc cérébral", "Circulation maintenue"],
     "Définitif",
     "La mort encéphalique est la destruction totale et irréversible de l’ensemble de l’encéphale (hémisphères et tronc cérébral), alors que la circulation est maintenue artificiellement par la ventilation mécanique et le support hémodynamique. Elle équivaut juridiquement au décès. Causes : traumatisme crânien, AVC hémorragique ou ischémique grave, anoxie cérébrale après arrêt cardiaque. À distinguer du coma et de l’état végétatif.",
-    CSP, saisie=unique("+Destruction irréversible de l’encéphale", "Coma profond aréactif sans sédation", "État végétatif persistant", "Arrêt cardiaque prolongé")))
+    CSP, saisie=unique("+Destruction irréversible de l’encéphale", "Coma profond aréactif sans sédation", "Lésion partielle de l’encéphale", "Arrêt cardiaque prolongé")))
 C(Carte("trpl-me-criteres", "201-07", "signes", "Critères de mort encéphalique", "multi", 2,
     "Critères cliniques de mort encéphalique ?",
     ["Abolition des réflexes du tronc cérébral"],

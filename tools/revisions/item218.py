@@ -129,7 +129,7 @@ C(Carte("eos-w-urg", "218-09", "complications", "Urgences devant une éosinophil
     ["Cœur", "Corticoïdes", "IRM"],
     "Atteinte cardiaque",
     "Urgences : atteinte cardiaque (myocardite, thrombus intracavitaire), thromboses, atteinte neurologique, DRESS, anguillulose maligne sous corticoïdes. Toujours traiter l’anguillule avant les corticoïdes si exposition.",
-    SHE, saisie=unique("+Myocardite à éosinophiles", "Péricardite virale", "Angor stable", "Embolie pulmonaire sur contraception orale")))
+    SHE, saisie=unique("+Myocardite à éosinophiles", "Pneumopathie à éosinophiles", "Angor stable", "Embolie pulmonaire sur contraception orale")))
 C(Carte("eos-w-dress", "218-10", "complications", "DRESS", "single", 6,
     "Éruption, fièvre, éosinophilie 4 semaines après allopurinol : diagnostic ?",
     ["DRESS"],
@@ -255,7 +255,7 @@ C(Carte("eos-o-np2", "218-13", "mecanismes", "Éosinophilie et cortisol", "uniqu
     ["Cortisol", "Éosinopénie"],
     "Indice",
     "Le cortisol est éosinopéniant : une éosinophilie (ou l’absence d’éosinopénie) au cours d’un stress aigu ou d’un choc doit faire évoquer une insuffisance surrénale.",
-    COL, saisie=unique("+Insuffisance surrénale aiguë", "Syndrome de Cushing", "Hyperthyroïdie", "Choc septique simple à bacille Gram négatif")))
+    COL, saisie=unique("+Insuffisance surrénale aiguë", "Crise de phéochromocytome", "Hyperthyroïdie", "Choc septique simple à bacille Gram négatif")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("eos-i-tro1", "218-12", "germes", "Éosinophilie au retour des tropiques", "multiple", 4,
@@ -267,11 +267,11 @@ C(Carte("eos-i-tro1", "218-12", "germes", "Éosinophilie au retour des tropiques
     PAR, saisie=multiple("+Anguillulose", "+Bilharziose", "+Ankylostomose", "+Filarioses", "Paludisme", "Giardiose")))
 C(Carte("eos-i-tro2", "218-12", "complications", "Anguillulose et corticoïdes", "unique", 5,
     "Anguillulose méconnue mise sous corticoïdes : risque ?",
-    ["Anguillulose maligne"],
+    ["Dissémination larvaire massive"],
     ["Auto-infestation", "Décennies"],
     "Strongyloides",
     "Strongyloides stercoralis persiste des décennies par auto-infestation ; sous corticoïdes ou HTLV-1, risque d’anguillulose maligne (dissémination, sepsis à Gram négatif) : ivermectine préventive.",
-    PAR, saisie=unique("+Anguillulose maligne", "Guérison spontanée", "Cysticercose", "Syndrome de Löffler isolé")))
+    PAR, saisie=unique("+Dissémination larvaire massive", "Guérison spontanée", "Cysticercose", "Syndrome de Löffler isolé")))
 C(Carte("eos-i-met1", "218-14", "germes", "Éosinophilie sans voyage", "match", 5,
     "Helminthose autochtone et indice : appariez.",
     ["Appariement"],

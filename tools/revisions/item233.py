@@ -556,7 +556,7 @@ C(Carte("valv-s3-bic1", "233-03", "etiologies", "RA du sujet jeune", "unique", 2
     ["Valve", "Aorte"],
     "Cause",
     "Étiologies des valvulopathies : rétrécissement aortique dégénératif calcifiant du sujet âgé, bicuspidie aortique chez le plus jeune, rhumatismal ; insuffisance mitrale primaire (atteinte de l’appareil valvulaire lui-même : dégénérescence fibro-élastique ou maladie de Barlow, endocardite, rhumatismale) ou secondaire (valve anatomiquement normale, fuite liée à la dilatation du VG) ; insuffisance aortique par dilatation de l’aorte ascendante.",
-    ESC, saisie=unique("+Bicuspidie aortique", "Dégénérescence calcifiante", "Rhumatisme articulaire aigu", "Endocardite")))
+    ESC, saisie=unique("+Bicuspidie aortique", "Dégénérescence calcifiante", "Rhumatisme articulaire aigu", "Coarctation aortique")))
 
 # --- questions nouvelles v70, lot 2 ---
 C(Carte("v70-233-01", "233-03", "etiologies", "Valvulopathie", "unique", 5,
@@ -683,7 +683,7 @@ C(Carte("v70-233-17", "233-10", "prises-en-charge", "Insuffisance mitrale", "uni
     ["Conserve l’appareil sous-valvulaire", "Pas d’AVK à vie"],
     "Prise en charge",
     "Centre expert, avant dysfonction du VG.",
-    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Plastie mitrale", "Prothèse mécanique", "Bioprothèse", "Annuloplastie aortique")))
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Plastie mitrale", "Prothèse mécanique", "Bioprothèse", "Remplacement mitral percutané")))
 
 # --- questions nouvelles v70, lot 7 ---
 C(Carte("v70-233-18", "233-03", "etiologies", "Valvulopathie", "unique", 7,
@@ -880,7 +880,7 @@ C(Carte("v71-233-12", "233-03", "etiologies", "Le foie laisse passer la séroton
     ["5-HIAA urinaires", "Métastases hépatiques"],
     "Tumeur",
     "Les métastases du foie libèrent la sérotonine vers le cœur.",
-    ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+Tumeur carcinoïde", "Myxome de l’oreillette", "Lymphome digestif", "Insulinome")))
+    ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+Tumeur carcinoïde", "Myxome de l’oreillette", "Tumeur stromale gastrique", "Insulinome")))
 C(Carte("v71-233-13", "233-03", "etiologies", "Deux feuillets au lieu de trois", "unique", 2,
     "Souffle éjectionnel serré dès 55 ans : quelle malformation valvulaire chercher ?",
     ["Bicuspidie aortique"],

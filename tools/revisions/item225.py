@@ -1183,7 +1183,7 @@ C(Carte("v71-225-36", "225-17", "signes", "Peu de signes, beaucoup de douleur", 
     ["Douleur intense et brutale", "Fibrillation atriale"],
     "Examen",
     "La rectorragie arrive tard, avec la nécrose.",
-    ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Un examen pauvre", "Un ventre de bois", "Une masse battante", "Un météorisme géant")))
+    ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Un examen pauvre", "Un examen de péritonite", "Une masse battante", "Un météorisme géant")))
 C(Carte("v71-225-37", "225-17", "signes", "La peur de manger", "unique", 4,
     "Ischémie intestinale chronique : pourquoi le patient maigrit-il ?",
     ["Restriction alimentaire volontaire"],

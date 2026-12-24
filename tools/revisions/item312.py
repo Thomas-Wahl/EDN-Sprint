@@ -650,7 +650,7 @@ C(Carte("sein-w-hist-lobulaire", "312-04", "maladies", "Histoire naturelle du ca
     ["Histologie", "80 %", "Galactophores"],
     "Le plus fréquent",
     "Le carcinome infiltrant de type non spécifique (anciennement canalaire) représente environ 80 % des cancers du sein ; le carcinome lobulaire infiltrant environ 10-15 % (souvent multifocal, bilatéral, IRM utile).",
-    CNGOF, saisie=unique("+Type non spécifique", "Lobulaire infiltrant", "Médullaire", "Tumeur phyllode maligne de haut grade")))
+    CNGOF, saisie=unique("+Type non spécifique", "Type lobulaire infiltrant", "Médullaire", "Tumeur phyllode maligne de haut grade")))
 C(Carte("sein-w-hist-meta", "312-04", "maladies", "Dissémination du cancer du sein", "single", 5,
     "Cancer du sein : site métastatique le plus fréquent ?",
     ["Os"],
@@ -794,7 +794,7 @@ C(Carte("sein-b-ext2", "312-11", "imagerie", "IRM mammaire", "single", 5,
     ["Lobulaire", "BRCA"],
     "Indication",
     "L’IRM mammaire n’est pas systématique : seins denses avec doute sur l’étendue, carcinome lobulaire, mutation BRCA, chimiothérapie néoadjuvante.",
-    CNGOF, saisie=unique("+Seins denses, doute sur l’étendue", "Cancer T1 de principe", "Surveillance annuelle", "Avant la biopsie")))
+    CNGOF, saisie=unique("+Seins denses, doute sur l’étendue", "Cancer du sein T1 de principe", "Surveillance annuelle", "Avant la biopsie")))
 C(Carte("sein-b-ext3", "312-11", "imagerie", "Stade T4", "single", 4,
     "Cancer du sein T4 : définition ?",
     ["Paroi thoracique ou peau"],
@@ -1341,7 +1341,7 @@ C(Carte("v70-312-29", "312-06", "signes", "Cancer du sein", "unique", 5,
     ["Attribué à la grossesse", "Échographie possible"],
     "Sémiologie",
     "Mammographie avec tablier et échographie sont possibles ; tout nodule doit être exploré.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Seins denses et gonflés", "Absence de tumeur palpable", "Test sanguin négatif", "Interdiction d’imagerie")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Seins denses et gonflés", "Absence de tumeur palpable", "Seins vidés par la tétée", "Interdiction d’imagerie")))
 C(Carte("v70-312-30", "312-06", "signes", "Cancer du sein", "unique", 4,
     "Que palper après les seins dans un examen mammaire complet ?",
     ["Aires ganglionnaires"],
@@ -1855,7 +1855,7 @@ C(Carte("v70-312-101", "312-12", "complications", "Cancer du sein", "unique", 7,
     ["Antécédent de cancer du sein", "Risque de récidive"],
     "Complication",
     "Paroxétine à éviter avec le tamoxifène.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Acupuncture", "Relaxation")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Traitement par acupuncture", "Relaxation")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-312-102", "312-03", "sante-publique", "Cancer du sein", "unique", 7,
@@ -2762,7 +2762,7 @@ C(Carte("v71-312-126", "312-12", "medicaments", "Une fausse bonne idée", "uniqu
     ["Risque de récidive", "Patch ou comprimé"],
     "Prescription",
     "Il augmente le risque de récidive.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Hypnose", "Activité physique régulière")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Traitement par hypnose", "Activité physique régulière")))
 C(Carte("v71-312-127", "312-03", "sante-publique", "Chez lui aussi", "unique", 2,
     "Consultation d’oncogénétique : quel sexe atteint d’un cancer du sein la justifie toujours ?",
     ["Un cancer chez l’homme"],
@@ -2996,18 +2996,18 @@ C(Carte("v71-312-159", "312-04", "complications", "Là où tout a commencé", "u
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Le même quadrant", "Le mamelon opposé", "Le sillon sous-mammaire", "L’aisselle opposée")))
 C(Carte("v71-312-160", "312-08", "imagerie", "Les deux côtés, toujours", "unique", 5,
     "Cancer du sein traité à gauche : quelle imagerie de surveillance chaque année ?",
-    ["Une mammographie des deux seins"],
+    ["Une mammographie bilatérale"],
     ["Côté opéré et côté opposé", "Échographie associée"],
     "Surveillance",
     "Le bilan d’extension ne se refait que sur signe d’appel.",
-    ("ACR · BI-RADS Atlas, 5e édition", "https://www.acr.org"), saisie=unique("+Une mammographie des deux seins", "Un scanner thoracique", "Un PET-scan", "Une scintigraphie osseuse")))
+    ("ACR · BI-RADS Atlas, 5e édition", "https://www.acr.org"), saisie=unique("+Une mammographie bilatérale", "Un scanner thoracique", "Un PET-scan", "Une scintigraphie osseuse")))
 C(Carte("v71-312-161", "312-02", "etiologies", "Un effet de la durée", "unique", 5,
     "Cancer du sein : quel traitement de la ménopause accroît le risque avec les années ?",
     ["Le traitement hormonal"],
     ["Œstroprogestatif surtout", "Réévaluer chaque année"],
     "Facteur",
     "L’allaitement prolongé a un effet protecteur.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Le traitement hormonal", "Le calcium", "La vitamine D", "Le bisphosphonate")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Le traitement hormonal", "Le calcium", "La vitamine D", "Le traitement par bisphosphonate")))
 C(Carte("v71-312-162", "312-02", "etiologies", "Un geste qui protège deux personnes", "unique", 4,
     "Allaitement prolongé : de quel cancer diminue-t-il le risque chez la mère ?",
     ["Du cancer du sein"],

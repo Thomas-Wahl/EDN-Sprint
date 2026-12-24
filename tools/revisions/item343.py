@@ -460,20 +460,20 @@ C(Carte("cfs-q-def1", "343-01", "methodologie", "Urgence diagnostique", "truefal
                           "F Il s’installe en plusieurs années | Il s’installe en heures ou en jours")))
 C(Carte("cfs-q-def2", "343-01", "scores", "CAM", "single", 5,
     "Outil standardisé de repérage du syndrome confusionnel ?",
-    ["Confusion Assessment Method"],
+    ["CAM"],
     ["Inattention", "Fluctuation", "Algorithme"],
     "Outil",
     "La CAM (Confusion Assessment Method) repose sur un début aigu et fluctuant, une inattention, et une pensée désorganisée ou une altération de la vigilance.",
-    CAM, saisie=unique("+Confusion Assessment Method", "MMSE", "Échelle de Hamilton", "Score de Glasgow-Blatchford")))
+    CAM, saisie=unique("+CAM", "MMSE", "Échelle de Hamilton", "Score de Glasgow-Blatchford")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("cfs-j-img1", "343-09", "imagerie", "Confusion sans signe focal", "single", 5,
     "Confusion fébrile sans signe focal, avant ponction lombaire : imagerie ?",
-    ["Selon les signes de gravité"],
+    ["Seulement si signes de gravité"],
     ["Hypertension intracrânienne", "Focal", "Ponction"],
     "Indication",
     "Imagerie cérébrale devant une confusion : signe de localisation, traumatisme crânien, anticoagulant, céphalée inhabituelle, crise convulsive, absence de cause évidente ; avant ponction lombaire seulement si signe focal, crise, trouble de vigilance profond ou HTIC.",
-    HAS, saisie=unique("+Selon les signes de gravité", "Ponction lombaire d’emblée", "IRM avant la ponction", "Scanner injecté")))
+    HAS, saisie=unique("+Seulement si signes de gravité", "Ponction lombaire d’emblée", "IRM avant la ponction", "Scanner injecté même sans signe focal")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("cfs-d-cam1", "343-03", "scores", "CAM", "single", 4,
@@ -542,13 +542,13 @@ C(Carte("cfs-x2-epi1", "343-02", "sante-publique", "Épidémiologie de la confus
     CAM, saisie=vrai_faux("V 10-30 % des sujets âgés aux urgences | 1 % des sujets âgés aux urgences", "V Souvent méconnue | Rarement méconnue", "V Forme hypoactive de plus mauvais pronostic | Forme hypoactive de meilleur pronostic")))
 
 # --- couverture 2026-12 (vague 32) ---
-C(Carte("cfs-z2-ns1", "343-06", "signes", "État de mal non convulsif", "unique", 3,
+C(Carte("cfs-z2-ns1", "343-06", "signes", "État de mal non moteur", "unique", 3,
     "Confusion inexpliquée : diagnostic révélé par l’EEG ?",
-    ["État de mal non convulsif"],
+    ["État de mal non moteur"],
     ["Confusion", "Cerveau"],
     "EEG",
     "Un état de mal non convulsif peut se présenter comme une confusion isolée : EEG devant une confusion fluctuante ou en l’absence de cause évidente. Autres urgences : méningite (ponction lombaire rapide, antibiothérapie), Gayet-Wernicke (thiamine), delirium tremens (2 à 4 jours après l’arrêt de l’alcool).",
-    CEN, saisie=unique("+État de mal non convulsif", "Maladie d’Alzheimer", "Tumeur cérébrale", "Hématome sous-dural chronique bilatéral")))
+    CEN, saisie=unique("+État de mal non moteur", "Maladie d’Alzheimer", "Tumeur cérébrale", "Hématome sous-dural chronique bilatéral")))
 C(Carte("cfs-z2-cam1", "343-03", "signes", "Évaluer l’attention", "unique", 2,
     "Confusion : test simple d’inattention au lit ?",
     ["Réciter les mois à l’envers"],

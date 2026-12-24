@@ -270,11 +270,11 @@ C(Carte("avis-e-cmt1", "082-02", "etiologies", "CMT : mécanisme", "single", 4,
     HASAVC, saisie=unique("+Embolie d’origine carotidienne", "Migraine", "Hypertension intracrânienne", "Glaucome aigu")))
 C(Carte("avis-e-cmt2", "082-02", "imagerie", "CMT : carotide", "single", 4,
     "Cécité monoculaire transitoire droite : quelle carotide explorer ?",
-    ["Droite"],
+    ["Carotide du même côté"],
     ["Homolatérale", "Doppler", "Sténose"],
     "Côté",
     "La rétine est vascularisée par l’artère ophtalmique, branche de la carotide interne homolatérale : rechercher une sténose carotidienne du même côté.",
-    HASAVC, saisie=unique("+Droite", "Gauche", "Les deux", "Vertébrale")))
+    HASAVC, saisie=unique("+Carotide du même côté", "Carotide du côté opposé", "Les deux carotides", "Artère vertébrale")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("avis-d-oacr1", "082-07", "prises-en-charge", "OACR et AVC", "single", 4,
@@ -495,11 +495,11 @@ C(Carte("avis-c3-aura1", "082-11", "signes", "Aura migraineuse : aspect", "multi
     CEN, saisie=multiple("+Lignes brisées en zigzag", "+Extension progressive", "+Durée de 5 à 60 minutes", "Début brutal maximal d’emblée", "Durée de plusieurs jours")))
 C(Carte("avis-c3-eth1", "082-06", "medicaments", "Éthambutol et nerf optique", "unique", 2,
     "Neuropathie optique sous éthambutol : conduite ?",
-    ["Arrêt de l’éthambutol"],
+    ["Arrêt immédiat du médicament"],
     ["Nerf optique", "Toxique"],
     "Toxique",
     "Atteintes urgentes des voies optiques : Horton (corticothérapie immédiate), HTIC, apoplexie hypophysaire, compression rapidement évolutive (imagerie urgente) ; névrite optique de la SEP ; une neuropathie optique toxique à l’éthambutol impose l’arrêt du médicament mais n’est pas toujours réversible ; IRM selon le contexte.",
-    CEN, saisie=unique("+Arrêt de l’éthambutol", "Augmentation de la dose", "Corticothérapie à vie", "Contrôle ophtalmologique à 1 an")))
+    CEN, saisie=unique("+Arrêt immédiat du médicament", "Augmentation de la dose", "Corticothérapie à vie", "Contrôle ophtalmologique à 1 an")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("avis-d3-cmt1", "082-02", "mecanismes", "Cécité monoculaire transitoire : mécanisme", "unique", 2,
@@ -599,12 +599,12 @@ C(Carte("v70-082-01", "082-07", "maladies", "Baisse de vision brutale", "unique"
     "L’OACR montre un œdème blanc ischémique épargnant la fovéa ; c’est l’équivalent d’un AVC.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Occlusion de l’artère centrale", "Occlusion de la veine centrale", "Décollement de rétine", "DMLA exsudative")))
 C(Carte("v70-082-02", "082-07", "maladies", "Baisse de vision brutale", "unique", 5,
-    "Fond d’œil : hémorragies en flammèches diffuses et veines dilatées. Diagnostic ?",
+    "Fond d’œil : hémorragies en flammèches diffuses et vaisseaux dilatés. Diagnostic ?",
     ["Occlusion de la veine centrale"],
     ["HTA", "Au réveil souvent"],
     "Repère",
     "L’OVCR montre veines tortueuses, hémorragies et œdème papillaire ; risque d’œdème maculaire et de glaucome néovasculaire.",
-    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Occlusion de la veine centrale", "Occlusion de l’artère centrale", "Rétinite à CMV", "Glaucome aigu")))
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Occlusion de la veine centrale", "Occlusion de l’artère centrale", "Rétinite à CMV", "Occlusion d’une branche artérielle")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-082-03", "082-11", "mecanismes", "Aura migraineuse", "unique", 6,

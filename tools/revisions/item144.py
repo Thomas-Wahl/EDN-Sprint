@@ -240,7 +240,7 @@ C(Carte("v71-144-10", "144-02", "etiologies", "Les pertes qui s’additionnent",
     ["Pertes multiples", "Enfance"],
     "Antécédent",
     "Une dépression passée compte également.",
-    ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Des deuils antérieurs non résolus", "Des voyages fréquents", "Des études longues", "Des changements d’emploi")))
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Des deuils antérieurs non résolus", "Des voyages fréquents", "Des études longues", "Des deuils anciens bien traversés")))
 C(Carte("v71-144-11", "144-02", "etiologies", "Sans au revoir", "unique", 1,
     "Quelles circonstances de décès compliquent le plus le deuil ?",
     ["Une mort brutale ou violente"],

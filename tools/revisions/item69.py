@@ -84,7 +84,7 @@ C(Carte("ppsy-i-dd1", "069-06", "maladies", "Post-partum : diagnostics différen
     "Non psychiatriques : thrombophlébite cérébrale, syndrome d’encéphalopathie postérieure réversible (éclampsie), encéphalite auto-immune anti-NMDA, thyroïdite du post-partum, syndrome de Sheehan, anémie sévère, effets de médicaments. Psychiatriques : baby blues, dépression, trouble de stress post-traumatique.",
     CNUP, saisie=multiple("+Thrombophlébite cérébrale", "+Encéphalite anti-NMDA", "+Encéphalopathie postérieure réversible", "+Thyroïdite du post-partum", "Hernie discale", "Migraine sans aura")))
 C(Carte("ppsy-i-dd2", "069-06", "maladies", "Baby blues ou dépression", "unique", 3,
-    "Symptômes dépressifs persistant 3 semaines après l’accouchement : évoquer ?",
+    "Tristesse et pleurs persistant 3 semaines après l’accouchement : évoquer ?",
     ["Dépression du post-partum"],
     ["Durée", "Blues"],
     "Différentiel",
@@ -162,7 +162,7 @@ C(Carte("ppsy-u3-umb1", "069-08", "prises-en-charge", "Psychose puerpérale : ho
     ["Post-partum", "Lien"],
     "Lieu",
     "Principes périnataux : évaluation du risque suicidaire et infanticide, prise en charge conjointe (psychiatrie périnatale), hospitalisation en unité mère-bébé quand c’est possible pour préserver le lien, choix des psychotropes selon la grossesse et l’allaitement (valproate contre-indiqué chez la femme en âge de procréer).",
-    CNUP, saisie=unique("+Unité mère-bébé", "Maternité seule", "Réanimation", "Domicile sans suivi")))
+    CNUP, saisie=unique("+Unité mère-bébé", "Maternité avec bébé en pouponnière", "Psychiatrie adulte, mère seule", "Domicile sans suivi")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-069-01", "069-01", "sante-publique", "Post-partum", "unique", 4,

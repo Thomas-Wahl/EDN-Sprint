@@ -78,7 +78,7 @@ C(Carte("oeso-v-ebo", "305-02", "maladies", "Lésions précancéreuses de l’œ
     ["Barrett", "Glandulaire", "Reflux"],
     "Métaplasie",
     "L’endobrachyœsophage (Barrett) expose à l’adénocarcinome du bas œsophage : surveillance endoscopique avec biopsies étagées. Le carcinome épidermoïde est favorisé par l’alcool et le tabac, la sténose caustique, l’achalasie, les antécédents de cancer ORL et la tylose.",
-    CDU, saisie=unique("+Adénocarcinome de l’œsophage", "Carcinome épidermoïde", "Lymphome gastrique du MALT", "Tumeur stromale gastrique")))
+    CDU, saisie=unique("+Adénocarcinome de l’œsophage", "Carcinome épidermoïde", "Carcinome neuroendocrine de l’œsophage", "Tumeur stromale gastrique")))
 C(Carte("oeso-w-risque", "305-02", "maladies", "Lésions précancéreuses de l’œsophage", "single", 6,
     "Lésion augmentant le risque de carcinome épidermoïde de l’œsophage ?",
     ["Œsophagite caustique ancienne"],
@@ -134,11 +134,11 @@ C(Carte("oeso-y-ci2", "305-04", "signes", "Dysphagie tardive", "truefalse", 5,
                           "V Elle impose une endoscopie | Elle se contente d’un transit baryté")))
 C(Carte("oeso-y-ci3", "305-04", "signes", "Découverte lors d’un bilan ORL", "single", 6,
     "Cancer ORL chez un alcoolotabagique : pourquoi faire une endoscopie œsophagienne ?",
-    ["Second cancer synchrone"],
+    ["Seconde tumeur synchrone"],
     ["Facteurs communs", "Muqueuse", "Simultané"],
     "Dépistage",
     "Le cancer épidermoïde de l’œsophage partage les facteurs de risque alcool-tabac des cancers ORL : il est souvent découvert lors du bilan d’un cancer ORL (fibroscopie œsophagienne systématique à la recherche d’un second cancer synchrone).",
-    TNCD, saisie=unique("+Second cancer synchrone", "Recherche d’une hernie hiatale", "Bilan d’une anémie ferriprive", "Évaluation d’une gastrite à Helicobacter")))
+    TNCD, saisie=unique("+Seconde tumeur synchrone", "Recherche d’une hernie hiatale", "Bilan d’une anémie ferriprive", "Évaluation d’une gastrite à Helicobacter")))
 C(Carte("oeso-y-ci4", "305-04", "signes", "Signes à distance", "multi", 5,
     "Cancer de l’œsophage : signes évoquant des métastases ?",
     ["Hépatomégalie nodulaire", "Adénopathie sus-claviculaire", "Douleurs osseuses"],
@@ -345,7 +345,7 @@ C(Carte("v70-305-10", "305-01", "etiologies", "Cancer de l’œsophage", "unique
     ["Stase alimentaire", "Après 15 à 20 ans"],
     "Étiologie",
     "Caustiques : même risque.",
-    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Épidermoïde de l’œsophage", "Adénocarcinome gastrique", "Lymphome du grêle", "Carcinoïde")))
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Épidermoïde de l’œsophage", "Adénocarcinome gastrique", "Lymphome du grêle", "Adénocarcinome de l’œsophage")))
 C(Carte("v70-305-11", "305-04", "signes", "Cancer de l’œsophage", "unique", 7,
     "Dysphagie : à partir de quelle obstruction apparaît-elle ?",
     ["Plus de la moitié"],
@@ -448,11 +448,11 @@ C(Carte("v71-305-10", "305-04", "seuils", "Un symptôme tardif", "unique", 2,
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Plus de la moitié", "Moins d’un dixième", "Environ un cinquième", "Totale")))
 C(Carte("v71-305-11", "305-04", "etiologies", "Le même poison, deux tumeurs", "unique", 2,
     "Tabac et alcool : que cherche-t-on dans l’œsophage d’un cancer du larynx ?",
-    ["Second cancer synchrone"],
+    ["Seconde tumeur synchrone"],
     ["Champ de cancérisation", "Lugol"],
     "But",
     "Le lugol aide à voir les lésions débutantes.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Second cancer synchrone", "Reflux acide", "Varices", "Hernie hiatale")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Seconde tumeur synchrone", "Reflux acide", "Varices", "Hernie hiatale")))
 C(Carte("v71-305-12", "305-05", "imagerie", "La trachée est si proche", "unique", 2,
     "Cancer épidermoïde œsophagien à 24 cm des arcades dentaires : pourquoi une endoscopie bronchique ?",
     ["Tumeur haute ou moyenne"],

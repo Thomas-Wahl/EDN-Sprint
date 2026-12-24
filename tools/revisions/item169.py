@@ -291,7 +291,7 @@ C(Carte("vihi-s-st2", "169-05", "biologie", "Syndrome mononucléosique", "single
     ["Primo-infection", "Combiné", "Dépistage"],
     "Démarche",
     "Tout tableau mononucléosique impose un test VIH (test combiné anticorps + antigène p24, voire charge virale si primo-infection très précoce).",
-    HASV, saisie=unique("+Test VIH avec antigène p24", "Sérologie de Lyme", "Myélogramme", "Recherche de cryoglobuline")))
+    HASV, saisie=unique("+Test VIH avec antigène p24", "Test de Widal", "Myélogramme", "Recherche de cryoglobuline")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("vihi-q-vac1", "169-15", "seuils", "Seuil CD4 vaccins vivants", "single", 5,

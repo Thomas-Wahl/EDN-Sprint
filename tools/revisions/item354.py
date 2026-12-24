@@ -679,11 +679,11 @@ C(Carte("occ-l3-bio1", "354-05", "biologie", "Occlusion : gravité biologique", 
 # --- couverture 2026-12 (vague 50) ---
 C(Carte("occ-r3-ren1", "354-05", "biologie", "Occlusion : retentissement rénal", "unique", 2,
     "Occlusion intestinale : retentissement rénal habituel ?",
-    ["Insuffisance rénale fonctionnelle"],
+    ["Hypovolémie avec oligurie"],
     ["Intestin", "Rein"],
     "Rein",
     "Signes biologiques de gravité d’une occlusion : déshydratation avec insuffisance rénale fonctionnelle (vomissements, troisième secteur), troubles ioniques sévères (hypokaliémie, alcalose dans les occlusions hautes), hyperleucocytose et lactates élevés évoquant une ischémie (strangulation, volvulus, hernie étranglée qui comprime le mésentère) qui menace la vitalité de l’intestin ; douleur continue.",
-    SNFGE, saisie=unique("+Insuffisance rénale fonctionnelle", "Glomérulonéphrite rapidement progressive", "Nécrose papillaire", "Syndrome néphrotique")))
+    SNFGE, saisie=unique("+Hypovolémie avec oligurie", "Glomérulonéphrite rapidement progressive", "Nécrose papillaire", "Syndrome néphrotique")))
 C(Carte("occ-r3-enf1", "354-13", "prises-en-charge", "Occlusion de l’enfant : mesures initiales", "multiple", 2,
     "Occlusion intestinale de l’enfant : mesures initiales ?",
     ["À jeun", "Sonde nasogastrique", "Réhydratation IV adaptée au poids"],
@@ -1117,7 +1117,7 @@ C(Carte("v70-354-54", "354-12", "signes", "Occlusion", "unique", 7,
     ["Aucun obstacle", "Patient hospitalisé, opioïdes"],
     "Sémiologie",
     "Néostigmine ou exsufflation.",
-    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Pseudo-obstruction du côlon", "Volvulus du cæcum", "Invagination de l’adulte", "Sténose anastomotique")))
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Pseudo-obstruction du côlon", "Volvulus du côlon", "Invagination de l’adulte", "Sténose anastomotique")))
 C(Carte("v70-354-55", "354-13", "prises-en-charge", "Occlusion", "unique", 7,
     "Hernie inguinale étranglée du nourrisson vue tôt : quel premier traitement ?",
     ["Réduction manuelle sous sédation"],

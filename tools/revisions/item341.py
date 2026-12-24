@@ -532,11 +532,11 @@ C(Carte("hmen-k3-urg1", "341-09", "prises-en-charge", "Hémorragie méningée : 
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("hmen-t3-dve1", "341-09", "prises-en-charge", "Hémorragie méningée et hydrocéphalie", "unique", 2,
     "Hémorragie méningée avec hydrocéphalie aiguë : traitement ?",
-    ["Dérivation ventriculaire externe"],
+    ["Drain externe par le crâne"],
     ["Méninges", "Ventricules"],
     "Traitement",
     "Hémorragie méningée : urgence vitale (une partie des décès survient avant l’hôpital) ; transfert en centre de neuroradiologie interventionnelle pour sécuriser l’anévrisme au plus vite (embolisation, ou clip chirurgical) ; dérivation ventriculaire si hydrocéphalie ; nimodipine pour prévenir le vasospasme.",
-    CEN, saisie=unique("+Dérivation ventriculaire externe", "Ponctions lombaires évacuatrices répétées", "Mannitol intraveineux seul", "Corticoïdes")))
+    CEN, saisie=unique("+Drain externe par le crâne", "Ponctions lombaires évacuatrices répétées", "Mannitol intraveineux seul", "Corticoïdes")))
 C(Carte("hmen-t3-aco1", "341-05", "imagerie", "Hémorragie méningée : localisation", "unique", 2,
     "Hémorragie méningée prédominant dans la scissure interhémisphérique : anévrisme probable ?",
     ["Communicante antérieure"],

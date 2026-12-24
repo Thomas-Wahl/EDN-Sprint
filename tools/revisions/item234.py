@@ -661,11 +661,11 @@ C(Carte("ic2-e-etio1", "234-23", "prises-en-charge", "Choc cardiogénique sur in
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("ic-d-oap1", "234-03", "maladies", "OAP cardiogénique", "single", 4,
     "OAP cardiogénique : mécanisme ?",
-    ["Hausse de la pression capillaire pulmonaire"],
+    ["Hausse de la pression capillaire"],
     ["Oreillette gauche", "Télédiastolique"],
     "Pression",
     "OAP cardiogénique : la hausse de la pression télédiastolique du ventricule gauche se transmet à l’oreillette gauche puis aux capillaires pulmonaires : transsudation dans l’interstitium puis les alvéoles ; à distinguer de l’OAP lésionnel (perméabilité).",
-    ESC, saisie=unique("+Hausse de la pression capillaire pulmonaire", "Atteinte de la perméabilité alvéolaire", "Baisse de la pression oncotique", "Obstruction lymphatique")))
+    ESC, saisie=unique("+Hausse de la pression capillaire", "Atteinte de la perméabilité alvéolaire", "Baisse de la pression oncotique", "Obstruction lymphatique")))
 C(Carte("ic-d-oap2", "234-03", "maladies", "OAP lésionnel", "single", 5,
     "SDRA : type d’œdème pulmonaire ?",
     ["Lésionnel"],
@@ -686,7 +686,7 @@ C(Carte("ic-d-bil2", "234-10", "imagerie", "IRM cardiaque", "single", 5,
     ["Rehaussement tardif", "Myocarde"],
     "Étiologie",
     "L’IRM cardiaque caractérise le myocarde (myocardite, amylose, sarcoïdose, cardiomyopathie).",
-    ESC, saisie=unique("+IRM cardiaque", "Scintigraphie osseuse première", "Holter tensionnel", "Doppler des TSA")))
+    ESC, saisie=unique("+IRM cardiaque", "Doppler cardiaque transœsophagien", "Holter tensionnel", "Doppler des TSA")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("ic-n-cho1", "234-22", "signes", "Choc cardiogénique", "multiple", 5,
@@ -1284,7 +1284,7 @@ C(Carte("v70-234-28", "234-07", "signes", "OAP", "unique", 4,
     ["Moins de 7 jours", "Opacités bilatérales"],
     "Sémiologie",
     "SDRA : agression < 7 jours (sepsis, pneumonie, pancréatite), sans surcharge.",
-    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Sepsis récent", "Valvulopathie connue", "Écart de sel", "HTA sévère")))
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Sepsis récent", "Valvulopathie connue", "Écart de sel", "Arrêt récent du diurétique")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-234-29", "234-02", "medicaments", "Insuffisance cardiaque", "unique", 5,
@@ -1505,11 +1505,11 @@ C(Carte("v70-234-58", "234-20", "medicaments", "Insuffisance cardiaque", "unique
     ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Hydralazine et dérivé nitré", "Vérapamil et digoxine", "Clonidine et alpha-bloquant", "Amiodarone et flécaïnide")))
 C(Carte("v70-234-59", "234-22", "signes", "Choc cardiogénique", "unique", 7,
     "Choc cardiogénique : quel sous-type a des poumons clairs et une turgescence jugulaire ?",
-    ["Infarctus du ventricule droit"],
+    ["Extension au cœur droit"],
     ["ST+ en V3R-V4R", "Remplissage prudent"],
     "Sémiologie",
     "Éviter nitrés et diurétiques.",
-    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Infarctus du ventricule droit", "Rupture de pilier mitral", "Crise hypertensive", "Myocardite gauche")))
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Extension au cœur droit", "Rupture de pilier mitral", "Crise hypertensive", "Myocardite gauche")))
 C(Carte("v70-234-60", "234-22", "scores", "Choc cardiogénique", "unique", 7,
     "Choc cardiogénique : quelle classification va de A à E ?",
     ["SCAI"],
@@ -1760,7 +1760,7 @@ C(Carte("v71-234-22", "234-16", "germes", "Punaise des Amériques", "unique", 6,
     ["Trypanosoma cruzi", "Œil gonflé d’un côté"],
     "Maladie",
     "Vingt ans plus tard, elle dilate le cœur, l’œsophage et le côlon.",
-    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Maladie de Chagas", "Leishmaniose", "Paludisme", "Fièvre jaune")))
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Maladie de Chagas", "Leishmaniose", "Maladie du sommeil", "Fièvre jaune")))
 C(Carte("v71-234-23", "234-03", "complications", "Infarctus et alvéoles", "unique", 3,
     "Quelle complication d’un infarctus étendu inonde les alvéoles ?",
     ["Œdème aigu pulmonaire"],

@@ -326,7 +326,7 @@ C(Carte("dgk-w2-def1", "292-04", "mecanismes", "Définition du syndrome paranéo
 # --- couverture 2026-12 (vague 30) ---
 
 # --- couverture 2026-12 (vague 31) ---
-C(Carte("dgk-y2-st1", "292-02", "signes", "Syndrome tumoral", "unique", 2,
+C(Carte("dgk-y2-st1", "292-02", "signes", "Effets physiques de la masse", "unique", 2,
     "Syndrome tumoral : définition ?",
     ["Effets physiques de la masse"],
     ["Tumeur", "Volume"],

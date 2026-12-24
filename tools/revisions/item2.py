@@ -134,11 +134,11 @@ C(Carte("valp-l-org1", "002-01", "sante-publique", "Instances d’un établissem
     SHS, saisie=appariement(("Commission médicale d’établissement", "Représente les médecins"), ("Conseil de surveillance", "Contrôle et stratégie"), ("Directoire", "Appuie le directeur"))))
 C(Carte("valp-l-org2", "002-01", "sante-publique", "Rôle propre infirmier", "unique", 3,
     "Rôle propre infirmier : définition ?",
-    ["Soins à l’initiative de l’infirmier"],
+    ["Soins accomplis de sa seule initiative"],
     ["Paramédical", "Compétences"],
     "Définition",
     "Le rôle propre de l’infirmier recouvre les soins qu’il peut réaliser de sa propre initiative (hygiène, confort, surveillance) ; le rôle prescrit nécessite une prescription médicale. Chaque professionnel a des compétences définies réglementairement ; le cadre de santé assure la gestion de l’équipe soignante.",
-    CNOM, saisie=unique("+Soins à l’initiative de l’infirmier", "Soins sur prescription médicale", "Actes délégués par protocole de coopération", "Gestion administrative du service")))
+    CNOM, saisie=unique("+Soins accomplis de sa seule initiative", "Soins sur prescription médicale", "Actes délégués par protocole de coopération", "Gestion administrative du service")))
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("valp-a-deo1", "002-06", "sante-publique", "Déontologie et liens d’intérêts", "unique", 2,
@@ -170,7 +170,7 @@ C(Carte("valp-a-ord2", "002-08", "sante-publique", "Professions à ordre", "mult
     "Disposent d’un ordre : médecins, chirurgiens-dentistes, sages-femmes, pharmaciens, infirmiers, masseurs-kinésithérapeutes et pédicures-podologues. Les aides-soignants et les ambulanciers n’en ont pas.",
     CNOM, saisie=multiple("+Sages-femmes", "+Chirurgiens-dentistes", "+Pharmaciens", "Aides-soignants", "Ambulanciers")))
 C(Carte("valp-a-ord3", "002-08", "sante-publique", "Discipline ordinale", "unique", 3,
-    "Plainte contre un médecin : juridiction ordinale de premier ressort ?",
+    "Plainte contre un médecin : quelle juridiction ordinale est saisie d’abord ?",
     ["Chambre disciplinaire de première instance"],
     ["Région", "Sanction"],
     "Discipline",

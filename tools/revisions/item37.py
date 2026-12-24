@@ -127,11 +127,11 @@ C(Carte("ivg-w-struct", "37-06", "sante-publique", "Structures de prise en charg
     CSP, saisie=unique("+Médecins et sages-femmes", "Pharmaciens", "Infirmiers", "Gynécologues hospitaliers dans un service agréé")))
 C(Carte("ivg-w-etap", "37-07", "prises-en-charge", "Étapes de la prise en charge", "single", 6,
     "IVG : délai de réflexion obligatoire après la première consultation ?",
-    ["Aucun délai depuis 2016"],
+    ["Aucun depuis 2016"],
     ["Loi Santé", "Supprimé", "Consentement"],
     "Réforme",
     "Le délai de réflexion d’une semaine a été supprimé en 2016, celui de 48 h après l’entretien psychosocial en 2022 (entretien toujours obligatoire pour les mineures). IVG jusqu’à 14 semaines de grossesse (16 SA).",
-    CSP, saisie=unique("+Aucun délai depuis 2016", "48 heures", "7 jours", "Un mois après la consultation de recueil")))
+    CSP, saisie=unique("+Aucun depuis 2016", "48 heures", "7 jours", "Un mois après la consultation de recueil")))
 C(Carte("ivg-w-causes", "37-02", "etiologies", "Causes de grossesses non désirées", "single", 6,
     "Cause la plus fréquente de grossesse non désirée en France ?",
     ["Échec de contraception"],
@@ -161,7 +161,7 @@ C(Carte("ivg-q-et2", "037-07", "methodologie", "Mineure : entretien", "single", 
     ["Accompagnement", "Mineure", "Adulte référent"],
     "Étape",
     "L’entretien psychosocial est obligatoire chez la mineure (proposé chez la majeure) ; la mineure peut être accompagnée d’un adulte de son choix si elle souhaite garder le secret ; plus de délai minimal après cet entretien depuis la loi du 2 mars 2022.",
-    CSP, saisie=unique("+Entretien psychosocial", "Autorisation des deux parents", "Échographie pelvienne", "Avis d’un juge")))
+    CSP, saisie=unique("+Entretien psychosocial", "Autorisation des deux parents", "Échographie pelvienne", "Entretien avec un juge")))
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("ivg-h-str1", "037-06", "methodologie", "IVG : obligation des établissements", "truefalse", 5,
@@ -352,11 +352,11 @@ C(Carte("ivg-a3-dat1", "037-01", "sante-publique", "Délai légal d’IVG en Fra
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("ivg-b3-del1", "037-07", "sante-publique", "IVG : délai après l’entretien psychosocial", "unique", 3,
     "IVG : délai après l’entretien psychosocial ?",
-    ["Aucun délai imposé"],
+    ["Aucune attente imposée"],
     ["Avortement", "Mineure"],
     "Délai",
     "Étapes : demande, information, consentement, entretien psychosocial (obligatoire chez la mineure, proposé chez la majeure), recueil du consentement, IVG, discussion de la contraception, consultation de contrôle à 14-21 jours ; plus de délai de réflexion obligatoire : le délai de 48 h après l’entretien psychosocial a été supprimé par la loi du 2 mars 2022, chez la majeure comme chez la mineure ; groupe sanguin rhésus indispensable.",
-    CSP, saisie=unique("+Aucun délai imposé", "48 heures", "7 jours", "15 jours")))
+    CSP, saisie=unique("+Aucune attente imposée", "48 heures", "7 jours", "15 jours")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("ivg-c3-tele1", "037-06", "sante-publique", "IVG : lieux", "multiple", 2,
@@ -550,7 +550,7 @@ C(Carte("v71-037-04", "037-04", "sante-publique", "Un chiffre à connaître", "u
     "La plupart sont médicamenteuses.",
     ("DREES · Interruptions volontaires de grossesse : statistiques annuelles", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+≈ 240 000", "≈ 24 000", "≈ 800 000", "≈ 2 400")))
 C(Carte("v71-037-05", "037-11", "seuils", "Fertile sans attendre", "unique", 2,
-    "IVG lundi dernier : à partir de quel jour une nouvelle ovulation est-elle possible ?",
+    "IVG lundi dernier : quand une nouvelle ovulation est-elle possible ?",
     ["Dès le 8e jour"],
     ["Contraception commencée le jour même", "Avant les règles suivantes"],
     "Moment",

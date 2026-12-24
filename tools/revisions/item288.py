@@ -17,11 +17,11 @@ C(Carte("hemr-definition", "288-01", "maladies", "Définition des hémorroïdes"
     CDU, saisie=vrai_faux("V Tout le monde a des hémorroïdes | Seule une minorité de personnes a des hémorroïdes", "V Elles participent à la continence | Elles ne participent pas à la continence", "V Seules les symptomatiques sont pathologiques", "F Ce sont des varices rectales | Ce sont des structures vasculaires normales", "F Elles sont pathologiques par nature")))
 C(Carte("hemr-frequence", "288-02", "sante-publique", "Fréquence", "single", 3,
     "Place de la maladie hémorroïdaire en proctologie ?",
-    ["Première pathologie proctologique"],
+    ["Motif le plus fréquent"],
     ["Fréquence", "Adultes"],
     "Épidémiologie",
     "La maladie hémorroïdaire est la plus fréquente des pathologies proctologiques ; elle concerne environ un tiers des adultes au cours de la vie, avec un pic entre 45 et 65 ans. Elle est sous-estimée car souvent auto-traitée.",
-    CDU, saisie=unique("+Première pathologie proctologique", "Pathologie rare", "Deuxième après la fissure anale", "Surtout pédiatrique")))
+    CDU, saisie=unique("+Motif le plus fréquent", "Pathologie rare", "Deuxième après la fissure anale", "Surtout pédiatrique")))
 C(Carte("hemr-physiopath", "288-03", "mecanismes", "Physiopathologie", "multi", 3,
     "Mécanismes de la maladie hémorroïdaire ?",
     ["Relâchement du soutien, hyperpression, thrombose"],

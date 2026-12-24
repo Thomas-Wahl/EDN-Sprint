@@ -169,11 +169,11 @@ C(Carte("agit-v-glyc", "351-06", "biologie", "Évaluation d’un patient agité"
     SFMU, saisie=unique("+Glycémie capillaire", "Scanner cérébral injecté", "Électroencéphalogramme standard", "Dosage de la TSH")))
 C(Carte("agit-v-age", "351-05", "etiologies", "Délire aigu selon l’âge", "single", 6,
     "Délire aigu chez un sujet âgé sans antécédent psychiatrique : penser d’abord ?",
-    ["Confusion de cause organique"],
+    ["Confusion d’origine organique"],
     ["Âge", "Premier épisode", "Somatique"],
     "Sujet âgé",
     "Un délire aigu inaugural après 50-60 ans évoque d’abord une cause organique (confusion : infection, médicaments, rétention, fécalome, déshydratation, hyponatrémie, AVC). Chez l’adolescent et l’adulte jeune : toxiques (cannabis), bouffée délirante aiguë, entrée dans la schizophrénie ou trouble bipolaire.",
-    CNUP, saisie=unique("+Confusion de cause organique", "Bouffée délirante aiguë inaugurale", "Entrée dans une schizophrénie", "Épisode maniaque délirant isolé")))
+    CNUP, saisie=unique("+Confusion d’origine organique", "Bouffée délirante aiguë inaugurale", "Entrée dans une schizophrénie", "Épisode maniaque délirant isolé")))
 C(Carte("agit-w-diag", "351-06", "signes", "Diagnostic d’une agitation", "single", 6,
     "Agitation chez un BPCO somnolent par moments : examen biologique clé ?",
     ["Gaz du sang artériel"],
@@ -426,11 +426,11 @@ C(Carte("agit-d-ex2", "351-10", "biologie", "Agitation fébrile", "single", 5,
     SFMU, saisie=unique("+Ponction lombaire", "Électroencéphalogramme différé", "IRM médullaire", "Scintigraphie cérébrale")))
 C(Carte("agit-d-ssc1", "351-12", "sante-publique", "SDT : certificats", "single", 4,
     "Soins à la demande d’un tiers classique : pièces ?",
-    ["Demande du tiers + 2 certificats"],
+    ["Une demande et deux certificats"],
     ["15 jours", "Médecins"],
     "Dossier",
     "Soins sans consentement à la demande d’un tiers : troubles mentaux rendant impossible le consentement, imposant des soins immédiats avec surveillance constante ; demande du tiers + 2 certificats médicaux de moins de 15 jours (le premier par un médecin extérieur à l’établissement), ou 1 seul certificat en cas d’urgence avec risque grave d’atteinte à l’intégrité du malade ; péril imminent sans tiers. Soins sur décision du représentant de l’État : troubles portant atteinte de façon grave à l’ordre public ou à la sûreté des personnes, ou mesure provisoire du maire en cas de danger imminent.",
-    CSP, saisie=unique("+Demande du tiers + 2 certificats", "Décision du juge des tutelles", "Arrêté du préfet sans certificat", "Accord écrit du patient")))
+    CSP, saisie=unique("+Une demande et deux certificats", "Décision du juge des tutelles", "Arrêté du préfet sans certificat", "Demande signée du patient")))
 C(Carte("agit-d-ssc2", "351-12", "sante-publique", "SDRE", "single", 5,
     "Troubles mentaux portant gravement atteinte à l’ordre public : mesure ?",
     ["SDRE"],
@@ -548,7 +548,7 @@ C(Carte("agit-g3-cont1", "351-07", "prises-en-charge", "Délire dangereux : hosp
     ["Délire", "Psychiatrie"],
     "Mesure",
     "Syndrome délirant : évaluer la dangerosité (persécuteur désigné, adhésion totale, passages à l’acte, risque suicidaire) ; soins psychiatriques sans consentement : à la demande d’un tiers (SDT, urgence ou péril imminent si pas de tiers) ou sur décision du représentant de l’État (SDRE, sûreté des personnes, ordre public).",
-    CSP, saisie=unique("+Soins pour péril imminent", "Sauvegarde de justice", "Garde à vue", "Hospitalisation libre imposée")))
+    CSP, saisie=unique("+Soins pour péril imminent", "Sauvegarde de justice", "Garde à vue", "Soins libres imposés")))
 
 # --- couverture 2026-12 (vague 44) ---
 C(Carte("agit-l3-sdc1", "351-07", "sante-publique", "Délire : soins sans consentement", "truefalse", 2,

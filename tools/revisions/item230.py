@@ -293,11 +293,11 @@ C(Carte("dthx-u-tamp2", "230-03", "prises-en-charge", "Tamponnade", "single", 5,
     CNEC, saisie=unique("+Remplissage vasculaire", "Furosémide IV", "Dérivés nitrés IV", "Ventilation en pression positive")))
 C(Carte("dthx-u-peri", "230-04", "signes", "Péricardite aiguë", "single", 5,
     "Douleur thoracique péricarditique : signe auscultatoire spécifique ?",
-    ["Frottement péricardique"],
+    ["Frottement systolo-diastolique"],
     ["Systole-diastole", "Mobile", "Fugace"],
     "Auscultation",
     "La péricardite aiguë donne une douleur majorée par l’inspiration profonde et le décubitus, soulagée en position penchée en avant, avec frottement péricardique ; les quatre urgences cardiovasculaires à évoquer sont SCA, dissection aortique, embolie pulmonaire et tamponnade, avec le pneumothorax.",
-    CNEC, saisie=unique("+Frottement péricardique", "Souffle diastolique aortique", "Galop protodiastolique B3", "Crépitants des bases")))
+    CNEC, saisie=unique("+Frottement systolo-diastolique", "Souffle diastolique aortique", "Galop protodiastolique B3", "Crépitants des bases")))
 C(Carte("dthx-u-quatre", "230-04", "maladies", "Urgences cardiovasculaires", "multi", 5,
     "Douleur thoracique : urgences cardiovasculaires à évoquer ?",
     ["Syndrome coronarien aigu", "Dissection aortique", "Embolie pulmonaire", "Tamponnade"],
@@ -345,7 +345,7 @@ C(Carte("dthx-h-cau1", "230-13", "etiologies", "Douleur thoracique : zona", "sin
     ["Dermatome", "Vésicules"],
     "Étiologie",
     "Hors des quatre urgences (SCA, dissection, EP, tamponnade) : pneumothorax, pneumonie, pleurésie, Boerhaave (épanchement pleural gauche, diagnostic au scanner avec opacification), RGO, syndrome de Tietze, zona (douleur radiculaire précédant l’éruption).",
-    CNEC, saisie=unique("+Zona thoracique", "Syndrome de Tietze", "Péricardite aiguë", "Pneumothorax")))
+    CNEC, saisie=unique("+Zona thoracique", "Fracture vertébrale thoracique", "Péricardite aiguë", "Pneumothorax")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("dthx-e-bras1", "230-02", "signes", "Pression aux deux bras", "single", 4,
@@ -686,11 +686,11 @@ C(Carte("dthx-t3-per1", "230-04", "maladies", "Douleur positionnelle post-virale
     CNEC, saisie=unique("+Péricardite aiguë", "Infarctus du myocarde", "Dissection aortique", "Embolie pulmonaire")))
 C(Carte("dthx-t3-ao1", "230-05", "imagerie", "Dissection : confirmation", "unique", 2,
     "Dissection aortique suspectée, patient stable : examen de confirmation ?",
-    ["Angioscanner aortique"],
+    ["Angioscanner thoracique"],
     ["Aorte", "Imagerie"],
     "Examen",
     "Dissection aortique : douleur thoracique déchirante, migratrice, dorsale ; une différence de PA systolique > 20 mmHg entre les bras, l’abolition d’un pouls évoque une dissection ; terrain : HTA, maladies du tissu conjonctif ; angioscanner aortique en urgence (ETO au bloc si patient instable).",
-    ESC_AO, saisie=unique("+Angioscanner aortique", "Coronarographie", "D-dimères seuls", "Radiographie de thorax")))
+    ESC_AO, saisie=unique("+Angioscanner thoracique", "Coronarographie", "D-dimères seuls", "Aortographie par cathéter")))
 C(Carte("dthx-t3-vd1", "230-06", "imagerie", "Choc et cœur droit dilaté", "unique", 2,
     "Douleur thoracique avec choc, échocardiographie : cœur droit dilaté, orientation ?",
     ["Embolie pulmonaire grave"],
@@ -1044,7 +1044,7 @@ C(Carte("v71-230-22", "230-05", "medicaments", "Type B simple", "unique", 5,
     ["Aorte descendante", "Contrôle tensionnel"],
     "Traitement",
     "Malperfusion ou rupture : on pose alors une endoprothèse.",
-    ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Traitement médical", "Chirurgie en urgence", "Endoprothèse d’emblée", "Thrombolyse")))
+    ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Traitement médical", "Chirurgie en urgence", "Traitement endovasculaire d’emblée", "Thrombolyse")))
 C(Carte("v71-230-23", "230-05", "sante-publique", "A comme ascendante", "unique", 4,
     "Quel segment touche la dissection de type A de Stanford ?",
     ["Aorte ascendante"],
@@ -1103,11 +1103,11 @@ C(Carte("v71-230-30", "230-06", "imagerie", "Trop instable pour le scanner", "un
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Échographie transœsophagienne", "Échographie des carotides", "Échographie abdominale", "Échographie pleurale")))
 C(Carte("v71-230-31", "230-06", "biologie", "Un résultat trop précoce", "unique", 3,
     "Premier dosage de troponine négatif, douleur très récente : quelle suite ?",
-    ["Répéter le dosage"],
+    ["Recontrôler à H1 ou H3"],
     ["Une à trois heures plus tard", "ECG refait"],
     "Suite",
     "Un ECG avec sus-décalage dispense d’attendre.",
-    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Répéter le dosage", "Rassurer et faire sortir", "Demander des D-dimères", "Attendre la semaine suivante")))
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Recontrôler à H1 ou H3", "Rassurer et faire sortir", "Demander des D-dimères", "Attendre la semaine suivante")))
 C(Carte("v71-230-32", "230-05", "signes", "Un coup de poignard qui descend", "unique", 2,
     "Aorte qui se déchire : comment décrire le mal ressenti ?",
     ["Très intense, d’emblée maximale, migratrice"],

@@ -135,7 +135,7 @@ C(Carte("psyt-hyp-indic", "74-18", "prises-en-charge", "Indications des hypnotiq
     ["Hygiène du sommeil", "Restriction du temps au lit"],
     "Indications",
     "Insomnie chronique : thérapie cognitive et comportementale de l’insomnie (restriction du temps passé au lit, contrôle du stimulus) et règles d’hygiène du sommeil en première intention. Les hypnotiques ne sont indiqués que dans l’insomnie occasionnelle ou transitoire sévère, à la dose la plus faible et pour une durée maximale de 4 semaines. Contre-indications : celles des benzodiazépines (insuffisance respiratoire, apnées du sommeil, myasthénie). Éviter chez le sujet âgé.",
-    HAS, saisie=unique("+TCC de l’insomnie", "Zolpidem au long cours", "Antipsychotique sédatif", "Benzodiazépine à demi-vie longue")))
+    HAS, saisie=unique("+Thérapie cognitivo-comportementale", "Zolpidem au long cours", "Antipsychotique sédatif", "Benzodiazépine à demi-vie longue")))
 C(Carte("psyt-hyp-usage", "74-19", "seuils", "Durée maximale des hypnotiques", "slider", 1,
     "Durée maximale de prescription d’un hypnotique, en semaines ?",
     ["4 semaines"],
@@ -253,7 +253,7 @@ C(Carte("psyt-w-bzd-ci", "74-13", "medicaments", "Anxiolytiques : contre-indicat
     ["Dépression respiratoire", "Hypercapnie", "BPCO"],
     "Terrain",
     "Benzodiazépines contre-indiquées : insuffisance respiratoire sévère, syndrome d’apnées du sommeil, insuffisance hépatique sévère, myasthénie, hypersensibilité.",
-    PHARMA, saisie=unique("+Insuffisance respiratoire sévère", "Hypertension artérielle", "Asthme contrôlé", "Rhinite allergique saisonnière persistante")))
+    PHARMA, saisie=unique("+Insuffisance respiratoire sévère", "Hypertension artérielle", "Asthme contrôlé", "Allergie respiratoire saisonnière")))
 C(Carte("psyt-w-bzd-bu", "74-14", "medicaments", "Anxiolytiques : bon usage", "single", 6,
     "Benzodiazépine chez le sujet âgé : molécule à privilégier ?",
     ["Demi-vie courte"],
@@ -936,7 +936,7 @@ C(Carte("v70-074-12", "074-03", "complications", "Psychotropes", "unique", 7,
     "Aripiprazole : baisse la prolactine.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+Rispéridone", "Aripiprazole", "Clozapine", "Quétiapine")))
 C(Carte("v70-074-13", "074-05", "sante-publique", "Antipsychotiques", "unique", 7,
-    "Antipsychotique : à quels mois recontrôler glycémie et lipides ?",
+    "Antipsychotique : quand recontrôler glycémie et lipides ?",
     ["3 mois puis chaque année"],
     ["Poids mensuel au début", "Syndrome métabolique"],
     "Durée",
@@ -1050,7 +1050,7 @@ C(Carte("v71-074-05", "074-10", "medicaments", "ISRS et grossesse", "unique", 7,
     "La sertraline est souvent préférée. On ne stoppe pas brutalement un traitement efficace.",
     ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Paroxétine", "Sertraline", "Escitalopram", "Citalopram")))
 C(Carte("v71-074-06", "074-10", "complications", "Arrêt d’un antidépresseur", "unique", 5,
-    "Antidépresseur arrêté brutalement, vertiges et décharges électriques : que se passe-t-il ?",
+    "Antidépresseur stoppé brutalement, vertiges et décharges électriques : que se passe-t-il ?",
     ["Syndrome d’arrêt"],
     ["Deux à quatre jours", "Demi-vie courte"],
     "Diagnostic",

@@ -286,7 +286,7 @@ C(Carte("pub-b-ret1", "049-17", "signes", "Retard simple", "single", 4,
     ["Familial", "Âge osseux"],
     "Cause",
     "Retard pubertaire : le retard simple (constitutionnel) est la cause la plus fréquente, surtout chez le garçon : antécédents familiaux, croissance lente mais régulière, âge osseux retardé. Éléments d’orientation pathologique : signes d’une maladie chronique (MICI, maladie cœliaque), anosmie (syndrome de Kallmann), troubles visuels ou céphalées (tumeur hypothalamo-hypophysaire), cassure staturale, dysmorphie (Turner).",
-    SFEDP, saisie=unique("+Retard simple constitutionnel", "Syndrome de Kallmann", "Craniopharyngiome", "Syndrome de Klinefelter")))
+    SFEDP, saisie=unique("+Retard simple constitutionnel", "Syndrome de Kallmann", "Craniopharyngiome", "Retard par craniopharyngiome")))
 C(Carte("pub-b-ret2", "049-17", "signes", "Kallmann", "single", 5,
     "Retard pubertaire avec anosmie : diagnostic ?",
     ["Syndrome de Kallmann"],

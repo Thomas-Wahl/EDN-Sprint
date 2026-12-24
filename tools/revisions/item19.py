@@ -211,7 +211,7 @@ C(Carte("secu-l-fin1", "019-04", "sante-publique", "Financement de la protection
     ["Recettes", "Salaires"],
     "Ressources",
     "Les cotisations sociales (employeurs, salariés) restent la première ressource (≈ 55-60 %). La part fiscale a fortement progressé depuis la création de la CSG en 1991 (impôts et taxes affectés, fraction de TVA) ; s’y ajoutent les contributions publiques de l’État.",
-    CUESP, saisie=unique("+Cotisations sociales", "CSG", "Fraction de TVA", "Contributions publiques de l’État")))
+    CUESP, saisie=unique("+Cotisations sociales", "CSG", "Fraction de TVA", "Impôts affectés à la Sécurité sociale")))
 C(Carte("secu-l-fin2", "019-04", "sante-publique", "Création de la CSG", "unique", 4,
     "CSG : année de création ?",
     ["1991"],

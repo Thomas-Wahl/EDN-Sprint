@@ -124,18 +124,18 @@ C(Carte("kenf-w-abd1", "297-04", "signes", "Tumeur abdominale de l’enfant", "s
     SFCE, saisie=unique("+Néphroblastome", "Hépatoblastome", "Lymphome de Burkitt", "Kyste du cholédoque")))
 C(Carte("kenf-w-abd2", "297-04", "biologie", "Tumeur abdominale de l’enfant", "single", 6,
     "Masse abdominale, ecchymoses périorbitaires, AEG chez un nourrisson : dosage urinaire ?",
-    ["Catécholamines urinaires"],
+    ["VMA et HVA"],
     ["Neuroblastome", "VMA", "HVA"],
     "Marqueur",
     "Neuroblastome : tumeur du système nerveux sympathique ; dosage urinaire des dérivés des catécholamines (VMA, HVA, dopamine) ; métastases osseuses, médullaires, orbitaires (ecchymoses en lunettes).",
-    SFCE, saisie=unique("+Catécholamines urinaires", "Alpha-fœtoprotéine", "β-hCG", "LDH isolée")))
+    SFCE, saisie=unique("+VMA et HVA", "Alpha-fœtoprotéine", "β-hCG", "LDH isolée")))
 C(Carte("kenf-w-thx1", "297-05", "signes", "Tumeur thoracique de l’enfant", "single", 6,
     "Adolescent, toux, orthopnée, œdème du visage : syndrome à évoquer ?",
-    ["Syndrome cave supérieur"],
+    ["Compression de la veine cave supérieure"],
     ["Médiastin", "Compression", "Lymphome"],
     "Compression veineuse",
     "Tumeur médiastinale (lymphome, LAL T) : toux, dyspnée, orthopnée, syndrome cave supérieur ; risque vital (compression trachéale), prudence pour l’anesthésie générale.",
-    SFCE, saisie=unique("+Syndrome cave supérieur", "Asthme aigu grave", "Pneumothorax", "Insuffisance cardiaque")))
+    SFCE, saisie=unique("+Compression de la veine cave supérieure", "Asthme aigu grave", "Pneumothorax", "Insuffisance cardiaque")))
 C(Carte("kenf-w-thx2", "297-05", "imagerie", "Tumeur thoracique de l’enfant", "single", 6,
     "Masse du médiastin postérieur chez un jeune enfant : diagnostic le plus probable ?",
     ["Neuroblastome"],
@@ -163,7 +163,7 @@ C(Carte("kenf-w-img", "297-07", "imagerie", "Imagerie du cancer de l’enfant", 
     ["Fosse postérieure", "Sans irradiation", "Gadolinium"],
     "Examen de référence",
     "Imagerie pédiatrique : IRM cérébrale (et médullaire) pour les tumeurs cérébrales ; échographie puis IRM pour l’abdomen ; radiographie thoracique pour le médiastin ; radiographie puis IRM pour l’os.",
-    SFIPP, saisie=unique("+IRM cérébrale", "Radiographie du crâne", "EEG", "Échographie transfontanellaire")))
+    SFIPP, saisie=unique("+IRM cérébrale", "Radiographie du crâne", "Angiographie cérébrale", "Échographie transfontanellaire")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("kenf-x-cer1", "297-03", "signes", "Tumeur cérébrale de l’enfant", "single", 5,
     "Tumeurs cérébrales de l’enfant : localisation de la moitié d’entre elles ?",
@@ -255,11 +255,11 @@ C(Carte("kenf-x-abd6", "297-04", "signes", "Tumeur abdominale de l’enfant", "m
     SFCE, saisie=multiple("+Masse découverte au bain", "+Augmentation du volume abdominal", "+Examen systématique", "+Douleurs abdominales", "Éruption fébrile", "Otite récidivante")))
 C(Carte("kenf-x-abd7", "297-04", "maladies", "Tumeur abdominale de l’enfant", "single", 5,
     "Enfant, masse abdominale et alphafœtoprotéine très élevée : tumeurs à évoquer ?",
-    ["Hépatoblastome ou tumeur germinale"],
+    ["Hépatoblastome ou cancer germinal"],
     ["Marqueur", "Foie", "Sécrétion"],
     "Marqueur tumoral",
     "Une alphafœtoprotéine élevée oriente vers un hépatoblastome (masse hépatique du jeune enfant) ou une tumeur germinale maligne (vitelline) ; les β-hCG orientent aussi vers une tumeur germinale.",
-    SFCE, saisie=unique("+Hépatoblastome ou tumeur germinale", "Néphroblastome", "Neuroblastome surrénalien", "Lymphome de Burkitt")))
+    SFCE, saisie=unique("+Hépatoblastome ou cancer germinal", "Néphroblastome", "Neuroblastome surrénalien", "Lymphome de Burkitt")))
 C(Carte("kenf-x-thx1", "297-05", "complications", "Tumeur médiastinale de l’enfant", "single", 5,
     "Masse médiastinale compressive de l’enfant : risque majeur d’une sédation ?",
     ["Arrêt respiratoire"],

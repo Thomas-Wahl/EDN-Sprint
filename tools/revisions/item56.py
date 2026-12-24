@@ -137,11 +137,11 @@ C(Carte("ehan-a-eti1", "056-08", "etiologies", "Bilan étiologique du handicap",
     CNPU, saisie=multiple("+ACPA (puce à ADN)", "+Recherche de l’X fragile", "+Examen clinique dysmorphologique", "Scanner thoraco-abdominal", "Dosage des marqueurs tumoraux")))
 C(Carte("ehan-a-eti2", "056-08", "etiologies", "Cause non génétique évitable", "unique", 3,
     "Déficience intellectuelle : première cause non génétique évitable ?",
-    ["Exposition prénatale à l’alcool"],
+    ["Alcool pris par la mère"],
     ["Grossesse", "Prévention"],
     "Étiologie",
     "L’exposition prénatale à l’alcool (troubles du spectre de l’alcoolisation fœtale) est la première cause non génétique évitable de déficience intellectuelle.",
-    CNPU, saisie=unique("+Exposition prénatale à l’alcool", "Vaccination", "Prématurité tardive", "Allaitement prolongé")))
+    CNPU, saisie=unique("+Alcool pris par la mère", "Vaccination", "Prématurité tardive", "Allaitement prolongé")))
 C(Carte("ehan-a-eti3", "056-08", "etiologies", "Intérêt du diagnostic", "truefalse", 3,
     "Bilan étiologique d’un handicap : vrai ou faux ?",
     ["Évaluer"],

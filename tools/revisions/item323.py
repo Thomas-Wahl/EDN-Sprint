@@ -439,11 +439,11 @@ C(Carte("ebm-x2-tai1", "323-12", "methodologie", "Taille de l’effet", "truefal
     CNPRT, saisie=vrai_faux("V Distincte de la significativité | Synonyme de significativité", "V Exprimée par un risque relatif | Exprimée par un p", "V Grand essai : différence minime significative possible | Grand essai : significativité garantie pertinente")))
 C(Carte("ebm-x2-ass1", "323-17", "methodologie", "Assignation secrète", "unique", 2,
     "Assignation secrète : garantit quoi ?",
-    ["Traitement inconnu avant l’inclusion"],
+    ["Tirage au sort resté imprévisible"],
     ["Essai", "Randomisation"],
     "Allocation",
     "L’assignation secrète (allocation concealment) garantit que l’investigateur ne peut pas connaître le traitement qui sera attribué avant d’avoir inclus le patient (randomisation centralisée, enveloppes opaques scellées numérotées) ; sinon il pourrait inclure ou exclure un patient selon le traitement à venir. Elle diffère de l’insu.",
-    CONSORT, saisie=unique("+Traitement inconnu avant l’inclusion", "Patient ignorant son traitement", "Analyse en intention de traiter", "Équilibre des groupes en fin d’étude garanti")))
+    CONSORT, saisie=unique("+Tirage au sort resté imprévisible", "Patient ignorant son traitement", "Analyse en intention de traiter", "Équilibre des groupes en fin d’étude garanti")))
 C(Carte("ebm-x2-cad1", "323-13", "methodologie", "Cadre de l’évaluation thérapeutique", "multiple", 2,
     "Essai thérapeutique en France : prérequis réglementaires ?",
     ["Avis d’un CPP", "Autorisation ANSM", "Consentement éclairé"],
@@ -569,7 +569,7 @@ C(Carte("v70-323-01", "323-05", "mecanismes", "Effet placebo", "unique", 5,
     ["Information reçue", "Comprimé inactif"],
     "Mécanisme",
     "Une information anxiogène augmente les plaintes sous traitement inactif.",
-    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Des effets indésirables attendus", "Une amélioration inattendue", "Aucun changement", "Une dépendance")))
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Des effets indésirables attendus", "Une amélioration inattendue", "Aucun changement", "Des effets inattendus et agréables")))
 C(Carte("v70-323-02", "323-05", "mecanismes", "Effet placebo", "unique", 6,
     "Retour spontané vers une valeur habituelle après une mesure extrême : quel nom ?",
     ["Régression à la moyenne"],
@@ -699,7 +699,7 @@ C(Carte("v70-323-19", "323-21", "methodologie", "Protocole d’essai", "unique",
     ["ClinicalTrials.gov", "Avant inclusion"],
     "Méthode",
     "Aussi protocole publié.",
-    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Registre public d’essais", "Conclusion", "Bibliographie", "Remerciements")))
+    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Registre public d’essais", "Conclusion de l’essai", "Bibliographie", "Remerciements")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-323-20", "323-11", "methodologie", "Niveaux de preuve", "unique", 7,

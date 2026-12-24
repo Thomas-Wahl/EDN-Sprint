@@ -374,11 +374,11 @@ C(Carte("scz-e-dim1", "063-03", "signes", "Dimension négative", "single", 3,
     DSM, saisie=unique("+Négative", "Positive", "Désorganisée", "Thymique")))
 C(Carte("scz-e-cog1", "063-03", "signes", "Schizophrénie : cognition", "single", 5,
     "Schizophrénie : fonctions cognitives souvent altérées ?",
-    ["Fonctions exécutives"],
+    ["Capacités exécutives"],
     ["Planification", "Attention", "Pronostic"],
     "Cognition",
     "Les troubles cognitifs (fonctions exécutives, attention, mémoire de travail) sont fréquents, précèdent souvent la maladie et pèsent sur le pronostic fonctionnel.",
-    CNUP, saisie=unique("+Fonctions exécutives", "Langage écrit", "Praxies gestuelles", "Reconnaissance des visages")))
+    CNUP, saisie=unique("+Capacités exécutives", "Langage écrit", "Praxies gestuelles", "Reconnaissance des visages")))
 C(Carte("scz-e-nmda1", "063-13", "maladies", "Encéphalite anti-NMDA", "single", 6,
     "Jeune femme, psychose aiguë puis dyskinésies et crises : diagnostic à évoquer ?",
     ["Encéphalite anti-NMDA"],
@@ -399,7 +399,7 @@ C(Carte("scz-e-brf1", "063-14", "maladies", "Trouble psychotique bref", "single"
     ["Durée", "DSM-5", "Récupération"],
     "Diagnostic",
     "Selon la durée : trouble psychotique bref (< 1 mois, retour à l’état antérieur), trouble schizophréniforme (1 à 6 mois), schizophrénie (≥ 6 mois). Délire congruent à l’humeur : trouble de l’humeur avec caractéristiques psychotiques.",
-    DSM, saisie=unique("+Trouble psychotique bref", "Schizophrénie", "Trouble schizophréniforme", "Trouble délirant")))
+    DSM, saisie=unique("+Trouble psychotique bref", "Schizophrénie", "Trouble schizophréniforme", "Dépression à caractéristiques psychotiques")))
 C(Carte("scz-e-sfm1", "063-14", "seuils", "Trouble schizophréniforme : durée", "single", 4,
     "Trouble schizophréniforme : durée des symptômes ?",
     ["1 à 6 mois"],
@@ -415,7 +415,7 @@ C(Carte("scz-b-pec2", "063-15", "prises-en-charge", "Schizophrénie et contraint
     ["Tiers", "Péril"],
     "Cadre",
     "En cas de refus et de danger, soins sans consentement (tiers, péril imminent, représentant de l’État).",
-    HAS, saisie=unique("+Soins sans consentement", "Sortie contre avis médical", "Attente d’une demande spontanée", "Mise sous tutelle préalable")))
+    HAS, saisie=unique("+Soins sans consentement", "Sortie contre avis médical", "Attente d’une demande spontanée", "Soins libres en hôpital de jour")))
 C(Carte("scz-b-reh1", "063-18", "prises-en-charge", "Réhabilitation", "multi", 4,
     "Schizophrénie : interventions psychosociales au long cours ?",
     ["Remédiation cognitive, psychoéducation, pair-aidance, logement"],
@@ -901,7 +901,7 @@ C(Carte("v70-063-05", "063-09", "signes", "Psychose", "unique", 4,
     ["Polymorphe", "Coup de tonnerre"],
     "Sémiologie",
     "BDA : délire polymorphe brutal ; un tiers évolue vers la schizophrénie.",
-    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Bouffée délirante aiguë", "Dépression mélancolique", "Trouble anxieux généralisé", "Démence débutante")))
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Bouffée délirante aiguë", "Dépression mélancolique", "Trouble anxieux généralisé", "Confusion aiguë")))
 C(Carte("v70-063-06", "063-09", "prises-en-charge", "Psychose", "unique", 4,
     "Cannabis à l’adolescence : quel effet sur le début d’une schizophrénie ?",
     ["Plus précoce"],

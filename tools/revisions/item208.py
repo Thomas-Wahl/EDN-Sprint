@@ -199,11 +199,11 @@ C(Carte("ircr-s-dec2", "208-07", "etiologies", "Déclencheur", "single", 5,
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("ircr-q-cl1", "208-02", "signes", "IRC restrictive : signe", "single", 5,
     "Insuffisance respiratoire restrictive neuromusculaire : signe clinique évocateur ?",
-    ["Respiration paradoxale abdominale"],
+    ["Balancement thoraco-abdominal"],
     ["Diaphragme", "Décubitus", "Muscles"],
     "Signe",
     "Orientation : IRC obstructive (BPCO, de loin la plus fréquente ; asthme sévère vieilli ; dilatation des bronches) : tabagisme, distension, sibilants ; IRC restrictive : déformation thoracique, maladie neuromusculaire (respiration paradoxale abdominale, orthopnée), obésité, fibrose (crépitants, hippocratisme).",
-    CEP, saisie=unique("+Respiration paradoxale abdominale", "Sibilants diffus", "Distension thoracique", "Expiration prolongée avec freinage labial")))
+    CEP, saisie=unique("+Balancement thoraco-abdominal", "Sibilants diffus", "Distension thoracique", "Expiration prolongée avec freinage labial")))
 C(Carte("ircr-q-cl2", "208-02", "signes", "Fibrose : crépitants", "single", 5,
     "Crépitants secs des bases, hippocratisme digital : type d’IRC ?",
     ["Restrictive parenchymateuse"],

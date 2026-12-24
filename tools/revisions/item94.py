@@ -220,7 +220,7 @@ C(Carte("rch-w-pec1", "094-12", "prises-en-charge", "Prise en charge", "single",
     ["Repos", "Mouvement", "Travail"],
     "Message clé",
     "Lombalgie aiguë : rassurer (évolution favorable), maintenir ou reprendre les activités, y compris professionnelles, éviter le repos au lit. Antalgiques de courte durée si besoin. Repérer les drapeaux jaunes (risque de chronicité).",
-    HAS, saisie=unique("+Maintenir les activités", "Repos au lit strict", "Arrêt de travail prolongé", "Immobilisation par corset rigide")))
+    HAS, saisie=unique("+Maintenir les activités", "Repos au lit strict", "Arrêt de travail prolongé", "Activités limitées par un corset")))
 C(Carte("rch-w-pec2", "094-12", "prises-en-charge", "Prise en charge", "single", 6,
     "Lombalgie chronique : traitement central recommandé ?",
     ["Exercice physique supervisé"],
@@ -466,11 +466,11 @@ C(Carte("rch-d-comp1", "094-11", "etiologies", "Cruralgie", "single", 4,
     COFER, saisie=unique("+L3 ou L4", "L5", "S1", "C6")))
 C(Carte("rch-d-comp2", "094-11", "etiologies", "Névralgie cervico-brachiale", "single", 5,
     "Névralgie cervico-brachiale du sujet de {55-70} ans : cause habituelle ?",
-    ["Arthrose cervicale"],
+    ["Arthrose des dernières vertèbres du cou"],
     ["Uncarthrose", "Foramen"],
     "Âge",
     "Névralgie cervico-brachiale : chez le jeune, hernie discale molle ; après 50 ans, arthrose (uncarthrose) rétrécissant le foramen.",
-    COFER, saisie=unique("+Arthrose cervicale", "Spondylodiscite tuberculeuse", "Syndrome du défilé thoraco-brachial", "Métastase vertébrale")))
+    COFER, saisie=unique("+Arthrose des dernières vertèbres du cou", "Spondylodiscite tuberculeuse", "Syndrome du défilé thoraco-brachial", "Métastase vertébrale")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("rach-m-sec1", "094-10", "etiologies", "Rachialgies secondaires rares", "match", 5,
@@ -837,7 +837,7 @@ C(Carte("rch-ov4-sacr1", "094-15", "maladies", "Sacralgie du sujet âgé : fract
     ["Insuffisance osseuse", "IRM ou scanner"],
     "Sans traumatisme",
     "Sacralgie brutale de la femme âgée ostéoporotique sans traumatisme : fracture du sacrum par insuffisance osseuse, souvent invisible sur la radiographie ; diagnostic par IRM ou scanner. Éliminer une métastase et une sacro-iliite infectieuse ; traitement : antalgiques, mise en charge selon la douleur, traitement de l’ostéoporose.",
-    COFER, saisie=unique("+Fracture du sacrum", "Sacro-iliite infectieuse", "Spondyloarthrite", "Métastase sacrée")))
+    COFER, saisie=unique("+Fracture du sacrum", "Infection du sacrum", "Spondyloarthrite", "Métastase sacrée")))
 C(Carte("rch-ov4-myelo1", "094-11", "complications", "Myélopathie cervicale", "unique", 5,
     "Cervicalgies, mains maladroites, marche spastique, Babinski bilatéral : complication ?",
     ["Myélopathie cervicale"],

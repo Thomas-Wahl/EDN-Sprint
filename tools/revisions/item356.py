@@ -182,11 +182,11 @@ LOT.combos += [
 # --- variantes 2026-12 ---
 C(Carte("app-v-ttt", "356-17", "prises-en-charge", "Traitement de l’appendicite", "single", 6,
     "Appendicite non compliquée de l’adulte : traitement de référence ?",
-    ["Appendicectomie cœlioscopique"],
+    ["Exérèse par cœlioscopie"],
     ["Cœlioscopie", "Exérèse", "Standard"],
     "Chirurgie",
     "Appendicite non compliquée : appendicectomie, de préférence par cœlioscopie, en urgence différée de quelques heures. Une antibiothérapie exclusive est une option chez l’adulte sélectionné (scanner sans stercolithe), au prix de récidives fréquentes. Antibioprophylaxie peropératoire.",
-    WSES, saisie=unique("+Appendicectomie cœlioscopique", "Antibiothérapie orale exclusive", "Drainage percutané radioguidé", "Surveillance clinique")))
+    WSES, saisie=unique("+Exérèse par cœlioscopie", "Antibiothérapie orale exclusive", "Drainage percutané radioguidé", "Surveillance clinique")))
 C(Carte("app-v-bio", "356-15", "biologie", "Limites de la biologie", "single", 6,
     "Douleur typique en fosse iliaque droite, CRP et leucocytes normaux. Conclusion ?",
     ["Diagnostic non éliminé"],
@@ -596,11 +596,11 @@ C(Carte("app-i-age1", "356-02", "seuils", "Appendicite : âges", "match", 4,
     PED, saisie=appariement(("Avant 3 ans", "Souvent perforée au diagnostic"), ("Entre 10 et 20 ans", "Pic de fréquence"), ("Sujet âgé", "Forme pseudo-occlusive"))))
 C(Carte("app-i-age2", "356-02", "complications", "Appendicite du petit enfant", "unique", 4,
     "Appendicite avant 3 ans : particularité ?",
-    ["Souvent perforée au diagnostic"],
+    ["Souvent perforée d’emblée"],
     ["Rare", "Retard"],
     "Petit enfant",
     "Rare avant 3 ans, l’appendicite est alors souvent diagnostiquée perforée (expression atypique, épiploon court, retard diagnostique).",
-    PED, saisie=unique("+Souvent perforée au diagnostic", "Habituellement bénigne", "Traitée par antibiotiques", "Plus fréquente qu’à 12 ans")))
+    PED, saisie=unique("+Souvent perforée d’emblée", "Habituellement bénigne", "Traitée par antibiotiques", "Plus fréquente qu’à 12 ans")))
 C(Carte("app-i-age3", "356-02", "seuils", "Appendicite : âge de survenue", "vrai_faux", 3,
     "Appendicite : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -714,11 +714,11 @@ C(Carte("app-s3-pso1", "356-09", "signes", "Appendicite rétro-cæcale : signe",
     WSES, saisie=unique("+Signe du psoas", "Signe de Murphy", "Signe de Cullen", "Signe de Kehr")))
 C(Carte("app-s3-bu1", "356-15", "biologie", "Appendicite : bandelette urinaire", "unique", 2,
     "Suspicion d’appendicite : intérêt de la bandelette urinaire ?",
-    ["Orienter vers une cause urinaire"],
+    ["Repérer une infection du rein"],
     ["Urines", "Appendice"],
     "BU",
     "Biologie de l’appendicite : hyperleucocytose et CRP élevée, mais elles peuvent être normales au début ; la bêta-hCG élimine une grossesse extra-utérine chez la femme ; la bandelette urinaire oriente vers une cause urinaire (attention, une leucocyturie est possible par contact) ; la biologie conditionne le choix de l’imagerie.",
-    WSES, saisie=unique("+Orienter vers une cause urinaire", "Confirmer l’appendicite rétro-cæcale", "Mesurer la gravité", "Aucun")))
+    WSES, saisie=unique("+Repérer une infection du rein", "Confirmer l’appendicite rétro-cæcale", "Mesurer la gravité", "Aucun")))
 C(Carte("app-s3-eco1", "356-16", "imagerie", "Appendicite : signes échographiques", "multiple", 2,
     "Appendicite : signes échographiques évocateurs ?",
     ["Appendice non compressible", "Diamètre > 6 mm", "Douleur au passage de la sonde"],
@@ -1017,7 +1017,7 @@ C(Carte("v70-356-39", "356-05", "sante-publique", "Appendicite", "unique", 7,
     ["Tumeur neuroendocrine possible", "Environ 1 %"],
     "Santé publique",
     "Au-delà de 2 cm : hémicolectomie.",
-    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Examen anatomopathologique", "Destruction immédiate", "Congélation", "Culture virale")))
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Examen anatomopathologique", "Destruction immédiate", "Congélation", "Examen virologique")))
 C(Carte("v70-356-40", "356-07", "signes", "Appendicite", "unique", 6,
     "Appendicite : quel point du ventre est classiquement douloureux ?",
     ["McBurney"],
@@ -1787,11 +1787,11 @@ C(Carte("v71-356-92", "356-16", "seuils", "Un tube trop large", "unique", 6,
     ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Plus de 6 mm", "Plus de 1 mm", "Plus de 25 mm", "Plus de 40 mm")))
 C(Carte("v71-356-93", "356-17", "prises-en-charge", "Peut-on dormir avant ?", "unique", 6,
     "Appendicite simple vue à deux heures du matin : quand opérer ?",
-    ["Urgence différée de quelques heures"],
+    ["Dans la journée, sans précipitation"],
     ["À jeun", "Antalgiques et antibiotique"],
     "Délai",
     "Une péritonite, elle, n’attend pas.",
-    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Urgence différée de quelques heures", "Dans les dix minutes", "Après six semaines", "Après un mois d’antibiotiques")))
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Dans la journée, sans précipitation", "Dans les dix minutes", "Après six semaines", "Après un mois d’antibiotiques")))
 C(Carte("v71-356-94", "356-17", "prises-en-charge", "Une opération courante", "unique", 6,
     "Inflammation simple de la fosse iliaque droite, chirurgie acceptée : quelle opération ?",
     ["Appendicectomie cœlioscopique"],

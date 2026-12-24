@@ -92,7 +92,7 @@ C(Carte("allg-multitest", "186-12", "biologie", "Test multiallergénique : indic
     ["Phadiatop", "Trophatop"],
     "Test multiallergénique",
     "Les tests de dépistage multiallergéniques (mélanges d’aéroallergènes ou de trophallergènes) répondent par oui ou non à la question d’une sensibilisation IgE, sans identifier l’allergène en cause. Ils sont utiles au médecin généraliste pour orienter devant des symptômes évoquant une allergie respiratoire quand les tests cutanés ne sont pas accessibles. Ils ne font pas le diagnostic d’allergie (sensibilisation sans symptôme possible) et ne remplacent pas le bilan allergologique.",
-    ALLER, saisie=unique("+Dépister une sensibilisation", "Identifier l’allergène responsable", "Affirmer une allergie alimentaire", "Doser les IgE totales")))
+    ALLER, saisie=unique("+Repérer une sensibilisation", "Identifier l’allergène responsable", "Affirmer une allergie alimentaire", "Doser les IgE totales")))
 C(Carte("allg-prick", "186-13", "prises-en-charge", "Réalisation des tests cutanés", "truefalse", 2,
     "Prick-tests : vrai ou faux ?",
     ["Lecture à 15-20 min, témoins positif et négatif, antihistaminiques arrêtés avant, possibles à tout âge"],
@@ -467,13 +467,13 @@ C(Carte("allg-c-cja2", "186-16", "maladies", "Kératoconjonctivite vernale", "un
     "Forme sévère",
     "La kératoconjonctivite vernale (garçon prépubère, printemps, papilles géantes, atteinte cornéenne) et la kératoconjonctivite atopique relèvent d’un suivi ophtalmologique.",
     OPHTA, saisie=unique("+Kératoconjonctivite vernale", "Conjonctivite bactérienne aiguë", "Uvéite antérieure", "Kératite herpétique")))
-C(Carte("allg-c-cja3", "186-16", "medicaments", "Immunothérapie allergénique", "unique", 3,
+C(Carte("allg-c-cja3", "186-16", "medicaments", "Désensibilisation", "unique", 3,
     "Conjonctivite allergique invalidante malgré le traitement : option ?",
-    ["Immunothérapie allergénique"],
-    ["Désensibilisation", "Pollen"],
+    ["Désensibilisation"],
+    ["Terrain allergique", "Pollen"],
     "Option",
     "L’immunothérapie allergénique est proposée dans les formes invalidantes malgré le traitement symptomatique, après identification de l’allergène.",
-    EAACI, saisie=unique("+Immunothérapie allergénique", "Corticoïdes oraux au long cours", "Antibiotique local", "Chirurgie")))
+    EAACI, saisie=unique("+Désensibilisation", "Corticoïdes oraux au long cours", "Antibiotique local", "Chirurgie")))
 
 # --- couverture 2026-12 (vague 23) ---
 C(Carte("allg-p-ali1", "186-07", "germes", "Allergènes alimentaires", "multiple", 3,

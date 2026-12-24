@@ -509,11 +509,11 @@ C(Carte("dt-w-enfant-rehyd", "247-18", "prises-en-charge", "Urgences de l’enfa
                             "V Le bicarbonate n’est pas indiqué en routine | Le bicarbonate est indiqué en routine")))
 C(Carte("dt-w-dt1-schema", "247-20", "medicaments", "Principes du traitement du DT1", "single", 5,
     "DT1 en basal-bolus : rôle de l’insuline rapide avant le repas ?",
-    ["Couvrir l’apport glucidique du repas"],
+    ["Couvrir l’apport glucidique"],
     ["Prandial", "Glucides", "Adaptation"],
     "Insulinothérapie fonctionnelle",
     "Basal-bolus : insuline lente (ou débit de base de la pompe) pour les besoins de base, insuline rapide avant chaque repas adaptée à la quantité de glucides et à la glycémie, plus des corrections. Objectifs : HbA1c ≤ 7 % en général, sans hypoglycémie sévère.",
-    SFD, saisie=unique("+Couvrir l’apport glucidique du repas", "Remplacer l’insuline basale de la nuit", "Traiter les hypoglycémies nocturnes", "Prévenir l’acidocétose à jeun")))
+    SFD, saisie=unique("+Couvrir l’apport glucidique", "Remplacer l’insuline basale de la nuit", "Traiter les hypoglycémies nocturnes", "Prévenir l’acidocétose à jeun")))
 C(Carte("dt-w-dt1-pompe", "247-20", "medicaments", "Principes du traitement du DT1", "single", 6,
     "DT1 : panne de pompe à insuline non détectée pendant 6 h. Risque principal ?",
     ["Acidocétose"],
@@ -1203,11 +1203,11 @@ C(Carte("dt-a3-dech1", "247-28", "prises-en-charge", "Mal perforant : décharge"
     SFD, saisie=vrai_faux("V Décharge stricte | Marche conseillée pour cicatriser", "V Bilan artériel | Bilan artériel inutile si pouls perçus", "V Os au contact du stylet : ostéite | Os au contact : simple plaie profonde")))
 C(Carte("dt-a3-ips1", "247-14", "imagerie", "IPS > 1,3 chez le diabétique", "unique", 3,
     "Diabétique, IPS à 1,45 : interprétation ?",
-    ["Non interprétable (médiacalcose)"],
+    ["Médiacalcose, mesure peu fiable"],
     ["Artères", "Pression"],
     "Interprétation",
     "Dépistage macrovasculaire : ECG annuel, pouls et IPS, écho-doppler artériel selon les signes, écho-doppler des troncs supra-aortiques selon le contexte, recherche d’ischémie silencieuse (épreuve d’effort, scintigraphie de stress) chez les patients à très haut risque. IPS > 1,3 non interprétable (médiacalcose) : mesurer l’index d’orteil.",
-    DEF, saisie=unique("+Non interprétable (médiacalcose)", "Artériopathie sévère", "Valeur normale rassurante, sans suivi", "Insuffisance veineuse")))
+    DEF, saisie=unique("+Médiacalcose, mesure peu fiable", "Artériopathie sévère", "Valeur normale rassurante, sans suivi", "Insuffisance veineuse")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("dt-d3-shh1", "247-30", "prises-en-charge", "Hyperosmolaire : prévention", "multiple", 2,
@@ -1246,7 +1246,7 @@ C(Carte("dt-e3-ins1", "247-09", "mecanismes", "DT2 : insulinosécrétion", "uniq
     ["Pancréas", "Glucose"],
     "Sécrétion",
     "Physiopathologie du DT2 : insulinorésistance (muscle, foie, tissu adipeux ; favorisée par l’obésité abdominale et la sédentarité) et anomalies de l’insulinosécrétion : perte précoce du pic précoce d’insulinosécrétion, puis déclin progressif de la masse et de la fonction des cellules β (glucotoxicité, lipotoxicité) ; effet incrétine diminué.",
-    CEEDMM, saisie=unique("+Perte du pic précoce", "Hypersécrétion de glucagon isolée", "Destruction auto-immune", "Excès de sécrétion dès la naissance")))
+    CEEDMM, saisie=unique("+Perte du pic précoce", "Hypersécrétion de glucagon isolée", "Destruction auto-immune précoce", "Excès de sécrétion dès la naissance")))
 C(Carte("dt-e3-pied1", "247-10", "etiologies", "Pied diabétique : facteurs", "multiple", 2,
     "Pied diabétique : facteurs de risque de plaie ?",
     ["Antécédent d’ulcération", "Orteils en griffe", "Artériopathie"],
@@ -1506,7 +1506,7 @@ C(Carte("dt-t3-hbpm1", "247-16", "prises-en-charge", "Syndrome hyperosmolaire : 
     ["Glucose", "Osmolalité"],
     "Prévention",
     "Urgences métaboliques du diabétique : hypoglycémie (resucrage), acidocétose (insuline IV, réhydratation, surveillance de la kaliémie), syndrome hyperosmolaire du sujet âgé (glycémie très élevée, sans cétose franche, déshydratation majeure : réhydratation prudente, insuline, prévention des thromboses par HBPM).",
-    CEEDMM, saisie=unique("+HBPM préventive", "Bicarbonates IV", "Restriction hydrique", "Antibiothérapie")))
+    CEEDMM, saisie=unique("+HBPM préventive", "Bicarbonates IV", "Restriction hydrique", "Antibiothérapie préventive")))
 C(Carte("dt-t3-alb1", "247-06", "seuils", "Néphropathie diabétique : dépistage", "unique", 2,
     "Diabète : rythme du dosage de l’albuminurie et de la créatinine ?",
     ["Annuel"],

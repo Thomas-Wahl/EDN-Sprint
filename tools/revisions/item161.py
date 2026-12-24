@@ -379,7 +379,7 @@ C(Carte("iu-w-enf-evoq", "161-17", "signes", "Infection urinaire de l’enfant",
     ["Fièvre isolée", "BU", "Fréquente"],
     "Cause fréquente",
     "L’infection urinaire est la première infection bactérienne sévère du nourrisson fébrile sans point d’appel. Signes trompeurs : fièvre isolée, troubles digestifs, cassure pondérale, irritabilité. Rechercher une uropathie (antécédents, échographie).",
-    SFP, saisie=unique("+Infection urinaire", "Méningite bactérienne", "Pneumopathie franche lobaire", "Ostéomyélite aiguë")))
+    SFP, saisie=unique("+Infection urinaire", "Infection méningée", "Pneumopathie franche lobaire", "Ostéomyélite aiguë")))
 C(Carte("iu-w-exam1", "161-03", "biologie", "Examens de première intention", "single", 5,
     "Cystite simple : examen complémentaire recommandé ?",
     ["Bandelette urinaire"],
@@ -409,7 +409,7 @@ C(Carte("iu-w-germes", "161-02", "germes", "Agents des infections urinaires", "s
     "E. coli cause 70 à 95 % des IU communautaires ; Staphylococcus saprophyticus est la deuxième cause de cystite de la femme jeune ; Proteus, Klebsiella, entérocoques plus fréquents en cas d’IU à risque ou associée aux soins.",
     PILLY, saisie=unique("+Staphylococcus saprophyticus", "Streptococcus pneumoniae", "Neisseria gonorrhoeae", "Streptocoque B")))
 C(Carte("iu-w-homme-diag", "161-13", "signes", "Diagnostic des IU masculines", "single", 5,
-    "Fièvre, brûlures mictionnelles, prostate douloureuse au toucher : diagnostic ?",
+    "Fièvre, brûlures mictionnelles, toucher rectal très douloureux : diagnostic ?",
     ["Prostatite aiguë"],
     ["Toucher rectal", "Glande", "Fièvre"],
     "IU masculine",
@@ -611,12 +611,12 @@ C(Carte("iu-d-bu2", "161-05", "biologie", "BU négative", "single", 5,
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("iu-b-rec1", "161-21", "prises-en-charge", "Cystites récidivantes : épisode", "single", 4,
-    "Cystite récidivante : traitement de chaque épisode ?",
-    ["Comme une cystite simple"],
+    "Cystites récidivantes : comment traiter chacune ?",
+    ["Comme un épisode simple"],
     ["Auto-traitement", "Fosfomycine"],
     "Curatif",
     "Cystites récidivantes : chaque épisode est traité comme une cystite simple, éventuellement en auto-traitement après ECBU initial. Préventif : hydratation, mictions non retenues, régularisation du transit, œstrogènes locaux après la ménopause ; antibioprophylaxie si au moins 1 épisode par mois malgré ces mesures (post-coïtale si rythmés par les rapports).",
-    PILLY, saisie=unique("+Comme une cystite simple", "Comme une pyélonéphrite", "Antibiotique 3 semaines", "Pas de traitement")))
+    PILLY, saisie=unique("+Comme un épisode simple", "Comme une pyélonéphrite", "Antibiotique 3 semaines", "Pas de traitement")))
 C(Carte("iu-b-rec2", "161-21", "prises-en-charge", "Antibioprophylaxie des cystites", "single", 5,
     "Cystites récidivantes : seuil d’antibioprophylaxie ?",
     ["Au moins 1 épisode par mois"],
@@ -653,11 +653,11 @@ C(Carte("iu-r-ecbu1", "161-18", "biologie", "ECBU chez l’enfant", "match", 5,
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("iu-o-rec1", "161-20", "imagerie", "Cystites récidivantes : explorations", "unique", 3,
     "Cystites récidivantes, femme jeune, examen normal : exploration ?",
-    ["Pas d’exploration systématique"],
+    ["Rien de systématique"],
     ["Bilan", "Urologue"],
     "Explorations",
     "Pas d’exploration systématique chez la femme non ménopausée sans anomalie clinique. Explorations (échographie, avis urologique, uroscanner, cystoscopie) si anomalie de l’examen, ménopause avec signes urologiques, hématurie, germe inhabituel ou pyélonéphrites.",
-    PILLY, saisie=unique("+Pas d’exploration systématique", "Uroscanner d’emblée", "Cystoscopie à chaque épisode", "Bilan urodynamique de principe")))
+    PILLY, saisie=unique("+Rien de systématique", "Uroscanner d’emblée", "Cystoscopie à chaque épisode", "Bilan urodynamique de principe")))
 C(Carte("iu-o-rec2", "161-20", "imagerie", "Cystites récidivantes : quand explorer ?", "multiple", 4,
     "Cystites récidivantes : situations justifiant une exploration ?",
     ["Anomalie de l’examen clinique", "Ménopause avec signes urologiques", "Germe inhabituel", "Hématurie persistante"],
@@ -957,11 +957,11 @@ C(Carte("iu-ov4-diab1", "161-01", "maladies", "Diabète, même insulinotraité :
     PILLY, saisie=unique("+Cystite simple", "Cystite à risque de complication", "Pyélonéphrite à risque de complication", "Infection urinaire grave")))
 C(Carte("iu-ov4-bu1", "161-05", "biologie", "Bandelette négative chez l’homme : n’élimine pas l’infection, ECBU", "unique", 6,
     "Homme, brûlures mictionnelles, bandelette urinaire négative : conduite ?",
-    ["Faire un ECBU"],
+    ["Demander un ECBU"],
     ["Valeur prédictive négative insuffisante chez l’homme", "Bonne valeur prédictive positive"],
     "Bandelette faussement rassurante chez l’homme",
     "Chez l’homme, la bandelette urinaire a une bonne valeur prédictive positive : positive, elle oriente fortement vers une infection. Mais une bandelette négative n’élimine pas une infection urinaire masculine : devant des signes évocateurs, l’ECBU est indispensable. Chez la femme symptomatique, à l’inverse, une bandelette négative (leucocytes et nitrites) rend l’infection très improbable.",
-    PILLY, saisie=unique("+Faire un ECBU", "Infection urinaire exclue", "Fosfomycine en dose unique", "Uroscanner en urgence")))
+    PILLY, saisie=unique("+Demander un ECBU", "Infection urinaire exclue", "Fosfomycine en dose unique", "Uroscanner en urgence")))
 C(Carte("iu-ov4-pnc1", "161-12", "imagerie", "PNA à risque de complication : uroscanner dans les 24 heures", "unique", 5,
     "Fièvre, douleur lombaire, lithiase rénale connue : imagerie ?",
     ["Uroscanner sous 24 heures"],
@@ -1156,7 +1156,7 @@ C(Carte("v70-161-18", "161-13", "signes", "Infection urinaire masculine", "uniqu
     ["Bactériémie", "Dosage du PSA inutile"],
     "Sémiologie",
     "Pas de massage, pas de PSA à la phase aiguë.",
-    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Massage prostatique", "Toucher rectal doux", "Échographie", "ECBU")))
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Massage prostatique", "Toucher rectal doux", "Échographie prostatique", "ECBU")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-161-19", "161-05", "seuils", "Bandelette urinaire", "unique", 4,
@@ -1258,7 +1258,7 @@ C(Carte("v70-161-32", "161-16", "signes", "Infection urinaire de l’âgé", "un
     ["Rupture avec l’état antérieur", "Rétention aussi"],
     "Sémiologie",
     "Une incontinence ancienne n’a pas cette valeur.",
-    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Infection urinaire", "Angine", "Zona", "Méningite")))
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Infection urinaire", "Angine", "Infection génitale", "Méningite")))
 C(Carte("v70-161-33", "161-18", "biologie", "Infection urinaire de l’enfant", "unique", 6,
     "Fillette propre de 6 ans : comment recueillir les urines ?",
     ["Jet intermédiaire"],
@@ -1284,11 +1284,11 @@ C(Carte("v70-161-35", "161-01", "signes", "Infection urinaire", "unique", 6,
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+75 ans", "50 ans", "90 ans", "60 ans")))
 C(Carte("v70-161-36", "161-03", "prises-en-charge", "Infection urinaire", "unique", 7,
     "Cystite à risque peu gênante : pourquoi différer l’antibiotique ?",
-    ["Attendre l’antibiogramme"],
+    ["Attendre les sensibilités"],
     ["Résistances fréquentes", "Traiter ciblé"],
     "Prise en charge",
     "Si l’on ne peut attendre : nitrofurantoïne en première intention.",
-    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Attendre l’antibiogramme", "Attendre la fièvre", "Confirmer par échographie", "Laisser passer les règles")))
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Attendre les sensibilités", "Attendre la fièvre", "Confirmer par échographie", "Laisser passer les règles")))
 C(Carte("v70-161-37", "161-03", "biologie", "Infection urinaire", "unique", 7,
     "Prostatite aiguë : quel dosage sanguin est inutile ?",
     ["PSA"],
@@ -1837,7 +1837,7 @@ C(Carte("v71-161-58", "161-05", "imagerie", "Rien sur la languette", "unique", 2
     "On pense à une vaginite ou une urétrite.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Infection très improbable", "Infection certaine", "Pyélonéphrite débutante", "Germe résistant")))
 C(Carte("v71-161-59", "161-05", "prises-en-charge", "Chez lui, on n’exclut pas", "unique", 3,
-    "60 ans, dysurie et 38,5 °C, languette négative : que faire quand même ?",
+    "60 ans, dysurie et 38,5 °C, languette négative : que demander quand même ?",
     ["Faire un ECBU"],
     ["Prostate", "VPN insuffisante"],
     "Attitude",
@@ -1961,7 +1961,7 @@ C(Carte("v71-161-76", "161-13", "biologie", "Un marqueur trop tôt", "unique", 2
     ["Six mois d’attente", "Risque de biopsies inutiles"],
     "Moment",
     "Un délai de plusieurs mois est conseillé.",
-    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+À distance de l’infection", "Le jour du diagnostic", "Au troisième jour", "À la fin de l’antibiotique")))
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+À distance de l’infection", "Le jour où l’infection débute", "Au troisième jour", "À la fin de l’antibiotique")))
 C(Carte("v71-161-77", "161-13", "biologie", "Un taux qui trompe", "unique", 2,
     "Glande prostatique infectée : dans quel sens varie son antigène sanguin ?",
     ["Il monte"],
@@ -2087,7 +2087,7 @@ C(Carte("v71-161-94", "161-09", "biologie", "Avant le premier comprimé", "uniqu
     ["Résistances des entérobactéries", "Réévaluation à 48 heures"],
     "Examen",
     "Il sert à réévaluer le traitement à 48 heures.",
-    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+ECBU avec antibiogramme", "Hémocultures seules", "Sérologie Chlamydia", "Cytologie urinaire")))
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+ECBU avec antibiogramme", "Hémocultures avec antibiogramme", "Sérologie Chlamydia", "Cytologie urinaire")))
 C(Carte("v71-161-95", "161-09", "signes", "Un choc léger dans le dos", "unique", 1,
     "Fièvre, frissons, brûlures urinaires : quel signe obtient-on en percutant le dos ?",
     ["Douleur lombaire à l’ébranlement"],

@@ -134,11 +134,11 @@ C(Carte("ampx-o-don1", "039-09", "etiologies", "Indications du don de gamètes",
     ABM, saisie=multiple("+Azoospermie sans spermatozoïde extrait", "+Insuffisance ovarienne", "+Risque de transmission génétique grave", "Infertilité de moins d’un an", "Endométriose minime")))
 C(Carte("ampx-o-don2", "039-09", "sante-publique", "Accès aux origines", "unique", 4,
     "Enfant issu d’un don (loi 2021) : accès aux origines ?",
-    ["À sa majorité, s’il le demande"],
+    ["À ses 18 ans"],
     ["Bioéthique", "Donneur"],
     "Loi de bioéthique",
     "Depuis le 1er septembre 2022, tout donneur doit consentir à la transmission de son identité ; l’enfant majeur peut demander l’accès à ses données non identifiantes et à l’identité du donneur (commission CAPADD).",
-    LOI, saisie=unique("+À sa majorité, s’il le demande", "Non, anonymat préservé", "Dès la naissance, par les parents", "À 16 ans, avec accord parental")))
+    LOI, saisie=unique("+À ses 18 ans", "Non, anonymat préservé", "Dès la naissance, par les parents", "À 16 ans, avec accord parental")))
 C(Carte("ampx-o-pre1", "039-10", "etiologies", "Préservation de la fertilité", "multiple", 4,
     "Préservation de la fertilité à proposer avant ?",
     ["Chimiothérapie gonadotoxique", "Irradiation corporelle totale", "Greffe de cellules souches"],
@@ -228,7 +228,7 @@ C(Carte("ampx-a-hso3", "039-13", "complications", "Hyperstimulation : rein", "un
     ["Hypovolémie", "Ascite"],
     "Rein",
     "La fuite capillaire (ascite, épanchements) crée une hypovolémie avec hémoconcentration et insuffisance rénale fonctionnelle, ainsi qu’un risque thrombotique.",
-    CNGOF, saisie=unique("+Insuffisance rénale fonctionnelle", "Glomérulonéphrite rapidement progressive", "Nécrose papillaire", "Lithiase urique")))
+    CNGOF, saisie=unique("+Insuffisance rénale fonctionnelle", "Insuffisance rénale obstructive", "Nécrose papillaire", "Lithiase urique")))
 C(Carte("ampx-a-bil1", "039-11", "biologie", "Bilan avant AMP", "multiple", 3,
     "Bilan minimal féminin avant AMP ?",
     ["Compte des follicules antraux", "AMH", "Sérologies infectieuses"],

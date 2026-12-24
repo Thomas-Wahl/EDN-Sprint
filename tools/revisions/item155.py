@@ -383,11 +383,11 @@ for carte in LOT.cartes:
 # --- variantes 2026-12 ---
 C(Carte("icut-w-dhd", "155-16", "complications", "Gravité d’une dermohypodermite", "single", 6,
     "Érysipèle avec nécrose, crépitation et douleur intense : diagnostic ?",
-    ["Dermohypodermite nécrosante"],
+    ["Fasciite à streptocoque"],
     ["Fasciite", "Chirurgie urgente", "Hypoesthésie"],
     "Atteinte profonde",
     "Signes de gravité : douleur intense, nécrose, crépitation, hypoesthésie, bulles hémorragiques, extension rapide, signes de sepsis. Urgence médico-chirurgicale : débridement et antibiothérapie IV.",
-    SPILF, saisie=unique("+Dermohypodermite nécrosante", "Érysipèle simple", "Eczéma", "Lymphangite superficielle sans gravité")))
+    SPILF, saisie=unique("+Fasciite à streptocoque", "Érysipèle simple", "Eczéma", "Lymphangite superficielle sans gravité")))
 C(Carte("icut-w-face", "155-41", "complications", "Cellulite faciale grave", "single", 6,
     "Cellulite d’origine dentaire avec trismus et dysphagie : risque ?",
     ["Extension cervicale et médiastinale"],
@@ -643,7 +643,7 @@ C(Carte("icut-i-exa2", "155-40", "imagerie", "Cellulite diffuse : imagerie", "un
     ["Médiastin", "Extension"],
     "Diffusion",
     "Devant une cellulite diffuse, le scanner cervico-thoracique injecté recherche collections et extension médiastinale, avant la chirurgie.",
-    CMF, saisie=unique("+Scanner cervico-thoracique injecté", "Radiographie du crâne", "Échographie abdominale et pelvienne", "IRM du rachis")))
+    CMF, saisie=unique("+Scanner cervico-thoracique injecté", "Radiographie du crâne", "Échographie abdominale et pelvienne", "Radiographie cervicale de profil")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("icut-l-abc1", "155-09", "prises-en-charge", "Traitement d’un abcès cutané", "multiple", 3,
@@ -727,11 +727,11 @@ C(Carte("icut-a-imp2", "155-31", "complications", "Épidermolyse staphylococciqu
     CEDEF, saisie=vrai_faux("V Sans atteinte muqueuse | Atteinte muqueuse au premier plan", "V Décollement superficiel | Décollement de l’épiderme et du derme", "V Toxines exfoliantes en cause | Mécanisme médicamenteux")))
 C(Carte("icut-a-imp3", "155-31", "complications", "Néphropathie post-impétigo", "unique", 3,
     "Impétigo streptococcique, œdèmes et HTA 3 semaines après : diagnostic ?",
-    ["Glomérulonéphrite post-streptococcique"],
+    ["Glomérulonéphrite aiguë"],
     ["Hématurie", "Délai"],
     "Complication",
     "La glomérulonéphrite aiguë post-streptococcique survient quelques semaines après l’impétigo : œdèmes, HTA, hématurie, complément C3 bas.",
-    CEDEF, saisie=unique("+Glomérulonéphrite post-streptococcique", "Syndrome néphrotique à lésions minimes", "Néphropathie à IgA", "Pyélonéphrite aiguë")))
+    CEDEF, saisie=unique("+Glomérulonéphrite aiguë", "Syndrome néphrotique à lésions minimes", "Néphropathie à IgA", "Pyélonéphrite aiguë")))
 C(Carte("icut-a-fol1", "155-36", "complications", "Complications des folliculites", "multiple", 3,
     "Folliculite récidivante : évolutions possibles ?",
     ["Récidives par portage staphylococcique", "Furoncle", "Pigmentation post-inflammatoire"],
@@ -1117,11 +1117,11 @@ C(Carte("icut-n3-fol1", "155-33", "signes", "Folliculite : formes", "match", 2,
     CEDEF, saisie=appariement(("Après un bain bouillonnant", "Pseudomonas aeruginosa"), ("Papulo-pustules du dos, chaleur", "Malassezia"), ("Nodule profond centré par un poil", "Furoncle"), ("Jambes après épilation", "Staphylocoque doré"))))
 C(Carte("icut-n3-fol2", "155-35", "signes", "Photographie : folliculite du tronc", "unique", 2,
     "Papulo-pustules folliculaires du tronc après un bain bouillonnant : diagnostic ?",
-    ["Folliculite à Pseudomonas"],
+    ["Infection à Pseudomonas"],
     ["Pustules", "Tronc"],
     "Photographie",
     "Une éruption de papulo-pustules folliculaires du tronc, des zones couvertes par le maillot, 1 à 2 jours après un bain bouillonnant ou un spa, évoque une folliculite à Pseudomonas aeruginosa, le plus souvent spontanément résolutive.",
-    CEDEF, saisie=unique("+Folliculite à Pseudomonas", "Acné rétentionnelle du tronc", "Varicelle de l’adulte", "Pityriasis versicolor")))
+    CEDEF, saisie=unique("+Infection à Pseudomonas", "Acné rétentionnelle du tronc", "Varicelle de l’adulte", "Pityriasis versicolor")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("icut-o3-cel1", "155-41", "complications", "Cellulite faciale grave", "multiple", 2,

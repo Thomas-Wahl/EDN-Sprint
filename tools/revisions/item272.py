@@ -142,7 +142,7 @@ C(Carte("ugd-gastrite-def", "272-14", "maladies", "Définition de la gastrite", 
     ["Diagnostic histologique", "Inflammation"],
     "Définition",
     "La gastrite est une inflammation de la muqueuse gastrique, de définition histologique : son diagnostic repose sur les biopsies, non sur l’aspect endoscopique (une muqueuse d’aspect normal peut être inflammatoire et inversement). Une gastropathie désigne une atteinte de la muqueuse sans infiltrat inflammatoire marqué (AINS, reflux biliaire, hypertension portale).",
-    CDU, saisie=unique("+Histologie gastrique", "Aspect endoscopique de la muqueuse", "Sérologie H. pylori", "Symptômes de dyspepsie")))
+    CDU, saisie=unique("+Biopsies de la muqueuse", "Aspect endoscopique de la muqueuse", "Sérologie H. pylori", "Symptômes de dyspepsie")))
 C(Carte("ugd-gastrite-types", "272-15", "maladies", "Principaux types de gastrite", "match", 2,
     "Associe chaque gastrite à sa caractéristique.",
     ["H. pylori : antrale ; auto-immune : fundique ; chimique : AINS ; granulomateuse : Crohn"],
@@ -350,11 +350,11 @@ C(Carte("ugd-b-hp1", "272-06", "biologie", "Test respiratoire à l’urée", "si
     HAS, saisie=unique("+Au moins 4 semaines", "Le lendemain", "48 heures", "1 an")))
 C(Carte("ugd-b-hp2", "272-06", "biologie", "Sérologie H. pylori", "single", 5,
     "Sérologie H. pylori : limite ?",
-    ["Positive après éradication"],
+    ["Longtemps positive après guérison"],
     ["Cicatrice", "Contrôle"],
     "Limite",
     "La sérologie n’est pas faussée par les IPP mais reste positive après éradication : elle ne sert pas au contrôle.",
-    MAAS, saisie=unique("+Positive après éradication", "Faussée par les IPP", "Exige une endoscopie", "Faussée par l’alimentation")))
+    MAAS, saisie=unique("+Longtemps positive après guérison", "Faussée par les IPP", "Exige une endoscopie", "Faussée par l’alimentation")))
 C(Carte("ugd-b-hp3", "272-06", "biologie", "PCR sur biopsies", "single", 4,
     "Biopsies gastriques : intérêt de la PCR H. pylori ?",
     ["Résistance à la clarithromycine"],
@@ -579,7 +579,7 @@ C(Carte("ugd-b3-ctl1", "272-18", "prises-en-charge", "Contrôle de l’éradicat
     ["Helicobacter", "Contrôle"],
     "Contrôle",
     "Éradication de H. pylori : quadrithérapie bismuthée 10 jours ; contrôle par test respiratoire à l’urée marquée au moins 4 semaines après l’antibiothérapie et 2 semaines après l’arrêt des IPP.",
-    MAAS, saisie=unique("+Test respiratoire à l’urée", "Sérologie H. pylori", "Coproculture standard", "Dosage de la gastrinémie à jeun")))
+    MAAS, saisie=unique("+Test respiratoire à l’urée", "Test sérologique", "Coproculture standard", "Dosage de la gastrinémie à jeun")))
 C(Carte("ugd-b3-dou1", "272-04", "signes", "Ulcère : diagnostic différentiel", "unique", 3,
     "Douleur épigastrique déclenchée par le décubitus, soulagée assis : orientation ?",
     ["Péricardite"],
@@ -858,7 +858,7 @@ C(Carte("v70-272-14", "272-15", "complications", "Gastrite", "unique", 7,
     ["Hypergastrinémie", "Aussi adénocarcinome"],
     "Complication",
     "Tous les 3 ans.",
-    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine", "Lymphome", "GIST", "Léiomyome")))
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine", "Lymphome", "Tumeur stromale", "Léiomyome")))
 C(Carte("v71-272-01", "272-13", "signes", "Bismuth", "unique", 5,
     "Quadrithérapie bismuthée : quelle couleur prennent les selles ?",
     ["Noires"],

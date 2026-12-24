@@ -215,7 +215,7 @@ C(Carte("tcut-w-pec", "302-04", "prises-en-charge", "Prise en charge globale", "
     ["Exérèse", "Biopsie", "Anatomopathologie"],
     "Preuve",
     "Tumeur cutanée suspecte : preuve histologique (exérèse complète ou biopsie), puis décision en réunion de concertation pluridisciplinaire pour les tumeurs malignes, information du patient, surveillance et prévention.",
-    CEDEF, saisie=unique("+Examen histologique", "Cryothérapie d’emblée", "Laser", "Surveillance photographique à six mois")))
+    CEDEF, saisie=unique("+Examen histologique", "Cryothérapie d’emblée", "Laser", "Examen photographique à six mois")))
 C(Carte("tcut-w-prev-car", "302-07", "sante-publique", "Prévention des carcinomes", "single", 6,
     "Carcinomes cutanés : principal facteur de risque à réduire ?",
     ["Exposition solaire cumulée"],
@@ -259,7 +259,7 @@ C(Carte("tcut-w-verrue", "302-02", "signes", "Tumeur épithéliale à HPV", "sin
     "Verrue plantaire (HPV) : interrompt les dermatoglyphes, points noirs (capillaires thrombosés) après décapage, douloureuse à la pression latérale. Durillon : dermatoglyphes conservés, douleur à la pression verticale.",
     CEDEF, saisie=unique("+Points noirs", "Dermatoglyphes conservés", "Pigmentation brune", "Couleur jaune translucide homogène")))
 C(Carte("tcut-w-mel-sig", "302-11", "signes", "Signes du mélanome", "single", 6,
-    "Mélanome : forme d’emblée invasive, nodulaire, à croissance rapide ?",
+    "Mélanome : forme d’emblée invasive, en relief, à croissance rapide ?",
     ["Mélanome nodulaire"],
     ["Pas de phase horizontale", "Épaisseur", "Pronostic"],
     "Forme clinique",
@@ -364,11 +364,11 @@ C(Carte("tcut-h-mel1", "302-17", "methodologie", "Mélanome : exérèse", "truef
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("tcut-f-pre1", "302-01", "maladies", "Kératose actinique", "single", 5,
     "Lésion squameuse rugueuse du visage chez un sujet âgé exposé au soleil : nature ?",
-    ["Lésion précancéreuse"],
+    ["État précancéreux"],
     ["Évolution", "Photo-exposition"],
     "Classification",
     "Tumeurs cutanées : bénignes (nævus, kératose séborrhéique, verrue, molluscum contagiosum), précancéreuses (kératose actinique, pouvant évoluer en carcinome épidermoïde), malignes (carcinome basocellulaire à envahissement local, carcinome épidermoïde, mélanome).",
-    CEDEF, saisie=unique("+Lésion précancéreuse", "Tumeur bénigne sans risque", "Mélanome", "Carcinome basocellulaire")))
+    CEDEF, saisie=unique("+État précancéreux", "Tumeur bénigne sans risque", "Mélanome", "Carcinome basocellulaire")))
 
 # --- couverture 2026-12 (vague 16) ---
 
@@ -532,11 +532,11 @@ C(Carte("tcut-b3-ce1", "302-05", "etiologies", "Carcinome épidermoïde : terrai
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("tcut-c3-vpc1", "302-17", "signes", "Signe du vilain petit canard", "unique", 2,
     "Signe du vilain petit canard : définition ?",
-    ["Lésion différente des autres nævus du patient"],
+    ["Lésion différente de ses voisines"],
     ["Grain de beauté", "Dermoscopie"],
     "Définition",
     "Mélanome : lésion pigmentée asymétrique à bords irréguliers, plusieurs couleurs, diamètre > 6 mm, évolutive (ABCDE) ; signe du vilain petit canard : lésion différente des autres nævus du patient, qui évoque un mélanome ; formes : extensif superficiel, nodulaire, lentigo malin du visage, acrolentigineux ; exérèse complète avec marges de quelques millimètres pour analyse histologique (indice de Breslow).",
-    CEDEF, saisie=unique("+Lésion différente des autres nævus du patient", "Lésion qui saigne au contact", "Lésion de plus de 6 mm", "Lésion pigmentée apparue dans l’enfance et restée stable")))
+    CEDEF, saisie=unique("+Lésion différente de ses voisines", "Lésion qui saigne au contact", "Lésion de plus de 6 mm", "Lésion pigmentée apparue dans l’enfance et restée stable")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("tcut-e3-ce1", "302-16", "maladies", "Carcinome épidermoïde : précurseurs", "multiple", 2,
@@ -995,7 +995,7 @@ C(Carte("v71-302-06", "302-04", "biologie", "Pas de rayons sans preuve", "unique
     ["Biopsie ou pièce opératoire", "Type et sous-type"],
     "Préalable",
     "Le sous-type de carcinome change les marges.",
-    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Examen histologique", "Dosage du CA 125", "Scanner thoracique", "Accord du médecin du travail")))
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Examen histologique", "Dosage du CA 125", "Examen en lumière de Wood", "Accord du médecin du travail")))
 C(Carte("v71-302-07", "302-04", "prises-en-charge", "Décider à plusieurs", "unique", 2,
     "Marges de reprise et traitement adjuvant : quelle instance en décide ?",
     ["Réunion de concertation pluridisciplinaire"],

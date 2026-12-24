@@ -127,13 +127,13 @@ C(Carte("palc-a-acc1", "140-07", "prises-en-charge", "Accompagner en fin de vie"
     "Accompagnement",
     "Accompagner : présence, respect du rythme du patient, soins de confort, attention aux besoins spirituels, soutien de l’entourage, prise en compte des souhaits sur le lieu de décès, recours aux équipes mobiles de soins palliatifs.",
     CEMP, saisie=multiple("+Soins de confort", "+Attention aux besoins spirituels", "+Souhaits sur le lieu de décès", "Examens de dépistage", "Réduction des visites")))
-C(Carte("palc-a-acc2", "140-07", "prises-en-charge", "Équipe mobile de soins palliatifs", "unique", 2,
+C(Carte("palc-a-acc2", "140-07", "prises-en-charge", "EMSP", "unique", 2,
     "Patient en soins palliatifs en service de médecine : renfort ?",
-    ["Équipe mobile de soins palliatifs"],
+    ["EMSP"],
     ["Conseil", "Confort"],
     "Ressources",
     "L’équipe mobile de soins palliatifs conseille et soutient les équipes, le patient et ses proches, sans se substituer au médecin référent.",
-    CEMP, saisie=unique("+Équipe mobile de soins palliatifs", "SMUR", "Unité de soins intensifs", "Centre antipoison")))
+    CEMP, saisie=unique("+EMSP", "SMUR", "Unité de soins de suite", "Centre antipoison")))
 C(Carte("palc-a-com1", "140-02", "methodologie", "Communication en situation palliative", "multiple", 3,
     "Annonce du passage en soins palliatifs : repères ?",
     ["Laisser place aux émotions", "Recentrer sur le confort", "Préserver un espoir réaliste"],

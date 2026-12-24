@@ -89,11 +89,11 @@ C(Carte("lomb-w-exam", "270-01", "signes", "Examen d’une douleur lombaire", "s
     HAS, saisie=unique("+Palpation abdominale", "Test de Schober", "Manœuvre de Lasègue", "Mesure de la distance doigts-sol en flexion")))
 C(Carte("lomb-w-imag", "270-05", "imagerie", "Imagerie d’une lombalgie aiguë", "single", 6,
     "Lombalgie commune de 2 semaines sans drapeau rouge : imagerie ?",
-    ["Aucune imagerie"],
+    ["Aucune"],
     ["Drapeaux rouges absents", "Moins de 6 semaines", "HAS 2019"],
     "Évolution récente",
     "Lombalgie commune sans drapeau rouge : pas d’imagerie avant 6 semaines (radiographie ou IRM seulement si évolution défavorable ou geste envisagé). Drapeau rouge : IRM, ou scanner selon le contexte.",
-    HAS, saisie=unique("+Aucune imagerie", "Radiographie du rachis lombaire", "Scintigraphie osseuse", "IRM lombaire en urgence avec injection de gadolinium")))
+    HAS, saisie=unique("+Aucune", "Radiographie du rachis lombaire", "Scintigraphie osseuse", "IRM lombaire en urgence avec injection de gadolinium")))
 C(Carte("lomb-w-bio", "270-06", "biologie", "Bilan biologique lombaire", "single", 6,
     "Lombalgie fébrile après 50 ans : examen biologique de première intention ?",
     ["NFS et CRP"],

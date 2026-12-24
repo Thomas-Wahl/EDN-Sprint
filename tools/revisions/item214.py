@@ -195,7 +195,7 @@ C(Carte("thr-v2-bulle", "214-06", "signes", "Bulle hémorragique buccale", "sing
     ["Muqueuse jugale", "Gravité", "Urgence"],
     "Signe d’alarme",
     "Les bulles hémorragiques endobuccales (purpura muqueux) traduisent une thrombopénie profonde et un risque hémorragique élevé (notamment intracérébral). Dans le PTI, elles comptent dans le score hémorragique et justifient un traitement urgent (corticoïdes, immunoglobulines IV).",
-    PNDS, saisie=unique("+Risque hémorragique élevé", "Infection herpétique buccale", "Aphtose banale", "Candidose buccale récidivante")))
+    PNDS, saisie=unique("+Risque hémorragique élevé", "Purpura hémorragique bénin", "Aphtose banale", "Candidose buccale récidivante")))
 C(Carte("thr-v2-purpura", "214-04", "signes", "Purpura thrombopénique", "sort", 5,
     "Classe ces caractères : purpura thrombopénique ou vasculaire ?",
     ["Thrombopénique : plan, muqueux ; vasculaire : infiltré"],
@@ -556,7 +556,7 @@ C(Carte("thr-b3-pti1", "214-09", "prises-en-charge", "PTI : transfusion", "uniqu
     ["PTI", "Transfusion"],
     "Transfusion",
     "PTI : thrombopénie périphérique auto-immune ; pas de transfusion plaquettaire préventive (plaquettes détruites) ; transfusion réservée aux saignements graves, associée aux immunoglobulines IV et corticoïdes ; traitement selon le score hémorragique.",
-    PNDS, saisie=unique("+Non, pas de transfusion préventive", "Oui, dès 30 G/L", "Oui, à chaque bilan", "Non, sauf en cas de pétéchies")))
+    PNDS, saisie=unique("+Non, pas de transfusion préventive", "Oui, dès 30 G/L", "Oui, transfusion à chaque bilan", "Non, sauf en cas de pétéchies")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("thr-c3-myelo1", "214-11", "biologie", "Thrombopénie : myélogramme inutile", "unique", 2,

@@ -99,7 +99,7 @@ C(Carte("larea-u-od1", "143-02", "sante-publique", "Obstination déraisonnable",
     "Obstination déraisonnable (article L.1110-5-1 du CSP) : traitements inutiles, disproportionnés ou n’ayant d’autre effet que le maintien artificiel de la vie ; par exemple maladie chronique évoluée sans projet thérapeutique, qualité de vie future jugée inacceptable par le patient. Limitation ou arrêt après procédure collégiale, en maintenant les soins de confort.",
     SRLF, saisie=multiple("+Maladie chronique évoluée sans projet", "+Qualité de vie jugée inacceptable", "+Traitement inutile ou disproportionné", "Choc septique récent répondant au traitement", "Pneumonie chez un jeune sans antécédent")))
 C(Carte("larea-u-od2", "143-02", "sante-publique", "Arrêt des traitements", "single", 5,
-    "Patient non communicant en réanimation : décision d’arrêt des traitements, procédure ?",
+    "Patient non communicant en réanimation : comment décider l’arrêt des traitements ?",
     ["Procédure collégiale"],
     ["Directives anticipées", "Équipe", "Consultant"],
     "Procédure",
@@ -154,11 +154,11 @@ C(Carte("larea-r2-nad1", "143-03", "prises-en-charge", "Non-admission en réanim
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("larea-b3-cons1", "143-02", "sante-publique", "Procédure collégiale : consultant", "unique", 2,
     "Limitation en réanimation : avis requis dans la procédure collégiale ?",
-    ["Consultant sans lien hiérarchique"],
+    ["Confrère sans lien hiérarchique"],
     ["Réanimation", "Fin de vie"],
     "Avis",
     "Obstination déraisonnable (article L.1110-5-1 du CSP) : actes inutiles, disproportionnés ou n’ayant d’autre effet que le seul maintien artificiel de la vie. Patient non communicant : recueil des directives anticipées, avis de la personne de confiance ou des proches ; limitation après procédure collégiale avec avis motivé d’un consultant sans lien hiérarchique, en maintenant les soins de confort.",
-    CSP, saisie=unique("+Consultant sans lien hiérarchique", "Juge des tutelles", "Directeur de l’hôpital", "Médecin traitant désigné par la famille")))
+    CSP, saisie=unique("+Confrère sans lien hiérarchique", "Juge des tutelles", "Directeur de l’hôpital", "Médecin traitant désigné par la famille")))
 C(Carte("larea-b3-nonad1", "143-03", "sante-publique", "Non-admission en réanimation : suites", "truefalse", 2,
     "Non-admission en réanimation : justification et suites, vrai ou faux ?",
     ["Vrai/Faux"],

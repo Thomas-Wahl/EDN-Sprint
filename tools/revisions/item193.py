@@ -14,7 +14,7 @@ C(Carte("vasc-definition", "193-01", "maladies", "Définition d’une vascularit
     ["Vaisseau", "Ischémie"],
     "Définition",
     "Une vascularite est une maladie caractérisée par une inflammation de la paroi des vaisseaux sanguins (artères, capillaires, veines), avec infiltrat inflammatoire et souvent nécrose, entraînant sténose ou occlusion (ischémie, infarctus), anévrysme ou rupture (hémorragie). Elle peut être primitive ou secondaire (infection, cancer, médicament, connectivite). Les manifestations dépendent de la taille et du siège des vaisseaux atteints.",
-    CEMI, saisie=unique("+Inflammation de la paroi vasculaire", "Thrombose veineuse récidivante idiopathique", "Athérosclérose diffuse", "Spasme artériel réversible")))
+    CEMI, saisie=unique("+Inflammation de la paroi d’un vaisseau", "Thrombose veineuse récidivante idiopathique", "Athérosclérose diffuse", "Spasme artériel réversible")))
 C(Carte("vasc-types", "193-02", "maladies", "Classification de Chapel Hill", "match", 2,
     "Associez chaque vascularite à la taille des vaisseaux atteints.",
     ["Artérite à cellules géantes → gros vaisseaux"],
@@ -244,11 +244,11 @@ C(Carte("vasc-i-pur1", "193-07", "signes", "Purpura vasculaire : aspect", "multi
     CEMI, saisie=multiple("+Infiltré à la palpation", "+Prédominant aux chevilles", "+Éléments d’âges différents", "+Nécrose centrale possible", "Thrombopénie profonde", "Hémorragies muqueuses")))
 C(Carte("vasc-i-pur2", "193-07", "biologie", "Purpura vasculaire : biopsie", "unique", 4,
     "Purpura vasculaire : examen de confirmation ?",
-    ["Biopsie cutanée avec immunofluorescence"],
+    ["Biopsie avec immunofluorescence"],
     ["IgA", "Lésion récente"],
     "Histologie",
     "Biopsie cutanée d’une lésion récente avec immunofluorescence directe : vascularite leucocytoclasique, dépôts d’IgA (vascularite à IgA) ou de C3 et IgM (cryoglobulinémie).",
-    CEMI, saisie=unique("+Biopsie cutanée avec immunofluorescence", "Myélogramme", "Capillaroscopie", "Échographie-doppler artérielle des membres")))
+    CEMI, saisie=unique("+Biopsie avec immunofluorescence", "Myélogramme", "Capillaroscopie", "Échographie-doppler artérielle des membres")))
 C(Carte("vasc-i-typ1", "193-02", "maladies", "Vascularites : classification", "match", 4,
     "Vascularite et calibre : appariez.",
     ["Appariement"],
@@ -393,11 +393,11 @@ C(Carte("vasc-n3-dd1", "193-04", "etiologies", "Vascularite : diagnostics diffé
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("vasc-t3-leu1", "193-06", "maladies", "Purpura vasculaire : histologie", "unique", 2,
     "Purpura vasculaire : lésion histologique typique ?",
-    ["Vascularite leucocytoclasique"],
+    ["Leucocytoclasie avec nécrose fibrinoïde"],
     ["Peau", "Vaisseaux"],
     "Histologie",
     "Purpura vasculaire : infiltré, palpable, déclive (membres inférieurs, chevilles), polymorphe (pétéchies avec ecchymoses, nécrose), par poussées ; biopsie : vascularite leucocytoclasique ; à distinguer du purpura thrombopénique.",
-    CEMI, saisie=unique("+Vascularite leucocytoclasique", "Thrombose capillaire non inflammatoire", "Granulome épithélioïde giganto-cellulaire", "Fibrose")))
+    CEMI, saisie=unique("+Leucocytoclasie avec nécrose fibrinoïde", "Thrombose capillaire non inflammatoire", "Granulome épithélioïde giganto-cellulaire", "Fibrose")))
 
 # --- questions nouvelles v70, lot 2 ---
 C(Carte("v70-193-01", "193-05", "maladies", "Vascularites", "unique", 6,
@@ -436,7 +436,7 @@ C(Carte("v70-193-05", "193-03", "signes", "Vascularite", "unique", 6,
     ["Route de la soie", "HLA-B51"],
     "Sémiologie",
     "Risque de thrombose veineuse et d’anévrisme pulmonaire.",
-    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Maladie de Behçet", "Horton", "Takayasu", "Périartérite noueuse")))
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Maladie de Behçet", "Maladie de Horton", "Takayasu", "Périartérite noueuse")))
 C(Carte("v70-193-06", "193-06", "signes", "Purpura vasculaire", "unique", 5,
     "Purpura des jambes : quelle position l’aggrave ?",
     ["Debout"],

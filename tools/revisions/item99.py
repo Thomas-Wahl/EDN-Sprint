@@ -297,7 +297,7 @@ C(Carte("mig-w-tension", "099-07", "maladies", "Céphalée de tension", "single"
     ["Étau", "Bilatérale", "Intensité modérée"],
     "Céphalée primaire",
     "La céphalée de tension est bilatérale, en pression ou en étau, d’intensité légère à modérée, non aggravée par l’effort, sans nausée ; elle s’associe souvent à la migraine chez un même patient.",
-    ICHD, saisie=unique("+Céphalée de tension", "Migraine sans aura", "Algie vasculaire", "Hypertension intracrânienne idiopathique")))
+    ICHD, saisie=unique("+Céphalée de tension", "Céphalée migraineuse", "Algie vasculaire", "Hypertension intracrânienne idiopathique")))
 C(Carte("face-w-trijumeau", "099-08", "maladies", "Douleurs de la face", "single", 6,
     "Décharges électriques de quelques secondes dans le territoire V2, déclenchées en se rasant ?",
     ["Névralgie du trijumeau"],
@@ -306,10 +306,10 @@ C(Carte("face-w-trijumeau", "099-08", "maladies", "Douleurs de la face", "single
     "La névralgie du trijumeau essentielle donne des douleurs fulgurantes brèves (V2, V3) déclenchées par une zone gâchette, avec examen normal ; IRM pour éliminer une cause ; carbamazépine en première intention.",
     EAN, saisie=unique("+Névralgie du trijumeau", "Algie vasculaire de la face", "Sinusite maxillaire", "Dysfonction de l’articulation temporomandibulaire")))
 C(Carte("face-w-oreille", "099-10", "signes", "Céphalées d’origine auriculaire", "single", 6,
-    "Otalgie avec tympan normal chez l’adulte : cause à rechercher ?",
+    "Oreille douloureuse, tympan normal chez l’adulte : que suspecter ?",
     ["Otalgie réflexe"],
     ["Pharynx", "Larynx", "Dents"],
-    "Douleur projetée",
+    "Oreille saine",
     "Une otalgie avec examen otologique normal est souvent réflexe : cause dentaire, temporomandibulaire, pharyngée ou laryngée (cancer chez un fumeur) à rechercher.",
     ORL, saisie=unique("+Otalgie réflexe", "Otite moyenne aiguë", "Otite externe", "Perforation tympanique traumatique récente")))
 C(Carte("mig-w-ttt-fond", "099-14", "medicaments", "Traitement de fond de la migraine", "single", 6,
@@ -321,11 +321,11 @@ C(Carte("mig-w-ttt-fond", "099-14", "medicaments", "Traitement de fond de la mig
     SFEMC, saisie=unique("+Crises fréquentes ou invalidantes", "Une crise par an", "Première crise", "Aura visuelle isolée sans céphalée chez l’enfant")))
 C(Carte("mig-w-diag-primaire", "099-03", "methodologie", "Diagnostic d’une céphalée primaire", "single", 6,
     "Diagnostic d’une céphalée primaire typique : examen complémentaire ?",
-    ["Pas d’examen"],
+    ["Rien de plus"],
     ["Clinique", "Critères", "Examen normal"],
     "Diagnostic clinique",
     "Le diagnostic d’une céphalée primaire (migraine, tension, algie vasculaire) est clinique (critères ICHD-3) avec examen normal ; l’imagerie est réservée aux signes d’alerte ou aux formes atypiques.",
-    ICHD, saisie=unique("+Pas d’examen", "IRM cérébrale", "Scanner injecté", "Ponction lombaire avec mesure de pression")))
+    ICHD, saisie=unique("+Rien de plus", "IRM cérébrale", "Scanner injecté", "Ponction lombaire avec mesure de pression")))
 C(Carte("face-w-avf", "099-05", "signes", "Algie vasculaire de la face", "single", 6,
     "Algie vasculaire de la face : durée typique d’une crise ?",
     ["15 à 180 minutes"],
@@ -603,11 +603,11 @@ C(Carte("mig-p-aur1", "099-10", "maladies", "Otalgie et céphalée", "match", 3,
     ORL, saisie=appariement(("Vésicules de la conque", "Zona auriculaire"), ("Fumeur et buveur, tympan normal", "Cancer des VADS"), ("Conduit inflammatoire", "Otite externe"), ("Douleur à la mastication", "Dysfonction temporo-mandibulaire"))))
 C(Carte("mig-p-aur2", "099-10", "prises-en-charge", "Otalgie à tympan normal", "unique", 3,
     "Otalgie à tympan normal chez un fumeur : examen indispensable ?",
-    ["Examen ORL des VADS"],
+    ["Nasofibroscopie des VADS"],
     ["Oreille", "Tabac"],
     "Démarche",
     "Une otalgie réflexe à tympan normal impose de chercher une cause pharyngo-laryngée et de rechercher un cancer des voies aérodigestives supérieures chez un sujet alcoolo-tabagique (nasofibroscopie).",
-    ORL, saisie=unique("+Examen ORL des VADS", "Audiogramme tonal", "Scanner des rochers d’emblée", "Gouttes auriculaires et réévaluation")))
+    ORL, saisie=unique("+Nasofibroscopie des VADS", "Audiogramme tonal", "Scanner des rochers d’emblée", "Gouttes auriculaires et réévaluation")))
 
 # --- couverture 2026-12 (vague 24) ---
 C(Carte("mig-n2-cri1", "099-04", "scores", "Critères de la migraine sans aura", "truefalse", 3,

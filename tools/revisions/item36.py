@@ -467,11 +467,11 @@ C(Carte("ctr-j-pr1", "036-03", "medicaments", "DIU hormonal : durée", "single",
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("ctr-f-bio1", "036-11", "biologie", "Contraception : thrombophilie", "single", 6,
     "Œstroprogestatif : indication d’un bilan de thrombophilie ?",
-    ["Thrombose familiale au premier degré"],
+    ["Phlébite d’un parent proche"],
     ["Famille", "Phlébite"],
     "Indication",
     "Initiation d’un œstroprogestatif sans facteur de risque : bilan lipidique et glycémie dans les 3 à 6 mois ; il précède la prescription en cas d’antécédent personnel ou familial ; bilan de thrombophilie seulement si antécédent familial de thrombose au premier degré.",
-    HAS, saisie=unique("+Thrombose familiale au premier degré", "Première prescription", "Tabagisme", "Âge > 25 ans")))
+    HAS, saisie=unique("+Phlébite d’un parent proche", "Première prescription", "Tabagisme", "Phlébite superficielle d’un cousin")))
 C(Carte("ctr-f-av1", "036-15", "medicaments", "Implant : inconvénient", "single", 5,
     "Implant à l’étonogestrel : inconvénient principal ?",
     ["Saignements irréguliers"],

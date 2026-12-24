@@ -192,13 +192,13 @@ C(Carte("toux-w-chron", "204-06", "etiologies", "Toux chronique", "single", 6,
     SPLF, saisie=unique("+Reflux gastro-œsophagien", "Cancer bronchique", "Tuberculose", "Pneumopathie interstitielle diffuse")))
 
 # --- couverture 2026-12 (vague 3) ---
-C(Carte("toux-z-vas", "204-06", "maladies", "Écoulement nasal postérieur", "single", 5,
+C(Carte("toux-z-vas", "204-06", "maladies", "Rhinorrhée postérieure", "single", 5,
     "Toux chronique, raclements de gorge, sensation d’écoulement pharyngé : cause ?",
-    ["Écoulement nasal postérieur"],
+    ["Rhinorrhée postérieure"],
     ["Rhinosinusite", "Pharynx", "Voies aériennes supérieures"],
     "Origine haute",
     "Le syndrome de toux d’origine des voies aériennes supérieures (écoulement nasal postérieur, rhinosinusite chronique) est, avec l’asthme et le RGO, l’une des trois causes dominantes de toux chronique à radiographie normale chez le non-fumeur sans IEC.",
-    CEP, saisie=unique("+Écoulement nasal postérieur", "Reflux gastro-œsophagien acide", "Asthme à forme de toux isolée", "Toux induite par un IEC")))
+    CEP, saisie=unique("+Rhinorrhée postérieure", "Reflux gastro-œsophagien acide", "Asthme à forme de toux isolée", "Toux induite par un IEC")))
 C(Carte("toux-z-prod", "204-06", "maladies", "Toux productive de l’enfant", "single", 5,
     "Enfant, toux grasse quotidienne depuis 2 mois : diagnostics à évoquer ?",
     ["Mucoviscidose ou DDB"],
@@ -244,11 +244,11 @@ C(Carte("toux-g-rx1", "204-07", "imagerie", "Radiographie : épanchement", "sing
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("toux-f-sem1", "204-04", "etiologies", "Toux : écoulement postérieur", "single", 6,
     "Toux chronique avec raclements de gorge et sensation d’écoulement dans le pharynx : cause ?",
-    ["Écoulement nasal postérieur"],
+    ["Rhinorrhée postérieure"],
     ["Rhinosinusien", "Pharynx"],
     "Sémiologie",
     "Sémiologie de la toux : ancienneté, horaire, quinteuse (coqueluche), aboyante (laryngite), positionnelle (RGO, insuffisance cardiaque), brutale avec syndrome de pénétration (corps étranger), raclements (écoulement nasal postérieur), aspect de l’expectoration.",
-    CEP, saisie=unique("+Écoulement nasal postérieur", "Coqueluche", "Asthme", "Bronchectasies")))
+    CEP, saisie=unique("+Rhinorrhée postérieure", "Coqueluche", "Asthme", "Bronchectasies")))
 C(Carte("toux-f-aig1", "204-05", "medicaments", "Toux sous IEC", "single", 5,
     "Toux sèche persistante apparue sous ramipril : évolution habituelle ?",
     ["Se chronicise tant que le traitement continue"],

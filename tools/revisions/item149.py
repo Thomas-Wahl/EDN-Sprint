@@ -384,11 +384,11 @@ C(Carte("ang-s-cli1", "149-04", "signes", "Mac Isaac", "single", 5,
     SPILF, saisie=unique("+≥ 2", "≥ 4", "≥ 5", "≥ 6")))
 C(Carte("ang-s-cli2", "149-04", "signes", "Angine de l’enfant", "single", 5,
     "Enfant de {4-12} ans, angine érythémato-pultacée : conduite diagnostique ?",
-    ["TDR streptococcique"],
+    ["Test rapide au cabinet"],
     ["Prélèvement", "Pharynx", "Antibiotique"],
     "Démarche",
     "Chez l’enfant à partir de 3 ans, TDR devant toute angine érythémateuse ou érythémato-pultacée ; antibiotique seulement si TDR positif.",
-    SPILF, saisie=unique("+TDR streptococcique", "Amoxicilline d’emblée", "Abstention sans examen", "Sérologie EBV")))
+    SPILF, saisie=unique("+Test rapide au cabinet", "Amoxicilline d’emblée", "Abstention sans examen", "Sérologie EBV")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("ang-j-et1", "149-05", "germes", "Angine de l’enfant", "single", 4,
@@ -772,7 +772,7 @@ C(Carte("ang-d3-vin1", "149-23", "germes", "Angine de Vincent", "unique", 2,
     ["Gorge", "Dents"],
     "Diagnostic",
     "L’angine de Vincent est une angine ulcéro-nécrotique unilatérale, à fausses membranes, d’haleine fétide, chez un sujet à mauvaise hygiène bucco-dentaire ; association fusospirillaire (Fusobacterium et Borrelia vincentii) ; traitement : amoxicilline ou métronidazole, soins dentaires.",
-    PILLY, saisie=unique("+Angine de Vincent", "Chancre syphilitique amygdalien", "Agranulocytose médicamenteuse", "Herpangine à coxsackie")))
+    PILLY, saisie=unique("+Angine de Vincent", "Chancre syphilitique amygdalien", "Angine diphtérique", "Herpangine à coxsackie")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("ang-g3-tdr1", "149-01", "biologie", "Angine : TDR", "unique", 2,
@@ -781,7 +781,7 @@ C(Carte("ang-g3-tdr1", "149-01", "biologie", "Angine : TDR", "unique", 2,
     ["Gorge", "Angine"],
     "TDR",
     "Angine : inflammation infectieuse des amygdales voire de l’oropharynx ; majoritairement virale ; TDR du streptocoque A chez l’enfant ≥ 3 ans et chez l’adulte si score de McIsaac ≥ 2 ; antibiothérapie (amoxicilline 6 jours) seulement si TDR positif.",
-    SPILF, saisie=unique("+Test de diagnostic rapide du streptocoque", "Antibiothérapie d’emblée", "NFS et CRP", "Culture de gorge avant tout traitement antibiotique")))
+    SPILF, saisie=unique("+Test de diagnostic rapide du streptocoque", "Antibiothérapie d’emblée", "Test de Widal", "Culture de gorge avant tout traitement antibiotique")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("ang-ov2-ains", "149-09", "medicaments", "Angine : risque des AINS", "unique", 3,

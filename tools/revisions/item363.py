@@ -39,11 +39,11 @@ C(Carte("frac-femur-imagerie", "363-04", "imagerie", "Imagerie du fémur proxima
     SOFCOT, saisie=multiple("+Radiographie du bassin de face", "+Radiographie de la hanche de face et profil", "+IRM si radiographies normales et doute", "Scintigraphie osseuse en urgence", "Échographie de hanche", "Densitométrie en urgence")))
 C(Carte("frac-col-rx", "363-05", "imagerie", "Radiographie d’une fracture du col", "single", 1,
     "Radiographie de hanche : trait entre tête et massif trochantérien, déplacé. Diagnostic ?",
-    ["Fracture du col fémoral déplacée"],
+    ["Fracture du col fémoral"],
     ["Intracapsulaire", "Garden III ou IV"],
     "Radiographie",
     "Un trait de fracture situé entre la tête et le massif trochantérien, avec bascule de la tête en varus et perte de continuité des travées, signe une fracture cervicale vraie déplacée (Garden III ou IV), intracapsulaire, à risque d’ostéonécrose de la tête. Un trait passant entre les deux trochanters signe une fracture trochantérienne.",
-    SOFCOT, saisie=unique("+Fracture du col fémoral déplacée", "Fracture pertrochantérienne", "Luxation de hanche", "Coxarthrose")))
+    SOFCOT, saisie=unique("+Fracture du col fémoral", "Fracture de la diaphyse fémorale", "Luxation de hanche", "Coxarthrose")))
 C(Carte("frac-garden", "363-06", "scores", "Classification de Garden", "match", 2,
     "Associe chaque stade de Garden à sa description.",
     ["I : engrenée en valgus ; II : non déplacée ; III : déplacée, travées en varus ; IV : déplacement complet, travées parallèles"],

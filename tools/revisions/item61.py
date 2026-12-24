@@ -89,11 +89,11 @@ C(Carte("clsm-a-cat2", "061-05", "maladies", "Catégories diagnostiques", "multi
     AESP, saisie=multiple("+Troubles liés aux traumatismes", "+Troubles des conduites alimentaires", "+Troubles neurodéveloppementaux", "Troubles de l’humeur politique", "Névrose d’argent")))
 C(Carte("clsm-a-cat3", "061-05", "maladies", "Limites catégorielles", "unique", 3,
     "Approche catégorielle : limite principale ?",
-    ["Hétérogénéité au sein d’une catégorie"],
+    ["Grande hétérogénéité entre patients"],
     ["Dimension", "Spécification"],
     "Classification",
     "Les catégories regroupent des patients hétérogènes ; le DSM-5 ajoute des spécifications dimensionnelles (sévérité, caractéristiques) pour en tenir compte.",
-    AESP, saisie=unique("+Hétérogénéité au sein d’une catégorie", "Absence de critères", "Impossibilité de coder", "Diagnostics posés par biologie")))
+    AESP, saisie=unique("+Grande hétérogénéité entre patients", "Absence de critères", "Impossibilité de coder", "Diagnostics posés par biologie")))
 C(Carte("clsm-a-sym1", "061-01", "signes", "Signe, symptôme, syndrome", "match", 3,
     "Notion et exemple : appariez.",
     ["Appariement"],

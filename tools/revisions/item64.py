@@ -258,7 +258,7 @@ C(Carte("bip-w-prev", "064-05", "sante-publique", "Épidémiologie", "single", 6
     "Les troubles bipolaires touchent environ 1 à 2,5 % de la population, débutent souvent entre 15 et 25 ans et ont un retard diagnostique de plusieurs années ; risque suicidaire élevé.",
     CNUP, saisie=unique("+Environ 1 à 2 %", "Environ 20 %", "Moins de 0,01 %", "Environ 50 %")))
 C(Carte("bip-w-ltt-tcc", "064-15", "prises-en-charge", "Traitement non pharmacologique", "single", 6,
-    "Trouble bipolaire : approche visant à régulariser les rythmes de vie ?",
+    "Trouble bipolaire : psychothérapie qui fixe des horaires de vie réguliers ?",
     ["Thérapie des rythmes sociaux"],
     ["Sommeil", "Horaires", "Régularité"],
     "Chronobiologie",
@@ -317,7 +317,7 @@ C(Carte("bip-y-pc3", "064-12", "prises-en-charge", "Manie : hospitalisation", "s
     ["Tiers", "Péril", "Refus"],
     "Hospitalisation",
     "Un épisode maniaque impose souvent une hospitalisation, sans consentement si besoin (demande d’un tiers ou péril imminent), du fait de l’anosognosie.",
-    HAS, saisie=unique("+Soins sans consentement", "Consultation programmée à 3 mois", "Téléconsultation hebdomadaire", "Hospitalisation de jour libre")))
+    HAS, saisie=unique("+Soins sans consentement", "Consultation programmée à 3 mois", "Téléconsultation hebdomadaire", "Soins libres en hôpital de jour")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("bip-j-hyp1", "064-02", "signes", "Hypomanie : définition", "truefalse", 5,

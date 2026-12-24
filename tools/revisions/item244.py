@@ -186,11 +186,11 @@ C(Carte("adhy-w-tum1", "244-01", "signes", "Syndrome tumoral hypophysaire", "sin
     CEEDMM, saisie=unique("+Hémianopsie bitemporale", "Hémianopsie latérale homonyme", "Scotome central unilatéral", "Cécité monoculaire transitoire brutale")))
 C(Carte("adhy-w-tum2", "244-01", "imagerie", "Syndrome tumoral hypophysaire", "single", 6,
     "Suspicion d’adénome hypophysaire : examen d’imagerie de référence ?",
-    ["IRM hypophysaire"],
+    ["IRM cérébrale centrée, avec gadolinium"],
     ["Coupes fines", "Gadolinium", "Selle turcique"],
     "Imagerie de la selle",
     "IRM hypophysaire avec injection de gadolinium : taille (micro < 10 mm, macro ≥ 10 mm), extension (chiasma, sinus caverneux). Bilan ophtalmologique (champ visuel) si macroadénome.",
-    CEEDMM, saisie=unique("+IRM hypophysaire", "Scanner cérébral", "Radiographie de crâne", "TEP cérébrale au fluorodésoxyglucose")))
+    CEEDMM, saisie=unique("+IRM cérébrale centrée, avec gadolinium", "Scanner cérébral", "Radiographie de crâne", "TEP cérébrale au fluorodésoxyglucose")))
 C(Carte("adhy-w-ia1", "244-03", "signes", "Insuffisance antéhypophysaire", "single", 6,
     "Insuffisance corticotrope : différence clinique avec l’insuffisance surrénale primaire ?",
     ["Pas de mélanodermie"],

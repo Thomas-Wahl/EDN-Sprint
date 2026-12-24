@@ -123,13 +123,13 @@ C(Carte("scrot-hydrocele-diag", "50-08", "maladies", "Hydrocèle", "multi", 2,
     "Liquide",
     "Hydrocèle vaginale : épanchement liquidien dans la vaginale, bourse augmentée de volume, indolore, rénitente, transilluminable, testicule souvent non palpable au sein de l’épanchement. Chez le nourrisson, hydrocèle communicante par persistance du canal péritonéo-vaginal (volume variable dans la journée). Chez l’adulte, elle peut être secondaire (tumeur, infection, traumatisme).",
     AFU, saisie=multiple("+Indolore", "+Transilluminable", "+Rénitente", "+Testicule difficile à palper", "Masse dure du testicule", "Réflexe crémastérien aboli")))
-C(Carte("scrot-kyste-cordon", "50-08", "maladies", "Kyste du cordon", "single", 3,
+C(Carte("scrot-kyste-cordon", "50-08", "maladies", "Kyste", "single", 3,
     "Masse transilluminable du cordon, séparée du testicule, chez un enfant ?",
-    ["Kyste du cordon"],
+    ["Kyste"],
     ["Canal péritonéo-vaginal", "Testicule palpable en dessous"],
     "Séparée",
     "Le kyste du cordon est une collection liquidienne enkystée sur le trajet du canal péritonéo-vaginal, au-dessus du testicule qui reste palpable et séparé : masse arrondie, indolore, transilluminable, mobile avec le cordon. Diagnostic différentiel : hernie inguinale (non transilluminable, réductible, impulsive à la toux).",
-    SFCP, saisie=unique("+Kyste du cordon", "Hernie inguinale", "Tumeur du testicule", "Varicocèle")))
+    SFCP, saisie=unique("+Kyste", "Hernie inguinale", "Tumeur du testicule", "Varicocèle")))
 C(Carte("scrot-hydrocele-enfant", "50-08", "prises-en-charge", "Hydrocèle du nourrisson", "slider", 2,
     "Âge jusqu’auquel on surveille une hydrocèle communicante du nourrisson ?",
     ["2 ans"],
@@ -421,7 +421,7 @@ C(Carte("scrot-u-phim2", "050-13", "maladies", "Phimosis", "match", 5,
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("scrot-f-phi1", "050-17", "signes", "Phimosis : lichen", "single", 6,
-    "Phimosis de l’adulte avec anneau préputial blanchâtre, scléreux : cause ?",
+    "Phimosis de l’adulte avec anneau préputial blanchâtre et induré : cause ?",
     ["Lichen scléreux"],
     ["Cicatriciel", "Blanc nacré"],
     "Étiologie",
@@ -449,7 +449,7 @@ C(Carte("scrot-b-gen1", "050-01", "maladies", "Masse testiculaire de l’adulte 
     ["Germinale", "Masse non séparable"],
     "Âge",
     "Pathologies génito-scrotales : deux situations : chez l’enfant, torsion du cordon jusqu’à preuve du contraire ; chez l’adulte jeune, tumeur du testicule à évoquer systématiquement ; recherche d’une masse séparable (épididyme, kyste) ou non du testicule, transillumination (hydrocèle), touchers pelviens chez l’adulte (prostatite associée à une orchi-épididymite).",
-    AFU, saisie=unique("+Tumeur du testicule", "Kyste de l’épididyme", "Hydrocèle vaginale", "Varicocèle gauche")))
+    AFU, saisie=unique("+Tumeur du testicule", "Kyste de l’épididyme", "Hydrocèle vaginale", "Torsion testiculaire subaiguë")))
 C(Carte("scrot-b-gen2", "050-01", "signes", "Orchi-épididymite", "single", 5,
     "Orchi-épididymite de l’adulte : examen associé ?",
     ["Toucher rectal"],

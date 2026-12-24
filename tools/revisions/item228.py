@@ -15,7 +15,7 @@ C(Carte("ulj-def", "228-01", "maladies", "Définition de l’ulcère de jambe", 
     ["Plaie chronique", "Cause vasculaire"],
     "Définition",
     "L’ulcère de jambe est une perte de substance cutanée chronique siégeant sur la jambe, qui ne cicatrise pas depuis plus d’un mois (4 à 6 semaines). Il est d’origine vasculaire dans plus de 90 % des cas : veineux pur (environ 70 %), artériel pur ou mixte (artérioveineux). Il touche surtout le sujet âgé, plus souvent la femme.",
-    CEDEF, saisie=unique("+Plaie de jambe non cicatrisée > 1 mois", "Plaie aiguë traumatique de moins de 8 jours", "Plaie du pied", "Brûlure du second degré")))
+    CEDEF, saisie=unique("+Plaie de jambe non cicatrisée > 1 mois", "Plaie aiguë traumatique de moins de 8 jours", "Plaie de jambe suturée récente", "Brûlure du second degré")))
 C(Carte("ulj-diag", "228-02", "signes", "Ulcère veineux, artériel ou mixte", "sort", 1,
     "Range chaque caractéristique : ulcère veineux ou ulcère artériel ?",
     ["Veineux : malléolaire interne, superficiel, peu douloureux ; artériel : creusant, douloureux, pouls abolis"],
@@ -64,7 +64,7 @@ C(Carte("ulj-angiodermite-photo", "228-08", "signes", "Aspect d’une angiodermi
     ["Douleur disproportionnée", "Greffe en pastilles"],
     "Femme âgée hypertendue",
     "Aspect typique : plaque nécrotique noirâtre ou ulcération superficielle de la face antéroexterne de jambe, à contours géographiques, bordée d’un liseré purpurique inflammatoire en extension, chez une femme âgée hypertendue, avec douleur très intense ; les pouls sont présents et l’échodoppler artériel ne montre pas d’obstacle.",
-    CEDEF, saisie=unique("+Angiodermite nécrotique", "Ulcère veineux", "Érysipèle", "Carcinome basocellulaire")))
+    CEDEF, saisie=unique("+Angiodermite nécrotique", "Ulcère veineux", "Ecthyma nécrotique", "Carcinome basocellulaire")))
 C(Carte("ulj-non-vasc", "228-09", "etiologies", "Causes non vasculaires d’ulcère", "multi", 2,
     "Causes non vasculaires d’ulcère de jambe ?",
     ["Pyoderma gangrenosum, vascularite, cancer cutané, infections, hémopathies, hydroxyurée"],
@@ -532,7 +532,7 @@ C(Carte("ulj-c3-necr1", "228-01", "etiologies", "Ulcère : angiodermite nécroti
     ["Jambe", "Nécrose"],
     "Diagnostic",
     "L’ulcère de jambe est une perte de substance cutanée chronique siégeant sur la jambe, sans cicatrisation depuis plus d’un mois ; causes : veineuse (≈ 70 %), artérielle, mixte, angiodermite nécrotique (femme âgée hypertendue et diabétique, très douloureux, nécrose extensive), pyoderma gangrenosum, vascularite, carcinome.",
-    CEDEF, saisie=unique("+Angiodermite nécrotique", "Ulcère veineux pur", "Mal perforant plantaire", "Escarre talonnière")))
+    CEDEF, saisie=unique("+Angiodermite nécrotique", "Ulcère veineux pur", "Mal perforant plantaire", "Escarre nécrotique du talon")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("ulj-d3-comp1", "228-15", "complications", "Ulcère de jambe : complications", "match", 2,

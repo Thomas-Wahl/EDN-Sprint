@@ -135,7 +135,7 @@ C(Carte("endo-m-def2", "041-01", "maladies", "Endométriose asymptomatique", "si
     ["Fortuite", "Maladie"],
     "Conduite",
     "La seule présence de lésions sans symptôme n’est pas une maladie : pas de traitement ni de surveillance systématique.",
-    HAS, saisie=unique("+Pas de traitement", "Chirurgie d’exérèse", "Agoniste de la GnRH", "Progestatif 6 mois")))
+    HAS, saisie=unique("+Pas de traitement", "Traitement chirurgical d’emblée", "Agoniste de la GnRH", "Progestatif 6 mois")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("endm-r-str1", "041-07", "prises-en-charge", "Endométriose : stratégie", "truefalse", 5,

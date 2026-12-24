@@ -226,7 +226,7 @@ C(Carte("tnmd-e3-aide1", "328-10", "prises-en-charge", "Aides techniques : finan
     ["Handicap", "Aide"],
     "Financement",
     "Aides techniques : produits destinés à compenser une limitation d’activité (cannes, déambulateur, fauteuil roulant, siège de douche, couverts adaptés, aides à la communication) ; prescription médicale, essai, préconisation par l’ergothérapeute ; financement : LPPR, PCH (prestation de compensation du handicap, MDPH), APA chez la personne âgée.",
-    COFEMER, saisie=unique("+Prestation de compensation du handicap", "Allocation de rentrée scolaire", "Indemnités journalières", "Revenu de solidarité active majoré pour handicap")))
+    COFEMER, saisie=unique("+Prestation de compensation du handicap", "Prestation d’accueil du jeune enfant", "Indemnités journalières", "Revenu de solidarité active majoré pour handicap")))
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("tnmd-k3-orth1", "328-05", "prises-en-charge", "Orthèses", "truefalse", 2,

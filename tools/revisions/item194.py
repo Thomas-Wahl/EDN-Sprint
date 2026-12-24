@@ -485,11 +485,11 @@ C(Carte("lup-j-aan1", "194-10", "biologie", "AAN : aspect", "single", 5,
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("lup-h-bio1", "194-11", "biologie", "Lupus : anti-SSA", "single", 5,
     "Lupus avec anti-SSA chez une femme enceinte : risque fœtal ?",
-    ["Lupus néonatal et BAV congénital"],
+    ["Éruption néonatale et BAV congénital"],
     ["Passage placentaire", "Grossesse"],
     "Anticorps",
     "Hors AAN : anti-ADN natif (activité, rein), anti-Sm (spécifiques), anti-SSA (lupus néonatal, BAV congénital), antiphospholipides ; complément abaissé en poussée ; cytopénies (anémie hémolytique à Coombs positif, leucopénie, thrombopénie).",
-    PNDS, saisie=unique("+Lupus néonatal et BAV congénital", "Thrombopénie fœtale isolée", "Malformation cardiaque", "Retard de croissance intra-utérin sévère")))
+    PNDS, saisie=unique("+Éruption néonatale et BAV congénital", "Thrombopénie fœtale isolée", "Malformation cardiaque", "Retard de croissance intra-utérin sévère")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("lup-e-hcq1", "194-15", "medicaments", "Hydroxychloroquine : bénéfice", "single", 4,
@@ -821,7 +821,7 @@ C(Carte("lup-ov3-rpc1", "194-04", "biologie", "Quantifier la protéinurie", "uni
     ["Échantillon urinaire", "Seuil 0,5 g/g"],
     "Quantification",
     "Lupus : dépistage de l’atteinte rénale par bandelette urinaire, pression artérielle et créatininémie ; une protéinurie à la bandelette est quantifiée par le rapport protéinurie/créatininurie sur échantillon (ou protéinurie des 24 h) ; > 0,5 g/g ou g/24 h → biopsie rénale.",
-    PNDS, saisie=unique("+Rapport protéinurie/créatininurie", "Ponction-biopsie sans quantification", "Échographie rénale", "Scintigraphie rénale")))
+    PNDS, saisie=unique("+Rapport protéinurie/créatininurie", "Électrophorèse des protéines sériques", "Échographie rénale", "Scintigraphie rénale")))
 
 # --- questions nouvelles v69 ---
 C(Carte("v69-194-01", "194-05", "signes", "Mains lupiques", "unique", 6,
@@ -1147,7 +1147,7 @@ C(Carte("v70-194-42", "194-12", "imagerie", "Lupus", "unique", 7,
     "Berger : IgA prédominantes.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+IgG, IgA et IgM", "IgA seules", "IgG4 seules", "Aucune")))
 C(Carte("v70-194-43", "194-13", "complications", "Lupus", "unique", 7,
-    "Néphropathie lupique de classe V : quel syndrome domine ?",
+    "Lupus avec atteinte rénale de classe V : quel syndrome domine ?",
     ["Néphrotique"],
     ["Extramembraneuse", "Risque de thrombose"],
     "Complication",

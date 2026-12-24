@@ -63,7 +63,7 @@ C(Carte("pthe-remediation", "73-08", "prises-en-charge", "Remédiation cognitive
     ["Mémoire, attention", "Réhabilitation psychosociale"],
     "Entraînement",
     "La remédiation cognitive vise à améliorer les fonctions cognitives altérées (attention, mémoire de travail, fonctions exécutives, cognition sociale) par des exercices structurés et répétés, pour un meilleur fonctionnement quotidien et une meilleure insertion sociale et professionnelle. Elle s’intègre à la réhabilitation psychosociale (schizophrénie, troubles bipolaires) avec la psychoéducation et l’entraînement aux habiletés sociales.",
-    AESP, saisie=unique("+Améliorer les fonctions cognitives", "Interpréter les rêves", "Supprimer les hallucinations", "Remplacer les antipsychotiques")))
+    AESP, saisie=unique("+Améliorer mémoire et attention", "Interpréter les rêves", "Supprimer les hallucinations", "Remplacer les antipsychotiques")))
 C(Carte("pthe-indications", "73-09", "prises-en-charge", "Indications des psychothérapies", "match", 3,
     "Associez chaque trouble à la psychothérapie de référence.",
     ["TSPT → TCC centrée trauma ou EMDR"],
@@ -213,11 +213,11 @@ C(Carte("pthe-c-ind1", "073-09", "prises-en-charge", "Indications des psychothé
     AESP, saisie=appariement(("Insomnie chronique", "TCC de l’insomnie"), ("Stress post-traumatique", "EMDR"), ("Schizophrénie", "Remédiation cognitive"))))
 C(Carte("pthe-c-ind2", "073-09", "prises-en-charge", "Insomnie chronique", "unique", 3,
     "Insomnie chronique de l’adulte : traitement de première ligne ?",
-    ["TCC de l’insomnie"],
+    ["Thérapie cognitivo-comportementale"],
     ["Sommeil", "Psychothérapie"],
     "Recommandation",
     "La TCC de l’insomnie est le traitement de première ligne de l’insomnie chronique, avant les hypnotiques.",
-    AESP, saisie=unique("+TCC de l’insomnie", "Benzodiazépine au long cours", "Antipsychotique sédatif", "Psychanalyse")))
+    AESP, saisie=unique("+Thérapie cognitivo-comportementale", "Benzodiazépine au long cours", "Antipsychotique sédatif", "Psychanalyse")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("pthe-e3-sout1", "073-06", "prises-en-charge", "Psychothérapie de soutien", "multiple", 2,

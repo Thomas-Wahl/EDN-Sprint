@@ -260,11 +260,11 @@ C(Carte("pf-w-pec-kerat", "101-07", "complications", "Paralysie faciale a frigor
     CFORL, saisie=unique("+Kératite d’exposition", "Glaucome aigu par fermeture de l’angle", "Conjonctivite allergique saisonnière", "Décollement de rétine")))
 C(Carte("pf-w-imag-indic", "101-10", "imagerie", "Imagerie devant une paralysie faciale", "single", 6,
     "Paralysie faciale a frigore sans récupération à 3 mois : examen ?",
-    ["IRM du nerf facial"],
+    ["IRM du rocher"],
     ["Tumeur", "Rocher", "Gadolinium"],
     "Forme atypique",
     "L’imagerie n’est pas indiquée dans une paralysie a frigore typique ; elle s’impose (IRM, ± scanner des rochers) si installation progressive, récidive homolatérale, absence de récupération à 3-4 mois, spasme, ou autres signes.",
-    CEN, saisie=unique("+IRM du nerf facial", "Radiographie du crâne", "Doppler cervical", "Échographie parotidienne isolée")))
+    CEN, saisie=unique("+IRM du rocher", "Radiographie du crâne", "Doppler cervical", "Échographie parotidienne isolée")))
 C(Carte("pf-w-imag-vf", "101-10", "imagerie", "Imagerie devant une paralysie faciale", "truefalse", 6,
     "Imagerie et paralysie faciale : vrai ou faux ?",
     ["Pas d’imagerie si a frigore typique"],
@@ -307,12 +307,12 @@ C(Carte("pf-w-centrale-vf", "101-04", "signes", "Paralysie faciale centrale", "t
                           "V Elle s’associe souvent à une hémiparésie | Elle est isolée chez chaque patient",
                           "V L’AVC en est la cause principale | Le frigore en est la cause principale")))
 C(Carte("pf-w-unilat-photo", "101-11", "signes", "Iconographie d’une PFP unilatérale", "single", 6,
-    "Photographie, sourire forcé : commissure droite tombante, gauche relevée. Côté paralysé ?",
-    ["Droit"],
+    "Photographie, sourire forcé : commissure droite abaissée, gauche relevée. Côté paralysé ?",
+    ["Celui de la commissure tombante"],
     ["Commissure", "Asymétrie", "Côté"],
     "Bouche attirée du côté sain",
     "Dans une paralysie faciale, la bouche est attirée vers le côté sain : commissure abaissée et immobile du côté paralysé. Ici, paralysie droite.",
-    CEN, saisie=unique("+Droit", "Gauche", "Bilatéral", "Indéterminable sur la photographie")))
+    CEN, saisie=unique("+Celui de la commissure tombante", "Celui de la commissure relevée", "Bilatéral", "Indéterminable sur la photographie")))
 C(Carte("pf-w-unilat-vf", "101-11", "signes", "Iconographie d’une PFP unilatérale", "truefalse", 6,
     "Photographie d’une PFP gauche : vrai ou faux ?",
     ["Œil gauche ne se ferme pas"],
@@ -686,7 +686,7 @@ C(Carte("pf-ov4-recid1", "101-10", "imagerie", "PFP récidivante du même côté
     ["Récidive homolatérale", "Tumeur à éliminer"],
     "Même côté",
     "Une PFP qui récidive du même côté n’est pas une paralysie a frigore : IRM du nerf facial sur tout son trajet (angle pontocérébelleux, rocher, parotide) à la recherche d’une tumeur (neurinome du VII, méningiome, tumeur parotidienne). Autres signes d’alerte imposant l’IRM : installation progressive, atteinte d’autres nerfs crâniens, hémispasme, absence de récupération à 3 mois.",
-    CFORL, saisie=unique("+IRM du trajet du nerf facial", "Scanner des rochers", "Sérologie de Lyme", "Scanner cérébral sans injection")))
+    CFORL, saisie=unique("+IRM du trajet du nerf facial", "Scanner des rochers", "Sérologie de Lyme", "Électromyogramme du nerf facial")))
 C(Carte("pf-ov4-pron1", "101-08", "complications", "PF a frigore : facteurs de mauvais pronostic", "unique", 6,
     "Sujet âgé, diabète, paralysie faciale a frigore totale : pronostic ?",
     ["Risque accru de séquelles"],

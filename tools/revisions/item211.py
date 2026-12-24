@@ -186,7 +186,7 @@ C(Carte("sarc-w-def", "211-01", "maladies", "Définition", "single", 6,
     "Sarcoïdose : maladie inflammatoire systémique de cause inconnue, caractérisée par des granulomes épithélioïdes et gigantocellulaires sans nécrose caséeuse, touchant surtout le poumon et les ganglions médiastinaux.",
     PNDS, saisie=unique("+Granulomatose systémique de cause inconnue", "Infection mycobactérienne", "Vascularite", "Lymphome de bas grade des ganglions médiastinaux")))
 C(Carte("sarc-w-en", "211-08", "signes", "Érythème noueux", "single", 6,
-    "Photographie : nouures des jambes. Localisation typique ?",
+    "Photographie : érythème noueux. Localisation typique ?",
     ["Faces d’extension des jambes"],
     ["Prétibial", "Bilatéral", "Jambes"],
     "Topographie",
@@ -475,7 +475,7 @@ C(Carte("sarc-e3-tep1", "211-11", "imagerie", "Sarcoïdose : imagerie cardiaque"
     ["Granulome", "Cœur"],
     "Examen",
     "Imagerie de la sarcoïdose : radiographie thoracique (stades 0 à IV), scanner thoracique (micronodules périlymphatiques, adénopathies, fibrose), IRM cardiaque (rehaussement tardif) et TEP-FDG pour l’atteinte cardiaque, TEP pour activité ou site de biopsie, IRM cérébrale si neurosarcoïdose.",
-    CEP, saisie=unique("+IRM cardiaque", "Radiographie thoracique de face", "Échographie abdominale", "Scintigraphie osseuse")))
+    CEP, saisie=unique("+IRM cardiaque", "Radiographie thoracique de face", "Coronarographie cardiaque", "Scintigraphie osseuse")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("sarc-g3-lof1", "211-01", "maladies", "Sarcoïdose : syndrome de Löfgren", "multiple", 2,
@@ -541,11 +541,11 @@ C(Carte("sarc-n3-ddx1", "211-07", "maladies", "Sarcoïdose : signes d’alerte",
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("sarc-ov2-dia1", "211-04", "signes", "Sarcoïdose : troisième élément du diagnostic", "unique", 3,
     "Tableau compatible et granulome sans nécrose : 3e élément du diagnostic de sarcoïdose ?",
-    ["Éliminer les autres granulomatoses"],
+    ["Écarter tuberculose, champignons, béryllium"],
     ["Poumon", "Biopsie"],
     "Critères",
     "Diagnostic de sarcoïdose : tableau clinico-radiologique compatible, granulome épithélioïde et gigantocellulaire sans nécrose caséeuse, et élimination des autres granulomatoses (tuberculose surtout, mycobactéries atypiques, bérylliose, médicaments) ; l’enzyme de conversion n’est ni sensible ni spécifique ; preuve histologique non requise dans un syndrome de Löfgren typique.",
-    PNDS, saisie=unique("+Éliminer les autres granulomatoses", "Enzyme de conversion de l’angiotensine élevée", "Hypercalciurie des 24 heures", "Fixation intense au TEP-scanner")))
+    PNDS, saisie=unique("+Écarter tuberculose, champignons, béryllium", "Enzyme de conversion de l’angiotensine élevée", "Hypercalciurie des 24 heures", "Fixation intense au TEP-scanner")))
 C(Carte("sarc-s3-lof1", "211-05", "maladies", "Syndrome de Löfgren : évolution", "unique", 2,
     "Syndrome de Löfgren : évolution habituelle ?",
     ["Guérison spontanée en quelques mois"],

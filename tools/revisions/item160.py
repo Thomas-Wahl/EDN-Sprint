@@ -57,7 +57,7 @@ C(Carte("teta-plaie-cas", "160-03", "prises-en-charge", "Cas clinique de plaie",
     ["Non à jour", "Deux sites"],
     "Conduite",
     "Plaie à risque tétanigène chez une personne non à jour : soins locaux, rappel du vaccin (dTcaP) et immunoglobulines humaines antitétaniques 250 UI dans un autre site, puis compléter le calendrier selon l’âge. Les antibiotiques ne remplacent pas cette prophylaxie.",
-    HCSP, saisie=unique("+Rappel et immunoglobulines", "Antibiothérapie", "Simple désinfection", "Sérologie antitétanique")))
+    HCSP, saisie=unique("+Rappel et immunoglobulines", "Antibiothérapie", "Simple désinfection", "Rappel seul")))
 C(Carte("teta-prevention", "160-03", "prises-en-charge", "Prévention du tétanos", "truefalse", 1,
     "Prévention du tétanos : vrai ou faux ?",
     ["Vaccination à vie, soins de plaie, immunoglobulines selon le risque ; pas de sérologie"],
@@ -131,12 +131,12 @@ C(Carte("teta-w-prev2", "160-03", "prises-en-charge", "Prévention", "single", 6
     "Plaie majeure ou souillée chez un sujet non à jour (ou statut inconnu) : immunoglobulines antitétaniques humaines (250 UI) et vaccination en deux sites différents, puis mise à jour du schéma vaccinal ; parage soigneux de la plaie.",
     HCSP, saisie=unique("+Vaccin et immunoglobulines", "Rappel vaccinal isolé", "Immunoglobulines sans vaccin", "Surveillance de la plaie à 48 heures")))
 C(Carte("teta-w-prev3", "160-03", "sante-publique", "Prévention", "single", 6,
-    "Tétanos guéri : immunité acquise ?",
-    ["Non, vacciner"],
+    "Tétanos guéri : protégé pour la suite ?",
+    ["Non, pas d’immunité"],
     ["Toxine", "Doses infimes", "Pas d’anticorps"],
     "Piège",
     "Le tétanos ne confère pas d’immunité (doses de toxine trop faibles pour être immunogènes) : tout patient guéri doit être vacciné. Seule la vaccination protège ; l’immunité collective n’existe pas (pas de transmission interhumaine).",
-    PILLY, saisie=unique("+Non, vacciner", "Oui, à vie", "Oui, pendant 10 ans", "Non, isoler le patient")))
+    PILLY, saisie=unique("+Non, pas d’immunité", "Oui, à vie", "Oui, pendant 10 ans", "Non, isoler le patient")))
 C(Carte("teta-w-prev4", "160-03", "seuils", "Prévention", "single", 6,
     "Adulte de plus de 65 ans : intervalle des rappels dTcaP ?",
     ["10 ans"],
@@ -191,11 +191,11 @@ C(Carte("teta-x-sg1", "160-04", "signes", "Tétanos", "truefalse", 5,
                          "V Le trismus est le premier signe habituel | L’opisthotonos est le premier signe habituel")))
 C(Carte("teta-x-sg2", "160-04", "signes", "Signe de l’abaisse-langue captif", "single", 5,
     "Signe de l’abaisse-langue captif positif : réaction observée ?",
-    ["Le patient mord l’abaisse-langue"],
+    ["Contracture : il mord"],
     ["Pharynx", "Réflexe", "Masséters"],
     "Sémiologie",
     "Signe de l’abaisse-langue captif : au contact de la paroi pharyngée, le patient mord l’abaisse-langue au lieu de le recracher (contracture réflexe des masséters) ; très évocateur de tétanos débutant.",
-    PILLY, saisie=unique("+Le patient mord l’abaisse-langue", "Nausée réflexe", "Toux réflexe", "Ouverture de la bouche")))
+    PILLY, saisie=unique("+Contracture : il mord", "Nausée réflexe", "Toux réflexe", "Ouverture de la bouche")))
 C(Carte("teta-x-sg3", "160-04", "maladies", "Diagnostic différentiel du tétanos", "single", 5,
     "Contractures généralisées et hyperthermie sous halopéridol : diagnostic différentiel ?",
     ["Syndrome malin des neuroleptiques"],
@@ -376,11 +376,11 @@ C(Carte("v70-160-10", "160-03", "medicaments", "Tétanos", "unique", 5,
     ("HCSP · Prévention du tétanos après une plaie, conduite à tenir, 2013 ; calendrier vaccinal 2026", "https://www.hcsp.fr"), saisie=unique("+Non, sans action sur la toxine", "Non, sauf en intraveineux", "Oui, pendant 7 jours", "Oui, si plaie lavée")))
 C(Carte("v70-160-11", "160-03", "mecanismes", "Tétanos", "unique", 5,
     "Plaie à risque, vaccin et sérothérapie faits : lequel protège tout de suite ?",
-    ["La sérothérapie"],
+    ["Les immunoglobulines"],
     ["Immunité passive", "Durée brève"],
     "Vaccination",
     "Immunité passive immédiate mais brève ; le vaccin assure le relais durable.",
-    ("HCSP · Prévention du tétanos après une plaie, conduite à tenir, 2013 ; calendrier vaccinal 2026", "https://www.hcsp.fr"), saisie=unique("+La sérothérapie", "Le vaccin", "L’antibiotique", "Aucun")))
+    ("HCSP · Prévention du tétanos après une plaie, conduite à tenir, 2013 ; calendrier vaccinal 2026", "https://www.hcsp.fr"), saisie=unique("+Les immunoglobulines", "Le vaccin", "L’antibiotique", "Aucun")))
 C(Carte("v70-160-12", "160-04", "signes", "Tétanos", "unique", 5,
     "Corps arqué en arrière pendant un spasme : nom ?",
     ["Opisthotonos"],

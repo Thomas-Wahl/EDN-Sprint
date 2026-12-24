@@ -770,7 +770,7 @@ C(Carte("v70-032-30", "032-02", "signes", "Maturité du nouveau-né", "unique", 
     ["Organes génitaux externes", "Score morphologique"],
     "Sémiologie",
     "Chez la prématurée, clitoris et petites lèvres restent saillants.",
-    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Recouvrent les petites lèvres", "Laissent voir le clitoris", "Sont fusionnées", "Sont absentes")))
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Recouvrent les petites lèvres", "Laissent voir les petites lèvres", "Sont fusionnées", "Sont absentes")))
 C(Carte("v70-032-31", "032-03", "seuils", "Réanimation néonatale", "unique", 6,
     "Arrêt du nouveau-né : quel rythme compressions et insufflations ?",
     ["3 pour 1"],
@@ -1478,7 +1478,7 @@ C(Carte("v71-032-72", "032-02", "signes", "Resté trop longtemps au chaud", "uni
     ["Placenta vieillissant", "Déclenchement proposé avant"],
     "Terme",
     "Le risque d’inhalation méconiale est augmenté.",
-    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Post-terme", "Prématurité", "Macrosomie", "Gémellité")))
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Post-terme", "Avant-terme", "Macrosomie", "Gémellité")))
 C(Carte("v71-032-73", "032-02", "signes", "Une crème naturelle", "unique", 1,
     "Substance blanchâtre des plis du nouveau-né, à ne pas frotter : son nom ?",
     ["Vernix caseosa"],

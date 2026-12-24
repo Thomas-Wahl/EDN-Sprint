@@ -80,11 +80,11 @@ C(Carte("reed-prescription-kine", "122-10", "prises-en-charge", "Prescription de
     AMELI, saisie=vrai_faux("V Le kinésithérapeute réalise un bilan diagnostique | Le kinésithérapeute ne réalise pas de bilan", "V Le kinésithérapeute choisit les techniques adaptées | Le médecin choisit les techniques à la place du kinésithérapeute", "F Le médecin doit détailler chaque technique", "F Aucune ordonnance n’est jamais nécessaire")))
 C(Carte("reed-prescription-ortho", "122-11", "prises-en-charge", "Prescription d’orthophonie", "single", 2,
     "Que prescrit le médecin en première intention à l’orthophoniste ?",
-    ["Un bilan orthophonique"],
+    ["Bilan et rééducation si nécessaire"],
     ["Évaluation préalable", "Rééducation si nécessaire"],
     "Bilan",
     "Prescription d’orthophonie : le médecin prescrit un « bilan orthophonique avec rééducation si nécessaire » (ou un bilan seul), en précisant le motif. L’orthophoniste réalise le bilan, adresse un compte rendu au prescripteur, détermine le nombre et la fréquence des séances selon la nomenclature, et propose un renouvellement par un bilan de renouvellement si besoin. Accès direct possible dans certaines structures d’exercice coordonné.",
-    AMELI, saisie=unique("+Un bilan orthophonique", "Un nombre fixe de 30 séances", "Une rééducation sans bilan", "Un test de QI")))
+    AMELI, saisie=unique("+Bilan et rééducation si nécessaire", "Un nombre fixe de 30 séances", "Une rééducation sans bilan", "Un test de QI")))
 C(Carte("reed-arret", "122-12", "prises-en-charge", "Arrêt de la rééducation", "multi", 3,
     "Motifs d’arrêt d’une rééducation ?",
     ["Objectifs atteints"],

@@ -234,14 +234,14 @@ C(Carte("acg-w-bio-vs", "195-07", "biologie", "Biologie de l’ACG", "single", 6
     ["Hémoglobine", "Ferritine", "Thrombocytose"],
     "Inflammation chronique",
     "L’ACG s’accompagne presque toujours d’un syndrome inflammatoire (CRP, VS), souvent d’une anémie inflammatoire, d’une thrombocytose et d’une cholestase anictérique.",
-    PNDS, saisie=unique("+Anémie inflammatoire", "Polyglobulie", "Lymphocytose", "Éosinophilie massive")))
+    PNDS, saisie=unique("+Anémie inflammatoire", "Polyglobulie", "Lymphopénie inflammatoire", "Éosinophilie massive")))
 C(Carte("acg-w-bio-norm", "195-07", "biologie", "Biologie de l’ACG", "single", 6,
     "CRP normale chez un patient suspect d’ACG non traité : probabilité ?",
     ["Diagnostic peu probable"],
     ["Inflammation", "Sensibilité", "Rare"],
     "Valeur prédictive négative",
     "Une CRP normale en l’absence de traitement rend l’ACG peu probable (syndrome inflammatoire quasi constant), sans l’exclure formellement.",
-    PNDS, saisie=unique("+Diagnostic peu probable", "Diagnostic confirmé", "Forme grave", "Signe d’atteinte oculaire")))
+    PNDS, saisie=unique("+Diagnostic peu probable", "Diagnostic très probable", "Forme grave", "Signe d’atteinte oculaire")))
 C(Carte("acg-w-ttt-duree", "195-09", "medicaments", "Traitement de l’ACG", "single", 6,
     "ACG : durée habituelle de la corticothérapie ?",
     ["Environ 12 à 24 mois"],
@@ -773,11 +773,11 @@ C(Carte("acg-s3-bol1", "195-01", "medicaments", "ACG visuelle : corticothérapie
     PNDS, saisie=unique("+Bolus IV de méthylprednisolone", "Prednisone à faible dose, 0,1 mg/kg/j", "Corticothérapie inhalée seule", "Abstention jusqu’au résultat de la biopsie")))
 C(Carte("acg-s3-ppr1", "195-02", "prises-en-charge", "PPR : biopsie temporale", "unique", 2,
     "Pseudo-polyarthrite rhizomélique : indication d’une biopsie d’artère temporale ?",
-    ["Signes céphaliques associés"],
+    ["Céphalées et claudication de mâchoire"],
     ["Épaules", "Biopsie"],
     "Indication",
     "Pseudo-polyarthrite rhizomélique : douleurs inflammatoires des ceintures avec raideur matinale prolongée, après 50 ans, syndrome inflammatoire (son absence doit faire reconsidérer le diagnostic) ; la recherche de signes céphaliques d’ACG est systématique, la biopsie n’est faite que s’ils existent.",
-    PNDS, saisie=unique("+Signes céphaliques associés", "Systématique chez tous les patients", "Jamais, même avec céphalées", "Tout patient de plus de 80 ans")))
+    PNDS, saisie=unique("+Céphalées et claudication de mâchoire", "Systématique chez tous les patients", "Jamais, même avec céphalées", "Tout patient de plus de 80 ans")))
 
 # --- questions nouvelles v69 ---
 C(Carte("v69-195-01", "195-09", "complications", "Rechute de Horton", "unique", 5,

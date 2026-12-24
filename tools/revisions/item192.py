@@ -136,7 +136,7 @@ C(Carte("mai-w-ex", "192-03", "maladies", "Exemples de MAI", "single", 6,
     ["Thyroïde", "Anti-récepteur de la TSH", "Un organe"],
     "Spécifique d’organe",
     "MAI spécifiques d’organe : Basedow, thyroïdite de Hashimoto, diabète de type 1, myasthénie, maladie de Biermer, maladie cœliaque, hépatite auto-immune. MAI systémiques : lupus, Sjögren, sclérodermie, myosites, polyarthrite rhumatoïde.",
-    ASSIM, saisie=unique("+Maladie de Basedow", "Lupus systémique", "Sclérodermie", "Syndrome de Gougerot-Sjögren")))
+    ASSIM, saisie=unique("+Maladie de Basedow", "Maladie lupique systémique", "Sclérodermie", "Syndrome de Gougerot-Sjögren")))
 C(Carte("mai-w-ttt", "192-10", "medicaments", "Traitements des MAI", "single", 6,
     "Lupus systémique : traitement de fond recommandé chez tous ?",
     ["Hydroxychloroquine"],
@@ -505,7 +505,7 @@ C(Carte("v70-192-15", "192-03", "maladies", "Auto-immunité", "unique", 6,
     ["Anticorps anti-21-hydroxylase", "Mélanodermie"],
     "Diagnostic",
     "Chercher aussi Hashimoto et diabète de type 1.",
-    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Maladie d’Addison", "Syndrome de Cushing", "Syndrome de Conn", "Phéochromocytome")))
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Maladie d’Addison", "Maladie de Cushing", "Syndrome de Conn", "Phéochromocytome")))
 C(Carte("v70-192-16", "192-10", "medicaments", "Maladies auto-immunes", "unique", 7,
     "Cyclophosphamide à forte dose : quel produit protège la vessie ?",
     ["Mesna"],

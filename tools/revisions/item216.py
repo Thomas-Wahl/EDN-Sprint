@@ -185,7 +185,7 @@ C(Carte("hem-w-purpura", "216-03", "signes", "Orientation clinique", "single", 6
     ["Peau et muqueuses", "Plaquettes", "Superficiel"],
     "Saignements cutanéomuqueux",
     "Hémostase primaire (plaquettes, facteur Willebrand) : purpura, ecchymoses, épistaxis, gingivorragies, ménorragies, saignement immédiat. Coagulation : hématomes profonds, hémarthroses, saignement retardé après geste.",
-    SFH, saisie=unique("+Hémostase primaire", "Coagulation", "Fibrinolyse", "Vitamine K")))
+    SFH, saisie=unique("+Hémostase primaire", "Hémostase secondaire", "Fibrinolyse", "Vitamine K")))
 C(Carte("hem-w-hemarthr", "216-03", "signes", "Orientation clinique", "single", 6,
     "Hémarthrose spontanée : type de trouble de l’hémostase évoqué ?",
     ["Trouble de la coagulation"],
@@ -222,7 +222,7 @@ C(Carte("hem-w-citr", "216-05", "biologie", "Fausse thrombopénie", "single", 6,
     ["Anticoagulant du tube", "Amas", "Frottis"],
     "Artefact de laboratoire",
     "Pseudothrombopénie à l’EDTA : agrégation in vitro des plaquettes induite par l’anticoagulant du tube, sans conséquence clinique. Devant toute thrombopénie sans saignement : frottis (amas) et contrôle sur tube citraté.",
-    SFH, saisie=unique("+Agrégation plaquettaire in vitro", "Destruction immunologique", "Défaut de production", "Hypersplénisme")))
+    SFH, saisie=unique("+Agrégation plaquettaire in vitro", "Destruction immunologique des plaquettes", "Défaut de production", "Hypersplénisme")))
 C(Carte("hem-w-citr2", "216-05", "biologie", "Fausse thrombopénie", "single", 6,
     "Thrombopénie asymptomatique : élément du frottis évoquant un artefact ?",
     ["Amas plaquettaires"],
@@ -371,7 +371,7 @@ C(Carte("hem-d-phy1", "216-02", "maladies", "Willebrand", "single", 4,
     ["Adhésion plaquettaire", "Facteur VIII"],
     "Prévalence",
     "Hémostase primaire : vaisseau, plaquettes, facteur Willebrand (adhésion), fibrinogène (agrégation) ; son déficit (Willebrand) est la plus fréquente des maladies hémorragiques constitutionnelles. Coagulation : génération de thrombine qui transforme le fibrinogène en fibrine. Fibrinolyse : plasminogène activé en plasmine qui dissout le caillot.",
-    SFH, saisie=unique("+Maladie de Willebrand", "Hémophilie A", "Hémophilie B", "Thrombasthénie de Glanzmann")))
+    SFH, saisie=unique("+Maladie de Willebrand", "Hémophilie A", "Hémophilie B", "Maladie de Glanzmann")))
 C(Carte("hem-d-phy2", "216-02", "maladies", "Fibrinolyse", "single", 5,
     "Fibrinolyse : enzyme qui dissout le caillot ?",
     ["Plasmine"],
@@ -506,7 +506,7 @@ C(Carte("hem-ov4-lup1", "216-07", "biologie", "TCA non corrigé sans saignement 
     ["Antiphospholipides", "Risque de thrombose"],
     "Pas de saignement",
     "TCA allongé non corrigé par le mélange avec un plasma témoin : anticoagulant circulant. Sans saignement, souvent avec thromboses ou fausses couches : anticoagulant lupique (syndrome des antiphospholipides). Avec un syndrome hémorragique : anticorps anti-facteur VIII (hémophilie acquise). TCA corrigé par le plasma témoin : déficit en facteur.",
-    GFHT, saisie=unique("+Anticoagulant lupique", "Hémophilie acquise", "Maladie de Willebrand", "Déficit en facteur VIII")))
+    GFHT, saisie=unique("+Anticoagulant lupique", "Anticorps anti-facteur VIII", "Maladie de Willebrand", "Déficit en facteur VIII")))
 C(Carte("hem-ov4-preop1", "216-04", "biologie", "Bilan d’hémostase préopératoire non systématique", "unique", 7,
     "Sans antécédent hémorragique, cholécystectomie programmée : tests d’hémostase ?",
     ["Non nécessaire"],
@@ -956,7 +956,7 @@ C(Carte("v70-216-46", "216-01", "germes", "Hémostase", "unique", 7,
     ["Mégacaryocytes aussi", "Transporte le facteur VIII"],
     "Mécanisme",
     "Son taux monte avec l’inflammation et la grossesse.",
-    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Cellules endothéliales", "Hépatocytes", "Lymphocytes T", "Reins")))
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Cellules endothéliales", "Hépatocytes", "Cellules de Kupffer", "Reins")))
 C(Carte("v71-216-01", "216-06", "medicaments", "Antidote du dabigatran", "unique", 4,
     "Quel anticoagulant neutralise l’idarucizumab ?",
     ["Dabigatran"],

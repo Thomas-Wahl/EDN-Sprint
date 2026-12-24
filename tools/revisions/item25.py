@@ -281,7 +281,7 @@ C(Carte("gu-w-prev-echo", "025-12", "prises-en-charge", "Prévention secondaire"
     ["Localisation", "Récidive", "5-6 SA"],
     "Vérifier la localisation",
     "Après une GEU, toute nouvelle grossesse justifie une échographie précoce pour vérifier la localisation intra-utérine ; arrêt du tabac, dépistage des IST.",
-    CNGOF, saisie=unique("+Échographie précoce", "IRM pelvienne", "Hystéroscopie", "Cœlioscopie diagnostique")))
+    CNGOF, saisie=unique("+Échographie précoce", "IRM pelvienne précoce", "Hystéroscopie", "Cœlioscopie diagnostique")))
 C(Carte("gu-w-exam-hcg", "025-06", "biologie", "Examens devant une GEU", "single", 6,
     "Douleur pelvienne et métrorragies chez une femme en âge de procréer : premier examen ?",
     ["hCG plasmatique"],
@@ -619,11 +619,11 @@ C(Carte("gu-ov3-hcg8", "025-09", "prises-en-charge", "GEU à hCG élevée : salp
     CNGOF, saisie=unique("+Salpingectomie", "Méthotrexate", "Salpingotomie", "Abstention")))
 C(Carte("gu-ov3-j4", "025-11", "biologie", "Méthotrexate : hausse de l’hCG à J4", "unique", 6,
     "GEU, méthotrexate à J1, hCG en légère hausse à J4 : interprétation ?",
-    ["Hausse transitoire habituelle"],
+    ["Évolution transitoire habituelle"],
     ["Baisse ≥ 15 % entre J4 et J7", "Lyse trophoblastique"],
     "Juger entre J4 et J7",
     "Méthotrexate pour GEU : hCG à J1, J4 et J7 ; une hausse modérée à J4 est fréquente et sans valeur péjorative ; l’efficacité se juge sur une baisse ≥ 15 % entre J4 et J7 (sinon 2e injection ou chirurgie), puis surveillance hebdomadaire jusqu’à négativation.",
-    CNGOF, saisie=unique("+Hausse transitoire habituelle", "Échec du traitement", "Rupture tubaire imminente", "Grossesse intra-utérine associée")))
+    CNGOF, saisie=unique("+Évolution transitoire habituelle", "Échec du traitement", "Rupture tubaire imminente", "Grossesse intra-utérine associée")))
 C(Carte("gu-ov3-echo1", "025-12", "prises-en-charge", "Après une GEU : échographie précoce", "unique", 6,
     "Antécédent de GEU, test de grossesse positif : examen à 5-6 SA ?",
     ["Échographie précoce"],
@@ -691,11 +691,11 @@ C(Carte("v70-025-04", "025-04", "maladies", "Grossesse extra-utérine", "unique"
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Fausse couche en cours", "Métrorragie d’implantation", "Placenta prævia", "Polype cervical")))
 C(Carte("v70-025-05", "025-05", "prises-en-charge", "Grossesse extra-utérine", "unique", 5,
     "GEU rompue avec état de choc : que ne faut-il pas attendre avant d’opérer ?",
-    ["Échographie au bloc d’imagerie"],
+    ["Échographie en radiologie"],
     ["Collapsus", "hCG positives"],
     "Prise en charge",
     "Instabilité hémodynamique : départ immédiat au bloc, remplissage et bilan prétransfusionnel pendant le transfert, sans imagerie qui retarde.",
-    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Échographie au bloc d’imagerie", "Deux voies veineuses", "Commande de culots globulaires", "Appel de l’anesthésiste")))
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Échographie en radiologie", "Deux voies veineuses", "Commande de culots globulaires", "Appel de l’anesthésiste")))
 C(Carte("v70-025-06", "025-05", "prises-en-charge", "Grossesse extra-utérine", "unique", 5,
     "GEU rompue instable : voie d’abord si la cœlioscopie n’est pas possible ?",
     ["Laparotomie"],
@@ -809,7 +809,7 @@ C(Carte("v70-025-21", "025-05", "signes", "Grossesse extra-utérine", "unique", 
     ["Métrorragies", "Urgence"],
     "Exploration",
     "Toute femme en âge de procréer : hCG devant douleur ou malaise.",
-    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Test de grossesse", "Dosage des D-dimères", "Lipasémie en urgence", "Frottis cervical")))
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Test de grossesse", "Dosage des D-dimères", "Lipasémie en urgence", "Test de Coombs direct")))
 C(Carte("v70-025-22", "025-06", "biologie", "Grossesse extra-utérine", "unique", 4,
     "Au-delà de quel taux d’hCG un utérus vide à l’échographie inquiète-t-il ?",
     ["1 500 UI/L"],
@@ -946,11 +946,11 @@ C(Carte("v70-025-39", "025-12", "medicaments", "Grossesse extra-utérine", "uniq
 # --- questions nouvelles v70, lot 8 ---
 C(Carte("v70-025-40", "025-12", "sante-publique", "GEU", "unique", 7,
     "Après une GEU : combien de temps attendre avant de retenter, sans méthotrexate ?",
-    ["Aucun délai imposé"],
+    ["Aucun"],
     ["Dès que le couple se sent prêt", "Échographie précoce ensuite"],
     "Santé publique",
     "Avec méthotrexate : environ 3 mois.",
-    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Aucun délai imposé", "6 mois", "1 an", "2 ans")))
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Aucun", "6 mois", "1 an", "2 ans")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-025-41", "025-04", "signes", "Grossesse extra-utérine", "unique", 7,

@@ -99,11 +99,11 @@ C(Carte("envi-g-src1", "367-01", "etiologies", "Air intérieur : monoxyde de car
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("envi-e-ind1", "367-05", "biologie", "Prélèvement individuel", "single", 4,
     "Métrologie individuelle : position du capteur ?",
-    ["Près des voies respiratoires"],
+    ["Près du nez et de la bouche"],
     ["Travailleur", "Exposition", "Air"],
     "Position",
     "Métrologie atmosphérique : prélèvements d’ambiance (poste fixe) ou individuels (capteur porté au niveau des voies respiratoires) ; elle mesure l’exposition externe, alors que la surveillance biologique évalue la dose interne.",
-    CEMT, saisie=unique("+Près des voies respiratoires", "Au poignet", "Au sol", "Dans la poche")))
+    CEMT, saisie=unique("+Près du nez et de la bouche", "Au poignet", "Au sol", "Dans la poche")))
 C(Carte("envi-e-dose1", "367-05", "biologie", "Biométrologie : dose interne", "single", 5,
     "Biométrologie : grandeur évaluée ?",
     ["Dose interne"],

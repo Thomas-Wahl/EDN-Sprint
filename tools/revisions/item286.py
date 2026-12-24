@@ -171,12 +171,12 @@ C(Carte("diar-w-meca", "286-04", "signes", "Orientation vers le mécanisme", "si
     "Diarrhée invasive (Shigella, Campylobacter, Salmonella, E. coli entéro-invasif) : fièvre, sang et glaires, douleurs, ténesme. Toxinique ou sécrétoire : diarrhée liquide abondante, sans fièvre (choléra, ECET).",
     PILLY, saisie=unique("+Invasif", "Toxinique", "Osmotique", "Moteur")))
 C(Carte("diar-w-atb", "286-05", "medicaments", "Diarrhée des antibiotiques", "single", 6,
-    "Diarrhée sous antibiotique : forme la plus fréquente ?",
-    ["Diarrhée bénigne sans germe identifié"],
+    "Diarrhée sous antibiotique : tableau le plus fréquent ?",
+    ["Forme bénigne sans germe identifié"],
     ["Dysbiose", "Spontanément résolutive", "Arrêt"],
     "Forme simple",
     "Diarrhée des antibiotiques : forme simple (dysbiose, la plus fréquente, bénigne) et colite à C. difficile (10-25 %) ; plus rarement colite hémorragique à Klebsiella oxytoca.",
-    PILLY, saisie=unique("+Diarrhée bénigne sans germe identifié", "Colite pseudomembraneuse", "Colite hémorragique", "Mégacôlon toxique")))
+    PILLY, saisie=unique("+Forme bénigne sans germe identifié", "Colite pseudomembraneuse", "Colite hémorragique", "Mégacôlon toxique")))
 C(Carte("diar-w-copro", "286-07", "biologie", "Examens complémentaires de la diarrhée", "single", 6,
     "Diarrhée aiguë : indication de la coproculture ?",
     ["Syndrome dysentérique"],
@@ -326,11 +326,11 @@ C(Carte("diar-b-dsh3", "286-09", "prises-en-charge", "Prévention de la déshydr
     ESPGHAN, saisie=unique("+Soluté de réhydratation orale", "Eau pure à volonté", "Sodas dégazés", "Lait dilué de moitié")))
 C(Carte("diar-b-def2", "286-01", "maladies", "Diarrhée du nourrisson allaité", "single", 5,
     "Nourrisson allaité, 6 selles molles par jour, bon poids : conclusion ?",
-    ["Selles normales"],
+    ["État physiologique"],
     ["Allaitement", "Habitude"],
     "Piège",
     "Le nourrisson allaité a normalement des selles fréquentes et molles : la diarrhée se juge par rapport à l’habitude de l’individu.",
-    ESPGHAN, saisie=unique("+Selles normales", "Diarrhée aiguë", "Intolérance au lactose", "Allergie aux protéines du lait")))
+    ESPGHAN, saisie=unique("+État physiologique", "Diarrhée aiguë", "Intolérance au lactose", "Allergie aux protéines du lait")))
 C(Carte("diar-b-def3", "286-01", "maladies", "Diarrhée persistante", "single", 4,
     "Diarrhée depuis 3 semaines : terme ?",
     ["Persistante"],

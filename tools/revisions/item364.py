@@ -101,7 +101,7 @@ C(Carte("frenf-cheville", "364-11", "imagerie", "Fracture de cheville de l’enf
     "Chez l’enfant, l’entorse est rare : le cartilage de croissance est plus faible que les ligaments, d’où des décollements épiphysaires de la fibula distale (Salter I, souvent radiologiquement invisible : douleur à la palpation du cartilage) ou du tibia distal. Radiographies de face, de profil et de face en rotation interne (mortaise). Fractures de transition de l’adolescent : fracture de Tillaux (arrachement antérolatéral de l’épiphyse tibiale, Salter III) et fracture triplane, analysées au scanner pour décider d’une chirurgie si le déplacement articulaire dépasse 2 mm.",
     SOFOP, saisie=multiple("+Radiographies de face et de profil", "+Incidence de la mortaise", "+Scanner pour une fracture triplane", "+Palpation du cartilage de croissance fibulaire", "IRM en première intention", "Scintigraphie osseuse d’emblée")))
 C(Carte("frenf-cheville-compl", "364-12", "complications", "Complications d’une fracture de cheville", "single", 2,
-    "Complication tardive à rechercher après un décollement épiphysaire tibial distal ?",
+    "Complication tardive à rechercher après une fracture tibiale distale de l’enfant ?",
     ["Épiphysiodèse"],
     ["Inégalité de longueur", "Surveillance radiologique"],
     "Complications",
@@ -281,7 +281,7 @@ C(Carte("frenf-u-pec", "364-06", "prises-en-charge", "Douleur de l’enfant trau
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("frenf-f-ty1", "364-01", "mecanismes", "Fracture de l’enfant : périoste", "single", 6,
-    "Os de l’enfant : particularité expliquant les fractures sous-périostées ?",
+    "Os de l’enfant : particularité expliquant ses fractures peu déplacées ?",
     ["Périoste épais"],
     ["Gaine", "Croissance"],
     "Physiologie",

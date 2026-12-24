@@ -176,11 +176,11 @@ C(Carte("nour-w-allerg", "48-02", "prises-en-charge", "Diversification et allerg
     SFP, saisie=unique("+Entre 4 et 6 mois", "Après 1 an", "Après 3 ans", "Après bilan")))
 C(Carte("nour-w-lait", "48-03", "prises-en-charge", "Alimentation lactée exclusive", "single", 6,
     "Nourrisson non allaité de 0 à 4-6 mois : lait recommandé ?",
-    ["Préparation pour nourrissons"],
+    ["Lait infantile 1er âge"],
     ["1er âge", "Formule infantile", "Reconstitution"],
     "Formule réglementée",
     "Avant 4-6 mois : allaitement maternel ou préparation pour nourrissons (1er âge), puis préparation de suite (2e âge) jusqu’à 1 an, lait de croissance ensuite. Pas de lait de vache ni boisson végétale.",
-    SFP, saisie=unique("+Préparation pour nourrissons", "Lait de vache demi-écrémé", "Boisson à l’avoine", "Lait de chèvre dilué")))
+    SFP, saisie=unique("+Lait infantile 1er âge", "Lait de vache demi-écrémé", "Boisson à l’avoine", "Lait de chèvre dilué")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("nour-x-bib1", "048-03", "prises-en-charge", "Préparation du biberon", "order", 4,
     "Ordonne la préparation d’un biberon de préparation infantile.",
@@ -303,7 +303,7 @@ C(Carte("nour-y-di3", "048-04", "mecanismes", "Lait de vache avant 1 an", "singl
     ["Protéines", "Sodium", "Filtration"],
     "Mécanisme",
     "Le lait de vache est trop riche en protéines et en sodium (charge osmolaire rénale élevée) et pauvre en fer : il est remplacé par un lait infantile jusqu’à 1 an au moins.",
-    ESPGHAN, saisie=unique("+Charge osmolaire rénale élevée", "Hypocalcémie avec convulsions fréquentes", "Hypoglycémie nocturne avec malaise", "Acidose lactique d’origine digestive")))
+    ESPGHAN, saisie=unique("+Charge osmolaire rénale élevée", "Hypocalcémie avec convulsions fréquentes", "Hypoglycémie nocturne avec malaise", "Lithiase rénale oxalique")))
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("nour-z2-vit1", "048-02", "medicaments", "Évolution des supplémentations du nourrisson", "truefalse", 2,
@@ -573,7 +573,7 @@ C(Carte("v70-048-27", "048-04", "prises-en-charge", "Alimentation du nourrisson"
     ["Morceaux mous fondants", "Surveillance constante"],
     "Prise en charge",
     "Gestes de désobstruction connus des parents.",
-    ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Tenir assis seul", "Avoir quatre dents", "Marcher", "Peser 10 kg")))
+    ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Tenir assis seul", "Avoir quatre dents", "Marcher seul", "Peser 10 kg")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-048-28", "048-02", "prises-en-charge", "Diversification alimentaire", "unique", 7,
@@ -771,7 +771,7 @@ C(Carte("v71-048-23", "048-04", "mecanismes", "Trop de protéines, trop de sel",
     ["Protéines et minéraux en excès", "Risque de déshydratation"],
     "Effet",
     "Il est aussi trop pauvre en fer.",
-    ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Charge osmolaire rénale élevée", "Reflux vésico-urétéral", "Calculs d’oxalate", "Acidose tubulaire")))
+    ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Charge osmolaire rénale élevée", "Reflux vésico-urétéral", "Calculs d’oxalate", "Acidose rénale")))
 C(Carte("v71-048-24", "048-04", "prises-en-charge", "Rien d’autre dans le gobelet", "unique", 1,
     "Bébé diversifié qui a soif à table : que lui offrir ?",
     ["Eau pure"],

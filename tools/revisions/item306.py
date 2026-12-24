@@ -252,7 +252,7 @@ C(Carte("v70-306-02", "306-01", "biologie", "Tumeurs de l’ovaire", "unique", 7
     ["Germinale maligne", "Chimiosensible"],
     "Biologie",
     "Dysgerminome : LDH, hCG.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Tumeur du sac vitellin", "Cystadénome", "Endométriome", "Fibrome")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Tumeur du sac vitellin", "Cystadénome", "Tumeur de la granulosa", "Fibrome")))
 C(Carte("v70-306-03", "306-04", "sante-publique", "Cancer de l’ovaire", "unique", 7,
     "Quel geste gynécologique courant réduit le risque de cancer séreux ?",
     ["Salpingectomie"],

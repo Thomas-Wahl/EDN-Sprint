@@ -119,7 +119,7 @@ C(Carte("dipl-vi-local", "102-09", "signes", "Valeur localisatrice du VI", "sing
     ["Faux signe de localisation", "Ponction lombaire"],
     "Anatomie du nerf",
     "Le VI a un long trajet intracrânien (le long du clivus, à la pointe du rocher, dans le sinus caverneux) : il peut être atteint à distance de la lésion, notamment par une hypertension intracrânienne (uni- ou bilatérale), une hypotension du LCS après ponction lombaire ou une méningite. C’est un faux signe de localisation : chercher un œdème papillaire.",
-    CEN, saisie=unique("+Long trajet, sensible à l’HTIC", "Nerf atteint dans l’orbite", "Paralysie d’origine musculaire", "Noyau situé dans le cortex")))
+    CEN, saisie=unique("+Long trajet intracrânien", "Nerf atteint dans l’orbite", "Paralysie d’origine musculaire", "Noyau situé dans le cortex")))
 C(Carte("dipl-myasth", "102-10", "maladies", "Diplopie de la myasthénie", "multi", 1,
     "Arguments cliniques pour une myasthénie devant une diplopie ?",
     ["Fluctuante, fatigabilité, ptosis variable, pupille normale"],
@@ -189,7 +189,7 @@ C(Carte("dipl-trauma", "102-14", "etiologies", "Diplopie après traumatisme", "s
     ["Incarcération du droit inférieur", "Scanner"],
     "Traumatisme",
     "Fracture du plancher de l’orbite (blow-out) : diplopie verticale par incarcération du muscle droit inférieur (limitation de l’élévation), hypoesthésie du territoire du nerf infraorbitaire (V2), énophtalmie, emphysème. Scanner orbitaire en coupes coronales ; chirurgie urgente si incarcération, surtout chez l’enfant (fracture en trappe).",
-    COUF, saisie=unique("+Fracture du plancher orbitaire", "Paralysie traumatique du IV", "Myasthénie", "Hématome sous-dural aigu")))
+    COUF, saisie=unique("+Fracture du plancher orbitaire", "Paralysie traumatique du IV", "Myasthénie", "Hématome orbitaire isolé")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -334,11 +334,11 @@ C(Carte("dipl-z-fibres", "102-11", "mecanismes", "Pupille et compression du III"
     CEN, saisie=unique("+Fibres pupillomotrices périphériques", "Fibres pupillomotrices au centre du nerf", "Atteinte isolée du noyau d’Edinger-Westphal", "Spasme sympathique réflexe de l’iris")))
 C(Carte("dipl-z-ttt", "102-11", "prises-en-charge", "Anévrisme et paralysie du III", "single", 5,
     "III douloureux aigu, anévrisme confirmé : prise en charge ?",
-    ["Exclusion de l’anévrisme en urgence"],
+    ["Exclusion vasculaire en urgence"],
     ["Neuroradiologie", "Rupture", "Embolisation"],
     "Pronostic vital",
     "Une paralysie du III douloureuse avec mydriase fait craindre un anévrisme en voie de rupture : angioscanner ou angio-IRM en urgence, artériographie si le doute persiste, puis exclusion immédiate de l’anévrisme (neuroradiologie interventionnelle ou chirurgie).",
-    CEN, saisie=unique("+Exclusion de l’anévrisme en urgence", "Corticothérapie IV à forte dose", "Antiagrégant et contrôle tensionnel simple", "Surveillance clinique puis IRM dans 3 mois")))
+    CEN, saisie=unique("+Exclusion vasculaire en urgence", "Corticothérapie IV à forte dose", "Antiagrégant et contrôle tensionnel simple", "Surveillance clinique puis IRM dans 3 mois")))
 C(Carte("dipl-z-vf", "102-11", "imagerie", "Paralysie du III aiguë", "truefalse", 5,
     "Paralysie aiguë du III : vrai ou faux ?",
     ["Urgence, imagerie vasculaire"],
@@ -352,11 +352,11 @@ C(Carte("dipl-z-vf", "102-11", "imagerie", "Paralysie du III aiguë", "truefalse
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("dipl-j-vi1", "102-07", "signes", "Paralysie du VI : diplopie", "single", 5,
     "Paralysie du VI gauche : diplopie maximale dans quel regard ?",
-    ["Vers la gauche"],
+    ["Du côté atteint"],
     ["Abduction", "Horizontale"],
     "Sémiologie",
     "Le VI innerve le droit latéral (abduction). Sa paralysie donne une diplopie horizontale, maximale dans le regard du côté atteint, avec ésotropie au repos.",
-    COUF, saisie=unique("+Vers la gauche", "Vers la droite", "Vers le haut", "Vers le bas et en dedans")))
+    COUF, saisie=unique("+Du côté atteint", "Du côté sain", "Vers le haut", "Vers le bas et en dedans")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("dipl-e-verg1", "102-04", "mecanismes", "Vergence de près", "single", 4,
@@ -1127,7 +1127,7 @@ C(Carte("v71-102-42", "102-14", "prises-en-charge", "Ne pas perdre l’œil", "u
     "Une diplopie transitoire précède parfois la cécité.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+VS, CRP et corticothérapie urgente", "IRM dans un mois et repos", "Collyre et contrôle annuel", "Prisme et rééducation orthoptique")))
 C(Carte("v71-102-43", "102-14", "imagerie", "L’orbite en tranches", "unique", 2,
-    "Coup de poing sur l’œil puis vision double : quelle imagerie de l’orbite ?",
+    "Choc sur l’œil puis vision double : quelle imagerie de l’orbite ?",
     ["Scanner en coupes coronales"],
     ["Plancher", "Muscle incarcéré"],
     "Imagerie",

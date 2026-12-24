@@ -173,11 +173,11 @@ for carte in LOT.cartes:
 # --- variantes 2026-12 ---
 C(Carte("lymph-v-adp", "319-01", "signes", "Adénopathie suspecte de lymphome", "single", 5,
     "Adénopathie cervicale ferme, indolore, 3 cm, depuis 6 semaines : examen clé ?",
-    ["Biopsie-exérèse ganglionnaire"],
+    ["Biopsie-exérèse"],
     ["Histologie", "Chirurgie", "Diagnostic"],
     "Ganglion entier",
     "Une adénopathie suspecte de lymphome (ferme, indolore, persistante plus d’un mois, plus de 2 cm, sans porte d’entrée) impose une biopsie-exérèse chirurgicale d’un ganglion entier pour analyse histologique et immunohistochimique. La cytoponction ne suffit pas au diagnostic de lymphome.",
-    HEMA, saisie=unique("+Biopsie-exérèse ganglionnaire", "Cytoponction à l’aiguille fine", "Échographie de contrôle à 3 mois", "Antibiothérapie d’épreuve de 10 jours")))
+    HEMA, saisie=unique("+Biopsie-exérèse", "Cytoponction à l’aiguille fine", "Échographie de contrôle à 3 mois", "Antibiothérapie d’épreuve de 10 jours")))
 C(Carte("lymph-v-urg", "319-02", "complications", "Urgences des lymphomes", "match", 5,
     "Associe chaque urgence du lymphome à son signe d’alerte.",
     ["Syndrome cave : œdème en pèlerine"],
@@ -583,7 +583,7 @@ C(Carte("v70-319-18", "319-02", "complications", "Lymphome", "unique", 5,
     ["IgM", "Plasmaphérèse"],
     "Complication",
     "IgM monoclonale élevée : céphalées, flou visuel, saignements ; échanges plasmatiques.",
-    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Maladie de Waldenström", "Hodgkin localisé", "Lymphome gastrique", "Myélome indolent")))
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Maladie de Waldenström", "Maladie de Hodgkin localisée", "Lymphome gastrique", "Myélome indolent")))
 C(Carte("v70-319-19", "319-02", "medicaments", "Lymphome", "unique", 5,
     "Compression médullaire par lymphome : quel traitement immédiat ?",
     ["Dexaméthasone"],

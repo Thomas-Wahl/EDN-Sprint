@@ -79,7 +79,7 @@ C(Carte("myas-w-urg", "98-06", "complications", "Urgences de la myasthénie", "s
     ["Réanimation", "Capacité vitale", "Fausses routes"],
     "Décompensation respiratoire",
     "Crise myasthénique : atteinte bulbaire (troubles de déglutition, fausses routes) et respiratoire ; surveillance de la capacité vitale, réanimation, immunoglobulines IV ou échanges plasmatiques.",
-    PNDS, saisie=unique("+Crise myasthénique", "Syndrome de Guillain-Barré", "AVC du tronc", "Surdosage simple en anticholinestérasiques sans gravité")))
+    PNDS, saisie=unique("+Crise myasthénique", "Syndrome de Guillain-Barré", "Syndrome myasthénique de Lambert-Eaton", "Crise cholinergique")))
 C(Carte("myas-w-risk", "98-07", "complications", "Risques de la myasthénie", "single", 6,
     "Myasthénie : classe d’antibiotiques contre-indiquée ?",
     ["Aminosides"],

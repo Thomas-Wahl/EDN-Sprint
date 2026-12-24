@@ -227,11 +227,11 @@ C(Carte("rad-v-cc-diag", "095-10", "signes", "Diagnostic d’un canal carpien", 
     COFER, saisie=appariement(("Tinel", "Percussion du canal"), ("Phalen", "Flexion maintenue du poignet"), ("Testing de l’opposant du pouce", "Recherche d’un déficit moteur"))))
 C(Carte("rad-v-exam", "095-07", "imagerie", "Imagerie d’une radiculalgie", "single", 6,
     "Sciatique commune depuis 10 jours, sans signe d’alerte. Imagerie ?",
-    ["Aucune imagerie"],
+    ["Aucune"],
     ["Signes d’alerte", "IRM", "Délai"],
     "Pas d’emblée",
     "Sciatique commune sans drapeau rouge : pas d’imagerie d’emblée. L’IRM (ou à défaut le scanner) est indiquée en urgence en cas de forme compliquée ou de suspicion de cause symptomatique, et en dehors de l’urgence si un geste (infiltration, chirurgie) est envisagé ou après 6-8 semaines d’évolution défavorable. L’ENMG est utile en cas de doute sur une plexopathie ou une neuropathie.",
-    COFER, saisie=unique("+Aucune imagerie", "IRM en urgence", "Scanner lombaire", "Radiographie du bassin")))
+    COFER, saisie=unique("+Aucune", "IRM en urgence", "Scanner lombaire", "Radiographie du bassin")))
 C(Carte("rad-v-cc-exam", "095-11", "biologie", "ENMG du canal carpien", "multi", 6,
     "Indications de l’ENMG dans un syndrome du canal carpien ?",
     ["Doute diagnostique, gravité, avant chirurgie"],
@@ -389,11 +389,11 @@ C(Carte("rad-q-cc2", "095-14", "etiologies", "Canal carpien : endocrinien", "mul
     HAS_CC, saisie=multiple("+Hypothyroïdie", "+Diabète", "+Acromégalie", "Hyperkaliémie", "Insuffisance surrénale lente")))
 C(Carte("rad-q-et1", "095-04", "etiologies", "NCB : cause commune", "single", 5,
     "Névralgie cervicobrachiale commune après 50 ans : cause la plus fréquente ?",
-    ["Uncarthrose cervicale"],
+    ["Uncodiscarthrose"],
     ["Foramen", "Dégénératif", "Arthrose"],
     "Cause",
     "Radiculalgies communes : hernie discale (sujet jeune, lombaire surtout), uncarthrose cervicale ou arthrose zygapophysaire (sujet plus âgé) ; un horaire inflammatoire, une fièvre, une altération de l’état général ou un trajet non systématisé évoquent une cause symptomatique.",
-    COFER, saisie=unique("+Uncarthrose cervicale", "Métastase vertébrale", "Spondylodiscite", "Tumeur de l’apex")))
+    COFER, saisie=unique("+Uncodiscarthrose", "Métastase vertébrale", "Spondylodiscite", "Tumeur de l’apex")))
 C(Carte("rad-q-et2", "095-04", "signes", "Drapeau rouge", "single", 5,
     "Radiculalgie avec douleur nocturne et altération de l’état général : orientation ?",
     ["Cause symptomatique"],
@@ -467,11 +467,11 @@ C(Carte("rad-d-ttt1", "095-08", "prises-en-charge", "Échec du traitement de la 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("rad-b-can2", "095-13", "maladies", "Amyotrophie pure", "single", 5,
     "Amyotrophie de la main sans trouble sensitif : diagnostic à évoquer ?",
-    ["Sclérose latérale amyotrophique"],
+    ["SLA débutante"],
     ["Fasciculations", "Motoneurone"],
     "Différentiel",
     "Une amyotrophie sans trouble sensitif, avec fasciculations, oriente vers une SLA.",
-    CEN, saisie=unique("+Sclérose latérale amyotrophique", "Syndrome du canal carpien", "Neuropathie ulnaire au coude", "Radiculopathie C6")))
+    CEN, saisie=unique("+SLA débutante", "Syndrome du canal carpien", "Neuropathie ulnaire au coude", "Radiculopathie C6")))
 C(Carte("rad-b-ex1", "095-07", "imagerie", "IRM de la sciatique", "single", 4,
     "Sciatique commune : indication de l’IRM ?",
     ["Persistance au-delà de 6-8 semaines"],
@@ -510,7 +510,7 @@ C(Carte("rad-n-dif2", "095-05", "signes", "Claudication artérielle", "single", 
     "La claudication artérielle cède à l’arrêt debout ; la claudication neurogène (canal lombaire étroit) cède assis ou penché en avant.",
     HAS_LOMB, saisie=unique("+Artérielle", "Neurogène", "Radiculaire L5", "Psychogène")))
 C(Carte("rad-n-can1", "095-16", "signes", "Méralgie paresthésique", "single", 4,
-    "Paresthésies de la face latérale de cuisse avec ceinture serrée : diagnostic ?",
+    "Fourmillements de la face externe de cuisse, ceinture serrée : diagnostic ?",
     ["Méralgie paresthésique"],
     ["Cutané latéral", "Grossesse"],
     "Diagnostic",

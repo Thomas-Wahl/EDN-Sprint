@@ -100,11 +100,11 @@ C(Carte("mgn-f-urg1", "345-06", "signes", "Malaise : maltraitance", "single", 6,
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("mgn-e-rpp1", "345-05", "signes", "Respiration périodique", "single", 5,
     "Nouveau-né, pauses respiratoires < 20 s sans changement de couleur : interprétation ?",
-    ["Respiration périodique physiologique"],
+    ["Rythme périodique physiologique"],
     ["Bénin", "Normal", "Immaturité"],
     "Interprétation",
     "Identifier un malaise : interrogatoire précis du témoin (couleur, tonus, respiration, horaire par rapport au repas) ; ne pas confondre avec la respiration périodique physiologique du nouveau-né.",
-    HAS, saisie=unique("+Respiration périodique physiologique", "Malaise grave", "Apnée centrale", "Convulsion")))
+    HAS, saisie=unique("+Rythme périodique physiologique", "Malaise grave", "Apnée centrale", "Convulsion")))
 C(Carte("mgn-e-rep1", "345-05", "signes", "Malaise et repas", "single", 4,
     "Malaise du nourrisson pendant ou juste après le biberon : orientation ?",
     ["Reflux ou fausse route"],

@@ -211,11 +211,11 @@ C(Carte("dab-w-id2", "269-01", "scores", "Douleur abdominale du nourrisson", "si
     PEDIADOL, saisie=unique("+EVENDOL", "Glasgow", "Apgar", "EVA")))
 C(Carte("dab-w-et1", "269-02", "etiologies", "Causes de douleur abdominale de l’enfant", "single", 6,
     "Enfant, fièvre, toux, douleur abdominale, crépitants à droite : diagnostic ?",
-    ["Pneumopathie de la base droite"],
+    ["Pneumopathie basale"],
     ["Cause extra-abdominale", "Auscultation", "Radiographie"],
     "Cause thoracique",
     "Causes extra-abdominales de douleur abdominale de l’enfant : pneumopathie de la base, angine, pyélonéphrite, acidocétose diabétique, purpura rhumatoïde, torsion testiculaire.",
-    PED, saisie=unique("+Pneumopathie de la base droite", "Appendicite aiguë", "Invagination intestinale", "Adénolymphite mésentérique")))
+    PED, saisie=unique("+Pneumopathie basale", "Appendicite aiguë", "Invagination intestinale", "Adénolymphite mésentérique")))
 C(Carte("dab-w-et2", "269-02", "etiologies", "Causes de douleur abdominale de l’enfant", "single", 6,
     "Enfant, douleur abdominale, purpura des membres inférieurs, arthralgies : diagnostic ?",
     ["Vascularite à IgA"],
@@ -281,11 +281,11 @@ C(Carte("dab-w-iia2", "269-05", "prises-en-charge", "Invagination intestinale ai
     SFCP, saisie=unique("+Lavement de réduction", "Laparotomie en urgence", "Antibiothérapie", "Surveillance clinique simple à domicile")))
 C(Carte("dab-w-exam", "269-06", "signes", "Interrogatoire de la douleur abdominale", "single", 6,
     "Douleur abdominale aiguë : signe d’examen évoquant une péritonite ?",
-    ["Contracture abdominale"],
+    ["Contracture invincible"],
     ["Ventre de bois", "Défense", "Irritation péritonéale"],
     "Palpation",
     "Péritonite : contracture abdominale (ventre de bois, invincible, permanente), douleur au toucher rectal (cri du Douglas). Défense = contraction réflexe localisée, réductible.",
-    CDU, saisie=unique("+Contracture abdominale", "Signe de Murphy", "Clapotage gastrique", "Matité des flancs")))
+    CDU, saisie=unique("+Contracture invincible", "Signe de Murphy", "Clapotage gastrique", "Matité des flancs")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("dab-x-vol1", "269-04", "complications", "Volvulus du grêle", "single", 5,
     "Volvulus sur mésentère commun non opéré : risque principal en quelques heures ?",
@@ -534,7 +534,7 @@ C(Carte("dab-x-ped4", "269-02", "etiologies", "Causes de douleur abdominale de l
     ["Viral", "Ganglions", "Diagnostic d’élimination"],
     "Cause médicale",
     "L’adénolymphite mésentérique (souvent virale) mime une appendicite ; c’est un diagnostic d’élimination, l’appendice devant être vu normal à l’échographie.",
-    PED, saisie=unique("+Adénolymphite mésentérique", "Invagination intestinale", "Sténose du pylore", "Lymphome de Burkitt")))
+    PED, saisie=unique("+Adénolymphite mésentérique", "Invagination intestinale", "Sténose du pylore", "Ischémie mésentérique")))
 C(Carte("dab-x-ped5", "269-02", "etiologies", "Causes de douleur abdominale de l’enfant", "truefalse", 5,
     "Douleur abdominale de l’enfant : vrai ou faux ?",
     ["Vrai"],
@@ -934,7 +934,7 @@ C(Carte("v70-269-26", "269-09", "signes", "Douleurs abdominales", "unique", 7,
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-269-27", "269-02", "maladies", "Douleur abdominale de l’enfant", "unique", 7,
-    "Douleurs du ventre récidivantes, pâleur, mère migraineuse : quel diagnostic ?",
+    "Douleurs du ventre récidivantes, pâleur, mère céphalalgique : quel diagnostic ?",
     ["Migraine abdominale"],
     ["Heures à jours", "Normal entre les crises"],
     "Repère",

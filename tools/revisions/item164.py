@@ -29,7 +29,7 @@ C(Carte("exan-purpura", "164-02", "prises-en-charge", "Purpura fébrile", "singl
     ["Purpura fulminans", "Avant le transfert"],
     "Urgence",
     "Tout purpura fébrile avec au moins un élément nécrotique ou ecchymotique de plus de 3 mm doit faire évoquer un purpura fulminans : injection immédiate de ceftriaxone (IV, ou IM à défaut), sans attendre de prélèvement, remplissage, appel du SAMU et transfert en réanimation.",
-    PILLY, saisie=unique("+Ceftriaxone IV ou IM immédiate", "Ponction lombaire d’abord", "Hémocultures et attente", "Antipyrétique et surveillance")))
+    PILLY, saisie=unique("+Ceftriaxone IV ou IM immédiate", "Ponction lombaire immédiate", "Hémocultures et attente", "Antipyrétique et surveillance")))
 C(Carte("exan-orientation", "164-03", "signes", "Orientation diagnostique", "multi", 2,
     "Éléments d’orientation devant un exanthème fébrile de l’enfant ?",
     ["Âge, vaccins, contage, chronologie fièvre-éruption, énanthème, médicaments, type d’éruption"],
@@ -252,11 +252,11 @@ C(Carte("exan-s-or1", "164-03", "signes", "Orientation", "single", 5,
     SFP, saisie=unique("+Rubéole", "Rougeole", "Scarlatine", "Varicelle")))
 C(Carte("exan-s-or2", "164-03", "signes", "Exanthème et gravité", "single", 5,
     "Exanthème fébrile de l’enfant : signe imposant d’éliminer un purpura fulminans ?",
-    ["Purpura ne s’effaçant pas"],
+    ["Taches ne s’effaçant pas"],
     ["Vitropression", "Nécrose", "Méningocoque"],
     "Urgence",
     "Tout purpura fébrile qui ne s’efface pas à la vitropression, surtout extensif ou nécrotique, impose d’évoquer un purpura fulminans : céphalosporine de 3e génération IM ou IV immédiate et transfert en réanimation.",
-    SFP, saisie=unique("+Purpura ne s’effaçant pas", "Prurit intense", "Desquamation tardive des extrémités", "Éruption vésiculeuse en bouquets successifs")))
+    SFP, saisie=unique("+Taches ne s’effaçant pas", "Prurit intense", "Desquamation tardive des extrémités", "Éruption vésiculeuse en bouquets successifs")))
 C(Carte("exan-s-kaw1", "164-10", "complications", "Kawasaki", "single", 5,
     "Maladie de Kawasaki : complication principale à dépister ?",
     ["Anévrysmes coronaires"],
@@ -266,11 +266,11 @@ C(Carte("exan-s-kaw1", "164-10", "complications", "Kawasaki", "single", 5,
     AHA, saisie=unique("+Anévrysmes coronaires", "Insuffisance rénale", "Encéphalite", "Hépatite fulminante")))
 C(Carte("exan-s-kaw2", "164-10", "signes", "Desquamation", "single", 5,
     "Maladie de Kawasaki : signe tardif des extrémités ?",
-    ["Desquamation des doigts"],
+    ["Peau qui pèle en lambeaux"],
     ["Seconde semaine", "Pulpe", "Phase tardive"],
     "Extrémités",
     "Atteinte des extrémités dans la maladie de Kawasaki : œdème et érythème palmoplantaire à la phase aiguë, puis desquamation des doigts en doigts de gant à la 2e-3e semaine.",
-    AHA, saisie=unique("+Desquamation des doigts", "Hippocratisme digital acquis", "Syndactylie", "Panaris péri-unguéal multiple")))
+    AHA, saisie=unique("+Peau qui pèle en lambeaux", "Hippocratisme digital acquis", "Syndactylie", "Panaris péri-unguéal multiple")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("exan-q-vari1", "164-11", "signes", "Varicelle : poussées", "single", 4,
@@ -326,11 +326,11 @@ C(Carte("exan-q-scar2", "164-09", "methodologie", "Scarlatine : éviction", "sin
     SFP, saisie=unique("+24 heures d’antibiotique", "Jusqu’à la desquamation complète", "Dix jours après le début", "Pas d’éviction de la collectivité")))
 C(Carte("exan-q-subit1", "164-07", "complications", "Exanthème subit : convulsions", "single", 4,
     "Exanthème subit : complication à redouter pendant la phase fébrile ?",
-    ["Convulsions fébriles"],
+    ["Convulsions"],
     ["Hyperthermie", "Nourrisson", "Neurologique"],
     "Complication",
     "Exanthème subit (HHV-6, nourrisson de 6 mois à 2 ans) : fièvre élevée bien tolérée pendant environ 3 jours, puis éruption rosée à la défervescence ; risque de convulsions fébriles.",
-    SFP, saisie=unique("+Convulsions fébriles", "Arthrite septique", "Myocardite aiguë", "Syndrome néphrotique")))
+    SFP, saisie=unique("+Convulsions", "Arthrite septique", "Myocardite aiguë", "Syndrome néphrotique")))
 C(Carte("exan-q-subit2", "164-07", "signes", "Exanthème subit : âge", "single", 3,
     "Exanthème subit : tranche d’âge typique ?",
     ["6 mois à 2 ans"],
@@ -349,11 +349,11 @@ C(Carte("exan-j-rub1", "164-05", "complications", "Rubéole congénitale", "mult
     PILLY, saisie=multiple("+Cataracte", "+Surdité", "+Cardiopathie", "Fente labiale", "Spina bifida")))
 C(Carte("exan-j-mni1", "164-08", "biologie", "MNI : NFS", "single", 5,
     "Mononucléose infectieuse : anomalie de l’hémogramme ?",
-    ["Syndrome mononucléosique"],
+    ["Lymphocytes hyperbasophiles"],
     ["Lymphocytes", "Hyperbasophiles", "Activés"],
     "Biologie",
     "Mononucléose infectieuse (EBV) : angine, adénopathies, splénomégalie, asthénie ; syndrome mononucléosique ; exanthème maculopapuleux dans la grande majorité des cas si de l’amoxicilline est prescrite ; complications : obstruction des voies aériennes, rupture splénique, anémie hémolytique.",
-    PILLY, saisie=unique("+Syndrome mononucléosique", "Neutropénie isolée profonde", "Polyglobulie", "Hyperéosinophilie supérieure à 1,5 G/L")))
+    PILLY, saisie=unique("+Lymphocytes hyperbasophiles", "Neutropénie isolée profonde", "Polyglobulie", "Hyperéosinophilie supérieure à 1,5 G/L")))
 C(Carte("exan-j-mni2", "164-08", "complications", "MNI : rate", "single", 5,
     "Mononucléose : complication justifiant l’éviction des sports de contact ?",
     ["Rupture splénique"],
@@ -775,7 +775,7 @@ C(Carte("v71-164-08", "164-08", "maladies", "Un exanthème trompeur", "unique", 
     ["EBV", "Splénomégalie"],
     "Infection",
     "L’éruption ne prouve pas une allergie.",
-    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Mononucléose infectieuse", "Allergie vraie à la pénicilline", "Scarlatine", "Rougeole")))
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Mononucléose infectieuse", "Allergie vraie à la pénicilline", "Scarlatine", "Infection à parvovirus")))
 C(Carte("v71-164-09", "164-08", "medicaments", "Gorge qui se ferme", "unique", 4,
     "EBV et amygdales qui se touchent, tirage : quel traitement médicamenteux ?",
     ["Corticothérapie"],

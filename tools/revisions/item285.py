@@ -297,7 +297,7 @@ C(Carte("dch-i-enf3", "285-01", "maladies", "Côlon irritable du jeune enfant", 
     ["Bon état", "Courbe"],
     "Fonctionnel",
     "Diarrhée prandiale du jeune enfant (« côlon irritable » entre 1 et 4 ans) : selles avec débris alimentaires, bon état général, croissance normale ; pas d’examen, éviter les excès de jus de fruits, alimentation normale.",
-    PED, saisie=unique("+Diarrhée fonctionnelle", "Maladie cœliaque", "Mucoviscidose", "Maladie de Crohn")))
+    PED, saisie=unique("+Diarrhée fonctionnelle", "Maladie cœliaque", "Mucoviscidose", "Diarrhée infectieuse bactérienne")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("dch-l-iga1", "285-16", "biologie", "Déficit en IgA et maladie cœliaque", "truefalse", 3,
@@ -632,7 +632,7 @@ C(Carte("v70-285-12", "285-10", "etiologies", "Diarrhée chronique", "unique", 7
     ["5-HIAA urinaires", "Métastases hépatiques"],
     "Étiologie",
     "Analogue de la somatostatine.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine du grêle", "Insulinome", "Adénome villeux", "Lymphome")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine du grêle", "Insulinome", "Tumeur villeuse", "Lymphome")))
 C(Carte("v70-285-13", "285-11", "etiologies", "Diarrhée chronique", "unique", 7,
     "Diarrhée après chewing-gums sans sucre : quel mécanisme ?",
     ["Osmotique"],
@@ -837,7 +837,7 @@ C(Carte("v71-285-23", "285-10", "etiologies", "Des joues rouges et des urgences"
     ["5-HIAA urinaires", "Métastases hépatiques"],
     "Tumeur",
     "Les flushs signent presque toujours des métastases du foie.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine du grêle", "Phéochromocytome", "Insulinome", "Lymphome gastrique")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine du grêle", "Phéochromocytome", "Insulinome", "Tumeur stromale gastrique")))
 C(Carte("v71-285-24", "285-03", "medicaments", "Un paquet à trier", "unique", 5,
     "Maladie cœliaque : quels aliments autorisés remplacent le blé ?",
     ["Riz, maïs, pomme de terre"],

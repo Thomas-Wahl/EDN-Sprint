@@ -337,7 +337,7 @@ C(Carte("pros-w-exam-biopsie", "310-06", "biologie", "Biopsies prostatiques", "s
     ["Fièvre", "Infection", "Antibioprophylaxie"],
     "Infectieuse",
     "La complication grave principale des biopsies est la prostatite aiguë, voire le sepsis : antibioprophylaxie, voie transpérinéale privilégiée, consulter en urgence en cas de fièvre. Hématurie et hémospermie sont fréquentes et bénignes.",
-    AFU, saisie=unique("+Prostatite aiguë", "Incontinence urinaire définitive", "Fistule rectovésicale", "Dysfonction érectile définitive")))
+    AFU, saisie=unique("+Prostatite aiguë", "Incontinence urinaire définitive", "Fistule rectovésicale", "Hypertrophie prostatique")))
 C(Carte("pros-w-exam-isup", "310-06", "scores", "Classification ISUP", "single", 6,
     "Score de Gleason 4+3 : groupe ISUP ?",
     ["3"],
@@ -1060,7 +1060,7 @@ C(Carte("v70-310-62", "310-01", "maladies", "Prostate", "unique", 7,
     ["Zones différentes", "Coexistence fréquente"],
     "Diagnostic",
     "Surveiller le toucher rectal quand même.",
-    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Deux lésions indépendantes", "Stade précoce commun", "Évolution inévitable en dix ans", "Même cellule d’origine")))
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Deux lésions indépendantes", "Deux stades d’une maladie", "Évolution inévitable en dix ans", "Même cellule d’origine")))
 C(Carte("v70-310-63", "310-01", "signes", "Prostate", "unique", 7,
     "Cancer de la prostate : pourquoi reste-t-il longtemps muet ?",
     ["Loin de l’urètre"],

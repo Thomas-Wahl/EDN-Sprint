@@ -77,7 +77,7 @@ C(Carte("gale-dermoscopie", "171-10", "imagerie", "Dermatoscope et gale", "singl
     ["Deltaplane", "Non invasif"],
     "Dermoscopie",
     "Le dermatoscope permet de visualiser rapidement et sans prélèvement le sarcopte à l’extrémité du sillon (image triangulaire sombre « en deltaplane » suivie du sillon), avec une bonne sensibilité entre des mains entraînées. Il aide aussi à repérer les sillons et à cibler un grattage.",
-    CEDEF, saisie=unique("+Voir le sarcopte au bout du sillon", "Mesurer l’épaisseur de la couche cornée", "Doser les IgE", "Cultiver le parasite")))
+    CEDEF, saisie=unique("+Voir le sarcopte au bout du sillon", "Mesurer la profondeur du sillon", "Doser les IgE", "Cultiver le parasite")))
 C(Carte("gale-traitement", "171-11", "medicaments", "Traitement de la gale et des pédiculoses", "match", 1,
     "Associez chaque situation à son traitement.",
     ["Gale commune de l’adulte → ivermectine J1 et J7"],
@@ -175,7 +175,7 @@ C(Carte("gale-b-trt3", "171-11", "prises-en-charge", "Pédiculose du cuir chevel
     ["Diméticone", "Résistance"],
     "Pédiculose",
     "Pédiculose : produit à action physique (diméticone), moins sujet aux résistances que les insecticides, peigne fin, 2e application à 7-10 jours.",
-    CEDEF, saisie=unique("+Produit à action physique", "Ivermectine en 1re intention", "Rasage du crâne", "Antibiotique local")))
+    CEDEF, saisie=unique("+Produit à action physique", "Produit insecticide neurotoxique", "Rasage du crâne", "Antibiotique local")))
 
 # --- couverture 2026-12 (vague 15) ---
 
@@ -198,11 +198,11 @@ C(Carte("gale-r-ped1", "171-07", "signes", "Pédiculose du cuir chevelu", "truef
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("gale-o-der1", "171-10", "signes", "Dermoscopie de la gale", "unique", 3,
     "Gale en dermoscopie : signe caractéristique ?",
-    ["Image en deltaplane"],
+    ["Aspect en deltaplane"],
     ["Sarcopte", "Sillon"],
     "Dermoscopie",
     "Le dermatoscope montre l’acarien sous forme d’une image triangulaire sombre « en deltaplane » (rostre et pattes antérieures) suivie du sillon ; bonne sensibilité entre des mains entraînées ; il aide à repérer les sillons et à cibler un grattage pour examen parasitologique.",
-    CEDEF, saisie=unique("+Image en deltaplane", "Réseau pigmentaire atypique", "Vaisseaux en virgule", "Points jaunes folliculaires")))
+    CEDEF, saisie=unique("+Aspect en deltaplane", "Réseau pigmentaire atypique", "Vaisseaux en virgule", "Points jaunes folliculaires")))
 C(Carte("gale-o-der2", "171-10", "methodologie", "Intérêt du dermatoscope dans la gale", "multiple", 3,
     "Dermatoscope et gale : intérêts ?",
     ["Repérer les sillons", "Cibler un grattage", "Visualiser l’acarien"],
@@ -230,11 +230,11 @@ C(Carte("gale-i-cont2", "171-12", "prises-en-charge", "Gale profuse : contacts",
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("gale-l-ech2", "171-13", "prises-en-charge", "Prurit post-scabieux", "unique", 3,
     "Prurit 3 semaines après un traitement de gale bien conduit : interprétation ?",
-    ["Prurit post-scabieux attendu"],
+    ["Réaction post-scabieuse attendue"],
     ["Sarcopte", "Démangeaisons"],
     "Interprétation",
     "Un prurit post-scabieux persistant 2 à 4 semaines après un traitement bien conduit n’est pas un échec ; une eczématisation due au traitement local est possible. Réévaluer au-delà ou en cas de nouvelles lésions.",
-    CEDEF, saisie=unique("+Prurit post-scabieux attendu", "Échec certain du traitement par ivermectine", "Résistance à l’ivermectine", "Gale croûteuse débutante")))
+    CEDEF, saisie=unique("+Réaction post-scabieuse attendue", "Échec certain du traitement par ivermectine", "Résistance à l’ivermectine", "Gale croûteuse débutante")))
 C(Carte("gale-l-epi1", "171-14", "prises-en-charge", "Épidémie de gale en établissement", "order", 3,
     "Épidémie de gale en EHPAD : étapes ?",
     ["Confirmer le cas index", "Constituer une cellule de crise", "Précautions contact", "Traitement simultané avec décontamination du linge"],

@@ -155,11 +155,11 @@ C(Carte("allm-y-co3", "033-04", "complications", "Mastite inflammatoire", "multi
     CNGOF, saisie=multiple("+Fièvre élevée brutale", "+Syndrome grippal", "+Placard rouge unilatéral", "+Poursuite des tétées", "Arrêt définitif de l’allaitement", "Écoulement de pus par le mamelon")))
 C(Carte("allm-y-co4", "033-04", "complications", "Insuffisance de lait", "single", 5,
     "Signe objectif d’une insuffisance de lait maternel ?",
-    ["Prise de poids insuffisante"],
+    ["Courbe de poids trop plate"],
     ["Bébé", "Courbe", "Pesée"],
     "Lactation",
     "L’insuffisance de lait se juge sur la prise de poids insuffisante de l’enfant ; tétées fréquentes et correction de la position.",
-    CNGOF, saisie=unique("+Prise de poids insuffisante", "Pleurs du soir", "Seins souples", "Tétées très longues")))
+    CNGOF, saisie=unique("+Courbe de poids trop plate", "Pleurs du soir", "Seins souples", "Tétées très longues")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("allm-b-med1", "033-06", "prises-en-charge", "Médicaments et allaitement", "single", 4,

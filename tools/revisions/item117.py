@@ -209,11 +209,11 @@ C(Carte("psor-h-enf1", "117-07", "maladies", "Psoriasis en gouttes", "single", 5
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("psor-g-gr1", "117-04", "maladies", "Psoriasis pustuleux : déclenchant", "single", 6,
     "Pustules amicrobiennes généralisées, fièvre, après arrêt d’une corticothérapie générale : forme ?",
-    ["Psoriasis pustuleux généralisé"],
+    ["Psoriasis pustuleux de von Zumbusch"],
     ["Sevrage", "Stérile"],
     "Forme grave",
     "Trois formes graves de psoriasis : érythrodermie (> 90 % de la surface), psoriasis pustuleux généralisé (pustules amicrobiennes, fièvre, parfois déclenché par l’arrêt d’une corticothérapie générale), rhumatisme psoriasique sévère.",
-    CEDEF, saisie=unique("+Psoriasis pustuleux généralisé", "Impétigo bulleux staphylococcique", "Varicelle de l’adulte immunodéprimé", "Dermatite herpétiforme")))
+    CEDEF, saisie=unique("+Psoriasis pustuleux de von Zumbusch", "Impétigo bulleux staphylococcique", "Varicelle de l’adulte immunodéprimé", "Dermatite herpétiforme")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("psor-e-seb1", "117-05", "maladies", "Sébopsoriasis", "single", 5,

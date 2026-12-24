@@ -603,7 +603,7 @@ C(Carte("cf-w-dep-vf", "045-13", "sante-publique", "Dépistage néonatal de la m
                            "V Le test de la sueur est fait en centre spécialisé | Le test de la sueur est fait à la maternité dès J1",
                            "V Le dépistage néonatal est généralisé en France | Le dépistage néonatal est réservé aux familles à risque")))
 C(Carte("cf-w-ileus", "045-15", "signes", "Manifestations de la mucoviscidose", "single", 5,
-    "Nouveau-né : absence d’émission de méconium à 48 h, distension abdominale. Diagnostic à évoquer ?",
+    "Nouveau-né : aucune selle émise à 48 h, distension abdominale. Diagnostic à évoquer ?",
     ["Iléus méconial"],
     ["Occlusion", "Iléon", "Néonatal"],
     "Révélation digestive",
@@ -767,11 +767,11 @@ C(Carte("xf-w-premut", "045-19", "mecanismes", "Prémutation et mutation complè
     POLY, saisie=unique("+Prémutation", "Mutation complète", "Allèle normal", "Délétion complète")))
 C(Carte("xf-w-fxtas", "045-21", "maladies", "Formes cliniques de l’X fragile", "single", 6,
     "Homme âgé, tremblement d’intention et ataxie, petit-fils atteint d’X fragile : diagnostic ?",
-    ["Syndrome tremblement-ataxie lié à l’X fragile"],
+    ["FXTAS"],
     ["Prémutation", "Âge", "Cervelet"],
-    "FXTAS",
+    "Porteur de prémutation",
     "Formes liées à FMR1 : syndrome de l’X fragile (mutation complète) ; chez les porteurs de prémutation, insuffisance ovarienne prématurée chez la femme et syndrome tremblement-ataxie (FXTAS) chez l’homme âgé.",
-    POLY, saisie=unique("+Syndrome tremblement-ataxie lié à l’X fragile", "Maladie de Parkinson idiopathique", "Atrophie multisystématisée de type cérébelleux", "Tremblement essentiel familial")))
+    POLY, saisie=unique("+FXTAS", "Maladie de Parkinson idiopathique", "Atrophie multisystématisée de type cérébelleux", "Tremblement essentiel familial")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("xf-x-pe1", "045-20", "maladies", "Syndrome de l’X fragile", "multi", 5,
     "Situations devant faire rechercher un X fragile ?",
@@ -902,11 +902,11 @@ C(Carte("cf-z-pc1", "045-16", "prises-en-charge", "Prise en charge de la mucovis
                          "V Le suivi se fait en CRCM | Le suivi relève du médecin traitant sans centre")))
 C(Carte("cf-z-pc2", "045-16", "medicaments", "Modulateurs de CFTR", "single", 6,
     "Modulateurs de CFTR : de quoi dépend leur indication ?",
-    ["Du génotype CFTR"],
+    ["Du génotype"],
     ["Variant", "Protéine", "Mutation"],
     "Thérapie ciblée",
     "Les modulateurs de CFTR (élexacaftor-tézacaftor-ivacaftor) améliorent la fonction de la protéine CFTR ; leur indication dépend du génotype (variants éligibles, dont F508del).",
-    CF, saisie=unique("+Du génotype CFTR", "Du résultat du test de la sueur", "Du poids du patient", "De la saison")))
+    CF, saisie=unique("+Du génotype", "Du résultat du test de la sueur", "Du poids du patient", "De la saison")))
 C(Carte("gen-z-cg1", "045-01", "methodologie", "Règles de transmission", "match", 5,
     "Associez la situation au risque pour l’enfant.",
     ["Deux parents hétérozygotes AR : 1/4 atteint", "Parent atteint AD : 1/2", "Mère conductrice lié à l’X, fils : 1/2"],
@@ -1320,11 +1320,11 @@ C(Carte("t21-t3-cf1", "045-12", "biologie", "Mucoviscidose : diagnostic prénata
     CF, saisie=unique("+Biopsie de trophoblaste", "Dosage maternel de la trypsine immunoréactive", "Échographie seule", "Test de la sueur maternel")))
 C(Carte("t21-t3-fmr1", "045-19", "mecanismes", "Prémutation FMR1 paternelle", "unique", 2,
     "Prémutation FMR1 transmise par le père : devenir chez ses filles ?",
-    ["Prémutation, sans expansion"],
+    ["Même anomalie, sans expansion"],
     ["Génétique", "Père"],
     "Transmission",
     "Une expansion de triplets CGG dans FMR1 au-delà de 200 répétitions entraîne méthylation et extinction du gène (mutation complète) ; la prémutation (55-200) peut s’amplifier en mutation complète lors de la transmission maternelle, rarement par le père : un père prémuté transmet la prémutation à toutes ses filles, sans expansion ; syndrome tremblement-ataxie chez l’homme prémuté âgé.",
-    FMR1, saisie=unique("+Prémutation, sans expansion", "Mutation complète chez toutes ses filles", "Aucune transmission aux filles", "Délétion complète du gène")))
+    FMR1, saisie=unique("+Même anomalie, sans expansion", "Mutation complète chez toutes ses filles", "Aucune transmission aux filles", "Délétion complète du gène")))
 C(Carte("t21-t3-mac1", "045-21", "signes", "X fragile : signe physique", "unique", 2,
     "Syndrome de l’X fragile du garçon pubère : signe physique classique ?",
     ["Macro-orchidie"],
@@ -1887,7 +1887,7 @@ C(Carte("v70-045-56", "045-01", "mecanismes", "Conseil génétique", "unique", 4
     "25 % malades, 50 % porteurs, 25 % indemnes.",
     ("CNEPGM · Polycopié de génétique médicale", "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/genetique-medicale/poly-genetique-medicale.pdf"), saisie=unique("+1 sur 4", "1 sur 2", "1 sur 10", "3 sur 4")))
 C(Carte("v70-045-57", "045-03", "sante-publique", "Conseil génétique", "unique", 4,
-    "Révélation génétique à un patient : qui en informe d’abord la famille ?",
+    "Révélation génétique : qui en informe d’abord la famille ?",
     ["Le patient lui-même"],
     ["Information familiale", "Courrier possible du médecin"],
     "Acteur",
@@ -2632,7 +2632,7 @@ C(Carte("v71-045-44", "045-05", "etiologies", "Après trente-huit ans", "unique"
     ["Méiose I", "1 % à 40 ans"],
     "Facteur",
     "À 40 ans, le risque est proche de 1 %.",
-    ("HAS · Dépistage de la trisomie 21", "https://www.has-sante.fr/jcms/pprd_2974260/fr/trisomie-21-les-tests-adn-libre-circulant-integres-dans-le-depistage"), saisie=unique("+Âge maternel", "Tabagisme de la mère", "Consanguinité", "Hypothyroïdie")))
+    ("HAS · Dépistage de la trisomie 21", "https://www.has-sante.fr/jcms/pprd_2974260/fr/trisomie-21-les-tests-adn-libre-circulant-integres-dans-le-depistage"), saisie=unique("+Âge maternel", "Tabagisme maternel", "Consanguinité", "Hypothyroïdie")))
 C(Carte("v71-045-45", "045-05", "complications", "Une nuque épaisse, 46 chromosomes", "unique", 2,
     "Clarté nucale à 4 mm et caryotype normal : quelle malformation chercher ?",
     ["Cardiopathie"],

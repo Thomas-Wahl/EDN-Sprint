@@ -182,11 +182,11 @@ C(Carte("dia-v-sro", "176-17", "medicaments", "Prescription de la réhydratation
                               "F Les sodas sont une bonne réhydratation | Les sodas ne conviennent pas pour réhydrater")))
 C(Carte("dia-v-sro-princ", "176-11", "mecanismes", "Principe de la SRO", "single", 6,
     "Diarrhée aiguë : pourquoi la SRO contient-elle glucose et sodium ?",
-    ["Cotransport sodium-glucose"],
+    ["Cotransport intestinal des deux"],
     ["Entérocyte", "Absorption", "Eau"],
     "Transporteur",
     "La SRO repose sur le cotransport sodium-glucose (SGLT1) de l’entérocyte, préservé dans la plupart des diarrhées : le glucose entraîne l’absorption du sodium et donc de l’eau. Une SRO hypo-osmolaire réduit le volume des selles. Le zinc est recommandé chez l’enfant dans les pays à ressources limitées.",
-    ESPGHAN, saisie=unique("+Cotransport sodium-glucose", "Apport calorique principal", "Ralentissement du transit", "Effet antibactérien direct")))
+    ESPGHAN, saisie=unique("+Cotransport intestinal des deux", "Glucose servant d’apport calorique", "Ralentissement du transit", "Effet antibactérien direct")))
 C(Carte("dia-v-sympt", "176-12", "medicaments", "Traitements symptomatiques", "match", 5,
     "Associe chaque traitement symptomatique de la diarrhée à son usage.",
     ["Racécadotril : antisécrétoire ; lopéramide : ralentisseur"],
@@ -458,11 +458,11 @@ C(Carte("dia-d-sym2", "176-12", "prises-en-charge", "Antisécrétoire de l’enf
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("dia-b-prv1", "176-14", "sante-publique", "TIAC", "single", 4,
     "Toxi-infection alimentaire collective : démarche ?",
-    ["Déclaration obligatoire"],
+    ["Déclaration à l’ARS"],
     ["ARS", "Au moins 2 cas"],
     "Santé publique",
     "Prévention des diarrhées infectieuses : hygiène des mains, éviction des collectivités en phase aiguë, isolement contact à l’hôpital, cuisson de la viande hachée à cœur, déclaration des TIAC, vaccin rotavirus (schéma à terminer avant 24 ou 32 semaines selon le vaccin).",
-    SPF, saisie=unique("+Déclaration obligatoire", "Simple surveillance", "Antibiotiques aux convives", "Fermeture définitive")))
+    SPF, saisie=unique("+Déclaration à l’ARS", "Simple surveillance", "Antibiotiques aux convives", "Fermeture définitive")))
 C(Carte("dia-b-prv2", "176-14", "sante-publique", "Vaccin rotavirus", "single", 5,
     "Vaccin rotavirus : âge limite de fin du schéma ?",
     ["24 ou 32 semaines"],
@@ -639,18 +639,18 @@ C(Carte("dia-z2-inc1", "176-04", "germes", "Incubation des toxi-infections", "ma
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("dia-b3-tiac1", "176-15", "sante-publique", "TIAC : définition", "unique", 1,
     "Toxi-infection alimentaire collective : définition ?",
-    ["Au moins 2 cas, même aliment"],
+    ["Au moins 2 cas, même repas"],
     ["Alimentation", "Épidémie"],
     "Définition",
     "TIAC : au moins 2 cas groupés d’une symptomatologie similaire, en général digestive, dont on peut rapporter la cause à une même origine alimentaire ; déclaration obligatoire (signalement à l’ARS), qui mène l’enquête épidémiologique avec les services vétérinaires (DDPP).",
-    SPF, saisie=unique("+Au moins 2 cas, même aliment", "Au moins 10 cas dans une ville", "Un cas avec coproculture positive", "Au moins 5 cas d’un même foyer")))
+    SPF, saisie=unique("+Au moins 2 cas, même repas", "Au moins 10 cas dans une ville", "Un cas avec coproculture positive", "Au moins 5 cas d’un même foyer")))
 C(Carte("dia-b3-tiac2", "176-15", "sante-publique", "TIAC : enquête", "unique", 2,
     "TIAC : services menant l’enquête avec l’ARS ?",
     ["Services vétérinaires (DDPP)"],
     ["Alimentation", "Signalement"],
     "Enquête",
     "TIAC : signalement à l’ARS, qui conduit l’enquête épidémiologique avec la DDPP (services vétérinaires) ; conservation des repas témoins en restauration collective ; enquête alimentaire et prélèvements chez les malades.",
-    SPF, saisie=unique("+Services vétérinaires (DDPP)", "Inspection du travail", "Préfecture de police", "Caisse primaire d’assurance maladie")))
+    SPF, saisie=unique("+Services vétérinaires (DDPP)", "Inspection du travail", "Préfecture de police", "Services d’incendie et de secours")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("dia-c3-shu1", "176-09", "biologie", "SHU : bilan", "multiple", 2,
@@ -700,7 +700,7 @@ C(Carte("dia-f3-urg1", "176-03", "prises-en-charge", "Diarrhée : déshydratatio
     ["Nourrisson", "Selles"],
     "Conduite",
     "Diarrhée aiguë : signes de gravité : déshydratation (perte de poids ≥ 10 % chez le nourrisson : hospitalisation, réhydratation IV si choc ou échec), sepsis, syndrome dysentérique sévère, terrain (nourrisson, sujet âgé, immunodéprimé), SHU (E. coli producteur de Shiga-toxine : anémie hémolytique, thrombopénie, insuffisance rénale) ; déshydratation légère à modérée : soluté de réhydratation orale par petites quantités fréquentes, réalimentation précoce.",
-    ESPGHAN, saisie=unique("+Soluté de réhydratation orale fractionné", "Perfusion IV d’emblée", "Lopéramide", "Eau pure à volonté sans autre apport sodé")))
+    ESPGHAN, saisie=unique("+Soluté de réhydratation orale fractionné", "Réhydratation veineuse d’emblée", "Lopéramide", "Eau pure à volonté sans autre apport sodé")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("dia-g3-shu1", "176-09", "complications", "SHU post-diarrhéique", "multiple", 3,
@@ -778,11 +778,11 @@ C(Carte("dia-t3-urg1", "176-16", "prises-en-charge", "Diarrhée aiguë : urgence
     PILLY, saisie=vrai_faux("V Syndrome dysentérique sévère urgent | Syndrome dysentérique sévère traité à domicile", "V Goutte épaisse si fièvre au retour de zone d’endémie | Goutte épaisse inutile au retour d’Afrique", "V Nourrisson déshydraté : urgence | Nourrisson déshydraté : simple surveillance")))
 C(Carte("dia-t3-ali1", "176-11", "prises-en-charge", "Gastro-entérite : réalimentation", "unique", 2,
     "Gastro-entérite de l’enfant : moment de la réalimentation ?",
-    ["Précoce, dès la réhydratation faite"],
+    ["Sans attendre davantage"],
     ["Enfant", "Alimentation"],
     "Réalimentation",
     "Réhydratation orale : SRO hypo-osmolaire (elle réduit le volume des selles), par petites quantités fréquentes ; réalimentation précoce, dès la réhydratation faite, sans diète prolongée (l’appétit est préservé dans la plupart des diarrhées), lait habituel ; voie IV en cas d’échec de la voie orale ; zinc recommandé chez l’enfant dans les pays à ressources limitées.",
-    ESPGHAN, saisie=unique("+Précoce, dès la réhydratation faite", "Après 48 heures de diète hydrique stricte", "Après normalisation des selles", "Après une semaine de lait sans lactose")))
+    ESPGHAN, saisie=unique("+Sans attendre davantage", "Après 48 heures de diète hydrique stricte", "Après normalisation des selles", "Après une semaine de lait sans lactose")))
 C(Carte("dia-t3-pro1", "176-12", "medicaments", "Diarrhée : probiotiques", "unique", 2,
     "Diarrhée aiguë : intérêt des probiotiques ?",
     ["Modeste"],

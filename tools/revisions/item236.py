@@ -165,11 +165,11 @@ C(Carte("bav-w-bilan", "236-04", "biologie", "Examens de première intention", "
     CNEC, saisie=unique("+Kaliémie", "Lipase", "D-dimères", "Vitesse de sédimentation")))
 C(Carte("bav-w-etio", "236-03", "etiologies", "Étiologies", "single", 6,
     "Cause la plus fréquente de trouble conductif du sujet âgé ?",
-    ["Dégénérescence du tissu de conduction"],
+    ["Fibrose dégénérative"],
     ["Lenègre", "Fibrose", "Âge"],
     "Cause chronique",
     "Causes de troubles conductifs : dégénérative (maladie de Lenègre, la plus fréquente chez le sujet âgé), ischémique (infarctus inférieur : BAV nodal transitoire), médicamenteuse (bêtabloquants, digoxine, anticalciques bradycardisants), hyperkaliémie, maladie de Lyme, valvulopathie aortique calcifiée, sarcoïdose.",
-    CNEC, saisie=unique("+Dégénérescence du tissu de conduction", "Myocardite virale", "Maladie de Lyme", "Cardiopathie congénitale")))
+    CNEC, saisie=unique("+Fibrose dégénérative", "Myocardite virale", "Maladie de Lyme", "Cardiopathie congénitale")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("bav-x-ds1", "236-02", "maladies", "Dysfonction sinusale", "multi", 5,
     "Dysfonction sinusale : formes possibles ?",
@@ -538,7 +538,7 @@ C(Carte("v70-236-09", "236-02", "signes", "Troubles de conduction", "unique", 7,
     ["Cardite au stade secondaire", "Ceftriaxone"],
     "Sémiologie",
     "Éviter un stimulateur définitif.",
-    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Maladie de Lyme", "Paludisme", "Typhus", "Tularémie")))
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Maladie de Lyme", "Paludisme", "Maladie du sommeil", "Tularémie")))
 C(Carte("v70-236-10", "236-05", "mecanismes", "Bradycardie", "unique", 7,
     "Atropine après transplantation cardiaque : pourquoi est-elle inefficace ?",
     ["Cœur dénervé"],
@@ -631,7 +631,7 @@ C(Carte("v71-236-06", "236-02", "germes", "Tique et cœur", "unique", 5,
     ["BAV réversible", "Ceftriaxone"],
     "Maladie",
     "Un stimulateur provisoire suffit en général.",
-    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Maladie de Lyme", "Fièvre boutonneuse", "Tularémie", "Babésiose")))
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Maladie de Lyme", "Fièvre boutonneuse", "Maladie du sommeil", "Babésiose")))
 C(Carte("v71-236-07", "236-02", "imagerie", "P et QRS divorcés", "unique", 4,
     "Que voit-on à l’ECG d’un bloc du troisième degré ?",
     ["Dissociation complète"],

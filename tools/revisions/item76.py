@@ -306,11 +306,11 @@ C(Carte("alc-w-comorb", "076-09", "maladies", "Comorbidités addictives et psych
     SFA, saisie=unique("+Tabac", "Jeux vidéo", "Café", "Achats compulsifs")))
 C(Carte("alc-w-social", "076-10", "sante-publique", "Alcool et précarité", "single", 6,
     "Mésusage d’alcool chez un patient précaire : dispositif médico-social spécialisé ?",
-    ["Centre d’addictologie (CSAPA)"],
+    ["CSAPA"],
     ["Addictologie", "Gratuit", "Ambulatoire"],
     "Centre de soins",
     "Les CSAPA (centres de soins, d’accompagnement et de prévention en addictologie) assurent gratuitement une prise en charge médico-psycho-sociale. Les CAARUD accueillent les usagers actifs (réduction des risques).",
-    SFA, saisie=unique("+Centre d’addictologie (CSAPA)", "Centre de vaccination", "Centre de planification", "Centre médico-psychologique de l’enfant")))
+    SFA, saisie=unique("+CSAPA", "ESAT", "SSIAD", "Centre médico-psychologique de l’enfant")))
 C(Carte("alc-w-compl-neuro", "076-12", "complications", "Complications médicales de l’alcool", "multi", 6,
     "Complications neurologiques du mésusage chronique d’alcool ?",
     ["Polyneuropathie, Wernicke, Korsakoff, atrophie cérébelleuse"],
@@ -947,11 +947,11 @@ C(Carte("alc-ov4-coma1", "076-08", "prises-en-charge", "Ivresse : premier examen
     SFA, saisie=unique("+Glycémie capillaire", "Alcoolémie", "Scanner cérébral", "Gaz du sang artériel")))
 C(Carte("alc-ov4-mot1", "076-16", "prises-en-charge", "Entretien motivationnel : ambivalence", "unique", 7,
     "« Je bois trop, je sais, mais ça me détend » : attitude ?",
-    ["Reformuler son ambivalence"],
+    ["Reformuler ses deux envies"],
     ["Empathie", "Changement"],
     "Sans confrontation",
     "Entretien motivationnel : faire exprimer et reformuler l’ambivalence (avantages et inconvénients de boire), sans confrontation ni injonction, en valorisant les arguments du patient en faveur du changement ; l’objectif (réduction ou abstinence) est choisi avec lui.",
-    HAS, saisie=unique("+Reformuler son ambivalence", "Lister les risques de l’alcool", "Fixer l’abstinence comme objectif", "Proposer un sevrage hospitalier")))
+    HAS, saisie=unique("+Reformuler ses deux envies", "Lister les risques de l’alcool", "Fixer l’abstinence comme objectif", "Proposer un sevrage hospitalier")))
 C(Carte("alc-ov4-dep1", "076-05", "maladies", "Dépendance à l’alcool (CIM-11)", "unique", 6,
     "Boit dès le réveil, échecs répétés pour réduire : diagnostic CIM-11 ?",
     ["Dépendance à l’alcool"],
@@ -1154,7 +1154,7 @@ C(Carte("v70-076-25", "076-09", "signes", "Mésusage d’alcool", "unique", 7,
     ["MoCA à distance", "Réversible en partie"],
     "Sémiologie",
     "Il gêne l’adhésion aux soins.",
-    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Fonctions exécutives", "Reconnaissance des visages", "Lecture à voix haute", "Perception des couleurs")))
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Fonctions exécutives", "Reconnaissance des visages", "Lecture à voix haute", "Fonctions visuelles élémentaires")))
 C(Carte("v70-076-26", "076-12", "complications", "Mésusage d’alcool", "unique", 7,
     "Arythmie d’un lendemain de fête bien arrosé : laquelle ?",
     ["Fibrillation atriale"],

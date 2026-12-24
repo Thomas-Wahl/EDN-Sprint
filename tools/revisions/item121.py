@@ -125,7 +125,7 @@ C(Carte("hpsy-c-jur2", "121-05", "sante-publique", "Juge des tutelles", "unique"
     ["Droit", "Majeur"],
     "Décision",
     "Le juge des contentieux de la protection décide, sur certificat d’un médecin inscrit sur la liste du procureur ; il peut consulter le médecin traitant.",
-    LOI, saisie=unique("+Juge des contentieux de la protection", "Préfet", "Directeur de l’hôpital", "Médecin traitant du patient hospitalisé")))
+    LOI, saisie=unique("+Juge des contentieux de la protection", "Mandataire judiciaire à la protection", "Directeur de l’hôpital", "Médecin traitant du patient hospitalisé")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("hpsy-e3-psy1", "121-03", "prises-en-charge", "Handicap psychique : psychothérapies", "multiple", 2,

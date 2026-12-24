@@ -438,7 +438,7 @@ C(Carte("fa-w-formes-rares", "232-08", "maladies", "Formes cliniques non usuelle
     ["Bradycardie", "Tachycardie", "Stimulateur"],
     "Dysfonction sinusale",
     "La maladie de l’oreillette (syndrome bradycardie-tachycardie) associe accès de FA et pauses sinusales à l’arrêt de l’arythmie, avec malaises ou syncopes ; elle nécessite souvent un stimulateur pour permettre les ralentisseurs.",
-    ESC, saisie=unique("+Maladie de l’oreillette", "Syndrome du QT long", "Syndrome de Brugada", "Tachycardie jonctionnelle")))
+    ESC, saisie=unique("+Maladie de l’oreillette", "Maladie de Lenègre", "Syndrome de Brugada", "Tachycardie jonctionnelle")))
 C(Carte("fa-w-comorb", "232-09", "maladies", "Comorbidités de la FA", "truefalse", 6,
     "Comorbidités de la FA : vrai ou faux ?",
     ["Insuffisance cardiaque fréquemment associée"],
@@ -702,12 +702,12 @@ C(Carte("fa-a3-form1", "232-07", "scores", "FA persistante prolongée", "unique"
     "Formes : paroxystique (arrêt spontané ou après cardioversion en moins de 7 jours) ; persistante (> 7 jours, y compris réduite par cardioversion au-delà de ce délai) ; persistante prolongée (plus d’un an avec stratégie de contrôle du rythme) ; permanente (contrôle du rythme abandonné).",
     ESC, saisie=unique("+Persistante prolongée", "Paroxystique", "Permanente", "Inaugurale, premier épisode")))
 C(Carte("fa-a3-ic1", "232-15", "medicaments", "FA rapide et FE réduite", "unique", 2,
-    "FA rapide avec FE réduite : classe bradycardisante à éviter ?",
+    "FA rapide avec FE réduite : classe à éviter ?",
     ["Inhibiteurs calciques bradycardisants"],
     ["Arythmie", "Ventricule"],
     "Éviter",
     "Une FA mal tolérée sur le plan hémodynamique (choc, OAP, angor, syncope) impose un choc électrique externe. En cas de FA rapide avec dysfonction ventriculaire ou insuffisance cardiaque aiguë : bêtabloquants prudents, digoxine, amiodarone IV qui peut aider au contrôle de fréquence et au maintien du rythme ; les inhibiteurs calciques bradycardisants sont à éviter si FE réduite.",
-    ESC, saisie=unique("+Inhibiteurs calciques bradycardisants", "Bêtabloquants à faible dose titrée prudemment", "Digoxine", "Amiodarone intraveineuse")))
+    ESC, saisie=unique("+Inhibiteurs calciques bradycardisants", "Bêtabloquants bradycardisants titrés", "Digoxine", "Amiodarone intraveineuse")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("fa-c3-defp1", "232-06", "signes", "FA : déficit pulsatile", "unique", 2,
@@ -837,11 +837,11 @@ C(Carte("fa-r3-ecg1", "232-05", "signes", "Fibrillation atriale : ECG", "multipl
     ESC, saisie=multiple("+Absence d’onde P", "+RR irréguliers", "+Trémulation de la ligne de base", "Dents de scie à 300/min", "PR long constant")))
 C(Carte("fa-r3-wpw1", "232-08", "prises-en-charge", "FA pré-excitée : traitement définitif", "unique", 2,
     "FA pré-excitée par voie accessoire : traitement définitif ?",
-    ["Ablation de la voie accessoire"],
+    ["Ablation par radiofréquence"],
     ["Arythmie", "Voie accessoire"],
     "Traitement",
     "Formes particulières de FA : FA pré-excitée sur voie accessoire (Wolff-Parkinson-White) à QRS larges irréguliers, à risque de fibrillation ventriculaire : ralentisseurs nodaux contre-indiqués, choc électrique si instable, puis ablation de la voie accessoire ; FA du sportif d’endurance intensif (vagale, nocturne) ; maladie rythmique auriculaire.",
-    ESC, saisie=unique("+Ablation de la voie accessoire", "Inhibiteur calcique bradycardisant au long cours", "Digoxine au long cours", "Amiodarone à vie")))
+    ESC, saisie=unique("+Ablation par radiofréquence", "Inhibiteur calcique bradycardisant au long cours", "Digoxine au long cours", "Amiodarone à vie")))
 
 # --- surapprentissage 2026-12 (S1) ---
 C(Carte("fa-ov1-tsh", "232-14", "biologie", "Amiodarone : surveillance biologique", "unique", 3,

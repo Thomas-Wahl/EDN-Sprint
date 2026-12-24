@@ -246,11 +246,11 @@ C(Carte("canc-g-dou1", "295-06", "medicaments", "Morphine : effets indésirables
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("canc-e-ec1", "295-01", "prises-en-charge", "Essai clinique", "single", 4,
     "Cancérologie : quand proposer un essai clinique ?",
-    ["Quand il en existe un adapté"],
+    ["Dès qu’un protocole adapté existe"],
     ["RCP", "Inclusion", "Recherche"],
     "Moment",
     "Tout dossier passe en RCP avant la mise en route du traitement ; l’essai clinique est proposé quand il existe ; la proposition thérapeutique est remise au patient dans le PPS.",
-    INCA, saisie=unique("+Quand il en existe un adapté", "Après échec de trois lignes", "En fin de vie", "Chez les moins de 18 ans")))
+    INCA, saisie=unique("+Dès qu’un protocole adapté existe", "Après échec de trois lignes", "En fin de vie", "Chez les moins de 18 ans")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("canc-n-sup1", "295-08", "prises-en-charge", "Soins de support", "match", 5,
@@ -519,12 +519,12 @@ C(Carte("v70-295-10", "295-08", "medicaments", "Soins de support", "unique", 7,
     "Hypnose et relaxation sont utiles aussi.",
     ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Lorazépam", "Dompéridone", "Aprépitant", "Métoclopramide")))
 C(Carte("v70-295-11", "295-10", "sante-publique", "Parcours de soins en cancérologie", "unique", 7,
-    "Après la fin du traitement d’un cancer : quel document organise la suite ?",
+    "Après la fin des traitements en oncologie : quel document organise la suite ?",
     ["Programme personnalisé de l’après-cancer"],
     ["Surveillance partagée", "Médecin traitant"],
     "Santé publique",
     "Il est remis dans les 3 à 6 mois suivant la fin des traitements.",
-    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Programme personnalisé de l’après-cancer", "Certificat de guérison définitive", "Protocole national de recherche", "Dossier de la maison du handicap")))
+    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Programme personnalisé de l’après-cancer", "Certificat de guérison définitive", "Protocole national de recherche", "Programme personnalisé de soins")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-295-12", "295-01", "sante-publique", "Cancérologie", "unique", 7,

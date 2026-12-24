@@ -131,7 +131,7 @@ C(Carte("depa-h-soc1", "133-08", "methodologie", "Mandat de protection future", 
     ["Anticipation", "Mandataire"],
     "Social",
     "Prise en charge sociale : APA, aide sociale à l’hébergement, crédit d’impôt pour l’emploi à domicile, services d’aide et de soins à domicile, coordination ; protection juridique (sauvegarde de justice, curatelle, tutelle, habilitation familiale) et mandat de protection future anticipé.",
-    APA, saisie=unique("+Mandat de protection future", "Tutelle", "Curatelle renforcée", "Sauvegarde de justice prononcée par le juge")))
+    APA, saisie=unique("+Mandat de protection future", "Tutelle", "Protection par curatelle renforcée", "Sauvegarde de justice prononcée par le juge")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("depa-f-aid1", "133-07", "methodologie", "Domicile : aménagement", "single", 5,

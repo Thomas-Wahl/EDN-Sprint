@@ -22,7 +22,7 @@ C(Carte("plr-echo", "206-01", "imagerie", "Confirmation de l’épanchement", "s
     ["Repérage", "Cloisons"],
     "Diagnostic",
     "La radiographie thoracique de face confirme un épanchement d’abondance moyenne (comblement du cul-de-sac à partir d’environ 200 mL, de profil 50 mL). L’échographie pleurale est plus sensible (dès quelques millilitres), réalisable au lit, montre des cloisons (épanchement organisé) et guide la ponction pour la sécuriser. Le scanner thoracique injecté vient ensuite pour l’enquête étiologique.",
-    BTS, saisie=unique("+Échographie pleurale", "Radiographie de face debout", "Scintigraphie pulmonaire", "Spirométrie")))
+    BTS, saisie=unique("+Échographie pleurale", "Radiographie de face debout", "Scanner pleural sans injection", "Spirométrie")))
 C(Carte("plr-gravite-clin", "206-02", "signes", "Gravité clinique d’une pleurésie", "multi", 1,
     "Signes cliniques de gravité d’un épanchement pleural ?",
     ["Détresse respiratoire, choc, sepsis, déviation trachéale"],
@@ -174,11 +174,11 @@ C(Carte("plr-w-para2", "206-05", "imagerie", "Pleurésie et infection respiratoi
     BTS, saisie=unique("+Échographie pleurale", "IRM thoracique", "TEP-scanner", "Radiographie de profil couché")))
 C(Carte("plr-w-purul", "206-06", "biologie", "Pleurésie purulente", "single", 6,
     "Liquide pleural trouble, pH 7,0 : conduite ?",
-    ["Drainage pleural"],
+    ["Drain thoracique"],
     ["Acidose", "Infection", "Évacuer"],
     "Pleurésie compliquée",
     "Pleurésie purulente : liquide purulent ou germes à l’examen direct ou en culture ; pleurésie compliquée si pH < 7,20 ou glucose bas. Traitement : antibiothérapie prolongée et drainage (± fibrinolytiques, chirurgie si échec).",
-    BTS, saisie=unique("+Drainage pleural", "Antibiotique oral sans geste", "Surveillance", "Corticoïdes oraux à forte dose")))
+    BTS, saisie=unique("+Drain thoracique", "Antibiotique oral sans geste", "Surveillance", "Corticoïdes oraux à forte dose")))
 C(Carte("plr-w-liq", "206-04", "biologie", "Anomalies du liquide pleural", "single", 6,
     "Liquide pleural laiteux, triglycérides > 1,1 g/L : nature ?",
     ["Chylothorax"],
@@ -271,7 +271,7 @@ C(Carte("plr-u-et2", "206-03", "imagerie", "Exsudat non expliqué", "single", 5,
     ["Latence", "Biopsie", "Thoracoscopie"],
     "Néoplasie",
     "Exsudat sans diagnostic après ponctions chez un sujet exposé à l’amiante : redouter un mésothéliome (latence 30 à 40 ans) ; biopsies pleurales sous thoracoscopie ; autres causes : métastase, tuberculose.",
-    BTS, saisie=unique("+Mésothéliome pleural", "Pleurésie lupique", "Pleurésie parapneumonique", "Transsudat d’insuffisance cardiaque")))
+    BTS, saisie=unique("+Mésothéliome pleural", "Épanchement pleural lupique", "Pleurésie parapneumonique", "Transsudat d’insuffisance cardiaque")))
 C(Carte("plr-u-rx1", "206-07", "imagerie", "Épanchement abondant", "single", 5,
     "Radiographie : opacité complète d’un hémithorax avec médiastin refoulé du côté opposé ?",
     ["Épanchement pleural abondant"],
@@ -844,7 +844,7 @@ C(Carte("v71-206-35", "206-03", "etiologies", "Un vieux chantier naval", "unique
     ["Latence de 30 à 40 ans", "Maladie professionnelle"],
     "Cancer",
     "La latence atteint 30 à 40 ans.",
-    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Mésothéliome pleural", "Lymphome", "Thymome", "Tumeur neuroendocrine")))
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Mésothéliome pleural", "Lymphome pleural", "Thymome", "Tumeur neuroendocrine")))
 C(Carte("v71-206-36", "206-03", "seuils", "Un liquide trop acide", "unique", 2,
     "Pneumonie et liquide clair : quel pH pleural décide de poser un drain ?",
     ["< 7,20"],

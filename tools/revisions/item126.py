@@ -113,11 +113,11 @@ C(Carte("derec-e-cv1", "126-07", "complications", "Dysfonction érectile : coron
     AFU, saisie=unique("+2 à 5 ans", "2 à 5 jours", "20 à 30 ans", "2 à 5 semaines")))
 C(Carte("derec-e-img1", "126-07", "imagerie", "Dysfonction érectile : imagerie", "single", 3,
     "Dysfonction érectile : imagerie de première intention ?",
-    ["Pas d’imagerie"],
+    ["Aucune"],
     ["Doppler", "Pénis", "Bilan"],
     "Imagerie",
     "Pas d’examen d’imagerie en première intention ; évaluation cardiovasculaire avant reprise de l’activité sexuelle chez le patient à risque.",
-    AFU, saisie=unique("+Pas d’imagerie", "Écho-Doppler pénien", "IRM pelvienne", "Artériographie")))
+    AFU, saisie=unique("+Aucune", "Écho-Doppler pénien", "IRM pelvienne", "Artériographie")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("derec-d-pri1", "126-05", "signes", "Priapisme", "single", 4,
@@ -357,7 +357,7 @@ C(Carte("v71-126-07", "126-04", "maladies", "Maladie de Lapeyronie", "unique", 5
     ["Homme de 50 à 60 ans", "Courbure acquise"],
     "Maladie",
     "Elle évolue en phase douloureuse, puis stable. On l’associe à la maladie de Dupuytren.",
-    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Maladie de Lapeyronie", "Phimosis", "Priapisme", "Balanite")))
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Maladie de Lapeyronie", "Maladie de Bowen", "Priapisme", "Balanite")))
 C(Carte("v71-126-08", "126-04", "mecanismes", "Enveloppe des corps caverneux", "unique", 6,
     "Craquement pendant un rapport, verge en aubergine : quelle enveloppe s’est rompue ?",
     ["L’albuginée"],
@@ -385,7 +385,7 @@ C(Carte("v71-126-11", "126-07", "maladies", "Avant le sildénafil", "unique", 1,
     ["Dérivés nitrés", "Test d’effort"],
     "Maladie",
     "L’association aux nitrés expose à une chute de tension grave.",
-    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Maladie coronaire", "Hypertrophie bénigne de prostate", "Insuffisance rénale légère", "Glaucome")))
+    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Maladie coronaire", "Hypertrophie bénigne de prostate", "Insuffisance rénale légère", "Maladie de Parkinson")))
 C(Carte("v71-126-12", "126-07", "medicaments", "L’injection intime", "unique", 2,
     "Quelle prostaglandine s’injecte dans le corps caverneux ?",
     ["Alprostadil"],

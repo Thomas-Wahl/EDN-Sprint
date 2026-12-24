@@ -53,7 +53,7 @@ C(Carte("tcea-w-diag", "68-04", "signes", "Diagnostic des troubles du comporteme
     "Trouble oppositionnel avec provocation : colère, opposition et défi envers l’adulte ≥ 6 mois. Trouble des conduites : violation des droits d’autrui (agressions, destructions, vols).",
     CNUP, saisie=unique("+Trouble oppositionnel avec provocation", "Trouble des conduites", "TDAH", "Trouble du spectre de l’autisme sans déficit intellectuel")))
 C(Carte("tcea-w-ado", "68-01", "signes", "Adolescence normale", "single", 6,
-    "Adolescent, conflits avec ses parents, bons résultats et amis : interprétation ?",
+    "Conflits avec ses parents à 15 ans, bons résultats et amis : interprétation ?",
     ["Adolescence normale"],
     ["Autonomisation", "Pairs", "Scolarité préservée"],
     "Pas de rupture",

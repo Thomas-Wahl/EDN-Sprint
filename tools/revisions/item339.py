@@ -267,11 +267,11 @@ C(Carte("sca-w-revasc-fibrino", "339-10", "medicaments", "Fibrinolyse", "single"
     ESC, saisie=unique("+Fibrinolyse préhospitalière", "Pontage aorto-coronarien", "Traitement médical sans reperfusion", "Attente de l’angioplastie même à 3 heures")))
 C(Carte("sca-w-revasc-pontage", "339-10", "prises-en-charge", "Revascularisation coronaire", "single", 6,
     "Coronaropathie tritronculaire chez un diabétique : revascularisation habituelle ?",
-    ["Pontage aorto-coronarien"],
+    ["Pontage chirurgical"],
     ["Chirurgie", "Greffons", "Heart team"],
     "Lésions diffuses",
     "En cas d’atteinte tritronculaire, surtout chez le diabétique, ou d’atteinte complexe du tronc commun, le pontage aorto-coronarien est en général préféré à l’angioplastie (décision en heart team).",
-    ESC, saisie=unique("+Pontage aorto-coronarien", "Fibrinolyse", "Angioplastie au ballon sans stent", "Traitement médical exclusif par trinitrine")))
+    ESC, saisie=unique("+Pontage chirurgical", "Fibrinolyse", "Angioplastie au ballon sans stent", "Traitement médical exclusif par trinitrine")))
 C(Carte("sca-w-douleur-atyp", "339-05", "signes", "Présentations atypiques du SCA", "single", 6,
     "Femme âgée diabétique, dyspnée et épigastralgies isolées : diagnostic à éliminer ?",
     ["SCA"],
@@ -334,7 +334,7 @@ C(Carte("sca-w-def-ai", "339-02", "maladies", "Angor instable", "single", 6,
     ["Ischémie", "Nécrose absente", "Repos"],
     "Pas de nécrose",
     "L’angor instable est un SCA non ST+ sans élévation de troponine : ischémie sans nécrose. Avec la troponine ultrasensible, il devient rare.",
-    ESC, saisie=unique("+Angor instable", "Infarctus non ST+", "Infarctus ST+", "Myocardite")))
+    ESC, saisie=unique("+Angor instable", "Infarctus non ST+", "Angor stable", "Myocardite")))
 C(Carte("sca-w-epid", "339-03", "sante-publique", "Épidémiologie du SCA", "single", 6,
     "Mortalité hospitalière d’un infarctus ST+ aujourd’hui en France ?",
     ["Environ 5 %"],
@@ -946,7 +946,7 @@ C(Carte("v70-339-23", "339-04", "mecanismes", "Angor", "unique", 6,
     ["Fin de nuit", "Sus-décalage transitoire"],
     "Repère",
     "Traitement : inhibiteur calcique et nitrés ; éviter les bêtabloquants.",
-    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Spasme coronaire", "Plaque rompue", "Embolie", "Dissection")))
+    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Spasme coronaire", "Plaque rompue", "Embolie", "Thrombose coronaire")))
 C(Carte("v70-339-24", "339-07", "imagerie", "Infarctus", "unique", 6,
     "Quelle anomalie ECG persiste après un infarctus transmural ?",
     ["Onde Q"],

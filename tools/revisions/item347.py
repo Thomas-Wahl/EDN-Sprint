@@ -210,11 +210,11 @@ C(Carte("rau-s-clin1", "347-04", "signes", "Globe vésical", "single", 5,
     AFU, saisie=unique("+Masse hypogastrique tendue mate", "Défense en FID", "Masse lombaire battante", "Abdomen souple dépressible")))
 C(Carte("rau-s-clin2", "347-04", "signes", "Examen étiologique", "single", 5,
     "RAU chez un homme jeune sans cause urologique : examen à faire ?",
-    ["Examen neurologique"],
+    ["Étude des réflexes et du périnée"],
     ["Périnée", "Réflexes", "Queue de cheval"],
     "Cause",
     "Après drainage : toucher rectal (prostate) et examen neurologique (sensibilité périnéale, tonus anal, réflexes) à la recherche d’une cause neurologique, notamment un syndrome de la queue de cheval chez le sujet jeune.",
-    AFU, saisie=unique("+Examen neurologique", "Échographie cardiaque", "Fibroscopie gastrique", "Fond d’œil")))
+    AFU, saisie=unique("+Étude des réflexes et du périnée", "Échographie cardiaque", "Fibroscopie gastrique", "Fond d’œil")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("rau-g-bil1", "347-07", "biologie", "RAU : PSA", "single", 5,
@@ -356,11 +356,11 @@ C(Carte("rau-w2-def1", "347-01", "maladies", "Rétention aiguë d’urine", "tru
     AFU, saisie=vrai_faux("V Globe vésical douloureux | Globe vésical habituellement indolore", "V Urgence fréquente | Urgence exceptionnelle", "V Rétention chronique souvent indolore | Rétention chronique typiquement très douloureuse")))
 C(Carte("rau-w2-trt1", "347-01", "prises-en-charge", "Geste urgent de la RAU", "unique", 1,
     "Rétention aiguë d’urine : geste urgent ?",
-    ["Drainage vésical"],
+    ["Sonde ou cathéter sus-pubien"],
     ["Vessie", "Globe"],
     "Urgence",
     "Rétention aiguë d’urine : drainage vésical en urgence par sondage urétral ou cathéter sus-pubien, avec vidange, puis recherche de la cause (hypertrophie prostatique, médicaments anticholinergiques, fécalome, prostatite).",
-    AFU, saisie=unique("+Drainage vésical", "Diurétique intraveineux", "Échographie rénale différée", "Attente de miction spontanée")))
+    AFU, saisie=unique("+Sonde ou cathéter sus-pubien", "Diurétique intraveineux", "Échographie rénale différée", "Attente de miction spontanée")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("rau-x2-aty1", "347-05", "signes", "Rétention aiguë d’urine atypique", "multiple", 2,
@@ -394,7 +394,7 @@ C(Carte("rau-b3-lev1", "347-07", "complications", "Syndrome de levée d’obstac
     ["Rein", "Diurèse"],
     "Diurèse",
     "Après drainage vésical d’une rétention chronique avec insuffisance rénale : syndrome de levée d’obstacle (polyurie massive), risque de déshydratation et de troubles ioniques ; surveiller diurèse, poids, ionogramme ; compensation des pertes ; hématurie a vacuo.",
-    CFU, saisie=unique("+Polyurie de levée d’obstacle", "Anurie définitive", "Hyperkaliémie retardée", "Rétention hydrosodée avec œdèmes")))
+    CFU, saisie=unique("+Polyurie de levée d’obstacle", "Anurie définitive", "Hyperkaliémie retardée", "Reprise d’une rétention à la levée")))
 C(Carte("rau-b3-anu1", "347-06", "etiologies", "Anurie obstructive", "unique", 2,
     "Anurie avec vessie vide et dilatation des cavités sur rein unique : cause ?",
     ["Obstacle urétéral"],
@@ -451,7 +451,7 @@ C(Carte("rau-f3-grav1", "347-09", "complications", "Rétention : levée d’obst
     ["Vessie", "Drainage"],
     "Complication",
     "Après drainage d’une rétention prolongée : syndrome de levée d’obstacle (polyurie importante, risque de déshydratation et dyskaliémie, compenser les pertes), hématurie a vacuo (vidange rapide), infection ; insuffisance rénale aiguë obstructive à contrôler.",
-    CFU, saisie=unique("+Syndrome de levée d’obstacle", "Oligurie prolongée isolée", "Hyperkaliémie aiguë isolée", "Incontinence par regorgement")))
+    CFU, saisie=unique("+Syndrome de levée d’obstacle", "Syndrome néphrotique", "Hyperkaliémie aiguë isolée", "Incontinence par regorgement")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("rau-g3-sond1", "347-06", "prises-en-charge", "RAU : drainage", "truefalse", 2,
@@ -787,7 +787,7 @@ C(Carte("v71-347-26", "347-10", "prises-en-charge", "Vider sans tout lâcher", "
     "Un syndrome de levée d’obstacle peut suivre.",
     ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Environ 500 mL", "Environ 50 mL", "Environ 2 L", "Environ 5 mL")))
 C(Carte("v71-347-27", "347-10", "complications", "Le robinet grand ouvert", "unique", 7,
-    "Globe levé chez un insuffisant rénal : quel syndrome surveiller dans les heures suivantes ?",
+    "Globe drainé chez un insuffisant rénal : que surveiller dans les heures suivantes ?",
     ["Le syndrome de levée d’obstacle"],
     ["Polyurie massive", "Compenser les pertes"],
     "Syndrome",

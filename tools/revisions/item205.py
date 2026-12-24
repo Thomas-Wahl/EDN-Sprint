@@ -172,7 +172,7 @@ C(Carte("hemo-w-hier", "205-08", "prises-en-charge", "Hiérarchisation", "single
     ["Radiologie interventionnelle", "Artériographie", "Systémique"],
     "Traitement endovasculaire",
     "Hémoptysie grave : prise en charge en réanimation, angioscanner thoracique pour localiser et identifier le mécanisme, embolisation des artères bronchiques (90 % des cas d’origine systémique) ; chirurgie en dernier recours.",
-    SPLF, saisie=unique("+Embolisation artérielle bronchique", "Lobectomie d’emblée", "Anticoagulation", "Fibroscopie répétée")))
+    SPLF, saisie=unique("+Embolisation artérielle bronchique", "Lobectomie d’emblée", "Anticoagulation", "Laser bronchique répété")))
 C(Carte("hemo-w-bilan", "205-05", "biologie", "Bilan initial", "single", 6,
     "Hémoptysie : bilan biologique initial ?",
     ["NFS, hémostase, groupe-rhésus"],
@@ -220,7 +220,7 @@ C(Carte("hemo-q-def1", "205-01", "signes", "Queue de l’hémoptysie", "single",
     ["Ancien", "Évolution", "Résidu"],
     "Sémiologie",
     "L’hémoptysie est un rejet par la bouche de sang provenant des voies aériennes sous-glottiques ou du parenchyme pulmonaire, au cours d’un effort de toux ; sang rouge vif, aéré ; elle est suivie classiquement d’une queue de l’hémoptysie (crachats noirâtres de sang plus ancien).",
-    CEP, saisie=unique("+Queue de l’hémoptysie", "Hématémèse", "Épistaxis postérieure", "Mélæna")))
+    CEP, saisie=unique("+Queue de l’hémoptysie", "Récidive d’hémoptysie", "Épistaxis postérieure", "Mélæna")))
 C(Carte("hemo-q-def2", "205-01", "signes", "Hémoptysie vs hématémèse", "single", 4,
     "Sang rouge, aéré, émis lors d’un effort de toux : argument pour ?",
     ["Origine sous-glottique"],
@@ -271,11 +271,11 @@ C(Carte("hemo-n-img1", "205-06", "imagerie", "Hémoptysie au scanner", "match", 
     CEP, saisie=appariement(("Image en grelot", "Aspergillome"), ("Caverne apicale", "Tuberculose"), ("Bronches dilatées", "DDB"), ("Vaisseau nourricier", "Malformation artérioveineuse"))))
 C(Carte("hemo-n-img2", "205-06", "imagerie", "Inondation alvéolaire", "single", 5,
     "Hémoptysie : origine des condensations alvéolaires au scanner ?",
-    ["Sang inhalé"],
+    ["Hématies inhalées"],
     ["Inondation", "Localisation"],
     "Mécanisme",
     "Les condensations ou le verre dépoli traduisent l’inondation hémorragique et aident à localiser le lobe du saignement.",
-    CEP, saisie=unique("+Sang inhalé", "Pneumonie bactérienne associée", "Œdème pulmonaire cardiogénique", "Atélectasie par bouchon muqueux")))
+    CEP, saisie=unique("+Hématies inhalées", "Pneumonie bactérienne associée", "Œdème pulmonaire cardiogénique", "Atélectasie par bouchon muqueux")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("hemo-m-pec1", "205-08", "prises-en-charge", "Hémoptysie de grande abondance", "order", 5,

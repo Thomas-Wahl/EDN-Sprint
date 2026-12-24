@@ -160,11 +160,11 @@ C(Carte("hypot-w-levo-prise", "243-10", "medicaments", "Lévothyroxine", "single
     CEEDMM, saisie=unique("+Le matin à jeun", "Le soir au coucher", "Pendant le repas", "Avec le calcium et le fer du midi")))
 C(Carte("hypot-w-age-angor", "243-11", "complications", "Hypothyroïdie du coronarien", "single", 6,
     "Coronarien hypothyroïdien : risque d’une dose initiale trop forte de lévothyroxine ?",
-    ["Décompensation angineuse"],
+    ["Infarctus du myocarde"],
     ["Myocarde", "Tachycardie", "Consommation en oxygène"],
     "Ischémie",
     "Chez le coronarien ou le sujet âgé, débuter par 12,5 à 25 µg/j avec augmentation lente : une dose initiale forte peut déclencher un angor, un infarctus ou un trouble du rythme.",
-    CEEDMM, saisie=unique("+Décompensation angineuse", "Hypoglycémie", "Hyperkaliémie", "Insuffisance surrénale lente")))
+    CEEDMM, saisie=unique("+Infarctus du myocarde", "Hypoglycémie", "Hyperkaliémie", "Insuffisance surrénale lente")))
 C(Carte("hypot-w-clin-myx", "243-04", "signes", "Signes d’hypothyroïdie", "single", 6,
     "Visage bouffi, paupières infiltrées, peau cireuse, voix rauque : signe de ?",
     ["Myxœdème"],
@@ -470,11 +470,11 @@ C(Carte("hypot-s3-wc1", "243-05", "mecanismes", "Surcharge iodée : hypothyroïd
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("hypot-t3-cen1", "243-09", "mecanismes", "Hypothyroïdie centrale", "unique", 2,
     "Hypothyroïdie centrale : mécanisme ?",
-    ["Atteinte hypothalamo-hypophysaire"],
+    ["Atteinte de l’hypophyse"],
     ["Thyroïde", "Hypophyse"],
     "Mécanisme",
     "Étiologies des hypothyroïdies : causes primaires (thyroïdite d’Hashimoto, première cause en France ; carence iodée, première cause mondiale ; iatrogènes : amiodarone, iode, lithium, chirurgie, iode radioactif ; troubles de l’hormonosynthèse congénitaux) ; hypothyroïdie centrale par atteinte hypothalamo-hypophysaire (TSH normale ou basse, T4L basse).",
-    SFE, saisie=unique("+Atteinte hypothalamo-hypophysaire", "Thyroïdite auto-immune d’Hashimoto évoluée", "Carence iodée sévère prolongée", "Surcharge iodée")))
+    SFE, saisie=unique("+Atteinte de l’hypophyse", "Thyroïdite auto-immune d’Hashimoto évoluée", "Carence iodée sévère prolongée", "Surcharge iodée")))
 
 # --- surapprentissage 2026-12 (S1) ---
 C(Carte("hypot-ov1-levo", "243-10", "medicaments", "Hypothyroïdie : substitution", "unique", 3,
@@ -695,7 +695,7 @@ C(Carte("v71-243-04", "243-10", "prises-en-charge", "Suivi au long cours", "uniq
     "On anticipe le dosage si le poids change, en cas de grossesse ou de nouveau médicament.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Annuel", "Mensuel", "Trimestriel", "Quinquennal")))
 C(Carte("v71-243-05", "243-10", "medicaments", "Demi-vie", "unique", 6,
-    "Une seule prise de lévothyroxine par jour suffit : quelle demi-vie l’explique ?",
+    "Une seule prise quotidienne de lévothyroxine suffit : quelle demi-vie l’explique ?",
     ["Environ 7 jours"],
     ["T4", "Liaison aux protéines"],
     "Durée",

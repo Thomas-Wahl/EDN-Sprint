@@ -103,7 +103,7 @@ C(Carte("sdc-w-ind1", "015-02", "methodologie", "Indications des soins sans cons
     ["Troubles mentaux", "Surveillance", "Tiers"],
     "Critères légaux",
     "SDT (art. L3212-1 CSP) : troubles mentaux rendant impossible le consentement, et état imposant des soins immédiats assortis d’une surveillance médicale constante ou régulière. SDRE (représentant de l’État) : troubles compromettant la sûreté des personnes ou portant atteinte de façon grave à l’ordre public.",
-    CSP, saisie=unique("+Consentement impossible, soins immédiats", "Diagnostic de schizophrénie", "Demande de l’employeur", "Refus d’un patient lucide")))
+    CSP, saisie=unique("+Consentement impossible, soins immédiats", "Diagnostic de schizophrénie", "Demande de l’employeur", "Refus de soins d’un patient lucide")))
 C(Carte("sdc-w-ind2", "015-02", "methodologie", "Indications des soins sans consentement", "single", 6,
     "Danger imminent pour la sûreté des personnes : autorité de l’arrêté provisoire ?",
     ["Le maire"],
@@ -124,7 +124,7 @@ C(Carte("sdc-w-opp2", "015-05", "methodologie", "Ordonnance de placement proviso
     ["Psychiatre", "Établissement", "Certificat"],
     "Pièce médicale",
     "Placement d’un mineur en établissement psychiatrique (art. 375-9 Code civil) : décision du juge des enfants (ou du procureur en urgence) après avis médical circonstancié d’un médecin extérieur à l’établissement ; durée limitée (15 jours, renouvelable 1 mois).",
-    CCIV, saisie=unique("+Avis médical circonstancié", "Accord écrit des deux parents", "Accord de l’enfant", "Avis de l’enseignant référent")))
+    CCIV, saisie=unique("+Avis médical circonstancié", "Accord écrit des deux parents", "Accord de l’enfant", "Avis médical du généraliste par téléphone")))
 C(Carte("sdc-w-opp3", "015-06", "methodologie", "Modalités de l’OPP", "single", 6,
     "OPP en établissement psychiatrique : durée initiale maximale ?",
     ["15 jours"],
@@ -349,7 +349,7 @@ C(Carte("v70-015-02", "015-02", "sante-publique", "Soins sans consentement", "un
     "Famille ou relation antérieure ; jamais un soignant de l’établissement.",
     ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Proche agissant dans son intérêt", "Tout soignant du service", "Directeur de l’établissement", "Fonctionnaire de mairie")))
 C(Carte("v70-015-03", "015-02", "sante-publique", "Soins sans consentement", "unique", 5,
-    "Programme de soins : quelle modalité permet-il ?",
+    "Programme sous contrainte en psychiatrie : quelle modalité permet-il ?",
     ["Soins obligés hors temps plein"],
     ["Ambulatoire", "Réintégration possible"],
     "Santé publique",
@@ -434,7 +434,7 @@ C(Carte("v70-015-13", "015-01", "sante-publique", "Soins sans consentement", "un
     ["Certificat de 24 heures aussi", "Cause organique"],
     "Santé publique",
     "Certificat suivant à 72 heures.",
-    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Un examen somatique complet", "Un scanner obligatoire", "Une expertise judiciaire", "Un procès")))
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Un examen somatique complet", "Un scanner obligatoire", "Un examen judiciaire", "Un procès")))
 C(Carte("v70-015-14", "015-01", "sante-publique", "Soins sans consentement", "unique", 7,
     "Péril imminent : quelle particularité de l’admission ?",
     ["Aucun tiers disponible"],
@@ -576,7 +576,7 @@ C(Carte("v71-015-18", "015-02", "sante-publique", "Suivi de près, mais chez soi
     ["Consultations, hôpital de jour", "Réhospitalisation si non-respect"],
     "Modalité",
     "Aucune contrainte physique n’est possible à domicile.",
-    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Soins obligés hors temps plein", "Injection de force à domicile", "Isolement en appartement", "Sédation par la famille")))
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Soins obligés hors temps plein", "Injection de force à domicile", "Isolement en appartement", "Soins forcés à domicile")))
 C(Carte("v71-015-19", "015-02", "sante-publique", "Aucun tiers trouvé", "unique", 2,
     "Péril imminent sans tiers : qui l’hôpital informe-t-il dans la journée ?",
     ["La famille"],

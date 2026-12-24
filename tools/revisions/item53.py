@@ -185,11 +185,11 @@ C(Carte("rcsp-z-vit", "053-04", "signes", "Vitesse de croissance", "single", 4,
     PED, saisie=unique("+Cassure de la vitesse de croissance", "Taille parentale basse avec courbe régulière", "Âge osseux discrètement retardé isolé", "Poids de naissance dans la moyenne")))
 C(Carte("rcsp-z-cible", "053-04", "signes", "Taille cible", "single", 4,
     "Enfant à −2 DS sur un couloir régulier, parents petits : hypothèse ?",
-    ["Petite taille familiale"],
+    ["Taille conforme à la cible génétique"],
     ["Hérédité", "Couloir", "Parents"],
     "Concordance parentale",
     "La taille cible parentale (moyenne des tailles des parents ± 6,5 cm selon le sexe) se compare au couloir de l’enfant ; un couloir bas régulier, concordant avec la taille cible, évoque une petite taille familiale.",
-    PED, saisie=unique("+Petite taille familiale", "Déficit en hormone de croissance", "Hypothyroïdie acquise", "Maladie cœliaque fruste")))
+    PED, saisie=unique("+Taille conforme à la cible génétique", "Déficit en hormone de croissance", "Hypothyroïdie acquise", "Maladie cœliaque fruste")))
 C(Carte("rcsp-z-bilan", "053-04", "biologie", "Bilan du retard statural", "multi", 5,
     "Retard statural prédominant : bilan de première intention ?",
     ["Âge osseux", "TSH et T4 libre", "IGF-1", "Anticorps antitransglutaminase"],

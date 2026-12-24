@@ -59,7 +59,7 @@ C(Carte("ssan-departement", "16-07", "sante-publique", "Missions des conseils d�
     "Les conseils départementaux assurent : la protection maternelle et infantile (PMI : consultations prénatales et infantiles, vaccinations, bilans de santé en école maternelle, agrément des assistantes maternelles), la planification et l’éducation familiale (centres de santé sexuelle), l’aide sociale à l’enfance (ASE), l’allocation personnalisée d’autonomie (APA) et la prestation de compensation du handicap, certaines actions de dépistage et de vaccination par convention avec l’État.",
     CSP, saisie=multiple("+Protection maternelle et infantile", "+Aide sociale à l’enfance", "+Allocation personnalisée d’autonomie", "+Centres de santé sexuelle", "Autorisation des hôpitaux", "Fixation du prix des médicaments")))
 C(Carte("ssan-communes", "16-08", "sante-publique", "Missions des communes", "single", 3,
-    "Service communal chargé notamment de l’hygiène et de l’eau potable ?",
+    "Salubrité et eau potable en ville : quel service est chargé des contrôles ?",
     ["Service communal d’hygiène et de santé"],
     ["Municipalité", "Salubrité"],
     "SCHS",
@@ -134,7 +134,7 @@ C(Carte("ssan-complementaire", "16-18", "sante-publique", "Complémentaire sant�
     ["Ex-CMU-C", "Ressources"],
     "CSS",
     "Assurance maladie complémentaire (mutuelles, institutions de prévoyance, assurances) : prend en charge tout ou partie du ticket modérateur et des dépassements. Rendue plus accessible pour réduire les inégalités : complémentaire santé solidaire (CSS, 2019, fusion de la CMU complémentaire et de l’aide à la complémentaire santé), gratuite ou avec une participation de moins de 1 € par jour selon les ressources, sans dépassement d’honoraires ni avance de frais ; généralisation de la complémentaire d’entreprise (2016) ; réforme 100 % santé (optique, dentaire, audiologie sans reste à charge).",
-    AMELI, saisie=unique("+Complémentaire santé solidaire", "Protection universelle maladie", "Aide médicale de l’État", "Affection de longue durée")))
+    AMELI, saisie=unique("+Complémentaire santé solidaire", "Protection universelle maladie", "Aide médicale de l’État", "Allocation complémentaire de ressources")))
 C(Carte("ssan-incitations", "16-19", "sante-publique", "Mesures incitatives contre les déserts médicaux", "multi", 2,
     "Mesures incitatives à l’installation en zone sous-dense ?",
     ["Contrat d’engagement de service public"],

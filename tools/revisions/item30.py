@@ -193,11 +193,11 @@ C(Carte("prem-s-def1", "030-04", "seuils", "Prématurité tardive", "single", 5,
     CNGOF, saisie=unique("+Prématurité tardive", "Prématurité modérée", "Grande prématurité", "Très grande")))
 C(Carte("prem-s-fdr1", "030-04", "etiologies", "Facteurs de risque", "single", 5,
     "Principal facteur de risque d’accouchement prématuré spontané ?",
-    ["Antécédent d’accouchement prématuré"],
+    ["Même événement lors d’une grossesse passée"],
     ["Histoire obstétricale", "Récidive", "Col"],
     "Facteurs",
     "Facteurs de risque de prématurité spontanée : antécédent d’accouchement prématuré, col court, grossesse multiple, infection (vaginose, infection urinaire), malformation utérine, tabac, précarité, âges extrêmes.",
-    CNGOF, saisie=unique("+Antécédent d’accouchement prématuré", "Groupe sanguin O", "Parité élevée", "Taille maternelle > 1,70 m")))
+    CNGOF, saisie=unique("+Même événement lors d’une grossesse passée", "Groupe sanguin O", "Parité élevée", "Taille maternelle > 1,70 m")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("prem-g-rci1", "030-03", "methodologie", "RCIU : prévention", "single", 5,

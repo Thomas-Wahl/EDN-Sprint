@@ -169,7 +169,7 @@ C(Carte("dlre-b-def2", "137-01", "complications", "Mémoire de la douleur", "sin
     ["Mémoire", "Sensibilisation"],
     "Conséquence",
     "Une douleur non traitée laisse une mémoire : sensibilisation, anxiété anticipatoire et majoration des douleurs lors des soins ultérieurs.",
-    PED, saisie=unique("+Douleurs ultérieures majorées", "Tolérance accrue aux soins suivants", "Oubli complet en quelques jours", "Hypoalgésie définitive")))
+    PED, saisie=unique("+Douleurs ultérieures majorées", "Meilleure tolérance aux soins ultérieurs", "Oubli complet en quelques jours", "Douleur rapidement oubliée")))
 
 # --- couverture 2026-12 (vague 25) ---
 C(Carte("dlre-q2-ech1", "137-03", "scores", "Échelles de douleur de l’enfant", "match", 2,

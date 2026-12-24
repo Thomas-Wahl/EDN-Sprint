@@ -132,11 +132,11 @@ C(Carte("tos-w-meta", "307-06", "etiologies", "Métastases osseuses", "single", 
     COFER, saisie=unique("+Sein", "Ovaire", "Côlon", "Col de l’utérus")))
 C(Carte("tos-w-fam1", "307-01", "maladies", "Familles de tumeurs osseuses", "single", 6,
     "Tumeur osseuse maligne la plus fréquente chez l’adulte ?",
-    ["Métastase osseuse"],
+    ["Métastase d’un carcinome"],
     ["Secondaire", "Carcinome", "Fréquence"],
     "Épidémiologie",
     "Chez l’adulte, les tumeurs osseuses malignes sont surtout secondaires (métastases) et hémopathies (myélome) ; les tumeurs primitives (ostéosarcome, chondrosarcome, Ewing) sont rares. Tumeurs bénignes : ostéochondrome, enchondrome, ostéome ostéoïde, kyste osseux.",
-    COFER, saisie=unique("+Métastase osseuse", "Ostéosarcome", "Chondrosarcome", "Sarcome d’Ewing")))
+    COFER, saisie=unique("+Métastase d’un carcinome", "Ostéosarcome", "Chondrosarcome", "Sarcome d’Ewing")))
 C(Carte("tos-w-fam2", "307-01", "maladies", "Familles de tumeurs osseuses", "single", 6,
     "Tumeur osseuse bénigne avec douleur nocturne calmée par l’aspirine ?",
     ["Ostéome ostéoïde"],
@@ -157,7 +157,7 @@ C(Carte("tos-w-enq", "307-07", "methodologie", "Métastase osseuse inaugurale", 
     ["Histologie", "Immunohistochimie", "Primitif"],
     "Preuve",
     "Métastase osseuse révélatrice : examen clinique (seins, thyroïde, prostate, peau), PSA chez l’homme, électrophorèse des protéines, scanner thoraco-abdomino-pelvien, ± TEP-scanner, puis biopsie osseuse avec immunohistochimie si le primitif reste inconnu ou pour confirmer.",
-    COFER, saisie=unique("+Biopsie osseuse", "Dosage des marqueurs tumoraux sans biopsie", "Scintigraphie", "Radiographie de chaque os")))
+    COFER, saisie=unique("+Biopsie osseuse", "Dosage des marqueurs tumoraux sans biopsie", "TEP-scanner", "Scintigraphie osseuse")))
 C(Carte("tos-w-bio", "307-03", "biologie", "Bilan biologique", "single", 6,
     "Lésion osseuse lytique chez un adulte : dosage biologique à demander ?",
     ["Électrophorèse des protéines"],
@@ -199,13 +199,13 @@ C(Carte("tos-y-or3", "307-05", "prises-en-charge", "Biopsie mal faite", "single"
     ESMO, saisie=unique("+Compromettre la chirurgie conservatrice", "Retarder la cicatrisation cutanée de 48 heures", "Provoquer une fracture pathologique immédiate", "Fausser le dosage des phosphatases")))
 
 # --- couverture 2026-12 (vague 5) ---
-C(Carte("tos-s-rx1", "307-02", "imagerie", "Lésion bénigne", "single", 5,
+C(Carte("tos-s-rx1", "307-02", "imagerie", "Nature bénigne", "single", 5,
     "Radiographie : lésion osseuse bien limitée avec liseré de condensation : orientation ?",
-    ["Lésion bénigne"],
+    ["Nature bénigne"],
     ["Contours", "Lente", "Sclérose"],
     "Radiologie",
     "Lésion bien limitée avec liseré de condensation : évolution lente, plutôt bénigne ; signes d’agressivité : limites floues, rupture corticale, réaction périostée (feu d’herbe, triangle de Codman), envahissement des parties molles ; circonstances : douleur osseuse d’horaire inflammatoire, tuméfaction, fracture pathologique.",
-    COFER, saisie=unique("+Lésion bénigne", "Ostéosarcome", "Métastase lytique", "Sarcome d’Ewing")))
+    COFER, saisie=unique("+Nature bénigne", "Ostéosarcome", "Métastase lytique", "Sarcome d’Ewing")))
 C(Carte("tos-s-rx2", "307-02", "signes", "Douleur tumorale", "single", 5,
     "Tumeur osseuse maligne : horaire typique de la douleur ?",
     ["Inflammatoire, nocturne"],
@@ -251,7 +251,7 @@ C(Carte("tos-g-meta1", "307-06", "signes", "Métastases osseuses : révélation"
     ["Symptôme", "Inaugural"],
     "Découverte",
     "Métastases osseuses (sein, prostate, poumon, rein, thyroïde) : révélées par douleur (le plus souvent, inflammatoire), fracture pathologique, compression médullaire, hypercalcémie, ou découverte au bilan d’extension.",
-    INCA, saisie=unique("+Douleur osseuse", "Fièvre isolée", "Hypocalcémie", "Masse palpable")))
+    INCA, saisie=unique("+Douleur osseuse", "Fièvre isolée", "Hypocalcémie", "Tuméfaction osseuse palpable")))
 C(Carte("tos-g-bio1", "307-03", "biologie", "Tumeur osseuse : PSA", "single", 5,
     "Lésion osseuse condensante chez un homme : dosage biologique orientant ?",
     ["PSA"],
@@ -569,7 +569,7 @@ C(Carte("v70-307-12", "307-01", "etiologies", "Tumeurs osseuses", "unique", 7,
     ["Ou radiothérapie ancienne", "Phosphatases alcalines élevées"],
     "Étiologie",
     "Risque inférieur à 1 %.",
-    ("Collège français des enseignants en rhumatologie (COFER) · Item 307, tumeurs osseuses", "https://www.rhumatologie.asso.fr"), saisie=unique("+Maladie de Paget", "Ostéoporose", "Chondrocalcinose", "Ostéomalacie")))
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 307, tumeurs osseuses", "https://www.rhumatologie.asso.fr"), saisie=unique("+Maladie de Paget", "Ostéoporose", "Chondrocalcinose", "Maladie de Lobstein")))
 
 # --- questions nouvelles v70, lot 8 ---
 C(Carte("v70-307-13", "307-05", "sante-publique", "Tumeurs osseuses", "unique", 7,

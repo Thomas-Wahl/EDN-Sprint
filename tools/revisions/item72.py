@@ -249,12 +249,12 @@ C(Carte("tsom-x2-jeu1", "072-08", "signes", "Troubles somatoformes de l’enfant
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("tsom-a3-som1", "072-06", "maladies", "Trouble à symptomatologie somatique", "unique", 2,
-    "Symptôme somatique pénible avec pensées et temps consacrés excessifs : trouble ?",
+    "Douleurs pénibles avec pensées et temps consacrés excessifs : trouble ?",
     ["Symptomatologie somatique"],
     ["Plainte", "Inquiétude"],
     "Diagnostic",
     "Trouble à symptomatologie somatique : symptômes pénibles avec pensées, sentiments ou comportements excessifs (temps et énergie consacrés), longue durée. Conversion : déficit avec signes positifs d’incohérence. Factice : production délibérée, histoire floue.",
-    DSM, saisie=unique("+Symptomatologie somatique", "Trouble de conversion", "Trouble factice imposé à soi", "Simulation pour un bénéfice")))
+    DSM, saisie=unique("+Symptomatologie somatique", "Trouble somatique fonctionnel moteur", "Trouble factice imposé à soi", "Simulation pour un bénéfice")))
 
 # --- couverture 2026-12 (vague 37) ---
 
@@ -390,11 +390,11 @@ C(Carte("v70-072-08", "072-01", "maladies", "Trouble somatique", "unique", 7,
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-072-09", "072-09", "signes", "Troubles somatiques", "unique", 7,
     "Peur d’une maladie grave, presque sans symptôme : quel diagnostic DSM-5 ?",
-    ["Crainte excessive d’avoir une maladie"],
+    ["Crainte excessive concernant sa santé"],
     ["Vérifications répétées", "Six mois"],
     "Sémiologie",
     "Ancienne hypocondrie.",
-    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Crainte excessive d’avoir une maladie", "Trouble factice", "Conversion", "Trouble délirant")))
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Crainte excessive concernant sa santé", "Trouble factice", "Conversion", "Trouble délirant")))
 C(Carte("v70-072-10", "072-10", "prises-en-charge", "Troubles somatiques", "unique", 7,
     "Trouble somatique : quel rythme de consultation proposer ?",
     ["Rendez-vous fixes et rapprochés"],

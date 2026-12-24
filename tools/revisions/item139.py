@@ -44,7 +44,7 @@ C(Carte("pall-recours", "139-05", "prises-en-charge", "Faire appel aux équipes 
     ["PALLIA 10", "Au moins 3"],
     "Seuil atteint",
     "L’outil PALLIA 10 (SFAP) aide à décider du recours à une équipe spécialisée : au-delà de 3 réponses positives (maladie grave évolutive, symptômes non soulagés, souffrance psychique, questionnement éthique, difficultés de l’entourage, demande d’euthanasie ou de sédation…), il est recommandé de faire appel à une équipe mobile de soins palliatifs, à un réseau ou à une USP. L’équipe référente reste responsable du patient.",
-    SFAP, saisie=unique("+Appeler l’équipe de soins palliatifs", "Transférer en réanimation", "Attendre l’aggravation", "Arrêter les traitements en cours")))
+    SFAP, saisie=unique("+Contacter l’équipe mobile spécialisée", "Transférer en réanimation", "Attendre l’aggravation", "Arrêter les traitements en cours")))
 C(Carte("pall-soins", "139-06", "prises-en-charge", "Démarche de soins", "order", 2,
     "Classe les étapes de la démarche de soins en phase palliative.",
     ["Évaluer les besoins, définir le projet avec le patient, soins de confort, réévaluer"],
@@ -130,18 +130,18 @@ C(Carte("pall-v-agonie", "139-10", "signes", "Phase agonique", "truefalse", 6,
                            "F L’hydratation artificielle réduit les râles | L’hydratation artificielle peut majorer les râles")))
 C(Carte("pall-w-emsp", "139-05", "prises-en-charge", "Équipes ressources", "single", 6,
     "Situation palliative complexe en service de médecine : équipe à solliciter ?",
-    ["Équipe mobile de soins palliatifs"],
+    ["EMSP"],
     ["Conseil", "Transversal", "Hôpital"],
     "Appui aux soignants",
     "L’équipe mobile de soins palliatifs conseille et soutient les soignants dans les services ; les unités de soins palliatifs accueillent les situations les plus complexes ; réseaux et HAD au domicile.",
-    SFAP, saisie=unique("+Équipe mobile de soins palliatifs", "SAMU", "Médecin du travail", "CPP")))
+    SFAP, saisie=unique("+EMSP", "Équipe de réanimation", "Médecin du travail", "CPP")))
 C(Carte("pall-w-dyspnee", "139-09", "medicaments", "Symptômes palliatifs", "single", 6,
     "Dyspnée réfractaire en phase palliative : médicament de première intention ?",
     ["Morphine à faible dose"],
     ["Opioïde", "Sensation", "Titration"],
     "Soulagement",
     "En phase palliative, la dyspnée réfractaire est soulagée par la morphine à faible dose, associée à l’oxygène si hypoxémie, aux benzodiazépines si anxiété, et aux mesures non médicamenteuses (ventilateur, position).",
-    CEMP, saisie=unique("+Morphine à faible dose", "Antibiotique", "Diurétique", "Bronchodilatateur")))
+    CEMP, saisie=unique("+Morphine à faible dose", "Midazolam à forte dose", "Diurétique", "Bronchodilatateur")))
 C(Carte("pall-w-ident", "139-03", "methodologie", "Identifier une situation palliative", "single", 6,
     "Outil simple de repérage d’un patient relevant des soins palliatifs ?",
     ["Question surprise"],
@@ -158,11 +158,11 @@ C(Carte("pall-w-douleur-eval", "139-04", "methodologie", "Évaluation des sympt�
     CEMP, saisie=unique("+Échelle d’hétéroévaluation", "EVA", "Échelle numérique", "Impossible")))
 C(Carte("pall-w-agonie", "139-10", "signes", "Phase agonique", "single", 6,
     "Signe respiratoire caractéristique de la phase agonique ?",
-    ["Râles agoniques"],
+    ["Râles"],
     ["Encombrement", "Bruit", "Fin de vie"],
     "Encombrement terminal",
     "Phase agonique : troubles de conscience, marbrures, extrémités froides, respiration irrégulière (pauses, gasps), râles agoniques ; traitement anticholinergique (scopolamine), soins de bouche, accompagnement.",
-    CEMP, saisie=unique("+Râles agoniques", "Stridor", "Wheezing", "Toux purulente")))
+    CEMP, saisie=unique("+Râles", "Stridor", "Wheezing", "Toux purulente")))
 C(Carte("pall-w-principes", "139-01", "methodologie", "Principes des soins palliatifs", "single", 6,
     "Soins palliatifs : objectif principal ?",
     ["Qualité de vie"],
@@ -217,7 +217,7 @@ C(Carte("pall-q-id1", "139-03", "scores", "PALLIA 10", "single", 5,
     ["Repérage", "SFAP", "Questionnaire"],
     "Outil",
     "La question surprise (« Seriez-vous surpris que ce patient décède dans les 12 prochains mois ? ») et l’outil PALLIA 10 aident à repérer les patients relevant d’une démarche palliative ; une situation palliative ne se limite ni à la phase terminale ni au cancer.",
-    SFAP, saisie=unique("+PALLIA 10", "MMSE", "Glasgow", "IADL")))
+    SFAP, saisie=unique("+PALLIA 10", "Échelle PPS de performance palliative", "Glasgow", "IADL")))
 C(Carte("pall-q-id2", "139-03", "methodologie", "Palliatif non cancéreux", "truefalse", 4,
     "Soins palliatifs : vrai ou faux ?",
     ["Démarche précoce et large"],
@@ -439,7 +439,7 @@ C(Carte("v70-139-04", "139-04", "medicaments", "Soins palliatifs", "unique", 7,
     "Autres options : chlorpromazine, métoclopramide.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Baclofène", "Lopéramide", "Furosémide", "Oméprazole seul")))
 C(Carte("v70-139-05", "139-07", "prises-en-charge", "Fin de vie", "unique", 4,
-    "Soif en fin de vie, langue sèche : quel soin soulage le mieux ?",
+    "Soif en fin de vie, langue sèche : comment soulager le mieux ?",
     ["Soins de bouche"],
     ["Toutes les 2 à 4 heures", "Confort"],
     "Prise en charge",
@@ -723,7 +723,7 @@ C(Carte("v71-139-26", "139-07", "prises-en-charge", "Du carton à humecter", "un
     ["Toutes les deux heures", "Famille associée"],
     "Soin",
     "L’hydratation artificielle peut aggraver l’encombrement.",
-    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+Soins de bouche", "Sonde gastrique", "Eau de force à la cuillère", "Transfusion")))
+    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+Soins de bouche", "Sonde gastrique", "Eau de force à la cuillère", "Soins d’escarre")))
 C(Carte("v71-139-27", "139-10", "prises-en-charge", "Alléger la feuille", "unique", 5,
     "Phase agonique : que supprimer pour le confort ?",
     ["Examens biologiques et traitements inutiles"],

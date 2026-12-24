@@ -328,7 +328,7 @@ C(Carte("alz-w-protection", "108-11", "sante-publique", "Mesures de protection j
     ["Tutelle", "Curatelle", "Juge"],
     "Biens et personne",
     "À un stade avancé, une mesure de protection juridique (habilitation familiale, curatelle, tutelle) est demandée au juge des contentieux de la protection, sur certificat d’un médecin inscrit. Anticiper par le mandat de protection future et la personne de confiance.",
-    ALZ, saisie=unique("+Mesure de protection juridique", "Hospitalisation à la demande d’un tiers", "Signalement au procureur pour maltraitance", "Arrêt de travail de longue durée")))
+    ALZ, saisie=unique("+Mesure de protection juridique", "Hospitalisation à la demande d’un tiers", "Signalement au procureur pour maltraitance", "Mesure de sûreté psychiatrique")))
 C(Carte("conf-w-neuro-hsd", "108-03", "etiologies", "Causes neurologiques de confusion", "single", 5,
     "Sujet âgé sous AVK, chutes répétées, confusion progressive : cause à évoquer ?",
     ["Hématome sous-dural chronique"],
@@ -836,7 +836,7 @@ C(Carte("alz-ov3-aid1", "108-11", "prises-en-charge", "Répit de l’aidant", "u
     ["Aidant épuisé", "Structure médico-sociale"],
     "Aide aux aidants",
     "Épuisement de l’aidant : à dépister systématiquement ; solutions de répit : accueil de jour (une à plusieurs journées par semaine), hébergement temporaire, plateformes d’accompagnement et de répit, associations, aides à domicile financées par l’APA.",
-    HAS_ALZ, saisie=unique("+Accueil de jour", "Entrée définitive en EHPAD", "Hospitalisation en court séjour", "Unité de soins palliatifs")))
+    HAS_ALZ, saisie=unique("+Accueil de jour", "Entrée définitive en EHPAD", "Hospitalisation de jour en gériatrie", "Unité de soins palliatifs")))
 C(Carte("alz-ov3-lewy1", "108-10", "medicaments", "Corps de Lewy et neuroleptiques", "unique", 7,
     "Fluctuations, hallucinations visuelles, syndrome parkinsonien : classe à éviter ?",
     ["Neuroleptiques"],
@@ -908,7 +908,7 @@ C(Carte("v69-108-06", "108-09", "signes", "Épreuve de reconnaissance", "unique"
     ["Mots jamais appris acceptés", "Encodage défaillant"],
     "Stockage atteint",
     "Le patient n’a pas stocké la liste : même en choix, il désigne des mots nouveaux. Dans la dépression, la reconnaissance est conservée.",
-    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Fausses reconnaissances", "Score parfait", "Refus systématique", "Lecture impossible")))
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Fausses reconnaissances", "Reconnaissance parfaite", "Refus systématique", "Lecture impossible")))
 C(Carte("v69-108-07", "108-15", "imagerie", "Collection isodense", "unique", 6,
     "Scanner : collection isodense, sillons effacés d’un côté. Quel diagnostic ?",
     ["Hématome sous-dural subaigu"],
@@ -2114,7 +2114,7 @@ C(Carte("v71-108-79", "108-08", "maladies", "Hier s’efface, l’enfance reste"
     ["Début insidieux", "Atrophie des hippocampes"],
     "Diagnostic",
     "Le début est insidieux et progressif.",
-    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Maladie d’Alzheimer", "Ictus amnésique", "Syndrome de Korsakoff", "Dépression")))
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Maladie d’Alzheimer", "Ictus amnésique", "Syndrome de Korsakoff", "Maladie de Parkinson")))
 C(Carte("v71-108-80", "108-08", "signes", "Tout va bien, docteur", "unique", 1,
     "Malade qui nie ses oublis, famille inquiète : quel symptôme désigne cette méconnaissance ?",
     ["Anosognosie"],

@@ -223,7 +223,7 @@ C(Carte("obes-w-alim", "253-10", "methodologie", "Habitudes alimentaires", "sing
     ["Plusieurs jours", "Rythme", "Prises"],
     "Outil",
     "Évaluation des habitudes alimentaires : rythme des repas, grignotage, compulsions, hyperphagie boulimique, boissons sucrées, alcool, rapport émotionnel à l’alimentation ; carnet alimentaire de quelques jours, entretien diététique.",
-    HAS, saisie=unique("+Carnet alimentaire", "Calorimétrie indirecte", "Dosage de la leptine", "Pesée des selles sur trois jours")))
+    HAS, saisie=unique("+Carnet alimentaire", "Calorimétrie indirecte", "Dosage de la leptine", "Photographie des achats alimentaires")))
 C(Carte("obes-w-orig1", "253-08", "etiologies", "Origine de l’excès pondéral", "single", 6,
     "Médicament favorisant une prise de poids ?",
     ["Olanzapine"],
@@ -429,12 +429,12 @@ C(Carte("obes-s-def2", "253-02", "scores", "IMC normal", "single", 5,
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("obes-g-al1", "253-10", "signes", "Habitudes alimentaires : nocturne", "single", 6,
-    "Obésité, prises alimentaires après le dîner et réveils nocturnes pour manger : nom ?",
+    "Obésité, prises alimentaires après le dîner, réveils pour manger : nom ?",
     ["Syndrome d’alimentation nocturne"],
     ["Nuit", "Rythme"],
     "Trouble",
     "Évaluation alimentaire : rythme des repas, grignotage, boissons sucrées, compulsions, hyperphagie boulimique, alimentation nocturne, rapport émotionnel à la nourriture, activité physique ; outil : carnet alimentaire.",
-    HAS, saisie=unique("+Syndrome d’alimentation nocturne", "Anorexie mentale restrictive", "Pica de l’adulte", "Potomanie avec hyponatrémie de dilution")))
+    HAS, saisie=unique("+Syndrome d’alimentation nocturne", "Anorexie mentale restrictive", "Hyperphagie alimentaire compulsive", "Potomanie avec hyponatrémie de dilution")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("obes-f-bar1", "253-12", "methodologie", "Bariatrique : grossesse", "single", 6,
@@ -459,7 +459,7 @@ C(Carte("obes-d-enf1", "253-09", "etiologies", "Rebond d’adiposité", "single"
     ["Courbe de corpulence", "6 ans"],
     "Courbe",
     "Facteurs de l’excès pondéral de l’enfant : obésité parentale, poids de naissance extrême, tabagisme maternel pendant la grossesse, diabète maternel, prise de poids rapide la première année, rebond d’adiposité précoce (< 6 ans), sédentarité, écrans, sommeil court, précarité. Obésité avec ralentissement statural : cause endocrinienne ; obésité précoce sévère (avant 3 ans) : cause génétique.",
-    HAS, saisie=unique("+Rebond d’adiposité précoce", "Rebond d’adiposité tardif", "Cassure de la courbe de taille", "Microcéphalie")))
+    HAS, saisie=unique("+Rebond d’adiposité précoce", "Rebond d’adiposité tardif", "Cassure précoce de la taille", "Microcéphalie")))
 C(Carte("obes-d-enf3", "253-09", "etiologies", "Facteurs périnatals", "multi", 5,
     "Facteurs périnatals d’obésité de l’enfant ?",
     ["Tabagisme maternel, poids de naissance extrême, prise de poids rapide"],

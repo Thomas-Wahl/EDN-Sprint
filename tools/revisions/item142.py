@@ -61,7 +61,7 @@ C(Carte("pped-a-acs2", "142-02", "sante-publique", "Document pour l’état civi
     ["Officier", "Mairie"],
     "Démarche",
     "L’officier d’état civil établit l’acte d’enfant sans vie sur présentation d’un certificat médical d’accouchement.",
-    LEGI, saisie=unique("+Certificat médical d’accouchement", "Certificat de décès", "Déclaration de grossesse à la CPAM", "Acte de naissance")))
+    LEGI, saisie=unique("+Certificat médical d’accouchement", "Certificat médical de décès", "Déclaration de grossesse à la CPAM", "Acte de naissance")))
 C(Carte("pped-a-acs3", "142-02", "prises-en-charge", "Accompagnement du deuil périnatal", "multiple", 3,
     "Deuil périnatal : accompagnement des parents ?",
     ["Voir l’enfant s’ils le souhaitent", "Porter l’enfant", "Recueillir des souvenirs"],

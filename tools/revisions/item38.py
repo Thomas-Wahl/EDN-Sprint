@@ -173,11 +173,11 @@ C(Carte("ifer-j-cpl1", "038-02", "methodologie", "Fréquence des rapports", "sin
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("ifer-d-fem1", "038-04", "signes", "Facteur pronostique", "single", 4,
     "Infertilité du couple : facteur pronostique majeur côté féminin ?",
-    ["Âge de la femme"],
+    ["Son âge"],
     ["Réserve", "Pronostic"],
     "Le temps",
     "Interrogatoire de la femme : âge (facteur pronostique majeur), durée d’infertilité, fréquence des rapports, cycles (troubles de l’ovulation), antécédents de grossesse extra-utérine, d’infection ou de chirurgie pelvienne, de fausses couches ; puis examen gynécologique.",
-    CNGOF, saisie=unique("+Âge de la femme", "Groupe sanguin", "Poids du conjoint", "Parité de la mère")))
+    CNGOF, saisie=unique("+Son âge", "Groupe sanguin", "Poids du conjoint", "Parité de la mère")))
 C(Carte("ifer-d-fem2", "038-04", "signes", "Atteinte tubaire", "multi", 5,
     "Antécédents orientant vers une cause tubaire d’infertilité ?",
     ["GEU, infection et chirurgie pelviennes"],

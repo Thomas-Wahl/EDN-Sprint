@@ -115,7 +115,7 @@ C(Carte("opth-v-echo", "207-03", "imagerie", "Épanchement pleural liquidien", "
     ["Lit", "Sensible", "Anéchogène"],
     "Au lit",
     "Épanchement liquidien : radiographie de face debout (comblement du cul-de-sac, opacité déclive, ligne de Damoiseau), échographie pleurale (plus sensible, au lit, guide la ponction), scanner pour l’étiologie. En décubitus, la radiographie montre une grisaille diffuse peu sensible.",
-    CERF, saisie=unique("+Échographie pleurale", "Radiographie", "Scanner injecté", "IRM thoracique")))
+    CERF, saisie=unique("+Échographie pleurale", "Radiographie", "Scanner injecté", "Ponction pleurale à l’aveugle")))
 C(Carte("opth-v-pnx", "207-04", "imagerie", "Diagnostic d’un pneumothorax", "truefalse", 6,
     "Imagerie d’un épanchement pleural gazeux : vrai ou faux ?",
     ["Hyperclarté, liseré, glissement aboli"],
@@ -141,11 +141,11 @@ C(Carte("opth-w-liq", "207-03", "imagerie", "Épanchement liquidien", "single", 
     CERF, saisie=unique("+Ligne de Damoiseau", "Bronchogramme aérique", "Ligne de Kerley B", "Signe de la silhouette médiastinale")))
 C(Carte("opth-w-ptx", "207-04", "imagerie", "Épanchement gazeux", "single", 6,
     "Échographie pleurale : signe éliminant un pneumothorax en regard ?",
-    ["Glissement pleural présent"],
+    ["Glissement présent"],
     ["Lung sliding", "Ligne pleurale", "Mouvement"],
     "Signe échographique",
     "Pneumothorax : radiographie (ligne pleurale fine, hyperclarté sans trame périphérique) ; échographie : abolition du glissement pleural, absence de lignes B, point poumon (spécifique). Un glissement présent élimine un pneumothorax à cet endroit.",
-    CERF, saisie=unique("+Glissement pleural présent", "Lignes A seules", "Point poumon", "Glissement aboli")))
+    CERF, saisie=unique("+Glissement présent", "Lignes A seules", "Point poumon", "Glissement aboli")))
 C(Carte("opth-w-urg", "207-09", "methodologie", "Radiographie en urgence", "single", 6,
     "Radiographie thoracique en urgence chez un patient dyspnéique : position privilégiée ?",
     ["Debout de face si possible"],

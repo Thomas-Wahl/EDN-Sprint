@@ -13,7 +13,7 @@ C(Carte("pchr-definition", "281-01", "maladies", "Définition de la pancréatite
     ["Irréversibilité", "Insuffisance exocrine et endocrine"],
     "Destruction progressive",
     "Pancréatite chronique : inflammation chronique du pancréas aboutissant à une fibrose irréversible, avec destruction progressive du parenchyme exocrine (insuffisance pancréatique exocrine, stéatorrhée) puis endocrine (diabète), calcifications et anomalies canalaires. Elle se distingue de la pancréatite aiguë, réversible, même si des poussées aiguës émaillent souvent les premières années.",
-    CDU, saisie=unique("+Inflammation chronique et fibrose", "Poussées réversibles", "Tumeur kystique du pancréas", "Atteinte auto-immune")))
+    CDU, saisie=unique("+Inflammation chronique et fibrose", "Obstruction chronique du cholédoque", "Tumeur kystique du pancréas", "Atteinte auto-immune")))
 C(Carte("pchr-epidemio", "281-02", "sante-publique", "Épidémiologie de la pancréatite chronique", "multi", 3,
     "Épidémiologie de la pancréatite chronique alcoolique ?",
     ["Homme de 40-45 ans"],
@@ -245,7 +245,7 @@ C(Carte("pchr-e3-img1", "281-08", "imagerie", "Pancréatite chronique : IRM", "u
     ["Pancréas", "Imagerie"],
     "Examen",
     "Imagerie de la pancréatite chronique : scanner abdominal injecté en première intention (calcifications, dilatation du Wirsung, atrophie, pseudokystes) ; bili-IRM/pancréato-IRM (analyse canalaire, test à la sécrétine) ; écho-endoscopie (formes débutantes, plus sensible, ponction).",
-    CDU, saisie=unique("+Pancréato-IRM", "Radiographie d’abdomen sans préparation", "Échographie abdominale isolée", "Scintigraphie")))
+    CDU, saisie=unique("+Pancréato-IRM", "Radiographie d’abdomen sans préparation", "Artériographie pancréatique", "Scintigraphie")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-281-01", "281-05", "complications", "Pancréatite chronique", "unique", 7,

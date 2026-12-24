@@ -431,7 +431,7 @@ C(Carte("epi-d-ndef1", "105-01", "maladies", "Crise d’épilepsie", "single", 4
     ["Transitoire", "Cortex"],
     "Mécanisme",
     "Crise d’épilepsie : survenue transitoire de signes dus à une activité neuronale excessive ou synchrone dans le cerveau. Maladie épileptique (ILAE) : ≥ 2 crises non provoquées à plus de 24 h d’intervalle, ou 1 crise avec risque de récidive ≥ 60 %, ou syndrome épileptique. Une crise provoquée (hypoglycémie, sevrage alcoolique, hyponatrémie) ne définit pas l’épilepsie.",
-    ILAE, saisie=unique("+Activité neuronale excessive et synchrone", "Baisse brutale du débit cérébral", "Dépolarisation corticale envahissante", "Dysfonction vestibulaire")))
+    ILAE, saisie=unique("+Activité neuronale excessive et synchrone", "Silence brutal des neurones", "Dépolarisation corticale envahissante", "Dysfonction vestibulaire")))
 C(Carte("epi-d-ndef2", "105-01", "maladies", "Crise provoquée", "single", 5,
     "Convulsion pendant une hypoglycémie à 0,3 g/L : qualification ?",
     ["Crise symptomatique aiguë"],
@@ -447,7 +447,7 @@ C(Carte("epi-d-ndef3", "105-01", "maladies", "Maladie épileptique", "single", 5
     "Épilepsie : ≥ 2 crises non provoquées espacées de plus de 24 h, ou 1 crise avec un risque de récidive ≥ 60 %, ou un syndrome épileptique.",
     ILAE, saisie=unique("+Au moins 2 à plus de 24 h d’intervalle", "Une crise provoquée", "Au moins 5 dans la même journée", "Une crise fébrile du nourrisson")))
 C(Carte("epi-d-ndiff1", "105-08", "maladies", "Syncope convulsivante", "single", 4,
-    "Syncope avec quelques secousses brèves : diagnostic le plus probable ?",
+    "Malaise bref avec quelques secousses : diagnostic le plus probable ?",
     ["Syncope convulsivante"],
     ["Hypoperfusion", "Récupération rapide"],
     "Différentiel",

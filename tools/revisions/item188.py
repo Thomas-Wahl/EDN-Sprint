@@ -264,13 +264,13 @@ C(Carte("as-v2-rhinite-ttt", "188-16", "medicaments", "Traitement de la rhinite 
     CEP, saisie=vrai_faux("V Le corticoïde nasal est le plus efficace sur l’obstruction | L’antihistaminique oral est le plus efficace sur l’obstruction",
                           "V La désensibilisation dure au moins 3 ans | La désensibilisation dure 3 semaines",
                           "F Les vasoconstricteurs nasaux se prescrivent au long cours | Les vasoconstricteurs nasaux se limitent à quelques jours")))
-C(Carte("as-v2-rhinite-ait", "188-16", "medicaments", "Immunothérapie allergénique", "single", 6,
+C(Carte("as-v2-rhinite-ait", "188-16", "medicaments", "Désensibilisation", "single", 6,
     "Rhinite allergique aux acariens mal contrôlée malgré traitement : option de fond ?",
-    ["Immunothérapie allergénique"],
+    ["Désensibilisation"],
     ["Sublinguale", "Plusieurs années", "Allergène unique dominant"],
     "Fond",
     "L’immunothérapie allergénique (sublinguale ou sous-cutanée) est indiquée dans la rhinite allergique modérée à sévère mal contrôlée, avec sensibilisation prouvée et responsable. Elle dure 3 à 5 ans et peut réduire le risque d’apparition d’un asthme. L’asthme non contrôlé la contre-indique.",
-    CEP, saisie=unique("+Immunothérapie allergénique", "Corticoïdes oraux", "Antibiothérapie prolongée", "Chirurgie des cornets")))
+    CEP, saisie=unique("+Désensibilisation", "Corticoïdes oraux", "Antibiothérapie prolongée", "Chirurgie des cornets")))
 C(Carte("as-v2-suivi", "188-19", "prises-en-charge", "Suivi du traitement de fond de l’asthme", "truefalse", 5,
     "Traitement de fond de l’asthme : vrai ou faux ?",
     ["Réévaluer à 1-3 mois, palier selon le contrôle"],
@@ -397,11 +397,11 @@ C(Carte("as-w-suivi-decr", "188-19", "prises-en-charge", "Surveillance du traite
     GINA, saisie=unique("+Diminuer progressivement le CSI", "Arrêter brutalement", "Augmenter la dose de CSI", "Ajouter un antileucotriène")))
 C(Carte("as-w-acariens", "188-22", "prises-en-charge", "Éviction allergénique", "single", 5,
     "Asthme aux acariens : mesure d’éviction la plus pertinente ?",
-    ["Housses anti-acariens de literie"],
+    ["Housses intégrales de literie"],
     ["Matelas", "Humidité", "Chambre"],
     "Réservoir principal",
     "Éviction des acariens : housses anti-acariens pour matelas et oreillers, lavage de la literie à 60 °C, aération, humidité < 50 %, retrait des tapis et peluches. Animaux : éviction de l’animal. Moisissures : traitement de l’humidité. Pollens : fenêtres fermées en saison.",
-    GINA, saisie=unique("+Housses anti-acariens de literie", "Plantes vertes dans la chambre", "Humidificateur d’air en continu", "Moquette épaisse dans la chambre")))
+    GINA, saisie=unique("+Housses intégrales de literie", "Plantes vertes dans la chambre", "Humidificateur d’air en continu", "Moquette épaisse dans la chambre")))
 C(Carte("as-w-tabac", "188-22", "prises-en-charge", "Éviction allergénique", "single", 5,
     "Enfant asthmatique, parents fumeurs : mesure prioritaire ?",
     ["Arrêt du tabagisme passif"],
@@ -488,11 +488,11 @@ C(Carte("as-w-def", "188-01", "maladies", "Définition de l’asthme", "single",
     GINA, saisie=unique("+Variable et réversible", "Fixe et irréversible", "Restrictive pure", "Fixe")))
 C(Carte("as-w-fond-mart", "188-17", "medicaments", "Principes du traitement de fond", "single", 6,
     "Asthme modéré de l’adulte : stratégie GINA préférée de traitement de fond et de secours ?",
-    ["CSI-formotérol en fond et à la demande"],
+    ["CSI-formotérol régulier et au besoin"],
     ["Inhalateur unique", "Bêta-2 rapide et long", "Maintenance"],
     "Stratégie MART",
     "GINA privilégie chez l’adulte un CSI-formotérol utilisé en traitement de fond et à la demande (MART) aux paliers 3-4, et à la demande seul aux paliers 1-2 : réduction des exacerbations graves par rapport au salbutamol seul.",
-    GINA, saisie=unique("+CSI-formotérol en fond et à la demande", "Salbutamol à la demande en monothérapie", "Corticothérapie orale continue", "Antileucotriène isolé en première ligne")))
+    GINA, saisie=unique("+CSI-formotérol régulier et au besoin", "Salbutamol à la demande en monothérapie", "Corticothérapie orale continue", "Antileucotriène isolé en première ligne")))
 C(Carte("as-w-fond-saba", "188-17", "medicaments", "Principes du traitement de fond", "truefalse", 5,
     "Traitement de fond de l’asthme selon GINA : vrai ou faux ?",
     ["CSI dès le premier palier"],
@@ -593,11 +593,11 @@ C(Carte("as-x-rh5", "188-04", "biologie", "Sensibilisation allergique", "truefal
                          "V Les antihistaminiques faussent les prick-tests | Les corticoïdes inhalés faussent les prick-tests")))
 C(Carte("as-x-ef1", "188-04", "biologie", "Réversibilité bronchique", "single", 5,
     "Spirométrie d’asthme : argument diagnostique après bronchodilatateur ?",
-    ["Réversibilité du trouble obstructif"],
+    ["Réversibilité significative"],
     ["VEMS", "Salbutamol", "200 mL"],
     "Variabilité",
     "Asthme : trouble ventilatoire obstructif (VEMS/CVF < 0,7) réversible après bronchodilatateur (gain de VEMS ≥ 12 % et ≥ 200 mL). Une spirométrie normale n’exclut pas l’asthme.",
-    GINA, saisie=unique("+Réversibilité du trouble obstructif", "Baisse isolée de la capacité vitale", "Diminution de la DLCO", "Hypoxémie de repos")))
+    GINA, saisie=unique("+Réversibilité significative", "Baisse isolée de la capacité vitale", "Diminution de la DLCO", "Hypoxémie de repos")))
 C(Carte("as-x-ef2", "188-04", "seuils", "Réversibilité bronchique", "range", 5,
     "Gain de VEMS après bronchodilatateur définissant la réversibilité (%) ?",
     ["12"],
@@ -1014,11 +1014,11 @@ C(Carte("as-r3-saba1", "188-17", "medicaments", "Salbutamol seul : risque", "uni
     GINA, saisie=unique("+Exacerbations graves", "Candidose buccale", "Ostéoporose", "Cataracte sous-capsulaire")))
 C(Carte("as-r3-obj1", "188-19", "prises-en-charge", "Asthme : objectif du traitement", "unique", 2,
     "Asthme : objectif principal du traitement de fond ?",
-    ["Contrôle de l’asthme"],
+    ["Contrôle des symptômes"],
     ["Asthme", "Fond"],
     "Objectif",
     "L’objectif est le contrôle des symptômes et la réduction du risque futur (exacerbations, déclin de la fonction respiratoire, effets indésirables) ; traitement de fond par corticoïdes inhalés éventuellement associés à un bronchodilatateur de longue durée d’action ; évaluation du contrôle à chaque consultation, spirométrie régulière ; se rincer la bouche après la prise limite la candidose.",
-    GINA, saisie=unique("+Contrôle de l’asthme", "Normalisation des IgE", "Disparition de l’éosinophilie", "Arrêt de tout traitement")))
+    GINA, saisie=unique("+Contrôle des symptômes", "Normalisation des IgE", "Disparition de l’éosinophilie", "Arrêt de tout traitement")))
 C(Carte("as-r3-tvo1", "188-05", "seuils", "TVO : définition", "unique", 2,
     "Asthme : critère spirométrique d’un trouble ventilatoire obstructif ?",
     ["VEMS/CVF < 0,7"],
@@ -1037,11 +1037,11 @@ C(Carte("as-r3-exa1", "188-09", "signes", "Asthme : définition de l’exacerbat
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("as-t3-smur1", "188-10", "prises-en-charge", "Asthme grave de l’enfant : transport", "unique", 2,
     "Crise d’asthme grave de l’enfant à domicile : modalité de transfert ?",
-    ["Transport médicalisé (SMUR)"],
+    ["SMUR, équipe médicale à bord"],
     ["Enfant", "Bronches"],
     "Transfert",
     "Signes de gravité d’une exacerbation d’asthme chez l’enfant : parle par mots, tirage, SpO2 < 92 %, troubles de conscience (menace vitale imposant la réanimation) ; ces signes imposent un transfert médicalisé, après bronchodilatateurs, oxygène et corticoïdes.",
-    GINA, saisie=unique("+Transport médicalisé (SMUR)", "Véhicule personnel des parents", "Ambulance non médicalisée", "Retour à domicile")))
+    GINA, saisie=unique("+SMUR, équipe médicale à bord", "Véhicule personnel des parents", "Ambulance non médicalisée", "Retour à domicile")))
 
 # --- surapprentissage 2026-12 (S1) ---
 C(Carte("as-ov1-rhin", "188-02", "maladies", "Asthme : comorbidité ORL", "unique", 3,
@@ -1050,7 +1050,7 @@ C(Carte("as-ov1-rhin", "188-02", "maladies", "Asthme : comorbidité ORL", "uniqu
     ["Voie aérienne unique", "Éternuements"],
     "Comorbidité",
     "Asthme et rhinite allergique sont étroitement associés (concept de voie aérienne unique) : une rhinite est présente chez la grande majorité des asthmatiques allergiques et une rhinite allergique multiplie le risque d’asthme ; rechercher l’une devant l’autre et traiter les deux ; la polypose nasosinusienne est plus rare (asthme sévère, intolérance à l’aspirine).",
-    GINA, saisie=unique("+Rhinite allergique", "Polypose nasosinusienne", "Sinusite maxillaire aiguë", "Otite séromuqueuse")))
+    GINA, saisie=unique("+Rhinite allergique", "Polypose nasosinusienne", "Sinusite allergique fongique", "Otite séromuqueuse")))
 
 # --- surapprentissage 2026-12 (S3) ---
 C(Carte("as-ov3-mv1", "188-10", "signes", "Menace vitale dans l’asthme aigu", "unique", 7,
@@ -1670,7 +1670,7 @@ C(Carte("v70-188-76", "188-18", "medicaments", "Asthme", "unique", 7,
     ["Échauffement progressif", "Au maximum quelques heures d’effet"],
     "Délai",
     "Usage fréquent : revoir le traitement de fond.",
-    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+15 minutes avant", "Une heure après", "Pendant la douche", "Une semaine avant")))
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+15 minutes avant", "60 minutes après", "Pendant la douche", "Une semaine avant")))
 C(Carte("v70-188-77", "188-18", "sante-publique", "Asthme", "unique", 7,
     "Combien de flacons de salbutamol par an signent un risque de crise grave ?",
     ["3 ou plus"],
@@ -1693,7 +1693,7 @@ C(Carte("v70-188-79", "188-13", "prises-en-charge", "Allergie", "unique", 7,
     ["Témoin positif négativé sinon", "Corticoïdes inhalés poursuivis"],
     "Prise en charge",
     "Lecture à 15 minutes.",
-    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+≈ 5 à 7 jours", "2 heures", "2 mois", "Aucun arrêt")))
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+≈ 5 à 7 jours", "Le jour même", "2 mois", "Aucun arrêt")))
 C(Carte("v70-188-80", "188-15", "etiologies", "Asthme", "unique", 7,
     "Asthme mal contrôlé : quel médicament cardiologique suspecter ?",
     ["Bêtabloquant"],

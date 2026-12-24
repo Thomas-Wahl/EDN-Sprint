@@ -188,7 +188,7 @@ C(Carte("agra-v-nfs", "296-05", "biologie", "Hémogramme de l’agranulocytose",
     ["Antithyroïdien", "Neutrophiles", "Isolée"],
     "Moins de 0,5 G/L",
     "Agranulocytose : polynucléaires neutrophiles < 0,5 G/L, isolée (hémoglobine et plaquettes normales), le plus souvent médicamenteuse (antithyroïdiens de synthèse, métamizole, clozapine, cotrimoxazole). Fièvre = urgence : arrêt du médicament, hospitalisation, antibiothérapie probabiliste large, déclaration de pharmacovigilance.",
-    SFH, saisie=unique("+Agranulocytose médicamenteuse", "Leucémie aiguë myéloïde débutante", "Aplasie médullaire idiopathique", "Hypersplénisme sur cirrhose")))
+    SFH, saisie=unique("+Agranulocytose médicamenteuse", "Leucémie aiguë myéloïde débutante", "Aplasie médullaire médicamenteuse", "Hypersplénisme sur cirrhose")))
 C(Carte("agra-w-nfs", "296-05", "biologie", "Hémogramme de l’agranulocytose", "single", 6,
     "Agranulocytose médicamenteuse immunoallergique : autres lignées à l’hémogramme ?",
     ["Normales"],
@@ -843,7 +843,7 @@ C(Carte("v71-296-07", "296-03", "signes", "Comment on la découvre", "unique", 3
     "L’état général s’altère brutalement.",
     ("ANSM · Métamizole et risque d’agranulocytose ; antithyroïdiens de synthèse, rappel des règles de surveillance", "https://ansm.sante.fr"), saisie=unique("+Fièvre ou infection sous traitement", "Bleus et saignements des gencives", "Pâleur et essoufflement", "Contrôle systématique sans symptôme")))
 C(Carte("v71-296-08", "296-03", "biologie", "Surveillance rapprochée", "unique", 3,
-    "Antipsychotique à risque hématologique : quel rythme de NFS les 18 premières semaines ?",
+    "Clozapine : quel rythme de NFS pendant les quatre premiers mois ?",
     ["Chaque semaine"],
     ["Carnet de suivi", "Puis tous les mois"],
     "Rythme",

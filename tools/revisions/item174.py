@@ -250,7 +250,7 @@ C(Carte("v71-174-04", "174-03", "biologie", "Maladie de Chagas", "unique", 8,
     ["Sérologie", "Cardiopathie"],
     "Maladie",
     "Trypanosoma cruzi donne une cardiopathie des années après. On la dépiste aussi chez la femme enceinte.",
-    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Maladie de Chagas", "Bilharziose", "Leishmaniose viscérale", "Trypanosomiase africaine")))
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Maladie de Chagas", "Maladie du sommeil", "Leishmaniose viscérale", "Trypanosomiase africaine")))
 C(Carte("v71-174-05", "174-03", "biologie", "Microcytose du migrant", "unique", 6,
     "Migrant, microcytose sans carence en fer : quel examen ?",
     ["Électrophorèse de l’hémoglobine"],

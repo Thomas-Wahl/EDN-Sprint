@@ -239,11 +239,11 @@ LOT.combos += [
 # --- variantes 2026-12 ---
 C(Carte("kepi-w-ra", "290-09", "sante-publique", "Risque attribuable", "single", 6,
     "Fraction de cancers attribuable à un facteur : définition ?",
-    ["Part des cas évitables sans ce facteur"],
+    ["Part des cas évitables"],
     ["Population", "Exposition", "Prévention"],
     "Notion épidémiologique",
     "Fraction attribuable : proportion des cas d’une maladie dans la population qui serait évitée si l’exposition au facteur était supprimée ; dépend du risque relatif et de la prévalence de l’exposition.",
-    CIRC, saisie=unique("+Part des cas évitables sans ce facteur", "Risque relatif chez les exposés", "Incidence chez les non-exposés", "Nombre total de décès par cancer en un an")))
+    CIRC, saisie=unique("+Part des cas évitables", "Risque relatif chez les exposés", "Incidence chez les non-exposés", "Nombre total de décès par cancer en un an")))
 C(Carte("kepi-w-fdr", "290-10", "etiologies", "Facteurs de risque de cancer", "single", 6,
     "Cancers en France : quel facteur évitable arrive en tête ?",
     ["Tabac"],
@@ -350,7 +350,7 @@ C(Carte("kepi-w-ccr2", "290-27", "biologie", "Dépistage du cancer colorectal", 
     "Dépistage organisé du cancer colorectal : 50-74 ans à risque moyen, test immunologique fécal (FIT) tous les 2 ans ; coloscopie si positif.",
     HAS_CCR, saisie=unique("+Test immunologique tous les 2 ans", "Coloscopie annuelle", "Coloscanner", "Toucher rectal annuel et dosage de l’ACE")))
 C(Carte("kepi-w-col2", "290-28", "biologie", "Dépistage du cancer du col", "single", 6,
-    "Dépistage du col entre 25 et 29 ans : examen de première intention ?",
+    "Dépistage du col entre 25 et 29 ans : que faire en première intention ?",
     ["Examen cytologique"],
     ["Frottis", "Cellules", "Intervalle de 3 ans"],
     "Avant 30 ans",
@@ -442,7 +442,7 @@ C(Carte("kepi-e-brca1", "290-26", "imagerie", "Dépistage BRCA", "single", 5,
     ["Haut risque", "Annuel", "Génétique"],
     "Examen",
     "Dépistage organisé : 50-74 ans, mammographie tous les 2 ans avec double lecture, prise en charge à 100 % ; risque élevé : suivi individuel adapté (porteuses BRCA : IRM annuelle dès 30 ans).",
-    HAS_SEIN, saisie=unique("+IRM mammaire", "Échographie", "Scanner thoracique", "Thermographie")))
+    HAS_SEIN, saisie=unique("+IRM mammaire", "Échographie mammaire", "Scanner thoracique", "Thermographie")))
 C(Carte("kepi-e-sein1", "290-26", "sante-publique", "Dépistage organisé : coût", "single", 3,
     "Mammographie du dépistage organisé : prise en charge financière ?",
     ["100 %"],
@@ -778,11 +778,11 @@ C(Carte("kepi-z2-pro1", "290-15", "etiologies", "Cancer de la prostate familial"
     HAS_PROST, saisie=vrai_faux("V Origine afro-antillaise | Origine asiatique à risque élevé", "V Chlordécone discuté | Chlordécone protecteur", "V Dépistage individuel après information | Dépistage organisé national")))
 C(Carte("kepi-z2-pou1", "290-17", "etiologies", "Tabac : durée et quantité", "unique", 2,
     "Cancer bronchique : qu’est-ce qui pèse le plus dans le risque tabagique ?",
-    ["La durée du tabagisme"],
+    ["La durée de l’exposition"],
     ["Poumon", "Tabac"],
     "Exposition",
     "Le risque de cancer bronchique lié au tabac dépend surtout de la durée plus que de la quantité ; radon deuxième cause en population générale ; amiante principal facteur professionnel ; pollution atmosphérique, antécédent d’irradiation thoracique.",
-    CIRC, saisie=unique("+La durée du tabagisme", "Le nombre de cigarettes par jour", "La marque de cigarettes", "L’âge du sevrage du conjoint")))
+    CIRC, saisie=unique("+La durée de l’exposition", "Le nombre de cigarettes par jour", "La marque de cigarettes", "L’âge du sevrage du conjoint")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("kepi-a3-ris1", "290-14", "etiologies", "Risque colorectal élevé", "multiple", 2,

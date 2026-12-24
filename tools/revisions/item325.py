@@ -585,7 +585,7 @@ C(Carte("iatr-w2-pmi1", "325-03", "medicaments", "Outil de repérage des PMI", "
     ["Gériatrie", "Prescription"],
     "Repérage",
     "Prescription médicamenteuse inappropriée : rapport bénéfice/risque défavorable alors qu’une alternative plus sûre existe (ex. benzodiazépines à demi-vie longue, anticholinergiques, AINS au long cours), ou omission d’un traitement utile (statine après infarctus). Outils : liste de Laroche (France), critères STOPP/START, critères de Beers.",
-    ANSM, saisie=unique("+Liste de Laroche", "Score de Charlson", "Échelle ADL de Katz", "Grille AGGIR")))
+    ANSM, saisie=unique("+Liste de Laroche", "Score de Charlson", "Échelle ADL de Katz", "Liste de Fried")))
 C(Carte("iatr-w2-vig1", "325-14", "sante-publique", "Vigilances sanitaires", "match", 2,
     "Associer chaque produit à sa vigilance.",
     ["Appariement"],
@@ -924,11 +924,11 @@ C(Carte("v70-325-13", "325-10", "sante-publique", "Pharmacovigilance", "unique",
     ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+ANSM", "Agence de la biomédecine", "CNIL", "Santé publique France")))
 C(Carte("v70-325-14", "325-11", "sante-publique", "Addictovigilance", "unique", 7,
     "Addictovigilance : dans quel délai déclarer un cas grave d’abus ?",
-    ["Sans délai"],
+    ["Immédiatement"],
     ["CEIP-A", "Professionnel de santé"],
     "Santé publique",
     "Produit illicite ou médicament.",
-    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Sans délai", "Sous 1 mois", "Sous 6 mois", "Après l’autopsie")))
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Immédiatement", "Sous 1 mois", "Sous 6 mois", "Après l’autopsie")))
 C(Carte("v70-325-15", "325-16", "sante-publique", "Erreur médicamenteuse", "unique", 7,
     "« Never event » : exemple médicamenteux ?",
     ["Potassium concentré en IV directe"],

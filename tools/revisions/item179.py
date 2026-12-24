@@ -52,11 +52,11 @@ C(Carte("eaux-risques-alimentation", "179-06", "sante-publique", "Risques liés 
     PILLY, saisie=multiple("+Toxi-infections alimentaires", "+Mercure des grands poissons", "+Allergènes alimentaires", "+Listériose de la femme enceinte", "Radon domestique", "Bruit des transports")))
 C(Carte("eaux-tiac-definition", "179-07", "maladies", "Définition d’une TIAC", "single", 1,
     "Définition d’une toxi-infection alimentaire collective ?",
-    ["Au moins 2 cas, même aliment"],
+    ["Au moins 2 cas, même repas"],
     ["2 cas", "Même origine"],
     "Deux cas",
     "TIAC : survenue d’au moins deux cas groupés d’une symptomatologie similaire, en général digestive, dont on peut rapporter la cause à une même origine alimentaire. Tableaux : diarrhée et vomissements à incubation courte (toxines préformées : staphylocoque doré, 1 à 6 h, vomissements au premier plan, sans fièvre ; Bacillus cereus), diarrhée fébrile ou cholériforme à incubation plus longue (salmonelles, Campylobacter, Clostridium perfringens, norovirus), signes neurologiques (botulisme, scombroïde avec flush par histamine, ciguatera).",
-    SPF, saisie=unique("+Au moins 2 cas, même aliment", "Au moins 10 cas dans une collectivité", "Un cas d’infection confirmée par coproculture", "Une diarrhée fébrile hospitalisée")))
+    SPF, saisie=unique("+Au moins 2 cas, même repas", "Au moins 10 cas dans une collectivité", "Un cas d’infection confirmée par coproculture", "Une diarrhée fébrile hospitalisée")))
 C(Carte("eaux-tiac-agents", "179-08", "germes", "Agents de TIAC", "match", 1,
     "Associez chaque agent de TIAC à son tableau ou aliment typique.",
     ["Staphylocoque doré → vomissements en 2 à 4 h"],

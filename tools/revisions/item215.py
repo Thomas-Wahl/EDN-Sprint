@@ -227,7 +227,7 @@ C(Carte("purp-w-bio2", "215-06", "biologie", "Examens urgents devant un purpura"
     ["EDTA", "Agrégats", "Artefact"],
     "Pseudo-thrombopénie",
     "Fausse thrombopénie à l’EDTA (agrégation in vitro) : vérifier au frottis (amas plaquettaires) et contrôler sur tube citraté.",
-    HEMA, saisie=unique("+Contrôle sur tube citraté", "Myélogramme", "Biopsie ostéomédullaire", "Dosage du facteur Willebrand")))
+    HEMA, saisie=unique("+Contrôle sur tube citraté", "Myélogramme", "Second tube EDTA", "Dosage du facteur Willebrand")))
 C(Carte("purp-w-fulm", "215-04", "maladies", "Purpura fulminans", "single", 6,
     "Fièvre, purpura extensif avec élément nécrotique : diagnostic à évoquer ?",
     ["Purpura fulminans"],
@@ -529,11 +529,11 @@ C(Carte("purp-s3-bio1", "215-06", "biologie", "Purpura : biologie urgente", "mul
     HEMA, saisie=multiple("+NFS-plaquettes", "+Frottis sanguin", "+TP, TCA, fibrinogène", "+Hémocultures si fièvre", "Myélogramme systématique", "Électrophorèse de l’hémoglobine en urgence")))
 C(Carte("purp-s3-pti1", "215-08", "etiologies", "Purpura post-viral de l’enfant", "unique", 2,
     "Enfant, purpura avec thrombopénie isolée trois semaines après une virose : diagnostic ?",
-    ["Thrombopénie immunologique"],
+    ["Purpura auto-immun (PTI)"],
     ["Enfant", "Plaquettes"],
     "Diagnostic",
     "Étiologies de purpura : thrombopénique (le PTI suit souvent une infection virale chez l’enfant, leucémie aiguë à éliminer si autre anomalie) ou vasculaire (vascularite à IgA, anciennement purpura rhumatoïde de Henoch-Schönlein, infections dont purpura fulminans) ; corticothérapie ou immunoglobulines selon la gravité du PTI.",
-    PNDS, saisie=unique("+Thrombopénie immunologique", "Leucémie aiguë lymphoblastique", "Vascularite à IgA (Henoch-Schönlein)", "Purpura fulminans")))
+    PNDS, saisie=unique("+Purpura auto-immun (PTI)", "Leucémie aiguë lymphoblastique", "Vascularite à IgA (Henoch-Schönlein)", "Purpura fulminans")))
 
 # --- questions nouvelles v69 ---
 C(Carte("v69-215-01", "215-03", "prises-en-charge", "Entourer les taches", "unique", 3,
@@ -1116,7 +1116,7 @@ C(Carte("v71-215-46", "215-01", "mecanismes", "Une palette de couleurs", "unique
     ["Hémoglobine dégradée par les macrophages", "Datation approximative"],
     "Phénomène",
     "Les macrophages dégradent l’hémoglobine.",
-    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Biligénie locale", "Oxydation de la mélanine", "Infection secondaire", "Dépôt de fer dans l’épiderme")))
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Biligénie locale", "Oxydation de la mélanine", "Infection locale", "Dépôt de fer dans l’épiderme")))
 C(Carte("v71-215-47", "215-08", "maladies", "Des taches qui se palpent", "unique", 1,
     "Purpura des fesses et des jambes, ventre et chevilles douloureux à 6 ans : quel diagnostic ?",
     ["Vascularite à IgA"],

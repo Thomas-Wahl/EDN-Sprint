@@ -80,11 +80,11 @@ C(Carte("palp-wpw", "237-08", "signes", "Wolff-Parkinson-White", "multi", 2,
     CNEC, saisie=multiple("+PR court", "+Onde delta", "+QRS élargi", "PR allongé", "Onde Q de nécrose", "Sus-décalage du ST en dôme")))
 C(Carte("palp-anxiete", "237-09", "maladies", "Palpitations d’origine anxieuse", "single", 2,
     "Palpitations anxieuses, ECG et Holter symptomatique sinusaux : conclusion ?",
-    ["Palpitations sans trouble du rythme"],
+    ["Absence de trouble du rythme"],
     ["Diagnostic d’élimination", "Réassurance"],
     "Névrose cardiaque",
     "La « névrose cardiaque » (palpitations d’origine anxieuse, trouble panique) est un diagnostic d’élimination : on la retient seulement après un bilan normal avec parallélisme électro-clinique (rythme sinusal pendant les symptômes), en l’absence de cardiopathie et de cause organique (hyperthyroïdie, anémie). Prise en charge : réassurance, explications, traitement du trouble anxieux si besoin.",
-    CNEC, saisie=unique("+Palpitations sans trouble du rythme", "Tachycardie ventriculaire probable", "Indication à une ablation", "Anticoagulation au long cours")))
+    CNEC, saisie=unique("+Absence de trouble du rythme", "Tachycardie ventriculaire probable", "Trouble du rythme à explorer", "Anticoagulation au long cours")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -280,11 +280,11 @@ C(Carte("palp-d-nev1", "237-09", "maladies", "Névrose cardiaque", "single", 4,
     CNEC, saisie=unique("+Bilan normal avec parallélisme électro-clinique", "Âge de moins de 30 ans", "Antécédent d’anxiété", "Palpitations à l’effort")))
 C(Carte("palp-d-nev2", "237-09", "prises-en-charge", "Palpitations anxieuses", "single", 5,
     "Palpitations sinusales anxieuses, bilan normal : prise en charge ?",
-    ["Réassurance, prise en charge de l’anxiété"],
+    ["Réassurance et accompagnement"],
     ["Bénin", "Psychologique"],
     "Attitude",
     "Réassurance, explication, prise en charge de l’anxiété ; pas d’antiarythmique.",
-    CNEC, saisie=unique("+Réassurance, prise en charge de l’anxiété", "Amiodarone au long cours", "Ablation par radiofréquence", "Anticoagulation curative")))
+    CNEC, saisie=unique("+Réassurance et accompagnement", "Amiodarone au long cours", "Ablation par radiofréquence", "Anticoagulation curative")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("palp-b-ex1", "237-04", "biologie", "ECG pendant la crise", "single", 4,
@@ -300,7 +300,7 @@ C(Carte("palp-b-ex2", "237-04", "biologie", "Crises rares", "single", 5,
     ["Rare", "Holter"],
     "Examen",
     "Si les crises sont trop rares pour un Holter de 24-48 h : enregistreur d’événements externe, voire implantable.",
-    ESC, saisie=unique("+Enregistreur d’événements", "Holter de 24 heures", "Échocardiographie de stress", "Coronarographie")))
+    ESC, saisie=unique("+Enregistreur d’événements", "Holter de 24 heures", "Enregistrement polygraphique du sommeil", "Coronarographie")))
 C(Carte("palp-b-ex3", "237-04", "biologie", "Bilan biologique des palpitations", "multiple", 4,
     "Palpitations : biologie initiale ?",
     ["Kaliémie", "TSH", "Hémoglobine"],

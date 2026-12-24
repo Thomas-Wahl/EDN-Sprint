@@ -192,11 +192,11 @@ C(Carte("rein-w-kyste", "311-06", "imagerie", "Kyste rénal simple", "single", 6
     BOSNIAK, saisie=unique("+Pas de suivi", "Biopsie percutanée", "Néphrectomie partielle", "Scanner de contrôle semestriel pendant cinq ans")))
 C(Carte("rein-w-pres1", "311-04", "signes", "Présentations des tumeurs du rein", "single", 6,
     "Cancer du rein : circonstance de découverte la plus fréquente actuellement ?",
-    ["Découverte fortuite en imagerie"],
+    ["Fortuite, en imagerie"],
     ["Échographie", "Asymptomatique", "Plus de 50 %"],
     "Incidentalome",
     "Cancer du rein : > 50 % découverts fortuitement (échographie, scanner). La triade hématurie, douleur lombaire, masse palpable est rare (< 10 %) et tardive.",
-    AFU, saisie=unique("+Découverte fortuite en imagerie", "Hématurie macroscopique", "Masse lombaire palpable", "Triade hématurie, douleur et masse lombaire")))
+    AFU, saisie=unique("+Fortuite, en imagerie", "Hématurie macroscopique", "Masse lombaire palpable", "Triade hématurie, douleur et masse lombaire")))
 C(Carte("rein-w-pres2", "311-04", "signes", "Présentations des tumeurs du rein", "single", 6,
     "Cancer du rein : syndrome paranéoplasique biologique classique ?",
     ["Polyglobulie"],

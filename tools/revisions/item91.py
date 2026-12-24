@@ -229,11 +229,11 @@ C(Carte("defn-w-urg", "091-11", "prises-en-charge", "Urgence", "single", 6,
     HAS, saisie=unique("+15", "Médecin traitant", "Neurologue de ville", "Rendez-vous d’IRM en ambulatoire")))
 C(Carte("defn-w-nonneuro", "091-02", "etiologies", "Causes non neurologiques", "single", 6,
     "Impotence d’un membre sans déficit neurologique objectif : cause à évoquer ?",
-    ["Cause ostéoarticulaire"],
+    ["Atteinte ostéoarticulaire"],
     ["Douleur", "Fracture", "Pseudo-paralysie"],
     "Diagnostic différentiel",
     "Déficit apparent de cause non neurologique : pathologie ostéoarticulaire (fracture, rupture de coiffe), ischémie aiguë de membre, douleur limitant le mouvement, trouble fonctionnel.",
-    CEN, saisie=unique("+Cause ostéoarticulaire", "AVC lacunaire", "Sclérose en plaques", "Corne antérieure")))
+    CEN, saisie=unique("+Atteinte ostéoarticulaire", "AVC lacunaire", "Sclérose en plaques", "Corne antérieure")))
 C(Carte("defn-w-jnm", "091-09", "signes", "Jonction neuromusculaire", "single", 6,
     "Ptosis et diplopie fluctuants, aggravés à l’effort : diagnostic ?",
     ["Myasthénie"],
@@ -310,13 +310,13 @@ C(Carte("defn-u-hypo", "091-02", "maladies", "Hypoglycémie et déficit", "truef
     CEN, saisie=vrai_faux("V Une hypoglycémie peut donner un authentique déficit focal | Une hypoglycémie donne des signes diffus sans localisation",
                           "V Une douleur limitant le mouvement peut simuler un déficit | Une douleur ne peut pas simuler un déficit",
                           "V Une rupture du tendon d’Achille peut simuler un déficit | Une rupture du tendon d’Achille donne une aréflexie diffuse")))
-C(Carte("defn-u-isch", "091-02", "maladies", "Ischémie aiguë de membre", "single", 5,
+C(Carte("defn-u-isch", "091-02", "maladies", "Occlusion artérielle aiguë", "single", 5,
     "Membre inférieur froid, pâle, douloureux, pouls absents, impotence : diagnostic ?",
-    ["Ischémie aiguë de membre"],
+    ["Occlusion artérielle aiguë"],
     ["Pouls", "Embolie", "Urgence vasculaire"],
     "Pseudo-déficit",
     "L’ischémie aiguë de membre peut se présenter comme un déficit moteur brutal : membre froid, pâle, douloureux, pouls absents ; urgence vasculaire.",
-    CEN, saisie=unique("+Ischémie aiguë de membre", "Infarctus cérébral sylvien", "Syndrome de la queue de cheval", "Polyradiculonévrite aiguë")))
+    CEN, saisie=unique("+Occlusion artérielle aiguë", "Infarctus cérébral sylvien", "Syndrome de la queue de cheval", "Polyradiculonévrite aiguë")))
 C(Carte("defn-u-ecg", "091-10", "biologie", "Bilan d’un infarctus cérébral", "multi", 5,
     "Infarctus cérébral : examens non radiologiques du bilan étiologique ?",
     ["ECG", "Holter ECG", "Échographie cardiaque"],
@@ -533,11 +533,11 @@ C(Carte("defn-c3-irm1", "091-06", "imagerie", "Déficit : imagerie selon topogra
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("defn-d3-hoov1", "091-03", "signes", "Signe de Hoover", "unique", 3,
     "Signe de Hoover : définition ?",
-    ["Extension involontaire de la hanche déficitaire"],
+    ["Extension automatique de hanche"],
     ["Fonctionnel", "Membre inférieur"],
     "Définition",
     "Déficit d’origine somatomorphe (ex-conversion) : diagnostic sur des signes positifs ; signe de Hoover : extension de la hanche déficitaire présente lors de la flexion contre résistance de la hanche controlatérale ; dans un déficit pyramidal, chute avec pronation à l’épreuve de Barré ; dans un déficit fonctionnel, chute sans pronation ; il coexiste parfois avec une maladie neurologique.",
-    FND, saisie=unique("+Extension involontaire de la hanche déficitaire", "Signe de Babinski unilatéral", "Abolition du réflexe achilléen", "Chute du membre en pronation lors de la manœuvre de Barré")))
+    FND, saisie=unique("+Extension automatique de hanche", "Signe de Babinski unilatéral", "Abolition du réflexe achilléen", "Chute du membre en pronation lors de la manœuvre de Barré")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("defn-f3-bio1", "091-10", "biologie", "Déficit neurologique : bilan d’hémostase", "multiple", 2,
@@ -832,7 +832,7 @@ C(Carte("v70-091-25", "091-09", "signes", "Déficit neurologique", "unique", 6,
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-091-26", "091-06", "imagerie", "Déficit neurologique", "unique", 7,
-    "Déficit brutal résolutif en 10 minutes : quel délai pour l’imagerie ?",
+    "Déficit brutal résolutif en 10 minutes : quand faire l’imagerie ?",
     ["Sans délai"],
     ["AIT", "Risque d’AVC dans les 48 heures"],
     "Repère",

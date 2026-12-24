@@ -128,11 +128,11 @@ C(Carte("dms-z-to2", "092-01", "signes", "Déficit pyramidal", "truefalse", 5,
                           "V Une hémiplégie proportionnelle évoque la capsule interne | Une hémiplégie proportionnelle évoque un nerf périphérique")))
 C(Carte("dms-z-to3", "092-01", "signes", "Niveau médullaire", "single", 5,
     "Paraplégie avec niveau sensitif thoracique : topographie lésionnelle ?",
-    ["Moelle thoracique"],
+    ["Moelle dorsale"],
     ["Niveau", "Sensibilité", "Deux membres"],
     "Topographie",
     "Une paraplégie avec niveau sensitif et troubles sphinctériens évoque une lésion médullaire au-dessus du niveau ; une tétraplégie évoque la moelle cervicale.",
-    CEN, saisie=unique("+Moelle thoracique", "Capsule interne", "Cortex frontal", "Nerf sciatique poplité externe")))
+    CEN, saisie=unique("+Moelle dorsale", "Capsule interne", "Cortex frontal", "Nerf sciatique poplité externe")))
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("dms-u-alt", "092-05", "signes", "Syndrome alterne", "single", 5,

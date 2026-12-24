@@ -22,7 +22,7 @@ C(Carte("cyme-spm-physio", "35-02", "mecanismes", "Physiopathologie du syndrome 
     ["Taux normaux", "Sérotonine"],
     "Physiopathologie",
     "Les taux hormonaux sont normaux : le syndrome prémenstruel résulte d’une sensibilité anormale du système nerveux central aux fluctuations cycliques des stéroïdes sexuels (progestérone et son métabolite l’alloprégnanolone, estrogènes), impliquant la sérotonine et le GABA. D’où l’efficacité des inhibiteurs de la recapture de la sérotonine et des traitements supprimant l’ovulation (estroprogestatifs en continu), et l’absence de symptômes en l’absence d’ovulation (grossesse, ménopause). Les dosages hormonaux sont inutiles.",
-    CNGOF, saisie=unique("+Sensibilité aux fluctuations hormonales", "Carence absolue en progestérone", "Hyperestrogénie absolue", "Hyperprolactinémie")))
+    CNGOF, saisie=unique("+Sensibilité aux fluctuations hormonales", "Carence absolue en progestérone", "Hyperestrogénie absolue", "Sécrétion hormonale pulsatile anormale")))
 C(Carte("cyme-spm-favorisants", "35-03", "etiologies", "Facteurs favorisant le syndrome prémenstruel", "multi", 2,
     "Quelles situations favorisent ou aggravent un syndrome prémenstruel ?",
     ["Préménopause, post-partum, stress, troubles anxio-dépressifs"],
@@ -192,14 +192,14 @@ C(Carte("cyme-f-bil1", "035-12", "biologie", "Ménorragies : Willebrand", "singl
     ["Puberté", "Coagulation"],
     "Bilan",
     "Bilan des saignements utérins anormaux : β-hCG, NFS-ferritine, échographie pelvienne endovaginale, frottis à jour ; bilan d’hémostase (maladie de Willebrand) si ménorragies depuis la puberté ; biopsie d’endomètre si facteurs de risque de cancer de l’endomètre.",
-    CNGOF_SUA, saisie=unique("+Bilan d’hémostase", "IRM pelvienne", "Hystéroscopie", "Dosage de la prolactine")))
+    CNGOF_SUA, saisie=unique("+Bilan d’hémostase", "Bilan d’imagerie par IRM", "Hystéroscopie", "Dosage de la prolactine")))
 C(Carte("cyme-f-mt1", "035-06", "etiologies", "Saignements post-coïtaux", "single", 5,
     "Saignements post-coïtaux : cause à éliminer en priorité ?",
     ["Cancer du col"],
     ["Rapport", "Frottis"],
     "Étiologie",
     "Métrorragies : éliminer d’abord une grossesse ; classification FIGO PALM-COEIN (polype, adénomyose, léiomyome, malignité ; coagulopathie, ovulation, endomètre, iatrogène, non classé) ; saignements post-coïtaux : cancer du col, cervicite, ectropion.",
-    FIGO, saisie=unique("+Cancer du col", "Fibrome sous-séreux", "Kyste fonctionnel", "Insuffisance lutéale")))
+    FIGO, saisie=unique("+Cancer du col", "Fibrome sous-séreux", "Kyste fonctionnel", "Cancer de l’ovaire")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("cyme-b-spm1", "035-01", "maladies", "Syndrome prémenstruel", "single", 4,
@@ -215,14 +215,14 @@ C(Carte("cyme-b-spm2", "035-01", "maladies", "Trouble dysphorique prémenstruel"
     ["DSM-5", "Humeur"],
     "Nom",
     "Le trouble dysphorique prémenstruel (DSM-5) est la forme sévère, avec irritabilité, labilité, humeur dépressive.",
-    CNGOF, saisie=unique("+Trouble dysphorique prémenstruel", "Dépression du post-partum", "Trouble bipolaire de type II", "Anxiété généralisée")))
+    CNGOF, saisie=unique("+Trouble dysphorique prémenstruel", "Dépression du post-partum", "Trouble bipolaire de type II", "Anxiété prémenstruelle isolée")))
 C(Carte("cyme-b-spm3", "035-01", "maladies", "Diagnostic du SPM", "single", 5,
     "Syndrome prémenstruel : outil diagnostique ?",
     ["Calendrier des symptômes sur 2 cycles"],
     ["Prospectif", "Intervalle libre"],
     "Outil",
     "Un calendrier prospectif sur 2 cycles montre la survenue lutéale et l’intervalle libre en phase folliculaire.",
-    CNGOF, saisie=unique("+Calendrier des symptômes sur 2 cycles", "Dosages hormonaux quotidiens", "Échographie pelvienne", "IRM hypophysaire")))
+    CNGOF, saisie=unique("+Calendrier des symptômes sur 2 cycles", "Dosages hormonaux sur 2 cycles", "Échographie pelvienne", "IRM hypophysaire")))
 C(Carte("cyme-b-spm4", "035-01", "maladies", "Intervalle libre", "single", 5,
     "Syndrome prémenstruel : phase sans symptômes ?",
     ["Folliculaire"],
@@ -541,11 +541,11 @@ C(Carte("cyme-o3-met1", "035-06", "etiologies", "Métrorragies : causes selon l�
 # --- couverture 2026-12 (vague 49) ---
 C(Carte("cyme-q3-nne1", "035-06", "etiologies", "Saignement vaginal de la nouveau-née", "unique", 2,
     "Nouveau-née de 5 jours, saignement vaginal minime : cause ?",
-    ["Crise génitale du nouveau-né"],
+    ["Crise génitale hormonale"],
     ["Nouveau-né", "Saignement"],
     "Cause",
     "Métrorragies selon l’âge : nouveau-née (crise génitale par chute des œstrogènes maternels, bénigne), enfant (corps étranger, sévices), adolescente (anovulation, trouble de l’hémostase), femme en âge de procréer (grossesse d’abord), post-ménopause (cancer de l’endomètre) ; classification FIGO PALM-COEIN : lésions structurelles PALM et causes non structurelles COEIN.",
-    CNGOF, saisie=unique("+Crise génitale du nouveau-né", "Sévices sexuels", "Tumeur vaginale", "Trouble de l’hémostase congénital")))
+    CNGOF, saisie=unique("+Crise génitale hormonale", "Sévices sexuels", "Tumeur vaginale", "Trouble de l’hémostase congénital")))
 C(Carte("cyme-q3-palm1", "035-07", "etiologies", "Ménorragies : PALM-COEIN", "truefalse", 2,
     "Ménorragies : classer fibrome, adénomyose et trouble de l’hémostase dans PALM-COEIN, vrai ou faux ?",
     ["Vrai/Faux"],

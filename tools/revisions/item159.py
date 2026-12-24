@@ -220,11 +220,11 @@ C(Carte("tbc-w-exam", "159-09", "biologie", "Examens de la tuberculose maladie",
     PILLY, saisie=unique("+Culture des crachats", "IDR à la tuberculine", "Test IGRA", "Sérologie tuberculeuse")))
 C(Carte("tbc-w-fdr", "159-03", "etiologies", "Facteurs de risque de tuberculose", "single", 6,
     "Facteur de progression vers la tuberculose maladie chez un sujet infecté ?",
-    ["Infection par le VIH"],
+    ["Séropositivité pour le VIH"],
     ["Immunodépression", "Lymphocytes CD4", "Réactivation"],
     "Terrain",
     "Facteurs de progression : VIH, immunosuppresseurs (anti-TNF, corticoïdes), âges extrêmes, diabète, insuffisance rénale, dénutrition, alcool, silicose. Facteurs d’exposition : migration, précarité, détention.",
-    PILLY, saisie=unique("+Infection par le VIH", "Vaccination BCG", "Âge de 30 ans", "HTA")))
+    PILLY, saisie=unique("+Séropositivité pour le VIH", "Vaccination BCG", "Âge de 30 ans", "HTA")))
 C(Carte("tbc-w-micro", "159-02", "germes", "Microbiologie des mycobactéries", "single", 6,
     "Mycobacterium tuberculosis : coloration de mise en évidence ?",
     ["Ziehl-Neelsen"],
@@ -250,11 +250,11 @@ C(Carte("tbc-s-tox1", "159-14", "medicaments", "Éthambutol", "single", 5,
     PILLY, saisie=unique("+Éthambutol", "Isoniazide", "Rifampicine", "Pyrazinamide")))
 C(Carte("tbc-s-tox2", "159-14", "medicaments", "Rifampicine et contraception", "single", 5,
     "Femme sous rifampicine et pilule œstroprogestative : conseil ?",
-    ["Contraception non hormonale"],
+    ["DIU au cuivre"],
     ["Inducteur", "Cytochrome", "Échec"],
     "Interaction",
     "La rifampicine, puissant inducteur du cytochrome P450, diminue l’efficacité de nombreux médicaments (contraceptifs hormonaux, AVK, antirétroviraux, corticoïdes) : contraception non hormonale (DIU au cuivre, préservatif) pendant le traitement et un cycle après.",
-    PILLY, saisie=unique("+Contraception non hormonale", "Poursuivre la pilule sans changement", "Doubler la dose de pilule", "Passer à une micropilule progestative")))
+    PILLY, saisie=unique("+DIU au cuivre", "Poursuivre la pilule sans changement", "Doubler la dose de pilule", "Passer à une micropilule progestative")))
 C(Carte("tbc-s-tox3", "159-14", "medicaments", "Surveillance des antituberculeux", "truefalse", 5,
     "Surveillance d’un traitement antituberculeux : vrai ou faux ?",
     ["Transaminases, uricémie, examen ophtalmologique"],
@@ -300,7 +300,7 @@ C(Carte("tbc-s-igra2", "159-05", "biologie", "IDR chez l’enfant", "single", 5,
     ["Peau", "Induration", "Lecture à 72 h"],
     "Test cutané",
     "L’IGRA est le test de référence chez l’adulte et l’enfant plus grand ; l’IDR à la tuberculine reste utilisée chez le jeune enfant (lecture de l’induration à 72 h). Indications : enquête autour d’un cas, avant biothérapie ou immunosuppression, embauche des professionnels exposés.",
-    HCSP, saisie=unique("+Intradermoréaction à la tuberculine", "Radiographie thoracique de face", "PCR sur crachats", "Sérologie ELISA")))
+    HCSP, saisie=unique("+Intradermoréaction à la tuberculine", "Radiographie thoracique de face", "PCR de la tuberculose sur crachats", "Sérologie ELISA")))
 C(Carte("tbc-s-pit1", "159-06", "signes", "Primo-infection", "truefalse", 5,
     "Primo-infection tuberculeuse : vrai ou faux ?",
     ["Le plus souvent asymptomatique"],
@@ -461,13 +461,13 @@ C(Carte("tbc-i-tdm1", "159-11", "imagerie", "Tuberculose : scanner", "multiple",
     "Scanner",
     "Au scanner thoracique : condensations et nodules des segments postérieurs et apicaux, cavernes à paroi épaisse, micronodules centrolobulaires en arbre en bourgeons (dissémination bronchogène), adénopathies, parfois un épanchement pleural ; miliaire : micronodules diffus de répartition aléatoire.",
     PILLY, saisie=multiple("+Cavernes à paroi épaisse", "+Micronodules centrolobulaires en arbre en bourgeons", "+Condensations des sommets", "+Adénopathies médiastinales", "Verre dépoli des bases", "Lignes de Kerley")))
-C(Carte("tbc-i-tdm2", "159-11", "imagerie", "Miliaire tuberculeuse", "unique", 4,
+C(Carte("tbc-i-tdm2", "159-11", "imagerie", "Tuberculose disséminée", "unique", 4,
     "Micronodules diffus de répartition aléatoire au scanner : diagnostic ?",
-    ["Miliaire tuberculeuse"],
+    ["Tuberculose disséminée"],
     ["Hématogène", "Disséminé"],
     "Distribution",
     "La miliaire (dissémination hématogène) donne des micronodules diffus de répartition aléatoire ; la dissémination bronchogène donne des micronodules centrolobulaires en arbre en bourgeons.",
-    PILLY, saisie=unique("+Miliaire tuberculeuse", "Pneumocystose", "Œdème pulmonaire", "Sarcoïdose de stade 1")))
+    PILLY, saisie=unique("+Tuberculose disséminée", "Pneumocystose", "Œdème pulmonaire", "Sarcoïdose de stade 1")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("tbc-l-adm1", "159-13", "medicaments", "Prise des antituberculeux", "truefalse", 3,

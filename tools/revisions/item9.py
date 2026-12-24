@@ -277,7 +277,7 @@ C(Carte("ethi-w-obst", "9-18", "sante-publique", "Obstination déraisonnable", "
     ["Consultant", "Équipe", "Directives anticipées"],
     "Décision",
     "Loi Claeys-Leonetti : refus de l’obstination déraisonnable (traitements inutiles, disproportionnés ou n’ayant d’autre effet que le maintien artificiel de la vie) ; décision médicale après procédure collégiale, directives anticipées, personne de confiance.",
-    HAS, saisie=unique("+Procédure collégiale", "Décision sans concertation", "Accord du juge", "Vote de la famille")))
+    HAS, saisie=unique("+Procédure collégiale", "Procédure judiciaire en référé", "Accord du juge", "Vote de la famille")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("ethi-g-obs1", "009-18", "methodologie", "Fin de vie : directives anticipées", "single", 5,
@@ -291,11 +291,11 @@ C(Carte("ethi-g-obs1", "009-18", "methodologie", "Fin de vie : directives antici
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("ethi-e-ref1", "009-07", "sante-publique", "Refus : avis d’un confrère", "single", 4,
     "Refus d’un traitement vital : recours possible du médecin ?",
-    ["Appel à un autre médecin"],
+    ["Solliciter un confrère"],
     ["Persuasion", "Délai", "Collégialité"],
     "Recours",
     "Face au refus d’un traitement vital, le médecin respecte la volonté de la personne après l’avoir informée des conséquences ; il peut faire appel à un autre membre du corps médical, et la décision est inscrite au dossier.",
-    CSP, saisie=unique("+Appel à un autre médecin", "Saisine du préfet", "Sédation", "Signalement au procureur")))
+    CSP, saisie=unique("+Solliciter un confrère", "Saisine du préfet", "Sédation", "Signalement au procureur")))
 C(Carte("ethi-e-ref2", "009-07", "sante-publique", "Refus parental grave", "single", 5,
     "Refus parental d’une transfusion vitale chez un enfant : conduite ?",
     ["Délivrer les soins indispensables"],
@@ -671,11 +671,11 @@ C(Carte("ethi-x2-img1", "009-14", "sante-publique", "Interruption médicale de g
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("ethi-b3-od1", "009-18", "sante-publique", "Patient conscient et limitation des traitements", "unique", 2,
     "Patient conscient demandant l’arrêt d’un traitement de survie : qui décide ?",
-    ["Le patient lui-même"],
+    ["L’intéressé lui-même"],
     ["Fin de vie", "Loi"],
     "Décision",
     "Les actes ne doivent pas être poursuivis par une obstination déraisonnable (inutiles, disproportionnés, seul maintien artificiel de la vie). Le patient conscient décide lui-même après information ; hors d’état de s’exprimer, la décision de limitation ou d’arrêt est prise par le médecin en charge à l’issue d’une procédure collégiale, après recherche des directives anticipées, puis de la personne de confiance, puis des proches.",
-    CSP, saisie=unique("+Le patient lui-même", "Le médecin après procédure collégiale", "La personne de confiance", "Le comité d’éthique de l’hôpital")))
+    CSP, saisie=unique("+L’intéressé lui-même", "Le médecin après procédure collégiale", "La personne de confiance", "Le comité d’éthique de l’hôpital")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("ethi-c3-tut1", "009-11", "sante-publique", "Curatelle : effets", "unique", 2,
@@ -709,19 +709,19 @@ C(Carte("ethi-d3-conf1", "009-04", "methodologie", "Principes de Beauchamp : con
     "Les quatre principes de Beauchamp et Childress : autonomie, bienfaisance, non-malfaisance, justice ; ils peuvent entrer en conflit (autonomie d’un refus de soins contre bienfaisance) ; l’éthique consiste à les arbitrer au cas par cas, sans hiérarchie fixe.",
     COLL, saisie=vrai_faux("V Ils peuvent entrer en conflit | Ils ne se contredisent pas", "V Arbitrage au cas par cas | Hiérarchie fixe entre eux", "F Trois principes | Quatre principes")))
 C(Carte("ethi-d3-img1", "009-14", "prises-en-charge", "IMG : délai", "unique", 2,
-    "IMG pour motif fœtal : limite de terme ?",
-    ["Possible à tout terme"],
+    "IMG pour motif fœtal : jusqu’à quel âge gestationnel ?",
+    ["Aucune limite"],
     ["Grossesse", "Diagnostic prénatal"],
     "Terme",
     "IMG possible à tout terme s’il existe une forte probabilité que l’enfant soit atteint d’une affection d’une particulière gravité reconnue comme incurable au moment du diagnostic, ou si la poursuite de la grossesse met en péril grave la santé de la femme ; attestation par deux médecins membres d’un centre pluridisciplinaire de diagnostic prénatal, après avis consultatif de l’équipe.",
-    CSP, saisie=unique("+Possible à tout terme", "14 semaines de grossesse après les dernières règles", "22 SA", "24 SA")))
+    CSP, saisie=unique("+Aucune limite", "14 semaines de grossesse après les dernières règles", "22 SA", "24 SA")))
 C(Carte("ethi-d3-img2", "009-14", "prises-en-charge", "IMG pour motif maternel", "unique", 3,
     "IMG pour péril maternel : composition de l’équipe ?",
-    ["Comprend un spécialiste de l’affection maternelle"],
+    ["Un spécialiste de sa maladie"],
     ["Grossesse", "Mère"],
     "Équipe",
     "IMG pour motif maternel (péril grave pour la santé de la femme) : équipe pluridisciplinaire comprenant au moins un gynécologue-obstétricien membre d’un CPDPN, un praticien spécialiste de l’affection de la femme, un médecin ou une sage-femme choisi par la femme et un assistant social ou psychologue ; deux médecins attestent.",
-    CSP, saisie=unique("+Comprend un spécialiste de l’affection maternelle", "Un médecin généraliste isolément", "Le juge des tutelles", "Le comité consultatif national d’éthique, saisi par la patiente elle-même")))
+    CSP, saisie=unique("+Un spécialiste de sa maladie", "Un médecin généraliste isolément", "Le juge des tutelles", "Le comité consultatif national d’éthique, saisi par la patiente elle-même")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("ethi-e3-prot1", "009-12", "prises-en-charge", "Mesures de protection : pièces", "multiple", 2,
@@ -949,11 +949,11 @@ C(Carte("v70-009-20", "009-10", "sante-publique", "Protection des majeurs", "uni
     ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+5 ans", "6 mois", "1 an", "2 ans")))
 C(Carte("v70-009-21", "009-10", "sante-publique", "Protection des majeurs", "unique", 7,
     "Mandat de protection future : quand prend-il effet ?",
-    ["Quand l’altération est médicalement constatée"],
+    ["Après constat médical de l’altération"],
     ["Certificat d’un médecin de la liste", "Visa du greffe"],
     "Santé publique",
     "Signé en pleine capacité.",
-    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Quand l’altération est médicalement constatée", "Dès la signature", "Au décès", "À 75 ans")))
+    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Après constat médical de l’altération", "Dès la signature", "Au décès", "À 75 ans")))
 C(Carte("v70-009-22", "009-22", "sante-publique", "Recherche clinique", "unique", 7,
     "Essai sur un médicament nouveau : quelle catégorie de la loi Jardé ?",
     ["1"],
@@ -977,11 +977,11 @@ C(Carte("v70-009-24", "009-27", "sante-publique", "Tests génétiques", "unique"
     ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Si bénéfice direct dans l’enfance", "Toujours à la demande des parents", "Jamais avant 25 ans", "Pour l’assurance")))
 C(Carte("v71-009-01", "009-13", "sante-publique", "Temps de réflexion", "unique", 4,
     "Une majeure demande une IVG : quel délai doit-elle attendre ?",
-    ["Aucun délai"],
+    ["Aucun"],
     ["Entretien psychosocial proposé", "Loi de 2022"],
     "Délai",
     "Pour une mineure, l’entretien psychosocial est obligatoire.",
-    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun délai", "48 heures", "7 jours", "1 mois")))
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun", "48 heures", "7 jours", "1 mois")))
 C(Carte("v71-009-02", "009-13", "sante-publique", "Qui peut aspirer", "unique", 5,
     "Quelle profession fait aussi l’IVG par aspiration à l’hôpital ?",
     ["Sage-femme"],
@@ -1044,7 +1044,7 @@ C(Carte("v71-009-10", "009-10", "sante-publique", "Un contrat qui dort", "unique
     ["Certificat d’un médecin inscrit", "Visa du greffe"],
     "Moment",
     "Le greffier du tribunal vise alors le mandat.",
-    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Quand l’altération est médicalement constatée", "Dès la signature", "Au soixante-dixième anniversaire", "Après le décès du mandant")))
+    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Quand l’altération est médicalement constatée", "Quand le notaire enregistre l’acte", "Au soixante-dixième anniversaire", "Après le décès du mandant")))
 C(Carte("v71-009-11", "009-23", "sante-publique", "Il l’avait dit à table", "unique", 2,
     "Opposition au don d’organes dite à table, jamais écrite : compte-t-elle ?",
     ["Valable si un proche en témoigne"],
@@ -1068,11 +1068,11 @@ C(Carte("v71-009-13", "009-08", "methodologie", "Une voix, pas une signature", "
     ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, elle témoigne", "Oui, elle signe", "Oui, sauf en urgence", "Oui, avec le juge")))
 C(Carte("v71-009-14", "009-08", "methodologie", "Le classeur reste fermé", "unique", 2,
     "Personne de confiance qui réclame seule le compte rendu : le lui remet-on ?",
-    ["Non, pas sans l’accord du patient"],
+    ["Non, pas sans son accord"],
     ["Secret professionnel", "Présence possible aux entretiens"],
     "Réponse",
     "Elle peut assister aux entretiens si le malade le souhaite.",
-    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, pas sans l’accord du patient", "Oui, de plein droit", "Oui, après huit jours", "Oui, si elle paie")))
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, pas sans son accord", "Oui, de plein droit", "Oui, après huit jours", "Oui, si elle paie")))
 C(Carte("v71-009-15", "009-08", "methodologie", "Choisir entre ses filles", "unique", 1,
     "Personne de confiance : combien de noms inscrire sur le formulaire ?",
     ["Un seul"],

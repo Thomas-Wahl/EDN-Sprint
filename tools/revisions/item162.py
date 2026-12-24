@@ -358,11 +358,11 @@ C(Carte("ist-w-vag", "162-10", "signes", "Infection génitale basse de la femme"
     PILLY, saisie=unique("+Vaginose bactérienne", "Candidose vulvovaginale", "Cervicite à gonocoque", "Herpès génital récurrent")))
 C(Carte("ist-w-syphpre", "162-23", "signes", "Syphilis précoce", "single", 6,
     "Syphilis secondaire : lésion palmoplantaire typique ?",
-    ["Syphilides papuleuses"],
+    ["Papules cuivrées squameuses"],
     ["Cuivrées", "Paumes", "Plantes"],
     "Lésion cutanée",
     "Syphilis secondaire : roséole (macules rosées du tronc), syphilides papuleuses cuivrées palmoplantaires, plaques muqueuses, alopécie, polyadénopathie, atteintes neurologiques ou oculaires possibles.",
-    CEDEF, saisie=unique("+Syphilides papuleuses", "Vésicules en bouquet", "Pustules folliculaires", "Plaques érythématosquameuses du cuir chevelu")))
+    CEDEF, saisie=unique("+Papules cuivrées squameuses", "Vésicules en bouquet", "Pustules folliculaires", "Plaques érythématosquameuses du cuir chevelu")))
 C(Carte("ist-w-hpvclin", "162-30", "signes", "Manifestations liées au HPV", "single", 6,
     "HPV 6 et 11 : manifestation clinique ?",
     ["Condylomes acuminés"],
@@ -427,7 +427,7 @@ C(Carte("ist-h-hpv1", "162-30", "maladies", "HPV haut risque", "single", 5,
     ["Col", "Oncogène"],
     "HPV",
     "HPV 6 et 11 (bas risque) : condylomes acuminés. HPV à haut risque (16, 18…) : lésions intraépithéliales et cancers du col, de l’anus, de la vulve, du pénis et de l’oropharynx. Vaccination de 11 à 14 ans pour tous.",
-    HAS_HPV, saisie=unique("+Lésions intraépithéliales et cancers", "Condylomes acuminés", "Verrues plantaires", "Molluscum contagiosum génitaux de l’adulte")))
+    HAS_HPV, saisie=unique("+Lésions intraépithéliales et cancers", "Condylomes acuminés", "Lésions cutanées plantaires", "Molluscum contagiosum génitaux de l’adulte")))
 C(Carte("ist-h-doc1", "162-20", "medicaments", "Gonocoque : traitement", "single", 5,
     "Urétrite à gonocoque documentée : traitement ?",
     ["Ceftriaxone 1 g dose unique"],
@@ -498,7 +498,7 @@ C(Carte("ist-e-apv1", "162-15", "biologie", "Femme : prélèvement IST", "single
     ["PCR", "TAAN", "Asymptomatique"],
     "Prélèvement",
     "Chlamydia/gonocoque : TAAN (PCR) sur 1er jet urinaire chez l’homme, auto-prélèvement vaginal chez la femme ; prélèvement urétral avec culture pour l’antibiogramme du gonocoque ; recherche de M. genitalium si persistance.",
-    HAS_CT, saisie=unique("+Auto-prélèvement vaginal", "Sérologie", "Hémoculture", "Frottis cervical")))
+    HAS_CT, saisie=unique("+Auto-prélèvement vaginal", "Sérologie", "Hémoculture", "Prélèvement urétral")))
 C(Carte("ist-e-gono1", "162-15", "biologie", "Gonocoque : culture", "single", 5,
     "Urétrite à gonocoque : intérêt de la culture du prélèvement urétral ?",
     ["Antibiogramme"],
@@ -1026,11 +1026,11 @@ C(Carte("ist-e3-syph2", "162-25", "signes", "Syphilis secondaire : peau", "multi
     CNS, saisie=multiple("+Roséole", "+Syphilides palmoplantaires", "+Alopécie en clairières", "Chancre induré unique", "Vésicules en bouquet")))
 C(Carte("ist-e3-tric1", "162-33", "biologie", "Trichomonose : diagnostic", "unique", 2,
     "Trichomonas vaginalis : examen diagnostique de référence ?",
-    ["Examen direct à l’état frais ou TAAN"],
+    ["Lame à l’état frais ou TAAN"],
     ["Vagin", "Parasite"],
     "Examen",
     "Diagnostic des IST : Chlamydia trachomatis et gonocoque : TAAN (PCR) sur 1er jet d’urine (homme) ou auto-prélèvement vaginal ; gonocoque : culture avec antibiogramme ; Trichomonas vaginalis : examen direct à l’état frais et TAAN ; Mycoplasma genitalium : TAAN avec recherche de résistance aux macrolides.",
-    CNS, saisie=unique("+Examen direct à l’état frais ou TAAN", "Sérologie spécifique", "Hémocultures sur milieu enrichi", "Biopsie cervicale sous colposcopie en première intention")))
+    CNS, saisie=unique("+Lame à l’état frais ou TAAN", "Sérologie spécifique", "Hémocultures sur milieu enrichi", "Biopsie cervicale sous colposcopie en première intention")))
 C(Carte("ist-e3-syt1", "162-24", "signes", "Syphilis tardive : neurologie", "multiple", 3,
     "Neurosyphilis tardive : formes cliniques ?",
     ["Tabès", "Paralysie générale", "Signe d’Argyll-Robertson"],

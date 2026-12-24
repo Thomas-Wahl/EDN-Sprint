@@ -202,11 +202,11 @@ C(Carte("qs-precaution", "4-19", "sante-publique", "Principe de précaution", "t
                           "F Il impose l’interdiction des activités à risque | Il impose des mesures proportionnées")))
 C(Carte("qs-independance", "4-20", "sante-publique", "Principe d’indépendance", "single", 3,
     "Outil garantissant l’indépendance des experts en santé ?",
-    ["Déclaration publique d’intérêts"],
+    ["Déclaration publique des liens"],
     ["Liens avec l’industrie", "Base Transparence santé"],
     "Transparence",
     "L’indépendance de l’expertise repose sur la déclaration publique d’intérêts (DPI) des experts et la gestion des conflits d’intérêts : un expert en conflit ne participe pas à la décision. Les avantages et rémunérations versés par les industriels sont publiés sur la base Transparence santé.",
-    HAS, saisie=unique("+Déclaration publique d’intérêts", "Certification des établissements", "Signalement à l’ARS", "Accréditation")))
+    HAS, saisie=unique("+Déclaration publique des liens", "Certification des établissements", "Signalement à l’ARS", "Accréditation")))
 C(Carte("qs-transparence", "4-21", "sante-publique", "Principe de transparence", "truefalse", 3,
     "Transparence en qualité des soins : vrai ou faux ?",
     ["Résultats publics, information du patient"],
@@ -913,11 +913,11 @@ C(Carte("qs-a-iso2", "004-35", "scores", "Score NNIS", "multiple", 3,
     SF2H, saisie=multiple("+Score ASA", "+Classe d’Altemeier", "+Durée opératoire", "Indice de masse corporelle", "Âge du patient")))
 C(Carte("qs-a-min1", "004-26", "sante-publique", "Ministère et IAS", "unique", 3,
     "Prévention des IAS : rôle du ministère de la santé ?",
-    ["Programme national de prévention"],
+    ["Programme national (PROPIAS)"],
     ["Directions", "Politique"],
     "Pilotage",
     "Le ministère chargé de la santé (directions DGS, DGOS) définit la politique de santé publique et le programme national de prévention des IAS ; la veille sanitaire est assurée par Santé publique France et les CPias.",
-    CSP, saisie=unique("+Programme national de prévention", "Signalement des cas individuels hospitaliers", "Gestion des EOH locales", "Certification des laboratoires")))
+    CSP, saisie=unique("+Programme national (PROPIAS)", "Signalement des cas individuels hospitaliers", "Gestion des EOH locales", "Certification des laboratoires")))
 C(Carte("qs-a-prv1", "004-30", "sante-publique", "Prévalence des IAS", "unique", 2,
     "Prévalence des IAS en établissement de santé ?",
     ["Environ 1 patient sur 20"],

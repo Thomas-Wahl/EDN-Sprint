@@ -915,7 +915,7 @@ C(Carte("tf-w2-nez1", "335-24", "complications", "Gravité d’une fracture du n
     ["Nez", "Traumatisme"],
     "Septum",
     "Hématome de cloison : tuméfaction bleutée bilatérale obstruant les fosses nasales, à drainer chirurgicalement en urgence pour éviter l’abcès et la nécrose cartilagineuse (nez en selle). Fracture déplacée simple : réduction vers J5-J10 après fonte de l’œdème.",
-    CMF, saisie=unique("+Hématome de cloison", "Déviation esthétique", "Épistaxis minime tarie", "Œdème des paupières")))
+    CMF, saisie=unique("+Hématome de cloison", "Luxation esthétique de la cloison", "Épistaxis minime tarie", "Œdème des paupières")))
 C(Carte("tf-w2-man1", "335-08", "maladies", "Fracture de la mandibule", "truefalse", 2,
     "Mandibule fracturée : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1067,11 +1067,11 @@ C(Carte("tf-g3-zyg1", "335-18", "signes", "Fracture du zygoma : signes", "multip
     CMF, saisie=multiple("+Effacement de la pommette", "+Hypoesthésie infra-orbitaire", "+Limitation de l’ouverture buccale", "Trouble de la sensibilité labio-mentonnière", "Otorragie")))
 C(Carte("tf-g3-scan1", "335-11", "imagerie", "Traumatisme facial : scanner", "unique", 2,
     "Traumatisme du massif facial : examen d’imagerie de référence ?",
-    ["Scanner du massif facial"],
+    ["Scanner sans injection"],
     ["Face", "Imagerie"],
     "Examen",
     "Imagerie du traumatisme facial : scanner du massif facial (coupes axiales et reconstructions coronales et 3D) examen de référence ; panoramique dentaire (orthopantomogramme) pour la mandibule, complété par scanner si condyle ou trait mal visible ; incidence de Blondeau en dépistage limité.",
-    CMF, saisie=unique("+Scanner du massif facial", "IRM cérébrale", "Échographie des parties molles", "Radiographie du crâne de face")))
+    CMF, saisie=unique("+Scanner sans injection", "IRM cérébrale", "Échographie des parties molles", "Panoramique dentaire faciale")))
 C(Carte("tf-g3-ophu1", "335-20", "prises-en-charge", "Traumatisme orbitaire : examen ophtalmologique", "multiple", 2,
     "Fracture orbitaire : éléments de l’examen ophtalmologique urgent ?",
     ["Acuité visuelle", "Réflexes pupillaires", "Motilité oculaire"],
@@ -1315,7 +1315,7 @@ C(Carte("tf-ov3-ima1", "335-03", "imagerie", "Imagerie du traumatisé facial", "
     ["Traumatisme crânien associé", "Bilan lésionnel"],
     "Première intention",
     "Traumatisme facial avec traumatisme crânien ou fractures multiples : scanner cérébral et du massif facial (± rachis cervical) en première intention ; le panoramique dentaire garde une place pour une fracture isolée de la mandibule.",
-    CMF, saisie=unique("+Scanner cérébral et du massif facial", "Radiographies standard de la face", "IRM cérébrale", "Panoramique dentaire")))
+    CMF, saisie=unique("+Scanner cérébral et du massif facial", "Radiographies standard de la face", "IRM cérébrale", "Échographie faciale")))
 C(Carte("tf-ov3-emb1", "335-01", "prises-en-charge", "Épistaxis grave du traumatisé facial", "unique", 6,
     "Fracture faciale, épistaxis persistante malgré méchage postérieur, PA {75-85}/{45-55} : geste ?",
     ["Embolisation artérielle"],
@@ -1684,7 +1684,7 @@ C(Carte("v70-335-47", "335-02", "signes", "Traumatisme facial", "unique", 7,
     ["Béance antérieure", "Chute sur le menton"],
     "Sémiologie",
     "Contact molaire prématuré des deux côtés.",
-    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Deux condyles mandibulaires", "Os propres du nez", "Arcade zygomatique", "Paroi externe de l’orbite")))
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Deux condyles mandibulaires", "Deux os propres du nez", "Arcade zygomatique", "Paroi externe de l’orbite")))
 C(Carte("v70-335-48", "335-04", "signes", "Traumatisme facial", "unique", 7,
     "Traumatisme facial : quel signe unit les fractures de Le Fort à l’examen ?",
     ["Mobilité du maxillaire"],
@@ -2661,7 +2661,7 @@ C(Carte("v71-335-127", "335-03", "prises-en-charge", "Le miroir avant le cliché
     ["Palpation", "Rhinoscopie"],
     "Examen",
     "Un scanner se demande si d’autres os sont suspects.",
-    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+L’examen clinique", "La radiographie de face", "L’IRM", "L’échographie")))
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+L’examen clinique", "La radiographie de face", "L’IRM", "L’examen échographique")))
 C(Carte("v71-335-128", "335-03", "signes", "Une poche à ne pas manquer", "unique", 6,
     "Fracture des os du nez : quelle complication chercher en rhinoscopie ?",
     ["Un hématome de la cloison"],

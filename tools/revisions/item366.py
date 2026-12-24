@@ -160,7 +160,7 @@ C(Carte("aes-w-src-ser", "366-05", "biologie", "Sérologies de la personne sourc
     ["Délai court", "Consentement", "Résultat en minutes"],
     "Décision du TPE",
     "Personne source : avec son accord, sérologies VIH (test rapide si possible, pour décider vite du traitement post-exposition), VHC (± ARN), VHB (AgHBs). Si statut inconnu ou source non joignable : évaluation du risque au cas par cas.",
-    CNS, saisie=unique("+Test rapide d’orientation diagnostique", "Western blot", "Charge virale VHC", "Sérologie VIH par ELISA à rendu différé de 48 h")))
+    CNS, saisie=unique("+Test rapide d’orientation diagnostique", "Western blot", "Charge virale VHC", "Test ELISA rendu à 48 h")))
 C(Carte("aes-w-src-cons", "366-05", "methodologie", "Sérologies de la personne source", "single", 6,
     "Dépistage VIH de la personne source d’un AES : condition requise ?",
     ["Son consentement"],
@@ -606,7 +606,7 @@ C(Carte("v70-366-10", "366-08", "prises-en-charge", "Accident d’exposition au 
     ["Avant 72 heures", "Deux injections à un mois"],
     "Vaccination",
     "Six doses sans réponse : seules les immunoglobulines protègent.",
-    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+Immunoglobulines anti-HBs", "Rien", "Entécavir", "Ténofovir à vie")))
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+Immunoglobulines anti-HBs", "Rien", "Entécavir", "Dose de vaccin anti-HBs")))
 C(Carte("v70-366-11", "366-08", "prises-en-charge", "Accident d’exposition au sang", "unique", 6,
     "Exposition à une hépatite C : quelle prophylaxie immédiate ?",
     ["Aucune"],

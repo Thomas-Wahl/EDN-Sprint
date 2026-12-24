@@ -285,7 +285,7 @@ C(Carte("hep-w-causes-ai", "167-04", "etiologies", "Causes non virales de cytoly
     ["Anticorps", "Immunoglobulines", "Femme"],
     "Terrain dysimmunitaire",
     "L’hépatite auto-immune touche surtout la femme : hypergammaglobulinémie IgG, anticorps anti-muscle lisse (anti-actine) ou anti-LKM1, biopsie hépatique. Traitement : corticoïdes et azathioprine.",
-    AFEF, saisie=unique("+Hépatite auto-immune", "Cholangite biliaire primitive", "Hémochromatose", "Maladie de Wilson")))
+    AFEF, saisie=unique("+Hépatite auto-immune", "Cholangite auto-immune", "Hémochromatose", "Maladie de Wilson")))
 C(Carte("hep-w-causes-vf", "167-04", "etiologies", "Causes non virales de cytolyse", "truefalse", 6,
     "Élévation des transaminases hors virus : vrai ou faux ?",
     ["Stéatose métabolique : cause fréquente"],
@@ -431,7 +431,7 @@ C(Carte("hep-s-ext1", "167-07", "maladies", "Porphyrie cutanée", "single", 6,
     ["Photosensibilité", "Uroporphyrines", "Dos des mains"],
     "Extrahépatique",
     "Manifestations extrahépatiques du VHC : cryoglobulinémie mixte (purpura, arthralgies, neuropathie, glomérulonéphrite), porphyrie cutanée tardive, lichen plan, lymphome ; du VHB : périartérite noueuse, glomérulonéphrite extramembraneuse.",
-    PILLY, saisie=unique("+Porphyrie cutanée tardive", "Pemphigoïde bulleuse", "Dermatite herpétiforme", "Impétigo bulleux staphylococcique")))
+    PILLY, saisie=unique("+Porphyrie cutanée tardive", "Pemphigoïde bulleuse", "Lupus cutané subaigu", "Impétigo bulleux staphylococcique")))
 C(Carte("hep-s-ext2", "167-07", "maladies", "VHB et vascularite", "single", 6,
     "Vascularite des artères de moyen calibre associée au VHB ?",
     ["Périartérite noueuse"],
@@ -729,7 +729,7 @@ C(Carte("hep-ov3-sero1", "167-11", "prises-en-charge", "Nouveau-né de mère AgH
     ["Immunoglobulines anti-HBs", "Première dose de vaccin"],
     "Dans les 12 heures",
     "Nouveau-né de mère porteuse de l’AgHBs : sérovaccination dans les 12 premières heures (immunoglobulines anti-HBs + 1re dose de vaccin), puis vaccination complète et contrôle AgHBs/anti-HBs après la dernière dose ; allaitement autorisé, pas de césarienne pour ce motif ; risque de chronicité ≈ 90 % sans prévention.",
-    CALV, saisie=unique("+Sérovaccination à la naissance", "Vaccin à 2 mois", "Césarienne programmée", "Immunoglobulines anti-HBs sans vaccin")))
+    CALV, saisie=unique("+Sérovaccination à la naissance", "Vaccin à 2 mois de la naissance", "Césarienne programmée", "Immunoglobulines anti-HBs sans vaccin")))
 
 # --- questions nouvelles v70, lot 2 ---
 C(Carte("v70-167-01", "167-01", "maladies", "Hépatites", "unique", 4,
@@ -780,7 +780,7 @@ C(Carte("v70-167-07", "167-04", "etiologies", "Causes de cytolyse", "unique", 5,
     ["Anti-transglutaminase", "Carence en fer"],
     "Étiologie",
     "La maladie cœliaque peut se révéler par une cytolyse isolée, réversible sous régime.",
-    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Maladie cœliaque", "Appendicite", "Reflux", "Diverticulose")))
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Maladie cœliaque", "Appendicite", "Reflux", "Maladie diverticulaire")))
 C(Carte("v70-167-08", "167-04", "medicaments", "Causes de cytolyse", "unique", 5,
     "Cytolyse chez un tuberculeux traité : médicaments hépatotoxiques ?",
     ["Isoniazide et pyrazinamide"],
@@ -850,7 +850,7 @@ C(Carte("v70-167-17", "167-06", "imagerie", "Hépatite chronique", "unique", 5,
     ["Kilopascals", "À jeun"],
     "Imagerie",
     "La dureté en kPa estime la fibrose ; faussée par cytolyse, repas, congestion.",
-    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Dureté du foie", "Débit portal", "Volume biliaire", "Bilirubine")))
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Dureté du foie", "Débit du foie", "Volume biliaire", "Bilirubine")))
 C(Carte("v70-167-18", "167-06", "biologie", "Hépatite chronique", "unique", 5,
     "Hépatite C guérie : que deviennent les anticorps anti-VHC ?",
     ["Restent positifs"],

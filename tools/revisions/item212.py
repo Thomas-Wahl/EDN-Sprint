@@ -157,11 +157,11 @@ C(Carte("nfs-w-urg-vf", "212-04", "biologie", "Hémogramme en urgence", "truefal
                            "V Les bulles hémorragiques buccales sont graves | Les bulles hémorragiques buccales sont banales")))
 C(Carte("nfs-w-qualit-schizo", "212-02", "biologie", "Paramètres qualitatifs", "single", 6,
     "Frottis : schizocytes et thrombopénie avec insuffisance rénale. Syndrome ?",
-    ["Microangiopathie thrombotique"],
+    ["Microangiopathie"],
     ["Hématies fragmentées", "Hémolyse", "Urgence"],
     "Hémolyse mécanique",
     "Des schizocytes (hématies fragmentées) avec anémie hémolytique et thrombopénie évoquent une microangiopathie thrombotique (PTT, SHU) : urgence diagnostique et thérapeutique.",
-    HEMA, saisie=unique("+Microangiopathie thrombotique", "Carence martiale", "Thalassémie mineure", "Anémie inflammatoire")))
+    HEMA, saisie=unique("+Microangiopathie", "Carence martiale", "Thalassémie mineure", "Anémie inflammatoire")))
 C(Carte("nfs-w-indic", "212-03", "biologie", "Indications d’un hémogramme", "single", 6,
     "Patient sous carbimazole avec angine fébrile : examen urgent ?",
     ["Hémogramme"],
@@ -379,11 +379,11 @@ C(Carte("nfs-b3-tear1", "212-02", "biologie", "Frottis : dacryocytes", "unique",
     HEMA, saisie=unique("+Myélofibrose", "Asplénie", "Carence martiale", "Microangiopathie thrombotique")))
 C(Carte("nfs-b3-sph1", "212-02", "biologie", "Frottis : sphérocytes", "unique", 2,
     "Sphérocytes au frottis avec anémie hémolytique : causes ?",
-    ["Hémolyse auto-immune ou sphérocytose"],
+    ["Auto-anticorps ou défaut de membrane"],
     ["Frottis", "Anémie"],
     "Sphérocytes",
     "Sphérocytes : hémolyse auto-immune (test de Coombs positif) ou sphérocytose héréditaire (Minkowski-Chauffard) ; schizocytes : MAT ; corps de Howell-Jolly : asplénie.",
-    HEMA, saisie=unique("+Hémolyse auto-immune ou sphérocytose", "Asplénie fonctionnelle", "Myélofibrose primitive", "Carence ancienne en vitamine B12 et folates")))
+    HEMA, saisie=unique("+Auto-anticorps ou défaut de membrane", "Asplénie fonctionnelle", "Myélofibrose primitive", "Carence ancienne en vitamine B12 et folates")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("nfs-g3-reti1", "212-02", "biologie", "Réticulocytes : interprétation", "unique", 2,

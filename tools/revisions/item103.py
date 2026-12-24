@@ -263,7 +263,7 @@ C(Carte("vert-w-interro-migr", "103-04", "etiologies", "Interrogatoire du vertig
     ["Céphalée", "Photophobie", "Antécédent"],
     "Cause fréquente",
     "La migraine vestibulaire associe des vertiges récurrents (minutes à heures) à des signes migraineux ; elle est fréquente chez la femme jeune.",
-    CFORL, saisie=unique("+Migraine vestibulaire", "Maladie de Ménière", "Névrite vestibulaire", "Neurinome de l’acoustique")))
+    CFORL, saisie=unique("+Migraine vestibulaire", "Maladie de Ménière", "Névrite vestibulaire", "Migraine basilaire hémiplégique")))
 C(Carte("vert-w-sv-harmon", "103-05", "signes", "Syndrome vestibulaire", "single", 6,
     "Syndrome vestibulaire périphérique : sens de la déviation des index ?",
     ["Côté atteint"],
@@ -317,11 +317,11 @@ C(Carte("vert-w-semont", "103-14", "prises-en-charge", "Manœuvre libératoire",
     HAS, saisie=unique("+Semont", "Valsalva", "Lasègue", "Manœuvre de Heimlich chez l’adulte")))
 C(Carte("vert-w-img-vppb", "103-12", "imagerie", "Imagerie du vertige", "single", 6,
     "VPPB typique avec examen neurologique normal : imagerie ?",
-    ["Pas d’imagerie"],
+    ["Aucune"],
     ["Clinique", "Typique", "Manœuvre"],
     "Diagnostic clinique",
     "Un VPPB typique ne justifie pas d’imagerie. L’IRM est indiquée devant des signes centraux, une surdité asymétrique ou une forme atypique ou résistante.",
-    HAS, saisie=unique("+Pas d’imagerie", "Scanner cérébral", "IRM en urgence", "Scanner des rochers avec reconstruction")))
+    HAS, saisie=unique("+Aucune", "Scanner cérébral", "IRM en urgence", "Scanner des rochers avec reconstruction")))
 
 # --- couverture 2026-12 (vague 3) ---
 C(Carte("vert-z-et1", "103-07", "etiologies", "Vertige post-traumatique", "multi", 5,
@@ -428,7 +428,7 @@ C(Carte("vert-d-rec1", "103-09", "etiologies", "Migraine vestibulaire", "single"
     ["Céphalées", "Photophobie"],
     "Terrain",
     "Vertiges récurrents prolongés : maladie de Ménière (crises de 20 min à quelques heures, surdité de perception fluctuante des graves, acouphènes, plénitude d’oreille), migraine vestibulaire, AIT vertébrobasilaires, fistule périlymphatique.",
-    CFORL, saisie=unique("+Migraine vestibulaire", "Maladie de Ménière", "Névrite vestibulaire", "VPPB")))
+    CFORL, saisie=unique("+Migraine vestibulaire", "Maladie de Ménière", "Névrite vestibulaire", "Migraine avec aura visuelle")))
 C(Carte("vert-d-rec2", "103-09", "signes", "Surdité de Ménière", "single", 5,
     "Maladie de Ménière : type de surdité ?",
     ["Perception, graves, fluctuante"],
@@ -1079,7 +1079,7 @@ C(Carte("v70-103-45", "103-08", "medicaments", "Vertige", "unique", 6,
     ["Retarde la compensation", "Lever précoce"],
     "Durée",
     "Ensuite, rééducation vestibulaire.",
-    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+3 jours au plus", "1 mois", "6 mois", "À vie")))
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+3 jours au plus", "10 jours", "6 mois", "À vie")))
 C(Carte("v70-103-46", "103-10", "signes", "Vertige", "unique", 7,
     "Maladie de Ménière : quelle triade ?",
     ["Vertige, surdité, acouphène"],
@@ -1505,7 +1505,7 @@ C(Carte("v71-103-52", "103-09", "maladies", "L’oreille sous pression", "unique
     ["Hydrops endolymphatique", "Audition fluctuante"],
     "Diagnostic",
     "Un hydrops endolymphatique en est la cause.",
-    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Maladie de Ménière", "Neuronite vestibulaire", "Otospongiose", "Schwannome vestibulaire")))
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Maladie de Ménière", "Maladie de Charcot-Marie-Tooth", "Otospongiose", "Schwannome vestibulaire")))
 C(Carte("v71-103-53", "103-01", "signes", "Un test trop rassurant", "unique", 3,
     "Vertige aigu prolongé avec HINTS : quel temps, normal, oriente vers l’AVC ?",
     ["Test d’impulsion de la tête"],

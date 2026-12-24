@@ -91,16 +91,16 @@ C(Carte("llcx-w-bio", "318-04", "biologie", "Circonstances biologiques", "single
     ["Cellules fragiles", "Frottis", "Noyaux écrasés"],
     "Artefact du frottis",
     "Frottis de LLC : petits lymphocytes d’aspect mature, à chromatine mottée, avec nombreuses ombres de Gumprecht (cellules écrasées). Confirmation par immunophénotypage (score de Matutes).",
-    SFH, saisie=unique("+Petits lymphocytes, ombres de Gumprecht", "Blastes à corps d’Auer", "Tricholeucocytes", "Plasmocytes en rouleaux")))
+    SFH, saisie=unique("+Petits lymphocytes, ombres de Gumprecht", "Grands lymphocytes à corps d’Auer", "Tricholeucocytes", "Plasmocytes en rouleaux")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("llcx-s-cli1", "318-03", "signes", "Complications auto-immunes", "single", 6,
     "LLC : complication auto-immune hématologique classique ?",
-    ["Anémie hémolytique auto-immune"],
+    ["Hémolyse à Coombs positif"],
     ["Coombs", "Auto-anticorps", "Hémolyse"],
     "Circonstances",
     "LLC : souvent découverte fortuitement sur un hémogramme chez un sujet de plus de 60 ans asymptomatique ; sinon adénopathies, splénomégalie, syndrome tumoral volumineux, infections, cytopénies auto-immunes (anémie hémolytique, thrombopénie immunologique).",
-    SFH, saisie=unique("+Anémie hémolytique auto-immune", "Anémie de Biermer", "Thalassémie", "Sphérocytose héréditaire")))
+    SFH, saisie=unique("+Hémolyse à Coombs positif", "Anémie de Biermer", "Thalassémie", "Sphérocytose héréditaire")))
 C(Carte("llcx-s-cli2", "318-03", "signes", "Infections et LLC", "single", 5,
     "LLC : mécanisme principal des infections à répétition ?",
     ["Hypogammaglobulinémie"],

@@ -35,7 +35,7 @@ C(Carte("acp-fiche-pieges", "293-03", "methodologie", "Renseignements cliniques 
     ["Remaniements", "Réponse"],
     "Fiche de renseignements",
     "Les traitements antérieurs (chimiothérapie néoadjuvante, radiothérapie, hormonothérapie) modifient profondément l’aspect des tissus (fibrose, atypies réactionnelles, disparition partielle de la tumeur) : le pathologiste doit en être informé pour évaluer la réponse thérapeutique (score de réponse) et ne pas méconnaître un résidu tumoral ou surinterpréter des atypies radiques. De même, signaler une grossesse, une immunodépression, un antécédent de cancer (métastase possible), un médicament (biopsie hépatique ou cutanée).",
-    ACP, saisie=unique("+Le traitement néoadjuvant reçu", "Le groupe sanguin", "Le poids de la patiente", "Le nom du laboratoire de ville")))
+    ACP, saisie=unique("+La cure déjà reçue", "Le groupe sanguin", "Le poids de la patiente", "Le nom du laboratoire de ville")))
 C(Carte("acp-techniques", "293-04", "methodologie", "Techniques morphologiques", "match", 2,
     "Associez chaque technique morphologique à son apport.",
     ["Immunohistochimie → expression de protéines (HER2, RH)"],
@@ -81,11 +81,11 @@ for carte in LOT.cartes:
 # --- variantes 2026-12 ---
 C(Carte("acp-w-fiche1", "293-03", "methodologie", "Fiche de renseignements ACP", "single", 6,
     "Fiche de demande d’examen anatomopathologique : information clinique indispensable ?",
-    ["Renseignements cliniques et hypothèse"],
+    ["Contexte et hypothèse du prescripteur"],
     ["Contexte", "Traitement antérieur", "Siège"],
     "Contenu",
     "Fiche ACP : identité, préleveur, date et heure, nature et siège du prélèvement, renseignements cliniques, traitements antérieurs (chimiothérapie, radiothérapie), hypothèse diagnostique, examens demandés.",
-    ACP, saisie=unique("+Renseignements cliniques et hypothèse", "Groupe sanguin", "Numéro de chambre", "Coordonnées complètes de la famille proche")))
+    ACP, saisie=unique("+Contexte et hypothèse du prescripteur", "Groupe sanguin", "Numéro de chambre", "Coordonnées complètes de la famille proche")))
 C(Carte("acp-w-fiche2", "293-03", "methodologie", "Fiche de renseignements ACP", "single", 6,
     "Fiche ACP d’une pièce tissulaire : horaire à noter pour les analyses moléculaires ?",
     ["Heure de mise en fixateur"],
@@ -130,11 +130,11 @@ C(Carte("acp-w-extemp", "293-06", "methodologie", "Examen extemporané", "single
     ACP, saisie=unique("+Orienter le geste chirurgical en cours", "Remplacer l’examen définitif", "Rechercher des mutations", "Dater précisément l’ancienneté de la lésion")))
 C(Carte("acp-w-frais", "293-07", "methodologie", "Tumeurs à adresser à l’état frais", "single", 6,
     "Adénopathie suspecte de lymphome : modalité d’envoi de la biopsie ?",
-    ["À l’état frais"],
+    ["Frais, sans fixateur"],
     ["Sans formol", "Congélation", "Cytogénétique"],
     "Conditionnement",
     "À adresser à l’état frais : lymphomes, tumeurs pédiatriques, sarcomes, tumeurs rares, tumeurs pour tumorothèque, examens extemporanés ; permet congélation, cytogénétique, cytométrie.",
-    ACP, saisie=unique("+À l’état frais", "Dans le formol", "Dans l’alcool", "Dans du liquide de Bouin")))
+    ACP, saisie=unique("+Frais, sans fixateur", "Dans le formol", "Dans l’alcool", "Dans du liquide de Bouin")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("acp-x-fi1", "293-03", "prises-en-charge", "Fiche de demande d’examen anatomopathologique", "multi", 5,
     "Fiche de demande d’examen anatomopathologique : informations sur le prélèvement ?",
@@ -181,7 +181,7 @@ C(Carte("acp-g-frais1", "293-07", "methodologie", "État frais : délai", "singl
     ["Fraîcheur", "Congélation"],
     "Transport",
     "Prélèvement adressé frais (lymphome, sarcome, tumeur de l’enfant) : acheminement rapide au laboratoire, sans fixateur, pour permettre congélation (tumorothèque), cytogénétique et biologie moléculaire.",
-    ACP, saisie=unique("+Acheminement rapide au laboratoire", "Fixation préalable au formol 24 h", "Conservation à température ambiante 48 h", "Immersion dans le sérum physiologique 24 h")))
+    ACP, saisie=unique("+Acheminement rapide au laboratoire", "Fixation préalable au formol 24 h", "Acheminement sous 48 h à température ambiante", "Immersion dans le sérum physiologique 24 h")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("acp-f-fix1", "293-01", "seuils", "Fixation : volume", "single", 6,
@@ -320,7 +320,7 @@ C(Carte("acp-g3-ext1", "293-01", "sante-publique", "Examen extemporané", "uniqu
     ["Anatomopathologie", "Bloc"],
     "Technique",
     "Prélèvement pour anatomopathologie : fixation rapide (formol tamponné 4 %, 10 fois le volume, durée adaptée), feuille de demande renseignée, orientation de la pièce ; examen extemporané : analyse peropératoire sur tissu frais congelé (marges, nature d’une lésion), résultat en 20-30 min, toujours complété par l’examen définitif.",
-    ACP, saisie=unique("+Examen extemporané", "Immunohistochimie", "Cytoponction", "Hybridation in situ")))
+    ACP, saisie=unique("+Examen extemporané", "Examen immunohistochimique", "Cytoponction", "Hybridation in situ")))
 C(Carte("acp-g3-mol1", "293-05", "sante-publique", "Tumorothèque : conditions", "unique", 3,
     "Analyses moléculaires ultérieures : conservation recommandée d’un fragment tumoral frais ?",
     ["Congélation à -80 °C"],

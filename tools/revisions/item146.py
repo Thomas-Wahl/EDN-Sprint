@@ -276,7 +276,7 @@ C(Carte("vacc-x-gr2", "146-07", "medicaments", "VRS du nourrisson", "single", 5,
     ["Anticorps monoclonal", "Injection", "Saison"],
     "Prévention",
     "Deux stratégies contre le VRS : vaccination de la femme enceinte en fin de grossesse (passage des anticorps) ou anticorps monoclonal nirsévimab administré au nourrisson.",
-    CAL, saisie=unique("+Nirsévimab chez le nourrisson", "Vaccin vivant oral", "Palivizumab maternel", "Amoxicilline")))
+    CAL, saisie=unique("+Nirsévimab chez le nourrisson", "Vaccin vivant oral", "Immunoglobulines polyvalentes du nourrisson", "Amoxicilline")))
 C(Carte("vacc-x-zo1", "146-07", "medicaments", "Vaccination contre le zona", "match", 5,
     "Vaccin contre le zona : associe chaque caractéristique à sa valeur.",
     ["Type : recombinant adjuvé"],
@@ -516,7 +516,7 @@ C(Carte("v70-146-06", "146-03", "seuils", "Vacciner en pratique", "unique", 5,
     "Deux vivants atténués : le même jour ou à 4 semaines d’intervalle.",
     ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+4 semaines", "2 jours", "72 heures", "6 mois")))
 C(Carte("v70-146-07", "146-03", "prises-en-charge", "Vacciner en pratique", "unique", 5,
-    "Rhume à 37,8 °C le jour d’une injection prévue : que faire ?",
+    "Rhume à 37,8 °C le jour d’un vaccin : que faire ?",
     ["Injecter comme prévu"],
     ["Fausse contre-indication", "Calendrier respecté"],
     "Prise en charge",

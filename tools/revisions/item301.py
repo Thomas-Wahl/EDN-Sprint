@@ -37,7 +37,7 @@ C(Carte("ccr-polype-def", "301-04", "maladies", "Polype et polypose", "single", 
     ["Polype : saillie muqueuse", "Héréditaire"],
     "Polypose",
     "Un polype est une lésion faisant saillie dans la lumière digestive à partir de la muqueuse, quelle que soit sa nature histologique (sessile, pédiculé ou plan). On parle de polypose au-delà d’environ 10 polypes (classiquement plus de 100 dans la PAF classique) ; les polyposes sont souvent héréditaires (PAF, polypose associée à MUTYH, polyposes hamartomateuses).",
-    CDU, saisie=unique("+Plus de 10 polypes coliques", "Un polype de plus de 2 cm", "Un polype pédiculé", "Adénome en dysplasie de haut grade")))
+    CDU, saisie=unique("+Plus de 10 polypes coliques", "Un polype de plus de 2 cm", "Un polype colique pédiculé", "Adénome en dysplasie de haut grade")))
 C(Carte("ccr-filiation", "301-05", "mecanismes", "Filiation adénome-cancer", "order", 1,
     "Classe les étapes de la filiation adénome-cancer.",
     ["Muqueuse normale, adénome, dysplasie de haut grade, cancer intramuqueux, cancer invasif"],
@@ -306,11 +306,11 @@ C(Carte("ccr-f-fil1", "301-05", "seuils", "Adénome : taille", "single", 5,
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("ccr-d-hist1", "301-01", "maladies", "Polype festonné", "single", 4,
     "Polype colique précancéreux du côlon droit, plan et festonné : type ?",
-    ["Lésion festonnée sessile"],
+    ["Lésion sessile du groupe dentelé"],
     ["Côlon droit", "Voie alternative"],
     "Histologie",
     "Tumeurs coliques : bénignes : polypes adénomateux (tubuleux, tubulo-villeux, villeux), lésion festonnée sessile, polypes hyperplasiques, hamartomateux (Peutz-Jeghers, polypose juvénile) ; malignes : adénocarcinome lieberkühnien (95 %), dont colloïde muqueuse, plus rarement tumeurs neuroendocrines, lymphomes ; carcinome épidermoïde au niveau du canal anal.",
-    SNFGE, saisie=unique("+Lésion festonnée sessile", "Polype hamartomateux", "Polype inflammatoire", "Lipome sous-muqueux")))
+    SNFGE, saisie=unique("+Lésion sessile du groupe dentelé", "Polype hamartomateux", "Polype inflammatoire", "Lipome sous-muqueux")))
 C(Carte("ccr-d-hist2", "301-01", "maladies", "Cancer du canal anal", "single", 5,
     "Cancer du canal anal : type histologique habituel ?",
     ["Carcinome épidermoïde"],
@@ -766,7 +766,7 @@ C(Carte("v70-301-21", "301-11", "sante-publique", "Polypose familiale", "unique"
     ["Mésentère, paroi", "Traumatisme chirurgical"],
     "Santé publique",
     "Syndrome de Gardner.",
-    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Tumeur desmoïde", "Léiomyosarcome", "Neurinome", "Hémangiome")))
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Tumeur desmoïde", "Léiomyosarcome", "Neurinome", "Tumeur stromale")))
 C(Carte("v70-301-22", "301-16", "prises-en-charge", "Cancer colorectal", "unique", 7,
     "Cancer du côlon stade III : quel délai maximal avant la chimiothérapie ?",
     ["6 à 8 semaines"],

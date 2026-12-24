@@ -58,7 +58,7 @@ C(Carte("mict-w-clin", "51-01", "signes", "Enquête clinique", "single", 6,
     ["Fréquence", "Volumes", "Plusieurs jours"],
     "Recueil à domicile",
     "Enquête : calendrier mictionnel (fréquence, volumes, fuites, boissons), recherche de constipation, examen du rachis et des organes génitaux, examen neurologique des membres inférieurs, BU.",
-    CNPU, saisie=unique("+Calendrier mictionnel", "Cystographie rétrograde", "Scintigraphie rénale", "Bilan urodynamique invasif en première intention")))
+    CNPU, saisie=unique("+Calendrier mictionnel", "Cystographie mictionnelle", "Scintigraphie rénale", "Bilan urodynamique invasif en première intention")))
 C(Carte("mict-w-enu", "51-06", "signes", "Énurésie primaire", "single", 6,
     "Enfant de {6-10} ans, mouille son lit la nuit, jamais sec, journées normales : diagnostic ?",
     ["Énurésie primaire isolée"],
@@ -127,11 +127,11 @@ C(Carte("mict-t-inst3", "051-05", "signes", "Manœuvres de retenue", "single", 4
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("mict-o-con1", "051-04", "prises-en-charge", "Constipation et énurésie", "unique", 3,
     "Énurésie et constipation associées : quoi traiter d’abord ?",
-    ["La constipation"],
+    ["Le transit"],
     ["Rectum", "Vessie"],
     "Priorité",
     "La constipation (rectum distendu comprimant la vessie) entretient les troubles mictionnels : elle est traitée en premier (macrogol, règles hygiéno-diététiques), puis on réévalue l’énurésie.",
-    CNPU, saisie=unique("+La constipation", "L’énurésie par desmopressine", "L’énurésie par alarme", "Les deux par oxybutynine")))
+    CNPU, saisie=unique("+Le transit", "L’énurésie par desmopressine", "L’énurésie par alarme", "Les deux par oxybutynine")))
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("mict-a-exa1", "051-02", "biologie", "Bandelette et trouble mictionnel", "match", 3,
@@ -432,4 +432,4 @@ C(Carte("v71-051-20", "051-02", "imagerie", "Il se tortille et se retient", "uni
     ["Vessie de lutte", "Constipation associée"],
     "Mesure",
     "Un calendrier mictionnel est la base du traitement.",
-    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Résidu et paroi vésicale épaissie", "Taille des surrénales", "Débit rénal", "Volume testiculaire")))
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Résidu et paroi vésicale épaissie", "Taille des surrénales", "Débit rénal", "Volume vésical augmenté")))

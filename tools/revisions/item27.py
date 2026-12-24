@@ -74,7 +74,7 @@ C(Carte("rfoet-rougeole-def", "27-09", "maladies", "Rougeole materno-fœtale", "
     ["Pas d’embryopathie", "Néonatale"],
     "Définition",
     "La rougeole materno-fœtale correspond à une rougeole contractée par la mère pendant la grossesse, avec un risque pour la grossesse et l’enfant : la rougeole n’est pas tératogène, mais une infection proche du terme expose à une rougeole congénitale ou néonatale (éruption dans les 10 premiers jours de vie) potentiellement grave.",
-    CMIT, saisie=unique("+Rougeole maternelle périnatale", "Malformation liée au vaccin ROR", "Rougeole acquise après 1 mois de vie", "Rubéole congénitale")))
+    CMIT, saisie=unique("+Rougeole maternelle périnatale", "Malformation liée au vaccin ROR", "Rougeole acquise après 1 mois de vie", "Rubéole maternelle tardive")))
 C(Carte("rfoet-rougeole-csq", "27-10", "complications", "Conséquences de la rougeole pendant la grossesse", "multi", 2,
     "Quelles sont les conséquences d’une rougeole pendant la grossesse ?",
     ["Fausse couche, prématurité, mort fœtale, pneumopathie maternelle"],
@@ -607,11 +607,11 @@ C(Carte("rfoet-a-imf1", "027-01", "maladies", "Voies de l’IMF", "match", 3,
     COLL, saisie=appariement(("Transplacentaire", "Pendant la grossesse"), ("Ascendante", "Après rupture des membranes"), ("Filière génitale", "À l’accouchement"))))
 C(Carte("rfoet-a-imf2", "027-01", "maladies", "IMF ou nosocomiale", "unique", 3,
     "Infection néonatale acquise après la naissance : terme ?",
-    ["Infection nosocomiale néonatale"],
+    ["Infection nosocomiale"],
     ["Postnatal", "Soins"],
     "Définition",
     "L’IMF est transmise par la mère avant ou pendant l’accouchement ; l’infection acquise après la naissance (soins, environnement) est une infection nosocomiale néonatale.",
-    COLL, saisie=unique("+Infection nosocomiale néonatale", "Infection materno-fœtale tardive", "Infection transplacentaire", "Chorioamniotite")))
+    COLL, saisie=unique("+Infection nosocomiale", "Infection materno-fœtale tardive", "Infection transplacentaire", "Chorioamniotite")))
 C(Carte("rfoet-a-imf3", "027-01", "maladies", "IMF : définition", "truefalse", 3,
     "Infection materno-fœtale : vrai ou faux ?",
     ["Évaluer"],

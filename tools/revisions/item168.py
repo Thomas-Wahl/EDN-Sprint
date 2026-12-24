@@ -107,7 +107,7 @@ C(Carte("herp-photo-genital", "168-11", "signes", "Photographie de primo-infecti
     ["Fièvre, adénopathies", "PCR si doute"],
     "Photographie",
     "Des érosions multiples, arrondies ou polycycliques, à fond propre, très douloureuses, sur une vulve œdématiée, avec fièvre et adénopathies inguinales, évoquent une primo-infection herpétique génitale. Le chancre syphilitique est unique, induré et indolore.",
-    PILLY, saisie=unique("+Primo-infection herpétique", "Chancre syphilitique", "Candidose vulvaire", "Lichen scléreux")))
+    PILLY, saisie=unique("+Primo-infection herpétique", "Chancre syphilitique", "Infection candidosique vulvaire", "Lichen scléreux")))
 C(Carte("herp-photo-labial", "168-12", "signes", "Photographie d’herpès labial", "single", 1,
     "Photographie : bouquet de vésicules sur la lèvre, à la jonction cutanéomuqueuse. Diagnostic ?",
     ["Herpès labial récurrent"],
@@ -190,11 +190,11 @@ C(Carte("herp-v-primo", "168-05", "maladies", "Primo-infection ou récurrence he
     PILLY, saisie=tri("Primo-infection", "Récurrence", a=["Gingivostomatite fébrile", "Érosions étendues bilatérales", "Adénopathies sensibles et fièvre"], b=["Brûlure avant l’éruption", "Bouquet au même site", "Absence de fièvre"])))
 C(Carte("herp-v-zona-diag", "168-08", "signes", "Diagnostic d’un zona", "single", 5,
     "Zona thoracique typique chez un adulte : examen nécessaire ?",
-    ["Aucun examen"],
+    ["Clinique suffisante"],
     ["Métamère", "Latéralité", "Diagnostic"],
     "Tableau typique",
     "Le diagnostic de zona est clinique : douleurs radiculaires puis vésicules en bouquets, unilatérales, limitées à un dermatome. PCR VZV seulement si forme atypique, immunodépression ou atteinte grave. Rechercher une immunodépression si zona multimétamérique ou récidivant.",
-    PILLY, saisie=unique("+Aucun examen", "Sérologie VZV en urgence", "Biopsie cutanée de la lésion", "Ponction lombaire diagnostique")))
+    PILLY, saisie=unique("+Clinique suffisante", "Sérologie VZV en urgence", "Biopsie cutanée de la lésion", "Ponction lombaire diagnostique")))
 C(Carte("herp-w-hsv", "168-05", "biologie", "Diagnostic HSV", "single", 6,
     "Herpès génital atypique : examen diagnostique de référence ?",
     ["PCR sur écouvillon de lésion"],
@@ -560,7 +560,7 @@ C(Carte("herp-c3-zpcr1", "168-08", "biologie", "Zona : PCR", "unique", 2,
     "Le diagnostic de zona est clinique : douleurs radiculaires puis vésicules en bouquets unilatérales dans un dermatome (thoracique le plus souvent) ; PCR VZV sur liquide de vésicule seulement si forme atypique, atteinte grave ou immunodépression ; zona multimétamérique ou bilatéral : chercher une immunodépression.",
     PILLY, saisie=unique("+Forme atypique", "Zona thoracique typique", "Zona chez un sujet de plus de 50 ans", "Douleurs post-zostériennes")))
 C(Carte("herp-c3-zop1", "168-08", "complications", "Zona ophtalmique : surveillance", "unique", 2,
-    "Zona ophtalmique : avis à demander ?",
+    "Zona du front et de la paupière : avis à demander ?",
     ["Ophtalmologique"],
     ["Zona", "Visage"],
     "Avis",

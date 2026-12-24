@@ -146,11 +146,11 @@ C(Carte("asci-w-cause-gasa", "280-02", "biologie", "Causes d’ascite", "single"
     EASL, saisie=unique("+Hypertension portale", "Carcinose péritonéale", "Tuberculose péritonéale", "Pancréatite chronique calcifiante")))
 C(Carte("asci-w-cause-cyto", "280-02", "biologie", "Causes d’ascite", "single", 6,
     "Ascite exsudative avec cellules malignes à la cytologie : cause ?",
-    ["Carcinose péritonéale"],
+    ["Carcinose"],
     ["Ovaire", "Côlon", "Estomac"],
     "Cause néoplasique",
     "La carcinose péritonéale, deuxième cause d’ascite en France, donne une ascite riche en protides avec gradient d’albumine bas ; la cytologie peut retrouver des cellules malignes (ovaire, côlon, estomac, pancréas).",
-    CDU, saisie=unique("+Carcinose péritonéale", "Cirrhose", "Insuffisance cardiaque", "Syndrome néphrotique avec hypoalbuminémie")))
+    CDU, saisie=unique("+Carcinose", "Cirrhose", "Insuffisance cardiaque", "Syndrome néphrotique avec hypoalbuminémie")))
 C(Carte("asci-w-cause-cardio", "280-02", "etiologies", "Causes d’ascite", "single", 6,
     "Ascite avec turgescence jugulaire et reflux hépatojugulaire : cause ?",
     ["Insuffisance cardiaque droite"],
@@ -258,7 +258,7 @@ C(Carte("asci-c-dem4", "280-04", "imagerie", "Doppler et ascite", "unique", 3,
     ["Veines", "Foie"],
     "Imagerie",
     "Le Doppler des veines hépatiques recherche un syndrome de Budd-Chiari (thrombose des veines hépatiques) devant une ascite avec hépatomégalie douloureuse.",
-    EASL, saisie=unique("+Syndrome de Budd-Chiari", "Cholécystite", "Pancréatite", "Appendicite")))
+    EASL, saisie=unique("+Syndrome de Budd-Chiari", "Cholécystite", "Syndrome de Zieve", "Appendicite")))
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("asci-z2-pc1", "280-02", "etiologies", "Ascite cardiaque", "unique", 3,
@@ -335,7 +335,7 @@ C(Carte("v69-280-03", "280-05", "imagerie", "Grand épiploon épaissi", "unique"
     ["Nodules du péritoine", "Ascite cloisonnée"],
     "Plaque épaisse",
     "L’infiltration tumorale épaissit l’épiploon en « gâteau » ; avec nodules péritonéaux et ascite, elle oriente vers un cancer de l’ovaire ou digestif.",
-    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Aspect en gâteau", "Image en cocarde", "Signe du halo", "Croissant gazeux")))
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Aspect en gâteau", "Aspect en cocarde", "Signe du halo", "Croissant gazeux")))
 C(Carte("v69-280-04", "280-05", "imagerie", "Tronc porte sans flux", "unique", 5,
     "Ascite, Doppler sans flux dans le tronc porte : quelle cause ?",
     ["Thrombose portale"],
@@ -372,7 +372,7 @@ C(Carte("v70-280-03", "280-01", "signes", "Ascite", "unique", 5,
     ["Onde transmise", "Ascite abondante"],
     "Geste",
     "Une main posée sur la ligne blanche bloque la transmission par la paroi graisseuse.",
-    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Main sur la ligne médiane", "Appui sur le foie", "Compression des mollets", "Soulèvement des jambes")))
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Main sur la ligne médiane", "Main sur le foie", "Compression des mollets", "Soulèvement des jambes")))
 C(Carte("v70-280-04", "280-01", "signes", "Ascite", "unique", 4,
     "Gros ventre tympanique partout : quel diagnostic plutôt qu’une ascite ?",
     ["Météorisme"],
@@ -421,7 +421,7 @@ C(Carte("v70-280-10", "280-02", "etiologies", "Ascite", "unique", 5,
     ["Buveur", "Wirsung"],
     "Étiologie",
     "La rupture canalaire déverse du suc pancréatique dans le péritoine.",
-    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Fistule pancréatique", "Ulcère gastrique cicatrisé", "Hépatite virale", "Hernie étranglée")))
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Fistule pancréatique", "Cancer du pancréas", "Hépatite virale", "Hernie étranglée")))
 C(Carte("v70-280-11", "280-02", "mecanismes", "Ascite", "unique", 5,
     "Ascite du cirrhotique : quel système hormonal retient le sel ?",
     ["Rénine-angiotensine-aldostérone"],

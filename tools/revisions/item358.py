@@ -43,14 +43,14 @@ C(Carte("panc-infection", "358-05", "complications", "Infection de nécrose", "s
     ["Bulles de gaz", "Ponction"],
     "Complication",
     "L’infection de nécrose survient en général après la première semaine (2 à 4 semaines) : fièvre, sepsis, aggravation clinique ou défaillance d’organe secondaire. Le scanner peut montrer des bulles de gaz dans la nécrose ; une ponction guidée (examen direct et culture) se discute en cas de doute. Germes digestifs surtout (translocation). Antibiothérapie adaptée, drainage différé si possible. Pas d’antibioprophylaxie systématique de la nécrose stérile.",
-    IAP, saisie=unique("+Infection de la nécrose", "Pseudokyste non compliqué", "Thrombose portale isolée", "Récidive de lithiase biliaire")))
+    IAP, saisie=unique("+Infection des coulées", "Pseudokyste non compliqué", "Thrombose portale isolée", "Récidive de lithiase biliaire")))
 C(Carte("panc-biliaire-bio", "358-06", "biologie", "Arguments biologiques pour une origine biliaire", "single", 2,
     "Quel argument biologique précoce oriente vers une pancréatite biliaire ?",
     ["ALAT > 3N dans les 48 premières heures"],
     ["Pic transitoire", "Lithiase"],
     "Biologie",
     "Une élévation précoce et transitoire des ALAT au-delà de 3 fois la normale dans les 48 premières heures est très évocatrice d’une origine biliaire (migration lithiasique). Autres arguments : femme, âge > 50 ans, lithiase vésiculaire à l’échographie, cholestase ou ictère. Les transaminases normales n’éliminent pas la cause biliaire.",
-    CDU, saisie=unique("+ALAT > 3N précoces", "Lipase > 10N", "Triglycérides", "CRP > 150 mg/L")))
+    CDU, saisie=unique("+ALAT > 3N précoces", "Lipase précoce > 10N", "Triglycérides", "CRP > 150 mg/L")))
 C(Carte("panc-imagerie", "358-07", "imagerie", "Imagerie de la pancréatite aiguë", "match", 2,
     "Associe chaque examen d’imagerie à son objectif.",
     ["Échographie précoce : lithiase ; scanner 72-96 h : gravité ; scanner immédiat si doute"],
@@ -218,11 +218,11 @@ C(Carte("panc-w-cause-alcool", "358-10", "etiologies", "Causes de pancréatite",
     CDU, saisie=unique("+Alcool", "Hypercalcémie", "Médicament", "Tumeur intracanalaire papillaire mucineuse")))
 C(Carte("panc-w-def", "358-01", "maladies", "Définition de la pancréatite", "single", 6,
     "Pancréatite aiguë : définition ?",
-    ["Inflammation aiguë du pancréas"],
+    ["Inflammation brutale du pancréas"],
     ["Autodigestion", "Enzymes", "Glande"],
     "Mécanisme",
     "La pancréatite aiguë est une inflammation aiguë du pancréas par activation intrapancréatique des enzymes ; formes œdémateuses (bénignes) ou nécrosantes.",
-    ATL, saisie=unique("+Inflammation aiguë du pancréas", "Cancer du pancréas", "Insuffisance pancréatique", "Diabète de type 1")))
+    ATL, saisie=unique("+Inflammation brutale du pancréas", "Cancer du pancréas", "Fibrose du pancréas", "Diabète de type 1")))
 C(Carte("panc-w-grav-crp", "358-08", "biologie", "Gravité de la pancréatite", "single", 6,
     "Pancréatite aiguë : marqueur biologique de gravité à 48 h ?",
     ["CRP supérieure à 150 mg/L"],
@@ -314,11 +314,11 @@ C(Carte("panc-j-def2", "358-01", "imagerie", "Scanner : délai", "single", 5,
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("panc-g-diag1", "358-03", "imagerie", "Pancréatite : scanner", "single", 6,
     "Douleur typique et lipase à 5N : scanner nécessaire au diagnostic ?",
-    ["Non, diagnostic acquis"],
+    ["Non, critères déjà réunis"],
     ["Critères", "Imagerie"],
     "Indication",
     "Pancréatite aiguë = douleur typique + lipase > 3N (dans les 48 h) : le diagnostic est acquis sans imagerie ; le scanner est réservé au doute diagnostique, et à 72-96 h pour évaluer la gravité (score CTSI).",
-    ATL, saisie=unique("+Non, diagnostic acquis", "Oui, dès l’admission", "Oui, avant la lipase", "Non, IRM en urgence")))
+    ATL, saisie=unique("+Non, critères déjà réunis", "Oui, dès l’admission", "Oui, avant la lipase", "Non, IRM en urgence")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("panc-d-grav1", "358-08", "scores", "Atlanta 2012", "single", 4,
@@ -447,7 +447,7 @@ C(Carte("panc-a-pro2", "358-15", "maladies", "Second pic de mortalité", "unique
     ["Tardif", "Sévère"],
     "Évolution",
     "Premier pic en première semaine (défaillance multiviscérale), second pic par infection de nécrose après 2 à 4 semaines.",
-    CDU, saisie=unique("+Infection de nécrose", "Choc hypovolémique initial", "Embolie pulmonaire", "Diabète")))
+    CDU, saisie=unique("+Infection de nécrose", "Hémorragie dans la nécrose", "Embolie pulmonaire", "Diabète")))
 
 # --- couverture 2026-12 (vague 23) ---
 C(Carte("panc-p-def1", "358-01", "maladies", "Définition de la pancréatite aiguë", "truefalse", 3,
@@ -640,11 +640,11 @@ C(Carte("panc-s3-mg1", "358-02", "scores", "Pancréatite modérément grave", "u
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("panc-t3-img1", "358-03", "imagerie", "Pancréatite typique : imagerie", "unique", 2,
     "Pancréatite aiguë typique, lipase > 3 N : imagerie pour le diagnostic ?",
-    ["Inutile, sauf doute diagnostique"],
+    ["Aucune, sauf doute"],
     ["Pancréas", "Diagnostic"],
     "Imagerie",
     "Diagnostic de pancréatite aiguë : douleur pancréatique typique et lipase > 3 N suffisent ; la lipase peut être élevée dans d’autres situations ; imagerie seulement si doute diagnostique ; scanner à 72-96 h pour la gravité ; hospitalisation en réanimation si défaillance.",
-    CDU, saisie=unique("+Inutile, sauf doute diagnostique", "Scanner injecté immédiat chez tous les patients", "Bili-IRM systématique dans les 6 heures", "Échographie endoscopique")))
+    CDU, saisie=unique("+Aucune, sauf doute", "Scanner injecté immédiat chez tous les patients", "Bili-IRM systématique dans les 6 heures", "Échographie endoscopique")))
 C(Carte("panc-t3-dd1", "358-04", "etiologies", "Douleur épigastrique : causes non digestives", "multiple", 2,
     "Douleur épigastrique aiguë : causes extra-digestives à évoquer ?",
     ["Infarctus inférieur", "Pneumopathie de la base", "Colique néphrétique"],

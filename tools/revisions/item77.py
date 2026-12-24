@@ -115,7 +115,7 @@ C(Carte("abzd-w-def", "77-01", "maladies", "Définition de l’addiction aux ben
     ["Usage prolongé", "Sans mésusage", "Personne âgée"],
     "Posologie stable",
     "La forme la plus fréquente est la dépendance à dose thérapeutique, sans escalade, chez des patients âgés traités au long cours ; plus rarement, usage à hautes doses ou récréatif.",
-    CUNEA, saisie=unique("+Dépendance à dose thérapeutique", "Usage récréatif", "Usage à visée de soumission", "Escalade injectable")))
+    CUNEA, saisie=unique("+Dépendance à dose thérapeutique", "Dépendance par escalade de dose", "Usage à visée de soumission", "Escalade injectable")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("abzd-s-flu1", "077-02", "medicaments", "Flumazénil", "single", 5,

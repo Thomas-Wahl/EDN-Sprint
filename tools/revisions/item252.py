@@ -102,13 +102,13 @@ C(Carte("dnsa-m-sev1", "252-04", "seuils", "Dénutrition sévère du sujet âgé
     HAS, saisie=unique("+< 30 g/L", "< 35 g/L", "< 40 g/L", "< 25 g/L")))
 
 # --- couverture 2026-12 (vague 18) ---
-C(Carte("dnsa-o-sri1", "252-05", "complications", "Syndrome de renutrition inappropriée", "unique", 4,
+C(Carte("dnsa-o-sri1", "252-05", "complications", "Syndrome de réalimentation", "unique", 4,
     "Renutrition trop rapide d’un dénutri sévère : complication ?",
-    ["Syndrome de renutrition inappropriée"],
+    ["Syndrome de réalimentation"],
     ["Phosphore", "Insuline"],
     "Renutrition",
     "Le syndrome de renutrition inappropriée complique la renutrition trop rapide d’un patient sévèrement dénutri : hypophosphatémie, hypokaliémie, hypomagnésémie, rétention hydrosodée, insuffisance cardiaque, troubles neurologiques. Prévention : apports progressifs, phosphore, thiamine, surveillance ionique.",
-    CNEG, saisie=unique("+Syndrome de renutrition inappropriée", "Syndrome de Cushing", "Acidocétose diabétique par carence en insuline", "Hypercalcémie maligne")))
+    CNEG, saisie=unique("+Syndrome de réalimentation", "Syndrome de Cushing", "Acidocétose diabétique par carence en insuline", "Hypercalcémie maligne")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("dnsa-i-bes1", "252-02", "sante-publique", "Besoins nutritionnels du sujet âgé", "multiple", 3,

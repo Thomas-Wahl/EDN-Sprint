@@ -810,7 +810,7 @@ C(Carte("v71-055-22", "055-13", "maladies", "Un trouble des apprentissages", "un
     "Le bilan se fait chez l’orthophoniste.",
     ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Dyscalculie", "Dysphasie", "Dyspraxie", "Dysgraphie")))
 C(Carte("v71-055-23", "055-10", "signes", "Rien ne s’enchaîne", "unique", 7,
-    "Visite des deux ans : quel constat de langage doit faire agir ?",
+    "Visite des 24 mois : quel constat de langage doit faire agir ?",
     ["Aucune association de deux mots"],
     ["Vocabulaire pauvre", "Audiogramme"],
     "Constat",

@@ -157,11 +157,11 @@ C(Carte("radp-d-pr2", "180-05", "sante-publique", "Optimisation", "single", 5,
     ASN, saisie=unique("+Niveaux de référence diagnostiques", "Limites annuelles des travailleurs", "Dose létale médiane", "Seuil d’effet déterministe")))
 C(Carte("radp-d-pr3", "180-05", "sante-publique", "Justification", "single", 5,
     "Principe de justification : consigne pratique ?",
-    ["Privilégier une technique non irradiante"],
+    ["Préférer échographie ou IRM"],
     ["Échographie", "IRM"],
     "Alternative",
     "Justification : un examen irradiant n’est fait que si le bénéfice attendu dépasse le risque, et si aucune technique non irradiante (échographie, IRM) ne répond à la question.",
-    ASN, saisie=unique("+Privilégier une technique non irradiante", "Doubler le temps d’exposition", "Répéter l’examen pour comparer", "Réduire la distance au tube")))
+    ASN, saisie=unique("+Préférer échographie ou IRM", "Doubler le temps d’exposition", "Répéter l’examen pour comparer", "Réduire la distance au tube")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("radp-b-src1", "180-01", "sante-publique", "Exposition moyenne", "single", 4,

@@ -28,7 +28,7 @@ C(Carte("cnst-origine-enfant", "283-03", "mecanismes", "Constipation fonctionnel
     ["Méconium", "48 heures"],
     "Aganglionose",
     "Chez l’enfant, la constipation fonctionnelle (rétention volontaire après une défécation douloureuse, cercle vicieux) est de loin la plus fréquente. Origine organique à évoquer : maladie de Hirschsprung (absence congénitale de cellules ganglionnaires des plexus nerveux du côlon distal, retard d’émission du méconium au-delà de 48 heures, constipation dès la naissance, ballonnement, ampoule rectale vide), malformations anorectales, mucoviscidose (iléus méconial), hypothyroïdie, causes neurologiques médullaires, maladie cœliaque, intoxication au plomb, allergie aux protéines du lait de vache.",
-    CDU, saisie=unique("+Maladie de Hirschsprung", "Fissure anale", "Allergie aux protéines du lait", "Constipation fonctionnelle")))
+    CDU, saisie=unique("+Maladie de Hirschsprung", "Fissure anale", "Maladie cœliaque", "Constipation fonctionnelle")))
 C(Carte("cnst-imagerie", "283-04", "imagerie", "Indications de l’imagerie", "truefalse", 3,
     "Vrai ou faux sur les examens devant une constipation ?",
     ["Coloscopie si signe d’alarme"],

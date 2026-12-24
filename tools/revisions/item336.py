@@ -499,14 +499,14 @@ C(Carte("coma-z2-met1", "336-05", "signes", "Coma métabolique", "unique", 2,
     ["Coma", "Conscience"],
     "Orientation",
     "Un coma métabolique (hypoglycémie, encéphalopathie hépatique, hyponatrémie) est classiquement sans signe de localisation ; l’entourage précise le mode d’installation, les toxiques accessibles ; morsure de langue orientant vers une crise convulsive.",
-    CEN, saisie=unique("+Absence de signe de localisation", "Hémiplégie franche", "Mydriase unilatérale fixe et aréactive", "Raideur méningée")))
-C(Carte("coma-z2-cus1", "336-08", "signes", "Réaction de Cushing", "unique", 2,
+    CEN, saisie=unique("+Absence de signe de localisation", "Hémiplégie franche", "Mydriase unilatérale fixe et aréactive", "Signe de Babinski unilatéral")))
+C(Carte("coma-z2-cus1", "336-08", "signes", "Triade de Cushing", "unique", 2,
     "Coma : triade HTA, bradycardie, troubles respiratoires ?",
-    ["Réaction de Cushing"],
+    ["Triade de Cushing"],
     ["Coma", "Engagement"],
     "Triade",
     "HTA, bradycardie et troubles respiratoires = réaction de Cushing, témoin d’une hypertension intracrânienne avec engagement imminent. Urgences extrêmes du coma : engagement, hypoglycémie (resucrage IV immédiat), état de mal, troubles neurovégétatifs ou hyperthermie majeures ; évaluation des fonctions vitales.",
-    CEN, saisie=unique("+Réaction de Cushing", "Triade de Beck", "Syndrome de Claude Bernard-Horner", "Triade de Charcot")))
+    CEN, saisie=unique("+Triade de Cushing", "Triade de Beck", "Syndrome de Claude Bernard-Horner", "Triade de Charcot")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("coma-a3-pup1", "336-13", "signes", "Coma : mydriase unilatérale", "unique", 2,

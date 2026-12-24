@@ -274,7 +274,7 @@ C(Carte("erd-d-cause1", "114-10", "etiologies", "Exanthème de l’adulte", "sin
     ["Semaines précédentes", "Toxidermie"],
     "Chronologie",
     "Exanthème : chez l’enfant, surtout viral (rougeole, rubéole, exanthème subit, mégalérythème) ; chez l’adulte, deux grandes causes : virale et médicamenteuse (toxidermie) ; plus rarement bactérienne (scarlatine, syphilis). L’interrogatoire précise toute prise médicamenteuse des semaines précédentes.",
-    CEDEF, saisie=unique("+Prise médicamenteuse récente", "Antécédent d’eczéma dans l’enfance", "Exposition solaire de la veille", "Voyage remontant à cinq ans")))
+    CEDEF, saisie=unique("+Prise médicamenteuse récente", "Antécédent d’eczéma dans l’enfance", "Exposition solaire récente", "Voyage remontant à cinq ans")))
 C(Carte("erd-d-cause2", "114-10", "etiologies", "Exanthème bactérien", "single", 5,
     "Exanthème d’origine bactérienne : exemple classique ?",
     ["Scarlatine"],
@@ -355,7 +355,7 @@ C(Carte("erd-n-sca1", "114-20", "signes", "Exanthème scarlatiniforme", "single"
     ["Plis", "Granité"],
     "Aspect",
     "Exanthème scarlatiniforme : nappes rouge vif, granitées au toucher, sans intervalle de peau saine, prédominant aux plis de flexion où elles forment des lignes plus foncées, épargnant souvent le pourtour de la bouche, suivies d’une desquamation en lambeaux.",
-    CEDEF, saisie=unique("+Nappe sans peau saine", "Maculopapules séparées", "Vésicules ombiliquées", "Pustules folliculaires")))
+    CEDEF, saisie=unique("+Nappe sans peau saine", "Maculopapules séparées", "Vésicules sur peau saine", "Pustules folliculaires")))
 C(Carte("erd-n-sca2", "114-20", "signes", "Desquamation de la scarlatine", "single", 5,
     "Scarlatine : desquamation ?",
     ["En lambeaux"],
@@ -455,11 +455,11 @@ C(Carte("erd-i-meg3", "114-22", "complications", "Parvovirus B19 : terrains à r
     CEDEF, saisie=multiple("+Femme enceinte", "+Drépanocytose", "+Immunodéprimé", "+Sphérocytose héréditaire", "Adolescent sportif sain", "Hypertension artérielle")))
 C(Carte("erd-i-ebv1", "114-05", "signes", "Rash à l’amoxicilline et EBV", "unique", 4,
     "Angine traitée par amoxicilline, éruption généralisée à J5 : diagnostic ?",
-    ["Mononucléose infectieuse"],
+    ["Mononucléose"],
     ["Test de diagnostic rapide", "Allergie"],
     "Rash",
     "Au cours d’une mononucléose infectieuse (EBV), l’amoxicilline, souvent prescrite à tort pour une angine, déclenche quelques jours après la prise un exanthème maculo-papuleux généralisé, prurigineux, sans valeur d’allergie le plus souvent. D’où la règle : pas d’amoxicilline sans TDR positif.",
-    PILLY, saisie=unique("+Mononucléose infectieuse", "Scarlatine", "Syndrome de Lyell médicamenteux", "Rougeole")))
+    PILLY, saisie=unique("+Mononucléose", "Scarlatine", "Syndrome de Lyell médicamenteux", "Rougeole")))
 C(Carte("erd-i-ebv2", "114-05", "prises-en-charge", "Rash EBV : conduite", "vrai_faux", 5,
     "Rash à l’amoxicilline sous EBV : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -978,12 +978,12 @@ C(Carte("v71-114-13", "114-20", "signes", "La peau tombe comme un gant", "unique
     "Celle de la rougeole est fine.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+En lambeaux", "En fine poudre", "En squames grasses", "Sans desquamation")))
 C(Carte("v71-114-14", "114-20", "maladies", "Un tampon oublié", "unique", 2,
-    "Érythrodermie fébrile et collapsus pendant les règles : quelle toxi-infection ?",
+    "Érythrodermie fébrile et collapsus pendant les règles : quelle maladie ?",
     ["Choc toxique staphylococcique"],
     ["TSST-1", "Atteinte de plusieurs organes"],
     "Toxi-infection",
     "La toxine TSST-1 agit comme superantigène.",
-    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Choc toxique staphylococcique", "Lupus aigu", "Syndrome sérotoninergique", "Rubéole compliquée")))
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Choc toxique staphylococcique", "Choc septique à méningocoque", "Syndrome sérotoninergique", "Rubéole compliquée")))
 C(Carte("v71-114-15", "114-01", "signes", "Rouge partout, puis plus rien", "unique", 1,
     "Quel type de lésion partagent rougeole, rubéole et scarlatine ?",
     ["Érythème diffus brutal et transitoire"],

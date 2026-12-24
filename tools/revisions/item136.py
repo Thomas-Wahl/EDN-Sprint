@@ -468,7 +468,7 @@ C(Carte("anst-ov1-hm", "136-06", "complications", "Crise peropératoire après h
     ["Dantrolène", "Succinylcholine"],
     "Pharmacogénétique",
     "Hyperthermie maligne : complication pharmacogénétique rare (mutation RYR1) déclenchée par les halogénés et la succinylcholine : hypercapnie inexpliquée (premier signe), tachycardie, rigidité musculaire, rhabdomyolyse, hyperkaliémie, hyperthermie tardive ; arrêt des halogénés et dantrolène IV ; enquête familiale (tests de contracture).",
-    SFAR, saisie=unique("+Hyperthermie maligne", "Choc anaphylactique", "Sepsis", "Syndrome malin des neuroleptiques")))
+    SFAR, saisie=unique("+Hyperthermie maligne", "Choc anaphylactique", "Sepsis", "Crise aiguë d’hyperthyroïdie")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-136-01", "136-03", "sante-publique", "Anesthésie", "unique", 5,

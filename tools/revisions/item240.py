@@ -129,7 +129,7 @@ C(Carte("hypog-insulinome", "240-06", "etiologies", "Exploration de l’insulino
     ["Patient en bonne santé apparente", "Triade de Whipple"],
     "Hospitalisation",
     "Chez un patient en bonne santé apparente avec hypoglycémies à jeun, l’épreuve de jeûne de 72 heures, en hospitalisation, cherche une hypoglycémie avec insuline et peptide C inappropriés (non freinés). Recherche de sulfamides dans le sang. Localisation ensuite : scanner, IRM, écho-endoscopie pancréatique, TEP au GLP-1 analogue.",
-    SFE, saisie=unique("+Épreuve de jeûne de 72 heures", "Hyperglycémie provoquée orale", "Dosage isolé de l’insuline", "Scanner abdominal d’emblée")))
+    SFE, saisie=unique("+Épreuve de jeûne de 72 heures", "Dosage de la glycémie à jeun", "Dosage isolé de l’insuline", "Scanner abdominal d’emblée")))
 C(Carte("hypog-peptide", "240-06", "biologie", "Insuline et peptide C", "match", 3,
     "Associe chaque profil biologique pendant l’hypoglycémie à sa cause.",
     ["Insulinome : insuline et peptide C élevés ; insuline exogène : peptide C bas"],
@@ -143,7 +143,7 @@ C(Carte("hypog-postprandial", "240-06", "etiologies", "Hypoglycémie après chir
     ["Hyperinsulinisme réactionnel", "Fractionnement des repas"],
     "Chronologie des malaises",
     "Après bypass gastrique, l’arrivée rapide des glucides dans le grêle provoque un pic glycémique puis un hyperinsulinisme réactionnel, avec hypoglycémie une à trois heures après le repas. Traitement : repas fractionnés pauvres en sucres rapides, acarbose ; à distinguer du dumping précoce (dans les 30 minutes).",
-    SFE, saisie=unique("+Hypoglycémie post-bypass", "Insulinome", "Insuffisance surrénale", "Dumping syndrome précoce")))
+    SFE, saisie=unique("+Hyperinsulinisme post-chirurgical", "Insulinome", "Insuffisance surrénale", "Dumping syndrome précoce")))
 C(Carte("hypog-resucrage", "240-07", "prises-en-charge", "Resucrage oral", "multi", 1,
     "Diabétique conscient à 0,55 g/L : conduite à tenir ?",
     ["15 g de sucre, contrôle à 15 minutes"],
@@ -178,7 +178,7 @@ C(Carte("hypog-dosage", "240-07", "biologie", "Échantillon critique", "single",
     ["Avant correction", "Si état stable"],
     "Prélèvement",
     "Chez un non-diabétique sans cause évidente, prélever au moment de l’hypoglycémie et avant resucrage (si cela ne le retarde pas dangereusement) : glycémie veineuse, insulinémie, peptide C, recherche de sulfamides, cortisol, et chez l’enfant cétonémie, lactates, acides gras libres, carnitine. Cet échantillon critique oriente toute l’enquête.",
-    SFE, saisie=unique("+Prélever glycémie, insuline, peptide C", "Attendre une deuxième hypoglycémie", "Faire une HbA1c", "Scanner pancréatique")))
+    SFE, saisie=unique("+Prélever glycémie, insuline, peptide C", "Attendre une deuxième hypoglycémie", "Répéter la glycémie capillaire", "Scanner pancréatique")))
 C(Carte("hypog-sources", "240-07", "prises-en-charge", "Quantité de glucides", "slider", 1,
     "Quantité de glucides rapides pour resucrer un adulte conscient (g) ?",
     ["15 g"],
@@ -231,11 +231,11 @@ C(Carte("hypog-w-coma3", "240-04", "signes", "Coma hypoglycémique", "single", 6
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("hypog-x-res1", "240-07", "prises-en-charge", "Resucrage", "single", 4,
     "Resucrage oral : glycémie de contrôle 15 minutes après à 0,62 g/L. Conduite ?",
-    ["Nouveau resucrage de 15 g"],
+    ["Reprendre 15 g de glucides"],
     ["Seuil 0,70", "Répéter", "Contrôle"],
     "Après le premier resucrage",
     "Patient conscient capable d’avaler : 15 g de glucides rapides (3 morceaux de sucre n° 4, 150 mL de jus ou de soda, une cuillère à soupe de miel), contrôle à 15 minutes, nouveau resucrage si la glycémie reste inférieure à 0,70 g/L, puis collation si le prochain repas est loin.",
-    SFD, saisie=unique("+Nouveau resucrage de 15 g", "Glucagon intramusculaire", "Glucosé 30 % IV", "Attendre le repas")))
+    SFD, saisie=unique("+Reprendre 15 g de glucides", "Glucagon intramusculaire", "Glucosé 30 % IV", "Attendre le repas")))
 C(Carte("hypog-x-res2", "240-07", "prises-en-charge", "Resucrage", "multi", 4,
     "Équivalents de 15 g de glucides rapides ?",
     ["3 morceaux de sucre n° 4", "150 mL de jus de fruit", "1 cuillère à soupe de miel"],
@@ -434,11 +434,11 @@ C(Carte("hypog-d-sig2", "240-03", "signes", "Bêtabloquants et hypoglycémie", "
     SFD, saisie=unique("+Masque les signes adrénergiques", "Prévient l’hypoglycémie", "Accentue les palpitations", "Provoque une hyperglycémie majeure")))
 C(Carte("hypog-d-sig3", "240-03", "prises-en-charge", "Restaurer la perception", "single", 5,
     "Hypoglycémies non ressenties : mesure qui restaure la perception ?",
-    ["Éviter les hypoglycémies quelques semaines"],
+    ["Remonter les cibles glycémiques"],
     ["Seuil", "Capteur"],
     "Récupération",
     "Éviter toute hypoglycémie pendant quelques semaines remonte le seuil de contre-régulation ; capteur de glucose avec alarmes.",
-    SFD, saisie=unique("+Éviter les hypoglycémies quelques semaines", "Augmenter les doses d’insuline", "Ajouter un bêtabloquant", "Supprimer les collations")))
+    SFD, saisie=unique("+Remonter les cibles glycémiques", "Augmenter les doses d’insuline", "Ajouter un bêtabloquant", "Supprimer les collations")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("hypog-x2-sig1", "240-03", "signes", "Signes de l’hypoglycémie", "match", 2,

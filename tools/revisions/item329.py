@@ -343,7 +343,7 @@ C(Carte("tf-w-cat-arret", "329-12", "prises-en-charge", "Réaction transfusionne
     ["Voie veineuse", "Poche", "Immédiat"],
     "Interruption",
     "Devant une réaction transfusionnelle : arrêter la transfusion, garder la voie veineuse, évaluer la gravité, traiter, prévenir l’EFS et l’hémovigilance, prélever (bilan d’hémolyse, hémocultures), conserver la poche.",
-    ANSM, saisie=unique("+Arrêter la transfusion", "Accélérer le débit", "Retirer la voie veineuse", "Jeter la poche dans les déchets")))
+    ANSM, saisie=unique("+Arrêter la transfusion", "Accélérer la transfusion", "Retirer la voie veineuse", "Jeter la poche dans les déchets")))
 C(Carte("tf-w-cat-decl", "329-12", "sante-publique", "Réaction transfusionnelle", "single", 6,
     "Effet indésirable receveur après transfusion : déclaration à ?",
     ["Hémovigilance"],
@@ -1028,7 +1028,7 @@ C(Carte("v70-329-21", "329-11", "complications", "Transfusion", "unique", 5,
     ["Cytokines, anti-HLA", "Diagnostic d’élimination"],
     "Complication",
     "Hémolyse et infection doivent être écartées d’abord.",
-    ("ANSM · Hémovigilance", "https://ansm.sante.fr"), saisie=unique("+Réaction fébrile non hémolytique", "Accident ABO", "Choc septique", "Hémolyse aiguë par erreur de groupe")))
+    ("ANSM · Hémovigilance", "https://ansm.sante.fr"), saisie=unique("+Réaction fébrile non hémolytique", "Réaction hémolytique ABO", "Choc septique", "Hémolyse aiguë par erreur de groupe")))
 C(Carte("v70-329-22", "329-12", "prises-en-charge", "Transfusion", "unique", 4,
     "Surcharge transfusionnelle : quel traitement ?",
     ["Furosémide"],

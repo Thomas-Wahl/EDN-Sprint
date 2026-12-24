@@ -83,23 +83,23 @@ C(Carte("tpan-w-histo", "308-01", "maladies", "Types histologiques des tumeurs d
     ["Insulinome", "Gastrinome", "Endocrine"],
     "Origine cellulaire",
     "Deux grands types : adénocarcinome canalaire (≈ 90 % des tumeurs malignes) et tumeurs neuroendocrines (fonctionnelles : insulinome, gastrinome ; ou non fonctionnelles).",
-    TNCD, saisie=unique("+Tumeurs neuroendocrines", "Lymphome pancréatique", "Sarcome", "Métastases pancréatiques d’un cancer du rein")))
+    TNCD, saisie=unique("+Tumeurs neuroendocrines", "Lymphome pancréatique", "Sarcome", "Tumeurs stromales")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("tpan-s-cli1", "308-03", "signes", "Pancréatite révélatrice", "single", 6,
     "Pancréatite aiguë inexpliquée après 50 ans : cause à rechercher ?",
-    ["Tumeur du pancréas"],
+    ["Cancer du pancréas"],
     ["Imagerie", "Obstruction", "Canal"],
     "Circonstances",
     "Adénocarcinome du pancréas : ictère cholestatique (tête), douleurs épigastriques transfixiantes et altération de l’état général (corps et queue), diabète récent, pancréatite aiguë inexpliquée, thrombose ; scanner TAP en première intention ; tumeurs neuroendocrines fonctionnelles : syndromes hormonaux (insulinome, gastrinome).",
-    TNCD, saisie=unique("+Tumeur du pancréas", "Lithiase vésiculaire certaine", "Hypertriglycéridémie connue", "Alcoolisme chronique")))
-C(Carte("tpan-s-cli2", "308-03", "maladies", "Insulinome", "single", 6,
+    TNCD, saisie=unique("+Cancer du pancréas", "Lithiase vésiculaire certaine", "Traumatisme du pancréas", "Alcoolisme chronique")))
+C(Carte("tpan-s-cli2", "308-03", "maladies", "Adénome des cellules bêta", "single", 6,
     "Hypoglycémies à jeun avec insuline inadaptée élevée : tumeur ?",
-    ["Insulinome"],
+    ["Adénome des cellules bêta"],
     ["Neuroendocrine", "Whipple", "Jeûne"],
     "Tumeur fonctionnelle",
     "Les tumeurs neuroendocrines pancréatiques fonctionnelles se révèlent par un syndrome hormonal : insulinome (hypoglycémies à jeun, triade de Whipple, insuline inadaptée), gastrinome (ulcères multiples, diarrhée).",
-    TNCD, saisie=unique("+Insulinome", "Gastrinome", "Glucagonome", "VIPome")))
+    TNCD, saisie=unique("+Adénome des cellules bêta", "Gastrinome", "Glucagonome", "VIPome")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("tpan-f-ty1", "308-01", "maladies", "Adénocarcinome pancréatique : origine", "single", 5,
@@ -389,7 +389,7 @@ C(Carte("v71-308-09", "308-01", "maladies", "Des îlots qui s’emballent", "uni
     ["Souvent non sécrétantes", "Meilleur pronostic"],
     "Famille",
     "Le pronostic est meilleur que celui du cancer canalaire.",
-    ("TNCD · Thésaurus national de cancérologie digestive, cancer du pancréas", "https://www.snfge.org/tncd"), saisie=unique("+Tumeurs neuroendocrines", "Adénocarcinomes", "Lymphomes", "Kystes séreux")))
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer du pancréas", "https://www.snfge.org/tncd"), saisie=unique("+Tumeurs neuroendocrines", "Adénocarcinomes", "Tumeurs ampullaires", "Kystes séreux")))
 C(Carte("v71-308-10", "308-01", "mecanismes", "Un tissu à enzymes", "unique", 2,
     "Cancer canalaire : de quel compartiment de la glande naît-il ?",
     ["Pancréas exocrine"],

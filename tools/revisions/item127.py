@@ -86,7 +86,7 @@ C(Carte("hbpr-w-cx", "127-03", "complications", "Complications aiguës de l’HB
     ["Rétention aiguë", "Sondage", "Cathéter sus-pubien"],
     "Vidange",
     "Rétention aiguë d’urines : drainage vésical en urgence (sonde urétrale ou cathéter sus-pubien), alpha-bloquant avant tentative de retrait. Autres complications aiguës : infection, hématurie.",
-    AFU, saisie=unique("+Drainage vésical", "Diurétique", "Antispasmodique", "Résection endoscopique de prostate le jour même")))
+    AFU, saisie=unique("+Drainage vésical", "Diurétique", "Antispasmodique", "Lavage vésical")))
 C(Carte("hbpr-w-dem", "127-02", "signes", "Démarche diagnostique", "single", 6,
     "SBAU de l’homme : questionnaire pour quantifier les symptômes ?",
     ["IPSS"],

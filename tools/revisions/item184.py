@@ -207,7 +207,7 @@ C(Carte("atmp-z-detour", "184-03", "sante-publique", "Détour sur le trajet", "s
     ["Vie courante", "Nécessité", "Itinéraire"],
     "Détour admis",
     "Un détour est admis s’il est justifié par les nécessités de la vie courante (garde d’enfant, covoiturage régulier) ; une interruption pour un motif personnel fait en principe sortir de la protection.",
-    AMELI, saisie=unique("+Accident de trajet", "Accident de la vie privée", "Accident du travail sur le lieu de travail", "Maladie professionnelle")))
+    AMELI, saisie=unique("+Accident de trajet", "Accident de la vie privée", "Accident sans lien avec le trajet", "Maladie professionnelle")))
 C(Carte("atmp-z-delai", "184-04", "sante-publique", "Délai de prise en charge", "single", 5,
     "Tableau de MP : le délai de prise en charge sépare la fin d’exposition de ?",
     ["La première constatation médicale"],

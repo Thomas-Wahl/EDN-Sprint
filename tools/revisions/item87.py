@@ -198,19 +198,19 @@ C(Carte("epis-s-int2", "087-03", "signes", "Épistaxis antérieure", "single", 5
     "La majorité des épistaxis sont antérieures, issues de la tache vasculaire (zone de Kiesselbach) de la cloison ; après mouchage et méchage anesthésique, l’examen endonasal localise le saignement.",
     SFORL, saisie=unique("+Tache vasculaire", "Artère sphénopalatine", "Cornet inférieur", "Sinus maxillaire")))
 C(Carte("epis-s-tamp1", "087-11", "prises-en-charge", "Matériel de tamponnement", "single", 5,
-    "Tamponnement antérieur : matériel préféré pour éviter le resaignement à l’ablation ?",
-    ["Matériel résorbable"],
+    "Tamponnement antérieur : comment éviter le resaignement à l’ablation ?",
+    ["Mèche résorbable"],
     ["Ablation", "Muqueuse", "Hémostatique"],
     "Tamponnement",
     "Tamponnement antérieur : après mouchage et anesthésie locale, mèche ou tampon expansif glissé le long du plancher des fosses nasales ; un matériel résorbable évite le resaignement à l’ablation ; antibioprophylaxie seulement si tamponnement prolongé.",
-    SFORL, saisie=unique("+Matériel résorbable", "Compresse sèche non imbibée", "Coton hydrophile simple", "Ballonnet postérieur")))
+    SFORL, saisie=unique("+Mèche résorbable", "Mèche de coton sèche", "Coton hydrophile simple", "Ballonnet postérieur")))
 C(Carte("epis-s-tamp2", "087-11", "prises-en-charge", "Antibioprophylaxie", "single", 5,
     "Tamponnement antérieur de 48 heures : antibioprophylaxie ?",
-    ["Non, sauf tamponnement prolongé"],
+    ["Non, sauf si durée prolongée"],
     ["Durée", "Choc toxique", "Indication"],
     "Prescription",
     "L’antibioprophylaxie n’est pas systématique pour un tamponnement de courte durée ; elle se discute si le tamponnement est prolongé.",
-    SFORL, saisie=unique("+Non, sauf tamponnement prolongé", "Oui, amoxicilline 10 jours", "Oui, fluoroquinolone 5 jours", "Non, sauf chez l’hypertendu")))
+    SFORL, saisie=unique("+Non, sauf si durée prolongée", "Oui, amoxicilline 10 jours", "Oui, fluoroquinolone 5 jours", "Non, sauf chez l’hypertendu")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("epis-j-bio1", "087-04", "biologie", "Épistaxis grave : bilan", "multi", 4,
@@ -222,11 +222,11 @@ C(Carte("epis-j-bio1", "087-04", "biologie", "Épistaxis grave : bilan", "multi"
     SFORL, saisie=multiple("+Hémogramme", "+Groupe et RAI", "+TP et TCA", "Troponine", "Lipasémie")))
 C(Carte("epis-j-bio2", "087-04", "biologie", "Épistaxis bénigne", "single", 4,
     "Épistaxis antérieure bénigne isolée chez l’enfant : bilan ?",
-    ["Aucun bilan"],
+    ["Aucun examen"],
     ["Bénin", "Tache vasculaire", "Isolée"],
     "Indication",
     "Une épistaxis antérieure bénigne isolée de l’enfant (tache vasculaire) ne justifie pas de bilan biologique.",
-    SFORL, saisie=unique("+Aucun bilan", "Hémogramme et hémostase", "Scanner des sinus", "Myélogramme")))
+    SFORL, saisie=unique("+Aucun examen", "Bilan d’hémostase", "Scanner des sinus", "Myélogramme")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("epis-f-et1", "087-09", "etiologies", "Épistaxis : tumeur", "single", 6,
@@ -286,11 +286,11 @@ C(Carte("epis-o-eti1", "087-10", "etiologies", "Épistaxis : causes générales"
     COLL, saisie=multiple("+Insuffisance hépatique", "+Insuffisance rénale", "+Intoxication aux raticides", "+Fièvre typhoïde", "Hypothyroïdie fruste", "Carence en vitamine D")))
 C(Carte("epis-o-eti2", "087-10", "etiologies", "Épistaxis unilatérale de l’enfant", "unique", 3,
     "Enfant : épistaxis et rhinorrhée unilatérale fétide. Évoquer ?",
-    ["Corps étranger nasal"],
+    ["Corps étranger"],
     ["Narine", "Odeur"],
     "Enfant",
     "Rhinorrhée unilatérale purulente et fétide, parfois sanglante, chez un jeune enfant : corps étranger nasal jusqu’à preuve du contraire ; extraction sous contrôle visuel.",
-    COLL, saisie=unique("+Corps étranger nasal", "Rhinite allergique", "Fibrome nasopharyngien", "Maladie de Rendu-Osler")))
+    COLL, saisie=unique("+Corps étranger", "Rhinite allergique", "Fibrome nasopharyngien", "Maladie de Rendu-Osler")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("epis-l-emb1", "087-06", "prises-en-charge", "Embolisation de l’épistaxis", "truefalse", 4,

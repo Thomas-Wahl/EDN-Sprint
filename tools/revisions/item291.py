@@ -79,7 +79,7 @@ C(Carte("cgen-paf", "291-10", "maladies", "Polypose adénomateuse familiale : d�
     ["Autosomique dominant", "Colectomie"],
     "PAF",
     "La polypose adénomateuse familiale est un syndrome de prédisposition lié à une mutation constitutionnelle du gène suppresseur de tumeur APC, autosomique dominant : développement dès l’adolescence de centaines à milliers d’adénomes colorectaux, avec un risque de cancer colorectal proche de 100 % avant 40-50 ans sans colectomie prophylactique. Manifestations associées : adénomes duodénaux, tumeurs desmoïdes, hypertrophie de l’épithélium pigmentaire rétinien. Forme atténuée avec moins de 100 polypes.",
-    INCA, saisie=unique("+APC, centaines d’adénomes", "BRCA1, cancers du sein", "MLH1, tumeurs MSI", "Polypes hamartomateux")))
+    INCA, saisie=unique("+APC, centaines d’adénomes", "BRCA1, cancers du sein", "MLH1, tumeurs MSI", "PTEN, polypose hamartomateuse")))
 C(Carte("cgen-anomalies", "291-11", "mecanismes", "Principales anomalies génétiques des cancers", "match", 3,
     "Associe chaque anomalie génétique à son exemple.",
     ["Translocation : BCR-ABL ; amplification : HER2 ; mutation ponctuelle : KRAS ; épigénétique : méthylation de MLH1"],

@@ -105,11 +105,11 @@ C(Carte("vomi-w-causes", "274-02", "etiologies", "Causes de vomissements de l’
     PED, saisie=unique("+Sténose du pylore", "Invagination", "Méningite", "Reflux gastro-œsophagien physiologique du nourrisson")))
 C(Carte("vomi-w-extra", "274-07", "etiologies", "Causes extradigestives", "single", 6,
     "Enfant diabétique connu, vomissements, polypnée : cause métabolique à éliminer ?",
-    ["Acidocétose diabétique"],
+    ["Acidocétose"],
     ["Glycémie capillaire", "Cétonurie", "Kussmaul"],
     "Décompensation métabolique",
     "Causes extradigestives : infections (ORL, urinaire, méningite), neurologiques (HTIC), métaboliques (acidocétose, insuffisance surrénale), toxiques et médicamenteuses, psychogènes.",
-    PED, saisie=unique("+Acidocétose diabétique", "Hypothyroïdie", "Hypocalcémie", "Hypoglycémie isolée sans cétose chez un enfant sain")))
+    PED, saisie=unique("+Acidocétose", "Hypothyroïdie", "Hypocalcémie", "Hypoglycémie isolée sans cétose chez un enfant sain")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("vomi-q-ch1", "274-06", "etiologies", "Vomissements chroniques : causes", "multi", 5,
@@ -175,7 +175,7 @@ C(Carte("vomi-e-aplv1", "274-02", "etiologies", "Vomissements et APLV", "single"
     ["Éviction", "Hydrolysat", "Atopie"],
     "Cause",
     "L’allergie aux protéines du lait de vache donne vomissements, diarrhée, rectorragies, eczéma, cassure pondérale ; éviction avec hydrolysat poussé.",
-    PED, saisie=unique("+Allergie aux protéines du lait de vache", "Sténose du pylore", "RGO physiologique", "Invagination")))
+    PED, saisie=unique("+Allergie aux protéines du lait de vache", "Sténose du pylore", "Intolérance congénitale au lait", "Invagination")))
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("vomi-t-ped1", "274-05", "medicaments", "Antiémétiques chez l’enfant", "truefalse", 4,

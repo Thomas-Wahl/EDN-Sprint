@@ -123,7 +123,7 @@ C(Carte("iug-ov2-adap", "028-08", "medicaments", "Cystite gravidique : traitemen
     ["Grossesse", "Antibiogramme"],
     "Adapté",
     "Cystite gravidique : fosfomycine-trométamol en dose unique en probabiliste (2e intention : pivmécillinam), puis selon l’antibiogramme, par ordre de préférence : amoxicilline, pivmécillinam, fosfomycine-trométamol, triméthoprime (à éviter les 2 premiers mois) ; durée 7 jours sauf fosfomycine ; ECBU de contrôle 8 à 10 jours après, puis mensuel.",
-    SPILF, saisie=unique("+Amoxicilline 7 jours", "Ofloxacine 3 jours", "Doxycycline 7 jours", "Ceftriaxone 7 jours")))
+    SPILF, saisie=unique("+Amoxicilline 7 jours", "Ofloxacine 3 jours", "Doxycycline 7 jours", "Amoxicilline dose unique")))
 C(Carte("iug-w-cyst-clin", "28-06", "signes", "Clinique de la cystite gravidique", "single", 6,
     "Cystite gravidique : signe clinique typique ?",
     ["Brûlures mictionnelles sans fièvre"],
@@ -353,11 +353,11 @@ C(Carte("iug-w2-col1", "028-04", "prises-en-charge", "Colonisation urinaire grav
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("iug-x2-col1", "028-05", "medicaments", "Colonisation urinaire gravidique", "unique", 2,
     "Colonisation urinaire gravidique : antibiothérapie ?",
-    ["Selon l’antibiogramme"],
+    ["Selon les sensibilités du germe"],
     ["Grossesse", "Urine"],
     "Spectre",
     "Colonisation urinaire gravidique : traitement adapté à l’antibiogramme, spectre le plus étroit : amoxicilline en 1re intention, puis pivmécillinam, fosfomycine-trométamol, triméthoprime (à éviter avant 12 SA), nitrofurantoïne, amoxicilline-acide clavulanique, céfixime.",
-    SPILF, saisie=unique("+Selon l’antibiogramme", "Ofloxacine empirique", "Abstention thérapeutique", "Ceftriaxone probabiliste prolongée")))
+    SPILF, saisie=unique("+Selon les sensibilités du germe", "Ofloxacine empirique", "Abstention thérapeutique", "Ceftriaxone probabiliste prolongée")))
 C(Carte("iug-x2-sgb1", "028-02", "germes", "Streptocoque B et grossesse", "truefalse", 2,
     "Bactériurie gravidique : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -646,11 +646,11 @@ C(Carte("v71-028-16", "028-03", "complications", "Négliger une culture", "uniqu
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+20 à 40 % des cas", "1 à 2 % des cas", "80 à 90 % des cas", "5 pour mille cas")))
 C(Carte("v71-028-17", "028-07", "medicaments", "Neuf heures du matin", "unique", 2,
     "Cystite gravidique : quand débuter l’antibiotique ?",
-    ["Sans attendre l’antibiogramme"],
+    ["Aussitôt après l’ECBU"],
     ["Fosfomycine", "ECBU prélevé"],
     "Moment",
     "On adapte ensuite selon les résultats.",
-    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Sans attendre l’antibiogramme", "Après l’échographie", "Après l’accouchement", "Après deux cultures")))
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Aussitôt après l’ECBU", "Après l’échographie", "Après l’accouchement", "Après deux cultures")))
 C(Carte("v71-028-18", "028-06", "complications", "Des bactéries silencieuses", "unique", 7,
     "Traiter une colonisation urinaire muette de la grossesse : que veut-on éviter ?",
     ["Pyélonéphrite"],

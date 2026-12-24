@@ -414,13 +414,13 @@ C(Carte("ekg-s-qt2", "231-23", "complications", "Torsades", "single", 5,
     "Risque",
     "Au-delà de 500 ms, le QTc expose à un risque majeur de torsades de pointes : arrêt des médicaments allongeant le QT, correction de la kaliémie et de la magnésémie.",
     CNEC, saisie=unique("+500 ms", "350 ms", "420 ms", "380 ms")))
-C(Carte("ekg-s-qt3", "231-23", "etiologies", "QT long congénital", "single", 6,
+C(Carte("ekg-s-qt3", "231-23", "etiologies", "Canalopathie congénitale", "single", 6,
     "Syncope à l’effort chez un adolescent, QTc 520 ms sans médicament : diagnostic ?",
-    ["QT long congénital"],
+    ["Canalopathie congénitale"],
     ["Canalopathie", "Famille", "Génétique"],
     "Étiologie",
     "Un QT long sans cause acquise chez un sujet jeune avec syncope d’effort ou antécédent familial de mort subite évoque un QT long congénital (canalopathie) : bêtabloquant, enquête familiale.",
-    CNEC, saisie=unique("+QT long congénital", "Syndrome de WPW", "Malaise vagal", "Hypoglycémie")))
+    CNEC, saisie=unique("+Canalopathie congénitale", "Syndrome de WPW", "Malaise vagal", "Hypoglycémie")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("ekg-q-hvg1", "231-06", "signes", "Indice de Cornell", "single", 6,
@@ -481,11 +481,11 @@ C(Carte("ekg-q-jonc2", "231-16", "medicaments", "Adénosine", "single", 5,
     SVT, saisie=unique("+Adénosine", "Atropine IV", "Adrénaline", "Lidocaïne")))
 C(Carte("ekg-q-fv1", "231-20", "signes", "FV et arrêt", "single", 5,
     "Fibrillation ventriculaire : conséquence hémodynamique ?",
-    ["Arrêt circulatoire"],
+    ["Arrêt cardiaque"],
     ["Pouls", "Conscience", "Inefficace"],
     "Clinique",
     "La fibrillation ventriculaire (activité électrique anarchique, oscillations rapides sans QRS identifiable) entraîne un arrêt circulatoire immédiat : RCP et défibrillation la plus précoce possible.",
-    VA, saisie=unique("+Arrêt circulatoire", "Hypertension", "Bradycardie", "Malaise vagal")))
+    VA, saisie=unique("+Arrêt cardiaque", "État de choc compensé", "Bradycardie", "Malaise vagal")))
 C(Carte("ekg-q-fv2", "231-20", "etiologies", "Cause de FV", "single", 5,
     "Fibrillation ventriculaire de l’adulte : cause la plus fréquente ?",
     ["Ischémie myocardique aiguë"],
@@ -749,13 +749,13 @@ C(Carte("ekg-p-qt1", "231-23", "etiologies", "QT long", "multiple", 3,
     "Étiologies",
     "Causes acquises : hypokaliémie, hypomagnésémie, hypocalcémie, antiarythmiques de classe Ia et III, macrolides, neuroleptiques ; correction de la kaliémie. Un QT long sans cause acquise chez un sujet jeune avec syncope d’effort ou antécédent familial de mort subite évoque un QT long congénital (enquête familiale).",
     UDMI, saisie=multiple("+Hypokaliémie", "+Hypomagnésémie", "+Antiarythmiques de classe Ia", "Hypercalcémie", "Hyperthyroïdie")))
-C(Carte("ekg-p-qt2", "231-23", "maladies", "QT long congénital", "unique", 4,
-    "Sujet jeune, syncope d’effort, QT long sans cause : diagnostic ?",
-    ["QT long congénital"],
+C(Carte("ekg-p-qt2", "231-23", "maladies", "Syndrome du QT long congénital", "unique", 4,
+    "Sujet jeune, syncope d’effort, QTc à 500 ms sans cause : diagnostic ?",
+    ["Syndrome du QT long congénital"],
     ["ECG", "Famille"],
     "Diagnostic",
     "Un QT long sans cause acquise chez un sujet jeune avec syncope d’effort ou antécédent familial de mort subite évoque un QT long congénital : enquête familiale, bêtabloquant.",
-    UDMI, saisie=unique("+QT long congénital", "Syndrome de Wolff-Parkinson-White", "Syncope vasovagale", "Cardiomyopathie dilatée")))
+    UDMI, saisie=unique("+Syndrome du QT long congénital", "Syndrome du QT court", "Syncope vasovagale", "Cardiomyopathie dilatée")))
 
 # --- couverture 2026-12 (vague 24) ---
 

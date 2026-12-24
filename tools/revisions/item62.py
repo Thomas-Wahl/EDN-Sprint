@@ -52,11 +52,11 @@ C(Carte("opsy-urgences", "62-05", "prises-en-charge", "Urgences psychiatriques",
     AESP, saisie=multiple("+Examen somatique systématique", "+Évaluation du risque suicidaire", "+Numéro national 3114", "Pas de psychiatre aux urgences générales", "Hospitalisation sans consentement")))
 C(Carte("opsy-liaison", "62-05", "prises-en-charge", "Psychiatrie de liaison", "single", 2,
     "Rôle de la psychiatrie de liaison ?",
-    ["Intervenir dans les services non psychiatriques"],
+    ["Aider les équipes de médecine et chirurgie"],
     ["Hôpital général", "Avis spécialisé"],
     "Liaison",
     "La psychiatrie de liaison intervient à la demande des services de médecine, chirurgie et obstétrique de l’hôpital général : avis diagnostique et thérapeutique (dépression, confusion, tentative de suicide hospitalisée, troubles anxieux, refus de soins), soutien des équipes. L’addictologie dispose d’équipes de liaison (ELSA), de CSAPA (centres de soins, d’accompagnement et de prévention en addictologie) et de CAARUD (réduction des risques).",
-    AESP, saisie=unique("+Intervenir dans les services non psychiatriques", "Gérer les urgences à domicile", "Suivre les détenus", "Assurer l’hospitalisation sans consentement")))
+    AESP, saisie=unique("+Aider les équipes de médecine et chirurgie", "Gérer les urgences à domicile", "Suivre les détenus", "Assurer l’hospitalisation sans consentement")))
 C(Carte("opsy-addicto", "62-05", "prises-en-charge", "Offre de soins en addictologie", "match", 3,
     "Associez chaque structure d’addictologie à sa mission.",
     ["CAARUD → réduction des risques"],

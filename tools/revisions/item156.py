@@ -267,7 +267,7 @@ C(Carte("ioa-w-as-vf", "156-10", "signes", "Arthrite septique", "truefalse", 6,
                             "V Une infiltration récente est une porte d’entrée | Une infiltration récente écarte le diagnostic",
                             "V Le genou est souvent touché chez l’adulte | Les petites articulations sont surtout touchées chez l’adulte")))
 C(Carte("ioa-w-sd-sig", "156-14", "signes", "Spondylodiscite", "single", 6,
-    "Signe neurologique imposant une prise en charge urgente d’une spondylodiscite ?",
+    "Quel constat d’examen impose l’urgence dans une spondylodiscite ?",
     ["Déficit neurologique"],
     ["Épidurite", "Compression", "Moelle"],
     "Complication compressive",
@@ -612,7 +612,7 @@ C(Carte("ioa-f3-oste1", "156-17", "imagerie", "Ostéite du pied diabétique : im
     ["Pied", "Os"],
     "Imagerie",
     "Ostéite et ostéomyélite : ostéomyélite aiguë de l’enfant (fièvre, douleur métaphysaire, boiterie, impotence) ; ostéite chronique de l’adulte (fistule, plaie chronique, matériel) ; pied diabétique : contact osseux au stylet, orteil « en saucisse » ; radiographie normale au début (signes à 2-3 semaines) : IRM (examen de référence), biopsie osseuse pour documentation microbiologique.",
-    IWGDF, saisie=unique("+IRM du pied", "Échographie", "Scintigraphie thyroïdienne", "Radiographie répétée le lendemain")))
+    IWGDF, saisie=unique("+IRM du pied", "Échographie du pied", "Scintigraphie thyroïdienne", "Radiographie répétée le lendemain")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("ioa-g3-pon1", "156-10", "biologie", "Arthrite septique : ponction", "multiple", 2,
@@ -947,7 +947,7 @@ C(Carte("v70-156-29", "156-06", "imagerie", "Infections ostéoarticulaires", "un
     "T1 : hyposignal des vertèbres.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Hypersignal", "Hyposignal", "Signal graisseux", "Aspect normal")))
 C(Carte("v70-156-30", "156-11", "complications", "Arthrite septique", "unique", 7,
-    "Arthrite septique négligée : en combien de jours le cartilage est-il détruit ?",
+    "Arthrite septique négligée : en combien de temps le cartilage est-il détruit ?",
     ["Quelques jours"],
     ["Enzymes, pus", "Lavage urgent"],
     "Complication",

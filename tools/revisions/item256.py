@@ -294,7 +294,7 @@ C(Carte("v71-256-01", "256-05", "maladies", "Mort subite après 35 ans", "unique
     ["Facteurs de risque", "Épreuve d’effort"],
     "Étiologie",
     "Après 35 ans, l’athérome coronaire domine : interroger sur les facteurs de risque avant une reprise intense.",
-    ("Société française de cardiologie · Recommandations du club des cardiologues du sport, ECG de repos du sportif", "https://www.sfcardio.fr"), saisie=unique("+Maladie coronaire", "Myocardite", "Syndrome de Brugada", "Cardiomyopathie hypertrophique")))
+    ("Société française de cardiologie · Recommandations du club des cardiologues du sport, ECG de repos du sportif", "https://www.sfcardio.fr"), saisie=unique("+Maladie coronaire", "Myocardite", "Syndrome de Brugada", "Maladie de Marfan")))
 C(Carte("v71-256-02", "256-03", "prises-en-charge", "Règles d’or du sportif", "unique", 4,
     "Fièvre ou syndrome grippal : combien de temps suspendre le sport intense ?",
     ["8 jours après la guérison"],

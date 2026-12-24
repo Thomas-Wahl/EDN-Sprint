@@ -220,11 +220,11 @@ C(Carte("hca-w-id1", "268-02", "seuils", "Identifier une hypercalcémie", "singl
     CUEN, saisie=unique("+> 2,60 mmol/L", "> 2,20 mmol/L", "> 4,00 mmol/L à jeun", "> 1,30 mmol/L en calcémie totale")))
 C(Carte("hca-w-id2", "268-02", "biologie", "Identifier une hypercalcémie", "single", 6,
     "Calcémie totale élevée avec albumine très élevée : examen à demander ?",
-    ["Calcémie ionisée"],
+    ["Calcium ionisé"],
     ["Fausse hypercalcémie", "Hémoconcentration", "Protéines"],
     "Confirmation",
     "Une hyperalbuminémie (déshydratation) ou une hyperprotidémie (myélome) peut élever la calcémie totale sans hypercalcémie vraie : vérifier par la calcémie ionisée ou la calcémie corrigée.",
-    CUEN, saisie=unique("+Calcémie ionisée", "Phosphorémie", "Dosage de la magnésémie", "Dosage de la vitamine D3")))
+    CUEN, saisie=unique("+Calcium ionisé", "Phosphorémie", "Dosage de la magnésémie", "Dosage de la vitamine D3")))
 C(Carte("hca-w-cli1", "268-04", "signes", "Signes cliniques", "single", 6,
     "Hypercalcémie : signe digestif ?",
     ["Constipation"],
@@ -379,11 +379,11 @@ C(Carte("hca-z-et1", "268-08", "etiologies", "Arbre selon la PTH", "sort", 5,
                        b=("Myélome", "Carcinome épidermoïde sécrétant la PTHrP", "Sarcoïdose", "Intoxication à la vitamine D"))))
 C(Carte("hca-z-et2", "268-08", "etiologies", "HHF", "single", 6,
     "Hypercalcémie modérée asymptomatique, rapport de clairance calcium/créatinine < 0,01 : diagnostic ?",
-    ["Hypercalcémie hypocalciurique familiale"],
+    ["Syndrome hypocalciurique familial"],
     ["CaSR", "Héréditaire", "Calciurie"],
     "Diagnostic",
     "L’hypercalcémie hypocalciurique familiale (mutation du récepteur sensible au calcium CaSR, qui augmente le seuil de sensibilité au calcium des parathyroïdes) donne une hypercalcémie modérée asymptomatique avec rapport de clairance calcium/créatinine < 0,01 ; pas de chirurgie.",
-    CEEDMM, saisie=unique("+Hypercalcémie hypocalciurique familiale", "Hyperparathyroïdie primaire", "Métastases osseuses diffuses", "Intoxication à la vitamine D")))
+    CEEDMM, saisie=unique("+Syndrome hypocalciurique familial", "Hyperparathyroïdie primaire", "Métastases osseuses diffuses", "Intoxication à la vitamine D")))
 C(Carte("hca-z-et3", "268-08", "mecanismes", "PTHrP", "single", 5,
     "Hypercalcémie avec PTH basse chez un fumeur, sans métastase osseuse : mécanisme ?",
     ["Sécrétion de PTHrP"],

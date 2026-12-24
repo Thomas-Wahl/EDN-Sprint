@@ -123,11 +123,11 @@ C(Carte("dgest-d-fdr1", "255-03", "etiologies", "Facteurs de risque du DG", "mul
     CNGOF, saisie=multiple("+Âge ≥ 35 ans", "+IMC ≥ 25 kg/m²", "+Antécédent d’enfant macrosome", "Primiparité", "Groupe sanguin O")))
 C(Carte("dgest-d-fdr2", "255-03", "biologie", "Glycosurie", "single", 5,
     "Grossesse : glycosurie à la bandelette, valeur pour dépister le DG ?",
-    ["Aucune valeur de dépistage"],
+    ["Aucun intérêt"],
     ["Seuil rénal", "Bandelette"],
     "Test",
     "La glycosurie n’est pas un test de dépistage : le seuil rénal du glucose baisse pendant la grossesse.",
-    CNGOF, saisie=unique("+Aucune valeur de dépistage", "Test de référence", "Remplace l’HGPO", "Remplace la glycémie à jeun")))
+    CNGOF, saisie=unique("+Aucun intérêt", "Valeur diagnostique de référence", "Remplace l’HGPO", "Remplace la glycémie à jeun")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("dgest-m-pec1", "255-05", "prises-en-charge", "Diabète gestationnel : objectifs", "match", 5,
@@ -347,7 +347,7 @@ C(Carte("v71-255-08", "255-07", "sante-publique", "Une surveillance pour la vie"
     "Son risque de diabète de type 2 est multiplié par sept.",
     ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Au moins 25 ans", "Pendant 6 mois", "Pendant 2 ans", "Jusqu’au sevrage")))
 C(Carte("v71-255-09", "255-07", "sante-publique", "Une chance sur deux", "unique", 1,
-    "Quel risque la perte de poids entre deux grossesses diminue-t-elle ?",
+    "Récidive d’un diabète gestationnel à la grossesse suivante : quel risque ?",
     ["Environ un sur deux"],
     ["Perdre du poids entre-temps", "Dépistage au 1er trimestre"],
     "Risque",

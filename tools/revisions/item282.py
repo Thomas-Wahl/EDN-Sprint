@@ -70,7 +70,7 @@ C(Carte("mici-w-rev", "282-04", "signes", "Révélation d’une MICI", "single",
     ["Iléon terminal", "Lésions ano-périnéales", "Transmurale"],
     "MICI segmentaire",
     "Maladie de Crohn : diarrhée chronique, douleurs abdominales (FID), amaigrissement, lésions ano-périnéales (fistules, abcès). RCH : diarrhée glairo-sanglante, syndrome rectal.",
-    ECCO, saisie=unique("+Maladie de Crohn", "Rectocolite hémorragique", "Syndrome de l’intestin irritable", "Colite infectieuse aiguë à Campylobacter")))
+    ECCO, saisie=unique("+Maladie de Crohn", "Maladie de Behçet", "Syndrome de l’intestin irritable", "Colite infectieuse aiguë à Campylobacter")))
 C(Carte("mici-w-cx", "282-06", "complications", "Complications des MICI", "single", 6,
     "RCH, colon dilaté > 6 cm, fièvre, tachycardie : complication ?",
     ["Colectasie aiguë"],
@@ -283,7 +283,7 @@ C(Carte("v70-282-03", "282-01", "signes", "MICI", "unique", 7,
     ["Discontinues", "Granulomes possibles"],
     "Sémiologie",
     "RCH : continue depuis le rectum.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 282 MICI", "https://www.snfge.org"), saisie=unique("+Maladie de Crohn", "RCH", "Colite microscopique", "Les deux également")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 282 MICI", "https://www.snfge.org"), saisie=unique("+Maladie de Crohn", "Maladie de Whipple", "Colite microscopique", "Les deux également")))
 C(Carte("v70-282-04", "282-02", "signes", "Maladie de Crohn", "unique", 7,
     "Crohn : quel segment touche-t-il le plus souvent ?",
     ["Iléon terminal"],

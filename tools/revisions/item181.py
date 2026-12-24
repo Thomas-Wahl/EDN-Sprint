@@ -86,7 +86,7 @@ V("secs-reactovigilance", "181-13", "Réactovigilance", "Vigilance des dispositi
   "Réactovigilance", ["Diagnostic in vitro", "Laboratoire"], "Réactifs",
   "Réactovigilance : surveillance des incidents et risques d’incidents liés aux dispositifs médicaux de diagnostic in vitro (réactifs, automates, autotests), par exemple un faux négatif d’un test de dépistage. Déclaration à l’ANSM par les utilisateurs (laboratoires) et les fabricants, via le correspondant local de réactovigilance.",
   ANSM, ["Matériovigilance", "Hémovigilance", "Toxicovigilance"], diff=3)
-V("secs-cosmetovigilance", "181-14", "Cosmétovigilance", "Vigilance des effets indésirables des produits cosmétiques ?",
+V("secs-cosmetovigilance", "181-14", "Cosmétovigilance", "Effet indésirable d’une crème de beauté : quelle vigilance ?",
   "Cosmétovigilance", ["Cosmétique", "Allergie"], "Cosmétiques",
   "Cosmétovigilance : surveillance des effets indésirables liés à l’utilisation des produits cosmétiques (dermatite de contact allergique, brûlures par colorations capillaires). Déclaration des effets indésirables graves par les professionnels de santé, et possible par les consommateurs, à l’Anses depuis 2024 (auparavant à l’ANSM), via le portail national des signalements.",
   ANSES, ["Matériovigilance", "Nutrivigilance", "Biovigilance"], diff=3)
@@ -464,7 +464,7 @@ C(Carte("secs-a-bio2", "181-20", "sante-publique", "Biovigilance : agence", "uni
     ["Organes", "Tissus"],
     "Biovigilance",
     "La biovigilance (organes, tissus, cellules, lait maternel à usage thérapeutique) est assurée par l’Agence de la biomédecine.",
-    CSP, saisie=unique("+Agence de la biomédecine", "ANSM", "Anses", "Santé publique France")))
+    CSP, saisie=unique("+Agence de la biomédecine", "ANSM", "Agence régionale de santé", "Santé publique France")))
 C(Carte("secs-a-bio3", "181-20", "sante-publique", "Champ de la biovigilance", "multiple", 3,
     "Biovigilance : produits concernés ?",
     ["Organes", "Tissus", "Lait maternel thérapeutique"],
@@ -557,7 +557,7 @@ C(Carte("secs-c-abm2", "181-23", "sante-publique", "Registre des refus", "unique
     ["Greffe", "Refus"],
     "Gestion",
     "L’Agence de la biomédecine gère le registre des refus et la liste nationale d’attente, et répartit les greffons.",
-    CSP, saisie=unique("+Agence de la biomédecine", "ANSM", "Établissement français du sang", "CNIL")))
+    CSP, saisie=unique("+Agence de la biomédecine", "ANSM", "Établissement français du sang", "Agence régionale de santé")))
 C(Carte("secs-c-eig1", "181-24", "sante-publique", "Déclaration d’un EIGS", "truefalse", 3,
     "Déclarer un événement indésirable grave : vrai ou faux ?",
     ["Vrai/Faux"],

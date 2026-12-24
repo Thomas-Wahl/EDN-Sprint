@@ -417,7 +417,7 @@ C(Carte("v70-317-14", "317-01", "maladies", "Syndromes myéloprolifératifs", "u
     ["JAK2 V617F", "Splénomégalie"],
     "Diagnostic",
     "Risque principal : la thrombose.",
-    ("OMS · Arber DA et al. The 2016 revision to the WHO classification of myeloid neoplasms. Blood 2016;127:2391-405", "https://doi.org/10.1182/blood-2016-03-643544"), saisie=unique("+Maladie de Vaquez", "Mastocytose", "Leucémie lymphoïde", "Thalassémie")))
+    ("OMS · Arber DA et al. The 2016 revision to the WHO classification of myeloid neoplasms. Blood 2016;127:2391-405", "https://doi.org/10.1182/blood-2016-03-643544"), saisie=unique("+Maladie de Vaquez", "Maladie de Cushing", "Leucémie lymphoïde", "Thalassémie")))
 
 # --- questions nouvelles v70, lot 6 ---
 C(Carte("v70-317-15", "317-05", "medicaments", "Leucémie myéloïde chronique", "unique", 8,
@@ -498,7 +498,7 @@ C(Carte("v71-317-08", "317-01", "maladies", "Trop de rouge dans les tubes", "uni
     ["Saignées", "Aspirine"],
     "Maladie",
     "Le but est un hématocrite sous 45 %.",
-    ("OMS · Arber DA et al. The 2016 revision to the WHO classification of myeloid neoplasms. Blood 2016;127:2391-405", "https://doi.org/10.1182/blood-2016-03-643544"), saisie=unique("+Maladie de Vaquez", "Thalassémie mineure", "Polyglobulie du fumeur", "Hémochromatose")))
+    ("OMS · Arber DA et al. The 2016 revision to the WHO classification of myeloid neoplasms. Blood 2016;127:2391-405", "https://doi.org/10.1182/blood-2016-03-643544"), saisie=unique("+Maladie de Vaquez", "Thalassémie mineure", "Polyglobulie du fumeur", "Maladie de Cushing")))
 C(Carte("v71-317-09", "317-01", "complications", "La moelle qui durcit", "unique", 2,
     "Vaquez ancien, grosse rate et cytopénies : quelle évolution ?",
     ["Myélofibrose"],

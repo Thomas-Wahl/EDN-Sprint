@@ -1076,7 +1076,7 @@ C(Carte("v70-075-25", "075-02", "signes", "Tabac", "unique", 7,
     "Substituts à dose suffisante.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Première semaine", "Première heure", "Quinzième minute", "Troisième mois")))
 C(Carte("v70-075-26", "075-19", "signes", "Tabac", "unique", 7,
-    "Dépistage du tabagisme : quels patients interroger ?",
+    "Dépistage du tabagisme : qui interroger ?",
     ["Tous les patients"],
     ["Question à chaque consultation", "Dossier médical"],
     "Sémiologie",

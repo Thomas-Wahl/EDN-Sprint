@@ -102,7 +102,7 @@ C(Carte("presc-q-gen1", "326-02", "methodologie", "Non substituable", "single", 
     ["Pharmacien", "Exception", "Justification"],
     "Mention",
     "Générique : même composition qualitative et quantitative en principe actif, même forme pharmaceutique, bioéquivalence démontrée ; substitution par le pharmacien sauf mention « non substituable » justifiée (marge thérapeutique étroite, enfant, contre-indication à un excipient) ; biosimilaire : similarité démontrée, substitution encadrée.",
-    CSP, saisie=unique("+« Non substituable » justifiée", "« Princeps seulement »", "« Sans générique »", "Accord oral")))
+    CSP, saisie=unique("+« Non substituable » justifiée", "« Princeps seulement »", "« Sans générique »", "« Ne pas substituer » sans motif")))
 C(Carte("presc-q-gen2", "326-02", "methodologie", "Biosimilaire", "single", 5,
     "Biosimilaire : ce qui est démontré par rapport au biologique de référence ?",
     ["Similarité"],

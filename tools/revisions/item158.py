@@ -352,12 +352,12 @@ C(Carte("sep3-w-nosoc", "158-17", "medicaments", "Infections non communautaires"
     "Choc septique associé aux soins : bêtalactamine antipyocyanique + amikacine, avec vancomycine si risque de SARM (cathéter, colonisation) ; adaptation à l’écologie locale.",
     SSC, saisie=unique("+Vancomycine", "Amoxicilline", "Cloxacilline", "Métronidazole par voie orale")))
 C(Carte("sep3-w-site", "158-05", "signes", "Orientation vers le site infectieux", "single", 6,
-    "Sepsis avec érythème et pus au point d’insertion d’un cathéter : site infectieux ?",
-    ["Infection de cathéter"],
+    "Sepsis, érythème et pus au point de ponction veineuse : site infectieux ?",
+    ["Le cathéter lui-même"],
     ["Insertion", "Matériel", "Ablation"],
     "Dispositif intravasculaire",
     "L’examen recherche le site : poumon (toux, crépitants), urine (signes fonctionnels, lombes), peau, abdomen, méninges, matériel (cathéter : inflammation, pus au point d’insertion).",
-    SSC, saisie=unique("+Infection de cathéter", "Pneumonie", "Méningite", "Pyélonéphrite aiguë obstructive")))
+    SSC, saisie=unique("+Le cathéter lui-même", "Pneumonie", "Méningite", "Pyélonéphrite aiguë obstructive")))
 C(Carte("sep3-w-qsofa", "158-03", "scores", "Repérage du sepsis", "single", 6,
     "qSOFA : seuil de fréquence respiratoire ?",
     ["22/min ou plus"],
@@ -1046,14 +1046,14 @@ C(Carte("v70-158-06", "158-07", "prises-en-charge", "Sepsis", "unique", 5,
     ["Délai différentiel de 2 h", "Porteur de chambre implantable"],
     "Prise en charge",
     "Positivité du cathéter ≥ 2 h avant le sang périphérique : infection liée au cathéter.",
-    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Hémoculture sur cathéter", "Lavage alvéolaire", "Biopsie de peau", "Selles")))
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Hémoculture sur cathéter", "Lavage alvéolaire", "Culture du cathéter laissé en place", "Selles")))
 C(Carte("v70-158-07", "158-08", "biologie", "Sepsis", "unique", 5,
     "Infection pulmonaire grave hospitalisée : quels antigènes urinaires demander ?",
     ["Légionelle et pneumocoque"],
     ["Urines", "Réponse rapide"],
     "Biologie",
     "Les deux antigènes urinaires sont demandés en cas de pneumonie grave.",
-    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Légionelle et pneumocoque", "Mycoplasme et grippe", "Staphylocoque", "Chlamydia")))
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Légionelle et pneumocoque", "Mycoplasme et pneumocoque", "Staphylocoque", "Chlamydia")))
 C(Carte("v70-158-08", "158-10", "biologie", "Sepsis", "unique", 5,
     "Marqueur qui reflète la gravité et le débit dans le sepsis ?",
     ["Lactate"],

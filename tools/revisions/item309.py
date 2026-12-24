@@ -220,7 +220,7 @@ C(Carte("kbp-v-irm", "309-07", "imagerie", "Métastases cérébrales", "single",
     ["Encéphale", "Gadolinium", "Bilan"],
     "Le FDG y voit mal",
     "La TEP-TDM au FDG explore le thorax, les os, le foie et les surrénales mais voit mal le cerveau (fixation physiologique intense) : IRM cérébrale (ou scanner injecté si contre-indication) pour le bilan d’extension cérébral. Scintigraphie osseuse supplantée par la TEP.",
-    CEP, saisie=unique("+IRM cérébrale", "TEP-TDM au FDG", "Scintigraphie osseuse", "Radiographie du crâne")))
+    CEP, saisie=unique("+IRM cérébrale", "TEP-TDM au FDG", "Scintigraphie osseuse", "Angiographie cérébrale")))
 C(Carte("kbp-w-dem-rcp", "309-05", "prises-en-charge", "Démarche devant un cancer du poumon", "single", 6,
     "Cancer bronchique prouvé et bilan fait : étape avant tout traitement ?",
     ["Réunion de concertation pluridisciplinaire"],
@@ -269,7 +269,7 @@ C(Carte("kbp-w-radio-norm", "309-08", "imagerie", "Radiographie du cancer bronch
     ["Radiographie insuffisante", "Exploration", "Bronches"],
     "Sensibilité",
     "Une radiographie normale n’élimine pas un cancer bronchique : devant un signe d’appel chez un fumeur, scanner thoracique injecté puis fibroscopie bronchique.",
-    CEP, saisie=unique("+Scanner thoracique", "Surveillance", "Antibiotiques", "Radio à 1 an")))
+    CEP, saisie=unique("+Scanner thoracique", "Surveillance", "Antibiotiques", "Radiographie thoracique à 1 an")))
 C(Carte("kbp-w-img-tep", "309-07", "imagerie", "Imagerie du cancer du poumon", "single", 6,
     "TEP-TDM au FDG dans un cancer bronchique : intérêt principal ?",
     ["Extension ganglionnaire et métastatique"],
@@ -297,7 +297,7 @@ C(Carte("kbp-w-pec-meta", "309-11", "maladies", "Tumeurs secondaires du poumon",
     ["Lâcher de ballons", "Côlon", "Dissémination"],
     "Tumeur secondaire",
     "Des nodules multiples bien limités chez un patient ayant un cancer connu évoquent des métastases pulmonaires (côlon, rein, sein, sarcome…) ; une preuve histologique est souvent nécessaire.",
-    CEP, saisie=unique("+Métastases pulmonaires", "Tuberculose", "Sarcoïdose", "Embolies septiques")))
+    CEP, saisie=unique("+Métastases pulmonaires", "Tuberculose pulmonaire", "Sarcoïdose", "Embolies septiques")))
 C(Carte("kbp-w-circ-siadh", "309-04", "biologie", "Syndromes paranéoplasiques", "single", 6,
     "Cancer à petites cellules avec hyponatrémie euvolémique : mécanisme ?",
     ["SIADH"],
@@ -1004,7 +1004,7 @@ C(Carte("v70-309-43", "309-03", "etiologies", "Cancer bronchique", "unique", 7,
     ["Recul insuffisant", "Jamais chez le non-fumeur"],
     "Étiologie",
     "Pas de vapofumage.",
-    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Moins de cancérogènes que le tabac", "Risque nul prouvé", "Risque supérieur au tabac", "Aucun usage dans le sevrage")))
+    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Moins de cancérogènes que le tabac", "Risque nul de cancer", "Risque supérieur au tabac", "Aucun usage dans le sevrage")))
 C(Carte("v70-309-44", "309-04", "signes", "Cancer bronchique", "unique", 7,
     "Cancer bronchique : quel wheezing est évocateur ?",
     ["Localisé et fixe"],

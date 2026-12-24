@@ -143,11 +143,11 @@ C(Carte("smt-w-niv-prim", "183-06", "sante-publique", "Niveaux de prévention", 
     INRS, saisie=unique("+Primaire", "Secondaire", "Tertiaire", "Prévention quaternaire")))
 C(Carte("smt-w-pgp-epi", "183-08", "sante-publique", "Principes de prévention", "single", 6,
     "Bruit en atelier : mesure à privilégier avant les bouchons d’oreille ?",
-    ["Réduire le bruit à la source"],
+    ["Agir à la source"],
     ["Collectif", "Machine", "Priorité"],
     "Avant l’individuel",
     "Principes généraux de prévention : éviter les risques, évaluer ceux qui ne peuvent être évités, combattre à la source, adapter le travail à l’homme, remplacer ce qui est dangereux, protection collective avant individuelle.",
-    INRS, saisie=unique("+Réduire le bruit à la source", "Bouchons d’oreille", "Audiogramme annuel", "Casque antibruit porté en permanence par chaque salarié")))
+    INRS, saisie=unique("+Agir à la source", "Bouchons d’oreille", "Audiogramme annuel", "Casque antibruit porté en permanence par chaque salarié")))
 C(Carte("smt-w-pgp-vf", "183-08", "sante-publique", "Gestion des risques", "truefalse", 6,
     "Principes de gestion des risques professionnels : vrai ou faux ?",
     ["Supprimer avant de protéger"],
@@ -184,7 +184,7 @@ C(Carte("smt-w-docs-fiche", "183-05", "sante-publique", "Documents du médecin d
     ["Établissement", "Risques", "Rédaction"],
     "Document collectif",
     "Le médecin du travail rédige la fiche d’entreprise (risques, effectifs exposés), les avis d’aptitude ou d’inaptitude, les attestations de suivi, le rapport annuel d’activité. Le DUERP est rédigé par l’employeur.",
-    CIMT, saisie=unique("+Fiche d’entreprise", "DUERP", "Certificat d’arrêt", "Déclaration de maladie professionnelle")))
+    CIMT, saisie=unique("+Fiche d’entreprise", "DUERP", "Règlement intérieur de l’entreprise", "Déclaration de maladie professionnelle")))
 C(Carte("smt-w-duerp-qui", "183-07", "sante-publique", "Évaluation des risques", "single", 6,
     "Document unique d’évaluation des risques professionnels : rédacteur ?",
     ["L’employeur"],
@@ -256,12 +256,12 @@ C(Carte("smt-f-mod1", "183-02", "methodologie", "SPST : tiers temps", "single", 
     "Le service de prévention et de santé au travail agit par l’action en milieu de travail (le « tiers temps » du médecin : visites des lieux, études de postes, participation au CSE et à sa commission santé-sécurité), le suivi individuel de l’état de santé et le conseil.",
     LEGI, saisie=unique("+Un tiers", "Un dixième", "La moitié", "Les deux tiers")))
 C(Carte("smt-f-doc1", "183-05", "methodologie", "Médecin du travail : rapport", "single", 5,
-    "Document annuel rédigé par le médecin du travail sur son activité ?",
+    "Médecin du travail : document de synthèse à remettre une fois par an ?",
     ["Rapport annuel d’activité"],
     ["Bilan", "Année"],
     "Document",
     "Documents du médecin du travail : fiche d’entreprise, avis d’aptitude ou d’inaptitude, attestations de suivi, rapport annuel d’activité, signalements de maladies à caractère professionnel, certificats de maladie professionnelle.",
-    LEGI, saisie=unique("+Rapport annuel d’activité", "Document unique", "Registre du personnel", "Bilan social")))
+    LEGI, saisie=unique("+Rapport annuel d’activité", "Document unique", "Registre du personnel", "Bilan social annuel")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("smt-e-fiche1", "183-03", "sante-publique", "Fiche d’entreprise", "single", 5,
@@ -270,11 +270,11 @@ C(Carte("smt-e-fiche1", "183-03", "sante-publique", "Fiche d’entreprise", "sin
     ["Médecin du travail", "Mise à jour", "Risques"],
     "Document",
     "Outils du médecin du travail : visites des lieux de travail (tiers temps), fiche d’entreprise, études de poste ; équipe pluridisciplinaire avec infirmiers et intervenants en prévention des risques professionnels (IPRP).",
-    CIMT, saisie=unique("+Fiche d’entreprise", "Document unique", "Registre du personnel", "Certificat d’aptitude")))
+    CIMT, saisie=unique("+Fiche d’entreprise", "Document unique", "Registre d’entreprise unique", "Certificat d’aptitude")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("smt-b-pgp2", "183-08", "sante-publique", "Protection collective", "single", 4,
-    "Protection collective ou individuelle : ordre ?",
+    "Hiérarchie des protections contre un risque professionnel : quel ordre ?",
     ["Collective d’abord"],
     ["Hiérarchie", "EPI"],
     "Ordre",
@@ -406,7 +406,7 @@ C(Carte("v70-183-02", "183-04", "sante-publique", "Suivi de santé au travail", 
     ["Poste à risque", "Médecin du travail"],
     "Exploration",
     "Avant l’affectation, par le médecin du travail, renouvelé au maximum tous les 4 ans.",
-    ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Examen médical d’aptitude", "Simple questionnaire", "Entretien infirmier à 3 mois", "Bilan sanguin seul")))
+    ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Examen médical d’aptitude", "Simple questionnaire", "Entretien infirmier à 3 mois", "Examen de sang seul")))
 C(Carte("v70-183-03", "183-04", "sante-publique", "Suivi de santé au travail", "unique", 5,
     "Suivi renforcé : intervalle maximal entre deux examens par le médecin ?",
     ["4 ans"],
@@ -815,7 +815,7 @@ C(Carte("v71-183-28", "183-04", "prises-en-charge", "Avant le poste à risque", 
     ["Réalisé par le médecin du travail", "Avis écrit remis"],
     "Examen",
     "Il est renouvelé au plus tous les quatre ans.",
-    ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Examen médical d’aptitude", "Entretien infirmier à trois mois", "Questionnaire en ligne", "Bilan de la Sécurité sociale")))
+    ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Examen médical d’aptitude", "Entretien infirmier à trois mois", "Questionnaire en ligne", "Examen radiologique isolé")))
 C(Carte("v71-183-29", "183-04", "seuils", "Un rendez-vous intermédiaire en plus", "unique", 2,
     "Salarié exposé au plomb : quel intervalle maximal entre deux examens du médecin ?",
     ["4 ans"],

@@ -322,7 +322,7 @@ C(Carte("syn-w-crise-pls", "342-15", "prises-en-charge", "Crise convulsive gén�
                            "V La glycémie capillaire est contrôlée | La glycémie est inutile après une crise",
                            "V La crise est chronométrée | La durée de la crise n’a pas d’intérêt")))
 C(Carte("syn-w-vagal-prev", "342-16", "prises-en-charge", "Traitement d’un malaise", "single", 6,
-    "Syncopes vasovagales à prodromes : manœuvre conseillée dès les prodromes ?",
+    "Syncopes vasovagales à prodromes : que conseiller dès les premiers signes ?",
     ["Manœuvres de contre-pression"],
     ["Jambes croisées", "Mains", "Prodromes"],
     "Physique",
@@ -375,14 +375,14 @@ C(Carte("syn-w-causes-rao", "342-07", "etiologies", "Causes cardiovasculaires de
     ["Obstacle", "Éjection", "Effort"],
     "Valvulopathie",
     "Une syncope d’effort avec souffle systolique éjectionnel évoque un rétrécissement aortique serré ou une cardiomyopathie hypertrophique obstructive : échocardiographie.",
-    ESC, saisie=unique("+Rétrécissement aortique", "Malaise vagal", "Hypoglycémie", "Crise d’angoisse avec hyperventilation")))
+    ESC, saisie=unique("+Rétrécissement aortique", "Insuffisance aortique", "Hypoglycémie", "Crise d’angoisse avec hyperventilation")))
 C(Carte("syn-w-crise-causes", "342-08", "etiologies", "Causes neurologiques des malaises", "single", 6,
-    "Crise épileptique inaugurale chez un alcoolique en sevrage : cause probable ?",
+    "Première crise d’épilepsie 48 h après le dernier verre : cause probable ?",
     ["Sevrage alcoolique"],
     ["Arrêt", "48 h", "Benzodiazépines"],
     "Crise provoquée",
     "Une crise survenant dans les 48 heures suivant l’arrêt d’une consommation chronique d’alcool est une crise de sevrage (provoquée). Rechercher aussi hypoglycémie, hyponatrémie, traumatisme crânien.",
-    ILAE, saisie=unique("+Sevrage alcoolique", "Épilepsie idiopathique", "Tumeur cérébrale", "Syncope vasovagale")))
+    ILAE, saisie=unique("+Sevrage alcoolique", "Épilepsie idiopathique", "Alcoolisation massive récente", "Syncope vasovagale")))
 C(Carte("syn-w-causes-autres", "342-09", "etiologies", "Causes non cardiaques et non neurologiques", "multi", 6,
     "Causes métaboliques et autres de malaise ?",
     ["Hypoglycémie, anémie, hémorragie, intoxication au CO"],
@@ -1207,11 +1207,11 @@ C(Carte("v70-342-17", "342-16", "medicaments", "Malaise", "unique", 5,
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Midodrine", "Clonidine", "Prazosine", "Labétalol")))
 C(Carte("v70-342-18", "342-20", "medicaments", "Malaise", "unique", 4,
     "Première crise provoquée par un sevrage : débuter un traitement de fond ?",
-    ["Non, traiter la cause"],
+    ["Non, agir sur la cause"],
     ["Alcool", "Facteur déclenchant"],
     "Principe",
     "Crise symptomatique aiguë : pas d’antiépileptique au long cours.",
-    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Non, traiter la cause", "Non, sauf chez la femme", "Oui, à vie", "Oui, pendant 5 ans")))
+    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Non, agir sur la cause", "Non, sauf chez la femme", "Oui, à vie", "Oui, pendant 5 ans")))
 C(Carte("v70-342-19", "342-20", "medicaments", "Malaise", "unique", 5,
     "État de mal résistant à deux benzodiazépines : quelle classe ensuite ?",
     ["Antiépileptique IV"],
@@ -1917,11 +1917,11 @@ C(Carte("v71-342-68", "342-21", "prises-en-charge", "Changer avant de concevoir"
     ("ILAE · Définition pratique de l’épilepsie (2014)", "https://doi.org/10.1111/epi.12550"), saisie=unique("+Remplacer le valproate", "Arrêter tout traitement", "Doubler la dose", "Ajouter du phénobarbital")))
 C(Carte("v71-342-69", "342-20", "prises-en-charge", "La cause avant le comprimé", "unique", 2,
     "Convulsion au troisième jour d’un sevrage alcoolique : antiépileptique au long cours ?",
-    ["Non, traiter la cause"],
+    ["Non, agir sur la cause"],
     ["Benzodiazépines et vitamine B1", "Crise symptomatique aiguë"],
     "Décision",
     "Une crise symptomatique aiguë n’est pas une épilepsie.",
-    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Non, traiter la cause", "Oui, pendant deux ans", "Oui, à demi-dose", "Oui, jusqu’à l’EEG")))
+    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Non, agir sur la cause", "Oui, pendant deux ans", "Oui, à demi-dose", "Oui, jusqu’à l’EEG")))
 C(Carte("v71-342-70", "342-20", "medicaments", "Un tracé avant la première prise", "unique", 3,
     "Avant de prescrire Tégrétol : quelle anomalie de conduction éliminer ?",
     ["Bloc auriculoventriculaire"],
@@ -2001,18 +2001,18 @@ C(Carte("v71-342-80", "342-03", "signes", "Combien de temps pour revenir ?", "un
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Durée de la confusion", "Couleur des vêtements", "Heure du repas", "Saison")))
 C(Carte("v71-342-81", "342-16", "prises-en-charge", "Ne pas le remettre debout", "unique", 1,
     "Malaise vagal : quelle erreur éviter devant le patient au sol ?",
-    ["Relever vite le patient"],
+    ["Remettre vite debout"],
     ["Récidive", "Position allongée"],
     "Erreur",
     "On le laisse allongé jusqu’à disparition des symptômes.",
-    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Relever vite le patient", "Surélever ses jambes", "Desserrer son col", "Aérer la pièce")))
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Remettre vite debout", "Surélever ses jambes", "Desserrer son col", "Aérer la pièce")))
 C(Carte("v71-342-82", "342-16", "medicaments", "Les comprimés de la tension", "unique", 2,
     "Malaise orthostatique du sujet âgé : que revoir en premier sur l’ordonnance ?",
     ["Les traitements hypotenseurs"],
     ["Alpha-bloquant", "Diurétique"],
     "Traitements",
     "On mesure la pression couché puis debout.",
-    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Les traitements hypotenseurs", "Les laxatifs", "Les vitamines", "Les collyres mouillants")))
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Les traitements hypotenseurs", "Les laxatifs", "Les vitamines", "Les traitements par collyre")))
 C(Carte("v71-342-83", "342-16", "prises-en-charge", "Éviter la chute", "unique", 2,
     "Prodromes d’un malaise vagal : quelle manœuvre peut l’éviter ?",
     ["Croiser les jambes"],

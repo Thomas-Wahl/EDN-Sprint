@@ -375,13 +375,13 @@ C(Carte("vsx-q-les2", "012-10", "signes", "Stress aigu", "single", 5,
     "Psychique",
     "Dans le mois suivant le traumatisme, reviviscences, dissociation, évitement et hyperéveil définissent l’état de stress aigu ; au-delà d’un mois, on parle de TSPT.",
     HAS_VC, saisie=unique("+État de stress aigu", "Trouble de stress post-traumatique", "Épisode dépressif caractérisé", "Trouble psychotique bref")))
-C(Carte("vsx-q-obj1", "012-07", "medicaments", "Contraception d’urgence", "single", 4,
+C(Carte("vsx-q-obj1", "012-07", "medicaments", "Lévonorgestrel ou ulipristal", "single", 4,
     "Viol il y a 2 jours, sans contraception : prévention de la grossesse ?",
-    ["Contraception d’urgence"],
+    ["Lévonorgestrel ou ulipristal"],
     ["Lévonorgestrel", "Ulipristal", "Grossesse"],
     "Prévention",
     "Objectifs : soins des lésions, prévention des IST (trithérapie post-exposition VIH, hépatite B) et de la grossesse (contraception d’urgence), constatations et prélèvements médico-légaux, soutien psychologique et prévention du stress post-traumatique.",
-    HAS_VC, saisie=unique("+Contraception d’urgence", "Test de grossesse à trois semaines", "Pilule œstroprogestative au long cours", "IVG médicamenteuse d’emblée")))
+    HAS_VC, saisie=unique("+Lévonorgestrel ou ulipristal", "Test de grossesse à trois semaines", "Pilule œstroprogestative au long cours", "IVG médicamenteuse d’emblée")))
 C(Carte("vsx-q-obj2", "012-07", "medicaments", "Prophylaxie VIH", "single", 5,
     "Viol avec pénétration il y a 24 heures : délai maximal du TPE VIH ?",
     ["48 heures"],
@@ -862,7 +862,7 @@ C(Carte("v70-012-27", "012-04", "signes", "Violences conjugales", "unique", 7,
     ["Crispation, dissociation", "Demander l’accord à chaque geste"],
     "Sémiologie",
     "Proposer l’auto-insertion ou reporter l’examen.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Refus de l’examen au spéculum", "Demande d’échographie", "Règles régulières", "Choix du prénom")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Refus de l’examen au spéculum", "Examen demandé sans motif", "Règles régulières", "Choix du prénom")))
 C(Carte("v70-012-28", "012-07", "prises-en-charge", "Agression sexuelle", "unique", 6,
     "Viol récent, victime non immunisée : quelle hépatite prévenir ?",
     ["Hépatite B"],

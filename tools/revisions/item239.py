@@ -118,7 +118,7 @@ C(Carte("acro-allen2", "239-08", "signes", "Interprétation de la manœuvre d’
     ["Recoloration normale rapide", "Avant ponction radiale"],
     "Retard",
     "Si, après relâchement de l’artère radiale, la paume reste pâle au-delà de quelques secondes, l’artère radiale ou l’arcade palmaire est occluse. La manœuvre se fait aussi avant une ponction ou un cathétérisme radial.",
-    CEMV, saisie=unique("+Occlusion radiale ou palmaire", "Occlusion ulnaire isolée", "Test normal", "Phénomène de Raynaud primitif")))
+    CEMV, saisie=unique("+Arcade palmaire non suppléante", "Occlusion ulnaire isolée", "Test normal", "Phénomène de Raynaud primitif")))
 C(Carte("acro-bilan", "239-09", "biologie", "AAN et capillaroscopie", "multi", 2,
     "Bilan de première intention devant un phénomène de Raynaud ?",
     ["Capillaroscopie et anticorps antinucléaires"],
@@ -528,11 +528,11 @@ C(Carte("acro-ov4-lupus1", "239-03", "maladies", "Raynaud, arthralgies et érupt
     SNFMI, saisie=unique("+Lupus érythémateux systémique", "Sclérodermie systémique cutanée diffuse", "Polyarthrite rhumatoïde", "Arthrite réactionnelle")))
 C(Carte("acro-ov4-cryo1", "239-03", "biologie", "Raynaud, purpura vasculaire et hépatite C : cryoglobulinémie", "unique", 5,
     "Hépatite C chronique, purpura des jambes, Raynaud : examen à demander ?",
-    ["Recherche de cryoglobulinémie"],
+    ["Cryoglobuline"],
     ["Vascularite des petits vaisseaux", "Prélèvement maintenu à 37 °C"],
     "Purpura vasculaire",
     "Purpura vasculaire des membres inférieurs, phénomène de Raynaud et hépatite C : cryoglobulinémie mixte, vascularite des petits vaisseaux, à rechercher sur un prélèvement acheminé à 37 °C. Elle peut s’accompagner d’arthralgies, de neuropathie et de glomérulonéphrite. Traitement de la cause (antiviraux à action directe), voire rituximab dans les formes graves.",
-    SNFMI, saisie=unique("+Recherche de cryoglobulinémie", "Artériographie des deux membres supérieurs", "Biopsie musculaire", "Échographie cardiaque")))
+    SNFMI, saisie=unique("+Cryoglobuline", "Artériographie des deux membres supérieurs", "Biopsie musculaire", "Échographie cardiaque")))
 
 # --- questions nouvelles v70, lot 2 ---
 C(Carte("v70-239-01", "239-01", "maladies", "Acrosyndromes", "unique", 5,

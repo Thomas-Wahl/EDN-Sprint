@@ -43,7 +43,7 @@ C(Carte("rmm-representations", "1-05", "methodologie", "Représentations de la m
     ["Profane", "Causalité"],
     "Point de vue du patient",
     "Les représentations de la maladie sont les croyances et connaissances profanes, personnelles et culturelles, que le patient se construit sur sa maladie : identité (symptômes, nom), cause, durée, conséquences, possibilité de contrôle ou de guérison. Elles orientent ses comportements de santé (consultation, observance) et ses réactions émotionnelles. Le médecin doit les explorer (« qu’en pensez-vous ? ») pour adapter son information.",
-    SHS, saisie=unique("+Croyances du patient sur sa maladie", "Description scientifique", "Imagerie médicale de la lésion", "Statistiques épidémiologiques")))
+    SHS, saisie=unique("+Croyances du patient sur sa maladie", "Description scientifique", "Connaissance savante de la maladie", "Statistiques épidémiologiques")))
 C(Carte("rmm-information", "1-06", "methodologie", "Facteurs influençant l’information", "multi", 2,
     "Facteurs influençant l’information délivrée au patient ?",
     ["Ce que le patient souhaite savoir"],

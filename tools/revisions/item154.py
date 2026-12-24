@@ -265,11 +265,11 @@ C(Carte("irb-v-hygiene", "154-18", "sante-publique", "Hygiène en collectivité"
     SPILF, saisie=multiple("+Masque pour la personne qui tousse", "+Aération des locaux", "+Hygiène des mains", "Antibiothérapie préventive collective", "Fermeture des fenêtres")))
 C(Carte("irb-w-bronch-abx", "154-14", "medicaments", "Traitement de la bronchite aiguë", "single", 6,
     "Bronchite aiguë, adulte sain, expectoration purulente : antibiotique ?",
-    ["Pas d’antibiotique"],
-    ["Viral", "Couleur", "Abstention"],
+    ["Abstention"],
+    ["Viral", "Couleur des crachats", "Adulte sain"],
     "Origine virale",
     "La bronchite aiguë de l’adulte sain est le plus souvent virale ; une expectoration purulente ne justifie pas d’antibiotique. Traitement symptomatique (antalgique, antipyrétique), sans AINS ni corticoïde.",
-    HASB, saisie=unique("+Pas d’antibiotique", "Amoxicilline 7 jours", "Macrolide 5 jours", "Amoxicilline-acide clavulanique pendant 10 jours")))
+    HASB, saisie=unique("+Abstention", "Amoxicilline 7 jours", "Macrolide 5 jours", "Amoxicilline-acide clavulanique pendant 10 jours")))
 C(Carte("irb-w-bronch-vf", "154-14", "prises-en-charge", "Traitement de la bronchite aiguë", "truefalse", 6,
     "Bronchite aiguë, traitement et durée : vrai ou faux ?",
     ["Traitement symptomatique"],
@@ -376,11 +376,11 @@ C(Carte("irb-w-reeval-delai", "154-15", "prises-en-charge", "Réévaluation d’
     SPILF, saisie=unique("+48 à 72 heures", "24 heures", "10 jours", "En fin de traitement seulement")))
 C(Carte("irb-w-micro-ville", "154-08", "germes", "Documentation microbiologique", "single", 6,
     "Pneumonie sans gravité traitée en ville : examens microbiologiques ?",
-    ["Pas d’examen"],
+    ["Aucun"],
     ["Ambulatoire", "Probabiliste", "Terrain"],
     "Traitement empirique",
     "En ville, sans gravité ni terrain particulier, aucune documentation microbiologique n’est nécessaire. À l’hôpital : hémocultures, ECBC ; en réanimation ou si gravité : antigénuries pneumocoque et légionelle, PCR multiplex.",
-    SPILF, saisie=unique("+Pas d’examen", "Hémocultures en ville", "Lavage bronchoalvéolaire", "Antigénurie légionelle chez chaque patient en ville")))
+    SPILF, saisie=unique("+Aucun", "Hémocultures en ville", "Lavage bronchoalvéolaire", "Antigénurie légionelle chez chaque patient en ville")))
 C(Carte("irb-w-echo-avantage", "154-09", "imagerie", "Échographie pleuropulmonaire", "single", 6,
     "Avantage principal de l’échographie pleuropulmonaire chez l’enfant ?",
     ["Absence d’irradiation"],
@@ -540,7 +540,7 @@ C(Carte("irb-b-doc2", "154-08", "biologie", "PAC en réanimation", "single", 5,
     ["LBA", "Aspiration"],
     "Documentation",
     "En réanimation, la documentation est maximale : hémocultures, antigénuries, prélèvement respiratoire profond (aspiration trachéale, LBA), PCR multiplex virus et bactéries atypiques.",
-    SPILF, saisie=unique("+Prélèvement profond", "ECBC simple", "Examen direct des urines", "Sérologies seules")))
+    SPILF, saisie=unique("+Prélèvement profond", "Prélèvement nasal seul", "Examen direct des urines", "Sérologies seules")))
 C(Carte("irb-b-eco1", "154-09", "imagerie", "Échographie pulmonaire de l’enfant", "single", 4,
     "Pneumonie de l’enfant : intérêt de l’échographie pleuro-pulmonaire ?",
     ["Évite l’irradiation"],

@@ -336,11 +336,11 @@ C(Carte("pmol-j-def1", "349-01", "complications", "Bursite septique", "single", 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("pmol-h-pan1", "349-02", "maladies", "Phlegmon des gaines", "single", 5,
     "Phlegmon des gaines : définition ?",
-    ["Infection d’une gaine des fléchisseurs"],
+    ["Infection autour d’un tendon fléchisseur"],
     ["Kanavel", "Doigt en crochet"],
     "Définition",
     "Abcès : collection dans une cavité néoformée. Panaris : infection aiguë d’un doigt (péri-unguéal, pulpaire, face dorsale). Phlegmon des gaines : infection d’une gaine synoviale des fléchisseurs (doigt en crochet, douleur au cul-de-sac), urgence chirurgicale.",
-    SOFCOT, saisie=unique("+Infection d’une gaine des fléchisseurs", "Infection péri-unguéale superficielle", "Collection sous-cutanée palmaire", "Arthrite interphalangienne")))
+    SOFCOT, saisie=unique("+Infection autour d’un tendon fléchisseur", "Infection péri-unguéale superficielle", "Collection sous-cutanée palmaire", "Rupture d’un tendon fléchisseur")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("pmol-d-phl1", "349-13", "prises-en-charge", "Phlegmon des gaines", "single", 4,
@@ -914,7 +914,7 @@ C(Carte("v71-349-19", "349-02", "maladies", "Autour de l’ongle", "unique", 1,
     ["Porte d’entrée minime", "Excision si collecté"],
     "Définition",
     "Au stade collecté, l’excision est obligatoire.",
-    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Infection aiguë d’un doigt", "Nécrose d’origine artérielle", "Mycose de l’ongle", "Kyste mucoïde")))
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Infection aiguë d’un doigt", "Nécrose d’origine artérielle", "Infection fongique de l’ongle", "Kyste mucoïde")))
 C(Carte("v71-349-20", "349-02", "signes", "Une nuit blanche, un bistouri", "unique", 1,
     "Que trouve le chirurgien quand la douleur du doigt empêche de dormir ?",
     ["Une collection"],

@@ -443,18 +443,18 @@ C(Carte("mal-w-secret", "057-28", "sante-publique", "Prise en charge médicolég
     CP, saisie=unique("+Article 226-14 du Code pénal", "Loi Kouchner du 4 mars 2002", "Loi Leonetti du 22 avril 2005", "Article 16-3 du Code civil")))
 C(Carte("bbs-w-signe", "057-04", "signes", "Évoquer un bébé secoué", "single", 6,
     "Nourrisson, vomissements sans fièvre, PC passé du 50e au 97e percentile : penser ?",
-    ["Syndrome du bébé secoué"],
+    ["Traumatisme crânien par secouement"],
     ["Périmètre", "Hématome", "Âge"],
     "Macrocrânie récente",
     "Signes évocateurs du bébé secoué, souvent trompeurs : vomissements sans fièvre ni diarrhée, malaise, pâleur, hypotonie, convulsions, troubles de conscience, augmentation rapide du périmètre crânien. Imagerie cérébrale et fond d’œil en urgence.",
-    SBS, saisie=unique("+Syndrome du bébé secoué", "Gastro-entérite aiguë", "Sténose du pylore", "Reflux gastro-œsophagien")))
+    SBS, saisie=unique("+Traumatisme crânien par secouement", "Gastro-entérite aiguë", "Sténose du pylore", "Reflux gastro-œsophagien")))
 C(Carte("bbs-w-imag", "057-04", "imagerie", "Conduite diagnostique du bébé secoué", "single", 5,
     "Suspicion de bébé secoué : imagerie cérébrale de première intention en urgence ?",
-    ["Scanner cérébral sans injection"],
+    ["Scanner sans injection"],
     ["Urgence", "Sang", "Disponibilité"],
     "Puis IRM",
     "Bébé secoué suspecté : scanner cérébral sans injection en urgence, puis IRM cérébrale et médullaire (datation, lésions associées), fond d’œil par un ophtalmologiste dans les 72 h, radiographies du squelette complet, bilan d’hémostase.",
-    SBS, saisie=unique("+Scanner cérébral sans injection", "Échographie transfontanellaire", "Radiographie standard du crâne de face", "Électroencéphalogramme de veille")))
+    SBS, saisie=unique("+Scanner sans injection", "Échographie transfontanellaire", "Radiographie standard du crâne de face", "Électroencéphalogramme de veille")))
 C(Carte("bbs-w-fo", "057-05", "signes", "Lésions du bébé secoué", "single", 6,
     "Bébé secoué : lésion du fond d’œil la plus évocatrice ?",
     ["Hémorragies rétiniennes multicouches"],
@@ -1169,7 +1169,7 @@ C(Carte("mal-t3-umj1", "057-29", "sante-publique", "Abus sexuel : examen médico
     ["Enfant", "Justice"],
     "Structure",
     "Abus sexuel : signes évocateurs non spécifiques (des troubles du comportement brutaux, des douleurs abdominales inexpliquées, une sexualisation inadaptée) ; examen dans une unité médico-judiciaire, sur réquisition ; examen génital souvent normal (cicatrisation rapide des muqueuses) ; signalement au procureur.",
-    MALT, saisie=unique("+Unité médico-judiciaire", "Cabinet du médecin traitant", "Commissariat de police", "Infirmerie scolaire")))
+    MALT, saisie=unique("+Unité médico-judiciaire", "Cabinet du médecin traitant", "Commissariat de police", "Centre médico-psychologique")))
 C(Carte("mal-t3-nsec1", "057-01", "mecanismes", "Bébé secoué : faux mécanismes", "multiple", 2,
     "Syndrome du bébé secoué : situations qui ne reproduisent pas ces lésions ?",
     ["Chute de faible hauteur", "Trajets en voiture", "Tapotements dans le dos"],
@@ -1230,11 +1230,11 @@ C(Carte("mal-ov3-pmi1", "057-30", "sante-publique", "Recours à la PMI", "unique
     CASF, saisie=unique("+Protection maternelle et infantile", "Aide sociale à l’enfance", "Centre médico-psychologique", "Maison départementale des personnes handicapées")))
 C(Carte("mal-ov3-cig1", "057-25", "signes", "Brûlures de cigarette", "unique", 7,
     "Enfant, brûlures rondes de {7-10} mm, d’âges différents, {sur le dos|sur les bras|sur les fesses} : origine ?",
-    ["Brûlures de cigarette infligées"],
+    ["Cigarette appliquée sur la peau"],
     ["Lésions d’âges différents", "Zones non exposées"],
     "Lésion intentionnelle",
     "Brûlures arrondies de 7 à 10 mm, multiples, d’âges différents, en zone peu exposée : brûlures de cigarette infligées, très évocatrices de maltraitance ; autres brûlures suspectes : immersion en chaussette ou en gant à limite nette, empreinte d’objet ; diagnostic différentiel : impétigo.",
-    MALT, saisie=unique("+Brûlures de cigarette infligées", "Impétigo bulleux", "Varicelle surinfectée", "Érythème polymorphe")))
+    MALT, saisie=unique("+Cigarette appliquée sur la peau", "Impétigo bulleux", "Varicelle surinfectée", "Érythème polymorphe")))
 C(Carte("mal-ov3-mongo1", "057-16", "signes", "Taches mongoloïdes", "unique", 5,
     "Nourrisson, taches bleu-gris lombosacrées présentes depuis la naissance : nature ?",
     ["Taches mongoloïdes"],
@@ -1243,7 +1243,7 @@ C(Carte("mal-ov3-mongo1", "057-16", "signes", "Taches mongoloïdes", "unique", 5
     "Taches mongoloïdes (mélanocytose dermique) : macules bleu-gris lombosacrées ou fessières, présentes dès la naissance, stables, indolores, sans changement de couleur : à ne pas confondre avec des ecchymoses (qui évoluent) ; les noter dans le carnet de santé.",
     MALT, saisie=unique("+Taches mongoloïdes", "Ecchymoses infligées", "Hémangiome infantile", "Taches café au lait")))
 C(Carte("mal-ov3-req1", "057-23", "sante-publique", "Réquisition judiciaire", "unique", 5,
-    "Officier de police judiciaire demandant d’examiner un enfant victime : document qui oblige le médecin ?",
+    "Policier demandant d’examiner un enfant victime : document qui oblige le médecin ?",
     ["Réquisition judiciaire"],
     ["Obligation de déférer", "Mission précise"],
     "Médecin requis",
@@ -1310,7 +1310,7 @@ C(Carte("v70-057-04", "057-06", "imagerie", "Maltraitance", "unique", 5,
     "La scintigraphie détecte des fractures récentes invisibles ; à défaut, on répète les radiographies à J10-15.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Scintigraphie osseuse", "Densitométrie", "Arthrographie", "Échographie rénale")))
 C(Carte("v70-057-05", "057-09", "mecanismes", "Maltraitance", "unique", 5,
-    "Taches bleu ardoisé lombaires présentes dès la naissance : diagnostic ?",
+    "Nappes bleu ardoisé lombaires présentes dès la naissance : diagnostic ?",
     ["Tache mongoloïde"],
     ["Ne change pas de couleur", "Peau foncée"],
     "Mécanisme",

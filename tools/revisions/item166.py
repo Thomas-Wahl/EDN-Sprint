@@ -237,7 +237,7 @@ C(Carte("grip-q-dd1", "166-07", "etiologies", "Grippe : hors épidémie", "singl
     ["Saison", "Spécificité", "Alternative"],
     "Démarche",
     "Le syndrome grippal n’est pas spécifique : diagnostics différentiels = Covid-19, autres virus respiratoires, primo-infection VIH, paludisme chez un voyageur de retour de zone d’endémie, pneumopathie bactérienne, méningite, pyélonéphrite ; hors période épidémique, la grippe est peu probable.",
-    PILLY, saisie=unique("+Chercher un autre diagnostic", "Retenir la grippe d’emblée", "Prescrire de l’oseltamivir", "Vacciner en urgence contre la grippe saisonnière")))
+    PILLY, saisie=unique("+Chercher un autre diagnostic", "Retenir le diagnostic de grippe", "Prescrire de l’oseltamivir", "Vacciner en urgence contre la grippe saisonnière")))
 C(Carte("grip-q-dd2", "166-07", "etiologies", "Primo-infection VIH", "single", 6,
     "Syndrome grippal avec éruption et ulcérations buccales après rapport à risque : diagnostic ?",
     ["Primo-infection VIH"],
@@ -499,11 +499,11 @@ C(Carte("grip-f3-dd1", "166-07", "maladies", "Syndrome grippal : légionellose",
     PILLY, saisie=unique("+Légionellose", "Rhinopharyngite", "Coqueluche", "Mononucléose infectieuse")))
 C(Carte("grip-f3-tdr1", "166-04", "biologie", "Grippe : TROD", "unique", 2,
     "Grippe : intérêt principal du test rapide d’orientation ?",
-    ["Orientation rapide en collectivité"],
+    ["Aide à la décision en collectivité"],
     ["Virus", "Test"],
     "Intérêt",
     "Diagnostic de la grippe : clinique en période épidémique (début brutal, fièvre élevée, myalgies, céphalées, toux) ; examens virologiques (TROD antigénique, peu sensible ; RT-PCR sur prélèvement nasopharyngé, référence) réservés aux formes graves, hospitalisées, immunodéprimés, collectivités (épidémie en EHPAD), hors période épidémique ; présentation trompeuse du sujet âgé (confusion, chute).",
-    PILLY, saisie=unique("+Orientation rapide en collectivité", "Diagnostic de certitude d’une grippe", "Exclure une grippe s’il est négatif", "Dosage des anticorps protecteurs")))
+    PILLY, saisie=unique("+Aide à la décision en collectivité", "Diagnostic de certitude d’une grippe", "Exclure une grippe s’il est négatif", "Dosage des anticorps protecteurs")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("grip-g3-tdr1", "166-09", "biologie", "Grippe : prélèvement", "unique", 2,
@@ -551,11 +551,11 @@ C(Carte("grip-m3-dg1", "166-04", "biologie", "Grippe : diagnostic", "truefalse",
 # --- couverture 2026-12 (vague 46) ---
 C(Carte("grip-n3-exam1", "166-09", "biologie", "Grippe : examens", "unique", 2,
     "Grippe typique non compliquée chez un adulte sain, en épidémie : examen ?",
-    ["Aucun examen"],
+    ["Aucun"],
     ["Virus", "Épidémie"],
     "Examens",
     "Pas d’examen dans une grippe typique non compliquée en période épidémique chez un sujet sain ambulatoire ; confirmation par TDR ou RT-PCR nasopharyngée si doute diagnostique hors épidémie, forme grave hospitalisée, sujet à risque ou femme enceinte si le résultat modifie la prise en charge ; radiographie thoracique si suspicion de pneumonie.",
-    PILLY, saisie=unique("+Aucun examen", "RT-PCR nasopharyngée", "Radiographie thoracique", "Sérologie grippale")))
+    PILLY, saisie=unique("+Aucun", "RT-PCR nasopharyngée", "Radiographie thoracique", "Sérologie grippale")))
 C(Carte("grip-n3-trs1", "166-13", "sante-publique", "Grippe : prévention de la transmission", "multiple", 2,
     "Malade grippé : comment protéger son entourage ?",
     ["Masque chirurgical pour le malade", "Hygiène des mains", "Oseltamivir post-exposition chez un sujet à risque", "Arrêt de travail"],
@@ -783,11 +783,11 @@ C(Carte("v71-166-14", "166-09", "prises-en-charge", "Un test qui doit servir", "
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Si le résultat modifie la conduite", "À chaque syndrome grippal", "Avant tout oséltamivir", "Au retour à domicile seulement")))
 C(Carte("v71-166-15", "166-09", "prises-en-charge", "Rien à prescrire au laboratoire", "unique", 1,
     "Janvier, étudiant courbaturé, 39 °C, toux sèche, examen normal : quel bilan ?",
-    ["Aucun examen"],
+    ["Aucun"],
     ["Diagnostic clinique", "Consignes de reconsultation"],
     "Bilan",
     "Le diagnostic est clinique en épidémie.",
-    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Aucun examen", "NFS et CRP", "Radiographie thoracique", "Sérologie grippale")))
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Aucun", "NFS et CRP", "Radiographie thoracique", "Sérologie grippale")))
 C(Carte("v71-166-16", "166-09", "biologie", "La grippe hors saison", "unique", 2,
     "Mois de juin, syndrome grippal au retour d’un congrès : quand demander une RT-PCR ?",
     ["En cas de doute diagnostique"],

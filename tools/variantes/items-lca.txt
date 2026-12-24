@@ -336,7 +336,7 @@ x L’indication du traitement y est en général notée ⇄ L’indication du t
 ~ Cas et témoins recrutés tous deux à l’hôpital, exposition liée à l’hospitalisation : quel biais ?
 
 @ r61-lca-bland-altman
-= Comparer deux appareils de mesure de la glycémie : méthode adaptée ? ⇒ Méthode de Bland-Altman
+= Comparer deux appareils de mesure de la glycémie : méthode adaptée ? ⇒ Graphique de Bland-Altman
 ~ Deux tensiomètres donnent-ils la même valeur : comment le vérifier ?
 ~ Quelle méthode trace la différence contre la moyenne de deux mesures ?
 - Test de Fisher / Régression logistique
@@ -597,7 +597,7 @@ x L’erreur-type décrit la variabilité des patients ⇄ L’erreur-type décr
 ~ Corrélation entre pays transposée aux habitants : quelle erreur commet-on ?
 
 @ r61-lca-effet-centre
-= Essai multicentrique : pourquoi stratifier la randomisation sur le centre ? ⇒ Équilibre des bras par centre
+= Essai multicentrique : pourquoi stratifier la randomisation sur le centre ? ⇒ Équilibre des bras dans chaque site
 ~ Tirer au sort séparément dans chaque hôpital : pour quoi faire ?
 ~ Stratifier sur le centre : quel déséquilibre évite-t-on ?
 - Diminuer le coût / Accélérer le recrutement
@@ -732,7 +732,7 @@ x H1 affirme que les traitements sont identiques ⇄ H1 affirme que les traiteme
 ~ Hawthorne, placebo, nocebo : que décrit chacun de ces mots ?
 
 @ r61-lca-healthy-worker
-= Cohorte de travailleurs comparée à la population générale : biais attendu ? ⇒ Biais du travailleur sain
+= Cohorte de salariés comparée à la population générale : biais attendu ? ⇒ Biais du travailleur sain
 ~ Salariés en meilleure santé que la population : comment s’appelle ce biais ?
 ~ Mortalité plus basse chez des ouvriers exposés que dans la population : pourquoi ?
 - Effet Hawthorne / Régression à la moyenne
@@ -1245,9 +1245,9 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 ~ Nouveau vaccin, 300 sujets, aucun choc : quelle borne supérieure du risque ?
 
 @ r61-lca-regression-coef
-= OR ajusté de l’âge = 1,05 par année : interprétation ? ⇒ Cote multipliée par 1,05 par année
-~ OR de 1,05 par année d’âge : que veut-il dire ?
-~ Comment lire un odds ratio de 1,05 pour chaque année de plus ?
+= OR ajusté = 1,05 par an d’âge : interprétation ? ⇒ Cote multipliée par 1,05 par année
+~ OR de 1,05 par an d’âge : que veut-il dire ?
+~ Comment lire un odds ratio de 1,05 pour un an de plus ?
 - 5 % des patients atteints / Risque nul avant 65 ans
 ~ Régression logistique, âge : OR 1,05. Que se passe-t-il à chaque anniversaire ?
 
@@ -1464,7 +1464,7 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 ~ Statine reçue dans les six mois, donc « traité » : quelle erreur commet-on ?
 
 @ r61-lca-temps-mesure
-= Critère « HbA1c » sans délai de mesure précisé : quel défaut ? ⇒ Critère mal défini
+= Critère « HbA1c » sans délai de mesure précisé : quel défaut ? ⇒ Définition incomplète
 ~ Critère principal noté « HbA1c », sans plus : quel défaut ?
 ~ Un critère sans moment de mesure pose quel problème ?
 - Conflit d’intérêts / Biais d’attrition
@@ -1485,7 +1485,7 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 @ r61-lca-titre
 = Que doit permettre d’identifier le titre d’un essai selon CONSORT ? ⇒ Le caractère randomisé de l’essai
 ~ CONSORT : que doit annoncer le titre d’un essai ?
-~ Titre d’un essai contrôlé : quelle caractéristique doit-on y lire ?
+~ Titre d’un essai contrôlé : que doit-on y lire ?
 - Le nombre de centres / Le nom du médicament commercial
 ~ Titre d’un essai : quelle information méthodologique CONSORT impose-t-il d’y faire figurer ?
 
@@ -2728,7 +2728,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quelle analyse évite de conclure à tort à la non-infériorité ?
 - Population source / Analyse post-hoc / Population générale
 ~ Arrêts de traitement qui masquent une infériorité : quelle population faut-il aussi analyser ?
-~ Essai de non-infériorité avec 20 % d’écarts au protocole : quelle analyse regarder de près ?
+~ Essai de non-infériorité avec 20 % de traitements mal suivis : quelle analyse regarder de près ?
 
 @ r61-v70-lca-41
 = Non-infériorité : pourquoi l’ITT seule est-elle trompeuse ? ⇒ Elle rapproche les groupes
@@ -3078,7 +3078,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Tableau de résultats : décès, infarctus ou AVC comptés ensemble : de quoi s’agit-il ?
 - Mesures anthropométriques / Maladies chroniques évitées / Mutations actives
 ~ Critère composite très courant, abrégé MACE : que contient-il ?
-~ Essai de cardiologie jugé sur les « MACE » : que désigne ce sigle ?
+~ Essai jugé sur les « MACE » : que désigne ce sigle ?
 ~ « Réduction des MACE de 15 % » : de quels accidents parle-t-on ?
 
 @ r61-v70-lca-90
@@ -3817,7 +3817,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Peu d’événements, estimation floue : quel signe conduit GRADE à baisser la note ?
 
 @ r61-v71-lca-59
-= Même essai publié deux fois : quel danger pour une méta-analyse ? ⇒ Compter deux fois les patients
+= Même essai publié deux fois : quel danger pour une méta-analyse ? ⇒ Surestimer le poids de cette étude
 ~ Pourquoi traquer les publications en double avant de combiner ?
 ~ Deux articles, mêmes centres, mêmes dates, 312 patients chacun : que craindre ?
 - Oublier un traitement / Élargir l’intervalle / Changer d’hypothèse
@@ -5816,7 +5816,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Rapport d’allocation de 2 pour 1 : que verra-t-on dans les effectifs ?
 ~ Sur 450 inclus, 300 reçoivent l’anticorps : comment lire ces effectifs ?
 - Un arrêt prématuré / Une analyse intermédiaire / Un biais de mémorisation
-~ Randomisation 2:1 : quelle différence entre les deux bras ?
+~ Randomisation déséquilibrée 2:1 : quelle différence entre les bras ?
 
 @ r61-v71-lca-345
 = Comparer le taux moyen de suicide de vingt pays : qu’observe-t-on ? ⇒ Des populations entières
@@ -5907,7 +5907,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que faire d’une étude dont le statisticien travaille pour l’industriel ?
 ~ Essai positif, six auteurs sur huit payés par la firme : quelle attitude ?
 - Demander un remboursement / Attendre dix ans / Signaler à l’Ordre
-~ Article favorable, auteurs rémunérés par la firme : comment le lire ?
+~ Article favorable, auteurs rémunérés par la firme : quelle attitude avoir ?
 
 @ r61-v71-lca-358
 = Randomisation bien faite, âges moyens de 62 et 65 ans : d’où vient l’écart ? ⇒ Différences dues au hasard
@@ -6311,7 +6311,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 @ r61-v71-lca-415
 = De la certitude « élevée » à « très faible » : combien d’échelons compte GRADE ? ⇒ Quatre
 ~ Combien d’échelons de certitude, la force étant notée séparément ?
-~ Un, deux, trois ou quatre ronds pleins dans la colonne « qualité » : combien d’échelons ?
+~ Des ronds pleins dans la colonne « qualité » : combien d’échelons ?
 - Trois / Six / Sept
 ~ Ronds noirs et blancs d’un tableau de synthèse : combien de niveaux de preuve possibles ?
 
@@ -6481,7 +6481,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle position l’intervalle doit-il occuper par rapport à 80 et 125 % ?
 ~ Générique, IC du rapport des concentrations de 0,91 à 1,02 : où se trouve-t-il ?
 - Centré sur zéro / Hors des limites / Au contact de 1 seulement
-~ Montrer que deux médicaments se valent : quelle place pour l’intervalle ?
+~ Montrer l’équivalence : quelle place pour l’intervalle ?
 
 @ r61-v71-lca-440
 = Se et Sp de 90 %, un malade sur cent : que vaut un résultat positif ? ⇒ Environ 8 %

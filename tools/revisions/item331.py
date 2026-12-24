@@ -256,14 +256,14 @@ C(Carte("acr-w-def", "331-01", "maladies", "Définition de l’arrêt cardiaque"
     ["Pouls absent", "Inconscience", "Débit nul"],
     "Plus de débit sanguin",
     "Arrêt cardio-circulatoire : cessation de l’activité mécanique efficace du cœur, entraînant l’absence de circulation. Signes : inconscience, absence de respiration normale (gasps possibles), absence de pouls. Le diagnostic doit être fait en moins de 10 secondes.",
-    ERC_BLS, saisie=unique("+Arrêt de l’activité mécanique cardiaque", "Perte de connaissance brève", "Pause respiratoire isolée", "Bradycardie inférieure à 40 battements par minute")))
+    ERC_BLS, saisie=unique("+Arrêt de l’activité mécanique cardiaque", "Perte de connaissance brève", "Arrêt respiratoire isolé", "Bradycardie inférieure à 40 battements par minute")))
 C(Carte("acr-w-chaine", "331-02", "sante-publique", "Chaîne de survie", "single", 6,
     "Chaîne de survie : maillon qui suit la RCP précoce ?",
     ["Défibrillation précoce"],
     ["DAE", "Choc", "Troisième"],
     "Troisième maillon",
     "Chaîne de survie : 1) reconnaissance précoce et alerte (15 ou 112), 2) RCP précoce par les témoins, 3) défibrillation précoce (DAE), 4) réanimation spécialisée et soins post-réanimation.",
-    ERC_BLS, saisie=unique("+Défibrillation précoce", "Alerte du SAMU", "Soins post-réanimation", "Intubation et voie veineuse par l’équipe médicale")))
+    ERC_BLS, saisie=unique("+Défibrillation précoce", "Alerte précoce du SAMU", "Soins post-réanimation", "Intubation et voie veineuse par l’équipe médicale")))
 C(Carte("acr-w-vent-vol", "331-06", "seuils", "Ventilation en RCP", "single", 6,
     "RCP de l’adulte : durée d’une insufflation ?",
     ["1 seconde"],

@@ -183,7 +183,7 @@ C(Carte("snep-w-meth2", "259-03", "biologie", "Analyse d’une protéinurie", "s
     ["Albumine", "Profil", "Sélectivité"],
     "Typage",
     "Électrophorèse des protéines urinaires : protéinurie glomérulaire (albumine > 60 %, sélective ou non), tubulaire (protéines de faible poids moléculaire), de surcharge (chaînes légères monoclonales).",
-    CUEN, saisie=unique("+Électrophorèse des protéines urinaires", "Bandelette urinaire", "ECBU", "Échographie rénale par voie abdominale")))
+    CUEN, saisie=unique("+Électrophorèse des protéines urinaires", "Dosage des protéines totales", "ECBU", "Échographie rénale par voie abdominale")))
 C(Carte("snep-w-eval1", "259-06", "biologie", "Évaluation initiale", "single", 6,
     "Syndrome néphrotique : anomalie lipidique attendue ?",
     ["Hypercholestérolémie"],
@@ -596,7 +596,7 @@ C(Carte("v70-259-06", "259-02", "mecanismes", "Protéinurie", "unique", 6,
     ["Adolescent", "Urines du matin"],
     "Mécanisme",
     "Elle est bénigne et cède en général avant 20 ans.",
-    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+En position couchée", "Après le repas", "Pendant l’effort", "La journée")))
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+En position couchée", "En position debout", "Pendant l’effort", "La journée")))
 C(Carte("v70-259-07", "259-02", "seuils", "Protéinurie", "unique", 5,
     "Protéinurie : au-delà de quel débit évoque-t-elle une origine glomérulaire ?",
     ["1 g/j"],
@@ -700,7 +700,7 @@ C(Carte("v70-259-20", "259-06", "imagerie", "Syndrome néphrotique", "unique", 7
     ["Taille et symétrie", "Hydronéphrose exclue"],
     "Exploration",
     "Coagulation et tension contrôlées aussi.",
-    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Échographie des reins", "IRM cérébrale", "Scintigraphie osseuse", "Coronarographie")))
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Échographie des reins", "Doppler des artères du rein", "Scintigraphie osseuse", "Coronarographie")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-259-21", "259-05", "biologie", "Syndrome néphrotique", "unique", 7,
@@ -765,7 +765,7 @@ C(Carte("v71-259-07", "259-06", "imagerie", "Deux reins, bonne taille", "unique"
     ["Rein unique", "Kystes"],
     "Imagerie",
     "Elle vérifie la taille et l’absence de rein unique.",
-    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Échographie des reins", "Urographie", "Scintigraphie osseuse", "TEP-scanner")))
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Échographie des reins", "Scanner du rein", "Scintigraphie osseuse", "TEP-scanner")))
 C(Carte("v71-259-08", "259-05", "biologie", "Les graisses s’envolent", "unique", 2,
     "Hypoalbuminémie par fuite rénale : dans quel sens évolue le LDL ?",
     ["Il augmente"],

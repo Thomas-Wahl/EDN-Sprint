@@ -157,11 +157,11 @@ C(Carte("droi-w-info", "007-04", "methodologie", "Information médicale", "singl
     HAS, saisie=unique("+Entretien individuel oral", "Formulaire signé sans entretien", "Affichage en salle d’attente", "Courriel envoyé après l’intervention")))
 C(Carte("droi-w-partage", "007-06", "methodologie", "Partage des données", "single", 6,
     "Partage d’informations entre soignants de la même équipe de soins : condition ?",
-    ["Patient informé, sans opposition"],
+    ["Patient averti, sans opposition"],
     ["Équipe de soins", "Nécessaire", "Prise en charge"],
     "Secret partagé",
     "Secret partagé : au sein de l’équipe de soins, échange des informations strictement nécessaires à la prise en charge, le patient étant informé et pouvant s’opposer. Hors équipe de soins : consentement préalable requis.",
-    CSP, saisie=unique("+Patient informé, sans opposition", "Accord écrit de la famille", "Autorisation du directeur", "Libre accès de chaque soignant au dossier entier")))
+    CSP, saisie=unique("+Patient averti, sans opposition", "Accord écrit de la famille", "Autorisation du directeur", "Libre accès de chaque soignant au dossier entier")))
 C(Carte("droi-w-dossier", "007-07", "seuils", "Dossier médical", "single", 6,
     "Dossier hospitalier d’un adulte : durée de conservation après le dernier passage ?",
     ["20 ans"],
@@ -254,11 +254,11 @@ C(Carte("droi-e-par1", "007-06", "sante-publique", "Partage : quelles informatio
     CSP, saisie=unique("+Strictement nécessaires", "Dossier complet", "Antécédents familiaux", "Données administratives")))
 C(Carte("droi-e-par2", "007-06", "sante-publique", "Diagnostic grave et proches", "single", 5,
     "Diagnostic grave : information des proches sans opposition du patient ?",
-    ["Informations nécessaires au soutien"],
+    ["Données utiles au soutien"],
     ["Famille", "Personne de confiance", "Secret"],
     "Limite",
     "En cas de diagnostic ou de pronostic grave, le secret ne s’oppose pas à ce que la famille, les proches ou la personne de confiance reçoivent les informations nécessaires destinées à leur permettre d’apporter un soutien, sauf opposition du patient.",
-    CSP, saisie=unique("+Informations nécessaires au soutien", "Copie du dossier", "Compte rendu opératoire", "Résultats biologiques")))
+    CSP, saisie=unique("+Données utiles au soutien", "Copie du dossier", "Compte rendu opératoire", "Résultats biologiques")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("droi-n-dos1", "007-07", "sante-publique", "Accès au dossier", "single", 4,
@@ -595,7 +595,7 @@ C(Carte("v71-007-03", "007-09", "sante-publique", "Refus répété", "unique", 4
     ["Délai raisonnable", "Tracé au dossier"],
     "Demande",
     "Il peut faire appel à un autre médecin de son choix.",
-    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Réitérer son refus", "Signer une décharge seulement", "Quitter l’hôpital", "Payer les soins")))
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Réitérer son refus", "Signer un refus une fois", "Quitter l’hôpital", "Payer les soins")))
 C(Carte("v71-007-04", "007-09", "prises-en-charge", "Soulager quand même", "unique", 3,
     "Quels soins continue-t-on malgré un refus de traitement ?",
     ["Soulagement et suivi"],

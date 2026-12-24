@@ -372,7 +372,7 @@ C(Carte("ur-w-ttt-dose", "187-07", "medicaments", "Traitement de l’urticaire",
     ["Posologie", "Quadrupler", "Chronique"],
     "Avant l’omalizumab",
     "Si l’urticaire n’est pas contrôlée par un anti-H1 de 2e génération à dose standard, la dose peut être augmentée jusqu’à 4 fois ; en cas d’échec dans l’urticaire chronique, omalizumab.",
-    URTI, saisie=unique("+Augmenter la dose jusqu’à 4 fois", "Corticothérapie au long cours", "Associer deux anti-H1 différents", "Arrêter le traitement")))
+    URTI, saisie=unique("+Augmenter la dose jusqu’à 4 fois", "Corticoïdes à dose dégressive prolongée", "Associer deux anti-H1 différents", "Arrêter le traitement")))
 C(Carte("da-w-ttt-emol", "187-12", "medicaments", "Traitement de la dermatite atopique", "single", 6,
     "Dermatite atopique : traitement de fond quotidien en dehors des poussées ?",
     ["Émollients"],
@@ -760,11 +760,11 @@ C(Carte("ur-t3-ao1", "187-01", "maladies", "Angio-œdème : définition", "uniqu
     URTI, saisie=unique("+Forme profonde de l’urticaire", "Forme bulleuse de l’eczéma", "Forme chronique du psoriasis", "Forme pigmentée de l’urticaire")))
 C(Carte("ur-t3-mf1", "187-10", "signes", "Dermatite atopique : visage", "unique", 2,
     "Dermatite atopique du nourrisson : zone du visage typiquement respectée ?",
-    ["Zone médiofaciale"],
+    ["Contour du nez et de la bouche"],
     ["Nourrisson", "Eczéma"],
     "Topographie",
     "Dermatite atopique : eczéma prurigineux évoluant par poussées ; nourrisson : convexités du visage avec respect de la zone médiofaciale, et les faces d’extension des membres ; enfant plus grand : plis de flexion ; lichénification (épaississement quadrillé de la peau) dans les formes chroniques.",
-    DA, saisie=unique("+Zone médiofaciale", "Joues", "Front", "Menton et région péribuccale")))
+    DA, saisie=unique("+Contour du nez et de la bouche", "Joues", "Front", "Oreilles")))
 C(Carte("ur-t3-lic1", "187-15", "signes", "Eczéma chronique : aspect", "unique", 2,
     "Eczéma chronique : aspect caractéristique ?",
     ["Lichénification"],

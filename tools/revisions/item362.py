@@ -117,11 +117,11 @@ C(Carte("prot-w-ost2", "362-04", "biologie", "Complications urgentes des ostéos
     SPILF, saisie=unique("+Prélèvements peropératoires", "Écouvillonnage de la cicatrice", "Hémocultures seules", "Prélèvement de l’écoulement superficiel")))
 C(Carte("prot-w-pr1", "362-06", "complications", "Complications urgentes des prothèses", "single", 6,
     "Prothèse de hanche, douleur brutale, membre raccourci en rotation : diagnostic ?",
-    ["Luxation de prothèse"],
+    ["Luxation"],
     ["Mouvement", "Radiographie", "Réduction"],
     "Complication mécanique",
     "Complications urgentes des prothèses : luxation (radiographie, réduction sous anesthésie), infection aiguë, thrombose veineuse, fracture périprothétique, hématome.",
-    SOFCOT, saisie=unique("+Luxation de prothèse", "Descellement aseptique", "Usure du polyéthylène", "Ossification hétérotopique tardive")))
+    SOFCOT, saisie=unique("+Luxation", "Descellement aseptique", "Usure du polyéthylène", "Ossification hétérotopique tardive")))
 C(Carte("prot-w-pr2", "362-06", "prises-en-charge", "Complications urgentes des prothèses", "single", 6,
     "Prothèse de genou fébrile et douloureuse : antibiotique avant prélèvement ?",
     ["Non, sauf sepsis grave"],
@@ -228,11 +228,11 @@ C(Carte("prot-q-def2", "362-01", "methodologie", "Types de matériel", "single",
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("prot-f-cpl1", "362-05", "complications", "Prothèse : usure", "single", 6,
     "Complication tardive liée au frottement des surfaces articulaires prothétiques ?",
-    ["Usure du couple de frottement"],
+    ["Usure avec descellement"],
     ["Débris", "Ostéolyse"],
     "Mécanisme",
     "Complications tardives des prothèses : descellement aseptique (liseré à l’interface os-implant, douleur d’appui), usure du couple de frottement (débris, ostéolyse), infection tardive hématogène, fracture périprothétique, luxation.",
-    SOFCOT, saisie=unique("+Usure du couple de frottement", "Thrombose veineuse", "Hématome du site opératoire", "Paralysie du nerf sciatique")))
+    SOFCOT, saisie=unique("+Usure avec descellement", "Thrombose veineuse", "Hématome du site opératoire", "Paralysie du nerf sciatique")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("prot-e-sdrc1", "362-03", "complications", "Ostéosynthèse : douleur régionale", "single", 4,

@@ -68,7 +68,7 @@ C(Carte("gjr-exam", "350-05", "prises-en-charge", "Examens dans l’érysipèle 
     ["Diagnostic clinique", "Hémocultures si sepsis"],
     "Clinique",
     "Le diagnostic d’érysipèle typique est clinique : aucun examen n’est nécessaire. Hémocultures et biologie si sepsis ou terrain fragile ; écho-Doppler seulement si doute avec une TVP (association rare).",
-    SFD, saisie=unique("+Aucun examen", "Écho-Doppler veineux", "Hémocultures systématiques", "IRM de jambe")))
+    SFD, saisie=unique("+Aucun", "Écho-Doppler veineux", "Hémocultures systématiques", "IRM de jambe")))
 C(Carte("gjr-exam2", "350-05", "imagerie", "Examens selon le contexte", "match", 3,
     "Associe chaque situation à l’examen pertinent",
     ["Doute TVP : écho-Doppler veineux"],
@@ -172,7 +172,7 @@ C(Carte("gjr-v-doppler", "350-05", "imagerie", "Examens devant une grosse jambe 
     ["Compression", "Veines profondes", "Doute"],
     "Examen ciblé",
     "Érysipèle typique sans gravité : aucun examen complémentaire. Examens ciblés selon le doute : écho-Doppler veineux (TVP), imagerie (IRM, scanner) et chirurgie si suspicion de nécrose, hémocultures si sepsis, prélèvement bactériologique d’une porte d’entrée ulcérée.",
-    PILLY, saisie=unique("+Écho-Doppler veineux", "IRM de jambe", "Hémocultures", "Radiographie")))
+    PILLY, saisie=unique("+Écho-Doppler veineux", "Phlébographie veineuse", "Hémocultures", "Radiographie")))
 C(Carte("gjr-w-fn-dou", "350-09", "signes", "Fasciite nécrosante", "single", 6,
     "Dermohypodermite : signe précoce faisant craindre une fasciite nécrosante ?",
     ["Douleur disproportionnée"],
@@ -238,11 +238,11 @@ C(Carte("gjr-w-urg2", "350-08", "medicaments", "Urgence", "single", 6,
     SFD, saisie=unique("+Clindamycine", "Ciprofloxacine", "Métronidazole", "Gentamicine en monothérapie prolongée")))
 C(Carte("gjr-w-urg3", "350-08", "prises-en-charge", "Urgence", "single", 6,
     "Érysipèle : signe imposant l’hospitalisation ?",
-    ["Signes de sepsis"],
+    ["Hypotension et marbrures"],
     ["Hémodynamique", "Défaillance", "Généraux"],
     "Gravité générale",
     "Hospitaliser un érysipèle si signes de gravité (sepsis, nécrose), comorbidités décompensées, contexte social défavorable, échec à 72 h d’antibiothérapie bien conduite. Sinon traitement ambulatoire par amoxicilline 7 jours.",
-    CEDEF, saisie=unique("+Signes de sepsis", "Fièvre à 38,5 °C", "Placard bien limité", "Intertrigo interorteil associé")))
+    CEDEF, saisie=unique("+Hypotension et marbrures", "Fièvre à 38,5 °C", "Placard bien limité", "Intertrigo interorteil associé")))
 C(Carte("gjr-w-cause1", "350-03", "germes", "Principale cause", "single", 6,
     "Érysipèle : bactérie responsable dans la majorité des cas ?",
     ["Streptocoque β-hémolytique"],
@@ -301,11 +301,11 @@ C(Carte("gjr-w-photo2", "350-06", "signes", "Érysipèle typique", "single", 6,
     CEDEF, saisie=unique("+Fréquentes, sans gravité isolée", "Fasciite nécrosante certaine", "Allergie au traitement", "Contre-indication")))
 C(Carte("gjr-w-autre", "350-04", "etiologies", "Autres étiologies", "single", 6,
     "Diabétique, pied rouge, chaud, déformé, non fébrile : diagnostic à évoquer ?",
-    ["Pied de Charcot aigu"],
+    ["Ostéoarthropathie de Charcot"],
     ["Neuropathie", "Ostéoarthropathie", "IRM"],
     "Cause non infectieuse",
     "Autres causes : pied de Charcot aigu (ostéoarthropathie neuropathique du diabétique), goutte, arthrite, bursite, hématome, rupture de kyste poplité, syndrome des loges, dermite de stase, érythème noueux.",
-    PILLY, saisie=unique("+Pied de Charcot aigu", "Érysipèle", "Mal perforant plantaire", "Artériopathie oblitérante des membres inférieurs")))
+    PILLY, saisie=unique("+Ostéoarthropathie de Charcot", "Érysipèle", "Mal perforant plantaire", "Artériopathie oblitérante des membres inférieurs")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("gjr-x-dn1", "350-08", "prises-en-charge", "Dermohypodermite nécrosante", "order", 5,
     "Dermohypodermite nécrosante des membres : ordonne la prise en charge.",
@@ -412,11 +412,11 @@ C(Carte("gjr-y-ca4", "350-03", "maladies", "Diagnostics différentiels", "truefa
 # --- couverture 2026-12 (vague 3) ---
 C(Carte("gjr-z-al1", "350-07", "maladies", "Grosse jambe rouge grave", "single", 5,
     "Grosse jambe rouge fébrile avec nécrose, crépitation et choc : diagnostic ?",
-    ["Dermohypodermite nécrosante"],
+    ["Gangrène streptococcique"],
     ["Fascia", "Chirurgie", "Gravité"],
     "Algorithme",
     "Devant une grosse jambe rouge, les signes de gravité (nécrose, crépitation, hypoesthésie, douleur intense, choc) font évoquer une dermohypodermite bactérienne nécrosante ou fasciite nécrosante, qui imposent l’avis chirurgical urgent.",
-    IDSA, saisie=unique("+Dermohypodermite nécrosante", "Érysipèle non compliqué", "Lymphœdème chronique", "Dermite de stase")))
+    IDSA, saisie=unique("+Gangrène streptococcique", "Érysipèle non compliqué", "Lymphœdème chronique", "Dermite de stase")))
 C(Carte("gjr-z-ex1", "350-05", "biologie", "Prélèvement local", "truefalse", 5,
     "Examens devant un érysipèle : vrai ou faux ?",
     ["Vrai"],
@@ -439,11 +439,11 @@ C(Carte("gjr-h-def1", "350-01", "signes", "Grosse jambe rouge bilatérale", "sin
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("gjr-g-et1", "350-02", "maladies", "Grosse jambe rouge : gravité", "single", 6,
     "Grosse jambe rouge fébrile, douleur intense, nécrose et crépitation : diagnostic ?",
-    ["Fasciite nécrosante"],
+    ["Fasciite à streptocoque A"],
     ["Urgence chirurgicale", "Gaz"],
     "Gravité",
     "Grosse jambe rouge aiguë : érysipèle (fièvre, placard bien limité), dermohypodermite nécrosante (douleur intense, nécrose, crépitation, choc : urgence chirurgicale), TVP, eczéma de contact (prurit, vésicules), dermite de stase.",
-    SFD, saisie=unique("+Fasciite nécrosante", "Érysipèle simple", "TVP", "Eczéma de contact")))
+    SFD, saisie=unique("+Fasciite à streptocoque A", "Érysipèle simple", "TVP", "Eczéma de contact")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("gjr-d-diff1", "350-04", "maladies", "Kyste poplité rompu", "single", 4,
@@ -453,13 +453,13 @@ C(Carte("gjr-d-diff1", "350-04", "maladies", "Kyste poplité rompu", "single", 4
     "Différentiel",
     "Autres causes de grosse jambe rouge aiguë : TVP, rupture de kyste poplité, dermohypodermite à staphylocoque (porte d’entrée), arthrite, piqûre d’insecte, eczéma de contact, ostéoarthropathie neuropathique du diabétique (pied de Charcot), syndrome des loges.",
     PILLY, saisie=unique("+Rupture de kyste poplité", "Érysipèle typique", "Fasciite nécrosante", "Lymphangite tronculaire")))
-C(Carte("gjr-d-diff2", "350-04", "maladies", "Pied de Charcot", "single", 5,
+C(Carte("gjr-d-diff2", "350-04", "maladies", "Neuro-ostéoarthropathie de Charcot", "single", 5,
     "Diabétique neuropathe, pied chaud, rouge, peu douloureux, sans fièvre : diagnostic ?",
-    ["Pied de Charcot"],
+    ["Neuro-ostéoarthropathie de Charcot"],
     ["Neuropathique", "Ostéoarthropathie"],
     "Différentiel",
     "L’ostéoarthropathie neuropathique aiguë mime une infection : pied chaud, rouge, œdémateux, peu douloureux ; IRM, décharge.",
-    PILLY, saisie=unique("+Pied de Charcot", "Érysipèle", "Goutte aiguë", "Thrombose veineuse profonde")))
+    PILLY, saisie=unique("+Neuro-ostéoarthropathie de Charcot", "Érysipèle", "Goutte aiguë", "Thrombose veineuse profonde")))
 C(Carte("gjr-d-fn1", "350-09", "maladies", "Fasciite nécrosante", "multi", 4,
     "Signes évocateurs de dermohypodermite bactérienne nécrosante ?",
     ["Douleur intense, œdème dépassant l’érythème, extension rapide"],
@@ -562,11 +562,11 @@ C(Carte("gjr-i3-dd1", "350-04", "maladies", "Grosse jambe rouge : autres causes"
 # --- couverture 2026-12 (vague 50) ---
 C(Carte("gjr-r3-img1", "350-09", "imagerie", "Fasciite nécrosante : imagerie", "unique", 2,
     "Dermohypodermite nécrosante suspectée : place de l’imagerie avant la chirurgie ?",
-    ["Ne doit pas retarder la chirurgie"],
+    ["Jamais au prix d’un retard"],
     ["Nécrose", "Urgence"],
     "Imagerie",
     "Dermohypodermite bactérienne nécrosante (fasciite nécrosante) : urgence médico-chirurgicale ; débridement chirurgical en urgence ; ne pas retarder la chirurgie pour une imagerie ; antibiothérapie IV à large spectre avec un anti-toxinique (clindamycine, qui inhibe la synthèse des toxines streptococciques) ; réanimation.",
-    CEDEF, saisie=unique("+Ne doit pas retarder la chirurgie", "Scanner obligatoire avant tout geste", "IRM systématique sous 48 h", "Échographie seule suffisante")))
+    CEDEF, saisie=unique("+Jamais au prix d’un retard", "Scanner obligatoire avant tout geste", "IRM systématique sous 48 h", "Échographie seule suffisante")))
 
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("gjr-s3-nec1", "350-07", "signes", "Grosse jambe rouge : alarme", "unique", 2,
@@ -601,11 +601,11 @@ C(Carte("gjr-ov3-deb1", "350-08", "prises-en-charge", "Fasciite nécrosante : ge
     SFD, saisie=unique("+Débridement chirurgical", "Clindamycine", "Oxygénothérapie hyperbare", "Immunoglobulines IV")))
 C(Carte("gjr-ov3-exa1", "350-05", "prises-en-charge", "Érysipèle typique : pas d’examen", "unique", 8,
     "Placard rouge fébrile de jambe, intertrigo, aucun signe de gravité : bilan ?",
-    ["Aucun examen"],
+    ["Clinique suffisante"],
     ["Diagnostic clinique", "Érysipèle typique"],
     "Pas de prélèvement utile",
     "Érysipèle typique sans signe de gravité ni comorbidité : diagnostic clinique, aucun examen complémentaire (pas de prélèvement ; hémocultures seulement si sepsis) ; écho-Doppler veineux seulement en cas de doute avec une thrombose ; imagerie si suspicion de nécrose, sans retarder la chirurgie.",
-    SFD, saisie=unique("+Aucun examen", "Écho-Doppler veineux", "Hémocultures", "Radiographie de jambe")))
+    SFD, saisie=unique("+Clinique suffisante", "Écho-Doppler veineux", "Hémocultures", "Radiographie de jambe")))
 C(Carte("gjr-ov3-sta1", "350-04", "germes", "Dermohypodermite autour d’un abcès", "unique", 6,
     "Rougeur {de jambe|de l’avant-bras} centrée sur un abcès purulent : germe ?",
     ["Staphylocoque doré"],

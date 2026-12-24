@@ -181,7 +181,7 @@ C(Carte("tdpe-a-pro2", "065-03", "complications", "Trouble délirant : risque", 
     ["Victime", "Violence"],
     "Risque",
     "Le patient persécuté peut devenir persécuteur : risque de passage à l’acte hétéro-agressif contre un persécuteur désigné, à évaluer à chaque consultation.",
-    CNUP, saisie=unique("+Passage à l’acte contre le persécuteur", "Démence rapide", "Catatonie", "Syndrome malin")))
+    CNUP, saisie=unique("+Passage à l’acte contre le persécuteur", "Démence rapide", "Suicide du persécuteur", "Syndrome malin")))
 C(Carte("tdpe-a-pec1", "065-08", "prises-en-charge", "Trouble délirant : prise en charge", "multiple", 3,
     "Délire paranoïaque chronique : comment soigner ?",
     ["Alliance appuyée sur la souffrance", "Antipsychotique à faible dose", "Évaluer le risque hétéro-agressif"],
@@ -321,7 +321,7 @@ C(Carte("v71-065-09", "065-07", "etiologies", "Des insectes sous la peau", "uniq
     "Un trouble neurocognitif débutant est l’autre piège après 60 ans.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Une intoxication à la cocaïne", "Une intoxication au paracétamol", "Une intoxication au plomb", "Une intoxication au fer")))
 C(Carte("v71-065-10", "065-06", "maladies", "À deux dans l’erreur", "unique", 7,
-    "Deux sœurs recluses, même conviction, l’une guérit loin de l’autre : quel syndrome ?",
+    "Des sœurs recluses, même conviction, l’une guérit loin de l’autre : quel syndrome ?",
     ["Une folie à deux"],
     ["Lasègue et Falret", "Séparation"],
     "Syndrome",

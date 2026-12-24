@@ -395,11 +395,11 @@ C(Carte("v71-271-08", "271-05", "seuils", "pH-métrie œsophagienne", "unique", 
     ("Consensus de Lyon 2.0, 2024", "https://doi.org/10.1136/gutjnl-2023-330616"), saisie=unique("+Plus de 6 %", "Plus de 0,5 %", "Plus de 25 %", "Plus de 50 %")))
 C(Carte("v71-271-09", "271-06", "prises-en-charge", "Nourrisson régurgiteur", "unique", 3,
     "Nourrisson souriant, bonne prise de poids, régurgitations : quel examen prescrire ?",
-    ["Aucun examen"],
+    ["Aucun"],
     ["Examen normal", "Moins de 1 an"],
     "Conduite",
     "Régurgitations simples : diagnostic clinique, réassurance, fractionner et épaissir. Ni examen, ni IPP.",
-    ("ESPGHAN-NASPGHAN · Pediatric gastroesophageal reflux clinical practice guidelines (2018), doi:10.1097/MPG.0000000000001889", "https://doi.org/10.1097/MPG.0000000000001889"), saisie=unique("+Aucun examen", "pH-métrie des 24 h", "Endoscopie haute", "Transit œsogastroduodénal")))
+    ("ESPGHAN-NASPGHAN · Pediatric gastroesophageal reflux clinical practice guidelines (2018), doi:10.1097/MPG.0000000000001889", "https://doi.org/10.1097/MPG.0000000000001889"), saisie=unique("+Aucun", "pH-métrie des 24 h", "Endoscopie haute", "Transit œsogastroduodénal")))
 C(Carte("v71-271-10", "271-07", "medicaments", "IPP du nourrisson", "unique", 6,
     "IPP chez le nourrisson : quelle situation les justifie ?",
     ["Œsophagite érosive prouvée"],

@@ -57,12 +57,12 @@ C(Carte("mvta-dystonie-aigue", "107-03", "complications", "Dystonie aiguë aux n
     "La dystonie aiguë (crise oculogyre, trismus, protrusion de langue, torticolis) survient dans les heures ou jours suivant un antidopaminergique (neuroleptique, métoclopramide), surtout chez le sujet jeune. Traitement : arrêt du médicament et anticholinergique injectable (tropatépine), efficace en quelques minutes. Les benzodiazépines sont une alternative. La L-dopa n’est pas le traitement.",
     CEN, saisie=unique("+Anticholinergique IM", "L-dopa orale", "Halopéridol", "Propranolol")))
 C(Carte("mvta-video", "107-04", "signes", "Reconnaître un mouvement anormal sur vidéo", "single", 3,
-    "Main au repos « émiettant du pain », disparaît au geste ?",
+    "Main posée qui « émiette du pain », calme dès le geste : quel mouvement ?",
     ["Tremblement de repos"],
     ["Repos", "Disparaît à l’action"],
     "Émiettement",
     "Sur vidéo : tremblement de repos parkinsonien, lent, du pouce et des doigts (émiettement du pain, comptage de monnaie), qui disparaît au mouvement volontaire et augmente au calcul mental ; souvent unilatéral au début. Tremblement postural : bras tendus. Tremblement intentionnel : épreuve doigt-nez, majoré à l’approche de la cible. Chorée : mouvements désordonnés, imprévisibles, de la face et des membres, démarche dansante.",
-    CEN, saisie=unique("+Tremblement de repos", "Trémulation", "Myoclonie", "Chorée")))
+    CEN, saisie=unique("+Tremblement de repos", "Tremblement d’attitude", "Myoclonie", "Chorée")))
 C(Carte("mvta-intentionnel", "107-04", "signes", "Tremblement cérébelleux", "single", 2,
     "Tremblement majoré à l’approche de la cible au doigt-nez ?",
     ["Tremblement intentionnel cérébelleux"],

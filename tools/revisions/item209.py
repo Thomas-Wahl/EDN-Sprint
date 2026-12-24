@@ -207,11 +207,11 @@ C(Carte("bpco-w-exa-def", "209-04", "maladies", "Exacerbation de BPCO", "single"
     GOLD, saisie=unique("+Aggravation aiguë des symptômes respiratoires", "Toux chronique stable", "Dyspnée d’effort ancienne", "Baisse lente du VEMS")))
 C(Carte("bpco-w-exa-grav", "209-04", "signes", "Gravité d’une exacerbation", "single", 6,
     "Exacerbation de BPCO : signe clinique imposant l’hospitalisation ?",
-    ["Respiration paradoxale abdominale"],
+    ["Balancement thoraco-abdominal"],
     ["Muscles respiratoires", "Épuisement", "Tirage"],
     "Fatigue diaphragmatique",
     "Signes de gravité : dyspnée de repos, cyanose, respiration paradoxale, utilisation des muscles accessoires, troubles de conscience, instabilité hémodynamique, SpO2 basse malgré l’oxygène.",
-    SPLF, saisie=unique("+Respiration paradoxale abdominale", "Toux grasse", "Fièvre à 38 °C", "Expectoration claire")))
+    SPLF, saisie=unique("+Balancement thoraco-abdominal", "Toux grasse", "Fièvre à 38 °C", "Expectoration claire")))
 C(Carte("bpco-w-exa-encephalo", "209-04", "signes", "Gravité d’une exacerbation", "single", 6,
     "Exacerbation de BPCO avec somnolence et astérixis : complication ?",
     ["Encéphalopathie hypercapnique"],
@@ -232,14 +232,14 @@ C(Carte("bpco-w-urg-neb", "209-10", "medicaments", "Traitement en urgence", "sin
     ["Salbutamol", "Ipratropium", "Nébulisation"],
     "Bronchodilatation immédiate",
     "Bronchodilatateurs de courte durée d’action (salbutamol ± ipratropium) en nébulisation, nébuliseur à l’air si hypercapnie ; corticoïdes oraux 5 jours ; antibiotiques si expectoration purulente.",
-    GOLD, saisie=unique("+Bêta-2 mimétiques courte action nébulisés", "Théophylline", "Antitussif", "Corticoïdes inhalés")))
+    GOLD, saisie=unique("+Bêta-2 mimétiques courte action nébulisés", "Théophylline", "Antitussif", "Corticoïdes nébulisés")))
 C(Carte("bpco-w-urg-vni", "209-10", "prises-en-charge", "Traitement en urgence", "single", 6,
     "Exacerbation de BPCO, pH 7,28 et PaCO2 65 mmHg : traitement ventilatoire ?",
     ["Ventilation non invasive"],
     ["Masque", "Acidose respiratoire", "Intubation évitée"],
     "Support ventilatoire",
     "Une acidose respiratoire (pH < 7,35 avec hypercapnie) malgré le traitement médical est l’indication de la VNI, qui réduit l’intubation et la mortalité.",
-    GOLD, saisie=unique("+Ventilation non invasive", "Oxygène à haut débit", "Intubation d’emblée", "Kinésithérapie")))
+    GOLD, saisie=unique("+Ventilation non invasive", "Oxygène à haut débit, sans ventilation", "Intubation d’emblée", "Kinésithérapie")))
 C(Carte("bpco-w-diag-efr", "209-03", "methodologie", "Diagnostic de BPCO", "single", 6,
     "Diagnostic positif de BPCO : critère spirométrique ?",
     ["VEMS/CVF < 0,7 post-bronchodilatateur"],
@@ -319,11 +319,11 @@ C(Carte("bpco-w-precip", "209-05", "etiologies", "Facteurs précipitants", "sing
     GOLD, saisie=unique("+Infection respiratoire", "Effort physique", "Alimentation", "Excès de café")))
 C(Carte("bpco-w-radio", "209-08", "imagerie", "Radiographie de BPCO", "single", 6,
     "Radiographie thoracique d’une BPCO emphysémateuse : signe ?",
-    ["Distension thoracique"],
+    ["Distension pulmonaire"],
     ["Coupoles aplaties", "Espaces intercostaux", "Clarté"],
     "Hyperinflation",
     "La radiographie peut montrer une distension (coupoles aplaties, horizontalisation des côtes, élargissement de l’espace clair rétrosternal), une hyperclarté, des bulles ; elle peut être normale.",
-    SPLF, saisie=unique("+Distension thoracique", "Opacité lobaire", "Épanchement pleural", "Médiastin élargi")))
+    SPLF, saisie=unique("+Distension pulmonaire", "Opacité lobaire", "Épanchement pleural", "Médiastin élargi")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("bpco-x-ex1", "209-04", "signes", "Exacerbation de BPCO", "truefalse", 4,
     "Définition de l’exacerbation de BPCO : vrai ou faux ?",
@@ -354,7 +354,7 @@ C(Carte("bpco-x-ex4", "209-04", "prises-en-charge", "Acidose hypercapnique", "si
     ["Masque", "pH", "Hypercapnie"],
     "Acidose",
     "Acidose respiratoire (pH < 7,35 avec PaCO2 > 45 mmHg) au cours d’une exacerbation : ventilation non invasive ; intubation si échec ou contre-indication.",
-    GOLD, saisie=unique("+Ventilation non invasive", "Oxygène à haut débit sans surveillance", "Sédation par benzodiazépines", "Kinésithérapie respiratoire à domicile")))
+    GOLD, saisie=unique("+Ventilation non invasive", "Oxygène à haut débit sans surveillance", "Sédation par benzodiazépines", "Ventilation invasive d’emblée")))
 C(Carte("bpco-x-ex5", "209-04", "signes", "Hospitalisation dans la BPCO", "multi", 5,
     "Exacerbation de BPCO : éléments faisant hospitaliser ?",
     ["Terrain sévère GOLD 4", "Instabilité hémodynamique", "Échec du traitement ambulatoire", "Oxygène insuffisant"],
@@ -414,11 +414,11 @@ C(Carte("bpco-d-ex1", "209-05", "etiologies", "Exacerbation : facteurs", "multi"
     GOLD, saisie=multiple("+Embolie pulmonaire", "+Opioïdes", "+Mauvaise observance", "Vaccination antigrippale", "Réhabilitation respiratoire")))
 C(Carte("bpco-d-ex2", "209-05", "etiologies", "Chirurgie et BPCO", "single", 5,
     "BPCO : type de chirurgie à haut risque de décompensation ?",
-    ["Chirurgie abdominale haute"],
+    ["Chirurgie sus-mésocolique"],
     ["Diaphragme", "Douleur"],
     "Geste",
     "La chirurgie thoracique ou abdominale haute altère la mécanique diaphragmatique et la toux.",
-    GOLD, saisie=unique("+Chirurgie abdominale haute", "Chirurgie de la cataracte", "Chirurgie de la main", "Extraction dentaire")))
+    GOLD, saisie=unique("+Chirurgie sus-mésocolique", "Chirurgie de la cataracte", "Chirurgie de la main", "Extraction dentaire")))
 C(Carte("bpco-d-diag1", "209-03", "scores", "Sévérité GOLD", "single", 4,
     "BPCO : paramètre classant la sévérité de l’obstruction (GOLD 1 à 4) ?",
     ["VEMS en % de la théorique"],
@@ -569,11 +569,11 @@ C(Carte("bpco-ov3-vni1", "209-10", "prises-en-charge", "Hypercapnie compensée",
     SPLF, saisie=unique("+Non, pH normal", "Oui, PaCO2 > 45 mmHg", "Oui, SpO2 < 92 %", "Non, intubation d’emblée")))
 C(Carte("bpco-ov3-atb1", "209-11", "medicaments", "Exacerbation sans antibiotique", "unique", 5,
     "BPCO, exacerbation, expectoration claire, apyrétique : antibiotique ?",
-    ["Pas d’antibiotique"],
+    ["Abstention"],
     ["Expectoration non purulente", "Origine souvent virale"],
     "Purulence absente",
     "Exacerbation de BPCO : antibiotique si expectoration franchement purulente, pneumonie ou exacerbation sévère ; sinon pas d’antibiotique, la cause étant souvent virale ; quand il est indiqué, durée courte (5 jours).",
-    SPLF, saisie=unique("+Pas d’antibiotique", "Amoxicilline", "Pristinamycine", "Lévofloxacine")))
+    SPLF, saisie=unique("+Abstention", "Amoxicilline", "Pristinamycine", "Lévofloxacine")))
 C(Carte("bpco-ov3-csi1", "209-11", "medicaments", "Triple thérapie inhalée", "unique", 5,
     "BPCO, exacerbations répétées sous double bronchodilatation, éosinophiles {300-600}/mm³ : ajout ?",
     ["Corticostéroïde inhalé"],
@@ -1145,11 +1145,11 @@ C(Carte("v71-209-17", "209-11", "complications", "Vessie et inhalateur", "unique
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Rétention", "Hématurie", "Énurésie", "Pneumaturie")))
 C(Carte("v71-209-18", "209-11", "prises-en-charge", "Crachats clairs", "unique", 4,
     "Exacerbation de BPCO sans crachat purulent : faut-il un antibiotique ?",
-    ["Non, pas d’antibiotique"],
+    ["Non, l’abstention est la règle"],
     ["Expectoration claire", "Bronchodilatateurs"],
     "Réponse",
     "La purulence franche ou la gravité font changer d’avis.",
-    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Non, pas d’antibiotique", "Oui, amoxicilline", "Oui, macrolide un mois", "Oui, céphalosporine IV")))
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Non, l’abstention est la règle", "Oui, amoxicilline", "Oui, macrolide un mois", "Oui, céphalosporine IV")))
 C(Carte("v71-209-19", "209-11", "seuils", "Oxygène à vie", "unique", 4,
     "Sous quelle PaO2 stable donne-t-on l’oxygène au long cours ?",
     ["55 mmHg"],

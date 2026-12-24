@@ -34,7 +34,7 @@ C(Carte("soue-still", "238-02", "signes", "Souffle de Still", "single", 2,
     ["Fièvre", "Examen normal"],
     "Innocent",
     "Un souffle systolique doux ou vibratoire (musical : souffle de Still), de faible intensité, mésocardiaque, variant avec la position, majoré par la fièvre ou l’anémie, chez un enfant asymptomatique avec examen normal (pouls fémoraux perçus, croissance normale) est un souffle fonctionnel. Réexaminer à distance de l’épisode fébrile ; échocardiographie seulement en cas de doute ou de signe organique.",
-    PED, saisie=unique("+Souffle fonctionnel", "Communication interventriculaire", "Rétrécissement aortique", "Endocardite")))
+    PED, saisie=unique("+Souffle fonctionnel", "Communication interventriculaire", "Rétrécissement aortique", "Souffle d’endocardite")))
 C(Carte("soue-examens", "238-03", "imagerie", "Examens devant un souffle de l’enfant", "multi", 3,
     "Apports des examens de première intention devant un souffle organique ?",
     ["Échocardiographie : diagnostic anatomique"],

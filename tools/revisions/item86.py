@@ -384,7 +384,7 @@ C(Carte("paup-z2-iii1", "086-12", "imagerie", "Paralysie du III sans atteinte pu
     ["Ptosis", "Pupille"],
     "Conduite",
     "Une paralysie du III sans atteinte pupillaire chez un diabétique est souvent microvasculaire, mais la surveillance reste nécessaire : la pupille peut s’atteindre secondairement. Paralysie douloureuse avec mydriase : angioscanner ou angio-IRM en urgence, puis artériographie (anévrisme de la communicante postérieure).",
-    COUF, saisie=unique("+Surveillance de la pupille", "Sortie sans suivi", "Artériographie immédiate de routine", "Corticothérapie à forte dose")))
+    COUF, saisie=unique("+Surveillance de la pupille", "Sortie sans suivi", "Collyre dilatant la pupille", "Corticothérapie à forte dose")))
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("paup-a3-ect1", "086-01", "complications", "Ectropion : conséquences", "multiple", 2,
@@ -400,7 +400,7 @@ C(Carte("paup-a3-ent1", "086-02", "prises-en-charge", "Entropion : traitement d�
     ["Cils", "Bascule"],
     "Attente",
     "Entropion : bord libre retourné vers le globe (laxité de la paupière inférieure chez l’âgé, cicatrices : trachome, pemphigoïde des muqueuses) ; cils frottant la cornée, irritation, kératite. Attente : pansement adhésif tirant la paupière, larmes artificielles ; traitement chirurgical.",
-    COUF, saisie=unique("+Adhésif tirant la paupière", "Épilation définitive des cils", "Collyre corticoïde au long cours", "Lentille de contact rigide")))
+    COUF, saisie=unique("+Adhésif tirant la paupière", "Suture de la paupière", "Collyre corticoïde au long cours", "Lentille de contact rigide")))
 C(Carte("paup-a3-org1", "086-06", "germes", "Orgelet : nature", "unique", 2,
     "Orgelet : de quelle infection s’agit-il ?",
     ["Furoncle du follicule d’un cil"],
@@ -426,11 +426,11 @@ C(Carte("paup-d3-pseudo1", "086-03", "signes", "Pseudo-ptosis", "multiple", 3,
     COUF, saisie=multiple("+Dermatochalasis", "+Énophtalmie", "+Rétraction palpébrale controlatérale", "Paralysie du III", "Myasthénie")))
 C(Carte("paup-d3-chal1", "086-08", "maladies", "Chalazion", "unique", 2,
     "Chalazion : nature ?",
-    ["Granulome inflammatoire meibomien"],
+    ["Granulome inflammatoire"],
     ["Paupière", "Nodule"],
     "Nature",
     "Orgelet : furoncle d’un follicule ciliaire (staphylocoque doré), nodule douloureux du bord libre avec point blanc-jaune de suppuration centré sur un cil, œdème palpébral de voisinage possible ; chalazion : granulome inflammatoire de la glande de Meibomius, nodule profond, peu douloureux, chronique.",
-    COUF, saisie=unique("+Granulome inflammatoire meibomien", "Furoncle d’un follicule ciliaire", "Carcinome basocellulaire", "Kyste sébacé infecté de la paupière inférieure")))
+    COUF, saisie=unique("+Granulome inflammatoire", "Furoncle d’un follicule ciliaire", "Carcinome basocellulaire", "Kyste sébacé infecté de la paupière inférieure")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("paup-e3-pto1", "086-04", "etiologies", "Ptosis : urgence", "unique", 3,

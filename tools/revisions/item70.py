@@ -141,7 +141,7 @@ C(Carte("psag-l-dif2", "070-07", "signes", "Hallucinations visuelles du sujet â
     ["Gériatrie", "Différentiel"],
     "Diagnostic",
     "Hallucinations visuelles bien construites, fluctuations cognitives et syndrome parkinsonien évoquent une maladie à corps de Lewy (hypersensibilité aux neuroleptiques). Début brutal avec troubles de vigilance : confusion.",
-    HAS, saisie=unique("+Maladie à corps de Lewy", "Schizophrénie tardive", "Trouble délirant persistant", "Trouble panique")))
+    HAS, saisie=unique("+Maladie à corps de Lewy", "Maladie d’Alzheimer", "Trouble délirant persistant", "Trouble panique")))
 C(Carte("psag-l-def1", "070-01", "maladies", "Troubles psychiatriques du sujet âgé", "truefalse", 3,
     "Psychiatrie du sujet âgé : vrai ou faux ?",
     ["Évaluer"],

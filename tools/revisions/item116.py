@@ -79,11 +79,11 @@ C(Carte("prur-aquagenique", "116-10", "etiologies", "Cause de prurit aquagéniqu
     CEDEF, saisie=unique("+Polyglobulie de Vaquez", "Gale", "Cholestase gravidique", "Hypothyroïdie", "Insuffisance rénale")))
 C(Carte("prur-scalp", "116-11", "germes", "Prurit du cuir chevelu", "single", 1,
     "Cause de prurit du cuir chevelu à rechercher systématiquement ?",
-    ["Pédiculose du cuir chevelu"],
+    ["Poux"],
     ["Lentes", "Enfant"],
     "Scalp",
     "Devant un prurit du cuir chevelu, rechercher systématiquement une pédiculose (poux et lentes, surtout derrière les oreilles et sur la nuque, enfants d’âge scolaire et leur entourage), éventuellement compliquée d’impétiginisation et d’adénopathies cervicales. Autres causes : dermite séborrhéique, psoriasis, eczéma de contact (teintures).",
-    CEDEF, saisie=unique("+Pédiculose du cuir chevelu", "Teigne tondante", "Pelade", "Alopécie androgénétique", "Lichen plan pilaire")))
+    CEDEF, saisie=unique("+Poux", "Teigne tondante", "Pelade", "Alopécie androgénétique", "Lichen plan pilaire")))
 C(Carte("prur-localise", "116-12", "etiologies", "Causes de prurit localisé", "match", 3,
     "Associez chaque prurit localisé à une cause.",
     ["Prurit anal de l’enfant → oxyurose"],
@@ -121,7 +121,7 @@ C(Carte("prur-w-pec", "116-14", "prises-en-charge", "Prise en charge du prurit",
     ["Xérose", "Hydratation", "Toilette douce"],
     "Soins cutanés",
     "Prise en charge : traitement de la cause, émollients, toilette avec syndet, ongles courts, éviter la chaleur et la laine ; antihistaminiques surtout dans l’urticaire. Éviter les antihistaminiques sédatifs chez le sujet âgé.",
-    CEDEF, saisie=unique("+Émollients quotidiens", "Corticoïdes oraux", "Antihistaminiques sédatifs", "Douches chaudes et prolongées au savon antiseptique")))
+    CEDEF, saisie=unique("+Émollients quotidiens", "Corticoïdes oraux", "Antihistaminiques sédatifs", "Douche chaude quotidienne savonneuse")))
 C(Carte("prur-w-diag", "116-03", "biologie", "Diagnostic d’un prurit", "single", 6,
     "Prurit sine materia généralisé : examen biologique de première intention ?",
     ["NFS"],
@@ -155,12 +155,12 @@ C(Carte("prur-d-pec2", "116-14", "prises-en-charge", "Prurit du sujet âgé", "s
     "Chez le sujet âgé, les antihistaminiques H1 de 1re génération (hydroxyzine…) exposent à confusion, chutes, rétention urinaire.",
     CEDEF, saisie=unique("+Sédatifs", "Non sédatifs de 2e génération", "Formes locales en crème", "Anti-H2 gastriques")))
 C(Carte("prur-d-pec3", "116-14", "prises-en-charge", "Prurit sans cause", "single", 5,
-    "Prurit généralisé sans cause trouvée : attitude à proscrire ?",
+    "Prurit de tout le corps sans cause trouvée : attitude à proscrire ?",
     ["Corticothérapie générale à l’aveugle"],
     ["Bilan", "Masquer"],
     "Démarche",
     "Sans diagnostic, une corticothérapie générale masque la cause (lymphome, cholestase, pemphigoïde) et expose à ses effets indésirables.",
-    CEDEF, saisie=unique("+Corticothérapie générale à l’aveugle", "Émollients quotidiens", "Bilan biologique orienté", "Réévaluation clinique à distance")))
+    CEDEF, saisie=unique("+Corticothérapie générale à l’aveugle", "Émollients sur tout le corps", "Bilan biologique orienté", "Réévaluation clinique à distance")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("prur-b-sm1", "116-06", "biologie", "Prurit sine materia", "multi", 4,

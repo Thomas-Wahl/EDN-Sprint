@@ -110,7 +110,7 @@ C(Carte("dlr-w-eval", "134-06", "scores", "Évaluation de la douleur", "single",
     ["0 à 10", "Chiffre", "Simple"],
     "Outil",
     "Auto-évaluation : échelle numérique (0-10), EVA, échelle verbale simple. Hétéro-évaluation chez le non-communicant : Algoplus, Doloplus, ECPA. Douleur neuropathique : DN4.",
-    CED, saisie=unique("+Échelle numérique", "Algoplus", "Doloplus", "Score de Glasgow-Blatchford")))
+    CED, saisie=unique("+Échelle numérique", "Algoplus", "Échelle comportementale Doloplus", "Score de Glasgow-Blatchford")))
 C(Carte("dlr-w-noci", "134-07", "signes", "Douleur par excès de nociception", "single", 6,
     "Douleur par excès de nociception : caractéristique ?",
     ["Topographie concordant avec la lésion"],
@@ -165,19 +165,19 @@ C(Carte("dlr-g-noc1", "134-11", "maladies", "Douleur nociplastique : définition
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("dlr-f-ev1", "134-06", "scores", "Douleur chronique : multidimensionnelle", "single", 6,
-    "Douleur chronique : outil d’évaluation multidimensionnelle du retentissement ?",
-    ["Questionnaire concis sur les douleurs"],
+    "Douleur chronique : outil d’évaluation multidimensionnelle ?",
+    ["Questionnaire de retentissement (QCD)"],
     ["Retentissement", "Dimensions"],
     "Outil",
     "Évaluation de la douleur : auto-évaluation de l’intensité (EVA, échelle numérique, échelle verbale simple), DN4 pour la douleur neuropathique, évaluation multidimensionnelle de la douleur chronique (QCD ou Brief Pain Inventory, HAD pour anxiété-dépression), hétéro-évaluation chez la personne âgée non communicante (Algoplus, Doloplus).",
-    HAS, saisie=unique("+Questionnaire concis sur les douleurs", "DN4", "Algoplus", "EVA")))
+    HAS, saisie=unique("+Questionnaire de retentissement (QCD)", "DN4", "Algoplus", "EVA")))
 C(Carte("dlr-f-age1", "134-10", "scores", "Sujet âgé communicant : échelle", "single", 5,
     "Sujet âgé communicant avec troubles cognitifs légers : échelle souvent la mieux comprise ?",
     ["Échelle verbale simple"],
     ["Mots", "Auto-évaluation"],
     "Échelle",
     "La douleur du sujet âgé est fréquente et sous-évaluée ; les échelles d’auto-évaluation restent préférables tant que le patient communique (échelle verbale simple souvent mieux comprise que l’EVA) ; hétéro-évaluation (Algoplus, Doloplus) si non communicant.",
-    HAS, saisie=unique("+Échelle verbale simple", "Algoplus", "Doloplus", "DN4")))
+    HAS, saisie=unique("+Échelle verbale simple", "Algoplus", "Doloplus", "Échelle comportementale")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("dlr-b-noc1", "134-07", "signes", "Douleur nociceptive", "single", 4,

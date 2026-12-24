@@ -321,11 +321,11 @@ C(Carte("ainf-w-enf2", "177-31", "medicaments", "Bon usage chez l’enfant", "si
     SPILF, saisie=unique("+Non indiquée", "Amoxicilline 6 jours", "Céfixime", "Josamycine")))
 C(Carte("ainf-w-def", "177-01", "medicaments", "Définition d’un antibiotique", "single", 6,
     "Antibiotique bactéricide : définition ?",
-    ["Tue les bactéries"],
+    ["Destruction du germe"],
     ["Bactériostatique", "CMB", "Lyse"],
     "Activité",
     "Antibiotique : substance qui inhibe la croissance (bactériostatique) ou tue (bactéricide) les bactéries, à des concentrations compatibles avec l’usage chez l’homme ; CMI et CMB mesurent ces activités.",
-    PILLY, saisie=unique("+Tue les bactéries", "Inhibe la croissance", "Stimule l’immunité", "Neutralise les toxines")))
+    PILLY, saisie=unique("+Destruction du germe", "Blocage de sa multiplication", "Stimulation de l’immunité", "Neutralisation des toxines")))
 C(Carte("ainf-w-spectre", "177-02", "medicaments", "Spectre antibactérien", "single", 6,
     "Vancomycine : spectre ?",
     ["Cocci à Gram positif"],
@@ -862,7 +862,7 @@ C(Carte("ainf-f3-terb1", "177-26", "medicaments", "Terbinafine : surveillance", 
     ["Champignon", "Foie"],
     "Surveillance",
     "Antifongiques : azolés (fluconazole : Candida sauf krusei et glabrata parfois ; inhibiteurs du CYP3A4 : interactions), échinocandines (candidémie du patient instable), amphotéricine B (néphrotoxique), terbinafine (dermatophytes : onychomycose, teigne ; hépatotoxicité : bilan hépatique avant et pendant), griséofulvine (teigne de l’enfant) ; topiques pour les mycoses superficielles limitées.",
-    ANSM, saisie=unique("+Bilan hépatique", "Kaliémie hebdomadaire", "Audiogramme", "Électrocardiogramme quotidien")))
+    ANSM, saisie=unique("+Bilan hépatique", "Kaliémie hebdomadaire", "Bilan auditif", "Électrocardiogramme quotidien")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("ainf-g3-enf1", "177-29", "medicaments", "Antibiotiques et enfant : formes", "truefalse", 2,

@@ -338,7 +338,7 @@ C(Carte("v70-275-07", "275-04", "etiologies", "Splénomégalie", "unique", 7,
     ["Sport de contact interdit un mois", "Deuxième à troisième semaine"],
     "Étiologie",
     "EBV.",
-    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Mononucléose infectieuse", "Varicelle", "Rougeole", "Hépatite A")))
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Mononucléose infectieuse", "Varicelle", "Rougeole", "Infection à parvovirus B19")))
 C(Carte("v70-275-08", "275-05", "biologie", "Splénomégalie", "unique", 7,
     "Rate géante, myélémie, globules rouges en larme : quel diagnostic ?",
     ["Myélofibrose primitive"],
@@ -466,7 +466,7 @@ C(Carte("v71-275-16", "275-04", "etiologies", "Un choc sans traumatisme", "uniqu
     ["Hémopéritoine", "EBV"],
     "Infection",
     "Le sport de contact est arrêté un mois.",
-    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Mononucléose infectieuse", "Rubéole", "Toxoplasmose cérébrale", "Angine à streptocoque")))
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Mononucléose infectieuse", "Rubéole", "Infection à toxoplasme", "Angine à streptocoque")))
 C(Carte("v71-275-17", "275-03", "complications", "La rate et l’œsophage", "unique", 1,
     "Grosse rate et étoiles vasculaires : quelle hémorragie craindre ?",
     ["Rupture de varices"],

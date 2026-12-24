@@ -429,7 +429,7 @@ C(Carte("ict-w-tableau-oh", "278-09", "maladies", "Tableaux cliniques d’ictèr
     ["Alcool", "Rapport", "Maddrey"],
     "Score de gravité",
     "Hépatite alcoolique aiguë : ictère, fièvre, hépatomégalie douloureuse, hyperleucocytose, ASAT > ALAT, GGT élevées. Gravité par le score de Maddrey (≥ 32) : biopsie et corticothérapie si confirmée, sevrage.",
-    SNFGE, saisie=unique("+Hépatite alcoolique aiguë", "Angiocholite lithiasique", "Abcès amibien du foie", "Hépatite virale chronique B")))
+    SNFGE, saisie=unique("+Hépatite alcoolique aiguë", "Cirrhose alcoolique décompensée", "Abcès amibien du foie", "Hépatite virale chronique B")))
 C(Carte("ict-w-bili", "278-12", "biologie", "Examens de première intention", "single", 5,
     "Ictère de l’adulte : premier examen biologique d’orientation ?",
     ["Bilirubine libre et conjuguée"],
@@ -453,11 +453,11 @@ C(Carte("ict-w-nucl", "278-02", "complications", "Urgences de l’ictère néona
     HAS_NN, saisie=unique("+Ictère nucléaire", "Méningite néonatale", "Hypocalcémie néonatale", "Hémorragie intraventriculaire")))
 C(Carte("ict-w-photo", "278-02", "prises-en-charge", "Urgences de l’ictère néonatal", "single", 5,
     "Bilirubine au-dessus du seuil de photothérapie sur la courbe : traitement ?",
-    ["Photothérapie intensive"],
+    ["Lumière bleue intensive"],
     ["Lumière bleue", "Seuil", "Courbe"],
     "Conversion cutanée",
     "Au-dessus du seuil de la courbe (selon heures de vie et terme), photothérapie intensive en urgence ; exsanguinotransfusion si seuil supérieur atteint ou signes neurologiques. Rechercher une hémolyse et maintenir l’alimentation.",
-    HAS_NN, saisie=unique("+Photothérapie intensive", "Arrêt définitif de l’allaitement maternel", "Antibiothérapie probabiliste", "Exposition au soleil derrière une vitre")))
+    HAS_NN, saisie=unique("+Lumière bleue intensive", "Arrêt définitif de l’allaitement maternel", "Antibiothérapie probabiliste", "Exposition au soleil derrière une vitre")))
 C(Carte("ict-w-etio-medic", "278-07", "etiologies", "Étiologies de l’ictère de l’adulte", "single", 5,
     "Ictère cholestatique 3 semaines après amoxicilline-acide clavulanique : cause ?",
     ["Hépatite médicamenteuse"],
@@ -581,11 +581,11 @@ C(Carte("ict-z-tol", "278-14", "prises-en-charge", "Hémolyse aiguë", "single",
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("ict-h-ech1", "278-15", "imagerie", "Ictère : voies non dilatées", "single", 5,
     "Ictère cholestatique, voies biliaires non dilatées à l’échographie : orientation ?",
-    ["Cholestase intrahépatique"],
+    ["Atteinte intrahépatique"],
     ["Obstacle", "Calibre"],
     "Échographie",
     "Échographie en premier examen : des voies biliaires dilatées orientent vers un obstacle (et son niveau) ; non dilatées, elles orientent vers une cholestase intrahépatique (médicaments, hépatites, CBP), sans exclure un obstacle débutant.",
-    SNFGE, saisie=unique("+Cholestase intrahépatique", "Lithiase de la voie biliaire principale", "Cancer du pancréas céphalique", "Ampullome vatérien")))
+    SNFGE, saisie=unique("+Atteinte intrahépatique", "Lithiase de la voie biliaire principale", "Cancer du pancréas céphalique", "Ampullome vatérien")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("ict-g-vbp1", "278-08", "etiologies", "VBP : ictère indolore", "single", 5,
@@ -640,7 +640,7 @@ C(Carte("ict-d-bil1", "278-12", "biologie", "TP et vitamine K", "single", 4,
     ["Cholestase", "Liposoluble"],
     "Mécanisme",
     "Ictère de l’adulte : bilirubine libre et conjuguée, transaminases, PAL, GGT, TP et facteur V, NFS, puis échographie pour rechercher une dilatation des voies biliaires ; elle distingue une cholestase extrahépatique (voies biliaires dilatées) d’une cholestase intrahépatique. Dans la cholestase, la malabsorption des vitamines liposolubles abaisse le TP par carence en vitamine K : le TP se corrige après vitamine K IV ; un facteur V bas traduit une insuffisance hépatocellulaire.",
-    SNFGE, saisie=unique("+Malabsorption de la vitamine K", "Insuffisance hépatocellulaire", "CIVD", "Déficit en facteur V")))
+    SNFGE, saisie=unique("+Malabsorption de la vitamine K", "Insuffisance hépatocellulaire", "Surdosage en antagoniste de la vitamine K", "Déficit en facteur V")))
 C(Carte("ict-d-bil2", "278-12", "biologie", "Facteur V", "single", 5,
     "Ictère : facteur de coagulation qui traduit l’insuffisance hépatocellulaire ?",
     ["Facteur V"],
@@ -872,7 +872,7 @@ C(Carte("ict-ov3-ang1", "278-14", "prises-en-charge", "Angiocholite grave", "uni
     ["Angiocholite grave", "Obstacle cholédocien"],
     "Choc septique",
     "Angiocholite avec défaillance (choc, confusion) : hémocultures, antibiothérapie probabiliste et drainage biliaire en urgence (CPRE avec sphinctérotomie et extraction, ou drainage percutané) ; cholécystectomie à distance.",
-    SNFGE, saisie=unique("+Drainage biliaire endoscopique", "Cholécystectomie en urgence", "Antibiothérapie et surveillance", "Ponction-biopsie hépatique")))
+    SNFGE, saisie=unique("+Drainage biliaire endoscopique", "Cholécystectomie en urgence", "Antibiothérapie et surveillance", "Lithotritie biliaire extracorporelle")))
 C(Carte("ict-ov3-k1", "278-12", "medicaments", "Cholestase et vitamine K", "unique", 7,
     "Ictère cholestatique, TP {35-55} %, facteur V {80-110} % : conduite ?",
     ["Vitamine K injectable"],
@@ -917,11 +917,11 @@ C(Carte("ict-ov3-obs1", "278-15", "imagerie", "Niveau de l’obstacle biliaire",
     SNFGE, saisie=unique("+Bas cholédoque", "Hile hépatique", "Canalicules intrahépatiques", "Canal cystique")))
 C(Carte("ict-ov3-oed1", "278-11", "complications", "Hépatite fulminante et HTIC", "unique", 7,
     "Hépatite fulminante, coma, HTA, bradycardie, mydriase : complication ?",
-    ["Œdème cérébral"],
-    ["Hypertension intracrânienne", "Hyperammoniémie"],
+    ["Hypertension intracrânienne"],
+    ["Œdème cérébral", "Hyperammoniémie"],
     "Engagement",
     "Hépatite fulminante : l’encéphalopathie peut se compliquer d’œdème cérébral avec hypertension intracrânienne (HTA, bradycardie, mydriase) et engagement, première cause de décès ; autres complications : hypoglycémie, infections, insuffisance rénale, hémorragies ; transfert en centre de transplantation.",
-    SNFGE, saisie=unique("+Œdème cérébral", "Hémorragie digestive", "Hypoglycémie", "Hyponatrémie")))
+    SNFGE, saisie=unique("+Hypertension intracrânienne", "Hémorragie digestive", "Hypoglycémie", "Hyponatrémie")))
 C(Carte("ict-ov3-caro1", "278-05", "signes", "Caroténodermie", "unique", 6,
     "Teint orangé, bilirubine normale, {jus de carotte quotidien|carottes à chaque repas} : coloration maximale ?",
     ["Paumes des mains"],
@@ -1030,7 +1030,7 @@ C(Carte("v70-278-09", "278-03", "etiologies", "Ictère du nouveau-né", "unique"
     ["E. coli", "ECBU"],
     "Étiologie",
     "L’infection urinaire à E. coli se révèle souvent par un ictère à bilirubine conjuguée.",
-    ("HAS · Atrésie des voies biliaires (2024)", "https://www.has-sante.fr/upload/docs/application/pdf/2024-12/avb_texte_novembre_2024_vf.pdf"), saisie=unique("+Infection urinaire", "Otite séreuse", "Coqueluche débutante", "Rougeole")))
+    ("HAS · Atrésie des voies biliaires (2024)", "https://www.has-sante.fr/upload/docs/application/pdf/2024-12/avb_texte_novembre_2024_vf.pdf"), saisie=unique("+Infection urinaire", "Infection ORL", "Coqueluche débutante", "Rougeole")))
 C(Carte("v70-278-10", "278-03", "biologie", "Ictère du nouveau-né", "unique", 4,
     "Nouveau-né jaune, mère O, enfant A : quel test demander ?",
     ["Coombs direct"],
@@ -1509,18 +1509,18 @@ C(Carte("v70-278-75", "278-06", "medicaments", "Gilbert", "unique", 7,
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-278-76", "278-02", "signes", "Ictère du nouveau-né", "unique", 7,
     "Encéphalopathie bilirubinique aiguë : quel cri chez le nouveau-né ?",
-    ["Cri aigu"],
+    ["Cri perçant"],
     ["Opisthotonos", "Hypotonie puis hypertonie"],
     "Sémiologie",
     "Urgence : exsanguino-transfusion.",
-    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Cri aigu", "Cri rauque", "Miaulement", "Silence total")))
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Cri perçant", "Cri rauque", "Miaulement", "Silence total")))
 C(Carte("v70-278-77", "278-09", "maladies", "Ictère", "unique", 7,
     "Ictère indolore, grosse vésicule, IgG4 élevées : quelle maladie simule un cancer ?",
     ["Pancréatite auto-immune"],
     ["Scanner : glande élargie, capsule", "Sensible aux corticoïdes"],
     "Diagnostic",
     "Type 1 : homme de plus de 60 ans.",
-    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Pancréatite auto-immune", "Mucoviscidose", "Hépatite A", "Lithiase vésiculaire")))
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Pancréatite auto-immune", "Mucoviscidose", "Hépatite A", "Cancer du pancréas")))
 C(Carte("v70-278-78", "278-09", "maladies", "Ictère", "unique", 7,
     "Ictère avec hémorragie digestive et coliques hépatiques : quel diagnostic ?",
     ["Hémobilie"],

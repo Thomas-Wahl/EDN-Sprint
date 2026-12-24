@@ -445,11 +445,11 @@ C(Carte("v71-026-01", "026-03", "prises-en-charge", "Malaise couchée", "unique"
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Sur le côté gauche", "Sur le ventre", "Tête en bas", "Assise penchée en avant")))
 C(Carte("v71-026-02", "026-03", "signes", "Appendice déplacé", "unique", 5,
     "Pourquoi l’appendicite du troisième trimestre trompe-t-elle ?",
-    ["Vers le flanc droit"],
+    ["Vers le flanc"],
     ["Utérus qui repousse", "Défense atténuée"],
     "Direction",
     "Le retard au diagnostic multiplie les pertes fœtales.",
-    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Vers le flanc droit", "Vers le pubis", "Vers la gauche", "Vers l’épaule")))
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Vers le flanc", "Vers le pubis", "Vers la gauche", "Vers l’épaule")))
 C(Carte("v71-026-03", "026-03", "medicaments", "Antibiotique du rein enceinte", "unique", 4,
     "Quels antibiotiques n’a-t-on pas en première ligne chez la femme enceinte fébrile ?",
     ["Fluoroquinolones"],

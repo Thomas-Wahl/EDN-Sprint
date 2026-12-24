@@ -291,11 +291,11 @@ C(Carte("vis-w-cata-causes", "081-09", "etiologies", "Cataracte", "multi", 6,
     CATA, saisie=multiple("+Corticothérapie prolongée", "+Diabète", "+Traumatisme oculaire", "Hypertension artérielle isolée", "Port de lunettes")))
 C(Carte("vis-w-macula-oct", "081-02", "imagerie", "Syndrome maculaire", "single", 6,
     "Syndrome maculaire : examen d’imagerie de référence ?",
-    ["OCT maculaire"],
+    ["Tomographie en cohérence optique"],
     ["Coupes", "Rétine", "Tomographie"],
     "Non invasif",
     "La tomographie en cohérence optique (OCT) analyse en coupes la macula (œdème, néovaisseaux, trou, membrane). L’angiographie complète le bilan de néovaisseaux. La grille d’Amsler sert à l’autosurveillance.",
-    COF, saisie=unique("+OCT maculaire", "Champ visuel automatisé", "Échographie mode B", "Électrorétinogramme global")))
+    COF, saisie=unique("+Tomographie en cohérence optique", "Champ visuel automatisé", "Échographie mode B", "Électrorétinogramme global")))
 C(Carte("vis-w-macula-trou", "081-08", "maladies", "Maculopathies hors DMLA", "single", 6,
     "Maculopathie : traitement d’un trou maculaire ?",
     ["Vitrectomie"],
@@ -350,7 +350,7 @@ C(Carte("vis-s-mac2", "081-08", "etiologies", "Œdème maculaire", "single", 6,
     ["Veine", "Thrombose", "Hémorragies"],
     "Étiologies",
     "Causes d’œdème maculaire : rétinopathie diabétique, occlusion veineuse rétinienne, inflammation (uvéite), post-opératoire (syndrome d’Irvine-Gass après cataracte).",
-    COF, saisie=unique("+Occlusion veineuse rétinienne", "Glaucome chronique à angle ouvert", "Myopie faible", "Conjonctivite")))
+    COF, saisie=unique("+Occlusion veineuse rétinienne", "Décollement rétinien", "Myopie faible", "Conjonctivite")))
 C(Carte("vis-s-amsl1", "081-02", "signes", "Grille d’Amsler", "single", 5,
     "Grille d’Amsler : anomalie évocatrice d’un syndrome maculaire ?",
     ["Lignes déformées"],
@@ -550,11 +550,11 @@ C(Carte("vis-r3-aff1", "081-03", "signes", "Atteinte du nerf optique : réflexes
     COF, saisie=unique("+Direct aboli, consensuel conservé", "Direct conservé, consensuel aboli", "Direct et consensuel abolis", "Direct et consensuel conservés")))
 C(Carte("vis-r3-gpn1", "081-01", "maladies", "Glaucome à pression normale", "unique", 2,
     "Neuropathie glaucomateuse avec pression intraoculaire normale : diagnostic possible ?",
-    ["Oui, glaucome à pression normale"],
+    ["Oui, glaucome sans hypertonie"],
     ["Œil", "Nerf optique"],
     "Pression",
     "Principales causes de baisse visuelle chronique : troubles de la réfraction dont la presbytie, cataracte, DMLA, glaucome chronique, rétinopathie diabétique ; la pression intraoculaire normale est ≤ 21 mmHg, mais le glaucome est défini par la neuropathie optique (excavation papillaire, déficit du champ visuel) : il existe des glaucomes à pression normale ; dépistage par mesure de la pression et fond d’œil après 40 ans.",
-    GLAU, saisie=unique("+Oui, glaucome à pression normale", "Non, une PIO > 21 mmHg est obligatoire", "Seulement chez l’enfant", "Oui, glaucome congénital")))
+    GLAU, saisie=unique("+Oui, glaucome sans hypertonie", "Non, une PIO > 21 mmHg est obligatoire", "Seulement chez l’enfant", "Oui, glaucome congénital")))
 C(Carte("vis-r3-cat1", "081-09", "prises-en-charge", "Chirurgie de la cataracte", "truefalse", 2,
     "Chirurgie de la cataracte : anesthésie, implant et indication, vrai ou faux ?",
     ["Vrai/Faux"],

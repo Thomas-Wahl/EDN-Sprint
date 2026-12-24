@@ -156,7 +156,7 @@ C(Carte("sii-s-alar1", "284-05", "signes", "Signes d’alarme", "single", 5,
     ["Réveil", "Organicité", "Nuit"],
     "Alarme",
     "Signes d’alarme imposant une coloscopie : âge > 50 ans, rectorragies, amaigrissement, symptômes nocturnes, anémie, syndrome inflammatoire biologique, antécédent familial de cancer colorectal, modification récente des symptômes chez un patient connu ; biopsies pour colite microscopique si diarrhée.",
-    SNFGE, saisie=unique("+Symptômes nocturnes", "Ballonnement postprandial", "Soulagement par la défécation", "Stress professionnel")))
+    SNFGE, saisie=unique("+Symptômes nocturnes", "Ballonnement postprandial", "Soulagement par la défécation", "Symptômes majorés par le stress")))
 C(Carte("sii-s-alar2", "284-05", "biologie", "Colite microscopique", "single", 6,
     "Diarrhée chronique, coloscopie macroscopiquement normale : geste à réaliser ?",
     ["Biopsies coliques étagées"],

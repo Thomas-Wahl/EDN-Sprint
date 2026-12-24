@@ -390,11 +390,11 @@ C(Carte("dra-w-causes-enfant", "359-15", "etiologies", "Détresse respiratoire d
     SFP, saisie=unique("+Laryngite sous-glottique", "Épiglottite bactérienne", "Bronchiolite virale du nourrisson", "Inhalation de corps étranger bronchique")))
 C(Carte("dra-w-causes-adulte", "359-16", "etiologies", "Causes d’insuffisance respiratoire aiguë", "single", 5,
     "BPCO connue, majoration de dyspnée et d’expectoration purulente : cause de l’IRA ?",
-    ["Exacerbation de BPCO"],
+    ["Exacerbation d’origine bronchique"],
     ["Crachats", "Tabac", "Bronches"],
     "Maladie connue",
     "Une majoration de dyspnée, du volume et de la purulence de l’expectoration chez un patient atteint de BPCO définit une exacerbation. Rechercher un facteur déclenchant et des signes de gravité.",
-    SRLF, saisie=unique("+Exacerbation de BPCO", "Pneumothorax spontané", "Œdème pulmonaire cardiogénique", "Embolie pulmonaire sans signe de choc")))
+    SRLF, saisie=unique("+Exacerbation d’origine bronchique", "Pneumothorax spontané", "Œdème pulmonaire cardiogénique", "Embolie pulmonaire sans signe de choc")))
 C(Carte("dra-w-gravite-neuro", "359-06", "signes", "Gravité d’une détresse respiratoire", "single", 5,
     "Détresse respiratoire : signe de gravité imposant d’envisager l’intubation ?",
     ["Troubles de la conscience"],
@@ -438,11 +438,11 @@ C(Carte("dra-z-hemopt", "359-21", "prises-en-charge", "Hémoptysie grave", "sing
     SRLF, saisie=unique("+Réanimation", "Service de pneumologie conventionnelle", "Retour à domicile sous acide tranexamique", "Consultation de pneumologie dans une semaine")))
 C(Carte("dra-z-ce", "359-21", "prises-en-charge", "Corps étranger inhalé", "single", 5,
     "Enfant, toux brutale pendant un repas puis détresse respiratoire : geste spécialisé ?",
-    ["Bronchoscopie rigide"],
+    ["Endoscopie rigide"],
     ["Pénétration", "Inhalation", "Extraction"],
     "Syndrome de pénétration",
     "Un syndrome de pénétration suivi de détresse respiratoire fait suspecter un corps étranger inhalé : extraction par bronchoscopie rigide en urgence (manœuvres de désobstruction si asphyxie).",
-    SFP, saisie=unique("+Bronchoscopie rigide", "Drainage pleural en urgence", "Exsufflation à l’aiguille", "Ventilation non invasive prolongée")))
+    SFP, saisie=unique("+Endoscopie rigide", "Drainage pleural en urgence", "Exsufflation à l’aiguille", "Ventilation non invasive prolongée")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("dra-q-ca1", "359-16", "etiologies", "OAP sur FA", "single", 5,
@@ -674,11 +674,11 @@ C(Carte("dra-w2-ceb1", "359-10", "imagerie", "Corps étranger bronchique", "true
     SFP, saisie=vrai_faux("V Radiographie normale n’élimine pas | Radiographie normale élimine le diagnostic", "V Distension par clapet | Pneumothorax bilatéral typique", "V Syndrome de pénétration évocateur | Fièvre élevée évocatrice d’emblée")))
 C(Carte("dra-w2-ceb2", "359-10", "imagerie", "Examen de référence du corps étranger", "unique", 1,
     "Corps étranger bronchique suspecté : examen de référence ?",
-    ["Bronchoscopie"],
+    ["Endoscopie bronchique"],
     ["Enfant", "Inhalation"],
     "Référence",
     "La bronchoscopie (rigide chez l’enfant) confirme et extrait le corps étranger ; elle s’impose au moindre doute, même si la radiographie est normale.",
-    SFP, saisie=unique("+Bronchoscopie", "Radiographie en expiration", "Scanner thoracique", "Échographie pleurale")))
+    SFP, saisie=unique("+Endoscopie bronchique", "Radiographie bronchique en expiration", "Scanner thoracique", "Échographie pleurale")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("dra-x2-nn1", "359-11", "imagerie", "Imagerie de la détresse respiratoire néonatale", "unique", 2,
@@ -1619,7 +1619,7 @@ C(Carte("v71-359-43", "359-05", "maladies", "Un poumon sans tensioactif", "uniqu
     ["Corticoïdes anténataux préventifs", "Bronchogramme aérien"],
     "Maladie",
     "Des corticoïdes donnés à la mère la préviennent.",
-    ("Définition de Berlin du SDRA", "https://doi.org/10.1001/jama.2012.5669"), saisie=unique("+Maladie des membranes hyalines", "Tachypnée transitoire du nouveau-né", "Inhalation méconiale", "Hernie diaphragmatique")))
+    ("Définition de Berlin du SDRA", "https://doi.org/10.1001/jama.2012.5669"), saisie=unique("+Maladie des membranes hyalines", "Maladie bronchopulmonaire chronique", "Inhalation méconiale", "Hernie diaphragmatique")))
 C(Carte("v71-359-44", "359-07", "signes", "Quelques secondes de panique", "unique", 1,
     "Cacahuète, toux brutale, cyanose puis plus rien : comment nommer cet épisode ?",
     ["Syndrome de pénétration"],

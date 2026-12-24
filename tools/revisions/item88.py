@@ -299,11 +299,11 @@ C(Carte("voix-c-son2", "088-02", "mecanismes", "Hauteur de la voix", "unique", 3
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("voix-x2-imm1", "088-14", "complications", "Immobilité laryngée bilatérale", "unique", 2,
     "Dyspnée laryngée après thyroïdectomie : conduite immédiate ?",
-    ["Appel ORL et anesthésiste immédiat"],
+    ["Appel ORL et anesthésiste"],
     ["Larynx", "Respiration"],
     "Urgence",
     "Une immobilité laryngée bilatérale en fermeture (paralysie récurrentielle après thyroïdectomie, intubation prolongée, ankylose crico-aryténoïdienne, atteinte neurologique) menace le pronostic vital : position assise, oxygène, appel ORL et anesthésiste immédiat, intubation ou trachéotomie.",
-    ORL, saisie=unique("+Appel ORL et anesthésiste immédiat", "Retour à domicile avec corticoïdes", "Orthophonie programmée", "Laryngoscopie à un mois")))
+    ORL, saisie=unique("+Appel ORL et anesthésiste", "Retour à domicile avec corticoïdes", "Orthophonie programmée", "Laryngoscopie à un mois")))
 C(Carte("voix-x2-dys1", "088-10", "etiologies", "Dysphonie traînante", "truefalse", 2,
     "Dysphonie traînante : vrai ou faux ?",
     ["Vrai/Faux"],

@@ -348,11 +348,11 @@ C(Carte("pa-z-lu1", "361-06", "signes", "Luxation antérieure", "match", 5,
     SOFCOT, saisie=appariement(("Signe de l’épaulette", "Luxation gléno-humérale antérieure"), ("Touche de piano", "Luxation acromio-claviculaire"), ("Tête humérale sous la coracoïde", "Luxation antéro-interne"))))
 C(Carte("pa-z-lu2", "361-06", "imagerie", "Lésion associée", "single", 6,
     "Luxation antérieure de l’épaule : encoche de la tête humérale à la radiographie ?",
-    ["Fracture-encoche de Hill-Sachs"],
+    ["Lésion de Hill-Sachs"],
     ["Tête", "Postérolatérale", "Impaction"],
     "Radiographie",
     "L’encoche de Hill-Sachs est une impaction postérolatérale de la tête humérale contre le rebord glénoïdien antérieur, fréquente après luxation antérieure ; la lésion de Bankart touche le bourrelet glénoïdien.",
-    SOFCOT, saisie=unique("+Fracture-encoche de Hill-Sachs", "Fracture de Monteggia", "Fracture de Pouteau-Colles", "Lésion de Bankart")))
+    SOFCOT, saisie=unique("+Lésion de Hill-Sachs", "Fracture de Monteggia", "Fracture de Pouteau-Colles", "Lésion de Bankart")))
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("pa-u-lca1", "361-10", "signes", "Rupture du LCA", "single", 5,
@@ -429,7 +429,7 @@ C(Carte("pa-e-ach2", "361-12", "signes", "Rupture d’Achille : piège", "single
     ["Fléchisseurs", "Thompson", "Accessoires"],
     "Conclusion",
     "La flexion plantaire active peut rester possible grâce aux fléchisseurs accessoires : seul le test de Thompson tranche cliniquement.",
-    SOFCOT, saisie=unique("+Rupture non éliminée", "Tendon intact", "Entorse certaine", "Fracture probable")))
+    SOFCOT, saisie=unique("+Rupture non éliminée", "Tendon intact", "Entorse certaine", "Rupture partielle certaine")))
 C(Carte("pa-e-ltfa1", "361-12", "mecanismes", "Entorse latérale : ligament", "single", 3,
     "Entorse latérale de cheville : premier faisceau lésé ?",
     ["Talo-fibulaire antérieur"],
@@ -667,7 +667,7 @@ C(Carte("pa-b3-acr1", "361-06", "signes", "Disjonction acromio-claviculaire", "u
     ["Épaule", "Clavicule"],
     "Gravité",
     "Luxation gléno-humérale antérieure : signe de l’épaulette, bras en abduction-rotation externe ; rechercher avant réduction une atteinte du nerf axillaire (déficit du deltoïde, hypoesthésie du moignon) et une fracture. Disjonction acromio-claviculaire : chute sur le moignon, touche de piano, classée en stades de gravité selon le déplacement.",
-    SOFCOT, saisie=unique("+Stades selon le déplacement", "Selon l’âge du patient", "Selon l’intensité de la douleur", "Selon la durée d’évolution")))
+    SOFCOT, saisie=unique("+Stades selon le déplacement", "Stades selon l’âge", "Selon l’intensité de la douleur", "Selon la durée d’évolution")))
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("pa-d3-ach1", "361-12", "signes", "Rupture du tendon d’Achille", "multiple", 2,
@@ -806,16 +806,16 @@ C(Carte("pa-ov1-ent", "361-12", "maladies", "Traumatisme en varus, Ottawa négat
     ["Ligament latéral", "Talo-fibulaire antérieur"],
     "Ottawa",
     "Entorse de la cheville : traumatisme en varus équin, douleur et œdème sous et pré-malléolaires latéraux (ligament talo-fibulaire antérieur) ; règles d’Ottawa négatives (pas de douleur osseuse au bord postérieur ou à la pointe des malléoles, à la base du 5e métatarsien ou au naviculaire, appui possible) : pas de radiographie ; traitement fonctionnel.",
-    OTTAWA, saisie=unique("+Entorse de cheville", "Fracture de la malléole latérale", "Fracture de la base du 5e métatarsien", "Rupture du tendon calcanéen")))
+    OTTAWA, saisie=unique("+Entorse de cheville", "Fracture de la malléole latérale", "Fracture de la base du 5e métatarsien", "Luxation de cheville réduite")))
 
 # --- surapprentissage 2026-12 (S4) ---
 C(Carte("pa-ov4-fq1", "361-02", "medicaments", "Tendinopathie achilléenne sous fluoroquinolone : arrêter la molécule", "unique", 4,
     "Sous ofloxacine, douleur brutale du tendon d’Achille : conduite ?",
-    ["Arrêter la fluoroquinolone"],
+    ["Arrêter l’antibiotique"],
     ["Toxicité tendineuse", "Risque de rupture"],
     "Effet indésirable de classe",
     "Les fluoroquinolones exposent aux tendinopathies et ruptures tendineuses, surtout achilléennes, favorisées par l’âge, la corticothérapie et l’insuffisance rénale, parfois dès les premiers jours. Toute douleur tendineuse impose l’arrêt de la fluoroquinolone, la mise au repos du tendon et la recherche d’une rupture ; une infiltration de corticoïdes est à proscrire.",
-    COFER, saisie=unique("+Arrêter la fluoroquinolone", "Infiltration de corticoïdes", "Poursuivre avec antalgiques", "Étirements intensifs du mollet")))
+    COFER, saisie=unique("+Arrêter l’antibiotique", "Infiltration de corticoïdes", "Poursuivre avec antalgiques", "Étirements intensifs du mollet")))
 C(Carte("pa-ov4-lux1", "361-06", "maladies", "Épaulette, bras en abduction et rotation externe : luxation antérieure", "unique", 4,
     "Chute, signe de l’épaulette, bras en abduction et rotation externe : diagnostic ?",
     ["Luxation gléno-humérale antérieure"],
@@ -1117,11 +1117,11 @@ C(Carte("v70-361-34", "361-17", "signes", "Entorse de cheville", "unique", 7,
     ("Règles d’Ottawa de la cheville (Stiell, 1992)", "https://doi.org/10.1016/S0196-0644(05)82656-3"), saisie=unique("+Naviculaire et base du 5e métatarsien", "Cuboïde et 1er orteil", "Calcanéus et sésamoïdes", "Talus et 3e orteil")))
 C(Carte("v70-361-35", "361-19", "complications", "Luxation de l’épaule", "unique", 7,
     "Luxation gléno-humérale : quel territoire sensitif tester ?",
-    ["Moignon de l’épaule"],
+    ["Moignon, en regard du deltoïde"],
     ["Nerf axillaire", "Avant réduction"],
     "Complication",
     "Noter au dossier.",
-    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Moignon de l’épaule", "Paume", "Pouce", "Bord interne du bras")))
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Moignon, en regard du deltoïde", "Paume", "Pouce", "Bord interne du bras")))
 C(Carte("v70-361-36", "361-19", "sante-publique", "Luxation de l’épaule", "unique", 7,
     "Première luxation à 18 ans : quel risque de récidive ?",
     ["Très élevé (> 50 %)"],

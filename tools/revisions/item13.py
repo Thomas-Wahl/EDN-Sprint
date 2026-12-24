@@ -261,11 +261,11 @@ C(Carte("cert-z-dg2", "013-14", "signes", "Lividités", "truefalse", 5,
                          "V Des lividités discordantes font suspecter un déplacement | Des lividités discordantes sont normales")))
 C(Carte("cert-z-dg3", "013-14", "prises-en-charge", "Mort encéphalique", "single", 6,
     "Patient en réanimation : diagnostic de mort sans signes cadavériques ?",
-    ["Critères de mort encéphalique"],
+    ["Destruction irréversible de l’encéphale"],
     ["Coma", "Tronc cérébral", "Examens"],
     "Diagnostic",
     "Chez un patient ventilé, la mort se diagnostique sur les critères de mort encéphalique : coma aréactif, abolition des réflexes du tronc cérébral, absence de ventilation spontanée, confirmés par deux EEG ou une angiographie.",
-    DECES, saisie=unique("+Critères de mort encéphalique", "Lividités apparues après 2 h", "Rigidité de la nuque à l’examen", "Arrêt de la diurèse sur 24 heures")))
+    DECES, saisie=unique("+Destruction irréversible de l’encéphale", "Lividités apparues après 2 h", "Absence de réveil spontané", "Arrêt de la diurèse sur 24 heures")))
 C(Carte("cert-z-vc1", "013-08", "sante-publique", "Repérage systématique", "truefalse", 5,
     "Dépister des violences conjugales : vrai ou faux ?",
     ["Vrai"],
@@ -322,11 +322,11 @@ C(Carte("cert-g-reg1", "013-01", "methodologie", "Certificat : contenu", "truefa
                           "F Il peut nommer l’auteur présumé des violences | Il ne désigne pas l’auteur présumé")))
 C(Carte("cert-g-sig1", "013-10", "methodologie", "Signalement : mineur", "single", 5,
     "Sévices sur un mineur : accord nécessaire pour le signalement ?",
-    ["Non, signalement sans accord"],
+    ["Non, aucun accord requis"],
     ["Procureur", "Vulnérable"],
     "Signalement",
     "Signalement sans accord : mineur ou personne vulnérable (âge, maladie, handicap). Violences conjugales sur majeur : avec son accord, ou sans accord depuis 2020 si danger immédiat et emprise (le médecin s’efforce d’obtenir l’accord et l’informe).",
-    CP, saisie=unique("+Non, signalement sans accord", "Oui, accord des parents", "Oui, accord du mineur", "Non, sauf après 15 ans")))
+    CP, saisie=unique("+Non, aucun accord requis", "Oui, accord des parents", "Oui, accord du mineur", "Non, sauf après 15 ans")))
 
 # --- couverture 2026-12 (vague 10) ---
 C(Carte("cert-f-obl1", "013-02", "methodologie", "Certificat interdit", "single", 5,

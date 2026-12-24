@@ -67,7 +67,7 @@ for carte in LOT.cartes:
 
 # --- variantes 2026-12 ---
 C(Carte("fpro-w-cat", "190-02", "etiologies", "Catégories de causes", "single", 6,
-    "Maladie de Still, artérite à cellules géantes : catégorie de cause de fièvre prolongée ?",
+    "Still, artérite à cellules géantes : catégorie de cause de fièvre prolongée ?",
     ["Maladies inflammatoires"],
     ["Systémique", "Sans germe", "Corticosensible"],
     "Catégorie",
@@ -127,12 +127,12 @@ C(Carte("fpro-d-ni1", "190-05", "etiologies", "Fièvre prolongée non infectieus
     "Causes non infectieuses : néoplasies (lymphomes, cancer du rein), maladies inflammatoires (maladie de Still de l’adulte, artérite à cellules géantes, pseudo-polyarthrite rhizomélique chez le sujet âgé, lupus, vascularites, sarcoïdose, maladies inflammatoires de l’intestin), maladies auto-inflammatoires (fièvre méditerranéenne familiale), médicaments, maladie thromboembolique.",
     SNFMI, saisie=multiple("+Maladie de Still de l’adulte", "+Artérite à cellules géantes", "+Maladie de Crohn", "Arthrose digitale", "Ostéoporose")))
 C(Carte("fpro-d-ni2", "190-05", "etiologies", "Fièvre périodique", "single", 5,
-    "Accès fébriles de 1 à 3 jours avec douleurs abdominales, origine méditerranéenne : diagnostic ?",
-    ["Fièvre méditerranéenne familiale"],
+    "Accès fébriles de 1 à 3 jours avec douleurs abdominales, famille concernée : diagnostic ?",
+    ["Fièvre méditerranéenne"],
     ["MEFV", "Colchicine"],
     "Auto-inflammation",
     "FMF : maladie auto-inflammatoire (MEFV), accès brefs de fièvre et de sérite ; colchicine prévient l’amylose AA.",
-    SNFMI, saisie=unique("+Fièvre méditerranéenne familiale", "Maladie de Still de l’adulte", "Lupus systémique", "Maladie de Horton")))
+    SNFMI, saisie=unique("+Fièvre méditerranéenne", "Maladie de Still de l’adulte", "Lupus systémique", "Maladie de Horton")))
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("fpro-b-cat2", "190-02", "etiologies", "Fièvre prolongée inexpliquée", "single", 5,
@@ -144,11 +144,11 @@ C(Carte("fpro-b-cat2", "190-02", "etiologies", "Fièvre prolongée inexpliquée"
     SNFMI, saisie=unique("+30 à 50 %", "Moins de 5 %", "Plus de 80 %", "10 %")))
 C(Carte("fpro-b-cat3", "190-02", "etiologies", "Causes diverses", "single", 5,
     "Fièvre prolongée de cause diverse classique ?",
-    ["Fièvre médicamenteuse"],
+    ["Réaction à un médicament"],
     ["Arrêt", "Iatrogénie"],
     "Diverses",
     "Causes diverses : fièvre médicamenteuse (régressant à l’arrêt), maladie thromboembolique, thyroïdite subaiguë, fièvre factice.",
-    PILLY, saisie=unique("+Fièvre médicamenteuse", "Endocardite", "Lymphome", "Artérite à cellules géantes")))
+    PILLY, saisie=unique("+Réaction à un médicament", "Endocardite", "Lymphome", "Artérite à cellules géantes")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("fpro-m-def1", "190-01", "seuils", "Fièvre prolongée classique", "single", 4,
@@ -160,11 +160,11 @@ C(Carte("fpro-m-def1", "190-01", "seuils", "Fièvre prolongée classique", "sing
     SNFMI, saisie=unique("+> 3 semaines", "> 3 jours", "> 6 mois", "> 1 semaine")))
 C(Carte("fpro-m-def2", "190-01", "prises-en-charge", "Fausse fièvre", "single", 5,
     "Fièvre prolongée : première étape ?",
-    ["Éliminer une fausse fièvre"],
+    ["Éliminer une simulation"],
     ["Mesure", "Pathomimie"],
     "Étape",
     "Avant tout bilan, éliminer une fausse fièvre : thermomètre, technique de mesure, pathomimie (fièvre provoquée), hyperthermie physiologique.",
-    SNFMI, saisie=unique("+Éliminer une fausse fièvre", "Traitement antibiotique d’épreuve", "TEP-scanner", "Biopsie hépatique")))
+    SNFMI, saisie=unique("+Éliminer une simulation", "Traitement antibiotique d’épreuve", "TEP-scanner", "Biopsie hépatique")))
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("fpro-o-img1", "190-06", "imagerie", "Fièvre prolongée : TEP-scanner", "multiple", 4,
@@ -289,11 +289,11 @@ C(Carte("fpro-u3-ini1", "190-07", "biologie", "Fièvre prolongée : bilan initia
 # --- surapprentissage 2026-12 (S1) ---
 C(Carte("fpro-ov1-tep", "190-06", "imagerie", "Fièvre prolongée : imagerie de deuxième ligne", "unique", 3,
     "Fièvre prolongée, scanner thoraco-abdomino-pelvien normal : imagerie de deuxième ligne ?",
-    ["TEP-scanner"],
+    ["TEP au FDG"],
     ["FDG", "Hypermétabolisme"],
     "Fièvre inexpliquée",
     "Fièvre prolongée inexpliquée : après l’enquête clinique, la biologie de première ligne et le scanner thoraco-abdomino-pelvien, la TEP au FDG couplée au scanner est l’imagerie de deuxième ligne la plus rentable (foyer infectieux profond, lymphome, vascularite des gros vaisseaux) ; elle oriente une biopsie.",
-    SNFMI, saisie=unique("+TEP-scanner", "Radiographie thoracique", "Échographie abdominale", "Scintigraphie osseuse")))
+    SNFMI, saisie=unique("+TEP au FDG", "Radiographie thoracique", "Échographie abdominale", "Scintigraphie osseuse")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-190-01", "190-05", "maladies", "Fièvre prolongée", "unique", 7,

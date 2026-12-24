@@ -97,7 +97,7 @@ C(Carte("pid-v-cause", "210-01", "etiologies", "Catégories de PID", "single", 6
     "PID : atteinte de l’interstitium pulmonaire. Catégories : cause identifiée (pneumopathie d’hypersensibilité, pneumoconioses, médicaments, connectivites, infections), granulomatoses (sarcoïdose), PID idiopathiques (fibrose pulmonaire idiopathique), autres. Rechercher toujours une exposition professionnelle et domestique.",
     CEP, saisie=unique("+Pneumopathie d’hypersensibilité", "Fibrose pulmonaire idiopathique", "Sarcoïdose médiastino-pulmonaire", "Lymphangite carcinomateuse")))
 C(Carte("pid-w-def", "210-01", "maladies", "Catégories de PID", "single", 6,
-    "Pneumopathie interstitielle diffuse : compartiment pulmonaire principalement atteint ?",
+    "PID : compartiment pulmonaire principalement atteint ?",
     ["Interstitium"],
     ["Septa", "Tissu de soutien", "Alvéoles"],
     "Siège anatomique",
@@ -505,7 +505,7 @@ C(Carte("v71-210-01", "210-02", "biologie", "Bérylliose", "unique", 11,
     ["Granulomes identiques", "Prothésiste dentaire, aéronautique"],
     "Test",
     "Il mesure la multiplication des lymphocytes mis au contact du béryllium. L’histologie ne sépare pas les deux maladies.",
-    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Test de prolifération lymphocytaire", "Enzyme de conversion", "Interféron gamma", "Calcémie")))
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Test de prolifération lymphocytaire", "Enzyme de conversion", "Test à la tuberculine", "Calcémie")))
 C(Carte("v71-210-02", "210-02", "imagerie", "Silicose", "unique", 7,
     "Silicose : quel aspect particulier des ganglions hilaires ?",
     ["Calcifications en coquille d’œuf"],

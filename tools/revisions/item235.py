@@ -171,7 +171,7 @@ C(Carte("peric-w-sign", "235-02", "signes", "Signes de péricardite", "single", 
     ["Superficiel", "Crissement", "Persistant en apnée"],
     "Auscultation",
     "Péricardite aiguë : douleur thoracique positionnelle (soulagée penché en avant, augmentée à l’inspiration), frottement péricardique, fièvre ; ECG, épanchement à l’échographie.",
-    CNEC, saisie=unique("+Frottement péricardique", "Souffle diastolique", "Galop B3", "Roulement mitral diastolique")))
+    CNEC, saisie=unique("+Frottement péricardique", "Claquement péricardique", "Galop B3", "Roulement mitral diastolique")))
 C(Carte("peric-w-ecg", "235-04", "signes", "ECG et biologie de la péricardite", "single", 6,
     "Péricardite aiguë : anomalie ECG spécifique ?",
     ["Sous-décalage du segment PQ"],
@@ -269,12 +269,12 @@ C(Carte("peric-m-eti1", "235-09", "etiologies", "Péricardite : cause usuelle", 
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("peric-ov2-def1", "235-01", "maladies", "Péricardite : deux critères suffisent", "unique", 3,
-    "Douleur thoracique soulagée penché en avant, frottement péricardique, ECG normal : diagnostic ?",
+    "Douleur thoracique soulagée penché en avant, frottement systolo-diastolique, ECG normal : diagnostic ?",
     ["Péricardite aiguë"],
     ["Critères", "Thorax"],
     "Diagnostic",
     "Péricardite aiguë (ESC) si au moins 2 critères sur 4 : douleur typique (augmentée à l’inspiration, soulagée penché en avant), frottement péricardique, sus-décalage ST diffus ou sous-décalage PR, épanchement nouveau ou aggravé ; un ECG normal ou l’absence d’épanchement n’éliminent pas le diagnostic.",
-    ESC, saisie=unique("+Péricardite aiguë", "Syndrome coronarien aigu", "Douleur pariétale", "Embolie pulmonaire")))
+    ESC, saisie=unique("+Péricardite aiguë", "Syndrome coronarien aigu", "Pleurésie avec frottement", "Embolie pulmonaire")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("peric-i-eti1", "235-11", "etiologies", "Péricardites : causes moins fréquentes", "multiple", 4,
@@ -346,11 +346,11 @@ C(Carte("peric-n2-tam1", "235-15", "signes", "Tamponnade", "multiple", 3,
     CNEC, saisie=multiple("+Turgescence jugulaire", "+Pouls paradoxal", "+Hypotension", "+Tachycardie", "Bradycardie sinusale", "Crépitants bilatéraux")))
 C(Carte("peric-n2-dr1", "235-03", "prises-en-charge", "Tamponnade : conduite", "unique", 3,
     "Tamponnade confirmée en échographie : traitement ?",
-    ["Drainage péricardique urgent"],
+    ["Ponction évacuatrice urgente"],
     ["Péricarde", "Urgence"],
     "Traitement",
     "Tamponnade : appel du cardiologue ou du chirurgien pour un drainage en urgence (ponction ou drainage chirurgical) ; remplissage prudent en attendant ; éviter diurétiques et vasodilatateurs. Ne pas retarder le drainage pour d’autres examens.",
-    ESC, saisie=unique("+Drainage péricardique urgent", "Furosémide IV à forte dose répétée", "AINS à forte dose", "Dérivés nitrés")))
+    ESC, saisie=unique("+Ponction évacuatrice urgente", "Furosémide IV à forte dose répétée", "AINS à forte dose", "Dérivés nitrés")))
 
 # --- couverture 2026-12 (vague 25) ---
 C(Carte("peric-q2-hosp1", "235-08", "prises-en-charge", "Péricardite : hospitalisation", "multiple", 3,

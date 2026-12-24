@@ -282,7 +282,7 @@ C(Carte("pnx-u-echo", "360-04", "imagerie", "Échographie du pneumothorax", "sin
     ["Sonde", "Plèvre", "Mouvement"],
     "Échographie",
     "À l’échographie, l’absence de glissement pleural évoque un pneumothorax, utile chez le traumatisé couché ; le scanner aide dans les cas difficiles.",
-    BTS, saisie=unique("+Abolition du glissement pleural", "Image hilaire en aile de papillon bilatérale", "Épanchement anéchogène déclive mobile", "Ligne de Kerley B isolée")))
+    BTS, saisie=unique("+Abolition du glissement pleural", "Image hilaire en aile de papillon bilatérale", "Épanchement pleural déclive", "Ligne de Kerley B isolée")))
 C(Carte("pnx-u-liser", "360-04", "imagerie", "Liseré pleural", "single", 5,
     "Radiographie : ligne fine limitant en dedans une hyperclarté sans trame ?",
     ["Plèvre viscérale"],

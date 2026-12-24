@@ -172,7 +172,7 @@ C(Carte("phan-i-iad2", "118-12", "scores", "IADL et troubles cognitifs", "unique
     ["Lawton", "Gestion du budget"],
     "Autonomie",
     "Les activités instrumentales (IADL, échelle de Lawton) sont touchées précocement dans les troubles cognitifs, avant les activités de base (ADL de Katz : toilette, habillage, continence, alimentation).",
-    COFEMER, saisie=unique("+Activités instrumentales", "Continence", "Alimentation", "Transferts lit-fauteuil")))
+    COFEMER, saisie=unique("+Activités instrumentales", "Activités de continence", "Alimentation", "Transferts lit-fauteuil")))
 C(Carte("phan-i-iad3", "118-12", "scores", "ADL ou IADL", "match", 3,
     "Échelle et activité : appariez.",
     ["Appariement"],
@@ -312,11 +312,11 @@ C(Carte("phan-a-log1", "118-14", "prises-en-charge", "Adaptation du logement", "
     COFEMER, saisie=multiple("+Suppression des obstacles", "+Salle de bains adaptée", "+Largeur de passage pour le fauteuil", "Baignoire à rebord haut", "Ajout de tapis")))
 C(Carte("phan-a-log2", "118-14", "sante-publique", "Financement du logement adapté", "unique", 3,
     "Aménagement du logement d’une personne handicapée : aide financière ?",
-    ["Prestation de compensation du handicap"],
+    ["PCH"],
     ["MDPH", "Aménagement"],
     "Financement",
     "La prestation de compensation du handicap (PCH), attribuée par la MDPH, peut financer l’aménagement du logement ; l’ANAH peut compléter.",
-    LOI, saisie=unique("+Prestation de compensation du handicap", "Indemnités journalières", "Allocation de rentrée scolaire majorée", "Prime d’activité")))
+    LOI, saisie=unique("+PCH", "Indemnités journalières", "Prestation d’accueil du jeune enfant", "Prime d’activité")))
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("phan-c-heb1", "118-16", "prises-en-charge", "Hébergement des personnes handicapées", "match", 3,

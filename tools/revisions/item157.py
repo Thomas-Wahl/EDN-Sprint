@@ -188,7 +188,7 @@ C(Carte("bcm-v-porte", "157-14", "prises-en-charge", "Traiter la porte d’entr�
     ["Matériel", "Biofilm", "Source"],
     "Contrôle de la source",
     "Le contrôle de la source est indispensable : retrait du cathéter infecté (obligatoire pour S. aureus, Candida, Pseudomonas), drainage d’un abcès, levée d’un obstacle urinaire ou biliaire, débridement, ablation de matériel infecté. Sans contrôle de la source, l’antibiothérapie échoue.",
-    PILLY, saisie=unique("+Retrait du cathéter", "Verrou d’antibiotique", "Changement de pansement", "Héparinisation")))
+    PILLY, saisie=unique("+Retrait du cathéter", "Verrou antibiotique du cathéter", "Changement de pansement", "Héparinisation")))
 C(Carte("bcm-v-orient", "157-03", "signes", "Orientation de la porte d’entrée", "truefalse", 5,
     "Bactériémie : vrai ou faux ?",
     ["Le germe oriente vers la porte d’entrée"],
@@ -207,11 +207,11 @@ C(Carte("bcm-v-prelev", "157-08", "biologie", "Prélèvements d’urgence", "mul
     SSC, saisie=multiple("+Hémocultures", "+ECBU si point d’appel urinaire", "+Lactates", "Attendre le résultat des hémocultures", "Biopsie hépatique")))
 C(Carte("bcm-v-marqueurs", "157-11", "biologie", "Marqueurs inflammatoires", "single", 6,
     "Procalcitonine dans une bactériémie : principale utilité ?",
-    ["Guider l’arrêt du traitement"],
+    ["Raccourcir l’antibiothérapie"],
     ["Désescalade", "Cinétique", "Bactérien"],
     "Pilotage",
     "CRP et procalcitonine orientent sans confirmer ni exclure une bactériémie. La procalcitonine est plus spécifique d’une infection bactérienne ; sa décroissance aide à décider l’arrêt de l’antibiothérapie (réanimation, infections respiratoires). Leur normalité n’élimine pas une infection débutante ou localisée.",
-    PILLY, saisie=unique("+Guider l’arrêt du traitement", "Identifier le germe en cause", "Remplacer les hémocultures", "Choisir la bonne molécule")))
+    PILLY, saisie=unique("+Raccourcir l’antibiothérapie", "Identifier le germe en cause", "Remplacer les hémocultures", "Choisir la bonne molécule")))
 C(Carte("bcm-v-aureus", "157-07", "germes", "Bactériémie à S. aureus", "truefalse", 6,
     "Hémocultures positives à Staphylococcus aureus : vrai ou faux ?",
     ["Rechercher endocardite et foyers secondaires"],
@@ -1105,7 +1105,7 @@ C(Carte("v71-157-24", "157-08", "prises-en-charge", "Éviter la fausse alerte", 
     "On laisse sécher avant de piquer.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Chlorhexidine alcoolique", "Eau et savon doux", "Eau oxygénée", "Sérum physiologique")))
 C(Carte("v71-157-25", "157-08", "prises-en-charge", "Le coursier est en retard", "unique", 4,
-    "Prélèvement à 18 heures, laboratoire fermé jusqu’à demain : quel délai avant l’incubation ne pas dépasser ?",
+    "Prélèvement du soir, laboratoire fermé : quel délai maximal avant l’incubation ?",
     ["Quelques heures"],
     ["Température ambiante", "Jamais au réfrigérateur"],
     "Délai",

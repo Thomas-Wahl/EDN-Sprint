@@ -25,7 +25,7 @@ C(Carte("smn-frottis", "217-02", "biologie", "Frottis d’un syndrome mononuclé
         a=["Population polymorphe", "Cytoplasme hyperbasophile festonné", "Absence de cytopénie profonde"],
         b=["Population monomorphe de blastes", "Chromatine fine nucléolée", "Pancytopénie associée"])))
 C(Carte("smn-frottis-photo", "217-03", "biologie", "Reconnaître des lymphocytes hyperbasophiles", "single", 2,
-    "Grands lymphocytes à cytoplasme bleu foncé, bord festonné sur les hématies : interprétation ?",
+    "Grandes cellules à cytoplasme bleu foncé, bord festonné sur les hématies : interprétation ?",
     ["Lymphocytes activés d’un syndrome mononucléosique"],
     ["Hyperbasophile", "Festonné"],
     "Frottis en image",
@@ -236,7 +236,7 @@ C(Carte("smn-n-fro1", "217-03", "biologie", "Lymphocytes activés", "single", 5,
     ["EBV", "Polymorphe"],
     "Cellules",
     "Sur un frottis au May-Grünwald-Giemsa, le syndrome mononucléosique montre des grandes cellules lymphoïdes au cytoplasme abondant, bleu foncé surtout en périphérie, venant mouler les hématies voisines, au sein d’une population variée (polymorphe), par exemple au cours d’une mononucléose infectieuse à EBV.",
-    SFH, saisie=unique("+Lymphocytes activés", "Blastes leucémiques", "Plasmocytes dystrophiques", "Tricholeucocytes")))
+    SFH, saisie=unique("+Lymphocytes activés", "Lymphocytes tumoraux", "Plasmocytes dystrophiques", "Tricholeucocytes")))
 C(Carte("smn-n-fro2", "217-03", "biologie", "Polymorphisme du frottis", "single", 5,
     "Syndrome mononucléosique : argument contre une leucémie aiguë ?",
     ["Population polymorphe"],
@@ -446,7 +446,7 @@ C(Carte("v71-217-07", "217-04", "maladies", "Trois semaines après une rencontre
     ["Test combiné Ag p24", "Contagiosité maximale"],
     "Infection",
     "Un test combiné peut devoir être répété.",
-    ("CMIT · E. Pilly, infections à EBV, CMV, primo-infection VIH, toxoplasmose", "https://www.infectiologie.com"), saisie=unique("+Primo-infection VIH", "Cytomégalovirose", "Rubéole", "Hépatite C")))
+    ("CMIT · E. Pilly, infections à EBV, CMV, primo-infection VIH, toxoplasmose", "https://www.infectiologie.com"), saisie=unique("+Primo-infection VIH", "Infection à cytomégalovirus", "Rubéole", "Hépatite C")))
 C(Carte("v71-217-08", "217-04", "maladies", "Le médicament, pas le virus", "unique", 3,
     "Lymphocytes activés, visage gonflé, éosinophiles à 3 G/L sous allopurinol : quel diagnostic ?",
     ["DRESS"],

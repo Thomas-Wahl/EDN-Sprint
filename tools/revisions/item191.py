@@ -109,7 +109,7 @@ C(Carte("fimd-ov2-cat1", "191-03", "signes", "Neutropénique : signes atténués
     ["Immunité", "Polynucléaires"],
     "Piège",
     "Chez le neutropénique, faute de polynucléaires, les signes inflammatoires sont atténués (pas de pus, peu d’infiltrat radiologique) : un érythème discret au point d’insertion d’un cathéter peut être la seule trace d’une infection ; examen complet et répété (bouche, périnée, cathéter, peau, poumons), sans toucher rectal.",
-    PILLY, saisie=unique("+Infection du cathéter possible", "Simple irritation cutanée", "Allergie au pansement", "Thrombophlébite superficielle")))
+    PILLY, saisie=unique("+Infection du cathéter possible", "Irritation cutanée par le cathéter", "Allergie au pansement", "Thrombophlébite superficielle")))
 C(Carte("fimd-v-def", "191-01", "seuils", "Définition de la neutropénie fébrile", "single", 6,
     "Neutropénie fébrile : seuil de polynucléaires neutrophiles ?",
     ["< 500/mm³"],

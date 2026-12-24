@@ -129,11 +129,11 @@ C(Carte("adp-v-interro", "220-04", "signes", "Interrogatoire et adénopathie", "
     PILLY, saisie=appariement(("Griffure de chaton", "Bartonella henselae"), ("Rapport sexuel à risque", "Primo-infection VIH"), ("Contage tuberculeux", "Tuberculose ganglionnaire"), ("Anticonvulsivant récent", "DRESS"))))
 C(Carte("adp-v-biopsie", "220-09", "methodologie", "Cytoponction ou exérèse", "single", 6,
     "Adénopathie suspecte de lymphome : prélèvement de référence ?",
-    ["Exérèse ganglionnaire complète"],
+    ["Exérèse complète"],
     ["Architecture", "Histologie", "Chirurgie"],
     "Ganglion entier",
     "Suspicion de lymphome : exérèse chirurgicale complète du ganglion le plus suspect (architecture nécessaire à la classification), avec examen anatomopathologique, immunohistochimie et biologie moléculaire. La cytoponction est utile pour une adénite suppurée (bactériologie) ou une métastase de carcinome, mais ne suffit pas pour un lymphome. Microbiopsie échoguidée possible pour un ganglion profond.",
-    HEMA, saisie=unique("+Exérèse ganglionnaire complète", "Cytoponction à l’aiguille fine", "Scanner cervical", "Sérologies virales")))
+    HEMA, saisie=unique("+Exérèse complète", "Cytoponction à l’aiguille fine", "Scanner cervical", "Sérologies virales")))
 C(Carte("adp-v-cervicales", "220-06", "etiologies", "Adénites cervicales", "truefalse", 6,
     "Adénites cervicales : vrai ou faux ?",
     ["Aiguë : pyogène ; chronique : mycobactérie"],
@@ -165,7 +165,7 @@ C(Carte("adp-w-decouverte", "220-01", "signes", "Adénopathie de l’enfant", "s
     "Chez l’enfant, une adénopathie est pathologique au-delà de 1 cm en général, 1,5 cm en région inguinale, et dès 0,5 cm en sus-claviculaire ou épitrochléen. Les petits ganglions cervicaux et inguinaux sont fréquents.",
     PED, saisie=unique("+Taille physiologique", "Lymphome à biopsier en urgence", "Tuberculose ganglionnaire certaine", "Métastase de neuroblastome")))
 C(Carte("adp-w-orient-chat", "220-02", "etiologies", "Orientation d’une adénopathie de l’enfant", "single", 6,
-    "Enfant griffé par un chaton, adénopathie axillaire inflammatoire : diagnostic ?",
+    "Enfant, chaton à la maison, adénopathie axillaire inflammatoire : diagnostic ?",
     ["Maladie des griffes du chat"],
     ["Bartonella", "Griffure", "Inoculation"],
     "Zoonose",
@@ -471,11 +471,11 @@ C(Carte("adp-t3-cir1", "220-01", "signes", "Adénopathie de l’enfant : découv
     PED, saisie=multiple("+Palpation par les parents", "+Examen systématique", "+Contexte infectieux", "Échographie anténatale", "Dosage sanguin systématique")))
 C(Carte("adp-t3-arc1", "220-09", "biologie", "Lymphome : limite de la cytoponction", "unique", 2,
     "Suspicion de lymphome : pourquoi la cytoponction ganglionnaire ne suffit-elle pas ?",
-    ["Pas d’architecture ganglionnaire"],
+    ["Architecture du tissu perdue"],
     ["Ganglion", "Lymphome"],
     "Limite",
     "Une adénopathie persistant au-delà de 4 à 6 semaines sans cause identifiée doit être prélevée ; suspicion de lymphome : exérèse ganglionnaire complète (architecture nécessaire à la classification), ou à défaut une biopsie au trocart guidée par imagerie ; microbiopsie échoguidée possible pour un ganglion profond ; cytoponction : orientation, adénite suppurée.",
-    HEMA, saisie=unique("+Pas d’architecture ganglionnaire", "Elle est trop douloureuse", "Elle est systématiquement contre-indiquée chez l’enfant", "Elle dissémine le lymphome")))
+    HEMA, saisie=unique("+Architecture du tissu perdue", "Elle est trop douloureuse", "Elle est systématiquement contre-indiquée chez l’enfant", "Elle dissémine le lymphome")))
 
 # --- questions nouvelles v69 ---
 C(Carte("v69-220-01", "220-06", "germes", "Adénite froide de l’enfant", "unique", 6,
@@ -818,7 +818,7 @@ C(Carte("v71-220-25", "220-10", "biologie", "Le grand-père toussait", "unique",
     ["Ganglion froid", "Fistule"],
     "Examen",
     "La ponction avec culture confirme ensuite.",
-    ("CMIT · E. Pilly, ECN Pilly, adénopathies infectieuses", "https://www.infectiologie.com"), saisie=unique("+Un test IGRA", "Une sérologie EBV", "Des anticorps antinucléaires", "Une sérologie Bartonella")))
+    ("CMIT · E. Pilly, ECN Pilly, adénopathies infectieuses", "https://www.infectiologie.com"), saisie=unique("+Un test IGRA", "Une sérologie EBV", "Un test tuberculinique cutané", "Une sérologie Bartonella")))
 C(Carte("v71-220-26", "220-10", "biologie", "Des joues rouges au soleil", "unique", 2,
     "Adénopathies, arthralgies et éruption du visage : quel examen en première intention ?",
     ["Des anticorps antinucléaires"],
@@ -909,7 +909,7 @@ C(Carte("v71-220-38", "220-03", "maladies", "Le mal des premiers baisers", "uniq
     ["MNI-test", "EBV"],
     "Infection",
     "L’amoxicilline provoque alors souvent une éruption.",
-    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Une mononucléose infectieuse", "Une scarlatine", "Une diphtérie", "Une toxoplasmose")))
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Une mononucléose infectieuse", "Une scarlatine", "Une diphtérie", "Une infection à toxoplasme")))
 C(Carte("v71-220-39", "220-03", "signes", "Au-dessus du coude", "unique", 6,
     "Adénopathie au bord interne du coude : quelle zone cutanée inspecter ?",
     ["La main et l’avant-bras"],

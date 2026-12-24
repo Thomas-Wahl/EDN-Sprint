@@ -340,7 +340,7 @@ C(Carte("sin-w-rhinite-unilat", "148-05", "signes", "Rhinite", "single", 6,
     ["Tumeur", "Fibroscopie", "ORL"],
     "Signe d’alerte",
     "Les symptômes unilatéraux persistants (obstruction, épistaxis, rhinorrhée) imposent une endoscopie nasale à la recherche d’une tumeur ; la rhinite banale est bilatérale.",
-    CFORL, saisie=unique("+Endoscopie nasale", "Antihistaminique", "Lavages nasaux", "Antibiotique pendant 7 jours")))
+    CFORL, saisie=unique("+Endoscopie nasale", "Antihistaminique", "Lavages nasaux", "Corticoïde nasal pendant 7 jours")))
 C(Carte("sin-w-etio-virus", "148-02", "germes", "Étiologies des infections nasosinusiennes", "single", 6,
     "Agents les plus fréquents des rhinopharyngites aiguës ?",
     ["Virus"],
@@ -365,7 +365,7 @@ C(Carte("sin-w-img", "148-10", "imagerie", "Imagerie des infections nasosinusien
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("sin-u-et1", "148-02", "etiologies", "Sinusite maxillaire dentaire", "single", 5,
-    "Sinusite maxillaire unilatérale, rhinorrhée fétide : cause à rechercher ?",
+    "Sinusite maxillaire unilatérale, rhinorrhée fétide : que rechercher ?",
     ["Cause dentaire"],
     ["Anaérobies", "Mauvaise odeur", "Unilatéral"],
     "Origine",
@@ -469,11 +469,11 @@ C(Carte("sin-f-eth1", "148-12", "complications", "Ethmoïdite : complication orb
     CFORL, saisie=unique("+Complication orbitaire", "Conjonctivite associée", "Forme bénigne", "Allergie médicamenteuse")))
 C(Carte("sin-f-rhi1", "148-07", "medicaments", "Rhinite allergique : immunothérapie", "single", 6,
     "Rhinite allergique mal contrôlée malgré corticoïde nasal et éviction : option ?",
-    ["Immunothérapie allergénique"],
-    ["Désensibilisation", "Allergène"],
+    ["Désensibilisation"],
+    ["Traitement de fond", "Allergène"],
     "Traitement",
     "Rhinopharyngite : lavage nasal au sérum physiologique, paracétamol, pas d’antibiotique ; les vasoconstricteurs oraux exposent à des effets graves (AVC, infarctus) ; rhinite allergique : éviction, antihistaminiques, corticoïde nasal, immunothérapie allergénique si contrôle insuffisant.",
-    HAS, saisie=unique("+Immunothérapie allergénique", "Antibiothérapie prolongée", "Corticoïdes oraux au long cours", "Vasoconstricteur nasal continu")))
+    HAS, saisie=unique("+Désensibilisation", "Antibiothérapie prolongée", "Corticoïdes oraux au long cours", "Vasoconstricteur nasal continu")))
 C(Carte("sin-f-adu1", "148-08", "medicaments", "Sinusite frontale : antibiotique", "single", 6,
     "Sinusite frontale de l’adulte, allergie aux bêta-lactamines : antibiotique ?",
     ["Lévofloxacine"],

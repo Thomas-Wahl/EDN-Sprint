@@ -138,7 +138,7 @@ C(Carte("vads-otalgie", "298-05", "signes", "Otalgie réflexe", "single", 2,
     ["Otalgie réflexe", "Pharynx et larynx"],
     "Otoscopie normale",
     "Une otalgie avec otoscopie normale est une otalgie réflexe : chez un fumeur ou buveur, chercher un cancer de l’oropharynx, de l’hypopharynx ou du larynx par un examen ORL complet avec nasofibroscopie et palpation cervicale. Ne pas traiter comme une otite.",
-    ORL, saisie=unique("+Examen ORL complet avec nasofibroscopie", "Gouttes auriculaires antibiotiques", "Audiogramme", "Antibiothérapie par amoxicilline")))
+    ORL, saisie=unique("+Examen ORL complet avec nasofibroscopie", "Gouttes auriculaires antibiotiques", "Examen auditif tonal", "Antibiothérapie par amoxicilline")))
 
 # Iconographie
 C(Carte("vads-amygdale", "298-06", "maladies", "Carcinome de l’amygdale", "multi", 2,
@@ -309,11 +309,11 @@ C(Carte("vads-w-prev1", "298-10", "sante-publique", "Prévention des cancers des
     INCA, saisie=unique("+Tabac et alcool", "Café et thé", "Pollens", "Exposition au bruit")))
 C(Carte("vads-w-prev2", "298-10", "sante-publique", "Prévention des cancers des VADS", "single", 6,
     "Cancer des VADS traité : risque à surveiller à long terme ?",
-    ["Second cancer"],
+    ["Nouvelle tumeur primitive"],
     ["Poumon", "Œsophage", "Champ de cancérisation"],
     "Surveillance",
     "Après un cancer des VADS : risque de second cancer (VADS, poumon, œsophage) lié au champ de cancérisation ; surveillance clinique prolongée, arrêt tabac-alcool, suivi dentaire, TSH après radiothérapie.",
-    INCA, saisie=unique("+Second cancer", "Diabète", "Ostéoporose", "Hypercholestérolémie")))
+    INCA, saisie=unique("+Nouvelle tumeur primitive", "Diabète", "Ostéoporose", "Hypercholestérolémie")))
 
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("vads-y-pv1", "298-10", "sante-publique", "Prévention des cancers des VADS", "sort", 5,

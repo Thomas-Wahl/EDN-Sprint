@@ -459,11 +459,11 @@ C(Carte("ei-w-hemoc-volume", "152-08", "biologie", "Hémocultures dans l’endoc
     PILLY, saisie=unique("+10 mL", "1 mL", "50 mL", "0,5 mL")))
 C(Carte("ei-w-hemoc-negatives", "152-08", "biologie", "Hémocultures dans l’endocardite", "single", 6,
     "Hémocultures négatives, antibiotique reçu la veille : cause la plus fréquente ?",
-    ["Antibiothérapie préalable"],
+    ["Prélèvement décapité par le traitement"],
     ["Décapitation", "Culture", "Prélèvement"],
     "Cause iatrogène",
     "La première cause d’endocardite à hémocultures négatives est une antibiothérapie préalable. Sinon : germes à croissance difficile (Coxiella, Bartonella, HACEK, Tropheryma whipplei), levures.",
-    PILLY, saisie=unique("+Antibiothérapie préalable", "Endocardite fongique à Aspergillus", "Infection à Tropheryma whipplei", "Contamination du flacon")))
+    PILLY, saisie=unique("+Prélèvement décapité par le traitement", "Endocardite fongique à Aspergillus", "Infection à Tropheryma whipplei", "Contamination du flacon")))
 C(Carte("ei-w-hemoc-vf", "152-08", "biologie", "Hémocultures dans l’endocardite", "truefalse", 6,
     "Diagnostic microbiologique de l’endocardite : vrai ou faux ?",
     ["Bactériémie continue, prélèvements sans attendre un pic"],
@@ -712,11 +712,11 @@ C(Carte("ei-d-comp3", "152-19", "complications", "Emboles cérébraux", "single"
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("ei-n-def1", "152-01", "maladies", "Endocardite infectieuse", "single", 4,
     "Endocardite infectieuse : définition ?",
-    ["Infection de l’endocarde"],
+    ["Greffe microbienne sur une valve"],
     ["Valve", "Végétation"],
     "Définition",
     "L’endocardite infectieuse est une infection de l’endocarde, le plus souvent valvulaire (native ou prothèse), pouvant toucher plusieurs valves ; bactérienne, rarement fongique ; végétations, abcès, désinsertion de prothèse, phénomènes vasculaires et immunologiques.",
-    PILLY, saisie=unique("+Infection de l’endocarde", "Inflammation aseptique du péricarde viscéral", "Dégénérescence calcifiée des valves", "Thrombose du ventricule gauche")))
+    PILLY, saisie=unique("+Greffe microbienne sur une valve", "Inflammation aseptique du péricarde viscéral", "Dégénérescence calcifiée des valves", "Thrombose du ventricule gauche")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("ei-m-ris1", "152-03", "etiologies", "Cardiopathies à haut risque d’EI", "multiple", 5,
@@ -728,11 +728,11 @@ C(Carte("ei-m-ris1", "152-03", "etiologies", "Cardiopathies à haut risque d’E
     ESC, saisie=multiple("+Prothèse valvulaire", "+Antécédent d’endocardite", "+Cardiopathie cyanogène non corrigée", "+Shunt chirurgical", "Prolapsus mitral sans fuite", "Communication interauriculaire isolée")))
 C(Carte("ei-m-ris2", "152-03", "prises-en-charge", "Antibioprophylaxie de l’EI", "single", 5,
     "Haut risque d’EI : antibioprophylaxie avant quel soin ?",
-    ["Soins dentaires invasifs"],
+    ["Gestes dentaires invasifs"],
     ["Gencive", "Amoxicilline"],
     "Indication",
     "Antibioprophylaxie (amoxicilline 2 g une heure avant) uniquement chez les patients à haut risque, avant soins dentaires invasifs (manipulation de la gencive ou de la région périapicale).",
-    ESC, saisie=unique("+Soins dentaires invasifs", "Coloscopie", "Fibroscopie bronchique", "Sondage urinaire")))
+    ESC, saisie=unique("+Gestes dentaires invasifs", "Coloscopie", "Fibroscopie bronchique", "Sondage urinaire")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("ei-r-grb1", "152-06", "maladies", "Cardiopathies à risque modéré", "multiple", 5,
@@ -1377,7 +1377,7 @@ C(Carte("v70-152-25", "152-14", "medicaments", "Antibiotiques et endocardite", "
     ["Au-delà d’un an", "Mêmes germes"],
     "Repère",
     "Forme tardive (> 12 mois) : mêmes germes que sur valve native, même probabiliste.",
-    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Comme une valve native", "Comme une prothèse précoce", "Antifongique", "Rifampicine seule")))
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Comme une valve native", "Comme une valve précoce", "Antifongique", "Rifampicine seule")))
 C(Carte("v70-152-26", "152-14", "medicaments", "Antibiotiques et endocardite", "unique", 5,
     "Endocardite : que cible la gentamicine associée à l’amoxicilline ?",
     ["L’entérocoque"],
@@ -1837,7 +1837,7 @@ C(Carte("v71-152-14", "152-01", "maladies", "Taches des paumes", "unique", 4,
     ["Hémocultures répétées", "Faux panaris d’Osler"],
     "Infection",
     "Les taches de Janeway sont indolores, les nodules d’Osler douloureux.",
-    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Endocardite infectieuse", "Rhumatisme articulaire aigu", "Péricardite", "Brucellose")))
+    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Endocardite infectieuse", "Rhumatisme articulaire aigu", "Péricardite", "Infection à Brucella")))
 C(Carte("v71-152-15", "152-01", "maladies", "Végétations stériles", "unique", 6,
     "Quel nom porte une atteinte valvulaire thrombotique non infectieuse ?",
     ["Endocardite marastique"],
@@ -1914,7 +1914,7 @@ C(Carte("v71-152-25", "152-07", "signes", "Une règle à ne pas oublier", "uniqu
     ["Hémocultures répétées", "Porte d’entrée à trouver"],
     "Diagnostic",
     "L’insuffisance cardiaque impose un avis chirurgical.",
-    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Endocardite infectieuse", "Péricardite virale", "Rhumatisme articulaire aigu", "Myxome de l’oreillette")))
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Endocardite infectieuse", "Infection virale du péricarde", "Rhumatisme articulaire aigu", "Myxome de l’oreillette")))
 C(Carte("v71-152-26", "152-07", "signes", "Palpation de l’hypochondre gauche", "unique", 5,
     "Splénomégalie d’une infection valvulaire : quelle durée d’évolution suppose-t-elle ?",
     ["Formes prolongées"],
@@ -2582,11 +2582,11 @@ C(Carte("v71-152-120", "152-07", "scores", "Deux flacons, même germe", "unique"
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Hémocultures positives à germe typique", "CRP supérieure à 100", "Facteur rhumatoïde", "Hyperleucocytose")))
 C(Carte("v71-152-121", "152-06", "prises-en-charge", "Un groupe intermédiaire", "unique", 7,
     "Prolapsus mitral et détartrage : quelle antibioprophylaxie ?",
-    ["Aucun antibiotique systématique"],
+    ["Abstention"],
     ["Risque modéré", "Hygiène dentaire"],
     "Attitude",
     "Seul le groupe A à haut risque reçoit une dose unique.",
-    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Aucun antibiotique systématique", "Amoxicilline pendant dix jours", "Pristinamycine trois jours", "Pénicilline retard mensuelle")))
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Abstention", "Amoxicilline pendant dix jours", "Pristinamycine trois jours", "Pénicilline retard mensuelle")))
 C(Carte("v71-152-122", "152-06", "sante-publique", "Un cœur ponté", "unique", 7,
     "Pontage coronaire ancien : quel surrisque d’endocardite ?",
     ["Négligeable"],

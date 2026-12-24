@@ -212,11 +212,11 @@ C(Carte("pk-v-debut", "106-01", "signes", "Symptômes inauguraux de Parkinson", 
                           "F L’hyposmie apparaît après les signes moteurs | L’hyposmie peut précéder les signes moteurs")))
 C(Carte("pk-v-psp", "106-04", "maladies", "Syndrome parkinsonien atypique", "single", 6,
     "Syndrome parkinsonien, chutes précoces, paralysie de la verticalité du regard ?",
-    ["Paralysie supranucléaire"],
+    ["Maladie de Steele-Richardson"],
     ["Regard vers le bas", "Chutes en arrière", "Axial"],
     "Drapeau rouge",
     "Drapeaux rouges contre une maladie de Parkinson : chutes précoces et paralysie de la verticalité (paralysie supranucléaire progressive), dysautonomie sévère ou syndrome cérébelleux (atrophie multisystématisée), démence précoce et hallucinations (corps de Lewy), apraxie (dégénérescence corticobasale), absence de réponse à la lévodopa.",
-    MDS, saisie=unique("+Paralysie supranucléaire", "Maladie de Parkinson", "Atrophie multisystématisée", "Parkinson médicamenteux")))
+    MDS, saisie=unique("+Maladie de Steele-Richardson", "Maladie de Parkinson", "Atrophie multisystématisée", "Parkinson médicamenteux")))
 C(Carte("pk-w-diag1", "106-12", "signes", "Diagnostic de maladie de Parkinson", "single", 6,
     "Signe indispensable au diagnostic de syndrome parkinsonien ?",
     ["Akinésie"],
@@ -237,7 +237,7 @@ C(Carte("pk-w-debut1", "106-01", "signes", "Symptômes inauguraux", "single", 6,
     ["Rêves agis", "Années avant", "Polysomnographie"],
     "Signe prémoteur",
     "Signes prémoteurs : trouble du comportement en sommeil paradoxal, hyposmie, constipation, dépression, douleurs, pouvant précéder de plusieurs années le syndrome moteur.",
-    CEN, saisie=unique("+Trouble du comportement en sommeil paradoxal", "Narcolepsie", "Somnambulisme", "Syndrome d’apnées centrales du sommeil sévère")))
+    CEN, saisie=unique("+Trouble du comportement en sommeil paradoxal", "Narcolepsie", "Trouble panique nocturne", "Syndrome d’apnées centrales du sommeil sévère")))
 C(Carte("pk-w-debut2", "106-01", "signes", "Symptômes inauguraux", "single", 6,
     "Maladie de Parkinson débutante : mode de révélation fréquent ?",
     ["Douleur de l’épaule"],

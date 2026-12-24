@@ -215,11 +215,11 @@ C(Carte("rais-d-incid1", "003-07", "methodologie", "Risques d’un examen", "mul
     SHS, saisie=multiple("+Irradiation", "+Incidentalomes", "+Iatrogénie", "Baisse de la prévalence", "Hausse de la sensibilité")))
 C(Carte("rais-d-repres1", "003-14", "prises-en-charge", "Représentations du patient", "single", 4,
     "Explication de la maladie construite par le patient lui-même : nom ?",
-    ["Modèle explicatif profane"],
+    ["Représentation profane"],
     ["Représentation", "Approche centrée"],
     "Croyances",
     "Le patient a ses propres représentations (modèle explicatif profane), attentes (diagnostic, soulagement, réassurance, certificat) et préférences, parfois différentes des besoins vus par le médecin. On les explore par questions ouvertes, écoute active et reformulation pour construire un projet partagé.",
-    SHS, saisie=unique("+Modèle explicatif profane", "Effet nocebo", "Biais de confirmation", "Observance")))
+    SHS, saisie=unique("+Représentation profane", "Effet nocebo", "Biais de confirmation", "Observance")))
 C(Carte("rais-d-attent1", "003-14", "prises-en-charge", "Explorer les attentes", "multi", 4,
     "Attentes fréquentes d’un patient qui consulte ?",
     ["Diagnostic, soulagement, réassurance, certificat"],
@@ -249,7 +249,7 @@ C(Carte("rais-n-col3", "003-15", "sante-publique", "Avis consultant", "single", 
     ["Hiérarchie", "Motivé"],
     "Avis",
     "La procédure collégiale requiert l’avis motivé d’au moins un médecin appelé en qualité de consultant, sans lien hiérarchique avec le médecin en charge, et une concertation avec l’équipe soignante.",
-    CSP, saisie=unique("+Médecin consultant indépendant", "Comité d’éthique national", "Juge des libertés", "Médecin-conseil de la CPAM")))
+    CSP, saisie=unique("+Médecin consultant indépendant", "Comité d’éthique national", "Juge des libertés", "Médecin désigné par la famille")))
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("rais-r-rec1", "003-03", "methodologie", "Recommandations de bonne pratique", "truefalse", 4,

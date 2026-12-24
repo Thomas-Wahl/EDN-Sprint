@@ -483,7 +483,7 @@ C(Carte("trau-w-sauv", "334-26", "prises-en-charge", "Thérapeutiques de sauveta
     ["Tamponnade", "Clampage aortique", "Urgence extrême"],
     "Geste chirurgical",
     "Thérapeutiques de sauvetage : thoracotomie de ressuscitation (arrêt sur plaie pénétrante récente), exsufflation d’un pneumothorax compressif, garrot, ceinture pelvienne, laparotomie écourtée (damage control).",
-    ATLS, saisie=unique("+Thoracotomie de ressuscitation", "Scanner corps entier", "Drainage pleural programmé", "Échographie cardiaque transthoracique de contrôle")))
+    ATLS, saisie=unique("+Thoracotomie de ressuscitation", "Scanner corps entier", "Drainage thoracique programmé", "Échographie cardiaque transthoracique de contrôle")))
 C(Carte("trau-w-hemo", "334-31", "prises-en-charge", "Hémostase en urgence", "single", 6,
     "Choc hémorragique, fracture du bassin instable : geste d’hémostase préhospitalier ?",
     ["Ceinture pelvienne"],
@@ -546,7 +546,7 @@ C(Carte("mb-w-comp", "334-43", "complications", "Complications des fractures", "
     ["Pression intramusculaire", "Décompression", "Fasciotomie"],
     "Geste chirurgical",
     "Syndrome des loges : douleur croissante, résistante, à l’étirement passif ; ablation du plâtre puis aponévrotomie de décharge en urgence. Fracture ouverte : antibioprophylaxie, SAT-VAT, parage.",
-    COLL, saisie=unique("+Aponévrotomie en urgence", "Surélévation du membre", "Pose d’un plâtre fermé", "Anticoagulation curative et antalgiques")))
+    COLL, saisie=unique("+Aponévrotomie en urgence", "Surélévation du membre", "Plâtre fermé posé en urgence", "Anticoagulation curative et antalgiques")))
 C(Carte("mb-w-immo", "334-48", "prises-en-charge", "Principes d’immobilisation", "single", 6,
     "Immobilisation d’une fracture de jambe : articulations à prendre ?",
     ["Genou et cheville"],
@@ -644,7 +644,7 @@ C(Carte("rach-w-img", "334-49", "imagerie", "Imagerie du traumatisé du rachis",
     ["Moelle", "Contusion", "Compression"],
     "Imagerie de la moelle",
     "Traumatisme rachidien : scanner du rachis (lésions osseuses, en première intention chez le traumatisé à risque) ; IRM si déficit neurologique (contusion, hématome, hernie discale compressive).",
-    NEXUS, saisie=unique("+IRM médullaire", "Radiographie de profil", "Scintigraphie osseuse", "Échographie paravertébrale")))
+    NEXUS, saisie=unique("+IRM médullaire", "Radiographie de profil", "Scintigraphie osseuse", "Électromyogramme médullaire")))
 C(Carte("tc-w-img", "334-56", "imagerie", "Imagerie du traumatisme crânien", "single", 6,
     "TC léger, amnésie rétrograde > 30 min, seul facteur de risque : délai du scanner ?",
     ["Dans les 8 heures"],
@@ -656,11 +656,11 @@ C(Carte("tc-w-img", "334-56", "imagerie", "Imagerie du traumatisme crânien", "s
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("rach-q-med1", "334-47", "signes", "Respiration abdominale", "single", 6,
     "Traumatisé, respiration abdominale paradoxale isolée : lésion évoquée ?",
-    ["Lésion médullaire cervicale"],
+    ["Section de la moelle cervicale"],
     ["Intercostaux", "Diaphragme", "Paralysie"],
     "Signe",
     "Paresthésies ou déficit des quatre membres, niveau sensitif, priapisme, béance anale, troubles sphinctériens, douleur rachidienne et respiration abdominale doivent faire suspecter une lésion médullaire ; immobilisation et IRM.",
-    ATLS, saisie=unique("+Lésion médullaire cervicale", "Pneumothorax compressif", "Volet costal", "Rupture diaphragmatique traumatique gauche")))
+    ATLS, saisie=unique("+Section de la moelle cervicale", "Pneumothorax compressif", "Volet costal", "Rupture diaphragmatique traumatique gauche")))
 C(Carte("rach-q-med2", "334-47", "signes", "Priapisme", "single", 6,
     "Traumatisé inconscient, priapisme et béance anale : orientation ?",
     ["Lésion médullaire"],
@@ -773,11 +773,11 @@ C(Carte("mb-f-cpl1", "334-43", "signes", "Syndrome des loges : signe", "single",
     ATLS, saisie=unique("+Douleur à l’étirement passif", "Abolition du pouls pédieux", "Fièvre élevée", "Œdème du pied")))
 C(Carte("brul-f-loc1", "334-18", "methodologie", "Brûlure : phlyctènes", "single", 5,
     "Brûlure du 2e degré superficiel avec phlyctènes rompues : soin local ?",
-    ["Excision des phlyctènes rompues"],
+    ["Excision des peaux mortes"],
     ["Bulles", "Détersion"],
     "Soins",
     "Soins locaux d’une brûlure : refroidissement à l’eau tiède 15 min, nettoyage, excision des phlyctènes rompues, pansement gras ou interface ; sulfadiazine argentique si profond ou souillé ; vérifier la vaccination antitétanique ; antalgie.",
-    BRUL, saisie=unique("+Excision des phlyctènes rompues", "Application de glace", "Antibiotique oral", "Pansement sec adhésif")))
+    BRUL, saisie=unique("+Excision des peaux mortes", "Application de glace", "Antibiotique oral", "Phlyctènes laissées sous pansement sec")))
 C(Carte("rach-f-imm1", "334-48", "methodologie", "Immobilisation : axe", "single", 5,
     "Traumatisé inconscient : principe de mobilisation lors du ramassage ?",
     ["Maintien tête-cou-tronc"],
@@ -800,7 +800,7 @@ C(Carte("trau-e-tc1", "334-05", "prises-en-charge", "Orientation du traumatisé"
     ["Régulation", "Niveau", "Filière"],
     "Orientation",
     "Le traumatisé sévère est orienté par la régulation vers un trauma center adapté à ses lésions.",
-    SFAR, saisie=unique("+Trauma center", "Hôpital le plus proche", "Clinique privée", "Médecin traitant")))
+    SFAR, saisie=unique("+Trauma center", "Hôpital le plus proche", "Clinique privée", "Centre de traumatologie du sport")))
 C(Carte("abd-e-cha1", "334-29", "complications", "Signe de la ceinture : rachis", "single", 5,
     "Signe de la ceinture de sécurité : fracture rachidienne associée ?",
     ["Fracture de Chance"],
@@ -1781,7 +1781,7 @@ C(Carte("mb-g3-sec1", "334-03", "prises-en-charge", "Traumatisé : examen second
     ["Trauma", "Bilan"],
     "Étape",
     "Traumatisé sévère : examen primaire ABCDE (hémorragies et voies aériennes, ventilation, circulation, neurologie, exposition) avec gestes immédiats, puis examen secondaire « de la tête aux pieds » et bilan d’imagerie (scanner corps entier injecté chez le patient stabilisé, FAST et radiographies au déchocage).",
-    ATLS, saisie=unique("+Examen secondaire de la tête aux pieds", "Sortie après radiographie thoracique", "Kinésithérapie précoce immédiate", "Bilan biologique différé au lendemain matin")))
+    ATLS, saisie=unique("+Examen secondaire de la tête aux pieds", "Sortie après radiographie thoracique", "Kinésithérapie précoce immédiate", "Examen biologique différé au matin")))
 C(Carte("mb-g3-volet1", "334-22", "signes", "Traumatisme thoracique : volet costal", "unique", 3,
     "Mouvement paradoxal d’une partie de la paroi thoracique : lésion ?",
     ["Volet costal"],

@@ -135,11 +135,11 @@ C(Carte("estm-w-exam", "303-09", "signes", "Examen clinique", "single", 6,
     CDU, saisie=unique("+Ganglion de Troisier", "Signe de Murphy", "Signe de Courvoisier", "Nodule de l’ombilic")))
 C(Carte("estm-w-bio", "303-10", "biologie", "Bilan biologique", "single", 6,
     "Cancer gastrique : bilan biologique avant traitement ?",
-    ["NFS, albumine, bilan hépatique"],
+    ["NFS, albumine, fonction du foie"],
     ["Anémie", "Dénutrition", "Opérabilité"],
     "État général",
     "Bilan biologique : NFS (anémie), ferritine, albumine (dénutrition), bilan hépatique, créatinine. Les marqueurs tumoraux (ACE, CA 19-9) n’ont pas d’intérêt diagnostique.",
-    TNCD, saisie=unique("+NFS, albumine, bilan hépatique", "PSA", "Lipase", "ACE et CA 19-9")))
+    TNCD, saisie=unique("+NFS, albumine, fonction du foie", "PSA", "Lipase", "ACE et CA 19-9")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("estm-d-circ1", "303-08", "signes", "Cancer gastrique : découverte", "multi", 4,
@@ -214,7 +214,7 @@ C(Carte("estm-o-hp2", "303-05", "biologie", "Contrôle d’éradication d’H. p
     ["Urée marquée", "IPP"],
     "Contrôle",
     "Contrôle par test respiratoire à l’urée marquée au moins 4 semaines après l’arrêt des antibiotiques (et 2 semaines après l’arrêt des IPP) ; la sérologie reste positive longtemps et ne sert pas au contrôle.",
-    TNCD, saisie=unique("+Test respiratoire à 4 semaines", "Sérologie le lendemain", "Sérologie de contrôle à 1 an de distance", "Coproculture standard")))
+    TNCD, saisie=unique("+Test respiratoire à 4 semaines", "Sérologie le lendemain", "Sérologie de contrôle à 1 an de distance", "Gastroscopie à 4 semaines")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("estm-i-exa1", "303-11", "imagerie", "Cancer gastrique : bilan", "order", 4,

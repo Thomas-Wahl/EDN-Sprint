@@ -357,11 +357,11 @@ C(Carte("somm-s-adeno2", "110-21", "signes", "Voix", "single", 5,
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("somm-q-ins1", "110-10", "prises-en-charge", "Restriction du sommeil", "single", 6,
     "Insomnie chronique : principe de la restriction du temps passé au lit ?",
-    ["Limiter au temps de sommeil réel"],
+    ["Autant que le sommeil réel"],
     ["Efficacité", "Progressif", "Dette accumulée"],
     "TCC-I",
     "Règles de contrôle du stimulus : lit réservé au sommeil, se lever et faire une activité calme si l’on ne s’endort pas en 15 à 20 minutes, lever fixe ; restriction du sommeil : temps au lit limité au temps de sommeil réel, puis augmentation progressive.",
-    HASI, saisie=unique("+Limiter au temps de sommeil réel", "Rester au lit 10 heures", "Se coucher très tôt", "Faire une longue sieste en début d’après-midi")))
+    HASI, saisie=unique("+Autant que le sommeil réel", "Rester au lit 10 heures", "Se coucher très tôt", "Faire une longue sieste en début d’après-midi")))
 C(Carte("somm-q-ins2", "110-10", "prises-en-charge", "Lever fixe", "single", 5,
     "Insomnie : règle concernant l’heure du lever ?",
     ["Heure fixe, même le week-end"],
@@ -729,11 +729,11 @@ C(Carte("somm-d3-hyp1", "110-13", "seuils", "Hypopnée : définition", "unique",
     SPLF, saisie=unique("+Baisse ≥ 30 % avec désaturation ≥ 3 %", "Arrêt complet du débit pendant 10 s", "Baisse ≥ 90 % sans désaturation", "Désaturation isolée ≥ 1 % sans baisse du débit aérien")))
 C(Carte("somm-d3-amyg1", "110-23", "prises-en-charge", "SAOS de l’enfant : bilan", "unique", 3,
     "Enfant ronfleur, grosses amygdales, tableau typique : enregistrement du sommeil ?",
-    ["Non nécessaire si tableau typique"],
+    ["Non nécessaire"],
     ["Enfant", "Amygdales"],
     "Indication",
     "Chez l’enfant, l’hypertrophie adéno-amygdalienne est la première cause de SAOS (ronflement, pauses, sommeil agité, énurésie, troubles du comportement) ; amygdales se touchant presque (classification de Brodsky 3-4) ; un enregistrement du sommeil se discute si le tableau est atypique ou s’il existe des comorbidités ; traitement : adéno-amygdalectomie.",
-    ORL, saisie=unique("+Non nécessaire si tableau typique", "Indispensable avant une chirurgie", "Seulement après 12 ans", "Remplacé par une radiographie du cavum")))
+    ORL, saisie=unique("+Non nécessaire", "Indispensable avant une chirurgie", "Seulement après 12 ans", "Remplacé par une radiographie du cavum")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("somm-e3-court1", "110-08", "maladies", "Insomnie vs court dormeur", "match", 2,
@@ -890,7 +890,7 @@ C(Carte("somm-q3-ana1", "110-15", "etiologies", "SAHOS : facteurs anatomiques", 
 
 # --- couverture 2026-12 (vague 53) ---
 C(Carte("somm-u3-sas1", "110-14", "seuils", "SAHOS : fréquence", "unique", 2,
-    "Syndrome d’apnées obstructives du sommeil de l’adulte : fréquence et diagnostic ?",
+    "Syndrome d’apnées obstructives du sommeil de l’adulte : que sait-on de sa fréquence ?",
     ["Fréquent et sous-diagnostiqué"],
     ["Sommeil", "Apnée"],
     "Épidémiologie",
@@ -970,7 +970,7 @@ C(Carte("v70-110-08", "110-01", "mecanismes", "Sommeil", "unique", 7,
     ["Début de nuit", "Enfant surtout"],
     "Biologie",
     "Cortisol : pic au réveil.",
-    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Hormone de croissance", "Cortisol", "Adrénaline", "TSH")))
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Hormone de croissance", "Cortisol", "Adrénaline", "Hormone thyroïdienne")))
 C(Carte("v70-110-09", "110-01", "signes", "Sommeil", "unique", 7,
     "Sommeil paradoxal : quel état des muscles ?",
     ["Atonie"],

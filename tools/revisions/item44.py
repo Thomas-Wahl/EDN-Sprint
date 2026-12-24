@@ -207,11 +207,11 @@ C(Carte("tpel-b-pro1", "044-16", "signes", "Prolapsus : symptôme", "single", 4,
     PRO, saisie=unique("+Boule vaginale à l’effort", "Douleur lombaire nocturne", "Saignement post-coïtal", "Fièvre et leucorrhées")))
 C(Carte("tpel-b-pro2", "044-16", "signes", "Incontinence masquée", "single", 5,
     "Prolapsus : pourquoi l’incontinence d’effort peut être masquée ?",
-    ["Effet pelote du prolapsus"],
+    ["Effet pelote"],
     ["Coudure", "Urètre"],
     "Mécanisme",
     "Le prolapsus coude l’urètre : l’incontinence d’effort apparaît après réintégration ou chirurgie.",
-    PRO, saisie=unique("+Effet pelote du prolapsus", "Hypertonie du détrusor", "Atrophie vaginale", "Infection urinaire")))
+    PRO, saisie=unique("+Effet pelote", "Hypertonie du détrusor", "Atrophie vaginale", "Infection urinaire")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("tpel-n-et2", "044-01", "biologie", "Masse pelvienne et grossesse", "single", 4,
@@ -333,7 +333,7 @@ C(Carte("tpel-a-ima2", "044-11", "imagerie", "O-RADS IRM", "unique", 3,
     ["Score", "Deuxième"],
     "Imagerie",
     "L’IRM pelvienne caractérise une masse annexielle indéterminée (score O-RADS IRM) et cartographie les fibromes avant traitement.",
-    CNGOF, saisie=unique("+IRM pelvienne", "Scanner thoraco-abdominal", "TEP-scanner", "Radiographie de l’abdomen")))
+    CNGOF, saisie=unique("+IRM pelvienne", "Scanner thoraco-abdominal", "TEP-scanner", "Hystérographie pelvienne")))
 C(Carte("tpel-a-kys1", "044-06", "etiologies", "Kystes ovariens", "match", 3,
     "Kyste ovarien et caractéristique : appariez.",
     ["Appariement"],

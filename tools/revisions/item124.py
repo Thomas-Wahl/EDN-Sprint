@@ -246,12 +246,12 @@ C(Carte("meno-f-dg1", "124-04", "biologie", "Ménopause : dosages", "single", 5,
     "Ménopause : diagnostic clinique devant une aménorrhée ≥ 12 mois après 45-50 ans associée à des signes climatériques ; dosages inutiles, peu fiables en périménopause en raison des fluctuations hormonales ; utiles si hystérectomie ou doute (FSH élevée, œstradiol bas).",
     CNGOF, saisie=unique("+Peu fiable, fluctuations", "Confirme le diagnostic", "Indispensable avant THM", "Prédit la date exacte")))
 C(Carte("meno-f-cli1", "124-05", "complications", "Syndrome génito-urinaire", "single", 6,
-    "Femme ménopausée, infections urinaires récidivantes et sécheresse vaginale : syndrome ?",
+    "Cystites récidivantes et sécheresse intime après 50 ans : syndrome ?",
     ["Syndrome génito-urinaire de la ménopause"],
     ["Atrophie", "Œstrogènes"],
     "Syndrome",
     "Syndrome climatérique : bouffées vasomotrices, sueurs nocturnes, troubles du sommeil et de l’humeur, arthralgies ; syndrome génito-urinaire de la ménopause : sécheresse vaginale, dyspareunie, urgenturies, infections urinaires récidivantes (œstrogènes locaux).",
-    CNGOF, saisie=unique("+Syndrome génito-urinaire de la ménopause", "Cystite interstitielle", "Prolapsus", "Lichen scléreux")))
+    CNGOF, saisie=unique("+Syndrome génito-urinaire de la ménopause", "Syndrome de la vessie douloureuse", "Prolapsus", "Lichen scléreux")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("meno-n-def1", "124-01", "maladies", "Diagnostic de ménopause", "single", 4,
@@ -600,7 +600,7 @@ C(Carte("v70-124-10", "124-06", "signes", "Ménopause", "unique", 7,
     ["5-HIAA urinaires", "Phéochromocytome aussi"],
     "Sémiologie",
     "Mastocytose également.",
-    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Tumeur carcinoïde", "Ménopause seule", "Hypothyroïdie", "Migraine")))
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Tumeur carcinoïde", "Tumeur hypophysaire", "Hypothyroïdie", "Migraine")))
 C(Carte("v70-124-11", "124-09", "medicaments", "Ménopause", "unique", 7,
     "THM après hystérectomie : que peut-on retirer du traitement ?",
     ["Le progestatif"],

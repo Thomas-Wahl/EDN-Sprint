@@ -369,11 +369,11 @@ C(Carte("avc-w-def-prop", "340-01", "maladies", "Classification des AVC", "singl
     CEN, saisie=unique("+Environ 15 %", "Environ 50 %", "Environ 80 %", "Moins de 1 %")))
 C(Carte("avc-w-def-tvc", "340-01", "maladies", "Classification des AVC", "single", 6,
     "Thrombose veineuse cérébrale : catégorie d’AVC ?",
-    ["AVC ischémique veineux"],
+    ["AVC ischémique rare"],
     ["Sinus", "Veines", "Thrombose"],
     "Rare",
     "Les thromboses veineuses cérébrales représentent environ 1 % des AVC ; elles peuvent entraîner un infarctus veineux souvent hémorragique.",
-    CEN, saisie=unique("+AVC ischémique veineux", "AVC hémorragique artériel", "Hémorragie méningée", "Accident ischémique transitoire")))
+    CEN, saisie=unique("+AVC ischémique rare", "AVC hémorragique artériel", "Hémorragie méningée", "Accident ischémique transitoire")))
 C(Carte("avc-w-fdr-fa", "340-02", "maladies", "Facteurs de risque des AVC", "single", 6,
     "Premier facteur de risque modifiable des AVC ?",
     ["HTA"],
@@ -572,11 +572,11 @@ C(Carte("avc-z-ex1", "340-11", "imagerie", "IRM à la phase aiguë", "truefalse"
                           "V Une imagerie artérielle complète l’IRM d’emblée | L’imagerie artérielle se fait à 1 mois")))
 C(Carte("avc-z-ex2", "340-11", "imagerie", "Bilan artériel", "single", 5,
     "AVC ischémique : examen de l’imagerie initiale explorant les troncs supra-aortiques ?",
-    ["Angioscanner des troncs supra-aortiques"],
+    ["Angioscanner cervical"],
     ["Cou", "Carotides", "Occlusion"],
     "Imagerie artérielle",
     "L’imagerie cérébrale est complétée d’emblée par une angio-IRM ou un angioscanner intracrânien et des troncs supra-aortiques, à la recherche d’une occlusion proximale ou d’une sténose carotidienne.",
-    ESO, saisie=unique("+Angioscanner des troncs supra-aortiques", "Radiographie du rachis cervical", "Électroencéphalogramme", "Doppler veineux")))
+    ESO, saisie=unique("+Angioscanner cervical", "Radiographie du rachis cervical", "Électroencéphalogramme", "Doppler veineux")))
 C(Carte("avc-z-ar1", "340-05", "maladies", "Définition tissulaire de l’AIT", "truefalse", 5,
     "AIT, définition et risque : vrai ou faux ?",
     ["Vrai"],
@@ -613,11 +613,11 @@ C(Carte("avc-u-ait", "340-01", "maladies", "Accident ischémique transitoire", "
                           "V Il impose un bilan en urgence | Il se bilante dans les 6 mois")))
 C(Carte("avc-u-tvc", "340-01", "maladies", "Thrombose veineuse cérébrale", "single", 5,
     "Thrombose veineuse cérébrale : type de lésion parenchymateuse possible ?",
-    ["Infarctus veineux hémorragique"],
+    ["Infarctus hémorragique non artériel"],
     ["Sinus", "Veine", "Œdème"],
     "Forme veineuse",
     "Les thromboses veineuses cérébrales peuvent entraîner un infarctus veineux, souvent hémorragique, ne respectant pas un territoire artériel.",
-    CEN, saisie=unique("+Infarctus veineux hémorragique", "Infarctus artériel", "Lacune capsulaire", "Hémorragie méningée isolée")))
+    CEN, saisie=unique("+Infarctus hémorragique non artériel", "Infarctus artériel", "Lacune capsulaire", "Hémorragie méningée isolée")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("avc2-q-tvc1", "340-07", "imagerie", "TVC : imagerie", "single", 5,
@@ -626,7 +626,7 @@ C(Carte("avc2-q-tvc1", "340-07", "imagerie", "TVC : imagerie", "single", 5,
     ["Sinus", "Séquences veineuses", "Imagerie"],
     "Examen",
     "Thrombose veineuse cérébrale : céphalées, crises, déficits fluctuants, troubles de conscience, hypertension intracrânienne ; terrain : post-partum, contraception œstroprogestative, thrombophilie ; diagnostic par IRM avec angio-IRM veineuse ; anticoagulation même en présence d’un infarctus hémorragique.",
-    ESO, saisie=unique("+IRM avec angio-IRM veineuse", "Doppler cervical", "Ponction lombaire", "Électroencéphalogramme")))
+    ESO, saisie=unique("+IRM avec angio-IRM veineuse", "Phlébographie veineuse des jambes", "Ponction lombaire", "Électroencéphalogramme")))
 C(Carte("avc2-q-tvc2", "340-07", "etiologies", "TVC : terrain", "multi", 5,
     "Facteurs favorisant une thrombose veineuse cérébrale ?",
     ["Post-partum", "Contraception œstroprogestative", "Thrombophilie"],
@@ -659,11 +659,11 @@ C(Carte("avc-j-prev1", "340-17", "medicaments", "Athérome : statine", "single",
     ESO, saisie=unique("+< 0,70 g/L", "< 1,60 g/L", "< 2,00 g/L", "> 1,00 g/L")))
 C(Carte("avc-j-prev2", "340-17", "methodologie", "Sténose carotide", "single", 5,
     "AIT carotidien avec sténose de 80 % homolatérale : geste ?",
-    ["Endartériectomie carotidienne"],
+    ["Endartériectomie"],
     ["Chirurgie", "Délai", "Symptomatique"],
     "Prévention",
     "Une sténose carotide symptomatique ≥ 70 % justifie une endartériectomie, idéalement dans les 15 jours.",
-    ESO, saisie=unique("+Endartériectomie carotidienne", "Surveillance annuelle", "Anticoagulation au long cours", "Thrombolyse intraveineuse différée")))
+    ESO, saisie=unique("+Endartériectomie", "Surveillance annuelle", "Anticoagulation au long cours", "Thrombolyse intraveineuse différée")))
 C(Carte("avc-j-dis1", "340-06", "signes", "Dissection : nerfs crâniens", "single", 6,
     "Dissection carotidienne : atteinte nerveuse possible par compression locale ?",
     ["Derniers nerfs crâniens"],
@@ -823,7 +823,7 @@ C(Carte("avc-w2-tvc2", "340-07", "imagerie", "Imagerie de la thrombophlébite c�
     ["Sinus", "Céphalée"],
     "Veineux",
     "Diagnostic par IRM avec séquences veineuses (ARM veineuse) ou angioscanner veineux : thrombus du sinus, infarctus veineux souvent hémorragique. Le scanner sans injection peut être normal.",
-    CEN, saisie=unique("+IRM avec ARM veineuse", "Doppler transcrânien", "Ponction lombaire", "Électroencéphalogramme")))
+    CEN, saisie=unique("+IRM avec ARM veineuse", "Doppler veineux transcrânien", "Ponction lombaire", "Électroencéphalogramme")))
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("avc-x2-pro1", "340-18", "seuils", "Pronostic après AVC", "match", 2,

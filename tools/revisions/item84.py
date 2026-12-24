@@ -319,19 +319,19 @@ C(Carte("glc-u-gfa2", "084-12", "signes", "Piège digestif", "single", 5,
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("glc-s-def1", "084-01", "maladies", "Glaucome à pression normale", "single", 6,
-    "Neuropathie glaucomateuse avec pression oculaire normale : diagnostic ?",
+    "Neuropathie glaucomateuse, tonus oculaire à 14 mmHg : diagnostic ?",
     ["Glaucome à pression normale"],
     ["Excavation", "Champ visuel", "Tonus"],
     "Définition",
     "Glaucome primitif à angle ouvert : neuropathie optique progressive (excavation papillaire, déficit du champ visuel), angle iridocornéen ouvert ; la pression intra-oculaire est souvent élevée mais pas obligatoirement (glaucome à pression normale) ; asymptomatique jusqu’à un stade avancé.",
-    EGS, saisie=unique("+Glaucome à pression normale", "Hypertonie oculaire isolée", "Glaucome aigu", "Névrite optique rétrobulbaire inflammatoire")))
+    EGS, saisie=unique("+Glaucome à pression normale", "Excavation normale héréditaire", "Glaucome aigu", "Névrite optique rétrobulbaire inflammatoire")))
 C(Carte("glc-s-def2", "084-01", "maladies", "Hypertonie isolée", "single", 6,
     "Pression oculaire élevée sans atteinte du nerf optique ni du champ visuel : diagnostic ?",
-    ["Hypertonie oculaire isolée"],
+    ["Hypertonie isolée"],
     ["Surveillance", "Papille", "Tonus"],
     "Définition",
     "Une pression intra-oculaire élevée sans neuropathie optique (papille et champ visuel normaux) définit l’hypertonie oculaire isolée, à surveiller ; le glaucome est défini par la neuropathie optique.",
-    EGS, saisie=unique("+Hypertonie oculaire isolée", "Glaucome à angle ouvert", "Glaucome aigu", "Uvéite antérieure hypertensive")))
+    EGS, saisie=unique("+Hypertonie isolée", "Glaucome à angle ouvert", "Glaucome aigu", "Uvéite antérieure hypertensive")))
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("glc-h-cls1", "084-08", "medicaments", "Collyres : prostaglandines", "truefalse", 5,
@@ -502,11 +502,11 @@ C(Carte("glc-z2-ch1", "084-11", "prises-en-charge", "Chirurgie du glaucome", "ma
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("glc-c3-a2a1", "084-10", "medicaments", "Glaucome : alpha-2 agonistes", "unique", 3,
     "Collyre alpha-2 agoniste (brimonidine) : mécanisme hypotonisant ?",
-    ["Baisse de la sécrétion d’humeur aqueuse"],
+    ["Moindre sécrétion d’humeur aqueuse"],
     ["Glaucome", "Collyre"],
     "Alpha-2",
     "Traitements du glaucome : prostaglandines (augmentent l’écoulement uvéoscléral), bêtabloquants (baisse de la sécrétion d’humeur aqueuse), inhibiteurs de l’anhydrase carbonique (baisse de la sécrétion), alpha-2 agonistes réduisent la sécrétion d’humeur aqueuse et augmentent l’écoulement uvéoscléral.",
-    COUF, saisie=unique("+Baisse de la sécrétion d’humeur aqueuse", "Contraction du muscle ciliaire", "Augmentation de la sécrétion", "Myosis par effet direct sur le sphincter irien")))
+    COUF, saisie=unique("+Moindre sécrétion d’humeur aqueuse", "Contraction du muscle ciliaire", "Augmentation de la sécrétion", "Myosis par effet direct sur le sphincter irien")))
 C(Carte("glc-c3-dec1", "084-13", "medicaments", "Glaucome aigu : médicaments déclenchants", "multiple", 2,
     "Médicaments pouvant déclencher une crise de glaucome par fermeture de l’angle ?",
     ["Antihistaminiques", "Sympathomimétiques", "Antidépresseurs tricycliques"],

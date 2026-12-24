@@ -353,7 +353,7 @@ C(Carte("prc-z-gr3", "059-13", "sante-publique", "Centres d’examens de santé"
     ["Bilan", "Assurance maladie", "Prévention"],
     "Prévention",
     "Les centres d’examens de santé de l’Assurance maladie proposent un examen de prévention en santé gratuit, en priorité aux personnes éloignées du système de soins (score EPICES).",
-    AMELI, saisie=unique("+Centre d’examens de santé", "Centre de rééducation fonctionnelle", "Service de médecine du travail", "Cabinet de radiologie libérale")))
+    AMELI, saisie=unique("+Centre d’examens de santé", "Centre de rééducation fonctionnelle", "Service de santé au travail", "Cabinet de radiologie libérale")))
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("prc-q-rep1", "059-06", "scores", "EPICES : contenu", "truefalse", 5,
@@ -418,18 +418,18 @@ C(Carte("prc-q-aid2", "059-12", "seuils", "AAH : taux", "single", 5,
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("prc-j-pass1", "059-10", "methodologie", "EMPP", "single", 5,
     "Personne sans abri avec troubles psychiques, hors de tout soin : dispositif ?",
-    ["Équipe mobile psychiatrie-précarité"],
+    ["EMPP, équipe mobile spécialisée"],
     ["Rue", "Aller-vers", "Santé mentale"],
     "Dispositif",
     "PASS : accès aux soins à l’hôpital ; LHSS : accueil temporaire des personnes sans domicile dont l’état de santé nécessite des soins sans hospitalisation ; LAM : lits d’accueil médicalisés pour pathologies lourdes chroniques ; EMPP : psychiatrie de rue ; ACT : appartements de coordination thérapeutique.",
-    MSS, saisie=unique("+Équipe mobile psychiatrie-précarité", "Centre médico-psychologique", "Hôpital de jour", "Maison départementale des personnes handicapées")))
+    MSS, saisie=unique("+EMPP, équipe mobile spécialisée", "Centre médico-psychologique", "Hôpital de jour", "Maison départementale des personnes handicapées")))
 C(Carte("prc-j-pass2", "059-10", "methodologie", "LAM", "single", 5,
     "Sans-abri atteint d’une pathologie chronique lourde : structure d’hébergement médicalisé ?",
-    ["Lits d’accueil médicalisés"],
+    ["Lits d’accueil (LAM)"],
     ["Long terme", "Grave", "Hébergement"],
     "Dispositif",
     "Les lits d’accueil médicalisés (LAM) accueillent les personnes sans domicile atteintes de pathologies lourdes et chroniques.",
-    MSS, saisie=unique("+Lits d’accueil médicalisés", "PASS", "SAMU social", "Centre communal d’action sociale")))
+    MSS, saisie=unique("+Lits d’accueil (LAM)", "PASS", "SAMU social", "Centre communal d’action sociale")))
 C(Carte("prc-j-obl1", "059-07", "methodologie", "Secret et social", "truefalse", 5,
     "Personne précaire, secret professionnel : vrai ou faux ?",
     ["Secret maintenu"],
@@ -456,7 +456,7 @@ C(Carte("prc-d-grad1", "059-08", "sante-publique", "Gradient social", "single", 
     ["Pente", "Position"],
     "Continu",
     "Inégalités sociales de santé : différences systématiques, évitables et injustes d’état de santé entre groupes sociaux. Elles suivent un gradient : la santé s’améliore à chaque échelon de la hiérarchie sociale, pas seulement chez les plus pauvres (écart d’espérance de vie ≈ 13 ans entre les 5 % d’hommes les plus aisés et les plus modestes). Quatre mécanismes : stratification sociale (position), exposition, vulnérabilité, conséquences différentielles.",
-    CESE, saisie=unique("+Toute l’échelle sociale", "Les plus pauvres", "Les personnes sans domicile", "Les zones rurales isolées")))
+    CESE, saisie=unique("+Toute l’échelle sociale", "Les classes sociales défavorisées", "Les personnes sans domicile", "Les zones rurales isolées")))
 C(Carte("prc-d-grad2", "059-08", "sante-publique", "Écart d’espérance de vie", "single", 5,
     "Écart d’espérance de vie entre hommes les plus aisés et les plus modestes ?",
     ["≈ 13 ans"],
@@ -611,12 +611,12 @@ C(Carte("prc-b3-deo1", "059-07", "sante-publique", "Refus de soins discriminatoi
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("prc-c3-lhss1", "059-10", "sante-publique", "Lits halte soins santé", "unique", 2,
-    "Personne sans domicile nécessitant des soins sans hospitalisation : structure ?",
+    "Personne sans domicile, malade sans relever de l’hôpital : structure ?",
     ["Lits halte soins santé"],
     ["Précarité", "Hébergement"],
     "Hébergement",
     "Parcours des personnes en situation de précarité : PASS (accès aux soins à l’hôpital : consultations, délivrance de médicaments), EMPP (équipe mobile psychiatrie précarité), lits halte soins santé (structures d’hébergement temporaires pour personnes sans abri malades, dont l’état de santé nécessite des soins sans hospitalisation), lits d’accueil médicalisés (pathologies chroniques lourdes).",
-    AMELI, saisie=unique("+Lits halte soins santé", "Service de réanimation", "EHPAD de secteur", "Centre de rééducation fonctionnelle")))
+    AMELI, saisie=unique("+Lits halte soins santé", "Appartement de coordination thérapeutique", "EHPAD de secteur", "Centre de rééducation fonctionnelle")))
 C(Carte("prc-c3-risq1", "059-15", "sante-publique", "Précarité : risques cumulés", "multiple", 2,
     "Personnes en grande précarité : risques surreprésentés ?",
     ["Renoncement aux soins", "Tabagisme", "Tuberculose"],
@@ -685,11 +685,11 @@ C(Carte("prc-t3-puma1", "059-11", "sante-publique", "Assurance maladie de base",
     AMELI, saisie=unique("+PUMa", "AME", "C2S", "Mutuelle d’entreprise")))
 C(Carte("prc-t3-mdm1", "059-13", "sante-publique", "Associations de soins gratuits", "unique", 2,
     "Centres associatifs de soins gratuits (Médecins du Monde) : public accueilli en priorité ?",
-    ["Personnes éloignées du système de soins"],
+    ["Personnes en grande précarité"],
     ["Précarité", "Accès"],
     "Public",
     "Recours aux consultations gratuites : la PASS hospitalière accueille les personnes sans couverture sociale ; des consultations sans avance de frais existent dans des centres associatifs (Médecins du Monde, Comede), destinés en priorité aux personnes éloignées du système de soins ; CeGIDD pour le dépistage gratuit.",
-    MSS, saisie=unique("+Personnes éloignées du système de soins", "Salariés couverts par une mutuelle d’entreprise", "Assurés ayant une complémentaire", "Enfants scolarisés")))
+    MSS, saisie=unique("+Personnes en grande précarité", "Salariés couverts par une mutuelle d’entreprise", "Assurés ayant une complémentaire", "Enfants scolarisés")))
 
 # --- surapprentissage 2026-12 (S4) ---
 C(Carte("prc-ov4-tb1", "059-14", "maladies", "Sans domicile qui tousse : tuberculose", "unique", 7,

@@ -125,11 +125,11 @@ C(Carte("conv-w-def", "346-02", "maladies", "Crise fébrile simple ou complexe",
     AAP, saisie=unique("+Durée > 15 minutes", "Fièvre à 39 °C", "Âge de 3 ans", "Crise généralisée")))
 C(Carte("conv-w-grav1", "346-04", "signes", "Signes de gravité", "single", 6,
     "Enfant après une crise fébrile : signe imposant une ponction lombaire ?",
-    ["Syndrome méningé"],
+    ["Raideur de nuque"],
     ["Raideur", "Bombement de fontanelle", "Infection"],
     "Signe d’alerte",
     "Signes de gravité après une crise : troubles de conscience prolongés, déficit post-critique, syndrome méningé, purpura, signes de choc, crise prolongée ou état de mal ; ils imposent une ponction lombaire (si pas de contre-indication) et/ou une imagerie.",
-    PED, saisie=unique("+Syndrome méningé", "Fièvre à 39 °C", "Rhinite", "Otite congestive")))
+    PED, saisie=unique("+Raideur de nuque", "Fièvre à 39 °C", "Rhinite", "Otite congestive")))
 C(Carte("conv-w-grav2", "346-04", "seuils", "Signes de gravité", "single", 6,
     "Crise convulsive de l’enfant : durée définissant un état de mal opérationnel ?",
     ["5 minutes"],
@@ -272,11 +272,11 @@ C(Carte("conv-z-gestes", "346-05", "prises-en-charge", "Gestes pendant la crise"
                            "V L’heure de début de la crise doit être notée | L’heure de début de la crise est sans intérêt pour la décision")))
 C(Carte("conv-z-renouv", "346-05", "medicaments", "Crise persistante", "single", 5,
     "Crise persistante 5 minutes après une première benzodiazépine : conduite ?",
-    ["Seconde dose de benzodiazépine"],
+    ["Répéter la même dose"],
     ["Renouvellement", "Délai", "Échec"],
     "Deuxième palier",
     "La benzodiazépine (midazolam buccal 0,3 mg/kg ou diazépam intrarectal 0,5 mg/kg, maximum 10 mg) est renouvelable une fois après 5 minutes ; au-delà, on passe aux antiépileptiques de 2e ligne en milieu hospitalier (état de mal).",
-    SFNP, saisie=unique("+Seconde dose de benzodiazépine", "Paracétamol intrarectal puis simple surveillance", "Bain tiède prolongé pour refroidir l’enfant", "Phénobarbital per os en attendant les secours")))
+    SFNP, saisie=unique("+Répéter la même dose", "Paracétamol intrarectal puis simple surveillance", "Bain tiède prolongé pour refroidir l’enfant", "Relais par benzodiazépine orale")))
 C(Carte("conv-z-max", "346-05", "seuils", "Dose de diazépam", "value", 5,
     "Diazépam intrarectal chez l’enfant : dose maximale par administration ?",
     ["10 mg"],

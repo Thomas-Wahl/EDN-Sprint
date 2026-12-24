@@ -262,18 +262,18 @@ C(Carte("bili-w-cholec", "277-23", "medicaments", "Traitement de la cholécystit
     TOKYO, saisie=unique("+Amoxicilline-acide clavulanique", "Vancomycine", "Fluconazole", "Doxycycline par voie orale pendant dix jours")))
 C(Carte("bili-w-choc", "277-25", "prises-en-charge", "Angiocholite grave", "single", 6,
     "Angiocholite en choc septique : geste de drainage urgent ?",
-    ["Drainage biliaire endoscopique"],
+    ["Sphinctérotomie endoscopique"],
     ["CPRE", "Sphinctérotomie", "Désobstruction"],
     "Contrôle de la source",
     "Angiocholite grave : réanimation (remplissage, noradrénaline), hémocultures, antibiothérapie IV (C3G + métronidazole ou pipéracilline-tazobactam), drainage biliaire en urgence (CPRE, ou percutané si échec).",
-    TOKYO, saisie=unique("+Drainage biliaire endoscopique", "Cholécystectomie à froid", "Lithotritie extracorporelle", "Surveillance sous antibiotiques sans geste")))
+    TOKYO, saisie=unique("+Sphinctérotomie endoscopique", "Cholécystectomie à froid", "Lithotritie extracorporelle", "Surveillance sous antibiotiques sans geste")))
 C(Carte("bili-w-douleur", "277-06", "signes", "Douleur biliaire", "single", 6,
     "Douleur biliaire : caractéristique de la crise ?",
-    ["Inhibition respiratoire"],
+    ["Bloquée à l’inspiration"],
     ["Inspiration", "Bloquée", "Brutale"],
     "Signe associé",
     "Colique hépatique : douleur épigastrique ou de l’hypochondre droit, brutale, intense, irradiant à l’épaule droite ou dans le dos, avec inhibition respiratoire, durée < 6 h, souvent postprandiale.",
-    CDU, saisie=unique("+Inhibition respiratoire", "Soulagée par l’alimentation", "Diarrhée associée", "Durée supérieure à 48 heures")))
+    CDU, saisie=unique("+Bloquée à l’inspiration", "Accélérée et profonde", "Sifflante à l’expiration", "Inchangée")))
 C(Carte("bili-w-diff", "277-07", "maladies", "Diagnostics différentiels de la colique hépatique", "single", 6,
     "Douleur épigastrique : diagnostic différentiel cardiologique à éliminer ?",
     ["Infarctus du myocarde inférieur"],
@@ -311,11 +311,11 @@ C(Carte("bili-w-angio", "277-11", "signes", "Angiocholite aiguë", "single", 6,
     TOKYO, saisie=unique("+Douleur, fièvre, ictère", "Ictère, fièvre, douleur", "Fièvre, ictère, douleur", "Ictère, douleur puis fièvre tardive")))
 C(Carte("bili-w-angio-img", "277-17", "imagerie", "Imagerie de l’angiocholite", "single", 6,
     "Angiocholite : signe échographique indirect d’obstacle sur la voie biliaire ?",
-    ["Dilatation de la voie biliaire principale"],
+    ["Dilatation du cholédoque"],
     ["Calibre", "Obstacle", "Échographie"],
     "Signe indirect",
     "Angiocholite : échographie en urgence (dilatation de la VBP, lithiase vésiculaire) ; la lithiase de la VBP est souvent non vue : bili-IRM ou écho-endoscopie pour la confirmer.",
-    CDU, saisie=unique("+Dilatation de la voie biliaire principale", "Vésicule scléroatrophique", "Aérobilie", "Épaississement pariétal circonférentiel du duodénum")))
+    CDU, saisie=unique("+Dilatation du cholédoque", "Vésicule scléroatrophique", "Aérobilie", "Épaississement pariétal circonférentiel du duodénum")))
 C(Carte("bili-w-lith-img", "277-18", "imagerie", "Imagerie de la lithiase biliaire", "single", 6,
     "Lithiase vésiculaire symptomatique avant cholécystectomie : examen recherchant une lithiase de la VBP ?",
     ["Bili-IRM"],
@@ -373,11 +373,11 @@ C(Carte("bili-f-cc1", "277-09", "signes", "Cholécystite : ictère", "single", 6
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("bili-e-cn1", "277-07", "maladies", "Différentiel : colique néphrétique", "single", 4,
     "Douleur de l’hypochondre droit irradiant vers les organes génitaux : diagnostic différentiel ?",
-    ["Colique néphrétique droite"],
+    ["Colique néphrétique"],
     ["Lombaire", "Hématurie", "Bandelette"],
     "Diagnostic",
     "Devant une douleur épigastrique ou de l’hypochondre droit évoquant une colique hépatique, éliminer : infarctus inférieur, ulcère, pancréatite, colique néphrétique droite, pneumopathie basale droite.",
-    CDU, saisie=unique("+Colique néphrétique droite", "Cholécystite", "Hépatite aiguë", "Appendicite")))
+    CDU, saisie=unique("+Colique néphrétique", "Cholécystite", "Hépatite aiguë", "Appendicite")))
 C(Carte("bili-e-pneu1", "277-07", "imagerie", "Pneumopathie basale droite", "single", 4,
     "Douleur de l’hypochondre droit, fièvre, toux : examen pour un diagnostic différentiel ?",
     ["Radiographie thoracique"],
@@ -452,11 +452,11 @@ C(Carte("bili-d-img1", "277-18", "imagerie", "Lithiase de la VBP", "single", 4,
     CDU, saisie=unique("+Bili-IRM ou écho-endoscopie", "Scintigraphie hépatique", "Radiographie de l’abdomen sans préparation", "Transit œso-gastro-duodénal")))
 C(Carte("bili-d-img2", "277-18", "prises-en-charge", "Lithiase fortuite", "single", 5,
     "Lithiase vésiculaire asymptomatique fortuite : surveillance ?",
-    ["Ni surveillance ni imagerie répétée"],
+    ["Aucun contrôle programmé"],
     ["Asymptomatique", "Abstention"],
     "Attitude",
     "Pas de surveillance ni de cholécystectomie préventive, sauf exceptions.",
-    CDU, saisie=unique("+Ni surveillance ni imagerie répétée", "Échographie annuelle", "Cholécystectomie préventive", "Bili-IRM à deux ans")))
+    CDU, saisie=unique("+Aucun contrôle programmé", "Échographie annuelle", "Cholécystectomie préventive", "Bili-IRM à deux ans")))
 C(Carte("bili-d-cho1", "277-19", "imagerie", "Cholécystite : échographie", "multi", 4,
     "Cholécystite aiguë : signes échographiques ?",
     ["Paroi épaissie, Murphy échographique, calcul enclavé"],
@@ -569,7 +569,7 @@ C(Carte("bili-i-pig2", "277-16", "etiologies", "Calculs bruns", "unique", 5,
     ["Parasitose", "Asie"],
     "Bruns",
     "Les calculs bruns se forment dans les voies biliaires, favorisés par l’infection biliaire et les parasitoses (Asie) ; les calculs noirs dans la vésicule, favorisés par l’hémolyse et la cirrhose.",
-    CDU, saisie=unique("+Infection biliaire", "Hémolyse chronique", "Grossesse", "Obésité")))
+    CDU, saisie=unique("+Infection biliaire", "Fistule biliaire", "Grossesse", "Obésité")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("bili-l-vbp1", "277-21", "imagerie", "Recherche d’un calcul de la VBP", "match", 3,
@@ -740,7 +740,7 @@ C(Carte("bili-b3-ang1", "277-14", "prises-en-charge", "Angiocholite : drainage",
     ["Bile", "Urgence"],
     "Geste",
     "Angiocholite : triade de Charcot (douleur, fièvre, ictère) ; trois évolutions : guérison sous antibiothérapie, choc septique, ou défaillances d’organe (insuffisance rénale, angiocholite grave, classification de Tokyo), qui impose un drainage biliaire urgent (sphinctérotomie endoscopique).",
-    TOKYO, saisie=unique("+Drainage biliaire endoscopique", "Cholécystectomie à froid", "Surveillance sans geste", "Ponction de vésicule à l’aiguille")))
+    TOKYO, saisie=unique("+Drainage biliaire endoscopique", "Cholécystectomie à froid", "Surveillance sans geste", "Lithotritie biliaire")))
 C(Carte("bili-b3-hemo1", "277-11", "biologie", "Angiocholite : biologie", "multiple", 2,
     "Angiocholite lithiasique : anomalies biologiques attendues ?",
     ["Hémocultures souvent positives", "Cholestase", "Syndrome inflammatoire"],
@@ -805,18 +805,18 @@ C(Carte("bili-e3-chol1", "277-15", "etiologies", "Lithiase cholestérolique : m�
     CDU, saisie=multiple("+Fibrates", "+Analogues de la somatostatine", "+Œstrogènes", "Acide ursodésoxycholique", "Régime riche en fibres")))
 C(Carte("bili-e3-ang1", "277-24", "prises-en-charge", "Angiocholite : drainage", "unique", 2,
     "Angiocholite lithiasique : technique de drainage de première intention ?",
-    ["Sphinctérotomie endoscopique"],
+    ["Sphinctérotomie par duodénoscope"],
     ["Voies biliaires", "Drainage"],
     "Drainage",
     "Traitement de l’angiocholite aiguë : antibiothérapie IV active sur entérobactéries et anaérobies + drainage biliaire (urgent si grave : choc, défaillance) par cathétérisme rétrograde (CPRE) avec sphinctérotomie endoscopique et extraction du calcul ; drainage percutané si échec ; cholécystectomie à distance.",
-    TOKYO, saisie=unique("+Sphinctérotomie endoscopique", "Cholécystectomie en urgence d’emblée", "Drainage chirurgical par laparotomie", "Ponction-aspiration échoguidée de la vésicule")))
+    TOKYO, saisie=unique("+Sphinctérotomie par duodénoscope", "Cholécystectomie en urgence d’emblée", "Drainage chirurgical par laparotomie", "Ponction-aspiration échoguidée de la vésicule")))
 C(Carte("bili-e3-echo1", "277-13", "imagerie", "Cholécystite : Murphy échographique", "unique", 2,
     "Douleur maximale au passage de la sonde sur la vésicule : nom ?",
     ["Signe de Murphy échographique"],
     ["Vésicule", "Échographie"],
     "Signe",
     "Échographie de la cholécystite aiguë : paroi vésiculaire épaissie (> 4 mm), feuilletée (double contour), calcul enclavé dans le collet, signe de Murphy échographique (douleur au passage de la sonde), épanchement périvésiculaire ; vésicule distendue.",
-    CHIR, saisie=unique("+Signe de Murphy échographique", "Signe de Courvoisier", "Signe de Cullen", "Signe du croissant gazeux sous-phrénique")))
+    CHIR, saisie=unique("+Signe de Murphy échographique", "Signe du doigt de gant échographique", "Signe de Cullen", "Signe du croissant gazeux sous-phrénique")))
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("bili-f3-chol1", "277-22", "prises-en-charge", "Lithiase biliaire : indications particulières", "multiple", 3,
@@ -1129,7 +1129,7 @@ C(Carte("v71-277-05", "277-07", "maladies", "Une douleur qui descend", "unique",
     ["Bandelette", "Dilatation pyélique"],
     "Diagnostic",
     "Le malade ne trouve aucune position calmante.",
-    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Colique néphrétique droite", "Colique hépatique", "Appendicite", "Torsion du testicule gauche")))
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Colique néphrétique droite", "Colique hépatique", "Appendicite aiguë droite", "Torsion du testicule gauche")))
 C(Carte("v71-277-06", "277-07", "imagerie", "Un ventre qui tousse", "unique", 3,
     "Mal sous les côtes à droite, 39 °C, polypnée, écho normale : quelle imagerie ?",
     ["Radiographie thoracique"],

@@ -275,11 +275,11 @@ C(Carte("hdig-w-bio-uree", "355-09", "biologie", "Biologie d’une hémorragie d
     CDU, saisie=unique("+Urée augmentée", "Lipase augmentée", "Hyperkaliémie isolée", "Hypercalcémie avec phosphore bas")))
 C(Carte("hdig-w-def", "355-01", "maladies", "Définition d’une hémorragie digestive", "single", 6,
     "Hémorragie d’un ulcère bulbaire duodénal : haute ou basse ?",
-    ["Haute"],
+    ["Haute, avant l’angle de Treitz"],
     ["Angle", "Duodénum", "Repère"],
     "Treitz",
     "L’hémorragie digestive haute naît en amont de l’angle duodéno-jéjunal (de Treitz) : œsophage, estomac, duodénum. En aval : hémorragie digestive basse.",
-    CDU, saisie=unique("+Haute", "Basse", "Moyenne", "Intermédiaire jéjunale")))
+    CDU, saisie=unique("+Haute, avant l’angle de Treitz", "Basse, après l’angle de Treitz", "Colique droite", "Jéjunale")))
 C(Carte("hdig-w-prev-ipp", "355-13", "medicaments", "Prévention du saignement digestif", "single", 6,
     "Sujet de {70-85} ans sous AINS au long cours : prévention du saignement ?",
     ["IPP associé"],
@@ -373,12 +373,12 @@ C(Carte("hdig-h-dg1", "355-04", "imagerie", "Hémorragie massive : angioscanner"
     "Endoscopie haute en première intention (dans les 24 h) ; coloscopie après préparation pour une hémorragie basse ; angioscanner si hémorragie massive non localisée, permettant une embolisation.",
     ESGE, saisie=unique("+Angioscanner", "Transit baryté", "IRM abdominale", "Échographie abdominale")))
 C(Carte("hdig-h-cau1", "355-08", "etiologies", "HDH : Dieulafoy", "single", 6,
-    "Hématémèse massive, artère sous-muqueuse saignant à travers une petite ulcération gastrique : lésion ?",
-    ["Lésion de Dieulafoy"],
+    "Hématémèse massive, artère sous-muqueuse saignant par une minime brèche gastrique : lésion ?",
+    ["Ulcération de Dieulafoy"],
     ["Endoscopie", "Haute"],
     "Étiologie",
     "Causes hautes : ulcère gastroduodénal, varices œsophagiennes et gastropathie d’hypertension portale, Mallory-Weiss, œsophagite, lésion de Dieulafoy, cancer. Causes basses : diverticules, angiodysplasies, cancer, colites, causes proctologiques.",
-    CDU, saisie=unique("+Lésion de Dieulafoy", "Syndrome de Mallory-Weiss", "Varice gastrique", "Ulcère de stress")))
+    CDU, saisie=unique("+Ulcération de Dieulafoy", "Syndrome de Mallory-Weiss", "Varice gastrique", "Ulcère de stress")))
 C(Carte("hdig-h-iia1", "355-12", "methodologie", "IIA : traitement", "single", 5,
     "Invagination intestinale aiguë du nourrisson sans péritonite : traitement ?",
     ["Lavement sous contrôle radiologique"],
@@ -623,11 +623,11 @@ C(Carte("hdig-m3-prev1", "355-13", "prises-en-charge", "Hémorragie digestive : 
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("hdig-s3-bou1", "355-12", "maladies", "Invagination : palpation", "unique", 2,
     "Nourrisson, crises de pleurs, refus du biberon : masse palpable évocatrice d’invagination ?",
-    ["Boudin d’invagination"],
+    ["Boudin"],
     ["Enfant", "Intestin"],
     "Palpation",
     "Invagination intestinale aiguë du nourrisson (3 mois-3 ans) : crises de pleurs paroxystiques avec pâleur, refus du biberon, vomissements, rectorragies tardives (selles gelée de groseille), boudin palpable ; échographie ; désinvagination par lavement en l’absence de péritonite.",
-    PED, saisie=unique("+Boudin d’invagination", "Olive pylorique", "Globe vésical", "Hépatomégalie")))
+    PED, saisie=unique("+Boudin", "Olive pylorique", "Globe vésical", "Hépatomégalie")))
 
 # --- couverture 2026-12 (vague 52) ---
 C(Carte("hdig-t3-cor1", "355-14", "seuils", "Hémorragie digestive : coronarien", "unique", 2,
@@ -731,7 +731,7 @@ C(Carte("v70-355-10", "355-11", "scores", "Hémorragie digestive", "unique", 5,
     ["Ia jet, III propre", "Risque de resaignement"],
     "Évaluation",
     "Ia jet, Ib suintement, IIa vaisseau visible, IIb caillot, III base propre.",
-    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Aspect endoscopique de l’ulcère", "Taille des varices", "Volume de sang perdu en 24 h", "Degré de choc")))
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Aspect endoscopique de l’ulcère", "Taille des varices", "Volume de sang vu en endoscopie", "Degré de choc")))
 C(Carte("v70-355-11", "355-12", "signes", "Hémorragie digestive", "unique", 5,
     "Diverticule de Meckel : quel examen montre la muqueuse gastrique ectopique ?",
     ["Scintigraphie au technétium"],
@@ -858,7 +858,7 @@ C(Carte("v70-355-27", "355-01", "signes", "Hémorragie digestive", "unique", 6,
     ["Fer et charbon aussi", "Odeur normale"],
     "Nutrition",
     "Le vrai méléna est goudronneux et fétide.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Boudin noir", "Fromage blanc", "Riz", "Carotte")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Boudin noir", "Fromage blanc", "Riz", "Radis noir")))
 C(Carte("v70-355-28", "355-16", "maladies", "Hémorragie digestive de l’enfant", "unique", 7,
     "Enfant de 4 ans, sang rouge sur selle normale, sans douleur : quelle cause ?",
     ["Polype juvénile"],
@@ -1340,7 +1340,7 @@ C(Carte("v71-355-56", "355-01", "etiologies", "Un repas qui trompe", "unique", 6
     ["Selles moulées", "Sans odeur"],
     "Mets",
     "Le fer et le bismuth donnent la même couleur.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Boudin noir", "Betterave", "Épinards", "Carotte")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Boudin noir", "Betterave", "Épinards", "Radis noir")))
 C(Carte("v71-355-57", "355-12", "complications", "Une invagination de grand enfant", "unique", 8,
     "Purpura rhumatoïde et invagination : quelle forme anatomique ?",
     ["Iléo-iléale"],

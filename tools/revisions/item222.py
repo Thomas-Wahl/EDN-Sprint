@@ -283,7 +283,7 @@ C(Carte("fdr-w-sp2", "222-12", "sante-publique", "Prévention cardiovasculaire e
     ["Ambivalence", "Questions ouvertes", "Changement"],
     "Communication",
     "Entretien motivationnel : explorer l’ambivalence, questions ouvertes, reformulations, renforcer le sentiment d’efficacité personnelle ; plus efficace qu’un conseil directif isolé.",
-    ESC, saisie=unique("+Entretien motivationnel", "Injonction directive", "Hypnose", "Menace sur les complications sans dialogue")))
+    ESC, saisie=unique("+Entretien motivationnel", "Entretien directif et injonctif", "Hypnose", "Menace sur les complications sans dialogue")))
 C(Carte("fdr-w-sm", "222-03", "etiologies", "Facteurs de risque indirects", "single", 6,
     "Syndrome métabolique : critère de tour de taille chez la femme (NCEP) ?",
     ["> 88 cm"],
@@ -813,7 +813,7 @@ C(Carte("v70-222-32", "222-02", "sante-publique", "Prévention cardiovasculaire"
     "Baisse de 10 mmHg : environ −27 % du risque.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+AVC", "Embolie pulmonaire", "Phlébite", "Ischémie mésentérique")))
 C(Carte("v70-222-33", "222-03", "sante-publique", "Prévention cardiovasculaire", "unique", 7,
-    "Lipoprotéine(a) : combien de fois la doser dans la vie ?",
+    "Lipoprotéine(a) : à quel rythme la doser ?",
     ["Une seule fois"],
     ["Taux déterminé génétiquement", "Stable à l’âge adulte"],
     "Santé publique",

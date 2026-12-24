@@ -177,11 +177,11 @@ C(Carte("dysl-w-rhd", "223-10", "prises-en-charge", "Règles hygiéno-diététiq
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("dysl-s-rhd1", "223-10", "prises-en-charge", "Cholestérol alimentaire", "single", 5,
     "Hypercholestérolémie : effet de la réduction des œufs ?",
-    ["Effet mineur"],
+    ["Bénéfice mineur"],
     ["Graisses saturées", "Alimentaire", "Absorption"],
     "Diététique",
     "Hypercholestérolémie : réduire les graisses saturées et trans, augmenter les fibres, fruits et légumes, activité physique ; réduire les œufs n’a qu’un effet mineur ; l’hypertriglycéridémie est très sensible aux mesures hygiénodiététiques (alcool, sucres, poids).",
-    ESC, saisie=unique("+Effet mineur", "Baisse de 50 % du LDL", "Normalisation du LDL", "Hausse du HDL")))
+    ESC, saisie=unique("+Bénéfice mineur", "Baisse de 50 % du LDL", "Normalisation du LDL", "Hausse du HDL")))
 C(Carte("dysl-s-rhd2", "223-10", "complications", "Hypertriglycéridémie sévère", "single", 5,
     "Triglycérides à 15 g/L : complication imposant une prise en charge urgente ?",
     ["Pancréatite aiguë"],

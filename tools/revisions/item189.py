@@ -153,7 +153,7 @@ C(Carte("dimm-w-hypo", "189-07", "biologie", "Exploration d’une hypogammaglobu
     ["Fuite", "Albumine", "Syndrome néphrotique"],
     "Cause secondaire",
     "Hypogammaglobulinémie : électrophorèse et immunofixation (myélome à chaînes légères), dosage pondéral des IgG, IgA, IgM, protéinurie (fuite rénale), albuminémie (fuite digestive), NFS, immunophénotypage lymphocytaire.",
-    ASSIM, saisie=unique("+Protéinurie des 24 heures", "Ferritine", "TSH", "Dosage de la vitamine B12 sérique")))
+    ASSIM, saisie=unique("+Protéinurie des 24 heures", "Ferritine", "TSH", "Dosage de la protéine C")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("dimm-x-in1", "189-05", "germes", "Infections sous immunosuppresseurs", "match", 5,
     "Associe chaque traitement à l’infection à prévenir.",

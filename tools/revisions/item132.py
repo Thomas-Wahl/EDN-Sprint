@@ -261,7 +261,7 @@ C(Carte("tnc-w-psy-mesure", "132-10", "sante-publique", "Prise en charge psychos
     ["Tutelle", "Curatelle", "Juge"],
     "Gestion du patrimoine",
     "Les mesures de protection juridique (sauvegarde de justice, curatelle, tutelle, habilitation familiale) protègent la personne et ses biens ; le mandat de protection future peut être anticipé.",
-    HAS_PARC, saisie=unique("+Mesure de protection juridique", "Hospitalisation sous contrainte", "Signalement au procureur", "Retrait du permis de conduire isolé")))
+    HAS_PARC, saisie=unique("+Mesure de protection juridique", "Mesure de soins sous contrainte", "Signalement au procureur", "Retrait du permis de conduire isolé")))
 C(Carte("tnc-w-alz-irm", "132-02", "imagerie", "Diagnostic d’Alzheimer", "single", 6,
     "IRM d’une maladie d’Alzheimer : anomalie évocatrice ?",
     ["Atrophie hippocampique"],
@@ -526,7 +526,7 @@ C(Carte("tnc-o-alz2", "132-13", "mecanismes", "Extension des lésions tau", "uni
     ["Mémoire", "Braak"],
     "Topographie",
     "Les dégénérescences neurofibrillaires débutent dans le cortex entorhinal et l’hippocampe (troubles de la mémoire épisodique) puis s’étendent au néocortex associatif ; leur extension est corrélée à la sévérité clinique.",
-    HAS, saisie=unique("+Région hippocampique", "Cortex occipital primaire", "Cervelet", "Moelle épinière")))
+    HAS, saisie=unique("+Région hippocampique", "Région occipitale primaire", "Cervelet", "Moelle épinière")))
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("tnc-c-pec1", "132-09", "medicaments", "Médicaments anti-Alzheimer", "truefalse", 3,
@@ -759,7 +759,7 @@ C(Carte("tnc-ov3-horl1", "132-07", "signes", "Test de l’horloge", "unique", 7,
     ["Planification", "Praxies constructives"],
     "Dessin du cadran",
     "Test de l’horloge : explore les fonctions exécutives (planification) et visuospatiales ou praxiques ; MMSE = efficience cognitive globale ; test des 5 mots = mémoire épisodique (effet de l’indiçage) ; MoCA plus sensible pour les troubles légers.",
-    HAS_PARC, saisie=unique("+Fonctions exécutives et visuospatiales", "Mémoire épisodique", "Langage", "Efficience cognitive globale")))
+    HAS_PARC, saisie=unique("+Fonctions exécutives et visuospatiales", "Mémoire épisodique", "Fonctions langagières", "Efficience cognitive globale")))
 C(Carte("tnc-ov3-ach1", "132-09", "medicaments", "Iatrogénie anticholinergique", "unique", 5,
     "Alzheimer, sous {oxybutynine|solifénacine} pour incontinence : conduite ?",
     ["Arrêt des anticholinergiques"],

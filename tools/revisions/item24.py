@@ -504,7 +504,7 @@ C(Carte("cg-n-hta2", "024-11", "complications", "Barre épigastrique", "single",
     ["HELLP", "Rupture"],
     "Complication",
     "La barre épigastrique (signe de Chaussier) annonce l’éclampsie ou un hématome sous-capsulaire du foie, menaçant de rupture.",
-    CNGOF, saisie=unique("+Hématome sous-capsulaire du foie", "Pancréatite", "Ulcère gastrique", "Cholécystite aiguë lithiasique")))
+    CNGOF, saisie=unique("+Hématome sous-capsulaire du foie", "Pancréatite", "Ulcère gastrique", "Stéatose banale du foie")))
 C(Carte("cg-n-fiev2", "024-25", "prises-en-charge", "AINS et grossesse", "single", 5,
     "AINS pendant la grossesse : contre-indiqués à partir de ?",
     ["24 SA"],
@@ -610,7 +610,7 @@ C(Carte("cg-i-hta2", "024-10", "biologie", "Rapport sFlt-1/PlGF", "unique", 4,
     ["Angiogenèse", "Placenta"],
     "Biomarqueur",
     "Un rapport sFlt-1/PlGF bas (≤ 38) a une forte valeur prédictive négative : il permet d’écarter une prééclampsie dans la semaine suivante.",
-    CNGOF_HTA, saisie=unique("+Écarter une prééclampsie à court terme", "Confirmer un HELLP syndrome", "Dater la grossesse", "Dépister la trisomie 21")))
+    CNGOF_HTA, saisie=unique("+Écarter une prééclampsie à court terme", "Confirmer une prééclampsie sévère", "Dater la grossesse", "Dépister la trisomie 21")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("cg-l-hta1", "024-14", "prises-en-charge", "Surveillance d’une HTA gravidique", "multiple", 3,
@@ -787,11 +787,11 @@ C(Carte("cg-a3-map1", "024-20", "prises-en-charge", "Bilan de MAP : infection", 
     CNGOF_MAP, saisie=multiple("+Échographie du col", "+ECBU", "+Prélèvement vaginal", "Coloscopie diagnostique", "Caryotype des parents")))
 C(Carte("cg-a3-fc1", "024-02", "prises-en-charge", "Fausse couche : contrôle de vacuité", "unique", 2,
     "Fausse couche traitée par misoprostol : but du contrôle à 7-14 jours ?",
-    ["Vérifier la vacuité utérine"],
+    ["Vacuité utérine à l’échographie"],
     ["Expectative", "Médical"],
     "Contrôle",
     "Fausse couche précoce (perte d’une grossesse intra-utérine avant 14 SA) : trois options (expectative, misoprostol, aspiration) ; contrôle à 7-14 jours qui vérifie la vacuité utérine. Fausses couches précoces répétées (≥ 3 consécutives) : bilan étiologique.",
-    CNGOF_FC, saisie=unique("+Vérifier la vacuité utérine", "Doser la progestérone plasmatique", "Rechercher une thrombophilie héréditaire", "Programmer une hystéroscopie")))
+    CNGOF_FC, saisie=unique("+Vacuité utérine à l’échographie", "Doser la progestérone plasmatique", "Rechercher une thrombophilie héréditaire", "Programmer une hystéroscopie")))
 C(Carte("cg-a3-fiev1", "024-24", "biologie", "Fièvre en grossesse : sérologies", "truefalse", 2,
     "Fièvre pendant la grossesse : bilan, vrai ou faux ?",
     ["Vrai/Faux"],
@@ -844,11 +844,11 @@ C(Carte("cg-e3-anti1", "024-13", "medicaments", "HTA gravidique : antihypertense
     CNGOF_HTA, saisie=multiple("+IEC", "+Antagonistes des récepteurs de l’angiotensine II", "+Aliskiren", "Labétalol", "Nicardipine")))
 C(Carte("cg-e3-map1", "024-18", "signes", "MAP : cervicométrie", "unique", 2,
     "Menace d’accouchement prématuré : examen évaluant le risque ?",
-    ["Mesure échographique de la longueur cervicale"],
+    ["Longueur du col"],
     ["Grossesse", "Col"],
     "Examen",
     "Menace d’accouchement prématuré : contractions utérines régulières et douloureuses associées à des modifications cervicales, entre 22 et 36 SA + 6 jours ; échographie du col par voie endovaginale (longueur cervicale < 25 mm : risque élevé), test à la fibronectine selon le contexte ; bilan infectieux (ECBU, prélèvement vaginal).",
-    CNGOF_MAP, saisie=unique("+Mesure échographique de la longueur cervicale", "Doppler ombilical", "Cardiotocographie isolée sans examen du col", "Amniocentèse pour test de maturité pulmonaire")))
+    CNGOF_MAP, saisie=unique("+Longueur du col", "Échographie-Doppler ombilicale", "Cardiotocographie isolée sans examen du col", "Amniocentèse pour test de maturité pulmonaire")))
 C(Carte("cg-e3-bil1", "024-10", "biologie", "Prééclampsie : rapport sFlt-1/PlGF", "truefalse", 3,
     "Rapport sFlt-1/PlGF dans la prééclampsie : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1054,12 +1054,12 @@ C(Carte("cg-ov4-pp1", "024-04", "maladies", "Placenta prævia : saignement indol
     "Placenta prævia : métrorragies de sang rouge, indolores, souvent récidivantes, utérus souple, bruits du cœur fœtal présents ; diagnostic par échographie, toucher vaginal proscrit. L’hématome rétroplacentaire donne une douleur brutale, une contracture utérine (utérus de bois) et une souffrance fœtale ; la rupture utérine survient surtout sur utérus cicatriciel pendant le travail.",
     CNGOF, saisie=unique("+Placenta prævia", "Hématome rétroplacentaire", "Rupture utérine", "Hémorragie de Benckiser")))
 C(Carte("cg-ov4-da1", "024-06", "prises-en-charge", "HPP, placenta en place : délivrance artificielle", "unique", 5,
-    "Accouchement voie basse, saignement de {600-900} mL, placenta non délivré : geste ?",
-    ["Délivrance artificielle"],
+    "Accouchement voie basse, saignement de {600-900} mL, placenta retenu : geste ?",
+    ["Délivrance artificielle et révision utérine"],
     ["HPP", "Placenta en place"],
     "Placenta non délivré",
     "HPP (≥ 500 mL dans les 24 h) avec placenta non délivré : délivrance artificielle sous anesthésie, suivie d’une révision utérine, en même temps que l’ocytocine, le massage utérin, la pose de 2 voies veineuses et l’appel de l’équipe. Si le saignement persiste 15 à 30 min malgré l’ocytocine : sulprostone ; puis embolisation ou chirurgie (ligatures, hystérectomie) en cas d’échec.",
-    CNGOF_HPP, saisie=unique("+Délivrance artificielle", "Embolisation artérielle", "Hystérectomie d’hémostase", "Sulprostone IV")))
+    CNGOF_HPP, saisie=unique("+Délivrance artificielle et révision utérine", "Embolisation artérielle", "Hystérectomie d’hémostase", "Sulprostone IV")))
 C(Carte("cg-ov4-sulp1", "024-06", "medicaments", "HPP résistante à l’ocytocine : sulprostone", "unique", 5,
     "HPP par atonie, persistante {15-30} min malgré l’ocytocine : utérotonique ?",
     ["Sulprostone"],
@@ -1750,4 +1750,4 @@ C(Carte("v71-024-73", "024-19", "etiologies", "Une bandelette au réflexe", "uni
     ["ECBU", "Prélèvement vaginal aussi"],
     "Cause",
     "Un antécédent de prématurité pèse dans le risque.",
-    ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Une infection urinaire", "Une otite", "Une mycose des pieds", "Une sinusite")))
+    ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Une infection urinaire", "Une otite", "Une infection des pieds", "Une sinusite")))

@@ -579,7 +579,7 @@ C(Carte("spa-f3-sac1", "197-10", "imagerie", "Sacro-iliite : IRM", "unique", 2,
     ["Bassin", "Inflammation"],
     "Examen",
     "Imagerie des spondyloarthrites : radiographie du bassin (sacro-iliite : pseudo-élargissement, érosions, condensation, ankylose ; tardive), radiographie du rachis (syndesmophytes, mise au carré, signe de Romanus, colonne bambou) ; IRM des sacro-iliaques (œdème osseux sous-chondral en STIR) : diagnostic précoce quand la radiographie est normale.",
-    SFR, saisie=unique("+IRM des sacro-iliaques", "Scintigraphie thyroïdienne", "Échographie abdominale", "Densitométrie osseuse")))
+    SFR, saisie=unique("+IRM des sacro-iliaques", "Scintigraphie thyroïdienne", "Radiographie sacro-iliaque répétée", "Densitométrie osseuse")))
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("spa-h3-def1", "197-01", "maladies", "Spondyloarthrites : définition", "truefalse", 2,
@@ -695,7 +695,7 @@ C(Carte("v70-197-05", "197-13", "medicaments", "Spondyloarthrite", "unique", 6,
     ["Biothérapie", "Au moins 3 mois d’essai"],
     "Traitement",
     "Anti-IL-17 et inhibiteurs de JAK sont les autres options.",
-    ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Anti-TNF", "Corticoïde oral", "Méthotrexate", "Allopurinol")))
+    ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Anti-TNF", "Corticoïde oral", "Méthotrexate", "Anti-IL-6")))
 
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-197-06", "197-01", "maladies", "Spondyloarthrites", "unique", 6,

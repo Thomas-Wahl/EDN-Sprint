@@ -821,11 +821,11 @@ C(Carte("sep-r3-uve1", "104-16", "signes", "SEP : uvéite", "unique", 2,
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("sep-s3-pse1", "104-05", "prises-en-charge", "Pseudo-poussée de SEP", "unique", 2,
     "Pseudo-poussée de SEP lors d’une fièvre : conduite ?",
-    ["Traiter la cause (fièvre, infection)"],
+    ["Rechercher et traiter la cause"],
     ["Démyélinisation", "Fièvre"],
     "Pseudo-poussée",
     "Poussée de SEP : symptômes neurologiques nouveaux ou la réapparition d’anciens, durant au moins 24 heures, à au moins 30 jours d’une poussée précédente, en dehors d’une fièvre ; une aggravation transitoire lors d’une fièvre ou d’une infection urinaire est une pseudo-poussée (phénomène d’Uhthoff) : traiter la cause, pas de corticoïdes.",
-    MCD, saisie=unique("+Traiter la cause (fièvre, infection)", "Changer immédiatement le traitement de fond", "Bolus de corticoïdes", "Plasmaphérèse")))
+    MCD, saisie=unique("+Rechercher et traiter la cause", "Changer immédiatement le traitement de fond", "Bolus de corticoïdes", "Plasmaphérèse")))
 
 # --- surapprentissage 2026-12 (S3) ---
 C(Carte("sep-ov3-irm1", "104-18", "imagerie", "NORB : IRM cérébrale et orbitaire", "unique", 6,

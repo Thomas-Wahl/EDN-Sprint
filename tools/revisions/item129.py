@@ -81,12 +81,12 @@ C(Carte("arth-radio", "129-10", "imagerie", "Sémiologie radiographique de l’a
     "Les quatre signes radiographiques élémentaires de l’arthrose sont : le pincement localisé de l’interligne articulaire (zone de contrainte), les ostéophytes (production osseuse marginale), la condensation de l’os sous-chondral et les géodes sous-chondrales. Il n’y a pas de déminéralisation épiphysaire ni d’érosion marginale (qui orientent vers une arthrite), sauf dans l’arthrose digitale érosive.",
     COFER, saisie=multiple("Élargissement de l’interligne", "+Ostéophytes", "+Condensation sous-chondrale", "+Géodes sous-chondrales", "Déminéralisation en bande", "Érosions marginales")))
 C(Carte("arth-radio-hanche", "129-11", "imagerie", "Radiographie de coxarthrose", "single", 2,
-    "Pincement supéroexterne, ostéophyte du toit et géodes cotyloïdiennes : diagnostic ?",
-    ["Coxarthrose supéroexterne"],
+    "Pincement supéroexterne, ostéophyte et géodes du cotyle : diagnostic ?",
+    ["Coxarthrose"],
     ["Bassin de face", "Faux profil de Lequesne"],
     "Maladie dégénérative",
     "Radiographie de coxarthrose (bassin de face debout et faux profil de Lequesne) : pincement de l’interligne coxofémoral, le plus souvent supéroexterne (forme la plus fréquente, souvent sur dysplasie), plus rarement supéro-interne ou global (concentrique), ostéophytes du toit du cotyle et en collerette autour de la tête fémorale, condensation et géodes du toit et de la tête.",
-    COFER, saisie=unique("+Coxarthrose supéroexterne", "Ostéonécrose de la tête fémorale", "Coxite inflammatoire", "Fracture du col fémoral")))
+    COFER, saisie=unique("+Coxarthrose", "Ostéonécrose de la tête fémorale", "Coxite inflammatoire", "Fracture du col fémoral")))
 C(Carte("arth-radio-genou", "129-12", "imagerie", "Radiographie de gonarthrose", "single", 2,
     "Genou en charge : pincement fémorotibial médial et ostéophytes. Diagnostic ?",
     ["Gonarthrose fémorotibiale médiale"],
@@ -284,7 +284,7 @@ C(Carte("arth-e-fai1", "129-05", "etiologies", "Coxarthrose du sujet jeune", "si
     ["Hanche", "Came", "Pince"],
     "Anomalie",
     "Facteurs de risque d’arthrose : âge, sexe féminin, obésité (genou, mais aussi mains via le syndrome métabolique), troubles architecturaux (dysplasie, conflit fémoro-acétabulaire, genu varum), traumatisme, sports pivots à haut niveau.",
-    COFER, saisie=unique("+Conflit fémoro-acétabulaire", "Ostéoporose", "Hyperlaxité", "Coxa vara")))
+    COFER, saisie=unique("+Conflit fémoro-acétabulaire", "Ostéoporose", "Hyperlaxité", "Conflit sous-acromial")))
 C(Carte("arth-e-mains1", "129-05", "etiologies", "Obésité et arthrose des mains", "single", 6,
     "Obésité et arthrose digitale : mécanisme du lien ?",
     ["Syndrome métabolique"],

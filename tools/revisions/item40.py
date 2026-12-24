@@ -172,7 +172,7 @@ C(Carte("algp-z-kyste", "040-06", "maladies", "Rupture hémorragique de kyste", 
     ["Hémopéritoine", "Saignement", "Annexe"],
     "Hémopéritoine",
     "La rupture hémorragique d’un kyste ovarien avec hémopéritoine abondant et retentissement hémodynamique est une urgence chirurgicale (cœlioscopie) ; les hCG négatives écartent une GEU.",
-    CNGOF, saisie=unique("+Rupture hémorragique de kyste", "Torsion d’annexe sans hémopéritoine", "Grossesse extra-utérine rompue", "Salpingite aiguë non compliquée")))
+    CNGOF, saisie=unique("+Rupture hémorragique de kyste", "Torsion d’un kyste, sans hémopéritoine", "Grossesse extra-utérine rompue", "Salpingite aiguë non compliquée")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("algp-s-cli1", "040-04", "signes", "Torsion d’annexe", "single", 5,
@@ -223,11 +223,11 @@ C(Carte("algp-e-chr1", "040-07", "maladies", "Douleur chronique : statut", "sing
     HAS, saisie=unique("+Maladie à part entière", "Signal d’alarme", "Symptôme fonctionnel", "Trouble somatoforme")))
 C(Carte("algp-e-dpc1", "040-08", "etiologies", "DPC : séquelle infectieuse", "single", 4,
     "Douleur pelvienne chronique après une salpingite : cause ?",
-    ["Adhérences pelviennes"],
+    ["Adhérences entre les organes"],
     ["Infection génitale haute", "Séquelle", "Cœlioscopie"],
     "Cause",
     "Étiologies des DPC : endométriose, séquelles d’infection génitale haute (adhérences, hydrosalpinx), syndrome de l’intestin irritable, cystite interstitielle, congestion pelvienne.",
-    CNGOF, saisie=unique("+Adhérences pelviennes", "Kyste fonctionnel", "Fibrome sous-séreux", "Polype endométrial")))
+    CNGOF, saisie=unique("+Adhérences entre les organes", "Kyste fonctionnel", "Fibrome sous-séreux", "Polype endométrial")))
 C(Carte("algp-e-dpc2", "040-08", "etiologies", "Endométriose vésicale", "single", 5,
     "Douleur à la miction pendant les règles : localisation d’endométriose ?",
     ["Vessie"],

@@ -396,7 +396,7 @@ C(Carte("hta-z-ur3", "224-11", "maladies", "HTA maligne", "single", 5,
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("hta-s-ei1", "224-15", "medicaments", "IEC et sténose", "single", 5,
-    "IEC : contre-indication vasculaire rénale ?",
+    "IEC : contre-indication vasculaire ?",
     ["Sténose bilatérale des artères rénales"],
     ["Créatinine", "Filtration", "Angiotensine"],
     "Contre-indication",
@@ -970,7 +970,7 @@ C(Carte("v70-224-02", "224-05", "biologie", "HTA", "unique", 5,
     "HTA et kaliémie < 3,5 : chercher un hyperaldostéronisme primaire.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Hypokaliémie", "Hypercalcémie", "Hyponatrémie", "Hyperkaliémie")))
 C(Carte("v70-224-03", "224-06", "biologie", "HTA", "unique", 5,
-    "Bilan initial d’HTA : que doser pour le cholestérol ?",
+    "HTA récente : que doser pour le cholestérol ?",
     ["Bilan lipidique complet"],
     ["CT, HDL, TG, LDL calculé", "Glycémie"],
     "Exploration",
@@ -1079,7 +1079,7 @@ C(Carte("v70-224-17", "224-09", "etiologies", "HTA secondaire", "unique", 6,
     "L’acide glycyrrhizique bloque la 11-β-HSD2.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Réglisse", "Caramel", "Chocolat noir", "Menthe")))
 C(Carte("v70-224-18", "224-13", "sante-publique", "Annonce d’une HTA", "unique", 6,
-    "HTA de grade 1 sans gravité : quelle première mesure ?",
+    "HTA de grade 1 sans gravité : que faire d’abord ?",
     ["Mesures d’hygiène de vie"],
     ["Contrôle à trois mois", "Avant tout médicament"],
     "Santé publique",
@@ -1179,7 +1179,7 @@ C(Carte("v70-224-31", "224-20", "prises-en-charge", "Hypertension secondaire", "
     ["Statine, aspirine, antihypertenseurs", "Essais CORAL et ASTRAL"],
     "Prise en charge",
     "Stent si OAP flash, HTA réfractaire ou rein unique.",
-    ("SFHTA · Recommandations HTA de l’adulte", "https://www.sfhta.eu"), saisie=unique("+Traitement médical", "Angioplastie systématique", "Néphrectomie", "Dénervation rénale")))
+    ("SFHTA · Recommandations HTA de l’adulte", "https://www.sfhta.eu"), saisie=unique("+Traitement médical", "Angioplastie systématique", "Néphrectomie", "Traitement par dénervation rénale")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-224-32", "224-02", "sante-publique", "HTA", "unique", 7,
@@ -1482,7 +1482,7 @@ C(Carte("v71-224-39", "224-07", "imagerie", "L’artère écrase la veine", "uni
     ["Artère rigide", "Veine déviée"],
     "Lésion",
     "Il traduit l’artériosclérose, pas l’urgence.",
-    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Signe du croisement", "Néovaisseaux de la papille", "Nodules cotonneux", "Microanévrismes")))
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Signe du croisement", "Néovaisseaux de la papille", "Nodules cotonneux", "Signe du halo rouge cerise")))
 C(Carte("v71-224-40", "224-06", "biologie", "Trois réactifs en une minute", "unique", 1,
     "HTA découverte au cabinet : quel test d’urine immédiat pratiquer ?",
     ["Bandelette urinaire"],

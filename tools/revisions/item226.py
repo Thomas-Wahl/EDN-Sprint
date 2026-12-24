@@ -323,7 +323,7 @@ C(Carte("mtev-w-prev-med", "226-13", "prises-en-charge", "Prévention de la MTEV
     ["Alitement", "Médecine", "Sous-cutané"],
     "Risque modéré",
     "En médecine, une affection aiguë avec alitement de plus de 3 jours chez un patient à risque (âge > 40 ans, infection, insuffisance cardiaque ou respiratoire, cancer) justifie une thromboprophylaxie par HBPM ou fondaparinux à dose préventive.",
-    SMV, saisie=unique("+HBPM à dose préventive", "Aspirine à 75 mg par jour", "AVK avec INR cible 2-3", "Bas de contention sans autre mesure")))
+    SMV, saisie=unique("+HBPM à dose préventive", "Aspirine à 75 mg par jour", "AVK avec INR cible 2-3", "Bas de contention à titre préventif")))
 C(Carte("mtev-w-prev-chir", "226-13", "prises-en-charge", "Prévention de la MTEV en chirurgie", "truefalse", 6,
     "Prévention de la MTEV après prothèse totale de hanche : vrai ou faux ?",
     ["Prophylaxie prolongée environ 5 semaines"],
@@ -440,7 +440,7 @@ C(Carte("mtev-z-dg2", "226-04", "imagerie", "TVP", "single", 4,
     ["Compression", "Ultrasons", "Jambe"],
     "Confirmation",
     "La TVP se confirme par écho-doppler veineux (incompressibilité de la veine) ; une TVP proximale chez un patient suspect d’EP permet de retenir la maladie thromboembolique.",
-    ESC, saisie=unique("+Écho-doppler veineux", "Phlébographie de première intention", "Radiographie de jambe", "IRM du membre inférieur")))
+    ESC, saisie=unique("+Écho-doppler veineux", "Phlébographie veineuse d’emblée", "Radiographie de jambe", "IRM du membre inférieur")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("mtev-s-hr1", "226-05", "prises-en-charge", "Anticoagulation", "single", 5,
@@ -580,11 +580,11 @@ C(Carte("mtev-b-dur1", "226-14", "prises-en-charge", "Durée après facteur tran
     ESC, saisie=unique("+3 mois", "6 semaines", "1 an", "À vie")))
 C(Carte("mtev-b-dur2", "226-14", "prises-en-charge", "MTEV et cancer", "single", 4,
     "EP sur cancer actif : durée d’anticoagulation ?",
-    ["Tant que le cancer est actif"],
+    ["Tant que la maladie évolue"],
     ["Au moins 6 mois", "Évolutif"],
     "Durée",
     "En cas de cancer, l’anticoagulation dure au moins 6 mois et est prolongée tant que le cancer est actif ou traité.",
-    SMV, saisie=unique("+Tant que le cancer est actif", "3 mois", "6 semaines", "10 jours")))
+    SMV, saisie=unique("+Tant que la maladie évolue", "3 mois", "6 semaines", "10 jours")))
 C(Carte("mtev-b-dur3", "226-14", "prises-en-charge", "Facteur persistant", "single", 5,
     "EP avec syndrome des antiphospholipides : durée ?",
     ["Prolongée"],

@@ -262,11 +262,11 @@ C(Carte("voy-b-fv1", "175-09", "prises-en-charge", "Fièvre au retour", "single"
     SPILF, saisie=unique("+Paludisme", "Grippe", "Dengue", "Fièvre typhoïde")))
 C(Carte("voy-b-fv2", "175-09", "biologie", "Frottis négatif", "single", 5,
     "Fièvre au retour, frottis négatif, doute persistant : conduite ?",
-    ["Répéter le frottis"],
+    ["Nouveau prélèvement à 12-24 h"],
     ["Parasitémie faible", "12-24 h"],
     "Conduite",
     "Un premier frottis négatif n’élimine pas le paludisme : le répéter (12-24 h) si la suspicion persiste.",
-    SPILF, saisie=unique("+Répéter le frottis", "Exclure le paludisme", "Traiter empiriquement en ville", "Sérologie palustre")))
+    SPILF, saisie=unique("+Nouveau prélèvement à 12-24 h", "Exclure le paludisme", "Traiter empiriquement en ville", "Sérologie palustre")))
 C(Carte("voy-b-fv3", "175-09", "biologie", "Délai du résultat", "single", 4,
     "Frottis-goutte épaisse : délai de rendu ?",
     ["Moins de 2 heures"],

@@ -750,11 +750,11 @@ C(Carte("cm-e-irm2", "093-05", "imagerie", "IRM : espaces liquidiens", "single",
     NICE, saisie=unique("+Effacés", "Élargis", "Inchangés", "Hyperintenses")))
 C(Carte("cm-e-qdc1", "093-16", "maladies", "Faux syndrome de queue de cheval", "single", 6,
     "Diagnostic différentiel du syndrome de la queue de cheval chez un diabétique ?",
-    ["Neuropathie diabétique"],
+    ["Neuropathie périphérique et végétative"],
     ["Racines lombosacrées", "Périphérique", "Glycémie"],
     "Différentiel",
     "Le syndrome de la queue de cheval est périphérique (aréflexie, troubles sphinctériens précoces) ; une polyradiculonévrite ou une neuropathie diabétique (radiculo-plexopathie lombosacrée) peuvent le mimer ; le syndrome du cône terminal associe des signes centraux.",
-    COLL, saisie=unique("+Neuropathie diabétique", "Sclérose en plaques", "Syringomyélie", "Myasthénie")))
+    COLL, saisie=unique("+Neuropathie périphérique et végétative", "Sclérose en plaques", "Syringomyélie", "Myasthénie")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("cm-d-irm1", "093-04", "imagerie", "Signes IRM de compression", "multi", 4,
@@ -1052,7 +1052,7 @@ C(Carte("cm-ov3-ret1", "093-17", "signes", "Queue de cheval : rétention indolor
     ["Vessie", "Sensibilité"],
     "Trompeur",
     "Syndrome de la queue de cheval : la rétention urinaire est souvent indolore (atteinte sensitive), découverte par la mesure du résidu post-mictionnel (échographie vésicale) ; avec l’anesthésie en selle, la baisse du tonus anal et une sciatique bilatérale, elle impose une IRM et une décompression en urgence.",
-    WFNS, saisie=unique("+Rétention urinaire indolore", "Brûlures mictionnelles", "Hématurie", "Pollakiurie avec brûlures mictionnelles")))
+    WFNS, saisie=unique("+Rétention urinaire indolore", "Fuites urinaires à l’effort", "Hématurie", "Pollakiurie avec brûlures mictionnelles")))
 C(Carte("cm-ov3-dec1", "093-18", "prises-en-charge", "Queue de cheval : traitement", "unique", 7,
     "Hernie discale {L4-L5|L5-S1} massive, anesthésie en selle depuis {3-12} heures : traitement ?",
     ["Décompression chirurgicale"],
@@ -1450,7 +1450,7 @@ C(Carte("v70-093-41", "093-18", "prises-en-charge", "Queue de cheval", "unique",
     ["Immobilité", "Risque veineux"],
     "Prise en charge",
     "Paralysie et alitement : héparine préventive dès que possible.",
-    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Héparine à dose préventive", "Corticoïde au long cours", "Antibiotique à large spectre", "Colchicine à faible dose")))
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Héparine à dose préventive", "Corticoïde au long cours", "Antibiotique à titre préventif", "Colchicine à faible dose")))
 C(Carte("v70-093-42", "093-18", "prises-en-charge", "Queue de cheval", "unique", 4,
     "Après chirurgie de la queue de cheval : quelle rééducation spécifique ?",
     ["Vésicosphinctérienne"],

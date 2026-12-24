@@ -291,7 +291,7 @@ C(Carte("fiev-q-ex2", "147-04", "biologie", "Nourrisson < 3 mois", "single", 5,
     ["Âge", "Risque", "Bactérien"],
     "Terrain",
     "Avant 3 mois, une fièvre impose un bilan biologique complet (hémogramme, CRP, procalcitonine, hémocultures, ECBU, ponction lombaire selon le cas) et souvent une hospitalisation.",
-    SFP, saisie=unique("+Bilan complet avec hospitalisation", "Paracétamol et revoir à 48 h", "Bandelette urinaire isolée", "Radiographie du thorax de face et de profil")))
+    SFP, saisie=unique("+Bilan complet avec hospitalisation", "Bilan sanguin à 48 h si persistance", "Bandelette urinaire isolée", "Radiographie du thorax de face et de profil")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("fiev-j-def1", "147-01", "seuils", "Fièvre aiguë", "single", 4,
@@ -492,11 +492,11 @@ C(Carte("fiev-r3-int1", "147-03", "etiologies", "Fièvre aiguë : interrogatoire
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("fiev-s3-phy1", "147-06", "prises-en-charge", "Fièvre de l’enfant : mesures physiques", "unique", 2,
     "Fièvre de l’enfant : mesures physiques recommandées ?",
-    ["Découvrir l’enfant, le faire boire"],
+    ["Le découvrir, le faire boire"],
     ["Enfant", "Température"],
     "Mesures",
     "Fièvre de l’enfant : objectif de confort ; paracétamol en première intention, AINS à éviter en cas de varicelle ou d’infection bactérienne des tissus mous ; pas d’alternance systématique ni d’association d’antipyrétiques ; mesures physiques simples (découvrir l’enfant, proposer à boire, ne pas trop chauffer la pièce) ; bains et enveloppements froids ne sont plus recommandés.",
-    SFP, saisie=unique("+Découvrir l’enfant, le faire boire", "Bain tiède systématique 2 °C sous la température", "Enveloppements froids", "Frictions alcoolisées")))
+    SFP, saisie=unique("+Le découvrir, le faire boire", "Bain tiède systématique 2 °C sous la température", "Enveloppements froids", "Frictions alcoolisées")))
 C(Carte("fiev-s3-bu1", "147-04", "biologie", "Fièvre de l’enfant : bilan", "truefalse", 2,
     "Enfant fébrile sans point d’appel, sans gravité : examens, vrai ou faux ?",
     ["Vrai/Faux"],

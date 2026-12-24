@@ -253,7 +253,7 @@ C(Carte("tnd-w-pec1", "067-03", "prises-en-charge", "Prise en charge", "single",
     ["Développement", "Avant 4 ans", "Parents"],
     "Approche recommandée",
     "TSA : interventions précoces (avant 4 ans), personnalisées, globales et coordonnées, éducatives, développementales et comportementales, avec implication des parents ; orthophonie, psychomotricité. Pas de traitement médicamenteux du TSA lui-même.",
-    HAS_TSA_INT, saisie=unique("+Interventions éducatives et comportementales précoces", "Psychanalyse", "Antipsychotique", "Régime sans gluten ni caséine")))
+    HAS_TSA_INT, saisie=unique("+Interventions éducatives et comportementales précoces", "Interventions psychanalytiques", "Antipsychotique", "Régime sans gluten ni caséine")))
 C(Carte("tnd-w-pec2", "067-03", "medicaments", "Prise en charge", "single", 6,
     "TDAH : médicament de première intention si interventions non médicamenteuses insuffisantes ?",
     ["Méthylphénidate"],

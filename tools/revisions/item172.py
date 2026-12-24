@@ -367,7 +367,7 @@ C(Carte("pdig-a-oxy2", "172-14", "biologie", "Diagnostic d’oxyurose", "unique"
     ["Œufs", "Marge"],
     "Diagnostic",
     "Les femelles d’Enterobius vermicularis pondent sur la marge anale : le scotch-test matinal recueille les œufs.",
-    ANOFEL, saisie=unique("+Scotch-test anal", "Coproculture", "Sérologie", "Coloscopie")))
+    ANOFEL, saisie=unique("+Scotch-test anal", "Toucher anal", "Sérologie", "Coloscopie")))
 C(Carte("pdig-a-oxy3", "172-14", "germes", "Agent de l’oxyurose", "unique", 2,
     "Petits vers ronds blancs mobiles à la marge anale : parasite ?",
     ["Enterobius vermicularis"],

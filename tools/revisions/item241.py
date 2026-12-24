@@ -232,7 +232,7 @@ C(Carte("goit-w-compl-iode", "241-05", "complications", "Complications du goitre
     ["Nodules autonomes", "Scanner", "Surcharge"],
     "Effet Jod-Basedow",
     "Complications du goitre multinodulaire : compression (dyspnée, dysphagie, dysphonie), hyperthyroïdie (souvent après surcharge iodée), rarement cancer.",
-    COL, saisie=unique("+Hyperthyroïdie induite par l’iode", "Hypothyroïdie", "Cancer anaplasique", "Hémorragie intranodulaire avec hypothyroïdie")))
+    COL, saisie=unique("+Hyperthyroïdie induite par l’iode", "Hypothyroïdie induite par l’iode", "Cancer anaplasique", "Hémorragie intranodulaire avec hypothyroïdie")))
 C(Carte("nod-w-prob-tsh", "241-08", "biologie", "Nodule thyroïdien", "single", 6,
     "Nodule thyroïdien découvert : premier dosage ?",
     ["TSH"],
@@ -327,11 +327,11 @@ C(Carte("goit-u-et2", "241-04", "signes", "Goitre de Basedow", "single", 5,
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("nod-s-cli1", "241-09", "signes", "Antécédents familiaux", "single", 5,
     "Nodule thyroïdien : antécédent à rechercher à l’interrogatoire ?",
-    ["Cancer thyroïdien familial"],
+    ["Cancer médullaire familial"],
     ["NEM2", "Médullaire", "Famille"],
     "Interrogatoire",
     "Arguments cliniques de suspicion d’un nodule : irradiation cervicale dans l’enfance, antécédents familiaux de cancer thyroïdien (médullaire, NEM2), sexe masculin, âges extrêmes, augmentation rapide de volume, nodule dur, adénopathie, dysphonie ou dysphagie.",
-    SFE, saisie=unique("+Cancer thyroïdien familial", "Hypothyroïdie familiale", "Diabète familial", "Asthme allergique chez un parent du premier degré")))
+    SFE, saisie=unique("+Cancer médullaire familial", "Hypothyroïdie familiale", "Diabète familial", "Asthme allergique chez un parent du premier degré")))
 C(Carte("nod-s-cli2", "241-09", "signes", "Examen du nodule", "single", 5,
     "Nodule thyroïdien : caractère à la palpation suspect de malignité ?",
     ["Dur, fixé, avec adénopathie"],
@@ -456,11 +456,11 @@ C(Carte("nod-b3-age1", "241-09", "signes", "Nodule thyroïdien : âge", "multipl
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("nod-e3-beth1", "241-11", "biologie", "Bethesda : catégorie I", "unique", 2,
     "Cytologie thyroïdienne Bethesda I : conduite ?",
-    ["Nouvelle cytoponction"],
+    ["Répéter le prélèvement"],
     ["Thyroïde", "Cytologie"],
     "Conduite",
     "Cytoponction échoguidée des nodules selon EU-TIRADS et taille ; classification de Bethesda : I non diagnostique (nouvelle cytoponction), II bénin (surveillance), III atypies de signification indéterminée (nouvelle cytoponction ou biologie moléculaire), IV néoplasme folliculaire (chirurgie diagnostique), V suspect, VI malin (chirurgie).",
-    BETH, saisie=unique("+Nouvelle cytoponction", "Thyroïdectomie totale", "Iode radioactif", "Arrêt du suivi")))
+    BETH, saisie=unique("+Répéter le prélèvement", "Thyroïdectomie totale", "Iode radioactif", "Arrêt du suivi")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("nod-g3-cyt1", "241-06", "imagerie", "Nodule thyroïdien : cytoponction", "unique", 2,

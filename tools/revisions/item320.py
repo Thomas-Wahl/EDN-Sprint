@@ -95,11 +95,11 @@ for carte in LOT.cartes:
 # --- variantes 2026-12 ---
 C(Carte("mye-v-rein", "320-08", "complications", "Atteintes rénales du myélome", "single", 5,
     "Myélome, insuffisance rénale aiguë, protéinurie faite de chaînes légères : mécanisme ?",
-    ["Néphropathie à cylindres myélomateux"],
+    ["Tubulopathie à cylindres"],
     ["Tubule", "Précipitation", "Bence Jones"],
     "Atteinte la plus fréquente",
     "Trois atteintes rénales du myélome : tubulopathie à cylindres myélomateux (la plus fréquente, protéinurie de chaînes légères, favorisée par déshydratation, AINS, produits iodés, hypercalcémie), amylose AL (syndrome néphrotique, albuminurie) et dépôts de chaînes légères (Randall).",
-    SFH, saisie=unique("+Néphropathie à cylindres myélomateux", "Amylose AL glomérulaire avec albuminurie", "Glomérulonéphrite extracapillaire à croissants", "Néphropathie interstitielle immuno-allergique")))
+    SFH, saisie=unique("+Tubulopathie à cylindres", "Amylose AL glomérulaire avec albuminurie", "Glomérulonéphrite extracapillaire à croissants", "Néphropathie interstitielle immuno-allergique")))
 C(Carte("mye-v-calc", "320-09", "prises-en-charge", "Hypercalcémie du myélome", "order", 5,
     "Ordonne la prise en charge d’une hypercalcémie sévère sur myélome.",
     ["Hydratation, bisphosphonate IV, corticoïdes, traitement du myélome"],
@@ -160,11 +160,11 @@ C(Carte("mye-w-rx", "320-10", "imagerie", "Lésion lytique", "single", 6,
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("mye-s-ex1", "320-07", "biologie", "Chaînes légères libres", "single", 6,
     "Gammapathie : dosage sérique très sensible des chaînes légères ?",
-    ["Chaînes légères libres kappa et lambda"],
+    ["Kappa et lambda libres"],
     ["Rapport", "Néphelométrie", "Bence Jones"],
     "Examens",
     "Électrophorèse des protéines sériques (pic), immunofixation (identifie le type de chaîne lourde et légère, détecte aussi les petits pics), dosage des chaînes légères libres sériques et de leur rapport kappa/lambda, recherche de protéinurie de Bence Jones (électrophorèse et immunofixation urinaires).",
-    IMWG, saisie=unique("+Chaînes légères libres kappa et lambda", "Albumine sérique", "Haptoglobine", "Ferritine et coefficient de saturation")))
+    IMWG, saisie=unique("+Kappa et lambda libres", "Albumine sérique", "Haptoglobine", "Ferritine et coefficient de saturation")))
 C(Carte("mye-s-ex2", "320-07", "biologie", "Bence Jones", "single", 5,
     "Protéinurie de Bence Jones : nature ?",
     ["Chaînes légères libres urinaires"],

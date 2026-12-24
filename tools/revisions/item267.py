@@ -659,7 +659,7 @@ C(Carte("el-w-hyperk-chel", "267-17", "medicaments", "Hyperkaliémie chronique m
     "Hyperkaliémie chronique modérée : régime limité en potassium, correction de l’acidose (bicarbonate), diurétique de l’anse si surcharge, chélateur intestinal (patiromer, cyclosilicate de zirconium, polystyrène sulfonate) pour maintenir les bloqueurs du SRAA.",
     UKKA, saisie=unique("+Chélateur intestinal du potassium", "Spironolactone à dose faible", "Supplément de potassium alimentaire", "Arrêt des diurétiques de l’anse")))
 C(Carte("el-w-hyperk-bicar", "267-17", "medicaments", "Hyperkaliémie chronique modérée", "single", 6,
-    "IRC, kaliémie 5,7 mmol/L, bicarbonates 17 mmol/L : mesure simple hypokaliémiante ?",
+    "IRC, kaliémie 5,7 mmol/L, acidose métabolique modérée : mesure simple hypokaliémiante ?",
     ["Bicarbonate de sodium oral"],
     ["Acidose", "Transfert", "Rein"],
     "Corriger le pH",
@@ -680,7 +680,7 @@ C(Carte("el-w-kcl-mg", "267-22", "biologie", "Urgence de l’hypokaliémie sév�
     "L’hypomagnésémie entretient la fuite rénale de potassium et rend l’hypokaliémie réfractaire : doser et corriger le magnésium (sulfate de magnésium IV). Fréquente sous diurétiques, alcoolisme, IPP au long cours.",
     HYPOK, saisie=unique("+Hypomagnésémie", "Hypercalcémie", "Hypophosphatémie", "Hyperchlorémie")))
 C(Carte("el-w-hyperna-eau", "267-33", "prises-en-charge", "Traitement des hypernatrémies", "single", 5,
-    "Hypernatrémie chez un patient conscient et stable : voie de réhydratation privilégiée ?",
+    "Hypernatrémie chez un patient conscient et stable : réhydratation privilégiée ?",
     ["Eau par voie orale"],
     ["Boire", "Entérale", "Hypotonique"],
     "Voie la plus simple",
@@ -765,11 +765,11 @@ C(Carte("el-w-hyperk-ordre", "267-15", "prises-en-charge", "Urgence de l’hyper
     UKKA, saisie=ordre("Gluconate de calcium IV", "Insuline rapide avec glucose", "Épuration extrarénale si besoin")))
 C(Carte("el-w-hyperk-calcium", "267-15", "medicaments", "Urgence de l’hyperkaliémie sévère", "single", 5,
     "Hyperkaliémie avec signes ECG : effet du gluconate de calcium sur la kaliémie ?",
-    ["Aucun effet sur la kaliémie"],
+    ["Aucun changement"],
     ["Membrane", "Cardioprotection", "Transitoire"],
     "Stabilisation",
     "Le calcium IV protège le myocarde en quelques minutes mais ne baisse pas la kaliémie ; son effet dure 30 à 60 minutes, d’où l’association obligatoire à l’insuline-glucose et à l’élimination du potassium.",
-    UKKA, saisie=unique("+Aucun effet sur la kaliémie", "Baisse rapide de la kaliémie", "Élimination urinaire du potassium", "Transfert intracellulaire du potassium")))
+    UKKA, saisie=unique("+Aucun changement", "Baisse rapide de la kaliémie", "Élimination urinaire du potassium", "Transfert intracellulaire du potassium")))
 C(Carte("el-w-hypona-ssh", "267-27", "medicaments", "Traitement des hyponatrémies selon les symptômes", "single", 6,
     "Hyponatrémie avec convulsions : modalité du sérum salé hypertonique ?",
     ["Bolus de 150 mL de NaCl 3 %"],
@@ -809,11 +809,11 @@ C(Carte("el-w-hypoca-signes", "267-36", "signes", "Clinique de l’hypocalcémie
     CA, saisie=unique("+Signe de Chvostek", "Signe de Trousseau", "Signe de Babinski", "Signe de Lasègue")))
 C(Carte("el-w-ecg-hyperk", "267-13", "signes", "ECG de l’hyperkaliémie", "single", 6,
     "Hyperkaliémie majeure : aspect ECG précédant la fibrillation ventriculaire ?",
-    ["Aspect sinusoïdal"],
+    ["Onde sinusoïdale"],
     ["QRS", "Fusion", "Terminal"],
     "Élargissement extrême",
     "Séquence ECG de l’hyperkaliémie : ondes T amples et pointues, allongement du PR puis disparition de l’onde P, élargissement des QRS, aspect sinusoïdal, puis fibrillation ventriculaire ou asystolie. L’ECG peut être normal malgré une hyperkaliémie sévère.",
-    UKKA, saisie=unique("+Aspect sinusoïdal", "Onde U ample", "Sus-décalage ST convexe", "Onde delta")))
+    UKKA, saisie=unique("+Onde sinusoïdale", "Onde U ample", "Sus-décalage ST convexe", "Onde delta")))
 C(Carte("el-w-acidose-respi", "267-07", "etiologies", "Causes d’acidose respiratoire", "single", 5,
     "Intoxication aux opiacés, pH 7,22, PaCO2 70 mmHg : mécanisme ?",
     ["Hypoventilation alvéolaire centrale"],
@@ -869,7 +869,7 @@ C(Carte("el-w-ca-corr", "267-34", "biologie", "Définition de l’hypocalcémie"
     ["Albumine", "Fraction libre", "Correction"],
     "Fausse hypocalcémie possible",
     "L’hypoalbuminémie abaisse la calcémie totale sans modifier le calcium ionisé : calculer la calcémie corrigée ou, mieux, doser le calcium ionisé (normal 1,15-1,30 mmol/L) avant de parler d’hypocalcémie vraie.",
-    CA, saisie=unique("+Calcium ionisé à doser", "Hypocalcémie vraie certaine", "Supplémentation calcique IV", "Dosage de la PTH en urgence")))
+    CA, saisie=unique("+Calcium ionisé à doser", "Hypocalcémie vraie certaine", "Calcium intraveineux en urgence", "Dosage de la PTH en urgence")))
 C(Carte("el-w-acidose-irc", "267-08", "medicaments", "Acidose métabolique chronique", "single", 5,
     "IRC stade 4, bicarbonates à 16 mmol/L : objectif du traitement alcalin ?",
     ["Bicarbonates ≥ 22 mmol/L"],
@@ -879,11 +879,11 @@ C(Carte("el-w-acidose-irc", "267-08", "medicaments", "Acidose métabolique chron
     AM, saisie=unique("+Bicarbonates ≥ 22 mmol/L", "Bicarbonates ≥ 35 mmol/L", "pH sanguin ≥ 7,60", "Bicarbonates ≥ 12 mmol/L")))
 C(Carte("el-w-acidose-bicar", "267-09", "prises-en-charge", "Troubles acido-basiques aigus sévères", "single", 6,
     "Acidose lactique sur choc septique : traitement prioritaire ?",
-    ["Traiter le choc et sa cause"],
+    ["Corriger la cause"],
     ["Perfusion", "Source", "Lactates"],
     "Priorité",
     "Dans l’acidose lactique, le traitement est celui de la cause (remplissage, vasopresseurs, antibiotiques, contrôle de la source). Le bicarbonate de sodium n’est discuté qu’en cas d’acidose très sévère avec insuffisance rénale aiguë ou de perte de bicarbonates.",
-    AB, saisie=unique("+Traiter le choc et sa cause", "Bicarbonate de sodium en première intention", "Hyperventilation volontaire", "Diurétique de l’anse")))
+    AB, saisie=unique("+Corriger la cause", "Bicarbonate de sodium en première intention", "Hyperventilation volontaire", "Diurétique de l’anse")))
 C(Carte("el-w-hyperk-autres", "267-16", "medicaments", "Autres traitements de l’hyperkaliémie", "single", 6,
     "Hyperkaliémie sévère : bronchodilatateur faisant entrer le potassium dans les cellules ?",
     ["Salbutamol nébulisé"],
@@ -1227,11 +1227,11 @@ C(Carte("el-f-k1", "267-11", "biologie", "Fausse hyperkaliémie", "single", 5,
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("el-e-k1", "267-17", "medicaments", "Hyperkaliémie chronique : surcharge", "single", 4,
     "Hyperkaliémie chronique de l’insuffisant rénal avec surcharge hydrosodée : diurétique ?",
-    ["Diurétique de l’anse"],
-    ["Kaliurèse", "Œdèmes", "Furosémide"],
+    ["Furosémide"],
+    ["Kaliurèse", "Œdèmes", "Anse de Henle"],
     "Classe",
     "Hyperkaliémie chronique modérée : régime, chélateur intestinal, bicarbonate si acidose (l’acidose favorise la sortie de potassium des cellules), diurétique de l’anse si surcharge, revoir les médicaments ; on cherche à maintenir le bloqueur du SRA néphroprotecteur.",
-    UKKA, saisie=unique("+Diurétique de l’anse", "Spironolactone", "Amiloride", "Éplérénone")))
+    UKKA, saisie=unique("+Furosémide", "Spironolactone", "Amiloride", "Éplérénone")))
 C(Carte("el-e-na1", "267-28", "seuils", "Correction : risque élevé", "single", 5,
     "Hyponatrémie chronique à haut risque de myélinolyse : hausse maximale sur 24 h ?",
     ["8 mmol/L"],
@@ -1597,11 +1597,11 @@ C(Carte("el-z2-ca1", "267-38", "biologie", "Confirmer une hypocalcémie", "uniqu
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("el-a3-tou1", "267-05", "biologie", "Trou anionique urinaire", "unique", 3,
     "Acidose hyperchlorémique, trou anionique urinaire positif : origine ?",
-    ["Acidose tubulaire distale"],
+    ["Acidose tubulaire"],
     ["Acidose", "Chlore"],
     "Origine",
     "Trou anionique plasmatique = Na − (Cl + HCO3) ≈ 12 (16 ± 4 avec potassium) ; augmenté : lactique, cétoacidose, insuffisance rénale, toxiques (méthanol avec troubles visuels, éthylène glycol, trou osmolaire élevé). Acidose hyperchlorémique : trou anionique urinaire négatif si l’excrétion d’ammonium est adaptée (pertes digestives), positif dans l’acidose tubulaire distale.",
-    AB, saisie=unique("+Acidose tubulaire distale", "Diarrhée abondante", "Fistule pancréatique", "Iléostomie à haut débit récente et abondante")))
+    AB, saisie=unique("+Acidose tubulaire", "Acidose par pertes digestives", "Fistule pancréatique", "Iléostomie à haut débit récente et abondante")))
 C(Carte("el-a3-nag1", "267-25", "signes", "Hyponatrémie : rapidité", "unique", 2,
     "Hyponatrémie : principal déterminant des symptômes ?",
     ["La rapidité d’installation"],
@@ -2175,7 +2175,7 @@ C(Carte("v70-267-08", "267-15", "medicaments", "Hyperkaliémie", "unique", 5,
     ["Agoniste β2", "Effet transitoire"],
     "Traitement",
     "Les β2-agonistes stimulent la Na/K-ATPase : transfert intracellulaire.",
-    ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Entrée du potassium en cellule", "Élimination par les selles", "Fuite rénale accrue", "Fixation au calcium")))
+    ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Entrée du potassium en cellule", "Élimination par les selles", "Fuite rénale de potassium", "Fixation au calcium")))
 C(Carte("v70-267-09", "267-17", "medicaments", "Hyperkaliémie", "unique", 4,
     "Hyperkaliémie chronique : quel aliment limiter ?",
     ["Fruits secs"],
@@ -3471,11 +3471,11 @@ C(Carte("v71-267-108", "267-05", "seuils", "Une soustraction utile", "unique", 2
     ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+12 mmol/L", "2 mmol/L", "24 mmol/L", "40 mmol/L")))
 C(Carte("v71-267-109", "267-05", "etiologies", "Le rein fait son travail", "unique", 3,
     "Acidose à trou anionique plasmatique normal, ammoniurie élevée : d’où vient la perte ?",
-    ["Pertes digestives de bicarbonates"],
+    ["Diarrhée ou fistule"],
     ["Diarrhée profuse", "Réponse rénale adaptée"],
     "Origine",
     "Une diarrhée profuse est la cause type.",
-    ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+Pertes digestives de bicarbonates", "Acidose tubulaire distale", "Intoxication au méthanol", "Acidocétose")))
+    ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+Diarrhée ou fistule", "Acidose tubulaire distale", "Intoxication au méthanol", "Acidocétose")))
 C(Carte("v71-267-110", "267-05", "mecanismes", "Souffler l’acide", "unique", 1,
     "Bicarbonates à 10 mmol/L, malade conscient, poumons sains : comment s’adaptent-ils ?",
     ["Hyperventilation avec baisse de la PaCO2"],

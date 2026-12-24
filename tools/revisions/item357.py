@@ -274,7 +274,7 @@ C(Carte("peri-f-cli1", "357-03", "signes", "Péritonite : auscultation", "single
     ["Iléus", "Bruits"],
     "Examen",
     "Péritonite : douleur intense d’abord localisée puis généralisée, contracture (ventre de bois), fièvre, vomissements, arrêt du transit, abolition des bruits hydroaériques (iléus réflexe), toucher rectal douloureux (cri du Douglas).",
-    CDU, saisie=unique("+Silence abdominal", "Bruits métalliques", "Souffle aortique", "Clapotage")))
+    CDU, saisie=unique("+Silence abdominal", "Bruits métalliques", "Souffle abdominal", "Clapotage")))
 
 # --- couverture 2026-12 (vague 11) ---
 C(Carte("peri-e-mort1", "357-01", "seuils", "Péritonite : mortalité", "single", 4,
@@ -908,11 +908,11 @@ C(Carte("v71-357-23", "357-09", "biologie", "Arrêter l’antibiotique", "unique
     ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Procalcitonine", "Ferritine", "Fibrinogène", "Vitesse de sédimentation")))
 C(Carte("v71-357-24", "357-09", "methodologie", "Boîte à disques", "unique", 3,
     "À quoi sert un antibiogramme ?",
-    ["Adapter l’antibiotique"],
+    ["Choisir la bonne molécule"],
     ["Sensible ou résistant", "Désescalade"],
     "But",
     "On passe du spectre large au plus étroit efficace.",
-    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Adapter l’antibiotique", "Identifier un virus", "Mesurer l’inflammation", "Dater l’infection")))
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Choisir la bonne molécule", "Identifier un virus", "Mesurer l’inflammation", "Dater l’infection")))
 C(Carte("v71-357-25", "357-05", "maladies", "Gastro qui ne guérit pas", "unique", 1,
     "« Gastro-entérite » fébrile qui dure chez un petit : quel piège chirurgical ?",
     ["Péritonite appendiculaire"],

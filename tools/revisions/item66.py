@@ -705,7 +705,7 @@ C(Carte("p66-w-def-perso", "66-70", "maladies", "Définition des troubles de la 
     ["Stable", "Envahissant", "Rigide"],
     "Âge de début",
     "Trouble de la personnalité : modalité durable, rigide et envahissante de l’expérience vécue et des conduites, déviant des attentes culturelles, débutant à l’adolescence ou au début de l’âge adulte, source de souffrance ou d’altération.",
-    AESP, saisie=unique("+Adolescence ou début de l’âge adulte", "Après 60 ans", "Petite enfance", "Après un traumatisme crânien grave de l’adulte")))
+    AESP, saisie=unique("+Adolescence ou début de l’âge adulte", "Après 60 ans", "Début de la petite enfance", "Après un traumatisme crânien grave de l’adulte")))
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("p66-s-toc1", "066-37", "signes", "Compulsions", "single", 5,
@@ -771,7 +771,7 @@ C(Carte("p66-q-dep2", "066-05", "signes", "EDC : symptômes cardinaux", "multi",
     "Le diagnostic d’EDC impose au moins l’un des deux symptômes cardinaux : humeur dépressive ou perte d’intérêt / de plaisir (anhédonie).",
     HAS, saisie=multiple("+Humeur dépressive", "+Anhédonie", "Insomnie", "Idées suicidaires", "Perte de poids")))
 C(Carte("p66-q-anx1", "066-22", "signes", "Trouble panique", "single", 5,
-    "Attaques de panique récurrentes avec crainte d’en refaire une : trouble ?",
+    "Crises d’angoisse récurrentes avec crainte d’en refaire une : trouble ?",
     ["Trouble panique"],
     ["Anticipation", "Récurrence", "Inattendues"],
     "Diagnostic",
@@ -846,11 +846,11 @@ C(Carte("p66-j-psy2", "066-14", "methodologie", "EDC : résistance", "single", 5
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("p66-h-pan1", "066-30", "methodologie", "Attaque de panique : suite", "single", 5,
     "Après une attaque de panique aux urgences : objectif de l’orientation ?",
-    ["Prévenir le trouble panique"],
+    ["Éviter la récidive et l’évitement"],
     ["Psychoéducation", "Récidive"],
     "Suite",
     "Éliminer une cause organique, rassurer, contrôler la respiration, explication du caractère non dangereux ; puis orientation (psychoéducation, TCC, suivi) pour prévenir le trouble panique et l’agoraphobie.",
-    HAS, saisie=unique("+Prévenir le trouble panique", "Débuter un antipsychotique", "Hospitaliser sous contrainte", "Prescrire un bilan cardiaque annuel")))
+    HAS, saisie=unique("+Éviter la récidive et l’évitement", "Débuter un antipsychotique", "Hospitaliser sous contrainte", "Prescrire un bilan cardiaque annuel")))
 C(Carte("p66-h-psy1", "066-65", "maladies", "Trouble de l’adaptation : durée", "single", 5,
     "Trouble de l’adaptation : délai de résolution attendu après la fin du stress ?",
     ["6 mois"],
@@ -922,11 +922,11 @@ C(Carte("p66-b-ept2", "066-47", "maladies", "Stress aigu ou TSPT", "single", 5,
     NICE_PTSD, saisie=unique("+Trouble stress aigu", "Trouble stress post-traumatique", "Trouble de l’adaptation chronique", "Épisode dépressif caractérisé")))
 C(Carte("p66-b-ept3", "066-47", "maladies", "Exposition professionnelle", "single", 5,
     "Policier exposé de façon répétée à des détails pénibles : critère d’exposition ?",
-    ["Oui, exposition professionnelle répétée"],
+    ["Oui, contexte professionnel compris"],
     ["Indirecte", "DSM-5"],
     "Critère",
     "Le DSM-5 inclut l’exposition professionnelle répétée à des détails pénibles (secours, police).",
-    NICE_PTSD, saisie=unique("+Oui, exposition professionnelle répétée", "Non, il faut être victime directe", "Non, sauf blessure physique", "Oui, s’il connaît la victime")))
+    NICE_PTSD, saisie=unique("+Oui, contexte professionnel compris", "Non, il faut être victime directe", "Non, sauf blessure physique", "Oui, s’il connaît la victime")))
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("p66-n-pers1", "066-70", "maladies", "Trouble de la personnalité", "multiple", 4,
@@ -1163,11 +1163,11 @@ C(Carte("p66-o-bio1", "066-27", "biologie", "Bilan d’une attaque de panique", 
     HAS, saisie=multiple("+ECG", "+Glycémie capillaire", "+TSH", "+Recherche de toxiques", "IRM cérébrale de principe", "EEG de routine")))
 C(Carte("p66-o-bio2", "066-27", "prises-en-charge", "Examens et troubles anxieux", "unique", 3,
     "Trouble panique déjà diagnostiqué, crise typique : examens ?",
-    ["Pas de répétition des examens"],
+    ["Rassurer sans rien répéter"],
     ["Bilan", "Réassurance"],
     "Sobriété",
     "Une fois le diagnostic posé, pas de répétition des examens à chaque crise typique : elle entretient l’anxiété de maladie. Nouveaux examens seulement si la présentation change.",
-    HAS, saisie=unique("+Pas de répétition des examens", "ECG et troponine à chaque crise", "Holter ECG mensuel", "Scanner cérébral annuel")))
+    HAS, saisie=unique("+Rassurer sans rien répéter", "ECG et troponine à chaque crise", "Holter ECG mensuel", "Scanner cérébral annuel")))
 C(Carte("p66-o-hos1", "066-15", "prises-en-charge", "Trouble anxieux : hospitalisation", "multiple", 4,
     "Trouble anxieux : indications d’hospitalisation ?",
     ["Risque suicidaire élevé", "Échec du traitement ambulatoire", "Comorbidité grave", "Altération sévère de l’état général"],
@@ -1756,7 +1756,7 @@ C(Carte("p66-d3-emdr1", "066-55", "prises-en-charge", "EMDR", "unique", 2,
     ["Trauma", "Psychothérapie"],
     "Signification",
     "TSPT : psychothérapies de première intention : TCC centrée sur le trauma (exposition, restructuration cognitive) et EMDR (Eye Movement Desensitization and Reprocessing : désensibilisation et retraitement par les mouvements oculaires), associées si besoin aux médicaments (ISRS).",
-    NICE_PTSD, saisie=unique("+Retraitement par mouvements oculaires", "Exposition mentale prolongée en groupe", "Débriefing émotionnel précoce collectif", "Hypnose ericksonienne de relaxation")))
+    NICE_PTSD, saisie=unique("+Retraitement par mouvements oculaires", "Exposition mentale prolongée en groupe", "Débriefing émotionnel précoce collectif", "Thérapie par mouvement et danse")))
 C(Carte("p66-d3-toc1", "066-40", "signes", "TOC : critères", "multiple", 2,
     "TOC selon le DSM-5 : critères ?",
     ["Plus d’1 heure par jour", "Souffrance significative", "Non dus à une substance"],

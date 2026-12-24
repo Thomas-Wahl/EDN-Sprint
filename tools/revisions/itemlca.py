@@ -156,7 +156,7 @@ C(Carte("lca-critere-secondaire", "jo2023-lca-01", "methodologie", "Critères de
     ["Multiplicité des tests", "Pas de conclusion d’efficacité"],
     "Exploratoire",
     "Quand le critère principal n’est pas significatif, l’essai est négatif : un résultat significatif sur un critère secondaire est exploratoire, exposé au risque alpha lié aux comparaisons multiples, et ne permet que de générer une hypothèse à confirmer par un nouvel essai.",
-    CONSORT, saisie=unique("+Hypothèse à confirmer, essai négatif", "Traitement efficace", "Traitement non inférieur", "Essai positif secondaire")))
+    CONSORT, saisie=unique("+Hypothèse à confirmer, essai négatif", "Traitement efficace", "Traitement non inférieur", "Essai négatif sans intérêt")))
 C(Carte("lca-pro", "jo2023-lca-01", "methodologie", "Critères rapportés par le patient", "multi", 2,
     "Caractéristiques d’un critère rapporté par le patient (PRO) ?",
     ["Qualité de vie, douleur, mesurés par questionnaire validé"],
@@ -198,7 +198,7 @@ C(Carte("lca-temps-mesure", "jo2023-lca-01", "methodologie", "Moment de mesure d
     ["Préciser quand et comment", "PICOT"],
     "Temps",
     "Un critère de jugement doit préciser la variable, la méthode de mesure et le moment d’évaluation (par exemple HbA1c à 6 mois, mesurée par un laboratoire centralisé). Sans délai, la comparaison est ininterprétable et ouvre la voie à une sélection a posteriori du moment le plus favorable.",
-    CONSORT, saisie=unique("+Critère mal défini", "Biais de confusion", "Biais de sélection", "Puissance")))
+    CONSORT, saisie=unique("+Définition incomplète", "Biais de confusion", "Biais de sélection", "Puissance")))
 
 # --- Objectif 02 : construire une recherche bibliographique ---
 C(Carte("lca-pubmed", "jo2023-lca-02", "methodologie", "Bases de données bibliographiques", "match", 2,
@@ -439,7 +439,7 @@ C(Carte("lca-berkson", "jo2023-lca-03", "methodologie", "Biais de Berkson", "sin
     "Les témoins doivent représenter l’exposition de la population source des cas. Choisir des témoins hospitalisés pour des maladies liées à l’exposition (témoins fumeurs pour une étude sur le tabac) biaise l’association : biais de sélection de type Berkson. Des témoins en population générale ou hospitalisés pour des causes non liées sont préférables.",
     CNCI, saisie=unique("+Biais de sélection", "Biais de mesure", "Biais de confusion", "Biais d’attrition")))
 C(Carte("lca-healthy-worker", "jo2023-lca-03", "methodologie", "Biais du travailleur sain", "single", 3,
-    "Cohorte de travailleurs comparée à la population générale : biais attendu ?",
+    "Cohorte de salariés comparée à la population générale : biais attendu ?",
     ["Biais du travailleur sain"],
     ["Sous-estimation du risque", "Population générale inclut les malades"],
     "Sélection à l’embauche",
@@ -600,7 +600,7 @@ C(Carte("lca-hypothese-ni", "jo2023-lca-04", "methodologie", "Hypothèses de non
     ["Test unilatéral", "Seuil clinique"],
     "Inversion",
     "En non-infériorité, les hypothèses sont inversées : H0 « le nouveau traitement est inférieur au traitement de référence d’au moins la marge Δ », H1 « il ne l’est pas ». Le test est unilatéral (souvent 2,5 %) ; on conclut si la borne défavorable de l’IC ne franchit pas la marge.",
-    EMA_NI, saisie=unique("+Inférieur d’au moins la marge", "Absence de différence", "Supérieur à la référence", "Équivalent au placebo")))
+    EMA_NI, saisie=unique("+Inférieur d’au moins la marge", "Absence de différence", "Non inférieur à la référence", "Équivalent au placebo")))
 C(Carte("lca-marge-ni", "jo2023-lca-04", "methodologie", "Choix de la marge de non-infériorité", "truefalse", 3,
     "Marge de non-infériorité : vrai ou faux ?",
     ["Fixée a priori, inférieure à l’effet du traitement de référence contre placebo"],
@@ -789,7 +789,7 @@ C(Carte("lca-nichee", "jo2023-lca-05", "methodologie", "Cas-témoins nichée dan
     ["Exposition mesurée avant la maladie", "Économie de dosages"],
     "Cohorte source",
     "L’étude cas-témoins nichée sélectionne les cas survenus dans une cohorte et des témoins tirés de la même cohorte : l’exposition, recueillie avant la maladie (échantillons stockés), limite le biais de mémorisation, et seuls quelques sujets sont analysés (coût réduit).",
-    STROBE, saisie=unique("+Cas-témoins nichée", "Cohorte historique", "Étude transversale", "Essai croisé")))
+    STROBE, saisie=unique("+Cas-témoins nichée", "Cohorte historique", "Cas-témoins sur population générale", "Essai croisé")))
 C(Carte("lca-case-crossover", "jo2023-lca-05", "methodologie", "Étude cas-croisé", "single", 3,
     "Exposition juste avant l’infarctus comparée à une période antérieure chez le même patient : plan ?",
     ["Étude cas-croisé"],
@@ -810,7 +810,7 @@ C(Carte("lca-factoriel", "jo2023-lca-05", "methodologie", "Essai en plan factori
     ["Deux questions en un essai", "Absence d’interaction supposée"],
     "2×2",
     "Le plan factoriel 2×2 randomise deux interventions simultanément (aspirine ou placebo, vitamine E ou placebo) : quatre groupes, deux questions avec un seul effectif, à condition qu’il n’y ait pas d’interaction entre les traitements.",
-    CONSORT, saisie=unique("+Essai en plan factoriel", "Essai croisé", "Essai en grappes", "Essai adaptatif")))
+    CONSORT, saisie=unique("+Essai en plan factoriel", "Plan croisé", "Essai en grappes", "Essai adaptatif")))
 C(Carte("lca-grappes-limites", "jo2023-lca-05", "methodologie", "Essai en grappes", "truefalse", 3,
     "Essai randomisé en grappes : vrai ou faux ?",
     ["Évite la contamination ; corrélation intra-grappe, effectif accru"],
@@ -897,11 +897,11 @@ C(Carte("lca-kappa", "jo2023-lca-05", "methodologie", "Concordance entre observa
     CNCI, saisie=unique("+Coefficient kappa", "Pearson", "Odds ratio", "Hazard ratio")))
 C(Carte("lca-bland-altman", "jo2023-lca-05", "methodologie", "Comparer deux méthodes de mesure", "single", 3,
     "Comparer deux appareils de mesure de la glycémie : méthode adaptée ?",
-    ["Méthode de Bland-Altman"],
+    ["Graphique de Bland-Altman"],
     ["Pas la corrélation", "Limites d’agrément"],
     "Agrément",
     "Pour comparer deux méthodes de mesure quantitative, la corrélation est trompeuse (deux méthodes peuvent être corrélées et en désaccord systématique). La méthode de Bland-Altman représente la différence entre méthodes en fonction de leur moyenne, avec le biais moyen et les limites d’agrément.",
-    CNCI, saisie=unique("+Méthode de Bland-Altman", "Corrélation de Pearson", "Test du chi-2", "Courbe de Kaplan-Meier")))
+    CNCI, saisie=unique("+Graphique de Bland-Altman", "Corrélation de Pearson", "Test du chi-2", "Courbe de Kaplan-Meier")))
 C(Carte("lca-riph", "jo2023-lca-05", "sante-publique", "Catégories de recherches impliquant la personne humaine", "match", 3,
     "Associe chaque catégorie de recherche impliquant la personne humaine à son consentement.",
     ["RIPH 1 : écrit ; RIPH 2 : exprès ; RIPH 3 : non-opposition"],
@@ -1082,7 +1082,7 @@ C(Carte("lca-forest-lecture", "jo2023-lca-06", "methodologie", "Lire un forest p
     "Chaque étude est représentée par un carré (estimation, taille proportionnelle à son poids) et une ligne horizontale (IC). Le losange final donne l’effet combiné et son IC. Si le losange ne touche pas la ligne verticale d’absence d’effet (1 pour un rapport), l’effet global est significatif.",
     COCH, saisie=vrai_faux("V La taille du carré reflète le poids | La taille du carré reflète l’effet", "V Le losange représente l’effet combiné | Le losange représente l’étude la plus grande", "F Un losange croisant 1 est significatif | Un losange croisant 1 n’est pas significatif", "V La ligne verticale marque l’absence d’effet | La ligne verticale marque l’effet combiné")))
 C(Carte("lca-regression-coef", "jo2023-lca-06", "methodologie", "Interpréter une régression logistique", "single", 3,
-    "OR ajusté de l’âge = 1,05 par année : interprétation ?",
+    "OR ajusté = 1,05 par an d’âge : interprétation ?",
     ["Cote de l’événement multipliée par 1,05 par année d’âge"],
     ["Toutes choses égales par ailleurs", "Variable continue"],
     "Par unité",
@@ -1187,7 +1187,7 @@ C(Carte("lca-donnees-individuelles", "jo2023-lca-07", "methodologie", "Méta-ana
     ["Standardisation", "Données publiées insuffisantes"],
     "Individuelles",
     "La méta-analyse sur données individuelles collecte les données brutes de chaque patient : définitions harmonisées, analyses en intention de traiter, suivi actualisé, analyses en sous-groupes et ajustements plus fiables qu’avec les données agrégées publiées. Elle est longue et coûteuse.",
-    COCH, saisie=unique("+Analyses en sous-groupes fiables", "Supprime le biais de publication", "Pas de bibliographie", "Moins coûteuse")))
+    COCH, saisie=unique("+Analyses en sous-groupes fiables", "Supprime le biais de publication", "Analyse sans recherche bibliographique", "Moins coûteuse")))
 C(Carte("lca-reco-qualite", "jo2023-lca-07", "methodologie", "Qualité d’une recommandation", "multi", 3,
     "Critères de qualité d’une recommandation de bonne pratique (AGREE II) ?",
     ["Méthode explicite, revue systématique, gradation, indépendance, groupe pluridisciplinaire"],
@@ -1274,7 +1274,7 @@ C(Carte("lca-sous-groupe-forest", "jo2023-lca-06", "methodologie", "Forest plot 
     ["Test d’interaction", "Puissance des sous-groupes"],
     "Interaction",
     "Un effet significatif dans un sous-groupe et non dans l’autre ne prouve pas une différence d’effet : c’est le test d’interaction qui juge l’hétérogénéité. Ici p d’interaction = 0,40 : aucune différence démontrée, l’effet global s’applique aux deux sexes.",
-    CONSORT, saisie=unique("+Pas de différence d’effet démontrée", "Efficace seulement chez les hommes", "Inefficace chez les femmes", "Essai invalide")))
+    CONSORT, saisie=unique("+Pas de différence d’effet démontrée", "Effet réservé aux hommes", "Inefficace chez les femmes", "Essai invalide")))
 C(Carte("lca-taux-standardise", "jo2023-lca-06", "methodologie", "Standardisation des taux", "match", 3,
     "Associe chaque méthode de standardisation à son principe.",
     ["Directe : population de référence ; indirecte : SMR"],
@@ -1309,7 +1309,7 @@ C(Carte("lca-effet-centre", "jo2023-lca-06", "methodologie", "Effet centre", "si
     ["Effet centre", "Hétérogénéité"],
     "Centre",
     "Les centres diffèrent par leurs patients et leurs pratiques : stratifier la randomisation sur le centre équilibre les bras dans chaque centre, et l’analyse peut en tenir compte. Un effet très concentré dans un seul centre doit faire douter de la reproductibilité.",
-    CONSORT, saisie=unique("+Équilibre des bras par centre", "Garantir l’aveugle", "Réduire les perdus de vue", "Augmenter l’effet")))
+    CONSORT, saisie=unique("+Équilibre des bras dans chaque site", "Garantir l’aveugle", "Réduire les perdus de vue", "Compenser l’absence de double aveugle")))
 C(Carte("lca-depistage-criteres", "jo2023-lca-07", "sante-publique", "Critères d’un dépistage", "multi", 2,
     "Critères de Wilson et Jungner justifiant un dépistage ?",
     ["Problème important, phase préclinique, test acceptable, traitement efficace précoce"],
@@ -1372,7 +1372,7 @@ C(Carte("lca-titre", "jo2023-lca-07", "methodologie", "Titre d’un article", "s
     ["Indexation", "Plan d’étude"],
     "Titre",
     "Selon CONSORT, le titre doit identifier l’étude comme un essai randomisé ; plus généralement, un bon titre précise la question (intervention, population) et le plan d’étude, ce qui facilite l’indexation et la recherche bibliographique.",
-    CONSORT, saisie=unique("+Le caractère randomisé de l’essai", "Le résultat du critère principal", "Le nom du financeur", "La valeur de p")))
+    CONSORT, saisie=unique("+Le caractère randomisé de l’essai", "Le résultat principal de l’essai", "Le nom du financeur", "La valeur de p")))
 C(Carte("lca-exposome", "jo2023-lca-07", "methodologie", "Nouvelles sources de données", "match", 3,
     "Associe chaque « -ome » à sa définition.",
     ["Génome, exposome, microbiome, épigénome"],
@@ -1815,7 +1815,7 @@ C(Carte("v69-lca-61", "jo2023-lca-07", "methodologie", "Cause ou association", "
     ["Ordre des événements inconnu", "Mesure à un instant"],
     "Temporalité absente",
     "Une photographie à un instant ne dit pas ce qui précède : l’anxiété peut faire boire du café. Il faut une cohorte ou un essai.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Association prise pour cause", "Effectif trop grand", "Aveugle rompu", "Critère trop objectif")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Association prise pour cause", "Effectif trop grand", "Aveugle rompu", "Cause prise pour une conséquence")))
 
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-lca-01", "jo2023-lca-01", "methodologie", "Question de recherche", "unique", 3,
@@ -2568,7 +2568,7 @@ C(Carte("v70-lca-107", "jo2023-lca-03", "methodologie", "Biais", "unique", 5,
     ["Volontariat", "Prévalence sous-estimée"],
     "Méthode",
     "Comparer répondants et non-répondants si possible.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+En meilleure santé", "Plus malades", "Plus jeunes", "Identiques aux autres")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+En meilleure santé", "Plus malades", "Plus jeunes", "En santé comparable")))
 C(Carte("v70-lca-108", "jo2023-lca-03", "methodologie", "Biais", "unique", 6,
     "RoB 2 : quelles études évalue-t-il ?",
     ["Essais randomisés"],
@@ -3125,7 +3125,7 @@ C(Carte("v71-lca-27", "jo2023-lca-05", "methodologie", "Étude de jumeaux", "uni
     ["Concordance", "Environnement partagé"],
     "Objet",
     "Une concordance plus forte chez les monozygotes plaide pour un facteur héréditaire.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+La part génétique", "L’effet placebo", "La qualité des soins", "Le risque obstétrical")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+La part génétique", "L’effet placebo", "La qualité des soins", "La part liée au hasard")))
 C(Carte("v71-lca-28", "jo2023-lca-05", "methodologie", "Randomisation mendélienne", "unique", 11,
     "Randomisation mendélienne : quel instrument utilise-t-on ?",
     ["Des variants génétiques"],
@@ -3181,7 +3181,7 @@ C(Carte("v71-lca-35", "jo2023-lca-07", "methodologie", "Revue parapluie", "uniqu
     ["Niveau supplémentaire", "Question large"],
     "Objet",
     "Elle rassemble les méta-analyses et revues déjà publiées sur un sujet. Ses limites sont celles des revues incluses.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Des revues systématiques", "Des cas cliniques", "Des essais en cours", "Des avis d’experts")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Des revues systématiques", "Des cas cliniques", "Des revues narratives", "Des avis d’experts")))
 C(Carte("v71-lca-36", "jo2023-lca-07", "methodologie", "Revue de portée", "unique", 7,
     "Revue de portée (« scoping review ») : quel est son but ?",
     ["Cartographier les connaissances"],
@@ -3345,11 +3345,11 @@ C(Carte("v71-lca-58", "jo2023-lca-07", "methodologie", "GRADE", "unique", 7,
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Intervalle de confiance large", "I² élevé", "Funnel plot asymétrique", "Absence d’aveugle")))
 C(Carte("v71-lca-59", "jo2023-lca-07", "methodologie", "Doublons de publication", "unique", 7,
     "Même essai publié deux fois : quel danger pour une méta-analyse ?",
-    ["Compter deux fois les patients"],
+    ["Surestimer le poids de cette étude"],
     ["Publication multiple", "Numéro d’enregistrement"],
     "Danger",
     "Les résultats positifs sont plus souvent republiés : l’effet est surestimé. Le numéro d’enregistrement aide à repérer les doublons.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Compter deux fois les patients", "Perdre l’aveugle", "Diminuer l’effet", "Inverser les bras")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Surestimer le poids de cette étude", "Perdre l’aveugle", "Diminuer l’effet", "Inverser les bras")))
 C(Carte("v71-lca-60", "jo2023-lca-07", "methodologie", "Biais de langue", "unique", 6,
     "Ne retenir que les articles en anglais : quel biais ?",
     ["Biais de langue"],
@@ -4826,7 +4826,7 @@ C(Carte("v71-lca-270", "jo2023-lca-07", "methodologie", "Double publication", "u
     ["Poids excessif", "Numéro d’enregistrement"],
     "Danger",
     "Le numéro d’essai permet de repérer les doublons.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Patients comptés deux fois", "Aveugle rompu", "Coût doublé", "Randomisation annulée")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Patients comptés deux fois", "Aveugle rompu", "Deux résultats contradictoires", "Randomisation annulée")))
 C(Carte("v71-lca-271", "jo2023-lca-07", "methodologie", "Langue des études", "unique", 6,
     "Revue limitée à PubMed et à l’anglais : quel biais ?",
     ["Biais de langue"],
@@ -5498,7 +5498,7 @@ C(Carte("v71-lca-366", "jo2023-lca-07", "methodologie", "Réseau d’essais", "u
     ["Placebo le plus souvent", "Comparaison indirecte"],
     "Lien",
     "La comparaison suppose des essais assez semblables.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un même comparateur", "Un même auteur", "Un même pays", "Une même année")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un même comparateur", "Un même effectif comparé", "Un même pays", "Une même année")))
 C(Carte("v71-lca-367", "jo2023-lca-07", "methodologie", "NNT des campagnes", "unique", 4,
     "Quel équivalent du NNT s’applique à une campagne de mammographies ?",
     ["Nombre de sujets à dépister"],
@@ -6023,7 +6023,7 @@ C(Carte("v71-lca-441", "jo2023-lca-06", "methodologie", "Année après année", 
     ["Effet cumulatif", "Modèle logistique"],
     "Lecture",
     "Pour dix ans, il faut élever 1,05 à la puissance 10.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Cote multipliée par 1,05 par année", "Risque augmenté de 1,05 point", "Un cas de plus sur 105 sujets", "Cote divisée par deux tous les dix ans")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Cote multipliée par 1,05 par année", "Risque augmenté de 5 points par année", "Un cas de plus sur 105 sujets", "Cote divisée par deux tous les dix ans")))
 C(Carte("v71-lca-442", "jo2023-lca-06", "methodologie", "Des morts chez les malades", "unique", 1,
     "Que mettre au numérateur et au dénominateur de la létalité ?",
     ["Décès parmi les malades"],
@@ -6373,7 +6373,7 @@ C(Carte("v71-lca-491", "jo2023-lca-03", "mecanismes", "Malade d’avoir lu la no
     ["Attentes négatives", "Notice"],
     "Constat",
     "Une information maladroite peut le provoquer.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Effets indésirables sous traitement inactif", "Guérison sous traitement inactif", "Accoutumance au produit actif", "Allergie à l’excipient")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Effets indésirables sous traitement inactif", "Effets bénéfiques sous traitement inactif", "Accoutumance au produit actif", "Allergie à l’excipient")))
 C(Carte("v71-lca-492", "jo2023-lca-03", "methodologie", "Compter ceux qui partent", "unique", 2,
     "Perdus de vue dans un essai : comment les présenter ?",
     ["Leur proportion rapportée par bras"],

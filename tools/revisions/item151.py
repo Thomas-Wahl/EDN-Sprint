@@ -318,11 +318,11 @@ C(Carte("men-w-syndr-kernig", "151-02", "signes", "Syndrome méningé", "single"
     PILLY, saisie=unique("+Signe de Brudzinski", "Signe de Kernig", "Signe de Lasègue", "Signe de Babinski bilatéral")))
 C(Carte("men-w-syndr-age", "151-02", "signes", "Syndrome méningé selon le terrain", "single", 6,
     "Sujet âgé fébrile : présentation fréquente d’une méningite ?",
-    ["Confusion fébrile"],
+    ["Confusion aiguë"],
     ["Trompeur", "Raideur absente", "Sujet âgé"],
     "Signes peu typiques",
     "Chez le sujet âgé, la méningite se présente souvent par une confusion fébrile, avec une raideur de nuque inconstante ou difficile à interpréter (arthrose cervicale). Chez le nourrisson : fièvre, hypotonie, fontanelle bombée.",
-    PILLY, saisie=unique("+Confusion fébrile", "Triade complète et typique", "Raideur de nuque isolée sans fièvre", "Douleur abdominale isolée")))
+    PILLY, saisie=unique("+Confusion aiguë", "Triade complète et typique", "Raideur de nuque isolée sans fièvre", "Douleur abdominale isolée")))
 C(Carte("men-w-enceph-irm", "151-03", "imagerie", "Méningo-encéphalite herpétique", "single", 6,
     "Encéphalite herpétique : localisation typique des lésions à l’IRM ?",
     ["Temporale interne"],
@@ -593,7 +593,7 @@ C(Carte("men-e-port1", "151-05", "etiologies", "Abcès cérébral : porte d’en
     ["Contiguïté", "Sinus", "Endocardite"],
     "Porte",
     "Abcès cérébral : rechercher une porte d’entrée par contiguïté (sinusite, otite, foyer dentaire) ou hématogène (endocardite, cardiopathie cyanogène).",
-    PILLY, saisie=unique("+Foyer ORL ou dentaire", "Infection urinaire", "Appendicite", "Cholécystite")))
+    PILLY, saisie=unique("+Foyer ORL ou dentaire", "Foyer urinaire", "Appendicite", "Cholécystite")))
 C(Carte("men-e-hemo1", "151-10", "prises-en-charge", "PL et hémostase", "single", 5,
     "Suspicion de méningite : anomalie faisant différer la ponction lombaire ?",
     ["Trouble de l’hémostase connu"],
@@ -895,7 +895,7 @@ C(Carte("men-u3-phy1", "151-06", "mecanismes", "Méningite : voie habituelle", "
     ["Méninges", "Bactérie"],
     "Voie",
     "Physiopathologie : colonisation du rhinopharynx puis bactériémie et passage de la barrière hématoméningée (voie la plus fréquente : méningocoque, pneumocoque) ; contiguïté (otite, sinusite, brèche ostéoméningée) ; l’inflammation (cytokines) explique les lésions, d’où la dexaméthasone ; abcès cérébral : contiguïté ou voie hématogène.",
-    PILLY, saisie=unique("+Bactériémie après colonisation nasopharyngée", "Inhalation directe", "Voie lymphatique", "Contact cutané direct avec une plaie infectée du scalp")))
+    PILLY, saisie=unique("+Bactériémie après colonisation nasopharyngée", "Inhalation directe", "Voie lymphatique bactérienne", "Contact cutané direct avec une plaie infectée du scalp")))
 
 # --- surapprentissage 2026-12 (S3) ---
 C(Carte("men-ov3-pf1", "151-13", "maladies", "Reconnaître un purpura fulminans", "unique", 7,

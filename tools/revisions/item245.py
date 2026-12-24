@@ -247,11 +247,11 @@ C(Carte("isur-w-prim", "245-03", "biologie", "Insuffisance surrénale primaire",
     CEEDMM, saisie=unique("+Hyperkaliémie", "Hypokaliémie", "Hypernatrémie", "Alcalose métabolique hypokaliémique")))
 C(Carte("isur-w-cort", "245-04", "etiologies", "Insuffisance corticotrope", "single", 6,
     "Insuffisance corticotrope : cause la plus fréquente ?",
-    ["Arrêt d’une corticothérapie prolongée"],
+    ["Sevrage de glucocorticoïdes prolongés"],
     ["Freinage", "Iatrogène", "Sevrage"],
     "Cause iatrogène",
     "Insuffisance corticotrope : arrêt d’une corticothérapie prolongée (> 3 semaines à dose supraphysiologique), tumeurs hypophysaires, chirurgie, radiothérapie, hypophysite, immunothérapie, Sheehan.",
-    CEEDMM, saisie=unique("+Arrêt d’une corticothérapie prolongée", "Tuberculose surrénalienne", "Adrénalite auto-immune", "Hémorragie bilatérale des surrénales sous anticoagulant")))
+    CEEDMM, saisie=unique("+Sevrage de glucocorticoïdes prolongés", "Tuberculose surrénalienne", "Adrénalite auto-immune", "Hémorragie bilatérale des surrénales sous anticoagulant")))
 C(Carte("isur-w-isa-sign", "245-16", "signes", "Signes de l’insuffisance surrénale aiguë", "single", 6,
     "Insuffisance surrénale aiguë : signe digestif trompeur ?",
     ["Douleurs abdominales"],
@@ -288,7 +288,7 @@ C(Carte("isur-e-ir1", "245-03", "biologie", "Insuffisance surrénale : rein", "s
     ["Déshydratation", "Aldostérone", "Urée"],
     "Anomalie",
     "Le déficit en aldostérone entraîne perte de sel, déshydratation extracellulaire et insuffisance rénale fonctionnelle, avec hyperkaliémie.",
-    CEEDMM, saisie=unique("+Insuffisance rénale fonctionnelle", "Syndrome néphrotique", "Tubulopathie distale", "Glomérulonéphrite")))
+    CEEDMM, saisie=unique("+Insuffisance rénale fonctionnelle", "Insuffisance rénale organique", "Tubulopathie distale", "Glomérulonéphrite")))
 C(Carte("isur-e-adh1", "245-04", "mecanismes", "Hyponatrémie corticotrope", "single", 6,
     "Insuffisance corticotrope : mécanisme de l’hyponatrémie ?",
     ["Sécrétion inappropriée d’ADH"],
@@ -344,11 +344,11 @@ C(Carte("isur-b-cor1", "245-09", "etiologies", "Insuffisance corticotrope", "sin
     CEEDMM, saisie=unique("+Corticothérapie prolongée", "Tuberculose surrénalienne", "Rétraction corticale", "Hémorragie surrénalienne")))
 C(Carte("isur-b-cor2", "245-09", "etiologies", "Arrêt de corticoïdes", "single", 5,
     "Corticothérapie longue : pourquoi décroître les doses ?",
-    ["Axe corticotrope freiné"],
+    ["Hypophyse mise au repos"],
     ["Hypothalamo-hypophysaire", "Sevrage"],
     "Mécanisme",
     "La corticothérapie prolongée freine l’axe corticotrope : un arrêt brutal expose à l’insuffisance surrénale aiguë, d’où la décroissance progressive.",
-    SFE, saisie=unique("+Axe corticotrope freiné", "Risque de rebond infectieux", "Prévention de l’ostéoporose", "Toxicité rénale")))
+    SFE, saisie=unique("+Hypophyse mise au repos", "Risque de rebond infectieux", "Prévention de l’ostéoporose", "Toxicité rénale")))
 C(Carte("isur-b-cor3", "245-09", "etiologies", "Tumeur hypophysaire", "single", 5,
     "Adénome hypophysaire opéré : déficit corticotrope possible par ?",
     ["Chirurgie ou radiothérapie"],
@@ -401,7 +401,7 @@ C(Carte("isur-t-cor2", "245-05", "biologie", "Cortisol intermédiaire", "single"
     ["Stimulation", "ACTH"],
     "Prescription",
     "Cortisolémie intermédiaire : test de stimulation au Synacthène (tétracosactide) ; insuffisance surrénale si pic < seuil de la technique.",
-    SFE, saisie=unique("+Test au Synacthène", "Freinage à la dexaméthasone", "Scanner surrénalien", "Cortisol de minuit")))
+    SFE, saisie=unique("+Test au Synacthène", "Test de freinage à la dexaméthasone", "Scanner surrénalien", "Cortisol de minuit")))
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("isur-o-eq1", "245-11", "medicaments", "Équivalences des corticoïdes", "match", 4,
@@ -591,7 +591,7 @@ C(Carte("isur-a-phy2", "245-22", "complications", "Perte de sel néonatale", "un
     ["Natrémie", "Kaliémie"],
     "Complication",
     "Le déficit en aldostérone entraîne, vers la 2e semaine de vie, un syndrome de perte de sel : hyponatrémie, hyperkaliémie, déshydratation.",
-    PED, saisie=unique("+Syndrome de perte de sel", "Hypertension artérielle", "Hypokaliémie", "Polyglobulie")))
+    PED, saisie=unique("+Syndrome de perte de sel", "Syndrome d’hypercorticisme", "Hypokaliémie", "Polyglobulie")))
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("isur-s2-cen1", "245-02", "signes", "Insuffisance surrénale : périphérique ou centrale", "match", 3,

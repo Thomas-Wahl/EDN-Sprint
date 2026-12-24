@@ -49,7 +49,7 @@ C(Carte("pkad-anevrysme", "266-05", "complications", "Dépistage des anévrysmes
     ["Angio-IRM", "Ciblé"],
     "Dépistage ciblé",
     "Le dépistage des anévrysmes intracrâniens par angio-IRM sans injection n’est pas systématique : il est proposé en cas d’antécédent familial d’anévrysme ou d’hémorragie sous-arachnoïdienne, d’antécédent personnel, de profession à risque (pilote), avant une chirurgie majeure, ou en cas d’anxiété importante. Toute céphalée brutale chez un patient polykystique impose d’éliminer une hémorragie méningée.",
-    PNDS, saisie=unique("+Antécédent familial d’anévrysme", "Chez chaque patient", "Pas de dépistage nécessaire", "Après la dialyse")))
+    PNDS, saisie=unique("+Si un parent en a eu un", "Chez chaque patient", "Pas de dépistage nécessaire", "Après la dialyse")))
 C(Carte("pkad-traitement", "266-06", "prises-en-charge", "Traitement non spécifique de la polykystose", "multi", 2,
     "Traitement non spécifique de la polykystose rénale ?",
     ["IEC ou ARA2 contre l’HTA"],
@@ -92,7 +92,7 @@ C(Carte("pkad-i-trt3", "266-06", "prises-en-charge", "Polykystose : douleur chro
     ["Volume", "Réfractaire"],
     "Douleur chronique",
     "Les douleurs chroniques réfractaires liées au volume des kystes peuvent justifier une ponction-sclérose, voire une néphrectomie (souvent avant greffe).",
-    CUEN, saisie=unique("+Ponction-sclérose de kyste", "AINS au long cours à dose maximale", "Corticothérapie", "Restriction hydrique")))
+    CUEN, saisie=unique("+Ponction-sclérose de kyste", "AINS au long cours à dose maximale", "Ablation du kyste au laser", "Restriction hydrique")))
 C(Carte("pkad-i-dia2", "266-03", "complications", "Polykystose : manifestation extrarénale grave", "unique", 4,
     "Polykystose rénale : complication extrarénale la plus grave ?",
     ["Rupture d’anévrysme intracrânien"],

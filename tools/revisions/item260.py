@@ -233,11 +233,11 @@ C(Carte("hemu-j-uro2", "260-10", "etiologies", "Néphroblastome", "single", 5,
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("hemu-h-def1", "260-01", "biologie", "Hématurie : confirmation", "single", 5,
     "Bandelette positive pour le sang : examen de confirmation ?",
-    ["Examen cytologique urinaire"],
+    ["Cytologie urinaire quantitative"],
     ["Hématies", "Millilitre"],
     "Définition",
     "Hématurie : présence anormale de sang dans l’urine ; microscopique si ≥ 10 000 hématies/mL à l’examen cytologique urinaire. La bandelette positive doit être confirmée par l’ECBU (faux positifs : myoglobinurie, hémoglobinurie).",
-    CUEN, saisie=unique("+Examen cytologique urinaire", "Cystoscopie", "Échographie vésicale", "Uroscanner avec temps excrétoire")))
+    CUEN, saisie=unique("+Cytologie urinaire quantitative", "Cystoscopie", "Échographie vésicale", "Uroscanner avec temps excrétoire")))
 C(Carte("hemu-h-bu1", "260-08", "biologie", "Bandelette : peroxydase", "truefalse", 5,
     "Plage sang de la bandelette urinaire : vrai ou faux ?",
     ["Détecte l’activité peroxydase"],
