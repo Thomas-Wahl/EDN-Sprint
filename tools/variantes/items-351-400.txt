@@ -78,6 +78,7 @@
 ~ SDT : quels papiers faut-il ?
 ~ Hospitaliser à la demande de la famille : quelles pièces fournir ?
 - Un certificat du médecin traitant seul / Accord du maire et du préfet
+~ Admission psychiatrique signée par un proche : quel dossier réunir ?
 
 @ r61-agit-d-ssc2
 = Troubles mentaux portant gravement atteinte à l’ordre public : mesure ? ⇒ SDRE
@@ -1881,6 +1882,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Associer niveaux hydroaériques et siège de l’occlusion ⇒ Associer
 ~ Niveaux hydroaériques : grêle ou côlon ?
 ~ Relie chaque image de niveaux à la zone bloquée.
+~ Central ou périphérique, large ou haut : où siège l’occlusion ?
 
 @ r61-occ-pec
 = Mesures médicales initiales de toute occlusion ? ⇒ Sonde nasogastrique en aspiration ; Réhydratation IV ; Correction de la kaliémie ; Mise à jeun
@@ -1966,6 +1968,7 @@ x Une fièvre haute est constante ⇄ La fièvre est en général absente au dé
 ~ Occlusion chez une femme âgée maigre : quelle palpation ne pas omettre ?
 ~ Examen d’un ventre occlus : quel temps oublie-t-on souvent ?
 - Palpation des mollets / Palpation de la thyroïde
+~ Vomissements et arrêt des gaz : quel geste simple aux aines ?
 
 @ r61-occ-v-bio-strangulation
 = Occlusion du grêle, douleur continue, lactates à 5 mmol/L, défense. Mécanisme redouté ? ⇒ Strangulation
@@ -2270,6 +2273,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Patient en institution, ventre énorme asymétrique : quel segment tordu ?
 ~ Quel segment colique se tord le plus souvent ?
 - Angle droit / Rectum / Rate
+~ Grain de café à la radiographie d’un vieillard constipé : quel segment est tordu ?
 
 @ r61-v70-354-13
 = Occlusion : que faut-il demander sur les gaz ? ⇒ Heure de la dernière émission
@@ -2303,12 +2307,14 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Ventre aigu et IRA : l’injection d’iode reste-t-elle permise ?
 ~ Insuffisance rénale et occlusion grave : le contraste est-il possible ?
 - Oui, sans aucune condition / Non, IRM obligatoire / Non, sauf dialyse
+~ Créatinine à 200, suspicion d’intestin qui souffre : injecte-t-on l’iode ?
 
 @ r61-v70-354-18
 = Occlusion du grêle : quels niveaux à la radiographie ? ⇒ Plus larges que hauts
 ~ Cliché debout, niveaux centraux : quelle forme pour le grêle ?
 ~ Quelle forme de niveaux hydroaériques situe l’occlusion au grêle ?
 - Ronds / Obliques / En damier
+~ Radiographie sans préparation, anses centrales dilatées : quelles proportions des niveaux ?
 
 @ r61-v70-354-19
 = Occlusion : premier geste sur une hernie étranglée ? ⇒ Chirurgie sans délai
@@ -3455,6 +3461,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Masse appendiculaire guérie à {60-80} ans : que vérifier dans le côlon ?
 ~ Plastron refroidi après 40 ans : quel examen exclut une tumeur du cæcum ?
 - Échographie de contrôle / Test au lactose
+~ Plastron traité par antibiotiques à 55 ans : quelle exploration à distance ?
 
 @ r61-app-imagerie
 = Associe chaque patient à l’imagerie de première intention ⇒ Appariement patient et imagerie
@@ -3873,12 +3880,14 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Appendice perforé retiré et ventre lavé : combien de temps traiter ?
 ~ Quelle durée d’antibiothérapie après contrôle chirurgical du foyer ?
 - 15 jours / 3 mois / Une heure
+~ Appendicite perforée, foyer bien contrôlé au bloc : quelle durée de traitement ?
 
 @ r61-v70-356-07
 = Tumeur découverte sur la pièce d’appendicectomie : laquelle est classique ? ⇒ Neuroendocrine
 ~ Examen anatomopathologique d’un appendice : quelle tumeur est la plus fréquente ?
 ~ Quelle tumeur découvre-t-on par hasard dans un appendice ?
 - Mélanome / Lymphome de Burkitt / Lipome
+~ Nodule de la pointe de l’appendice, surprise de l’analyse : quel type de tumeur ?
 
 @ r61-v70-356-08
 = Appendicectomie : quelle antibioprophylaxie ? ⇒ Une dose à l’induction
@@ -4278,6 +4287,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Combien de patients meurent d’une péritonite généralisée ?
 ~ Péritonite : quel ordre de grandeur de mortalité ?
 - Plus de 90 % / 40 à 50 %
+~ Pus dans tout l’abdomen, patient opéré : quel risque de décès ?
 
 @ r61-peri-e3-tdm1
 = Pneumopéritoine : causes ? ⇒ Ulcère perforé ; Diverticulite perforée ; Chirurgie abdominale récente
@@ -4320,6 +4330,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Associer contexte pédiatrique et péritonite ⇒ Associer
 ~ Péritonite de l’enfant : quel terrain, quelle cause ?
 ~ Relie l’enfant à l’origine de sa péritonite.
+~ Néphrose, prématurité ou autre terrain : quelle péritonite redouter ?
 
 @ r61-peri-m3-cau1
 = Associer chaque péritonite à son élément d’orientation ⇒ Appariement
@@ -4343,6 +4354,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Enfant qui a mal au ventre : quand faire un scanner ?
 ~ Scanner du ventre chez l’enfant : à quel moment ?
 - À la demande des parents / Tous les six mois
+~ Appendicite incertaine à 9 ans : quand recourir au scanner ?
 
 @ r61-peri-p-eti1
 = Début de la douleur et cause de péritonite : appariez. ⇒ Appariement
@@ -4367,6 +4379,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Péritonite de l’enfant : signes ? ⇒ Faciès toxique ; Refus de marcher ; Vomissements ; Altération de l’état général
 ~ Péritonite chez l’enfant : que voit-on ?
 ~ Enfant au ventre très douloureux : quels signes évoquent une péritonite ?
+~ Petit garçon gris, immobile, qui vomit : quels signes de péritonite relever ?
 
 @ r61-peri-r2-cli1
 = Péritonite : examen et formes trompeuses, vrai ou faux ? ⇒ Vrai/Faux
@@ -4562,6 +4575,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Enfant au ventre dur en clinique isolée : quels gestes immédiats ?
 ~ Quels premiers soins avant le bloc pédiatrique ?
 - Sirop antispasmodique / Alimentation / Attente du matin
+~ Péritonite d’un enfant loin du centre spécialisé : que débuter avant l’ambulance ?
 
 @ r61-v70-357-08
 = Péritonite : que traduit une créatinine élevée ? ⇒ Retentissement du sepsis
@@ -4755,6 +4769,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Pancréatite : quelle image dès le premier jour ?
 ~ Chercher un calcul dans une pancréatite : quel examen d’emblée ?
 - Écho-endoscopie systématique / Transit du grêle
+~ Lipase très élevée aux urgences : quel examen cherche une vésicule lithiasique ?
 
 @ r61-panc-j3-cau1
 = Pancréatite sans calcul ni alcool : causes à rechercher ? ⇒ Hypertriglycéridémie ; Post-CPRE ; Pancréatite auto-immune
@@ -4838,6 +4853,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Pancréatite aiguë : causes hors lithiase et alcool ? ⇒ Hypertriglycéridémie ; Hypercalcémie ; Valproate ; Tumeur
 ~ Pancréatite aiguë, vésicule saine, sobriété confirmée : quelles autres étiologies chercher ?
 ~ Pancréas enflammé, vésicule normale, sobre : que chercher ?
+~ Deuxième pancréatite sans calcul ni alcool : quelles étiologies passer en revue ?
 
 @ r61-panc-r-tdm1
 = Scanner de pancréatite aiguë : vrai ou faux ? ⇒ Évaluer
@@ -5426,6 +5442,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Associe chaque situation au geste spécialisé urgent ⇒ Appariement gestes spécialisés
 ~ Détresse respiratoire : quelle cause, quel geste ?
 ~ Relie chaque cause à son geste.
+~ Corps étranger, compression ou obstruction : quel geste spécialisé pour chacun ?
 
 @ r61-dra-ov4-bnp1
 = BPCO et insuffisance cardiaque connues, dyspnée aiguë : dosage pour trancher ? ⇒ NT-proBNP
@@ -7819,6 +7836,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Poignet cassé : que sais-tu du traitement et du suivi ?
 ~ Soigner une fracture du radius distal : tri du vrai et du faux.
 + Plaque palmaire verrouillée possible ⇄ Prothèse de poignet en première intention
+~ Pouteau-Colles d’une femme de 65 ans : vrai ou faux sur les soins ?
 
 @ r61-frac-u-fp1
 = Sujet âgé après chute, membre raccourci en rotation externe : diagnostic ? ⇒ Fracture déplacée du fémur proximal
@@ -8174,6 +8192,7 @@ x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
 = Associer situation et imagerie chez l’enfant ⇒ Associer
 ~ Os d’enfant : quelle imagerie pour quel doute ?
 ~ Relie chaque question chez l’enfant à l’imagerie.
+~ Noyau, cartilage ou suspicion clinique : quel examen chez l’enfant ?
 
 @ r61-frenf-s3-vol1
 = Fracture supracondylienne : séquelle d’un syndrome des loges méconnu ? ⇒ Rétraction ischémique de Volkmann
@@ -8372,6 +8391,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Petit qui refuse l’appui après une chute banale : quelle fracture peu visible ?
 ~ Quelle fracture du tibia de l’enfant de 2 ans se voit tardivement ?
 - Du plateau / En motte de beurre du radius / Engrenée
+~ Fracture « en cheveu » du tibia d’un enfant de 2 ans : quel adjectif la qualifie ?
 
 @ r61-v70-364-07
 = Fracture supracondylienne : quel pouls contrôler ? ⇒ Radial
@@ -8553,6 +8573,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Il a mal sous son plâtre : comment réagir ?
 ~ Plâtre et douleur : quelle règle retenir ?
 - Attendre la visite prévue / Doubler les antalgiques
+~ Patient plâtré qui rappelle pour une douleur : quel principe appliquer ?
 
 @ r61-plat-d-dl2
 = Douleur localisée sous plâtre en regard d’une malléole : cause ? ⇒ Compression d’une saillie osseuse
@@ -8625,12 +8646,14 @@ x On rappelle le patient dans une semaine ⇄ On voit le patient le jour même
 ~ Plâtre ouvert mais douleur intacte : que craindre ?
 ~ Mal atroce malgré le plâtre fendu : quel diagnostic ?
 - Démangeaison / Fracture guérie
+~ Bivalve faite, étirement des orteils toujours insupportable : quel diagnostic ?
 
 @ r61-plat-s-urg2
 = Plâtre de jambe, mollet douloureux sous l’immobilisation : complication à rechercher ? ⇒ Thrombose veineuse profonde
 ~ Jambe plâtrée, mollet qui tire : que rechercher ?
 ~ Plâtre et immobilité : quelle complication dans le mollet ?
 - Rupture du tendon d’Achille / Goutte
+~ Botte plâtrée depuis dix jours, mollet tendu : quelle complication vasculaire ?
 
 @ r61-plat-t-comp1
 = Prévention des complications d’un plâtre ? ⇒ Matelassage des saillies ; Contrôle à 24-48 heures ; Information écrite du patient ; Surélévation du membre
@@ -8736,6 +8759,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Releveurs faibles sous plâtre : quel relief est comprimé ?
 ~ Quel relief osseux protéger pour éviter un pied tombant ?
 - Calcanéum / Rotule / Sésamoïde
+~ Steppage à l’ablation du plâtre : quel point d’appui a été négligé ?
 
 @ r61-v70-365-04
 = Consigne à la sortie avec un plâtre : quel signe fait revenir en urgence ? ⇒ Doigts bleus ou froids
@@ -8858,6 +8882,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ AES : quel contact le définit ?
 ~ Accident d’exposition : contact avec quel liquide ?
 - Contact avec de l’urine claire / Contact avec un instrument neuf
+~ Aiguille, bistouri ou projection : qu’est-ce qui fait parler d’AES ?
 
 @ r61-aes-b-def2
 = Rapport sexuel non protégé à risque : démarche ? ⇒ Comme un AES
@@ -8869,6 +8894,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 = Situations constituant un AES ? ⇒ Piqûre par aiguille souillée ; Projection oculaire de sang ; Coupure par bistouri
 ~ Soignant : quels accidents exposent au sang ?
 ~ AES : quelles situations déclarer ?
+~ Infirmier, chirurgien, agent d’entretien : quels incidents sont des AES ?
 
 @ r61-aes-b3-hbs1
 = AES chez un soignant vacciné : taux d’anti-HBs dispensant de contrôler l’AgHBs ? ⇒ > 100 UI/L
@@ -9929,6 +9955,7 @@ x La chirurgie ouverte est le premier geste ⇄ Le drainage percutané ou endosc
 ~ Fractures avant 15 ans : vrai ou faux ?
 x Les filles sont plus touchées ⇄ Les garçons sont plus touchés
 x Le fémur est l’os le plus cassé ⇄ Le radius est l’os le plus cassé
+~ Os en croissance, chiffres et siège des fractures : vrai ou faux ?
 
 @ r61-panq-l-epi1
 = Trouble panique : épidémiologie, vrai ou faux ? ⇒ Évaluer
@@ -10614,6 +10641,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Type de pneumothorax et mécanisme : appariez. ⇒ Appariement
 ~ Pneumothorax : quel mécanisme pour chaque type ?
 ~ Relie chaque pneumothorax à ce qui le provoque.
+~ Jeune longiligne, femme réglée ou autre terrain : pourquoi l’air passe-t-il ?
 
 @ r61-frenf-i-age1
 = Âge de l’enfant et traumatisme typique : appariez. ⇒ Appariement
@@ -11151,6 +11179,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que cherche-t-on en palpant l’aine lors d’une occlusion ?
 ~ Femme obèse de 82 ans, vomissements, boule crurale douloureuse : quelle cause ?
 - Adénopathie / Abcès / Iléus réflexe
+~ Arrêt du transit et masse de l’aine non réductible : quel diagnostic ?
 
 @ r61-v71-354-03
 = Calcul biliaire passé dans l’intestin : où se coince-t-il ? ⇒ Iléon terminal
@@ -11566,6 +11595,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel mode de soins sans consentement décide le représentant de l’État ?
 ~ Délirant, menace les passants avec un couteau, refuse tout soin : quelle mesure ?
 - Curatelle / Garde à vue simple / Sauvegarde de justice
+~ Arrêté préfectoral d’hospitalisation psychiatrique : quel sigle ?
 
 @ r61-v71-351-02
 = Quelle autorité prononce des soins sans consentement pour ordre public ? ⇒ Préfet
@@ -11585,6 +11615,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Combien de certificats initiaux pour des soins à la demande d’un tiers ?
 ~ Père prêt à signer, généraliste venu ce matin : combien de certificats au total ?
 - Cinq / Trois par jour / Huit
+~ Procédure classique avec tiers : combien d’avis médicaux écrits à l’entrée ?
 
 @ r61-v71-351-05
 = Quel statut juridique a une adolescente admise en psychiatrie par ses parents ? ⇒ Soins libres
@@ -11717,6 +11748,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel repère du coude l’axe du radius doit-il croiser ?
 ~ Coude d’un enfant de 14 mois, un seul noyau visible : lequel ?
 - Coronoïde / Acromion / Tubercule majeur
+~ Premier point d’ossification du coude : comment s’appelle-t-il ?
 
 @ r61-v71-356-09
 = Quelle céphalosporine active sur les anaérobies sert au bloc digestif ? ⇒ Céfoxitine

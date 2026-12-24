@@ -494,6 +494,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Combien de cycles par minute signent une dyspnée aiguë grave ?
 ~ Polypnée de l’adulte : à partir de quelle fréquence est-elle un signe de gravité ?
 - > 12/min / > 80/min
+~ Compter les respirations d’un patient essoufflé : quel nombre alarme ?
 
 @ r61-dysp-nyha
 = Classification de la dyspnée d’effort de l’insuffisance cardiaque en 4 stades ? ⇒ NYHA
@@ -1134,6 +1135,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Peau violacée en réseau lors d’une détresse : quelle zone examiner ?
 ~ Quelle zone cutanée révèle en premier l’hypoperfusion ?
 - Paumes / Nez / Nuque
+~ Choc débutant : quelle articulation regarder pour coter les marbrures ?
 
 @ r61-v70-203-27
 = Orthopnée : dans quelle position la gêne respiratoire apparaît-elle ? ⇒ Couchée
@@ -1776,6 +1778,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 = Hémoptysie : apports de la fibroscopie bronchique ? ⇒ Localiser le saignement ; Voir une tumeur endobronchique ; Gestes hémostatiques locaux
 ~ Regarder dans les bronches qui saignent : à quoi cela sert-il ?
 ~ Fibroscopie et hémoptysie : quels apports ?
+~ Endoscope dans l’arbre bronchique pendant un crachement de sang : quels services rend-il ?
 
 @ r61-hemo-c3-diff1
 = Hémoptysie : diagnostics différentiels ? ⇒ Hématémèse ; Épistaxis postérieure ; Saignement gingival
@@ -2398,6 +2401,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 = Pleurésie : signes cliniques imposant une évacuation rapide ? ⇒ Polypnée > 30/min ; Hypotension ; Désaturation
 ~ Pleurésie : quand ponctionner sans attendre ?
 ~ Quels signes font vider une plèvre en urgence ?
+~ Épanchement liquidien abondant : quels signes de mauvaise tolérance font drainer aussitôt ?
 
 @ r61-plr-x-gr2
 = Opacité pleurale complète sans déviation médiastinale : que suspecter ? ⇒ Atélectasie associée
@@ -2911,6 +2915,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 ~ Quel effet d’une incidence antéropostérieure sur la silhouette cardiaque ?
 ~ Radiographie couchée en réanimation : quelle illusion sur le cœur ?
 - Dédoublé / Verticalisé / Normalisé
+~ Radiographie au lit, rayons d’avant en arrière : comment paraît le cœur ?
 
 @ r61-v70-207-09
 = Masse du médiastin antérieur : quelle tumeur associée à la myasthénie ? ⇒ Thymome
@@ -3112,6 +3117,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 ~ Insuffisance respiratoire chronique : quand piquer l’artère pour l’affirmer ?
 ~ Gaz du sang d’une IRC : quelles conditions ?
 - Au pic de la fièvre / Après un repas copieux
+~ Prélever un gaz du sang diagnostique d’IRC : dans quelles conditions exactes ?
 
 @ r61-ircr-i-ald1
 = IRC grave : implications médico-sociales ? ⇒ ALD ; Oxygénothérapie par prestataire à domicile ; Réhabilitation respiratoire ; Maladie professionnelle possible
@@ -3155,6 +3161,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 = Mécanisme d’IRC et indice : appariez. ⇒ Appariement
 ~ Échangeur ou pompe : quel indice ?
 ~ Relie chaque panne respiratoire à son signe.
+~ Fibrose, BPCO ou myopathie : quelle anomalie des gaz du sang pour chaque panne ?
 
 @ r61-ircr-l3-dec1
 = IRC décompensée : quels éléments font craindre la gravité ? ⇒ Acidose respiratoire ; Astérixis ; Insuffisance cardiaque droite aiguë
@@ -4697,6 +4704,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Quelle lésion définit le stade IV de la sarcoïdose ?
 ~ Sarcoïdose ancienne, rétraction des sommets : quel mécanisme ?
 - Épanchement pleural / Pneumothorax / Cavité tuberculeuse
+~ Sarcoïdose : quel terme anatomique décrit la destruction finale du parenchyme ?
 
 @ r61-v70-211-06
 = Sarcoïdose : quelle anomalie du calcium est possible ? ⇒ Hypercalcémie
@@ -6385,6 +6393,7 @@ x Le score compte la taille de la rate ⇄ Le score compte les saignements et l�
 = Associer cause et mécanisme de thrombopénie ⇒ Associer
 ~ Pourquoi les plaquettes baissent-elles dans chaque maladie ?
 ~ Relie chaque cause de thrombopénie à son mécanisme.
+~ Anticorps, moelle envahie, rate ou coagulation : quelle cause de thrombopénie pour chacun ?
 
 @ r61-thr-r3-cit1
 = Suspicion de fausse thrombopénie : tube de prélèvement pour le contrôle ? ⇒ Tube citraté
@@ -7023,6 +7032,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Purpura vasculaire de l’adulte : examens de première intention ? ⇒ Protéinurie ; Facteurs antinucléaires ; Biopsie cutanée
 ~ Purpura vasculaire : quels examens d’abord ?
 ~ Adulte au purpura palpable : quel bilan ?
+~ Pétéchies saillantes des jambes à 55 ans : quels examens complémentaires demander ?
 
 @ r61-purp-def
 = Caractéristiques sémiologiques d’un purpura ? ⇒ Ne s’efface pas à la vitropression ; Évolution vers le vert puis le jaune ; Pétéchies, ecchymoses ou vibices
@@ -7363,6 +7373,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Deux purpuras à ne pas confondre : que sais-tu ?
 ~ Vaisseaux ou plaquettes : tri du vrai et du faux.
 + Le purpura thrombopénique est plan ⇄ Le purpura thrombopénique est nécrotique et saillant
+~ Infiltré ou non, muqueuses touchées ou non : vrai ou faux sur les purpuras ?
 
 @ r61-purp-y-vt2
 = Plaquettes sous lesquelles le risque hémorragique grave augmente (G/L) ? ⇒ 10 à 20
@@ -7475,6 +7486,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Enfant fébrile avec purpura : comment apprécier la progression en attendant le SAMU ?
 ~ Quel repérage simple objective une extension rapide ?
 - Ganglions / Points de BCG / Plis de flexion
+~ Purpura fébrile en transport médicalisé : quel repère dessiner ?
 
 @ r61-v70-215-16
 = Vitropression d’un purpura : que se passe-t-il ? ⇒ Il persiste
@@ -8388,6 +8400,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Grand lymphocyte bleu de la mononucléose : comment est son bord ?
 ~ Au frottis, quel aspect a le lymphocyte activé contre les hématies ?
 - Dentelé en scie, avec noyau multiple / Rond, sans cytoplasme
+~ Cellule de Downey au microscope : comment est découpé son contour ?
 
 @ r61-smn-e-poly1
 = Frottis d’un syndrome mononucléosique : élément rassurant clé ? ⇒ Polymorphisme cellulaire
@@ -8581,6 +8594,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Arguments pour une éosinophilie clonale ? ⇒ Splénomégalie ; Myélémie ; Vitamine B12 élevée
 ~ Éosinophilie : qu’est-ce qui plaide pour une origine clonale ?
 ~ Éosinophiles hauts : quels signes d’hémopathie ?
+~ Hyperéosinophilie sans allergie ni parasite : quels indices de maladie de la moelle ?
 
 @ r61-eos-d3-med1
 = Éosinophilie médicamenteuse : médicaments en cause ? ⇒ Allopurinol ; Carbamazépine ; Sulfaméthoxazole
@@ -9406,6 +9420,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Boule molle sur le côté du cou à {18-30} ans : diagnostic ?
 ~ Masse devant le muscle du cou, molle, chez un jeune : quel kyste ?
 - Laryngocèle / Paragangliome
+~ Tuméfaction cervicale haute apparue après un rhume à 22 ans : quelle malformation ?
 
 @ r61-adp-h3-enf1
 = Associer chaque adénopathie de l’enfant à sa cause ⇒ Appariement
@@ -9504,6 +9519,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Adénopathie : contexte évocateur ? ⇒ Appariement
 ~ Ganglions : quel contexte pour quelle maladie ?
 ~ Relie chaque situation à la cause d’adénopathies.
+~ Cytopénies, médicament, griffure ou hiles : quelle cause de ganglions pour chaque contexte ?
 
 @ r61-adp-t3-arc1
 = Suspicion de lymphome : pourquoi la cytoponction ganglionnaire ne suffit-elle pas ? ⇒ Pas d’architecture ganglionnaire
@@ -11949,6 +11965,7 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 = AOMI symptomatique : traitement médical de fond ? ⇒ Antiagrégant plaquettaire au long cours ; Statine à forte dose ; Programme de marche supervisé
 ~ Il boite à la marche par artérite : que prescrire ?
 ~ AOMI au stade de claudication : quel traitement de fond ?
+~ Claudication à 200 mètres, IPS à 0,7 : quelle ordonnance de fond ?
 
 @ r61-artm-q-tt1
 = AOMI avec claudication : programme de marche supervisée recommandé ? ⇒ 30 min, 3 fois/semaine, 3 mois
@@ -12450,6 +12467,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 = MTEV non provoquée : recherche de cancer recommandée ? ⇒ Examen clinique ; Biologie simple ; Dépistages selon l’âge
 ~ Embolie sans cause : comment chercher un cancer ?
 ~ Phlébite inexpliquée : quel bilan de cancer raisonnable ?
+~ Première EP sans facteur déclenchant à 58 ans : jusqu’où chercher une tumeur ?
 
 @ r61-mtev-pesi
 = Score pronostique qui identifie l’EP pouvant être traitée en ambulatoire ? ⇒ sPESI
@@ -14327,6 +14345,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Hypertrophie ventriculaire droite : causes ? ⇒ Hypertension pulmonaire ; Rétrécissement mitral ; Sténose pulmonaire
 ~ HVD : quelles maladies ?
 ~ Pourquoi le ventricule droit s’épaissit-il ?
+~ Grande onde R en V1 : quelles maladies chargent le cœur droit ?
 
 @ r61-ekg-c3-sino1
 = Maladie de l’oreillette : aspects ECG ? ⇒ Bloc sino-atrial ; Arrêt sinusal ; Syndrome bradycardie-tachycardie
@@ -14351,6 +14370,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Cœur rapide mais normal, au repos : jusqu’à quelle fréquence ?
 ~ Tachycardie sinusale : quelle limite au repos ?
 - Toujours < 90/min / Fixe à 250/min
+~ Fièvre et onde P avant chaque QRS : quel plafond de fréquence chez l’adulte ?
 
 @ r61-ekg-d-tsv2
 = Tachycardie régulière à 150/min : effet des manœuvres vagales sur un flutter ? ⇒ Démasque les ondes F
@@ -14489,6 +14509,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Hypertension pulmonaire : anomalies attendues sur l’ECG ? ⇒ Déviation axiale droite ; Troubles de repolarisation en V1-V3 ; Hypertrophie atriale droite
 ~ HTAP : que montre l’ECG ?
 ~ Cœur droit sous pression : quelles anomalies du tracé ?
+~ Dyspnée d’effort inexpliquée, tracé 12 dérivations : quels signes d’HTAP ?
 
 @ r61-ekg-j-bb1
 = BBD associé à un hémibloc antérieur gauche : nom ? ⇒ Bloc bifasciculaire
@@ -16086,12 +16107,14 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ Mitrale qui fuit, chirurgie impossible : que proposer ?
 ~ Fuite mitrale sévère chez un patient trop fragile : quelle technique ?
 - Annuloplastie à cœur ouvert / Embolisation de l’auricule
+~ Refus du chirurgien pour une fuite mitrale organique : quel recours interventionnel ?
 
 @ r61-valv-n-per2
 = ESC/EACTS 2025 : âge à partir duquel le TAVI est préféré ? ⇒ 70 ans
 ~ TAVI plutôt que chirurgie : à partir de quel âge en 2025 ?
 ~ Rétrécissement aortique : à quel âge le cathéter passe-t-il devant ?
 - 50 ans / 80 ans
+~ Sténose aortique serrée, choix de la voie : quelle limite d’âge européenne récente ?
 
 @ r61-valv-o3-eco1
 = Valvulopathie : informations apportées par l’échocardiographie ? ⇒ Mécanisme de la fuite ; Surface valvulaire aortique ; Fraction d’éjection du VG ; Pression artérielle pulmonaire
@@ -16482,12 +16505,14 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 = Choc cardiogénique : éléments du diagnostic ? ⇒ Hypotension ; Lactates > 2 mmol/L ; Pressions de remplissage élevées
 ~ Quels éléments affirment un choc cardiogénique ?
 ~ Choc d’origine cardiaque : que trouve-t-on à l’examen et au bilan ?
+~ Hypoperfusion par défaillance de pompe : quels critères réunir ?
 
 @ r61-ic-n-cho2
 = Choc cardiogénique : rôle de l’échocardiographie ? ⇒ Mécanisme et complication mécanique
 ~ Que cherche l’échographie dans un choc cardiogénique ?
 ~ Pourquoi faire une échographie cardiaque en plein choc cardiogénique ?
 - Mesure de la pression artérielle seule / Recherche d’une embolie cérébrale
+~ Sonde d’échographie au lit d’un choc post-infarctus : que veut-on savoir ?
 
 @ r61-ic-n-mhd1
 = Insuffisance cardiaque : prise de 2 kg en 3 jours, conduite ? ⇒ Adapter le diurétique
@@ -17194,12 +17219,14 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Choc sans turgescence jugulaire : quel mécanisme ?
 ~ Marbrures, jugulaires vides : quel type de choc ?
 - Plutôt embolique / Plutôt valvulaire / Plutôt rythmique
+~ Collapsus avec veines du cou affaissées : quelle origine privilégier ?
 
 @ r61-v70-234-27
 = Choc cardiogénique : SvcO₂ attendue ? ⇒ Basse
 ~ Bas débit : comment varie la saturation veineuse centrale ?
 ~ Choc septique : SvcO₂ haute ; et le choc cardiogénique ?
 - Très élevée / Égale à la SaO₂ / Fluctuante sans sens
+~ Extraction d’oxygène accrue par bas débit : que devient la SvcO₂ ?
 
 @ r61-v70-234-28
 = SDRA ou OAP : quel contexte évoque le SDRA ? ⇒ Sepsis récent
@@ -17591,6 +17618,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Péricardite aiguë : critères de mauvais pronostic imposant l’hospitalisation ? ⇒ Fièvre > 38 °C ; Épanchement abondant ; Début subaigu ; Échec des AINS à 1 semaine
 ~ Péricardite : qui ne peut rester chez soi ?
 ~ Quels signes font hospitaliser une péricardite ?
+~ Douleur péricardique : quels éléments font garder le patient en cardiologie ?
 
 @ r61-peric-w-ecg
 = Péricardite aiguë : anomalie ECG spécifique ? ⇒ Sous-décalage du segment PQ
@@ -19237,6 +19265,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Il ne sent plus ses hypoglycémies : pourquoi ?
 ~ Hypoglycémies répétées et silencieuses : que s’est-il passé ?
 - Résistance au glucose cérébral / Anticorps anti-insuline
+~ Diabète de type 1 ancien, malaise sans signe avant-coureur : quelle adaptation est en cause ?
 
 @ r61-hypog-d-sig2
 = Diabétique sous bêtabloquant : effet sur l’hypoglycémie ? ⇒ Masque les signes adrénergiques
@@ -20523,6 +20552,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 ~ Scintigraphie thyroïdienne : que sais-tu ?
 ~ Imager une hyperthyroïdie : vrai ou faux ?
 + Basedow : fixation diffuse ⇄ Basedow : fixation absente
+~ Isotope, échographie, grossesse et TSH basse : vrai ou faux ?
 
 @ r61-thyx-t3-bas1
 = Scintigraphie : fixation homogène et diffuse, TSH effondrée : diagnostic ? ⇒ Maladie de Basedow
@@ -20792,6 +20822,7 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 ~ Lévothyroxine bien équilibrée : quand revoir la TSH ?
 ~ Hypothyroïdie stable : tous les combien contrôler le bilan ?
 - Tous les quinze jours / Tous les cinq ans
+~ Hashimoto équilibré, dose inchangée : quel rythme de contrôle sanguin ?
 
 @ r61-hypot-h3-bio1
 = Hypothyroïdie : anomalies biologiques non spécifiques ? ⇒ Hyperprolactinémie modérée ; Élévation des CPK ; Hypercholestérolémie
@@ -20828,6 +20859,7 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 ~ Thyroïde qui ne marche plus : quel comprimé chaque matin ?
 ~ Quelle hormone remplace la thyroïde ?
 - Propylthiouracile / Hydrocortisone
+~ TSH à 60, T4 libre effondrée : quel médicament prescrire à vie ?
 
 @ r61-hypot-q2-cor1
 = Hypothyroïdie du sujet âgé ou coronarien : vrai ou faux ? ⇒ Vrai/Faux
@@ -21669,6 +21701,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Insuffisance surrénale aiguë : ionogramme typique ? ⇒ Hyponatrémie ; Hyperkaliémie ; Hypoglycémie
 ~ Crise surrénalienne : que montrent sodium, potassium et sucre ?
 ~ Insuffisance surrénale aiguë : quelles anomalies au laboratoire ?
+~ Vomissements, collapsus et peau bronzée : quelles trois anomalies sanguines attendre ?
 
 @ r61-isur-t-cor1
 = Cortisol de 8 h : vrai ou faux ? ⇒ Évaluer
@@ -21860,6 +21893,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Diabète : facteurs de risque de microangiopathie ? ⇒ HbA1c élevée ; Ancienneté du diabète ; HTA
 ~ Petits vaisseaux du diabétique : qu’est-ce qui les abîme ?
 ~ Œil, rein, nerf du diabétique : quels facteurs aggravent ?
+~ Rétine et glomérule du diabétique : quels déterminants de leur atteinte ?
 
 @ r61-db-d-micro2
 = Diabète : la dyslipidémie pèse surtout sur quelle atteinte ? ⇒ Macroangiopathie
@@ -22742,6 +22776,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 = Principaux facteurs de risque de complications microangiopathiques ? ⇒ Ancienneté du diabète ; HbA1c élevée ; Hypertension artérielle
 ~ Diabète : qui aura des complications de l’œil et du rein ?
 ~ Quels facteurs prédisent la microangiopathie ?
+~ Microalbuminurie et microanévrismes rétiniens : quels facteurs les ont favorisés ?
 
 @ r61-microanevrismes
 = Première lésion visible de la rétinopathie diabétique ? ⇒ Microanévrismes
@@ -23092,6 +23127,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Quelle zone du doigt choisir pour une glycémie au doigt ?
 ~ Éduquer un diabétique à l’autopiqûre : quel point de ponction ?
 - Lit de l’ongle / Éminence thénar / Articulation
+~ Lancette, main propre et tiède : sur quelle partie du doigt la poser ?
 
 @ r61-v70-247-44
 = DT2 : quel cancer du foie favorise la stéatose associée ? ⇒ Carcinome hépatocellulaire
@@ -25707,6 +25743,7 @@ x La lunule est rouge ⇄ Une chéilite peut l’accompagner
 ~ Organes et tissus greffés : vrai ou faux ?
 x Le cœur est l’organe le plus greffé ⇄ Le foie est le deuxième organe greffé
 x La cornée exige une compatibilité HLA ⇄ La cornée se greffe sans typage HLA
+~ Rein, cornée et os de donneur : vrai ou faux ?
 
 @ r61-ekg-w2-tdp1
 = Torsades de pointes : vrai ou faux ? ⇒ Vrai/Faux
@@ -25714,6 +25751,7 @@ x La cornée exige une compatibilité HLA ⇄ La cornée se greffe sans typage H
 ~ Torsades, cause et traitement : vrai ou faux ?
 x L’amiodarone est le traitement ⇄ L’amiodarone est dangereuse
 x La durée est de plusieurs heures ⇄ Une dégénérescence en FV est possible
+~ Bradycardie, magnésium et QT long : vrai ou faux ?
 
 @ r61-fer-a-met1
 = Métabolisme du fer : vrai ou faux ? ⇒ Évaluer
@@ -25721,6 +25759,7 @@ x La durée est de plusieurs heures ⇄ Une dégénérescence en FV est possible
 ~ Fer, absorption et recyclage : vrai ou faux ?
 x L’absorption se fait dans l’iléon ⇄ L’absorption se fait dans le duodénum
 x La ferritine le transporte ⇄ La transferrine le transporte
+~ Macrophages, foie et duodénum dans le cycle du fer : vrai ou faux ?
 
 @ r61-pnut-c-ali1
 = Diversification et récompenses alimentaires : vrai ou faux ? ⇒ Vrai/Faux
@@ -27639,6 +27678,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Signes d’une gynécomastie à la palpation ? ⇒ Disque rétro-aréolaire ferme ; Centré sur le mamelon ; Examen des testicules associé
 ~ Sein masculin : que palpe-t-on dans une gynécomastie ?
 ~ Gynécomastie vraie : quels caractères au toucher ?
+~ Glande ou graisse chez l’homme : quels éléments tranchent à la palpation ?
 
 @ r61-eos-p-dre1
 = DRESS : éléments caractéristiques ? ⇒ Délai long après introduction ; Hyperéosinophilie ; Lymphocytes atypiques ; Réactivation virale
@@ -27712,21 +27752,25 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Cancer médullaire de la thyroïde : vrai pour quels éléments ? ⇒ Calcitonine élevée ; Mutation de RET ; Recherche de phéochromocytome ; Dépistage génétique familial
 ~ Carcinome médullaire thyroïdien : que faut-il savoir ?
 ~ Cancer des cellules C : quels éléments sont exacts ?
+~ NEM2 et nodule thyroïdien : quelles notions s’y rapportent ?
 
 @ r61-ekg-tdp
 = Torsades de pointes : éléments du diagnostic et du traitement ? ⇒ QT allongé ; Sulfate de magnésium IV ; Correction de l’hypokaliémie
 ~ Torsades : comment les reconnaître et les traiter ?
 ~ Torsades de pointes : que faut-il savoir ?
+~ QRS qui tournent autour de la ligne de base : que savoir et que faire ?
 
 @ r61-fer-l-abs2
 = Carence martiale par défaut d’absorption : causes ? ⇒ Gastrectomie ; IPP au long cours ; Helicobacter pylori
 ~ Fer mal absorbé : pourquoi ?
 ~ Anémie ferriprive sans saignement : quelles causes de malabsorption ?
+~ Comprimés de fer inefficaces malgré une bonne prise : quels obstacles digestifs ?
 
 @ r61-fer-metabolisme
 = Métabolisme du fer : vrai pour quels éléments ? ⇒ Absorption de 1 à 2 mg par jour ; Régulation par l’hepcidine ; Absence d’excrétion active
 ~ Le fer dans l’organisme : quelles affirmations sont justes ?
 ~ Fer : comment entre-t-il et comment est-il réglé ?
+~ Entrées, pertes et contrôle du fer : quelles propositions sont vraies ?
 
 @ r61-eos-a-tox1
 = Hyperéosinophilie prolongée : organes menacés ? ⇒ Cœur ; Endothélium vasculaire ; Système nerveux
@@ -28785,16 +28829,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Cancer thyroïdien et caractéristique : appariez. ⇒ Appariement
 ~ Cancer de la thyroïde : que retenir de chaque type ?
 ~ Papillaire, médullaire, anaplasique : quel trait pour chacun ?
+~ Fréquence, gène ou pronostic : à quel cancer thyroïdien rattacher chaque trait ?
 
 @ r61-mtev-u2-dur1
 = Associer chaque contexte de TVP proximale ou d’EP à la durée d’anticoagulation. ⇒ Appariement
 ~ Phlébite ou embolie : combien de temps anticoaguler ?
 ~ Relie chaque contexte de thrombose à la durée du traitement.
+~ Chirurgie, cancer ou récidive : quelle durée d’anticoagulant pour chacun ?
 
 @ r61-fer-l-abs1
 = Site et rôle : appariez. ⇒ Appariement
 ~ Absorption du fer : que se passe-t-il à chaque site ?
 ~ Relie estomac, duodénum et maladie cœliaque à leur effet sur le fer.
+~ Du fer alimentaire au sang : quel rôle joue chaque organe ?
 
 @ r61-mtev-t-ltc1
 = Complication tardive : caractéristique ? ⇒ Appariement
@@ -29215,6 +29262,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classez chaque mécanisme : donne-t-il une hypercapnie ? ⇒ Hypoventilation alvéolaire → hypercapnie
 ~ Hypoxémie : la capnie monte-t-elle aussi ?
 ~ Trie ces mécanismes respiratoires : avec ou sans hypercapnie.
+~ Shunt, effet shunt, hypoventilation : la PaCO2 s’élève-t-elle dans chaque cas ?
 
 @ r61-pnut-effets-alimentation
 = Facteur alimentaire protecteur ou facteur de risque ? ⇒ Charcuterie : risque
@@ -29230,6 +29278,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Facteur favorisant un goitre ou un cancer de la thyroïde ? ⇒ Goitre : carence iodée, femme, grossesse, tabac ; cancer : irradiation cervicale, NEM2
 ~ Thyroïde : ce facteur favorise-t-il le goitre ou le cancer ?
 ~ Goitre ou cancer thyroïdien : que favorise chaque facteur ?
+~ Iode, tabac, rayons, grossesse : goitre ou cancer pour chacun ?
 
 @ r61-ekg-dsa-meca
 = Range chaque cause : dysfonction sinusale intrinsèque ou extrinsèque ? ⇒ Intrinsèque : dégénérative ; extrinsèque : médicaments, vagal
@@ -29400,6 +29449,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Fibrillation ventriculaire : ordonnez les gestes. ⇒ Appel et massage cardiaque
 ~ Arrêt cardiaque en FV : quels gestes, dans quel ordre ?
 ~ Ordonne la réanimation d’une fibrillation ventriculaire.
+~ Rythme choquable au scope d’un homme effondré : quelle séquence de gestes ?
 
 @ r61-ekg-d3-peri1
 = Péricardite aiguë : stades ECG dans l’ordre ? ⇒ Ordre
@@ -29658,18 +29708,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Greffon dans la glace : combien de temps peut-il attendre ?
 ~ Ischémie froide : quelle durée supporte un organe ?
 - Plusieurs jours / Plusieurs mois / Quelques secondes
+~ Cœur prélevé à Lille, receveur à Lyon : de quel délai dispose-t-on ?
 
 @ r61-ulj-j-cic1
 = Ulcère recouvert de fibrine jaunâtre et de nécrose : phase ? ⇒ Détersion
 ~ Ulcère jaune et nécrotique : à quelle phase est-il ?
 ~ Plaie fibrineuse à nettoyer : quelle phase de cicatrisation ?
 - Remodelage / Hyperbourgeonnement / Contraction
+~ Plaie de jambe sale, tissu mort adhérent : quelle étape de la cicatrisation ?
 
 @ r61-ulj-j-cic2
 = Liseré rosé progressant depuis les berges de l’ulcère : phase ? ⇒ Épithélialisation
 ~ Ulcère dont les bords se referment : quelle phase ?
 ~ Peau fine qui gagne depuis les berges : quelle étape ?
 - Nécrose / Exsudation / Surinfection
+~ Ulcère bourgeonnant qui rétrécit chaque semaine : quelle étape finale ?
 
 @ r61-palp-b-ex1
 = Palpitations : moment idéal de l’ECG ? ⇒ Pendant la crise
@@ -29682,24 +29735,28 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel marqueur suit un cancer médullaire de la thyroïde ?
 ~ Cancer des cellules C : quel dosage sanguin ?
 - Thyroxine libre / CA 19-9 / Parathormone
+~ Diarrhée motrice et nodule du tiers supérieur : quelle hormone doser ?
 
 @ r61-nod-ov1-tg
 = Cancer papillaire après thyroïdectomie totale : marqueur sérique de surveillance ? ⇒ Thyroglobuline
 ~ Thyroïde retirée pour cancer papillaire : quel marqueur surveiller ?
 ~ Quel dosage trahit une récidive de cancer papillaire ?
 - T3 libre / CA 125 / Chromogranine A
+~ Après chirurgie et iode 131 : quelle protéine devrait être indétectable ?
 
 @ r61-dt-e-sglt1
 = DT2 avec albuminurie sous IEC : classe ajoutée pour ralentir la néphropathie ? ⇒ Inhibiteurs de SGLT2
 ~ Diabétique albuminurique sous IEC : quelle classe ajouter pour le rein ?
 ~ Quel antidiabétique protège le rein, en plus de l’IEC ?
 - Inhibiteurs de DPP-4 / Acarbose / Insuline lente
+~ Empagliflozine, dapagliflozine : quelle famille freine la perte d’albumine du diabétique ?
 
 @ r61-ekg-j-flu1
 = Flutter commun avec conduction 2/1 : fréquence ventriculaire ? ⇒ 150/min
 ~ Flutter 2/1 : à quelle fréquence bat le cœur ?
 ~ Quelle fréquence cardiaque donne un flutter commun qui passe une fois sur deux ?
 - 100/min / 200/min / 250/min
+~ Oreillettes à 300, un influx sur deux transmis : quel pouls ?
 
 @ r61-ekg-j-ind2
 = Kaliémie à 6,8 mmol/L : examen immédiat ? ⇒ ECG
@@ -29712,12 +29769,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ ECG en dents de scie, négatives en inférieur : quel trouble du rythme ?
 ~ Ondes F négatives en DII, DIII, aVF : quel diagnostic ?
 - Tachycardie ventriculaire / Tachycardie atriale focale / Rythme jonctionnel accéléré
+~ Toits d’usine à 300 par minute en DII : quel rythme ?
 
 @ r61-fer-a-met2
 = Hepcidine : mécanisme d’action ? ⇒ Blocage de la ferroportine
 ~ Comment agit l’hepcidine sur le fer ?
 ~ Hepcidine élevée : que se passe-t-il ?
 - Hausse de la synthèse d’hème / Destruction des hématies / Fuite urinaire de fer
+~ Hormone hépatique du fer : quelle porte cellulaire ferme-t-elle ?
 
 @ r61-pid-b-sec2
 = PID médicamenteuse : base de données de référence ? ⇒ Pneumotox
@@ -31239,6 +31298,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quand avaler l’hormone thyroïdienne pour bien l’absorber ?
 ~ TSH qui varie sans cesse, comprimé pris au petit déjeuner : que conseiller ?
 - Après le déjeuner / Pendant le dîner / Avant le sport
+~ Café, calcium et hormone thyroïdienne : à quel moment avaler le comprimé ?
 
 @ r61-v71-243-03
 = TSH qui remonte à dose constante : quel traitement gastrique récent soupçonner ? ⇒ Inhibiteur de la pompe à protons
@@ -31251,6 +31311,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À quel rythme dose-t-on la TSH quand tout est équilibré ?
 ~ Femme de 50 ans, 88 µg par jour, TSH stable à 1,8 : quel rythme ?
 - Hebdomadaire / Décennal / Quotidien
+~ Patiente hypothyroïdienne stable : quel rythme de contrôle hormonal prévoir ?
 
 @ r61-v71-243-05
 = Une seule prise de lévothyroxine par jour suffit : quelle demi-vie l’explique ? ⇒ Environ 7 jours
@@ -31479,12 +31540,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel antibiotique injecter sans délai devant un purpura fulminans ?
 ~ Médecin de garde, enfant de 3 ans marbré, tache nécrotique sur la cuisse : quel geste ?
 - Transfusion / Hémoculture seule / Bain tiède
+~ Suspicion de méningococcémie en cabinet de ville : qu’injecter tout de suite ?
 
 @ r61-v71-215-02
 = Quelle forme foudroyante d’infection à méningocoque nécrose la peau ? ⇒ Purpura fulminans
 ~ Tache de purpura de 4 mm grandissant à vue d’œil, 40 °C : quelle urgence ?
 ~ Étudiant grippé le matin, violacé le soir, pouls filant : quelle urgence ?
 - Érythème noueux / Vascularite à IgA / Hémophilie
+~ Sepsis à méningocoque avec nécroses cutanées étendues : quel nom ?
 
 @ r61-v71-215-03
 = Contact d’un méningocoque, rifampicine contre-indiquée : quel comprimé unique ? ⇒ Ciprofloxacine
@@ -31503,6 +31566,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que trace-t-on pour voir si un purpura s’étend ?
 ~ Infirmière notant « 14 h 10 » près d’une tache de la jambe : que dessine-t-elle ?
 - Lignes de Langer / Foyers d’auscultation / Pli de flexion
+~ Feutre en main devant un purpura fébrile : que marque-t-on, avec l’heure ?
 
 @ r61-v71-215-06
 = Méningococcies : quel moment de l’année en France concentre les cas ? ⇒ Hiver
@@ -31990,6 +32054,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle mesure capillaire dépiste une acidocétose débutante ?
 ~ Pompe à insuline, 3,2 g/L depuis trois heures, nausées : que mesurer ?
 - HbA1c / Peptide C / Osmolalité
+~ Diabétique de type 1, glycémie qui reste haute sans raison : quel second lecteur utiliser ?
 
 @ r61-v71-247-05
 = De combien le capteur de glucose retarde-t-il sur le sang ? ⇒ 10 minutes
@@ -32009,6 +32074,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel objectif à jeun fixe-t-on à un adulte sous insuline ?
 ~ DT1 de 30 ans, 1,05 g/L avant de déjeuner : quel objectif ?
 - 0,4 à 0,6 g/L / 1,5 à 2 g/L / 2,5 à 3,5 g/L
+~ Autosurveillance préprandiale dans le type 1 : quelle fourchette inscrire au carnet ?
 
 @ r61-v71-247-08
 = Quelle partie du doigt pique-t-on pour une glycémie ? ⇒ Côté de la dernière phalange
@@ -32206,6 +32272,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quand avaler son comprimé d’hormone thyroïdienne ?
 ~ Première ordonnance de thyroxine, demande quand la prendre : quel moment ?
 - Au dessert / Au goûter / Après le sport
+~ Hormone thyroïdienne en comprimé : quelle condition digestive respecter ?
 
 @ r61-v71-230-06
 = Quel segment est abaissé tôt à l’ECG dans la péricardite ? ⇒ PQ
@@ -32599,12 +32666,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle action suit le choc sans vérifier le pouls ?
 ~ Le défibrillateur vient de délivrer son choc à la gare : que faire tout de suite ?
 - Mettre sur le côté / Réchauffer / Donner à boire
+~ « Choc délivré », annonce le défibrillateur : que font vos mains ?
 
 @ r61-v71-231-08
 = Quelle maladie déclenche la plupart des fibrillations ventriculaires de l’adulte ? ⇒ Infarctus
 ~ Quelle cause coronaire cherche-t-on après une mort subite récupérée ?
 ~ 56 ans, effondré en réunion, deux chocs, pouls revenu : quelle cause d’abord ?
 - Embolie gazeuse / Tamponnade / Hémorragie
+~ Mort subite de l’adulte par trouble du rythme : quelle cause aiguë est la première ?
 
 @ r61-v71-202-03
 = Quelle maladie démyélinisante interdit les anti-TNF ? ⇒ Sclérose en plaques
@@ -32996,6 +33065,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle limite d’HbA1c fixer après 75 ans si la santé est fragile ?
 ~ 84 ans, chutes, gliclazide, HbA1c à 6,3 % : quelle cible serait raisonnable ?
 - 4 % ou moins / 5,5 % ou moins / 12 % ou moins
+~ Résident d’EHPAD diabétique et dépendant : quel plafond d’HbA1c accepter ?
 
 @ r61-v71-247-20
 = Quelle maladie abdominale passée rend prudent avec le sémaglutide ? ⇒ Pancréatite
@@ -33503,6 +33573,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle complication hépatique et sanguine accompagne la prééclampsie ?
 ~ 36 SA, 160/110, ASAT à 8 N, plaquettes à 65 : quel syndrome ?
 - Budd-Chiari / Goodpasture / Turner
+~ Schizocytes, transaminases et thrombopénie au troisième trimestre : quel acronyme ?
 
 @ r61-v71-214-20
 = Quelle bactérie cause ulcère et lymphome du MALT ? ⇒ Helicobacter pylori
@@ -33594,6 +33665,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel taux de plaquettes explique vraiment des pétéchies ?
 ~ Pétéchies et 85 G/L : sous quel chiffre l’explication serait-elle suffisante ?
 - 120 G/L / 60 G/L / 200 G/L
+~ Saignement cutané spontané par manque de plaquettes : sous quelle numération ?
 
 @ r61-v71-215-10
 = Taches violettes des avant-bras d’un aîné en bonne santé : quelle cause ? ⇒ Fragilité cutanée
@@ -33607,6 +33679,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel manque réalise le scorbut ?
 ~ Homme seul, conserves et alcool, dents qui bougent : quelle vitamine ?
 - Vitamine E / Vitamine B6 / Vitamine B9
+~ Hémorragies périfolliculaires et poils en tire-bouchon : quelle carence ?
 
 @ r61-v71-215-12
 = Muqueuses qui saignent, plaquettes en nombre normal : quel mécanisme ? ⇒ Thrombopathie
@@ -34133,6 +34206,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que révèle un ventre qui se creuse au lieu de se gonfler ?
 ~ Exacerbation de BPCO, ventre creusé en inspirant : quelle défaillance ?
 - Paralysie laryngée / Rigidité pariétale / Embolie pulmonaire
+~ Ventre qui se creuse à l’inspiration chez un malade épuisé : quel mécanisme ?
 
 @ r61-v71-203-12
 = À partir de quelle cadence respiratoire une dyspnée de l’adulte est-elle sévère ? ⇒ > 30/min
@@ -34153,12 +34227,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Hypercapnie aiguë : que remarque-t-on en touchant le front ?
 ~ BPCO agité, main qui bat, front ruisselant : quel signe d’hypercapnie ?
 - Prurit / Desquamation / Pâleur sèche
+~ Flapping, HTA, rougeur du visage : quel autre signe cutané d’hypercapnie ?
 
 @ r61-v71-203-15
 = Quels muscles du cou un dyspnéique contracte-t-il de façon visible ? ⇒ Sterno-cléido-mastoïdiens
 ~ Quels muscles accessoires dessinent des cordes au cou pendant une crise ?
 ~ Asthmatique assis, cou tendu à chaque inspiration : quels muscles travaillent ?
 - Platysma et temporaux / Trapèze inférieur / Longs du cou
+~ Contraction inspiratoire cervicale d’un malade en détresse : quels muscles ?
 
 @ r61-v71-203-16
 = Dyspnée grave : quelle zone inspecter pour repérer une hypoperfusion débutante ? ⇒ Genoux
@@ -34756,6 +34832,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ PCR respiratoire d’une poussée de BPCO : quel virus arrive en tête ?
 ~ Rhume de son petit-fils puis souffle court chez un BPCO : quel virus ?
 - Entérovirus 71 / Parvovirus / Norovirus
+~ Exacerbation hivernale de BPCO sans purulence : quel virus en cause le plus souvent ?
 
 @ r61-v71-209-39
 = Crachat purulent d’une BPCO : quelle bactérie domine devant pneumocoque et Moraxella ? ⇒ Haemophilus influenzae
@@ -34797,6 +34874,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel score sanguin trie les diabétiques à adresser en hépatologie ?
 ~ DT2, plaquettes à 160, ASAT à 48, 61 ans : quel score calculer ?
 - Child-Pugh / HOMA-IR / NAFLD-IRM
+~ Fibrose hépatique d’un diabétique : quel calcul gratuit en première intention ?
 
 @ r61-v71-239-18
 = Raynaud : quels doigts touchés font chercher une connectivite ? ⇒ Atteinte des pouces
@@ -35825,6 +35903,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel dépistage justifie le sur-risque de polypes d’un excès de GH ?
 ~ Adénome somatotrope opéré, transit normal : quel examen prévoir quand même ?
 - Capsule du grêle / Mammographie / Écho-endoscopie
+~ Excès de GH et côlon : quelle exploration programmer au diagnostic ?
 
 @ r61-v71-244-26
 = Adénome somatotrope à 12 ans, 1,95 m : quel nom ? ⇒ Gigantisme
@@ -35845,12 +35924,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment prouver une sécrétion autonome d’hormone de croissance ?
 ~ IGF-1 au double de la norme : quel résultat après 75 g de glucose ?
 - Clonidine positive / GnRH plate / Jeûne de 72 heures anormal
+~ Test de charge en sucre positif pour une acromégalie : qu’observe-t-on ?
 
 @ r61-v71-244-29
 = Acromégalie ancienne : quel aspect du cœur à l’échographie ? ⇒ Cardiomyopathie hypertrophique
 ~ Quelle atteinte cardiaque explique une part de la surmortalité par excès de GH ?
 ~ Mains larges, dyspnée, parois du ventricule à 16 mm : quel diagnostic cardiaque ?
 - Cœur sénile amyloïde / Cœur de tako-tsubo / Cœur carcinoïde
+~ Cœur d’un acromégale : quelle maladie du muscle ?
 
 @ r61-v71-244-30
 = Macroglossie d’un acromégale : quel bruit nocturne rapporte la famille ? ⇒ Ronflements
@@ -36278,6 +36359,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle complication s’aggrave si la glycémie baisse trop vite ?
 ~ Pompe posée, HbA1c divisée par deux en trois mois, vue brouillée : quelle complication ?
 - Glaucome aigu / Néphropathie / Artériopathie
+~ Équilibre glycémique rétabli trop brutalement : quelle lésion oculaire peut flamber ?
 
 @ r61-v71-213-45
 = Ictère, réticulocytes à 280 G/L, IgG fixées sur les hématies : quel diagnostic ? ⇒ Anémie hémolytique auto-immune
@@ -36298,12 +36380,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel traitement freine d’abord la destruction des hématies sensibilisées ?
 ~ Hémoglobine à 7, Coombs positif IgG, aucune infection : que débuter ?
 - Interféron / Saignées / Chélation du fer
+~ Anémie hémolytique auto-immune de l’adulte : quel traitement de première ligne ?
 
 @ r61-v71-213-48
 = CRP à 80, ferritine à 400, fer sérique bas : quelle hormone hépatique est augmentée ? ⇒ Hepcidine
 ~ Quelle hormone stimulée par l’IL-6 enferme le fer dans les macrophages ?
 ~ Polyarthrite active, hémoglobine à 10, ferritine haute : quelle hormone est en cause ?
 - Ferritine / Cortisol / Insuline
+~ Anémie inflammatoire : quel peptide du foie bloque la sortie du fer ?
 
 @ r61-v71-213-49
 = Anémie à 8 g/dL : au-dessus de combien de réticulocytes la moelle répond-elle ? ⇒ 150 G/L
@@ -36324,18 +36408,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle cause endocrinienne augmente modérément le VGM ?
 ~ Voix rauque, crampes, macrocytose sans alcool ni carence : quelle cause ?
 - Diabète / Acromégalie / Hyperparathyroïdie
+~ Macrocytose modérée, frilosité et TSH à 45 : quelle maladie ?
 
 @ r61-v71-213-52
 = Gastrectomie totale sans supplémentation : quand apparaît l’anémie par manque de B12 ? ⇒ Plusieurs années
 ~ Combien de temps un végétalien strict tient-il sur son stock de cobalamine ?
 ~ Végétalien depuis six mois, bilan normal : dans combien de temps craindre une carence ?
 - Dix jours / Quatre heures / Six semaines
+~ Réserves hépatiques de cobalamine : combien de temps couvrent-elles les besoins ?
 
 @ r61-v71-213-53
 = Alcoolique dénutri : en combien de temps le stock de vitamine B9 s’épuise-t-il ? ⇒ 3 à 4 mois
 ~ Quelle durée sépare le début du manque de B9 et l’anémie ?
 ~ Régime sans légumes depuis l’été, macrocytose à Noël : quelle durée de stock ?
 - 1 à 2 semaines / 2 à 3 ans / 5 à 6 jours
+~ Folates : combien de temps durent les réserves si l’apport cesse ?
 
 @ r61-v71-213-54
 = Macrocytose et fourmillements, folates prescrits à l’aveugle : que risque-t-on ? ⇒ Aggraver des lésions neurologiques
@@ -36367,6 +36454,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle quantité de cobalamine injecte-t-on à chaque fois ?
 ~ Relais mensuel à vie pour une gastrite auto-immune : quelle quantité par ampoule ?
 - 5 mg / 100 µg / 20 mg
+~ Vitamine B12 injectable : quel dosage unitaire habituel ?
 
 @ r61-v71-226-36
 = Caillot limité aux veines soléaires : quel type de phlébite ? ⇒ TVP distale

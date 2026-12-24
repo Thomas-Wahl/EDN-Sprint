@@ -1425,6 +1425,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Notion et définition : appariez. ⇒ Appariement
 ~ Discriminations : relie chaque concept à sa définition.
 ~ Sociologie des discriminations : associe terme et sens.
+~ Cumul, institution, préjugé : quel terme de sociologie pour chaque situation ?
 
 @ r61-discr-r3-ame1
 = Bénéficiaires de l’Aide médicale de l’État : discrimination documentée par testing ? ⇒ Refus de soins
@@ -1657,6 +1658,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Patient humilié lors d’un soin : que fera-t-il au prochain symptôme ?
 ~ Quel effet la discrimination a-t-elle sur la date de consultation ?
 - Consultation préventive / Suivi rapproché / Aucun changement
+~ Préjugés subis au cabinet : quelle conséquence sur les consultations suivantes ?
 
 @ r61-v70-008-13
 = Infarctus de la femme pris en charge plus tard : quel biais ? ⇒ Biais de genre
@@ -1927,6 +1929,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Quand la loi exige-t-elle une signature du patient ?
 ~ Oral ou écrit : pour quel acte faut-il un consentement écrit ?
 - Prise de tension / Ablation de fils
+~ Essai clinique d’un nouveau médicament : pourquoi un simple accord oral ne suffit-il pas ?
 
 @ r61-ethi-n2-obs2
 = Patient inconscient : qui décide d’une limitation des traitements ? ⇒ Le médecin, après procédure collégiale
@@ -2053,12 +2056,14 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Demande d’avortement confirmée le jour même : combien de jours attendre ?
 ~ Quel délai obligatoire entre la demande et l’acte ?
 - 24 heures / 15 jours / 3 jours
+~ Première consultation d’IVG à 25 ans : quel délai la loi impose-t-elle ?
 
 @ r61-v70-009-06
 = Quel scandale américain a étudié la syphilis sans la traiter ? ⇒ Tuskegee
 ~ Pénicilline refusée à des patients noirs suivis 40 ans : quelle étude ?
 ~ Quelle étude a conduit au rapport Belmont ?
 - Willowbrook / Nuremberg / Hawthorne
+~ Alabama, 1932 à 1972 : quelle étude scandaleuse sur la syphilis ?
 
 @ r61-v70-009-07
 = Personne de confiance : peut-elle consulter seule le dossier médical ? ⇒ Non, pas sans l’accord du patient
@@ -5516,12 +5521,14 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Combien d’enfants par femme en France aujourd’hui ?
 ~ Fécondité en France en 2024 : quelle valeur ?
 - ≈ 1,2 enfant par femme / ≈ 3,4 enfants par femme
+~ INSEE, bilan démographique 2024 : quel indicateur conjoncturel de fécondité ?
 
 @ r61-msp-b-ind3
 = Indicateur pondérant les décès par leur précocité ? ⇒ Années potentielles de vie perdues
 ~ Mourir à 20 ans compte plus que mourir à 80 : quel indicateur ?
 ~ Quel indicateur donne du poids aux morts jeunes ?
 - Ratio standardisé de mortalité / Taux de fécondité
+~ Suicide et accidents de la route pèsent lourd dans quel indicateur de mortalité ?
 
 @ r61-msp-c3-prio1
 = Critères pour définir une priorité de santé publique ? ⇒ Coût socio-économique ; Inégalités de santé associées ; Interventions efficaces disponibles
@@ -5699,6 +5706,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Quel niveau de fécondité maintient une population stable ?
 ~ Pays sans migration : quelle fécondité garde l’effectif constant ?
 - 0,9 / 4,2 / 2,8
+~ Seuil de renouvellement des générations : combien d’enfants par femme ?
 
 @ r61-v70-021-05
 = Naissances moins décès sur une année : quel indicateur ? ⇒ Solde naturel
@@ -7013,6 +7021,7 @@ x Un foie malade ne gêne pas ⇄ Une maladie du foie contre-indique l’injecti
 = Complication à surveiller par l’hCG après salpingotomie ? ⇒ Trophoblaste persistant
 ~ Traitement conservateur de la trompe : que dépiste l’hCG postopératoire ?
 ~ Salpingotomie pour GEU : pourquoi doser l’hCG ensuite ?
+~ Trompe conservée après une GEU : pourquoi suivre l’hCG jusqu’à zéro ?
 
 @ r61-gu-k3-def1
 = Œuf implanté hors de l’utérus, sièges et facteurs de risque : vrai ou faux ? ⇒ Vrai/Faux
@@ -7469,6 +7478,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ GEU : quel geste retire la grossesse en gardant la trompe ?
 ~ Incision de la trompe puis aspiration du trophoblaste : comment s’appelle ce geste ?
 - Fimbrioplastie / Curetage / Ligature tubaire
+~ Trompe saine en face ou non, désir d’enfant : quel geste cœlioscopique conserve l’organe ?
 
 @ r61-v70-025-14
 = GEU, trompe très abîmée et controlatérale saine : quel geste ? ⇒ Salpingectomie
@@ -7481,6 +7491,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Après une première GEU, quel est le risque d’en refaire une ?
 ~ Une femme a eu une GEU : quelle probabilité de récidive lui annoncer ?
 - Environ 3 % / Environ 35 % / Environ 60 %
+~ Nouvelle grossesse après une extra-utérine : quelle fréquence de rechute ?
 
 @ r61-v70-025-16
 = GEU : dose habituelle de méthotrexate IM en dose unique ? ⇒ 1 mg/kg
@@ -7505,12 +7516,14 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Contraception après GEU sur salpingite : laquelle n’est pas proposée d’emblée ?
 ~ GEU récente sur infection : quel contraceptif n’est pas le premier choix ?
 - Patch / Anneau / Injection progestative
+~ Antécédent d’infection tubaire et de GEU : quel mode contraceptif attendre avant de proposer ?
 
 @ r61-v70-025-20
 = Salpingite à Chlamydia découverte avec une GEU : qui traiter aussi ? ⇒ Partenaires récents
 ~ GEU sur chlamydiose : quelles autres personnes faut-il prendre en charge ?
 ~ Chlamydia trouvé chez une patiente opérée de GEU : à qui étendre le traitement ?
 - Parents / Enfants du foyer / Soignants exposés
+~ IST responsable d’une GEU : qui convoquer pour un dépistage ?
 
 @ r61-v70-025-21
 = Femme jeune, lipothymie et douleur pelvienne : quel test immédiat ? ⇒ Test de grossesse
@@ -7538,6 +7551,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Complément prénatal pris sous méthotrexate : quelle substance gêne ?
 ~ Quel complément prénatal est contre-indiqué pendant ce traitement ?
 - Vitamine K
+~ Antifolate injecté pour une GEU : quel comprimé de grossesse suspendre ?
 
 @ r61-v70-025-25
 = Embryon dans l’utérus et un autre dans la trompe : quel nom ? ⇒ Grossesse hétérotopique
@@ -7581,6 +7595,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ DIU en place lors d’une GEU : quelle conduite ?
 ~ Stérilet et grossesse extra-utérine : quel geste associer au traitement ?
 - Le raccourcir / Le surveiller en échographie / L’ignorer
+~ Grossesse tubaire malgré un stérilet : garde-t-on le dispositif ?
 
 @ r61-v70-025-32
 = Quelle part des grossesses est extra-utérine ? ⇒ ≈ 2 %
@@ -8694,6 +8709,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Salariée enceinte en atelier bruyant : quelle atteinte sensorielle craindre chez l’enfant ?
 ~ Quel organe fœtal souffre d’une exposition sonore prolongée ?
 - Thyroïde / Peau / Vessie
+~ Usine à plus de 85 dB pendant la grossesse : que risque le fœtus ?
 
 @ r61-v70-029-11
 = Puéricultrice de crèche enceinte : quel virus excrété par les urines ? ⇒ Cytomégalovirus
@@ -10943,6 +10959,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Quel progestatif choisir dans une pilule combinée ?
 ~ Pilule combinée la moins thrombogène : avec quel progestatif ?
 - Gestodène associé à l’éthinylestradiol / Norgestimate à dose double
+~ Première pilule d’une femme de 20 ans : quel progestatif de deuxième génération ?
 
 @ r61-ctr-n-cop2
 = Pilule de 1re intention : dose d’éthinylestradiol ? ⇒ ≤ 30 µg
@@ -12255,6 +12272,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Endométriose : conséquences possibles ? ⇒ Infertilité ; Douleurs pelviennes chroniques ; Hydronéphrose silencieuse ; Sur-risque léger de cancer de l’ovaire
 ~ Endométriose : que peut-elle entraîner ?
 ~ Des années d’endométriose : quelles conséquences ?
+~ Endométriose profonde laissée sans suivi : quels retentissements à long terme ?
 
 @ r61-endm-s2-dgn1
 = Signes évocateurs d’endométriose ? ⇒ Dysménorrhée intense ; Dyspareunie profonde ; Nodule du cul-de-sac vaginal postérieur ; Douleur scapulaire droite cataméniale
@@ -12599,6 +12617,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Absence de règles chez une femme jeune : première cause à éliminer ?
 ~ Aménorrhée secondaire : quelle cause physiologique vérifier d’abord ?
 - Préménopause / Hyperprolactinémie / Contraception
+~ Trois mois sans règles à 28 ans, βhCG à demander : quelle cause d’abord ?
 
 @ r61-v70-042-02
 = Aménorrhée après curetage, test aux progestatifs négatif, FSH normale : cause ? ⇒ Synéchies utérines
@@ -12630,6 +12649,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Fille sans bourgeon mammaire : quel âge limite ?
 ~ Quel âge définit le retard pubertaire féminin ?
 - 11 ans / 18 ans / 20 ans
+~ Seins toujours absents chez une collégienne : dès quel âge parler de retard ?
 
 @ r61-v70-042-07
 = Saignement après 10 jours de progestatif : que prouve-t-il ? ⇒ Imprégnation en œstrogènes
@@ -12642,6 +12662,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Comment nomme-t-on des règles trop rapprochées ?
 ~ Règles tous les 18 jours à 46 ans : quel nom ?
 - Dysménorrhée / Aménorrhée / Métrorragie
+~ Règles qui reviennent toutes les deux ou trois semaines : quel mot médical ?
 
 @ r61-v70-042-09
 = Âge moyen des premières règles en France ? ⇒ ≈ 12,5 ans
@@ -13379,11 +13400,13 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Manifestation néonatale digestive révélatrice de mucoviscidose ? ⇒ Iléus méconial
 ~ Occlusion néonatale révélant une mucoviscidose : quel nom ?
 ~ Méconium épais bloquant le grêle à la naissance : quel diagnostic ?
+~ Vomissements verts à 48 heures, microcôlon : quelle complication de la mucoviscidose ?
 
 @ r61-cf-manifestations
 = Quelles manifestations évoquent une mucoviscidose chez l’enfant ? ⇒ Infections bronchiques récidivantes ; Stéatorrhée ; Hippocratisme digital
 ~ Quels signes doivent faire demander un test de la sueur chez un enfant ?
 ~ Mucoviscidose de l’enfant : quels signes d’appel ?
+~ Toux grasse, petit poids, doigts déformés : quel ensemble oriente vers la mucoviscidose ?
 
 @ r61-cf-modulateurs
 = Quelle classe de médicaments corrige le défaut de la protéine CFTR ? ⇒ Modulateurs de CFTR
@@ -14545,6 +14568,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Chlore sudoral rassurant : sous quel seuil ?
 ~ Quelle valeur du test de la sueur écarte une mucoviscidose ?
 - 45 mmol/L / 75 mmol/L / 100 mmol/L
+~ Sueur recueillie, résultat rassurant : quelle limite supérieure du chlore ?
 
 @ r61-v70-045-30
 = Substance appliquée sur la peau pour déclencher la sueur du test ? ⇒ Pilocarpine
@@ -14612,6 +14636,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Mucoviscidose et mauvaise prise de poids : à quoi ressemblent les selles ?
 ~ Quel aspect des selles traduit une insuffisance pancréatique du nourrisson ?
 - Dures en billes / Mousseuses acides / Afécales liquides
+~ Pancréas exocrine absent chez un bébé : que trouve-t-on dans la couche ?
 
 @ r61-v70-045-41
 = Prolapsus rectal d’un petit enfant : quelle maladie génétique rechercher ? ⇒ Mucoviscidose
@@ -14741,6 +14766,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Test de la sueur : quelle valeur affirme la maladie ?
 ~ Quel seuil de chlorure sudoral confirme la mucoviscidose ?
 - 20 mmol/L / 90 mmol/L / 145 mmol/L
+~ Deux tests de la sueur positifs : quel chiffre minimal de chlorure ?
 
 @ r61-v70-045-62
 = Mucoviscidose : combien de fois par an voir le centre spécialisé ? ⇒ Tous les 1 à 3 mois
@@ -18938,6 +18964,7 @@ x L’évitement est la meilleure stratégie à long terme ⇄ Résoudre le prob
 ~ Trier des embryons, ce que la loi permet : vrai ou faux ?
 + Une fécondation in vitro est nécessaire ⇄ Une amniocentèse est nécessaire
 + L’anomalie parentale est connue avant ⇄ L’anomalie est recherchée au hasard
+~ Diagnostic sur embryon de trois jours, règles françaises : vrai ou faux ?
 
 @ r61-iug-l-img1
 = Infection urinaire de la femme enceinte : imagerie, vrai ou faux ? ⇒ Évaluer
@@ -18945,6 +18972,7 @@ x L’évitement est la meilleure stratégie à long terme ⇄ Résoudre le prob
 ~ Images et pyélonéphrite de grossesse : vrai ou faux ?
 x Un ASP est la première image ⇄ L’échographie est la première image
 x Un uroscanner est de routine ⇄ Un uroscanner reste exceptionnel
+~ Rein droit dilaté, IRM et irradiation chez l’enceinte infectée : vrai ou faux ?
 
 @ r61-suiv-t-cal1
 = Calendrier des examens de l’enfant : vrai ou faux ? ⇒ Évaluer
@@ -18952,6 +18980,7 @@ x Un uroscanner est de routine ⇄ Un uroscanner reste exceptionnel
 ~ Calendrier des consultations de l’enfant : vrai ou faux ?
 x La première visite se fait à 1 mois ⇄ La première visite se fait dans les 8 jours
 x Une visite est prévue chaque année jusqu’à 18 ans ⇄ Les visites s’espacent après 3 ans
+~ Vingt examens de santé, remboursement et rythme : vrai ou faux ?
 
 @ r61-resp-j3-alea1
 = Aléa thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
@@ -21473,6 +21502,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Bilan maternel d’une HTA gravidique ? ⇒ Plaquettes ; Transaminases ; Protéinurie des 24 heures ; Créatinine
 ~ Enceinte hypertendue : que doser chez la mère ?
 ~ HTA de la grossesse : quelles analyses maternelles ?
+~ 150/95 à 32 SA : quels examens chercheraient une pré-éclampsie chez la mère ?
 
 @ r61-cg-htag-bilan-f
 = Bilan fœtal d’une HTA gravidique ? ⇒ Biométries fœtales ; Doppler ombilical ; Rythme cardiaque fœtal
@@ -21601,26 +21631,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Approche centrée sur le patient : dimensions explorées ? ⇒ Émotions ; Attentes ; Retentissement de la maladie
 ~ Approche centrée sur le patient : que demander ?
 ~ Perspective du patient : que faut-il explorer ?
+~ « Que représente ce cancer pour vous ? » : que cherche-t-on à connaître ainsi ?
 
 @ r61-rmm-i-em2
 = Entretien motivationnel : indications ? ⇒ Addictions ; Maladies chroniques ; Observance thérapeutique
 ~ Entretien motivationnel : pour quels problèmes ?
 ~ Quand utiliser l’entretien motivationnel ?
+~ Questions ouvertes et écoute réflective : dans quels domaines cette méthode aide-t-elle ?
 
 @ r61-rmm-l-def1
 = Annonce : mécanismes de défense du soignant ? ⇒ Fausse réassurance ; Fuite en avant ; Rationalisation
 ~ Annonce difficile : comment le soignant se protège-t-il ?
 ~ Mauvaise nouvelle : quelles défenses chez le médecin ?
+~ Médecin gêné par un cancer grave : quelles attitudes d’évitement ?
 
 @ r61-scrot-o-tor1
 = Suspicion de torsion testiculaire : conduite ? ⇒ Exploration chirurgicale immédiate ; Orchidopexie bilatérale
 ~ Testicule brutalement douloureux et ascensionné : que faire ?
 ~ Torsion testiculaire probable : quelles mesures ?
+~ Douleur scrotale depuis deux heures à 14 ans : que faire au bloc ?
 
 @ r61-rfoet-addicto-long
 = Quelles conséquences à long terme chez les enfants exposés in utero aux substances ? ⇒ Troubles neurodéveloppementaux ; Troubles de l’attention ; Difficultés scolaires ; Risque accru de carences de soins
 ~ Drogues pendant la grossesse : quelles suites pour l’enfant ?
 ~ Enfant exposé in utero à des toxiques : quel avenir ?
+~ Alcool ou opiacés pendant la grossesse : que craindre pour l’enfant qui grandit ?
 
 @ r61-ampx-k3-pres1
 = Préservation de la fertilité : indications ? ⇒ Chimiothérapie gonadotoxique ; Syndrome de Turner ; Transition de genre
@@ -21636,11 +21671,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels examens de première intention devant un retard pubertaire ? ⇒ LH et FSH ; Estradiol ou testostérone ; Âge osseux ; Anticorps anti-transglutaminase
 ~ Pas de puberté à 14 ans : que demander ?
 ~ Retard pubertaire : par quels examens commencer ?
+~ Garçon de 15 ans, testicules de 2 mL : quels dosages et quelle radiographie ?
 
 @ r61-pub-y2-bio1
 = Retard pubertaire : bilan initial ? ⇒ Âge osseux ; LH et FSH ; Sérologie de maladie cœliaque
 ~ Puberté qui tarde : quels premiers examens ?
 ~ Adolescent impubère : quel bilan de départ ?
+~ Impubérisme à 13 ans chez une fille : quelles premières investigations ?
 
 @ r61-qs-iso-fdr
 = Facteurs de risque d’infection du site opératoire ? ⇒ Diabète déséquilibré ; Tabagisme ; Chirurgie contaminée ; Durée opératoire prolongée
@@ -22653,6 +22690,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur la rédaction des certificats de santé obligatoires ⇒ Transmis au médecin de PMI
 ~ Certificats de santé de l’enfant, 8 jours, 9 et 24 mois : vrai ou faux ?
 ~ Certificats obligatoires de l’enfant, règles d’envoi : vrai ou faux ?
+~ À qui part le certificat du huitième jour, et dans quel délai : vrai ou faux ?
 
 @ r61-ssan-demographie
 = Vrai ou faux sur la démographie médicale en France ? ⇒ Inégale répartition territoriale
@@ -23327,6 +23365,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque âge à l’axe physiologique des membres inférieurs ⇒ Avant 2 ans : genu varum
 ~ Genoux de l’enfant : quel axe normal à chaque âge ?
 ~ Relie chaque âge à l’alignement des jambes.
+~ Genoux vus de face au fil de la croissance : quel aspect à quel âge ?
 
 @ r61-rmm-i-emp1
 = Attitude et définition : appariez. ⇒ Appariement
@@ -23342,16 +23381,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Mécanisme de défense et exemple : appariez. ⇒ Appariement
 ~ Défenses psychiques : quel exemple pour chacune ?
 ~ Relie chaque mécanisme de défense à une réaction.
+~ Froideur, colère déplacée ou refus : quel mécanisme derrière chaque réaction ?
 
 @ lot-044-13
 = Associez chaque prolapsus à son compartiment. ⇒ Cystocèle → antérieur
 ~ Prolapsus génital : quel étage pour chacun ?
 ~ Vessie, utérus, rectum : relie chaque prolapsus à son compartiment.
+~ Vessie, col ou rectum extériorisé : quel étage pelvien pour chacun ?
 
 @ r61-suiv-t-aud1
 = Dépistage auditif : test selon l’âge ? ⇒ Appariement
 ~ Audition : quel test pour quel âge ?
 ~ Nouveau-né, nourrisson, enfant : comment tester l’oreille ?
+~ Mots à répéter, otoémissions ou jouets : à quel âge chaque test auditif ?
 
 @ r61-ampx-e3-pres1
 = Situation et technique de préservation : appariez. ⇒ Appariement
@@ -24248,6 +24290,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Stades du changement (Prochaska) : ordre ? ⇒ Pré-intention
 ~ Prochaska : par quels stades passe celui qui change ?
 ~ De la pré-intention au maintien : ordonne les stades.
+~ Fumeur qui n’y pense pas encore : quelles étapes jusqu’à l’arrêt durable ?
 
 @ r61-rais-recherche
 = Classez les étapes de la recherche d’information pour répondre à une question clinique. ⇒ Question PICO, recherche, évaluation, application
@@ -24550,24 +24593,28 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Prochaska : que représente une rechute ?
 ~ Rechute d’un fumeur : comment l’interpréter selon Prochaska ?
 - Manque de volonté / Retour définitif au départ / Preuve d’un mauvais traitement
+~ Reprise de la cigarette après six mois d’arrêt : qu’en dire au patient ?
 
 @ lot-009-16
 = Indication légale du diagnostic préimplantatoire ? ⇒ Risque élevé de maladie grave
 ~ DPI : dans quel cas la loi l’autorise-t-elle ?
 ~ Diagnostic préimplantatoire : quelle indication légale ?
 - Âge maternel de plus de 35 ans / Antécédent de fausse couche / Désir de grossesse gémellaire
+~ Couple porteur d’une anomalie génétique : quelle condition pour accéder au tri embryonnaire ?
 
 @ r61-iug-l-img2
 = Pyélonéphrite gravidique : imagerie de première intention ? ⇒ Échographie des voies urinaires
 ~ Femme enceinte, PNA : quelle imagerie demander ?
 ~ Fièvre et douleur lombaire pendant la grossesse : quel examen d’image ?
 - IRM rénale injectée / Urographie intraveineuse / Cystographie
+~ 39 °C et lombalgie à 26 SA : quelle imagerie sans irradiation ?
 
 @ r61-scrot-o-phi1
 = Phimosis pathologique de l’enfant : traitement de première intention ? ⇒ Dermocorticoïde 4 à 8 semaines
 ~ Phimosis serré de l’enfant : que proposer d’abord ?
 ~ Quel traitement avant la chirurgie d’un phimosis ?
 - Antifongique oral / Dilatation sous anesthésie / Surveillance jusqu’à la puberté
+~ Prépuce non décalottable à 7 ans, balanites : quelle crème, combien de temps ?
 
 @ edn-041-03-v58
 = Théorie physiopathologique principale de l’endométriose ? ⇒ Reflux menstruel tubaire
@@ -24580,18 +24627,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Adénomyose invalidante sans désir d’enfant : quel traitement définitif ?
 ~ Quelle chirurgie guérit une adénomyose ?
 - Ovariectomie bilatérale isolée / Conisation / Curetage
+~ Utérus globuleux et ménorragies rebelles à 46 ans : quelle opération curative ?
 
 @ r61-hgen-d-adeno2
 = Présence d’endomètre au sein du myomètre : nom ? ⇒ Adénomyose
 ~ De l’endomètre dans le muscle utérin : quelle maladie ?
 ~ Comment appelle-t-on l’endomètre infiltré dans le myomètre ?
 - Polype endocavitaire / Synéchie utérine / Sarcome utérin
+~ Utérus augmenté, zone jonctionnelle épaissie à l’IRM : quel diagnostic ?
 
 @ r61-suiv-indemn
 = Prise en charge des 20 examens obligatoires par l’Assurance maladie ? ⇒ 100 %
 ~ Examens obligatoires de l’enfant : quel remboursement ?
 ~ L’Assurance maladie rembourse combien des 20 examens obligatoires ?
 - 80 % / 30 % / 50 %
+~ Parents inquiets du coût des visites de l’enfant : quelle part leur est remboursée ?
 
 @ r61-enf-m-obl1
 = Nombre d’examens obligatoires de 0 à 16 ans ? ⇒ 20
@@ -26835,6 +26885,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle complication guette une salariée enceinte au poste très physique ?
 ~ Aide-soignante de nuit, 24 SA, contractions : quel risque accroît son travail ?
 - Macrosomie / Dépassement de terme / Placenta accreta
+~ Station debout prolongée et efforts pendant la grossesse : quelle issue redouter ?
 
 @ r61-v71-029-03
 = Quel organe du fœtus souffre le plus du plomb maternel ? ⇒ Cerveau
@@ -26974,12 +27025,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle prévention évite l’allo-immunisation après une GEU ?
 ~ GEU opérée hier, groupe A négatif : quelle injection avant la sortie ?
 - Antibiotique / Corticoïde / Vitamine K
+~ Femme B négatif, grossesse tubaire opérée : quelle prophylaxie transfusionnelle ?
 
 @ r61-v71-025-02
 = Jusqu’à combien d’heures après le saignement l’anti-D reste-t-elle efficace ? ⇒ 72 heures
 ~ Quel délai pour injecter les anti-D après une GEU ?
 ~ O négatif, GEU traitée lundi, on est mercredi : quel délai reste valable ?
 - 6 heures / 15 jours / 6 semaines
+~ Prophylaxie anti-Rhésus oubliée à la sortie : jusqu’à quand la rattraper ?
 
 @ r61-v71-025-03
 = Quel complément arrête-t-on pendant un traitement de GEU par méthotrexate ? ⇒ Acide folique
@@ -26992,18 +27045,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel geste sur le DIU pendant le traitement d’une GEU ?
 ~ DIU au cuivre, hCG à 1 800, utérus vide : que faire du dispositif ?
 - Le pousser au fond / Le surveiller / L’irriguer
+~ Cœlioscopie pour GEU, fils du DIU visibles au spéculum : que décider ?
 
 @ r61-v71-025-05
 = Quel examen programme-t-on tôt lors de la grossesse qui suit une GEU ? ⇒ Échographie précoce
 ~ Comment vérifie-t-on que la grossesse suivante est bien dans l’utérus ?
 ~ GEU l’an passé, test positif ce matin : quel examen prévoir vers 6 SA ?
 - IRM pelvienne / Caryotype / Monitoring
+~ Antécédent de GEU et nouveau retard de règles : quelle imagerie sans attendre ?
 
 @ r61-v71-009-01
 = Une majeure demande une IVG : quel délai doit-elle attendre ? ⇒ Aucun délai
 ~ Combien de jours de réflexion la loi exige-t-elle avant une IVG chez l’adulte ?
 ~ 28 ans, 7 SA, décidée, première consultation ce matin : quel délai imposer ?
 - 3 jours / 2 semaines / 24 heures
+~ Choix déjà fait d’interrompre sa grossesse : quelle attente légale avant la prise des comprimés ?
 
 @ r61-v71-009-02
 = Quelle profession fait aussi l’IVG par aspiration à l’hôpital ? ⇒ Sage-femme
@@ -27022,6 +27078,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel problème de reproduction complique l’endométriose ?
 ~ Règles très douloureuses depuis le lycée, deux ans d’essais sans grossesse : quelle conséquence ?
 - Fausses couches tardives / Malformation / Allaitement difficile
+~ Adhérences pelviennes et trompes abîmées par l’endométriose : quel motif de consultation à deux ?
 
 @ r61-v71-048-01
 = Quel signe moteur autorise la première cuillère ? ⇒ Tient sa tête
@@ -27509,6 +27566,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À qui étendre l’antibiotique après une salpingite à Chlamydia ?
 ~ Trompe enlevée hier, PCR Chlamydia positive : à qui penser aussi ?
 - Parents / Voisins / Soignants
+~ Salpingite à l’origine d’une GEU : quelles personnes dépister et traiter en plus ?
 
 @ r61-v71-025-12
 = GEU : quel examen sanguin prévient un accident Rhésus ? ⇒ Groupe et RAI
@@ -27555,6 +27613,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel biais retarde le diagnostic d’infarctus chez les femmes ?
 ~ Femme de 52 ans, oppression, renvoyée avec un anxiolytique : quel biais ?
 - Biais d’attrition / Biais de spectre / Biais de lecture
+~ Infarctus étiqueté « anxiété » plus souvent chez elles : quel nom pour cette erreur ?
 
 @ r61-v71-008-02
 = Patients qui craignent d’être mal reçus : quelle conséquence sur les soins ? ⇒ Retard de recours
@@ -28144,6 +28203,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que penser d’un chlore sudoral ni bas ni franchement haut ?
 ~ Bébé dépisté, chlore à 48 mmol/L deux fois : comment lire ce résultat ?
 - Porteur sain affirmé / Erreur de laboratoire / Forme digestive isolée
+~ Test de la sueur ni normal ni positif : que conclure et que faire ?
 
 @ r61-v71-045-17
 = Délétion d’une phénylalanine : quelle mutation de CFTR ? ⇒ F508del
@@ -28170,6 +28230,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel poids minimal garantit un recueil de sueur interprétable ?
 ~ Bébé de 2,4 kg, TIR élevée : à quel poids fixer le rendez-vous ?
 - 2 kg / 4 kg / 6 kg
+~ Test de la sueur chez un tout-petit : quelle limite pondérale ?
 
 @ r61-v71-045-21
 = Maladie autosomique récessive du gène CFTR : combien de mutations faut-il ? ⇒ Deux, un par allèle
@@ -28183,6 +28244,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel agoniste muscarinique déclenche la sueur sous les électrodes ?
 ~ Deux électrodes et un gel sur le bras d’un bébé : que contient ce gel ?
 - Atropine / Capsaïcine / Néostigmine
+~ Test de la sueur : quelle molécule cholinergique fait-on pénétrer par courant électrique ?
 
 @ r61-v71-045-23
 = Selles grasses d’un nourrisson suspect de mucoviscidose : quelle enzyme doser ? ⇒ Élastase
@@ -28339,18 +28401,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel écrit la loi exige-t-elle avant de confier un mineur à la psychiatrie ?
 ~ Juge des enfants, adolescent en crise : quel papier demande-t-il au médecin ?
 - Attestation d’hébergement / Bulletin de sortie / Ordonnance sécurisée
+~ Juge qui veut hospitaliser un adolescent en psychiatrie : quelle pièce lui faut-il ?
 
 @ r61-v71-015-03
 = Combien de temps vaut un placement du procureur sans saisine du juge ? ⇒ 8 jours
 ~ Placement décidé en urgence par le parquet : quel délai pour saisir le juge des enfants ?
 ~ Enfant placé mardi par le procureur : avant quand le juge est-il saisi ?
 - 48 heures / 1 mois / 6 mois
+~ Ordonnance de placement provisoire du parquet : pour quelle durée maximale sans juge ?
 
 @ r61-v71-015-04
 = Adolescent délirant qui menace son lycée avec un couteau : quelle voie d’admission ? ⇒ Décision du préfet
 ~ Quelle admission sans consentement s’applique aussi aux moins de 18 ans ?
 ~ 16 ans, voix qui ordonnent de tuer, parents d’accord ou non : quelle voie ?
 - Vote du conseil de famille / Mandat du maire seul / Demande du médecin traitant
+~ Mineur dangereux pour autrui par trouble mental : qui ordonne ses soins ?
 
 @ r61-v71-015-05
 = Mère demandant une SDT pour son fils de 16 ans : est-ce possible ? ⇒ Non, réservés aux majeurs
@@ -28384,6 +28449,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Le placement provisoire prive-t-il le père et la mère de leurs droits ?
 ~ Bébé placé, opération non urgente prévue : pourquoi faut-il interroger la mère ?
 - Tutelle de l’État / Déchéance automatique / Adoption simple
+~ Enfant en famille d’accueil par décision urgente : quels droits gardent père et mère ?
 
 @ r61-v71-032-15
 = Goutte de sang au talon : à quel âge la prélever ? ⇒ À 48-72 h de vie

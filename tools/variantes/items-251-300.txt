@@ -2650,6 +2650,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Glomérulonéphrite rapidement progressive : facteurs de gravité ? ⇒ Insuffisance rénale oligoanurique ; Hémorragie intra-alvéolaire ; Croissants cellulaires nombreux
 ~ GNRP : qu’est-ce qui la rend grave ?
 ~ Rein qui se détruit en quelques jours : quels signes de gravité ?
+~ Créatinine qui flambe et crachats sanglants : quels éléments assombrissent le pronostic ?
 
 @ r61-nglo-q2-dia1
 = Éléments évoquant une néphropathie glomérulaire ? ⇒ Protéinurie faite d’albumine ; Hématurie avec hématies déformées ; Cylindres hématiques ; HTA
@@ -4008,6 +4009,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 = Lithiase urinaire : bilan sanguin à jeun ? ⇒ Calcémie ; Créatinine ; Acide urique ; Glycémie
 ~ Calculs urinaires : que doser à jeun ?
 ~ Premier calcul : quel bilan de sang ?
+~ Colique néphrétique passée, consultation à distance : quels dosages sanguins ?
 
 @ r61-lith-o-cal1
 = Lithiase calcique : anomalies associées ? ⇒ Hyperoxalurie entérique des MICI ; Chirurgie bariatrique ; Diurèse insuffisante ; Hyperparathyroïdie primaire
@@ -4306,6 +4308,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypernatrémie sans choc : quel principe de traitement ? ⇒ Apport d’eau
 ~ Trop de sodium sans choc : que faut-il apporter ?
 ~ Natrémie à 158 mmol/L, tension stable : comment corriger ?
+~ Vieillard qui ne boit plus, natrémie haute, pouls normal : que donner ?
 
 @ edn-267-correction-mrc
 = Acidose métabolique de l’insuffisance rénale chronique : quel traitement ? ⇒ Bicarbonate de sodium
@@ -4442,6 +4445,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Quelles causes donnent une hyponatrémie hypotonique ? ⇒ Diurétique thiazidique ; SIADH ; Cirrhose décompensée ; Potomanie
 ~ Sodium bas et plasma dilué : quelles causes ?
 ~ Trop d’eau pour trop peu de sel : quelles situations ?
+~ Osmolalité plasmatique basse et sodium à 124 : quelles origines possibles ?
 
 @ edn-267-tetanie
 = Quels signes cliniques évoquent une hypocalcémie ? ⇒ Paresthésies péribuccales ; Signe de Chvostek ; Signe de Trousseau
@@ -5335,6 +5339,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Hypernatrémie modérée chez un patient qui avale bien : comment le réhydrater ?
 ~ Natrémie haute et patient stable : par quelle voie donner l’eau ?
 - Lavement évacuateur / Dialyse
+~ Natrémie à 152, malade éveillé sans trouble de déglutition : que prescrire ?
 
 @ r61-el-w-hyperna-oed
 = Hypernatrémie chronique corrigée trop vite : complication redoutée ? ⇒ Œdème cérébral
@@ -5503,6 +5508,7 @@ x Le danger survient dans la première heure ⇄ Les signes apparaissent après 
 ~ Hypernatrémie avec tension effondrée : que perfuser d’abord ?
 ~ Déshydratation globale en choc : quel premier soluté ?
 - Eau pure IV / Sérum salé à 7,5 %
+~ Marbrures, pouls filant et natrémie à 165 : quelle première perfusion ?
 
 @ r61-el-y-na2
 = Correction d’une hypernatrémie chronique : vrai ou faux ? ⇒ Vrai
@@ -5516,6 +5522,7 @@ x L’eau pure se perfuse dans la veine ⇄ L’eau pure ne se perfuse jamais
 = Hypernatrémie déshydratée : ordre de la prise en charge ? ⇒ Restaurer la volémie
 ~ Patient sec, sodium à {158-168} : que corriger d’abord ?
 ~ Range les étapes du traitement d’une hypernatrémie.
+~ Hypernatrémie d’un sujet âgé déshydraté : quelles étapes successives ?
 
 @ r61-el-z2-ca1
 = Hypocalcémie totale : première étape avant l’enquête ? ⇒ Calcium ionisé ou corrigé
@@ -5535,6 +5542,7 @@ x L’eau pure se perfuse dans la veine ⇄ L’eau pure ne se perfuse jamais
 ~ Potassium haut : de quoi meurt-on ?
 ~ Pourquoi une hyperkaliémie est-elle une urgence ?
 - Hémorragie digestive / Œdème cérébral
+~ Kaliémie à 7,5 chez un dialysé : quel danger vital ?
 
 @ r61-k-causes
 = En dehors des médicaments, quelles causes d’hyperkaliémie ? ⇒ Insuffisance rénale aiguë ; Insuffisance surrénale ; Rhabdomyolyse
@@ -5835,12 +5843,14 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Comment calculer les litres d’eau manquants dans une hypernatrémie ?
 ~ Homme de 70 kg, natrémie 160 : quelle formule donne le déficit hydrique ?
 - Poids × 30 ÷ natrémie du jour / (140 − âge) × poids / Na × 2 + urée
+~ Calcul du manque d’eau libre au lit du malade : quelle équation ?
 
 @ r61-v70-267-19
 = Diabète insipide central responsable d’une hypernatrémie : quel traitement ? ⇒ Desmopressine
 ~ Polyurie après chirurgie hypophysaire : quel analogue prescrire ?
 ~ Déficit en ADH : quel médicament de substitution ?
 - Furosémide / Amiloride / Démeclocycline
+~ Diurèse de 8 litres après un craniopharyngiome opéré : quelle hormone de synthèse ?
 
 @ r61-v70-267-20
 = Hypocalcémie de l’insuffisant rénal : quelle vitamine manque ? ⇒ Vitamine D active
@@ -6500,11 +6510,13 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Calcium trop haut : quel médicament devient dangereux pour le cœur ?
 ~ Calcémie à {3,1-3,6} mmol/L : quelle classe ne faut-il pas donner ?
 - Macrolides / Corticoïdes
+~ Calcémie élevée chez un insuffisant cardiaque : quel traitement de sa liste inquiète ?
 
 @ r61-hca-t-ecg2
 = Effet sur le QT ? ⇒ Appariement
 ~ Calcium et QT : dans quel sens ?
 ~ Relie chaque calcémie à son QT.
+~ Calcium ou potassium perturbé : quelle modification électrique pour chacun ?
 
 @ r61-hca-ttt-match
 = Associe chaque situation au traitement adapté. ⇒ Bisphosphonate, corticoïdes, dialyse, dénosumab
@@ -7294,6 +7306,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Fausse appendicite de l’enfant : que montrent les gros ganglions du mésentère ?
 ~ Fièvre, rhume, ganglions du ventre à l’échographie : quel diagnostic bénin ?
 - Maladie de Crohn iléale / Diverticule de Meckel
+~ Après une angine, douleur de fosse iliaque droite et appendice normal : quel diagnostic ?
 
 @ r61-dab-x-ped5
 = Douleur abdominale de l’enfant : vrai ou faux ? ⇒ Vrai
@@ -7306,6 +7319,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Enfant de {5-12} ans opéré du ventre en urgence : pour quoi le plus souvent ?
 ~ Après 3 ans : quelle urgence chirurgicale du ventre vient en premier ?
 - Occlusion sur bride / Torsion d’annexe
+~ Douleur de fosse iliaque droite à 8 ans : quelle urgence opératoire domine ?
 
 @ r61-dab-x-pyl1
 = Sténose du pylore : examen confirmant le diagnostic ? ⇒ Échographie abdominale
@@ -7491,6 +7505,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Enfant avec maux de ventre et fécalome palpé : quelle cause ?
 ~ Que chercher d’abord devant des douleurs abdominales répétées à 6 ans ?
 - Porphyrie / Pancréatite / Endométriose
+~ Écolier aux douleurs ombilicales traînantes, selles rares et dures : quelle explication ?
 
 @ r61-v70-269-06
 = Douleur abdominale avec suspicion d’ischémie mésentérique : quel dosage ? ⇒ Lactate
@@ -8241,6 +8256,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ La bouchée se bloque derrière le sternum : quel type de dysphagie ?
 ~ Blocage quelques secondes après avoir avalé : où est la gêne ?
 - Fausse route silencieuse / Trouble de la mastication
+~ Aliment avalé sans toux, puis arrêté dans la poitrine : quel type de trouble ?
 
 @ r61-dysph-g3-tog1
 = Dysphagie après endoscopie normale, suspicion d’achalasie : examen de référence ? ⇒ Manométrie haute résolution
@@ -10417,11 +10433,13 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Que mesure le score MELD ?
 ~ MELD à 25 : que dit ce score sur l’avenir du patient ?
 - Risque de carcinome hépatocellulaire / Risque de récidive virale
+~ Bilirubine, INR et créatinine dans une même formule : quel risque estime-t-elle ?
 
 @ r61-cir-d-st3
 = Child-Pugh : critères ? ⇒ Albuminémie ; Ascite ; Encéphalopathie
 ~ Que faut-il pour calculer un Child-Pugh ?
 ~ Gravité d’une cirrhose selon Child-Pugh : quels éléments ?
+~ Classer un cirrhotique en A, B ou C : quels paramètres relever ?
 
 @ r61-cir-def
 = Fibrose hépatique diffuse avec nodules de régénération : quelle maladie ? ⇒ Cirrhose
@@ -10910,11 +10928,13 @@ x Appuyer sur le foie provoque une vive douleur ⇄ Le foie de cirrhose est indo
 = Associe chaque score de Child-Pugh à sa classe. ⇒ 5-6 : A ; 7-9 : B ; 10-15 : C
 ~ Combien de points pour quelle classe de cirrhose ?
 ~ Relie chaque total de Child-Pugh à sa lettre.
+~ Six, huit ou douze points : quelle lettre pour chaque cirrhose ?
 
 @ r61-cir-w-stades-decomp
 = Événements définissant la décompensation d’une cirrhose ? ⇒ Ascite ; Hémorragie par rupture de varices ; Encéphalopathie hépatique ; Ictère
 ~ Quand dit-on qu’une cirrhose est décompensée ?
 ~ Quels événements font basculer une cirrhose vers la forme décompensée ?
+~ Cirrhose silencieuse jusque-là : quels épisodes marquent un tournant du pronostic ?
 
 @ r61-cir-w-stades-meld
 = Cirrhose : score utilisé pour prioriser l’accès à la transplantation ? ⇒ MELD
@@ -11029,6 +11049,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Bilirubine, INR et quel troisième dosage composent le MELD ?
 ~ Quel paramètre rénal pèse dans la liste de greffe ?
 - Bicarbonates / Potassium / Phosphore
+~ Cirrhose et priorité de greffe : quel marqueur de la fonction rénale entre au score ?
 
 @ r61-v70-279-08
 = Quel événement marque le passage à la cirrhose décompensée ? ⇒ Ascite
@@ -11042,6 +11063,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Quel MELD justifie d’adresser à un centre de greffe ?
 ~ Seuil de MELD où la greffe améliore la survie ?
 - 1 / 8 / 60
+~ Cirrhose qui s’aggrave : quel chiffre de MELD ouvre la discussion de greffe ?
 
 @ r61-v70-279-10
 = Cirrhose : où cherche-t-on une circulation veineuse collatérale ? ⇒ Abdomen
@@ -12039,12 +12061,14 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Syndrome de l’intestin irritable : principes de la prise en charge ? ⇒ Explication de la maladie bénigne ; Relation de confiance ; Limiter les examens ; Thérapies cognitivo-comportementales
 ~ Côlon irritable : comment accompagner le patient ?
 ~ SII : quels grands principes de soin ?
+~ Ventre douloureux depuis dix ans, bilan normal : quelles bases de l’accompagnement ?
 
 @ r61-sii-u-pec2
 = SII douloureux malgré les antispasmodiques : traitement de deuxième ligne ? ⇒ Antidépresseur à faible dose
 ~ Côlon irritable : que proposer quand les antispasmodiques échouent ?
 ~ SII rebelle : quelle étape suivante contre la douleur ?
 - Chirurgie / Chimiothérapie
+~ Phloroglucinol puis mébévérine sans effet sur un côlon irritable : quel traitement essayer ?
 
 @ r61-sii-u3-col1
 = Symptômes évoquant un syndrome de l’intestin irritable : indications de coloscopie ? ⇒ Rectorragies ; Anémie ferriprive ; Amaigrissement
@@ -12057,6 +12081,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ Côlon irritable qui fait mal : quel premier médicament ?
 ~ SII : que prescrire d’abord contre les spasmes ?
 - Interféron / Morphine
+~ Crampes abdominales soulagées par la selle, bilan normal : quelle classe en premier ?
 
 @ r61-sii-w-clin
 = Syndrome de l’intestin irritable : évolution des douleurs avec la défécation ? ⇒ Soulagées ou modifiées
@@ -12492,6 +12517,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ À partir de combien de malades parle-t-on de TIAC ?
 ~ Même repas, mêmes signes : combien de cas suffisent ?
 - 20 / 1
+~ Cantine scolaire et vomissements : quel effectif suffit pour déclarer une TIAC ?
 
 @ r61-diar-n2-hosp1
 = Diarrhée aiguë du nourrisson : critères d’hospitalisation ? ⇒ Perte de poids ≥ 10 % ; Échec de la réhydratation orale ; Surveillance familiale peu fiable ; Débit de selles très important
@@ -13036,6 +13062,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Rectorragie abondante d’origine diverticulaire : ordre de la prise en charge ? ⇒ Réanimation
 ~ Hémorragie diverticulaire : dans quel ordre agir ?
 ~ Remets en ordre la prise en charge d’un saignement diverticulaire.
+~ Sang rouge massif, diverticules connus : quelle suite d’étapes ?
 
 @ r61-div-y-ur3
 = Hémorragie diverticulaire : vrai ou faux ? ⇒ Vrai
@@ -13198,12 +13225,14 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Hémorroïde thrombosée : faut-il fluidifier le sang ?
 ~ Caillot dans une hémorroïde : que penser de l’héparine ?
 - Anti-vitamine K pendant 6 mois / HBPM curative 1 mois
+~ Hémorroïde externe thrombosée : l’héparine a-t-elle un intérêt ?
 
 @ r61-hemr-b-thr3
 = Thrombose hémorroïdaire unique, récente, hyperalgique : geste ? ⇒ Incision ou excision
 ~ Boule bleue et très douloureuse à l’anus depuis hier : quel geste ?
 ~ Un seul caillot hémorroïdaire récent : comment soulager ?
 - Colostomie / Laser du côlon
+~ Nodule bleuté de la marge anale, douleur intense depuis 24 heures : que propose le proctologue ?
 
 @ r61-hemr-e-gol1
 = Prolapsus hémorroïdaire réductible spontanément : stade de Goligher ? ⇒ Stade 2
@@ -14220,6 +14249,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Associe chaque anomalie génétique à son exemple. ⇒ Translocation : BCR-ABL ; amplification : HER2 ; mutation ponctuelle : KRAS ; épigénétique : méthylation de MLH1
 ~ Anomalie du génome : quel exemple ?
 ~ Relie chaque type d’anomalie à son exemple.
+~ Fusion, copies en excès ou simple substitution : quel exemple tumoral ?
 
 @ r61-cgen-b3-hist1
 = Histoire naturelle des cancers : vrai pour quels éléments ? ⇒ Processus multi-étapes ; Souvent sur plusieurs décennies ; Promotion par des facteurs non mutagènes
@@ -14484,6 +14514,7 @@ x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste apr�
 ~ Mutation BRCA1 : quel dépistage mammaire annuel proposer ?
 ~ Quel suivi mammaire propose-t-on à une porteuse de BRCA ?
 - Échographie dès 60 ans / Palpation seule / Radiographie annuelle
+~ BRCA1 mutée à 32 ans, sans cancer : quel examen des seins chaque année ?
 
 @ r61-v70-291-05
 = Poussières de bois : quel cancer professionnel ? ⇒ Ethmoïde
@@ -16060,6 +16091,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Masse du médiastin et anesthésie : que craindre ?
 ~ Endormir un enfant avec une masse médiastinale : tri du vrai et du faux.
 + Une détresse respiratoire peut survenir ⇄ Une hypothermie est le risque principal
+~ Médiastin élargi avant une biopsie chez l’enfant : vrai ou faux sur l’anesthésie ?
 
 @ r61-kenf-os-imagerie
 = Signe radiologique évocateur d’ostéosarcome ou de sarcome d’Ewing ? ⇒ Ostéosarcome : métaphyse, spicules ; Ewing : diaphyse, bulbe d’oignon
@@ -16429,12 +16461,14 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Ganglion sous le menton : quelle zone de la bouche examiner ?
 ~ Où draine la partie antérieure de la langue ?
 - Médiastinal / Spinal bas / Axillaire
+~ Tumeur linguale antérieure : quel premier groupe de ganglions palper ?
 
 @ r61-v70-298-05
 = Quel cancer laryngé se révèle tôt par une voix rauque ? ⇒ Glotte
 ~ Voix enrouée 3 semaines chez un fumeur : quel siège de bon pronostic ?
 ~ Quelle localisation laryngée donne un symptôme précoce ?
 - Sinus maxillaire / Œsophage / Amygdale
+~ Dysphonie persistante de l’homme de 60 ans : quel étage du larynx est atteint ?
 
 @ r61-v70-298-06
 = Cancers ORL liés au HPV : pronostic comparé à ceux du tabac ? ⇒ Meilleur
@@ -20429,6 +20463,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Hématurie, protéinurie et créatinine qui double en quinze jours : quel examen ?
 ~ GNRP possible : quel geste ne pas différer ?
 - Cystoscopie / Scanner injecté / Cystographie rétrograde
+~ ANCA en attente, créatinine qui flambe : quel examen confirme et guide le traitement ?
 
 @ r61-vomi-p-enf2
 = Nourrisson, vomissements verts : conduite ? ⇒ Avis chirurgical urgent
@@ -21662,6 +21697,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Causes de diarrhée sécrétoire ? ⇒ Colite microscopique ; VIPome ; Adénome villeux du rectum ; Malabsorption des sels biliaires
 ~ Diarrhée abondante persistant à jeun : quelles causes ?
 ~ Quelles maladies font sécréter l’intestin ?
+~ Selles liquides nocturnes malgré le jeûne : à quelles causes penser ?
 
 @ r61-bili-e3-chol1
 = Lithiase cholestérolique : médicaments favorisants ? ⇒ Fibrates ; Analogues de la somatostatine ; Œstrogènes
@@ -22392,6 +22428,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Hyperkaliémie : vrai ou faux ? ⇒ Vrai/Faux
 ~ Une kaliémie trop haute, l’hyperkaliémie : vrai ou faux ?
 ~ Hyperkaliémie : que ressent le patient ? Vrai ou faux ?
+~ Potassium à 6,5 mmol/L : quels signes peut-il donner ou non ?
 
 @ lot-289-02
 = Vrai ou faux sur l’épidémiologie des hernies pariétales ? ⇒ La hernie inguinale prédomine chez l’homme
@@ -22432,6 +22469,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vrai ou faux sur les besoins nutritionnels du sportif adulte ? ⇒ Hydratation avant, pendant et après l’effort
 ~ Nutrition d’un adulte sportif : vrai ou faux ?
 ~ Boire et manger quand on fait du sport : vrai ou faux ?
+~ Eau, sucres et protéines autour d’un marathon : vrai ou faux ?
 
 @ r61-cnst-imagerie
 = Vrai ou faux sur les examens devant une constipation ? ⇒ Coloscopie si signe d’alarme
@@ -22907,6 +22945,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque mécanisme de diarrhée chronique à l’examen orientant. ⇒ Appariement
 ~ Diarrhée chronique : quel test éclaire chaque mécanisme ?
 ~ Relie chaque diarrhée chronique à l’examen révélateur.
+~ Osmotique, pancréatique ou autre : quel examen oriente vers chaque diarrhée chronique ?
 
 @ r61-tcan-e3-chim1
 = Cytotoxique et toxicité spécifique : appariez. ⇒ Appariement
@@ -22982,26 +23021,31 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associez chaque forme de MAT à sa cause. ⇒ PTT → déficit en ADAMTS13
 ~ Microangiopathies thrombotiques : quelle cause pour chacune ?
 ~ Relie chaque MAT à son origine.
+~ Schizocytes et thrombopénie : quelle origine pour chaque microangiopathie ?
 
 @ edn-261-croissants
 = Associez chaque lésion glomérulaire élémentaire à sa définition. ⇒ Croissant → prolifération extracapillaire
 ~ Biopsie rénale : que désigne chaque lésion ?
 ~ Relie chaque lésion du glomérule à sa définition.
+~ Vocabulaire du néphropathologiste : quelle définition derrière chaque terme ?
 
 @ edn-261-depots
 = Associez chaque glomérulopathie à son aspect histologique. ⇒ Lésions minimes → fusion des pédicelles
 ~ Glomérulopathies : que voit-on à la biopsie ?
 ~ Relie chaque maladie glomérulaire à son histologie.
+~ Dépôts, fusion ou épaississement : quel aspect pour chaque glomérulopathie ?
 
 @ r61-nglo-a-his1
 = Néphropathie et histologie : appariez. ⇒ Appariement
 ~ Histologie du rein : quel aspect pour chaque néphropathie ?
 ~ Relie chaque syndrome glomérulaire à son image de biopsie.
+~ Lames de biopsie rénale sur la table : à quelle néphropathie rattacher chacune ?
 
 @ r61-nglo-a-les1
 = Lésion et exemple : appariez. ⇒ Appariement
 ~ Lésions du glomérule : quel exemple pour chacune ?
 ~ Relie chaque anomalie histologique à une néphropathie.
+~ Du microscope au diagnostic : quelle glomérulopathie illustre chaque lésion ?
 
 @ lot-277-04
 = Associe chaque complication de la lithiase vésiculaire à son mécanisme. ⇒ Cholécystite : calcul enclavé dans le cystique ; migration : passage dans la VBP ; iléus biliaire : fistule
@@ -23646,6 +23690,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Particularité nutritionnelle des sports d’endurance ou du développement musculaire ? ⇒ Recharge glucidique avant l’épreuve : endurance
 ~ Nutrition du sportif : pour l’endurance ou pour le muscle ?
 ~ Trie ces repères nutritionnels : endurance ou prise de muscle.
+~ Marathonien ou haltérophile : à qui destiner chaque conseil alimentaire ?
 
 @ r61-irc-z-ag1
 = MRC : cause d’aggravation aiguë réversible ou évolution propre ? ⇒ Aiguë : déshydratation, AINS, iode, obstacle, IEC si hypovolémie ; propre : poussée de la néphropathie
@@ -23836,6 +23881,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Ordre d’apparition des anomalies biologiques lors d’une migration ? ⇒ Ordre
 ~ Calcul qui migre : quelle anomalie d’abord, puis lesquelles ?
 ~ Ordonne les signes d’une migration lithiasique.
+~ Calcul coincé puis libéré dans le cholédoque : quelle chronologie clinique et biologique ?
 
 @ edn-263-doppler
 = Ordonnez la démarche diagnostique d’une sténose de l’artère rénale. ⇒ Écho-Doppler des artères rénales d’abord
@@ -24058,12 +24104,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle glomérulopathie donne des anti-PLA2R ?
 ~ Anti-PLA2R dans le sang : quelle lésion rénale ?
 - Glomérulonéphrite lupique / Glomérulonéphrite extracapillaire / Glomérulonéphrite post-streptococcique
+~ Syndrome néphrotique de l’adulte, sérologie PLA2R positive : quel diagnostic sans biopsie ?
 
 @ r61-nglo-a-les2
 = Croissants dans la chambre urinaire : signification ? ⇒ Prolifération extracapillaire
 ~ Biopsie rénale avec croissants : que traduisent-ils ?
 ~ Que signifie un croissant autour du glomérule ?
 - Amylose / Atteinte tubulaire aiguë / Hypertrophie mésangiale
+~ Demi-lune cellulaire comprimant le flocculus : de quel processus s’agit-il ?
 
 @ r61-hemu-b-cai1
 = Hématurie caillotante : sonde ? ⇒ Sonde 3 voies de gros calibre
@@ -28108,6 +28156,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Le gluconate de calcium fait-il baisser le potassium ?
 ~ ECG normalisé après deux ampoules de calcium : que dira le prochain ionogramme ?
 - Hypokaliémie de rebond / Correction complète / Baisse de 2 mmol/L
+~ Calcium injecté pour protéger le cœur : de combien descend le potassium ?
 
 @ r61-v71-267-48
 = Combien de temps le calcium IV protège-t-il le cœur d’une hyperkaliémie ? ⇒ 30 à 60 minutes
@@ -28140,6 +28189,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que provoque un bêta-2 mimétique quand la kaliémie est haute ?
 ~ Kaliémie à 6,8, nébulisation prescrite sans asthme : pourquoi ?
 - Échange dans la lumière colique / Sécrétion dans la sueur / Chélation plasmatique
+~ Salbutamol en aérosol devant une hyperkaliémie : quel est son mécanisme ?
 
 @ r61-v71-268-06
 = Comment une diurèse excessive fait-elle grimper encore le calcium ? ⇒ Moins d’excrétion rénale
@@ -28442,6 +28492,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle association sans bêtalactamine couvre la flore colique ?
 ~ Œdème de Quincke sous amoxicilline, diverticulite sous corticoïdes : que prescrire ?
 - Vancomycine + rifampicine / Céfixime + azithromycine / Doxycycline + colistine
+~ Sigmoïdite à traiter, allergie grave aux bêtalactamines : quel couple d’antibiotiques ?
 
 @ r61-v71-287-03
 = Diverticulite simple non traitée par antibiotique : quel délai de réévaluation ? ⇒ Après 2 ou 3 jours
@@ -29039,6 +29090,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel élément impose un drainage biliaire immédiat ?
 ~ Fièvre, ictère, 80/50, confusion : quel critère fait la gravité ?
 - Durée de la fièvre / Âge du patient / Diamètre du cholédoque
+~ Angiocholite de grade III : quel critère la distingue des autres grades ?
 
 @ r61-v71-277-05
 = Douleur du flanc droit vers la bourse, agitation, hématurie : quel diagnostic ? ⇒ Colique néphrétique droite
@@ -29099,6 +29151,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que cache un sodium bas quand le glucose dépasse 8 g/L ?
 ~ DT2, 9 g/L de glucose, sodium à 130 : que donne la correction ?
 - Effondrée / Basse de moitié / Nulle
+~ Hyperglycémie majeure et fausse hyponatrémie : comment est la natrémie corrigée ?
 
 @ r61-v71-267-65
 = Prélèvement hémolysé, 6,1 mmol/L de potassium, tracé normal : quelle attitude ? ⇒ Contrôler sans garrot prolongé

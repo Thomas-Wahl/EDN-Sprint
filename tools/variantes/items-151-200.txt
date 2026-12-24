@@ -3617,6 +3617,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Jambe rouge : combien de fois ne trouve-t-on pas l’entrée du germe ?
 ~ Érysipèle sans plaie visible : quelle fréquence ?
 - Environ 5 cas sur 6 / Aucun cas
+~ Dermohypodermite et orteils indemnes : dans quelle proportion n’identifie-t-on rien ?
 
 @ r61-icut-candida-dermato
 = Argument pour une atteinte candidosique ou dermatophytique ? ⇒ Candida : muqueuses, périonyxis, ongles des mains ; dermatophyte : orteils, bord libre, bordure active
@@ -4077,6 +4078,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Disque infecté : quel germe d’abord ?
 ~ Quelle bactérie infecte le plus souvent une vertèbre ?
 - Streptococcus pneumoniae / Pseudomonas aeruginosa
+~ Lombalgie inflammatoire fébrile, disque pincé : quel pyogène est le premier en cause ?
 
 @ r61-ioa-q-sd2
 = Rachialgie d’horaire inflammatoire, fébrile, avec raideur segmentaire : diagnostic à éliminer ? ⇒ Spondylodiscite
@@ -6103,6 +6105,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 ~ Bacille tuberculeux : combien de temps pour pousser sur gélose ?
 ~ Löwenstein-Jensen : quand lit-on la culture ?
 - 12 heures / 1 an
+~ Expectoration ensemencée le 1er mars sur milieu à l’œuf : quand voir des colonies ?
 
 @ r61-tbc-b-mic2
 = Espèces du complexe tuberculosis ? ⇒ M. tuberculosis ; M. bovis ; M. africanum
@@ -6310,6 +6313,7 @@ x L’isolement dure six mois ⇄ L’isolement dure en général deux semaines 
 ~ Il tousse, il est fébrile, IGRA positif : que peut-on en conclure ?
 ~ IGRA positif : est-il malade ou simplement infecté ?
 - Prouve une vaccination récente par le BCG / Impose une quadrithérapie immédiate
+~ Quantiferon positif et toux : quelle limite du test rappeler ?
 
 @ r61-tbc-s-igra2
 = Enquête autour d’un cas : test d’infection latente encore utilisé chez le jeune enfant ? ⇒ Intradermoréaction à la tuberculine
@@ -6469,6 +6473,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 ~ Quelle cytokine dose un test IGRA ?
 ~ Stimulés par l’antigène tuberculeux, que sécrètent les lymphocytes T ?
 - Tryptase / Interleukine 2 / Histamine
+~ ESAT-6 et CFP-10 ajoutés au sang : quelle molécule dose-t-on ensuite ?
 
 @ r61-v70-159-08
 = Contage tuberculeux : délai avant la positivité des tests immunologiques ? ⇒ 4 à 12 semaines
@@ -8278,6 +8283,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ HPV : jusqu’à quel âge peut-on se rattraper ?
 ~ Vaccin HPV oublié : âge limite du rattrapage ?
 - 30 ans / 21 ans
+~ Jeune adulte jamais protégé contre les papillomavirus : quelle borne d’âge ?
 
 @ r61-ist-m-part1
 = IST : prise en charge du partenaire ? ⇒ Informer et dépister ; Traitement épidémiologique ; Préservatif jusqu’à guérison
@@ -8361,11 +8367,13 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Associer chaque tranche d’âge au test de dépistage du col. ⇒ Appariement
 ~ Prévention du cancer du col : quelle analyse selon l’âge ou le résultat ?
 ~ Relie chaque âge à son test de dépistage du col.
+~ 27 ans, 45 ans ou HPV déjà positif : quelle analyse du col ?
 
 @ r61-ist-syph-neuro
 = Atteintes neurologiques ou sensorielles possibles au stade secondaire ? ⇒ Uvéite ; Surdité brutale ; Méningite ; Paralysie faciale
 ~ Syphilis précoce : quelles atteintes du cerveau, de l’œil ou de l’oreille ?
 ~ Neurosyphilis précoce : quels signes ?
+~ Roséole et baisse visuelle : quelles atteintes neurosensorielles peut-on craindre ?
 
 @ r61-ist-syph-photo
 = Lésions cutanées de la syphilis secondaire ? ⇒ Roséole du tronc ; Papules palmoplantaires cuivrées ; Collerette desquamative ; Alopécie en clairières
@@ -8390,6 +8398,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = IGH non compliquée : antibiothérapie ? ⇒ Ceftriaxone 1 g dose unique ; Doxycycline ; Métronidazole
 ~ IGH simple : quels antibiotiques ?
 ~ Salpingite sans abcès : quelle trithérapie ?
+~ Infection génitale haute traitée en ville : quel trio de molécules ?
 
 @ r61-ist-t-mes1
 = IST : mesures générales ? ⇒ Dépistage des autres IST ; Traitement des partenaires ; Proposer la PrEP
@@ -10142,6 +10151,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 ~ Jaunisse après du {figatelli|foie de porc cru|gibier}, sans voyage : quel virus ?
 ~ {Figatelli|Foie de porc cru|Gibier} puis hépatite aiguë : quel agent ?
 - Virus de l’hépatite D / Cytomégalovirus
+~ Chasseur ictérique, sérologies A, B et C négatives : quel virus ?
 
 @ r61-hep-q2-ext1
 = Virus et manifestation extrahépatique : appariez. ⇒ Appariement
@@ -12707,6 +12717,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Poux : que sais-tu des lentes ?
 ~ Lentes, œufs de poux : tri du vrai et du faux.
 + Elles ne tombent pas au souffle ⇄ Elles tombent au moindre souffle
+~ Cuir chevelu d’un écolier, petits points blancs : vrai ou faux ?
 
 @ r61-gale-w-cont
 = Gale commune : sujets contacts asymptomatiques du foyer ? ⇒ Traités en même temps
@@ -13026,12 +13037,14 @@ x Un seul examen négatif suffit ⇄ Un seul examen négatif ne suffit pas
 ~ Tache après une tique : à partir de quelle taille est-ce un érythème migrant ?
 ~ Érythème migrant : quel diamètre minimal ?
 - 2 cm / 50 cm
+~ Rougeur annulaire autour d’une morsure de tique : combien de centimètres au moins ?
 
 @ r61-zoo-e-sero1
 = Sérologie de Lyme positive sans signe clinique : conduite ? ⇒ Pas de traitement
 ~ Lyme : sérologie positive, aucun symptôme. Que faire ?
 ~ Anticorps anti-Borrelia sans maladie : quelle décision ?
 - Doxycycline 3 mois / Sérologie chaque mois
+~ Forestier en pleine santé, IgG de Lyme découvertes par hasard : que prescrire ?
 
 @ r61-zoo-g-tox1
 = IgG et IgM anti-toxoplasme positives, avidité élevée : interprétation ? ⇒ Infection de plus de 4 mois
@@ -15319,6 +15332,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 ~ Quelle part du temps le médecin du travail passe-t-il sur le terrain ?
 ~ Hors des consultations : combien de temps dans l’entreprise ?
 - Un vingtième / Les trois quarts
+~ Visites d’ateliers et études de poste : quelle fraction du temps du médecin du travail ?
 
 @ r61-smt-h3-eq1
 = Équipe pluridisciplinaire de santé au travail : membres ? ⇒ Infirmiers en santé au travail ; Intervenants en prévention des risques ; Assistants de service de santé au travail
@@ -21493,6 +21507,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ PPR : que montre l’échographie de l’épaule ?
 ~ Épaules douloureuses des deux côtés à {65-80} ans : quel signe échographique ?
 - Fracture de la glène / Lipome sous-deltoïdien
+~ Raideur des ceintures à 74 ans, sonde sur la gouttière bicipitale : que voit-on ?
 
 @ r61-acg-def
 = Céphalées récentes, claudication de la mâchoire et syndrome inflammatoire après 50 ans ? ⇒ Artérite à cellules géantes
@@ -21944,6 +21959,7 @@ x Elle débute vers 30 ans ⇄ Elle débute après 50 ans
 = Dose initiale de prednisone dans la PPR isolée ? ⇒ 15 mg/j
 ~ PPR sans artérite : combien de prednisone par jour ?
 ~ Quelle dose de prednisone pour commencer une PPR isolée ?
+~ Ceintures bloquées le matin, artères temporales normales : combien de milligrammes ?
 
 @ r61-ppr-v2-clin
 = Sujet de {65-80} ans, raideur matinale des épaules de plus d’une heure, CRP 60 : diagnostic ? ⇒ Pseudopolyarthrite rhizomélique
@@ -22269,11 +22285,13 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Takayasu : éléments ? ⇒ Femme jeune ; Aorte et ses branches ; Abolition de pouls ; Asymétrie tensionnelle
 ~ Femme sans pouls : quels traits de la maladie de Takayasu ?
 ~ Takayasu : que retenir en quatre mots ?
+~ Claudication d’un bras à 28 ans : quel portrait de cette artérite ?
 
 @ r61-vgv-m-tak2
 = Associer vascularite des gros vaisseaux et terrain ⇒ Associer
 ~ Grosses artères enflammées : quelle maladie à quel âge ?
 ~ Takayasu, Horton : relie au patient typique.
+~ Âge et sexe, mâchoire douloureuse ou bras sans pouls : quelle artérite pour chacun ?
 
 # --- item 196 ---
 
@@ -23022,6 +23040,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 ~ Rachis soudé et petite chute : que craindre ?
 ~ Spondylarthrite évoluée : quel danger après un choc léger ?
 - Luxation de la hanche / Crise de goutte
+~ Colonne « bambou », glissade dans la baignoire, douleur nouvelle : que redouter ?
 
 @ r61-spa-n-typ1
 = Spondyloarthrites : formes reconnues ? ⇒ Axiale ; Périphérique ; Rhumatisme psoriasique ; Arthrite réactionnelle
@@ -26379,6 +26398,7 @@ x Une biopsie normale l’exclut ⇄ Une biopsie normale laisse le diagnostic po
 ~ Interpréter des AAN : vrai ou faux ?
 x Un AAN négatif confirme un lupus ⇄ Un AAN négatif rend le lupus improbable
 x Le titre suit l’activité du lupus ⇄ Les anti-ADN natif suivent l’activité du lupus
+~ Seuil, âge et aspect des antinucléaires : vrai ou faux ?
 
 @ r61-mai-w2-com1
 = Complément et maladies auto-immunes : vrai ou faux ? ⇒ Vrai/Faux
@@ -26619,6 +26639,7 @@ x La poche à urine est le meilleur recueil ⇄ La poche à urine expose aux con
 ~ Émergence d’un agent infectieux : vrai ou faux ?
 x Le climat est sans influence ⇄ Le climat modifie les vecteurs
 x Une résistance en est exclue ⇄ Une résistance nouvelle en fait partie
+~ Zoonoses, climat et retour d’anciens microbes : vrai ou faux ?
 
 @ r61-epan-j3-sdd1
 = Arthralgies sans arthropathie : vrai ou faux ? ⇒ Vrai/Faux
@@ -26626,6 +26647,7 @@ x Une résistance en est exclue ⇄ Une résistance nouvelle en fait partie
 ~ Douleurs sans gonflement : vrai ou faux ?
 + La fibromyalgie en est un exemple ⇄ La goutte en est un exemple
 + La CRP est normale ⇄ La CRP est élevée
+~ Douleurs multiples, thyroïde, statine et examen normal : vrai ou faux ?
 
 @ r61-spa-i-b27b
 = Typage HLA-B27 : interprétation, vrai ou faux ? ⇒ Vrai/Faux
@@ -26633,6 +26655,7 @@ x Une résistance en est exclue ⇄ Une résistance nouvelle en fait partie
 ~ Intérêt du gène HLA-B27 : vrai ou faux ?
 x Il se redose chaque année ⇄ Il se dose une seule fois
 x Il touche 50 % des Français ⇄ Il touche environ 7 % des Français
+~ Demander un HLA-B27 devant une lombalgie : vrai ou faux ?
 
 @ r61-vihi-n-tr2
 = Transmission du VIH : vrai ou faux ? ⇒ Vrai/Faux
@@ -26640,6 +26663,7 @@ x Il touche 50 % des Français ⇄ Il touche environ 7 % des Français
 ~ Se contaminer par le VIH : vrai ou faux ?
 x La salive le transmet ⇄ La salive est sans risque
 x Une charge indétectable reste contagieuse ⇄ Une charge indétectable évite la transmission sexuelle
+~ Moustique, sein, rapport oral ou poignée de main : vrai ou faux pour le VIH ?
 
 @ r61-ist-t-igh2
 = IGH : vrai ou faux ? ⇒ Évaluer
@@ -26647,6 +26671,7 @@ x Une charge indétectable reste contagieuse ⇄ Une charge indétectable évite
 ~ Traiter une infection génitale haute : vrai ou faux ?
 x Le traitement est ambulatoire si abcès ⇄ Un abcès tubo-ovarien se draine
 x La durée est de 3 jours ⇄ La durée est de 10 jours
+~ Stérilet, partenaires, autres IST au cours d’une IGH : vrai ou faux ?
 
 @ r61-ist-t-tri1
 = Trichomonose : vrai ou faux ? ⇒ Évaluer
@@ -26654,6 +26679,7 @@ x La durée est de 3 jours ⇄ La durée est de 10 jours
 ~ Leucorrhées vertes et mousseuses : vrai ou faux ?
 x Le fluconazole est efficace ⇄ Le parasite est mobile à l’état frais
 x Le pH vaginal est acide ⇄ Le pH vaginal est supérieur à 4,5
+~ Imidazolé, alcool et partenaire dans la trichomonose : vrai ou faux ?
 
 @ r61-herp-a-vir1
 = Herpèsvirus : vrai ou faux ? ⇒ Évaluer
@@ -28832,16 +28858,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Bactériémie à S. aureus : examens du suivi ? ⇒ Hémocultures de contrôle ; Échocardiographie ; Recherche de localisations secondaires
 ~ Staphylocoque doré dans le sang : quels contrôles ?
 ~ S. aureus aux hémocultures : quels examens répéter ou ajouter ?
+~ Cocci en amas dans deux flacons, oxacilline débutée : quelle surveillance organiser ?
 
 @ r61-bcm-surveillance
 = Fièvre persistante à J5 d’une bactériémie traitée : que rechercher ? ⇒ Abcès non drainé ; Endocardite ; Germe résistant
 ~ Bactériémie : pourquoi la fièvre dure-t-elle après cinq jours ?
 ~ Cinq jours d’antibiotique et toujours fébrile : que vérifier ?
+~ Température à 38,8 °C au cinquième jour d’antibiotique adapté : quelles hypothèses ?
 
 @ r61-bcm-x2-fie1
 = Bactériémie traitée, fièvre persistante : causes ? ⇒ Localisation secondaire ; Matériel infecté ; Fièvre médicamenteuse
 ~ Échec clinique d’une bactériémie traitée : quelles raisons ?
 ~ Sepsis traité mais fièvre persistante : quelles explications ?
+~ Hémocultures négativées mais toujours chaud : quelles causes passer en revue ?
 
 @ r61-pdig-d3-oxy1
 = Oxyurose : traitement ? ⇒ Albendazole ; Deuxième prise à 2-3 semaines ; Traiter l’entourage familial
@@ -29033,6 +29062,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Prévention des oreillons ? ⇒ ROR à 12 mois ; Deuxième dose à 16-18 mois ; Rattrapage chez les personnes nées depuis 1980
 ~ Oreillons : comment s’en protéger ?
 ~ Vaccin des oreillons : quel calendrier ?
+~ Parotidites en caserne : quelles doses de vaccin, à quels âges ?
 
 @ r61-mai-epidemio
 = Quelles caractéristiques épidémiologiques des maladies auto-immunes sont exactes ? ⇒ Elles touchent 5 à 8 % de la population ; Elles prédominent chez la femme ; Elles débutent souvent chez l’adulte jeune ; Elles peuvent s’associer chez un même patient
@@ -29338,11 +29368,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Qu’est-ce qu’une infection émergente ou réémergente ? ⇒ Agent nouvellement identifié ; Infection connue qui s’étend ; Majoritairement zoonotiques
 ~ Infection émergente : quelles caractéristiques ?
 ~ Émergence infectieuse : que recouvre ce terme ?
+~ SARS-CoV-2, Zika, chikungunya : quels traits communs de l’émergence ?
 
 @ r61-epan-e3-fib1
 = Fibromyalgie : éléments du diagnostic ? ⇒ Douleurs diffuses depuis plus de 3 mois ; Fatigue ; Biologie normale
 ~ Fibromyalgie : sur quoi se fonde-t-on ?
 ~ Quels éléments font retenir une fibromyalgie ?
+~ Sommeil non réparateur et mal partout : quels critères réunir ?
 
 @ r61-fimd-r2-ent1
 = Principales portes d’entrée infectieuses chez le neutropénique ? ⇒ Tube digestif ; Cathéter veineux ; Poumon
@@ -30989,11 +31021,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associe chaque agent à son examen diagnostique ⇒ Chlamydia : TAAN
 ~ IST : quel examen pour chaque germe ?
 ~ Relie chaque agent d’IST au test qui le trouve.
+~ Premier jet d’urine, culture ou sérologie : que choisir selon l’agent ?
 
 @ r61-ist-t-gon1
 = IST : traitement de référence ? ⇒ Appariement
 ~ Quel antibiotique pour chaque IST ?
 ~ Gonocoque, Chlamydia, Trichomonas : quel traitement pour chacun ?
+~ Injection unique, sept jours de comprimés ou imidazolé : quel germe pour chacun ?
 
 @ r61-pdig-t-tae1
 = Ver intestinal : aspect ? ⇒ Appariement
@@ -31762,6 +31796,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Qu’est-ce qu’un risque sanitaire émergent ?
 ~ Risque dit « émergent » : que désigne-t-il ?
 - Risque déjà éliminé / Risque lié à l’âge / Danger saisonnier habituel
+~ Virus inconnu qui se propage dans un pays voisin : quelle notion de santé publique ?
 
 @ r61-tbc-d-rx1
 = Tuberculose pulmonaire commune : localisation préférentielle ? ⇒ Segments apicaux et postérieurs des lobes supérieurs
@@ -31774,12 +31809,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Mal partout, articulations normales : quelle cause principale ?
 ~ Douleurs diffuses sans synovite : à quoi penser d’abord ?
 - Lupus / Spondyloarthrite / Chondrocalcinose
+~ Douleurs diffuses de longue date chez une femme fatiguée, CRP normale : quel diagnostic ?
 
 @ r61-allg-q-al3
 = Enfant d’âge scolaire : allergène alimentaire le plus fréquent ? ⇒ Arachide
 ~ Quel aliment donne le plus d’allergies chez l’écolier ?
 ~ Allergie alimentaire à 8 ans : quel aliment domine ?
 - Banane / Poulet / Courgette
+~ Goûter d’anniversaire et choc chez un enfant de 7 ans : quel aliment suspecter ?
 
 @ r61-sep-ov3-site1
 = Sepsis, ictère, douleur de l’hypochondre droit : site infectieux ? ⇒ Angiocholite
@@ -31798,6 +31835,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Porteur de HLA-B27 : quel risque de spondyloarthrite ?
 ~ Combien de sujets HLA-B27 développent une spondyloarthrite ?
 - Environ 0,1 % / Environ 35 % / Environ 75 %
+~ Frère sain, HLA-B27 positif : quelle probabilité de devenir malade ?
 
 @ r61-spa-o-ent2
 = Spondyloarthrite : traduction radiologique de l’enthésite rachidienne ? ⇒ Syndesmophytes
@@ -33700,6 +33738,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel type d’organisme produit la première pénicilline ?
 ~ 1928, boîte de staphylocoques contaminée, zone claire autour : quel contaminant ?
 - D’un insecte / D’un minéral / D’un venin
+~ Penicillium notatum : à quel règne microscopique appartient ce producteur d’antibiotique ?
 
 @ r61-v71-177-04
 = Quelle bactérie n’a aucune paroi, donc ignore les bêtalactamines ? ⇒ Mycoplasme
@@ -33961,6 +34000,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle lésion menace l’adolescente à dysplasie de trochlée ?
 ~ Danseuse de 16 ans, genou « qui s’est déboîté », sang à la ponction : quelle lésion ?
 - Rupture du ligament postérieur / Fracture du fémur / Bursite
+~ Appréhension quand on pousse l’os vers le dehors : quel accident ancien ?
 
 @ r61-v71-176-01
 = Diarrhée fébrile dix jours après un séjour au Togo : quelle urgence éliminer ? ⇒ Paludisme
@@ -34219,6 +34259,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Le vaccin contre l’HPV change-t-il le calendrier de dépistage du col ?
 ~ « Je suis vaccinée, donc pas de frottis ? » : quel suivi proposer ?
 - Une colposcopie tous les ans / Un test salivaire / Un dépistage tous les dix ans
+~ Première analyse du col chez une femme vaccinée au collège : quel calendrier ?
 
 @ r61-v71-155-03
 = Tuméfaction rouge devenue molle et fluctuante : quelle lésion ? ⇒ Abcès
@@ -34841,12 +34882,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel ordre de grandeur des porteurs chroniques du VHB retenir ?
 ~ Affiche de la journée mondiale contre les hépatites : quel chiffre pour le VHB ?
 - 5 millions / 800 millions / 4 milliards
+~ Hépatite B chronique : combien de malades sur la planète ?
 
 @ r61-v71-167-10
 = Quel virus d’hépatite se transmet par la saucisse de foie crue ? ⇒ Hépatite E
 ~ Quelle hépatite aiguë vient du porc mal cuit ?
 ~ Retour de Corse, figatelli grillé à peine, ALAT à 1 500 : quel virus ?
 - Hépatite C / Hépatite G / Fièvre jaune
+~ Zoonose hépatique du porc et du sanglier en France : quelle hépatite ?
 
 @ r61-v71-185-04
 = Quels globules blancs accourent dans les premières heures d’une inflammation ? ⇒ Neutrophiles
@@ -35020,12 +35063,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que prescrire comme examens lors d’une première urticaire simple ?
 ~ Plaques fugaces depuis hier après une rhinite, état parfait : quel bilan ?
 - Biopsie / Parasitologie des selles / Complément
+~ Papules mobiles prurigineuses, sans signe de gravité, premier épisode : quel bilan ?
 
 @ r61-v71-187-17
 = Quel muscle reçoit l’adrénaline en cas d’anaphylaxie ? ⇒ Vaste latéral de la cuisse
 ~ Où planter le stylo auto-injecteur d’adrénaline ?
 ~ Piqûre de guêpe, urticaire, voix rauque, stylo à la main : où piquer ?
 - Triceps / Mollet / Paroi du ventre
+~ Anaphylaxie : quel site d’injection intramusculaire, même à travers le pantalon ?
 
 @ r61-v71-187-18
 = Quelle maladie auto-immune s’associe à l’urticaire chronique spontanée ? ⇒ Thyroïdite
@@ -36453,6 +36498,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel isotope montre une encoche corticale après pyélonéphrite ?
 ~ Trois pyélonéphrites, 5 ans, petit rein gauche : quelle scintigraphie ?
 - DTPA / FDG / Gallium 68
+~ Scintigraphie corticale statique : par quel marqueur au technétium ?
 
 @ r61-v71-168-12
 = Kératite à HSV avec atteinte profonde : à quelle condition un corticoïde local ? ⇒ Sous couvert antiviral
@@ -37768,6 +37814,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel mois suit l’oubli estival du traitement de fond ?
 ~ Reprise de l’école, trois élèves asthmatiques aux urgences : quel mois ?
 - Mars / Mai / Décembre
+~ Rhinovirus, retour en classe et traitement oublié : quel mois chargé pour l’asthme ?
 
 @ r61-v71-188-45
 = Crise d’asthme récente, polypnée : que montre la PaCO2 ? ⇒ Hypocapnie

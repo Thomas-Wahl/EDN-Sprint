@@ -1228,12 +1228,14 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 = Suspicion de TND : parcours ? ⇒ Consultation dédiée du médecin
 ~ TND possible : que faire, étape par étape ?
 ~ Remets en ordre le parcours d’un enfant suspect de TND.
+~ Doute sur un autisme à 20 mois : quel enchaînement du généraliste au bilan ?
 
 @ r61-dpm-i-tnd2
 = Plateformes de coordination et d’orientation TND : vrai ou faux ? ⇒ Évaluer
 ~ PCO : que sais-tu ?
 ~ Enfant au développement inquiétant et plateforme TND : vrai ou faux ?
 + Les bilans débutent sans attendre ⇄ Les bilans débutent après 6 ans
+~ Forfait, orthophoniste et calendrier des séances : vrai ou faux sur la PCO ?
 
 @ r61-dpm-m3-dev1
 = Développement du nourrisson : signes d’alerte ? ⇒ Régression des acquisitions ; Asymétrie motrice ; Pas de station assise sans appui à 10 mois
@@ -1485,12 +1487,14 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Sang autour du cerveau d’un bébé : quel bilan sanguin faire ?
 ~ Avant de conclure à des secousses : quel bilan sanguin ?
 - Bilan thyroïdien / Caryotype
+~ Hématome sous-dural d’un nourrisson : quelle maladie du sang exclure, par quel bilan ?
 
 @ r61-bbs-s-fo1
 = Bébé secoué suspecté : aspect du fond d’œil très évocateur ? ⇒ Hémorragies rétiniennes étendues multicouches
 ~ Bébé secoué : que voit l’ophtalmologiste ?
 ~ Fond d’œil d’un bébé : quel aspect évoque des secousses ?
 - Tache cerise de la macula / Pâleur de la papille
+~ Traumatisme par secouement : que montre le fond d’œil après dilatation ?
 
 @ r61-bbs-signes
 = Quels signes doivent faire évoquer un bébé secoué ? ⇒ Convulsions ; Vomissements sans fièvre ; Malaise grave ; Augmentation du périmètre crânien
@@ -1527,6 +1531,7 @@ x Jouer à le faire sauter sur les genoux suffit ⇄ Le jeu habituel ne provoque
 ~ Nourrisson secoué : que sais-tu de ce syndrome ?
 ~ Traumatisme par secouement : tri du vrai et du faux.
 + Il est mortel dans certains cas ⇄ Le décès y est exceptionnel
+~ Âge, séquelles et récidive des secouements : vrai ou faux ?
 
 @ r61-bbs-v-lesions
 = Lésions du syndrome du bébé secoué : vrai ou faux ? ⇒ HSD et hémorragies rétiniennes multicouches
@@ -1567,6 +1572,7 @@ x Les hémorragies sont souvent d’un seul côté ⇄ Les hémorragies sont sou
 ~ Bébé peut-être secoué : quelle image du cerveau en urgence ?
 ~ Malaise grave d’un bébé : quel examen cherche du sang sous-dural ?
 - IRM sous anesthésie dans un mois / TEP-scan
+~ Nourrisson geignard, fontanelle bombée, bleus : quelle imagerie dans l’heure ?
 
 @ r61-bbs-w-signe
 = Nourrisson, vomissements sans fièvre, PC passé du 50e au 97e percentile : penser ? ⇒ Syndrome du bébé secoué
@@ -2277,6 +2283,7 @@ x Le secret médical interdit de signaler ⇄ La loi délie du secret pour signa
 ~ Os cassés à plusieurs dates chez un bébé : que veut dire Silverman ?
 ~ Que désigne le syndrome de Silverman ?
 - Hématome du cuir chevelu / Retard de croissance isolé
+~ Radiographies du squelette d’un nourrisson battu : quelle association de lésions ?
 
 @ r61-silv-v-evoquer
 = Nourrisson, fracture du fémur, aucune chute rapportée : hypothèse prioritaire ? ⇒ Maltraitance physique
@@ -2588,6 +2595,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Ecchymoses suspectes chez un nourrisson : quelle décision immédiate ?
 ~ Quelle décision met à l’abri et permet le bilan ?
 - Appel aux grands-parents / Garde partagée / Consultation à 1 mois
+~ Fracture inexpliquée à 5 mois : où l’enfant doit-il passer la nuit ?
 
 @ r61-v70-057-32
 = Un seul cliché du corps entier du bébé : pourquoi le refuser ? ⇒ Lésions fines manquées
@@ -4031,6 +4039,7 @@ x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
 ~ Schizophrénie : quelle capacité mentale souffre souvent ?
 ~ Planifier, s’organiser devient dur dans la schizophrénie : quelles fonctions ?
 - Acuité visuelle / Vocabulaire
+~ Remédiation cognitive : quelles aptitudes entraîne-t-on chez le patient schizophrène ?
 
 @ r61-scz-e-dim1
 = Émoussement affectif chez un patient schizophrène : dimension ? ⇒ Négative
@@ -4350,6 +4359,7 @@ x Une idée obsédante est vécue comme étrangère à soi ⇄ Une idée obséda
 = Associe chaque symptôme à sa dimension. ⇒ Délire : positive ; aboulie : négative ; barrage : désorganisée
 ~ Schizophrénie : quel symptôme, quelle famille ?
 ~ Sémiologie de la schizophrénie : à quelle dimension rattacher chaque signe ?
+~ Entendre des voix, ne plus rien vouloir, s’interrompre net : quelle dimension pour chacun ?
 
 @ r61-scz-v-negatif-vf
 = Syndrome négatif de la schizophrénie : vrai ou faux ? ⇒ Retrait, émoussement, aboulie, alogie
@@ -4834,6 +4844,7 @@ x Un deuil exclut le diagnostic ⇄ Un deuil n’exclut pas le diagnostic
 = Trouble bipolaire : type ? ⇒ Appariement
 ~ Bipolaire : quel type pour quelle histoire ?
 ~ Relie chaque parcours d’humeur à son diagnostic.
+~ Manie, hypomanie ou oscillations mineures : quel type de trouble pour chacune ?
 
 @ r61-bip-t-psy1
 = Trouble bipolaire : mesures non médicamenteuses ? ⇒ Psychoéducation ; Remédiation cognitive ; Pair-aidance ; Implication de l’entourage
@@ -5492,6 +5503,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Antidépresseur commencé : quand l’effet vient-il ?
 ~ Combien de temps attendre l’effet d’un antidépresseur ?
 - 1 semaine au plus / 8 à 12 semaines
+~ Sertraline débutée lundi : à partir de quand juger son efficacité ?
 
 @ r61-p66-d-toc1
 = Compulsions fréquentes du TOC ? ⇒ Lavage ; Vérification ; Rangement
@@ -5701,6 +5713,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Qui soigne la plupart des anxieux ?
 ~ Trouble anxieux courant : quel médecin en premier ?
 - Psychanalyste / Médecin scolaire
+~ Soucis permanents depuis un an : quel praticien suit le plus souvent ces anxieux ?
 
 @ r61-p66-j-psy2
 = Dépression sans réponse après deux antidépresseurs bien conduits : conduite ? ⇒ Avis psychiatrique
@@ -5812,6 +5825,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Il croit mourir, mais ECG et glycémie sont normaux : que faire ?
 ~ Attaque de panique confirmée : quel premier geste ?
 - Oxygène à haut débit / Adrénaline IM
+~ Crise d’angoisse aiguë au bilan somatique rassurant : quelle mesure en premier ?
 
 @ r61-p66-ov3-para1
 = Méfiance, rancune, interprète les gestes neutres comme hostiles : personnalité ? ⇒ Paranoïaque
@@ -6851,6 +6865,7 @@ x Un seul milieu de vie suffit ⇄ Au moins deux milieux de vie sont touchés
 = TDAH : symptômes d’inattention ? ⇒ Erreurs d’étourderie ; Ne semble pas écouter ; Évite les efforts soutenus ; Perd ses affaires
 ~ Enfant TDAH : à quoi reconnaît-on l’inattention ?
 ~ Quels comportements relèvent de l’inattention dans le TDAH ?
+~ Cahiers oubliés, consignes non suivies : quels signes d’inattention chez l’enfant ?
 
 @ r61-tnd-x-td3
 = Associez la population à la prévalence du TDAH. ⇒ Enfants : environ 5 %
@@ -6905,12 +6920,14 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Prescrire du méthylphénidate : quelles règles françaises ?
 ~ Méthylphénidate, TDAH et loi : que sais-tu ?
 + La durée maximale est de 28 jours ⇄ La durée maximale est de 6 mois
+~ Règles de délivrance d’un psychostimulant du TDAH : vrai ou faux ?
 
 @ r61-tnd-z-tt2
 = TDAH sans trouble associé : dispositif d’aménagements scolaires ? ⇒ Plan d’accompagnement personnalisé
 ~ Élève TDAH : quel document adapte la classe ?
 ~ Tiers-temps, place au premier rang : par quel dispositif scolaire ?
 - Classe Segpa d’office / Instruction à domicile
+~ Aménagements pédagogiques sans passer par la MDPH : quel dispositif pour un TDAH ?
 
 @ r61-v69-067-01
 = Enfant autiste qui répète mot à mot ce qu’il entend : quel terme ? ⇒ Écholalie
@@ -7014,6 +7031,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quelle forme de TDAH échappe au diagnostic chez les filles ?
 ~ Élève rêveuse, oublieuse, calme : quelle forme de TDAH ?
 - Impulsive pure / Oppositionnelle / Tyrannique
+~ Garçon turbulent repéré tôt, sœur repérée tard : quel profil de TDAH a-t-elle ?
 
 @ r61-v70-067-13
 = TDAH de l’enfant : persistance à l’âge adulte ? ⇒ Dans plus de la moitié
@@ -7038,6 +7056,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ TDAH : quel examen le confirme ?
 ~ Pour affirmer un TDAH, sur quoi se fonder ?
 - Test génétique / Scintigraphie / Bilan thyroïdien
+~ Ni prise de sang ni IRM pour un TDAH : comment le diagnostiquer ?
 
 @ r61-v70-067-17
 = Élève qui perd son matériel et oublie les consignes : quel axe du TDAH ? ⇒ Inattention
@@ -7076,6 +7095,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quelle surveillance de croissance impose le méthylphénidate ?
 ~ Méthylphénidate au long cours : quelles mesures suivre sur le carnet ?
 - Acuité auditive / Volume testiculaire / Diurèse
+~ Psychostimulant et appétit coupé : quels deux paramètres noter chez l’enfant ?
 
 @ r61-v70-067-23
 = Enfant qui bat des mains et aligne ses jouets : quel domaine du TSA ? ⇒ Comportements répétitifs
@@ -7507,12 +7527,14 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Anorexique qui compte et range chaque bouchée : quel trouble associé ?
 ~ Anorexie et rituels : quel autre diagnostic chercher ?
 - Phobie des araignées / Trouble panique
+~ Vérifications, calculs et ordre strict des repas : quelle comorbidité de l’anorexie ?
 
 @ r61-am-j-asso2
 = Comorbidités de l’anorexie mentale : vrai ou faux ? ⇒ Risque vital psychiatrique
 ~ Anorexie : quels risques psychiques ? Vrai ou faux ?
 ~ Troubles associés à l’anorexie mentale : que sais-tu ?
 + Un TOC peut s’y associer ⇄ Une schizophrénie s’y associe en règle
+~ Suicide, toxiques et dépression au cours de l’anorexie : vrai ou faux ?
 
 @ r61-am-j-dd1
 = Amaigrissement de l’adolescente : causes organiques à éliminer ? ⇒ Hyperthyroïdie ; Maladie cœliaque ; Diabète de type 1
@@ -10223,6 +10245,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Benzodiazépines et dépendance : que sais-tu ?
 ~ Prendre longtemps une benzodiazépine : tri du vrai et du faux.
 x La tolérance n’apparaît qu’après plusieurs années ⇄ La tolérance apparaît en quelques semaines
+~ Accoutumance, manque et consommation compulsive sous bromazépam : vrai ou faux ?
 
 @ r61-abzd-intoxication
 = Signes d’intoxication aiguë aux benzodiazépines ? ⇒ Coma calme hypotonique ; Dysarthrie ; Ataxie ; Dépression respiratoire avec l’alcool
@@ -10278,6 +10301,7 @@ x La tolérance n’apparaît qu’après plusieurs années ⇄ La tolérance ap
 = Mesures de réduction des risques chez un usager dépendant aux benzodiazépines ? ⇒ Un seul prescripteur ; Délivrance fractionnée en pharmacie ; Information sur l’association avec l’alcool ; Stabilisation de la dose
 ~ Usager dépendant aux benzodiazépines, non prêt à arrêter : que faire ?
 ~ Dépendance aux benzodiazépines : comment réduire les risques ?
+~ Vingt comprimés de clonazépam par jour, sevrage refusé : quelles mesures de protection ?
 
 @ r61-abzd-s-flu1
 = Coma toxique : contre-indication du flumazénil ? ⇒ Co-intoxication aux tricycliques
@@ -10494,6 +10518,7 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 = Intoxication aiguë au cannabis : signes ? ⇒ Hyperhémie conjonctivale ; Sécheresse buccale ; Tachycardie ; Attaque de panique
 ~ Il vient de fumer un joint : quels signes ?
 ~ Ivresse cannabique : que trouve-t-on ?
+~ Yeux rouges et bouche pâteuse chez un lycéen : quels autres signes de consommation ?
 
 @ r61-adro-r-pa1
 = Associer drogue et mécanisme ⇒ Associer
@@ -11624,6 +11649,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Lampe à droite : rien. Lampe à gauche : deux pupilles serrées. Quelle voie est touchée ?
 ~ La pupille ne répond qu’à la lumière de l’autre œil : quelle atteinte à droite ?
 - Muscle sphincter droit / Sympathique cervical droit
+~ Signe de Marcus Gunn du côté droit : quelle partie du réflexe est lésée ?
 
 @ r61-avis-oacr-urgence
 = Occlusion de l’artère centrale de la rétine : vrai ou faux ? ⇒ AVC rétinien, bilan en unité neurovasculaire, Horton à éliminer
@@ -12156,6 +12182,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Nouveau-né, paupières gonflées et pus abondant à 3 jours : quelle bactérie ?
 ~ Quel germe maternel peut perforer la cornée d’un nouveau-né ?
 - Pneumocoque / Klebsielle / Listeria
+~ Accouchement chez une mère non suivie, pus oculaire à J3 : quelle bactérie redouter ?
 
 @ r61-v70-083-07
 = Collyre corticoïde prolongé : que mesurer régulièrement ? ⇒ Tension oculaire
@@ -13413,12 +13440,14 @@ x La vision reste normale ⇄ La vision chute
 = Épistaxis antérieure persistante : ordonne la prise en charge. ⇒ Mouchage et compression
 ~ Le nez saigne encore : dans quel ordre agir ?
 ~ Remets en ordre les gestes d’une épistaxis antérieure.
+~ Nez qui saigne malgré tout : quels gestes, du plus simple au plus lourd ?
 
 @ r61-epis-u-st2
 = Épistaxis postérieure persistante malgré tamponnement antérieur : dispositif suivant ? ⇒ Sonde à double ballonnet
 ~ Le nez saigne encore dans la gorge malgré la mèche : que poser ?
 ~ Saignement postérieur du nez : quel matériel après la mèche ?
 - Mouchoir roulé / Sonde nasogastrique
+~ Sang qui coule dans la gorge, narine déjà méchée : quel matériel poser ensuite ?
 
 @ r61-epis-v-strat
 = Épistaxis antérieure de faible abondance : premier geste ? ⇒ Mouchage puis compression bidigitale
@@ -13561,6 +13590,7 @@ x La vision reste normale ⇄ La vision chute
 = Dysphonie : éléments d’interrogatoire ? ⇒ Mode d’installation ; Tabagisme ; Chirurgie cervicale ou thoracique récente
 ~ Voix enrouée : que demander au patient ?
 ~ Dysphonie : quelles questions poser ?
+~ Enrouement de trois semaines chez un enseignant : quels points préciser avec lui ?
 
 # --- item 89 ---
 
@@ -13745,6 +13775,7 @@ x La vision reste normale ⇄ La vision chute
 = Associe chaque tumeur salivaire à sa caractéristique ⇒ Appariement des tumeurs salivaires
 ~ Tumeurs salivaires : quel trait pour quelle tumeur ?
 ~ Relie chaque tumeur de la parotide à son terrain ou sa fréquence.
+~ Pléomorphe, Warthin ou carcinome : quel trait retenir pour chaque tumeur ?
 
 @ r61-sal-imagerie
 = Associe chaque indication à l’imagerie de choix ⇒ Appariement indications et imagerie salivaire
@@ -14123,6 +14154,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Infection, calcul : quel troisième grand groupe de maladies salivaires ?
 ~ Glande salivaire : ni infectée ni bouchée, que chercher ?
 - Allergie / Carence / Ischémie
+~ Tuméfaction parotidienne dure qui grossit seule depuis un an : quelle grande cause ?
 
 @ r61-v69-090-02
 = Quelle glande salivaire forme le plus de calculs ? ⇒ Submandibulaire
@@ -14239,6 +14271,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Avec lithiases et tumeurs, quelle est la troisième cause de gonflement salivaire ?
 ~ Sialites : à quelle grande famille de causes appartiennent-elles ?
 - Brûlures / Carences / Allergies
+~ Oreillons et parotidite suppurée : dans quelle grande catégorie les range-t-on ?
 
 @ r61-v70-090-07
 = Parotidomégalie bilatérale indolore d’un patient VIH : lésion typique ? ⇒ Kystes lymphoépithéliaux
@@ -14702,6 +14735,7 @@ x Un Babinski oriente vers le nerf périphérique ⇄ Un Babinski oriente vers l
 ~ Hémiplégie brutale : que vérifier au bout du doigt avant l’imagerie ?
 ~ Quel trouble métabolique rapide à corriger peut mimer un AVC ?
 - Hyponatrémie légère / Hypophosphatémie
+~ Aphasie soudaine d’un diabétique traité : quel dosage capillaire, pour quelle anomalie ?
 
 @ r61-defn-q-urg1
 = Déficit neurologique brutal : orientation du patient par le 15 ? ⇒ Unité neurovasculaire
@@ -14933,6 +14967,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Fièvre et hémiparésie s’installant en jours : à quoi penser ?
 ~ Quelle infection focale du cerveau donne un déficit progressif fébrile ?
 - Myélite / Botulisme / Névralgie
+~ Lésion en cocarde du lobe frontal après une sinusite : quelle collection ?
 
 @ r61-v70-091-07
 = Main tombante au réveil après une ivresse : quel nerf comprimé ? ⇒ Radial
@@ -17548,6 +17583,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Canal carpien : causes à rechercher ? ⇒ Grossesse ; Hypothyroïdie ; Polyarthrite rhumatoïde ; Gestes répétitifs
 ~ Canal carpien : quelles causes derrière ?
 ~ Nerf médian comprimé au poignet : quels facteurs ?
+~ Acroparesthésies nocturnes bilatérales : quelles maladies ou situations favorisantes chercher ?
 
 @ r61-rad-p-cc2
 = Canal carpien non compliqué : ordonnez la stratégie. ⇒ Traiter un facteur favorisant
@@ -17950,6 +17986,7 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ Neuropathie longueur-dépendante : à quel stade les mains sont-elles touchées ?
 ~ Fourmis dans les pieds : quand les mains suivent-elles ?
 - Troubles remontés à l’abdomen / Troubles limités aux orteils
+~ Distribution en chaussettes puis en gants : jusqu’où montent alors les signes des jambes ?
 
 @ r61-npp-d-sla1
 = SLA : potentiels sensitifs à l’ENMG ? ⇒ Normaux
@@ -17993,11 +18030,13 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Motoneurone malade : quel examen montre la perte d’innervation ?
 ~ SLA suspectée : quel examen demander ?
 - Dosage des CPK / Scanner cérébral
+~ Fasciculations, amyotrophie et réflexes vifs : quel examen à l’aiguille demander ?
 
 @ r61-npp-s2-sla1
 = Associer chaque élément à la neuropathie ou à la SLA. ⇒ Appariement
 ~ SLA ou neuropathie : que suggère chaque élément ?
 ~ Relie chaque signe à la SLA ou à la neuropathie.
+~ Fasciculations, réflexes abolis ou sensibilité perturbée : SLA ou neuropathie ?
 
 @ r61-npp-t-cls1
 = Neuropathie : définition topographique ? ⇒ Appariement
@@ -18377,6 +18416,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 = Myasthénie : médicaments contre-indiqués ou à risque ? ⇒ Aminosides ; Fluoroquinolones ; Bêtabloquants ; Magnésium IV
 ~ Quels médicaments peuvent aggraver une myasthénie ?
 ~ Myasthénique : quelles prescriptions éviter ?
+~ Antibiotique, antiarythmique ou perfusion : que refuser à un porteur d’anti-RACh ?
 
 @ r61-myas-w-risk
 = Myasthénie : classe d’antibiotiques contre-indiquée ? ⇒ Aminosides
@@ -18585,6 +18625,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Mal de tête par excès de médicaments : quand hospitaliser ?
 ~ Arrêter les antalgiques : quel abus fait préférer l’hôpital ?
 - Abus de paracétamol / Abus d’aspirine
+~ Codéine ou tramadol chaque jour pour la tête : pourquoi un sevrage à l’hôpital ?
 
 @ r61-mig-fond
 = Migraine fréquente : quels traitements de fond proposer d’abord ? ⇒ Propranolol ; Amitriptyline ; Topiramate
@@ -18610,6 +18651,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Aura visuelle pour la première fois à {52-75} ans : que faire ?
 ~ Première aura tardive : de quoi se méfier ?
 - Changement de lunettes / Somnifère au coucher
+~ Scintillements inédits à 63 ans, sans céphalée : quelle démarche étiologique ?
 
 @ r61-mig-h3-abus1
 = Céphalée et consommation excessive d’antalgiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -18681,6 +18723,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Après 70 ans, mal aux tempes et à la mâchoire en mâchant : que craindre ?
 ~ Céphalée récente du sujet âgé, CRP haute, douleur en mastiquant : diagnostic ?
 - Tumeur parotidienne / Migraine tardive
+~ Cuir chevelu sensible au peigne à 76 ans, VS à 90 : quelle vascularite ?
 
 @ r61-mig-ov4-preg1
 = Migraine avec aura, demande de pilule : méthode à proscrire ? ⇒ Œstroprogestatif
@@ -18693,6 +18736,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Après un rhume, joue douloureuse d’un côté en se penchant : diagnostic ?
 ~ Douleur de pommette pulsatile et mouchage purulent : quelle infection ?
 - Sinusite sphénoïdale / Conjonctivite virale
+~ Pus au méat moyen, douleur dentaire supérieure et fièvre modérée : quel diagnostic ?
 
 @ r61-mig-ov4-tens1
 = Migraine connue, douleurs en étau quotidiennes, sans abus d’antalgiques : diagnostic associé ? ⇒ Céphalée de tension
@@ -18805,6 +18849,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Qu’est-ce qui déclenche une migraine ? Vrai ou faux ?
 ~ Déclencheurs de migraine : que sais-tu ?
 + L’alcool peut provoquer une crise ⇄ L’hydratation peut provoquer une crise
+~ Règles, sommeil, chocolat et stress : vrai ou faux dans la migraine ?
 
 @ r61-mig-v-tension
 = Céphalée bilatérale en étau, non aggravée par l’effort, sans nausée ? ⇒ Céphalée de tension
@@ -18954,6 +18999,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Éclairs douloureux au brossage des dents, examen normal : quelle cause ?
 ~ Quelle algie faciale dure quelques secondes et a une zone gâchette ?
 - Parotidite / Migraine / Glaucome
+~ Territoire V2, décharges de quelques secondes, période réfractaire : quel diagnostic ?
 
 @ r61-v70-099-07
 = Migraine avec aura : combien de crises suffisent au diagnostic ? ⇒ 2
@@ -19371,6 +19417,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 = Céphalée par glaucome aigu par fermeture de l’angle : signes ? ⇒ Œil rouge douloureux ; Cercle périkératique ; Mydriase aréactive
 ~ Mal de tête d’un côté avec œil malade : quels signes de glaucome ?
 ~ Pression de l’œil très haute : que voit-on ?
+~ Vomissements, halos colorés et céphalée orbitaire : que montre l’œil à la lampe ?
 
 @ r61-ceph-y-ur2
 = Céphalée en coup de tonnerre : causes à rechercher ? ⇒ Hémorragie méningée ; Syndrome de vasoconstriction cérébrale réversible ; Dissection artérielle
@@ -19463,6 +19510,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Post-partum, céphalée croissante et déficit : quelle occlusion rechercher ?
 ~ Quelle cause vasculaire donne une céphalée progressive chez la femme jeune ?
 - Dissection aortique / Maladie de Horton / Hydrocéphalie
+~ Céphalée installée en dix jours après une césarienne : quel vaisseau est bouché ?
 
 @ r61-v70-100-10
 = Céphalées et éclipses visuelles : quelle complication craindre ? ⇒ Cécité
@@ -21361,6 +21409,7 @@ x La cause est surtout infectieuse ⇄ La cause est surtout génétique
 ~ Fréquence des troubles somatoformes : vrai ou faux ?
 x Le début après 60 ans est habituel ⇄ Le début avant 30 ans est habituel
 x La dépression y est rare ⇄ La dépression y est fréquente
+~ Plaintes somatiques durables : qui, où, combien ? Vrai ou faux ?
 
 @ r61-p66-a-anx1
 = Troubles anxieux : vrai ou faux ? ⇒ Évaluer
@@ -22728,6 +22777,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Loi de 2005 : qu’est-ce que le handicap ?
 ~ Comment la loi française définit-elle le handicap ?
 - Taux d’invalidité de la Sécurité sociale / Perte d’un emploi / Dépendance liée à l’âge
+~ Une personne en fauteuil devant un escalier : quelle définition légale du handicap illustre-t-elle ?
 
 @ lot-092-04
 = Hypoesthésie thermoalgique de l’hémiface droite et de l’hémicorps gauche : lésion ? ⇒ Tronc cérébral à droite
@@ -23641,6 +23691,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Diagnostics non psychiatriques à éliminer devant un tableau psychiatrique du post-partum ? ⇒ Thrombophlébite cérébrale ; Thyroïdite du post-partum ; Éclampsie ; Syndrome de Sheehan
 ~ Confusion ou délire après un accouchement : quelles causes médicales ?
 ~ Psychose du post-partum : que faut-il éliminer sur le plan somatique ?
+~ Agitation délirante à J5 d’un accouchement : quelles urgences organiques rechercher ?
 
 @ r61-ppsy-postnatal
 = Signes évocateurs d’une psychose puerpérale ? ⇒ Délire centré sur l’enfant ; Éléments confusionnels ; Fluctuations rapides de l’humeur ; Début dans les premières semaines
@@ -23975,16 +24026,19 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Critères somatiques d’hospitalisation d’une anorexie mentale chez l’adulte ? ⇒ IMC à 13 kg/m² ; Fréquence cardiaque à 38/min ; Kaliémie à 2,6 mmol/L ; Risque suicidaire élevé
 ~ Anorexique adulte : quand l’hospitaliser ?
 ~ Anorexie mentale : quels signes de danger imposent l’hôpital ?
+~ Anorexie de l’adulte : quelles valeurs cliniques et biologiques font hospitaliser ?
 
 @ r61-alc-u2-dt1
 = Delirium tremens : éléments de la prise en charge ? ⇒ Hospitalisation en soins intensifs ou réanimation ; Benzodiazépine à forte dose ; Réhydratation intraveineuse ; Vitamine B1 parentérale
 ~ Sevrage alcoolique avec délire : quelle prise en charge ?
 ~ Delirium tremens : où et comment traiter ?
+~ Tremblements, sueurs et zoopsies trois jours après l’arrêt : quelles mesures immédiates ?
 
 @ r61-alc-u2-sev1
 = Sevrage d’alcool encadré : prescriptions recommandées ? ⇒ Benzodiazépine à demi-vie longue ; Vitamine B1 ; Hydratation orale ; Surveillance par le score de Cushman
 ~ Arrêter l’alcool sans risque : que prescrire ?
 ~ Sevrage alcoolique programmé : quels traitements et quel suivi ?
+~ Dernier verre demain matin, programmé à domicile : que mettre sur l’ordonnance ?
 
 @ r61-p66-a-tp1
 = Personnalité borderline : facteurs de mauvais pronostic ? ⇒ Comorbidités addictives ; Troubles anxieux associés ; Difficultés sociales
@@ -25023,6 +25077,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Prévalence des troubles à symptomatologie somatique : vrai ou faux ? ⇒ Troubles fonctionnels fréquents en consultation de neurologie
 ~ Fréquence des troubles somatiques fonctionnels : vrai ou faux ?
 ~ Troubles somatoformes et factices, combien ? Vrai ou faux ?
+~ Consultations sans lésion, simulation de maladie : vrai ou faux sur les fréquences ?
 
 @ r61-ppsy-antenatal
 = Vrai ou faux sur les troubles psychiques pendant la grossesse ? ⇒ Symptômes souvent attribués à la grossesse
@@ -25561,11 +25616,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque forme de trouble délirant à sa caractéristique ⇒ Appariement
 ~ Trouble délirant : quel trait pour chaque forme ?
 ~ Relie chaque délire chronique à ce qui le marque.
+~ Jalousie, plaintes en justice ou amour imaginaire : quel trait caractérise chaque délire ?
 
 @ r61-tdpe-u2-for1
 = Associer chaque forme de trouble délirant persistant à son thème. ⇒ Appariement
 ~ De quoi parle chaque délire persistant ?
 ~ Relie érotomanie, quérulence, jalousie et sensitif à leur thème.
+~ Être aimé, trompé, lésé ou persécuté : quel trouble délirant pour chaque conviction ?
 
 @ r61-voix-n3-lar1
 = Associer chaque immobilité laryngée à son risque principal ⇒ Appariement
@@ -25589,6 +25646,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque trouble alimentaire à sa définition. ⇒ Appariement
 ~ Pica, mérycisme, boulimie : quelle différence ?
 ~ Relie chaque trouble alimentaire à son comportement.
+~ Terre avalée, repas ruminé, crises compensées : quel trouble pour chaque conduite ?
 
 @ r61-adro-r2-sev1
 = Opioïdes et signe : appariez. ⇒ Appariement
@@ -25667,6 +25725,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Critère somatique d’hospitalisation d’une anorexie et seuil adulte : appariez. ⇒ Appariement
 ~ Anorexie : à partir de quel chiffre hospitaliser l’adulte ?
 ~ Relie chaque paramètre à son seuil d’hospitalisation.
+~ IMC, pouls, tension : quelle limite chiffrée impose l’hôpital dans l’anorexie ?
 
 @ r61-prpsy-t-prev1
 = Prévention en santé mentale : niveau ? ⇒ Appariement
@@ -26581,30 +26640,35 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Bupropion et boulimie : quel danger ?
 ~ Quel risque interdit le bupropion chez une patiente boulimique ?
 - Hépatite fulminante / Syndrome sérotoninergique / Hyponatrémie
+~ Vomissements répétés, troubles ioniques et bupropion : quel accident neurologique ?
 
 @ r61-adro-n-int2
 = Intoxication aux opiacés : risque vital ? ⇒ Apnée
 ~ Overdose d’opiacés : de quoi meurt-on ?
 ~ Quel danger immédiat d’une surdose d’héroïne ?
 - Hémorragie / Infarctus / Insuffisance rénale
+~ Héroïne trop pure injectée d’un coup : par quel mécanisme la mort survient-elle ?
 
 @ r61-tsom-prevalence
 = Part des consultations de médecine générale pour symptômes sans explication lésionnelle ? ⇒ Environ 20 à 50 %
 ~ Consultations pour symptômes sans lésion trouvée : quelle part ?
 ~ Médecine générale : fréquence des plaintes sans cause organique ?
 - Environ 2 % / Environ 70 % / Environ 10 %
+~ Sur cent patients d’un généraliste, combien ont des plaintes au bilan normal ?
 
 @ r61-avis-e-cmt1
 = Cécité monoculaire transitoire du sujet âgé : mécanisme le plus fréquent ? ⇒ Embolie d’origine carotidienne
 ~ Vision perdue d’un œil quelques minutes, sujet âgé : par quel mécanisme ?
 ~ Amaurose fugace : quelle cause domine après 65 ans ?
 - Décollement de rétine / Névrite optique / Hémorragie du vitré
+~ Rideau noir de cinq minutes sur un œil chez un fumeur : quelle cause ?
 
 @ r61-avis-e-cmt2
 = Cécité monoculaire transitoire droite : quelle carotide explorer ? ⇒ Droite
 ~ Amaurose transitoire de l’œil droit : de quel côté explorer la carotide ?
 ~ Œil droit aveugle dix minutes : quelle artère est en cause ?
 - Basilaire / Sous-clavière gauche / Cérébrale postérieure
+~ Vision perdue puis revenue à droite : quel côté du cou passer au Doppler ?
 
 @ r61-rad-q-cc1
 = Canal carpien : terrain le plus fréquent ? ⇒ Femme vers la ménopause
@@ -28855,6 +28919,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel domaine cognitif du lobe frontal la remédiation entraîne-t-elle ?
 ~ Patient stabilisé, plus d’hallucinations, mais incapable de suivre une recette : quel domaine cognitif ?
 - Sensibilité profonde / Langage écrit / Réflexes
+~ Test de Stroop ou de Wisconsin échoué dans la schizophrénie : quel domaine cognitif ?
 
 @ r61-v71-085-06
 = Presbyte par ailleurs sans défaut visuel : quels verres pour lire ? ⇒ Verres convergents
@@ -29057,6 +29122,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Rétines hémorragiques et sous-dural avant un an : quel diagnostic évoquer ?
 ~ 4 mois, malaise, « il est tombé du canapé », rétines hémorragiques : quel diagnostic ?
 - Déshydratation / Rachitisme / Drépanocytose
+~ Hématome sous-dural sans choc raconté chez un nourrisson : quel diagnostic redouter ?
 
 @ r61-v71-057-06
 = À quel âge les nourrissons sont-ils le plus souvent secoués ? ⇒ 2 à 4 mois
@@ -29069,6 +29135,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que reporter sur la courbe d’un bébé qui vomit sans diarrhée ?
 ~ 3 mois, somnolent, vomit, regard bas : quelle mesure prendre au ruban ?
 - Tour de cou / Longueur du pied / Tour de taille
+~ Bébé dont la courbe céphalique change de couloir : qu’a-t-on mesuré ?
 
 @ r61-v71-057-08
 = Les secouements d’un bébé sont-ils un geste isolé ? ⇒ Répétés une fois sur deux
@@ -29081,12 +29148,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que dire à un secouriste qui sort un sac en papier ?
 ~ Fourmillements des mains, respiration rapide, ami tendant un sac : quel avis ?
 - C’est sans effet mais permis / C’est réservé à l’enfant / C’est la règle
+~ Hyperventilation anxieuse et vieux conseil du sac en papier : faut-il encore le donner ?
 
 @ r61-v71-066-26
 = Attaque de panique typique, bilan normal : que propose-t-on tout de suite ? ⇒ Réassurance et respiration lente
 ~ Par quoi commence le traitement d’une attaque de panique ?
 ~ Étudiant persuadé de mourir, ECG et saturation normaux : que faire d’abord ?
 - Lithium / Contention / Oxygène à haut débit
+~ Attaque de panique aux urgences : quelle mesure simple avant toute benzodiazépine ?
 
 @ r61-v71-066-27
 = Pourquoi proposer un suivi après une première crise d’angoisse aiguë ? ⇒ Prévenir le trouble panique
@@ -29270,12 +29339,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel mécanisme comprime le nerf médian en fin de grossesse ?
 ~ 34 SA, réveillée par les mains, doigts gonflés : quelle explication ?
 - Hernie cervicale / Tétanie / Ténosynovite infectieuse
+~ Canal carpien du troisième trimestre : par quoi le nerf est-il comprimé ?
 
 @ r61-v71-095-11
 = Quel patient type a un syndrome du canal carpien ? ⇒ Femme de 50 ans
 ~ Chez qui le canal carpien idiopathique est-il le plus fréquent ?
 ~ Statistiques d’un chirurgien de la main : quel profil domine ?
 - Adolescente / Nourrisson / Homme de 30 ans
+~ Âge et sexe habituels d’un canal carpien sans cause : lesquels ?
 
 @ r61-v71-095-12
 = Quel tableau du régime général couvre le canal carpien du travail ? ⇒ 57
@@ -30075,12 +30146,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle douleur en éclair se déclenche en se lavant les dents ?
 ~ Femme de 67 ans, salves de deux secondes à la joue en mangeant : quelle douleur ?
 - Zona / Arthrite temporale / Odontalgie
+~ Tic douloureux de la face chez une femme âgée : quel nom ?
 
 @ r61-v71-099-05
 = Quelle articulation le bruxisme fait-il souffrir ? ⇒ Articulation temporomandibulaire
 ~ Quelle articulation palpe-t-on juste devant le tragus ?
 ~ Étudiante stressée, réveil avec mâchoire raide et claquement : quelle articulation ?
 - Articulation costo-vertébrale / Articulation acromio-claviculaire / Rotule
+~ Craquement à l’ouverture buccale et dents usées : où est la douleur ?
 
 @ r61-v71-099-06
 = Quelle inflammation touche le ligament autour de la racine dentaire ? ⇒ Desmodontite
@@ -30646,12 +30719,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ TDAH : quel outil fait-on remplir à l’instituteur ?
 ~ Avant et après méthylphénidate, l’école cote l’enfant : avec quel outil ?
 - Apgar / Denver / Epworth
+~ Échelle de TDAH remplie par parents et enseignants : quel auteur ?
 
 @ r61-v71-067-23
 = Quel est le degré d’héritabilité du TDAH ? ⇒ ≈ 75 %
 ~ Études de jumeaux et TDAH : quel poids ont les gènes ?
 ~ Père lui-même diagnostiqué, il demande si c’est héréditaire : quel poids des gènes ?
 - ≈ 5 % / ≈ 1 % / ≈ 100 %
+~ TDAH : quelle part de sa variance revient à la génétique ?
 
 @ r61-v71-067-24
 = TDAH devenu adulte : quelle composante s’est le plus atténuée ? ⇒ Hyperactivité motrice
@@ -31206,6 +31281,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle lésion parotidienne multiple doit faire proposer une sérologie VIH ?
 ~ Joues élargies, IRM pleine de cavités liquidiennes, CD4 à 180 : quelle lésion ?
 - Lipomes / Adénomes pléomorphes / Fibromes
+~ VIH non traité et parotides kystiques : comment s’appelle cette lésion ?
 
 @ r61-v71-090-41
 = Parotides grosses, molles, indolores et gamma-GT élevées : quelle habitude en cause ? ⇒ Alcoolisme
@@ -31232,12 +31308,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle paire crânienne porte les fibres sécrétoires de la grosse glande de la joue ?
 ~ Un étudiant répond « le VII » pour la parotide : quel nerf fallait-il dire ?
 - Vague / Trijumeau moteur / Oculomoteur
+~ Innervation parasympathique de la parotide : quelle neuvième paire en est chargée ?
 
 @ r61-v71-090-45
 = Pourquoi des vomissements provoqués gonflent-ils les joues ? ⇒ Hypertrophie par stimulation répétée
 ~ Quel phénomène élargit les parotides d’une patiente boulimique ?
 ~ 19 ans, dents érodées, potassium à 2,9, joues rondes : quel mécanisme ?
 - Œdème par hypoalbuminémie / Réaction auto-immune / Saignement intraglandulaire
+~ Parotides rondes d’une patiente qui se fait vomir : comment l’expliquer ?
 
 @ r61-v71-090-46
 = Oxybutynine et bouche sèche : quelle famille de médicaments ? ⇒ Anticholinergiques
@@ -31779,6 +31857,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel vécu oppose l’obsession à l’idée délirante ?
 ~ Mère assaillie par l’image de blesser son bébé, horrifiée : comment vit-elle ces pensées ?
 - Indifférente et passagère / Imposée de l’extérieur / Plaisante et fréquente
+~ Obsession reconnue comme sienne mais rejetée : quels deux adjectifs la décrivent ?
 
 @ r61-v71-066-47
 = Vérifications du gaz avant chaque sortie, retards au travail : quel trouble ? ⇒ Trouble obsessionnel compulsif
