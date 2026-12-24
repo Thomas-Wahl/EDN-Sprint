@@ -507,3 +507,17 @@ C(Carte("v71-072-15", "072-02", "signes", "Un arrêt bien pratique", "unique", 5
     "Diagnostic",
     "Dans le trouble factice, on recherche le rôle de malade.",
     ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une simulation", "Un trouble factice", "Un trouble de conversion", "Une hypocondrie")))
+C(Carte("v71-072-16", "072-01", "signes", "Pas la douleur, mais l’inquiétude", "unique", 6,
+    "DSM-5, symptôme somatique durable : quel élément positif fait porter le diagnostic ?",
+    ["Pensées et comportements excessifs"],
+    ["Plus de six mois", "Une maladie réelle ne l’exclut pas"],
+    "Élément",
+    "L’absence d’explication médicale n’est plus exigée.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Pensées et comportements excessifs", "Bilan normal obligatoire", "Simulation prouvée", "Trauma dans l’enfance")))
+C(Carte("v71-072-17", "072-01", "maladies", "Ni simulé ni imaginaire", "unique", 6,
+    "Paralysie de jambe avec signe de Hoover, IRM normale : quel diagnostic ?",
+    ["Trouble neurologique fonctionnel"],
+    ["Signes positifs à l’examen", "Kinésithérapie"],
+    "Diagnostic",
+    "On l’appelait trouble de conversion.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Trouble neurologique fonctionnel", "Trouble factice", "Simulation", "Sclérose latérale amyotrophique")))

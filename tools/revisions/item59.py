@@ -1592,3 +1592,17 @@ C(Carte("v71-059-65", "059-14", "sante-publique", "Ce qui se voit en premier", "
     "État",
     "La tuberculose y est aussi surreprésentée.",
     ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+L’état bucco-dentaire", "L’état auditif", "L’état capillaire", "L’état vestibulaire")))
+C(Carte("v71-059-66", "059-10", "prises-en-charge", "Aller vers la rue", "unique", 6,
+    "Homme sans abri, idées délirantes, jamais suivi : quelle équipe peut aller vers lui ?",
+    ["L’équipe mobile psychiatrie-précarité"],
+    ["Va sur les lieux de vie", "Relais vers le CMP"],
+    "Équipe",
+    "Le but est de créer un lien puis de ramener vers les soins de droit commun.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+L’équipe mobile psychiatrie-précarité", "L’équipe mobile de gériatrie", "Le SAMU", "L’hospitalisation à domicile")))
+C(Carte("v71-059-67", "059-02", "sante-publique", "Un Français sur sept", "unique", 4,
+    "France : quelle part des habitants vit sous 60 % du revenu médian ?",
+    ["≈ 15 %"],
+    ["Pauvreté monétaire", "Familles monoparentales surtout"],
+    "Part",
+    "Le taux dépasse 30 % chez les familles monoparentales.",
+    ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+≈ 15 %", "≈ 2 %", "≈ 35 %", "≈ 50 %")))

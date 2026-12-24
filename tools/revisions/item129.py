@@ -1194,3 +1194,17 @@ C(Carte("v71-129-48", "129-08", "mecanismes", "Un nerf pour deux articulations",
     "Nerf",
     "Une gonalgie sans lésion du genou fait examiner la hanche.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Nerf obturateur", "Nerf sural", "Nerf tibial", "Nerf pudendal")))
+C(Carte("v71-129-49", "129-12", "imagerie", "Debout, genoux pliés", "unique", 4,
+    "Gonarthrose : quelle incidence, genoux fléchis en charge, dévoile un pincement postérieur ?",
+    ["Le schuss"],
+    ["Flexion de 20 à 30°", "Comparatif des deux côtés"],
+    "Incidence",
+    "Elle détecte un pincement que la face en extension peut manquer.",
+    ("SFR · Recommandations pour la prise en charge de la gonarthrose et de la coxarthrose, 2020", "https://sfr.larhumatologie.fr"), saisie=unique("+Le schuss", "Le profil couché", "Le défilé à 90°", "Le cliché de Lauenstein")))
+C(Carte("v71-129-50", "129-17", "biologie", "Peu de cellules", "unique", 3,
+    "Liquide articulaire d’arthrose : combien d’éléments par mm³ attend-on ?",
+    ["Moins de 2 000"],
+    ["Liquide jaune et visqueux", "CRP normale"],
+    "Cellularité",
+    "Au-delà, on cherche une cause inflammatoire ou infectieuse.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Moins de 2 000", "Environ 10 000", "Plus de 50 000", "Aucun")))

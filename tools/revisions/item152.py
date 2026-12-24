@@ -2650,3 +2650,10 @@ C(Carte("v71-152-130", "152-05", "etiologies", "Le côlon à examiner", "unique"
     "Origine",
     "Les streptocoques oraux viennent plutôt de la bouche.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Une lésion colique", "Une lésion dentaire", "Une lésion cutanée", "Une lésion pulmonaire")))
+C(Carte("v71-152-131", "152-08", "etiologies", "Une gélule de trop tôt", "unique", 6,
+    "Endocardite à hémocultures négatives : quelle est la première explication à évoquer ?",
+    ["Antibiotique pris avant les prélèvements"],
+    ["Interrogatoire sur les 15 derniers jours", "Cause la plus fréquente"],
+    "Explication",
+    "Viennent ensuite Coxiella, Bartonella et le groupe HACEK.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Antibiotique pris avant les prélèvements", "Germe toujours fongique", "Erreur d’étiquetage", "Tumeur cardiaque")))

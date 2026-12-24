@@ -1804,3 +1804,17 @@ C(Carte("v71-090-97", "090-08", "prises-en-charge", "Du bout du doigt", "unique"
     "Voie",
     "Les calculs profonds relèvent de la sialendoscopie.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Par voie endobuccale", "Par voie cervicale", "Par lithotritie rénale", "Par voie nasale")))
+C(Carte("v71-090-98", "090-02", "complications", "Une parotide qui grossit d’un coup", "unique", 6,
+    "Syndrome de Gougerot-Sjögren : quel cancer redouter devant une parotide qui grossit ?",
+    ["Un lymphome"],
+    ["Cryoglobuline, C4 bas", "Purpura"],
+    "Cancer",
+    "Le risque est très supérieur à celui de la population générale.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Un lymphome", "Un adénome pléomorphe", "Un mélanome", "Un carcinome épidermoïde")))
+C(Carte("v71-090-99", "090-11", "maladies", "Des deux côtés chez le fumeur", "unique", 6,
+    "Tumeur parotidienne bénigne bilatérale, liée au tabac : quel nom ?",
+    ["Cystadénolymphome (Warthin)"],
+    ["Homme de plus de 50 ans", "Fixe le technétium"],
+    "Nom",
+    "L’adénome pléomorphe est le plus fréquent, mais unilatéral et à risque de cancer.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Cystadénolymphome (Warthin)", "Adénome pléomorphe", "Carcinome adénoïde kystique", "Schwannome du VII")))

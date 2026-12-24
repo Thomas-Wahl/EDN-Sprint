@@ -2931,3 +2931,10 @@ C(Carte("v71-334-84", "334-57", "complications", "Une artère sous la tempe", "u
     "Hématome",
     "L’évacuation est une urgence neurochirurgicale.",
     ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Un hématome extradural", "Un hématome sous-dural chronique", "Une contusion", "Un hématome cérébelleux")))
+C(Carte("v71-334-85", "334-55", "seuils", "Un âge qui change tout", "unique", 5,
+    "TC léger, perte de connaissance brève : à partir de quel âge scanner d’office ?",
+    ["Plus de 65 ans"],
+    ["Atrophie et veines fragiles", "Dans les 8 heures"],
+    "Âge",
+    "Un traitement anticoagulant impose un scanner plus rapide.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Plus de 65 ans", "Plus de 30 ans", "Plus de 45 ans", "Plus de 90 ans")))

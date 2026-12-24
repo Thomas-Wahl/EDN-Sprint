@@ -1345,3 +1345,24 @@ C(Carte("v71-099-46", "099-13", "etiologies", "Pire avant d’aller mieux", "uni
     "Effet",
     "Le traitement de fond de la céphalée primaire aide à tenir.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Il aggrave transitoirement la douleur", "Il la supprime en une heure", "Il déclenche une fièvre", "Il reste sans effet")))
+C(Carte("v71-099-47", "099-06", "mecanismes", "Une artère contre un nerf", "unique", 4,
+    "Névralgie classique du V : quelle cause l’IRM cherche-t-elle à montrer ?",
+    ["Un conflit vasculo-nerveux"],
+    ["Artère cérébelleuse supérieure", "Près du tronc cérébral"],
+    "Cause",
+    "Une décompression chirurgicale est possible en cas d’échec.",
+    ("EAN · Recommandations névralgie du trijumeau (2019)", "https://doi.org/10.1111/ene.13950"), saisie=unique("+Un conflit vasculo-nerveux", "Un anévrisme rompu", "Un kyste sinusien", "Une carie")))
+C(Carte("v71-099-48", "099-07", "signes", "Le bruit, mais pas la lumière", "unique", 4,
+    "Céphalée de tension : quelle gêne sensorielle reste admise, si elle est seule ?",
+    ["Une phonophobie"],
+    ["Une seule, jamais avec la photophobie", "Intensité modérée"],
+    "Gêne",
+    "Deux signes associés orienteraient vers une migraine.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Une phonophobie", "Une aura visuelle", "Un vomissement", "Une diplopie")))
+C(Carte("v71-099-49", "099-06", "medicaments", "Une peau à surveiller", "unique", 5,
+    "Carbamazépine débutée pour une névralgie faciale : quel accident de peau guetter ?",
+    ["Une toxidermie grave"],
+    ["Lyell, DRESS", "Arrêt immédiat"],
+    "Accident",
+    "La NFS et la natrémie sont aussi surveillées.",
+    ("EAN · Recommandations névralgie du trijumeau (2019)", "https://doi.org/10.1111/ene.13950"), saisie=unique("+Une toxidermie grave", "Un psoriasis", "Un zona", "Une pelade")))

@@ -935,3 +935,10 @@ C(Carte("v71-049-17", "049-09", "prises-en-charge", "Mettre l’horloge en pause
     "Bénéfice",
     "Les cartilages se soudent trop tôt sans traitement.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 49 Puberté normale et pathologique", "https://www.cnpu.fr"), saisie=unique("+Éviter une petite taille adulte", "Éviter une grande taille adulte", "Éviter une obésité adulte", "Éviter une scoliose adulte")))
+C(Carte("v71-049-18", "049-26", "complications", "Grande trop tôt", "unique", 7,
+    "Puberté précoce non traitée : quel retentissement sur la taille adulte ?",
+    ["Petite stature définitive"],
+    ["Soudure prématurée des cartilages", "Freination par agoniste du GnRH"],
+    "Retentissement",
+    "Elle est d’abord plus grande que les filles de son âge.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 49 Puberté normale et pathologique", "https://www.cnpu.fr"), saisie=unique("+Petite stature définitive", "Grande taille définitive", "Taille inchangée", "Gigantisme")))

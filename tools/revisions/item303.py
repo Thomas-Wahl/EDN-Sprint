@@ -555,3 +555,10 @@ C(Carte("v71-303-10", "303-01", "maladies", "Un estomac de cuir", "unique", 5,
     "Cellule",
     "La muqueuse peut sembler normale à l’endoscopie.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Cellule en bague à chaton", "Cellule de Reed-Sternberg", "Cellule caliciforme", "Cellule géante de Langhans")))
+C(Carte("v71-303-11", "303-10", "biologie", "Avant de couper ou de perfuser", "unique", 6,
+    "Cancer gastrique avant chimiothérapie : quel bilan sanguin de base demander ?",
+    ["NFS, albumine, fonction du foie"],
+    ["Anémie, dénutrition, métastases", "Créatinine aussi"],
+    "Bilan",
+    "Les marqueurs tumoraux ne servent pas au diagnostic.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+NFS, albumine, fonction du foie", "CA 125, AFP, hCG", "TSH, T4, cortisol", "PSA, calcitonine, LDH")))

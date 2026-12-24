@@ -1695,3 +1695,10 @@ C(Carte("v71-195-86", "195-12", "imagerie", "Un liquide autour du tendon", "uniq
     "Bourse",
     "Une artérite à cellules géantes se cherche toujours.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+La bourse sous-acromio-deltoïdienne", "La bourse prérotulienne", "La bourse olécrânienne", "La bourse rétrocalcanéenne")))
+C(Carte("v71-195-87", "195-06", "signes", "Le nerf qui manque de sang", "unique", 7,
+    "Maladie de Horton et baisse visuelle brutale : que montre la tête du nerf optique ?",
+    ["Papille œdémateuse et pâle"],
+    ["Œdème crayeux", "Corticoïdes en urgence"],
+    "Aspect",
+    "Il s’agit d’une neuropathie optique ischémique antérieure aiguë.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Papille œdémateuse et pâle", "Papille excavée", "Papille colobomateuse", "Papille à néovaisseaux")))

@@ -1458,3 +1458,10 @@ C(Carte("v71-110-54", "110-02", "signes", "En début de nuit", "unique", 4,
     "Partie",
     "Les cauchemars viennent plutôt en fin de nuit.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Le premier tiers", "Le dernier tiers", "Le petit matin", "La sieste")))
+C(Carte("v71-110-55", "110-21", "signes", "Bouche ouverte et cernes", "unique", 2,
+    "Grosses végétations chez l’enfant : quel aspect du visage en résulte ?",
+    ["Faciès adénoïdien"],
+    ["Bouche ouverte, visage allongé", "Respiration buccale"],
+    "Aspect",
+    "Le palais devient étroit et ogival.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Faciès adénoïdien", "Faciès lunaire", "Faciès figé", "Faciès vultueux")))

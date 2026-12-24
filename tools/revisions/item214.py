@@ -1609,3 +1609,17 @@ C(Carte("v71-214-74", "214-12", "biologie", "Plus d’une lignée", "unique", 6,
     "Examen",
     "Une thrombopénie isolée typique s’en passe souvent.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Un myélogramme", "Un temps de saignement", "Un test de Coombs seul", "Une échographie rénale")))
+C(Carte("v71-214-75", "214-07", "medicaments", "Pas de piqûre dans le muscle", "unique", 6,
+    "Plaquettes à 15 G/L : quel mode d’injection faut-il éviter ?",
+    ["Injections intramusculaires"],
+    ["Risque d’hématome", "Vaccin par une autre voie"],
+    "Voie",
+    "Les anti-inflammatoires et l’aspirine sont aussi évités.",
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Injections intramusculaires", "Injections intraveineuses", "Perfusions lentes", "Prises orales")))
+C(Carte("v71-214-76", "214-07", "medicaments", "Un comprimé de trop", "unique", 6,
+    "Thrombopénie sévère et mal de tête : quel antalgique courant éviter ?",
+    ["L’aspirine"],
+    ["Bloque l’agrégation", "Effet de 7 à 10 jours"],
+    "Antalgique",
+    "Une céphalée brutale fait chercher un saignement cérébral.",
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+L’aspirine", "Le paracétamol", "Le néfopam", "La codéine")))

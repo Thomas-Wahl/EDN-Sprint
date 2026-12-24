@@ -1908,3 +1908,10 @@ C(Carte("v71-231-63", "231-18", "signes", "L’effort les réveille", "unique", 
     "Critère",
     "Celles d’un cœur sain cèdent d’habitude à l’effort.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Majorées à l’effort", "Abolies à l’effort", "Isolées la nuit", "Monomorphes")))
+C(Carte("v71-231-64", "231-05", "imagerie", "Le petit devient grand", "unique", 7,
+    "HVD à l’ECG : comment l’onde R se compare-t-elle à l’onde S en V1 ?",
+    ["R/S > 1"],
+    ["Axe dévié à droite", "Onde R ≥ 7 mm"],
+    "Rapport",
+    "À l’état normal, S domine en V1.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+R/S > 1", "R/S < 0,2", "R absente", "R/S = 0,5")))

@@ -1393,3 +1393,17 @@ C(Carte("v71-106-60", "106-10", "medicaments", "Un compagnon obligatoire", "uniq
     "Classe",
     "Ils laissent plus de lévodopa atteindre le cerveau.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Inhibiteurs de la dopa-décarboxylase", "Agonistes dopaminergiques", "Inhibiteurs de la MAO-B", "Anticholinergiques")))
+C(Carte("v71-106-61", "106-04", "maladies", "Le regard ne descend plus", "unique", 6,
+    "Chutes en arrière dès la première année, regard vertical bloqué : quelle maladie ?",
+    ["Paralysie supranucléaire progressive"],
+    ["Rigidité axiale", "Peu sensible à la lévodopa"],
+    "Maladie",
+    "L’IRM montre une atrophie du mésencéphale, dite en colibri.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Paralysie supranucléaire progressive", "Paralysie agitante de Parkinson", "Atrophie multisystématisée", "Démence à corps de Lewy")))
+C(Carte("v71-106-62", "106-10", "medicaments", "Le plus efficace d’abord", "unique", 6,
+    "Parkinson gênant à 74 ans : quelle molécule en première intention ?",
+    ["Lévodopa"],
+    ["Avec un inhibiteur de la décarboxylase", "Agoniste avant 65 ans environ"],
+    "Molécule",
+    "Les agonistes exposent le sujet âgé aux hallucinations.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Lévodopa", "Pramipexole", "Trihexyphénidyle", "Amantadine")))

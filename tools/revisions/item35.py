@@ -736,3 +736,24 @@ C(Carte("v71-035-16", "035-03", "signes", "Un calendrier qui parle", "unique", 1
     "Moment",
     "Ils occupent la phase lutéale.",
     ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Avec l’arrivée des règles", "Au milieu du cycle", "À l’ovulation", "Après la ménopause seulement")))
+C(Carte("v71-035-17", "035-13", "prises-en-charge", "Deux tuyaux d’abord", "unique", 5,
+    "Femme en choc hémorragique d’origine génitale : quel accès vasculaire poser ?",
+    ["Deux voies veineuses"],
+    ["Gros calibre", "Groupe, RAI, hCG prélevés"],
+    "Accès",
+    "Le remplissage commence sans attendre les résultats.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Deux voies veineuses", "Une voie sous-cutanée", "Un cathéter artériel seul", "Une sonde gastrique")))
+C(Carte("v71-035-18", "035-13", "maladies", "Rien dans l’utérus", "unique", 5,
+    "Aménorrhée, malaise, échographie avec utérus vide : quelle urgence hémorragique ?",
+    ["Grossesse extra-utérine"],
+    ["hCG positives", "Hémopéritoine possible"],
+    "Urgence",
+    "Au troisième trimestre, un saignement indolore évoque un placenta prævia.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Grossesse extra-utérine", "Fibrome", "Placenta prævia", "Atonie utérine")))
+C(Carte("v71-035-19", "035-13", "maladies", "Du rouge sans douleur", "unique", 5,
+    "32 SA, saignement rouge et indolore, utérus souple : quelle cause ?",
+    ["Placenta prævia"],
+    ["Pas de toucher vaginal", "Échographie d’abord"],
+    "Cause",
+    "Un utérus dur et douloureux oriente vers l’hématome rétroplacentaire.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Placenta prævia", "Hématome rétroplacentaire", "Rupture utérine", "Bouchon muqueux")))

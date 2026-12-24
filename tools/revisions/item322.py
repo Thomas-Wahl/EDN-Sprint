@@ -821,3 +821,17 @@ C(Carte("v71-322-31", "322-07", "sante-publique", "Choisir en connaissance", "un
     "Outil",
     "Elle ne remplace pas l’entretien.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Aide à la décision", "Consentement écrit", "Notice du médicament", "Lettre de liaison")))
+C(Carte("v71-322-32", "322-02", "medicaments", "Pas de gélule à deux ans", "unique", 5,
+    "Médicament pour un enfant de 3 ans : quelle présentation choisir par voie orale ?",
+    ["Forme galénique adaptée"],
+    ["Sirop ou suspension", "Fausse route avant 6 ans"],
+    "Présentation",
+    "La dose se calcule d’après le poids.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Forme galénique adaptée", "Gélule entière", "Comprimé à croquer pour adulte", "Capsule molle")))
+C(Carte("v71-322-33", "322-02", "medicaments", "À chaque flacon son outil", "unique", 5,
+    "Sirop pédiatrique : quel dispositif garantit la bonne dose à la maison ?",
+    ["Pipette doseuse"],
+    ["Propre à chaque médicament", "Graduée en kg ou en mL"],
+    "Dispositif",
+    "Échanger les pipettes entre flacons cause des surdosages.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Pipette doseuse", "Cuillère à café", "Verre gradué de cuisine", "Compte-gouttes d’un autre flacon")))

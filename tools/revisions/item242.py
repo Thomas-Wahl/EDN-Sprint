@@ -887,3 +887,10 @@ C(Carte("v71-242-31", "242-09", "etiologies", "Une gélule de trop", "unique", 3
     "Cause",
     "Dans la thyroïdite, la thyroglobuline est élevée.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Un surdosage en lévothyroxine", "Une prise d’aspirine", "Un excès de paracétamol", "Une cure de vitamine C")))
+C(Carte("v71-242-32", "242-04", "maladies", "Quarante degrés et un goitre", "unique", 6,
+    "Goitre, fièvre à 40 °C, délire, tachycardie à 170 : quelle urgence endocrinienne ?",
+    ["Crise aiguë thyrotoxique"],
+    ["Facteur déclenchant : chirurgie, infection", "Réanimation"],
+    "Urgence",
+    "Antithyroïdiens, bêtabloquant, corticoïde, puis iode.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Crise aiguë thyrotoxique", "Coma myxœdémateux", "Crise de phéochromocytome", "Crise carcinoïde")))

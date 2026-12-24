@@ -4085,7 +4085,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 
 @ r61-v70-356-10
 = Appendicite : quel pic d’âge ? ⇒ 10 à 30 ans
-~ Appendicite aiguë : quelle tranche d’âge est la plus touchée ?
+~ Entre quels âges se situe la plupart des appendicites aiguës ?
 ~ Quel âge typique des appendicectomies ?
 - 2 à 4 ans / 60 à 80 ans / 50 à 65 ans
 ~ Douleur de fosse iliaque droite : à quel âge l’appendicite est-elle la plus fréquente ?
@@ -17459,3 +17459,171 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Urines de fin de poste envoyées pour doser un solvant : quel suivi ?
 - Un audit d’hygiène / Une étude de poste / Une visite de reprise
 ~ Médecin du travail, tube de sang prélevé pour le cadmium : quel nom a cette méthode ?
+
+@ r61-v71-351-50
+= Agitation d’un patient âgé : quelle famille de causes éliminer en premier ? ⇒ Causes organiques
+~ Hypoglycémie, hypoxie, infection, avant un sédatif : quelle famille ?
+~ 79 ans, jamais suivi en psychiatrie, crie et arrache sa perfusion : à quoi penser d’abord ?
+- Causes caractérielles / Causes professionnelles / Causes simulées
+~ Pourquoi mesurer glycémie et saturation avant d’appeler le psychiatre ?
+
+@ r61-v71-351-51
+= Violence soudaine après peu d’alcool, puis amnésie : comment nomme-t-on ce tableau ? ⇒ Ivresse pathologique
+~ Dose parfois modérée, sommeil profond ensuite : quel tableau ?
+~ Deux bières, chaises renversées, dort douze heures et ne se souvient de rien : quel nom ?
+- Syndrome de Korsakoff / Amnésie globale transitoire / Crise d’angoisse
+~ Excitation furieuse sans rapport avec la quantité bue : quel terme emploie-t-on ?
+
+@ r61-v71-351-52
+= Patient agité à l’accueil : quel signe corporel précède souvent le coup ? ⇒ Tension motrice croissante
+~ Va-et-vient, poings fermés, garder une issue libre : quel signe ?
+~ Il arpente la salle, mâchoire serrée, frappe le mur : quel signe d’alerte ?
+- Ralentissement / Pleurs silencieux / Logorrhée joyeuse
+~ Avant de s’asseoir face à un patient menaçant : que surveiller dans son corps ?
+
+@ r61-v71-351-53
+= Neuroleptique débuté il y a une semaine : quelle agitation motrice confondre avec l’anxiété ? ⇒ Akathisie
+~ Impatience des jambes, baisser la dose, propranolol : quel trouble ?
+~ Halopéridol depuis lundi, se lève toutes les deux minutes : de quoi souffre-t-il ?
+- Tremblement essentiel / Chorée / Tics
+~ « J’ai des fourmis d’impatience, je dois marcher » sous rispéridone : quel terme ?
+
+@ r61-v71-353-85
+= Suicidaire soudain apaisé, sans raison : que craindre ? ⇒ Une décision prise
+~ Dons d’objets, adieux, hospitaliser : que craindre ?
+~ Hier en larmes, aujourd’hui serein, il a donné son chien : que s’est-il passé ?
+- Une réconciliation / Une amnésie / Un virage maniaque léger
+~ Lettre rangée, dettes réglées, sourire retrouvé : que traduit ce calme ?
+
+@ r61-v71-354-99
+= Occlusion haute avec vomissements répétés : quel trouble acidobasique ? ⇒ Une alcalose
+~ Perte de HCl, chlore bas, potassium bas : quel trouble ?
+~ Sténose du pylore, quatre jours de vomissements clairs, pH à 7,52 : quel trouble ?
+- Une acidocétose / Une hyperlactatémie / Une hypercapnie primitive
+~ Bicarbonates à 36, chlore à 84 après des vomissements abondants : quel déséquilibre ?
+
+@ r61-v71-354-100
+= Occlusion à douleur devenue permanente, lactate à 1,2 : quelle complication reste possible ? ⇒ Une ischémie intestinale
+~ Lactate tardif, scanner injecté sans attendre : quelle complication ?
+~ Bride, ventre figé, défense, lactate normal : que faut-il craindre quand même ?
+- Une fistule biliaire / Une colite microscopique / Un ulcère cicatrisé
+~ « Les lactates sont bons, on attend demain » devant une strangulation : que risque-t-on ?
+
+@ r61-v71-354-101
+= Bilieux dès le troisième jour de vie : quel examen cherche un volvulus du grêle ? ⇒ Échographie avec Doppler mésentérique
+~ Signe du tourbillon, ne retarde pas la chirurgie : quel examen ?
+~ Nouveau-né qui vomit vert, ventre plat, encore stable : quelle image demander tout de suite ?
+- Fibroscopie / Lavement au baryum différé / Manométrie rectale
+~ Veine enroulée autour de l’artère : quel examen montre ce tourbillon ?
+
+@ r61-v71-355-61
+= Hémorragie par ulcère du duodénum ou varices : de quel étage parle-t-on ? ⇒ Haute
+~ En amont de l’angle de Treitz, fibroscopie dans les 24 heures : quel étage ?
+~ Cirrhotique qui vomit du sang rouge : comment classer cette hémorragie ?
+- Iléale / Hémorroïdaire / Colique gauche
+~ Selles noires et goudronneuses, urée élevée : où saigne-t-il selon toute probabilité ?
+
+@ r61-v71-356-95
+= Appendicite aiguë : quelle tranche d’âge est la plus touchée ? ⇒ 10 à 20 ans
+~ Possible à tout âge, tableau trompeur aux extrêmes : quelle tranche d’âge ?
+~ Collégien, douleur partie de l’ombilic vers la droite : est-ce l’âge habituel de la maladie ?
+- 2 à 5 ans / 30 à 45 ans / 60 à 75 ans
+~ Quand l’appendice s’enflamme-t-il le plus souvent dans une vie ?
+
+@ r61-v71-356-96
+= Appendice rétrocæcal enflammé : quel signe gêne l’extension de la hanche ? ⇒ Psoïtis
+~ Muscle irrité derrière le cæcum, peu de défense en avant : quel signe ?
+~ Fébrile, il marche plié et refuse d’allonger la jambe droite : que reconnaît-on ?
+- Coxarthrose / Cruralgie / Signe de Homans
+~ Appendicite qui boite : comment nomme-t-on cette attitude antalgique ?
+
+@ r61-v71-357-57
+= Péritonite opérée : à quoi sert la culture du liquide prélevé au bloc ? ⇒ Adapter l’antibiotique
+~ Germes et résistances, probabiliste en attendant : quel but ?
+~ Pus du Douglas, culture rendue au troisième jour : que fait-on du résultat ?
+- Fixer la durée de séjour / Décider d’une stomie / Classer le malade
+~ « Pourquoi envoyer un tube puisqu’il est déjà traité ? » : que répondre au bloc ?
+
+@ r61-v71-358-47
+= Pancréatite aiguë : quelle durée d’un SRIS annonce une défaillance ? ⇒ SRIS au-delà de 48 h
+~ Fièvre, tachycardie, polypnée, leucocytes, CRP suivie aussi : quelle durée ?
+~ Troisième jour, 39 °C, 118/min, 26 cycles par minute : quel signe grave ?
+- SRIS limité à la première heure / SRIS corrigé par un antalgique / SRIS de 12 h
+~ La lipase a baissé mais la réponse inflammatoire persiste au troisième jour : que retenir ?
+
+@ r61-v71-358-48
+= Épigastralgie typique, lipase à 900 : le scanner est-il exigé pour affirmer le diagnostic ? ⇒ Non, critères déjà réunis
+~ Douleur et enzyme suffisent, scanner à 72 h ou plus : scanner exigé ?
+~ Buveur, douleur en barre, lipase à dix fois la norme : faut-il un scanner ce soir ?
+- Oui, pour compter les calculs / Oui, avant de perfuser / Oui, pour rassurer le patient
+~ Douleur transfixiante et lipase effondrée du doute : une image est-elle indispensable au diagnostic ?
+
+@ r61-v71-359-83
+= Détresse respiratoire : quel signe de couleur traduit une hypoxémie profonde ? ⇒ Cyanose
+~ Lèvres et ongles, absente si anémie sévère : quel signe ?
+~ Lèvres et ongles violets, saturation à 72 % : comment nommer cette coloration ?
+- Purpura / Livedo / Acrocyanose bénigne
+~ Le teint de ce patient vire au bleu : quel signe de gravité respiratoire ?
+
+@ r61-v71-359-84
+= Nourrisson en détresse : quel signe de lutte voit-on sur le visage ? ⇒ Battement des ailes du nez
+~ Score de Silverman, avec tirage et geignement : quel signe ?
+~ 3 mois, polypnée à 70, narines qui s’ouvrent à chaque inspiration : quel signe ?
+- Ptosis / Rougeur des joues / Tremblement du menton
+~ Que regarder au milieu de la figure d’un bébé qui respire mal ?
+
+@ r61-v71-359-85
+= Insuffisance respiratoire aiguë : quel mouvement des mains traduit l’hypercapnie ? ⇒ Astérixis
+~ Chute brève du tonus, sueurs, somnolence : quel mouvement ?
+~ BPCO en sueurs, bras tendus, poignets qui tombent par à-coups : que reconnaît-on ?
+- Dysmétrie / Chorée / Akathisie
+~ « Tendez les bras, doigts écartés » : quel signe cherche-t-on chez ce BPCO confus ?
+
+@ r61-v71-360-45
+= Pneumothorax du grand jeune homme fumeur, sans maladie connue : quel type ? ⇒ Spontané primaire
+~ Rupture de blebs apicaux, tabac et cannabis : quel type ?
+~ 20 ans, longiligne, point de côté en classe, aucun antécédent : quel type ?
+- Iatrogène tardif / Cataménial / Barotraumatique
+~ Grand, mince, fumeur, décollement de l’apex à la radiographie : comment classer ce pneumothorax ?
+
+@ r61-v71-360-46
+= Pneumothorax : où l’air s’accumule-t-il ? ⇒ Entre les deux plèvres
+~ Cavité virtuelle, pression négative perdue : quel lieu ?
+~ Ligne fine parallèle à la paroi, rien au-delà sur le cliché : où est l’air ?
+- Dans une bulle d’emphysème / Dans l’estomac / Dans la trachée
+~ Côte cassée qui embroche le poumon : dans quel espace l’air s’échappe-t-il ?
+
+@ r61-v71-360-47
+= Pneumothorax avec une BPCO sévère : quel type et quel risque ? ⇒ Spontané secondaire
+~ Mal toléré, drainage presque toujours : quel type ?
+~ 72 ans, emphysème, essoufflement brutal, murmure aboli à droite : quel type ?
+- Iatrogène / Idiopathique du sujet jeune / Post-opératoire
+~ Mucoviscidose ou emphysème, puis décollement brutal : comment classe-t-on ce pneumothorax ?
+
+@ r61-v71-362-23
+= Tibia fracturé il y a sept mois, foyer mobile et douloureux : quelle complication ? ⇒ Pseudarthrose
+~ Tabac, infection, foyer ouvert, greffe osseuse parfois : quelle complication ?
+~ Boite encore huit mois après sa fracture de jambe, trait visible au scanner : diagnostic ?
+- Algodystrophie / Syndrome des loges / Fracture de fatigue
+~ Fumeur, vis cassée, trait de fracture toujours net au bout de six mois : quel terme ?
+
+@ r61-v71-363-38
+= Garden III ou IV : comment qualifie-t-on ces fractures du col fémoral ? ⇒ Fractures déplacées
+~ Vaisseaux de la tête menacés, prothèse chez le sujet âgé : quel type ?
+~ Travées de la tête et du bassin plus alignées, 82 ans : dans quel groupe classer ?
+- Fractures du massif trochantérien / Fractures incomplètes / Fractures en valgus
+~ Membre raccourci en rotation externe, tête en varus : quelle conclusion pour la vascularisation ?
+
+@ r61-v71-365-25
+= Loge tendue chez un patient dans le coma : quel examen confirme l’hyperpression ? ⇒ Mesurer les pressions
+~ Seuil proche de 30 mmHg, clinique d’abord si conscient : quel examen ?
+~ Polytraumatisé sédaté, mollet dur comme du bois : comment trancher ?
+- Doser la troponine / Faire un EMG / Faire une radiographie
+~ Aiguille reliée à un manomètre dans la loge antérieure : que cherche-t-on à faire ?
+
+@ r61-v71-365-26
+= Doigts bleus et insensibles sous un plâtre : que faire avant tout appel ? ⇒ L’ouvrir sur toute sa longueur
+~ Jusqu’à la peau, jersey compris, réévaluer aussitôt : quel geste ?
+~ Plâtre posé à midi, main gonflée et engourdie le soir : que faire en premier ?
+- Le percer d’un petit trou / Lui passer un sèche-cheveux / Ajouter une attelle
+~ Interne seul, scie à plâtre en main, doigts froids : que découper exactement ?

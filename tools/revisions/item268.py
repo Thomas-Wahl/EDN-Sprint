@@ -1275,3 +1275,10 @@ C(Carte("v71-268-55", "268-01", "biologie", "Un garrot trop long", "unique", 2,
     "Effet",
     "La protidémie monte en même temps.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Il l’augmente", "Il l’abaisse", "Il le rend indosable", "Il ne change rien")))
+C(Carte("v71-268-56", "268-02", "biologie", "Trop de protéines pour calculer", "unique", 6,
+    "Calcémie à 2,75, albumine à 55 : quel dosage évite une fausse hypercalcémie ?",
+    ["Calcium ionisé"],
+    ["Fraction active", "Tube sans air, analysé vite"],
+    "Dosage",
+    "La calcémie corrigée se trompe quand l’albumine est très anormale.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Calcium ionisé", "Calciurie des 24 h", "Phosphatémie", "Magnésémie")))

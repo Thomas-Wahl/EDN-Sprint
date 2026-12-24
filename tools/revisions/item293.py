@@ -640,3 +640,10 @@ C(Carte("v71-293-24", "293-05", "biologie", "Une cible pour un comprimé", "uniq
     "Analyse",
     "ALK, ROS1, KRAS et PD-L1 sont testés en même temps.",
     ("INCa · Recommandations pré-analytiques pour les tests moléculaires et les tumorothèques", "https://www.e-cancer.fr"), saisie=unique("+Recherche de mutation EGFR", "Recherche de BCR-ABL", "Dosage de la NSE", "Typage HLA")))
+C(Carte("v71-293-25", "293-03", "prises-en-charge", "Une lame sans histoire", "unique", 6,
+    "Pathologiste devant un bon presque vide : quel renseignement lui manque le plus ?",
+    ["Contexte et hypothèse du prescripteur"],
+    ["Antécédents, localisation, traitements", "Identité vérifiée"],
+    "Renseignement",
+    "La même lame se lit différemment selon l’histoire du patient.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Contexte et hypothèse du prescripteur", "Numéro de chambre", "Groupe sanguin", "Nom de l’anesthésiste")))

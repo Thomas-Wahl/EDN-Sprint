@@ -905,3 +905,38 @@ C(Carte("v71-048-42", "048-02", "mecanismes", "Du lait et rien d’autre", "uniq
     "Problème",
     "Les réserves de la naissance s’épuisent vers 6 mois.",
     ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Besoins en fer non couverts", "Excès de protéines", "Surcharge en calcium", "Carence en lactose")))
+C(Carte("v71-048-43", "048-03", "medicaments", "Au biberon dès la naissance", "unique", 6,
+    "Mère qui n’allaite pas : quel lait donner jusqu’à 4 ou 6 mois ?",
+    ["Lait infantile 1er âge"],
+    ["Protéines adaptées", "2e âge après diversification"],
+    "Lait",
+    "Le lait de vache est déconseillé avant 1 an, trop pauvre en fer.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Lait infantile 1er âge", "Lait de vache entier", "Lait de croissance", "Boisson végétale")))
+C(Carte("v71-048-44", "048-03", "signes", "Une bouche bien ouverte", "unique", 4,
+    "Tétée efficace : quelle partie du sein le nouveau-né prend-il largement en bouche ?",
+    ["L’aréole"],
+    ["Menton contre le sein", "Déglutitions audibles"],
+    "Prise",
+    "Une prise du seul mamelon favorise les crevasses.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+L’aréole", "Le bout du mamelon seul", "Le sillon sous le sein", "Le quadrant externe")))
+C(Carte("v71-048-45", "048-03", "prises-en-charge", "Une question d’ordre", "unique", 4,
+    "Biberon de préparation infantile : que verse-t-on en premier ?",
+    ["L’eau, avant la poudre"],
+    ["Respecter la concentration", "Une dosette pour 30 mL"],
+    "Ordre",
+    "Verser la poudre d’abord fausse le volume et la concentration.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+L’eau, avant la poudre", "La poudre, avant l’eau", "Le sucre", "Les deux ensemble")))
+C(Carte("v71-048-46", "048-03", "seuils", "Une multiplication au biberon", "unique", 5,
+    "Nourrisson de 4 kg : quelle règle calcule son volume de lait quotidien ?",
+    ["Règle d’Appert"],
+    ["Poids sur 10, plus 250", "Résultat en mL"],
+    "Règle",
+    "Pour 4 kg, on obtient 650 mL par jour.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Règle d’Appert", "Règle de Naegele", "Règle de Parkland", "Règle de Wallace")))
+C(Carte("v71-048-47", "048-03", "complications", "Une dose de trop dans l’eau", "unique", 5,
+    "Biberon avec trop de mesurettes de poudre : quel risque ?",
+    ["Déshydratation hypernatrémique"],
+    ["1 mesurette arasée pour 30 mL", "Trop concentré"],
+    "Risque",
+    "Trop dilué, il fait stagner le poids.",
+    ("Société française de pédiatrie, Comité de nutrition · Référentiel de pédiatrie, item 48", "https://www.sfpediatrie.com"), saisie=unique("+Déshydratation hypernatrémique", "Hyponatrémie", "Rachitisme", "Botulisme")))

@@ -658,3 +658,10 @@ C(Carte("v71-362-22", "362-06", "prises-en-charge", "Garder la prothèse", "uniq
     "Intervention",
     "Plusieurs semaines d’antibiotiques suivent.",
     ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 362", "https://www.sofcot.fr"), saisie=unique("+Lavage et changement des pièces mobiles", "Ablation et arthrodèse", "Changement complet en deux temps", "Antibiotique seul à vie")))
+C(Carte("v71-362-23", "362-03", "complications", "L’os ne ressoude pas", "unique", 6,
+    "Tibia fracturé il y a sept mois, foyer mobile et douloureux : quelle complication ?",
+    ["Pseudarthrose"],
+    ["Tabac, infection, foyer ouvert", "Greffe osseuse parfois"],
+    "Complication",
+    "On parle de retard de consolidation avant six mois.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 362", "https://www.sofcot.fr"), saisie=unique("+Pseudarthrose", "Cal vicieux", "Ostéome", "Arthrose")))

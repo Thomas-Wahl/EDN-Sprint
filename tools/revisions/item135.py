@@ -1354,3 +1354,17 @@ C(Carte("v71-135-48", "135-08", "medicaments", "Deux portes d’entrée", "uniqu
     "Terme",
     "Deux AINS ensemble n’apporteraient que des risques.",
     ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Multimodale", "Préemptive", "Contrôlée par le patient", "Locorégionale")))
+C(Carte("v71-135-49", "135-14", "medicaments", "Ni morphine ni masque", "unique", 4,
+    "Anesthésie locorégionale : quel bénéfice en apporte-t-elle après une chirurgie ?",
+    ["Analgésie postopératoire"],
+    ["Épargne en opioïdes", "Cathéter périnerveux possible"],
+    "Bénéfice",
+    "Un bloc iliofascial soulage aussi une fracture du col fémoral.",
+    ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Analgésie postopératoire", "Hémostase définitive", "Prévention des escarres", "Cicatrisation accélérée")))
+C(Carte("v71-135-50", "135-13", "seuils", "Un calcul avant de piquer", "unique", 3,
+    "Lidocaïne non adrénalinée : quelle limite par kilo respecter ?",
+    ["3 mg/kg"],
+    ["Environ 7 mg/kg avec adrénaline", "Risque convulsif et cardiaque"],
+    "Limite",
+    "Un goût métallique et des bourdonnements annoncent la toxicité.",
+    ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+3 mg/kg", "15 mg/kg", "0,1 mg/kg", "30 mg/kg")))

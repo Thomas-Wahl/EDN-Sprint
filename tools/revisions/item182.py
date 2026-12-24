@@ -652,3 +652,10 @@ C(Carte("v71-182-33", "182-04", "sante-publique", "Une commission, plusieurs dro
     "Commission",
     "Le dossier est déposé à la MDPH.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 182", "https://www.chu-rouen.fr/cismef"), saisie=unique("+CDAPH", "CPAM", "CODERST", "CRRMP")))
+C(Carte("v71-182-34", "182-01", "sante-publique", "Un numéro au Journal officiel", "unique", 6,
+    "Salarié atteint d’une surdité de forge : où vérifier qu’elle ouvre droit à réparation ?",
+    ["Tableaux du régime général"],
+    ["Délai et travaux listés", "Annexés au Code de la sécurité sociale"],
+    "Référence",
+    "Hors tableau, le dossier passe devant un comité régional.",
+    ("INRS · Tableaux des maladies professionnelles et prévention de la désinsertion professionnelle", "https://www.inrs.fr"), saisie=unique("+Tableaux du régime général", "Vidal", "Code du sport", "Classification internationale des maladies")))

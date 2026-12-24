@@ -1098,3 +1098,17 @@ C(Carte("v71-233-43", "233-11", "medicaments", "Sans ouvrir le thorax", "unique"
     "Profil",
     "Avant 70 ans, on préfère la chirurgie si le risque est faible.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Âge élevé ou haut risque", "Âge jeune et bicuspidie", "Endocardite active", "Insuffisance mitrale pure")))
+C(Carte("v71-233-44", "233-06", "imagerie", "Guider le clip", "unique", 5,
+    "Pose d’un clip mitral par voie veineuse : à quoi sert l’ETO pendant la procédure ?",
+    ["Guidage des traitements percutanés"],
+    ["Fuite paravalvulaire à fermer aussi", "Contrôle en direct"],
+    "Rôle",
+    "Elle sert aussi à chercher une endocardite.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Guidage des traitements percutanés", "Dépistage des carotides", "Surveillance de la tension", "Mesure du souffle")))
+C(Carte("v71-233-45", "233-06", "imagerie", "Par la gorge, au plus près", "unique", 5,
+    "Prolapsus à réparer : quel but vise l’échographie transœsophagienne avant l’opération ?",
+    ["Analyse mitrale avant plastie"],
+    ["Mécanisme et segments P1 à P3", "Sonde à jeun"],
+    "But",
+    "Elle cherche aussi une végétation ou un abcès.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Analyse mitrale avant plastie", "Mesure de la pression pulmonaire", "Recherche de caillot jambier", "Mesure de la PA")))

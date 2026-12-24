@@ -1873,3 +1873,24 @@ C(Carte("v71-354-98", "354-09", "imagerie", "Une torsion sur l’image", "unique
     "Signe",
     "L’absence de rehaussement pariétal signe l’ischémie.",
     ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Le tourbillon des vaisseaux", "Le croissant gazeux", "Le signe de la cible fixe", "Le halo clair")))
+C(Carte("v71-354-99", "354-05", "biologie", "Vomir son acide", "unique", 6,
+    "Occlusion haute avec vomissements répétés : quel trouble acidobasique ?",
+    ["Une alcalose"],
+    ["Perte de HCl", "Chlore bas, potassium bas"],
+    "Trouble",
+    "Une acidose lactique ferait craindre une ischémie.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Une alcalose", "Une acidose hyperchlorémique", "Une acidose urémique", "Aucun trouble")))
+C(Carte("v71-354-100", "354-05", "complications", "Un chiffre faussement rassurant", "unique", 6,
+    "Occlusion à douleur devenue permanente, lactate à 1,2 : quelle complication reste possible ?",
+    ["Une ischémie intestinale"],
+    ["Lactate tardif", "Scanner injecté sans attendre"],
+    "Complication",
+    "La décision ne repose pas sur un dosage isolé.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Une ischémie intestinale", "Une pancréatite chronique", "Une hémorroïde", "Une hépatite")))
+C(Carte("v71-354-101", "354-14", "imagerie", "Le vaisseau en spirale", "unique", 6,
+    "Bilieux dès le troisième jour de vie : quel examen cherche un volvulus du grêle ?",
+    ["Échographie avec Doppler mésentérique"],
+    ["Signe du tourbillon", "Ne retarde pas la chirurgie"],
+    "Examen",
+    "Des vomissements verts chez un nouveau-né sont une urgence chirurgicale.",
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Échographie avec Doppler mésentérique", "Coloscopie", "Scintigraphie au technétium", "IRM cérébrale")))

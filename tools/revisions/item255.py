@@ -409,3 +409,10 @@ C(Carte("v71-255-17", "255-06", "complications", "La tête, puis plus rien", "un
     "Complication",
     "La macrosomie en est le principal facteur.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Dystocie des épaules", "Procidence du cordon", "Rupture du sinus de Benckiser", "Inversion utérine")))
+C(Carte("v71-255-18", "255-03", "etiologies", "Des ovaires et du sucre", "unique", 7,
+    "Diabète gestationnel : quel trouble hormonal connu avant la grossesse y expose ?",
+    ["SOPK"],
+    ["Insulinorésistance", "Dépistage dès le premier trimestre"],
+    "Trouble",
+    "L’IMC, l’âge et un antécédent personnel sont d’autres facteurs.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+SOPK", "Endométriose", "Hypothyroïdie traitée", "Hyperplasie de l’endomètre")))

@@ -1944,3 +1944,17 @@ C(Carte("v71-101-102", "101-12", "complications", "Le virus face au froid", "uni
     "Évolution",
     "Séquelles motrices et douleurs sont plus fréquentes.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Récupération moins bonne", "Guérison plus rapide", "Évolution identique", "Récidive annuelle")))
+C(Carte("v71-101-103", "101-03", "signes", "Le tir à la corde", "unique", 5,
+    "Paralysie faciale périphérique : de quel côté la bouche est-elle attirée ?",
+    ["Du côté sain"],
+    ["Sillon nasogénien effacé", "Fuite des liquides"],
+    "Côté",
+    "La commissure tombe du côté atteint.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+Du côté sain", "Du côté paralysé", "Vers le bas des deux côtés", "Elle reste droite")))
+C(Carte("v71-101-104", "101-12", "medicaments", "Un virus dans l’oreille", "unique", 6,
+    "Zona auriculaire (Ramsay Hunt) : quel traitement associer aux corticoïdes ?",
+    ["Un antiviral"],
+    ["Dans les 72 heures", "Surdité et vertige possibles"],
+    "Traitement",
+    "La récupération est moins bonne que dans la paralysie a frigore.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Un antiviral", "Un antibiotique", "Un antifongique", "Un vasodilatateur")))

@@ -1910,3 +1910,10 @@ C(Carte("v71-104-89", "104-14", "scores", "Côté ventricule et côté moelle", 
     "Critère",
     "Cortex et étage infratentoriel sont les deux autres.",
     ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+2 zones sur 4", "1 zone sur 4", "3 zones sur 4", "4 zones sur 4")))
+C(Carte("v71-104-90", "104-06", "maladies", "Trop tard pour débuter", "unique", 5,
+    "Suspicion de SEP : quel âge de début fait chercher un autre diagnostic ?",
+    ["Après 50 ans"],
+    ["Diagnostic différentiel vasculaire", "Bilan élargi"],
+    "Âge",
+    "Une fièvre ou une atteinte périphérique font aussi douter.",
+    ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+Après 50 ans", "Vers 20 ans", "Vers 30 ans", "Vers 40 ans")))

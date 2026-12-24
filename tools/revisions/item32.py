@@ -1570,3 +1570,10 @@ C(Carte("v71-032-85", "032-08", "maladies", "Petit menton, langue en arrière", 
     "Séquence",
     "Une canule nasopharyngée aide dans les formes sévères.",
     ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Séquence de Pierre Robin", "Séquence de Potter", "Syndrome de Turner", "Syndrome de Goldenhar")))
+C(Carte("v71-032-86", "032-06", "prises-en-charge", "Le poser et souffler", "unique", 6,
+    "Nouveau-né qui pleure des heures, parents à bout : quel conseil donner aux parents ?",
+    ["Le coucher et passer le relais"],
+    ["Prévenir le secouement", "Pleurs maximaux à 6 semaines"],
+    "Conseil",
+    "Un bébé peut pleurer sans danger sur le dos, dans son lit.",
+    ("Santé publique France · 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+Le coucher et passer le relais", "Le secouer doucement", "Le laisser seul dehors", "Lui donner un sirop calmant")))

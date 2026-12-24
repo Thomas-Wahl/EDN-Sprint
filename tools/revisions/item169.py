@@ -1217,3 +1217,24 @@ C(Carte("v71-169-58", "169-08", "imagerie", "Un halo sur fond noir", "unique", 7
     "Préparation",
     "La recherche d’antigène est plus sensible.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+L’encre de Chine", "Le bleu de méthylène", "La coloration de Ziehl", "Le rouge Congo")))
+C(Carte("v71-169-59", "169-03", "complications", "Un virus endormi, des artères non", "unique", 4,
+    "VIH contrôlé depuis des années : quelles maladies surviennent plus tôt que chez les autres ?",
+    ["Maladies cardiovasculaires"],
+    ["Inflammation persistante", "Tabac, dyslipidémie"],
+    "Comorbidité",
+    "Le dépistage des cancers liés au HPV complète le suivi.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Maladies cardiovasculaires", "Phlébites superficielles", "Varices œsophagiennes", "Malformations veineuses")))
+C(Carte("v71-169-60", "169-03", "mecanismes", "Le feu sous la cendre", "unique", 4,
+    "VIH indétectable : quel phénomène explique un vieillissement artériel accéléré ?",
+    ["Inflammation chronique persistante"],
+    ["Activation immunitaire résiduelle", "Malgré le traitement"],
+    "Phénomène",
+    "Il s’ajoute aux facteurs classiques comme le tabac.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Inflammation chronique persistante", "Réplication virale massive", "Carence en fer", "Anticorps antiphospholipides")))
+C(Carte("v71-169-61", "169-04", "mecanismes", "Copier à l’envers", "unique", 7,
+    "VIH : quelle enzyme est bloquée par la lamivudine et le ténofovir ?",
+    ["Transcriptase inverse"],
+    ["Synthèse d’ADN à partir d’ARN", "Erreurs fréquentes"],
+    "Enzyme",
+    "Ses erreurs expliquent la grande variabilité du virus.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Transcriptase inverse", "Protéase", "Intégrase", "Neuraminidase")))

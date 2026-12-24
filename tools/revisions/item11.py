@@ -1395,3 +1395,10 @@ C(Carte("v71-011-74", "011-08", "mecanismes", "Trois soignants pour quatre-vingt
     "Facteur",
     "L’organisation peut maltraiter sans qu’un soignant soit malveillant.",
     ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Le manque de moyens", "L’âge des bâtiments", "La taille des chambres", "La durée des séjours")))
+C(Carte("v71-011-75", "011-07", "prises-en-charge", "Elle dit stop", "unique", 6,
+    "Examen gynécologique, la patiente dit « arrêtez » : que doit faire le médecin ?",
+    ["S’interrompre immédiatement"],
+    ["Consentement retirable", "Reproposer plus tard"],
+    "Conduite",
+    "Le consentement se demande avant chaque geste et peut être retiré à tout moment.",
+    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+S’interrompre immédiatement", "Terminer rapidement", "Demander l’aide d’un collègue", "Expliquer puis continuer")))

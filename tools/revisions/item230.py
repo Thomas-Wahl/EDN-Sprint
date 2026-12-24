@@ -1311,3 +1311,24 @@ C(Carte("v71-230-60", "230-10", "prises-en-charge", "Loin de la salle de cathét
     "Stratégie",
     "Au-delà de ce délai, on thrombolyse puis on transfère.",
     ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Angioplastie primaire", "Thrombolyse d’emblée", "Coronarographie à 24 heures", "Pontage immédiat")))
+C(Carte("v71-230-61", "230-04", "signes", "Un bruit de cuir neuf", "unique", 5,
+    "Douleur calmée penché en avant : quel bruit surajouté chercher ?",
+    ["Frottement systolo-diastolique"],
+    ["Fugace, bord gauche du sternum", "Persiste en apnée"],
+    "Bruit",
+    "Son absence n’élimine pas la péricardite.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Frottement systolo-diastolique", "Roulement diastolique", "Clic mésosystolique", "Galop présystolique")))
+C(Carte("v71-230-62", "230-06", "biologie", "Un dosage ne suffit pas", "unique", 7,
+    "Douleur depuis 45 minutes, troponine normale, ECG normal : quelle conduite biologique ?",
+    ["Répéter le dosage"],
+    ["À 1, 2 ou 3 heures selon la technique", "Élévation retardée"],
+    "Conduite",
+    "L’ECG est lui aussi répété.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Répéter le dosage", "Doser les CPK", "Doser le BNP", "Faire sortir le patient")))
+C(Carte("v71-230-63", "230-06", "imagerie", "Le cœur au large", "unique", 6,
+    "Hypotension, turgescence jugulaire, douleur : quel examen confirme une tamponnade ?",
+    ["L’échocardiographie"],
+    ["Au lit du patient", "Collapsus des cavités droites"],
+    "Examen",
+    "Elle guide aussi le drainage péricardique.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+L’échocardiographie", "La coronarographie", "L’épreuve d’effort", "La scintigraphie")))

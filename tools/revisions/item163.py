@@ -1113,3 +1113,10 @@ C(Carte("v71-163-47", "163-03", "signes", "Le contaminateur ignoré", "unique", 
     "Forme",
     "C’est souvent lui qui contamine le nourrisson.",
     ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Toux prolongée banale", "Fièvre élevée isolée", "Éruption fugace", "Pneumonie lobaire")))
+C(Carte("v71-163-48", "163-07", "prises-en-charge", "Rester chez soi, ou pas", "unique", 4,
+    "Coqueluche sans antibiotique : combien de temps écarter le malade de l’école ?",
+    ["3 semaines"],
+    ["Trois à cinq jours si traité", "Contacts bien portants non écartés"],
+    "Durée",
+    "L’azithromycine raccourcit nettement cette mise à l’écart.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+3 semaines", "24 heures", "3 mois", "Une année scolaire")))

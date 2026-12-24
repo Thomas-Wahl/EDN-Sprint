@@ -1426,3 +1426,10 @@ C(Carte("v71-157-70", "157-17", "medicaments", "Un portage connu", "unique", 5,
     "Antibiotique",
     "On réduit le spectre dès l’antibiogramme.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Carbapénème", "Ceftriaxone", "Amoxicilline-acide clavulanique", "Ofloxacine")))
+C(Carte("v71-157-71", "157-11", "biologie", "Arrêter plus tôt", "unique", 6,
+    "Bactériémie : que permet la baisse de la procalcitonine sous traitement ?",
+    ["Raccourcir l’antibiothérapie"],
+    ["Baisse de 80 %", "Avec l’état clinique"],
+    "Utilité",
+    "Elle ne doit pas retarder le début du traitement.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Raccourcir l’antibiothérapie", "Choisir l’antibiotique", "Éviter les hémocultures", "Localiser le foyer")))

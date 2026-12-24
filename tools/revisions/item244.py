@@ -1058,3 +1058,17 @@ C(Carte("v71-244-49", "244-03", "seuils", "Le premier domino", "unique", 7,
     "Seuil",
     "Entre deux, on fait un test dynamique.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+< 30 à 50 µg/L", "< 200 à 250 µg/L", "< 300 à 350 µg/L", "< 400 à 450 µg/L")))
+C(Carte("v71-244-50", "244-03", "biologie", "Tout est bas", "unique", 6,
+    "Aménorrhée par atteinte hypophysaire : quel trio hormonal attend-on ?",
+    ["Œstradiol bas, FSH et LH basses"],
+    ["Origine centrale", "Test au progestatif négatif"],
+    "Trio",
+    "Dans l’insuffisance ovarienne, la FSH est élevée.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Œstradiol bas, FSH et LH basses", "Œstradiol haut, FSH basse", "FSH haute, LH haute", "LH et prolactine basses, FSH haute")))
+C(Carte("v71-244-51", "244-01", "imagerie", "Le chiasma sous pression", "unique", 6,
+    "Macroadénome suspecté : quelle imagerie prescrire pour voir le chiasma ?",
+    ["IRM centrée, avec gadolinium"],
+    ["Région hypophysaire", "Coupes coronales"],
+    "Imagerie",
+    "Le scanner garde sa place si l’IRM est contre-indiquée.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+IRM centrée, avec gadolinium", "Radiographie du crâne", "Échographie cervicale", "Scintigraphie thyroïdienne")))

@@ -1252,3 +1252,17 @@ C(Carte("v71-196-50", "196-01", "sante-publique", "Une maladie peu rare", "uniqu
     "Nombre",
     "C’est le rhumatisme inflammatoire chronique le plus fréquent.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Environ 3 à 5", "Moins de 1", "Environ 30 à 50", "Plus de 100")))
+C(Carte("v71-196-51", "196-08", "medicaments", "Quand le méthotrexate est interdit", "unique", 5,
+    "PR et méthotrexate contre-indiqué : quel autre comprimé classique proposer ?",
+    ["Léflunomide"],
+    ["Hépatotoxique et tératogène", "Contraception longue"],
+    "Traitement",
+    "La sulfasalazine est une autre option.",
+    ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Léflunomide", "Colchicine", "Allopurinol", "Prednisone seule")))
+C(Carte("v71-196-52", "196-12", "imagerie", "Une érosion bien cachée", "unique", 7,
+    "PR débutante, mains normales : quel cliché peut déjà montrer une érosion ?",
+    ["Avant-pieds de face"],
+    ["Tête du cinquième métatarsien", "À refaire chaque année"],
+    "Cliché",
+    "Les érosions des pieds précèdent parfois celles des mains.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Avant-pieds de face", "Genoux de profil", "Bassin de face", "Rachis lombaire")))

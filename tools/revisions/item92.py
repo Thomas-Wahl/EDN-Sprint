@@ -592,3 +592,10 @@ C(Carte("v71-092-20", "092-05", "signes", "Face d’un côté, corps de l’autr
     "Structure",
     "Le niveau dépend du nerf crânien touché.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Le tronc cérébral", "Le cortex moteur", "La moelle cervicale", "Le cervelet")))
+C(Carte("v71-092-21", "092-01", "signes", "Le visage est épargné", "unique", 6,
+    "Quatre membres paralysés, nerfs crâniens normaux : où est la lésion ?",
+    ["La moelle cervicale"],
+    ["Niveau sensitif au cou", "IRM en urgence"],
+    "Lésion",
+    "Au-dessus de C4, la respiration est menacée.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+La moelle cervicale", "La capsule interne", "Le tronc cérébral", "Le renflement lombaire")))

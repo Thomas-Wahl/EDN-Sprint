@@ -1137,3 +1137,10 @@ C(Carte("v71-357-56", "357-05", "seuils", "Un premier bolus d’enfant", "unique
     "Volume",
     "On surveille le foie et les poumons entre deux bolus.",
     ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+10 à 20 mL/kg", "1 à 2 mL/kg", "40 à 50 mL/kg", "70 à 80 mL/kg")))
+C(Carte("v71-357-57", "357-09", "biologie", "Du pus au laboratoire", "unique", 7,
+    "Péritonite opérée : à quoi sert la culture du liquide prélevé au bloc ?",
+    ["Adapter l’antibiotique"],
+    ["Germes et résistances", "Probabiliste en attendant"],
+    "But",
+    "Les infections associées aux soins ont plus de germes résistants.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Adapter l’antibiotique", "Dater la perforation", "Choisir l’anesthésique", "Trouver la cause")))

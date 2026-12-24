@@ -7539,3 +7539,38 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ 99 % de réussite sur les radios ayant servi à l’apprentissage : que faut-il réclamer ?
 - Les images recopiées / Un avis d’expert isolé / Les cas publiés par l’auteur
 ~ Modèle réglé puis évalué : que doit-on garder de côté dès le départ ?
+
+@ r61-v71-lca-591
+= Critère de jugement « état général amélioré » : que lui reproche-t-on ? ⇒ Trop vague
+~ Ni échelle ni délai, non reproductible : quel défaut ?
+~ « Les patients allaient mieux », écrit l’auteur, sans dire comment il l’a mesuré : quel défaut ?
+- Trop fréquent / Trop invasif / Trop tardif
+~ Deux lecteurs comprendraient ce critère de deux façons : comment le qualifier ?
+
+@ r61-v71-lca-592
+= « Baisse de la PA » comme critère, sans date de mesure : quel défaut ? ⇒ Définition incomplète
+~ Délai et méthode absents, à lire dans les méthodes : quel défaut ?
+~ Critère principal : « poids ». Rien sur l’appareil ni sur la semaine : que dire ?
+- Puissance excessive / Biais de mémoire / Randomisation rompue
+~ Que manque-t-il à un critère qui dit quoi mesurer mais pas quand ?
+
+@ r61-v71-lca-593
+= Comparer A et B sans essai direct : sur quoi repose la comparaison indirecte ? ⇒ Un bras commun
+~ Souvent le placebo, populations comparables : quelle base ?
+~ Essai 1 : A contre placebo. Essai 2 : B contre placebo. Qu’est-ce qui permet de comparer ?
+- Un effectif identique / Une revue commune / Une durée identique
+~ Deux antidépresseurs jamais comparés face à face : grâce à quoi les classer tout de même ?
+
+@ r61-v71-lca-594
+= Publications multiples d’un même essai : quel effet sur la méta-analyse ? ⇒ Patients comptés deux fois
+~ Poids excessif de l’essai, numéro d’enregistrement à comparer : quel effet ?
+~ Mêmes 212 patients, mêmes centres, autre revue, tout est inclus : quelle erreur commise ?
+- Patients changés de bras / Patients sans consentement / Patients trop âgés
+~ Pourquoi comparer les numéros NCT avant de regrouper des essais ?
+
+@ r61-v71-lca-595
+= Méta-analyse en réseau : que faut-il pour relier deux traitements jamais opposés ? ⇒ Un même comparateur
+~ Chemin dans le réseau, cohérence à vérifier : quelle condition ?
+~ Schéma en étoile, placebo au centre, cinq molécules autour : que partagent-elles ?
+- Un même prix / Une même galénique / Un même investigateur
+~ Quel point commun relie les branches d’un réseau d’essais ?

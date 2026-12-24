@@ -1746,3 +1746,17 @@ C(Carte("v71-339-87", "339-08", "seuils", "Une salle trop loin", "unique", 5,
     "Délai",
     "La fibrinolyse se fait alors dans les dix minutes.",
     ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+120 minutes", "30 minutes", "60 minutes", "360 minutes")))
+C(Carte("v71-339-88", "339-07", "imagerie", "Derrière le cœur", "unique", 6,
+    "Sous-décalage de ST en V1 à V3 : quelles dérivations enregistrer en plus ?",
+    ["V7 à V9"],
+    ["Dans le dos", "Infarctus postérieur"],
+    "Dérivations",
+    "Les dérivations droites cherchent, elles, une extension au ventricule droit.",
+    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+V7 à V9", "V3R et V4R", "Les dérivations œsophagiennes", "Les standards seules")))
+C(Carte("v71-339-89", "339-07", "mecanismes", "Le cœur n’est pas seul en cause", "unique", 6,
+    "Troponine élevée, coronaires normales, dyspnée brutale : quelle cause évoquer ?",
+    ["Embolie pulmonaire"],
+    ["Surcharge du ventricule droit", "Angioscanner"],
+    "Cause",
+    "Une myocardite ou une insuffisance rénale peuvent aussi élever la troponine.",
+    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Embolie pulmonaire", "Bronchite aiguë", "Pneumothorax minime", "Asthme stable")))

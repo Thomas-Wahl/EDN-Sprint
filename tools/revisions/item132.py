@@ -1548,3 +1548,17 @@ C(Carte("v71-132-68", "132-01", "signes", "Il ne gère plus son argent", "unique
     "Retentissement",
     "L’atteinte de la mémoire n’est pas obligatoire.",
     ("American Psychiatric Association · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+L’autonomie", "La mémoire", "La vigilance", "L’humeur")))
+C(Carte("v71-132-69", "132-02", "signes", "L’indice ne sert à rien", "unique", 5,
+    "Syndrome amnésique hippocampique : que devient le rappel quand on donne un indice ?",
+    ["Il n’est pas normalisé"],
+    ["Test RL/RI-16", "Trouble du stockage"],
+    "Effet",
+    "Un indice utile oriente plutôt vers un trouble de la récupération.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Il n’est pas normalisé", "Il devient parfait", "Il disparaît", "Il s’inverse")))
+C(Carte("v71-132-70", "132-02", "mecanismes", "Le mot revient", "unique", 5,
+    "Trouble de mémoire corrigé par l’indiçage : quelle étape est en défaut ?",
+    ["La récupération"],
+    ["Atteinte sous-cortico-frontale", "Dépression possible"],
+    "Étape",
+    "Dans la maladie d’Alzheimer, c’est le stockage qui est atteint.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+La récupération", "Le stockage", "L’encodage visuel", "La perception")))

@@ -1893,3 +1893,24 @@ C(Carte("v71-359-82", "359-19", "prises-en-charge", "Le ballon derrière le masq
     "Dispositif",
     "Chez le BPCO, on titre au plus juste.",
     ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Le masque à réservoir", "Les lunettes nasales", "Le masque de Venturi", "La sonde nasale")))
+C(Carte("v71-359-83", "359-06", "signes", "Bleu autour de la bouche", "unique", 3,
+    "Détresse respiratoire : quel signe de couleur traduit une hypoxémie profonde ?",
+    ["Cyanose"],
+    ["Lèvres et ongles", "Absente si anémie sévère"],
+    "Signe",
+    "Elle suppose au moins 5 g/dL d’hémoglobine désoxygénée.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Cyanose", "Ictère", "Pâleur isolée", "Érythrose")))
+C(Carte("v71-359-84", "359-06", "signes", "Les narines s’écartent", "unique", 3,
+    "Nourrisson en détresse : quel signe de lutte voit-on sur le visage ?",
+    ["Battement des ailes du nez"],
+    ["Score de Silverman", "Avec tirage et geignement"],
+    "Signe",
+    "Une respiration qui se calme sans amélioration fait craindre l’épuisement.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Battement des ailes du nez", "Grimace asymétrique", "Clignement", "Protrusion de la langue")))
+C(Carte("v71-359-85", "359-06", "signes", "La main qui lâche", "unique", 3,
+    "Insuffisance respiratoire aiguë : quel mouvement des mains traduit l’hypercapnie ?",
+    ["Astérixis"],
+    ["Chute brève du tonus", "Sueurs, somnolence"],
+    "Mouvement",
+    "Il se voit aussi dans l’encéphalopathie hépatique.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Astérixis", "Tremblement de repos", "Signe de Trousseau", "Myoclonies d’endormissement")))

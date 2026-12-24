@@ -912,3 +912,10 @@ C(Carte("v71-184-42", "184-02", "sante-publique", "Deux notions suffisent", "uni
     "Notions",
     "C’est à la caisse de démontrer une cause étrangère.",
     ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Temps et lieu de travail", "Faute et dommage", "Âge et ancienneté", "Gravité et durée d’arrêt")))
+C(Carte("v71-184-43", "184-03", "sante-publique", "Sur le chemin du bureau", "unique", 5,
+    "Accident de trajet : quelle notion, valable pour l’accident du travail, est exclue ?",
+    ["La faute inexcusable de l’employeur"],
+    ["Pas de lien de subordination", "Majoration de rente impossible"],
+    "Notion",
+    "La réparation forfaitaire est la même que pour un accident du travail.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+La faute inexcusable de l’employeur", "La prise en charge des soins", "Les indemnités journalières", "La déclaration sous 24 heures")))

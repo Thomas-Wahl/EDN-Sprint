@@ -1558,3 +1558,10 @@ C(Carte("v71-063-69", "063-09", "sante-publique", "Deux ans de perdus", "unique"
     "Conséquence",
     "Des équipes dédiées réduisent ce délai.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Il aggrave le pronostic", "Il facilite la rémission", "Il protège des rechutes", "Il réduit les doses utiles")))
+C(Carte("v71-063-70", "063-08", "signes", "Flou et changeant", "unique", 5,
+    "Délire de la schizophrénie : comment s’organise-t-il le plus souvent ?",
+    ["Non systématisé"],
+    ["Mécanismes multiples", "Adhésion forte"],
+    "Organisation",
+    "Un délire paranoïaque est au contraire bien systématisé.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Non systématisé", "Très logique et construit", "Limité à un seul thème", "Partagé par l’entourage")))

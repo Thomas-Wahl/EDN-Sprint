@@ -489,3 +489,10 @@ C(Carte("v71-041-23", "041-05", "sante-publique", "Deux jours par mois", "unique
     "Répercussion",
     "Une douleur qui fait manquer l’école n’est pas normale.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Absentéisme", "Dyslexie", "Hyperactivité", "Précocité")))
+C(Carte("v71-041-24", "041-01", "maladies", "Une carte des lésions", "unique", 7,
+    "Muqueuse utérine hors de l’utérus : comment classe-t-on les lésions ?",
+    ["Superficielle, ovarienne, profonde"],
+    ["Endométriome pour l’ovaire", "Plus de 5 mm pour la dernière"],
+    "Classement",
+    "La douleur n’est pas proportionnelle à l’étendue.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Superficielle, ovarienne, profonde", "Aiguë, subaiguë, chronique", "Droite, gauche, médiane", "Interne, externe, mixte")))

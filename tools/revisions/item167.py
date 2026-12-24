@@ -1780,3 +1780,17 @@ C(Carte("v71-167-87", "167-10", "mecanismes", "Freiner sans guérir", "unique", 
     "Effet",
     "D’où le risque de rebond à l’arrêt.",
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Il supprime le virus sans l’éradiquer", "Il élimine l’ADNccc du noyau", "Il guérit en douze semaines", "Il renforce la réponse vaccinale")))
+C(Carte("v71-167-88", "167-11", "medicaments", "Une aiguille à la naissance", "unique", 5,
+    "Bébé de mère AgHBs positive : quel délai pour la première dose vaccinale ?",
+    ["Dans les 12 heures"],
+    ["Avec immunoglobulines", "Autre site d’injection"],
+    "Délai",
+    "La sérovaccination évite la grande majorité des transmissions.",
+    ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+Dans les 12 heures", "Dans les 8 jours", "À deux mois", "À la sortie du lait maternel")))
+C(Carte("v71-167-89", "167-05", "biologie", "La trace d’une vieille jaunisse", "unique", 5,
+    "Sérologie de l’hépatite A avec IgG seules : quelle conclusion ?",
+    ["Immunité acquise"],
+    ["Infection ancienne ou vaccination", "Pas de vaccin à faire"],
+    "Conclusion",
+    "Des IgM signeraient une infection récente.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Immunité acquise", "Infection en cours", "Portage chronique", "Faux positif certain")))

@@ -2154,3 +2154,17 @@ C(Carte("v71-232-113", "232-01", "mecanismes", "Une oreillette qui frémit", "un
     "Temps perdu",
     "Un ventricule rigide tolère mal cette perte.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+La systole atriale", "La diastole précoce", "L’éjection aortique", "La relaxation")))
+C(Carte("v71-232-114", "232-09", "complications", "Deux malades qui s’épuisent", "unique", 6,
+    "FA rapide et persistante : quelle maladie du cœur peut-elle créer ou aggraver ?",
+    ["L’insuffisance cardiaque"],
+    ["Perte de la systole auriculaire", "Cardiopathie rythmique"],
+    "Maladie",
+    "Chacune des deux entretient l’autre.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+L’insuffisance cardiaque", "L’endocardite", "La péricardite", "Le myxome de l’oreillette")))
+C(Carte("v71-232-115", "232-09", "etiologies", "Une oreillette qui se dilate", "unique", 6,
+    "FA de découverte récente et souffle : quelle lésion la favorise surtout ?",
+    ["Une atteinte mitrale"],
+    ["Oreillette gauche dilatée", "Échographie systématique"],
+    "Lésion",
+    "Un rétrécissement mitral serré contre-indique les AOD.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Une atteinte mitrale", "Une atteinte pulmonaire", "Une bicuspidie sans sténose", "Un canal artériel")))

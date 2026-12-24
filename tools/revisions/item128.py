@@ -1183,3 +1183,17 @@ C(Carte("v71-128-56", "128-05", "scores", "Trente-cinq ans et une fracture", "un
     "Référence",
     "Après la ménopause, on utilise le T-score.",
     ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Sujets du même âge", "Adultes jeunes de référence", "Femmes ménopausées", "Hommes de 60 ans")))
+C(Carte("v71-128-57", "128-06", "biologie", "Un homme aux os fragiles", "unique", 5,
+    "Ostéoporose chez l’homme : quel dosage hormonal complémentaire demander ?",
+    ["Testostérone"],
+    ["Hypogonadisme à chercher", "Prélevée le matin"],
+    "Dosage",
+    "Une cause secondaire est trouvée chez environ un homme sur deux.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Testostérone", "Prolactine", "Aldostérone", "hCG")))
+C(Carte("v71-128-58", "128-06", "biologie", "Un intestin qui n’absorbe pas", "unique", 5,
+    "Ostéoporose avec diarrhée chronique et carences : quels anticorps rechercher ?",
+    ["Anti-transglutaminase"],
+    ["Maladie cœliaque", "Avec IgA totales"],
+    "Anticorps",
+    "Le régime sans gluten améliore la densité osseuse.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Anti-transglutaminase", "Anti-TPO", "Anti-CCP", "Anticardiolipine")))

@@ -1962,3 +1962,31 @@ C(Carte("v71-071-51", "071-20", "signes", "Un trouble en chasse un autre", "uniq
     "Évolution",
     "La guérison spontanée est peu fréquente.",
     ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+D’un TCA à un autre", "D’un TCA à une psychose", "D’un TCA à une démence", "D’un TCA à un autisme")))
+C(Carte("v71-071-52", "071-13", "complications", "Le potassium et le cœur", "unique", 5,
+    "Anorexie avec vomissements : quel trouble allonge le QT avant tout psychotrope ?",
+    ["L’hypokaliémie"],
+    ["ECG avant prescription", "Risque de torsade"],
+    "Trouble",
+    "Le potassium se corrige avant de prescrire un médicament qui allonge le QT.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+L’hypokaliémie", "L’hypernatrémie", "L’hypercalcémie", "L’hyperglycémie")))
+C(Carte("v71-071-53", "071-13", "medicaments", "Une ordonnance prudente", "unique", 4,
+    "Anorexie mentale : à quoi réserve-t-on les médicaments psychotropes ?",
+    ["Aux comorbidités"],
+    ["Dépression, TOC", "Jamais en monothérapie"],
+    "Usage",
+    "Aucun psychotrope ne traite l’anorexie elle-même.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Aux comorbidités", "À la prise de poids", "À toutes les patientes", "Au retour des règles")))
+C(Carte("v71-071-54", "071-08", "sante-publique", "De quoi meurt-on", "unique", 6,
+    "Anorexie mentale à dix ans d’évolution : de quoi meurent les patientes ?",
+    ["Complications somatiques et suicide"],
+    ["Mortalité proche de 5 à 10 %", "Troubles du rythme"],
+    "Causes",
+    "C’est l’un des troubles psychiatriques les plus mortels.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Complications somatiques et suicide", "Cancers digestifs", "Accidents de la route", "Infections respiratoires banales")))
+C(Carte("v71-071-55", "071-14", "biologie", "Quand la nourriture tue", "unique", 6,
+    "Syndrome de renutrition : quel ion chute dans les premiers jours ?",
+    ["Le phosphore"],
+    ["Entre dans les cellules avec l’insuline", "Supplémenter tôt"],
+    "Ion",
+    "Le potassium et le magnésium baissent aussi.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Le phosphore", "Le sodium", "Le chlore", "Le fer")))

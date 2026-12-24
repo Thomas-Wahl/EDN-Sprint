@@ -848,3 +848,17 @@ C(Carte("v71-173-26", "173-09", "medicaments", "Un genou de randonneur", "unique
     "Antibiotique",
     "Un érythème migrant se traite deux fois moins longtemps.",
     ("HAS 2025 · Antibiothérapie recommandée dans la borréliose de Lyme", "https://www.has-sante.fr/upload/docs/application/pdf/2025-02/fiche_pratique_-_antibiotherapie_recommandee_dans_la_borreliose_de_lyme.pdf"), saisie=unique("+La doxycycline", "La ciprofloxacine", "La clindamycine", "Le métronidazole")))
+C(Carte("v71-173-27", "173-10", "maladies", "En quelques heures", "unique", 6,
+    "Morsure de chat à midi, main très douloureuse au dîner : quelle infection ?",
+    ["Pasteurellose"],
+    ["Incubation de 3 à 6 heures", "Amoxicilline"],
+    "Infection",
+    "La maladie des griffes du chat met une à trois semaines à apparaître.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Pasteurellose", "Maladie des griffes du chat", "Tétanos", "Rage")))
+C(Carte("v71-173-28", "173-08", "biologie", "Pas de prise de sang", "unique", 6,
+    "Tache rouge qui s’élargit depuis une piqûre de tique : quelle sérologie demander ?",
+    ["Aucune, diagnostic clinique"],
+    ["Souvent négative à ce stade", "Doxycycline ou amoxicilline"],
+    "Réponse",
+    "Une sérologie se discute aux stades plus tardifs.",
+    ("SPILF 2019 · Recommandations Borréliose de Lyme et autres maladies vectorielles à tiques. Med Mal Infect 2019;49:318-34", "https://doi.org/10.1016/j.medmal.2019.04.381"), saisie=unique("+Aucune, diagnostic clinique", "Une sérologie avant de traiter", "Un Western blot seul", "Une PCR de la tique")))

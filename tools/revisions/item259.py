@@ -997,3 +997,10 @@ C(Carte("v71-259-40", "259-07", "mecanismes", "Une thyroïde innocente", "unique
     "Explication",
     "Vitamine D et fer suivent le même chemin.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Fuite de protéines porteuses", "Atrophie de la thyroïde", "Surcharge en iode", "Panne de l’hypophyse")))
+C(Carte("v71-259-41", "259-03", "biologie", "Couché, rien ne passe", "unique", 6,
+    "Adolescent, protéinurie de l’après-midi : quel prélèvement négatif affirme l’orthostatisme ?",
+    ["Celui du lever"],
+    ["Urines formées couché", "Bénin, disparaît à l’âge adulte"],
+    "Prélèvement",
+    "La bandelette du soir, elle, est positive.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Celui du lever", "Celui du coucher", "Celui d’après le sport", "Celui de midi")))

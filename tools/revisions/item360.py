@@ -1071,3 +1071,24 @@ C(Carte("v71-360-44", "360-03", "signes", "Une auscultation rassurante", "unique
     "Résultat",
     "Un grand décollement abolit le murmure vésiculaire.",
     ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Tout à fait normal", "Silencieux des deux côtés", "Riche en crépitants", "Marqué par un souffle")))
+C(Carte("v71-360-45", "360-01", "maladies", "Des poumons sains, en apparence", "unique", 6,
+    "Pneumothorax du grand jeune homme fumeur, sans maladie connue : quel type ?",
+    ["Spontané primaire"],
+    ["Rupture de blebs apicaux", "Tabac et cannabis"],
+    "Type",
+    "Le secondaire survient sur un poumon déjà malade.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Spontané primaire", "Spontané secondaire", "Traumatique", "Iatrogène")))
+C(Carte("v71-360-46", "360-01", "mecanismes", "De l’air au mauvais endroit", "unique", 6,
+    "Pneumothorax : où l’air s’accumule-t-il ?",
+    ["Entre les deux plèvres"],
+    ["Cavité virtuelle", "Pression négative perdue"],
+    "Lieu",
+    "Le poumon se rétracte vers le hile.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Entre les deux plèvres", "Dans le médiastin", "Sous la peau", "Dans le péricarde")))
+C(Carte("v71-360-47", "360-07", "maladies", "Un poumon déjà usé", "unique", 5,
+    "Pneumothorax avec une BPCO sévère : quel type et quel risque ?",
+    ["Spontané secondaire"],
+    ["Mal toléré", "Drainage presque toujours"],
+    "Type",
+    "Même petit, il peut entraîner une détresse respiratoire.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Spontané secondaire", "Spontané primaire", "Traumatique fermé", "Cataménial")))

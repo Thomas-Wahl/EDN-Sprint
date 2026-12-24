@@ -981,3 +981,10 @@ C(Carte("v71-243-45", "243-11", "complications", "Réveiller le cœur trop vite"
     "Risque",
     "On commence à 12,5 ou 25 µg par jour.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Une décompensation de l’angor", "Une insuffisance rénale", "Une cirrhose", "Une surdité")))
+C(Carte("v71-243-46", "243-11", "complications", "Doucement avec un vieux cœur", "unique", 6,
+    "Coronarien hypothyroïdien, dose pleine d’emblée : quel accident redouter ?",
+    ["Infarctus du myocarde"],
+    ["12,5 à 25 µg par jour au début", "Paliers prudents"],
+    "Accident",
+    "Un ECG est fait avant et pendant la montée des doses.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Infarctus du myocarde", "Coma myxœdémateux", "Pancréatite", "Fracture du col")))

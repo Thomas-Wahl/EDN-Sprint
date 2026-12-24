@@ -1332,3 +1332,10 @@ C(Carte("v71-298-62", "298-07", "signes", "La dent cassée d’en face", "unique
     "Évolution",
     "Sans guérison en deux à trois semaines, on biopsie.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Guérison après suppression de la cause", "Douleur calmée par un antalgique", "Saignement à chaque brossage", "Extension vers le plancher")))
+C(Carte("v71-298-63", "298-10", "complications", "Un second cancer", "unique", 6,
+    "Guéri d’un cancer du larynx il y a cinq ans : quel nouveau risque tumoral ?",
+    ["Nouvelle tumeur primitive"],
+    ["Bronches, œsophage, VADS", "Tabac et alcool à arrêter"],
+    "Risque",
+    "Le suivi comporte un scanner thoracique.",
+    ("INCa · Cancers des voies aérodigestives supérieures", "https://www.e-cancer.fr"), saisie=unique("+Nouvelle tumeur primitive", "Tumeur carcinoïde", "Tumeur bénigne", "Tumeur de l’hypophyse")))

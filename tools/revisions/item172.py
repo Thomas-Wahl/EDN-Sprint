@@ -760,3 +760,17 @@ C(Carte("v71-172-23", "172-02", "medicaments", "Après le cresson", "unique", 7,
     "Molécule",
     "Le praziquantel, actif sur les autres trématodes, échoue ici.",
     ("CMIT · E. Pilly, item 172 Parasitoses digestives", "https://www.infectiologie.com"), saisie=unique("+Triclabendazole", "Praziquantel", "Mébendazole", "Pyrantel")))
+C(Carte("v71-172-24", "172-03", "germes", "Pieds nus dans la terre", "unique", 4,
+    "Patient né aux Antilles, éosinophilie, lésions cutanées linéaires : quelle parasitose passée par la peau ?",
+    ["Anguillulose"],
+    ["Larva currens", "Traiter avant toute corticothérapie"],
+    "Parasitose",
+    "Une forme maligne peut survenir sous corticoïdes.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Anguillulose", "Giardiose", "Oxyurose", "Téniasis")))
+C(Carte("v71-172-25", "172-03", "germes", "Le soir, ça gratte", "unique", 4,
+    "Enfant grattant l’anus le soir : quel parasite se transmet par ses doigts ?",
+    ["L’oxyure"],
+    ["Scotch-test au réveil", "Toute la famille traitée"],
+    "Parasite",
+    "Les œufs survivent sous les ongles et dans les draps.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+L’oxyure", "L’anguillule", "Le schistosome", "La filaire")))

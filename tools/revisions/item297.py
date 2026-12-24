@@ -738,3 +738,10 @@ C(Carte("v71-297-32", "297-06", "imagerie", "L’os se déborde", "unique", 5,
     "Aspect",
     "Le bulbe d’oignon évoque plutôt un sarcome d’Ewing.",
     ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+En feu d’herbe", "En liseré condensant net", "En nid d’abeille", "En coup d’ongle")))
+C(Carte("v71-297-33", "297-05", "signes", "Le visage gonfle, la nuit on suffoque", "unique", 6,
+    "Masse médiastinale de l’adolescent : quel syndrome vasculaire gonfle le visage ?",
+    ["Compression de la veine cave supérieure"],
+    ["Circulation collatérale thoracique", "Pas d’anesthésie couchée"],
+    "Syndrome",
+    "Un lymphome T lymphoblastique est la cause classique.",
+    ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Compression de la veine cave supérieure", "Compression de la veine cave inférieure", "Thrombose porte", "Dissection de l’aorte")))

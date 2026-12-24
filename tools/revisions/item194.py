@@ -1773,3 +1773,10 @@ C(Carte("v71-194-79", "194-14", "signes", "Des années calmes, des mois difficil
     "Profil",
     "Une poussée rénale peut rester sans symptôme.",
     ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Poussées et rémissions", "Guérison en un an", "Aggravation linéaire", "Épisode unique")))
+C(Carte("v71-194-80", "194-02", "complications", "Dix semaines", "unique", 5,
+    "SAPL : quel accident de grossesse, même unique, suffit comme critère ?",
+    ["Mort fœtale après 10 SA"],
+    ["Morphologie normale", "Anticorps à deux reprises"],
+    "Critère",
+    "Trois fausses couches précoces de suite sont un autre critère.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Mort fœtale après 10 SA", "Fausse couche à 5 SA", "Grossesse extra-utérine", "Grossesse arrêtée avant 8 SA")))

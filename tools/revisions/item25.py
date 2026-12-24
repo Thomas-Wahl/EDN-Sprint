@@ -1559,3 +1559,10 @@ C(Carte("v71-025-75", "025-07", "biologie", "Un taux qui traîne", "unique", 5,
     "Diagnostic",
     "La fausse couche fait plutôt chuter le taux.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Extra-utérine", "Gémellaire", "Molaire", "Normale évolutive")))
+C(Carte("v71-025-76", "025-12", "mecanismes", "Vérifier l’endroit", "unique", 6,
+    "Après une GEU : que prévoir dès le début de la grossesse suivante ?",
+    ["Une échographie précoce"],
+    ["Risque de récidive", "Localiser le sac vers 6 SA"],
+    "Précaution",
+    "Le risque de récidive est voisin de 10 à 15 %.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Une échographie précoce", "Une amniocentèse", "Un cerclage du col", "Un caryotype parental")))

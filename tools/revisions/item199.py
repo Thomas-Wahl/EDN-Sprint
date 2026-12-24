@@ -1232,3 +1232,10 @@ C(Carte("v71-199-62", "199-03", "signes", "Un bras qui se fige", "unique", 5,
     "Diagnostic",
     "Un traumatisme minime peut aussi déclencher un SDRC.",
     ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Une algodystrophie", "Une capsulite tuberculeuse", "Une phlébite", "Une arthrite septique")))
+C(Carte("v71-199-63", "199-04", "signes", "Après avoir tout éliminé", "unique", 6,
+    "SDRC : quelle condition finale des critères de Budapest doit être remplie ?",
+    ["Aucun autre diagnostic n’explique"],
+    ["Critères de Budapest", "Vérifiée en dernier"],
+    "Condition",
+    "Aucun examen ne confirme à lui seul le syndrome.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Aucun autre diagnostic n’explique", "Une scintigraphie positive", "Une ostéoporose radiologique", "Une CRP élevée")))

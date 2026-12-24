@@ -7067,6 +7067,41 @@ C(Carte("v71-lca-590", "jo2023-lca-05", "methodologie", "La machine à l’exame
     "Données",
     "Une validation externe est encore plus convaincante.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un jeu de test distinct", "Le jeu d’entraînement", "Un tirage simulé", "Les cas les plus faciles")))
+C(Carte("v71-lca-591", "jo2023-lca-01", "methodologie", "Mieux, mais de combien", "unique", 5,
+    "Critère de jugement « état général amélioré » : que lui reproche-t-on ?",
+    ["Trop vague"],
+    ["Ni échelle ni délai", "Non reproductible"],
+    "Défaut",
+    "Un bon critère est défini, mesurable et daté.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Trop vague", "Trop coûteux", "Trop précis", "Trop objectif")))
+C(Carte("v71-lca-592", "jo2023-lca-01", "methodologie", "À quel moment exactement", "unique", 3,
+    "« Baisse de la PA » comme critère, sans date de mesure : quel défaut ?",
+    ["Définition incomplète"],
+    ["Délai et méthode absents", "À lire dans les méthodes"],
+    "Défaut",
+    "On écrirait : PAS à 12 semaines, en automesure.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Définition incomplète", "Mesure composite", "Effectif trop faible", "Critère de sécurité")))
+C(Carte("v71-lca-593", "jo2023-lca-07", "methodologie", "A contre placebo, B contre placebo", "unique", 7,
+    "Comparer A et B sans essai direct : sur quoi repose la comparaison indirecte ?",
+    ["Un bras commun"],
+    ["Souvent le placebo", "Populations comparables"],
+    "Base",
+    "L’hypothèse de transitivité doit être plausible.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un bras commun", "Un auteur commun", "Un pays commun", "Un financeur commun")))
+C(Carte("v71-lca-594", "jo2023-lca-07", "methodologie", "Le même malade, deux fois", "unique", 7,
+    "Publications multiples d’un même essai : quel effet sur la méta-analyse ?",
+    ["Patients comptés deux fois"],
+    ["Poids excessif de l’essai", "Numéro d’enregistrement à comparer"],
+    "Effet",
+    "Les résultats positifs sont plus souvent republiés.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Patients comptés deux fois", "Patients perdus de vue", "Patients exclus à tort", "Patients mal randomisés")))
+C(Carte("v71-lca-595", "jo2023-lca-07", "methodologie", "Le nœud du réseau", "unique", 6,
+    "Méta-analyse en réseau : que faut-il pour relier deux traitements jamais opposés ?",
+    ["Un même comparateur"],
+    ["Chemin dans le réseau", "Cohérence à vérifier"],
+    "Condition",
+    "Les comparaisons directes et indirectes doivent concorder.",
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un même comparateur", "Un même laboratoire", "Une même posologie", "Une même année")))
 
 
 LOT.combos = [('Construire un essai', ['pico', 'critere-principal']), ('Construire un essai', ['critere-principal', 'composite']), ('Construire un essai', ['composite', 'substitut']), ('Construire un essai', ['substitut', 'comparateur']), ('Construire un essai', ['comparateur', 'eligibilite']), ('Construire un essai', ['eligibilite', 'ripH']), ('Construire un essai', ['ripH', 'estimand']), ('Chercher la littérature', ['mesh', 'booleens']), ('Chercher la littérature', ['booleens', 'registre']), ('Chercher la littérature', ['registre', 'litterature-grise']), ('Chercher la littérature', ['litterature-grise', 'citations']), ('Calculer l’effectif', ['h0', 'alpha']), ('Calculer l’effectif', ['alpha', 'beta']), ('Calculer l’effectif', ['beta', 'puissance']), ('Calculer l’effectif', ['puissance', 'effectif']), ('Randomiser correctement', ['randomisation-qualites', 'dissimulation']), ('Randomiser correctement', ['dissimulation', 'performance']), ('Randomiser correctement', ['performance', 'mesure']), ('Randomiser correctement', ['mesure', 'attrition']), ('Randomiser correctement', ['attrition', 'itt']), ('Randomiser correctement', ['itt', 'per-protocole']), ('Les plans d’étude', ['plans', 'cas-temoins']), ('Les plans d’étude', ['cas-temoins', 'memorisation']), ('Les plans d’étude', ['memorisation', 'or']), ('Les plans d’étude', ['or', 'transversale']), ('Les plans d’étude', ['transversale', 'cohorte-prono']), ('Débusquer les biais', ['validite-interne', 'types-biais']), ('Débusquer les biais', ['types-biais', 'confusion']), ('Débusquer les biais', ['confusion', 'confusion-indication']), ('Débusquer les biais', ['confusion-indication', 'temps-immortel']), ('Débusquer les biais', ['temps-immortel', 'reporting']), ('Évaluer un test', ['reference', 'se']), ('Évaluer un test', ['se', 'sp']), ('Évaluer un test', ['sp', 'vpp']), ('Évaluer un test', ['vpp', 'vpn']), ('Évaluer un test', ['vpn', 'prevalence-vp']), ('Évaluer un test', ['prevalence-vp', 'rv']), ('Évaluer un test', ['rv', 'roc']), ('Lire les résultats', ['ic', 'valeur-nulle']), ('Lire les résultats', ['valeur-nulle', 'p']), ('Lire les résultats', ['p', 'multiplicite']), ('Lire les résultats', ['multiplicite', 'interaction']), ('Lire les résultats', ['interaction', 'pertinence']), ('Mesurer l’effet', ['mesures-effet', 'hr']), ('Mesurer l’effet', ['hr', 'kaplan']), ('Mesurer l’effet', ['kaplan', 'mediane']), ('Du relatif à l’absolu', ['rar', 'rrr-base']), ('Du relatif à l’absolu', ['rrr-base', 'nnt']), ('Du relatif à l’absolu', ['nnt', 'nnt-calcul']), ('Non-infériorité', ['non-inferiorite', 'ni-interpretation']), ('Non-infériorité', ['ni-interpretation', 'equivalence']), ('Méta-analyse', ['niveaux-preuve', 'forest']), ('Méta-analyse', ['forest', 'heterogeneite']), ('Méta-analyse', ['heterogeneite', 'effets-aleatoires']), ('Méta-analyse', ['effets-aleatoires', 'prediction']), ('Méta-analyse', ['prediction', 'funnel']), ('Méta-analyse', ['funnel', 'publication']), ('Conclure', ['grade', 'indirect']), ('Conclure', ['indirect', 'validite-externe']), ('Conclure', ['validite-externe', 'abstract']), ('Biais diagnostique', ['verification', 'reference'])]

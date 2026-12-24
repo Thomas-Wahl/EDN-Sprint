@@ -1316,3 +1316,24 @@ C(Carte("v71-311-73", "311-05", "complications", "Le trajet de l’aiguille", "u
     "Probabilité",
     "Ce risque ne doit pas faire renoncer à une biopsie utile.",
     ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Très faible", "Modérée", "Élevée", "Presque constante")))
+C(Carte("v71-311-74", "311-04", "etiologies", "Vu sans être cherché", "unique", 6,
+    "Tumeur du rein localisée : dans quelle circonstance la découvre-t-on aujourd’hui ?",
+    ["Fortuite, en imagerie"],
+    ["Plus de la moitié des cas", "Échographie pour autre chose"],
+    "Circonstance",
+    "La triade clinique classique est devenue rare.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Fortuite, en imagerie", "Triade douleur, hématurie, masse", "Varicocèle gauche", "Colique néphrétique")))
+C(Carte("v71-311-75", "311-05", "biologie", "Ce qui restera après", "unique", 4,
+    "Néphrectomie prévue pour cancer : que cherche à prévoir le dosage de la créatinine ?",
+    ["La fonction résiduelle"],
+    ["DFG calculé", "Rein opposé à évaluer"],
+    "But",
+    "Une néphrectomie partielle épargne des néphrons.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+La fonction résiduelle", "Le type histologique", "Le risque de métastases", "L’envahissement de la veine")))
+C(Carte("v71-311-76", "311-05", "imagerie", "Compter chaque rein", "unique", 4,
+    "Tumeur à opérer et DFG bas : quel examen mesure la part de chaque côté ?",
+    ["Scintigraphie rénale"],
+    ["DMSA ou MAG3", "Avant une chirurgie"],
+    "Examen",
+    "Elle éclaire le choix d’une chirurgie d’épargne.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Scintigraphie rénale", "Cystographie", "Urographie", "Échographie de vessie")))

@@ -730,3 +730,17 @@ C(Carte("v71-087-22", "087-11", "medicaments", "Une mèche et une ordonnance", "
     "Réponse",
     "Elle se discute au-delà de 48 heures ou sur terrain fragile.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Non, sauf tamponnement prolongé", "Oui, pendant sept jours", "Oui, dose unique à la pose", "Oui, en application locale")))
+C(Carte("v71-087-23", "087-07", "medicaments", "L’artère du fond", "unique", 5,
+    "Épistaxis rebelle aux tamponnements : quelle artère le chirurgien coagule-t-il ?",
+    ["L’artère sphénopalatine"],
+    ["Voie endoscopique", "Branche de la maxillaire"],
+    "Artère",
+    "L’embolisation est l’autre recours, sauf pour les artères ethmoïdales.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+L’artère sphénopalatine", "L’artère faciale", "L’artère temporale superficielle", "La carotide interne")))
+C(Carte("v71-087-24", "087-07", "prises-en-charge", "Un point qui saigne", "unique", 4,
+    "Épistaxis antérieure, point de saignement visible : quel geste après la compression ?",
+    ["Cautérisation au nitrate d’argent"],
+    ["Tache vasculaire", "Un seul côté à la fois"],
+    "Geste",
+    "Cautériser les deux côtés expose à une perforation septale.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Cautérisation au nitrate d’argent", "Double tamponnement", "Ligature carotidienne", "Embolisation")))

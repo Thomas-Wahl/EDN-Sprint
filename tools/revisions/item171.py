@@ -531,3 +531,17 @@ C(Carte("v71-171-10", "171-06", "signes", "Des endroits inattendus", "unique", 7
     "Localisations",
     "Le cuir chevelu peut aussi être atteint.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Paumes, plantes et visage", "Ongles, cils et conjonctives", "Coudes, genoux et sacrum", "Lèvres, langue et palais")))
+C(Carte("v71-171-11", "171-12", "prises-en-charge", "Tous le même soir", "unique", 4,
+    "Gale commune : à quel moment traiter les personnes du foyer ?",
+    ["Traitement simultané"],
+    ["Même sans démangeaison", "À refaire vers J8"],
+    "Moment",
+    "Le linge des trois derniers jours est traité en même temps.",
+    ("HCSP · Recommandations relatives à la conduite à tenir devant un cas de gale (2012)", "https://www.hcsp.fr"), saisie=unique("+Traitement simultané", "Traitement l’un après l’autre", "Traitement des seuls malades", "Traitement après prurigo")))
+C(Carte("v71-171-12", "171-12", "prises-en-charge", "Une épidémie en maison de retraite", "unique", 5,
+    "Gale hyperkératosique en EHPAD : jusqu’où étendre le traitement ?",
+    ["Résidents, soignants et visiteurs"],
+    ["Très contagieuse", "Isolement contact"],
+    "Étendue",
+    "Des milliers d’acariens rendent un contact bref suffisant.",
+    ("HCSP · Recommandations relatives à la conduite à tenir devant un cas de gale (2012)", "https://www.hcsp.fr"), saisie=unique("+Résidents, soignants et visiteurs", "Le seul voisin de chambre", "La famille proche seulement", "Le médecin traitant seul")))

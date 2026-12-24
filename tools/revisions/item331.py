@@ -1624,3 +1624,38 @@ C(Carte("v71-331-79", "331-15", "etiologies", "Un bassin sans barrière", "uniqu
     "Accident",
     "Une surveillance rapprochée et une barrière la préviennent.",
     ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+La noyade", "La chute du lit", "La brûlure au thé", "La morsure de chien")))
+C(Carte("v71-331-80", "331-16", "prises-en-charge", "Du souffle d’abord", "unique", 5,
+    "Arrêt de l’enfant : quel geste ventilatoire précède les compressions ?",
+    ["Faire 5 insufflations"],
+    ["Cause souvent respiratoire", "Voies aériennes libérées"],
+    "Geste",
+    "Le massage suit, au rythme de 15:2 pour les soignants.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Faire 5 insufflations", "Faire 1 insufflation", "Donner de l’oxygène au masque", "Intuber")))
+C(Carte("v71-331-81", "331-16", "medicaments", "L’os quand la veine manque", "unique", 5,
+    "Enfant en arrêt cardiaque : quel accès vasculaire poser après un échec veineux d’une minute ?",
+    ["Intra-osseuse"],
+    ["Tibia proximal", "Adrénaline 10 µg/kg"],
+    "Voie",
+    "Tous les médicaments de l’arrêt y passent.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Intra-osseuse", "Intramusculaire", "Sous-cutanée", "Rectale")))
+C(Carte("v71-331-82", "331-16", "medicaments", "Un devant, un dans le dos", "unique", 5,
+    "DAE adulte sur un enfant de 2 ans : comment placer les électrodes ?",
+    ["Antéropostérieure"],
+    ["Évite le contact entre elles", "Thorax étroit"],
+    "Position",
+    "Chez le grand enfant, la position antérolatérale suffit.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Antéropostérieure", "Toutes deux sur le ventre", "Sur les deux bras", "Superposées au sternum")))
+C(Carte("v71-331-83", "331-16", "medicaments", "Faute de mieux", "unique", 4,
+    "Enfant de 5 ans en arrêt, aucun kit pédiatrique avec le défibrillateur : que faire ?",
+    ["Utiliser les électrodes adultes"],
+    ["Une devant, une derrière", "Sans contact entre elles"],
+    "Conduite",
+    "Un choc imparfait vaut mieux que pas de choc.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Utiliser les électrodes adultes", "Attendre le SAMU", "Les découper en deux", "Masser sans défibriller")))
+C(Carte("v71-331-84", "331-16", "seuils", "Appuyer sans avoir peur", "unique", 5,
+    "Compressions chez l’enfant : quelle profondeur par rapport au thorax ?",
+    ["Un tiers du diamètre"],
+    ["Environ 5 cm chez l’enfant", "Relâchement complet"],
+    "Profondeur",
+    "La fréquence est la même que chez l’adulte.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Un tiers du diamètre", "La moitié du diamètre", "Un dixième du diamètre", "Les trois quarts du diamètre")))

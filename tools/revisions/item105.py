@@ -1547,3 +1547,17 @@ C(Carte("v71-105-81", "105-14", "complications", "Voir par une serrure", "unique
     "Risque",
     "Un contrôle ophtalmologique régulier est obligatoire.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Un rétrécissement du champ visuel", "Une cataracte", "Un glaucome aigu", "Une kératite")))
+C(Carte("v71-105-82", "105-09", "prises-en-charge", "Un risque proche de la moyenne", "unique", 5,
+    "Convulsion fébrile simple : quel risque d’épilepsie annoncer aux parents ?",
+    ["Un risque faible"],
+    ["Environ 1 à 2 %", "Développement normal"],
+    "Risque",
+    "Une crise complexe ou des antécédents familiaux augmentent ce risque.",
+    ("SFP · Convulsions fébriles", "https://www.sfpediatrie.com"), saisie=unique("+Un risque faible", "Un risque d’un sur deux", "Un risque nul à vie", "Un risque certain")))
+C(Carte("v71-105-83", "105-15", "signes", "Un film qui saute", "unique", 4,
+    "Épilepsie absence de l’enfant : à quel rythme surviennent les ruptures de contact ?",
+    ["Pluriquotidiennes"],
+    ["Début et fin brusques", "Déclenchées par l’hyperpnée"],
+    "Rythme",
+    "Les absences se répètent plusieurs fois par jour.",
+    ("ILAE 2014 · Définition clinique pratique de l’épilepsie", "https://doi.org/10.1111/epi.12550"), saisie=unique("+Pluriquotidiennes", "Hebdomadaires", "Mensuelles", "Annuelles")))

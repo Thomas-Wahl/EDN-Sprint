@@ -1174,3 +1174,17 @@ C(Carte("v71-358-46", "358-11", "etiologies", "Un antiépileptique en cause", "u
     "Médicament",
     "Azathioprine et didanosine sont aussi classiques.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Valproate", "Lévétiracétam", "Lamotrigine", "Clobazam")))
+C(Carte("v71-358-47", "358-02", "signes", "Quarante-huit heures de trop", "unique", 7,
+    "Pancréatite aiguë : quelle durée d’un SRIS annonce une défaillance ?",
+    ["SRIS au-delà de 48 h"],
+    ["Fièvre, tachycardie, polypnée, leucocytes", "CRP suivie aussi"],
+    "Durée",
+    "Une défaillance d’organe persistante définit la forme sévère.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+SRIS au-delà de 48 h", "SRIS de quelques minutes", "SRIS disparu en 6 h", "SRIS absent")))
+C(Carte("v71-358-48", "358-03", "imagerie", "Une image pour rien", "unique", 6,
+    "Épigastralgie typique, lipase à 900 : le scanner est-il exigé pour affirmer le diagnostic ?",
+    ["Non, critères déjà réunis"],
+    ["Douleur et enzyme suffisent", "Scanner à 72 h ou plus"],
+    "Réponse",
+    "Un scanner précoce se justifie si le diagnostic est douteux.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Non, critères déjà réunis", "Oui, dans l’heure", "Oui, sans injection", "Oui, avant tout antalgique")))

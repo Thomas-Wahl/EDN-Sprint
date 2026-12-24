@@ -2835,3 +2835,17 @@ C(Carte("v71-057-133", "057-29", "signes", "La parole avant le spéculum", "uniq
     "Conclusion",
     "Les lésions sont rares, même après des faits prouvés.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Il n’élimine rien", "Il exclut les faits", "Il accuse l’enfant", "Il clôt le dossier")))
+C(Carte("v71-057-134", "057-04", "maladies", "Un crâne qui grandit trop vite", "unique", 6,
+    "Bébé geignard, périmètre crânien en accélération, bleu inexpliqué : quelle cause suspecter ?",
+    ["Un secouement"],
+    ["Hématome sous-dural", "Fond d’œil à faire"],
+    "Cause",
+    "Une cassure vers le haut de la courbe du PC impose une imagerie.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Un secouement", "Une craniosténose", "Une macrocéphalie familiale", "Un rachitisme")))
+C(Carte("v71-057-135", "057-26", "sante-publique", "Un numéro à trois chiffres", "unique", 5,
+    "Doute sur une maltraitance : quel numéro un soignant peut-il appeler pour conseil ?",
+    ["Le 119"],
+    ["Enfance en danger", "Gratuit, jour et nuit"],
+    "Numéro",
+    "Il n’apparaît pas sur les factures de téléphone.",
+    ("HAS · Enfant en danger", "https://www.has-sante.fr/jcms/pprd_2974602/fr/maltraitance-chez-l-enfant-comment-agir-pour-le-proteger"), saisie=unique("+Le 119", "Le 115", "Le 3919", "Le 114")))

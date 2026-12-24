@@ -678,3 +678,10 @@ C(Carte("v71-320-15", "320-03", "prises-en-charge", "Attendre sans traiter", "un
     "Conduite",
     "Une atteinte d’organe déclenche le traitement.",
     ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+Une surveillance", "Une autogreffe", "Une chimiothérapie", "Une radiothérapie")))
+C(Carte("v71-320-16", "320-07", "biologie", "Le pic qui n’existe pas", "unique", 6,
+    "Néphropathie à cylindres suspectée : quel dosage du sérum demander avec l’électrophorèse ?",
+    ["Kappa et lambda libres"],
+    ["Rapport très déséquilibré", "Suivi sous traitement"],
+    "Dosage",
+    "Il détecte des myélomes sans pic à l’électrophorèse.",
+    ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+Kappa et lambda libres", "IgG et IgM", "Alpha et bêta-globulines", "C3 et C4")))

@@ -2458,3 +2458,24 @@ C(Carte("v71-108-128", "108-14", "imagerie", "Deux gris au scanner", "unique", 6
     "Signification",
     "Le sang récent, plus dense, se dépose en bas.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Un resaignement", "Une infection", "Une calcification", "Une tumeur")))
+C(Carte("v71-108-129", "108-05", "imagerie", "Quand scanner le confus", "unique", 5,
+    "Bilan d’une confusion : quel signe clinique impose une imagerie cérébrale ?",
+    ["Un signe focal"],
+    ["Chute sous anticoagulant aussi", "Scanner sans injection"],
+    "Signe",
+    "Sans orientation, l’imagerie se discute après le bilan simple.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Un signe focal", "Une constipation", "Une inversion du sommeil", "Une inattention")))
+C(Carte("v71-108-130", "108-05", "signes", "Palper le ventre du confus", "unique", 5,
+    "Patient âgé confus : que cherche-t-on à la palpation au-dessus du pubis ?",
+    ["Un globe vésical"],
+    ["Rétention sous anticholinergique", "Sondage si présent"],
+    "Recherche",
+    "Le fécalome se cherche, lui, au toucher rectal.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Un globe vésical", "Une hernie ombilicale", "Un gros foie", "Un anévrisme")))
+C(Carte("v71-108-131", "108-16", "signes", "Des pieds aimantés", "unique", 5,
+    "Hydrocéphalie à pression normale : quel trouble apparaît souvent en premier ?",
+    ["Trouble de la marche"],
+    ["Petits pas, pieds collés", "Mieux après ponction"],
+    "Trouble",
+    "Les urines et la mémoire se dérèglent ensuite.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Trouble de la marche", "Trouble du goût", "Trouble de l’audition", "Trouble de la vue")))

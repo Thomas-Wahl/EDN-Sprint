@@ -1620,3 +1620,10 @@ C(Carte("v71-353-84", "353-05", "sante-publique", "Le retour à la maison", "uni
     "Délai",
     "VigilanS rappelle les suicidants entre 10 et 21 jours.",
     ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Dans les 7 jours", "À 3 mois", "À 1 an", "À sa demande seulement")))
+C(Carte("v71-353-85", "353-03", "signes", "Trop calme soudain", "unique", 6,
+    "Suicidaire soudain apaisé, sans raison : que craindre ?",
+    ["Une décision prise"],
+    ["Dons d’objets, adieux", "Hospitaliser"],
+    "Crainte",
+    "Le sentiment d’impasse est un autre signe d’alerte.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Une décision prise", "Une guérison", "Un effet immédiat du traitement", "Un déni de grossesse")))

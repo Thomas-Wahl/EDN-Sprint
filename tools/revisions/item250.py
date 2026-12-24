@@ -768,3 +768,17 @@ C(Carte("v71-250-27", "250-10", "biologie", "Un ion à suivre chaque jour", "uni
     "Ion",
     "Potassium et magnésium se surveillent en même temps.",
     ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Phosphore", "Fluor", "Zinc", "Iode")))
+C(Carte("v71-250-28", "250-07", "biologie", "Un chiffre pour la gravité", "unique", 5,
+    "Dénutrition de la personne âgée : à quoi sert encore l’albuminémie ?",
+    ["Grader la sévérité"],
+    ["Sévère sous 30 g/L", "Interprétée avec la CRP"],
+    "Usage",
+    "Le MNA est, lui, un outil de dépistage.",
+    ("HAS-FFN 2021 · Diagnostic de la dénutrition chez la personne de 70 ans et plus", "https://www.has-sante.fr"), saisie=unique("+Grader la sévérité", "Poser le diagnostic", "Dépister en ville", "Calculer les apports")))
+C(Carte("v71-250-29", "250-07", "signes", "Peser et comparer", "unique", 5,
+    "Dénutrition après 70 ans : quel élément s’ajoute à la perte de poids ?",
+    ["Un critère étiologique"],
+    ["Prise alimentaire réduite, maladie", "HAS 2021"],
+    "Élément",
+    "L’albuminémie sert à dire si la dénutrition est sévère.",
+    ("HAS-FFN 2021 · Diagnostic de la dénutrition chez la personne de 70 ans et plus", "https://www.has-sante.fr"), saisie=unique("+Un critère étiologique", "Une albumine basse", "Un avis psychiatrique", "Un scanner musculaire")))

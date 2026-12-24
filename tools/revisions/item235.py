@@ -806,3 +806,17 @@ C(Carte("v71-235-22", "235-12", "medicaments", "Un comprimé de côté", "unique
     "Place",
     "Ils servent si les AINS sont contre-indiqués.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Pas en première intention", "Systématiques à forte dose", "En injection péricardique", "Associés d’emblée à la colchicine")))
+C(Carte("v71-235-23", "235-09", "germes", "Selon où l’on vit", "unique", 4,
+    "Péricardite en pays de forte endémie : quelle cause passe en tête ?",
+    ["La tuberculose"],
+    ["Évolution subaiguë", "Constriction possible"],
+    "Cause",
+    "Dans les pays développés, la cause est surtout virale ou idiopathique.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+La tuberculose", "Une cause virale banale", "Un lupus", "Une hypothyroïdie")))
+C(Carte("v71-235-24", "235-09", "germes", "Un rhume avant la douleur", "unique", 4,
+    "Péricardite aiguë en France : quelle cause retient-on le plus souvent ?",
+    ["Virale ou idiopathique"],
+    ["Syndrome grippal récent", "Pas d’enquête virologique"],
+    "Cause",
+    "Une forme atypique ou traînante fait élargir le bilan.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+Virale ou idiopathique", "Tuberculeuse", "Néoplasique", "Urémique")))

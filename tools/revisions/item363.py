@@ -1069,3 +1069,10 @@ C(Carte("v71-363-37", "363-08", "prises-en-charge", "Chaque heure compte", "uniq
     "Bénéfice",
     "Le retard allonge aussi le séjour.",
     ("HAS · Fracture de l’extrémité supérieure du fémur chez le patient âgé, parcours, 2017-2023", "https://www.has-sante.fr"), saisie=unique("+Une mortalité plus basse", "Une cicatrice plus fine", "Une jambe plus longue", "Une anesthésie plus légère")))
+C(Carte("v71-363-38", "363-05", "imagerie", "La tête bascule", "unique", 6,
+    "Garden III ou IV : comment qualifie-t-on ces fractures du col fémoral ?",
+    ["Fractures déplacées"],
+    ["Vaisseaux de la tête menacés", "Prothèse chez le sujet âgé"],
+    "Type",
+    "Les Garden I et II sont peu ou pas déplacées.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Fractures déplacées", "Fractures engrenées", "Fractures de fatigue", "Fractures en motte de beurre")))

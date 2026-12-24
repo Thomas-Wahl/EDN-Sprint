@@ -2711,3 +2711,10 @@ C(Carte("v71-335-134", "335-25", "scores", "Une mâchoire qui flotte", "unique",
     "Type",
     "La forme III détache tout le massif facial du crâne.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Le Fort I", "Le Fort II", "Le Fort III", "Disjonction orbito-nasale")))
+C(Carte("v71-335-135", "335-31", "prises-en-charge", "Une feuille sur le frigo", "unique", 6,
+    "TC bénin d’un enfant : quel document accompagne le retour à la maison ?",
+    ["Des consignes écrites"],
+    ["Signes qui font reconsulter", "Numéro à appeler"],
+    "Document",
+    "Vomissements répétés, somnolence ou pleurs inhabituels font revenir.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Des consignes écrites", "Un certificat de décès", "Un arrêt de travail de 15 jours", "Un carnet neuf")))

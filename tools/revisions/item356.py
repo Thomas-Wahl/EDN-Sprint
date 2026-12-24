@@ -1799,3 +1799,17 @@ C(Carte("v71-356-94", "356-17", "prises-en-charge", "Une opération courante", "
     "Opération",
     "La pièce part en anatomopathologie.",
     ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Appendicectomie cœlioscopique", "Cæcostomie", "Hémicolectomie droite", "Laparotomie médiane large")))
+C(Carte("v71-356-95", "356-08", "sante-publique", "Un ventre d’adolescent", "unique", 2,
+    "Appendicite aiguë : quelle tranche d’âge est la plus touchée ?",
+    ["10 à 20 ans"],
+    ["Possible à tout âge", "Tableau trompeur aux extrêmes"],
+    "Tranche d’âge",
+    "Chez le tout-petit, le diagnostic se fait souvent au stade de péritonite.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+10 à 20 ans", "0 à 2 ans", "45 à 60 ans", "Après 75 ans")))
+C(Carte("v71-356-96", "356-09", "signes", "La cuisse repliée", "unique", 6,
+    "Appendice rétrocæcal enflammé : quel signe gêne l’extension de la hanche ?",
+    ["Psoïtis"],
+    ["Muscle irrité derrière le cæcum", "Peu de défense en avant"],
+    "Signe",
+    "Une échographie ou un scanner confirme la position.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Psoïtis", "Signe de Murphy", "Signe de Lasègue", "Sciatique")))

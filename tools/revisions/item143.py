@@ -410,3 +410,17 @@ C(Carte("v71-143-17", "143-02", "prises-en-charge", "Le mur thérapeutique", "un
     "Évolution",
     "La décision se prend au cours d’une procédure collégiale.",
     ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Défaillance multiviscérale réfractaire", "Défaillance rénale isolée sous dialyse", "Défaillance respiratoire en sevrage", "Infection urinaire résistante")))
+C(Carte("v71-143-18", "143-03", "prises-en-charge", "Ce qu’il aurait voulu", "unique", 3,
+    "Décision de non-admission en réanimation : quel document rechercher avant de trancher ?",
+    ["Les directives anticipées"],
+    ["Volonté du patient", "Décision collégiale tracée"],
+    "Document",
+    "À défaut, on interroge la personne de confiance puis les proches.",
+    ("SRLF · Limitation et arrêt des traitements en réanimation adulte, actualisation des recommandations (2010) ; loi n° 2016-87 du 2 février 2016", "https://www.srlf.org"), saisie=unique("+Les directives anticipées", "Le contrat de mutuelle", "Le certificat de décès", "Le bon de transport")))
+C(Carte("v71-143-19", "143-03", "sante-publique", "Un lit pour deux", "unique", 3,
+    "Non-admission en réanimation : quel principe éthique concerne la répartition des lits ?",
+    ["La justice distributive"],
+    ["Équité", "Ressources limitées"],
+    "Principe",
+    "La non-malfaisance vise, elle, à éviter un traitement déraisonnable.",
+    ("SRLF · Limitation et arrêt des traitements en réanimation adulte, actualisation des recommandations (2010) ; loi n° 2016-87 du 2 février 2016", "https://www.srlf.org"), saisie=unique("+La justice distributive", "L’autonomie", "La bienfaisance", "La confidentialité")))

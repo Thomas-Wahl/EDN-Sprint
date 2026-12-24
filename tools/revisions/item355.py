@@ -1369,3 +1369,10 @@ C(Carte("v71-355-60", "355-10", "imagerie", "Une fuite qui se voit", "unique", 4
     "Examen",
     "La vidéocapsule vient si les endoscopies sont normales.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Angioscanner", "Lavement baryté", "Échographie", "Coloscopie sans préparation d’emblée")))
+C(Carte("v71-355-61", "355-01", "signes", "Au-dessus de l’angle", "unique", 6,
+    "Hémorragie par ulcère du duodénum ou varices : de quel étage parle-t-on ?",
+    ["Haute"],
+    ["En amont de l’angle de Treitz", "Fibroscopie dans les 24 heures"],
+    "Étage",
+    "Un méléna fait d’abord chercher en haut.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Haute", "Basse", "Rectale", "Jéjunale")))

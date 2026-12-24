@@ -812,3 +812,17 @@ C(Carte("v71-043-28", "043-05", "imagerie", "Quand la muqueuse est fine", "uniqu
     "Moment",
     "En phase lutéale, l’épaisseur physiologique gêne.",
     ("Collège national des gynécologues et obstétriciens français · Référentiel de gynécologie, item 43", "https://www.cngof.fr"), saisie=unique("+Juste après les règles", "La veille des règles", "Au milieu du cycle", "Une semaine après l’ovulation")))
+C(Carte("v71-043-29", "043-01", "signes", "Sous contraception aussi", "unique", 4,
+    "Hémorragie génitale d’une femme jeune : quelle urgence écarter, même sous contraception ?",
+    ["La grossesse extra-utérine"],
+    ["β-hCG puis échographie", "Tolérance hémodynamique"],
+    "Urgence",
+    "La β-hCG se dose même si une contraception est suivie.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+La grossesse extra-utérine", "Le fibrome sous-séreux", "Le cancer de l’endomètre", "La vaginose bactérienne")))
+C(Carte("v71-043-30", "043-01", "maladies", "Entre les règles", "unique", 4,
+    "Saignements génitaux survenant en dehors des règles : quel terme employer ?",
+    ["Métrorragies"],
+    ["Sans rapport avec le cycle", "Grossesse à éliminer"],
+    "Terme",
+    "Les ménorragies sont des règles trop abondantes ou trop longues.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Métrorragies", "Ménorragies", "Dysménorrhées", "Spanioménorrhées")))

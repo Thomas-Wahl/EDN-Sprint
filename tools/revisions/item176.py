@@ -1620,3 +1620,17 @@ C(Carte("v71-176-72", "176-10", "prises-en-charge", "Voir et prélever", "unique
     "Étape",
     "La PCR CMV sanguine complète le bilan.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Une coloscopie avec biopsies", "Une radiographie du ventre", "Un scanner cérébral", "Un test respiratoire")))
+C(Carte("v71-176-73", "176-12", "medicaments", "Trop petit pour ce comprimé", "unique", 4,
+    "Diarrhée aiguë : à quel âge le lopéramide est-il interdit ?",
+    ["Avant 2 ans"],
+    ["Risque d’iléus", "SRO à la place"],
+    "Âge",
+    "Une diarrhée glairosanglante fébrile le contre-indique aussi.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Avant 2 ans", "Entre 20 et 30 ans", "Après 60 ans", "Entre 15 et 18 ans")))
+C(Carte("v71-176-74", "176-16", "seuils", "Huit pour cent du poids", "unique", 6,
+    "Diarrhée à 6 semaines, 8 % de poids perdu : où prendre en charge ce bébé ?",
+    ["À l’hôpital, rapidement"],
+    ["Âge inférieur à 3 mois", "Réhydratation surveillée"],
+    "Lieu",
+    "Au-delà de 10 %, la déshydratation est sévère.",
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+À l’hôpital, rapidement", "À domicile avec du riz", "Chez le pédiatre dans trois jours", "Au cabinet infirmier")))

@@ -501,3 +501,17 @@ C(Carte("v71-033-14", "033-03", "seuils", "Une réserve au froid", "unique", 5,
     "Durée",
     "Un lait réchauffé se consomme dans l’heure ou se jette.",
     ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+48 heures", "1 heure", "8 jours", "15 jours")))
+C(Carte("v71-033-15", "033-04", "etiologies", "Le bébé tète le bout", "unique", 4,
+    "Mamelon fissuré et douloureux chez une allaitante : quelle cause principale ?",
+    ["Une mauvaise position"],
+    ["Prise du sein à corriger", "Allaitement poursuivi"],
+    "Cause",
+    "Un muguet se cherche si la douleur persiste.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Une mauvaise position", "Une carence en vitamine A", "Un lait trop gras", "Une allergie au bébé")))
+C(Carte("v71-033-16", "033-04", "germes", "Une boule qui fluctue", "unique", 4,
+    "Collection purulente du sein chez une allaitante : quel germe ?",
+    ["Staphylococcus aureus"],
+    ["Drainage ou ponction", "Allaitement poursuivi de l’autre côté"],
+    "Germe",
+    "L’échographie confirme la collection.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Staphylococcus aureus", "Escherichia coli", "Candida albicans", "Streptocoque B")))

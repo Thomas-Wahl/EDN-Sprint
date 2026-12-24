@@ -938,3 +938,17 @@ C(Carte("v71-220-42", "220-05", "maladies", "Un ganglion au retour des vacances"
     "Lymphome",
     "On demande une biopsie-exérèse du ganglion.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Hodgkin", "Waldenström", "Burkitt", "Mycosis fongoïde")))
+C(Carte("v71-220-43", "220-07", "maladies", "Elle sort quand il tousse", "unique", 3,
+    "Tuméfaction de l’aine impulsive et réductible : quel diagnostic, et non un ganglion ?",
+    ["Hernie inguinale"],
+    ["Augmente à la toux", "Rentre en décubitus"],
+    "Diagnostic",
+    "Un ganglion ne se réduit pas et ne bouge pas à la toux.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Hernie inguinale", "Lipome", "Kyste épidermoïde", "Phlébite superficielle")))
+C(Carte("v71-220-44", "220-07", "maladies", "Une bosse qui bat", "unique", 5,
+    "Tuméfaction inguinale battante et soufflante : quel diagnostic ne pas ponctionner ?",
+    ["Anévrisme fémoral"],
+    ["Antécédent de cathétérisme", "Écho-Doppler avant tout geste"],
+    "Diagnostic",
+    "Une ponction exposerait à une hémorragie.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Anévrisme fémoral", "Kyste du cordon", "Lymphome", "Bubon")))

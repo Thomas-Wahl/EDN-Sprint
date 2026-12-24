@@ -2466,3 +2466,17 @@ C(Carte("v71-278-133", "278-11", "prises-en-charge", "Un appel à ne pas retarde
     "Contact et seuil",
     "Attendre l’encéphalopathie fait perdre des chances.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Centre de transplantation, TP sous 50", "Centre antipoison, ictère visible", "Bloc opératoire, coma profond", "Médecin traitant, ALAT doublées")))
+C(Carte("v71-278-134", "278-02", "signes", "Un cri qui inquiète", "unique", 7,
+    "Nouveau-né très ictérique et hypotonique : quel cri fait craindre une atteinte cérébrale ?",
+    ["Cri perçant"],
+    ["Ictère nucléaire", "Hypertonie en arrière ensuite"],
+    "Cri",
+    "L’exsanguino-transfusion se discute en urgence.",
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Cri perçant", "Cri rauque", "Cri étouffé", "Cri absent")))
+C(Carte("v71-278-135", "278-11", "complications", "La pupille s’élargit", "unique", 7,
+    "Insuffisance hépatique aiguë, coma : quelle complication cérébrale tue ?",
+    ["Hypertension intracrânienne"],
+    ["Œdème cérébral, ammoniémie élevée", "Transplantation urgente"],
+    "Complication",
+    "Une mydriase ou une poussée de tension sont des signes d’alerte.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Hypertension intracrânienne", "Hémorragie du tronc", "Thrombose veineuse cérébrale", "Abcès cérébral")))

@@ -1775,3 +1775,24 @@ C(Carte("v71-158-69", "158-17", "medicaments", "Résistant à l’oxacilline", "
     "Antibiotique",
     "Le relais se fait selon l’antibiogramme.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+La vancomycine", "La ceftriaxone", "La colistine", "La fosfomycine orale")))
+C(Carte("v71-158-70", "158-02", "etiologies", "Une porte dans la veine", "unique", 4,
+    "Sepsis grave : quel dispositif posé à l’hôpital en augmente le risque ?",
+    ["Cathéter veineux central"],
+    ["Site propre à surveiller", "Retrait dès que possible"],
+    "Dispositif",
+    "La cirrhose, l’alcoolisme et l’immunodépression sont d’autres terrains.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Cathéter veineux central", "Un bas de contention", "Un collier cervical", "Un tensiomètre")))
+C(Carte("v71-158-71", "158-14", "medicaments", "Sans attendre la grosse veine", "unique", 7,
+    "Choc septique, cathéter central pas encore posé : où perfuser la noradrénaline ?",
+    ["Voie veineuse périphérique"],
+    ["Diluée, quelques heures", "Surveillance de l’extravasation"],
+    "Voie",
+    "La pose du cathéter central ne doit pas retarder la vasopression.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Voie veineuse périphérique", "Voie sous-cutanée", "Voie intramusculaire", "Voie intra-artérielle")))
+C(Carte("v71-158-72", "158-14", "medicaments", "Quelques heures seulement", "unique", 7,
+    "Noradrénaline au tout début d’un choc : dans quelle veine peut-on la passer ?",
+    ["Une veine périphérique"],
+    ["Gros calibre, avant-bras", "Relais central ensuite"],
+    "Veine",
+    "Une rougeur ou une douleur au point de ponction impose l’arrêt.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Une veine périphérique", "Une veine du scalp", "Une veine ombilicale", "Une veine épidurale")))

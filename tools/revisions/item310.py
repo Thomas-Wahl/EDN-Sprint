@@ -1693,3 +1693,17 @@ C(Carte("v71-310-84", "310-05", "signes", "Un doigt ganté", "unique", 6,
     "Valeur",
     "La plupart des cancers dépistés sont T1c, donc non palpables.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Il ne l’élimine pas", "Il écarte un haut grade", "Il dispense du PSA", "Il prouve une HBP")))
+C(Carte("v71-310-85", "310-07", "medicaments", "Pire avant d’aller mieux", "unique", 6,
+    "Agoniste de la LHRH débuté pour métastases vertébrales : quel effet initial prévenir ?",
+    ["Un effet flare"],
+    ["Pic de testostérone", "Antiandrogène en couverture"],
+    "Effet",
+    "Un antagoniste de la LHRH ne le provoque pas.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Un effet flare", "Un effet rebond à l’arrêt", "Un effet nocebo", "Un effet disulfirame")))
+C(Carte("v71-310-86", "310-07", "complications", "Des os privés de testostérone", "unique", 6,
+    "Castration chimique prolongée : quel risque osseux surveiller par densitométrie ?",
+    ["Ostéoporose"],
+    ["Vitamine D, calcium, activité physique", "Fractures"],
+    "Risque",
+    "Les bouffées de chaleur et la fonte musculaire sont fréquentes.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Ostéoporose", "Ostéosarcome", "Ostéomalacie", "Maladie de Paget")))

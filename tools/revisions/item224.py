@@ -1693,3 +1693,10 @@ C(Carte("v71-224-69", "224-05", "prises-en-charge", "Allongé puis levé", "uniq
     "Patient",
     "On mesure alors la pression debout à une et trois minutes.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Âgé ou diabétique", "Jeune et sportif", "Migraineux", "Anxieux")))
+C(Carte("v71-224-70", "224-22", "imagerie", "Ni trop petit ni trop grand", "unique", 6,
+    "PA de l’enfant : quel matériel conditionne une mesure fiable ?",
+    ["Brassard adapté au bras"],
+    ["Trop petit, il surestime", "Plusieurs tailles au cabinet"],
+    "Matériel",
+    "Une valeur haute se confirme à plusieurs consultations.",
+    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Brassard adapté au bras", "Stéthoscope électronique", "Brassard de cuisse", "Manomètre à mercure")))

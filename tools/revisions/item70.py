@@ -352,3 +352,10 @@ C(Carte("v71-070-11", "070-06", "medicaments", "Un quart de milligramme", "uniqu
     "Molécule",
     "On la réserve à l’échec des mesures non médicamenteuses.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : prise en charge des troubles du comportement perturbateurs (2009)", "https://www.has-sante.fr"), saisie=unique("+Rispéridone", "Halopéridol", "Clozapine", "Lévomépromazine")))
+C(Carte("v71-070-12", "070-01", "signes", "Triste pour la première fois", "unique", 3,
+    "Quel trouble psychiatrique est à début tardif, et non simplement vieilli ?",
+    ["Dépression débutant à 75 ans"],
+    ["Plaintes somatiques", "Risque suicidaire élevé"],
+    "Trouble",
+    "Une schizophrénie débutée à 25 ans est dite vieillie, pas tardive.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 70 Troubles psychiques du sujet âgé", "https://www.asso-aesp.fr"), saisie=unique("+Dépression débutant à 75 ans", "Schizophrénie débutée à 25 ans", "Trouble bipolaire depuis 30 ans", "TDAH de l’enfance")))

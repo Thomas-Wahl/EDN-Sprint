@@ -2440,3 +2440,17 @@ C(Carte("v71-234-119", "234-03", "mecanismes", "Pas le cœur, la membrane", "uni
     "Pression",
     "Pancréatite, pneumonie et inhalation en sont des causes.",
     ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Non élevée", "Très haute", "Négative", "Instable")))
+C(Carte("v71-234-120", "234-22", "maladies", "Le poumon est clair", "unique", 7,
+    "Infarctus inférieur, hypotension, jugulaires pleines, poumons clairs : quel mécanisme ?",
+    ["Extension au cœur droit"],
+    ["V3R, V4R", "Remplissage, pas de nitrés"],
+    "Mécanisme",
+    "Les dérivations droites affirment l’atteinte.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Extension au cœur droit", "Rupture de pilier mitral", "Œdème pulmonaire", "Extension septale haute")))
+C(Carte("v71-234-121", "234-11", "biologie", "Ce que réclament les organes", "unique", 6,
+    "OAP avec marbrures : quel dosage reflète l’hypoperfusion ?",
+    ["Les lactates"],
+    ["Élevés au-delà de 2 mmol/L", "Gaz du sang artériel"],
+    "Dosage",
+    "La créatinine et le bilan hépatique complètent.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Les lactates", "La calcitonine", "Les triglycérides", "L’haptoglobine")))

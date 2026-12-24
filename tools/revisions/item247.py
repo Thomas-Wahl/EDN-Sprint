@@ -3309,3 +3309,17 @@ C(Carte("v71-247-147", "247-13", "signes", "Même en dormant", "unique", 6,
     "Rythme",
     "Le cœur n’accélère plus à l’effort et ne ralentit plus au repos.",
     ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Une tachycardie de repos fixe", "Une bradycardie nocturne", "Une arythmie complète", "Un bigéminisme")))
+C(Carte("v71-247-148", "247-19", "biologie", "Il plonge sous insuline", "unique", 5,
+    "Acidocétose traitée par insuline : quelle évolution de la kaliémie surveiller ?",
+    ["Une chute"],
+    ["Entrée dans les cellules", "Apports de potassium précoces"],
+    "Évolution",
+    "La kaliémie normale au départ masque un déficit profond.",
+    ("Consensus ADA/EASD · Crises hyperglycémiques (2024)", "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf"), saisie=unique("+Une chute", "Une montée brutale", "Une stabilité garantie", "Un doublement")))
+C(Carte("v71-247-149", "247-19", "biologie", "Sucre haut, doigt piqué", "unique", 4,
+    "Glycémie à 3 g/L et nausées : quel dosage au lit cherche une acidocétose ?",
+    ["Cétonémie capillaire"],
+    ["Seuil d’alerte : 3 mmol/L", "Plus fiable que la bandelette urinaire"],
+    "Dosage",
+    "Ionogramme et gaz du sang complètent en urgence.",
+    ("Consensus ADA/EASD · Crises hyperglycémiques (2024)", "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf"), saisie=unique("+Cétonémie capillaire", "Hémoglobine glyquée", "Fructosamine", "Peptide C")))

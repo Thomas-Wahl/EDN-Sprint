@@ -658,3 +658,17 @@ C(Carte("v71-028-18", "028-06", "complications", "Des bactéries silencieuses", 
     "Risque",
     "On traite donc sans attendre de symptôme.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Pyélonéphrite", "Glomérulonéphrite", "Lithiase coralliforme", "Cancer de vessie")))
+C(Carte("v71-028-19", "028-01", "complications", "La fièvre après le silence", "unique", 7,
+    "Colonisation urinaire de la grossesse laissée sans traitement : quelle complication rénale ?",
+    ["Pyélonéphrite"],
+    ["20 à 40 % des cas", "Menace d’accouchement prématuré"],
+    "Complication",
+    "C’est la raison du dépistage mensuel par bandelette.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Pyélonéphrite", "Lithiase coralliforme", "Glomérulonéphrite", "Nécrose corticale")))
+C(Carte("v71-028-20", "028-01", "sante-publique", "Une bandelette par visite", "unique", 7,
+    "Grossesse sans risque urinaire : à quelle fréquence chercher une colonisation ?",
+    ["Tous les mois dès 4 mois"],
+    ["Nitrites ou leucocytes", "ECBU si positive"],
+    "Fréquence",
+    "En cas de risque élevé, c’est un ECBU mensuel.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 28 Infection urinaire et grossesse", "https://www.cngof.fr"), saisie=unique("+Tous les mois dès 4 mois", "Une fois à terme", "Chaque semaine", "Uniquement si fièvre")))

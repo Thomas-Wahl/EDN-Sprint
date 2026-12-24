@@ -616,3 +616,17 @@ C(Carte("v71-227-18", "227-01", "seuils", "Trois millimètres debout", "unique",
     "Diamètre",
     "Sous 1 mm, on parle de télangiectasies.",
     ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+3 mm", "1 mm", "10 mm", "20 mm")))
+C(Carte("v71-227-19", "227-05", "etiologies", "Toute la journée près du four", "unique", 3,
+    "Boulanger aux jambes lourdes le soir : quel facteur professionnel aggrave ses varices ?",
+    ["Exposition à la chaleur"],
+    ["Dilatation des veines", "Station debout associée"],
+    "Facteur",
+    "La grande taille et les grossesses sont d’autres facteurs.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Exposition à la chaleur", "Exposition à la farine", "Exposition au bruit", "Exposition aux vibrations")))
+C(Carte("v71-227-20", "227-05", "etiologies", "Le caillot laisse des traces", "unique", 4,
+    "Varices après une phlébite ancienne : quel nom porte ce tableau ?",
+    ["Syndrome post-thrombotique"],
+    ["Reflux ou obstruction profonde", "Compression au long cours"],
+    "Nom",
+    "L’ulcère veineux en est la forme la plus sévère.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Syndrome post-thrombotique", "Syndrome de Cockett", "Syndrome des loges", "Syndrome de Raynaud")))

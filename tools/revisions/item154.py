@@ -1784,3 +1784,31 @@ C(Carte("v71-154-80", "154-17", "complications", "De travers à chaque repas", "
     "Risque",
     "La vaccination antipneumococcique reste utile chez l’immunodéprimé.",
     ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+À l’inhalation", "À l’embolie", "À la fibrose", "À l’œdème")))
+C(Carte("v71-154-81", "154-04", "imagerie", "Le cliché qui tranche", "unique", 6,
+    "Diagnostic clinique d’une pneumonie : quel examen le confirme ?",
+    ["La radiographie de thorax"],
+    ["Opacité systématisée", "Face, debout"],
+    "Examen",
+    "Le scanner est réservé aux doutes et aux formes compliquées.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+La radiographie de thorax", "L’hémogramme", "Le dosage des D-dimères", "La spirométrie")))
+C(Carte("v71-154-82", "154-04", "signes", "Un vieux monsieur désorienté", "unique", 6,
+    "Pneumonie du sujet âgé : quel signe neurologique peut la révéler ?",
+    ["Une confusion"],
+    ["Fièvre parfois absente", "Chute possible"],
+    "Signe",
+    "Le tableau est souvent trompeur après 75 ans.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Une confusion", "Une aphasie isolée", "Une hémiplégie", "Un nystagmus")))
+C(Carte("v71-154-83", "154-16", "complications", "Il oublie de respirer", "unique", 3,
+    "Bronchiolite du très jeune nourrisson : quelle complication respiratoire surveiller sous scope ?",
+    ["Des apnées"],
+    ["Avant 2 mois, ancien prématuré", "Hospitalisation"],
+    "Complication",
+    "Un âge corrigé de moins de 2 mois est un critère de vulnérabilité.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Des apnées", "Une hémoptysie", "Un pneumothorax bilatéral", "Une laryngite")))
+C(Carte("v71-154-84", "154-16", "complications", "Une oreille en plus", "unique", 3,
+    "Bronchiolite du nourrisson : quelle surinfection ORL s’y associe souvent ?",
+    ["Otite moyenne aiguë"],
+    ["Tympans à examiner", "Seule indication d’antibiotique habituelle"],
+    "Surinfection",
+    "La bronchiolite elle-même ne justifie pas d’antibiotique.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Otite moyenne aiguë", "Sinusite sphénoïdale", "Angine à streptocoque", "Mastoïdite")))

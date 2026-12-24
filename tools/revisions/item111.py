@@ -924,3 +924,10 @@ C(Carte("v71-111-28", "111-14", "signes", "Bien au-delà des ailes du nez", "uni
     "Présentation",
     "Un test de dépistage est alors proposé.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Étendue et sévère", "Limitée au cuir chevelu", "Bulleuse", "Unilatérale")))
+C(Carte("v71-111-29", "111-12", "complications", "Du sable dans les yeux", "unique", 6,
+    "Rosacée avec yeux irrités et rouges : quelle atteinte des paupières chercher ?",
+    ["Blépharite"],
+    ["Chalazions, sécheresse", "Hygiène des paupières"],
+    "Atteinte",
+    "Une kératite est la complication à redouter.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Blépharite", "Ptosis", "Xanthélasma", "Entropion congénital")))

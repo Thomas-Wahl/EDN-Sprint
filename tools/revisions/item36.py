@@ -1634,3 +1634,24 @@ C(Carte("v71-036-61", "036-12", "medicaments", "Pas besoin d’attendre les règ
     "Durée",
     "Le premier comprimé se prend le jour même de la consultation.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+7 jours", "1 jour", "21 jours", "3 mois")))
+C(Carte("v71-036-62", "036-11", "etiologies", "La mère a caillé jeune", "unique", 6,
+    "Avant une pilule œstroprogestative : quel antécédent familial fait chercher une thrombophilie ?",
+    ["Phlébite d’un parent avant 50 ans"],
+    ["Interrogatoire au premier degré", "Bilan avant prescription"],
+    "Antécédent",
+    "Un antécédent personnel contre-indique, lui, toute pilule œstroprogestative.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Phlébite d’un parent avant 50 ans", "Cancer du sein d’une cousine", "Diabète d’un grand-père", "HTA d’un oncle")))
+C(Carte("v71-036-63", "036-07", "medicaments", "Trente-six ans et un paquet", "unique", 5,
+    "Pilule œstroprogestative refusée malgré une tension normale : quel profil de femme ?",
+    ["Fumeuse de plus de 35 ans"],
+    ["Risque artériel", "Proposer un progestatif ou un DIU"],
+    "Profil",
+    "Une migraine avec aura est une autre contre-indication.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Fumeuse de plus de 35 ans", "Sportive de 20 ans", "Végétarienne", "Porteuse de lentilles")))
+C(Carte("v71-036-64", "036-19", "prises-en-charge", "Sa mère ne saura pas", "unique", 6,
+    "Fille de 15 ans venue seule pour une contraception : que fait le médecin ?",
+    ["Prescription confidentielle"],
+    ["Prise en charge à 100 %", "Accord parental non requis"],
+    "Conduite",
+    "La délivrance en pharmacie est elle aussi anonyme si elle le demande.",
+    ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+Prescription confidentielle", "Appel des parents", "Refus jusqu’à 18 ans", "Signalement au procureur")))

@@ -1802,3 +1802,10 @@ C(Carte("v71-162-51", "162-25", "signes", "Là où l’on regarde peu", "unique"
     "Localisation",
     "TPHA et VDRL confirment le diagnostic.",
     ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Paumes et plantes", "Coudes et genoux", "Cuir chevelu et nuque", "Ventre et cuisses")))
+C(Carte("v71-162-52", "162-23", "signes", "Des paumes tachetées", "unique", 6,
+    "Syphilis secondaire : quel aspect des lésions sur les paumes et les plantes ?",
+    ["Papules cuivrées squameuses"],
+    ["Collerette de Biett", "Sans prurit"],
+    "Aspect",
+    "Le TPHA et le VDRL confirment.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Papules cuivrées squameuses", "Bulles hémorragiques", "Pustules sur base rouge", "Macules blanches")))

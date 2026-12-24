@@ -1622,3 +1622,10 @@ C(Carte("v71-095-65", "095-07", "biologie", "L’aiguille tranche", "unique", 5,
     "Examen",
     "Trop précoce, il peut être faussement normal.",
     ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+L’ENMG", "L’EEG", "L’ECG", "Les potentiels visuels")))
+C(Carte("v71-095-66", "095-13", "maladies", "La main qui maigrit", "unique", 5,
+    "Main qui s’atrophie, réflexes vifs, sensibilité intacte : quelle maladie craindre ?",
+    ["SLA débutante"],
+    ["Fasciculations, langue à examiner", "EMG"],
+    "Maladie",
+    "L’absence de trouble sensitif est l’élément clé.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+SLA débutante", "Canal carpien", "Syndrome du défilé", "Neuropathie diabétique")))

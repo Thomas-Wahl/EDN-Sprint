@@ -552,3 +552,38 @@ C(Carte("v71-005-14", "005-06", "seuils", "Le relais entre deux payeurs", "uniqu
     "Taux",
     "En dessous, l’assureur de l’établissement indemnise.",
     ("Loi n° 2002-303 du 4 mars 2002 relative aux droits des malades (art. L. 1142-1 et suivants CSP)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171028"), saisie=unique("+25 %", "10 %", "50 %", "66 %")))
+C(Carte("v71-005-15", "005-02", "sante-publique", "La prison ne se paie pas", "unique", 5,
+    "Hôpital public, blessure involontaire jugée au pénal : qui est condamné ?",
+    ["Le médecin lui-même"],
+    ["Responsabilité personnelle", "Aucune assurance de la peine"],
+    "Condamné",
+    "Au civil ou devant le juge administratif, l’hôpital peut payer pour lui.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Le médecin lui-même", "L’assureur de l’hôpital", "Le directeur à sa place", "La Sécurité sociale")))
+C(Carte("v71-005-16", "005-08", "sante-publique", "Se tromper n’est pas toujours fauter", "unique", 5,
+    "Diagnostic inexact malgré des soins conformes : la faute est-elle établie ?",
+    ["Pas forcément"],
+    ["Obligation de moyens", "Conforme aux données de la science"],
+    "Réponse",
+    "La faute suppose un écart aux règles de l’art.",
+    ("HAS · Gestion des risques et sécurité du patient : erreur humaine, barrières, culture de sécurité", "https://www.has-sante.fr"), saisie=unique("+Pas forcément", "Oui, dès l’erreur", "Oui, si le patient porte plainte", "Oui, si le malade est grave")))
+C(Carte("v71-005-17", "005-09", "sante-publique", "Personne n’a mal fait", "unique", 5,
+    "Aléa thérapeutique avec 30 % de séquelles : quel organisme verse l’indemnité ?",
+    ["ONIAM"],
+    ["Solidarité nationale", "Seuil de gravité"],
+    "Organisme",
+    "En cas de faute, c’est l’assureur du responsable qui paie.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+ONIAM", "ANSM", "HAS", "ARS")))
+C(Carte("v71-005-18", "005-09", "sante-publique", "Sans avocat ni procès", "unique", 5,
+    "Victime d’un accident médical : devant quelle instance demander un règlement amiable ?",
+    ["Commission de conciliation"],
+    ["Gratuite, dans chaque région", "Expertise en six mois environ"],
+    "Instance",
+    "Elle rend un avis, puis l’assureur ou l’ONIAM fait une offre.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Commission de conciliation", "Cour d’assises", "Conseil constitutionnel", "Chambre disciplinaire")))
+C(Carte("v71-005-19", "005-02", "sante-publique", "Il n’a pas porté secours", "unique", 5,
+    "Médecin qui refuse d’examiner un homme en danger de mort : quelle infraction ?",
+    ["Non-assistance à personne en péril"],
+    ["Danger immédiat", "Sans risque pour lui"],
+    "Infraction",
+    "Elle relève du tribunal correctionnel.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Non-assistance à personne en péril", "Violation du secret", "Escroquerie", "Exercice illégal")))

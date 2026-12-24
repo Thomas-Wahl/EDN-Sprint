@@ -3029,3 +3029,24 @@ C(Carte("v71-312-164", "312-06", "etiologies", "Un nodule sous le mamelon", "uni
     "Cancer",
     "Une gynécomastie est plutôt centrée et souple.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Un cancer du sein", "Un cancer du testicule", "Un lipome", "Un kyste sébacé")))
+C(Carte("v71-312-165", "312-08", "imagerie", "Avant trente ans", "unique", 5,
+    "Nodule du sein à 25 ans : quel examen d’imagerie vient en premier ?",
+    ["L’échographie"],
+    ["Sein dense", "Sans irradiation"],
+    "Examen",
+    "Après 30 ans, la mammographie bilatérale est associée.",
+    ("ACR · BI-RADS Atlas, 5e édition", "https://www.acr.org"), saisie=unique("+L’échographie", "La mammographie", "La TEP", "Le scanner thoracique")))
+C(Carte("v71-312-166", "312-10", "maladies", "Il double en trois mois", "unique", 5,
+    "Tumeur phyllode opérée : quelle exigence chirurgicale évite la rechute ?",
+    ["Une exérèse large"],
+    ["Marge d’environ 1 cm", "Pas de curage axillaire"],
+    "Exigence",
+    "Elle récidive surtout localement.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Une exérèse large", "Une énucléation", "Un curage axillaire", "Une ponction évacuatrice")))
+C(Carte("v71-312-167", "312-10", "complications", "Elle revient au même endroit", "unique", 5,
+    "Tumeur phyllode du sein opérée : quelle évolution surveiller en priorité ?",
+    ["La récidive locale"],
+    ["Marges d’exérèse étroites", "Examen et imagerie du sein"],
+    "Évolution",
+    "Les métastases ne concernent que les formes malignes.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+La récidive locale", "La dissémination osseuse", "L’atteinte de l’autre sein", "La fistule")))

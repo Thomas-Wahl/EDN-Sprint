@@ -1213,3 +1213,17 @@ C(Carte("v71-009-34", "009-27", "sante-publique", "Attendre qu’il choisisse", 
     "Raison",
     "Une polypose familiale justifie, elle, un test plus tôt.",
     ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Aucun bénéfice dans l’enfance", "Un coût trop élevé", "Une technique impossible", "Une maladie bénigne")))
+C(Carte("v71-009-35", "009-19", "prises-en-charge", "Un regard du dehors", "unique", 5,
+    "Procédure collégiale de limitation des traitements : quel avis extérieur est obligatoire ?",
+    ["Un médecin consultant sans lien hiérarchique"],
+    ["Avis motivé", "Tracé au dossier"],
+    "Avis",
+    "La décision finale revient au médecin en charge, jamais à la famille ni à un vote.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Un médecin consultant sans lien hiérarchique", "Le directeur de l’hôpital", "Un médecin choisi par la famille", "Le procureur de la République")))
+C(Carte("v71-009-36", "009-19", "prises-en-charge", "On demande d’abord ce qu’il voulait", "unique", 5,
+    "Procédure collégiale (Claeys-Leonetti) : quel écrit du patient cherche-t-on en premier ?",
+    ["Ses directives anticipées"],
+    ["Rédigées à l’avance", "S’imposent sauf exception"],
+    "Écrit",
+    "À défaut, le témoignage de la personne de confiance prévaut sur les autres.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Ses directives anticipées", "Son testament", "Son dossier de tutelle", "Son contrat d’assurance")))

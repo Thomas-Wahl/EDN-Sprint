@@ -937,3 +937,17 @@ C(Carte("v71-240-40", "240-04", "signes", "Une odeur de pomme", "unique", 5,
     "Signe",
     "Les sueurs profuses évoquent plutôt l’hypoglycémie.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 240", "https://www.sfendocrino.org"), saisie=unique("+Une odeur acétonique", "Une odeur d’amande", "Une odeur d’ail", "Une odeur d’œuf pourri")))
+C(Carte("v71-240-41", "240-05", "medicaments", "Deux médicaments, un malaise", "unique", 5,
+    "Agoniste du GLP-1 ajouté à un sulfamide : quel risque augmente ?",
+    ["Hypoglycémie"],
+    ["Dose de sulfamide à réduire", "Autosurveillance"],
+    "Risque",
+    "Seul, l’agoniste du GLP-1 en donne peu.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Hypoglycémie", "Acidocétose", "Hyperkaliémie", "Hypothyroïdie")))
+C(Carte("v71-240-42", "240-05", "etiologies", "L’aiguille trop longue", "unique", 5,
+    "Hypoglycémie inexpliquée une heure après l’injection : quelle erreur de technique ?",
+    ["Injection intramusculaire involontaire"],
+    ["Aiguille trop longue, sujet maigre", "Absorption accélérée"],
+    "Erreur",
+    "L’effort physique et l’alcool sont d’autres causes.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Injection intramusculaire involontaire", "Injection trop lente", "Injection sans désinfection", "Injection dans le ventre")))

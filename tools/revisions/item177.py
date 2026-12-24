@@ -1707,3 +1707,10 @@ C(Carte("v71-177-68", "177-31", "medicaments", "Des dents jaunies", "unique", 5,
     "Âge",
     "La femme enceinte est concernée à partir du deuxième trimestre.",
     ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+8 ans", "2 ans", "5 ans", "15 ans")))
+C(Carte("v71-177-69", "177-15", "seuils", "Juste avant la dose suivante", "unique", 7,
+    "Vancomycine en injections discontinues, infection grave : quel taux résiduel cible ?",
+    ["15 à 20 mg/L"],
+    ["Prélevé avant l’injection", "Néphrotoxicité au-delà"],
+    "Taux",
+    "En perfusion continue, la cible est plus haute, de 20 à 30 mg/L.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+15 à 20 mg/L", "1 à 2 mg/L", "40 à 50 mg/L", "80 à 100 mg/L")))

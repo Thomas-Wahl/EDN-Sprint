@@ -2084,3 +2084,17 @@ C(Carte("v71-348-89", "348-21", "prises-en-charge", "Un rendez-vous à trois moi
     "Mesure",
     "Un chiffre normal n’exclut pas une séquelle.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Un suivi de la créatinine", "Un régime sans sel strict", "Une biopsie de contrôle", "Un repos de six mois")))
+C(Carte("v71-348-90", "348-03", "mecanismes", "Le rein a soif", "unique", 7,
+    "Créatinine qui double chez un patient déshydraté à domicile : quel mécanisme ?",
+    ["Fonctionnel"],
+    ["Na/K urinaire < 1", "Corrigé par le remplissage"],
+    "Mécanisme",
+    "En réanimation, la nécrose tubulaire aiguë domine.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Fonctionnel", "Obstructif", "Glomérulaire", "Vasculaire")))
+C(Carte("v71-348-91", "348-21", "prises-en-charge", "Guéri, mais fiché", "unique", 6,
+    "IRA parenchymateuse guérie : quel risque rénal reste augmenté ?",
+    ["Une MRC ultérieure"],
+    ["Créatinine annuelle", "Tension et albuminurie"],
+    "Risque",
+    "Une créatinine normale n’exclut pas une séquelle.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Une MRC ultérieure", "Une lithiase", "Un rein polykystique", "Un cancer de la vessie")))

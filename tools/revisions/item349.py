@@ -1111,3 +1111,10 @@ C(Carte("v71-349-47", "349-13", "prises-en-charge", "Un doigt en crochet", "uniq
     "Conduite",
     "Le retard expose à la nécrose des tendons.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Chirurgie urgente", "Infiltration cortisonée", "Attelle seule", "Bains antiseptiques")))
+C(Carte("v71-349-48", "349-03", "germes", "Le chat a mordu", "unique", 4,
+    "Morsure de chat, main rouge et douloureuse en 6 heures : quel germe ?",
+    ["Pasteurella"],
+    ["Incubation très courte", "Amoxicilline-acide clavulanique"],
+    "Germe",
+    "Après 24 heures, on pense aussi au staphylocoque et au streptocoque.",
+    ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Pasteurella", "Bartonella", "Streptocoque B", "Pseudomonas")))

@@ -835,3 +835,17 @@ C(Carte("v71-212-32", "212-02", "maladies", "Des globules cisaillés", "unique",
     "Nom",
     "Une activité ADAMTS13 effondrée désigne le PTT.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Microangiopathie thrombotique", "Syndrome d’Evans", "Syndrome des anti-phospholipides", "Myélodysplasie")))
+C(Carte("v71-212-33", "212-05", "biologie", "Des plaquettes qui s’agglutinent", "unique", 6,
+    "Automate : 40 G/L de plaquettes, aucun saignement. Que cherche-t-on au frottis ?",
+    ["Une fausse thrombopénie à l’EDTA"],
+    ["Amas de plaquettes", "Contrôle sur tube citraté"],
+    "Recherche",
+    "Elle est due à une agglutination dans le tube.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Une fausse thrombopénie à l’EDTA", "Une fausse anémie par dilution", "Une leucémie à promyélocytes", "Une carence en fer")))
+C(Carte("v71-212-34", "212-05", "biologie", "Des casques et des triangles", "unique", 6,
+    "Anémie hémolytique avec thrombopénie : que chercher en urgence sur le frottis ?",
+    ["Des schizocytes"],
+    ["Hématies fragmentées", "Microangiopathie thrombotique"],
+    "Recherche",
+    "Leur présence fait doser l’activité d’ADAMTS13.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Des schizocytes", "Des plasmocytes", "Des cellules de Sternberg", "Des corps d’Auer")))

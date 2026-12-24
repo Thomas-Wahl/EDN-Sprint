@@ -1832,3 +1832,17 @@ C(Carte("v71-329-82", "329-10", "biologie", "Trois semaines après", "unique", 6
     "Délai",
     "Le lendemain serait trop tôt pour voir les anticorps.",
     ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+À 1 à 3 mois", "À 24 heures", "À 1 semaine", "À 1 an")))
+C(Carte("v71-329-83", "329-10", "medicaments", "La carte et la poche", "unique", 6,
+    "Transfusion de globules rouges : où se fait le contrôle ultime ?",
+    ["Au lit du patient"],
+    ["Identité puis compatibilité ABO", "Pour chaque poche"],
+    "Lieu",
+    "Il se fait en présence du patient, poche par poche.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Au lit du patient", "Au dépôt de sang", "Au laboratoire", "Au poste de soins")))
+C(Carte("v71-329-84", "329-10", "prises-en-charge", "Prévenir pour les autres", "unique", 6,
+    "Frissons pendant une transfusion : à quel système déclarer l’événement ?",
+    ["L’hémovigilance"],
+    ["Dans les 8 heures", "Même si l’événement est bénin"],
+    "Système",
+    "La transfusion est d’abord arrêtée, la voie veineuse gardée.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+L’hémovigilance", "La pharmacovigilance", "La matériovigilance", "La toxicovigilance")))

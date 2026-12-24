@@ -1654,3 +1654,10 @@ C(Carte("v71-209-90", "209-03", "scores", "Un chiffre à suivre chaque année", 
     "Mesure",
     "Le rapport VEMS/CVF fait le diagnostic, pas la sévérité.",
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+VEMS en % de la théorique", "Capacité vitale lente", "DLCO", "Volume résiduel")))
+C(Carte("v71-209-91", "209-04", "signes", "Thorax et ventre se disputent", "unique", 6,
+    "Exacerbation de BPCO : quelle asynchronie respiratoire signe la gravité ?",
+    ["Balancement thoraco-abdominal"],
+    ["Diaphragme épuisé", "Hospitalisation"],
+    "Signe",
+    "La cyanose, la confusion et l’astérixis sont d’autres signes de gravité.",
+    ("SPLF · Prise en charge de la BPCO (2021)", "https://splf.fr"), saisie=unique("+Balancement thoraco-abdominal", "Orthopnée isolée", "Hippocratisme digital", "Distension thoracique")))

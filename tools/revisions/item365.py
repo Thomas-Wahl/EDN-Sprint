@@ -659,3 +659,17 @@ C(Carte("v71-365-24", "365-07", "complications", "Un mollet sous la coque", "uni
     "Complication",
     "Un essoufflement ferait craindre une embolie pulmonaire.",
     ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Une thrombose profonde", "Une varice essentielle", "Une fistule artérioveineuse", "Un lymphœdème")))
+C(Carte("v71-365-25", "365-09", "prises-en-charge", "Mesurer s’il ne peut parler", "unique", 3,
+    "Loge tendue chez un patient dans le coma : quel examen confirme l’hyperpression ?",
+    ["Mesurer les pressions"],
+    ["Seuil proche de 30 mmHg", "Clinique d’abord si conscient"],
+    "Examen",
+    "Aucun examen ne doit retarder l’aponévrotomie si la clinique est nette.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Mesurer les pressions", "Doser la CRP", "Faire un Doppler", "Faire une IRM")))
+C(Carte("v71-365-26", "365-07", "prises-en-charge", "Le plâtre doit céder", "unique", 6,
+    "Doigts bleus et insensibles sous un plâtre : que faire avant tout appel ?",
+    ["L’ouvrir sur toute sa longueur"],
+    ["Jusqu’à la peau, jersey compris", "Réévaluer aussitôt"],
+    "Geste",
+    "Une douleur qui persiste après ouverture fait craindre un syndrome des loges.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+L’ouvrir sur toute sa longueur", "Le refroidir à la glace", "Donner un antalgique et attendre", "Surélever la nuit")))

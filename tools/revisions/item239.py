@@ -1277,3 +1277,10 @@ C(Carte("v71-239-61", "239-02", "etiologies", "Des cristaux dans les orteils", "
     "Mécanisme",
     "Les anticoagulants peuvent aussi les favoriser.",
     ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Des embolies de cholestérol", "Une allergie à l’iode", "Une thrombose veineuse", "Une vascularite à ANCA")))
+C(Carte("v71-239-62", "239-03", "biologie", "Garder le tube au chaud", "unique", 5,
+    "Raynaud avec purpura des jambes et VHC : que doser sur tube gardé à 37 °C ?",
+    ["Cryoglobuline"],
+    ["Précipite au froid", "Vascularite des petits vaisseaux"],
+    "Dosage",
+    "Le tube refroidi trop tôt donne un faux négatif.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Cryoglobuline", "Agglutinines anti-A", "Facteur VIII", "Homocystéine")))

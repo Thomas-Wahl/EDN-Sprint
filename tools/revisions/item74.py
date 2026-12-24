@@ -1406,3 +1406,17 @@ C(Carte("v71-074-56", "074-15", "complications", "Un arrêt trop net", "unique",
     "Risque",
     "On réduit les doses par paliers.",
     ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+Une crise convulsive", "Une hémorragie digestive", "Une pancréatite", "Une cécité")))
+C(Carte("v71-074-57", "074-04", "medicaments", "Voir des enfants dans le salon", "unique", 4,
+    "Parkinson avec hallucinations gênantes : quel antipsychotique, et à quelle posologie ?",
+    ["Clozapine à faible dose"],
+    ["NFS hebdomadaire", "Sans aggravation motrice"],
+    "Antipsychotique",
+    "Les autres antipsychotiques aggravent l’akinésie.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Clozapine à faible dose", "Halopéridol à faible dose", "Rispéridone à forte dose", "Chlorpromazine injectable")))
+C(Carte("v71-074-58", "074-04", "medicaments", "Un antécédent qui interdit", "unique", 4,
+    "Antipsychotique : quelle situation est une contre-indication ?",
+    ["Antécédent de syndrome malin"],
+    ["Fièvre, rigidité, CPK", "Pronostic vital"],
+    "Accident",
+    "La réintroduction, si elle est indispensable, est spécialisée et prudente.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Antécédent de syndrome malin", "Épisode maniaque", "Parkinson avec hallucinations", "Antécédent d’insomnie")))

@@ -759,3 +759,31 @@ C(Carte("v71-139-31", "139-09", "medicaments", "Tarir les sécrétions", "unique
     "Traitement",
     "Il évite parfois la sonde gastrique.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+L’octréotide", "Le lactulose", "Le midazolam", "Le fentanyl")))
+C(Carte("v71-139-32", "139-05", "prises-en-charge", "Ils viennent au lit du malade", "unique", 6,
+    "Service de médecine dépassé par une fin de vie complexe : quel sigle appeler ?",
+    ["EMSP"],
+    ["Conseille sans se substituer", "Soutien des soignants"],
+    "Sigle",
+    "Elle intervient aussi à domicile et en EHPAD.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+EMSP", "SMUR", "HAD", "CLIN")))
+C(Carte("v71-139-33", "139-04", "signes", "Il peut encore répondre", "unique", 6,
+    "Soins palliatifs, patient lucide : comment mesurer sa douleur ?",
+    ["Échelle visuelle analogique"],
+    ["Autoévaluation", "Réglette ou chiffre"],
+    "Outil",
+    "L’hétéroévaluation sert quand la communication est impossible.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Échelle visuelle analogique", "Échelle Algoplus", "Échelle Doloplus", "Échelle EVENDOL")))
+C(Carte("v71-139-34", "139-10", "medicaments", "Un bruit qui effraie la famille", "unique", 2,
+    "Encombrement sonore en fin de vie : quel médicament réduit les sécrétions ?",
+    ["Scopolamine"],
+    ["Anticholinergique", "Moins d’hydratation aussi"],
+    "Médicament",
+    "On explique à la famille que le patient n’en souffre pas.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Scopolamine", "Furosémide", "Salbutamol", "Naloxone")))
+C(Carte("v71-139-35", "139-10", "signes", "Le souffle s’espace", "unique", 2,
+    "Dernières heures de vie : quelle modification respiratoire observe-t-on ?",
+    ["Pauses respiratoires"],
+    ["Rythme de Cheyne-Stokes", "Marbrures, oligurie"],
+    "Modification",
+    "Des soins de confort et une présence sont proposés.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Pauses respiratoires", "Toux productive", "Hoquet", "Respiration sifflante")))

@@ -528,3 +528,17 @@ C(Carte("v71-054-22", "054-02", "maladies", "Un diagnostic par défaut", "unique
     "Réponse",
     "La synovite aiguë transitoire se conçoit sans fièvre élevée.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Non, infection d’abord", "Oui, si l’enfant est petit", "Oui, si la radio est normale", "Oui, en période de rhume")))
+C(Carte("v71-054-23", "054-05", "imagerie", "Il ne pose plus le pied", "unique", 5,
+    "Enfant qui boite avec de la fièvre : quelle cause rechercher en urgence ?",
+    ["Une infection ostéoarticulaire"],
+    ["Hémocultures, CRP", "Échographie de hanche"],
+    "Cause",
+    "Staphylocoque doré, streptocoques et Kingella dominent.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Une infection ostéoarticulaire", "Une ostéochondrite", "Une luxation ancienne", "Une inégalité de longueur")))
+C(Carte("v71-054-24", "054-05", "maladies", "Un rhume puis une boiterie", "unique", 5,
+    "Synovite aiguë transitoire de hanche : quelle évolution annoncer aux parents ?",
+    ["Favorable en quelques jours"],
+    ["Repos, antalgiques", "Radiographie si elle persiste"],
+    "Évolution",
+    "Une boiterie qui dure fait chercher une ostéochondrite primitive de hanche.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Favorable en quelques jours", "Lente, sur deux ans", "Vers une arthrose précoce", "Vers une chirurgie")))

@@ -946,3 +946,17 @@ C(Carte("v71-265-39", "265-12", "prises-en-charge", "Laisser passer l’orage", 
     "Conduite",
     "Le jeûne et la douleur fausseraient les résultats.",
     ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Attendre plus de 6 semaines", "Attendre 24 heures", "Attendre l’opération", "Attendre dix ans")))
+C(Carte("v71-265-40", "265-05", "etiologies", "Un rouge qui bouche", "unique", 5,
+    "Colique néphrétique après une hématurie macroscopique : quelle cause sans calcul ?",
+    ["Caillot"],
+    ["Tumeur ou biopsie rénale", "Uroscanner"],
+    "Cause",
+    "Une nécrose papillaire est une autre cause.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Caillot", "Polype du col", "Spasme urétral", "Reflux")))
+C(Carte("v71-265-41", "265-05", "etiologies", "Un morceau de rein", "unique", 5,
+    "Drépanocytaire ou diabétique, colique néphrétique sans calcul : quelle cause ?",
+    ["Nécrose papillaire"],
+    ["Fragment détaché", "Abus d’antalgiques aussi"],
+    "Cause",
+    "Une compression extrinsèque ou un caillot sont d’autres causes.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Nécrose papillaire", "Angiomyolipome", "Kyste simple", "Rein en fer à cheval")))

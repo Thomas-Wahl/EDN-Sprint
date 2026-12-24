@@ -900,3 +900,10 @@ C(Carte("v71-183-40", "183-06", "biologie", "Un dosage de fonderie", "unique", 5
     "Suivi",
     "Il repère une imprégnation avant les symptômes.",
     ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Biométrologie de la plombémie", "Substitution du produit", "Aspiration des poussières", "Reclassement professionnel")))
+C(Carte("v71-183-41", "183-05", "sante-publique", "Le bilan de l’année", "unique", 5,
+    "Médecin du travail : quel écrit présente ses actions de l’année écoulée ?",
+    ["Rapport annuel d’activité"],
+    ["Remis à l’employeur et au CSE", "Données anonymes"],
+    "Écrit",
+    "La fiche d’entreprise décrit, elle, les risques des postes.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Rapport annuel d’activité", "Dossier médical en santé au travail", "Fiche d’aptitude", "Déclaration d’accident")))
