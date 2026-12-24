@@ -61,6 +61,7 @@
 ~ À partir de quel taux de lactates le LCS paraît-il bactérien ?
 ~ Viral ou bactérien : lactatorachie seuil ?
 - > 1,5 mmol/L / > 10 mmol/L
+~ Ponction lombaire douteuse, lactates du LCS dosés : au-delà de quelle valeur penser bactérie ?
 
 @ r61-men-d-hsv2
 = Méningo-encéphalite herpétique : durée du traitement ? ⇒ 14 à 21 jours
@@ -169,6 +170,7 @@
 = Range chaque résultat du LCS : méningite bactérienne ou virale ? ⇒ Bactérienne : trouble, PNN, glycorachie basse, protéinorachie haute ; virale : clair, lymphocytes, glycorachie normale
 ~ LCS : bactérie ou virus ?
 ~ Trie les résultats de la ponction lombaire.
+~ Tube trouble ou clair : quels résultats plaident pour une bactérie, lesquels pour un virus ?
 
 @ r61-men-ordre
 = Ordonne la prise en charge d’une méningite sans contre-indication à la PL. ⇒ Hémocultures → ponction lombaire → dexaméthasone → C3G IV
@@ -607,6 +609,7 @@ x Il faut 48 heures de culture avant de traiter ⇄ Le traitement précède les 
 ~ Encéphalite : contre quel virus commencer l’aciclovir ?
 ~ Fièvre et aphasie : quel virus traiter sans attendre ?
 - Virus de la rage / JC virus
+~ Lobe temporal en hypersignal, crises, fièvre : contre quel virus agir d’emblée ?
 
 @ r61-men-x2-abc1
 = Associer chaque contexte à l’origine d’un abcès cérébral. ⇒ Appariement
@@ -721,6 +724,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Méningite bactérienne de l’adulte : germe le plus fréquent ?
 ~ Méningite après fracture du rocher : quelle bactérie ?
 - Streptocoque B / Staphylocoque blanc / Klebsielle
+~ Diplocoques à Gram positif dans le LCS d’un adulte : quelle bactérie ?
 
 @ r61-v70-151-03
 = Ponction lombaire : quel nombre de plaquettes minimal ? ⇒ 40 à 50 G/L
@@ -1881,6 +1885,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 = Cardiopathies du groupe B (risque moindre) d’endocardite ? ⇒ Valvulopathies natives (IA, IM, RA) ; Bicuspidie aortique ; Cardiomyopathie hypertrophique obstructive ; Prolapsus mitral avec fuite
 ~ Endocardite : quels cœurs sont à risque modéré ?
 ~ Quelles maladies de valve n’imposent pas de prophylaxie dentaire ?
+~ Prévention de l’endocardite : quelles cardiopathies n’appartiennent pas au groupe à haut risque ?
 
 @ r61-ei-z2-col1
 = Endocardite : germes imposant une coloscopie ? ⇒ Streptococcus gallolyticus ; Entérocoque
@@ -2683,6 +2688,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 ~ Enfant qui tousse et a de la fièvre : quel atout de l’échographie du poumon ?
 ~ Pneumonie de l’enfant : pourquoi choisir l’échographie ?
 - Identifie la bactérie / Mesure le souffle
+~ Sonde échographique plutôt que rayons X chez un tout-petit : pour quel avantage ?
 
 @ r61-irb-b-eco2
 = Ce que détecte l’échographie pleuro-pulmonaire ? ⇒ Consolidation ; Épanchement pleural ; Guidage de ponction
@@ -2986,6 +2992,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Causes d’échec d’une antibiothérapie de PAC à 72 heures ? ⇒ Bactérie atypique non couverte ; Pleurésie purulente ; Obstacle tumoral bronchique ; Embolie pulmonaire méconnue
 ~ Pneumonie toujours fébrile à J3 sous amoxicilline : pourquoi ?
 ~ Traitement de PAC inefficace : quelles explications ?
+~ Pneumonie, trois jours d’amoxicilline, toujours 39 °C : quelles causes passer en revue ?
 
 @ r61-irb-rx
 = Radiographie thoracique et infections respiratoires : vrai ou faux ? ⇒ Systématique si pneumonie suspectée ; inutile dans bronchite et bronchiolite typiques
@@ -3012,6 +3019,7 @@ x Un rhume la justifie ⇄ Un rhume s’en passe
 = Fièvre persistante à 72 h d’antibiotique chez l’enfant : démarche ? ⇒ Réexamen clinique ; Radiographie thoracique ; Échographie pleurale si épanchement ; Ponction pleurale si épanchement
 ~ Enfant avec pneumonie, fièvre à J3 d’amoxicilline : que faire ?
 ~ Pneumonie d’enfant qui ne guérit pas : quelles étapes ?
+~ Enfant de 5 ans, foyer droit, encore 39 °C malgré l’amoxicilline : quels gestes ?
 
 @ r61-irb-s3-sym1
 = Bronchite aiguë de l’adulte sain : traitement recommandé ? ⇒ Symptomatique seul
@@ -4221,6 +4229,7 @@ x Elle touche surtout plusieurs articulations à la fois ⇄ Elle touche surtout
 = Monoarthrite aiguë fébrile : analyses du liquide articulaire ? ⇒ Cytologie ; Examen direct et culture ; Recherche de cristaux
 ~ Ponction d’un genou gonflé et fébrile : que demander au laboratoire ?
 ~ Analyse du liquide synovial : quels examens ?
+~ Trois tubes de liquide articulaire trouble : quelles analyses cocher ?
 
 @ r61-ioa-y-as3
 = Traitement de l’arthrite septique : vrai ou faux ? ⇒ Vrai
@@ -4946,6 +4955,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Levures dans l’hémoculture prise sur la chambre implantable : quel geste ?
 ~ Candida dans le sang d’un patient perfusé : que décider pour la voie centrale ?
 - L’utiliser pour l’antifongique / Attendre l’antifongigramme / Le reculer de 2 cm
+~ Nutrition parentérale, Candida albicans au sang : quelle décision sur le cathéter central ?
 
 @ r61-v70-157-01
 = Fongémie : quel genre de levure domine ? ⇒ Candida
@@ -4994,18 +5004,21 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Calcul obstructif et sepsis : que faire en plus de l’antibiotique ?
 ~ Rétention purulente du rein : quel geste sauve le patient ?
 - Dialyse / Cystectomie / Biopsie
+~ Colique fébrile, uretère bouché, hypotension : que demander à l’urologue ?
 
 @ r61-v70-157-09
 = Bactériémie sur chambre implantable tunnelisée au pus : conduite ? ⇒ Ablation du dispositif
 ~ Trajet de cathéter rouge et purulent : que décider ?
 ~ Tunnellite sur port-à-cath avec bactériémie : que faire du matériel ?
 - Changer l’aiguille / Attendre 72 h / Héparine
+~ Pus le long du trajet sous-cutané d’une chambre implantable : verrou ou autre décision ?
 
 @ r61-v70-157-10
 = Hémocultures de contrôle après S. aureus : quand ? ⇒ 48 à 72 heures
 ~ Staphylocoque doré traité : à quel délai reprélever le sang ?
 ~ Quel délai de contrôle bactériologique après une bactériémie à staphylocoque doré ?
 - 10 jours / 1 mois / 30 minutes
+~ Bactériémie à S. aureus sous céfazoline : quand vérifier la stérilisation du sang ?
 
 @ r61-v70-157-11
 = Bactériémie à staphylocoque doré : quel organe toujours explorer ? ⇒ Cœur
@@ -5677,6 +5690,7 @@ x La voie orale convient ⇄ L’injection se fait par voie veineuse ou musculai
 = Splénectomisé : bactéries responsables d’infections fulminantes ? ⇒ Pneumocoque ; Méningocoque ; Haemophilus influenzae
 ~ Sans rate : quelles bactéries tuent en quelques heures ?
 ~ Quels germes encapsulés menacent un splénectomisé ?
+~ Vaccins à prévoir avant une splénectomie : contre quelles bactéries encapsulées ?
 
 @ r61-sep3-x-as2
 = Fièvre chez un splénectomisé : vrai ou faux ? ⇒ Vrai
@@ -5688,6 +5702,7 @@ x La voie orale convient ⇄ L’injection se fait par voie veineuse ou musculai
 = Seuil de polynucléaires neutrophiles définissant la neutropénie à risque infectieux (G/L) ? ⇒ 0,5
 ~ À partir de combien de neutrophiles le risque infectieux explose-t-il ?
 ~ Neutropénie sévère : quel seuil ?
+~ Aplasie après chimiothérapie : au-dessous de quel chiffre de neutrophiles, en G/L, tout change ?
 
 @ r61-sep3-x-ne2
 = Neutropénie fébrile : classe d’antibiotique probabiliste de première intention ? ⇒ Bêtalactamine antipyocyanique
@@ -5699,6 +5714,7 @@ x La voie orale convient ⇄ L’injection se fait par voie veineuse ou musculai
 = Terrains exposant à un sepsis grave ? ⇒ Cirrhose ; Alcoolisme ; Cathéter veineux central
 ~ Quels patients font des sepsis sévères ?
 ~ Foie, alcool, cathéter : qui risque le sepsis ?
+~ Même germe, évolution fulminante chez certains : quels terrains y prédisposent ?
 
 @ r61-sep3-x-tr2
 = Sepsis probable avec choc : délai d’administration de l’antibiothérapie ? ⇒ Dans l’heure
@@ -6298,6 +6314,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 = Signes scanographiques d’une tuberculose pulmonaire active ? ⇒ Arbre en bourgeons ; Cavernes ; Adénopathies à centre nécrotique
 ~ Quels signes au scanner disent que la tuberculose est active ?
 ~ Scanner thoracique : qu’est-ce qui plaide pour un BK évolutif ?
+~ Toux depuis deux mois, apex droit anormal au scanner : quelles images signent l’activité ?
 
 @ r61-tbc-u2-evo1
 = Associer chaque stade de la tuberculose à sa définition. ⇒ Appariement
@@ -8078,6 +8095,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Associe chaque IST documentée à son traitement ⇒ Trichomonas : métronidazole
 ~ IST identifiée : quel antibiotique ?
 ~ Relie chaque bactérie à son traitement.
+~ Le laboratoire a rendu son résultat d’IST : quelle molécule pour chaque germe ?
 
 @ r61-ist-e-apv1
 = Dépistage de Chlamydia chez la femme : prélèvement ? ⇒ Auto-prélèvement vaginal
@@ -8232,6 +8250,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Taches cuivrées des paumes après un chancre : où en est la syphilis ?
 ~ Syphilis avec éruption palmoplantaire : quel stade ?
 - Neurosyphilis tardive / Syphilis latente tardive
+~ TPHA et VDRL très positifs, paumes tachetées : à quel moment de la maladie est-on ?
 
 @ r61-ist-partenaires
 = Vrai ou faux sur la prise en charge des partenaires ⇒ Informer, dépister et traiter les partenaires
@@ -9030,6 +9049,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Combien de temps sépare le contage et la toux de la coqueluche ?
 ~ Contact avec un coquelucheux : quand attendre les premiers signes ?
 - ≈ 3 mois / ≈ 6 semaines / ≈ 6 mois
+~ Grand-mère qui tousse en quintes, bébé contaminé : quel intervalle avant ses premiers symptômes ?
 
 @ r61-v70-163-19
 = Nourrisson coquelucheux : quelle anomalie de la numération est évocatrice ? ⇒ Hyperlymphocytose
@@ -9319,12 +9339,14 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Roséole : à quel âge ?
 ~ Quel enfant fait un exanthème subit ?
 - 3 à 5 ans / Avant 2 mois
+~ Trois jours à 40 °C puis éruption pâle et fugace : chez quel âge surtout ?
 
 @ r61-exan-q-vari1
 = Varicelle : aspect évocateur des lésions cutanées ? ⇒ Lésions d’âges différents
 ~ Varicelle : que remarque-t-on en regardant tous les boutons ?
 ~ Éruption de la varicelle : quel trait la distingue ?
 - Lésions des seules paumes / Lésions en bande sur un dermatome
+~ Vésicules, croûtes et macules côte à côte sur le tronc : comment résumer cet aspect ?
 
 @ r61-exan-q-vari2
 = Varicelle de l’enfant : complication la plus fréquente ? ⇒ Surinfection cutanée bactérienne
@@ -11471,6 +11493,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 = Candidose buccale ou leucoplasie chevelue ? ⇒ Candidose : se détache ; leucoplasie chevelue : bords de langue, adhérente, EBV
 ~ Langue blanche : cela se détache-t-il ou non ? Trie.
 ~ Muguet ou leucoplasie : à qui appartient ce trait ?
+~ Bouche d’un patient séropositif : quels traits pour le muguet, lesquels pour la leucoplasie ?
 
 @ r61-vihi-maladies
 = Maladies associées au VIH hors infections opportunistes ? ⇒ Lymphome non hodgkinien ; Cancer du canal anal ; Troubles neurocognitifs
@@ -11784,6 +11807,7 @@ x Avoir vécu là-bas protège à vie ⇄ L’immunité se perd après le dépar
 = Associe chaque Plasmodium à sa particularité ⇒ Appariement espèces de Plasmodium
 ~ Paludisme : quelle espèce fait quoi ?
 ~ Relie chaque Plasmodium à ce qui le caractérise.
+~ Vivax, falciparum et les autres : quel trait distingue chaque espèce ?
 
 @ r61-palu-evoquer
 = Fièvre chez un voyageur revenu d’Afrique subsaharienne depuis 10 jours : quel diagnostic éliminer d’abord ? ⇒ Paludisme
@@ -12185,42 +12209,49 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Paludisme répété chez l’enfant : quel organe grossit ?
 ~ Anémie, fièvre modérée et grosse masse sous-costale gauche en zone d’endémie : quel signe ?
 - Néphromégalie / Goitre / Ascite
+~ Enfant malien, accès fébriles depuis des années, flanc gauche plein : quelle anomalie palper ?
 
 @ r61-v70-170-05
 = Accès palustre simple : anomalies biologiques aspécifiques ? ⇒ Thrombopénie et LDH élevées
 ~ Retour d’Afrique : quel couple biologique évoque un paludisme ?
 ~ NFS et biochimie d’un accès palustre : quelles anomalies ?
 - Neutrophilie et acide urique bas / Lymphocytose et glycosurie / Thrombocytose
+~ Fièvre au retour du Cameroun : quelles anomalies du bilan standard orientent vers Plasmodium ?
 
 @ r61-v70-170-06
 = Frottis palustre : faut-il attendre un pic de fièvre pour prélever ? ⇒ Non, immédiatement
 ~ Voyageur apyrétique aux urgences : attendre la fièvre pour le frottis ?
 ~ Suspicion de paludisme : différer le frottis jusqu’au prochain accès ?
 - Oui, pendant le frisson / Oui, à jeun / Oui, le soir
+~ Retour du Togo, frissons cette nuit, 36,8 °C ce matin : reporter le prélèvement ?
 
 @ r61-v70-170-07
 = Espèce de Plasmodium responsable des formes mortelles ? ⇒ Falciparum
 ~ Neuropaludisme : quel Plasmodium ?
 ~ Quelle espèce palustre faut-il éliminer en urgence ?
 - Ovale / Cynomolgi / Berghei
+~ Hématies parasitées à 8 %, coma : quelle espèce en cause ?
 
 @ r61-v70-170-08
 = Paludisme grave : atteinte respiratoire redoutée ? ⇒ SDRA
 ~ Falciparum et hypoxémie brutale : quelle complication ?
 ~ Quelle défaillance pulmonaire donne un accès palustre grave ?
 - Pleurésie purulente / Fibrose / Bronchospasme
+~ Paludisme grave, PaO2 effondrée, poumons blancs : comment nommer cette complication ?
 
 @ r61-v70-170-09
 = Paludisme grave : créatininémie à quel seuil ? ⇒ > 265 µmol/L
 ~ Insuffisance rénale du paludisme grave : quel chiffre retenir ?
 ~ Quel seuil de créatinine classe un accès palustre en forme grave ?
 - > 60 µmol/L / > 150 µmol/L / > 800 µmol/L
+~ Accès palustre et oligurie : au-delà de quelle créatininémie parle-t-on de gravité ?
 
 @ r61-v70-170-10
 = Paludisme grave de l’adulte : seuil d’hémoglobine ? ⇒ < 7 g/dL
 ~ Accès palustre et anémie : à partir de quel taux est-ce une forme grave ?
 ~ Quel taux d’hémoglobine est un critère de gravité du paludisme ?
 - < 11 g/dL / < 9 g/dL / < 13 g/dL
+~ Hémolyse palustre chez un voyageur de 40 ans : quelle hémoglobine classe l’accès en grave ?
 
 @ r61-v70-170-11
 = TDR positif, frottis négatif 15 jours après traitement : explication ? ⇒ Antigène persistant
@@ -12375,6 +12406,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Que donner per os après l’artésunate intraveineux ?
 ~ Accès grave contrôlé, voie orale possible : quel traitement de relais ?
 - Primaquine seule / Albendazole / Amodiaquine seule
+~ Réanimation, parasitémie en chute, il remange : par quoi compléter l’artésunate ?
 
 @ r61-v70-170-36
 = Paludisme : quel animal transmet le parasite ? ⇒ Anophèle femelle
@@ -12693,6 +12725,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Quel protozoaire de l’intestin est le plus courant en France ?
 ~ Parasite intestinal unicellulaire numéro un en France ?
 - Blastocystose invasive / Balantidiose
+~ Diarrhée graisseuse prolongée d’un enfant de crèche : quelle parasitose est la première à évoquer ?
 
 @ r61-pdig-n-oxy1
 = Oxyurose : modalités du traitement ? ⇒ Deuxième cure à 2-3 semaines ; Traiter la famille ; Ongles courts
@@ -12881,6 +12914,7 @@ x Un seul examen négatif suffit ⇄ Un seul examen négatif ne suffit pas
 ~ Griffure de chat : que voit-on surtout ?
 ~ Bartonella henselae : quel signe principal ?
 - Érythème migrant / Ictère
+~ Chaton adopté, papule de la main puis fièvre légère : que trouve-t-on dans l’aisselle ?
 
 @ r61-zoo-d-grif2
 = Ganglion de maladie des griffes du chat : histologie ? ⇒ Granulome avec micro-abcès
@@ -13009,6 +13043,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Migrant récemment arrivé : mesures de prévention ? ⇒ Mise à jour des vaccinations ; Traitement de la tuberculose latente de l’enfant ; Vaccination hépatite B des contacts
 ~ Migrant arrivé en France : quelle prévention ?
 ~ Premier bilan d’un migrant : quelles mesures préventives ?
+~ Arrivé d’Érythrée il y a un mois : quelles actions de prévention proposer ?
 
 @ r61-v70-174-01
 = Étranger en situation irrégulière : après combien de temps l’AME est-elle ouverte ? ⇒ 3 mois de résidence
@@ -13179,12 +13214,14 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Voyageurs à risque élevé ? ⇒ Migrants visitant leur famille ; Séjour rural ; Femme enceinte ; Immunodéprimé
 ~ Quels voyageurs risquent le plus ?
 ~ Voyage tropical : quels profils sont fragiles ?
+~ Consultation avant un départ sous les tropiques : pour quels profils redoubler de prudence ?
 
 @ r61-voy-n-ris2
 = Voyage : première cause de décès ? ⇒ Accidents
 ~ De quoi meurent le plus les voyageurs ?
 ~ Décès en voyage : quelle cause domine ?
 - Fièvre jaune / Morsures de serpent
+~ Rapatriement de corps depuis l’étranger : quelle cause évitable arrive en tête ?
 
 @ r61-voy-risque
 = Quels voyageurs et situations exposent le plus aux maladies tropicales ? ⇒ Migrant rendant visite à sa famille ; Séjour prolongé en zone rurale ; Voyage en Afrique subsaharienne ; Femme enceinte
@@ -15895,12 +15932,14 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Blessé au travail : en combien de temps avertir son patron ?
 ~ Quel délai a la victime pour signaler un accident du travail ?
 - 7 jours / 1 mois / 2 ans
+~ Il se coupe à l’atelier lundi matin : jusqu’à quand peut-il informer son employeur ?
 
 @ r61-v70-184-10
 = Certificat d’accident du travail : le médecin peut-il écrire « dû au travail » ? ⇒ Non, il décrit les lésions
 ~ Certificat initial : le médecin doit-il se prononcer sur la cause ?
 ~ Rédiger un CMI : a-t-on le droit d’écrire « causé par l’employeur » ?
 - Oui, sur demande / Oui, au crayon / Oui, après enquête
+~ « Écrivez que c’est la faute de mon chef », insiste le blessé : le médecin accepte-t-il ?
 
 @ r61-v70-184-11
 = Employeur qui refuse de déclarer l’accident : que peut faire la victime ? ⇒ Saisir elle-même la caisse
@@ -15914,12 +15953,14 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Document que l’employeur remet au blessé : quel intérêt ?
 ~ Que permet la feuille d’accident chez le pharmacien ?
 - Déclarer l’impôt / Choisir l’expert
+~ Triptyque présenté à la radiologie après une chute au travail : pour quel avantage ?
 
 @ r61-v70-184-13
 = Accident du travail consolidé puis aggravé : quel certificat rédiger ? ⇒ Certificat de rechute
 ~ Douleur réapparue après consolidation d’un accident du travail : quel document ?
 ~ Aggravation d’une lésion consolidée : que rédiger ?
 - Certificat de bonne santé / Attestation de l’employeur / Déclaration de trajet
+~ Cheville consolidée en mars, de nouveau gonflée en juin : quel papier rédiger ?
 
 @ r61-v70-184-14
 = Faute inexcusable de l’employeur : effet pour la victime ? ⇒ Rente majorée
@@ -16267,6 +16308,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Conjonctivite allergique rebelle : que proposer ?
 ~ Yeux allergiques malgré collyres et comprimés : quelle étape suivante ?
 - Adrénaline en collyre / Lentilles de contact
+~ Pollens de graminées, trois saisons gâchées malgré les gouttes : quel traitement de fond proposer ?
 
 @ r61-allg-c3-prk1
 = Prick-tests : causes de faux négatifs ou de non-réalisation ? ⇒ Antihistaminiques ; Dermatose étendue ; Dermocorticoïde sur la zone
@@ -16298,6 +16340,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Stylo d’adrénaline : où piquer ?
 ~ Anaphylaxie : dans quelle zone injecter le stylo ?
 - Avant-bras / Mollet
+~ Collègue en choc après une cacahuète, stylo débouché : où l’appliquer, même à travers le pantalon ?
 
 @ r61-allg-d-edu2
 = Allergie alimentaire grave : nombre de stylos d’adrénaline à porter ? ⇒ Deux
@@ -16957,6 +17000,7 @@ x Elle est contagieuse ⇄ Elle n’est pas contagieuse
 ~ Visage gonflé sans plaques, antihistaminique inutile : par quel mécanisme ?
 ~ Angio-œdème isolé qui résiste aux anti-H1 : que suspecter ?
 - Dépôt de complexes immuns / Carence en IgA
+~ Lèvre énorme sous ramipril, ni plaque ni prurit : quel médiateur en cause ?
 
 @ r61-ur-m3-prof1
 = Urticaire superficielle et profonde : vrai ou faux ? ⇒ Vrai/Faux
@@ -16976,6 +17020,7 @@ x Une allergie alimentaire est la première cause ⇄ Une allergie alimentaire e
 = Dermatite atopique : facteurs physiopathologiques ? ⇒ Anomalie de la barrière épidermique ; Prédisposition héréditaire ; Dysbiose à staphylocoque doré ; Mode de vie occidental
 ~ Pourquoi fait-on une dermatite atopique ?
 ~ Peau atopique : quels facteurs en cause ?
+~ Mère asthmatique, peau sèche, plis rouges à 8 mois : quels facteurs se combinent ?
 
 @ r61-ur-ov3-ana1
 = Piqûre {de guêpe|d’abeille}, urticaire généralisée, PA {65-85}/{35-50} : traitement ? ⇒ Adrénaline intramusculaire
@@ -19483,12 +19528,14 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 ~ Cortisone : à partir de quand interdire un vaccin vivant ?
 ~ Prednisone et vaccin vivant : quelle dose, combien de temps ?
 - Une seule prise de 40 mg / Crème sur un coude
+~ Départ en Guyane sous cortisone, fièvre jaune à prévoir : quelle dose et quelle durée l’interdisent ?
 
 @ r61-fimd-o-vac2
 = Vaccination de l’immunodéprimé : vrai ou faux ? ⇒ Évaluer
 ~ Vacciner quand on est immunodéprimé : que sais-tu ?
 ~ Immunodépression et vaccins : vrai ou faux ?
 + Un contrôle des anticorps peut être utile ⇄ Un contrôle des anticorps est sans intérêt
+~ Greffé du rein, carnet incomplet : quelles affirmations sur la vaccination sont exactes ?
 
 @ r61-fimd-ov1-fiso
 = Neutropénie fébrile après chimiothérapie : présentation clinique la plus fréquente ? ⇒ Fièvre isolée
@@ -20332,6 +20379,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ Pourquoi donner de l’hydroxychloroquine à tout lupique ?
 ~ Hydroxychloroquine au long cours : quel gain ?
 - Meilleure vision / Baisse du poids
+~ « Je vais bien, puis-je arrêter le Plaquenil ? », demande une lupique : quel bénéfice perdrait-elle ?
 
 @ r61-lup-e-inr1
 = SAPL thrombotique veineux sous AVK : INR cible ? ⇒ 2 à 3
@@ -20374,12 +20422,14 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ Lupus : qui et combien ? Vrai ou faux ?
 ~ Fréquence du lupus : que sais-tu ?
 + Il débute surtout entre 15 et 45 ans ⇄ Il débute surtout après 65 ans
+~ Cent lupiques dans un registre : quelles affirmations sur leur profil sont exactes ?
 
 @ r61-lup-l-epi2
 = Lupus systémique : sex-ratio ? ⇒ ≈ 9 femmes pour 1 homme
 ~ Lupus : combien de femmes pour un homme ?
 ~ Qui a un lupus : quelle proportion de femmes ?
 - ≈ 50 femmes pour 1 homme / ≈ 5 hommes pour 1 femme
+~ Service de médecine interne, dix lupiques hospitalisés : quelle répartition attendre par sexe ?
 
 @ r61-lup-l3-pol1
 = Associer chaque atteinte du lupus systémique à sa caractéristique ⇒ Appariement
@@ -20414,11 +20464,13 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 = Classe ISN/RPS et lésion : appariez. ⇒ Appariement
 ~ Relie chaque classe du rein lupique à sa lésion.
 ~ Biopsie du rein lupique : que dit la classe ?
+~ Compte rendu de ponction-biopsie d’une lupique : quelle lésion pour chaque numéro ?
 
 @ r61-lup-o-pbr2
 = Lupus : indications de biopsie rénale ? ⇒ Protéinurie > 0,5 g/j ; Hématurie glomérulaire ; Leucocyturie glomérulaire ; Insuffisance rénale inexpliquée
 ~ Lupus : quand biopsier le rein ?
 ~ Quelles anomalies d’urines font biopsier un lupique ?
+~ Lupus connu, bandelette perturbée : quels résultats urinaires mènent à une biopsie ?
 
 @ r61-lup-ov3-aan1
 = Vespertilio, arthralgies, lymphopénie : premier examen immunologique ? ⇒ Anticorps antinucléaires
@@ -21463,6 +21515,7 @@ x Elle débute après 60 ans ⇄ Elle débute en général avant 40 ans
 = Biothérapie d’épargne cortisonique dans l’ACG ? ⇒ Tocilizumab
 ~ ACG corticodépendante : quelle biothérapie proposer ?
 ~ Quel anticorps monoclonal permet de réduire les corticoïdes dans l’ACG ?
+~ Anti-récepteur de l’IL-6 pour baisser la prednisone d’un Horton : lequel ?
 
 @ r61-acg-u-def1
 = Artérite à cellules géantes avec signes visuels : quand débuter la corticothérapie ? ⇒ Immédiatement, sans attendre la biopsie
@@ -21671,6 +21724,7 @@ x Un arrêt brutal est sans danger ⇄ Un arrêt brutal est dangereux
 ~ Perte de vue brève chez un patient suspect d’ACG : que donner en urgence ?
 ~ ACG menaçant la vue : quel traitement immédiat ?
 - Injection intravitréenne d’anti-VEGF / Attente de la biopsie sans traitement
+~ Voile noir dix minutes, tempe douloureuse, CRP à 120 : quel traitement dans l’heure ?
 
 @ r61-acg2-examens
 = Associe chaque examen à ce qu’il montre dans l’ACG ou la PPR. ⇒ Écho-doppler temporal : halo ; TEP : aortite ; échographie d’épaule : bursite
@@ -21793,6 +21847,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ Artérite à cellules géantes : à quel moment craindre une rechute ?
 ~ Horton stabilisé : quelle étape du traitement expose à la récidive ?
 - Repas riche en sel / Grossesse / Voyage en avion
+~ Horton équilibré depuis des mois, céphalées de retour : quelle modification récente soupçonner ?
 
 @ r61-v70-195-01
 = PPR : structures enflammées à l’échographie des épaules ? ⇒ Bourses et gaines
@@ -21842,24 +21897,28 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ Artérite temporale sans trouble visuel : combien de prednisone par jour ?
 ~ Posologie d’attaque dans l’ACG non compliquée ?
 - 10 mg/j / 200 mg/j / 7,5 mg/j
+~ Horton confirmé, 70 kg, vision intacte : quelle prednisone quotidienne débuter ?
 
 @ r61-v70-195-09
 = ACG : quel antiagrégant discuter au début ? ⇒ Aspirine à faible dose
 ~ Horton avec atteinte visuelle : quel traitement antithrombotique associer ?
 ~ Prévenir l’ischémie dans l’ACG : quel médicament simple ?
 - Fondaparinux / Tirofiban / Warfarine
+~ Horton, première ordonnance : quel comprimé fluidifiant ajouter selon le terrain ?
 
 @ r61-v70-195-10
 = Tocilizumab dans l’ACG : quel examen devient ininterprétable ? ⇒ CRP
 ~ Rechute d’ACG sous anti-IL-6 : quel dosage peut rester normal à tort ?
 ~ Bloquer l’IL-6 rend muet quel marqueur biologique ?
 - Glycémie / BNP / Lipase
+~ Horton traité par tocilizumab : quel marqueur d’inflammation ne sert plus au suivi ?
 
 @ r61-v70-195-11
 = Corticothérapie prolongée de l’ACG : prévention osseuse dès le début ? ⇒ Bisphosphonate et vitamine D
 ~ Femme de 75 ans sous prednisone pour 18 mois : quelle prévention osseuse ?
 ~ Quelle ordonnance protège l’os pendant le traitement d’un Horton ?
 - Colchicine / Magnésium
+~ Densitométrie basse, corticoïdes pour deux ans : que prescrire pour éviter une fracture ?
 
 @ r61-v70-195-12
 = PPR : geste du matin typiquement impossible ? ⇒ Lever les bras
@@ -22338,6 +22397,7 @@ x Ils sont très douloureux ⇄ Ils sont fermes et indolores
 ~ Quel dosage signe presque à coup sûr une PR ?
 ~ Quel auto-anticorps de la PR a une spécificité d’environ 95 % ?
 - Anti-SSA / Anti-centromère
+~ Synovites symétriques des mains, radiographies normales : quelle sérologie apporte le plus d’arguments ?
 
 @ r61-polyr-w-dg1
 = Critères ACR/EULAR 2010 : durée des synovites rapportant un point ? ⇒ Au moins 6 semaines
@@ -22436,6 +22496,7 @@ x Leur taux se dose chaque mois ⇄ Leur taux ne sert pas au suivi
 = Associe chaque liquide articulaire à sa cellularité. ⇒ Mécanique : < 1 000 éléments/mm³
 ~ Liquide de genou : combien de cellules selon la cause ?
 ~ Relie chaque type de liquide articulaire à son nombre de cellules.
+~ Seringue de liquide articulaire, comptage au laboratoire : quel nombre pour quelle origine ?
 
 @ r61-polyr-x-mtx1
 = Méthotrexate dans la polyarthrite rhumatoïde : vrai ou faux ? ⇒ Vrai
@@ -22458,11 +22519,13 @@ x Leur taux se dose chaque mois ⇄ Leur taux ne sert pas au suivi
 = PR : bilan biologique avant méthotrexate ? ⇒ Hémogramme ; Transaminases ; Créatinine
 ~ Avant la première prise de méthotrexate : quel bilan sanguin ?
 ~ Méthotrexate dans la PR : quelles analyses au départ ?
+~ Méthotrexate prévu lundi : que doit contenir la prise de sang de la semaine d’avant ?
 
 @ r61-polyr-x-rx1
 = Polyarthrite rhumatoïde débutante : radiographies du bilan initial ? ⇒ Mains et poignets de face ; Pieds de face et trois quarts ; Thorax
 ~ PR débutante : quels clichés faire ?
 ~ Quelles radiographies demander au début d’une PR ?
+~ Première consultation pour une PR probable : quelles régions radiographier ?
 
 @ r61-polyr-x-str1
 = Stratégie de traitement de la polyarthrite rhumatoïde : vrai ou faux ? ⇒ Faux
@@ -22518,12 +22581,14 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 ~ Contre quoi le facteur rhumatoïde est-il dirigé ?
 ~ Facteur rhumatoïde : quelle cible moléculaire ?
 - IgG anti-CCP / IgD anti-tissu / IgM anti-plaquettes
+~ Latex et Waaler-Rose : quel type d’anticorps détectent-ils ?
 
 @ r61-v70-196-05
 = Polyarthrite débutante : premières érosions à chercher sur quelle radio ? ⇒ Avant-pieds
 ~ Quel cliché montre souvent la première érosion de la PR ?
 ~ Synovites des mains depuis 8 semaines : quelle autre radio systématique ?
 - Crâne / Hanches / Coudes
+~ Mains normales à la radio, PR suspectée : quelle autre région est souvent touchée tôt ?
 
 @ r61-v70-196-06
 = Photo : pouce en Z chez une rhumatoïde. Quelle déformation ? ⇒ MCP fléchie, IP en hyperextension
@@ -24089,6 +24154,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 ~ Liquide de genou : que chercher en plus des microbes et cellules ?
 ~ Ponction du genou : que regarde-t-on au microscope à lumière polarisée ?
 - Virus / Hormones
+~ Goutte ou chondrocalcinose possible : que doit-on rechercher dans le liquide ponctionné ?
 
 @ r61-epan-e-goutte1
 = Cristaux en aiguilles fortement biréfringents négatifs : nature ? ⇒ Urate de sodium
@@ -24108,6 +24174,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 ~ Liquide du genou : quel nombre de cellules crie à l’infection ?
 ~ Pus dans une articulation : combien d’éléments par mm³ ?
 - > 5 000 éléments/mm³ / > 1 000 éléments/mm³
+~ Liquide articulaire puriforme : au-delà de quelle cellularité penser d’abord à une bactérie ?
 
 @ r61-epan-examen
 = Quels signes cliniques mettent en évidence un épanchement du genou ? ⇒ Choc rotulien ; Signe du flot ; Comblement des culs-de-sac ; Ponction articulaire confirmant le liquide
@@ -25926,6 +25993,7 @@ x Le virus est le CMV ⇄ Le virus est l’EBV
 ~ Malassezia et peau tachetée : vrai ou faux ?
 + Les récidives sont fréquentes ⇄ Une cicatrice est habituelle
 + Le kétoconazole local est efficace ⇄ La pénicilline locale est efficace
+~ Dos moucheté après l’été : quelles affirmations sur le pityriasis versicolor sont exactes ?
 
 @ r61-icut-j3-fol1
 = Pustules centrées par un poil, formes et contextes : vrai ou faux ? ⇒ Vrai/Faux
@@ -25964,6 +26032,7 @@ x Le portage nasal est sans rôle ⇄ Le portage nasal explique des récidives
 ~ Yeux et pollens chez l’enfant : vrai ou faux ?
 x Les sécrétions sont purulentes ⇄ Les sécrétions sont claires
 x Un seul œil est touché ⇄ Les deux yeux sont touchés
+~ Enfant qui se frotte les yeux en mai : quelles affirmations sont exactes ?
 
 @ r61-as-j3-phy1
 = Physiopathologie de l’asthme allergique : vrai ou faux ? ⇒ Vrai/Faux
@@ -26202,6 +26271,7 @@ x L’alcool à 90° est conseillé ⇄ Un antiseptique doux est conseillé
 ~ Se débarrasser de la gale ou des poux : vrai ou faux ?
 x Le prurit cesse en 24 heures ⇄ Le prurit persiste 2 à 4 semaines
 x L’ivermectine se donne à jeun strict 24 h ⇄ La perméthrine 5 % est une alternative
+~ Famille entière qui se gratte : quelles affirmations sur le traitement sont exactes ?
 
 @ r61-iu-w2-rec1
 = Cystites récidivantes : vrai ou faux ? ⇒ Vrai/Faux
@@ -26300,6 +26370,7 @@ x L’examen direct attend 3 semaines ⇄ L’examen direct est rendu rapidement
 ~ Voyager chez ses proches en zone impaludée : vrai ou faux ?
 x Le risque est plus faible que chez le touriste ⇄ Le risque est plus élevé que chez le touriste
 x L’immunité dure toute la vie ⇄ L’immunité se perd en quelques années
+~ Vacances chez les grands-parents à Bamako : quelles affirmations sur le paludisme sont exactes ?
 
 @ r61-allg-l-tc1
 = Prick-tests : préparation et sécurité, vrai ou faux ? ⇒ Évaluer
@@ -27593,18 +27664,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Gratter une macule qui se détache en copeau : quel signe ?
 ~ Pityriasis versicolor : quel signe à la curette ?
 - Signe d’Auspitz / Signe de la tache de bougie / Signe de Wickham
+~ La curette soulève une squame d’un seul tenant sur une tache beige : quel signe ?
 
 @ r61-icut-photo-mycose
 = Photo : macules chamois du thorax, finement squameuses au grattage, homme jeune. Diagnostic ? ⇒ Pityriasis versicolor
 ~ Photo : taches beiges du torse qui pèlent à la curette. Quel nom ?
 ~ Photo : macules chamois confluentes du tronc. Quelle mycose ?
 - Érythrasma / Dermatophytie circinée / Syphilis secondaire
+~ Photo : plaques beiges du tronc chez un homme jeune. Quel diagnostic poser ?
 
 @ r61-icut-x2-pit1
 = Macules chamois du tronc, achromiques après soleil : agent ? ⇒ Malassezia
 ~ Taches claires du dos révélées par l’été : quelle levure ?
 ~ Pityriasis versicolor : quel champignon ?
 - Aspergillus / Microsporum canis / Cryptococcus
+~ Fluorescence jaune-vert des taches du torse sous lampe de Wood : quelle levure ?
 
 @ r61-vihi-prophylaxie
 = Prophylaxie primaire si CD4 inférieurs à 200 ? ⇒ Cotrimoxazole
@@ -27985,12 +28059,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle maladie les tiques transmettent-elles le plus en France ?
 ~ Promenade en forêt et tique : quelle infection d’abord ?
 - Babésiose / Paludisme / Anaplasmose
+~ Randonnée en Alsace, piqûre d’Ixodes : quelle infection vient en tête ?
 
 @ r61-iu-ov1-scin
 = Pyélonéphrite de l’enfant : examen de référence des cicatrices rénales ? ⇒ Scintigraphie rénale
 ~ Quel examen montre les cicatrices d’une pyélonéphrite d’enfant ?
 ~ Cicatrice rénale après pyélonéphrite : comment la chercher ?
 - Radiographie d’abdomen / IRM de la vessie / Débitmétrie
+~ Six mois après une pyélonéphrite d’enfant, DMSA injecté : quel examen réalise-t-on ?
 
 @ r61-grip-f3-dd1
 = Syndrome grippal sévère, diarrhée, hyponatrémie : diagnostic à évoquer ? ⇒ Légionellose
@@ -28990,6 +29066,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Principes du traitement des mycoses superficielles ? ⇒ Traitement local si lésion limitée ; Terbinafine orale si atteinte matricielle ; Traitement oral d’une teigne
 ~ Mycose de la peau : comment la traiter ?
 ~ Dermatophytes et candidoses : quelles règles de traitement ?
+~ Cuir chevelu, ongle ou pli colonisé par un champignon : quels principes de prescription ?
 
 @ r61-zoo-fievre-q
 = Quels éléments évoquent une fièvre Q ? ⇒ Exposition à des ovins lors des mises bas ; Pneumopathie fébrile ; Hépatite granulomateuse ; Endocardite à hémocultures négatives
@@ -29007,6 +29084,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Indications d’examens de deuxième intention dans une infection urinaire ? ⇒ Fièvre persistante à 72 h ; PNA récidivante ; Hématurie persistante
 ~ Infection urinaire : quand aller plus loin que l’ECBU ?
 ~ Infection urinaire : quand demander une imagerie ?
+~ Pyélonéphrite traitée : quelles évolutions font prescrire une imagerie complémentaire ?
 
 @ r61-orei-e3-def1
 = Oreillons : caractéristiques cliniques ? ⇒ Parotidite bilatérale ; Incubation d’environ 3 semaines ; Douleur à la mastication
@@ -29936,6 +30014,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Localisations des échinococcoses : vrai ou faux ? ⇒ Foie en premier, puis poumon
 ~ Kyste hydatique et échinococcose alvéolaire, les organes touchés : vrai ou faux ?
 ~ Où siègent les échinococcoses ? Vrai ou faux ?
+~ Échinocoques du chien ou du renard : quelles affirmations sur les organes atteints sont exactes ?
 
 @ r61-allg-venin-epid
 = Allergie aux venins d’hyménoptères : vrai ou faux ? ⇒ Réactions systémiques chez quelques % des adultes, décès rares mais réels
@@ -30635,6 +30714,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque situation d’infection urinaire à l’examen de 2e intention. ⇒ Appariement
 ~ Infection urinaire compliquée : quel examen ensuite ?
 ~ Relie chaque évolution d’infection urinaire à l’examen suivant.
+~ Récidive masculine, jet faible ou échec du traitement : quelle suite pour chaque situation urinaire ?
 
 @ r61-pdig-i3-par1
 = Vers intestinaux : relier chaque parasite à son signe d’appel ⇒ Appariement
@@ -31189,6 +31269,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Impétigo : traitement local seul ou antibiotique oral ? ⇒ Local (mupirocine) si peu étendu ; oral si étendu, bulleux ou ecthyma
 ~ Impétigo : crème antibiotique seule ou traitement par la bouche ?
 ~ Quel traitement pour chaque impétigo : local ou oral ?
+~ Croûtes jaunes de l’enfant : dans quels cas une pommade suffit-elle, dans quels cas non ?
 
 @ r61-hep-extra
 = Range chaque manifestation extrahépatique : VHC ou VHB ? ⇒ VHC : cryoglobulinémie, porphyrie ; VHB : périartérite noueuse
@@ -31302,6 +31383,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Eczéma de contact allergique : étapes physiopathologiques ? ⇒ Pénétration de l’haptène
 ~ Eczéma allergique : que se passe-t-il dans la peau, étape par étape ?
 ~ De la sensibilisation aux lésions : ordonne l’eczéma de contact.
+~ Boucles d’oreilles en nickel, réaction à la deuxième paire : dans quel ordre l’expliquer ?
 
 @ r61-infl-cinetique
 = Classez ces marqueurs du plus rapide au plus lent à se normaliser. ⇒ Procalcitonine, CRP, fibrinogène, VS
@@ -33962,6 +34044,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle infection à levures blanchit la bouche d’un asthmatique ?
 ~ Porteur de prothèse dentaire, palais rouge et enduit blanc raclable : diagnostic ?
 - Syphilis / Langue géographique / Carcinome
+~ Antibiotique large spectre depuis dix jours, langue et joues blanches : quel diagnostic ?
 
 @ r61-v71-169-12
 = Muguet d’un homme de 30 ans sans traitement : quel examen sanguin ? ⇒ Sérologie VIH
@@ -34940,6 +35023,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Par où entre le staphylocoque doré d’un patient venant de chez lui ?
 ~ S. aureus dans quatre flacons, panaris négligé depuis dix jours : quelle porte d’entrée ?
 - Vagin / Dents / Sinus
+~ Bactériémie communautaire à staphylocoque doré : quel organe inspecter en premier ?
 
 @ r61-v71-157-10
 = Quel est le risque d’endocardite quand S. aureus passe dans le sang ? ⇒ 10 à 25 %
@@ -35169,6 +35253,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel signe d’un seul côté distingue pneumonie et bronchite ?
 ~ 39 °C, tousse, bruits fins fixes à la base droite : quel signe a-t-on entendu ?
 - Stridor / Wheezing / Râles des deux bases
+~ Toux fébrile en ville : quelle anomalie auscultatoire en foyer oriente vers une pneumonie ?
 
 @ r61-v71-154-08
 = Quelle imagerie sans rayons montre une condensation du poumon ? ⇒ Échographie pulmonaire
@@ -35457,12 +35542,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle bactérie forme un biofilm sur cathéters et prothèses ?
 ~ Valve posée il y a deux mois, fièvre, coques à coagulase négative : quel germe ?
 - Bacillus cereus / Enterococcus faecalis / Corynebacterium diphtheriae
+~ Un seul flacon positif à coques en amas, coagulase négative : quel contaminant classique ?
 
 @ r61-v71-152-20
 = Endocardite et insuffisance cardiaque : quel traitement ajouter en urgence ? ⇒ Chirurgie valvulaire
 ~ Que propose l’équipe quand l’antibiotique ne contrôle pas l’infection d’une valve ?
 ~ Candida sur prothèse aortique, abcès de l’anneau : quel traitement en plus ?
 - Cardioversion / Pacemaker / Radiofréquence
+~ Œdème pulmonaire par rupture de cordage infecté : que faut-il ajouter aux antibiotiques ?
 
 @ r61-v71-164-06
 = Quel virus donne herpangine et myocardite du nourrisson ? ⇒ Coxsackie
@@ -35531,6 +35618,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que propose-t-on aux contacts sexuels d’une urétrite gonococcique ?
 ~ Son compagnon a un écoulement gonococcique, elle ne sent rien : que faire ?
 - Rassurer / Hospitaliser / Surveiller un mois
+~ Notification anonyme reçue par SMS : gonocoque chez un partenaire. Quelle attitude ?
 
 @ r61-v71-162-14
 = Traitement accéléré du partenaire : comment reçoit-il ses comprimés ? ⇒ Remis par le patient
@@ -35568,6 +35656,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle consultation programmer chez un lupique traité depuis des années ?
 ~ Lupus depuis sept ans, 400 mg par jour, vue normale : quel suivi ?
 - Suivi urologique / Suivi dermatologique / Suivi psychiatrique
+~ Plaquenil au long cours, crainte d’une maculopathie : quel suivi organiser ?
 
 @ r61-v71-193-06
 = Que montre une biopsie d’artère temporale positive ? ⇒ Inflammation de la paroi vasculaire
@@ -35819,6 +35908,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Devant quel staphylocoque traiter dès le premier flacon positif ?
 ~ Un flacon sur six pousse, cocci en amas, coagulase positive : quel germe ?
 - Bacillus cereus / Micrococcus luteus / Staphylococcus hominis
+~ Un seul flacon positif sur quatre : quelle espèce à coques en amas prendre au sérieux ?
 
 @ r61-v71-184-05
 = Accident du travail : quelle part du salaire touche-t-on le premier mois ? ⇒ 60 % du salaire journalier
@@ -36468,6 +36558,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel risque la taille et la mobilité d’une végétation prédisent-elles ?
 ~ Végétation mitrale mobile de 16 mm, hémiparésie hier : quel risque de récidive ?
 - Arythmique / Métabolique / Osseux
+~ Masse flottante de 15 mm sur la valve mitrale : quel accident redoute-t-on ?
 
 @ r61-v71-152-40
 = Valve mécanique infectée et saignement cérébral : quelle décision pour la warfarine ? ⇒ L’interrompre
@@ -36486,6 +36577,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Infection de loge d’un défibrillateur : que faire du boîtier et des sondes ?
 ~ Fièvre, pus sur la cicatrice du pacemaker : que faire du matériel ?
 - Drainage simple / Pansement iodé / Ablation d’une seule sonde
+~ Bactériémie sur défibrillateur, échographie positive sur l’électrode : quel sort pour le matériel ?
 
 @ r61-v71-152-43
 = Coxiella sur valve native : combien de temps la bithérapie ? ⇒ 18 mois
@@ -36834,12 +36926,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Jusqu’à quand peut-on réaliser le cliché d’une pneumonie en ville ?
 ~ Vendredi soir, cabinet de radiologie fermé, pneumonie simple : quel délai accepter ?
 - Dans les 15 jours / Au bout d’un mois / Dans les 6 semaines
+~ Amoxicilline débutée ce soir, pneumonie sans gravité : quand faire le cliché thoracique ?
 
 @ r61-v71-154-14
 = Pneumonie d’un écolier : qu’est-ce qui justifie un second cliché ? ⇒ Si l’évolution est mauvaise
 ~ Dans quel cas refaire l’image d’une pneumonie pédiatrique ?
 ~ 6 ans, toujours 39,8 °C à J3 : pourquoi reprendre un cliché ?
 - Pour rassurer l’école / Pour clore le dossier / Pour voir la cicatrice
+~ Pneumonie de l’enfant guérie cliniquement : dans quel cas seulement refaire une radiographie ?
 
 @ r61-v71-152-48
 = Sortie après une infection valvulaire : que doit toujours porter le patient sur lui ? ⇒ Carte de cardiopathie à risque
@@ -36929,6 +37023,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Taches beiges du dos en copeaux : quelle levure ?
 ~ Filaments et grappes de spores rondes au scotch-test, taches du torse : quel agent ?
 - Microsporum / Epidermophyton / Histoplasma
+~ Aspect « spaghettis et boulettes » au microscope : quelle levure lipophile ?
 
 @ r61-v71-155-10
 = Tache beige du thorax qui s’écaille d’un seul tenant sous la curette : quel signe ? ⇒ Signe du copeau
@@ -37296,6 +37391,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que peut cacher un germe inhabituel dans les urines d’un nourrisson ?
 ~ ECBU à Klebsiella chez un garçon de 2 mois : que faut-il chercher ?
 - Maladie cœliaque / Hydrocéphalie / Surdité
+~ Nourrisson, première pyélonéphrite à germe rare : quelle anomalie l’échographie recherche-t-elle ?
 
 @ r61-v71-161-53
 = Brûlures mictionnelles répétées, nouvel épisode sans fièvre : quel traitement ? ⇒ Comme une cystite simple
@@ -37309,6 +37405,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Pourquoi une bandelette sur poche sert-elle à écarter plutôt qu’à affirmer ?
 ~ 8 mois, 39 °C, ni leucocytes ni nitrites sur la poche : quelle valeur ?
 - Spécificité parfaite / Fiabilité nulle / Valeur pronostique
+~ Bandelette sur poche sans leucocytes ni nitrites : quelle qualité statistique rassure ?
 
 @ r61-v71-162-15
 = Écoulement jaune du méat, diplocoques intracellulaires à Gram négatif : que prescrire ? ⇒ Ceftriaxone 1 g dose unique
@@ -37322,6 +37419,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel macrolide en prise unique traite une cervicite pendant la grossesse ?
 ~ Enceinte, cervicite, partenaire atteint d’urétrite : quel antibiotique sans danger ?
 - Lévofloxacine / Clindamycine / Rifampicine
+~ Femme enceinte de 20 SA, Chlamydia au PCR : quelle molécule en une prise ?
 
 @ r61-v71-162-17
 = Chancre indolore, TPHA et VDRL positifs : quel traitement ? ⇒ Benzathine benzylpénicilline IM unique
@@ -37575,6 +37673,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel examen métabolique est devenu un critère majeur sur prothèse ?
 ~ Bioprothèse de 2 ans, S. epidermidis, ETO non contributive : quel examen ?
 - IRM cardiaque / Coroscanner / Cathétérisme droit
+~ Prothèse aortique suspecte, échographies douteuses : quelle imagerie par captation demander ?
 
 @ r61-v71-152-80
 = Fuite aortique massive et OAP chez un septique : que faire dans l’heure ? ⇒ Avis chirurgical urgent
@@ -37609,6 +37708,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle lésion crée un embole septique dans la paroi d’une artère ?
 ~ Streptocoque aux hémocultures, céphalée, saignement cortical : quelle lésion chercher ?
 - Fistule durale / Moyamoya / Artérite de Horton
+~ Endocardite et rupture d’une artère sylvienne distale : quelle anomalie de la paroi ?
 
 @ r61-v71-152-85
 = Prothèse posée il y a trois semaines, fixation du FDG : quelle erreur craindre ? ⇒ Faux positif inflammatoire
@@ -37791,12 +37891,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Comment est la plage nitrites quand le germe n’a pas de nitrate réductase ?
 ~ Sondé, urines troubles, entérocoque isolé : que montrait la bandelette aux nitrites ?
 - Ininterprétables / Positifs après une heure / Positifs à jeun
+~ Cystite à entérocoque : comment sont les nitrites à la bandelette ?
 
 @ r61-v71-161-57
 = Quel germe des cystites de la femme jeune résiste à la fosfomycine ? ⇒ Staphylocoque saprophyticus
 ~ Femme de 20 ans, cystite d’été, coque à Gram positif : quel germe ?
 ~ 18 ans, bandelette à leucocytes seuls, échec d’une monodose : quel germe ?
 - Escherichia coli / Klebsiella pneumoniae / Proteus mirabilis
+~ Coque à Gram positif, coagulase négative, jeune femme sexuellement active : quelle bactérie urinaire ?
 
 @ r61-v71-161-58
 = Femme, gêne mictionnelle, leucocytes et nitrites absents : que déduire ? ⇒ Infection très improbable
@@ -37810,6 +37912,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle attitude quand la languette d’un prostatique est négative ?
 ~ Gêne urinaire masculine, leucocytes absents à la languette : quelle suite ?
 - Abandonner l’enquête / Doser la glycosurie / Prescrire un alphabloquant
+~ Suspicion de prostatite et bandelette normale : peut-on s’arrêter là, ou que prescrire ?
 
 @ r61-v71-161-60
 = Pollakiurie toutes les demi-heures, nitrites absents : quelle stase vésicale aurait fallu ? ⇒ 4 heures
@@ -38035,6 +38138,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle mission de prévention revient aux représentants du personnel ?
 ~ Élu du personnel visitant un atelier, carnet en main : quelle mission exerce-t-il ?
 - Recruter les cadres / Délivrer l’aptitude / Contrôler les arrêts
+~ Délégation du personnel, réunion trimestrielle sur la sécurité : quelle mission remplit-elle ?
 
 @ r61-v71-183-06
 = Échafaudage qui s’effondre : quelle condition légitime l’arrêt immédiat du travail ? ⇒ Danger grave et imminent
@@ -38048,6 +38152,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel agent dresse un procès-verbal pour infraction au Code du travail ?
 ~ Chantier d’amiante sans protection, visite surprise : qui se présente ?
 - L’expert-comptable / Le maire / Le notaire
+~ Danger grave sur un chantier : quel fonctionnaire a pouvoir de contrôle et de sanction ?
 
 @ r61-v71-183-08
 = Céphalées d’une comptable au bureau : à quelle distance placer le moniteur ? ⇒ 50 à 70 cm
@@ -38067,6 +38172,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel niveau sonore quotidien impose une protection auditive portée ?
 ~ Imprimerie, il faut crier pour se parler à un mètre : quel seuil est probable ?
 - 50 dB(A) / 70 dB(A) / 120 dB(A)
+~ Atelier de tôlerie bruyant toute la journée : à partir de quel niveau imposer les protections ?
 
 @ r61-v71-183-11
 = Entreprise de 40 salariés, dernier DUERP en 2023 : à quelle fréquence le revoir ? ⇒ Chaque année
@@ -38080,12 +38186,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quels éléments croise-t-on pour coter un poste de travail ?
 ~ Tableau coloré du vert au rouge dans l’inventaire : que croisent ses axes ?
 - Sexe et métier / Temps et distance / Salaire et horaire
+~ Document unique : sur quels deux critères hiérarchise-t-on les situations ?
 
 @ r61-v71-183-13
 = Acide enfermé dans une armoire verrouillée : que manque-t-il pour parler de risque ? ⇒ L’exposition
 ~ Quel élément transforme un danger en risque ?
 ~ Amiante intacte derrière un mur, aucun travaux : qu’est-ce qui n’existe pas ?
 - Le diagnostic / La gravité / La déclaration
+~ Produit cancérogène présent dans l’usine mais jamais au contact du salarié : quel élément est absent ?
 
 @ r61-v71-155-13
 = Furoncle de la lèvre manipulé : quelle complication veineuse craindre ? ⇒ Thrombophlébite caverneuse

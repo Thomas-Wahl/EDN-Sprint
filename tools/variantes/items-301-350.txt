@@ -81,6 +81,7 @@
 ~ Côlon droit, relief plat couvert de mucus : quel polype ?
 ~ Polype plat du côlon droit, en dents de scie : quel nom ?
 - Diverticule inversé / Hémorroïde interne
+~ Coloscopie, relief pâle du cæcum aux bords nuageux : quel polype ?
 
 @ r61-ccr-d-hist2
 = Cancer du canal anal : type histologique habituel ? ⇒ Carcinome épidermoïde
@@ -3072,6 +3073,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Trafic routier et cancer bronchique : quel composant de l’air est en cause ?
 ~ PM2,5 : que désigne ce sigle, facteur de cancer bronchique ?
 - Ozone / Azote / Oxygène
+~ Gaz d’échappement et chauffage au bois : quel composant inhalé expose au cancer du poumon ?
 
 @ r61-v69-309-03
 = Opacité ronde du poumon : dès quelle taille parler de masse ? ⇒ 3 cm
@@ -3104,6 +3106,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Ancien fumeur : quel délai pour réduire de moitié son risque de cancer bronchique ?
 ~ Quel recul de sevrage divise par deux le risque pulmonaire ?
 - 2 semaines / 3 ans / 30 ans
+~ « À quoi bon arrêter ? » : combien d’années avant que son risque soit réduit de moitié ?
 
 @ r61-v70-309-04
 = Amiante et tabac : comment se combinent leurs risques bronchiques ? ⇒ Ils se multiplient
@@ -3116,12 +3119,14 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Fumer longtemps ou beaucoup : quel facteur domine ?
 ~ Entre dose et ancienneté, qu’est-ce qui augmente le plus le risque ?
 - Type de papier / Fumée froide / Goût mentholé
+~ Dix cigarettes pendant quarante ans ou quarante pendant dix ans : quel facteur pèse le plus ?
 
 @ r61-v70-309-06
 = Radon : où s’accumule-t-il dans une maison ? ⇒ Sous-sol et rez-de-chaussée
 ~ Gaz radioactif du sol : quelle partie de l’habitat est la plus exposée ?
 ~ Quelle pièce aérer en priorité contre le radon ?
 - Dernier étage / Balcon / Cheminée
+~ Maison bretonne sur du granite : à quel étage mesurer le radon ?
 
 @ r61-v70-309-07
 = Cancer bronchique et amiante : durée d’exposition du tableau 30 bis ? ⇒ 10 ans
@@ -3569,6 +3574,7 @@ x L’adénome de prostate devient un cancer ⇄ L’adénome et le cancer sont 
 = Cancer prostatique localement avancé et créatinine élevée : quel mécanisme ? ⇒ Obstacle urétéral bilatéral
 ~ Grosse tumeur prostatique et reins qui s’arrêtent : pourquoi ?
 ~ Comment un cancer de la prostate peut-il donner une insuffisance rénale ?
+~ Toucher rectal pierreux, urée haute, cavités rénales dilatées : quel mécanisme ?
 
 @ r61-pros-metastatique
 = Homme, douleurs rachidiennes et lombaires, PSA à 450 ng/mL : diagnostic ? ⇒ Cancer de la prostate métastatique
@@ -4055,12 +4061,14 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Pourquoi le toucher rectal détecte-t-il certains cancers prostatiques ?
 ~ Quelle partie de la glande est contre la paroi rectale ?
 - Urètre prostatique / Stroma antérieur / Veru montanum
+~ Doigt posé sur la face postérieure de la prostate : quelle région explore-t-on ?
 
 @ r61-v70-310-16
 = Toucher rectal normal : exclut-il un cancer de la prostate ? ⇒ Non, beaucoup sont impalpables
 ~ Prostate souple au doigt et PSA élevé : peut-on rassurer ?
 ~ Un examen clinique normal écarte-t-il la tumeur ?
 - Non, jamais avant 50 ans / Oui, avec un PSA ancien / Oui, chez le jeune
+~ « Votre prostate est souple » : le cancer est-il écarté pour autant ?
 
 @ r61-v70-310-17
 = Cancer de la prostate palpable dans un seul lobe : quel stade T ? ⇒ T2
@@ -4079,6 +4087,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Jet faible et pollakiurie nocturne de l’homme âgé : cause la plus probable ?
 ~ Quelle affection explique la dysurie banale après 65 ans ?
 - Lithiase rénale / Urétrite / Prostatite tuberculeuse
+~ Il se lève quatre fois par nuit, jet faible, PSA normal : quelle cause probable ?
 
 @ r61-v70-310-20
 = Cancer prostatique métastatique traité par castration : quel risque osseux ? ⇒ Fracture ostéoporotique
@@ -4109,6 +4118,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Quel retentissement général apparaît au stade tardif ?
 ~ Homme âgé, douleurs osseuses, état général altéré : quels signes associés ?
 - Prise de poids rapide / Polyphagie / Euphorie
+~ Prostate métastatique : quels signes la famille remarque-t-elle à la maison ?
 
 @ r61-v70-310-25
 = Toucher rectal : quel aspect évoque une prostatite plutôt qu’un cancer ? ⇒ Chaude et douloureuse
@@ -5166,6 +5176,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Cancer du sein : quand ajouter une IRM ?
 ~ Dans quelle situation l’IRM précise-t-elle un cancer du sein déjà connu ?
 - Lésion ACR 2 / Femme allergique à l’iode
+~ Mammographie difficile à lire, tumeur aux limites incertaines : quand l’IRM aide-t-elle ?
 
 @ r61-sein-b-ext3
 = Cancer du sein T4 : définition ? ⇒ Paroi thoracique ou peau
@@ -6303,12 +6314,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Tumeur du sein de 35 mm : quels critères de T ?
 ~ Quelles dimensions pour un T2 mammaire ?
 - Plus de 10 cm / Moins de 5 mm / Toute taille avec peau
+~ Échographie mammaire, masse de 28 mm : quelles bornes définissent sa catégorie T2 ?
 
 @ r61-v70-312-52
 = Bilan préthérapeutique du sein : que chercher par CA 15-3 à un stade localisé ? ⇒ Rien, dosage inutile
 ~ Tumeur du sein de 1 cm : qu’apporte un marqueur sanguin ?
 ~ CA 15-3 au diagnostic d’une petite tumeur : quel intérêt ?
 - Le grade / Le risque familial / L’âge de la tumeur
+~ Petite tumeur du sein sans ganglion : que répondre à qui réclame un CA 15-3 ?
 
 @ r61-v70-312-53
 = Tumorectomie : quelle condition oncologique vérifier sur la pièce ? ⇒ Marges saines
@@ -7655,6 +7668,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Associe chaque lymphome à son anomalie cytogénétique caractéristique. ⇒ Folliculaire t(14;18) BCL2, manteau t(11;14) cycline D1, Burkitt t(8;14) MYC
 ~ Lymphome : quelle translocation ?
 ~ Relie le lymphome à son anomalie de chromosome.
+~ FISH sur une biopsie ganglionnaire : quel remaniement signe quel lymphome ?
 
 @ r61-lymph-v-adp
 = Adénopathie cervicale ferme, indolore, 3 cm, depuis 6 semaines : examen clé ? ⇒ Biopsie-exérèse ganglionnaire
@@ -8230,6 +8244,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome symptomatique : quel critère se cache derrière le A de CRAB ?
 ~ Calcium, rein, A, os : que manque-t-il ?
 - Asthénie / Acidose / Arthrose
+~ Dans l’acronyme du myélome, une lettre concerne la NFS : quelle anomalie ?
 
 @ r61-v70-320-02
 = Néphropathie à cylindres : quel contraste entre bandelette et dosage urinaire ? ⇒ Bandelette négative, protéines élevées
@@ -8598,6 +8613,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Quelles limites présente l’information délivrée par l’industrie pharmaceutique ? ⇒ Présentation des résultats en risque relatif ; Mise en avant de sous-groupes favorables ; Minimisation des effets indésirables ; Comparaison au placebo plutôt qu’au traitement de référence
 ~ Visiteur médical : de quoi se méfier ?
 ~ Brochure d’un laboratoire : quels biais ?
+~ Déjeuner offert par un laboratoire, diapositives flatteuses : quelles limites garder en tête ?
 
 @ lot-323-21
 = Quels éléments vérifier en priorité dans le protocole d’un essai thérapeutique ? ⇒ Critère de jugement principal défini a priori ; Calcul du nombre de sujets nécessaire ; Modalités de randomisation ; Enregistrement préalable de l’essai
@@ -9942,11 +9958,13 @@ x La recherche d’anticorps est valable à vie ⇄ La recherche d’anticorps s
 = Patient blood management : trois piliers ? ⇒ Traiter l’anémie préopératoire ; Réduire le saignement ; Seuil transfusionnel restrictif
 ~ Quels sont les trois axes de l’épargne de sang autour d’une opération ?
 ~ Patient blood management : sur quoi agir ?
+~ Prothèse de genou prévue dans un mois : quels trois leviers épargnent les culots globulaires ?
 
 @ r61-tf-y-ep2
 = Associez le patient au seuil d’hémoglobine habituel de transfusion. ⇒ Sans antécédent : 7 g/dL
 ~ À partir de quelle hémoglobine transfuser ce patient ?
 ~ Relie chaque malade à sa limite pour transfuser.
+~ Poser un culot ou attendre : quelle règle pour chaque profil de malade ?
 
 @ r61-tf-y-ep3
 = Carence martiale avant chirurgie programmée : vrai ou faux ? ⇒ Vrai
@@ -10011,12 +10029,14 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Cell saver : quelle situation l’interdit ?
 ~ Autotransfusion peropératoire : dans quel cas y renoncer ?
 - Âge supérieur à 80 ans / Prothèse de hanche / Refus de transfusion
+~ Colectomie pour péritonite, aspirateur-laveur de sang disponible : pourquoi le laisser éteint ?
 
 @ r61-v70-329-09
 = Érythropoïétine avant chirurgie : pour quelle hémoglobine ? ⇒ 10 à 13 g/dL
 ~ Prothèse programmée : quel taux d’hémoglobine rend l’EPO utile ?
 ~ Quelle fourchette d’hémoglobine justifie l’EPO préopératoire ?
 - 6 à 8 g/dL / 15 g/dL / 18 g/dL
+~ Hanche programmée, patient peu anémique : dans quel intervalle d’hémoglobine l’EPO aide-t-elle ?
 
 @ r61-v70-329-10
 = Comment réduire l’anémie due aux bilans sanguins répétés ? ⇒ Tubes pédiatriques
@@ -10030,6 +10050,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Donner son propre sang avant une opération : est-ce encore courant ?
 ~ Quelle situation garde une place pour l’autotransfusion différée ?
 - Habituelle en ambulatoire / Première intention / Exigée par la loi
+~ « Puis-je me donner mon propre sang à l’avance ? » : que lui répondre sur la fréquence ?
 
 @ r61-v70-329-12
 = Qui réalise le contrôle ultime prétransfusionnel ? ⇒ L’infirmier au lit du patient
@@ -11774,6 +11795,7 @@ x La cause est surtout coronarienne ⇄ La cause est surtout respiratoire
 = Enfant inanimé qui ne respire pas normalement : ordre des premiers gestes ? ⇒ Libérer les voies aériennes
 ~ Enfant sans réaction ni souffle : que fais-tu, dans l’ordre ?
 ~ Range les premiers gestes chez un enfant en arrêt.
+~ Piscine, fillette bleue sortie de l’eau : quels gestes, dans quel ordre ?
 
 @ r61-acr-y-pe2
 = Compressions thoraciques chez l’enfant : vrai ou faux ? ⇒ Vrai
@@ -11788,12 +11810,14 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Enfant en arrêt impossible à perfuser : par où injecter ?
 ~ Où passer l’adrénaline si aucune veine n’est trouvée chez l’enfant ?
 - Rectale / Intracardiaque
+~ Nourrisson en asystole, trois échecs de perfusion : quelle voie choisir ?
 
 @ r61-acr-y-pe4
 = Défibrillateur sans électrodes pédiatriques chez un jeune enfant : position des électrodes adultes ? ⇒ Antéropostérieure
 ~ Petit enfant et électrodes d’adulte : comment les coller ?
 ~ DAE sans kit enfant : où placer les patchs chez un tout-petit ?
 - Les deux dans le dos / Une sur chaque jambe
+~ Thorax trop petit pour deux grandes électrodes : quelle disposition choisir ?
 
 @ r61-v69-331-01
 = Victime inanimée : combien de temps chercher une respiration ? ⇒ 10 secondes au plus
@@ -11949,6 +11973,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Veine non trouvée chez un enfant en arrêt : quand passer à l’os ?
 ~ Quel délai maximal pour poser une voie périphérique en RCP pédiatrique ?
 - 15 minutes / 5 heures / 45 minutes
+~ RCP d’un enfant, chronomètre lancé : combien de temps consacrer à la veine périphérique ?
 
 @ r61-v70-331-21
 = Voie intra-osseuse de l’enfant : quel os ponctionner ? ⇒ Tibia proximal
@@ -16556,6 +16581,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 ~ Anaphylaxie : que doser, quand ? Vrai ou faux ?
 ~ Tryptase : que sais-tu ?
 + Un taux normal n’écarte pas l’anaphylaxie ⇄ Un taux normal écarte l’anaphylaxie
+~ Choc à l’induction anesthésique, tubes à prélever : quelles affirmations sont exactes ?
 
 @ lot-338-12
 = Mesures de prévention après une anaphylaxie ? ⇒ Consultation d’allergologie ; Deux stylos d’adrénaline ; Carte d’allergie ; Projet d’accueil individualisé
@@ -18215,6 +18241,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Combien de temps a-t-on, en règle, pour retirer un caillot cérébral ?
 ~ Thrombectomie mécanique : quelle fenêtre standard ?
 - 2 heures / 15 jours
+~ Occlusion sylvienne proximale, neuroradiologue prêt : jusqu’à quand, sans sélection par perfusion ?
 
 @ r61-avc-q2-bil1
 = AVC ischémique : bilan étiologique de première ligne ? ⇒ Imagerie des artères cervicales ; ECG et monitorage du rythme ; Échocardiographie ; Bilan lipidique et glycémie
@@ -18297,6 +18324,7 @@ x On attend de voir si cela passe ⇄ On appelle même si cela passe
 ~ Sur 100 AVC, combien saignent ?
 ~ AVC : quelle part revient aux hémorragies, toutes formes ?
 - Environ 95 % / Environ 70 %
+~ Scanner des AVC d’une année : quelle part montre une hyperdensité spontanée ?
 
 @ r61-avc-u-tvc
 = Thrombose veineuse cérébrale : type de lésion parenchymateuse possible ? ⇒ Infarctus veineux hémorragique
@@ -18723,6 +18751,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ « Time is brain » : quelle zone cherche-t-on à sauver ?
 ~ Quel tissu entoure le cœur de l’infarctus et peut récupérer ?
 - Cavité / Nécrose / Gliose
+~ Tissu cérébral mal perfusé mais encore vivant : comment l’appelle-t-on ?
 
 @ r61-v70-340-04
 = Déficit neurologique régressif avant l’arrivée des secours : que faire ? ⇒ Hospitaliser en urgence
@@ -18736,6 +18765,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Occlusion carotidienne vue tardivement : quelle limite pour désobstruer ?
 ~ Quel délai étendu permet la perfusion pour une thrombectomie ?
 - 36 heures / 1 heure / 72 heures
+~ AVC du réveil, mismatch net à l’IRM : quel délai maximal admettre pour le cathéter ?
 
 @ r61-v70-340-06
 = Infarctus vertébrobasilaire : quel signe évoque le cervelet ? ⇒ Ataxie
@@ -19436,6 +19466,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Hémorragie méningée : complications menaçant d’emblée ? ⇒ Resaignement ; Hydrocéphalie aiguë ; Hypertension intracrânienne
 ~ Hémorragie méningée : de quoi meurt-on dans les premiers jours ?
 ~ Anévrisme rompu : quels dangers immédiats ?
+~ Céphalée explosive, sang dans les citernes, arrivée en réanimation : quelles menaces des premières heures ?
 
 @ r61-hmen-y-ur2
 = Anévrisme rompu : technique de sécurisation de première intention ? ⇒ Embolisation endovasculaire
@@ -20847,6 +20878,7 @@ x Un anticholinergique calme sans risque ⇄ Un anticholinergique aggrave la con
 ~ {Hydroxyzine|Oxybutynine} chez un sujet âgé qui devient confus : par quel mécanisme ?
 ~ Bouche sèche, vessie pleine, confusion : quel effet médicamenteux ?
 - Effet diurétique / Effet antiagrégant
+~ Vessie instable, nouveau comprimé, propos décousus à 84 ans : quel mécanisme pharmacologique ?
 
 @ r61-cfs-ov3-alz1
 = Alzheimer connu, aggravation brutale {en 24 heures|en 48 heures|en 2 jours|en 3 jours} : diagnostic à évoquer ? ⇒ Syndrome confusionnel
@@ -20940,12 +20972,14 @@ x L’attention est intacte ⇄ L’attention est troublée
 ~ Amitriptyline et confusion à {76-88} ans : quel effet en cause ?
 ~ Quel effet des tricycliques trouble la mémoire et l’attention du sujet âgé ?
 - Effet corticoïde / Blocage calcique
+~ Laroxyl pour des douleurs, désorientation trois jours après : par quelle action ?
 
 @ r61-cfs-s-et2
 = Sujet âgé confus, sans selles depuis 6 jours : examen simple à réaliser ? ⇒ Toucher rectal
 ~ Vieil homme confus et constipé depuis une semaine : quel geste ?
 ~ Fécalome possible chez un confus : comment le chercher ?
 - Coloscopie longue / Dosage du BNP
+~ EHPAD, agitation récente, ventre ballonné, dernière selle il y a une semaine : quel examen ?
 
 @ r61-cfs-t-epi1
 = Confusion : prévalence selon le contexte ? ⇒ Appariement
@@ -20993,6 +21027,7 @@ x La forme hypoactive a un meilleur pronostic ⇄ La forme hypoactive a un prono
 = Médicaments souvent en cause dans une confusion du sujet âgé ? ⇒ Anticholinergiques ; Benzodiazépines ; Opioïdes
 ~ Sujet âgé confus : quels médicaments soupçonner ?
 ~ Quelles classes regarder sur l’ordonnance d’un patient confus ?
+~ Désorientation depuis la sortie d’hôpital : quelles nouveautés de l’ordonnance suspecter ?
 
 @ r61-cfs-v2-urg
 = Confusion : éléments imposant une imagerie cérébrale urgente ? ⇒ Déficit neurologique focal ; Traumatisme crânien sous anticoagulant ; Céphalée brutale
@@ -22214,6 +22249,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Bébé mort sans signe avant-coureur : que sais-tu ?
 ~ MIN : vrai ou faux ?
 + Le couchage ventral est un facteur de risque ⇄ Le couchage sur le dos est un facteur de risque
+~ Nourrisson trouvé sans vie dans son lit : quelles affirmations sur l’enquête médicale sont exactes ?
 
 @ r61-mgn-urgence
 = Situations imposant une prise en charge urgente après un malaise du nourrisson ? ⇒ Âge inférieur à 1 mois ; Réanimation nécessaire ; Récidive ; Ecchymose chez un nourrisson qui ne se déplace pas
@@ -22880,6 +22916,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Situations d’IRA justifiant un avis néphrologique rapide ? ⇒ Hématurie et protéinurie ; Purpura et hémoptysie ; Hyperkaliémie menaçante ; Cause inexpliquée
 ~ IRA : quand appeler le néphrologue ?
 ~ Créatinine qui grimpe : quels tableaux imposent un avis rapide ?
+~ Créatinine triplée en trois jours : quels signes associés font téléphoner au néphrologue ?
 
 @ r61-ira-b-glo2
 = GNRP à ANCA : traitement ? ⇒ Corticoïdes ; Rituximab ou cyclophosphamide ; Échanges plasmatiques selon cas
@@ -23158,6 +23195,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Insuffisance rénale aiguë : situations nécessitant un avis néphrologique ? ⇒ Syndrome glomérulaire ; Suspicion de vascularite ; IRA sévère ; Hypocomplémentémie
 ~ IRA : quels éléments font demander l’avis d’un néphrologue ?
 ~ IRA : quelles anomalies dépassent le généraliste ?
+~ Garde aux urgences, créatinine à 400 : dans quels cas joindre le spécialiste du rein ?
 
 @ r61-ira-s2-med1
 = Associer chaque médicament à son mécanisme de toxicité rénale. ⇒ Appariement
@@ -23967,12 +24005,14 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Infection cutanée : germe ? ⇒ Appariement
 ~ Peau infectée : quel germe pour quelle lésion ?
 ~ Relie l’infection cutanée à sa bactérie.
+~ Frottis cutané envoyé au laboratoire : quelle bactérie attendre pour chaque lésion ?
 
 @ r61-pmol-t-bac2
 = Furoncles récidivants nécrotiques : évoquer ? ⇒ Leucocidine de Panton-Valentine
 ~ Furoncles noirs qui reviennent dans la famille : quelle toxine ?
 ~ Staphylocoque et furoncles nécrotiques à répétition : que chercher ?
 - Toxine cholérique / Toxine de Shiga
+~ Équipe de rugby, abcès à répétition, centre noir : quelle toxine staphylococcique rechercher ?
 
 @ r61-pmol-t3-hos1
 = Infection des parties molles de la main : critères d’hospitalisation ? ⇒ Immunodépression ; Collection à drainer au bloc ; Signes de nécrose
@@ -26620,6 +26660,7 @@ x L’ECG est inutile ⇄ L’ECG est fait
 ~ Analyses après un globe : vrai ou faux ?
 x Un PSA élevé ce jour impose une biopsie ⇄ Un PSA élevé ce jour est ininterprétable
 x La natrémie suffit ⇄ La kaliémie est vérifiée
+~ Sonde en place, 900 mL recueillis : quelles affirmations sur le bilan sont exactes ?
 
 @ r61-lam-i3-myel1
 = Myélogramme d’une leucémie aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -26627,6 +26668,7 @@ x La natrémie suffit ⇄ La kaliémie est vérifiée
 ~ Lire la moelle d’une leucémie aiguë : vrai ou faux ?
 + Le caryotype guide le pronostic ⇄ Le groupe sanguin guide le pronostic
 + Des corps d’Auer signent une LAM ⇄ Des corps d’Auer signent une LAL
+~ Ponction sternale devant une pancytopénie avec blastes : quelles affirmations sont exactes ?
 
 @ r61-etpo-i-def2
 = Éducation thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
@@ -28058,6 +28100,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ À partir de quel Glasgow un traumatisme crânien est-il léger ?
 ~ Trauma crânien : quelle fourchette de score pour la forme bénigne ?
 - 10 à 12 / 14 à 18 / 6 à 11
+~ Chute de vélo, brève perte de connaissance, réveil rapide : quelle fourchette de Glasgow ?
 
 @ r61-tves-ov2-his1
 = Fumeur, hématurie, tumeur vésicale en cystoscopie : histologie probable ? ⇒ Carcinome urothélial
@@ -28937,21 +28980,25 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quels examens réalise-t-on sur le myélogramme d’une leucémie aiguë ? ⇒ Cytologie ; Immunophénotypage ; Caryotype ; Biologie moléculaire
 ~ Leucémie aiguë : que fait-on sur la moelle ponctionnée ?
 ~ Moelle d’un leucémique : quelles techniques d’analyse ?
+~ Aspiration médullaire chez un leucémique : quels tubes envoyer, pour quelles techniques ?
 
 @ r61-lam-d3-myel1
 = Leucémie aiguë : analyses réalisées sur le myélogramme ? ⇒ Immunophénotypage ; Caryotype ; Biologie moléculaire
 ~ Ponction de moelle : quelles analyses pour classer une leucémie aiguë ?
 ~ Classer une leucémie aiguë : quels tests sur la moelle ?
+~ Blastes au frottis sanguin, ponction sternale prévue : quelles analyses cocher ?
 
 @ r61-lam-n3-mye1
 = Leucémie aiguë : à quoi sert la ponction médullaire ? ⇒ Affirmer le diagnostic ; Préciser la lignée ; Caryotype pronostique ; Évaluer la réponse au traitement
 ~ Que recherche-t-on dans la moelle d’une leucémie aiguë ?
 ~ Leucémie aiguë suspectée : que renseigne le myélogramme ?
+~ « Pourquoi me piquer l’os ? », demande un leucémique : quels buts lui expliquer ?
 
 @ r61-lam-x2-mye1
 = Myélogramme d’une leucémie aiguë : analyses ? ⇒ Cytométrie en flux ; Caryotype médullaire ; Biologie moléculaire
 ~ Quels examens lance-t-on à partir d’un myélogramme leucémique ?
 ~ Blastes dans la moelle : quelles analyses demander ?
+~ Classification OMS d’une leucémie aiguë : quelles techniques la rendent possible ?
 
 @ r61-mb-e3-dc1
 = Choc hémorragique traumatique : réanimation à l’arrivée ? ⇒ Acide tranexamique précoce ; Plasma et CGR à ratio proche ; Réchauffement
@@ -30153,16 +30200,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque Glasgow à la gravité du traumatisme crânien ⇒ Appariement Glasgow et gravité
 ~ Traumatisme crânien : que vaut chaque score de Glasgow ?
 ~ Relie chaque Glasgow initial à la sévérité du choc.
+~ Régulation du SAMU, trois traumatisés du crâne : quelle gravité pour chaque score ?
 
 @ lot-301-07
 = Associe chaque résultat de polypectomie à la coloscopie de contrôle. ⇒ 1-2 petits adénomes : 5 ans ; adénome avancé ou ≥ 3 : 3 ans
 ~ Polypes retirés : quand refaire la coloscopie ?
 ~ Relie chaque compte rendu de polypectomie à sa surveillance.
+~ Compte rendu d’histologie des polypes : quel délai avant la prochaine coloscopie ?
 
 @ r61-lam-p3-mye1
 = Leucémie aiguë : relier chaque analyse de la moelle à son apport ⇒ Appariement
 ~ Moelle et leucémie aiguë : que montre chaque analyse ?
 ~ Relie chaque examen médullaire à l’information donnée.
+~ Quatre techniques sur une même ponction de moelle : quelle information tire-t-on de chacune ?
 
 @ r61-estm-i3-dec1
 = Associer chaque signe au cancer gastrique ⇒ Appariement
@@ -34021,12 +34071,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel spécialiste appeler le jour même devant un syndrome glomérulaire ?
 ~ Purpura, urines coca, créatinine de 80 à 260 : quel avis ?
 - Avis gynécologique / Avis allergologique / Avis nutritionnel
+~ Hématies déformées, œdèmes, fonction rénale qui s’effondre en dix jours : que demander aujourd’hui ?
 
 @ r61-v71-348-13
 = Quel antidiabétique risque une acidose lactique en cas d’IRA ? ⇒ Metformine
 ~ Quel comprimé du diabétique arrête-t-on dès que la créatinine monte ?
 ~ Gastro-entérite, créatinine à 280, diabète de type 2 : quel médicament suspendre d’abord ?
 - Répaglinide / Linagliptine / Dulaglutide
+~ Diabétique déshydraté par la chaleur, DFG à 20 : quel comprimé retirer du pilulier ?
 
 @ r61-v71-348-14
 = Quel opioïde donne des métabolites actifs retenus par le rein malade ? ⇒ Morphine
@@ -34181,6 +34233,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle répartition de la graisse augmente le cancer du bas œsophage ?
 ~ Tour de taille 118 cm, reflux ancien, dysphagie : quel facteur de risque ?
 - Dénutrition / Anorexie / Lipœdème
+~ Reflux entretenu par la pression du ventre : quel morphotype expose au cancer du bas œsophage ?
 
 @ r61-v71-335-20
 = Quel danger tue en premier dans un fracas du visage ? ⇒ Asphyxie
@@ -34791,6 +34844,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel cancer digestif haut progresse avec l’obésité et le reflux ?
 ~ Pyrosis depuis vingt ans, dysphagie, lésion juste au-dessus du cardia : quel cancer ?
 - Léiomyome / Mélanome / Sarcome
+~ Endobrachyœsophage surveillé tous les trois ans : quelle tumeur veut-on dépister ?
 
 @ r61-v71-319-03
 = Quelle granulomatose donne adénopathies hilaires et érythème noueux ? ⇒ Sarcoïdose
@@ -34824,6 +34878,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle tumeur de l’anus soigne-t-on par radiochimiothérapie ?
 ~ Femme de 60 ans, anus induré et saignant, lésion HPV ancienne : quelle tumeur ?
 - Sarcome / Tumeur carcinoïde / GIST
+~ Masse du canal anal, HPV 16 positif, ganglion de l’aine : quel type histologique ?
 
 @ r61-v71-304-01
 = Que fait l’ADN du virus B dans le noyau de l’hépatocyte ? ⇒ Intégration du génome viral
@@ -35070,12 +35125,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle complication ischémique suit l’hémorragie méningée ?
 ~ J8 d’une rupture, hémiparésie, scanner sans nouveau sang : quelle complication ?
 - Épilepsie / Engagement / Encéphalite
+~ Doppler transcrânien accéléré au neuvième jour d’une hémorragie méningée : quelle complication ?
 
 @ r61-v71-341-12
 = Anévrisme rompu : quelle technique évite souvent la craniotomie ? ⇒ Embolisation endovasculaire
 ~ Comment exclure un anévrisme en passant par l’artère fémorale ?
 ~ Anévrisme communicant antérieur de 6 mm, patiente éveillée : quelle technique ?
 - Endartériectomie / Stent carotidien / Ventriculoscopie
+~ Spires métalliques déposées dans le sac d’un anévrisme : quelle technique ?
 
 @ r61-v71-341-13
 = Quel examen au lit cherche un vasospasme jour après jour ? ⇒ Doppler transcrânien
@@ -35137,6 +35194,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Sang méningé, somnolence et hydrocéphalie : quel geste ?
 ~ Rupture d’anévrisme, Glasgow qui passe de 14 à 9, hydrocéphalie : quel geste ?
 - Corticothérapie / Mannitol seul / Drain lombaire
+~ Hydrocéphalie après une hémorragie méningée, coma qui s’installe : que pose le neurochirurgien ?
 
 @ r61-v71-323-07
 = Réclame : « diminue de moitié les fractures ». Que peut-elle masquer ? ⇒ Un faible risque absolu
@@ -35473,6 +35531,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi un cancer de prostate avancé peut-il conduire à l’insuffisance rénale ?
 ~ Prostate pierreuse, urée à 40, reins dilatés à l’échographie : quel mécanisme ?
 - Thrombose des veines rénales / Reflux par vessie neurologique / Nécrose tubulaire toxique
+~ Envahissement de la base de la vessie par une tumeur prostatique : pourquoi l’anurie ?
 
 @ r61-v71-310-08
 = Quel symptôme urinaire rouge peut signaler une extension prostatique à la vessie ? ⇒ Hématurie
@@ -35493,6 +35552,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle extension tumorale gêne le retour lymphatique d’une jambe ?
 ~ Mollet et cuisse gonflés, écho-doppler normal, PSA à 120 : quelle cause ?
 - Hernie inguinale / Varices profondes / Anévrisme iliaque
+~ Une seule jambe enflée, tumeur prostatique connue, veines libres : quelle extension l’explique ?
 
 @ r61-v71-310-11
 = Adénocarcinome découvert sur une résection pour hypertrophie bénigne : quelle classe TNM ? ⇒ T1
@@ -35505,6 +35565,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Où naissent la plupart des cancers prostatiques palpables ?
 ~ Nodule dur senti au toucher rectal : dans quelle région de la glande ?
 - Vésicule séminale / Urètre prostatique / Col vésical
+~ Biopsies dirigées vers la région proche du rectum : comment s’appelle-t-elle ?
 
 @ r61-v71-310-13
 = PSA élevé, prostate souple : peut-on arrêter les explorations ? ⇒ Non, beaucoup sont impalpables
@@ -35518,6 +35579,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle classe pour une tumeur palpable limitée à la prostate ?
 ~ Induration du lobe droit, capsule intacte à l’IRM : quelle classe ?
 - T0 / Tis / Tx
+~ Nodule prostatique palpable, capsule respectée : quel stade local ?
 
 @ r61-v71-310-15
 = Atteinte tumorale d’une vésicule séminale : quelle classe T ? ⇒ T3b
@@ -35544,6 +35606,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Ténesme et épreintes : quel nom porte cette association ?
 ~ Envies incessantes, selles rares, prostate fixée en arrière : quel tableau ?
 - Syndrome dyspeptique / Syndrome péritonéal / Syndrome carcinoïde
+~ Tumeur prostatique poussée vers l’arrière, envies pressantes et vaines : quel tableau ?
 
 @ r61-v71-310-19
 = Dégarélix : de quelle classe s’agit-il, sans effet flare ? ⇒ Antagoniste de la LH-RH
@@ -35570,18 +35633,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel qualificatif pour une progression sous privation androgénique efficace ?
 ~ Trois ans d’injections, PSA de 2 à 14, testostérone nulle : quel qualificatif ?
 - De bas risque / En rebond transitoire / Localement stable
+~ Hormonothérapie bien suivie, métastases qui progressent malgré tout : quel adjectif ?
 
 @ r61-v71-310-23
 = Sciatalgie des deux jambes chez un patient suivi pour la prostate : quelle lésion chercher ? ⇒ Localisation vertébrale
 ~ Douleur radiculaire bilatérale et cancer prostatique : que montrera l’IRM ?
 ~ PSA à 200, deux cuisses qui brûlent la nuit : quelle lésion redouter ?
 - Canal lombaire étroit / Coxarthrose / Tendinopathie fessière
+~ PSA très élevé, dos douloureux la nuit et jambes faibles : quelle atteinte craindre ?
 
 @ r61-v71-310-24
 = Corps vertébral uniformément dense chez un homme de 70 ans : comment dit-on ? ⇒ Vertèbre blanche
 ~ Quelle image du rachis signe une métastase condensante de prostate ?
 ~ Radio lombaire, L3 tranche par sa densité, PSA à 300 : quelle image ?
 - Vertèbre en diabolo / Vertèbre plana / Vertèbre en marches d’escalier
+~ Vertèbre d’ivoire sur un cliché du rachis : quel autre nom ?
 
 @ r61-v71-310-25
 = Quelle coagulopathie complique un cancer prostatique disséminé ? ⇒ CIVD
@@ -35594,6 +35660,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Effet « flare-up » : quel danger dans le cancer prostatique ?
 ~ Première injection vendredi, douleurs du dos doublées mardi : que s’est-il passé ?
 - Choc anaphylactique / Infection au point de piqûre / Insuffisance surrénale
+~ Pic de testostérone des premiers jours d’un agoniste LH-RH : quelle conséquence redouter ?
 
 @ r61-v71-310-27
 = Privation d’androgènes au long cours : comment évolue la composition corporelle ? ⇒ Prise de masse grasse
@@ -35607,6 +35674,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pancytopénie d’un patient au stade métastatique osseux : quelle explication ?
 ~ Hb à 7, plaquettes à 40, scintigraphie « super-scan » : quelle explication ?
 - Hémodilution / Anticorps antiplaquettes / Insuffisance hépatique
+~ Cancer prostatique très avancé, frottis avec myélocytes et érythroblastes : que se passe-t-il ?
 
 @ r61-v71-350-15
 = Dermohypodermite bactérienne non compliquée : à quoi s’attendre pour la CRP ? ⇒ Élevée
@@ -35692,6 +35760,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel lymphome agressif traite-t-on le plus souvent par R-CHOP ?
 ~ Masse cervicale doublée en trois semaines, 67 ans, Ki67 à 80 % : quel type attendre ?
 - Lymphome de Burkitt / Lymphome de Hodgkin / Lymphome lymphocytique
+~ Ganglion qui grossit vite, LDH élevées, sueurs : quel lymphome est statistiquement le premier ?
 
 @ r61-v71-319-05
 = Quelle évolution spontanée des ganglions fait penser à un lymphome folliculaire ? ⇒ Ils grossissent et régressent
@@ -36250,6 +36319,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel rehaussement périphérique donne un nodule secondaire du foie ?
 ~ Surveillance d’un cancer digestif, nouveau nodule de 2 cm : quel aspect inquiète ?
 - Isodense à la rate / Lavage complet au temps portal / Calcifié en coquille d’œuf
+~ Nodules multiples du foie après un cancer du côlon : quelle image au scanner injecté ?
 
 @ r61-v71-307-15
 = Lésion du fémur suspecte d’ostéosarcome : quel bilan d’imagerie local ? ⇒ IRM de tout l’os
@@ -36546,12 +36616,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel défaut les critères START recherchent-ils ?
 ~ Ostéoporose fracturaire, aucune ordonnance pour l’os : quel type d’erreur ?
 - Overuse / Misuse / Automédication
+~ Relire l’ordonnance d’une aînée avec START : que dépiste-t-on ?
 
 @ r61-v71-325-15
 = Quelle liste française guide la déprescription après 75 ans ? ⇒ Liste de Laroche
 ~ Équivalent français des critères de Beers ?
 ~ Diazépam chez une aînée : quelle liste le juge inapproprié ?
 - Critères de Rome / Liste d’attente / Critères STOPP
+~ Benzodiazépine à demi-vie longue après 75 ans : quel référentiel français la déconseille ?
 
 @ r61-v71-330-38
 = Première ordonnance de morphine : quel médicament y joindre d’office ? ⇒ Laxatif

@@ -1239,6 +1239,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 = Associer acquisition et âge habituel ⇒ Associer
 ~ Développement moteur : à quel âge chaque acquisition ?
 ~ Relie chaque prouesse motrice à son âge habituel.
+~ Vélo, escalier, losange, cloche-pied : à quel âge attendre chaque acquisition ?
 
 @ r61-dpm-s-rep1
 = Âge habituel d’acquisition de la station assise sans appui ? ⇒ 9 à 10 mois
@@ -1322,6 +1323,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Premières combinaisons de deux mots : à quel âge ?
 ~ « Papa parti » : ce langage est attendu à partir de quel âge ?
 - 9 mois / 5 ans / 30 mois révolus
+~ Consultation de langage : à quel âge « encore gâteau » doit-il être acquis ?
 
 @ r61-v70-055-02
 = Propreté diurne : âge habituel d’acquisition ? ⇒ 2 à 3 ans
@@ -1684,6 +1686,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Radio d’un enfant battu : que sais-tu ?
 ~ Fractures et maltraitance : tri du vrai et du faux.
 + Des cals d’âges différents alertent ⇄ Des cals d’âges différents rassurent
+~ Squelette complet demandé chez un nourrisson battu : quelles affirmations sur les fractures sont exactes ?
 
 @ r61-mal-l3-sbs1
 = Syndrome du bébé secoué : éléments exacts ? ⇒ Hématome sous-dural ; Hémorragies rétiniennes jusqu’en périphérie ; Bilan d’hémostase
@@ -2505,6 +2508,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Allô enfance en danger : à qui s’adresse ce service ?
 ~ Enfance en danger : à qui le 119 est-il ouvert ?
 - Les seuls parents / Les enseignants uniquement / Les plus de 18 ans
+~ Voisin inquiet des cris d’un enfant : qui a le droit de composer le 119 ?
 
 @ r61-v70-057-23
 = Parents qui veulent reprendre un nourrisson suspect de sévices : mesure du procureur ? ⇒ Ordonnance de placement provisoire
@@ -4102,6 +4106,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Indice et diagnostic différentiel d’une psychose : appariez. ⇒ Appariement
 ~ Fausse schizophrénie : quel indice pour quelle maladie ?
 ~ Relie chaque signe à la maladie qui imite une psychose.
+~ Premières hallucinations à 20 ans : quel indice trahit quelle maladie organique ?
 
 @ r61-scz-n2-pos1
 = Syndrome positif : exemples d’hallucinations acoustico-verbales ? ⇒ Voix commentant les actes ; Voix donnant des ordres
@@ -5593,6 +5598,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Indication pédiatrique et ISRS : appariez. ⇒ Appariement
 ~ Enfant : quel ISRS pour quel trouble ?
 ~ Relie chaque trouble de l’enfant à son ISRS.
+~ TOC, TDAH ou dépression avant 18 ans : quelle molécule pour chacun ?
 
 @ r61-p66-i-eti1
 = Dépression : facteurs de vulnérabilité, vrai ou faux ? ⇒ Évaluer
@@ -5681,6 +5687,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Stress post-traumatique : que penser du diazépam ?
 ~ Benzodiazépine après un attentat : quel conseil ?
 - Obligatoires le premier mois / Réservées aux enfants
+~ Sursauts depuis un braquage, Xanax réclamé : quel avis sur ces molécules ?
 
 @ r61-p66-n-pers1
 = Trouble de la personnalité (DSM-5) : critères généraux ? ⇒ Modalité durable ; Déviant des attentes culturelles ; Envahissant et rigide ; Source de souffrance
@@ -5907,12 +5914,14 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Le stress a cessé : jusqu’à quand peut durer un trouble de l’adaptation ?
 ~ Au-delà de quel délai un trouble de l’adaptation change-t-il de nom ?
 - 3 semaines / 2 ans
+~ Conflit au travail réglé : en combien de temps les symptômes d’adaptation doivent-ils disparaître ?
 
 @ r61-p66-s-adapt2
 = Tristesse après un licenciement, sans critères d’épisode dépressif caractérisé : diagnostic ? ⇒ Trouble de l’adaptation
 ~ Triste depuis son divorce, mais il mange et dort : quel diagnostic ?
 ~ Réaction excessive à un événement, sans vraie dépression : quel nom ?
 - Dysthymie / Deuil prolongé
+~ Mutation imposée, pleurs et irritabilité depuis un mois, sommeil et appétit gardés : quel diagnostic ?
 
 @ r61-p66-s-suic1
 = Évaluation du risque suicidaire : vrai ou faux ? ⇒ Question directe, scénario, moyens
@@ -7447,6 +7456,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Anorexie et psychotrope : quel trouble ionique fait craindre une torsade ?
 ~ Avant un psychotrope chez une anorexique : quel ion corriger ?
 - Hypercalcémie / Hyperphosphatémie
+~ Vomissements provoqués, IMC à 15, QT long : quel trouble corriger avant un neuroleptique ?
 
 @ r61-am-j-asso1
 = Anorexie mentale : trouble anxieux souvent associé, avec rituels alimentaires ? ⇒ Trouble obsessionnel compulsif
@@ -7733,6 +7743,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Indications d’hospitalisation d’une patiente boulimique ? ⇒ Risque suicidaire élevé ; Kaliémie à 2,4 mmol/L ; Échec des soins ambulatoires
 ~ Patiente boulimique : quels éléments mènent à l’hôpital ?
 ~ Boulimie : qu’est-ce qui impose une hospitalisation ?
+~ Dix crises par jour et vomissements : quels critères font quitter le suivi en ville ?
 
 @ r61-bou-j-cl1
 = Boulimie : poids habituel des patientes ? ⇒ Le plus souvent normal
@@ -7912,6 +7923,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ TCA : que regroupe ce terme ?
 ~ Qu’appelle-t-on trouble des conduites alimentaires ?
 - Manque d’appétit passager / Allergie au lait
+~ Anorexie, boulimie, hyperphagie : quel est leur dénominateur commun ?
 
 @ r61-tca-b-def2
 = TCA : facteurs étiologiques ? ⇒ Vulnérabilité génétique ; Faible estime de soi ; Idéal de minceur
@@ -8141,6 +8153,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Symptômes fonctionnels : quels médicaments, lesquels éviter ?
 ~ Médicaments et troubles somatiques : tri du vrai et du faux.
 x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à éviter au long cours
+~ Fibromyalgie ou côlon irritable : quelles affirmations sur les psychotropes sont exactes ?
 
 @ r61-tsom-o-nm1
 = Trouble à symptomatologie somatique : approches non médicamenteuses ? ⇒ TCC ; Relaxation ; Pleine conscience ; Activité physique adaptée
@@ -8439,6 +8452,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Situation et statut d’un antipsychotique : appariez. ⇒ Appariement
 ~ Antipsychotique : indiqué ou non ?
 ~ Relie chaque situation à la place de l’antipsychotique.
+~ Neuroleptique à prescrire ou à éviter : quelle attitude pour chaque situation ?
 
 @ r61-psyt-i-hyp1
 = Hypnotiques : effets indésirables ? ⇒ Amnésie antérograde ; Somnolence résiduelle le lendemain ; Comportements complexes pendant le sommeil ; Chutes
@@ -8460,6 +8474,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Antipsychotique et famille : appariez. ⇒ Appariement
 ~ Neuroleptiques : relie molécule et famille.
 ~ À quelle famille d’antipsychotiques appartient chaque molécule ?
+~ Tercian, Haldol, Zyprexa et les autres : quelle famille pour chaque molécule ?
 
 @ r61-psyt-o-mph1
 = Méthylphénidate : cadre de prescription dans le TDAH ? ⇒ Après échec des mesures non médicamenteuses ; Dans une prise en charge globale ; Avec guidance parentale
@@ -8471,6 +8486,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Associer molécule et classe d’antidépresseur ⇒ Associer
 ~ Quelle classe pour chaque antidépresseur ?
 ~ Antidépresseurs : relie nom et mécanisme.
+~ Boîte d’antidépresseur en main : à quelle classe pharmacologique appartient-elle ?
 
 @ r61-psyt-r2-agi1
 = Agitation aiguë psychotique : vrai ou faux ? ⇒ Vrai/Faux
@@ -8563,6 +8579,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Deux antipsychotiques inefficaces : quelle molécule ensuite ?
 ~ Quelle molécule impose une surveillance des neutrophiles ?
 - Olanzapine / Halopéridol / Quétiapine
+~ Schizophrénie, rispéridone puis olanzapine en échec : quel médicament proposer, avec NFS hebdomadaire ?
 
 @ r61-v70-074-04
 = Zolpidem : quel trouble du comportement nocturne impose l’arrêt ? ⇒ Somnambulisme
@@ -10199,6 +10216,7 @@ x La tolérance n’apparaît qu’après plusieurs années ⇄ La tolérance ap
 ~ Arrêter une benzodiazépine : que sais-tu ?
 ~ Sevrage progressif : tri du vrai et du faux.
 + La dose baisse par paliers ⇄ La dose est supprimée en une fois
+~ Elle prend du bromazépam depuis dix ans et veut cesser : quelles affirmations sont exactes ?
 
 @ r61-abzd-rdr
 = Mesures de réduction des risques chez un usager dépendant aux benzodiazépines ? ⇒ Un seul prescripteur ; Délivrance fractionnée en pharmacie ; Information sur l’association avec l’alcool ; Stabilisation de la dose
@@ -11084,11 +11102,13 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 = Âge et prévalence de la DMLA : appariez. ⇒ Appariement
 ~ DMLA : combien de malades à chaque âge ?
 ~ Relie l’âge à la fréquence de la DMLA.
+~ Cent patients de chaque tranche d’âge : quelle proportion est atteinte de DMLA ?
 
 @ r61-vis-l-dmla2
 = DMLA : facteurs de risque ? ⇒ Tabac ; Polymorphisme du facteur H ; Âge
 ~ Qui risque une DMLA ?
 ~ DMLA : quels facteurs de risque ?
+~ Drusen découverts à 60 ans : quels facteurs de terrain ou de mode de vie noter ?
 
 @ r61-vis-l3-dmla1
 = DMLA : vrai ou faux ? ⇒ Vrai/Faux
@@ -11102,11 +11122,13 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 ~ Cristallin opaque : que sais-tu ?
 ~ La cataracte : qui en fait, qui opérer ? Vrai ou faux ?
 + Le diabète la favorise ⇄ Le port de lunettes la favorise
+~ Vue qui baisse, reflet blanc de la pupille : quelles affirmations sur la cataracte sont exactes ?
 
 @ r61-vis-o-cat2
 = Cataracte : facteurs favorisants ? ⇒ Diabète ; Corticothérapie ; Myopie forte ; Exposition aux UV
 ~ Qu’est-ce qui accélère une cataracte ?
 ~ Cristallin opaque avant l’âge : quelles causes ?
+~ Opérée des deux cristallins à 50 ans : quels antécédents ont hâté le problème ?
 
 @ r61-vis-p-mac1
 = Grille d’Amsler : usage principal ? ⇒ Autosurveillance de la DMLA
@@ -12158,6 +12180,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Range chaque anomalie : structurale ou fonctionnelle ? ⇒ Structure : excavation, OCT ; fonction : champ visuel
 ~ Glaucome : atteinte de la structure ou de la fonction ?
 ~ Trie les anomalies du glaucome : anatomie ou fonction.
+~ OCT, fond d’œil, champ visuel : quelles anomalies touchent l’anatomie, lesquelles la fonction ?
 
 @ r61-glc-b-gfa1
 = Glaucome aigu par fermeture de l’angle : traitement définitif ? ⇒ Iridotomie laser des deux yeux
@@ -12325,6 +12348,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Glaucome chronique : que voit le patient ? Vrai ou faux ?
 ~ GPAO : que sais-tu ?
 + Un dépistage est utile chez les apparentés ⇄ Un dépistage est utile chez les seuls symptomatiques
+~ Pression à 26 mmHg découverte chez l’ophtalmologiste : quelles affirmations sur le glaucome chronique sont exactes ?
 
 @ r61-glc-q2-las1
 = Angle étroit : intérêt de l’iridotomie périphérique au laser ? ⇒ Communication entre les deux chambres
@@ -12955,6 +12979,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quand la paupière couvre-t-elle trop la cornée ?
 ~ Ptosis : à partir de combien de millimètres ?
 - Plus de 5 mm / Plus de 1 cm
+~ Paupière tombante mesurée à la règle : combien de millimètres de cornée cachée définissent le ptosis ?
 
 @ r61-paup-f-chal1
 = Chalazion : structure palpébrale atteinte ? ⇒ Glande de Meibomius du tarse
@@ -16608,6 +16633,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Douleur du sacrum : étiologies à ne pas manquer ? ⇒ Fracture par insuffisance osseuse ; Chordome ; Douleur projetée pelvienne
 ~ Mal au sacrum : quelles causes graves ou trompeuses ?
 ~ Douleur sacrée tenace : à quoi penser ?
+~ Femme de 80 ans qui ne peut plus s’asseoir : quelles causes sacrées ne pas rater ?
 
 @ r61-rch-l-fdr1
 = Lombalgie : facteurs professionnels et physiques ? ⇒ Faible latitude décisionnelle ; Gestes en flexion-rotation ; Déconditionnement physique
@@ -16645,12 +16671,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Lombalgie qui réveille la nuit, dos raide le matin, sujet jeune : quelle maladie ?
 ~ Avant 45 ans, douleur lombaire calmée par l’exercice : que suspecter ?
 - Fracture vertébrale / Canal lombaire étroit
+~ Homme de 27 ans, fesses douloureuses à bascule, mieux en bougeant : quelle maladie du rachis ?
 
 @ r61-rch-ov4-tass1
 = Corticoïdes au long cours, dorsalgie brutale après une toux : diagnostic ? ⇒ Tassement ostéoporotique
 ~ Prednisone depuis des années, mal de dos soudain en toussant : quelle cause ?
 ~ Corticothérapie prolongée et douleur vertébrale brutale : que chercher ?
 - Spondyloarthrite / Embolie pulmonaire
+~ Asthmatique sous cortisone, 71 ans, dos bloqué après avoir éternué : quel diagnostic ?
 
 @ r61-rch-p-chr1
 = Lombalgie : facteurs de passage à la chronicité ? ⇒ Peur du mouvement ; Insatisfaction au travail ; Dépression
@@ -16739,6 +16767,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Causes à rechercher devant une sacralgie ? ⇒ Fracture par insuffisance osseuse ; Sacro-iliite infectieuse ; Spondyloarthrite ; Métastase
 ~ Sacrum douloureux : quelles maladies rechercher ?
 ~ Sacralgie : quelles causes derrière la douleur ?
+~ Bas du dos, sous L5, douloureux jour et nuit : quelles maladies évoquer ?
 
 @ r61-rch-t-chr1
 = Lombalgie : facteurs de risque de chronicité ? ⇒ Croyance que douleur = lésion grave ; Attentes de traitements passifs ; Arrêt de travail prolongé
@@ -16756,6 +16785,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Sacralgie : causes à rechercher ? ⇒ Fracture de fatigue chez la femme âgée ostéoporotique ; Sacro-iliite inflammatoire ; Métastase ou tumeur sacrée ; Fracture du sacrum du post-partum
 ~ Mal au sacrum : quelles causes selon le terrain ?
 ~ Quelles maladies donnent une douleur du sacrum ?
+~ Douleur entre les fesses, terrain fragile ou fièvre : quelles étiologies retenir ?
 
 @ r61-rch-u2-trt1
 = Lombalgie commune : traitements non recommandés ? ⇒ Corticoïdes par voie générale ; Antiépileptiques sans radiculalgie ; Infiltrations dans la lombalgie aiguë
@@ -18986,12 +19016,14 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 = Céphalée aiguë et contexte : appariez. ⇒ Appariement
 ~ Mal de tête aigu : quel indice pour quelle cause ?
 ~ Relie chaque contexte à la céphalée redoutée.
+~ Mal de tête brutal ou récent : quelle maladie se cache derrière chaque indice ?
 
 @ r61-ceph-p-aig2
 = Syndrome de vasoconstriction cérébrale réversible : vrai ou faux ? ⇒ Vrai/Faux
 ~ SVCR : que sais-tu ?
 ~ Artères cérébrales qui se resserrent par accès : vrai ou faux ?
 + Un vasoconstricteur nasal peut le déclencher ⇄ Un antihistaminique peut le traiter
+~ Maux de tête foudroyants, huit jours après l’accouchement : quelles affirmations sur le SVCR sont exactes ?
 
 @ r61-ceph-pl
 = Ponction lombaire devant une céphalée aiguë : vrai ou faux ? ⇒ Si méningite suspectée ; si HSA suspectée avec scanner normal ; après imagerie si signes focaux
@@ -21082,6 +21114,7 @@ x Le suicide est une cause de décès négligeable ⇄ Le suicide est une cause 
 ~ Prescrire en pédopsychiatrie : vrai ou faux ?
 x Le risque suicidaire est ignoré ⇄ Le risque suicidaire est surveillé
 x Les doses sont celles de l’adulte ⇄ Les doses sont progressives
+~ Adolescent déprimé ou anxieux : quelles affirmations sur les médicaments sont exactes ?
 
 @ r61-p66-t-adat1
 = Trouble de l’adaptation de l’enfant : vrai ou faux ? ⇒ Évaluer
@@ -21089,6 +21122,7 @@ x Les doses sont celles de l’adulte ⇄ Les doses sont progressives
 ~ Aider un enfant après un événement difficile : vrai ou faux ?
 x La déscolarisation est conseillée ⇄ La scolarité est maintenue
 x L’hospitalisation est la règle ⇄ Une psychothérapie est possible
+~ Divorce récent, enfant de 8 ans qui dort mal : quelles affirmations sont exactes ?
 
 @ r61-p66-t-edce1
 = Dépression de l’adolescent : vrai ou faux ? ⇒ Évaluer
@@ -21104,6 +21138,7 @@ x Les parents sont tenus à l’écart ⇄ Les parents sont associés
 ~ Traitement chimique de l’anorexie : vrai ou faux ?
 x La clozapine est prescrite en premier ⇄ La renutrition passe en premier
 x Un antidépresseur est très efficace à IMC 13 ⇄ Un antidépresseur est peu efficace à IMC 13
+~ IMC à 14, on réclame un antidépresseur : quelles affirmations sont exactes ?
 
 @ r61-rad-q3-pos1
 = Hernie discale L4-L5 : racine comprimée selon la position, vrai ou faux ? ⇒ Vrai/Faux
@@ -21111,6 +21146,7 @@ x Un antidépresseur est très efficace à IMC 13 ⇄ Un antidépresseur est peu
 ~ Étage du disque et racine : vrai ou faux ?
 x L4-L5 postéro-latérale comprime S1 ⇄ L5-S1 postéro-latérale comprime S1
 x L5 donne le réflexe achilléen ⇄ S1 donne le réflexe achilléen
+~ Fragment du disque L4-L5 : quelles affirmations sur la racine touchée sont exactes ?
 
 @ r61-mal-o-req1
 = Médecin requis par un officier de police : vrai ou faux ? ⇒ Évaluer
@@ -22761,18 +22797,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Patient chirurgical déprimé : quel service psychiatrique vient au lit ?
 ~ Que fait une équipe de psychiatrie de liaison ?
 - Assurer le transport des patients / Tenir un centre médico-psychologique / Contrôler les cliniques privées
+~ Le psychiatre monte voir un malade en cardiologie : quelle est la mission de son équipe ?
 
 @ r61-myas-ov1-emg
 = Ptosis fluctuant, anticorps anti-récepteurs de l’acétylcholine négatifs : examen diagnostique clé ? ⇒ Électromyogramme
 ~ Myasthénie sans anticorps : quel examen la montre ?
 ~ Chercher un décrément : par quel examen ?
 - EEG de sommeil / Biopsie de nerf / Potentiels évoqués auditifs
+~ Paupières tombantes le soir, sérologie négative : quel examen neurophysiologique demander ?
 
 @ r61-rad-p3-ext1
 = IRM : hernie discale L4-L5 extraforaminale, racine comprimée ? ⇒ L4
 ~ Hernie L4-L5 en dehors du foramen : quelle racine souffre ?
 ~ Hernie extraforaminale à l’étage L4-L5 : quel territoire douloureux ?
 - L2 / S2 / S3
+~ Hernie très latérale au disque L4-L5, douleur devant la cuisse : quelle racine ?
 
 @ r61-myas-b3-cris1
 = Myasthénique en aggravation sous fortes doses d’anticholinestérasiques : à éliminer ? ⇒ Crise cholinergique
@@ -23674,11 +23713,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Troubles fréquemment associés aux troubles mictionnels de l’enfant ? ⇒ Constipation ; Infections urinaires récidivantes ; TDAH ; Apnées du sommeil
 ~ Enfant qui se mouille : quels troubles associés ?
 ~ Énurésie ou fuites : que chercher en plus ?
+~ Il se mouille encore à 7 ans : quels autres problèmes dépister à l’interrogatoire ?
 
 @ r61-opsy-urgences
 = Organisation des urgences psychiatriques ? ⇒ Examen somatique systématique ; Évaluation du risque suicidaire ; Numéro national 3114
 ~ Crise psychiatrique : quels dispositifs d’accueil ?
 ~ Urgence psychiatrique : comment s’organisent les soins ?
+~ Trois heures du matin, patient en crise amené par sa sœur : quels éléments d’organisation comptent ?
 
 @ lot-074-22
 = Bilan à réaliser avant d’instaurer le lithium ? ⇒ Créatininémie ; TSH ; ECG ; Test de grossesse
@@ -23839,6 +23880,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Arguments pour une neuronopathie sensitive ? ⇒ Ataxie proprioceptive ; Atteinte précoce des membres supérieurs ; Absence de déficit moteur ; Potentiels sensitifs abolis de façon diffuse
 ~ Ganglion sensitif atteint : quels signes ?
 ~ Neuronopathie sensitive : à quoi la reconnaître ?
+~ Marche ébrieuse yeux fermés, mains maladroites avant les pieds : quels arguments pour le ganglion ?
 
 @ r61-tcea-fdr
 = Facteurs de risque de troubles du comportement chez l’enfant ? ⇒ Maltraitance ; Violences conjugales ; TDAH ; Pratiques éducatives incohérentes
@@ -25383,16 +25425,19 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque trouble associé à son lien avec les troubles mictionnels ⇒ Appariement
 ~ Enfant qui se mouille : que signifie chaque trouble associé ?
 ~ Relie chaque signe associé à son lien avec la vessie.
+~ Fuites urinaires de l’enfant : par quel mécanisme chaque trouble associé agit-il ?
 
 @ r61-opsy-e3-off1
 = Structure et mission : appariez. ⇒ Appariement
 ~ Santé mentale et addictions : que fait chaque structure ?
 ~ CMP, CAARUD, ELSA, CJC : quelle mission ?
+~ Sortie d’hôpital psychiatrique ou problème d’alcool : quelle structure pour quelle mission ?
 
 @ r61-rad-n3-irm1
 = Associer chaque hernie discale à la racine comprimée ⇒ Appariement
 ~ IRM lombaire : quelle racine touche chaque hernie ?
 ~ Relie chaque niveau de hernie à son nerf.
+~ Compte rendu d’IRM lombaire : chaque hernie, selon son étage et son siège, comprime quelle racine ?
 
 @ r61-oeil-w2-or1
 = Associer chaque œil rouge douloureux à son argument. ⇒ Appariement
@@ -25977,6 +26022,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Existe-t-il un traitement médicamenteux de la dépendance validé ? ⇒ Opioïdes → oui (TSO)
 ~ Addiction : dispose-t-on d’un médicament validé ?
 ~ Trie ces dépendances : avec ou sans traitement médicamenteux validé.
+~ Pour quelles dépendances dispose-t-on d’une molécule à prescrire, pour lesquelles non ?
 
 @ r61-scz-fdr
 = Range chaque élément : pronostic favorable ou défavorable ? ⇒ Défavorable : début insidieux, signes négatifs
@@ -29434,12 +29480,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel délit commet le secrétariat qui refuse la complémentaire santé solidaire ?
 ~ « Le docteur ne prend pas la CMU » : comment qualifier cette réponse ?
 - Dérogation / Dépassement / Télésecrétariat
+~ Médecin qui écarte les patients selon leur couverture sociale : quelle infraction commet-il ?
 
 @ r61-v71-059-02
 = Que répond le soignant au policier qui demande un diagnostic sans réquisition ? ⇒ Secret professionnel
 ~ Quel devoir empêche de renseigner un enquêteur sur un patient ?
 ~ Gendarme au téléphone, veut savoir si M. X est hospitalisé : que lui opposer ?
 - Devoir de réserve / Droit à l’image / Assurance professionnelle
+~ « Est-il venu aux urgences cette nuit ? », demande un policier : que faut-il invoquer ?
 
 @ r61-v71-059-03
 = Quel tarif paie-t-on pour un patient à l’AME en secteur 2 ? ⇒ Tarif opposable
@@ -29878,6 +29926,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Mal de dos depuis un an : quel soin actif prescrire ?
 ~ Maçon, dos douloureux depuis huit mois, IRM banale : quel traitement central ?
 - Chirurgie précoce / Cure thermale seule / Traction vertébrale
+~ Lombalgie commune depuis un an, peur de bouger : quel soin a fait ses preuves ?
 
 @ r61-v71-094-04
 = Lombalgie avec arrêt de travail de six mois : quelle filière proposer ? ⇒ Programme de réadaptation pluridisciplinaire
@@ -30146,6 +30195,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que faire après un rendez-vous refusé en raison de la C2S ?
 ~ « Le docteur ne prend pas la C2S », dit la secrétaire : quel recours ?
 - Appel au 15 / Demande de curatelle / Amende immédiate
+~ Refus de soins lié à la couverture sociale : quelle suite conseiller au patient en colère ?
 
 @ r61-v71-059-10
 = Accouchement d’une femme sans AME : quel budget rembourse l’hôpital ? ⇒ Fonds des soins urgents
@@ -31986,6 +32036,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel effet sanguin partagent la miansérine et la clozapine ?
 ~ Sous miansérine depuis un mois, 39 °C et ulcères de gorge : quelle complication ?
 - Anémie ferriprive / Hyperlymphocytose / Leucémie aiguë
+~ Gorge ulcérée et frissons sous mirtazapine : que redouter sur la NFS ?
 
 @ r61-v71-074-22
 = Confusion à 80 ans après deux semaines d’IRS : que doser ? ⇒ Sodium

@@ -4704,6 +4704,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Outil diagnostique de la confusion utilisable au lit du malade ? ⇒ CAM
 ~ Quelle échelle rapide pose le diagnostic de syndrome confusionnel ?
 ~ Sujet âgé brutalement désorienté : quel questionnaire validé utiliser ?
+~ Début brutal, inattention, pensée désorganisée : quel outil réunit ces critères ?
 
 @ r61-conf-causes
 = Quelles causes non neurologiques de confusion chez le sujet âgé ? ⇒ Rétention urinaire ; Fécalome ; Hyponatrémie ; Anticholinergiques
@@ -5054,6 +5055,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Associe chaque lésion de la maladie d’Alzheimer à sa protéine. ⇒ Plaques amyloïdes et dégénérescences neurofibrillaires
 ~ Alzheimer : quelle protéine dans quelle lésion ?
 ~ Relie chaque lésion cérébrale d’Alzheimer à sa protéine.
+~ Sous le microscope, deux lésions d’Alzheimer : quelle protéine s’accumule dans chacune ?
 
 @ r61-conf2-h-hpn1
 = Triade de l’hydrocéphalie chronique de l’adulte ? ⇒ Troubles de la marche ; Troubles cognitifs ; Troubles urinaires
@@ -5109,6 +5111,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Associe chaque profil cognitif à sa localisation. ⇒ Hippocampique, frontal, sous-cortical, pariétal
 ~ Quel trouble de l’esprit pour quelle partie du cerveau ?
 ~ Relie chaque profil de tests à la région atteinte.
+~ Bilan neuropsychologique : quel réseau cérébral est touché selon le profil ?
 
 @ r61-conf2-w-datscan
 = Suspicion de démence à corps de Lewy : examen nucléaire utile ? ⇒ DaTscan
@@ -5438,6 +5441,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quelle activité complète les 4 IADL de repérage ?
 ~ Quelle tâche liée à l’argent teste l’autonomie d’un patient à la mémoire fragile ?
 - Marche / Continence / Coiffage
+~ Téléphoner, se déplacer, prendre ses comprimés : quel quatrième item des IADL courtes ?
 
 @ r61-v70-108-46
 = Trouble neurocognitif mineur : que devient l’autonomie ? ⇒ Conservée
@@ -5966,6 +5970,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Enfant ronfleur typique : faut-il enregistrer son sommeil ?
 ~ Grosses amygdales et apnées évidentes : quelle place pour l’enregistrement ?
 - À répéter chaque année / Réservé aux moins de 3 ans
+~ Enfant de 4 ans, pauses respiratoires, amygdales qui se touchent : faut-il une polysomnographie ?
 
 @ r61-somm-def-insomnie
 = Critères d’insomnie chronique ? ⇒ Au moins 3 nuits par semaine ; Retentissement diurne ; Malgré des conditions de sommeil adéquates
@@ -6540,6 +6545,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Que dire à un patient acnéique ?
 ~ Acné et vie quotidienne : tri du vrai et du faux.
 + Percer les boutons laisse des cicatrices ⇄ Percer les boutons accélère la guérison
+~ Adolescent acnéique, chocolat, soleil et lavages : quelles affirmations sont exactes ?
 
 @ r61-dfac-w-acne-def
 = Acné : structure atteinte ? ⇒ Follicule pilosébacé
@@ -7723,6 +7729,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Démangeaisons « nerveuses » : quand peut-on conclure ainsi ?
 ~ Prurit psychogène : comment se pose le diagnostic ?
 - Diagnostic par IRM / Diagnostic génétique
+~ Bilan entièrement normal, prurit rythmé par les conflits : quelle place pour l’origine psychique ?
 
 @ r61-prur-n2-dia1
 = Prurit : éléments de l’examen clinique ? ⇒ Distinguer lésions primaires et de grattage ; Examiner les plis ; Examiner le cuir chevelu
@@ -9813,12 +9820,14 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Gonarthrose : incidences radiographiques demandées ? ⇒ Face en charge ; Schuss ; Profil ; Défilé à 30°
 ~ Arthrose du genou : quels clichés demander ?
 ~ Radiographies d’un genou douloureux après 50 ans : lesquelles ?
+~ Genou mécanique à 62 ans : quelles incidences écrire sur l’ordonnance de radiographie ?
 
 @ r61-arth-n-gon2
 = Incidence en schuss : intérêt ? ⇒ Pincement postérieur
 ~ Cliché en schuss : que montre-t-il mieux ?
 ~ Genou fléchi à 30° en charge : à quoi sert cette incidence ?
 - Rupture du ligament croisé / Kyste poplité
+~ Interligne normal de face, genou pourtant arthrosique : que peut révéler le schuss ?
 
 @ r61-arth-q2-gon1
 = Gonarthrose : signes cliniques ? ⇒ Douleur mécanique ; Épanchement froid ; Déformation en varus ; Craquements
@@ -10081,6 +10090,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Entre quels états se situe la fragilité ?
 ~ Personne âgée fragile : où la placer dans le parcours du vieillissement ?
 - Bonne santé et maladie aiguë / Autonomie et retraite
+~ Modèle de Fried : entre quelles situations extrêmes se trouve la fragilité ?
 
 @ r61-pag-d-frag2
 = Fragilité : intervention la mieux démontrée pour la faire régresser ? ⇒ Activité physique
@@ -10093,6 +10103,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Polymédication après 75 ans : que sais-tu ?
 ~ Polymédication : tri du vrai et du faux.
 + Elle augmente le risque de chute ⇄ Elle protège des chutes
+~ Neuf médicaments à 84 ans : quelles affirmations sur la polymédication sont exactes ?
 
 @ r61-pag-d-pp1
 = Sujet âgé polypathologique : principe diagnostique à abandonner ? ⇒ Rasoir d’Ockham
@@ -11440,6 +11451,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Ça fait mal en bougeant, pas au repos : quel type de douleur ?
 ~ Genou arthrosique douloureux à la marche : quel mécanisme ?
 - Psychogène / Dysfonctionnelle
+~ Entorse de cheville sensible à l’appui : quel mécanisme douloureux ?
 
 @ r61-dlr-b-noc2
 = Douleur viscérale : caractère sémiologique ? ⇒ Mal localisée, projetée
@@ -11452,6 +11464,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Mal la nuit, raide longtemps le matin : quelle douleur ?
 ~ Réveil nocturne et dérouillage de plus d’une heure : quel type de douleur ?
 - Nociplastique / Psychogène
+~ Polyarthrite en poussée, doigts gonflés au réveil : quel type de douleur nociceptive ?
 
 @ r61-dlr-c3-age1
 = Évaluer la douleur du sujet âgé : obstacles ? ⇒ Troubles cognitifs ; Troubles sensoriels ; Troubles de la communication
@@ -11632,6 +11645,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ S’attendre à avoir mal augmente le mal : quel nom ?
 ~ Notice lue, effets indésirables ressentis : quel phénomène ?
 - Accoutumance / Effet Hawthorne
+~ « Vous allez avoir très mal », et la piqûre fait plus mal : quel phénomène ?
 
 @ r61-alg-b3-mult1
 = Analgésie multimodale : intérêt d’associer des mécanismes différents ? ⇒ Synergie et épargne morphinique
@@ -11747,12 +11761,14 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Prescrire de la prégabaline : sur quelle ordonnance ?
 ~ Prégabaline détournée : quelle ordonnance depuis 2021 ?
 - Orale, par téléphone / Sans ordonnance
+~ Lyrica demandé au comptoir : quel type d’ordonnance le pharmacien exige-t-il ?
 
 @ r61-alg-n-gab2
 = Gabapentinoïdes antalgiques : vrai ou faux ? ⇒ Vrai/Faux
 ~ Prégabaline, gabapentine : que sais-tu ?
 ~ Gabapentinoïdes contre la douleur : vrai ou faux ?
 + Une somnolence est fréquente ⇄ Une insomnie est fréquente
+~ Zona encore douloureux : quelles affirmations sur les gabapentinoïdes sont exactes ?
 
 @ r61-alg-n-nm1
 = Douleur : moyens non médicamenteux ? ⇒ Activité physique adaptée ; Pleine conscience ; Distraction ; Froid
@@ -11782,11 +11798,13 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Amitriptyline à visée antalgique : modalités ? ⇒ 10 à 25 mg le soir ; Augmentation progressive ; Effet en quelques semaines
 ~ Amitriptyline contre une douleur de nerf : comment la donner ?
 ~ Laroxyl à petite dose : quelles règles ?
+~ Brûlures des pieds du diabétique, tricyclique choisi : quelles modalités de prescription ?
 
 @ r61-alg-o-ad2
 = Antidépresseur tricyclique : contre-indications ? ⇒ Glaucome à angle fermé ; Adénome prostatique ; Infarctus récent
 ~ Tricyclique : chez qui est-il interdit ?
 ~ Quels patients ne doivent pas prendre d’amitriptyline ?
+~ Avant de prescrire du Laroxyl : quels antécédents l’interdisent ?
 
 @ r61-alg-o-myo1
 = Thiocolchicoside : restrictions ? ⇒ Durée limitée ; Contre-indiqué pendant l’allaitement ; Contraception chez la femme en âge de procréer
@@ -14720,6 +14738,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Associe chaque situation à l’imagerie indiquée ⇒ Appariement situation et imagerie
 ~ Sinusite : quelle image, ou aucune, selon le cas ?
 ~ Relie chaque sinusite à l’image utile.
+~ Rhinorrhée purulente, front ou sphénoïde douloureux : quelle imagerie pour chaque situation ?
 
 @ r61-sin-j-eth1
 = Ethmoïdite aiguë de l’enfant : signes de complication orbitaire ? ⇒ Exophtalmie ; Ophtalmoplégie ; Baisse d’acuité visuelle
@@ -14737,12 +14756,14 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Sinusite et œil qui gonfle : quelle image ?
 ~ Complication d’une sinusite : quel examen la montre ?
 - Fond d’œil seul / Scintigraphie osseuse
+~ Exophtalmie au cours d’une sinusite : quelle imagerie en urgence ?
 
 @ r61-sin-n-img2
 = Imagerie des sinusites aiguës : vrai ou faux ? ⇒ Vrai/Faux
 ~ Sinusite : faut-il une image ? Vrai ou faux ?
 ~ Radio, scanner, IRM des sinus : que sais-tu ?
 + Une forme simple se passe d’imagerie ⇄ Une forme simple impose un scanner
+~ « Je voudrais une radio de mes sinus » : quelles affirmations sont exactes ?
 
 @ r61-sin-n2-loc1
 = Localisations de sinusite exposant à des complications graves ? ⇒ Frontale ; Ethmoïdale ; Sphénoïdale
@@ -15480,6 +15501,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Adulte, TDR positif : quelle ordonnance d’amoxicilline ?
 ~ Angine à streptocoque de l’adulte : combien de grammes, combien de jours ?
 - 1 g trois fois par jour, 10 jours / 500 mg deux fois par jour, 5 jours
+~ Score de Mac Isaac à 3, streptocoque confirmé, pas d’allergie : quel schéma d’amoxicilline ?
 
 @ r61-ang-d-trt2
 = Angine streptococcique, allergie vraie aux bêtalactamines : traitement ? ⇒ Clarithromycine 5 jours
@@ -17992,6 +18014,7 @@ x Le grade 5 correspond à une peau saine ⇄ Le grade 5 correspond à une acné
 ~ Fréquence du psoriasis : vrai ou faux ?
 x Il touche 0,1 % de la population ⇄ Il touche environ 2 à 3 % de la population
 x Un rhumatisme est rare ⇄ Un rhumatisme touche environ 20 à 30 % des patients
+~ Père psoriasique, fils inquiet : quelles affirmations sur la fréquence et l’âge sont exactes ?
 
 @ r61-arth-k3-eval1
 = Évaluation d’une arthrose : vrai ou faux ? ⇒ Vrai/Faux
@@ -19328,12 +19351,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Apnées et somnolence sans traitement : peut-on conduire ?
 ~ Que dire de la conduite à un patient apnéique somnolent ?
 - Permise avec café / Permise sur petits trajets / Suspendue pour 10 ans
+~ Apnéique qui s’endort au feu rouge, PPC pas encore posée : quelle conduite automobile ?
 
 @ r61-erd-langue
 = Langue rouge vif dépapillée après un enduit blanc, angine et éruption des plis : diagnostic ? ⇒ Scarlatine
 ~ Langue framboisée et angine : quelle maladie ?
 ~ Éruption granitée des plis avec angine : à quoi penser ?
 - Mononucléose / Varicelle / Roséole
+~ Enfant de 6 ans, TDR positif, peau rugueuse des aisselles, papilles saillantes : quel diagnostic ?
 
 @ r61-somm-u3-sas1
 = Syndrome d’apnées obstructives du sommeil de l’adulte : fréquence et diagnostic ? ⇒ Fréquent et sous-diagnostiqué
@@ -19352,6 +19377,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Combien de Français ont un psoriasis ?
 ~ Psoriasis : quel pourcentage de la population ?
 - ≈ 10 % / ≈ 0,2 % / ≈ 60 %
+~ Dans une salle de cent personnes : quelle proportion de psoriasiques ?
 
 @ r61-arth-u3-car1
 = Arthrose : tissu dont la dégradation est centrale ? ⇒ Cartilage articulaire
@@ -20302,11 +20328,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Scarlatine : signes caractéristiques ? ⇒ Langue framboisée ; Pâleur péribuccale ; Accentuation aux plis
 ~ À quoi reconnaît-on une scarlatine ?
 ~ Scarlatine : que voit-on sur la peau et la langue ?
+~ Écolier à la peau granitée, 39 °C : quels signes confirment la scarlatine ?
 
 @ r61-tme-a-kin1
 = Sujet âgé chuteur : contenu de la kinésithérapie ? ⇒ Équilibre en double tâche ; Apprentissage du relever du sol ; Travail sur la peur de tomber
 ~ Rééduquer un aîné qui tombe : que travaille-t-on ?
 ~ Kinésithérapie après une chute : quels exercices ?
+~ Ordonnance de rééducation après une chute à domicile : que demander au kinésithérapeute ?
 
 @ r61-ang-diphterie
 = Prise en charge d’une angine diphtérique suspectée ? ⇒ Sérothérapie antidiphtérique ; Antibiothérapie ; Isolement ; Déclaration obligatoire
@@ -20467,6 +20495,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Sujet âgé décompensé : facteurs précipitants fréquents ? ⇒ Modification de dose d’un médicament ; Hyponatrémie ; Changement d’environnement
 ~ Aîné qui décompense : quel facteur aigu chercher ?
 ~ Décompensation gériatrique : quels éléments déclenchants ?
+~ Équilibre rompu chez un homme de 88 ans : quels événements récents chercher ?
 
 @ r61-imob-l-phy2
 = Escarre : facteurs mécaniques ? ⇒ Pression prolongée ; Cisaillement ; Saillie osseuse
@@ -21211,6 +21240,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Explorations d’un SAHOS suspecté : vrai ou faux ? ⇒ Polygraphie ventilatoire en première intention si forte suspicion ; polysomnographie sinon
 ~ Ronfleur somnolent : quels examens ? Vrai ou faux ?
 ~ Polysomnographie et polygraphie : vrai ou faux ?
+~ Épouse inquiète des pauses respiratoires : quelles affirmations sur les enregistrements sont exactes ?
 
 @ r61-meno-thm
 = Traitement hormonal de la ménopause : vrai ou faux ? ⇒ Œstrogène, de préférence transdermique, plus progestatif si utérus
@@ -21889,16 +21919,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque boiterie à son mécanisme ⇒ Appariement
 ~ Boiteries : quel mécanisme pour chacune ?
 ~ Relie chaque façon de boiter à sa cause.
+~ Vidéo d’un patient qui boite : par quel mécanisme expliquer chaque démarche ?
 
 @ r61-marc-u2-cla1
 = Associer chaque caractéristique au type de claudication. ⇒ Appariement
 ~ Claudication : artère, canal lombaire ou articulation ?
 ~ Relie chaque trait de boiterie à son type.
+~ Il s’arrête tous les 200 mètres : quel type de claudication pour chaque trait ?
 
 @ r61-tme-tests
 = Associez chaque test à son seuil péjoratif. ⇒ Appui unipodal → < 5 secondes
 ~ Risque de chute : quel résultat inquiète pour chaque test ?
 ~ Relie chaque test de marche ou d’équilibre à son seuil.
+~ Chronomètre en main devant un aîné : quel résultat inquiète pour chaque épreuve ?
 
 @ r61-prur-u2-cau1
 = Associer chaque dermatose prurigineuse à son argument. ⇒ Appariement
@@ -22684,6 +22717,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Toxicité systémique des anesthésiques locaux : signes dans l’ordre ? ⇒ Ordre
 ~ Surdosage d’anesthésique local : quel signe d’abord, puis lesquels ?
 ~ Ordonne les signes d’une intoxication à la lidocaïne.
+~ Bloc plexique, injection intravasculaire accidentelle : dans quel ordre surviennent les signes ?
 
 @ r61-prur-n-arb1
 = Démarche devant un prurit : ordre ? ⇒ Lésions spécifiques ?
@@ -24606,6 +24640,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel sillon entre la narine et la bouche disparaît ?
 ~ Photo d’identité asymétrique, joue lisse d’un côté : quel pli a disparu ?
 - Pli du coude / Sillon sous-mammaire / Pli interfessier
+~ Paralysie faciale au repos : quelle ride entre nez et lèvre n’est plus visible ?
 
 @ r61-v71-148-02
 = Rhinite, 39,5 °C, angle interne de l’œil gonflé à 3 ans : quelle infection ? ⇒ Ethmoïdite aiguë
@@ -24716,6 +24751,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel relief de la joue compare-t-on des deux côtés du visage ?
 ~ Photo de face, bouche tirée à gauche, joue droite lisse : quel relief manque ?
 - Fossette mentonnière / Pli frontal / Lobule
+~ Atteinte du nerf VII : quel sillon de la joue paraît moins marqué ?
 
 @ r61-v71-101-16
 = Dans une atteinte du VII, comment est le sillon entre nez et lèvre ? ⇒ Effacé
@@ -25199,6 +25235,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel coin de la paupière gonfle le premier dans l’ethmoïdite ?
 ~ Enfant de deux ans, rhume, 39,5 °C, paupière rouge : quel siège évoque l’ethmoïdite ?
 - Front / Oreille / Aile du nez
+~ Fièvre et paupière gonflée à 18 mois : près de quelle zone l’œdème commence-t-il ?
 
 @ r61-v71-148-08
 = Quelle fonction peut disparaître dans une ethmoïdite compliquée ? ⇒ Vision
@@ -26345,12 +26382,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Éruption morbilliforme : combien de temps après le début du médicament ?
 ~ Boutons au 9e jour d’un antibiotique : quel délai habituel pour ce type ?
 - 1 à 2 ans / 5 à 10 minutes / 30 à 45 jours
+~ Exanthème maculopapuleux médicamenteux sans prise antérieure : quel intervalle est le plus classique ?
 
 @ r61-v71-115-06
 = Suspicion de Lyell chez un polymédiqué : que retirer de l’ordonnance ? ⇒ Tous les non indispensables
 ~ Décollement cutané, cinq traitements : lesquels suspendre ?
 ~ Allopurinol, statine, vitamine D, IPP, fièvre et bulles : lesquels suspendre ?
 - Aucun avant la biopsie / Un par un, chaque semaine / Les topiques en priorité
+~ Nécrolyse épidermique suspectée : quels médicaments arrêter tout de suite ?
 
 @ r61-v71-115-07
 = PEAG à l’antibiotique : quel délai entre prise et pustules ? ⇒ Moins de 4 jours
@@ -26363,12 +26402,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel schéma aide l’enquête devant une toxidermie ?
 ~ Sept médicaments, éruption depuis mardi : quel outil dresser d’abord ?
 - Tableau de surface corporelle / Score de Wells / Plan de prise hebdomadaire
+~ Imputabilité d’une toxidermie : sur quel support aligner les dates ?
 
 @ r61-v71-115-09
 = Quel trait évolutif affirme presque un érythème pigmenté fixe ? ⇒ Récidive au même endroit
 ~ Plaque ronde violacée après chaque anti-inflammatoire : quel trait évocateur ?
 ~ Troisième plaque bulleuse des lèvres en un an, après ibuprofène : quel trait ?
 - Desquamation des paumes / Disparition à la vitropression / Prurit nocturne familial
+~ Macule brune persistante du gland, ravivée par le paracétamol : quel critère est typique ?
 
 @ r61-v71-115-10
 = Quel outil de pharmacovigilance cote le lien entre médicament et éruption ? ⇒ Score d’imputabilité
@@ -26381,6 +26422,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Toxidermie grave : quels traitements examiner en premier ?
 ~ Lévothyroxine depuis dix ans, lamotrigine depuis trois semaines : quels médicaments suspecter ?
 - Renouvelés sans changement / Prescrits par un spécialiste / Pris le soir
+~ DRESS en vue : parmi douze médicaments, lesquels sont les plus suspects ?
 
 @ r61-v71-106-11
 = Quelle démence donne hallucinations visuelles, marche ralentie et vigilance variable ? ⇒ Maladie à corps de Lewy
@@ -26676,6 +26718,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle limite de temps après les dernières règles pour débuter des œstrogènes ?
 ~ Dernières règles à 51 ans, bouffées gênantes à 55 ans : quelle fenêtre respecte-t-elle ?
 - Moins de 35 ans / Moins de 40 ans / Moins de 28 ans
+~ Œstrogènes demandés à 65 ans : quel délai maximal après la ménopause n’est pas respecté ?
 
 @ r61-v71-129-08
 = Cliché debout d’une gonarthrose : comment est l’amincissement de l’interligne ? ⇒ Localisé, en zone d’appui
