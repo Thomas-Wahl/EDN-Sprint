@@ -2581,3 +2581,24 @@ C(Carte("v71-334-34", "334-48", "prises-en-charge", "Protéger l’axe", "unique
     "Matériel",
     "Toute perte de connaissance traumatique fait supposer une lésion du rachis.",
     ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Collier cervical et matelas à dépression", "Attelle de Donway et brancard souple", "Minerve en mousse seule", "Plan dur laissé jusqu’au scanner")))
+C(Carte("v71-334-35", "334-15", "scores", "Ça fait mal, bon signe", "unique", 1,
+    "Phlyctènes à fond rose et bien vascularisé, très sensibles : comment est la brûlure ?",
+    ["Superficielle"],
+    ["Cicatrisation en deux semaines", "Recoloration à la pression"],
+    "Profondeur",
+    "Elle guérit en dix à quinze jours, sans greffe.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Superficielle", "Profonde", "Du 3e degré", "Carbonisée")))
+C(Carte("v71-334-36", "334-15", "signes", "Presser puis lâcher", "unique", 2,
+    "Appuyer sur le fond d’une cloque et guetter la recoloration : comment nommer ce geste ?",
+    ["Vitropression"],
+    ["Recoloration : superficiel", "Fond fixe : profond"],
+    "Test",
+    "Un fond qui ne se recolore pas est profond.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Vitropression", "Transillumination", "Nikolsky", "Percussion")))
+C(Carte("v71-334-37", "334-15", "signes", "Une peau de cuir", "unique", 1,
+    "Zone cartonnée et blanche après un feu : que déclenche une aiguille à cet endroit ?",
+    ["Rien"],
+    ["Terminaisons nerveuses détruites", "Greffe nécessaire"],
+    "Sensation",
+    "Les terminaisons nerveuses sont détruites.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Rien", "Une douleur vive", "Des fourmillements", "Un prurit intense")))

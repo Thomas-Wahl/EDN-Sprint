@@ -1340,3 +1340,31 @@ C(Carte("v71-059-29", "059-12", "sante-publique", "Une exception d’âge", "uni
     "Droit",
     "La maternité à venir lève la condition d’âge.",
     ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Ouvert dès la grossesse", "Fermé avant 25 ans", "Ouvert après l’accouchement", "Réservé aux couples mariés")))
+C(Carte("v71-059-30", "059-15", "sante-publique", "Une vie plus courte", "unique", 2,
+    "Insee, niveau de vie et mortalité masculine : combien d’années d’écart ?",
+    ["Environ 13 ans"],
+    ["Insee", "Écart moindre chez les femmes, 8 ans"],
+    "Écart",
+    "Il est d’environ huit ans chez les femmes.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Environ 13 ans", "Environ 2 ans", "Environ 30 ans", "Environ 6 mois")))
+C(Carte("v71-059-31", "059-15", "etiologies", "Sans fruit ni légume", "unique", 1,
+    "Pétéchies périfolliculaires, dents qui bougent, grande asthénie dans la précarité : quelle maladie ?",
+    ["Scorbut"],
+    ["Vitamine C", "Correction en quelques jours"],
+    "Maladie",
+    "La vitamine C la corrige en quelques jours.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Scorbut", "Béribéri", "Pellagre", "Rachitisme")))
+C(Carte("v71-059-32", "059-15", "signes", "Les pieds de janvier", "unique", 1,
+    "Dormir dehors par − 5 °C, orteils blancs et insensibles au matin : quel diagnostic ?",
+    ["Gelures"],
+    ["Réchauffement dans l’eau à 38 °C", "Cloques ensuite"],
+    "Lésions",
+    "On réchauffe dans l’eau à 38 °C, sans frictionner.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Gelures", "Acrocyanose", "Mal perforant", "Érysipèle")))
+C(Carte("v71-059-33", "059-15", "sante-publique", "Mourir trente ans trop tôt", "unique", 1,
+    "Collectif Les Morts de la rue : à quel âge moyen décède-t-on ?",
+    ["≈ 50 ans"],
+    ["Trente ans de moins que la population générale", "Toute l’année, pas seulement l’hiver"],
+    "Âge",
+    "C’est environ trente ans plus tôt que la population générale.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+≈ 50 ans", "≈ 70 ans", "≈ 30 ans", "≈ 80 ans")))

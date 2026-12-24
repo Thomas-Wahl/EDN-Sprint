@@ -800,3 +800,31 @@ C(Carte("v71-130-20", "130-07", "prises-en-charge", "Une page pour toute l’éq
     "Document",
     "Le médecin traitant le rédige avec l’équipe de ville.",
     ("HAS 2014 · Prendre en charge une personne âgée polypathologique en soins primaires ; OMS, polymédication", "https://www.has-sante.fr"), saisie=unique("+Plan personnalisé de santé", "Certificat médical initial", "Projet d’accueil individualisé", "Protocole de soins infirmiers")))
+C(Carte("v71-130-21", "130-08", "prises-en-charge", "Une seule maladie ? Rarement", "unique", 2,
+    "Dyspnée à 87 ans, BPCO, valvulopathie et anémie connues : quel principe diagnostique suivre ?",
+    ["Plusieurs causes intriquées"],
+    ["Rasoir d’Ockham à oublier", "Cumul d’actions modestes"],
+    "Principe",
+    "Traiter chacune un peu améliore souvent beaucoup.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Plusieurs causes intriquées", "Une cause unique", "La cause la plus rare", "La cause la plus récente")))
+C(Carte("v71-130-22", "130-08", "medicaments", "Un pouls trompeur", "unique", 1,
+    "Hémorragie digestive à 84 ans, pouls à 68 : quelle ordonnance l’explique ?",
+    ["Bêtabloquant"],
+    ["Collyres compris", "Choc sous-estimé"],
+    "Classe",
+    "Même en collyre, il peut agir.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Bêtabloquant", "Statine", "Lévothyroxine", "Aspirine")))
+C(Carte("v71-130-23", "130-08", "sante-publique", "D’abord ce qui compte pour lui", "unique", 1,
+    "BPCO, diabète, arthrose, cancer lent : par quel objectif commencer le plan de soins ?",
+    ["Celui du patient"],
+    ["Décision partagée", "Déprescription"],
+    "Objectif",
+    "On hiérarchise ensuite les traitements.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Celui du patient", "Celui du spécialiste", "Celui de la famille", "Celui du laboratoire")))
+C(Carte("v71-130-24", "130-08", "signes", "Un cœur qui souffre en silence", "unique", 1,
+    "Confusion, chute, sus-décalage du ST à 91 ans : comment l’infarctus se présente-t-il souvent ?",
+    ["Sans douleur"],
+    ["ECG facile", "Dyspnée, malaise, confusion"],
+    "Présentation",
+    "Un ECG se fait donc au moindre malaise.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Sans douleur", "Douleur intense typique", "Fièvre élevée", "Hémoptysie")))

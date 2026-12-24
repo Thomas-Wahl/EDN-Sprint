@@ -865,3 +865,31 @@ C(Carte("v71-049-07", "049-17", "etiologies", "Papa aussi a grandi tard", "uniqu
     "Argument",
     "On l’interroge sur la puberté de ses parents.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 49 Puberté normale et pathologique", "https://www.cnpu.fr"), saisie=unique("+Antécédents familiaux similaires", "Fatigue récente", "Céphalées", "Anosmie")))
+C(Carte("v71-049-08", "049-25", "imagerie", "Un utérus qui change de forme", "unique", 2,
+    "Échographie d’une fille de 7 ans aux seins développés : quel aspect prouve l’action des œstrogènes ?",
+    ["Utérus piriforme avec ligne endométriale"],
+    ["Longueur supérieure à 35 mm", "Corps plus large que le col"],
+    "Aspect",
+    "L’utérus dépasse alors 35 mm.",
+    ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+Utérus piriforme avec ligne endométriale", "Utérus tubulaire de 25 mm", "Ovaires non vus", "Vessie épaissie")))
+C(Carte("v71-049-09", "049-25", "imagerie", "L’atlas de la main", "unique", 1,
+    "Estimer la maturation du squelette d’un enfant : quel cliché, quel atlas ?",
+    ["Radio de main gauche, Greulich-Pyle"],
+    ["Points d’ossification", "Avancé dans la puberté précoce"],
+    "Méthode",
+    "Il est avancé dans la puberté précoce.",
+    ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+Radio de main gauche, Greulich-Pyle", "Radio du genou, Lagrange", "Scanner du bassin, Risser", "Radio du crâne, Tanner")))
+C(Carte("v71-049-10", "049-25", "seuils", "Des ovaires qui se réveillent", "unique", 3,
+    "Ovaires d’une fillette mesurés à l’échographie : quelle taille traduit une activation hypophysaire ?",
+    ["Plus de 2 mL"],
+    ["Pic de LH sous LH-RH", "Atteinte symétrique"],
+    "Volume",
+    "Le test au LH-RH confirme l’origine centrale.",
+    ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+Plus de 2 mL", "Plus de 0,1 mL", "Plus de 20 mL", "Plus de 50 mL")))
+C(Carte("v71-049-11", "049-25", "imagerie", "Chez lui, toujours", "unique", 1,
+    "Testicules développés à 8 ans, LH élevée : quel examen réaliser dans tous les cas ?",
+    ["IRM cérébrale"],
+    ["Tumeur hypothalamique", "Cause retrouvée plus souvent que chez la fille"],
+    "Imagerie",
+    "Une lésion est plus fréquente que chez la fille.",
+    ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+IRM cérébrale", "Scanner abdominal", "Radiographie du thorax", "Échographie rénale")))

@@ -465,3 +465,17 @@ C(Carte("v71-054-13", "054-01", "mecanismes", "Le pied qui fuit le sol", "unique
     "But",
     "Le pied reste le moins possible au sol.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Raccourcir l’appui douloureux", "Allonger le membre court", "Compenser un muscle faible", "Stabiliser le bassin")))
+C(Carte("v71-054-14", "054-04", "imagerie", "Un coup d’ongle sur la tête", "unique", 2,
+    "Garçon de 6 ans, boiterie depuis un mois : quelle image en incidence de Lauenstein ?",
+    ["Fracture sous-chondrale en coup d’ongle"],
+    ["Condensation, aplatissement ensuite", "Legg-Perthes-Calvé"],
+    "Signe",
+    "L’aplatissement de la tête ne vient qu’après.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Fracture sous-chondrale en coup d’ongle", "Glissement de l’épiphyse vers l’arrière", "Géode de la métaphyse", "Cotyle court")))
+C(Carte("v71-054-15", "054-04", "biologie", "Un critère de Kocher", "unique", 2,
+    "Refus d’appui, 38,6 °C, hyperleucocytose : quel résultat de CRP complète le score inquiétant ?",
+    ["20 mg/L"],
+    ["Hanche", "Ponction ou échographie sans attendre"],
+    "Seuil",
+    "On ponctionne sans attendre si plusieurs critères sont réunis.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+20 mg/L", "2 mg/L", "5 mg/L", "200 mg/L")))

@@ -1649,3 +1649,10 @@ C(Carte("v71-158-51", "158-03", "scores", "Trois signes au lit", "unique", 1,
     "Points",
     "Chaque critère vaut un point.",
     ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+3", "5", "15", "8")))
+C(Carte("v71-158-52", "158-04", "signes", "La taille qui compte", "unique", 1,
+    "Fièvre et tache violacée unique, centre noirâtre : à partir de quel aspect injecter la C3G ?",
+    ["Nécrose de plus de 3 mm"],
+    ["Une seule suffit", "Appel du 15"],
+    "Critère",
+    "Une seule lésion de ce type suffit.",
+    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+Nécrose de plus de 3 mm", "Macule de plus de 1 cm", "Vésicule de moins de 5 mm", "Pétéchie isolée des paupières")))

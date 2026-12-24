@@ -1000,3 +1000,17 @@ C(Carte("v71-102-24", "102-05", "signes", "Vers le nez", "unique", 1,
     "Terme",
     "La forme précoce apparaît avant six mois.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Ésotropie", "Exophorie", "Hypotropie", "Exophtalmie")))
+C(Carte("v71-102-25", "102-06", "signes", "Il penche la tête sur les photos", "unique", 3,
+    "Muscle oblique supérieur droit paralysé : de quel côté le patient penche-t-il la tête ?",
+    ["Vers la gauche"],
+    ["Diplopie verticale à la descente d’escalier", "Signe de Bielschowsky"],
+    "Côté",
+    "Pencher de l’autre côté aggrave la diplopie : signe de Bielschowsky.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Vers la gauche", "Vers la droite", "Vers l’arrière", "Vers le bas")))
+C(Carte("v71-102-26", "102-06", "signes", "Où les deux images s’éloignent", "unique", 2,
+    "Droit latéral paralysé : dans quel regard les deux images s’écartent-elles le plus ?",
+    ["Vers le côté atteint"],
+    ["Diplopie horizontale", "Convergence de l’œil"],
+    "Direction",
+    "Le patient tourne la tête pour ne pas voir double.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Vers le côté atteint", "Vers le côté sain", "Vers le haut", "Vers le bas")))

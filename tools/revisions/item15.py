@@ -521,3 +521,24 @@ C(Carte("v71-015-10", "015-05", "sante-publique", "Un regard indépendant", "uni
     "Auteur",
     "Le placement ne peut dépasser quinze jours sans nouvel avis.",
     ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Médecin extérieur à l’établissement", "Psychiatre du service d’accueil", "Pédiatre de la PMI", "Médecin de l’Éducation nationale")))
+C(Carte("v71-015-11", "015-04", "sante-publique", "Une nuit, un week-end", "unique", 2,
+    "Bébé maltraité à protéger ce soir, juge injoignable : qui ordonne le placement ?",
+    ["Le procureur de la République"],
+    ["Juge saisi sous huit jours", "Ordonnance provisoire"],
+    "Autorité",
+    "Il saisit le juge des enfants dans les huit jours.",
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Le procureur de la République", "Le préfet", "Le médecin de garde", "Le président du département")))
+C(Carte("v71-015-12", "015-04", "sante-publique", "Ce qui la justifie", "unique", 2,
+    "Séparer un enfant de sa famille en urgence : quelle situation l’autorise ?",
+    ["Sécurité du mineur gravement menacée"],
+    ["Danger immédiat", "Refus de protection par les parents"],
+    "Situation",
+    "Un simple conflit familial ne suffit pas.",
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Sécurité du mineur gravement menacée", "Désaccord sur un vaccin", "Absentéisme scolaire", "Divorce conflictuel")))
+C(Carte("v71-015-13", "015-04", "sante-publique", "Une signature des parents", "unique", 1,
+    "Adolescent suicidaire de 14 ans : qui signe son admission en psychiatrie ?",
+    ["Les titulaires de l’autorité parentale"],
+    ["Régime des soins libres", "Procureur si opposition"],
+    "Décideur",
+    "En cas de refus dangereux, on saisit le procureur.",
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Les titulaires de l’autorité parentale", "Le mineur lui-même", "Le médecin scolaire", "Le maire")))

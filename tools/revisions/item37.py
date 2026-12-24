@@ -542,3 +542,10 @@ C(Carte("v71-037-03", "037-06", "medicaments", "Grossesse arrêtée", "unique", 
     "Association",
     "C’est la même association que pour une IVG médicamenteuse.",
     ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Mifépristone et misoprostol", "Ocytocine et fer", "Méthotrexate et folates", "Progestérone et œstradiol")))
+C(Carte("v71-037-04", "037-04", "sante-publique", "Un chiffre à connaître", "unique", 1,
+    "Santé des femmes en France : combien d’interruptions volontaires de grossesse chaque année ?",
+    ["≈ 240 000"],
+    ["Une grossesse sur quatre environ", "Majorité par voie médicamenteuse"],
+    "Nombre",
+    "La plupart sont médicamenteuses.",
+    ("DREES · Interruptions volontaires de grossesse : statistiques annuelles", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+≈ 240 000", "≈ 24 000", "≈ 800 000", "≈ 2 400")))

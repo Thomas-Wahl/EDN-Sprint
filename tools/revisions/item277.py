@@ -1151,3 +1151,17 @@ C(Carte("v71-277-08", "277-17", "imagerie", "Un chiffre à lire", "unique", 2,
     "Anomalie",
     "Au-delà de 7 mm, un obstacle est à chercher.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Dilatation de la voie biliaire principale", "Épaississement de la paroi vésiculaire simple", "Kyste du foie", "Calibre normal")))
+C(Carte("v71-277-09", "277-01", "prises-en-charge", "Laisser dormir la pierre", "unique", 1,
+    "Lithiase vésiculaire vue lors d’une échographie rénale, aucun symptôme : que faire ?",
+    ["Abstention"],
+    ["Risque de complication faible", "Exception : vésicule porcelaine"],
+    "Conduite",
+    "La chirurgie est réservée aux calculs symptomatiques.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Abstention", "Cholécystectomie préventive", "Lithotritie", "Acide ursodésoxycholique à vie")))
+C(Carte("v71-277-10", "277-01", "etiologies", "Un calcul mal placé", "unique", 2,
+    "Ictère par compression extrinsèque du canal hépatique, vésicule scléroatrophique : quel nom propre ?",
+    ["Mirizzi"],
+    ["Collet vésiculaire ou cystique", "Fistule possible"],
+    "Syndrome",
+    "Une fistule cholécystobiliaire peut se former.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Mirizzi", "Lemmel", "Bouveret", "Budd-Chiari")))

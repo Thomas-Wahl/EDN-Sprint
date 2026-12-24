@@ -791,3 +791,17 @@ C(Carte("v71-307-27", "307-05", "prises-en-charge", "Un geste à planifier", "un
     "Raison",
     "Une biopsie mal placée peut compromettre la conservation du membre.",
     ("INCa · Réseau de référence des sarcomes (NETSARC+, RESOS) : prise en charge des sarcomes osseux", "https://www.e-cancer.fr"), saisie=unique("+Trajet à réséquer ensuite", "Anesthésie locale insuffisante", "Délai d’analyse plus court", "Fragments trop petits en ville")))
+C(Carte("v71-307-28", "307-03", "biologie", "Un marqueur de suivi", "unique", 2,
+    "Image osseuse chez une femme : le CA 15-3 affirme-t-il l’origine mammaire, quelle valeur lui donner ?",
+    ["Aucune"],
+    ["Suivi seulement", "Mammographie et biopsie"],
+    "Valeur",
+    "Il sert au suivi d’un cancer du sein connu.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 307, tumeurs osseuses", "https://www.rhumatologie.asso.fr"), saisie=unique("+Aucune", "Forte", "Équivalente à une mammographie", "Suffisante après 50 ans")))
+C(Carte("v71-307-29", "307-03", "biologie", "Un seul fait exception", "unique", 2,
+    "ACE et CA 19-9 dans le bilan d’une image osseuse : quel intérêt ?",
+    ["Sans valeur diagnostique (hors PSA)"],
+    ["Biopsie indispensable", "Homme et métastase condensante"],
+    "Place",
+    "Le PSA garde une place chez l’homme.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 307, tumeurs osseuses", "https://www.rhumatologie.asso.fr"), saisie=unique("+Sans valeur diagnostique (hors PSA)", "Suffisants pour traiter", "Équivalents à une biopsie", "Utiles avant 30 ans")))

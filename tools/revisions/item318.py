@@ -372,3 +372,10 @@ C(Carte("v71-318-11", "318-04", "complications", "Des infections à répétition
     "Anomalie",
     "Des perfusions d’immunoglobulines sont parfois nécessaires.",
     ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Hypogammaglobulinémie", "Pic des alpha-2", "Hyperalbuminémie", "Bloc bêta-gamma")))
+C(Carte("v71-318-12", "318-06", "prises-en-charge", "Ne rien presser", "unique", 1,
+    "42 G/L de lymphocytes monoclonaux, ni ganglion ni cytopénie : quelle attitude ?",
+    ["Surveillance"],
+    ["NFS tous les six mois", "Traitement si stade actif"],
+    "Conduite",
+    "Le traitement précoce n’allonge pas la survie.",
+    ("iwCLL · Guidelines for diagnosis, indications for treatment of CLL (Hallek 2018), doi:10.1182/blood-2017-09-806398", "https://doi.org/10.1182/blood-2017-09-806398"), saisie=unique("+Surveillance", "Chimiothérapie immédiate", "Greffe de moelle", "Ibrutinib d’emblée")))

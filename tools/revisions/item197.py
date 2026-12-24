@@ -783,3 +783,31 @@ C(Carte("v71-197-04", "197-10", "imagerie", "Avant que la radiographie parle", "
     "Examen",
     "Un œdème osseux sous-chondral est recherché.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+IRM des sacro-iliaques", "Scanner cérébral", "Ostéodensitométrie", "Échographie hépatique")))
+C(Carte("v71-197-05", "197-13", "medicaments", "Œil et rachis", "unique", 2,
+    "Uvéites à répétition dans une spondyloarthrite : quel type d’anti-TNF choisir ?",
+    ["Anticorps monoclonal"],
+    ["Adalimumab, infliximab", "Étanercept moins efficace sur l’œil"],
+    "Type",
+    "L’étanercept protège moins l’œil.",
+    ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Anticorps monoclonal", "Récepteur soluble", "Anti-IL-1", "Interféron")))
+C(Carte("v71-197-06", "197-13", "medicaments", "Une poussée à ne pas provoquer", "unique", 2,
+    "Dos inflammatoire et diarrhée glairosanglante par maladie de Crohn : quelle classe éviter ?",
+    ["Tous les AINS"],
+    ["Risque de poussée digestive", "Coxibs compris"],
+    "Classe",
+    "Les coxibs ne font pas exception pendant une poussée.",
+    ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Tous les AINS", "Tous les anti-TNF", "Le paracétamol", "Les opioïdes faibles")))
+C(Carte("v71-197-07", "197-13", "medicaments", "Ni comprimé ni bolus de cortisone", "unique", 1,
+    "Cortancyl réclamé pour une forme axiale de spondyloarthrite : quelle indication ?",
+    ["Aucune"],
+    ["Infiltration locale possible", "AINS d’abord"],
+    "Indication",
+    "L’infiltration sacro-iliaque reste possible.",
+    ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Aucune", "En première intention", "En relais des AINS", "En cure de trois mois")))
+C(Carte("v71-197-08", "197-13", "medicaments", "Bon pour les mains, pas pour le dos", "unique", 2,
+    "Méthotrexate et lombalgies inflammatoires : quel résultat attendre ?",
+    ["Inefficace sur le rachis"],
+    ["Utile aux formes périphériques", "Anti-TNF après échec des AINS"],
+    "Résultat",
+    "Il garde un intérêt dans les arthrites périphériques.",
+    ("Société française de rhumatologie · Recommandations pour la prise en charge des spondyloarthrites, 2022", "https://sfr.larhumatologie.fr"), saisie=unique("+Inefficace sur le rachis", "Efficace en deux semaines", "Curatif de l’ankylose", "Équivalent aux AINS")))

@@ -908,3 +908,24 @@ C(Carte("v71-363-14", "363-14", "signes", "Une ligne devenue horizontale", "uniq
     "Position",
     "La ligne bistyloïdienne devient horizontale.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Remontée au niveau de l’ulnaire", "Abaissée sous l’ulnaire", "En place, un centimètre plus bas", "Absente à la palpation")))
+C(Carte("v71-363-15", "363-05", "scores", "La moins grave", "unique", 2,
+    "Garden I : dans quelle position la tête fémorale est-elle bloquée ?",
+    ["Fracture engrenée en valgus"],
+    ["Travées verticalisées", "Risque de déplacement secondaire"],
+    "Description",
+    "Elle peut se déplacer secondairement.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Fracture engrenée en valgus", "Fracture déplacée en varus", "Fracture sans contact", "Fracture sous-trochantérienne")))
+C(Carte("v71-363-16", "363-05", "signes", "Le pied regarde dehors", "unique", 1,
+    "Chute, hanche douloureuse, pied tourné vers le plan du lit : quelle attitude du membre ?",
+    ["Raccourcissement et rotation externe"],
+    ["Fracture déplacée", "Impotence totale"],
+    "Attitude",
+    "L’impotence est totale.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Raccourcissement et rotation externe", "Allongement et rotation interne", "Flexion et adduction", "Abduction isolée")))
+C(Carte("v71-363-17", "363-05", "imagerie", "Une ligne à suivre", "unique", 2,
+    "Quel arc du bassin de face s’interrompt quand le col fémoral est cassé ?",
+    ["Cintre cervico-obturateur"],
+    ["Fracture peu déplacée", "Comparer les deux côtés"],
+    "Repère",
+    "Comparer les deux côtés aide à la voir.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Cintre cervico-obturateur", "Ligne innominée", "Ligne ilio-ischiatique", "Ligne bimalléolaire")))

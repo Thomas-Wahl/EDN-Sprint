@@ -1415,3 +1415,17 @@ C(Carte("v71-155-16", "155-32", "maladies", "Autour des poils du menton", "uniqu
     "Diagnostic",
     "Le rasage l’étend et l’entretient.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Sycosis", "Érysipèle", "Intertrigo", "Impétigo bulleux")))
+C(Carte("v71-155-17", "155-02", "signes", "Des satellites", "unique", 1,
+    "Pli rouge avec petites lésions à distance de ses bords : lesquelles signent une levure ?",
+    ["Pustules satellites"],
+    ["Bord émietté, fond humide", "Diabète, humidité"],
+    "Lésions",
+    "Le bord est émietté, le fond humide.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Pustules satellites", "Bulles hémorragiques", "Nodules durs", "Papules ombiliquées")))
+C(Carte("v71-155-18", "155-02", "signes", "Un anneau à l’aine", "unique", 2,
+    "Eczéma marginé de Hebra : comment se présente le placard ?",
+    ["Bordure active, centre plus clair"],
+    ["Extension centrifuge vers la cuisse", "Trichophyton rubrum"],
+    "Aspect",
+    "L’extension est centrifuge vers la face interne de la cuisse.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Bordure active, centre plus clair", "Fond suintant, bord émietté", "Nappe brune homogène", "Bulle centrale tendue")))

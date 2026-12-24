@@ -597,3 +597,24 @@ C(Carte("v71-109-07", "109-04", "signes", "Deux genoux qui se frottent", "unique
     "Atteinte",
     "Une cause médullaire est à chercher.",
     ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Paraparésie spastique", "Hémiplégie flasque", "Polyneuropathie", "Ataxie frontale")))
+C(Carte("v71-109-08", "109-11", "signes", "Ivre sans avoir bu", "unique", 1,
+    "Marche pseudo-ébrieuse : quelle ataxie ?",
+    ["Cérébelleuse"],
+    ["Dysmétrie, hypermétrie", "Romberg négatif"],
+    "Ataxie",
+    "Le Romberg n’est pas aggravé par la fermeture des yeux.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Cérébelleuse", "Proprioceptive", "Vestibulaire", "Frontale")))
+C(Carte("v71-109-09", "109-11", "signes", "Il tourne en bloc", "unique", 1,
+    "Marche lente, pieds collés, un bras immobile : comment la qualifier ?",
+    ["Parkinsonienne"],
+    ["Asymétrie", "Festination"],
+    "Démarche",
+    "L’accélération involontaire s’appelle la festination.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Parkinsonienne", "Cérébelleuse", "Steppante", "Spastique")))
+C(Carte("v71-109-10", "109-11", "signes", "Le bas atteint, le haut libre", "unique", 3,
+    "Lacunes multiples et marche traînante : que montrent bras et visage, face au Parkinson ?",
+    ["Haut du corps peu touché"],
+    ["Élargissement de l’appui", "Lévodopa peu efficace"],
+    "Particularité",
+    "La lévodopa y est peu efficace.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Haut du corps peu touché", "Tremblement des deux mains", "Visage figé précoce", "Écriture très petite")))

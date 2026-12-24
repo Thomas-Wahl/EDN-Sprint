@@ -1107,3 +1107,10 @@ C(Carte("v71-225-25", "225-07", "signes", "Bouger les orteils", "unique", 1,
     "Signe",
     "La perte de sensibilité le précède en général.",
     ("Collège des enseignants de médecine vasculaire et de chirurgie vasculaire · Référentiel, item 225", "https://www.vasculaire.com"), saisie=unique("+Déficit moteur", "Froideur cutanée", "Pâleur", "Abolition d’un pouls")))
+C(Carte("v71-225-26", "225-10", "seuils", "Quelques millimètres", "unique", 2,
+    "Petit anévrisme sous-rénal surveillé par écho : de combien grossit-il d’une année à l’autre ?",
+    ["2 à 3 mm par an"],
+    ["Plus rapide chez le fumeur", "Plus de 1 cm par an : chirurgie"],
+    "Vitesse",
+    "Une croissance de plus de 1 cm par an fait opérer.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+2 à 3 mm par an", "1 à 2 cm par an", "0,1 mm par an", "5 à 8 mm par mois")))

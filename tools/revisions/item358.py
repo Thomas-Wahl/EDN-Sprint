@@ -964,3 +964,31 @@ C(Carte("v71-358-16", "358-05", "medicaments", "Entrer dans un tissu mort", "uni
     "Famille",
     "L’imipénem en est un exemple.",
     ("IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013;13:e1-15", "https://doi.org/10.1016/j.pan.2013.07.063"), saisie=unique("+Carbapénème", "Aminoside en monothérapie", "Macrolide", "Glycopeptide")))
+C(Carte("v71-358-17", "358-04", "etiologies", "Une douleur sans signe", "unique", 1,
+    "Emboligène connu, ventre atrocement douloureux mais souple : quelle urgence vasculaire ?",
+    ["Ischémie mésentérique"],
+    ["Angioscanner abdominal", "Lactates parfois normaux au début"],
+    "Urgence",
+    "Des lactates normaux n’excluent pas le diagnostic.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Ischémie mésentérique", "Colique hépatique", "Appendicite", "Gastrite aiguë")))
+C(Carte("v71-358-18", "358-04", "etiologies", "Un malaise et un flanc douloureux", "unique", 1,
+    "Première colique néphrétique apparente à 72 ans, hypotendu : quel diagnostic vasculaire exclure ?",
+    ["Rupture d’anévrisme aortique"],
+    ["Fumeur", "Échographie au lit, bloc immédiat"],
+    "Urgence",
+    "On porte le patient au bloc sans attendre.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Rupture d’anévrisme aortique", "Dissection carotidienne", "Embolie pulmonaire", "Thrombose de la veine rénale")))
+C(Carte("v71-358-19", "358-04", "signes", "Avant et après manger", "unique", 1,
+    "Faim douloureuse du creux de l’estomac cédant à l’alimentation : quelle caractéristique d’ulcère ?",
+    ["Rythmée par les repas"],
+    ["Périodes de plusieurs semaines", "Calmée par les antiacides"],
+    "Caractéristique",
+    "La crise de pancréatite, elle, est continue.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Rythmée par les repas", "Majorée par la toux", "Permanente jour et nuit", "Déclenchée par la marche")))
+C(Carte("v71-358-20", "358-04", "prises-en-charge", "Le cœur d’abord", "unique", 1,
+    "Brûlure d’estomac et ECG anormal chez un diabétique : que faire avant l’endoscopie ?",
+    ["Troponine et avis cardiologique"],
+    ["Infarctus inférieur trompeur", "Endoscopie différée"],
+    "Démarche",
+    "Un infarctus inférieur peut mimer un ulcère.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Troponine et avis cardiologique", "Antiacide et retour à domicile", "Test respiratoire", "Transit baryté")))

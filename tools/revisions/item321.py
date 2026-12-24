@@ -163,3 +163,24 @@ C(Carte("v70-321-05", "321-01", "sante-publique", "Bon usage du médicament", "u
     "Santé publique",
     "Justifiée au dossier.",
     ("ANSM · Autorisations de mise sur le marché, accès précoce et compassionnel", "https://ansm.sante.fr"), saisie=unique("+« Hors AMM »", "« Urgent »", "« Non substituable »", "« Confidentiel »")))
+C(Carte("v71-321-01", "321-01", "sante-publique", "Pas mieux que l’existant", "unique", 1,
+    "Nouveau comprimé jugé équivalent à ceux du marché : que dit la note V ?",
+    ["Aucun progrès"],
+    ["Commission de la transparence", "Prix sans surcote"],
+    "Signification",
+    "Le prix ne peut pas dépasser celui du comparateur.",
+    ("ANSM · Autorisations de mise sur le marché, accès précoce et compassionnel", "https://ansm.sante.fr"), saisie=unique("+Aucun progrès", "Progrès majeur", "Progrès important", "Progrès mineur")))
+C(Carte("v71-321-02", "321-01", "sante-publique", "À la charge du patient", "unique", 1,
+    "Service médical rendu jugé nul par la HAS : quel effet pour l’assuré ?",
+    ["Pas de remboursement"],
+    ["Vente toujours possible", "Prix libre"],
+    "Conséquence",
+    "Le médicament reste vendu, à prix libre.",
+    ("ANSM · Autorisations de mise sur le marché, accès précoce et compassionnel", "https://ansm.sante.fr"), saisie=unique("+Pas de remboursement", "Prise en charge à 100 %", "Retrait du marché", "Vente interdite")))
+C(Carte("v71-321-03", "321-01", "sante-publique", "Deux mots à écrire", "unique", 1,
+    "Baclofène ou gabapentine prescrits en dehors du RCP : que doit-on noter ?",
+    ["« Hors AMM »"],
+    ["Information du patient", "Pas de remboursement en principe"],
+    "Mention",
+    "Le patient doit être informé.",
+    ("ANSM · Autorisations de mise sur le marché, accès précoce et compassionnel", "https://ansm.sante.fr"), saisie=unique("+« Hors AMM »", "« Non substituable »", "« Usage compassionnel »", "« Secret »")))

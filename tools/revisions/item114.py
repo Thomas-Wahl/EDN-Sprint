@@ -935,3 +935,17 @@ C(Carte("v71-114-07", "114-03", "signes", "Du papier de verre", "unique", 1,
     "Toucher",
     "On le compare à du papier de verre.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Rugueux, granité", "Lisse et froid", "Cartonné, infiltré", "Moite et souple")))
+C(Carte("v71-114-08", "114-02", "seuils", "Plus de blanc nulle part", "unique", 1,
+    "Peau rouge de la tête aux pieds depuis des semaines : quelle étendue définit une érythrodermie ?",
+    ["Érythème diffus > 90 %, durable"],
+    ["Squames", "Prurit et frissons"],
+    "Définition",
+    "Elle s’accompagne de squames, de prurit et de frissons.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Érythème diffus > 90 %, durable", "Érythème du seul visage", "Érythème de 30 %, fugace", "Bulles sur 50 % du corps")))
+C(Carte("v71-114-09", "114-02", "prises-en-charge", "La peau ne protège plus", "unique", 1,
+    "Pertes d’eau, de chaleur et de protéines par une peau rouge généralisée : où soigner ?",
+    ["Hospitalisation"],
+    ["Hypothermie, sepsis", "Émollients et bilan"],
+    "Lieu",
+    "Les pertes hydriques et le sepsis menacent.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Hospitalisation", "Consultation dans un mois", "Cure thermale", "Téléconsultation")))

@@ -721,3 +721,31 @@ C(Carte("v71-043-15", "043-04", "biologie", "Avant que la NFS ne bouge", "unique
     "Situation",
     "Un traitement par fer améliore la fatigue.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Carence sans anémie", "Thalassémie mineure", "Surcharge martiale", "Inflammation chronique")))
+C(Carte("v71-043-16", "043-02", "scores", "Neuf lettres pour classer", "unique", 2,
+    "Polype, adénomyose, léiomyome d’un côté, coagulation, ovulation de l’autre : quel acronyme ?",
+    ["PALM-COEIN"],
+    ["FIGO", "Utérus lésé ou non"],
+    "Classification",
+    "La FIGO l’a établie en 2011.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+PALM-COEIN", "BI-RADS", "RIFLE", "POP-Q")))
+C(Carte("v71-043-17", "043-02", "biologie", "Une question avant toutes les autres", "unique", 1,
+    "Métrorragies à 30 ans, même sous pilule : que faire en premier au laboratoire ?",
+    ["Dosage des hCG"],
+    ["GEU, fausse couche", "Même sous contraception"],
+    "Examen",
+    "La contraception ne dispense pas de ce test.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Dosage des hCG", "FSH et LH", "Ferritine", "CA 125")))
+C(Carte("v71-043-18", "043-02", "etiologies", "Depuis les toutes premières règles", "unique", 1,
+    "Règles hémorragiques à 12 ans, gingivorragies, père qui saigne aussi : quelle cause ?",
+    ["Maladie de Willebrand"],
+    ["Dominant autosomique", "Temps d’occlusion allongé"],
+    "Maladie",
+    "C’est la plus fréquente des maladies hémorragiques constitutionnelles.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Maladie de Willebrand", "Fibrome utérin", "Endométriose", "Hypothyroïdie")))
+C(Carte("v71-043-19", "043-02", "signes", "Voir d’où vient le sang", "unique", 1,
+    "Vagin, col ou cavité utérine : comment reconnaître la source d’un saignement ?",
+    ["Examen au spéculum"],
+    ["Col visualisé", "Frottis possible dans le même temps"],
+    "Examen",
+    "Il montre aussi un col suspect.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Examen au spéculum", "Bandelette urinaire", "Palpation du foie", "Toucher rectal")))

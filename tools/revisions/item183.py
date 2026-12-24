@@ -739,3 +739,31 @@ C(Carte("v71-183-17", "183-01", "sante-publique", "Pour les petites entreprises"
     "Structure",
     "Elle regroupe médecins, infirmiers et préventeurs.",
     ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+SPSTI", "CARSAT", "MDPH départementale", "CPAM")))
+C(Carte("v71-183-18", "183-06", "prises-en-charge", "Au bout de la chaîne", "unique", 1,
+    "Harnais, masque FFP3, lunettes : quel niveau de protection au travail ?",
+    ["Individuelle"],
+    ["Dernier recours", "Fournie gratuitement par l’employeur"],
+    "Type",
+    "L’employeur doit la fournir gratuitement.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Individuelle", "Collective", "Intégrée à la source", "Organisationnelle")))
+C(Carte("v71-183-19", "183-06", "sante-publique", "Un inventaire obligatoire", "unique", 1,
+    "Employeur et évaluation des dangers de chaque poste : dans quel registre les consigne-t-il ?",
+    ["DUERP"],
+    ["Mise à jour annuelle dès 11 salariés", "Conservé 40 ans"],
+    "Document",
+    "Il est conservé quarante ans.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+DUERP", "DMST", "Registre du commerce", "Bilan social")))
+C(Carte("v71-183-20", "183-06", "prises-en-charge", "Capter à la source", "unique", 1,
+    "Peintre exposé à des solvants dans un atelier clos : quelle protection collective d’abord ?",
+    ["Hotte"],
+    ["Aspiration à la source", "Avant tout équipement individuel"],
+    "Équipement",
+    "Le masque ne vient qu’en complément.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Hotte", "Masque à cartouche", "Gants en nitrile", "Crème barrière")))
+C(Carte("v71-183-21", "183-01", "sante-publique", "Une cotisation patronale", "unique", 1,
+    "SPST interentreprises : qui paie les visites des salariés ?",
+    ["Employeurs"],
+    ["Gratuit pour le salarié", "Cotisation par tête"],
+    "Financeur",
+    "Le salarié ne paie rien.",
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Employeurs", "Salariés", "Assurance maladie", "Mutuelles")))

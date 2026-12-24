@@ -1478,3 +1478,24 @@ C(Carte("v71-024-34", "024-10", "seuils", "Une journée d’urines", "unique", 1
     "Seuil",
     "Le rapport équivalent est de 30 mg/mmol.",
     ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+≥ 0,3 g", "≥ 1,5 g", "≥ 3 g", "≥ 0,05 g")))
+C(Carte("v71-024-35", "024-16", "medicaments", "Le dernier comprimé", "unique", 2,
+    "Aspirine 100 mg contre une récidive de prééclampsie : vers quel terme cesse-t-on ?",
+    ["35-36 SA"],
+    ["Débutée avant 16 SA", "Prise le soir"],
+    "Terme",
+    "Elle se prend le soir.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+35-36 SA", "20-22 SA", "28-30 SA", "41-42 SA")))
+C(Carte("v71-024-36", "024-16", "medicaments", "Commencer tôt", "unique", 1,
+    "Deuxième grossesse après une prééclampsie : dès quel terme prescrire l’aspirine ?",
+    ["Dès 12 SA"],
+    ["Avant 16 SA au plus tard", "Placentation"],
+    "Terme",
+    "Passé 16 SA, le bénéfice s’efface.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Dès 12 SA", "Dès 24 SA", "Dès 28 SA", "Dès 34 SA")))
+C(Carte("v71-024-37", "024-16", "sante-publique", "Et la prochaine fois ?", "unique", 2,
+    "Prééclampsie sévère l’an dernier : quel risque de revivre cela, en ordre de grandeur ?",
+    ["15 à 25 %"],
+    ["Aspirine au premier trimestre", "Surveillance rapprochée"],
+    "Risque",
+    "L’aspirine le réduit si elle est débutée tôt.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+15 à 25 %", "1 à 2 %", "50 à 60 %", "80 à 90 %")))

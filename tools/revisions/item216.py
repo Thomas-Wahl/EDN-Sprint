@@ -1202,3 +1202,10 @@ C(Carte("v71-216-35", "216-08", "mecanismes", "Des plaquettes qui n’agrègent 
     "Complexe",
     "Ce récepteur fixe le fibrinogène entre deux plaquettes.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+GPIIb-IIIa", "GPIb-IX", "Facteur Willebrand", "P2Y12")))
+C(Carte("v71-216-36", "216-01", "mecanismes", "D’où vient le facteur libéré ?", "unique", 3,
+    "Minirin avant une avulsion dentaire : quelles cellules larguent alors leur stock de Willebrand ?",
+    ["Endothélium"],
+    ["Corps de Weibel-Palade", "Tachyphylaxie après quelques doses"],
+    "Tissu",
+    "Le stock s’épuise après quelques doses.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Endothélium", "Hépatocytes", "Plaquettes seules", "Lymphocytes")))

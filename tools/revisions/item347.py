@@ -688,3 +688,17 @@ C(Carte("v71-347-12", "347-06", "signes", "Un son plein sous l’ombilic", "uniq
     "Son",
     "La convexité est dirigée vers le haut.",
     ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Matité", "Tympanisme", "Gargouillement", "Sonorité normale")))
+C(Carte("v71-347-13", "347-01", "prises-en-charge", "Soulager la vessie", "unique", 1,
+    "Agitation, besoin d’uriner impossible à satisfaire, masse sus-pubienne mate : que faire ?",
+    ["Drainage vésical"],
+    ["Sonde ou cathéter sus-pubien", "Levée d’obstacle surveillée"],
+    "Geste",
+    "On surveille ensuite la reprise des urines.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Drainage vésical", "Diurétique intraveineux", "Hyperhydratation", "Massage de la prostate")))
+C(Carte("v71-347-14", "347-01", "seuils", "L’échographe de poche", "unique", 1,
+    "Bladder-scan d’un opéré qui n’urine plus : quel volume confirme la rétention ?",
+    ["Plus de 400 mL"],
+    ["Matité convexe", "Agitation chez un confus"],
+    "Volume",
+    "Au-delà, il faut évacuer les urines.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Plus de 400 mL", "Plus de 50 mL", "Plus de 100 mL", "Plus de 3 L")))

@@ -341,3 +341,10 @@ C(Carte("v71-179-01", "179-09", "sante-publique", "Deux cas suffisent", "unique"
     "Déclarant",
     "On garde les repas témoins pour l’analyse.",
     ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Tout médecin ou responsable d’établissement", "Le plus jeune des malades", "Le cuisinier seul", "Le pharmacien d’officine")))
+C(Carte("v71-179-02", "179-06", "etiologies", "La charcuterie en cause", "unique", 1,
+    "Jambon, saucisson, bacon classés cancérogènes par le CIRC : pour quel organe ?",
+    ["Colorectal"],
+    ["Nitrites", "Plus de 150 g par semaine"],
+    "Cancer",
+    "On conseille moins de 150 g par semaine.",
+    ("CMIT · ECN Pilly, item 179 Risques sanitaires liés à l’eau et à l’alimentation", "https://www.infectiologie.com"), saisie=unique("+Colorectal", "Pulmonaire", "Cérébral", "Thyroïdien")))

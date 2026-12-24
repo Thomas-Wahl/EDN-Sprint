@@ -454,3 +454,17 @@ C(Carte("v71-019-15", "019-05", "sante-publique", "Le délai de résidence", "un
     "Durée",
     "Demandeurs d’asile mineurs et bénéficiaires d’aides en sont dispensés.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+3 mois", "15 jours", "1 an", "5 ans")))
+C(Carte("v71-019-16", "019-13", "sante-publique", "Deux tiers perdus", "unique", 2,
+    "Assuré de 45 ans après un AVC : quelle perte de capacité ouvre droit à l’invalidité ?",
+    ["Au moins deux tiers"],
+    ["Médecin-conseil", "Trois catégories"],
+    "Réduction",
+    "Le médecin-conseil fixe ensuite la catégorie.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Au moins deux tiers", "Au moins un dixième", "Au moins un quart", "La totalité")))
+C(Carte("v71-019-17", "019-13", "sante-publique", "Les premiers jours sans rien", "unique", 1,
+    "Salarié grippé du privé : pendant combien de jours la Sécurité sociale ne verse-t-elle rien ?",
+    ["3"],
+    ["Certificat envoyé sous 48 heures", "Accident du travail : aucun"],
+    "Nombre de jours",
+    "Un accident du travail n’en comporte pas.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+3", "1", "7", "10")))

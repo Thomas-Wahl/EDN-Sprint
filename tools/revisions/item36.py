@@ -1354,3 +1354,24 @@ C(Carte("v71-036-21", "036-18", "medicaments", "Un trouble visuel qui change tou
     "Famille",
     "Le risque d’AVC est multiplié par l’association des deux.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Sans estrogène", "Pilule combinée", "Patch", "Anneau vaginal")))
+C(Carte("v71-036-22", "036-07", "seuils", "Attendre que le sang se fluidifie", "unique", 2,
+    "Biberon choisi, accouchement sans facteur de risque : quand une pilule combinée redevient-elle possible ?",
+    ["6 semaines"],
+    ["Hypercoagulabilité du post-partum", "Microprogestatifs dès le 21e jour"],
+    "Délai",
+    "Un microprogestatif est possible plus tôt.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+6 semaines", "6 jours", "10 jours", "6 mois")))
+C(Carte("v71-036-23", "036-07", "maladies", "Le même refus pour toutes", "unique", 1,
+    "Implant, microprogestatif, DIU hormonal : quel antécédent personnel les fait tous écarter ?",
+    ["Cancer du sein"],
+    ["Hormonodépendance", "DIU au cuivre possible"],
+    "Antécédent",
+    "Le dispositif au cuivre reste possible.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Cancer du sein", "Phlébite surale ancienne", "Migraine avec aura", "Tabagisme actif")))
+C(Carte("v71-036-24", "036-07", "medicaments", "Un implant court-circuité", "unique", 2,
+    "Grossesse sous Nexplanon chez une épileptique : quel inducteur enzymatique incriminer ?",
+    ["Carbamazépine"],
+    ["CYP3A4 accéléré", "DIU au cuivre à proposer"],
+    "Antiépileptique",
+    "Un DIU au cuivre évite cette interaction.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Carbamazépine", "Lévétiracétam", "Valproate", "Lamotrigine")))

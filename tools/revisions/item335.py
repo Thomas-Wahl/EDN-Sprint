@@ -2270,3 +2270,10 @@ C(Carte("v71-335-71", "335-02", "signes", "Une lèvre endormie", "unique", 1,
     "Nerf",
     "Il traverse la mandibule dans un canal osseux.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Alvéolaire inférieur", "Infra-orbitaire", "Facial", "Lingual")))
+C(Carte("v71-335-72", "335-20", "signes", "Un écran quadrillé", "unique", 2,
+    "Vision double après un choc de l’orbite : quel relevé orthoptique la chiffre ?",
+    ["Test de Lancaster (Hess)"],
+    ["Verres rouge et vert", "Muscle bloqué identifié"],
+    "Relevé",
+    "Il montre quel muscle est limité.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Test de Lancaster (Hess)", "Test de Schirmer", "Test d’Ishihara", "Grille d’Amsler")))

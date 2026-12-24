@@ -1242,3 +1242,17 @@ C(Carte("v71-135-32", "135-12", "medicaments", "Tarir à la source", "unique", 3
     "Molécule",
     "Elle peut éviter une sonde nasogastrique.",
     ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Octréotide", "Métoclopramide à forte dose", "Lopéramide", "Oméprazole")))
+C(Carte("v71-135-33", "135-16", "mecanismes", "Fermer la porte", "unique", 2,
+    "Électrodes sur la peau d’une zone douloureuse : quelle théorie explique le soulagement ?",
+    ["Contrôle de la porte"],
+    ["Grosses fibres Aβ", "Corne postérieure de la moelle"],
+    "Mécanisme",
+    "Les grosses fibres Aβ freinent le message de la douleur.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Contrôle de la porte", "Effet placebo pur", "Sommation temporelle", "Blocage des canaux sodiques")))
+C(Carte("v71-135-34", "135-04", "scores", "Les doigts et le pinceau", "unique", 2,
+    "Hypoesthésie au tact, à la piqûre, frottement douloureux : combien de points examine-t-on au DN4 ?",
+    ["3"],
+    ["Sept autres à l’interrogatoire", "Positif dès quatre points"],
+    "Nombre d’items",
+    "Les sept autres viennent de l’interrogatoire.",
+    ("SFETD 2020 · Recommandations douleur neuropathique", "https://doi.org/10.1016/j.douler.2020.04.003"), saisie=unique("+3", "1", "7", "10")))

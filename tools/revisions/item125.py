@@ -479,3 +479,24 @@ C(Carte("v71-125-06", "125-01", "signes", "Encore quelques gouttes", "unique", 2
     "Symptôme",
     "Presser le périnée vers l’avant aide à les éviter.",
     ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Gouttes retardataires", "Urgenturie", "Dysurie", "Pollakiurie")))
+C(Carte("v71-125-07", "125-02", "scores", "Compter pour mesurer", "unique", 1,
+    "Retentissement de fuites urinaires : quel chiffre simple demander à la patiente ?",
+    ["Nombre de protections"],
+    ["Pad-test", "Calendrier mictionnel"],
+    "Mesure",
+    "Le pad-test, plus précis, pèse la garniture.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Nombre de protections", "Poids du matin", "Volume bu au dîner", "Nombre de grossesses")))
+C(Carte("v71-125-08", "125-02", "etiologies", "Mouillée en continu", "unique", 2,
+    "Perte d’urine continue par le vagin après une hystérectomie : quelle lésion ?",
+    ["Fistule vésicovaginale"],
+    ["Épreuve au bleu", "Accouchement dystocique"],
+    "Lésion",
+    "Un test au bleu dans la vessie la met en évidence.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Fistule vésicovaginale", "Cystocèle", "Hyperactivité vésicale", "Diverticule de l’urètre")))
+C(Carte("v71-125-09", "125-02", "signes", "Même quelques gouttes", "unique", 1,
+    "Fuites urinaires, quelle que soit la quantité : quelle définition internationale ?",
+    ["Toute perte involontaire d’urine"],
+    ["Ni volume ni fréquence minimale", "Énurésie comprise"],
+    "Définition",
+    "Aucun volume minimal n’est exigé.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Toute perte involontaire d’urine", "Toute miction de plus de 300 mL", "Tout réveil nocturne pour uriner", "Toute envie pressante")))

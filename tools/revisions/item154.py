@@ -1651,3 +1651,24 @@ C(Carte("v71-154-61", "154-15", "medicaments", "Aucune amélioration au troisiè
     "Suite",
     "Les germes intracellulaires échappent aux bêtalactamines.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Relais par un macrolide", "Doublement de la dose", "Ajout d’un corticoïde", "Arrêt de tout antibiotique")))
+C(Carte("v71-154-62", "154-14", "mecanismes", "Il réclame un antibiotique", "unique", 1,
+    "Toux aiguë, auscultation sans foyer, 25 ans : quelle origine dans neuf cas sur dix ?",
+    ["Virale"],
+    ["Antibiotique inutile", "Rhinovirus, grippe, VRS"],
+    "Origine",
+    "Un antibiotique ne raccourcit pas la toux.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Virale", "Bactérienne", "Fongique", "Allergique")))
+C(Carte("v71-154-63", "154-14", "signes", "Un ronflement dans la poitrine", "unique", 2,
+    "Bruit grave et continu modifié par la toux : comment se nomme-t-il ?",
+    ["Ronchi"],
+    ["Sécrétions des grosses bronches", "Bilatéral et diffus"],
+    "Bruit",
+    "Des crépitants localisés feraient chercher une pneumonie.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Ronchi", "Crépitants", "Stridor", "Frottement")))
+C(Carte("v71-154-64", "154-14", "medicaments", "Pas d’ibuprofène pour tousser", "unique", 1,
+    "Toux et fièvre à 38 °C chez un adulte sain : que penser d’un AINS ?",
+    ["Non recommandé"],
+    ["Paracétamol si fièvre", "Risque de complication infectieuse"],
+    "Avis",
+    "Le paracétamol suffit contre la fièvre.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Non recommandé", "Indispensable", "Préférable au paracétamol", "Obligatoire en cas de sibilants")))

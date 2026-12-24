@@ -1518,3 +1518,17 @@ C(Carte("v71-224-44", "224-04", "signes", "Le bras à retenir", "unique", 1,
     "Bras",
     "Un écart de plus de 15 mmHg oriente vers une sténose sous-clavière.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Le bras le plus élevé", "Le bras le plus bas", "Le bras non dominant", "La moyenne des deux bras")))
+C(Carte("v71-224-45", "224-18", "seuils", "Pas de chute brutale", "unique", 2,
+    "230/130 et œdème papillaire : de combien réduire la pression dans les premières heures ?",
+    ["≈ 25 %"],
+    ["Autorégulation cérébrale déplacée", "Voie intraveineuse"],
+    "Baisse",
+    "Une chute trop rapide provoque une ischémie cérébrale.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+≈ 25 %", "≈ 5 %", "≈ 60 %", "≈ 80 %")))
+C(Carte("v71-224-46", "224-18", "medicaments", "Un frein qui aggrave", "unique", 3,
+    "HTA paroxystique, sueurs, céphalées par sécrétion de catécholamines : que ne pas donner isolément ?",
+    ["Bêtabloquant"],
+    ["Vasoconstriction alpha démasquée", "Alphabloquant d’abord"],
+    "Classe",
+    "Un alphabloquant doit être donné avant.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Bêtabloquant", "Alphabloquant", "Inhibiteur calcique", "Nitroprussiate")))
