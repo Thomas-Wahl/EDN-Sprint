@@ -1010,6 +1010,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Garçon qui boite depuis des semaines, sans fièvre : quelle hanche ?
 ~ Tête du fémur qui se nécrose chez un garçon : quel nom ?
 - Fracture sous-périostée / Rachitisme
+~ Ostéochondrite de la hanche à six ans, trois éponymes : quelle maladie ?
 
 @ r61-boit-v-septic
 = Arthrite septique de hanche de l’enfant : vrai ou faux ? ⇒ Fièvre, refus d’appui, CRP, épanchement
@@ -1024,6 +1025,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Ado en surpoids qui boite, le pied tourné en dehors : quel diagnostic ?
 ~ La tête du fémur glisse chez un ado : comment dit-on ?
 - Luxation congénitale / Pied plat
+~ Signe de Drehmann et incidence de profil à 13 ans : quel diagnostic chirurgical ?
 
 @ r61-boit-w-def
 = Boiterie d’esquive : mécanisme ? ⇒ Raccourcir l’appui douloureux
@@ -1042,6 +1044,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Enfant qui boite avec de la fièvre : que faut-il exclure ce soir ?
 ~ Fièvre et refus d’appui : quelle urgence ?
 - Pied plat / Entorse de cheville
+~ Trois ans, 38,9 °C, ne pose plus le pied : quelle urgence écarter ?
 
 @ r61-boit-w-ioa
 = Enfant de {2-3} ans, arthrite septique : germe le plus fréquent ? ⇒ Kingella kingae
@@ -2697,6 +2700,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quelle séquelle visuelle vient d’une atteinte des lobes occipitaux ?
 ~ Pupilles normales, enfant qui ne voit pas après un secouement : quel mécanisme ?
 - Glaucome / Ptosis / Rétinoblastome
+~ Yeux sains, potentiels évoqués visuels éteints après un secouement : quelle séquelle ?
 
 @ r61-v70-057-43
 = Garçon, hématomes sous-duraux, cheveux crépus et clairs : quelle maladie ? ⇒ Menkès
@@ -2875,6 +2879,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quelle lésion visible manque fréquemment ?
 ~ Peau intacte, hémorragies au fond d’œil : quel signe manque ?
 - Ictère / Angiome / Eczéma
+~ « Aucune trace, donc aucune violence », dit le voisin : quel signe manque souvent ?
 
 @ r61-v70-057-70
 = Nourrisson maltraité : quelle partie des côtes se fracture surtout ? ⇒ Arc postérieur
@@ -6600,12 +6605,14 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quel tableau dépasse le cadre d’une réaction de stress ?
 ~ Licencié il y a dix jours, dit qu’on le filme chez lui : quel motif d’avis ?
 - Fatigue au réveil / Baisse de libido / Tension musculaire
+~ Trouble de l’adaptation supposé, mais propos étranges et déambulation : quel signal de gravité ?
 
 @ r61-v70-066-33
 = Trouble de l’adaptation : quand un antidépresseur se discute-t-il ? ⇒ Épisode dépressif caractérisé
 ~ Quelle évolution justifie un ISRS après un facteur de stress ?
 ~ Divorce, trois semaines sans plaisir, insomnie, amaigrissement, ralentie : quelle indication ?
 - Dès le premier jour / Pleurs isolés / Anxiété de performance
+~ Réaction à une rupture remplissant cinq critères du DSM : quel diagnostic traiter ?
 
 @ r61-v70-066-34
 = Dépression résistante, prise de poids, frilosité : quel dosage ? ⇒ TSH
@@ -7877,6 +7884,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Ado qui maigrit avec diarrhée depuis des mois : que faut-il écarter ?
 ~ Fausse anorexie mentale avec diarrhée : que suspecter ?
 - Intolérance au lactose / Colopathie de stress
+~ IMC à 15, aphtes, CRP à 45, selles liquides : quelle maladie digestive écarter ?
 
 @ r61-am-w-pec
 = Anorexie mentale : cadre de soins de première intention ? ⇒ Ambulatoire pluridisciplinaire
@@ -8041,6 +8049,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Que devient une boulimie soignée ?
 ~ Boulimie traitée : que dire de l’avenir ?
 - Passage constant à l’anorexie / Aggravation régulière
+~ « Vais-je en guérir ? », demande une jeune boulimique suivie en TCC : que répondre ?
 
 @ r61-bou-w-pec
 = Boulimie : psychothérapie de première intention chez l’adulte ? ⇒ Thérapie cognitivo-comportementale
@@ -8280,6 +8289,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quelle vitamine précède la perfusion sucrée en cas de dénutrition extrême ?
 ~ IMC à 11, perfusion de G5 prévue : quelle vitamine d’abord ?
 - Vitamine A / Vitamine E / Vitamine C
+~ Prévenir Gayet-Wernicke chez une anorexique : quelle ampoule passer en premier ?
 
 @ r61-v70-071-09
 = Anorexie mentale : comment nomme-t-on la rumination volontaire des repas ? ⇒ Mérycisme
@@ -8293,12 +8303,14 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quel déséquilibre acide-base dans une boulimie avec vomissements ?
 ~ 22 ans, bicarbonates 36 mmol/L, dents érodées : quel trouble ?
 - Acidose lactique / Alcalose respiratoire / Trou anionique élevé
+~ Perte d’acide chlorhydrique plusieurs fois par jour : quel désordre aux gaz du sang ?
 
 @ r61-v70-071-11
 = Boulimie : que chercher à l’examen des dents ? ⇒ Érosion de l’émail
 ~ Quelle lésion dentaire provoquent les vomissements ?
 ~ Sensibilité au froid, incisives amincies côté palais : quelle lésion ?
 - Fluorose / Abcès / Fracture radiculaire
+~ Perimylolyse : quelle lésion des dents désigne ce mot ?
 
 @ r61-v70-071-12
 = Hyperphagie boulimique : quel traitement a la meilleure preuve ? ⇒ Thérapie comportementale et cognitive
@@ -9582,6 +9594,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quelle maladie neurologique interdit cette aide au sevrage ?
 ~ Veut arrêter de fumer, crises dans l’enfance : quel comprimé écarter ?
 - Glaucome / Ulcère / Asthme
+~ Zyban : quel antécédent faire préciser avant l’ordonnance ?
 
 @ r61-v70-075-37
 = France : quelle part des adultes fume chaque jour, ces dernières années ? ⇒ ≈ 18 à 25 %
@@ -9846,6 +9859,7 @@ x Il fait peur pour convaincre ⇄ L’empathie remplace la menace
 ~ Patient ambivalent face à l’alcool : quelle réponse motivationnelle ?
 ~ Entretien motivationnel : que répondre à « ça me détend » ?
 - Contredire le patient / Changer de sujet
+~ « D’un côté ça vous apaise, de l’autre ça vous inquiète » : que fait ce soignant ?
 
 @ r61-alc-ov4-sev1
 = {8-15} verres par jour, {8-24} heures sans boire : tremblements, sueurs, tachycardie. Diagnostic ? ⇒ Syndrome de sevrage alcoolique
@@ -10019,6 +10033,7 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 = Complications neurologiques du mésusage chronique d’alcool ? ⇒ Polyneuropathie des membres inférieurs ; Syndrome de Korsakoff ; Atrophie cérébelleuse
 ~ Que fait l’alcool au système nerveux avec les années ?
 ~ Buveur chronique : quelles atteintes neurologiques chercher ?
+~ Marche élargie, fabulations, pieds brûlants : quelles atteintes l’éthanol a-t-il causées ?
 
 @ r61-alc-w-dsm
 = Trouble de l’usage d’alcool DSM-5 : nombre minimal de critères sur 11 ? ⇒ 2
@@ -10070,6 +10085,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Patient sans ressources qui boit trop : vers quelle structure l’orienter ?
 ~ Addiction à l’alcool et précarité : quelle structure de soins ?
 - Centre de santé sexuelle / Maison des adolescents
+~ Équipe gratuite, anonyme, avec éducateur et addictologue : quel sigle ?
 
 @ r61-alc-wernicke
 = Confusion, ataxie et troubles oculomoteurs chez un patient alcoolodépendant dénutri ? ⇒ Gayet-Wernicke
@@ -10248,6 +10264,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Quel pourcentage d’adultes français est abstinent sur l’année ?
 ~ Cent adultes interrogés, zéro verre en douze mois : combien répondent oui ?
 - ≈ 2 % / ≈ 40 % / ≈ 60 %
+~ « Je ne bois jamais » : quelle proportion d’adultes en France peut le dire ?
 
 @ r61-v70-076-18
 = Quel mot regroupe usage à risque, usage nocif et dépendance ? ⇒ Mésusage
@@ -10286,6 +10303,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Quelle attitude de soignant renforce l’opposition du malade ?
 ~ « Je n’ai aucun problème avec l’alcool » : quelle réponse évite-t-on ?
 - Refléter / Valoriser / Reformuler
+~ « Vous devez arrêter parce que… » : quel travers l’entretien motivationnel proscrit-il ?
 
 @ r61-v70-076-24
 = Alcool : quel marqueur a la meilleure spécificité ? ⇒ CDT
@@ -10318,6 +10336,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Quel organe conditionne l’emploi de l’acamprosate ?
 ~ Sevré hier, DFG à 25 : pourquoi écarter l’acamprosate ?
 - Audition / Fonction surrénalienne / Vision des couleurs
+~ Aotal éliminé sans être métabolisé : quel bilan avant de prescrire ?
 
 @ r61-v70-076-29
 = Addictologie : que signifie « tolérance » ? ⇒ Doses croissantes nécessaires
@@ -13056,6 +13075,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quelle voie d’évacuation ouvrent les analogues de prostaglandines ?
 ~ Latanoprost : par quel mécanisme agit-il ?
 - Vasodilatation choroïdienne / Blocage du trabéculum / Relâchement de l’iris
+~ Cils qui poussent sous collyre du soir : quel effet sur l’humeur aqueuse ?
 
 @ r61-v70-084-19
 = Glaucome chronique : quel laser proposer en première intention ? ⇒ Trabéculoplastie sélective
@@ -13126,6 +13146,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quels neurones meurent dans la neuropathie glaucomateuse ?
 ~ Excavation creusée, fibres amincies à l’OCT : quelles cellules sont perdues ?
 - Cellules de Müller / Cellules bipolaires / Cellules amacrines
+~ Axones du nerf optique qui dégénèrent : d’où partent-ils dans la rétine ?
 
 @ r61-v70-084-30
 = Origine asiatique : quel type de glaucome est favorisé ? ⇒ Par fermeture de l’angle
@@ -13139,6 +13160,7 @@ x La vision reste normale ⇄ La vision chute
 ~ De quel pourcentage abaisser la pression intraoculaire au départ ?
 ~ PIO à 28 mmHg, atteinte modérée : quelle réduction demander au collyre ?
 - 80 à 90 % / 60 à 70 % / 100 %
+~ Objectif chiffré du premier traitement d’un glaucome chronique : quelle diminution relative ?
 
 @ r61-v70-084-32
 = Glaucome sous collyre et yeux rouges chroniques : quel changement proposer ? ⇒ Passer au sans-conservateur
@@ -13470,12 +13492,14 @@ x La vision reste normale ⇄ La vision chute
 ~ Quelle perte de vision menace un œil couvert tôt ?
 ~ 4 mois, paupière gauche recouvrant la pupille : quel risque ?
 - Glaucome / Myopie bénigne / Kératocône
+~ Axe visuel barré à quatre mois : quelle conséquence si l’on attend l’école ?
 
 @ r61-v70-086-06
 = Mobilité de la paupière supérieure : quelle amplitude mesure le muscle releveur ? ⇒ ≈ 15 mm
 ~ Quel déplacement normal du bord palpébral attend-on ?
 ~ Paupière tombante, regard en bas puis en haut : quelle course normale mesurer ?
 - ≈ 1 mm / ≈ 25 mm / ≈ 40 mm
+~ Du regard en bas au regard en haut, front bloqué : combien parcourt la paupière saine ?
 
 @ r61-v70-086-07
 = Orgelet ou chalazion : quel signe désigne l’orgelet ? ⇒ Douleur centrée sur un cil
@@ -13539,6 +13563,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Garçon de {13-17} ans, nez bouché d’un côté et saignements : que craindre ?
 ~ Adolescent qui saigne toujours de la même narine bouchée : diagnostic ?
 - Polype antrochoanal / Corps étranger nasal
+~ Tumeur bénigne très vasculaire du cavum, garçon pubère, biopsie interdite : laquelle ?
 
 @ r61-epis-g3-bio1
 = Épistaxis récidivantes de l’adulte : examens biologiques ? ⇒ NFS-plaquettes ; TP et TCA ; Groupe et RAI si grave
@@ -13735,6 +13760,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Points rouges sur les lèvres, nez qui saigne, père atteint : diagnostic ?
 ~ Saignements de nez familiaux et petites taches vasculaires : quelle maladie ?
 - Maladie de Willebrand / Purpura thrombopénique
+~ Malformations artérioveineuses du poumon et nez qui saigne de père en fils : quelle maladie ?
 
 @ r61-v70-087-01
 = Mèche nasale en place : quelle prise en charge si l’hémorragie continue ? ⇒ Tamponnement antéropostérieur
@@ -14348,12 +14374,14 @@ x Elle respecte l’angle de la mâchoire ⇄ Elle comble l’angle de la mâcho
 ~ Parotidite purulente chez un patient alité déshydraté : quel germe ?
 ~ Quelle bactérie infecte la parotide du sujet âgé qui ne s’hydrate plus ?
 - Legionella pneumophila / Clostridioides difficile
+~ EHPAD, bouche sèche, écoulement purulent face à la deuxième molaire : quel coque ?
 
 @ r61-sal-w-sialite-ttt
 = Sialite bactérienne : mesure associée à l’antibiotique ? ⇒ Réhydratation
 ~ Que faut-il corriger chez un patient ayant une sialite bactérienne ?
 ~ Sialite bactérienne : quel soin relance le flux salivaire ?
 - Jeûne strict / Traitement anticholinergique
+~ Bouche sèche, urée élevée, glande infectée : que perfuse-t-on avec l’antibiotique ?
 
 @ r61-sal-w-sialite-vf
 = Inflammation des glandes salivaires : vrai ou faux ? ⇒ Oreillons : sialite virale, pas de pus
@@ -15947,6 +15975,7 @@ x Une douleur du dos exclut une compression ⇄ Une douleur du dos précède sou
 ~ Jambes faibles, niveau sensitif, rien ne comprime : à quoi penser ?
 ~ IRM sans compression mais moelle malade : quel diagnostic ?
 - Guillain-Barré / Canal lombaire étroit
+~ Hypersignal T2 étendu sur trois vertèbres, moelle non écrasée : quel type d’atteinte ?
 
 @ r61-cm-v2-douleur
 = Patient cancéreux : douleurs rachidiennes faisant craindre une compression médullaire ? ⇒ Douleur thoracique progressive ; Douleur nocturne ; Douleur en ceinture
@@ -16202,12 +16231,14 @@ x La moelle descend jusqu’au sacrum ⇄ La moelle finit bien au-dessus du sacr
 = Syndrome médullaire aigu, IRM sans compression : causes à évoquer ? ⇒ Sclérose en plaques ; Ischémie médullaire ; Myélite infectieuse
 ~ La moelle souffre, rien ne la comprime : quelles causes ?
 ~ Myélopathie aiguë sans compression : que chercher ?
+~ Niveau sensitif sans tumeur ni hernie à l’image : quelles maladies chercher ?
 
 @ r61-diff-q-q2
 = Atteinte cordonale postérieure et pyramidale subaiguë, anémie macrocytaire : diagnostic ? ⇒ Sclérose combinée de la moelle
 ~ Signes pyramidaux, marche ataxique, gros globules rouges : diagnostic ?
 ~ Carence en B12 : quel nom porte l’atteinte neurologique ?
 - Syringomyélie / Tabès
+~ Protoxyde d’azote, pallesthésie abolie, Babinski : quel nom porte l’atteinte médullaire ?
 
 @ r61-epidurite
 = Première cause de compression médullaire non traumatique de l’adulte ? ⇒ Métastase vertébrale
@@ -16805,6 +16836,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Quel syndrome donne une atteinte de l’extrémité basse de la moelle ?
 ~ Fracture de L1, incontinence d’emblée, périnée insensible : quelle structure ?
 - Plexus lombaire / Sciatique / Bulbe
+~ Babinski et abolition des achilléens avec troubles sphinctériens précoces : quelle structure atteinte ?
 
 @ r61-v70-093-47
 = Moelle comprimée : quelle étendue de rachis imager ? ⇒ Rachis entier
@@ -16817,6 +16849,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Quelle maladie touche à la fois disque et plateaux vertébraux ?
 ~ Fièvre, douleur dorsale, disque T8-T9 en hypersignal : quel diagnostic ?
 - Métastase / Lymphome / Neurinome
+~ Pincement discal rapide et érosion des plateaux, hémoculture positive : quel diagnostic ?
 
 @ r61-v70-093-49
 = Paraplégie brutale après chirurgie de l’aorte : quelle cause ? ⇒ Ischémie médullaire
@@ -16949,18 +16982,21 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Où disparaît la sensibilité à la douleur dans un Brown-Séquard ?
 ~ Plaie en T8 à droite, jambe droite paralysée : où ne sent-il plus la piqûre ?
 - Au-dessus de la lésion / Périnée seul / Bras seuls
+~ Faisceau spinothalamique qui croise dès son entrée : de quel côté manque la piqûre ?
 
 @ r61-v70-093-68
 = Ischémie spinale antérieure : quelle sensibilité est épargnée ? ⇒ Vibratoire et positionnelle
 ~ Quelles sensations persistent dans un infarctus médullaire antérieur ?
 ~ Chirurgie de l’aorte, jambes inertes au réveil, diapason perçu : qu’est-ce qui est épargné ?
 - Au chaud / À la piqûre / Au froid
+~ Cordons postérieurs irrigués par deux artères distinctes : quelles sensations sauvent-elles ?
 
 @ r61-v70-093-69
 = Métastase vertébrale en IRM : quel signal en T1 ? ⇒ Hyposignal
 ~ Quel signal T1 remplace celui de la graisse médullaire ?
 ~ Cancer du sein, vertèbre T9 sombre en T1 : comment nommer ce signal ?
 - Isosignal au LCR / Signal métallique / Signal de flux
+~ Moelle osseuse remplacée par la tumeur : comment apparaît-elle sur la séquence T1 ?
 
 @ r61-v70-093-70
 = Compression médullaire : quelle percussion réveille la douleur ? ⇒ Épineuse
@@ -18704,6 +18740,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ Que devient le sucre du LCR dans une polyradiculonévrite aiguë ?
 ~ Paraparésie ascendante, LCR sans cellules, protéines à 1,2 g/L : et le glucose ?
 - Nulle / Triplée / Indosable
+~ Dissociation albuminocytologique : que lit-on sur la ligne du glucose ?
 
 @ r61-v70-097-07
 = Guillain-Barré : quel nerf crânien est atteint le plus souvent ? ⇒ Facial
@@ -18886,18 +18923,21 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Fumeur, oreille douloureuse, tympan parfait : quelle tumeur chercher ?
 ~ Douleur d’oreille venue de la gorge : quelle maladie craindre ?
 - Neurinome de l’acoustique / Presbyacousie
+~ Otalgie unilatérale depuis deux mois, dysphagie, 40 paquets-années : quelle lésion chercher à l’endoscopie ?
 
 @ r61-face-w-avf
 = Algie vasculaire de la face : durée typique d’une crise ? ⇒ 15 à 180 minutes
 ~ Combien de temps dure un accès d’algie vasculaire de la face ?
 ~ Douleur orbitaire atroce avec larmoiement : durée habituelle sans traitement ?
 - Deux à trois jours / Moins de 5 secondes
+~ Homme agité la nuit par une douleur de l’œil : quelle fourchette de temps par accès ?
 
 @ r61-face-w-oreille
 = Otalgie avec tympan normal chez l’adulte : cause à rechercher ? ⇒ Otalgie réflexe
 ~ Oreille normale à l’examen mais douloureuse : quel mécanisme ?
 ~ La douleur d’oreille vient d’ailleurs : quel terme ?
 - Otorrhée / Acouphène objectif
+~ Nerfs IX et X communs à la gorge et à l’oreille : quel terme ?
 
 @ r61-face-w-trijumeau
 = Décharges électriques de quelques secondes dans le territoire V2, déclenchées en se rasant ? ⇒ Névralgie du trijumeau
@@ -19053,6 +19093,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Mâchoire qui craque et bouche qui s’ouvre mal : quel diagnostic ?
 ~ Douleur devant l’oreille en mâchant, tympan sain : quelle cause ?
 - Parotidite / Mastoïdite
+~ Bruxisme nocturne et claquement devant le tragus : quel diagnostic ?
 
 @ r61-mig-ov4-aura1
 = Scotome scintillant s’étendant en {10-30} min, puis céphalée pulsatile : diagnostic ? ⇒ Migraine avec aura
@@ -19093,6 +19134,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Migraineuse avec, en plus, un étau quotidien sans excès de comprimés : quel diagnostic ?
 ~ Deux maux de tête différents chez la même personne : quel est le second, en étau ?
 - Hémicrânie paroxystique / Névralgie d’Arnold
+~ Agenda : crises pulsatiles mensuelles et étau presque chaque jour, peu de comprimés. Quelle seconde céphalée ?
 
 @ r61-mig-ov4-tonn1
 = Céphalée brutale, maximale en moins d’une minute : examen urgent ? ⇒ Scanner cérébral sans injection
@@ -19206,6 +19248,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Tête serrée des deux côtés, activité possible : quel diagnostic ?
 ~ Quel mal de tête n’empêche ni de marcher ni de manger ?
 - Céphalée d’hypotension du LCS / Artérite temporale
+~ Elle va travailler malgré un bandeau qui serre le front : quelle céphalée ?
 
 @ r61-mig-w-conseil-abus
 = Migraineux : seuil de prises de triptans exposant à l’abus médicamenteux ? ⇒ > 10 jours par mois
@@ -19224,6 +19267,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ « Comme un casque trop serré », sans nausées : quel diagnostic ?
 ~ Pression diffuse du crâne en période de stress : quelle céphalée ?
 - Glaucome chronique / Névralgie du trijumeau
+~ Trapèzes contractés, fin de journée, douleur modérée et symétrique : quel diagnostic ?
 
 @ r61-mig-w-ttt-fond
 = Migraine : indication d’un traitement de fond ? ⇒ Crises fréquentes ou invalidantes
@@ -19400,6 +19444,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Quelles gênes sensorielles font partie des critères de migraine ?
 ~ Lampe éteinte, porte fermée, elle attend que ça passe : quels symptômes ?
 - Aphasie et agnosie / Anosmie et agueusie / Tremblement et ataxie
+~ Rideaux tirés, télévision coupée pendant ses crises : quels deux critères de migraine ?
 
 @ r61-v70-099-14
 = Première algie vasculaire de la face : quelle imagerie faire ? ⇒ IRM cérébrale
@@ -19413,6 +19458,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Comment réagit cette céphalée à la marche ?
 ~ Casque serré sur la tête, monte trois étages : que devient la douleur ?
 - Pulsations / Cécité / Vertiges
+~ Monter l’escalier renforce la migraine : et la céphalée de tension ?
 
 @ r61-v70-099-16
 = Douleur d’une dent à la pression, « dent trop haute » : quelle atteinte ? ⇒ Desmodontite
@@ -29956,6 +30002,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel mécanisme détruit le cerveau après un secouement ?
 ~ Cinq mois, secoué, IRM de diffusion anormale des deux hémisphères : quelle lésion ?
 - Tumeur / Abcès / Embolie gazeuse
+~ Apnée après un secouement : par quelle voie le cerveau est-il lésé ?
 
 @ r61-v71-057-13
 = Quel signe du sommet du crâne traduit une hypertension chez le nourrisson ? ⇒ Fontanelle bombante
@@ -29976,6 +30023,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle séquelle visuelle vient d’une lésion des lobes occipitaux ?
 ~ Deux ans, secoué à trois mois, réflexe pupillaire présent, ne fixe pas : quelle séquelle ?
 - Daltonisme / Kératocône / Strabisme
+~ Nerfs optiques intacts, aire 17 détruite chez un enfant secoué : quelle séquelle ?
 
 @ r61-v71-057-16
 = Quelle marque cutanée manque souvent chez le bébé secoué ? ⇒ Ecchymose
