@@ -173,7 +173,7 @@ C(Carte("rpro-x-gr5", "029-02", "etiologies", "Risques physiques", "match", 5,
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("rpro-u-g1", "029-01", "sante-publique", "Expositions et grossesse", "truefalse", 5,
-    "Expositions professionnelles et grossesse : vrai ou faux ?",
+    "Risques au travail pendant la grossesse : vrai ou faux ?",
     ["Prévention avant la grossesse"],
     ["Employeur", "Premières semaines", "Information"],
     "Généralités",

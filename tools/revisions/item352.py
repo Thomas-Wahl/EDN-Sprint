@@ -284,7 +284,7 @@ C(Carte("panq-d3-mec2", "352-03", "mecanismes", "Panique : cercle vicieux", "ord
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("panq-g3-dd1", "352-04", "biologie", "Attaque de panique : diagnostics différentiels", "multiple", 2,
-    "Première attaque de panique : examens pour éliminer une cause organique ?",
+    "Attaque de panique inaugurale : quels examens avant de conclure ?",
     ["ECG", "Glycémie capillaire", "TSH"],
     ["Anxiété", "Bilan"],
     "Bilan",

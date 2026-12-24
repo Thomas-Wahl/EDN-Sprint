@@ -142,7 +142,7 @@ C(Carte("sii-s-clin1", "284-04", "signes", "Critères de Rome IV", "single", 5,
     "SII (Rome IV) : douleur abdominale récurrente ≥ 1 jour par semaine en moyenne sur les 3 derniers mois, associée à ≥ 2 critères : liée à la défécation, associée à une modification de la fréquence ou de la consistance des selles ; ballonnement, exonération incomplète, mucus possible sans sang.",
     ROME, saisie=unique("+1 jour par semaine", "1 jour par mois", "Chaque jour depuis au moins 1 an", "1 jour par trimestre")))
 C(Carte("sii-s-clin2", "284-04", "signes", "Clinique du SII", "truefalse", 5,
-    "Syndrome de l’intestin irritable : vrai ou faux ?",
+    "Symptômes de l’intestin irritable : vrai ou faux ?",
     ["Mucus possible, pas de sang"],
     ["Exonération", "Ballonnement", "Examen normal"],
     "Clinique",
@@ -249,7 +249,7 @@ C(Carte("sii-n2-col1", "284-05", "signes", "Côlon irritable : signes d’alarme
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("sii-s2-typ1", "284-01", "maladies", "SII : sous-types", "truefalse", 3,
-    "Syndrome de l’intestin irritable : vrai ou faux ?",
+    "Types d’intestin irritable : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Transit", "Rome IV"],
     "Sous-types",

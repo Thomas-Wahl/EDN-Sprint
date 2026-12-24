@@ -296,7 +296,7 @@ C(Carte("hdig-y-ur1", "355-14", "prises-en-charge", "Érythromycine avant endosc
     "Érythromycine IV 30 à 120 min avant l’endoscopie pour vidanger l’estomac (meilleure visibilité), puis endoscopie haute dans les 24 h après stabilisation.",
     ESGE, saisie=unique("+Vidanger l’estomac", "Traiter Helicobacter pylori", "Prévenir l’infection d’ascite", "Réduire l’acidité gastrique")))
 C(Carte("hdig-y-ur2", "355-14", "prises-en-charge", "Hémorragie et hypertension portale", "truefalse", 5,
-    "Hémorragie digestive du cirrhotique : vrai ou faux ?",
+    "Rupture de varices œsophagiennes, traitement : vrai ou faux ?",
     ["Vrai"],
     ["Durée", "Antibiotique", "TIPS"],
     "Baveno",
@@ -330,7 +330,7 @@ C(Carte("hdig-u-gb1", "355-11", "scores", "Score de Glasgow-Blatchford", "single
     "Un score de Glasgow-Blatchford ≤ 1 identifie un très faible risque permettant une prise en charge ambulatoire ; l’hémoglobine initiale peut être faussement rassurante.",
     ESGE, saisie=unique("+≤ 1", "≤ 6", "≤ 10", "≥ 12")))
 C(Carte("hdig-u-gb2", "355-11", "signes", "Gravité de l’hémorragie digestive", "truefalse", 5,
-    "Hémorragie digestive : vrai ou faux ?",
+    "Évaluer la gravité d’une hémorragie digestive : vrai ou faux ?",
     ["Hémoglobine initiale trompeuse"],
     ["Recoloration", "Choc", "Hémodilution"],
     "Gravité",
@@ -1215,3 +1215,10 @@ C(Carte("v71-355-38", "355-14", "medicaments", "Un antibiotique détourné", "un
     "But",
     "On vérifie le QT avant de la passer.",
     ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Vidanger l’estomac", "Tuer Helicobacter", "Prévenir une pneumonie", "Baisser l’acidité")))
+C(Carte("v71-355-39", "355-17", "medicaments", "Faire place nette", "unique", 2,
+    "Hématémèse, endoscopie dans l’heure : quel prokinétique perfuser avant ?",
+    ["Érythromycine IV"],
+    ["250 mg, 30 à 60 minutes avant", "QT à vérifier"],
+    "Prokinétique",
+    "Il agit sur les récepteurs de la motiline.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Érythromycine IV", "Lopéramide oral", "Ondansétron IV", "Atropine IV")))

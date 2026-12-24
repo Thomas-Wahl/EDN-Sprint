@@ -107,7 +107,7 @@ C(Carte("migr-l-pal1", "174-06", "prises-en-charge", "Migrants et paludisme", "t
     "Les migrants retournant visiter leur famille (VFR) prennent rarement une chimioprophylaxie antipaludique et perdent leur prémunition : ils représentent une grande part des paludismes d’importation. Les conseils au voyageur leur sont prioritaires.",
     PILLY, saisie=vrai_faux("V Chimioprophylaxie rarement prise | Chimioprophylaxie prise dans la grande majorité des cas", "V Prémunition perdue | Prémunition conservée à vie", "V Grande part du paludisme importé | Part négligeable du paludisme importé")))
 C(Carte("migr-l-def1", "174-01", "sante-publique", "Immigré, étranger, migrant", "match", 3,
-    "Terme et définition : appariez.",
+    "Immigré, étranger, migrant, terme et définition : appariez.",
     ["Appariement"],
     ["Statistique", "INSEE"],
     "Définitions",

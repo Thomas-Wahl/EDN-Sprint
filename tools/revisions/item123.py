@@ -336,7 +336,7 @@ C(Carte("vieil-c-esp1", "123-06", "sante-publique", "Espérance de vie et catég
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("vieil-y2-ger1", "123-02", "sante-publique", "Gérontologie et gériatrie", "match", 2,
-    "Associer chaque terme à sa définition.",
+    "Gérontologie, gériatrie, démographie : associer chaque terme à sa définition.",
     ["Appariement"],
     ["Âge", "Médecine"],
     "Définitions",
@@ -352,7 +352,7 @@ C(Carte("vieil-y2-dec1", "123-14", "signes", "Déclin fonctionnel", "match", 2,
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("vieil-e3-ger1", "123-02", "sante-publique", "Gérontologie vs gériatrie", "match", 1,
-    "Terme et définition : appariez.",
+    "Vieillissement, terme et définition : appariez.",
     ["Appariement"],
     ["Âge", "Discipline"],
     "Définitions",
@@ -368,7 +368,7 @@ C(Carte("vieil-e3-org1", "123-11", "mecanismes", "Vieillissement d’organes", "
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("vieil-k3-fried1", "123-14", "scores", "Fragilité de Fried", "multiple", 2,
-    "Critères de fragilité de Fried ?",
+    "Phénotype de Fried : quels critères de fragilité ?",
     ["Vitesse de marche lente", "Faible force de préhension", "Perte de poids involontaire"],
     ["Âgé", "Fragilité"],
     "Fried",

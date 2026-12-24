@@ -239,7 +239,7 @@ C(Carte("pdig-t-foie1", "172-02", "germes", "Parasitoses hépatiques", "match", 
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("pdig-o-epp1", "172-10", "biologie", "Examen parasitologique des selles", "truefalse", 3,
-    "Examen parasitologique des selles : vrai ou faux ?",
+    "Recherche de parasites dans les selles : vrai ou faux ?",
     ["Évaluer"],
     ["Helminthes", "Protozoaires"],
     "EPS",
@@ -499,7 +499,7 @@ C(Carte("pdig-k3-cry1", "172-12", "biologie", "Cryptosporidiose : recherche", "t
     "Les oocystes de Cryptosporidium ne sont pas vus à l’examen parasitologique standard : recherche spécifique à demander (coloration de Ziehl-Neelsen modifiée, immunofluorescence, PCR, souvent incluse dans les panels multiplex de diarrhée), notamment chez l’immunodéprimé ; idem pour microsporidies.",
     ANOFEL, saisie=vrai_faux("V Recherche spécifique à demander | Vus à l’examen standard", "V Ziehl-Neelsen modifiée | Coloration de Gram", "F Microsporidies vues en standard | Microsporidies : recherche spécifique")))
 C(Carte("pdig-k3-cry2", "172-06", "germes", "Cryptosporidiose : contexte", "truefalse", 2,
-    "Cryptosporidiose : vrai ou faux ?",
+    "Infection à Cryptosporidium : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Diarrhée", "Eau"],
     "Cryptosporidium",

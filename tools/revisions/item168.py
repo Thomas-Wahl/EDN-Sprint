@@ -245,7 +245,7 @@ C(Carte("herp-w-ttt", "168-15", "medicaments", "Traitement HSV et VZV", "single"
     "Zona : valaciclovir 7 jours si > 50 ans (prévention des douleurs post-zostériennes), zona ophtalmique ou immunodépression, débuté dans les 72 h suivant l’éruption. Herpès génital : primo-infection valaciclovir 10 jours. Varicelle grave ou immunodéprimé : aciclovir IV.",
     PILLY, saisie=unique("+72 heures après l’éruption", "2 semaines", "Après cicatrisation", "1 mois après les premières vésicules")))
 C(Carte("herp-w-vcomp", "168-07", "complications", "Complications de la varicelle", "single", 6,
-    "Varicelle de l’enfant : complication la plus fréquente ?",
+    "Varicelle de l’enfant : quelle complication voit-on le plus ?",
     ["Surinfection bactérienne cutanée"],
     ["Grattage", "Streptocoque", "Staphylocoque"],
     "Complication",
@@ -485,7 +485,7 @@ C(Carte("herp-r2-var1", "168-10", "signes", "Varicelle : aspect", "multiple", 2,
     "Varicelle : éruption prurigineuse en plusieurs poussées, débutant au cuir chevelu et au tronc, vésicules en goutte de rosée puis ombiliquées et croûteuses ; la coexistence de macules, vésicules et croûtes (éléments d’âges différents) est caractéristique. Le zona est localisé à un dermatome.",
     PILLY, saisie=multiple("+Vésicules en goutte de rosée", "+Éléments d’âges différents", "+Début au cuir chevelu", "+Prurit", "Topographie limitée à un dermatome", "Bulles tendues sur peau saine")))
 C(Carte("herp-r2-lab1", "168-12", "signes", "Herpès labial : aspect", "truefalse", 2,
-    "Herpès labial récurrent : vrai ou faux ?",
+    "Récidive d’herpès labial : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Lèvre", "Récurrence"],
     "Bouton de fièvre",

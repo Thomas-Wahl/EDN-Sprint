@@ -142,7 +142,7 @@ C(Carte("dnsa-l-pec2", "252-09", "prises-en-charge", "Mesures associées à la r
     "Levée des régimes restrictifs (sans sel, diabétique strict), aide au repas, activité physique associée pour la masse musculaire, prévention du syndrome de renutrition inappropriée (phosphore, potassium, thiamine).",
     CNEG, saisie=multiple("+Levée des régimes restrictifs", "+Activité physique", "+Prévention du syndrome de renutrition", "Régime sans sel strict", "Repos au lit prolongé")))
 C(Carte("dnsa-l-obe1", "252-07", "maladies", "Obésité du sujet âgé", "truefalse", 3,
-    "Obésité du sujet âgé : vrai ou faux ?",
+    "Obésité après 70 ans : vrai ou faux ?",
     ["Évaluer"],
     ["Gériatrie", "Poids"],
     "Conséquences",
@@ -193,7 +193,7 @@ C(Carte("dnsa-a-bio3", "252-08", "seuils", "Seuil d’albumine", "unique", 3,
     "Chez le sujet de 70 ans et plus, une albuminémie ≤ 30 g/L définit la dénutrition sévère (≤ 35 g/L chez l’adulte de moins de 70 ans).",
     HAS, saisie=unique("≤ 40 g/L", "+≤ 30 g/L", "≤ 45 g/L", "≤ 20 g/L")))
 C(Carte("dnsa-a-fdr1", "252-03", "etiologies", "Dénutrition du sujet âgé : risques", "match", 3,
-    "Facteur de risque et catégorie : appariez.",
+    "Dénutrition du sujet âgé, facteur de risque et catégorie : appariez.",
     ["Appariement"],
     ["Âgé", "Nutrition"],
     "Facteurs",

@@ -280,7 +280,7 @@ C(Carte("vsx-w-requis", "012-05", "methodologie", "Réquisition judiciaire", "si
     CNOM, saisie=unique("+Déférer à la réquisition", "Refuser au nom du secret", "Demander l’accord de l’Ordre", "Transmettre le dossier médical complet")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("vsx-x-ce1", "012-09", "medicaments", "Contraception d’urgence après viol", "match", 5,
-    "Associe chaque contraception d’urgence à son délai maximal.",
+    "Après une agression sexuelle : associe chaque contraception d’urgence à son délai maximal.",
     ["Lévonorgestrel : 72 h"],
     ["Délai", "Hormonal", "Dispositif"],
     "Fenêtres",

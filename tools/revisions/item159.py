@@ -279,7 +279,7 @@ C(Carte("tbc-s-ttt2", "159-12", "prises-en-charge", "Tuberculose méningée", "s
     "Les formes méningées et ostéoarticulaires justifient un traitement prolongé à 9 à 12 mois (corticothérapie associée dans la méningite) ; tuberculose pulmonaire sensible : 6 mois.",
     PILLY, saisie=unique("+9 à 12 mois", "6 mois", "3 mois", "24 mois")))
 C(Carte("tbc-s-ttt3", "159-12", "prises-en-charge", "Principes du traitement", "truefalse", 5,
-    "Traitement de la tuberculose : vrai ou faux ?",
+    "Principes du traitement antituberculeux : vrai ou faux ?",
     ["Association, observance, déclaration"],
     ["Mutants", "Prise unique", "ARS"],
     "Principes",

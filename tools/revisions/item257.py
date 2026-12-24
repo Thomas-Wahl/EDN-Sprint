@@ -364,7 +364,7 @@ C(Carte("oedm-c-def3", "257-01", "signes", "Types d’œdème", "match", 3,
 
 # --- couverture 2026-12 (vague 23) ---
 C(Carte("oedm-p-god1", "257-04", "signes", "Signe du godet", "truefalse", 3,
-    "Œdème de rétention hydrosodée : vrai ou faux ?",
+    "Œdème par rétention de sel et d’eau : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Peau", "Sodium"],
     "Sémiologie",
@@ -939,3 +939,17 @@ C(Carte("v71-257-37", "257-02", "signes", "Un pli impossible", "unique", 1,
     "Signe",
     "La peau ne se laisse plus pincer.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Signe de Stemmer", "Signe de Homans", "Signe de Babinski", "Signe de Trendelenburg")))
+C(Carte("v71-257-38", "257-03", "mecanismes", "Trop d’eau, mais mal placée", "unique", 2,
+    "Insuffisance cardiaque congestive : que devient le volume circulant efficace ?",
+    ["Diminué"],
+    ["Rénine et aldostérone activées", "Rétention de sodium"],
+    "Évolution",
+    "Le rein perçoit une hypovolémie malgré les œdèmes.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Diminué", "Augmenté", "Inchangé", "Doublé")))
+C(Carte("v71-257-39", "257-03", "signes", "La taie d’oreiller imprimée", "unique", 1,
+    "Œdèmes blancs, mous, avec protéines aux urines : quelle origine ?",
+    ["Rénale"],
+    ["Prédominance au visage le matin", "Bandelette fortement positive"],
+    "Origine",
+    "Dans l’insuffisance cardiaque, les jugulaires sont turgescentes.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Rénale", "Cardiaque", "Hépatique", "Thyroïdienne")))

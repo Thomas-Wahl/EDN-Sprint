@@ -126,7 +126,7 @@ C(Carte("avc2-fdr", "340-02", "etiologies", "Facteurs de risque d’AVC", "multi
     "Facteurs de risque : HTA (premier, pour les AVC ischémiques et hémorragiques), âge, tabac, diabète, dyslipidémie, fibrillation atriale, alcool en excès, obésité, sédentarité, antécédent d’AIT, contraception œstroprogestative surtout associée au tabac ou à une migraine avec aura, SAOS.",
     CEN, saisie=multiple("+HTA", "+Fibrillation atriale", "+Tabagisme", "+Diabète", "Hypothyroïdie traitée", "Ostéoporose")))
 C(Carte("avc2-urgence", "340-03", "prises-en-charge", "Urgence de l’AVC", "truefalse", 1,
-    "Prise en charge initiale d’un AVC : vrai ou faux ?",
+    "AVC suspecté, premières actions : vrai ou faux ?",
     ["Appel du 15, imagerie immédiate, thrombolyse et thrombectomie dans des délais courts"],
     ["Environ 2 millions de neurones par minute", "Alerte thrombolyse"],
     "Temps",
@@ -462,7 +462,7 @@ C(Carte("avc-x-un1", "340-16", "prises-en-charge", "Unité neurovasculaire", "mu
     "À la phase aiguë en unité neurovasculaire : surveillance neurologique, contrôle de la glycémie, de la température, de la pression artérielle, de la déglutition (pneumopathie d’inhalation), prévention thromboembolique et mobilisation précoce ; elles réduisent la mortalité et le handicap.",
     HAS, saisie=multiple("+Glycémie", "+Température", "+Pression artérielle", "+Déglutition", "Troponine quotidienne", "Kaliémie horaire")))
 C(Carte("avc-x-un2", "340-16", "prises-en-charge", "Unité neurovasculaire", "single", 5,
-    "Bénéfice démontré de l’hospitalisation en unité neurovasculaire ?",
+    "Unité neurovasculaire : quel bénéfice démontré pour le patient ?",
     ["Baisse de la mortalité et du handicap"],
     ["Filière", "Équipe", "Pronostic"],
     "Intérêt",
@@ -578,7 +578,7 @@ C(Carte("avc-z-ex2", "340-11", "imagerie", "Bilan artériel", "single", 5,
     "L’imagerie cérébrale est complétée d’emblée par une angio-IRM ou un angioscanner intracrânien et des troncs supra-aortiques, à la recherche d’une occlusion proximale ou d’une sténose carotidienne.",
     ESO, saisie=unique("+Angioscanner des troncs supra-aortiques", "Radiographie du rachis cervical", "Électroencéphalogramme", "Doppler veineux")))
 C(Carte("avc-z-ar1", "340-05", "maladies", "Définition tissulaire de l’AIT", "truefalse", 5,
-    "Accident ischémique transitoire : vrai ou faux ?",
+    "AIT, définition et risque : vrai ou faux ?",
     ["Vrai"],
     ["Imagerie", "Durée", "Risque"],
     "Définition",

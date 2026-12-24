@@ -614,3 +614,17 @@ C(Carte("v71-034-24", "034-07", "imagerie", "Le sein attendra une tétée ?", "u
     "Examen",
     "Le passage de l’iode dans le lait est infime.",
     ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Angioscanner thoracique", "IRM mammaire", "Radiographie seule", "Échographie abdominale")))
+C(Carte("v71-034-25", "034-03", "medicaments", "La fièvre qui résiste", "unique", 3,
+    "Fièvre du post-partum malgré les antibiotiques, veine ovarienne thrombosée : quoi ajouter ?",
+    ["Héparine"],
+    ["Scanner injecté", "Anticoagulation de quelques semaines"],
+    "Ajout",
+    "La fièvre tombe souvent en deux jours.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Héparine", "Corticoïde", "Fibrinolytique", "Aspirine")))
+C(Carte("v71-034-26", "034-03", "prises-en-charge", "Vider plutôt qu’arrêter", "unique", 1,
+    "Engorgement mammaire bilatéral à la montée de lait : que conseiller ?",
+    ["Tétées plus fréquentes"],
+    ["Expression manuelle, douche chaude", "Fièvre brève sous 38,5 °C"],
+    "Conseil",
+    "Un arrêt brutal aggraverait la stase.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Tétées plus fréquentes", "Arrêt immédiat du sein", "Antibiotique d’emblée", "Bandage serré des seins")))

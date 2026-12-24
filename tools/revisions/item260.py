@@ -126,7 +126,7 @@ C(Carte("hemu-v-cail", "260-12", "prises-en-charge", "Hématurie caillotante", "
     "Hématurie macroscopique caillotante : rétention aiguë d’urine par caillotage, anémie, choc hémorragique. Prise en charge : sonde vésicale double courant de gros calibre, évacuation des caillots et lavage continu, NFS, groupe-RAI, transfusion si besoin, arrêt ou adaptation des anticoagulants, bilan étiologique.",
     CFU, saisie=unique("+Sonde double courant et lavage", "Sonde urinaire simple de petit calibre", "Diurétique IV", "Cystoscopie programmée")))
 C(Carte("hemu-v-diag", "260-03", "biologie", "Diagnostic d’une hématurie", "truefalse", 6,
-    "Diagnostic d’une hématurie : vrai ou faux ?",
+    "Affirmer une hématurie : vrai ou faux ?",
     ["≥ 10/mm³, confirmation cytologique"],
     ["Seuil", "Microscope", "Betterave"],
     "Confirmer",
@@ -918,3 +918,17 @@ C(Carte("v71-260-30", "260-08", "biologie", "Rouge sans globules", "unique", 2,
     "Explication",
     "Les CPK sont très élevées.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Myoglobinurie", "Glomérulonéphrite", "Cystite", "Calcul urétéral")))
+C(Carte("v71-260-31", "260-04", "signes", "Ni cylindre ni protéine", "unique", 2,
+    "Sang rouge avec caillots dans les urines, sans protéinurie : quelle origine ?",
+    ["Urologique"],
+    ["Hématies régulières", "Uroscanner et cystoscopie"],
+    "Origine",
+    "L’hématurie du glomérule ne caillote pas.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Urologique", "Glomérulaire", "Hématologique", "Tubulaire")))
+C(Carte("v71-260-32", "260-04", "signes", "Seulement au début du jet", "unique", 2,
+    "Sang au tout début de la miction, urines claires ensuite : quelle origine ?",
+    ["Urétrale"],
+    ["Premier verre seul teinté", "Prostate également possible"],
+    "Siège",
+    "La fin de miction sanglante oriente vers la vessie.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Urétrale", "Rénale", "Urétérale", "Vésicale")))

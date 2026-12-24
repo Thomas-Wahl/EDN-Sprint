@@ -686,3 +686,31 @@ C(Carte("v71-223-19", "223-01", "sante-publique", "Morts et survivants comptés"
     "Issue",
     "L’ancien SCORE ne prédisait que les décès.",
     ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+Événements fatals et non fatals", "Décès seulement", "Hospitalisations pour HTA", "Cancers et infarctus")))
+C(Carte("v71-223-20", "223-09", "seuils", "Quand le sérum est laiteux", "unique", 2,
+    "Pancréatite aiguë : quel taux de triglycérides en fait une cause très probable ?",
+    ["> 10 g/L"],
+    ["Sérum lactescent", "Ni calcul ni alcool"],
+    "Seuil",
+    "Le sérum est alors lactescent.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+> 10 g/L", "> 1,5 g/L", "> 2 g/L", "> 3 g/L")))
+C(Carte("v71-223-21", "223-09", "prises-en-charge", "Avant la première ordonnance", "unique", 1,
+    "Avant de prescrire une statine en prévention primaire : que faut-il estimer ?",
+    ["Niveau de risque cardiovasculaire"],
+    ["Âge, tabac, pression artérielle", "SCORE2"],
+    "Étape",
+    "Le même LDL ne se traite pas de la même façon chez deux patients.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+Niveau de risque cardiovasculaire", "Taux de CPK de chacun", "Rapport HDL sur triglycérides", "Épaisseur des artères carotides")))
+C(Carte("v71-223-22", "223-09", "medicaments", "Une angine sous simvastatine", "unique", 2,
+    "Simvastatine : quel antibiotique fait craindre une rhabdomyolyse ?",
+    ["Clarithromycine"],
+    ["Inhibition du CYP3A4", "Douleurs musculaires, CPK"],
+    "Interaction",
+    "Il bloque la dégradation de la statine.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+Clarithromycine", "Amoxicilline", "Doxycycline", "Fosfomycine")))
+C(Carte("v71-223-23", "223-09", "prises-en-charge", "Juger l’effet du comprimé", "unique", 1,
+    "Statine débutée : quand refaire le bilan lipidique ?",
+    ["8 à 12 semaines après"],
+    ["Cible de LDL à vérifier", "Dose à ajuster"],
+    "Délai",
+    "Plus tôt, l’effet n’est pas stable.",
+    ("ESC/EAS 2019 · Guidelines for the management of dyslipidaemias ; ESC 2021, SCORE2 (Eur Heart J)", "https://doi.org/10.1093/eurheartj/ehz455"), saisie=unique("+8 à 12 semaines après", "2 à 3 jours après", "6 à 9 mois après", "1 à 2 ans après")))

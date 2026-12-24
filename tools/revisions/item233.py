@@ -993,3 +993,31 @@ C(Carte("v71-233-28", "233-12", "seuils", "Un ventricule qui s’élargit", "uni
     "Seuil",
     "Une FEVG ≤ 50 % fait aussi opérer.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+50 mm", "25 mm", "35 mm", "90 mm")))
+C(Carte("v71-233-29", "233-06", "imagerie", "Une surveillance sans rayons", "unique", 1,
+    "Valvulopathie modérée sans symptôme : quel examen assure le suivi ?",
+    ["Échocardiographie transthoracique"],
+    ["Gradient, surface, FEVG", "Non invasif"],
+    "Suivi",
+    "Le rythme dépend de la sévérité.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Échocardiographie transthoracique", "Coronarographie", "Cathétérisme cardiaque droit", "Scintigraphie myocardique")))
+C(Carte("v71-233-30", "233-06", "seuils", "Une valve qui rétrécit", "unique", 2,
+    "Gradient moyen aortique supérieur à 40 mmHg : quelle surface valvulaire attendre ?",
+    ["< 1 cm²"],
+    ["Rétrécissement serré", "Débit cardiaque normal"],
+    "Surface",
+    "Rapportée à la surface corporelle, la limite est de 0,6 cm²/m².",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+< 1 cm²", "< 3 cm²", "> 2 cm²", "> 4 cm²")))
+C(Carte("v71-233-31", "233-06", "imagerie", "Passer par derrière", "unique", 1,
+    "Prothèse mitrale suspecte de fuite : quelle échographie la montre le mieux ?",
+    ["Échographie transœsophagienne"],
+    ["Patient à jeun", "Sonde proche de l’oreillette gauche"],
+    "Voie",
+    "La prothèse masque les images par voie antérieure.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Échographie transœsophagienne", "Échographie transthoracique", "Échographie d’effort", "Échographie de contraste")))
+C(Carte("v71-233-32", "233-06", "seuils", "Le sang accélère", "unique", 2,
+    "Doppler continu aortique : dès quelle vitesse parler de sténose serrée ?",
+    ["4 m/s"],
+    ["Gradient calculé par Bernoulli", "Valve calcifiée"],
+    "Vitesse",
+    "Une vitesse normale est proche de 1 m/s.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+4 m/s", "1 m/s", "2 m/s", "12 m/s")))

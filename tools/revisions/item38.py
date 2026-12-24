@@ -10,7 +10,7 @@ LOT = Lot(items=[38], theme={38: "gyn"}, icone={38: "family"}, etiquette={38: "I
 C = LOT.cartes.append
 
 C(Carte("ifer-definitions", "38-01", "methodologie", "Fertilité, fécondité, fécondabilité", "match", 2,
-    "Associez chaque terme à sa définition.",
+    "Fertilité, fécondité, fécondabilité : associez chaque terme à sa définition.",
     ["Fécondabilité → probabilité de concevoir par cycle"],
     ["Aptitude", "Cycle"],
     "Définitions",
@@ -271,7 +271,7 @@ C(Carte("ifer-r-hom1", "038-10", "etiologies", "Infertilité masculine : causes"
 
 # --- couverture 2026-12 (vague 23) ---
 C(Carte("ifer-p-def1", "038-01", "methodologie", "Fertilité, fécondité, fécondabilité", "match", 3,
-    "Terme et définition : appariez.",
+    "Fertilité et fécondité, terme et définition : appariez.",
     ["Appariement"],
     ["Couple", "Procréation"],
     "Définitions",

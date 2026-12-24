@@ -438,7 +438,7 @@ C(Carte("occ-u-enf1", "354-11", "etiologies", "Sténose du pylore", "single", 5,
     "La sténose hypertrophique du pylore touche le nourrisson de 3 à 6 semaines : vomissements en jet non bilieux, alcalose hypochlorémique ; échographie diagnostique.",
     PED, saisie=unique("+Alcalose hypochlorémique", "Acidose hyperchlorémique", "Acidose lactique", "Hyperkaliémie isolée")))
 C(Carte("occ-u-enf2", "354-11", "prises-en-charge", "Invagination intestinale", "truefalse", 5,
-    "Invagination intestinale aiguë du nourrisson : vrai ou faux ?",
+    "Nourrisson avec invagination intestinale : vrai ou faux ?",
     ["Crises paroxystiques, échographie, lavement"],
     ["Boudin", "Pleurs", "Réduction"],
     "IIA",

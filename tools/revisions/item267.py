@@ -599,7 +599,7 @@ C(Carte("el-v-hypona-seuils", "267-23", "seuils", "Sévérité de l’hyponatré
     "Selon les recommandations européennes : hyponatrémie légère 130-134 mmol/L, modérée 125-129 mmol/L, profonde < 125 mmol/L. La sévérité clinique (symptômes) prime pour décider du traitement d’urgence.",
     NA, saisie=appariement(("130 à 134 mmol/L", "Légère"), ("125 à 129 mmol/L", "Modérée"), ("Moins de 125 mmol/L", "Profonde"))))
 C(Carte("el-v-hyperna-diag", "267-29", "biologie", "Diagnostic de l’hypernatrémie", "truefalse", 6,
-    "Hypernatrémie : vrai ou faux ?",
+    "Interpréter une hypernatrémie : vrai ou faux ?",
     ["Natrémie > 145 mmol/L, déficit en eau"],
     ["Osmolarité", "Soif", "Urines"],
     "Eau libre",
@@ -643,7 +643,7 @@ C(Carte("el-w-hyperna-conv", "267-31", "signes", "Gravité de l’hypernatrémie
     "L’hypernatrémie entraîne une déshydratation intracellulaire : soif (souvent absente chez le sujet âgé), troubles de vigilance, irritabilité, convulsions, coma ; risque d’hémorragie méningée ou d’hématome sous-dural par rétraction cérébrale.",
     NA, saisie=unique("+Troubles de la vigilance", "Œdème papillaire bilatéral", "Syndrome méningé fébrile", "Paralysie faciale périphérique")))
 C(Carte("el-w-hyperna-soif", "267-31", "signes", "Gravité de l’hypernatrémie", "truefalse", 5,
-    "Hypernatrémie : vrai ou faux ?",
+    "Conséquences d’une hypernatrémie : vrai ou faux ?",
     ["Soif, vigilance altérée, risque hémorragique"],
     ["Eau", "Neurones", "Sujet âgé"],
     "Intracellulaire",
@@ -1176,7 +1176,7 @@ C(Carte("na-j-gr1", "267-25", "mecanismes", "Hyponatrémie aiguë", "single", 6,
     "Une hyponatrémie installée en moins de 48 h ne laisse pas le temps aux cellules cérébrales d’éliminer leurs osmoles : œdème cérébral à natrémie plus haute ; signes de gravité : vomissements, confusion, convulsions, coma.",
     NA, saisie=unique("+Distinguer aiguë et chronique", "Choisir le diurétique", "Doser l’ADH", "Prévoir une dialyse en urgence")))
 C(Carte("k-j-ind1", "267-18", "biologie", "Kaliémie et vomissements", "multi", 4,
-    "Situations justifiant un dosage de la kaliémie ?",
+    "Kaliémie : dans quelles situations la doser ?",
     ["Vomissements répétés", "Insuffisance rénale", "Traitement par IEC"],
     ["Pertes", "Rein", "Médicaments"],
     "Indications",
@@ -1528,7 +1528,7 @@ C(Carte("el-s2-hk1", "267-15", "medicaments", "Hyperkaliémie menaçante : trait
     "Hyperkaliémie menaçante : 1) protection myocardique par sels de calcium, qui antagonisent l’effet membranaire du potassium sans le faire baisser ; 2) transfert intracellulaire : l’insuline (avec glucose) active la Na/K-ATPase et fait entrer le potassium dans les cellules, le salbutamol nébulisé a un effet additif ; 3) élimination : diurétiques de l’anse, résines, épuration extrarénale.",
     UKKA, saisie=appariement(("Gluconate de calcium", "Stabilisation membranaire"), ("Insuline-glucose", "Transfert intracellulaire"), ("Épuration extrarénale", "Élimination"))))
 C(Carte("el-s2-nah1", "267-32", "etiologies", "Hypernatrémie : causes", "truefalse", 3,
-    "Hypernatrémie : vrai ou faux ?",
+    "Causes d’une hypernatrémie : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Sodium", "Soif"],
     "Causes",
@@ -1739,7 +1739,7 @@ C(Carte("el-f3-hypoca1", "267-38", "signes", "Hypocalcémie : signes", "multiple
     "Hypocalcémie : vérifier le calcium ionisé ou corrigé ; signes : paresthésies péribuccales et des extrémités, crampes, signe de Chvostek, signe de Trousseau, tétanie, laryngospasme, convulsions, allongement du QT ; enquête : PTH, phosphatémie, magnésémie, 25-OH vitamine D, créatinine.",
     CA, saisie=multiple("+Signe de Chvostek", "+Paresthésies péribuccales", "+Allongement du QT", "Raccourcissement du QT", "Polyurie")))
 C(Carte("el-f3-hyna1", "267-23", "etiologies", "Hyponatrémie : médicaments", "multiple", 2,
-    "Hyponatrémie : médicaments en cause ?",
+    "Hyponatrémie iatrogène : quels médicaments sont en cause ?",
     ["Thiazidiques", "ISRS", "Carbamazépine"],
     ["Sodium", "Médicament"],
     "Médicaments",

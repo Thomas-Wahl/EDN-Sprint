@@ -343,7 +343,7 @@ C(Carte("scrot-z-hy3", "050-08", "imagerie", "Hydrocèle de l’adulte", "single
     "Chez l’adulte, une hydrocèle récente empêchant de palper le testicule impose une échographie scrotale pour éliminer une tumeur testiculaire ou une orchi-épididymite sous-jacente.",
     AFU, saisie=unique("+Échographie scrotale", "Scanner cérébral", "Spermogramme isolé", "Urétrocystographie rétrograde")))
 C(Carte("scrot-z-oe1", "050-04", "signes", "Orchi-épididymite ou torsion", "truefalse", 5,
-    "Orchi-épididymite : vrai ou faux ?",
+    "Examen d’une orchi-épididymite : vrai ou faux ?",
     ["Vrai"],
     ["Crémaster", "Élévation", "Enfant"],
     "Différentiel",
@@ -1182,3 +1182,38 @@ C(Carte("v71-050-32", "050-14", "seuils", "Quelques semaines de patience", "uniq
     "Durée",
     "On associe un décalottage doux et progressif.",
     ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+4 à 8 semaines", "2 à 3 jours", "6 à 9 mois", "1 à 2 ans")))
+C(Carte("v71-050-33", "050-01", "mecanismes", "Entre deux feuillets", "unique", 1,
+    "Liquide clair collecté entre les deux feuillets autour du testicule : quel nom ?",
+    ["Hydrocèle vaginale"],
+    ["Bourse translucide", "Indolore"],
+    "Nom",
+    "Une échographie vérifie le testicule sous-jacent.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Hydrocèle vaginale", "Spermatocèle de l’épididyme", "Hématocèle ancienne", "Varicocèle gauche")))
+C(Carte("v71-050-34", "050-01", "biologie", "Trois marqueurs sanguins", "unique", 1,
+    "Alpha-fœtoprotéine et hCG élevées chez un homme de 28 ans : quelle cause évoquer ?",
+    ["Tumeur du testicule"],
+    ["LDH également", "Cryopréservation du sperme"],
+    "Cause",
+    "L’orchidectomie se fait par voie inguinale.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Tumeur du testicule", "Torsion du testicule", "Abcès du testicule", "Traumatisme du testicule")))
+C(Carte("v71-050-35", "050-01", "signes", "Un réflexe disparu", "unique", 1,
+    "Douleur scrotale brutale, réflexe crémastérien aboli : quelle urgence ?",
+    ["Torsion du cordon spermatique"],
+    ["Testicule ascensionné", "Moins de 6 heures"],
+    "Urgence",
+    "Soulever la bourse ne soulage pas.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Torsion du cordon spermatique", "Orchi-épididymite aiguë", "Torsion d’une hydatide", "Hydrocèle réactionnelle")))
+C(Carte("v71-050-36", "050-01", "complications", "Une infertilité à examiner debout", "unique", 2,
+    "Spermogramme altéré, veines scrotales gauches dilatées : quelle anomalie ?",
+    ["Varicocèle"],
+    ["Majorée par la manœuvre de Valsalva", "Reflux veineux spermatique"],
+    "Anomalie",
+    "À droite ou d’apparition brutale, elle fait chercher une tumeur du rein.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Varicocèle", "Hydrocèle", "Spermatocèle", "Cryptorchidie")))
+C(Carte("v71-050-37", "050-01", "signes", "Chercher la prostate", "unique", 2,
+    "Épididymite avec brûlures urinaires : quel geste recherche une prostatite associée ?",
+    ["Toucher rectal"],
+    ["ECBU et PCR Chlamydia", "Prostate douloureuse"],
+    "Geste",
+    "Il se fait avec douceur, sans massage.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Toucher rectal", "Transillumination", "Percussion lombaire", "Réflexe crémastérien")))

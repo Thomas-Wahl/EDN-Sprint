@@ -11,7 +11,7 @@ LOT = Lot(items=[95], theme={95: "neuro"}, icone={95: "brain"}, etiquette={95: "
 C = LOT.cartes.append
 
 C(Carte("rad-defs", "95-01", "maladies", "Radiculopathie, plexopathie, syndrome canalaire", "match", 2,
-    "Associe chaque terme à sa définition",
+    "Atteintes nerveuses périphériques : associe chaque terme à sa définition",
     ["Syndrome canalaire : compression d’un nerf dans un défilé"],
     ["Topographie du déficit", "Racine, plexus ou tronc"],
     "Niveau lésionnel",
@@ -643,7 +643,7 @@ C(Carte("rad-r2-ple1", "095-03", "signes", "Plexopathie", "truefalse", 3,
     "Une plexopathie donne un déficit sensitivo-moteur d’un membre ne correspondant ni à une racine ni à un tronc nerveux (déficit pluriradiculaire). Syndrome de Pancoast-Tobias : tumeur de l’apex pulmonaire envahissant le plexus brachial inférieur (C8-T1, bord ulnaire) + Claude Bernard-Horner. Tumeur pelvienne pour le plexus lombosacré.",
     CEN, saisie=vrai_faux("V Déficit pluriradiculaire d’un membre | Déficit d’une racine isolée", "V Pancoast : plexus brachial inférieur | Pancoast : plexus brachial supérieur", "V Bord ulnaire atteint | Pouce atteint en premier")))
 C(Carte("rad-r2-def1", "095-01", "maladies", "Canal, racine ou plexus", "match", 2,
-    "Terme et définition : appariez.",
+    "Nerf, racine, plexus, terme et définition : appariez.",
     ["Appariement"],
     ["Nerf", "Définition"],
     "Définitions",

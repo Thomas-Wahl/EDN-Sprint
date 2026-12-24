@@ -101,7 +101,7 @@ C(Carte("ceph-avf-urgence", "100-07", "medicaments", "Crise d’algie vasculaire
     "Crise d’algie vasculaire de la face : oxygénothérapie pure au masque haute concentration (12 à 15 L/min pendant 15 minutes) et/ou sumatriptan 6 mg sous-cutané. Les antalgiques et triptans oraux sont trop lents. Traitement de fond en période : vérapamil (ECG), corticoïdes transitoires ; lithium dans les formes chroniques.",
     CEN, saisie=multiple("+Oxygène à haut débit", "+Sumatriptan sous-cutané", "Paracétamol oral", "Triptan oral", "Morphine")))
 C(Carte("ceph-imagerie", "100-08", "imagerie", "Imagerie des céphalées", "sort", 2,
-    "Imagerie indiquée ou non ?",
+    "Devant une céphalée : imagerie indiquée ou non ?",
     ["Indiquée : céphalée brutale, progressive, signes d’alarme ; non : migraine typique à examen normal"],
     ["Scanner sans injection", "IRM"],
     "Imagerie",

@@ -1012,7 +1012,7 @@ C(Carte("v70-213-19", "213-06", "sante-publique", "Transfusion", "unique", 5,
     "Deux déterminations sur deux prélèvements différents, RAI de moins de 3 jours.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+2", "1", "4", "3")))
 C(Carte("v70-213-20", "213-06", "seuils", "Transfusion", "unique", 5,
-    "RAI avant transfusion : durée de validité habituelle ?",
+    "Recherche d’agglutinines irrégulières : combien de temps reste-t-elle valable ?",
     ["3 jours"],
     ["21 jours si aucun événement immunisant", "Avant chaque épisode"],
     "Délai",

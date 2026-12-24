@@ -76,7 +76,7 @@ C(Carte("thr-fausse", "214-08", "biologie", "Fausse thrombopénie à l’EDTA", 
     "Toute thrombopénie inattendue se contrôle sur tube citraté et frottis (agrégats plaquettaires) pour éliminer une fausse thrombopénie à l’EDTA.",
     SFH))
 C(Carte("thr-fausse-vf", "214-08", "biologie", "Pseudo-thrombopénie", "truefalse", 3,
-    "Fausse thrombopénie à l’EDTA : vrai ou faux ?",
+    "Fausse thrombopénie du tube EDTA, risque et conduite : vrai ou faux ?",
     ["Artefact in vitro, sans risque hémorragique ; agrégats au frottis"],
     ["Fréquente", "Inutile de traiter"],
     "Artefact",
@@ -510,7 +510,7 @@ C(Carte("thr-q2-bul1", "214-06", "prises-en-charge", "Bulles hémorragiques bucc
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("thr-s2-myl1", "214-11", "biologie", "Thrombopénie : myélogramme", "multiple", 3,
-    "Thrombopénie : indications du myélogramme ?",
+    "Thrombopénie : quand faire un myélogramme ?",
     ["Autre lignée atteinte", "Âge > 60 ans", "Organomégalie", "Absence de réponse au traitement"],
     ["Plaquettes", "Moelle"],
     "Myélogramme",
@@ -528,7 +528,7 @@ C(Carte("thr-w2-grv1", "214-13", "signes", "Thrombopénie : signes de gravité",
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("thr-x2-pur1", "214-05", "signes", "Purpura thrombopénique", "truefalse", 2,
-    "Purpura thrombopénique : vrai ou faux ?",
+    "Purpura d’une thrombopénie, aspect et siège : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Plaquettes", "Peau"],
     "Aspect",
@@ -569,7 +569,7 @@ C(Carte("thr-c3-myelo1", "214-11", "biologie", "Thrombopénie : myélogramme inu
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("thr-h3-edta1", "214-08", "biologie", "Fausse thrombopénie : mécanisme", "unique", 2,
-    "Fausse thrombopénie à l’EDTA : mécanisme ?",
+    "Fausse thrombopénie de l’hémogramme : quel mécanisme ?",
     ["Anticorps agglutinant les plaquettes sous EDTA"],
     ["Numération", "Tube"],
     "Mécanisme",

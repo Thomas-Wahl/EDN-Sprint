@@ -712,7 +712,7 @@ C(Carte("silv-s-def1", "057-11", "maladies", "Münchhausen par procuration", "si
     "Syndrome de Münchhausen par procuration : symptômes inventés ou provoqués par un parent, qui cèdent en son absence ; le syndrome de Silverman désigne l’association de lésions osseuses multiples d’âges différents liées à des violences physiques répétées.",
     MALT, saisie=unique("+Ils cèdent", "Ils s’aggravent", "Ils persistent à l’identique", "Ils deviennent chroniques")))
 C(Carte("silv-s-def2", "057-11", "imagerie", "Silverman", "truefalse", 5,
-    "Syndrome de Silverman : vrai ou faux ?",
+    "Lésions osseuses du syndrome de Silverman : vrai ou faux ?",
     ["Fractures d’âges différents, violences répétées"],
     ["Squelette", "Cals", "Métaphyses"],
     "Définition",
@@ -968,7 +968,7 @@ C(Carte("mal-w2-sil1", "057-15", "imagerie", "Fractures de maltraitance", "multi
     "La fracture métaphysaire en coin ou en anse de seau, par traction-torsion d’un membre, est très spécifique de maltraitance ; aussi fractures de côtes postérieures, fractures d’âges différents, fracture avant l’âge de la marche. Elle impose un bilan complet : squelette complet, imagerie cérébrale, fond d’œil, bilan d’hémostase, et une protection de l’enfant.",
     SBS, saisie=multiple("+Fracture métaphysaire en coin ou en anse de seau", "+Fractures de côtes postérieures", "+Fractures d’âges différents", "+Fracture diaphysaire avant l’âge de la marche", "Fracture en motte de beurre du radius à 8 ans", "Fracture de clavicule obstétricale")))
 C(Carte("mal-w2-bbs1", "057-08", "imagerie", "Bébé secoué : imagerie", "truefalse", 3,
-    "Syndrome du bébé secoué : vrai ou faux ?",
+    "Bébé secoué, lésions et signalement : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Nourrisson", "Crâne"],
     "Hématome",
@@ -2534,3 +2534,24 @@ C(Carte("v71-057-90", "057-12", "biologie", "Des os fragiles ou frappés", "uniq
     "Bilan",
     "On y ajoute vitamine D et PTH.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Calcium, phosphore, PAL", "Sodium, potassium, chlore", "TSH, T4, T3", "Ferritine, folates, B12")))
+C(Carte("v71-057-91", "057-14", "seuils", "Encore aucune réparation", "unique", 3,
+    "Fracture diaphysaire du nourrisson, périoste muet : quelle ancienneté au plus ?",
+    ["10 jours"],
+    ["Radiographie à répéter", "Datation médico-légale"],
+    "Ancienneté",
+    "Répéter les clichés deux semaines plus tard aide à dater.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+10 jours", "2 mois", "1 an", "6 mois")))
+C(Carte("v71-057-92", "057-14", "imagerie", "L’os a déjà commencé à réparer", "unique", 3,
+    "Apposition périostée chez un nourrisson : que dit-elle de la fracture ?",
+    ["Fracture en voie de consolidation"],
+    ["Plus de 7 à 10 jours", "Récit de chute hier"],
+    "Datation",
+    "Un récit de chute la veille devient incohérent.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Fracture en voie de consolidation", "Fracture toute récente", "Fracture infectée", "Fracture pathologique tumorale")))
+C(Carte("v71-057-93", "057-14", "imagerie", "Arrachés par la torsion", "unique", 2,
+    "Nourrisson secoué ou tordu par les membres : quelle fracture métaphysaire typique ?",
+    ["En coin ou anse de seau"],
+    ["Traction et torsion", "Squelette complet"],
+    "Type",
+    "Un squelette complet est demandé avant 2 ans.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+En coin ou anse de seau", "En bois vert", "En motte de beurre", "En cheveu")))

@@ -126,7 +126,7 @@ C(Carte("mtev2-prevention", "226-13", "prises-en-charge", "Situations nécessita
     "Thromboprophylaxie (HBPM, fondaparinux, AOD en orthopédie, compression) : chirurgie orthopédique majeure (prothèse de hanche ou de genou, fracture de l’extrémité supérieure du fémur), chirurgie abdominale ou pelvienne carcinologique, hospitalisation pour affection médicale aiguë avec alitement (insuffisance cardiaque, infection, poussée inflammatoire) chez un patient à risque, plâtre ou immobilisation du membre inférieur selon le risque, grossesse ou post-partum à risque.",
     SMV, saisie=multiple("+Prothèse totale de hanche", "+Chirurgie pelvienne carcinologique", "Entorse de cheville sans alitement", "+Fracture du col fémoral", "Consultation de médecine générale", "Arthroscopie diagnostique courte sans facteur de risque")))
 C(Carte("mtev2-cancer", "226-15", "prises-en-charge", "Recherche de cancer après MTEV", "truefalse", 2,
-    "MTEV non provoquée : recherche de cancer, vrai ou faux ?",
+    "Thrombose non provoquée et recherche de cancer : vrai ou faux ?",
     ["Examen clinique, biologie simple, radiographie thoracique, dépistages"],
     ["Pas de scanner systématique", "Selon âge et sexe"],
     "Bilan limité",
@@ -162,7 +162,7 @@ C(Carte("mtev-v-haut-risque", "226-05", "prises-en-charge", "EP à haut risque :
     "EP suspectée à haut risque (choc, hypotension persistante) : si l’angioscanner n’est pas immédiatement accessible ou le patient intransportable, une échocardiographie au lit montrant une dilatation du ventricule droit suffit pour décider d’une thrombolyse. Héparine non fractionnée IV dès la suspicion.",
     ESC, saisie=unique("+Échocardiographie au lit", "D-dimères", "Scintigraphie pulmonaire", "Radiographie du thorax au lit")))
 C(Carte("mtev-v-ambulatoire", "226-09", "scores", "EP traitée en ambulatoire", "truefalse", 6,
-    "EP traitée en ambulatoire : vrai ou faux ?",
+    "Embolie pulmonaire, sortie précoce : vrai ou faux ?",
     ["sPESI à 0 ou Hestia négatif"],
     ["Pronostic", "Domicile", "Critères"],
     "Bas risque",

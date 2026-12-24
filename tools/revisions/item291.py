@@ -39,7 +39,7 @@ C(Carte("cgen-hallmarks", "291-04", "mecanismes", "Caractéristiques des cellule
     "Les caractéristiques des cellules cancéreuses (Hanahan et Weinberg) : autosuffisance en signaux de prolifération, insensibilité aux signaux antiprolifératifs, résistance à l’apoptose, potentiel réplicatif illimité (réactivation de la télomérase), angiogenèse, invasion et capacité métastatique, reprogrammation du métabolisme énergétique (effet Warburg), échappement au système immunitaire ; favorisées par l’instabilité génomique et l’inflammation.",
     HW, saisie=multiple("+Résistance à l’apoptose", "+Réactivation de la télomérase", "+Angiogenèse", "+Échappement immunitaire", "Inhibition de contact conservée", "Dépendance stricte aux facteurs de croissance")))
 C(Carte("cgen-oncogene", "291-05", "mecanismes", "Oncogène et gène suppresseur de tumeur", "match", 2,
-    "Associe chaque notion à sa définition.",
+    "Gènes et cancer : associe chaque notion à sa définition.",
     ["Oncogène : gain de fonction, un allèle suffit ; suppresseur : perte de fonction des deux allèles"],
     ["Knudson", "Deux coups"],
     "Oncogènes",
@@ -143,7 +143,7 @@ C(Carte("cgen-v-synd", "291-07", "maladies", "Cancer familial ou syndrome de pr�
     "Cancer sporadique : sans contexte familial particulier (le plus fréquent). Cancer familial : agrégation de cas dans une famille sans mutation identifiée. Syndrome de prédisposition génétique : mutation constitutionnelle transmissible (BRCA1/2, syndrome de Lynch), consultation d’oncogénétique.",
     INCA, saisie=unique("+Syndrome de prédisposition", "Cancer sporadique sans contexte", "Cancer familial sans mutation", "Cancer radio-induit")))
 C(Carte("cgen-v-pro", "291-12", "sante-publique", "Généralités sur les cancers professionnels", "truefalse", 6,
-    "Cancers professionnels : vrai ou faux ?",
+    "Caractéristiques des cancers professionnels : vrai ou faux ?",
     ["Latence longue, sous-déclarés"],
     ["Délai", "Reconnaissance", "Interrogatoire"],
     "Rechercher",
@@ -345,7 +345,7 @@ C(Carte("cgen-i-pro2", "291-13", "sante-publique", "Mésothéliome : fraction at
     "La fraction attribuable professionnelle est très élevée pour le mésothéliome (amiante, ≈ 80 % chez l’homme), plus faible pour le cancer bronchopulmonaire (≈ 10-20 %).",
     INCA, saisie=unique("+Mésothéliome", "Cancer du sein", "Cancer colorectal", "Mélanome")))
 C(Carte("cgen-i-pro3", "291-13", "sante-publique", "Sous-reconnaissance", "vrai_faux", 4,
-    "Cancers professionnels : vrai ou faux ?",
+    "Cancers professionnels reconnus en France : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Amiante", "Déclaration"],
     "Reconnaissance",
@@ -377,7 +377,7 @@ C(Carte("cgen-c-pro1", "291-14", "etiologies", "Agents cancérogènes profession
     "Amiante : mésothéliome, cancer bronchique. Poussières de bois : adénocarcinome de l’ethmoïde. Benzène : leucémies. Amines aromatiques : vessie. Hydrocarbures aromatiques polycycliques, silice cristalline, rayonnements ionisants ; reconnaissance en maladie professionnelle selon les tableaux.",
     INRS, saisie=appariement(("Amiante", "Mésothéliome"), ("Poussières de bois", "Adénocarcinome de l’ethmoïde"), ("Benzène", "Leucémie"), ("Amines aromatiques", "Cancer de vessie"))))
 C(Carte("cgen-c-pro2", "291-14", "sante-publique", "Reconnaissance d’un cancer professionnel", "truefalse", 3,
-    "Cancers professionnels : vrai ou faux ?",
+    "Déclaration des cancers professionnels : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Travail", "Tableaux"],
     "Reconnaissance",
@@ -411,7 +411,7 @@ C(Carte("cgen-w2-apc1", "291-10", "maladies", "Gène de la PAF", "unique", 1,
     "PAF : mutation constitutionnelle du gène suppresseur de tumeur APC, transmission autosomique dominante, centaines d’adénomes dès l’adolescence, cancer colorectal quasi certain avant 40-50 ans sans colectomie prophylactique. MUTYH : polypose récessive. MLH1 : syndrome de Lynch.",
     INCA, saisie=unique("+APC", "MUTYH", "MLH1", "BRCA1")))
 C(Carte("cgen-w2-paf1", "291-10", "maladies", "Polypose adénomateuse familiale", "truefalse", 2,
-    "Polypose adénomateuse familiale : vrai ou faux ?",
+    "Polypose familiale liée au gène APC : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Côlon", "Génétique"],
     "Hérédité",

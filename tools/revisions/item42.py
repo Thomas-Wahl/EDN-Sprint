@@ -10,7 +10,7 @@ LOT = Lot(items=[42], theme={42: "gyn"}, icone={42: "uterus"}, etiquette={42: "A
 C = LOT.cartes.append
 
 C(Carte("amen-def", "42-01", "signes", "Aménorrhée primaire et secondaire", "match", 1,
-    "Associe chaque terme à sa définition.",
+    "Aménorrhée primaire ou secondaire : associe chaque terme à sa définition.",
     ["Primaire : pas de règles à 15 ans ; secondaire : arrêt ≥ 3 mois ; spanioménorrhée : cycles > 35-45 jours"],
     ["Ménarche", "Développement mammaire"],
     "Définitions",

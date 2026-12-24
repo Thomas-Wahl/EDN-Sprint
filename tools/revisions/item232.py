@@ -385,7 +385,7 @@ C(Carte("fa-w-def-permanente", "232-01", "maladies", "Définitions de la FA", "s
     "Formes : paroxystique (arrêt spontané ou par cardioversion en moins de 7 jours), persistante (plus de 7 jours), persistante prolongée (plus d’un an, rythme sinusal encore visé), permanente (acceptée, contrôle de fréquence seul).",
     ESC, saisie=unique("+Permanente", "Paroxystique", "Persistante", "Inaugurale")))
 C(Carte("fa-w-def-vf", "232-01", "maladies", "Définition de la FA", "truefalse", 6,
-    "Fibrillation atriale : vrai ou faux ?",
+    "Fibrillation atriale, mécanisme et fréquence : vrai ou faux ?",
     ["Arythmie supraventriculaire la plus fréquente"],
     ["Prévalence", "Âge", "Oreillettes"],
     "Épidémiologie",
@@ -410,7 +410,7 @@ C(Carte("fa-w-cha-aod", "232-12", "medicaments", "Anticoagulation de la FA", "tr
                           "V Le HAS-BLED repère des facteurs corrigibles | Un HAS-BLED élevé contre-indique l’anticoagulation",
                           "V L’aspirine ne remplace pas l’anticoagulant | L’aspirine remplace l’anticoagulant")))
 C(Carte("fa-w-mal-tol", "232-15", "prises-en-charge", "FA mal tolérée", "truefalse", 6,
-    "Critères de mauvaise tolérance d’une FA : vrai ou faux ?",
+    "FA mal tolérée, signes et traitement : vrai ou faux ?",
     ["Choc électrique sans attendre l’anticoagulation"],
     ["Instabilité", "Sédation", "Héparine"],
     "Urgence",

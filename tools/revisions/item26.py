@@ -185,7 +185,7 @@ C(Carte("dage-x-map2", "026-02", "prises-en-charge", "Menace d’accouchement pr
     "MAP : corticothérapie anténatale avant 34 SA (maturation pulmonaire), sulfate de magnésium avant 32 SA si accouchement imminent (neuroprotection), tocolyse, transfert en maternité adaptée au terme. La prématurité se définit par une naissance avant 37 SA.",
     CNGOF, saisie=appariement(("Corticothérapie anténatale", "Avant 34 SA"), ("Sulfate de magnésium", "Avant 32 SA"), ("Définition de la prématurité", "Avant 37 SA"))))
 C(Carte("dage-x-app1", "026-02", "etiologies", "Appendicite de la grossesse", "truefalse", 5,
-    "Appendicite pendant la grossesse : vrai ou faux ?",
+    "Suspicion d’appendicite chez une femme enceinte : vrai ou faux ?",
     ["Vrai"],
     ["Utérus", "Imagerie", "Fréquence"],
     "Particularités",

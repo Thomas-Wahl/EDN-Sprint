@@ -232,7 +232,7 @@ C(Carte("ec-v-allergenes", "187-16", "etiologies", "Allergènes de contact", "ma
     "Principaux allergènes de contact : nickel (bijoux fantaisie, boucles de ceinture, boutons de jean), chrome (ciment, cuir tanné), paraphénylènediamine (teintures capillaires, tatouages au henné noir), parfums, conservateurs (méthylisothiazolinone), caoutchouc (gants), baume du Pérou, médicaments topiques (néomycine).",
     CEDEF, saisie=appariement(("Nickel", "Bijoux fantaisie"), ("Chrome", "Ciment"), ("Paraphénylènediamine", "Teinture capillaire"), ("Thiurams", "Gants en caoutchouc"))))
 C(Carte("ur-v2-anaph-vf", "187-05", "signes", "Reconnaître une anaphylaxie", "truefalse", 6,
-    "Anaphylaxie : vrai ou faux ?",
+    "Anaphylaxie, clinique et dosage de tryptase : vrai ou faux ?",
     ["Peut survenir sans signe cutané"],
     ["Hypotension", "Bronchospasme", "Tryptase"],
     "Systémique",
@@ -241,7 +241,7 @@ C(Carte("ur-v2-anaph-vf", "187-05", "signes", "Reconnaître une anaphylaxie", "t
                            "V Des signes digestifs peuvent s’y associer | Des signes digestifs l’écartent",
                            "F Une urticaire est nécessaire au diagnostic | Le diagnostic est possible sans urticaire")))
 C(Carte("ur-v2-photo-vf", "187-04", "signes", "Aspect de l’urticaire", "truefalse", 5,
-    "Urticaire superficielle : vrai ou faux ?",
+    "Lésions d’une urticaire superficielle : vrai ou faux ?",
     ["Papules fugaces, migratrices, prurigineuses"],
     ["Œdème", "Moins de 24 h", "Grattage"],
     "Fugacité",
@@ -273,7 +273,7 @@ C(Carte("ec-w-ttt-pro", "187-18", "sante-publique", "Traitement de l’eczéma d
     "Un eczéma de contact d’origine professionnelle (chrome du ciment, caoutchouc, coiffure) peut être déclaré en maladie professionnelle selon les tableaux du régime général ; avis du médecin du travail pour l’aménagement du poste.",
     CEDEF, saisie=unique("+Déclaration en maladie professionnelle", "Déclaration à l’ARS", "Signalement à la pharmacovigilance régionale", "Simple courrier au médecin traitant")))
 C(Carte("ec-w-ttt-vf", "187-18", "medicaments", "Traitement de l’eczéma de contact", "truefalse", 6,
-    "Traitement d’un eczéma de contact : vrai ou faux ?",
+    "Prise en charge d’un eczéma de contact : vrai ou faux ?",
     ["Dermocorticoïde fort sur une courte durée"],
     ["Crème", "Éviction", "Antihistaminique"],
     "Traitement local",
@@ -397,7 +397,7 @@ C(Carte("ec-w-signes-vs", "187-14", "signes", "Signes de l’eczéma aigu", "sin
     "L’eczéma de contact allergique siège sur la zone de contact mais peut la déborder, voire diffuser à distance, contrairement à la dermite d’irritation, strictement limitée à la zone exposée.",
     CEDEF, saisie=unique("+Débordent la zone de contact", "Strictement limitées au contact", "À distance du contact sans lésion locale", "Sur les muqueuses buccales")))
 C(Carte("ec-w-signes-prurit", "187-14", "signes", "Signes de l’eczéma aigu", "truefalse", 5,
-    "Eczéma aigu : vrai ou faux ?",
+    "Évolution d’un eczéma aigu : vrai ou faux ?",
     ["Prurit intense, vésicules"],
     ["Démangeaisons", "Liquide", "Évolution"],
     "Phases",

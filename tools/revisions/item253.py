@@ -1202,3 +1202,38 @@ C(Carte("v71-253-41", "253-07", "complications", "Un nerf optique gonflé", "uni
     "Maladie",
     "L’acétazolamide et la perte de poids la traitent.",
     ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Hypertension intracrânienne idiopathique", "Migraine ophtalmique", "Tumeur du cervelet", "Glaucome aigu")))
+C(Carte("v71-253-42", "253-05", "mecanismes", "Le fil qui relie", "unique", 2,
+    "Stéatose, acrochordons et ovaires polykystiques : quel mécanisme commun ?",
+    ["Insulinorésistance"],
+    ["Acanthosis nigricans", "Graisse viscérale"],
+    "Mécanisme",
+    "La perte de poids l’améliore nettement.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Insulinorésistance", "Carence en iode", "Excès de cortisol", "Déficit en leptine")))
+C(Carte("v71-253-43", "253-05", "scores", "Plus parlant que la balance", "unique", 1,
+    "IMC à 27 : quelle mesure ajouter pour estimer le risque métabolique ?",
+    ["Tour de taille"],
+    ["80 cm chez la femme, 94 chez l’homme", "Mètre ruban"],
+    "Mesure",
+    "La graisse viscérale compte plus que le poids.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Tour de taille", "Tour de cou", "Tour de poignet", "Pli tricipital")))
+C(Carte("v71-253-44", "253-05", "scores", "Où passer le ruban", "unique", 2,
+    "Patient debout, fin d’expiration : où passer le mètre ruban sur le ventre ?",
+    ["Mi-distance côtes et crête iliaque"],
+    ["Ruban horizontal, non serré", "Ligne axillaire moyenne"],
+    "Repère",
+    "Le ruban reste horizontal, sans comprimer.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Mi-distance côtes et crête iliaque", "Au niveau des mamelons", "Au niveau du pubis", "Sous le pli des fesses")))
+C(Carte("v71-253-45", "253-05", "maladies", "Le visage rond, les cuisses fines", "unique", 2,
+    "Obésité facio-tronculaire avec fonte des cuisses : quelle cause endocrinienne ?",
+    ["Hypercorticisme"],
+    ["Freinage minute ou cortisol salivaire", "Peau fine"],
+    "Cause",
+    "Une corticothérapie cachée est à chercher.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Hypercorticisme", "Hypothyroïdie", "Insulinome", "Acromégalie")))
+C(Carte("v71-253-46", "253-05", "signes", "Des jambes en poteaux", "unique", 3,
+    "Lipœdème ou lymphœdème : quel détail de l’examen oriente vers le premier ?",
+    ["Pieds épargnés"],
+    ["Femme, début à la puberté", "Ecchymoses faciles"],
+    "Détail",
+    "Le signe de Stemmer y est négatif.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Pieds épargnés", "Orteils gonflés", "Atteinte d’un seul côté", "Godet profond")))

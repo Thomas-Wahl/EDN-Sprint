@@ -37,7 +37,7 @@ C(Carte("mig-primaire", "99-03", "prises-en-charge", "Diagnostic d’une céphal
     ICHD, saisie=vrai_faux("V Le diagnostic repose sur l’interrogatoire | Le diagnostic repose sur l’imagerie", "V L’examen neurologique est normal | L’examen neurologique montre un déficit focal", "F Une IRM est nécessaire devant une migraine typique | Une IRM n’est pas nécessaire devant une migraine typique",
                            "V Une première céphalée après 50 ans impose un bilan | Une première céphalée après 50 ans est banale", "F Un fond d’œil normal confirme une migraine | Un fond d’œil normal ne confirme pas une migraine")))
 C(Carte("mig-alarme", "99-03", "signes", "Drapeaux rouges", "multi", 1,
-    "Signes d’alarme devant une céphalée ?",
+    "Mal de tête : quels signes doivent alerter ?",
     ["Brutale, progressive, fièvre, signe focal, après 50 ans"],
     ["Mode d’installation", "Changement de caractère"],
     "Changement",
@@ -212,7 +212,7 @@ C(Carte("mig-triptan", "99-15", "medicaments", "Règles de prise des triptans", 
     SFEMC, saisie=vrai_faux("V Il se prend dès le début de la céphalée | Il se prend une fois la céphalée installée depuis plusieurs heures", "F Il se prend dès le début de l’aura | Il se prend au début de la céphalée, pas de l’aura", "V Il est contre-indiqué après un infarctus | Il est sans risque après un infarctus",
                             "V On juge l’efficacité sur 3 crises | On juge l’efficacité dès la première crise", "F Une 2e prise est utile si la 1re est inefficace | Une 2e prise est inutile si la 1re est inefficace")))
 C(Carte("mig-fond", "99-15", "medicaments", "Traitement de fond", "multi", 2,
-    "Traitements de fond de première intention de la migraine ?",
+    "Migraine fréquente : quels traitements de fond proposer d’abord ?",
     ["Propranolol, métoprolol, amitriptyline, topiramate, candésartan"],
     ["Indiqué si crises fréquentes ou invalidantes", "Anti-CGRP en cas d’échec"],
     "Bêtabloquant",
@@ -579,7 +579,7 @@ C(Carte("mig-i-phy3", "099-02", "mecanismes", "Migraine : cible des gépants", "
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("mig-a-avf1", "099-01", "sante-publique", "Algie vasculaire : épidémiologie", "truefalse", 3,
-    "Algie vasculaire de la face : vrai ou faux ?",
+    "Qui est touché par l’algie vasculaire de la face : vrai ou faux ?",
     ["Évaluer"],
     ["Homme", "Âge"],
     "Épidémiologie",
@@ -709,7 +709,7 @@ C(Carte("mig-h3-fav1", "099-12", "signes", "Migraine : facteurs favorisants", "m
     "Facteurs favorisants de migraine : repas sauté, stress ou détente (migraine du week-end), règles (migraine cataméniale), changements de météo, certains aliments, alcool, manque ou excès de sommeil ; les identifier grâce à l’agenda des crises ; ils ne sont pas la cause de la maladie et leur éviction stricte n’est pas toujours possible.",
     SFEMC, saisie=multiple("+Repas sauté", "+Règles", "+Détente du week-end", "Activité physique régulière modérée", "Sommeil régulier")))
 C(Carte("mig-h3-abus1", "099-13", "medicaments", "Céphalée par abus médicamenteux", "truefalse", 2,
-    "Céphalée par abus médicamenteux : vrai ou faux ?",
+    "Céphalée et consommation excessive d’antalgiques : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Tête", "Médicament"],
     "Abus",
@@ -1233,3 +1233,52 @@ C(Carte("v71-099-30", "099-13", "prises-en-charge", "Un carnet qui compte les co
     "Outil",
     "On y note dates, durée et prises.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Agenda des crises", "Carnet de vaccination", "Échelle de douleur HAD", "Courbe de tension")))
+C(Carte("v71-099-31", "099-16", "prises-en-charge", "Compter les comprimés", "unique", 2,
+    "Migraine devenue quotidienne sous triptans : quel diagnostic rechercher ?",
+    ["Abus médicamenteux"],
+    ["Plus de 10 jours par mois", "Sevrage puis traitement de fond"],
+    "Diagnostic",
+    "Le sevrage améliore la majorité des patients.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Abus médicamenteux", "Hypertension intracrânienne", "Névralgie du trijumeau", "Tumeur frontale")))
+C(Carte("v71-099-32", "099-16", "prises-en-charge", "Un carnet bien tenu", "unique", 1,
+    "Traitement de fond de la migraine : quel support permet d’en juger l’effet ?",
+    ["Agenda des céphalées"],
+    ["Nombre de jours par mois", "Prises notées"],
+    "Support",
+    "On vise une baisse de moitié des jours de crise.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Agenda des céphalées", "Scanner cérébral annuel", "Dosage plasmatique", "Électroencéphalogramme")))
+C(Carte("v71-099-33", "099-16", "medicaments", "Un risque artériel qui s’additionne", "unique", 2,
+    "Migraineuse avec aura et fumeuse : quel contraceptif expose à l’infarctus cérébral ?",
+    ["Œstroprogestatif"],
+    ["Risque d’AVC multiplié", "Progestatif seul possible"],
+    "Contraceptif",
+    "Le tabac aggrave encore ce risque.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Œstroprogestatif", "Implant progestatif", "DIU au cuivre", "Lévonorgestrel intra-utérin")))
+C(Carte("v71-099-34", "099-16", "sante-publique", "Le réveil sonne à la même heure", "unique", 2,
+    "Migraines du samedi matin : quelle habitude de sommeil corriger ?",
+    ["Lever trop tardif"],
+    ["Horaires réguliers toute la semaine", "Caféine également décalée"],
+    "Habitude",
+    "Le cerveau migraineux aime la régularité.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Lever trop tardif", "Sieste de vingt minutes", "Coucher à heure fixe", "Lecture avant de dormir")))
+C(Carte("v71-099-35", "099-16", "sante-publique", "Midi oublié", "unique", 1,
+    "Migraineux au travail, crises en milieu d’après-midi : quelle habitude chercher ?",
+    ["Saut de repas"],
+    ["Jeûne prolongé", "Horaires irréguliers"],
+    "Habitude",
+    "Une collation peut suffire à éviter la crise.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Saut de repas", "Verre d’eau trop fréquent", "Pause trop longue", "Sport du soir")))
+C(Carte("v71-099-36", "099-10", "signes", "L’oreille innocente", "unique", 2,
+    "Douleur d’oreille chez un fumeur, examen otoscopique normal : quel type de douleur ?",
+    ["Otalgie réflexe"],
+    ["Nerfs V, VII, IX, X", "Pharynx et larynx à examiner"],
+    "Type",
+    "Un cancer du pharynx peut se révéler ainsi.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Otalgie réflexe", "Otite séreuse", "Otite externe débutante", "Bouchon de cérumen")))
+C(Carte("v71-099-37", "099-10", "maladies", "Après la piscine", "unique", 1,
+    "Mobiliser le pavillon réveille la douleur : quelle cause ?",
+    ["Otite externe"],
+    ["Conduit rétréci et inflammatoire", "Gouttes locales"],
+    "Cause",
+    "Un traitement local suffit le plus souvent.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Otite externe", "Otite moyenne aiguë", "Otite séreuse", "Otospongiose")))

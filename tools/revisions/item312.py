@@ -399,7 +399,7 @@ C(Carte("sein-v-acr-match", "312-08", "imagerie", "Images en mammographie", "mat
     "Images suspectes : opacité spiculée ou à contours irréguliers, microcalcifications fines, polymorphes, groupées ou à disposition canalaire, distorsion architecturale. Images bénignes : opacité ovale à contours nets, macrocalcifications grossières (« pop-corn » du fibroadénome), calcifications cutanées ou vasculaires.",
     ACR, saisie=appariement(("Opacité spiculée", "Suspecte de malignité"), ("Calcifications en pop-corn", "Fibroadénome"), ("Microcalcifications canalaires", "Suspecte de carcinome canalaire"))))
 C(Carte("sein-v-ttt-vf", "312-12", "prises-en-charge", "Principes du traitement du cancer du sein", "truefalse", 5,
-    "Traitement du cancer du sein : vrai ou faux ?",
+    "Chimiothérapie, hormonothérapie et cancer du sein : vrai ou faux ?",
     ["Selon le stade et le sous-type"],
     ["RE", "HER2", "Grade"],
     "Profil tumoral",
@@ -415,7 +415,7 @@ C(Carte("sein-v-tamoxifene", "312-12", "medicaments", "Effets indésirables de l
     "Tamoxifène (toute femme, surtout non ménopausée) : bouffées de chaleur, risque thromboembolique, hyperplasie et cancer de l’endomètre (saignement à explorer). Anti-aromatases (femme ménopausée) : arthralgies, ostéoporose (densitométrie), dyslipidémie. Durée habituelle 5 ans, parfois prolongée.",
     INCA, saisie=appariement(("Tamoxifène", "Cancer de l’endomètre"), ("Anti-aromatase", "Ostéoporose"), ("Analogue de la LH-RH", "Ménopause artificielle"))))
 C(Carte("sein-v-depistage-vf", "312-05", "sante-publique", "Dépistage du cancer du sein", "truefalse", 5,
-    "Dépistage organisé du cancer du sein : vrai ou faux ?",
+    "Dépistage mammographique organisé : vrai ou faux ?",
     ["50-74 ans, mammographie tous les 2 ans"],
     ["Invitation", "Deuxième lecture", "Examen clinique"],
     "Programme national",
@@ -530,7 +530,7 @@ C(Carte("sein-w-mammo-homme", "312-08", "imagerie", "Gynécomastie", "single", 6
     "Chez l’homme, une masse mammaire unilatérale, dure, excentrée ou adhérente doit faire réaliser mammographie et échographie (cancer du sein masculin, 1 % des cancers du sein). La gynécomastie est souvent bilatérale, centrée et souple.",
     INCA, saisie=unique("+Mammographie et échographie", "Dosage de la testostérone isolé", "Abstention et réassurance", "Scintigraphie osseuse")))
 C(Carte("sein-w-ttt-rcp", "312-12", "prises-en-charge", "Principes du traitement du cancer du sein", "truefalse", 5,
-    "Traitement du cancer du sein : vrai ou faux ?",
+    "Décider du traitement d’un cancer du sein : vrai ou faux ?",
     ["Décision en RCP, remise du PPS"],
     ["Pluridisciplinaire", "Programme", "Annonce"],
     "Organisation",
@@ -599,7 +599,7 @@ C(Carte("sein-w-dep-haut-risque", "312-05", "prises-en-charge", "Dépistage chez
     "Après une irradiation thoracique (maladie de Hodgkin), le risque de cancer du sein est très élevé : dépistage individuel, débuté 8 ans après l’irradiation, annuel, par IRM et mammographie.",
     HAS_DEP, saisie=unique("+Individuel, précoce, avec IRM", "Organisé à partir de 50 ans", "Inutile si guérison du lymphome", "Échographie espacée de 5 ans")))
 C(Carte("sein-w-dep-vf", "312-05", "sante-publique", "Dépistage organisé", "truefalse", 6,
-    "Dépistage organisé du cancer du sein : vrai ou faux ?",
+    "Organisation du dépistage du cancer du sein : vrai ou faux ?",
     ["Examen clinique associé à la mammographie"],
     ["Palpation", "Gratuit", "Invitation"],
     "Prise en charge",
@@ -636,7 +636,7 @@ C(Carte("sein-w-biop-calcif", "312-09", "imagerie", "Biopsie mammaire", "single"
     "Des microcalcifications suspectes sans traduction échographique sont prélevées par macrobiopsie sous stéréotaxie (guidage mammographique), avec radiographie des carottes et pose d’un clip. Une masse visible en échographie relève d’une microbiopsie échoguidée.",
     CNGOF, saisie=unique("+Macrobiopsie stéréotaxique", "Microbiopsie échoguidée", "Cytoponction à l’aiguille fine", "Biopsie chirurgicale d’emblée")))
 C(Carte("sein-w-biop-vf", "312-09", "imagerie", "Biopsie mammaire", "truefalse", 6,
-    "Biopsie mammaire : vrai ou faux ?",
+    "Prélever une lésion du sein : vrai ou faux ?",
     ["Preuve histologique avant tout traitement"],
     ["Percutanée", "Clip", "Histologie"],
     "Ordre des étapes",

@@ -148,7 +148,7 @@ C(Carte("spa-v-irm", "197-12", "imagerie", "Examens d’une rachialgie inflammat
     "Démarche : CRP, radiographie du bassin (sacro-iliite), IRM des sacro-iliaques si radiographie normale (œdème osseux précoce), HLA-B27 en appoint. Pas de répétition inutile des examens ; la scintigraphie n’a pas d’intérêt.",
     SFR, saisie=unique("+IRM des sacro-iliaques", "Scintigraphie osseuse", "Scanner lombaire", "Électromyogramme")))
 C(Carte("spa-v-def", "197-01", "maladies", "Définition des spondyloarthrites", "truefalse", 6,
-    "Spondyloarthrites : vrai ou faux ?",
+    "Reconnaître une spondyloarthrite : vrai ou faux ?",
     ["Axiale, enthésites, arthrites, uvéite"],
     ["Insertion", "Œil", "Génétique"],
     "Famille",
@@ -501,7 +501,7 @@ C(Carte("spa-u2-asas1", "197-07", "scores", "Critères ASAS de spondyloarthrite 
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("spa-w2-ext1", "197-06", "signes", "Signes extra-articulaires des spondyloarthrites", "multiple", 2,
-    "Manifestations extra-articulaires des spondyloarthrites ?",
+    "Spondyloarthrite : quelles atteintes en dehors des articulations ?",
     ["Uvéite antérieure aiguë", "Psoriasis", "MICI", "Insuffisance aortique"],
     ["Rachis", "HLA-B27"],
     "Spectre",

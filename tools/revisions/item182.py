@@ -624,3 +624,31 @@ C(Carte("v71-182-29", "182-01", "sante-publique", "Une présomption utile", "uni
     "Charge",
     "Délai, durée d’exposition et travaux doivent correspondre au tableau.",
     ("INRS · Tableaux des maladies professionnelles et prévention de la désinsertion professionnelle", "https://www.inrs.fr"), saisie=unique("+Aucune preuve", "Preuve par expertise", "Témoignage de l’employeur", "Mesure d’exposition")))
+C(Carte("v71-182-30", "182-04", "sante-publique", "Garder son emploi", "unique", 2,
+    "Arrêt prolongé avec crainte d’inaptitude : quelle structure du service de santé au travail contacter ?",
+    ["Cellule de prévention de la désinsertion"],
+    ["Loi du 2 août 2021", "Équipe pluridisciplinaire"],
+    "Structure",
+    "Elle existe dans chaque service interentreprises.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 182", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Cellule de prévention de la désinsertion", "Cellule d’urgence médico-psychologique", "Commission de réforme", "Comité social de l’entreprise")))
+C(Carte("v71-182-31", "182-04", "sante-publique", "Première des trois catégories", "unique", 2,
+    "Pension d’invalidité de catégorie 1 : qu’en est-il de l’emploi ?",
+    ["Compatible avec un travail réduit"],
+    ["Perte de gain d’au moins deux tiers", "30 % du salaire de référence"],
+    "Emploi",
+    "La catégorie 3 suppose l’aide d’une tierce personne.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 182", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Compatible avec un travail réduit", "Interdiction de toute activité salariée", "Retraite d’office à taux plein", "Reclassement imposé en ESAT")))
+C(Carte("v71-182-32", "182-04", "sante-publique", "Apprendre un autre poste chez son employeur", "unique", 3,
+    "Salarié inapte à son poste, formation sur le terrain pendant l’arrêt : quel dispositif ?",
+    ["Convention de rééducation professionnelle"],
+    ["Accord employeur, salarié, caisse", "18 mois au plus"],
+    "Dispositif",
+    "Les indemnités journalières continuent d’être versées.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 182", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Convention de rééducation professionnelle", "Temps partiel thérapeutique", "Contrat de travail intérimaire", "Congé individuel sans solde")))
+C(Carte("v71-182-33", "182-04", "sante-publique", "Une commission, plusieurs droits", "unique", 1,
+    "RQTH et allocation aux adultes handicapés : quelle commission les attribue ?",
+    ["CDAPH"],
+    ["Siège à la MDPH", "Dossier et certificat médical"],
+    "Commission",
+    "Le dossier est déposé à la MDPH.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 182", "https://www.chu-rouen.fr/cismef"), saisie=unique("+CDAPH", "CPAM", "CODERST", "CRRMP")))

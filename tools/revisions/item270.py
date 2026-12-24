@@ -248,7 +248,7 @@ C(Carte("lomb-r2-bio1", "270-06", "biologie", "Lombalgie aiguë : biologie", "tr
 
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("lomb-u2-cn1", "270-04", "imagerie", "Colique néphrétique : diagnostic", "truefalse", 2,
-    "Colique néphrétique : vrai ou faux ?",
+    "Colique néphrétique, examens et urgence : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Lombaire", "Calcul"],
     "Diagnostic",

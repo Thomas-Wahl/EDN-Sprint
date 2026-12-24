@@ -270,7 +270,7 @@ C(Carte("crea-r-for1", "258-03", "biologie", "Estimer la fonction rénale", "mat
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("crea-t-obs1", "258-08", "imagerie", "Insuffisance rénale obstructive", "truefalse", 4,
-    "Insuffisance rénale obstructive : vrai ou faux ?",
+    "Obstacle urinaire et insuffisance rénale : vrai ou faux ?",
     ["Évaluer"],
     ["Échographie", "Sondage"],
     "Examens",

@@ -213,7 +213,7 @@ C(Carte("bcm-v-marqueurs", "157-11", "biologie", "Marqueurs inflammatoires", "si
     "CRP et procalcitonine orientent sans confirmer ni exclure une bactériémie. La procalcitonine est plus spécifique d’une infection bactérienne ; sa décroissance aide à décider l’arrêt de l’antibiothérapie (réanimation, infections respiratoires). Leur normalité n’élimine pas une infection débutante ou localisée.",
     PILLY, saisie=unique("+Guider l’arrêt du traitement", "Identifier le germe en cause", "Remplacer les hémocultures", "Choisir la bonne molécule")))
 C(Carte("bcm-v-aureus", "157-07", "germes", "Bactériémie à S. aureus", "truefalse", 6,
-    "Bactériémie à Staphylococcus aureus : vrai ou faux ?",
+    "Hémocultures positives à Staphylococcus aureus : vrai ou faux ?",
     ["Rechercher endocardite et foyers secondaires"],
     ["ETT", "Hémocultures de contrôle", "Métastases septiques"],
     "Germe grave",

@@ -318,7 +318,7 @@ C(Carte("pe-x-co2", "344-04", "biologie", "HELLP syndrome", "match", 5,
     "HELLP : Hemolysis (haptoglobine effondrée, schizocytes, LDH élevées), Elevated Liver enzymes (cytolyse), Low Platelets (thrombopénie).",
     CNGOF_HTA, saisie=appariement(("Hemolysis", "Haptoglobine effondrée"), ("Elevated Liver enzymes", "Transaminases élevées"), ("Low Platelets", "Thrombopénie"))))
 C(Carte("pe-x-co3", "344-04", "complications", "Éclampsie", "truefalse", 5,
-    "Éclampsie : vrai ou faux ?",
+    "Crise d’éclampsie : vrai ou faux ?",
     ["Vrai"],
     ["Post-partum", "Voies aériennes", "Magnésium"],
     "Particularités",
@@ -459,7 +459,7 @@ C(Carte("pe-n-pec3", "344-08", "prises-en-charge", "Prééclampsie et naissance"
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("pe-l-fdr1", "344-03", "etiologies", "Facteurs de risque de prééclampsie", "multiple", 3,
-    "Prééclampsie : facteurs de risque ?",
+    "Prééclampsie : quelles femmes sont à risque ?",
     ["Maladie rénale chronique", "Long intervalle entre les grossesses", "Âge supérieur à 40 ans"],
     ["Grossesse", "Placenta"],
     "Facteurs",

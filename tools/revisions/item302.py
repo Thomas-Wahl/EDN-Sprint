@@ -459,7 +459,7 @@ C(Carte("tcut-a-nae1", "302-10", "mecanismes", "Mutations des nævus", "match", 
     "Les nævus acquis portent souvent une mutation activatrice de BRAF, les congénitaux de NRAS ; la prolifération démarre à la jonction dermo-épidermique puis s’arrête par sénescence, avec régression possible chez le sujet âgé.",
     INCA, saisie=appariement(("Nævus acquis", "BRAF"), ("Nævus congénital", "NRAS"), ("Arrêt de croissance", "Sénescence oncogène"))))
 C(Carte("tcut-a-nae2", "302-10", "mecanismes", "Histoire naturelle du nævus", "truefalse", 3,
-    "Physiopathologie des nævus : vrai ou faux ?",
+    "Vie d’un nævus : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Mélanocytes", "Évolution"],
     "Histoire naturelle",

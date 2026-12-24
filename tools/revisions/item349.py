@@ -244,7 +244,7 @@ C(Carte("pmol-w-germe", "349-03", "germes", "Bactérie responsable", "single", 6
     SPILF, saisie=unique("+Staphylococcus aureus", "Pasteurella multocida", "Escherichia coli uropathogène", "Streptocoque β-hémolytique du groupe A")))
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("pmol-y-gr1", "349-11", "signes", "Dermohypodermite nécrosante", "multi", 5,
-    "Signes locaux évoquant une dermohypodermite nécrosante ?",
+    "Dermohypodermite nécrosante : quels signes locaux doivent alerter ?",
     ["Douleur intense disproportionnée", "Bulles hémorragiques", "Crépitation", "Hypoesthésie"],
     ["Nécrose", "Gaz", "Sensibilité"],
     "Urgence",
@@ -310,7 +310,7 @@ C(Carte("pmol-q-pan1", "349-09", "signes", "Panaris collecté", "single", 5,
     "Panaris : stade inflammatoire (douleur, rougeur) puis collecté, marqué par une douleur pulsatile insomniante, imposant l’excision chirurgicale ; risque d’ostéite de la phalange distale et de phlegmon des gaines ; le furoncle est une folliculite profonde avec bourbillon central.",
     SOFCOT, saisie=unique("+Douleur pulsatile insomniante", "Prurit", "Anesthésie de la pulpe du doigt", "Fièvre élevée avec frissons répétés")))
 C(Carte("pmol-q-pan2", "349-09", "complications", "Panaris : complications", "multi", 5,
-    "Complications d’un panaris négligé ?",
+    "Panaris négligé : quelles complications craindre ?",
     ["Ostéite phalangienne", "Phlegmon des gaines", "Arthrite"],
     ["Extension", "Profond", "Os"],
     "Complications",
@@ -492,7 +492,7 @@ C(Carte("pmol-u2-pan1", "349-02", "maladies", "Panaris et phlegmon", "match", 2,
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("pmol-y2-ph2", "349-07", "prises-en-charge", "Panaris collecté", "unique", 2,
-    "Panaris collecté : traitement ?",
+    "Panaris au stade de collection : quel traitement ?",
     ["Excision chirurgicale"],
     ["Doigt", "Pulpe"],
     "Collection",
@@ -1055,3 +1055,45 @@ C(Carte("v71-349-39", "349-06", "complications", "Un anti-inflammatoire traître
     "Danger",
     "La douleur et la fièvre deviennent trompeuses.",
     ("CMIT · E. Pilly, ECN Pilly, morsures et infections cutanées", "https://www.infectiologie.com"), saisie=unique("+Forme nécrosante masquée", "Thrombose artérielle", "Guérison retardée d’un jour", "Allergie croisée")))
+C(Carte("v71-349-40", "349-08", "prises-en-charge", "L’antibiotique ne suffit plus", "unique", 1,
+    "Doigt collecté : quel traitement est indispensable, avec ou sans antibiotique ?",
+    ["Excision chirurgicale"],
+    ["Prélèvement bactériologique", "Cicatrisation dirigée"],
+    "Traitement",
+    "La plaie est laissée ouverte.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Excision chirurgicale", "Bains antiseptiques seuls", "Ponction à l’aiguille fine", "Immobilisation par attelle seule")))
+C(Carte("v71-349-41", "349-08", "signes", "Une nuit blanche", "unique", 1,
+    "Doigt rouge devenu pulsatile et insomniant : quel stade est atteint ?",
+    ["Panaris collecté"],
+    ["Pus constitué", "Bloc le jour même"],
+    "Stade",
+    "Avant ce stade, bains et surveillance suffisent.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Panaris collecté", "Panaris au stade inflammatoire", "Panaris herpétique", "Panaris guéri")))
+C(Carte("v71-349-42", "349-08", "complications", "L’articulation d’à côté", "unique", 2,
+    "Panaris dorsal de la dernière phalange : quelle complication de voisinage redouter ?",
+    ["Arthrite septique"],
+    ["Interphalangienne douloureuse", "Mobilisation impossible"],
+    "Complication",
+    "L’articulation est toute proche de la peau.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Arthrite septique", "Arthrose précoce", "Goutte aiguë", "Luxation spontanée")))
+C(Carte("v71-349-43", "349-08", "complications", "Des tendons collés", "unique", 2,
+    "Infection de la gaine des fléchisseurs opérée tard : quel résultat fonctionnel craindre ?",
+    ["Doigt raide"],
+    ["Adhérences tendineuses", "Rééducation précoce"],
+    "Séquelle",
+    "La rééducation commence dès les premiers jours.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Doigt raide", "Doigt hypermobile", "Doigt surnuméraire", "Doigt en massue")))
+C(Carte("v71-349-44", "349-08", "imagerie", "Sous la peau, l’os", "unique", 2,
+    "Panaris qui ne guérit pas en deux semaines : quelle imagerie simple ?",
+    ["Radiographie du doigt"],
+    ["Ostéite de la phalange", "Corps étranger"],
+    "Imagerie",
+    "L’os érodé change la durée d’antibiotique.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Radiographie du doigt", "Scanner de l’épaule", "Scintigraphie pulmonaire", "Écho-Doppler du bras")))
+C(Carte("v71-349-45", "349-08", "prises-en-charge", "Un bouquet au bout du doigt", "unique", 2,
+    "Herpès digital : quel geste chirurgical serait nuisible ?",
+    ["Inciser"],
+    ["Vésicules groupées", "Surinfection et retard de cicatrisation"],
+    "Interdit",
+    "Le contenu des vésicules n’est pas du pus.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Inciser", "Couvrir", "Laver", "Anesthésier")))

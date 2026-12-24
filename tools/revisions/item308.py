@@ -192,7 +192,7 @@ C(Carte("tpan-r2-typ1", "308-01", "maladies", "Tumeurs du pancréas : types", "t
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("tpan-a3-cv1", "308-03", "signes", "Signe de Courvoisier-Terrier", "unique", 2,
-    "Ictère et grosse vésicule palpable : nom du signe ?",
+    "Grosse vésicule palpable chez un patient ictérique : quel signe ?",
     ["Courvoisier-Terrier"],
     ["Ictère", "Vésicule"],
     "Signe",

@@ -44,7 +44,7 @@ C(Carte("valp-ebm", "2-05", "methodologie", "Médecine fondée sur les preuves",
     "La médecine fondée sur les preuves (Sackett) intègre trois piliers : les meilleures données scientifiques disponibles (niveaux de preuve, recommandations), l’expertise clinique du médecin (expérience, jugement) et les valeurs et préférences du patient, dans un contexte donné. La responsabilité et l’expérience du praticien restent indispensables pour adapter les preuves à chaque situation singulière.",
     SHS, saisie=multiple("+Données de la recherche", "+Expertise clinique", "+Préférences du patient", "Avis du laboratoire pharmaceutique", "Habitudes du service sans évaluation")))
 C(Carte("valp-deontologie", "2-06", "methodologie", "Déontologie et conflits", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Conflits en éthique médicale : associez chaque notion à sa définition.",
     ["Conflit d’intérêts → intérêt secondaire influençant le jugement"],
     ["Conflit de valeurs", "Déontologie"],
     "Conflits",
@@ -112,7 +112,7 @@ C(Carte("valp-l-eth1", "002-02", "sante-publique", "Éthique : définition", "un
     "La pratique médicale associe savoirs scientifiques, compétences techniques et relationnelles au service de la personne malade. L’éthique est la réflexion sur les finalités qui guident l’action, en particulier dans les situations de conflit de valeurs ; la morale est un ensemble de normes du bien ; la déontologie des règles professionnelles codifiées.",
     SHS, saisie=unique("+Réflexion sur les finalités de l’action", "Ensemble de règles professionnelles codifiées", "Recueil de sanctions disciplinaires", "Liste des droits du patient")))
 C(Carte("valp-l-eth2", "002-02", "sante-publique", "Morale, éthique, déontologie", "match", 3,
-    "Notion et définition : appariez.",
+    "Valeurs du médecin, notion et définition : appariez.",
     ["Appariement"],
     ["Valeurs", "Philosophie"],
     "Distinctions",

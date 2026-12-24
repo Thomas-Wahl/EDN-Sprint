@@ -219,7 +219,7 @@ LOT.combos += [
 
 # --- variantes 2026-12 ---
 C(Carte("irc-v2-prog", "264-14", "etiologies", "Facteurs de progression de la MRC", "truefalse", 5,
-    "Progression de la maladie rénale chronique : vrai ou faux ?",
+    "Ce qui aggrave une maladie rénale chronique : vrai ou faux ?",
     ["Protéinurie, HTA, tabac, diabète"],
     ["Albumine urinaire", "Tension", "Cigarette"],
     "Accélérateurs",
@@ -1572,3 +1572,31 @@ C(Carte("v71-264-51", "264-22", "complications", "Un liquide qui n’est plus cl
     "Complication",
     "L’antibiotique est mis dans la poche.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Péritonite", "Pancréatite", "Occlusion", "Hernie étranglée")))
+C(Carte("v71-264-52", "264-10", "etiologies", "Un résidu qui parle", "unique", 1,
+    "Créatinine en hausse chez un homme prostatique : quelle cause éliminer par échographie ?",
+    ["Obstacle urinaire"],
+    ["Dilatation des cavités", "Résidu post-mictionnel"],
+    "Cause",
+    "Le drainage peut faire régresser l’atteinte.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Obstacle urinaire", "Sténose de l’artère rénale", "Kyste simple", "Glomérulonéphrite")))
+C(Carte("v71-264-53", "264-10", "signes", "Il se dit incontinent", "unique", 2,
+    "Globe chronique indolore avec fuites permanentes : quel phénomène ?",
+    ["Miction par regorgement"],
+    ["Vessie trop pleine", "Résidu de plus d’un litre"],
+    "Phénomène",
+    "La vessie déborde sans jamais se vider.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Miction par regorgement", "Miction par hyperactivité vésicale", "Miction prostatique douloureuse", "Miction volontaire fractionnée")))
+C(Carte("v71-264-54", "264-10", "etiologies", "Deux uretères pris dans la gangue", "unique", 2,
+    "Dilatation des deux reins et métrorragies : quelle cause chercher ?",
+    ["Cancer du col"],
+    ["Envahissement des paramètres", "Examen au spéculum"],
+    "Cause",
+    "Les paramètres envahis étranglent les uretères.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Cancer du col", "Fibrome pédiculé", "Endométriome gauche", "Prolapsus du rectum")))
+C(Carte("v71-264-55", "264-10", "complications", "Des litres à compenser", "unique", 2,
+    "Globe vésical drainé, créatinine à 700 : que craindre dans les heures suivantes ?",
+    ["Polyurie massive"],
+    ["Compensation hydrosodée", "Diurèse horaire"],
+    "Risque",
+    "Les pertes sont compensées en eau et en sel.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Polyurie massive", "Anurie prolongée", "Œdème pulmonaire", "Hypercalcémie")))

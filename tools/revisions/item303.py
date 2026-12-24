@@ -410,7 +410,7 @@ C(Carte("estm-k3-hist1", "303-07", "maladies", "Cancer gastrique : histologie et
 
 # --- couverture 2026-12 (vague 46) ---
 C(Carte("estm-n3-fdr1", "303-03", "etiologies", "Cancer de l’estomac : facteurs de risque", "multiple", 2,
-    "Adénocarcinome gastrique : facteurs de risque ?",
+    "Adénocarcinome de l’estomac : quels facteurs de risque ?",
     ["Helicobacter pylori", "Maladie de Biermer", "Syndrome de Lynch", "Gastrectomie partielle ancienne"],
     ["Estomac", "Cancer"],
     "Facteurs",

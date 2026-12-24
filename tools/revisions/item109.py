@@ -38,7 +38,7 @@ C(Carte("marc-etiologies", "109-04", "signes", "Principales démarches pathologi
     "Démarche fauchante : hémiplégie spastique (AVC). Démarche spastique bilatérale (ciseaux) : myélopathie. Ataxie cérébelleuse : élargissement du polygone, embardées, Romberg négatif (pas d’aggravation à la fermeture des yeux). Ataxie proprioceptive : démarche talonnante, Romberg positif (aggravation yeux fermés). Démarche parkinsonienne : petits pas, festination, enrayage cinétique (freezing), perte du ballant des bras, demi-tour décomposé. Steppage : paralysie des releveurs du pied (neuropathie, sciatique L5, lésion du nerf fibulaire). Démarche dandinante : myopathie. Démarche vestibulaire : déviation latéralisée, Romberg latéralisé.",
     CEN, saisie=appariement(("Démarche fauchante", "Hémiplégie spastique"), ("Démarche talonnante", "Atteinte proprioceptive"), ("Steppage", "Paralysie des releveurs du pied"), ("Festination et freezing", "Syndrome parkinsonien"), ("Élargissement du polygone", "Syndrome cérébelleux"))))
 C(Carte("marc-boiterie", "109-05", "signes", "Boiterie de l’adulte", "sort", 2,
-    "Claudication artérielle ou neurogène ?",
+    "Douleur à la marche : claudication artérielle ou neurogène ?",
     ["Soulagée en se penchant en avant : neurogène"],
     ["Repos", "Position"],
     "Boiterie",
@@ -203,7 +203,7 @@ C(Carte("marc-d-pc2", "109-09", "prises-en-charge", "Syndrome post-chute : PEC",
 
 # --- couverture 2026-12 (vague 13) ---
 C(Carte("marc-b-boi1", "109-05", "signes", "Boiterie d’esquive", "single", 4,
-    "Boiterie d’esquive : mécanisme ?",
+    "Boiterie d’esquive : comment l’expliquer ?",
     ["Appui raccourci côté douloureux"],
     ["Douleur", "Durée de pas"],
     "Mécanisme",
@@ -618,3 +618,10 @@ C(Carte("v71-109-10", "109-11", "signes", "Le bas atteint, le haut libre", "uniq
     "Particularité",
     "La lévodopa y est peu efficace.",
     ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Haut du corps peu touché", "Tremblement des deux mains", "Visage figé précoce", "Écriture très petite")))
+C(Carte("v71-109-11", "109-09", "prises-en-charge", "Dès le lendemain de la chute", "unique", 1,
+    "Rétropulsion et peur de tomber : qui remet le patient debout le jour même ?",
+    ["Kinésithérapeute"],
+    ["Premier lever accompagné", "Rééducation de l’équilibre"],
+    "Professionnel",
+    "Chaque jour alité fait perdre du muscle.",
+    ("Collège national des enseignants de gériatrie · Référentiel, troubles de la marche et chutes", "https://www.sfgg.org"), saisie=unique("+Kinésithérapeute", "Ergothérapeute", "Orthoptiste", "Diététicien")))

@@ -80,7 +80,7 @@ C(Carte("adp-biologie", "220-10", "biologie", "Biologie de première intention",
     "Adénopathie localisée inflammatoire avec porte d’entrée : souvent aucun examen. Polyadénopathie ou adénopathie inexpliquée : hémogramme avec frottis (syndrome mononucléosique, hyperlymphocytose, blastes), CRP, LDH, bilan hépatique ; sérologies VIH (avec antigène p24), EBV, CMV, toxoplasmose, syphilis ; selon le contexte : Bartonella, intradermoréaction ou test IGRA, anticorps antinucléaires, immunophénotypage des lymphocytes si hyperlymphocytose.",
     HEMA, saisie=multiple("+Hémogramme avec frottis", "+Sérologie VIH", "Sérologie VHE", "+LDH", "Myélogramme", "Dosage de la TSH")))
 C(Carte("adp-imagerie", "220-11", "imagerie", "Imagerie devant une adénopathie", "match", 3,
-    "Associe chaque examen d’imagerie à son indication.",
+    "Adénopathie : associe chaque examen d’imagerie à son indication.",
     ["Échographie : nature ganglionnaire ; scanner TAP : profondes ; TEP : lymphome"],
     ["Radiographie thoracique", "TEP-scanner"],
     "Imagerie",
@@ -96,7 +96,7 @@ C(Carte("adp-examens-enfant", "220-12", "prises-en-charge", "Examens de premièr
 
 # --- variantes 2026-12 ---
 C(Carte("adp-v-decouverte", "220-01", "signes", "Adénopathie de l’enfant : quand s’inquiéter", "truefalse", 5,
-    "Adénopathie superficielle de l’enfant : vrai ou faux ?",
+    "Ganglion palpé chez l’enfant : vrai ou faux ?",
     ["Souvent palpable, réactionnelle et bénigne"],
     ["Taille", "Cervical", "Fréquence"],
     "Normal ou non",

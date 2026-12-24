@@ -315,7 +315,7 @@ C(Carte("tme-t-mar1", "131-04", "signes", "Troubles de la marche", "match", 4,
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("tme-o-hto2", "131-15", "seuils", "Définition de l’hypotension orthostatique", "unique", 3,
-    "Hypotension orthostatique : définition ?",
+    "Hypotension orthostatique : quels seuils tensionnels la définissent ?",
     ["Baisse PAS ≥ 20 ou PAD ≥ 10 mmHg"],
     ["Trois minutes", "Décubitus"],
     "Définition",
@@ -490,7 +490,7 @@ C(Carte("tme-y2-fdr1", "131-07", "etiologies", "Facteurs de risque de chute", "m
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("tme-d3-psc1", "131-09", "signes", "Syndrome post-chute", "multiple", 2,
-    "Syndrome post-chute : signes ?",
+    "Syndrome post-chute : que montre l’examen ?",
     ["Rétropulsion", "Appui talonnier", "Peur de tomber"],
     ["Chute", "Marche"],
     "Signes",
@@ -543,7 +543,7 @@ C(Carte("tme-j3-prev1", "131-21", "prises-en-charge", "Après une chute : préve
     "Prise en charge multifactorielle et personnalisée : rééducation de la marche et de l’équilibre, activité physique régulière, aides techniques à la marche, aménagement du domicile, révision des médicaments, traitement de l’hypotension orthostatique, correction visuelle, supplémentation en vitamine D si carence, prise en charge de la peur de tomber.",
     HAS, saisie=multiple("+Rééducation de la marche", "+Aides techniques à la marche", "+Traitement de l’hypotension orthostatique", "Contention au fauteuil", "Alitement prolongé")))
 C(Carte("tme-j3-hto1", "131-15", "seuils", "Hypotension orthostatique : définition", "truefalse", 2,
-    "Hypotension orthostatique : vrai ou faux ?",
+    "Mesurer une hypotension orthostatique : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Tension", "Debout"],
     "HTO",

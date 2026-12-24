@@ -113,7 +113,7 @@ C(Carte("psag-i-bzd2", "070-09", "medicaments", "Benzodiazépine adaptée au suj
     "Préférer une benzodiazépine à demi-vie courte sans métabolite actif (oxazépam) ; éviter diazépam, prazépam, bromazépam (demi-vie longue, accumulation, chutes).",
     HAS, saisie=unique("+Oxazépam", "Diazépam", "Prazépam", "Clorazépate")))
 C(Carte("psag-i-sem1", "070-05", "signes", "Psychiatrie du sujet âgé : sémiologie", "truefalse", 4,
-    "Troubles psychiatriques du sujet âgé : vrai ou faux ?",
+    "Dépression et délire du sujet âgé : vrai ou faux ?",
     ["Évaluer"],
     ["Pseudo-démence", "Cotard"],
     "Sémiologie",
@@ -219,7 +219,7 @@ C(Carte("psag-c-spc2", "070-03", "signes", "SPCD le plus fréquent", "unique", 2
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("psag-x2-spc1", "070-06", "signes", "Symptômes psycho-comportementaux des démences", "truefalse", 2,
-    "Symptômes psycho-comportementaux des démences : vrai ou faux ?",
+    "Démence avec troubles du comportement, évaluation : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Démence", "Comportement"],
     "Déclencheur",

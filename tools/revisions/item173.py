@@ -461,7 +461,7 @@ C(Carte("zoo-u2-gri1", "173-05", "maladies", "Maladie des griffes du chat", "tru
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("zoo-x2-gri1", "173-04", "germes", "Maladie des griffes du chat", "truefalse", 2,
-    "Maladie des griffes du chat : vrai ou faux ?",
+    "Infection à Bartonella henselae : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Animal", "Adénopathie"],
     "Bartonella",

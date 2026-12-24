@@ -303,7 +303,7 @@ C(Carte("sep3-w-def-sofa", "158-01", "scores", "Définition du sepsis", "single"
     "Sepsis = infection avec dysfonction d’organe, définie par une augmentation aiguë du SOFA ≥ 2 points. Choc septique = vasopresseurs pour PAM ≥ 65 mmHg et lactates > 2 mmol/L malgré remplissage.",
     SSC, saisie=unique("+2 points ou plus", "1 point", "5 points", "10 points sur une échelle de 24")))
 C(Carte("sep3-w-pf-dose", "158-13", "medicaments", "Purpura fulminans", "single", 6,
-    "Purpura fulminans de l’enfant : dose de ceftriaxone ?",
+    "Ceftriaxone devant un purpura fulminans de l’enfant : quelle dose ?",
     ["50 à 100 mg/kg"],
     ["Poids", "IV ou IM", "Enfant"],
     "Posologie pédiatrique",
@@ -508,7 +508,7 @@ C(Carte("sep3-u-enf", "158-03", "signes", "Choc septique de l’enfant", "single
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("sep3-q-pf1", "158-04", "medicaments", "Ceftriaxone : dose enfant", "single", 6,
-    "Purpura fulminans de l’enfant : dose de ceftriaxone ?",
+    "Enfant avec purpura fulminans : quelle dose de ceftriaxone injecter ?",
     ["50 à 100 mg/kg"],
     ["Pédiatrie", "IV ou IM", "Poids"],
     "Dose",
@@ -750,7 +750,7 @@ C(Carte("sep3-a3-qs1", "158-03", "scores", "qSOFA : seuil de positivité", "uniq
     "Le qSOFA repère un patient infecté à risque de mauvaise évolution (FR ≥ 22/min, PAS ≤ 100 mmHg, confusion) ; ≥ 2 critères = risque élevé. C’est un outil de repérage, pas de diagnostic. Marbrures, TRC allongé, oligurie, extrémités froides, polypnée traduisent l’hypoperfusion.",
     SEP3, saisie=unique("+2 critères", "1 critère", "3 critères", "4 critères")))
 C(Carte("sep3-a3-pf1", "158-04", "prises-en-charge", "Purpura fulminans : pas de ponction lombaire", "truefalse", 2,
-    "Purpura fulminans : vrai ou faux ?",
+    "Purpura fulminans, antibiotique en urgence : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Fièvre", "Nécrose"],
     "Urgence",
@@ -1656,3 +1656,24 @@ C(Carte("v71-158-52", "158-04", "signes", "La taille qui compte", "unique", 1,
     "Critère",
     "Une seule lésion de ce type suffit.",
     ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+Nécrose de plus de 3 mm", "Macule de plus de 1 cm", "Vésicule de moins de 5 mm", "Pétéchie isolée des paupières")))
+C(Carte("v71-158-53", "158-18", "sante-publique", "Un malade sur combien", "unique", 2,
+    "Choc septique admis en réanimation : quelle proportion de décès à l’hôpital ?",
+    ["≈ 40 %"],
+    ["Vasopresseurs nécessaires", "Pronostic lié au délai des antibiotiques"],
+    "Proportion",
+    "Le sepsis sans choc tue environ un malade sur dix.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+≈ 40 %", "≈ 2 %", "≈ 5 %", "≈ 90 %")))
+C(Carte("v71-158-54", "158-09", "scores", "Six organes notés", "unique", 1,
+    "Infection : une hausse de deux points de quel score définit le sepsis ?",
+    ["SOFA"],
+    ["Six organes", "PaO2/FiO2, plaquettes, bilirubine"],
+    "Score",
+    "La version rapide se fait sans biologie.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+SOFA", "Glasgow", "APACHE II", "CURB-65")))
+C(Carte("v71-158-55", "158-18", "biologie", "Un dosage au lit", "unique", 2,
+    "Noradrénaline requise malgré le remplissage : quel taux de lactates complète la définition ?",
+    ["> 2 mmol/L"],
+    ["Définition Sepsis-3", "Contrôle répété en quelques heures"],
+    "Taux",
+    "On vise sa normalisation.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+> 2 mmol/L", "> 0,5 mmol/L", "> 1 mmol/L", "> 10 mmol/L")))

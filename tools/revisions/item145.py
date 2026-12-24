@@ -10,7 +10,7 @@ LOT = Lot(items=[145], theme={145: "infectio"}, icone={145: "microbe"}, etiquett
 C = LOT.cartes.append
 
 C(Carte("smit-epidemie", "145-01", "sante-publique", "Épidémie, endémie, pandémie", "match", 1,
-    "Associez chaque terme à sa définition.",
+    "Épidémie, endémie, pandémie : associez chaque terme à sa définition.",
     ["Pandémie → épidémie sur plusieurs continents"],
     ["Attendu", "Mondial"],
     "Définitions",
@@ -31,7 +31,7 @@ C(Carte("smit-structures", "145-03", "sante-publique", "Acteurs de la surveillan
     "Agences régionales de santé (ARS) : réception des signalements et notifications, investigation et mesures de gestion autour des cas. Santé publique France : surveillance, analyse, alerte nationale. Centres nationaux de référence (CNR) : expertise microbiologique. Réseau Sentinelles : médecins généralistes volontaires. CPias : infections associées aux soins. OMS (RSI) et ECDC au niveau international et européen.",
     SPF, saisie=appariement(("ARS", "Réception des signalements locaux"), ("Santé publique France", "Analyse et alerte nationales"), ("CNR", "Expertise microbiologique"), ("Réseau Sentinelles", "Médecins généralistes volontaires"))))
 C(Carte("smit-indicateurs", "145-04", "methodologie", "Indicateurs épidémiologiques", "match", 2,
-    "Associez chaque indicateur à sa définition.",
+    "Mesurer une épidémie : associez chaque indicateur à sa définition.",
     ["Létalité → décès parmi les malades"],
     ["Incidence", "Prévalence"],
     "Indicateurs",
@@ -217,7 +217,7 @@ C(Carte("smit-i-evi2", "145-13", "sante-publique", "Éviction : maladies", "mult
     "Éviction : scarlatine et angine streptococcique (jusqu’à 24 heures d’antibiotique, HCSP 2023), impétigo étendu (jusqu’à 3 jours après le traitement), coqueluche (5 jours d’antibiotique), E. coli entérohémorragique, rougeole, tuberculose bacillifère. Varicelle et bronchiolite : fréquentation déconseillée en phase aiguë, sans éviction.",
     HCSP, saisie=multiple("+Scarlatine", "+Impétigo étendu", "+Coqueluche", "+Gastro-entérite à E. coli entérohémorragique", "Varicelle", "Pédiculose")))
 C(Carte("smit-i-se1", "145-05", "methodologie", "Sensibilité et VPP", "match", 4,
-    "Indicateur et définition : appariez.",
+    "Performance d’un test, indicateur et définition : appariez.",
     ["Appariement"],
     ["Test", "Prévalence"],
     "Indicateurs",
@@ -233,14 +233,14 @@ C(Carte("smit-i-se2", "145-05", "methodologie", "Prévalence et VPP", "vrai_faux
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("smit-l-sur1", "145-03", "sante-publique", "Surveillance des maladies infectieuses", "match", 3,
-    "Structure et rôle : appariez.",
+    "Surveillance des infections, structure et rôle : appariez.",
     ["Appariement"],
     ["Épidémies", "Veille"],
     "Structures",
     "Santé publique France : surveillance nationale et alerte. Agences régionales de santé : réception des notifications (MDO) et mesures de gestion autour des cas. Centres nationaux de référence : expertise microbiologique. CPias : infections associées aux soins. ECDC et OMS au niveau international.",
     SPF, saisie=appariement(("Agences régionales de santé", "Mesures autour des cas"), ("Centres nationaux de référence", "Expertise microbiologique"), ("CPias", "Infections associées aux soins"), ("ECDC", "Niveau européen"))))
 C(Carte("smit-l-ind1", "145-04", "seuils", "Indicateurs épidémiologiques", "match", 3,
-    "Indicateur et définition : appariez.",
+    "Épidémie, indicateur et définition : appariez.",
     ["Appariement"],
     ["Épidémies", "Calcul"],
     "Indicateurs",

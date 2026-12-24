@@ -266,7 +266,7 @@ C(Carte("alc-w-pec-baclo", "076-15", "medicaments", "Prise en charge du mésusag
     "Après sevrage, l’acamprosate ou la naltrexone aident au maintien de l’abstinence ; le disulfirame est réservé à des patients motivés et encadrés. Le nalméfène et le baclofène visent la réduction de consommation.",
     SFA, saisie=unique("+Acamprosate ou naltrexone", "Benzodiazépine au long cours", "Neuroleptique sédatif", "Antidépresseur tricyclique")))
 C(Carte("alc-w-motiv-reflet", "076-16", "prises-en-charge", "Entretien motivationnel", "truefalse", 6,
-    "Entretien motivationnel : vrai ou faux ?",
+    "Entretien motivationnel en addictologie : vrai ou faux ?",
     ["Questions ouvertes, reflets, valorisation"],
     ["Écoute", "Reformuler", "Autonomie"],
     "Outils de l’entretien",
@@ -546,7 +546,7 @@ C(Carte("alc-n-dt1", "076-18", "signes", "Delirium tremens", "single", 4,
     "Delirium tremens : confusion, agitation, hallucinations souvent zoopsiques, sueurs, fièvre, tachycardie, déshydratation : urgence vitale en réanimation (BZD IV, réhydratation, vitamine B1).",
     SFA, saisie=unique("+Zoopsiques", "Auditives élémentaires", "Olfactives", "Gustatives")))
 C(Carte("alc-n-dt2", "076-18", "prises-en-charge", "Lieu de prise en charge", "single", 4,
-    "Delirium tremens : lieu de prise en charge ?",
+    "Delirium tremens : où prendre en charge le patient ?",
     ["Réanimation"],
     ["Urgence vitale", "Surveillance"],
     "Lieu",

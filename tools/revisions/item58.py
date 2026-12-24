@@ -9,7 +9,7 @@ LOT = Lot(items=[58], theme={58: "psy"}, icone={58: "family"}, etiquette={58: "S
 C = LOT.cartes.append
 
 C(Carte("sexn-definitions", "58-01", "methodologie", "Genre, sexualité et société", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Genre et orientation : associez chaque notion à sa définition.",
     ["Identité de genre → genre ressenti"],
     ["Orientation", "Sexe assigné"],
     "Distinguer",
@@ -68,7 +68,7 @@ C(Carte("sexn-pec", "58-08", "prises-en-charge", "Orientation de la prise en cha
 # --- variantes 2026-12 ---
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("sexo-m-org1", "058-06", "etiologies", "Causes organiques des dysfonctions sexuelles", "multiple", 5,
-    "Dysfonction érectile : causes organiques ?",
+    "Trouble de l’érection : quelles causes organiques rechercher ?",
     ["Facteurs de risque cardiovasculaire", "Diabète", "Sclérose en plaques", "Chirurgie pelvienne"],
     ["Vasculaire", "Neurologique"],
     "Causes",
@@ -137,7 +137,7 @@ C(Carte("sexn-l-psy1", "058-07", "etiologies", "Causes psychologiques des dysfon
     "Facteurs psychologiques : troubles anxieux, cercle vicieux de l’anxiété d’anticipation, faible estime de soi, éducation rigide, traumatismes ; relationnels : défaut de communication, conflits de couple. Elles s’associent souvent aux causes organiques.",
     CFU, saisie=vrai_faux("V Souvent associées aux causes organiques | Excluent une cause organique", "V Anxiété d’anticipation entretient le trouble | Anxiété d’anticipation améliore le trouble", "V Défaut de communication en cause | Communication sans rôle")))
 C(Carte("sexn-l-gen1", "058-01", "sante-publique", "Genre et dépathologisation", "match", 3,
-    "Notion et définition : appariez.",
+    "Identité et orientation, notion et définition : appariez.",
     ["Appariement"],
     ["Société", "CIM-11"],
     "Définitions",

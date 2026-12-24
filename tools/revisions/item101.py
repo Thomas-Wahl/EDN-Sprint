@@ -204,7 +204,7 @@ C(Carte("pf-v-peri-vf", "101-03", "signes", "Reconnaître une PFP", "truefalse",
                           "V La bouche est attirée du côté sain | La bouche est attirée du côté paralysé",
                           "F Le front est épargné | Le front est atteint")))
 C(Carte("pf-v-centrale-vf", "101-04", "signes", "Reconnaître une PFC", "truefalse", 5,
-    "Paralysie faciale centrale : vrai ou faux ?",
+    "Examen d’une paralysie faciale centrale : vrai ou faux ?",
     ["Prédomine en bas, front respecté"],
     ["AVC", "Dissociation", "Bouche"],
     "Hémiface inférieure",
@@ -282,7 +282,7 @@ C(Carte("pf-w-peri-photo", "101-03", "signes", "Paralysie faciale périphérique
     "Dans une paralysie faciale périphérique, le territoire supérieur est atteint : front lisse sans rides, sourcil abaissé, lagophtalmie avec signe de Charles Bell ; la bouche est attirée vers le côté sain.",
     CEN, saisie=unique("+Lisse, sans rides", "Plissé normalement", "Plissé plus que le côté sain", "Siège de vésicules")))
 C(Carte("pf-w-peri-souffleur", "101-03", "signes", "Paralysie faciale périphérique", "truefalse", 6,
-    "Paralysie faciale périphérique : vrai ou faux ?",
+    "Signes d’une paralysie faciale périphérique : vrai ou faux ?",
     ["Signe du souffleur, effacement du sillon nasogénien"],
     ["Joue", "Pli", "Boisson"],
     "Territoire inférieur",
@@ -298,7 +298,7 @@ C(Carte("pf-w-centrale-diss", "101-04", "signes", "Paralysie faciale centrale", 
     "Dans la paralysie faciale centrale, le déficit est plus marqué à la commande volontaire qu’aux mouvements automatiques (sourire spontané, émotions) : dissociation automatico-volontaire. Le front est respecté.",
     CEN, saisie=unique("+Automatico-volontaire", "Sensitivo-motrice", "Thermo-algique", "Cochléo-vestibulaire avec surdité associée")))
 C(Carte("pf-w-centrale-vf", "101-04", "signes", "Paralysie faciale centrale", "truefalse", 6,
-    "Paralysie faciale centrale : vrai ou faux ?",
+    "Paralysie faciale centrale, signes et cause : vrai ou faux ?",
     ["Territoire inférieur, front respecté"],
     ["Rides", "Bouche", "AVC"],
     "Atteinte supranucléaire",
@@ -592,7 +592,7 @@ C(Carte("pf-d3-croc1", "101-09", "complications", "Paralysie faciale : séquelle
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("pf-h3-cent1", "101-04", "signes", "Paralysie faciale centrale : dissociation", "truefalse", 3,
-    "Paralysie faciale centrale : vrai ou faux ?",
+    "Paralysie faciale centrale, lésion et motricité : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Visage", "Cerveau"],
     "Dissociation",

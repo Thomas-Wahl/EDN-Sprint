@@ -549,7 +549,7 @@ C(Carte("anaph-d3-iv1", "338-09", "medicaments", "Adrénaline IV : modalités", 
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("anaph-g3-bk1", "338-02", "maladies", "Angiœdème bradykinique", "multiple", 3,
-    "Angiœdème bradykinique : caractéristiques ?",
+    "Angiœdème à bradykinine : quelles particularités cliniques ?",
     ["Absence d’urticaire", "Durée de plusieurs jours", "Résistance aux antihistaminiques"],
     ["Œdème", "Bradykinine"],
     "Bradykinique",

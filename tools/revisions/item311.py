@@ -96,7 +96,7 @@ C(Carte("rein-varico", "311-04", "signes", "Varicocèle symptomatique", "single"
     "La veine spermatique gauche se draine dans la veine rénale gauche. Une varicocèle gauche d’apparition récente chez l’adulte, surtout non réductible en décubitus, fait évoquer une compression ou un thrombus tumoral de la veine rénale gauche par un cancer du rein. Un thrombus cave peut donner des œdèmes des membres inférieurs et une circulation collatérale abdominale.",
     CFU, saisie=unique("+Thrombus de la veine rénale gauche", "Hernie inguinale", "Torsion du cordon", "Orchi-épididymite aiguë gauche")))
 C(Carte("rein-paraneo", "311-04", "signes", "Syndromes paranéoplasiques", "match", 2,
-    "Associe chaque syndrome paranéoplasique à son mécanisme.",
+    "Cancer du rein : associe chaque syndrome paranéoplasique à son mécanisme.",
     ["Polyglobulie, hypercalcémie, HTA, Stauffer"],
     ["Sécrétions tumorales", "Disparaissent après néphrectomie"],
     "Sécrétion",

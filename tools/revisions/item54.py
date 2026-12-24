@@ -133,7 +133,7 @@ C(Carte("boit-w-feb", "054-02", "prises-en-charge", "Boiterie fébrile", "single
     GPIP, saisie=unique("+Infection ostéoarticulaire", "Rhume de hanche", "Ostéochondrite", "Trouble de la marche psychogène")))
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("boit-y-ar1", "054-05", "prises-en-charge", "Boiterie fébrile", "truefalse", 4,
-    "Boiterie fébrile de l’enfant : vrai ou faux ?",
+    "Enfant qui boite avec de la fièvre : vrai ou faux ?",
     ["Vrai"],
     ["Urgence", "Infection", "Bilan"],
     "Fièvre",

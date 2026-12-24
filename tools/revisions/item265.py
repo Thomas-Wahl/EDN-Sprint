@@ -799,3 +799,31 @@ C(Carte("v71-265-18", "265-11", "biologie", "Presque toujours du sang", "unique"
     "Fréquence",
     "Son absence n’élimine donc pas le diagnostic.",
     ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+≈ 85 %", "≈ 5 %", "≈ 20 %", "≈ 40 %")))
+C(Carte("v71-265-19", "265-07", "maladies", "Trois mots au tri des urgences", "unique", 1,
+    "Agitation, douleur du flanc, hématurie microscopique : quelle cause ?",
+    ["Colique néphrétique"],
+    ["Pas de position antalgique", "Apyrexie"],
+    "Cause",
+    "Le calcul le plus fréquent est fait d’oxalate de calcium.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Colique néphrétique", "Pyélonéphrite aiguë", "Appendicite rétrocæcale", "Fissuration d’un anévrisme aortique")))
+C(Carte("v71-265-20", "265-07", "mecanismes", "Un ventre qui gonfle", "unique", 2,
+    "Colique néphrétique avec ballonnement et arrêt des gaz : quel mécanisme ?",
+    ["Iléus réflexe"],
+    ["Abdomen souple", "Résolutif avec la douleur"],
+    "Mécanisme",
+    "Il cède quand la douleur est traitée.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Iléus réflexe", "Bride postopératoire", "Volvulus du sigmoïde", "Péritonite localisée")))
+C(Carte("v71-265-21", "265-09", "germes", "Des urines qui virent à l’alcalin", "unique", 2,
+    "pH urinaire à 8 et volumineux calculs récidivants : quel germe suspecter ?",
+    ["Proteus"],
+    ["Uréase", "Phosphate ammoniaco-magnésien"],
+    "Germe",
+    "Son uréase libère de l’ammoniac.",
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Proteus", "Escherichia coli", "Entérocoque", "Staphylocoque saprophyte")))
+C(Carte("v71-265-22", "265-09", "complications", "Silencieux et destructeur", "unique", 2,
+    "Obstruction lithiasique ancienne et indolore : que risque le parenchyme ?",
+    ["Atrophie du rein"],
+    ["Cortex aminci", "Fonction perdue sans douleur"],
+    "Conséquence",
+    "Une scintigraphie chiffre la fonction restante.",
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Atrophie du rein", "Hypertrophie du parenchyme", "Rupture de la rate", "Torsion du pédicule")))

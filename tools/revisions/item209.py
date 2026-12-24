@@ -1018,7 +1018,7 @@ C(Carte("v70-209-53", "209-08", "imagerie", "BPCO", "unique", 7,
     "Espace clair rétrosternal élargi.",
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Plus de 7", "Plus de 3", "Plus de 12", "Moins de 5")))
 C(Carte("v70-209-54", "209-09", "sante-publique", "BPCO", "unique", 7,
-    "BPCO : combien de décès par an en France ?",
+    "BPCO en France : combien de décès chaque année ?",
     ["≈ 17 000 à 20 000"],
     ["Sous-déclarée", "En hausse chez la femme"],
     "Santé publique",

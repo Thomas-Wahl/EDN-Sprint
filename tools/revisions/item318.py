@@ -150,7 +150,7 @@ C(Carte("llcx-b-bio4", "318-04", "biologie", "Protéines dans la LLC", "single",
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("llcx-t-dia1", "318-05", "biologie", "Diagnostic de la LLC", "truefalse", 4,
-    "Leucémie lymphoïde chronique : vrai ou faux ?",
+    "Diagnostic d’une leucémie lymphoïde chronique : vrai ou faux ?",
     ["Évaluer"],
     ["Matutes", "Immunophénotypage"],
     "Diagnostic",

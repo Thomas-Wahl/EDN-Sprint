@@ -207,7 +207,7 @@ C(Carte("tnmd-c-cur1", "328-12", "prises-en-charge", "Cure thermale", "truefalse
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("tnmd-e3-orth1", "328-05", "prises-en-charge", "Orthèses : types", "match", 2,
-    "Orthèse et indication : appariez.",
+    "Appareillage, orthèse et indication : appariez.",
     ["Appariement"],
     ["Appareillage", "Membre"],
     "Orthèses",

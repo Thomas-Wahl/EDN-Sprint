@@ -83,7 +83,7 @@ C(Carte("gn-bio-suivi", "23-07", "biologie", "Examens selon le terme", "match", 
     "Toxoplasmose : mensuelle si non immune. NFS : 6e mois. RAI : 6e mois si Rhésus négatif ou antécédent de transfusion, puis 8e-9e mois. HGPO 75 g : 24 à 28 SA si facteur de risque de diabète gestationnel. Prélèvement vaginal pour streptocoque B : en fin de grossesse (34 à 38 SA). Glycosurie et protéinurie : à chaque consultation.",
     HAS, saisie=appariement(("NFS", "6e mois"), ("HGPO 75 g", "24 à 28 SA"), ("Streptocoque B", "34 à 38 SA"), ("Sérologie de toxoplasmose si non immune", "Chaque mois"))))
 C(Carte("gn-dg", "23-07", "etiologies", "Dépistage du diabète gestationnel", "multi", 2,
-    "Facteurs de risque justifiant un dépistage du diabète gestationnel ?",
+    "Début de grossesse : qui dépister pour une hyperglycémie gestationnelle ?",
     ["Âge ≥ 35 ans, IMC ≥ 25, antécédents de diabète gestationnel ou macrosomie"],
     ["Facteurs de risque", "Hérédité"],
     "Dépistage ciblé",

@@ -199,7 +199,7 @@ C(Carte("dra-v-epiglottite-signes", "359-07", "signes", "Épiglottite de l’enf
     "L’épiglottite (rare depuis la vaccination anti-Haemophilus influenzae b) associe fièvre élevée d’apparition brutale, dysphagie avec hypersialorrhée (l’enfant bave), voix étouffée, bradypnée inspiratoire, position assise penchée en avant, altération de l’état général. Pas de toux aboyante, contrairement à la laryngite.",
     SFP, saisie=multiple("+Hypersialorrhée", "+Position assise penchée en avant", "+Fièvre élevée", "Toux aboyante", "Début progressif sur une semaine", "Voix rauque après un rhume")))
 C(Carte("dra-v-epiglottite-gestes", "359-17", "prises-en-charge", "Premiers gestes : épiglottite", "truefalse", 5,
-    "Enfant suspect d’épiglottite : vrai ou faux ?",
+    "Épiglottite suspectée, gestes à faire ou à éviter : vrai ou faux ?",
     ["Laisser assis, oxygène, transfert médicalisé"],
     ["Position", "SMUR", "Pharynx"],
     "Ne pas aggraver",
@@ -345,7 +345,7 @@ C(Carte("dra-w-heimlich-incons", "359-18", "prises-en-charge", "Obstruction des 
     "Si la victime d’une obstruction des voies aériennes perd connaissance : l’allonger, alerter, débuter la réanimation cardiopulmonaire (compressions thoraciques) ; regarder dans la bouche avant les insufflations.",
     ERC, saisie=unique("+Massage cardiaque", "Poursuivre les claques dans le dos", "Position latérale de sécurité", "Balayage aveugle de la bouche au doigt")))
 C(Carte("dra-w-orient-ce", "359-21", "prises-en-charge", "Orientation pour un geste spécialisé", "match", 6,
-    "Associe chaque situation au geste spécialisé urgent.",
+    "Détresse respiratoire : associe chaque situation au geste spécialisé urgent.",
     ["Corps étranger : bronchoscopie ; pneumothorax : drainage"],
     ["Endoscopie", "Plèvre", "Bloc"],
     "Le bon spécialiste",
@@ -403,7 +403,7 @@ C(Carte("dra-w-gravite-neuro", "359-06", "signes", "Gravité d’une détresse r
     "Signes de gravité : troubles de conscience, respiration paradoxale, signes de lutte puis d’épuisement, bradypnée, signes de choc, hypercapnie avec acidose. Les troubles de conscience font discuter l’intubation.",
     SRLF, saisie=unique("+Troubles de la conscience", "Fréquence respiratoire à 22", "SpO₂ à 95 % sous 2 L/min", "Toux productive")))
 C(Carte("dra-w-gravite-ph", "359-06", "biologie", "Gaz du sang et gravité", "truefalse", 6,
-    "Gaz du sang d’une détresse respiratoire : vrai ou faux ?",
+    "Gravité lue sur les gaz du sang : vrai ou faux ?",
     ["Acidose hypercapnique = gravité"],
     ["pH", "PaCO₂", "Lactates"],
     "Épuisement",
@@ -528,7 +528,7 @@ C(Carte("dra-b-vni3", "359-20", "prises-en-charge", "IRA hypoxémique", "single"
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("dra-n-def1", "359-01", "signes", "Détresse respiratoire aiguë", "multiple", 5,
-    "Détresse respiratoire aiguë : signes de gravité ?",
+    "Détresse respiratoire aiguë : comment juger de la gravité ?",
     ["Troubles de conscience", "Défaillance circulatoire", "Signes de lutte", "Cyanose"],
     ["Hypoxémie", "Épuisement"],
     "Gravité",
@@ -1718,3 +1718,24 @@ C(Carte("v71-359-57", "359-17", "signes", "Il bave et ne bouge plus", "unique", 
     "Signe",
     "Il ne faut pas l’allonger.",
     ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Hypersialorrhée", "Toux aboyante", "Rhinorrhée claire", "Voix normale")))
+C(Carte("v71-359-58", "359-12", "imagerie", "Pas pour chaque nez qui coule", "unique", 1,
+    "Bronchiolite : dans quels cas demander une radiographie ?",
+    ["Seulement si atypique ou fièvre élevée"],
+    ["Suspicion de complication", "Doute diagnostique"],
+    "Indication",
+    "Elle fait prescrire trop d’antibiotiques.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Seulement si atypique ou fièvre élevée", "Pour chaque premier épisode", "Avant toute sortie des urgences", "Une fois par jour")))
+C(Carte("v71-359-59", "359-12", "imagerie", "Le foie déborde aussi", "unique", 2,
+    "Nourrisson polypnéique, hépatomégalie, cardiomégalie : quel examen sans délai ?",
+    ["Échocardiographie"],
+    ["Myocardite ou cardiopathie", "Tachycardie fixe"],
+    "Examen",
+    "Une myocardite peut mimer une bronchiolite.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Échocardiographie", "Fibroscopie bronchique", "pH-métrie", "Test de la sueur")))
+C(Carte("v71-359-60", "359-12", "germes", "Des bulles dans le poumon", "unique", 2,
+    "Nourrisson toxique, pneumatocèles et pleurésie : quel germe ?",
+    ["Staphylocoque doré"],
+    ["Toxine de Panton-Valentine", "Aggravation rapide"],
+    "Germe",
+    "L’état se dégrade en quelques heures.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Staphylocoque doré", "Mycoplasme", "Virus respiratoire syncytial", "Chlamydia")))

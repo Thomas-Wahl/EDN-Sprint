@@ -269,7 +269,7 @@ C(Carte("cm-v-gravite", "093-09", "signes", "Compression médullaire : signes d�
                            "F Le pronostic ne dépend pas du déficit initial | Le pronostic dépend du déficit initial",
                            "F Un signe de Babinski exclut une compression | Un signe de Babinski est compatible avec une compression")))
 C(Carte("cm-v2-urgence-vf", "093-09", "signes", "Urgence de la compression médullaire", "truefalse", 6,
-    "Compression médullaire : vrai ou faux ?",
+    "Pronostic d’une compression médullaire : vrai ou faux ?",
     ["Déficit moteur ou sphinctérien = IRM en urgence"],
     ["Pronostic", "Délai", "Marche"],
     "Chaque heure compte",
@@ -285,7 +285,7 @@ C(Carte("cm-v2-douleur", "093-09", "signes", "Douleur rachidienne d’alerte", "
     "Chez un patient atteint de cancer, une douleur rachidienne thoracique, progressive, nocturne ou d’horaire inflammatoire, en ceinture (radiculaire), ou aggravée par la toux ou la position allongée doit faire craindre une métastase épidurale et faire demander une IRM avant l’apparition du déficit.",
     NICE, saisie=multiple("+Douleur thoracique progressive", "+Douleur nocturne", "+Douleur en ceinture", "Douleur mécanique soulagée au repos", "Lombalgie après effort bref")))
 C(Carte("cm-v2-qdc-urgence", "093-17", "signes", "Queue de cheval : urgence", "truefalse", 6,
-    "Syndrome de la queue de cheval : vrai ou faux ?",
+    "Queue de cheval, signes et urgence : vrai ou faux ?",
     ["Troubles sphinctériens = urgence chirurgicale"],
     ["Rétention", "Périnée", "Hernie discale"],
     "Sphincters",
@@ -637,7 +637,7 @@ C(Carte("qdc-u-exam", "093-11", "signes", "Examen de la queue de cheval", "multi
     "L’examen d’une suspicion de queue de cheval comprend la sensibilité périnéale (anesthésie en selle), le tonus et la contraction anale volontaire, les réflexes achilléens et la mesure du résidu post-mictionnel ; pas de Babinski ni de niveau sensitif thoracique.",
     WFNS, saisie=multiple("+Sensibilité périnéale", "+Tonus anal", "+Résidu post-mictionnel", "Recherche d’un signe de Babinski", "Fond d’œil")))
 C(Carte("qdc-u-babinski", "093-11", "signes", "Atteinte périphérique", "truefalse", 5,
-    "Syndrome de la queue de cheval : vrai ou faux ?",
+    "Signes neurologiques d’un syndrome de la queue de cheval : vrai ou faux ?",
     ["Atteinte périphérique, anesthésie en selle"],
     ["Racines sacrées", "Réflexes", "Urgence"],
     "Topographie",
@@ -833,7 +833,7 @@ C(Carte("cm-s2-irm1", "093-05", "imagerie", "IRM de compression médullaire", "t
     "IRM médullaire en urgence, de tout le rachis : séquences sagittales T1, T2 et T1 gadolinium ; elle précise le niveau, montre l’épidurite rehaussée après gadolinium, la disparition des espaces liquidiens autour de la moelle et la compression du cordon médullaire, avec parfois un hypersignal T2 intramédullaire.",
     NICE, saisie=vrai_faux("V Tout le rachis | Niveau clinique ciblé", "V Espaces liquidiens effacés | Espaces liquidiens élargis", "V Épidurite rehaussée | Épidurite invisible au gadolinium")))
 C(Carte("cm-s2-qdc1", "093-16", "signes", "Queue de cheval ou moelle ?", "truefalse", 3,
-    "Syndrome de la queue de cheval : vrai ou faux ?",
+    "Examen d’une queue de cheval comprimée : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Racines", "Périnée"],
     "Différentiel",

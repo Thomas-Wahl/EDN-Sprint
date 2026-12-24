@@ -384,7 +384,7 @@ C(Carte("frenf-i-age3", "364-02", "maladies", "Pronation douloureuse", "unique",
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("frenf-a-epi1", "364-04", "sante-publique", "Fractures de l’enfant", "truefalse", 3,
-    "Épidémiologie des fractures de l’enfant : vrai ou faux ?",
+    "Fractures de l’enfant, fréquence et siège : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Croissance", "Pédiatrie"],
     "Épidémiologie",

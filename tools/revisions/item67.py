@@ -142,7 +142,7 @@ C(Carte("tnd-mph-ancien", "67-06", "medicaments", "Ancienne règle ou règle act
     "Avant septembre 2021, la prescription initiale et les renouvellements annuels du méthylphénidate étaient réservés aux spécialistes hospitaliers. Depuis, un psychiatre, pédiatre ou neurologue de ville peut l’initier ; les renouvellements mensuels restent possibles par tout médecin.",
     ANSM, saisie=tri("Ancienne règle", "Règle actuelle", a=["Initiation réservée à l’hôpital", "Renouvellement annuel uniquement hospitalier"], b=["Initiation par un spécialiste de ville", "Renouvellement mensuel par tout médecin"])))
 C(Carte("tnd-mph-surv", "67-06", "medicaments", "Surveillance du méthylphénidate", "multi", 1,
-    "Surveillance d’un enfant sous méthylphénidate ?",
+    "Enfant traité par méthylphénidate : que surveiller en consultation ?",
     ["Poids, taille, PA, FC, appétit, sommeil, humeur"],
     ["Carnet de santé", "Effets indésirables"],
     "Croissance",
@@ -277,7 +277,7 @@ C(Carte("tnd-w-age", "067-05", "signes", "Critères selon l’âge", "single", 6
     HAS_TSA, saisie=unique("+Signe d’alerte", "Variante normale", "Surdité certaine", "Retard simple lié au bilinguisme familial")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("tnd-x-td1", "067-04", "signes", "Critères du TDAH", "truefalse", 5,
-    "Critères diagnostiques du TDAH : vrai ou faux ?",
+    "Critères pour retenir un TDAH : vrai ou faux ?",
     ["Vrai"],
     ["Durée", "Contextes", "Retentissement"],
     "DSM-5",

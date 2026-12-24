@@ -16,7 +16,7 @@ C(Carte("mchr-vecu", "119-01", "sante-publique", "Vécu de la maladie chronique"
     "Vécu : rupture biographique (remaniement de l’identité et des projets), incertitude sur l’évolution, travail quotidien de gestion de la maladie (traitements, surveillance, organisation de la vie), retentissement social et professionnel, stigmatisation, fluctuation entre phases de stabilité et de crise. Le patient développe des savoirs expérientiels (sur son corps, ses traitements, l’adaptation au quotidien) complémentaires des savoirs médicaux, valorisés par les patients partenaires et pairs aidants.",
     SHS, saisie=multiple("+Remaniement de l’identité", "+Incertitude sur l’avenir", "+Savoirs expérientiels", "Vécu identique d’un patient à l’autre", "Perte de la capacité de décider")))
 C(Carte("mchr-handicap", "119-01", "sante-publique", "Définition du handicap", "single", 2,
-    "Selon la loi de 2005, le handicap est défini comme ?",
+    "Handicap : quelle définition retient la loi de 2005 ?",
     ["Limitation d’activité ou de participation sociale"],
     ["Environnement", "Altération durable"],
     "Situation de handicap",

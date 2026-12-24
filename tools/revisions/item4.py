@@ -265,7 +265,7 @@ C(Carte("qs-has-epr", "4-27", "sante-publique", "Accréditation des médecins", 
     HAS, saisie=multiple("+Volontaire", "+Réservée aux spécialités à risque", "+Déclaration des événements porteurs de risque",
                          "Obligatoire chez les médecins libéraux", "Remplace la certification des établissements")))
 C(Carte("qs-has-missions", "4-28", "sante-publique", "Missions de la HAS", "multi", 2,
-    "Missions de la HAS en qualité et sécurité des soins ?",
+    "Haute Autorité de santé : quelles missions pour la qualité des soins ?",
     ["Certification, recommandations, indicateurs, accréditation"],
     ["Autorité publique indépendante", "Évaluation des produits de santé"],
     "Certification",
@@ -1504,3 +1504,17 @@ C(Carte("v71-004-25", "004-01", "sante-publique", "Une définition de 1980", "un
     "Garantie",
     "Elle tient compte du risque, du coût et de la satisfaction.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Meilleur résultat en santé", "Moindre dépense de santé", "Plus grand nombre d’actes", "Accès aux techniques les plus récentes")))
+C(Carte("v71-004-26", "004-46", "biologie", "Rapatrié d’un hôpital lointain", "unique", 2,
+    "Hospitalisation à l’étranger dans l’année : quel dépistage à l’admission en France ?",
+    ["Écouvillon rectal"],
+    ["EPC et ERV", "Isolement contact en attendant"],
+    "Dépistage",
+    "L’isolement contact débute sans attendre le résultat.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Écouvillon rectal", "Hémoculture systématique", "Myélogramme", "Prélèvement de gorge pour streptocoque")))
+C(Carte("v71-004-27", "004-46", "sante-publique", "Un appel avant l’ambulance", "unique", 2,
+    "Porteur d’une bactérie hautement résistante qui change d’unité : que faire avant le départ ?",
+    ["Informer le service d’aval"],
+    ["Fiche de liaison", "Équipe d’hygiène"],
+    "Étape",
+    "L’information suit aussi le patient en ville.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Informer le service d’aval", "Raser le patient", "Attendre trois mois", "Arrêter les précautions contact")))

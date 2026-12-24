@@ -210,7 +210,7 @@ C(Carte("avis-w-rpm2", "82-04", "signes", "Réflexe photomoteur", "single", 6,
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("avis-u-dr1", "082-15", "signes", "Décollement de rétine", "truefalse", 5,
-    "Décollement de rétine rhegmatogène : vrai ou faux ?",
+    "Signes d’un décollement de rétine : vrai ou faux ?",
     ["Précédé de signes de déchirure"],
     ["Myodésopsies", "Phosphènes", "Macula"],
     "Prodromes",
@@ -549,7 +549,7 @@ C(Carte("avis-h3-rpm1", "082-03", "signes", "Réflexe photomoteur : interprétat
     "Atteinte afférente (nerf optique) : le direct est aboli ou diminué du côté atteint, le consensuel est conservé en éclairant l’œil sain (voie efférente intacte), signe de Marcus Gunn ; atteinte efférente (III) : mydriase aréflexique, direct et consensuel abolis de l’œil atteint.",
     COUF, saisie=appariement(("Signe de Marcus Gunn", "Atteinte du nerf optique"), ("Mydriase aréflexique", "Atteinte du III"), ("Consensuel conservé vers l’œil sain", "Voie efférente intacte"))))
 C(Carte("avis-h3-aura1", "082-11", "signes", "Aura migraineuse visuelle", "truefalse", 2,
-    "Aura migraineuse visuelle : vrai ou faux ?",
+    "Aura visuelle d’une migraine : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Œil", "Migraine"],
     "Aura",

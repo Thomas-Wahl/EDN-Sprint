@@ -73,7 +73,7 @@ C(Carte("rais-therapeutique", "3-09", "methodologie", "Logique thérapeutique", 
     "Logique thérapeutique : définir l’objectif (guérir, prévenir, soulager, retarder) avec le patient ; recenser les options possibles (y compris l’abstention) ; évaluer pour chacune le rapport bénéfice/risque selon les données de la science et le terrain (comorbidités, interactions) ; choisir avec le patient en tenant compte de ses préférences, de la faisabilité et du coût ; surveiller l’efficacité et la tolérance et réévaluer (déprescription).",
     SHS, saisie=ordre("Définir l’objectif thérapeutique", "Recenser les options", "Évaluer le bénéfice et le risque", "Choisir avec le patient", "Surveiller et réévaluer")))
 C(Carte("rais-efficience", "3-10", "methodologie", "Efficacité, effectivité, efficience, utilité", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Efficacité, effectivité, efficience : associez chaque notion à sa définition.",
     ["Efficience → résultat rapporté au coût"],
     ["Conditions idéales", "Coût"],
     "Efficacité, effectivité, efficience",
@@ -230,7 +230,7 @@ C(Carte("rais-d-attent1", "003-14", "prises-en-charge", "Explorer les attentes",
 
 # --- couverture 2026-12 (vague 14) ---
 C(Carte("rais-n-col1", "003-15", "sante-publique", "Procédure collégiale", "single", 4,
-    "Patient hors d’état de s’exprimer : qui décide l’arrêt des traitements ?",
+    "Arrêt des traitements chez un patient inconscient : qui décide ?",
     ["Le médecin en charge"],
     ["Collégiale", "Claeys-Leonetti"],
     "Décideur",
@@ -387,7 +387,7 @@ C(Carte("rais-a-aid1", "003-20", "methodologie", "Aide à la décision", "truefa
     "Les systèmes d’aide à la décision fournissent au clinicien des recommandations personnalisées à partir des données du patient (rappels de dépistage, calcul de scores, alertes d’interaction), parfois par algorithmes d’intelligence artificielle. Ils améliorent certaines pratiques mais exposent à la fatigue d’alerte.",
     HAS, saisie=vrai_faux("V Exposent à la fatigue d’alerte | Suppriment la fatigue d’alerte", "V Proposent des rappels de dépistage | Remplacent la décision du clinicien", "V Peuvent calculer des scores | Ne traitent que des données populationnelles")))
 C(Carte("rais-a-eff1", "003-10", "methodologie", "Efficacité et efficience", "match", 3,
-    "Notion et définition : appariez.",
+    "Efficacité et efficience, notion et définition : appariez.",
     ["Appariement"],
     ["Évaluation", "Mesure"],
     "Définitions",

@@ -139,7 +139,7 @@ C(Carte("iug-w-cyst-bio", "28-07", "biologie", "Biologie de la cystite gravidiqu
     "Cystite : leucocyturie ≥ 10^4/mL et bactériurie ≥ 10^3 UFC/mL pour E. coli et S. saprophyticus (≥ 10^4 pour les autres) chez la femme ; ECBU obligatoire pendant la grossesse.",
     SPILF, saisie=unique("+≥ 10^3 UFC/mL", "≥ 10^1 UFC/mL", "≥ 10^7 UFC/mL", "≥ 10^9 UFC/mL")))
 C(Carte("iug-w-pna-clin", "28-09", "signes", "Clinique de la pyélonéphrite gravidique", "single", 6,
-    "Pyélonéphrite gravidique : côté le plus souvent atteint ?",
+    "Pyélonéphrite de la grossesse : quel rein est surtout touché ?",
     ["Droit"],
     ["Dextrorotation", "Compression urétérale", "Lombaire"],
     "Latéralité",
@@ -254,7 +254,7 @@ C(Carte("iug-m-col1", "028-05", "medicaments", "Colonisation gravidique : traite
     "Colonisation gravidique (SPILF 2015) : traitement adapté à l’antibiogramme, par ordre de préférence amoxicilline, pivmécillinam, fosfomycine-trométamol, puis triméthoprime (à éviter au 1er trimestre), nitrofurantoïne, cotrimoxazole, amoxicilline-acide clavulanique… Préférer le spectre le plus étroit.",
     SPILF, saisie=unique("+Amoxicilline", "Ceftriaxone", "Ofloxacine", "Imipénème")))
 C(Carte("iug-m-col2", "028-03", "maladies", "Colonisation gravidique", "truefalse", 5,
-    "Colonisation urinaire gravidique : vrai ou faux ?",
+    "Colonisation urinaire gravidique, définition et évolution : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Bactériurie", "Asymptomatique"],
     "Notions",
@@ -325,7 +325,7 @@ C(Carte("iug-l-img2", "028-12", "imagerie", "Examen de première intention", "un
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("iug-s2-cys1", "028-08", "medicaments", "Cystite gravidique : traitement", "truefalse", 3,
-    "Cystite aiguë gravidique : vrai ou faux ?",
+    "Cystite chez une femme enceinte : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Grossesse", "Vessie"],
     "Traitement",
@@ -343,7 +343,7 @@ C(Carte("iug-u2-pna1", "028-10", "biologie", "Bilan d’une PNA gravidique", "mu
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("iug-w2-col1", "028-04", "prises-en-charge", "Colonisation urinaire gravidique", "truefalse", 3,
-    "Colonisation urinaire gravidique : vrai ou faux ?",
+    "Traiter une colonisation urinaire gravidique : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Grossesse", "Asymptomatique"],
     "Dépistage",
@@ -418,7 +418,7 @@ C(Carte("iug-i3-cyst1", "028-06", "signes", "Cystite gravidique : diagnostic", "
     "Cystite aiguë gravidique : signes fonctionnels urinaires (pollakiurie, brûlures), douleurs hypogastriques, sans fièvre ni douleur lombaire ; toujours confirmer par ECBU ; l’association d’une fièvre ou d’une douleur lombaire oriente vers une pyélonéphrite ; risque de menace d’accouchement prématuré.",
     SPILF, saisie=vrai_faux("V Confirmer par ECBU | Bandelette suffisante sans ECBU", "V Sans fièvre ni douleur lombaire | Fièvre et douleur lombaire de règle", "F Pas de risque obstétrical | Risque de menace d’accouchement prématuré")))
 C(Carte("iug-i3-pna1", "028-10", "imagerie", "PNA gravidique : bilan", "truefalse", 2,
-    "Pyélonéphrite aiguë gravidique : vrai ou faux ?",
+    "Pyélonéphrite chez une femme enceinte : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Grossesse", "Rein"],
     "Bilan",

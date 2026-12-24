@@ -467,7 +467,7 @@ C(Carte("syn-w-suivi-ref", "342-18", "prises-en-charge", "Suivi des syncopes ré
     "Le test d’inclinaison (tilt-test) reproduit une syncope réflexe chez un patient aux syncopes récidivantes ou atypiques. Traitement : éducation, contre-pression, hydratation ; rarement médicaments.",
     ESC, saisie=unique("+Test d’inclinaison", "Coronarographie", "IRM cérébrale", "Scintigraphie myocardique")))
 C(Carte("syn-w-suivi-hto", "342-19", "prises-en-charge", "Suivi de l’hypotension orthostatique", "truefalse", 6,
-    "Hypotension orthostatique : vrai ou faux ?",
+    "Conseils pour une hypotension orthostatique : vrai ou faux ?",
     ["Lever progressif, bas de contention"],
     ["Posture", "Bas", "Hydratation"],
     "Mesures simples",
@@ -595,7 +595,7 @@ C(Carte("syn-q-def1", "342-01", "mecanismes", "Syncope : mécanisme", "single", 
     "La syncope est une perte de connaissance transitoire par hypoperfusion cérébrale globale, de début rapide, de courte durée, avec récupération spontanée complète ; l’état de mal épileptique associe une crise prolongée (≥ 5 min pour une crise tonico-clonique) ou des crises successives sans retour à la conscience.",
     ESC, saisie=unique("+Hypoperfusion cérébrale globale", "Décharge neuronale hypersynchrone", "Ischémie cérébrale focale", "Hypoglycémie prolongée")))
 C(Carte("syn-q-def2", "342-01", "signes", "État de mal", "truefalse", 4,
-    "État de mal épileptique : vrai ou faux ?",
+    "Critères d’un état de mal épileptique : vrai ou faux ?",
     ["Définition opérationnelle"],
     ["Durée", "Conscience"],
     "Critères",
@@ -801,7 +801,7 @@ C(Carte("syn-u2-ref1", "342-18", "prises-en-charge", "Suivi d’une syncope réf
     "Une syncope réflexe typique, sans critère de gravité, ne nécessite pas d’autre examen que l’ECG. Prise en charge : éducation, éviction des déclencheurs (station debout prolongée, chaleur), hydratation, manœuvres de contre-pression (croiser les jambes, serrer les mains) dès les prodromes ; rarement médicaments.",
     ESC, saisie=vrai_faux("V Pas d’examen de plus si typique | Holter et échographie de principe", "V Croiser les jambes aux prodromes | S’asseoir après les prodromes passés", "V Rarement des médicaments | Bêtabloquant de première intention")))
 C(Carte("syn-u2-def1", "342-01", "signes", "Syncope, lipothymie, malaise", "match", 2,
-    "Associer chaque terme à sa définition.",
+    "Syncope et malaises : associer chaque terme à sa définition.",
     ["Appariement"],
     ["Conscience", "Chute"],
     "Définitions",
@@ -1838,3 +1838,24 @@ C(Carte("v71-342-57", "342-17", "etiologies", "Un malaise sur le terrain", "uniq
     "Cause",
     "C’est une cause majeure de mort subite du jeune sportif.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Cardiomyopathie hypertrophique", "Prolapsus mitral bénin", "Extrasystoles atriales", "Péricardite virale")))
+C(Carte("v71-342-58", "342-09", "maladies", "Trop d’air", "unique", 1,
+    "Vertige, main d’accoucheur et respiration rapide après une contrariété : quel malaise ?",
+    ["Crise d’angoisse avec hyperventilation"],
+    ["Alcalose respiratoire", "Examen normal"],
+    "Malaise",
+    "La baisse du CO2 abaisse le calcium ionisé.",
+    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Crise d’angoisse avec hyperventilation", "Hypoglycémie avec sueurs", "Crise d’épilepsie avec morsure", "Syncope avec traumatisme")))
+C(Carte("v71-342-59", "342-09", "maladies", "Un jus de fruits a suffi", "unique", 1,
+    "Malaise avec sueurs corrigé par du sucre : quelle cause ?",
+    ["Hypoglycémie"],
+    ["Triade de Whipple", "Glycémie capillaire basse"],
+    "Cause",
+    "Sous sulfamide, elle peut récidiver pendant 48 heures.",
+    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Hypoglycémie", "Hypocalcémie", "Hyponatrémie", "Hypotension orthostatique")))
+C(Carte("v71-342-60", "342-09", "biologie", "Un appareil dans la main du pompier", "unique", 2,
+    "Maux de tête collectifs dans un logement en hiver : quel test rapide sur place ?",
+    ["Mesure du CO expiré"],
+    ["Chauffe-eau défectueux", "HbCO à l’hôpital"],
+    "Test",
+    "Le détecteur portatif protège aussi les secouristes.",
+    ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+Mesure du CO expiré", "Mesure de la glycémie", "Mesure du débit de pointe", "Mesure du bruit")))

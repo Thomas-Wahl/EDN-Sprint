@@ -984,3 +984,17 @@ C(Carte("v71-129-18", "129-22", "prises-en-charge", "Quand la coiffe a lâché",
     "Prothèse",
     "Le deltoïde remplace alors les tendons rompus.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Prothèse inversée", "Prothèse anatomique", "Prothèse de resurfaçage", "Prothèse à deux condyles")))
+C(Carte("v71-129-19", "129-20", "biologie", "Une poignée de main douloureuse", "unique", 2,
+    "Deuxième et troisième métacarpo-phalangiennes usées, diabète, asthénie : quel dosage demander ?",
+    ["Coefficient de saturation de la transferrine"],
+    ["Au-delà de 45 %", "Mutation C282Y ensuite"],
+    "Dosage",
+    "Au-delà de 45 %, on cherche la mutation HFE.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Coefficient de saturation de la transferrine", "Facteur rhumatoïde", "Uricémie", "Anticorps anti-CCP")))
+C(Carte("v71-129-20", "129-20", "etiologies", "Un siège qui n’est pas banal", "unique", 2,
+    "Usure du coude ou de la cheville sans traumatisme : que faut-il évoquer ?",
+    ["Arthrose secondaire"],
+    ["Chondrocalcinose, hémochromatose, ostéonécrose", "Âge jeune"],
+    "Conclusion",
+    "La forme primitive épargne ces articulations.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Arthrose secondaire", "Arthrose primitive banale", "Arthrose digitale", "Arthrose érosive des doigts")))

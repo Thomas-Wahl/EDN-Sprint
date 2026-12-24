@@ -1388,3 +1388,17 @@ C(Carte("v71-361-37", "361-15", "imagerie", "Un tiroir dans le genou", "unique",
     "Imagerie",
     "Elle montre aussi les ménisques.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+IRM du genou", "Scintigraphie osseuse", "Doppler poplité", "Arthrographie simple")))
+C(Carte("v71-361-38", "361-19", "sante-publique", "L’épaule du jeune sportif", "unique", 2,
+    "Âge jeune, lésion de Bankart : quel risque de récidive après une luxation ?",
+    ["Très élevé (> 50 %)"],
+    ["Âge jeune", "Lésion de Bankart"],
+    "Risque",
+    "Après 40 ans, on craint plutôt la rupture de coiffe.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Très élevé (> 50 %)", "Très faible (< 1 %)", "Modéré (≈ 5 %)", "Nul après réduction")))
+C(Carte("v71-361-39", "361-19", "signes", "Un coton avant la réduction", "unique", 1,
+    "Luxation gléno-humérale et nerf axillaire : quelle zone cutanée tester ?",
+    ["Moignon de l’épaule"],
+    ["Avant la réduction", "Paralysie du deltoïde"],
+    "Zone",
+    "Le résultat est noté avant et après la réduction.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Moignon de l’épaule", "Pulpe de l’index", "Bord interne du bras", "Dos de la main")))

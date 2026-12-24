@@ -278,7 +278,7 @@ C(Carte("dbai-r-dg1", "112-03", "maladies", "Maladies bulleuses auto-immunes", "
     "Pemphigoïde bulleuse : sujet âgé, grandes bulles tendues prurigineuses, muqueuses rarement atteintes ; pemphigus vulgaire : adulte de 40 à 60 ans, érosions buccales, bulles flasques sur peau saine ; pemphigoïde des muqueuses : atteinte muqueuse prédominante cicatricielle, risque oculaire ; dermatite herpétiforme : vésicules prurigineuses des coudes, maladie cœliaque.",
     CEDEF, saisie=appariement(("Bulles tendues du sujet âgé", "Pemphigoïde bulleuse"), ("Érosions buccales, bulles flasques", "Pemphigus vulgaire"), ("Synéchies conjonctivales", "Pemphigoïde des muqueuses"), ("Vésicules des coudes", "Dermatite herpétiforme"))))
 C(Carte("dbai-r-pb1", "112-07", "signes", "Pemphigoïde bulleuse : aspect", "multiple", 4,
-    "Pemphigoïde bulleuse : aspect typique ?",
+    "Pemphigoïde bulleuse : à quoi ressemblent les lésions ?",
     ["Bulles tendues", "Contenu clair", "Fond érythémateux", "Prurit"],
     ["Âgé", "Grande taille"],
     "Aspect",
@@ -333,7 +333,7 @@ C(Carte("dbai-p-def2", "112-01", "mecanismes", "Clivage du pemphigus", "unique",
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("dbai-x2-pb1", "112-07", "maladies", "Pemphigoïde bulleuse", "truefalse", 2,
-    "Pemphigoïde bulleuse : vrai ou faux ?",
+    "Signes d’une pemphigoïde bulleuse : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Bulle", "Sujet âgé"],
     "Aspect",
@@ -658,3 +658,24 @@ C(Carte("v71-112-16", "112-02", "imagerie", "Juste à côté", "unique", 2,
     "Fragment",
     "Au centre de la lésion, les dépôts sont détruits.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Peau péribulleuse", "Toit de la bulle", "Peau du pli controlatéral", "Liquide de vésicule")))
+C(Carte("v71-112-17", "112-08", "signes", "Des mois d’ulcérations avant la peau", "unique", 1,
+    "Érosions douloureuses traînantes puis bulles flasques : où le pemphigus a-t-il débuté ?",
+    ["Muqueuse buccale"],
+    ["Gêne à l’alimentation", "Biopsie en bordure"],
+    "Siège",
+    "Le dentiste est souvent consulté en premier.",
+    ("HAS-Centres de référence MALIBUL · PNDS pemphigoïde bulleuse (2021) et pemphigus (2018)", "https://www.has-sante.fr"), saisie=unique("+Muqueuse buccale", "Cuir chevelu", "Paume des mains", "Plis inguinaux")))
+C(Carte("v71-112-18", "112-08", "mecanismes", "Le toit se décolle", "unique", 2,
+    "Acantholyse à la biopsie : à quel niveau la peau se fend-elle ?",
+    ["Dans l’épiderme"],
+    ["Anticorps anti-desmogléines", "Bulle flasque"],
+    "Niveau",
+    "Les desmosomes ne tiennent plus.",
+    ("HAS-Centres de référence MALIBUL · PNDS pemphigoïde bulleuse (2021) et pemphigus (2018)", "https://www.has-sante.fr"), saisie=unique("+Dans l’épiderme", "Sous la membrane basale", "Dans le derme profond", "Dans l’hypoderme")))
+C(Carte("v71-112-19", "112-05", "maladies", "Toujours au même endroit", "unique", 2,
+    "Tache brune résiduelle qui se ravive à chaque prise d’un comprimé : quel diagnostic ?",
+    ["Érythème pigmenté fixe"],
+    ["Moins de 48 heures après la prise", "Lèvres et organes génitaux"],
+    "Diagnostic",
+    "Le médicament responsable est contre-indiqué à vie.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Érythème pigmenté fixe", "Érythème polymorphe", "Eczéma de contact", "Urticaire chronique")))

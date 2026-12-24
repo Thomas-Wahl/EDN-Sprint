@@ -303,7 +303,7 @@ C(Carte("glc-w-gafa-fdr", "084-13", "maladies", "Terrain du glaucome aigu", "sin
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("glc-u-gfa1", "084-12", "prises-en-charge", "Glaucome aigu", "multi", 5,
-    "Crise de fermeture de l’angle : traitements d’urgence ?",
+    "Glaucome aigu par fermeture de l’angle : quels médicaments en urgence ?",
     ["Acétazolamide IV", "Mannitol IV", "Collyre bêtabloquant", "Collyre à la pilocarpine"],
     ["Pression", "Iris", "Laser"],
     "Urgence",
@@ -419,7 +419,7 @@ C(Carte("glau-m-pio2", "084-02", "seuils", "PIO normale", "single", 4,
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("glc-t-phy1", "084-04", "mecanismes", "Physiopathologie du GPAO", "truefalse", 4,
-    "Glaucome primitif à angle ouvert : vrai ou faux ?",
+    "Mécanismes du glaucome chronique à angle ouvert : vrai ou faux ?",
     ["Évaluer"],
     ["Apoptose", "Cellules ganglionnaires"],
     "Physiopathologie",
@@ -515,7 +515,7 @@ C(Carte("glc-c3-dec1", "084-13", "medicaments", "Glaucome aigu : médicaments d�
     "Terrain : hypermétropie, femme âgée, cristallin épais, angle étroit ; facteurs déclenchants : mydriase (obscurité, stress), médicaments anticholinergiques (antidépresseurs tricycliques, antihistaminiques), sympathomimétiques, topiramate, collyres mydriatiques.",
     EGS, saisie=multiple("+Antihistaminiques", "+Sympathomimétiques", "+Antidépresseurs tricycliques", "Pilocarpine", "Bêtabloquant collyre")))
 C(Carte("glc-c3-iri1", "084-15", "prises-en-charge", "Glaucome aigu : iridotomie", "unique", 2,
-    "Glaucome aigu par fermeture de l’angle : traitement définitif ?",
+    "Fermeture aiguë de l’angle : quel traitement évite la récidive ?",
     ["Iridotomie au laser bilatérale"],
     ["Glaucome", "Œil"],
     "Définitif",
@@ -1432,3 +1432,52 @@ C(Carte("v71-084-53", "084-03", "sante-publique", "Un œil plus étroit", "uniqu
     "Type",
     "Une iridotomie au laser peut prévenir la crise.",
     ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+Par fermeture de l’angle", "Pigmentaire", "Néovasculaire", "Congénital")))
+C(Carte("v71-084-54", "084-12", "seuils", "Dur comme une bille", "unique", 2,
+    "Œil dur comme une bille de bois : quelle pression intraoculaire attendre ?",
+    ["Plus de 50 mmHg"],
+    ["Palpation bidigitale", "Mannitol"],
+    "Pression",
+    "La pression normale est de 10 à 21 mmHg.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Plus de 50 mmHg", "Moins de 5 mmHg", "Environ 15 mmHg", "Environ 22 mmHg")))
+C(Carte("v71-084-55", "084-12", "mecanismes", "La douleur remonte au front", "unique", 2,
+    "Glaucome aigu : quel nerf crânien conduit la douleur vers le front et la tempe ?",
+    ["Trijumeau"],
+    ["Branche ophtalmique", "Réflexe oculocardiaque"],
+    "Nerf",
+    "Sa branche V1 innerve l’œil et le front.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Trijumeau", "Facial", "Oculomoteur", "Vague")))
+C(Carte("v71-084-56", "084-12", "sante-publique", "Une anatomie plus fréquente ailleurs", "unique", 3,
+    "Glaucome par fermeture de l’angle : dans quelle région du monde est-il le plus fréquent ?",
+    ["Asie de l’Est"],
+    ["Chambre antérieure courte", "Femme de plus de 60 ans"],
+    "Région",
+    "L’angle ouvert prédomine chez les patients d’origine africaine.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Asie de l’Est", "Europe du Nord", "Afrique de l’Ouest", "Amérique du Sud")))
+C(Carte("v71-084-57", "084-12", "signes", "Il a mal au ventre, mais c’est l’œil", "unique", 2,
+    "Œil rouge douloureux avec vomissements : quel faux diagnostic retarde le traitement ?",
+    ["Tableau digestif"],
+    ["Nausées au premier plan", "Baisse visuelle non signalée"],
+    "Erreur",
+    "Il faut regarder l’œil de tout patient qui vomit et a mal à la tête.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Tableau digestif", "Tableau cardiaque", "Tableau psychiatrique", "Tableau dermatologique")))
+C(Carte("v71-084-58", "084-12", "signes", "Une vitre embuée", "unique", 1,
+    "Halos colorés et vision brouillée d’un glaucome aigu : comment est la cornée ?",
+    ["Œdémateuse et trouble"],
+    ["Pression très élevée", "Semi-mydriase aréflexique"],
+    "Cornée",
+    "L’eau y pénètre sous l’effet de la pression.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Œdémateuse et trouble", "Transparente et brillante", "Ulcérée au centre", "Conique et amincie")))
+C(Carte("v71-084-59", "084-12", "etiologies", "Un œil trop court", "unique", 1,
+    "Œil court à angle étroit : quelle amétropie du patient expose au glaucome aigu ?",
+    ["Hypermétropie"],
+    ["Verres convexes", "Cristallin volumineux avec l’âge"],
+    "Amétropie",
+    "La myopie expose, elle, au glaucome chronique.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Hypermétropie", "Myopie", "Astigmatisme", "Aphakie")))
+C(Carte("v71-084-60", "084-12", "signes", "Plus de place devant l’iris", "unique", 2,
+    "Lampe à fente et fermeture de l’angle : comment est la chambre antérieure ?",
+    ["Étroite"],
+    ["Iris bombé", "Gonioscopie"],
+    "Chambre antérieure",
+    "L’autre œil présente souvent la même anatomie.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Étroite", "Profonde", "Remplie de sang", "Très large")))

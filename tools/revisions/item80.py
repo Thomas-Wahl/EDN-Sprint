@@ -9,7 +9,7 @@ LOT = Lot(items=[80], theme={80: "prevention"}, icone={80: "drug"}, etiquette={8
 C = LOT.cartes.append
 
 C(Carte("dopg-definition", "80-01", "sante-publique", "Dopage et conduite dopante", "match", 2,
-    "Associez chaque terme à sa définition.",
+    "Dopage et conduites dopantes : associez chaque terme à sa définition.",
     ["Dopage → produit interdit en compétition sportive"],
     ["Conduite dopante", "Sportif"],
     "Sport ou vie courante",
@@ -124,7 +124,7 @@ C(Carte("dopg-a-pre3", "080-08", "medicaments", "Pictogramme sport", "truefalse"
     "Le pictogramme « sport » sur la boîte indique une substance à surveiller. La pseudoéphédrine des décongestionnants est interdite en compétition au-delà d’un seuil urinaire. Le salbutamol inhalé est autorisé dans les limites de dose.",
     AMA, saisie=vrai_faux("V Pictogramme signalant une substance à surveiller | Pictogramme garantissant l’absence de risque", "V Pseudoéphédrine interdite au-delà d’un seuil | Pseudoéphédrine libre quelle que soit la dose", "V Salbutamol inhalé autorisé en dose limitée | Salbutamol inhalé interdit même à faible dose")))
 C(Carte("dopg-a-def1", "080-01", "sante-publique", "Dopage et conduite dopante", "match", 3,
-    "Notion et définition : appariez.",
+    "Dopage, notion et définition : appariez.",
     ["Appariement"],
     ["Sport", "AMA"],
     "Définitions",

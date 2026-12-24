@@ -986,3 +986,24 @@ C(Carte("v71-301-29", "301-02", "seuils", "Un calcul avec le cas index", "unique
     "Âge",
     "On répète l’examen tous les cinq ans.",
     ("HAS · Cancer colorectal, sujets à risque élevé, 2017", "https://www.has-sante.fr/jcms/c_2772744/fr/cancer-colorectal-modalites-de-depistage-et-de-prevention-chez-les-sujets-a-risque-eleve-et-tres-eleve"), saisie=unique("+40 ans", "20 ans", "60 ans", "70 ans")))
+C(Carte("v71-301-30", "301-12", "signes", "Sous le rebord costal droit", "unique", 1,
+    "Cancer du côlon : que sent la main si le foie est métastatique ?",
+    ["Hépatomégalie nodulaire"],
+    ["Bord inférieur bosselé", "Consistance dure"],
+    "Palpation",
+    "Le scanner confirmera les lésions.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Hépatomégalie nodulaire", "Hépatomégalie pulsatile", "Foie petit et lisse", "Reflux hépatojugulaire")))
+C(Carte("v71-301-31", "301-12", "signes", "La longueur de l’index", "unique", 2,
+    "Tumeur rectale non perçue au toucher : quelle hauteur le doigt a-t-il explorée ?",
+    ["7 à 8 cm"],
+    ["Moyen rectum en partie accessible", "Marge anale pour repère"],
+    "Hauteur",
+    "Le rectum mesure environ 15 cm.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+7 à 8 cm", "1 à 2 cm", "15 à 18 cm", "20 à 25 cm")))
+C(Carte("v71-301-32", "301-12", "signes", "Le ganglion de Troisier", "unique", 2,
+    "Tumeur digestive disséminée : dans quel creux palper une adénopathie à distance ?",
+    ["Sus-claviculaire gauche"],
+    ["Terminaison du canal thoracique", "Ganglion de Virchow"],
+    "Siège",
+    "Le canal thoracique s’abouche dans la veine de ce côté.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Sus-claviculaire gauche", "Axillaire droit", "Inguinal gauche", "Sous-maxillaire droit")))

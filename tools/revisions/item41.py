@@ -9,7 +9,7 @@ LOT = Lot(items=[41], theme={41: "gyn"}, icone={41: "uterus"}, etiquette={41: "E
 C = LOT.cartes.append
 
 C(Carte("endm-definitions", "41-01", "maladies", "Endométriose, adénomyose, dysménorrhée", "match", 1,
-    "Associez chaque terme à sa définition.",
+    "Endométriose et adénomyose : associez chaque terme à sa définition.",
     ["Adénomyose → endomètre dans le myomètre"],
     ["Ectopique", "Myomètre"],
     "Localisation",
@@ -123,7 +123,7 @@ C(Carte("endm-f-csq1", "041-05", "complications", "Endométriome : réserve", "s
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("endo-m-def1", "041-01", "maladies", "Endométriose et adénomyose", "match", 5,
-    "Associer terme et définition",
+    "Endométriose et dysménorrhée : associer terme et définition",
     ["Associer"],
     ["Endomètre", "Glandes"],
     "Définitions",
@@ -139,7 +139,7 @@ C(Carte("endo-m-def2", "041-01", "maladies", "Endométriose asymptomatique", "si
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("endm-r-str1", "041-07", "prises-en-charge", "Endométriose : stratégie", "truefalse", 5,
-    "Endométriose : vrai ou faux ?",
+    "Traitement de l’endométriose : vrai ou faux ?",
     ["Évaluer"],
     ["Symptômes", "Grossesse"],
     "Stratégie",

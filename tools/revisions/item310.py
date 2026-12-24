@@ -185,7 +185,7 @@ C(Carte("pros-v-compression", "310-05", "complications", "Urgence du cancer pros
     "Le cancer de la prostate métastase surtout à l’os (rachis, bassin) ; une douleur rachidienne avec déficit neurologique fait craindre une compression médullaire métastatique : corticoïdes, IRM du rachis entier en urgence, castration en urgence (analogue ou antagoniste de la LH-RH), avis neurochirurgical et radiothérapie.",
     AFU, saisie=unique("+Compression médullaire", "Hernie discale L5-S1", "Sciatique commune bilatérale", "Lombalgie mécanique commune")))
 C(Carte("pros-v-fdr-vf", "310-03", "etiologies", "Facteurs de risque du cancer de la prostate", "truefalse", 5,
-    "Facteurs de risque du cancer de la prostate : vrai ou faux ?",
+    "Cancer de la prostate, âge et gènes : vrai ou faux ?",
     ["Âge, origine africaine, antécédents familiaux"],
     ["Antilles", "Génétique", "Hérédité"],
     "Non modifiables",
@@ -270,7 +270,7 @@ C(Carte("pros-w-fdr-age", "310-03", "etiologies", "Facteurs de risque", "single"
     "Les facteurs de risque reconnus sont l’âge (principal), l’origine africaine ou antillaise, les antécédents familiaux et certaines mutations (BRCA2). L’exposition au chlordécone est reconnue aux Antilles.",
     AFU, saisie=unique("+L’âge", "L’hypertrophie bénigne", "La vasectomie", "Les prostatites répétées")))
 C(Carte("pros-w-fdr-afro", "310-03", "etiologies", "Facteurs de risque", "truefalse", 6,
-    "Facteurs de risque du cancer de la prostate : vrai ou faux ?",
+    "Cancer de la prostate, hérédité et origine : vrai ou faux ?",
     ["Origine africaine ou antillaise"],
     ["Ethnie", "Antilles", "Incidence"],
     "Risque accru",
@@ -300,7 +300,7 @@ C(Carte("pros-w-lesions-adk", "310-01", "maladies", "Lésions de la prostate", "
     "L’adénocarcinome (acinaire) représente plus de 90 % des cancers prostatiques et naît surtout dans la zone périphérique (accessible au toucher rectal). L’HBP se développe dans la zone de transition.",
     AFU, saisie=unique("+Adénocarcinome", "Carcinome épidermoïde", "Carcinome urothélial", "Sarcome")))
 C(Carte("pros-w-lesions-zone", "310-01", "maladies", "Lésions de la prostate", "truefalse", 6,
-    "Lésions de la prostate : vrai ou faux ?",
+    "Zones de la prostate, adénome et cancer : vrai ou faux ?",
     ["Cancer : zone périphérique ; HBP : zone de transition"],
     ["Anatomie", "Région", "Toucher"],
     "Topographie",

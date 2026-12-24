@@ -8,7 +8,7 @@ LOT = Lot(items=[61], theme={61: "psy"}, icone={61: "mind"}, etiquette={61: "Cla
 C = LOT.cartes.append
 
 C(Carte("clsm-semio", "61-01", "signes", "Signe, symptôme, syndrome", "match", 2,
-    "Associez chaque terme à sa définition.",
+    "Sémiologie psychiatrique : associez chaque terme à sa définition.",
     ["Syndrome → ensemble cohérent de signes"],
     ["Symptôme", "Signe"],
     "Sémiologie",

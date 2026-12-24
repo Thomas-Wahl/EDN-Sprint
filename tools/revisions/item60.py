@@ -124,7 +124,7 @@ C(Carte("prpsy-l-epi2", "060-02", "seuils", "Âge de début des troubles psychiq
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("prpsy-a-fdr1", "060-06", "etiologies", "Facteur de risque, vulnérabilité, stress", "match", 3,
-    "Notion et définition : appariez.",
+    "Vulnérabilité psychique, notion et définition : appariez.",
     ["Appariement"],
     ["Psychiatrie", "Modèle"],
     "Définitions",

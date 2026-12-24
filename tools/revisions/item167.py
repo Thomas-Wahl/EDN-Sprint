@@ -241,7 +241,7 @@ C(Carte("hep-w-grave-enceph", "167-08", "signes", "Gravité d’une hépatite ai
     "Hépatite aiguë grave : TP < 50 %. Hépatite fulminante (insuffisance hépatique aiguë) : TP < 50 % avec encéphalopathie hépatique. Transfert en centre de transplantation.",
     AFEF, saisie=unique("+Hépatite fulminante", "Hépatite aiguë bénigne", "Hépatite chronique active", "Cholestase prolongée")))
 C(Carte("hep-w-grave-transfert", "167-08", "prises-en-charge", "Gravité d’une hépatite aiguë", "truefalse", 6,
-    "Hépatite aiguë grave : vrai ou faux ?",
+    "Surveiller une hépatite aiguë grave : vrai ou faux ?",
     ["Contact précoce avec un centre de transplantation"],
     ["Greffe", "Paracétamol", "Sédatifs"],
     "Anticipation",
@@ -333,7 +333,7 @@ C(Carte("hep-w-transm-vhc", "167-02", "germes", "Transmission des hépatites", "
     "Le VHC se transmet surtout par voie sanguine (usage de drogues injectables ou nasales, transfusions avant 1992, soins invasifs). La transmission sexuelle est rare (sauf HSH, rapports traumatiques), la transmission materno-fœtale faible.",
     PILLY, saisie=unique("+Sanguin", "Oro-fécal", "Respiratoire", "Cutané par contact")))
 C(Carte("hep-w-virus-delta", "167-03", "germes", "Virus des hépatites", "truefalse", 6,
-    "Virus des hépatites : vrai ou faux ?",
+    "Hépatites B, D et E : vrai ou faux ?",
     ["VHD dépend du VHB"],
     ["Défectif", "Enveloppe", "Satellite"],
     "Virus incomplet",

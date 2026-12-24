@@ -200,7 +200,7 @@ C(Carte("sarc-w-extra", "211-06", "signes", "Atteintes extra-respiratoires", "si
     "Atteintes extra-respiratoires : peau (érythème noueux, sarcoïdes, lupus pernio), œil (uvéite), hypercalciurie et hypercalcémie (production de calcitriol par les granulomes), cœur (troubles de conduction), système nerveux, foie, rein, glandes salivaires.",
     PNDS, saisie=unique("+Hypercalciurie", "Hypocalcémie", "Hyperparathyroïdie primaire", "Hypophosphatémie par fuite rénale")))
 C(Carte("sarc-w-diff", "211-07", "signes", "Diagnostics différentiels", "single", 6,
-    "Granulome avec nécrose caséeuse : diagnostic à évoquer ?",
+    "Granulome à centre caséeux : quelle maladie évoquer ?",
     ["Tuberculose"],
     ["Mycobactérie", "Infection", "Différentiel"],
     "Aspect histologique",
@@ -488,7 +488,7 @@ C(Carte("sarc-g3-lof1", "211-01", "maladies", "Sarcoïdose : syndrome de Löfgre
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("sarc-h3-atyp1", "211-07", "maladies", "Sarcoïdose : éléments atypiques", "multiple", 3,
-    "Suspicion de sarcoïdose : éléments atypiques imposant un autre diagnostic ?",
+    "Sarcoïdose suspectée : quels éléments font douter du diagnostic ?",
     ["Fièvre élevée hors Löfgren", "Épanchement pleural", "Âge > 50 ans au début"],
     ["Poumon", "Granulome"],
     "Atypiques",

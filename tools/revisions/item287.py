@@ -9,7 +9,7 @@ LOT = Lot(items=[287], theme={287: "gastro"}, icone={287: "stomach"}, etiquette=
 C = LOT.cartes.append
 
 C(Carte("div-def", "287-01", "maladies", "Définitions de la maladie diverticulaire", "match", 1,
-    "Associe chaque terme à sa définition.",
+    "Diverticules du côlon : associe chaque terme à sa définition.",
     ["Diverticule : hernie muqueuse ; diverticulose : diverticules multiples ; diverticulite : inflammation ; compliquée : abcès, péritonite, fistule, sténose"],
     ["Faux diverticule", "Sigmoïde"],
     "Définitions",
@@ -703,3 +703,24 @@ C(Carte("v71-287-10", "287-12", "prises-en-charge", "Trop gros pour les comprim�
     "Geste",
     "En dessous de cette taille, les antibiotiques suffisent souvent.",
     ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Drainage radiologique", "Coloscopie", "Lavement", "Colostomie")))
+C(Carte("v71-287-11", "287-04", "prises-en-charge", "Attendre que le côlon refroidisse", "unique", 2,
+    "Sigmoïdite guérie : à quelle échéance programmer l’endoscopie du côlon ?",
+    ["6 à 8 semaines"],
+    ["Risque de perforation à chaud", "Cancer à écarter"],
+    "Échéance",
+    "À chaud, l’insufflation pourrait perforer.",
+    ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+6 à 8 semaines", "2 à 3 jours", "10 à 12 jours", "9 à 12 mois")))
+C(Carte("v71-287-12", "287-04", "imagerie", "Il reconnaît sa douleur", "unique", 2,
+    "Sigmoïdite déjà documentée, même douleur sans gravité : quelle place pour l’imagerie ?",
+    ["Pas toujours nécessaire"],
+    ["Tableau typique", "Aucun signe de complication"],
+    "Imagerie",
+    "Une complication suspectée, elle, impose le scanner.",
+    ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Pas toujours nécessaire", "Obligatoire dans les deux heures", "Répétée deux fois par semaine", "Remplacée par une coloscopie")))
+C(Carte("v71-287-13", "287-04", "complications", "Des selles dans la cavité", "unique", 2,
+    "Diverticule largement perforé avec selles dans le ventre : quelle complication ?",
+    ["Péritonite stercorale"],
+    ["Choc septique", "Intervention de Hartmann"],
+    "Complication",
+    "C’est le stade le plus grave de Hinchey.",
+    ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Péritonite stercorale", "Abcès pelvien", "Fistule colovésicale", "Sténose sigmoïdienne")))

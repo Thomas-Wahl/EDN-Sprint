@@ -1069,3 +1069,38 @@ C(Carte("v71-091-29", "091-03", "signes", "La jambe morte pousse quand même", "
     "Définition",
     "La force est absente sur ordre, présente sans y penser.",
     ("Stone et al. · Functional neurological disorder, Lancet Neurol 2020", "https://doi.org/10.1016/S1474-4422(20)30145-8"), saisie=unique("+Extension involontaire de la hanche déficitaire", "Flexion du gros orteil sain", "Tremblement du mollet", "Rotation du bassin")))
+C(Carte("v71-091-30", "091-11", "prises-en-charge", "Trois chiffres, deux chiffres", "unique", 1,
+    "Visage asymétrique et bras lourd à domicile : quel numéro composer ?",
+    ["15"],
+    ["Heure du dernier moment normal", "Régulation médicale"],
+    "Numéro",
+    "Le médecin régulateur oriente vers le bon hôpital.",
+    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+15", "17", "18", "119")))
+C(Carte("v71-091-31", "091-11", "prises-en-charge", "Pas les urgences les plus proches", "unique", 1,
+    "AVC suspecté par le régulateur : vers quel service diriger le malade ?",
+    ["Unité neurovasculaire"],
+    ["Imagerie et thrombolyse sur place", "Prénotification"],
+    "Destination",
+    "Elle est prévenue pendant le transport.",
+    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Unité neurovasculaire", "Maison médicale de garde", "Service de rééducation", "Clinique de chirurgie")))
+C(Carte("v71-091-32", "091-11", "complications", "La faiblesse monte", "unique", 2,
+    "Guillain-Barré avec fausses routes : quelle défaillance anticiper ?",
+    ["Détresse respiratoire"],
+    ["Capacité vitale répétée", "Réanimation proche"],
+    "Défaillance",
+    "La capacité vitale est mesurée plusieurs fois par jour.",
+    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Détresse respiratoire", "Insuffisance rénale", "Hémorragie digestive", "Hépatite fulminante")))
+C(Carte("v71-091-33", "091-11", "imagerie", "Endormi à 23 heures, paralysé à 7", "unique", 3,
+    "AVC du réveil : quelles séquences aident à dater l’infarctus ?",
+    ["IRM de diffusion et FLAIR"],
+    ["Discordance entre les deux séquences", "Thrombolyse alors possible"],
+    "Séquences",
+    "Diffusion positive et FLAIR négatif : moins de 4 h 30 environ.",
+    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+IRM de diffusion et FLAIR", "Scanner sans injection seul", "Angiographie et EEG", "Scintigraphie et Doppler")))
+C(Carte("v71-091-34", "091-11", "prises-en-charge", "Guéri, vraiment ?", "unique", 1,
+    "AIT résolu en un quart d’heure : quelle attitude ?",
+    ["Prise en charge en urgence"],
+    ["Risque maximal dans les 48 heures", "Imagerie et antiagrégant"],
+    "Conduite",
+    "Un traitement immédiat réduit fortement le risque d’infarctus.",
+    ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Prise en charge en urgence", "Simple repos au domicile", "Rendez-vous dans trois mois", "Contrôle par téléphone")))

@@ -25,7 +25,7 @@ C(Carte("meno-age", "124-02", "seuils", "Âge de la ménopause naturelle", "sing
     "L’âge moyen de la ménopause naturelle est d’environ 51 ans en France ; elle survient entre 45 et 55 ans chez la plupart des femmes. Entre 40 et 45 ans, on parle de ménopause précoce ; avant 40 ans, d’insuffisance ovarienne prématurée. Le tabac avance la ménopause d’un à deux ans ; l’âge de la ménopause de la mère est un facteur prédictif.",
     CNGOF, saisie=unique("+51 ans", "45 ans", "48 ans", "55 ans")))
 C(Carte("meno-iop", "124-03", "maladies", "Insuffisance ovarienne prématurée", "truefalse", 2,
-    "Insuffisance ovarienne prématurée : vrai ou faux ?",
+    "Bilan d’une insuffisance ovarienne prématurée : vrai ou faux ?",
     ["Avant 40 ans, aménorrhée et FSH > 25 UI/L"],
     ["Turner", "X fragile"],
     "Définition et diagnostic",
@@ -271,7 +271,7 @@ C(Carte("meno-n-def2", "124-01", "maladies", "Périménopause", "truefalse", 4,
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("meno-m-and1", "124-15", "maladies", "Déficit androgénique lié à l’âge", "truefalse", 5,
-    "Déficit androgénique lié à l’âge : vrai ou faux ?",
+    "Baisse de testostérone de l’homme âgé : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Testostérone", "Vieillissement"],
     "Notions",
@@ -426,7 +426,7 @@ C(Carte("meno-u2-cli1", "124-05", "signes", "Syndrome climatérique", "multiple"
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("meno-y2-dala1", "124-18", "biologie", "Déficit androgénique lié à l’âge", "truefalse", 3,
-    "Déficit androgénique lié à l’âge : vrai ou faux ?",
+    "Testostérone de l’homme âgé, comment doser : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Testostérone", "Homme"],
     "Interprétation",

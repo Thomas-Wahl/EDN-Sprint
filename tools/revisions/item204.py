@@ -395,7 +395,7 @@ C(Carte("toux-e3-ref1", "204-02", "mecanismes", "Toux : arc réflexe", "order", 
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("toux-h3-sem1", "204-04", "signes", "Toux : sémiologie", "multiple", 2,
-    "Analyse sémiologique d’une toux : éléments à préciser ?",
+    "Interroger un patient qui tousse : quels points préciser ?",
     ["Ancienneté", "Caractère sec ou productif", "Hémoptysie associée"],
     ["Poumon", "Interrogatoire"],
     "Sémiologie",
@@ -725,3 +725,17 @@ C(Carte("v71-204-23", "204-01", "etiologies", "Le trio de la toux", "unique", 1,
     "Causes",
     "On vérifie d’abord l’absence d’IEC.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Asthme, reflux, rhinorrhée postérieure", "Cancer, tuberculose, pneumonie", "BPCO, silicose, embolie", "Coqueluche, grippe, angine")))
+C(Carte("v71-204-24", "204-08", "imagerie", "Deux mois de toux", "unique", 1,
+    "Toux de plus de 8 semaines chez un fumeur : quelle imagerie demander d’emblée ?",
+    ["Radiographie de thorax"],
+    ["Cancer à ne pas manquer", "Avant les explorations fonctionnelles"],
+    "Imagerie",
+    "Un cancer peut se cacher derrière la « toux du fumeur ».",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Radiographie de thorax", "IRM des sinus", "Scintigraphie pulmonaire", "Échographie cardiaque")))
+C(Carte("v71-204-25", "204-08", "biologie", "Une toux qui réveille", "unique", 2,
+    "Toux par quintes chez un adulte depuis 15 jours : quel prélèvement nasopharyngé ?",
+    ["PCR coqueluche"],
+    ["Avant 3 semaines de toux", "Nourrisson dans l’entourage"],
+    "Test",
+    "Après trois semaines, ce test perd son intérêt.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+PCR coqueluche", "PCR tuberculose", "Test antigénique streptocoque", "Culture de champignons")))

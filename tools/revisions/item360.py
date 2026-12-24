@@ -155,7 +155,7 @@ C(Carte("pnx-v-etio", "360-07", "etiologies", "Type de pneumothorax", "single", 
     "Pneumothorax spontané primaire : sujet jeune, longiligne, fumeur, sans maladie pulmonaire connue (blebs apicaux). Secondaire : maladie pulmonaire sous-jacente (BPCO-emphysème, mucoviscidose, pneumocystose, LAM, endométriose). Traumatique : traumatisme ou iatrogène (voie veineuse centrale, ponction).",
     CEP, saisie=unique("+Spontané secondaire", "Spontané primaire idiopathique", "Iatrogène", "Traumatique fermé")))
 C(Carte("pnx-v-def", "360-01", "maladies", "Définition du pneumothorax", "truefalse", 5,
-    "Pneumothorax : vrai ou faux ?",
+    "Définition du pneumothorax : vrai ou faux ?",
     ["Air dans la cavité pleurale"],
     ["Plèvre", "Feuillets", "Gaz"],
     "Définition",
@@ -199,7 +199,7 @@ C(Carte("pnx-w-etio-iatro", "360-07", "etiologies", "Pneumothorax iatrogène", "
     "Les pneumothorax iatrogènes surviennent après cathétérisme sous-clavier, ponction pleurale, biopsie transthoracique, ventilation mécanique. Le spontané primaire touche le jeune fumeur longiligne.",
     CEP, saisie=unique("+Pneumothorax iatrogène", "Embolie gazeuse", "Hémothorax spontané", "Tamponnade péricardique par plaie du ventricule")))
 C(Carte("pnx-w-def-vf", "360-01", "maladies", "Définition du pneumothorax", "truefalse", 6,
-    "Pneumothorax : vrai ou faux ?",
+    "Pneumothorax, types et terrain : vrai ou faux ?",
     ["Épanchement gazeux pleural"],
     ["Plèvre", "Poumon", "Décollement"],
     "Cavité virtuelle",

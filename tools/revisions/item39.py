@@ -193,7 +193,7 @@ C(Carte("ampx-l-tec2", "039-03", "prises-en-charge", "Insémination intra-utéri
     "L’insémination intra-utérine consiste à déposer dans la cavité utérine des spermatozoïdes préparés au laboratoire, le plus souvent après stimulation ovarienne ; la fécondation reste in vivo.",
     CNGOF, saisie=unique("+Spermatozoïdes préparés déposés dans l’utérus", "Fécondation au laboratoire", "Injection d’un spermatozoïde dans l’ovocyte", "Transfert d’un embryon congelé")))
 C(Carte("ampx-l-pre1", "039-04", "prises-en-charge", "Préservation de la fertilité féminine", "match", 4,
-    "Situation et technique de préservation : appariez.",
+    "Préservation de la fertilité, situation et technique : appariez.",
     ["Appariement"],
     ["Gonadotoxique", "Cancer"],
     "Techniques",

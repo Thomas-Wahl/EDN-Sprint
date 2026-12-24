@@ -123,7 +123,7 @@ C(Carte("polyr-biotherapie", "196-08", "medicaments", "Avant une biothérapie", 
     "Avant une biothérapie : recherche d’une tuberculose latente (test IGRA, radiographie thoracique), sérologies des hépatites B et C et du VIH, mise à jour des vaccinations (pneumocoque, grippe, COVID-19, zona inactivé ; vaccins vivants avant le traitement et contre-indiqués pendant), recherche de foyers infectieux et d’antécédents de cancer ou d’insuffisance cardiaque (anti-TNF).",
     SFR, saisie=multiple("+Recherche de tuberculose latente", "+Sérologie de l’hépatite B", "+Mise à jour des vaccinations", "Densitométrie osseuse", "Vaccin vivant pendant le traitement", "Ostéodensitométrie")))
 C(Carte("polyr-ancien", "196-08", "prises-en-charge", "Ancienne règle ou règle actuelle", "sort", 3,
-    "Ancienne règle ou règle actuelle ?",
+    "Polyarthrite rhumatoïde : ancienne règle ou règle actuelle ?",
     ["Ancienne : critères 1987, escalade lente, anti-JAK sans réserve ; actuelle : précoce, ciblée"],
     ["Recommandations révisées", "Agence européenne"],
     "Époque",
@@ -384,7 +384,7 @@ C(Carte("polyr-y-dg3", "196-03", "scores", "Points articulaires", "single", 6,
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("polyr-u-nod1", "196-11", "signes", "Nodules rhumatoïdes", "truefalse", 5,
-    "Nodules rhumatoïdes : vrai ou faux ?",
+    "Nodules de la polyarthrite rhumatoïde : vrai ou faux ?",
     ["Fréquents, zones d’appui"],
     ["Coude", "Extra-articulaire", "Fréquence"],
     "Nodules",
@@ -580,7 +580,7 @@ C(Carte("polyr-e3-das1", "196-05", "scores", "PR : rémission", "unique", 2,
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("polyr-j3-dd1", "196-07", "maladies", "PR : diagnostics différentiels", "match", 3,
-    "Associer chaque tableau à son diagnostic",
+    "Polyarthrite débutante : associer chaque tableau à son diagnostic",
     ["Appariement"],
     ["Articulations", "Mains"],
     "Différentiel",

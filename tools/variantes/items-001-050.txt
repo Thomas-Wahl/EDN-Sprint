@@ -111,7 +111,7 @@
 ~ Que peut faire une personne de confiance, et qui choisir ? Vrai ou faux ?
 
 @ r61-rais-n-col1
-= Patient hors d’état de s’exprimer : qui décide l’arrêt des traitements ? ⇒ Le médecin en charge
+= Arrêt des traitements chez un patient inconscient : qui décide ? ⇒ Le médecin en charge
 ~ Patient inconscient : qui prend la décision d’arrêter les traitements ?
 ~ Arrêt des traitements chez un patient dans le coma : à qui revient la décision ?
 - Le directeur de l’hôpital / Le conjoint seul
@@ -772,7 +772,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quels comportements médicaux constituent une faute ?
 
 @ lot-005-09
-= Associez chaque notion à sa définition. ⇒ Affection iatrogène → dommage causé par un soin
+= Accident, affection iatrogène, infection : associez chaque notion à sa définition. ⇒ Affection iatrogène → dommage causé par un soin
 ~ Accident, faute, affection iatrogène : que veut dire chaque mot ?
 ~ Relie chaque notion juridique à sa définition.
 ~ Dommage imprévu, faute, effet d’un traitement : quel mot juridique ?
@@ -798,7 +798,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quelle loi du début du siècle encadre l’indemnisation des accidents médicaux ?
 
 @ r61-resp-m-acc1
-= Associer terme et définition ⇒ Associer
+= Dommages liés aux soins : associer terme et définition ⇒ Associer
 ~ Vocabulaire médico-légal : relie chaque terme à son sens.
 ~ Droit de la responsabilité médicale : apparie mot et définition.
 
@@ -906,7 +906,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 # --- item 6 ---
 
 @ r61-secp-i-urg1
-= Structure et rôle : appariez. ⇒ Appariement
+= Urgences, structure et rôle : appariez. ⇒ Appariement
 ~ Quel rôle pour quelle structure de soins ?
 ~ Relie chaque structure à sa mission.
 ~ Urgence hors de l’hôpital ou dedans : qui fait quoi ?
@@ -1061,7 +1061,7 @@ x Le patient ne peut pas refuser d’être informé ⇄ Le patient peut refuser 
 ~ Équipe de soins, famille et assureur, à qui parler ? Vrai ou faux ?
 
 @ r61-droi-j-aut1
-= Autonomie et dépendance : vrai ou faux ? ⇒ Deux notions distinctes
+= Autonomie d’une personne dépendante : vrai ou faux ? ⇒ Deux notions distinctes
 ~ Décider pour soi ou faire seul : vrai ou faux ?
 + Avoir besoin d’aide pour marcher n’empêche pas de choisir ⇄ Avoir besoin d’aide pour marcher empêche de choisir
 x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit de refuser un soin persiste malgré la dépendance
@@ -1069,7 +1069,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 ~ Personne dépendante et droit de décider : vrai ou faux ?
 
 @ r61-droi-k3-info1
-= Information du patient : vrai ou faux ? ⇒ Vrai/Faux
+= Informer le patient avant un acte : vrai ou faux ? ⇒ Vrai/Faux
 ~ Informer un malade : que dit la loi ?
 ~ Droit à l’information : tri du vrai et du faux.
 + Le médecin doit pouvoir prouver l’information ⇄ Le patient doit prouver l’absence d’information
@@ -1894,7 +1894,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 
 @ r61-ethi-m-pri2
 = « Primum non nocere » : principe ? ⇒ Non-malfaisance
-~ « D’abord ne pas nuire » : quel principe éthique ?
+~ Soignant qui renonce à un geste risqué et sans bénéfice : quel principe éthique ?
 ~ Éviter tout dommage au patient : quel principe ?
 - Équité / Dignité
 
@@ -2272,7 +2272,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 @ r61-v70-011-16
 = Crème anesthésiante chez l’enfant : quel délai avant la ponction ? ⇒ 1 heure
 ~ Prise de sang d’un enfant : quand poser l’EMLA ?
-~ Quel délai d’action pour un patch de lidocaïne-prilocaïne ?
+~ Crème anesthésiante sous pansement : combien de temps avant la piqûre ?
 - 30 secondes / 12 heures / 10 minutes
 ~ Patch anesthésiant avant une piqûre : combien de temps à l’avance le coller ?
 
@@ -2524,7 +2524,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Le ton monte au guichet des urgences : quelles circonstances en sont souvent responsables ?
 
 @ r61-vio-couple
-= Ordonne les phases du cycle de la violence conjugale ⇒ Tension, agression, justification, lune de miel
+= Violence conjugale : ordonne les phases du cycle ⇒ Tension, agression, justification, lune de miel
 ~ Cycle de la violence conjugale : dans quel ordre ?
 ~ Violence dans le couple : remets les phases en ordre.
 ~ Dispute, coups, excuses, promesses : quelle succession dans un couple violent ?
@@ -2810,7 +2810,7 @@ x Le consentement donné une fois vaut pour la suite ⇄ Le consentement se rede
 - Prévention des chutes / Maltraitance familiale
 
 @ r61-vio-w-instit-vf
-= Violences institutionnelles : vrai ou faux ? ⇒ Organisation qui maltraite
+= Violences en institution : vrai ou faux ? ⇒ Organisation qui maltraite
 ~ Violences nées d’une institution : vrai ou faux ?
 + Un règlement rigide peut maltraiter ⇄ Un règlement ne peut pas maltraiter
 x Elles touchent rarement les personnes dépendantes ⇄ Elles touchent surtout les personnes dépendantes
@@ -2856,7 +2856,7 @@ x Un geste rapide dispense d’explication ⇄ Un geste rapide s’explique auss
 - Cybercriminalité financière / Désaccord entre amis
 
 @ r61-vio-x-dp1
-= Repérage des violences conjugales : vrai ou faux ? ⇒ Vrai
+= Parler des violences conjugales en consultation : vrai ou faux ? ⇒ Vrai
 ~ Demander « subissez-vous des violences ? » : vrai ou faux ?
 + La question se pose en tête-à-tête ⇄ La question se pose devant le conjoint
 x Poser la question choque la plupart des femmes ⇄ La question est en général bien acceptée
@@ -2971,7 +2971,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 
 @ r61-v70-012-09
 = Médecin qui signale de bonne foi : quelle conséquence disciplinaire ? ⇒ Aucune
-~ Signalement classé sans suite : quelle sanction pour le médecin sincère ?
+~ Médecin ayant signalé de bonne foi, enquête sans suite : que risque-t-il ?
 ~ Quelle sanction après un signalement sincère mais infondé ?
 - Suspension d’un mois / Prison / Avertissement public
 
@@ -3272,7 +3272,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 @ r61-vsx-h-urg1
 = Agression sexuelle récente : contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
 ~ Rapport forcé hier : quel moyen évite le mieux une grossesse ?
-~ Quelle contraception d’urgence échoue le moins ?
+~ Rapport imposé hier, risque de grossesse : quelle méthode est la plus sûre ?
 - Spermicide / Pilule progestative doublée
 ~ Viol il y a trois jours, test de grossesse négatif : quel dispositif proposer en premier ?
 
@@ -3609,7 +3609,7 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 - Oui, celui du médecin traitant / Oui, celui du juge des enfants
 
 @ r61-vsx-x-ce1
-= Associe chaque contraception d’urgence à son délai maximal. ⇒ Lévonorgestrel : 72 h
+= Après une agression sexuelle : associe chaque contraception d’urgence à son délai maximal. ⇒ Lévonorgestrel : 72 h
 ~ Pilules du lendemain et DIU : jusqu’à quand sont-ils efficaces ?
 ~ Relie chaque contraception d’urgence à son délai.
 
@@ -3836,7 +3836,7 @@ x Une mort suspecte n’impose rien de particulier ⇄ Une mort suspecte impose 
 ~ Dater un décès : quand les lividités deviennent-elles immuables ?
 
 @ r61-cert-lesions
-= Associe chaque lésion à sa définition. ⇒ Ecchymose : sang dans le derme ; hématome : collection ; excoriation : abrasion ; plaie contuse : bords irréguliers
+= Lésions traumatiques de la peau : associe chaque lésion à sa définition. ⇒ Ecchymose : sang dans le derme ; hématome : collection ; excoriation : abrasion ; plaie contuse : bords irréguliers
 ~ Relie chaque lésion traumatique à sa définition.
 ~ Ecchymose, hématome et autres : comment les définir ?
 ~ Rédiger un certificat de coups et blessures : quel mot pour quelle lésion ?
@@ -4056,7 +4056,7 @@ x Elles apparaissent après 24 heures ⇄ Elles apparaissent en quelques heures
 - Pupilles en myosis serré / Tracé cardiaque plat pendant une minute
 
 @ r61-cert-z-vc1
-= Violences conjugales : vrai ou faux ? ⇒ Vrai
+= Dépister des violences conjugales : vrai ou faux ? ⇒ Vrai
 ~ Femme peut-être frappée chez elle : vrai ou faux ?
 + Le 3919 écoute les victimes ⇄ Le 3919 est le numéro du Samu
 x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seule
@@ -4695,7 +4695,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 - Oui, par le maire sous 48 heures / Seulement si le patient porte plainte
 
 @ r61-sdc-x-op1
-= Hospitalisation psychiatrique d’un mineur : vrai ou faux ? ⇒ Vrai
+= Mineur hospitalisé en psychiatrie : vrai ou faux ? ⇒ Vrai
 ~ Ado hospitalisé en psychiatrie : vrai ou faux ?
 + Le mineur est écouté et informé ⇄ L’avis du mineur ne compte pas
 x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
@@ -5105,7 +5105,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 # --- item 20 ---
 
 @ lot-020-16
-= Associe chaque notion à sa définition. ⇒ Facteur de risque : associé à la survenue ; étiologique : causal ; pronostique : évolution
+= Facteurs de risque, étiologiques, pronostiques : associe chaque notion à sa définition. ⇒ Facteur de risque : associé à la survenue ; étiologique : causal ; pronostique : évolution
 ~ Vocabulaire de la causalité : relie terme et définition.
 ~ Épidémiologie : apparie chaque notion à son sens.
 ~ Facteur de risque, étiologique, pronostique : quelle nuance ?
@@ -5487,7 +5487,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Hiérarchiser les problèmes de santé d’une population : sur quels critères ?
 
 @ r61-msp-criteres
-= Critères pour définir une priorité de santé publique ? ⇒ Fréquence du problème ; Gravité et années de vie perdues ; Existence d’interventions efficaces
+= Priorité de santé publique : sur quels critères la choisir ? ⇒ Fréquence du problème ; Gravité et années de vie perdues ; Existence d’interventions efficaces
 ~ Comment choisir un problème de santé prioritaire ?
 ~ Priorité de santé publique : quels arguments ?
 ~ Budget limité, plusieurs maladies à combattre : sur quels critères l’État tranche-t-il ?
@@ -5834,7 +5834,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 - Radiographie du bassin / Reprise du travail le jour même
 
 @ r61-gn-dg
-= Facteurs de risque justifiant un dépistage du diabète gestationnel ? ⇒ IMC à 29 ; Antécédent de macrosomie ; Mère diabétique de type 2
+= Début de grossesse : qui dépister pour une hyperglycémie gestationnelle ? ⇒ IMC à 29 ; Antécédent de macrosomie ; Mère diabétique de type 2
 ~ Diabète gestationnel : chez qui le chercher ?
 ~ Quelles femmes enceintes passent une glycémie dès le début ?
 ~ Début de grossesse : quels profils font doser la glycémie à jeun ?
@@ -6932,7 +6932,7 @@ x Un stérilet exclut une GEU ⇄ Une GEU peut survenir malgré un stérilet
 - CA-125 chaque mois / Test urinaire à 6 mois
 
 @ r61-gu-g-def1
-= Facteurs de risque de grossesse extra-utérine ? ⇒ Antécédent de salpingite ; Tabac ; Antécédent de GEU
+= Grossesse extra-utérine : quels facteurs de risque ? ⇒ Antécédent de salpingite ; Tabac ; Antécédent de GEU
 ~ Qu’est-ce qui augmente le risque de GEU ?
 ~ Terrain favorisant une grossesse extra-utérine ?
 
@@ -7784,7 +7784,7 @@ x Une radiographie du thorax est interdite ⇄ Une radiographie du thorax reste 
 - Forceps après épreuve du travail / Cerclage
 
 @ r61-dage-x-app1
-= Appendicite pendant la grossesse : vrai ou faux ? ⇒ Vrai
+= Suspicion d’appendicite chez une femme enceinte : vrai ou faux ? ⇒ Vrai
 ~ Appendicite chez une femme enceinte : que sais-tu ?
 ~ Grossesse et appendicite : tri du vrai et du faux.
 + L’échographie est faite en premier ⇄ Le scanner est fait en premier
@@ -7981,7 +7981,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Cœur, tube neural, membres : à quel terme leur formation est-elle terminée ?
 
 @ r61-rfoet-o-vhb1
-= Mère AgHBs positive : prévention chez le nouveau-né ? ⇒ Sérovaccination dans les 12 h
+= Nouveau-né de mère porteuse de l’AgHBs : quelle prévention ? ⇒ Sérovaccination dans les 12 h
 ~ Mère porteuse du virus B : que faire à la naissance ?
 ~ Bébé d’une mère AgHBs positif : quelle protection dès la naissance ?
 - Antiviral pendant 6 mois / Vaccin à 2 mois
@@ -8283,7 +8283,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ 28 SA, 39 °C et fosse lombaire sensible : que chercher côté fœtus et utérus ?
 
 @ r61-iug-m-col2
-= Colonisation urinaire gravidique : vrai ou faux ? ⇒ Vrai/Faux
+= Colonisation urinaire gravidique, définition et évolution : vrai ou faux ? ⇒ Vrai/Faux
 ~ Bactériurie sans symptôme pendant la grossesse : que sais-tu ?
 ~ Bactériurie de la femme enceinte : vrai ou faux ?
 + Un ECBU de contrôle suit le traitement ⇄ L’abstention est la règle sans fièvre
@@ -8345,7 +8345,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 - Frissons / Vomissements
 
 @ r61-iug-w-pna-clin
-= Pyélonéphrite gravidique : côté le plus souvent atteint ? ⇒ Droit
+= Pyélonéphrite de la grossesse : quel rein est surtout touché ? ⇒ Droit
 ~ Enceinte : quel rein s’infecte le plus souvent ?
 ~ Utérus dévié et uretère comprimé : de quel côté ?
 - Celui du placenta / Le plus petit
@@ -8448,7 +8448,7 @@ x Le reclassement réduit le salaire ⇄ Le reclassement garde le salaire
 ~ Radiologie, crèche, champs traités : quel danger pour une salariée enceinte ?
 
 @ r61-rpro-u-g1
-= Expositions professionnelles et grossesse : vrai ou faux ? ⇒ Prévention avant la grossesse
+= Risques au travail pendant la grossesse : vrai ou faux ? ⇒ Prévention avant la grossesse
 ~ Travailler enceinte : que savoir ? Vrai ou faux ?
 + Le médecin du travail peut être vu avant l’annonce ⇄ Le médecin du travail prévient d’abord l’employeur
 x Le risque n’existe qu’au 3e trimestre ⇄ Le début de grossesse est la période sensible
@@ -10802,7 +10802,7 @@ x L’accord du conjoint est exigé ⇄ L’accord du conjoint n’est pas oblig
 
 @ r61-ctr-g3-nat1
 = Méthode MAMA : conditions d’efficacité ? ⇒ Allaitement exclusif ; Aménorrhée persistante ; Moins de 6 mois après l’accouchement
-~ Allaiter comme contraception : à quelles conditions ?
+~ Méthode MAMA : quels critères doivent être réunis ?
 ~ MAMA : quand l’allaitement protège-t-il d’une grossesse ?
 ~ « Je lui donne le sein, donc pas de pilule » : quelles conditions ?
 
@@ -10932,7 +10932,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Stérilet mis en place ce matin : quel rendez-vous donner ?
 
 @ r61-ctr-o-urg1
-= Contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
+= Après un rapport non protégé : quelle contraception d’urgence est la plus efficace ? ⇒ DIU au cuivre
 ~ Rapport à risque de grossesse : quelle méthode de rattrapage marche le mieux ?
 ~ Rattraper un oubli : quel moyen échoue le moins ?
 - Pilule combinée en double dose / Douche vaginale
@@ -11136,7 +11136,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ La contraception d’urgence après un oubli : vrai ou faux ?
 
 @ r61-ctr-v-barr
-= Associe chaque méthode à sa caractéristique. ⇒ Préservatif : IST ; retrait : peu fiable
+= Contraceptions sans hormone : associe chaque méthode à sa caractéristique. ⇒ Préservatif : IST ; retrait : peu fiable
 ~ Contraception : quelle méthode, quel trait ?
 ~ Relie chaque méthode à ce qui la caractérise.
 
@@ -11244,7 +11244,7 @@ x L’acte peut se faire le jour de la demande ⇄ Un délai de réflexion de 4 
 - 1 mois / 6 mois
 
 @ r61-ctr-w-urg-diu
-= Contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
+= Contraception d’urgence : quelle méthode a la meilleure efficacité ? ⇒ DIU au cuivre
 ~ Éviter une grossesse après un rapport à risque : quelle méthode l’emporte ?
 ~ En urgence, quelle contraception a le meilleur résultat ?
 - Implant sous-cutané / Anneau vaginal
@@ -11366,7 +11366,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 
 @ r61-v70-036-17
 = Quelle interaction rend l’implant inefficace ? ⇒ Inducteur enzymatique
-~ Quel type de médicament annule l’effet de l’implant ?
+~ Implant contraceptif et carbamazépine : quelle propriété du médicament pose problème ?
 ~ Tuberculose traitée, implant posé l’an dernier : quel type de médicament est en cause ?
 - Statine / Inhibiteur de pompe / Antiacide
 
@@ -11517,8 +11517,8 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Interruption par comprimés à 6 SA : quel déroulement ?
 
 @ r61-ivg-m-cond1
-= IVG en France : vrai ou faux ? ⇒ Vrai/Faux
-~ Avorter en France : que dit la loi ? Vrai ou faux ?
+= Conditions légales de l’IVG : vrai ou faux ? ⇒ Vrai/Faux
+~ Interruption volontaire de grossesse et droit français : quelles affirmations sont exactes ?
 ~ Droit à l’IVG : que sais-tu ?
 + Une mineure peut se passer de l’accord parental ⇄ Une mineure doit obtenir l’accord du juge
 
@@ -11536,7 +11536,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ IVG par comprimés à domicile : quel calendrier de contraception proposer ?
 
 @ r61-ivg-o-epi1
-= IVG en France : vrai ou faux ? ⇒ Évaluer
+= Recours à l’IVG en France, âge et méthode : vrai ou faux ? ⇒ Évaluer
 ~ Femmes qui avortent et méthodes : vrai ou faux ?
 ~ Chiffres de l’IVG : que sais-tu ?
 + Plus de 200 000 IVG par an ⇄ Moins de 50 000 IVG par an
@@ -11724,7 +11724,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Du côté de la femme, pourquoi un couple est-il infertile ?
 
 @ r61-ifer-p-def1
-= Terme et définition : appariez. ⇒ Appariement
+= Fertilité et fécondité, terme et définition : appariez. ⇒ Appariement
 ~ Reproduction : quel mot pour quelle définition ?
 ~ Relie chaque terme de reproduction à son sens.
 ~ Fertilité, fécondité, fécondabilité : que veut dire chaque mot ?
@@ -12181,7 +12181,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Couple consultant pour infertilité : quelle fréquence de l’endométriose chez la femme ?
 
 @ r61-endm-r-str1
-= Endométriose : vrai ou faux ? ⇒ Évaluer
+= Traitement de l’endométriose : vrai ou faux ? ⇒ Évaluer
 ~ Traiter une endométriose : que sais-tu ?
 ~ Endométriose et traitement : tri du vrai et du faux.
 + Pilule ou DIU hormonal en premier ⇄ Chirurgie en premier
@@ -12228,7 +12228,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 - Accouchement après terme / Puberté tardive
 
 @ r61-endo-m-def1
-= Associer terme et définition ⇒ Associer
+= Endométriose et dysménorrhée : associer terme et définition ⇒ Associer
 ~ Endomètre au mauvais endroit : quel mot ?
 ~ Relie chaque terme à son siège.
 
@@ -12334,7 +12334,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 # --- item 42 ---
 
 @ lot-042-01
-= Associe chaque terme à sa définition. ⇒ Primaire : pas de règles à 15 ans ; secondaire : arrêt ≥ 3 mois ; spanioménorrhée : cycles > 35-45 jours
+= Aménorrhée primaire ou secondaire : associe chaque terme à sa définition. ⇒ Primaire : pas de règles à 15 ans ; secondaire : arrêt ≥ 3 mois ; spanioménorrhée : cycles > 35-45 jours
 ~ Absence de règles : quel terme pour quelle situation ?
 ~ Relie chaque terme d’aménorrhée à sa définition.
 ~ Primaire, secondaire et autres : que veut dire chaque aménorrhée ?
@@ -12583,7 +12583,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Vers quel âge surviennent en moyenne les premières menstruations ?
 ~ Mère inquiète d’une fille non réglée à 11 ans : quel âge moyen lui citer ?
 - ≈ 8 ans / ≈ 16 ans / ≈ 18 ans
-~ Ménarche des Françaises : quel âge en moyenne ?
+~ Premières règles en France : vers quel âge surviennent-elles ?
 
 @ r61-v70-042-10
 = Sportive, aménorrhée, os fragile, apports insuffisants : quel sigle ? ⇒ RED-S
@@ -12777,7 +12777,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 @ r61-hgen-v-endometre
 = Métrorragies chez une femme ménopausée : cause à éliminer ? ⇒ Cancer de l’endomètre
 ~ Elle saigne dix ans après la ménopause : que faut-il éliminer ?
-~ Saignement après la ménopause : quelle tumeur chercher ?
+~ Métrorragies à 65 ans : quelle maladie grave redouter en premier ?
 - Mycose vulvaire / Retour de couches
 
 @ r61-hgen-v-fonct
@@ -12905,7 +12905,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Métrorragies aux urgences : dans quel ordre conduire l’examen ?
 
 @ r61-hgen-x-vo1
-= Associe chaque terme à sa définition. ⇒ Métrorragies : en dehors des règles
+= Saignements génitaux : associe chaque terme à sa définition. ⇒ Métrorragies : en dehors des règles
 ~ Règles, saignements : quel mot pour quoi ?
 ~ Relie chaque terme de saignement à son sens.
 ~ Trop long, trop rapproché, hors des règles : quel terme employer ?
@@ -13423,7 +13423,7 @@ x On dose le potassium de la sueur ⇄ On dose le chlore de la sueur
 - Échographie du pancréas seule / Caryotype sur sang maternel
 
 @ r61-cf-w-dep-vf
-= Dépistage néonatal de la mucoviscidose : vrai ou faux ? ⇒ TIR, génétique, test de la sueur
+= Mucoviscidose et dépistage à la naissance : vrai ou faux ? ⇒ TIR, génétique, test de la sueur
 ~ Le dépistage de la mucoviscidose à la naissance : vrai ou faux ?
 + Il permet une prise en charge avant les symptômes ⇄ Il ne change rien à la prise en charge
 x Le prélèvement se fait à 1 mois ⇄ Le prélèvement se fait vers J3
@@ -13474,7 +13474,7 @@ x Le prélèvement se fait à 1 mois ⇄ Le prélèvement se fait vers J3
 
 @ r61-cf-w-sueur
 = Test de la sueur à 45 mmol/L chez un nourrisson : interprétation ? ⇒ Zone intermédiaire, à compléter
-~ Chlore sudoral entre 30 et 59 mmol/L : que conclure ?
+~ Test de la sueur à 45 mmol/L : quelle interprétation ?
 ~ Nourrisson, chlore sudoral à {40-55} mmol/L : quelle conclusion ?
 - Portage sain démontré / Erreur technique certaine
 
@@ -14978,7 +14978,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 - FISH 22q11 / Dosage de la testostérone
 
 @ r61-xf-v2-clinique
-= Syndrome de l’X fragile : vrai ou faux ? ⇒ Les filles peuvent être atteintes, moins sévèrement
+= X fragile, filles et prémutation : vrai ou faux ? ⇒ Les filles peuvent être atteintes, moins sévèrement
 ~ X fragile, transmission et signes : vrai ou faux ?
 + Un homme prémuté transmet la prémutation à toutes ses filles ⇄ Un homme prémuté transmet la prémutation à tous ses fils
 x Les garçons sont épargnés ⇄ Les garçons sont les plus sévèrement atteints
@@ -15010,7 +15010,7 @@ x Les garçons sont épargnés ⇄ Les garçons sont les plus sévèrement attei
 - Myopathie de Duchenne / Syndrome de Klinefelter
 
 @ r61-xf-w-fille
-= Syndrome de l’X fragile : vrai ou faux ? ⇒ Garçons plus atteints, filles variables
+= X fragile chez la fille : vrai ou faux ? ⇒ Garçons plus atteints, filles variables
 ~ X fragile, garçons et filles : vrai ou faux ?
 + Des traits autistiques sont fréquents ⇄ Des traits autistiques excluent le diagnostic
 x Le diagnostic repose sur le caryotype standard ⇄ Le diagnostic repose sur l’étude du gène FMR1
@@ -15053,7 +15053,7 @@ x Le diagnostic repose sur le caryotype standard ⇄ Le diagnostic repose sur l�
 - Taux de FSH / Nombre de copies du chromosome 21
 
 @ r61-xf-x-pe3
-= Syndrome de l’X fragile : vrai ou faux ? ⇒ Vrai
+= X fragile, autisme et génétique : vrai ou faux ? ⇒ Vrai
 ~ Retard mental lié au chromosome X : vrai ou faux ?
 + Une expansion CGG touche le gène FMR1 ⇄ Une délétion touche le gène CFTR
 x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de gros testicules à la puberté
@@ -15467,7 +15467,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Quels conseils donner contre les caries de l’enfant ?
 
 @ r61-suiv-u2-lch1
-= Dépistage de la luxation congénitale de hanche : vrai ou faux ? ⇒ Vrai/Faux
+= Luxation de hanche, dépistage du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
 ~ Dépister une hanche luxée chez le nourrisson : que sais-tu ?
 ~ Hanche instable du bébé : tri du vrai et du faux.
 + Un ressaut se cherche en douceur ⇄ La radiographie est l’examen du premier mois
@@ -15840,7 +15840,7 @@ x Les allergènes s’introduisent après 1 an ⇄ Les allergènes s’introduis
 ~ Diversifier : faut-il retarder l’œuf ou l’arachide ? Vrai ou faux ?
 
 @ r61-nour-ancien
-= Ancienne règle ou règle actuelle ? ⇒ Ancienne : retarder les allergènes, lait HA préventif ; actuelle : introduction précoce
+= Alimentation du nourrisson : ancienne règle ou règle actuelle ? ⇒ Ancienne : retarder les allergènes, lait HA préventif ; actuelle : introduction précoce
 ~ Alimentation du nourrisson : ce conseil est-il ancien ou actuel ?
 ~ Trie ces conseils de diversification : périmés ou en vigueur ?
 ~ Œuf retardé, lait HA, vitamine D : conseil périmé ou actuel ?
@@ -15970,7 +15970,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 - Lait de croissance / Jus d’amande enrichi
 
 @ r61-nour-x-all1
-= Allaitement : signes d’une bonne prise du sein ? ⇒ Bouche grande ouverte ; Menton contre le sein ; Aréole largement prise ; Déglutitions audibles
+= Tétée efficace : quels signes observer chez le nouveau-né ? ⇒ Bouche grande ouverte ; Menton contre le sein ; Aréole largement prise ; Déglutitions audibles
 ~ Bébé au sein : comment savoir s’il est bien placé ?
 ~ Tétée efficace : que doit-on voir et entendre ?
 ~ Mère aux mamelons douloureux, vous observez la tétée : quels repères vérifier ?
@@ -16329,7 +16329,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 - Taille des grands-parents / Taille moyenne de la classe
 
 @ r61-pub-i-def1
-= Terme et définition : appariez. ⇒ Appariement
+= Signes de la puberté, terme et définition : appariez. ⇒ Appariement
 ~ Puberté qui commence : quel mot, quel signe ?
 ~ Relie chaque terme à son signe pubertaire.
 ~ Seins, pilosité, premières règles : quel mot désigne chaque étape ?
@@ -16846,7 +16846,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 - Ponction à visée diagnostique / Scintigraphie testiculaire
 
 @ r61-scrot-z-oe1
-= Orchi-épididymite : vrai ou faux ? ⇒ Vrai
+= Examen d’une orchi-épididymite : vrai ou faux ? ⇒ Vrai
 ~ Épididymite aiguë : que sais-tu ?
 ~ Orchi-épididymite, bourse douloureuse d’origine infectieuse : vrai ou faux ?
 + Une fièvre est fréquente ⇄ Une fièvre écarte le diagnostic
@@ -16893,7 +16893,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 @ r61-v70-050-02
 = Testicule non descendu : âge idéal de l’orchidopexie ? ⇒ Vers 1 an
 ~ Cryptorchidie : quand abaisser chirurgicalement le testicule ?
-~ À quel âge opérer un testicule non descendu ?
+~ Cryptorchidie palpable à l’aine : quand programmer l’abaissement ?
 - À la naissance / Vers 10 ans / Vers 4 ans
 
 @ r61-v70-050-03
@@ -17070,7 +17070,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Toxiques au travail, avant et pendant la grossesse : vrai ou faux ?
 
 @ r61-tpel-w2-pro1
-= Prolapsus génital : vrai ou faux ? ⇒ Vrai/Faux
+= Prolapsus génital, mécanisme et types : vrai ou faux ? ⇒ Vrai/Faux
 ~ « Une boule dans le vagin » : vrai ou faux ?
 ~ Descente d’organes chez la femme : vrai ou faux ?
 + Le pessaire est une option de traitement ⇄ Le pessaire est réservé à l’incontinence anale
@@ -17267,7 +17267,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ De la taille d’enfant à celle d’adulte, les signes dans l’ordre : vrai ou faux ?
 
 @ lot-009-08
-= Personne de confiance : vrai ou faux ? ⇒ Désignée par écrit, révocable, avis consultatif prioritaire
+= Rôle de la personne de confiance : vrai ou faux ? ⇒ Désignée par écrit, révocable, avis consultatif prioritaire
 ~ Personne de confiance choisie par un malade : vrai ou faux ?
 ~ Désigner une personne de confiance : vrai ou faux ?
 + Elle peut assister aux consultations ⇄ Elle a accès au dossier sans l’accord du patient
@@ -17694,7 +17694,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Utérus de bois ou sang indolore : quelle hémorragie du 3e trimestre ?
 
 @ r61-pub-definitions
-= Associez chaque terme à sa définition. ⇒ Thélarche → début du développement mammaire
+= Étapes de la puberté : associez chaque terme à sa définition. ⇒ Thélarche → début du développement mammaire
 ~ Vocabulaire de la puberté : quel mot, quel événement ?
 ~ Relie chaque étape pubertaire à son nom.
 ~ Ménarche, pubarche, thélarche : à quoi correspond chacune ?
@@ -18036,7 +18036,7 @@ x Le trouble de l’ovulation est une cause structurelle ⇄ Le trouble de l’o
 ~ Lettres PALM et lettres COEIN : vrai ou faux ?
 
 @ r61-tpel-h3-tor1
-= Torsion d’annexe : vrai ou faux ? ⇒ Vrai/Faux
+= Ovaire tordu : vrai ou faux ? ⇒ Vrai/Faux
 ~ Douleur pelvienne brutale, ovaire tordu : vrai ou faux ?
 ~ Annexe tordue, les règles : vrai ou faux ?
 + La cœlioscopie se fait en urgence ⇄ La cœlioscopie se fait à froid
@@ -18124,7 +18124,7 @@ x Un antécédent de césarienne l’interdit ⇄ Un antécédent de césarienne
 ~ Comprimés ou aspiration, quels terrains font réfléchir ? Vrai ou faux ?
 
 @ r61-iug-i3-pna1
-= Pyélonéphrite aiguë gravidique : vrai ou faux ? ⇒ Vrai/Faux
+= Pyélonéphrite chez une femme enceinte : vrai ou faux ? ⇒ Vrai/Faux
 ~ Enceinte, fièvre et douleur lombaire : vrai ou faux ?
 ~ Infection du rein pendant la grossesse : vrai ou faux ?
 + L’hospitalisation est initiale ⇄ Le traitement est ambulatoire d’emblée
@@ -18291,7 +18291,7 @@ x Elle ignore le contexte familial ⇄ Elle prend en compte le contexte de vie
 ~ Consultation centrée sur la personne : que fait le médecin ? Vrai ou faux ?
 
 @ r61-rmm-y2-em1
-= Entretien motivationnel : vrai ou faux ? ⇒ Vrai/Faux
+= Conduire un entretien motivationnel : vrai ou faux ? ⇒ Vrai/Faux
 ~ Aider un patient à vouloir changer : vrai ou faux ?
 ~ Motiver sans imposer : vrai ou faux ?
 x Confronter le patient est efficace ⇄ L’ambivalence est explorée
@@ -18307,7 +18307,7 @@ x Le médecin argumente pour le changement ⇄ Le patient exprime ses propres ra
 ~ Diagnostic préimplantatoire : à quels couples la loi l’ouvre-t-elle ? Vrai ou faux ?
 
 @ r61-sdc-w2-opp1
-= Ordonnance de placement provisoire : vrai ou faux ? ⇒ Vrai/Faux
+= Placement provisoire d’un mineur en danger : vrai ou faux ? ⇒ Vrai/Faux
 ~ Protéger un enfant en urgence par la justice : vrai ou faux ?
 ~ OPP : vrai ou faux ?
 x Le médecin la signe ⇄ Un magistrat la signe
@@ -18355,7 +18355,7 @@ x La cacher protège le patient ⇄ Le patient en est informé
 ~ Accident non fautif et réparation : quelles conditions ? Vrai ou faux ?
 
 @ r61-ssan-l-ine1
-= Inégalités sociales de santé : vrai ou faux ? ⇒ Évaluer
+= Position sociale et état de santé : vrai ou faux ? ⇒ Évaluer
 ~ Santé et position sociale : vrai ou faux ?
 ~ Vivre moins longtemps quand on est pauvre : vrai ou faux ?
 x Le système de soins explique l’essentiel ⇄ Les conditions de vie expliquent l’essentiel
@@ -18379,7 +18379,7 @@ x Le C de PICO désigne le coût ⇄ Le C de PICO désigne le comparateur
 ~ Pédicule ovarien enroulé : que valent image et Doppler ? Vrai ou faux ?
 
 @ r61-iug-w2-col1
-= Colonisation urinaire gravidique : vrai ou faux ? ⇒ Vrai/Faux
+= Traiter une colonisation urinaire gravidique : vrai ou faux ? ⇒ Vrai/Faux
 ~ Bactéries dans les urines d’une femme enceinte : vrai ou faux ?
 ~ ECBU positif et grossesse sans symptôme : vrai ou faux ?
 x Le seuil est de 10³ UFC/mL ⇄ Le seuil est de 10⁵ UFC/mL
@@ -18387,7 +18387,7 @@ x Le dépistage débute au 8e mois ⇄ Le dépistage débute au 4e mois
 ~ Bactériurie sans brûlure chez une future mère : que faire ? Vrai ou faux ?
 
 @ r61-rfoet-l-rou1
-= Rougeole pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+= Femme enceinte et rougeole : vrai ou faux ? ⇒ Évaluer
 ~ Femme enceinte non immunisée et rougeole : vrai ou faux ?
 ~ Morbillivirus et fœtus : vrai ou faux ?
 x Le vaccin se fait pendant la grossesse ⇄ Des immunoglobulines se discutent après contact
@@ -18796,7 +18796,7 @@ x Le protéome étudie les gènes ⇄ Le transcriptome étudie les ARN
 x La CNIL est absente du circuit ⇄ La CNIL encadre l’usage des données
 
 @ r61-iug-s2-cys1
-= Cystite aiguë gravidique : vrai ou faux ? ⇒ Vrai/Faux
+= Cystite chez une femme enceinte : vrai ou faux ? ⇒ Vrai/Faux
 ~ Enceinte, brûlures urinaires sans fièvre : vrai ou faux ?
 ~ Cystite et grossesse, l’essentiel : vrai ou faux ?
 x Un traitement de 14 jours est la règle ⇄ Une dose unique convient
@@ -18859,7 +18859,7 @@ x Un ASP est la première image ⇄ L’échographie est la première image
 x Un uroscanner est de routine ⇄ Un uroscanner reste exceptionnel
 
 @ r61-suiv-t-cal1
-= Examens obligatoires de l’enfant : vrai ou faux ? ⇒ Évaluer
+= Calendrier des examens de l’enfant : vrai ou faux ? ⇒ Évaluer
 ~ Rythme des visites du nourrisson : vrai ou faux ?
 ~ Calendrier des consultations de l’enfant : vrai ou faux ?
 x La première visite se fait à 1 mois ⇄ La première visite se fait dans les 8 jours
@@ -19114,7 +19114,7 @@ x La dégénérescence maligne est fréquente ⇄ La dégénérescence maligne e
 ~ Utérus myomateux et masses annexielles, quel terrain ? Vrai ou faux ?
 
 @ r61-tpel-h-tor1
-= Torsion d’annexe : vrai ou faux ? ⇒ Doppler normal n’élimine pas
+= Torsion d’annexe, diagnostic et chirurgie : vrai ou faux ? ⇒ Doppler normal n’élimine pas
 ~ Ovaire tordu, les règles d’urgence : vrai ou faux ?
 ~ Annexe tordue, que faire ? Vrai ou faux ?
 + La détorsion est faite même tardivement ⇄ L’ovaire violacé est retiré d’emblée
@@ -19191,7 +19191,7 @@ x Les cyclines sont sûres au 3e trimestre ⇄ Les cyclines sont évitées dès 
 x L’amoxicilline est dangereuse ⇄ L’amoxicilline est sûre
 
 @ r61-pub-k3-croi1
-= Croissance pubertaire : vrai ou faux ? ⇒ Vrai/Faux
+= Taille et puberté : vrai ou faux ? ⇒ Vrai/Faux
 ~ Grandir à la puberté : vrai ou faux ?
 ~ Poussée de croissance : vrai ou faux ?
 + La fille débute plus tôt ⇄ Le garçon débute plus tôt
@@ -19318,7 +19318,7 @@ x La taille finale est atteinte à 11 ans ⇄ La taille finale est atteinte vers
 x L’estradiol retarde la soudure ⇄ L’estradiol accélère la soudure
 
 @ r61-rfoet-l-vag1
-= Vaginose bactérienne pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+= Femme enceinte et vaginose bactérienne : vrai ou faux ? ⇒ Évaluer
 ~ Gardnerella et femme enceinte : vrai ou faux ?
 ~ Odeur de poisson et grossesse : vrai ou faux ?
 x Le fluconazole est le traitement ⇄ Le métronidazole est le traitement
@@ -20034,7 +20034,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-suiv-x2-fdi1
 = Numérotation FDI : dent 36 ? ⇒ 1re molaire inférieure gauche
-~ À quelle dent correspond le numéro 36 ?
+~ Notation dentaire internationale : où se trouve la 36 ?
 ~ Dent 36 : laquelle ?
 - 2e prémolaire inférieure droite / Incisive centrale supérieure / 3e molaire inférieure gauche
 ~ Compte rendu dentaire : carie sur la 36. Quelle dent est touchée ?
@@ -20552,7 +20552,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-cg-map-bilan
 = Bilan d’une menace d’accouchement prématuré ? ⇒ Échographie du col ; ECBU ; Prélèvement vaginal ; Rythme cardiaque fœtal
-~ Contractions avant terme : quels examens demander ?
+~ Menace d’accouchement à 29 SA : quel bilan à l’admission ?
 ~ Menace d’accouchement prématuré : que comporte le bilan initial ?
 ~ Femme à 29 SA, utérus qui se contracte toutes les cinq minutes : quelles explorations ?
 
@@ -20629,7 +20629,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Douleurs rythmées par les cycles : quelles plaintes orientent vers l’endométriose ?
 
 @ r61-rech-hill
-= Critères de causalité de Bradford Hill ? ⇒ Antériorité de l’exposition ; Relation dose-effet ; Force de l’association
+= Bradford Hill : quels critères plaident pour la causalité ? ⇒ Antériorité de l’exposition ; Relation dose-effet ; Force de l’association
 ~ Association ou cause ? Quels critères de Hill ?
 ~ Bradford Hill : quels arguments plaident pour un lien causal ?
 ~ Épidémiologie : quels arguments font passer d’un lien statistique à une cause ?
@@ -20833,7 +20833,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Trois certificats de la petite enfance : quel intérêt pour la santé publique ?
 
 @ r61-suiv-oblig
-= Examens donnant lieu à un certificat de santé obligatoire ? ⇒ 8e jour ; 9e mois ; 24e mois
+= Certificats de santé obligatoires : à quels âges sont-ils remplis ? ⇒ 8e jour ; 9e mois ; 24e mois
 ~ Quels examens d’enfant s’accompagnent d’un certificat ?
 ~ Certificat de santé : à quels âges le remplir ?
 ~ Carnet de santé : quelles consultations comportent un certificat à envoyer ?
@@ -20995,7 +20995,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Entérobactérie BLSE dans la chambre 12 : comment arrive-t-elle chambre 14 ?
 
 @ r61-qs-has-missions
-= Missions de la HAS en qualité et sécurité des soins ? ⇒ Certifier les établissements ; Élaborer des recommandations ; Accréditer les médecins
+= Haute Autorité de santé : quelles missions pour la qualité des soins ? ⇒ Certifier les établissements ; Élaborer des recommandations ; Accréditer les médecins
 ~ Qualité des soins : que fait la HAS ?
 ~ Quel est le rôle de la HAS pour la sécurité des patients ?
 ~ Qualité et sécurité des soins : que fait concrètement la HAS ?
@@ -21139,9 +21139,9 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Analyse d’un événement indésirable : quels facteurs ont pu favoriser l’erreur ?
 
 @ r61-rech-predatrices
-= Signes d’une revue prédatrice ? ⇒ Sollicitations répétées par courriel ; Acceptation en quelques jours ; Faux facteur d’impact
+= Revue prédatrice : quels indices doivent alerter le chercheur ? ⇒ Sollicitations répétées par courriel ; Acceptation en quelques jours ; Faux facteur d’impact
 ~ Comment repérer une revue scientifique douteuse ?
-~ Revue prédatrice : quels indices ?
+~ Invitation flatteuse d’un journal inconnu : quels signes d’une revue prédatrice ?
 ~ Invitation flatteuse d’une revue inconnue : quels signes doivent alerter ?
 
 @ r61-cg-hpp-prev
@@ -22151,7 +22151,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Enceinte à 39 °C : lombes, liquide fétide ou toux, quelle cause ?
 
 @ lot-031-05
-= Associez chaque terme à sa définition. ⇒ Accouchement eutocique → spontané sans difficulté
+= Types d’accouchement : associez chaque terme à sa définition. ⇒ Accouchement eutocique → spontané sans difficulté
 ~ Types d’accouchement : que signifie chaque terme ?
 ~ Vocabulaire de l’accouchement : reliez mot et sens.
 ~ Compte rendu d’accouchement : que recouvre chaque adjectif ?
@@ -22223,7 +22223,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Peau, paillasse, bistouri : quelle opération d’hygiène pour chacun ?
 
 @ edn-041-01-v54
-= Associez chaque terme à sa définition. ⇒ Adénomyose → endomètre dans le myomètre
+= Endométriose et adénomyose : associez chaque terme à sa définition. ⇒ Adénomyose → endomètre dans le myomètre
 ~ Endométriose, adénomyose, dysménorrhée : quel sens ?
 ~ Règles douloureuses : que désigne chaque terme ?
 ~ Endomètre dans le muscle ou hors de l’utérus : quel terme ?
@@ -22247,7 +22247,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ 150/95 avec ou sans protéinurie, avant ou après 20 SA : quel nom ?
 
 @ edn-038-01-v58
-= Associez chaque terme à sa définition. ⇒ Fécondabilité → probabilité de concevoir par cycle
+= Fertilité, fécondité, fécondabilité : associez chaque terme à sa définition. ⇒ Fécondabilité → probabilité de concevoir par cycle
 ~ Fertilité, fécondité, fécondabilité : quelle différence ?
 ~ Reproduction : que veut dire chaque mot ?
 ~ Pouvoir concevoir ou avoir conçu : quel mot ?
@@ -22672,7 +22672,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Méta-analyse, cohorte, série de cas : quel niveau HAS ?
 
 @ r61-rech-niveau-preuve
-= Associe chaque type d’étude à son niveau de preuve HAS. ⇒ ECR puissants : 1 ; ECR peu puissants et cohortes : 2 ; cas-témoins : 3 ; séries de cas : 4
+= Niveau de preuve HAS : associe chaque type d’étude au sien. ⇒ ECR puissants : 1 ; ECR peu puissants et cohortes : 2 ; cas-témoins : 3 ; séries de cas : 4
 ~ HAS : de 1 à 4, quel niveau pour quelle étude ?
 ~ Force de la preuve : relie chaque étude à son niveau.
 ~ Quelle étude vaut un niveau 1, laquelle un niveau 4 ?
@@ -22786,13 +22786,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Règles abondantes ou envies pressantes : où se trouve le fibrome ?
 
 @ r61-ethi-d3-def1
-= Notion et définition : appariez. ⇒ Appariement
+= Éthique, morale, déontologie, notion et définition : appariez. ⇒ Appariement
 ~ Éthique, morale, déontologie, droit : que désigne chacun ?
 ~ Relie chaque notion à ce qu’elle recouvre.
 ~ Valeurs en conflit, bien et mal, règles : à quel mot correspond chaque sens ?
 
 @ r61-ethi-w2-def1
-= Associer chaque notion à sa définition. ⇒ Appariement
+= Éthique, droit, déontologie : associer chaque notion à sa définition. ⇒ Appariement
 ~ Éthique, droit, déontologie : quelle différence ?
 ~ Relie chacun de ces trois mots à son sens.
 ~ Réfléchir, obéir à la loi, suivre un code professionnel : quel terme pour chacun ?
@@ -23031,7 +23031,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Règles abondantes, anovulation : quelle suite pour chaque trouble ?
 
 @ lot-002-06
-= Associez chaque notion à sa définition. ⇒ Conflit d’intérêts → intérêt secondaire influençant le jugement
+= Conflits en éthique médicale : associez chaque notion à sa définition. ⇒ Conflit d’intérêts → intérêt secondaire influençant le jugement
 ~ Conflits et déontologie : que désigne chaque terme ?
 ~ Relie conflit d’intérêts, conflit de valeurs et déontologie à leur sens.
 ~ Un médecin et ses obligations morales : quelle définition pour chaque terme ?
@@ -23078,7 +23078,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quatre principes de la sécurité sanitaire : que fait-on concrètement pour chacun ?
 
 @ r61-suiv-lch-img
-= Associe chaque situation à l’imagerie adaptée ⇒ Facteur de risque : échographie à 1 mois
+= Hanche du nourrisson : associe chaque situation à l’imagerie adaptée ⇒ Facteur de risque : échographie à 1 mois
 ~ Hanche du nourrisson : quelle imagerie, et quand ?
 ~ Relie chaque suspicion de luxation à l’examen adapté.
 ~ Nourrisson de 1 mois ou de 5 mois, hanche douteuse : relie situation et imagerie.
@@ -23180,12 +23180,12 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Médiane, écart-type, erreur standard : quel sens pour chacun ?
 
 @ r61-rech-omiques
-= Associe chaque notion à sa définition. ⇒ Exposome : expositions de la vie ; microbiome : micro-organismes ; épigénome : marques sur l’ADN
+= Microbiome, exposome : associe chaque notion à sa définition. ⇒ Exposome : expositions de la vie ; microbiome : micro-organismes ; épigénome : marques sur l’ADN
 ~ Microbiome, exposome, épigénome, phénome : quelle différence ?
 ~ Relie chaque notion « omique » à sa définition.
 
 @ lot-003-10
-= Associez chaque notion à sa définition. ⇒ Efficience → résultat rapporté au coût
+= Efficacité, effectivité, efficience : associez chaque notion à sa définition. ⇒ Efficience → résultat rapporté au coût
 ~ Efficacité, effectivité, efficience, utilité : quelle différence ?
 ~ Relie chaque notion d’évaluation à son sens.
 
@@ -23225,7 +23225,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Relie coping, défense et réévaluation à leur trait.
 
 @ r61-rmm-l-def2
-= Mécanisme et exemple : appariez. ⇒ Appariement
+= Mécanisme de défense et exemple : appariez. ⇒ Appariement
 ~ Défenses psychiques : quel exemple pour chacune ?
 ~ Relie chaque mécanisme de défense à une réaction.
 
@@ -23326,7 +23326,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ PALM-COEIN : relie quatre lettres à leur maladie.
 
 @ r61-valp-l-eth2
-= Notion et définition : appariez. ⇒ Appariement
+= Valeurs du médecin, notion et définition : appariez. ⇒ Appariement
 ~ Morale, éthique, déontologie, droit : à chacun sa définition.
 ~ Quel sens pour chaque notion de la morale au droit ?
 
@@ -23406,7 +23406,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Relie chaque étape dentaire à son âge.
 
 @ r61-rech-smr
-= Associe chaque méthode de standardisation à son principe. ⇒ Directe : population de référence ; indirecte : SMR observés sur attendus
+= Standardisation directe ou indirecte : associe chaque méthode à son principe. ⇒ Directe : population de référence ; indirecte : SMR observés sur attendus
 ~ Standardiser : quel principe pour chaque méthode ?
 ~ Directe, indirecte, SMR : comment procède chacune ?
 
@@ -23426,7 +23426,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Relie chaque type de douleur à sa description.
 
 @ r61-rais-a-eff1
-= Notion et définition : appariez. ⇒ Appariement
+= Efficacité et efficience, notion et définition : appariez. ⇒ Appariement
 ~ Évaluer un traitement : que désigne chaque terme ?
 ~ Relie efficacité, effectivité, efficience et utilité à leur sens.
 
@@ -23481,12 +23481,12 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Relie chaque âge de grossesse au risque rubéoleux.
 
 @ r61-ampx-l-pre1
-= Situation et technique de préservation : appariez. ⇒ Appariement
+= Préservation de la fertilité, situation et technique : appariez. ⇒ Appariement
 ~ Avant une chimiothérapie : comment préserver la fertilité ?
 ~ Relie chaque patient à la méthode de préservation.
 
 @ r61-pub-l-pp2
-= Cause et mécanisme : appariez. ⇒ Appariement
+= Puberté précoce, cause et mécanisme : appariez. ⇒ Appariement
 ~ Puberté précoce : centrale, périphérique ou exogène ?
 ~ Relie chaque cause de puberté précoce à son mécanisme.
 
@@ -24285,7 +24285,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-rech-nst
 = RAR de 5 % : nombre de sujets à traiter ? ⇒ 20
-~ RAR de 5 % : combien de patients traiter pour éviter un événement ?
+~ Risque passé de 12 % à 7 % sous traitement : quel nombre de sujets à traiter ?
 ~ Calcule le NST si le RAR vaut 5 %.
 ~ Réduction absolue de 5 % : quel NST ?
 
@@ -24706,7 +24706,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-valp-l-eth1
 = Éthique médicale : définition ? ⇒ Réflexion sur les finalités de l’action
-~ Qu’est-ce que l’éthique médicale ?
+~ L’éthique en médecine : comment la définir en une phrase ?
 ~ Sur quoi porte la réflexion éthique en médecine ?
 - Calcul du coût des soins / Classement des fautes professionnelles / Description des pratiques d’un service
 
@@ -25147,7 +25147,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 @ r61-amen-e-prl2
 = Macroadénome non sécrétant et prolactine modérément élevée : mécanisme ? ⇒ Compression de la tige
 ~ Pourquoi un gros adénome non sécrétant élève-t-il la prolactine ?
-~ Hyperprolactinémie de déconnexion : quel mécanisme ?
+~ Tumeur hypophysaire non sécrétante, prolactine à 80 : comment l’expliquer ?
 - Destruction du chiasma / Grossesse méconnue / Excès de dopamine
 
 @ r61-amen-w-prl
@@ -28340,7 +28340,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-v71-050-14
 = Nécrose fulgurante des bourses : quelle maladie chronique retrouve-t-on dans la moitié des cas ? ⇒ Diabète
-~ Quelle maladie métabolique favorise la fasciite du périnée ?
+~ Gangrène de Fournier : quel terrain métabolique est classique ?
 ~ Gangrène périnéale révélatrice chez un homme obèse de 58 ans : que dépister ?
 - Hémochromatose / Goutte / Psoriasis
 ~ Quelle maladie fréquente chercher devant une gangrène de Fournier ?
@@ -32978,3 +32978,227 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ « Tu ne les reverras jamais comme avant », message d’un dimanche soir : quelle violence ?
 - Économique / Obstétricale / Symbolique
 ~ Atteindre une femme en passant par ses enfants : quel nom porte cette violence ?
+
+@ r61-v71-036-32
+= Lévonorgestrel pris, pilule reprise le lendemain : que faut-il ajouter ? ⇒ Préservatif
+~ 7 jours de précaution, ovulation seulement décalée : quel moyen ajouter ?
+~ Pharmacienne qui glisse un petit carton avec la plaquette de rattrapage : que contient-il ?
+- Test d’ovulation / Bain de siège / Aspirine à faible dose
+~ Rapports dans les jours suivant une pilule du lendemain : quel moyen utiliser ?
+
+@ r61-v71-036-33
+= Ulipristal pris hier : combien patienter avant un comprimé progestatif ? ⇒ 5 jours
+~ Concurrence sur le récepteur de la progestérone : combien patienter après l’ulipristal ?
+~ Patiente qui sort sa plaquette neuve, boîte d’ulipristal encore dans le sac : combien patienter ?
+- 2 heures / 14 jours / 28 jours
+~ Reprise d’une contraception orale après ulipristal : quel intervalle respecter ?
+
+@ r61-v71-036-34
+= Pilule du lendemain au lévonorgestrel : dès quel IMC proposer plutôt un dispositif intra-utérin ? ⇒ Dès 26 à 30
+~ Concentration sanguine plus basse, efficacité discutée : à partir de quel IMC ?
+~ Balance, toise, calculette, boîte de lévonorgestrel reposée sur l’étagère : à partir de quel IMC ?
+- Dès 17 à 18 / Dès 22 à 23 / Dès 50 à 55
+~ Corpulence et lévonorgestrel : à partir de quel IMC craindre un échec ?
+
+@ r61-v71-050-33
+= Liquide clair collecté entre les deux feuillets autour du testicule : quel nom ? ⇒ Hydrocèle vaginale
+~ Bourse translucide et indolore, testicule noyé : quel nom ?
+~ Lampe de poche derrière une bourse gonflée, lueur rose : quel nom donner ?
+- Kyste du cordon / Orchite ourlienne / Lymphœdème du scrotum
+~ Épanchement séreux de la bourse : comment l’appelle-t-on ?
+
+@ r61-v71-050-34
+= Alpha-fœtoprotéine et hCG élevées chez un homme de 28 ans : quelle cause évoquer ? ⇒ Tumeur du testicule
+~ LDH également élevées, cryopréservation du sperme à prévoir : quelle cause ?
+~ Cycliste gêné par un caillou dur dans la bourse, résultat d’AFP anormal : quelle cause ?
+- Kyste du testicule / Ectopie du testicule / Infarctus du testicule
+~ Marqueurs germinaux anormaux chez un adulte jeune : quelle lésion chercher ?
+
+@ r61-v71-050-35
+= Douleur scrotale brutale, réflexe crémastérien aboli : quelle urgence ? ⇒ Torsion du cordon spermatique
+~ Testicule ascensionné, moins de 6 heures pour agir : quelle urgence ?
+~ Gardien de but réveillé en pleine nuit, une bourse plus haute que l’autre : quelle urgence ?
+- Hernie inguinale simple / Varicocèle thrombosée / Kyste épididymaire
+~ Bourse douloureuse et rétractée à l’anneau, sans fièvre : quelle urgence ?
+
+@ r61-v71-050-36
+= Spermogramme altéré, veines scrotales gauches dilatées : quelle anomalie ? ⇒ Varicocèle
+~ Reflux veineux spermatique, majoré par la manœuvre de Valsalva : quelle anomalie ?
+~ Couple sans enfant depuis deux ans, examen debout, cordons mous au-dessus du testicule : quelle anomalie ?
+- Hématocèle / Hypospadias / Phimosis
+~ Dilatation du plexus pampiniforme : comment se nomme-t-elle ?
+
+@ r61-v71-036-35
+= IMC à 34, rapport à risque quatre jours plus tôt : quelle méthode choisir ? ⇒ DIU au cuivre
+~ Efficacité non liée au poids, pose possible jusqu’à 5 jours : quelle méthode ?
+~ Sage-femme qui prépare un spéculum plutôt qu’un comprimé, patiente de 98 kg : quelle méthode ?
+- Spermicide en ovule / Patch contraceptif / Progestatif injectable
+~ Contraception d’urgence efficace à plus de 99 % quel que soit le poids : laquelle ?
+
+@ r61-v71-050-37
+= Épididymite avec brûlures urinaires : quel geste recherche une prostatite associée ? ⇒ Toucher rectal
+~ Prostate douloureuse à chercher devant une bourse inflammatoire : par quel geste ?
+~ Retraité fébrile, bourse rouge, jet faible, gant posé sur le plateau : quel geste ?
+- Sondage urinaire / Palpation des aisselles / Auscultation du scrotum
+~ Bourse chaude et fièvre chez l’homme mûr : quel geste complète l’examen ?
+
+@ r61-v71-040-14
+= Douleur pelvienne et métrorragies, test urinaire douteux : que doser ? ⇒ hCG plasmatiques
+~ Grossesse extra-utérine à exclure, évolution suivie à 48 heures : quel dosage ?
+~ Bandelette à la seconde barre pâle, interne d’obstétrique perplexe : quel dosage demander ?
+- CA 125 sérique / LH urinaire / Œstradiol salivaire
+~ Femme jeune qui saigne et souffre du bas-ventre : quel dosage sanguin en premier ?
+
+@ r61-v71-040-15
+= Douleur pelvienne soudaine après un rapport, épanchement, test de grossesse négatif : quelle cause ? ⇒ Rupture hémorragique de kyste
+~ Seconde moitié du cycle, hémoglobine à surveiller, Douglas rempli : quelle cause ?
+~ Femme sous anticoagulant, ventre tendu, pâleur, ovaire entouré de caillots : quelle cause ?
+- Torsion de fibrome / Mittelschmerz simple / Pyosalpinx
+~ Corps jaune qui saigne dans le péritoine : quel diagnostic retenir ?
+
+@ r61-v71-015-14
+= Danger imminent un dimanche : quelle autorité locale signe la mesure provisoire ? ⇒ Le maire
+~ Relais du préfet sous 48 heures, commissaire à Paris : quelle autorité locale ?
+~ Écharpe tricolore posée sur la chaise, avis médical lu en pleine nuit : qui signe ?
+- Le juge des tutelles / Le notaire / Le recteur
+~ Arrêté provisoire avant celui du préfet : qui peut le prendre ?
+
+@ r61-v71-015-15
+= Trouble mental avec atteinte grave à l’ordre public : sur quoi reposent les soins contraints ? ⇒ Décision du représentant de l’État
+~ Arrêté du préfet, certificat d’un médecin extérieur : sur quoi reposent ces soins ?
+~ Sabre brandi au marché, voix qui commandent, gyrophares, préfecture au téléphone : quel fondement ?
+- Jugement de tutelle / Avis du médecin traitant / Requête du voisinage
+~ Soins psychiatriques SDRE : sur quoi reposent-ils ?
+
+@ r61-v71-015-16
+= Période d’observation en soins psychiatriques contraints : quand examiner et certifier ? ⇒ 24 h et 72 h
+~ Psychiatre de l’établissement, décision sur la forme des soins : à quels moments ?
+~ Dossier ouvert hier soir, deux cases de certificats vides : à quels moments les remplir ?
+- 2 h et 4 h / 5 et 10 jours / 3 et 9 mois
+~ Observation initiale d’un patient admis sans son accord : quels certificats horaires ?
+
+@ r61-v71-015-17
+= Soins à la demande d’un tiers : quelle qualité doit avoir le signataire ? ⇒ Proche agissant dans son intérêt
+~ Relation antérieure à la demande, lettre manuscrite : qui peut signer ?
+~ Sœur qui rédige à la main sur un coin de table : à quel titre ?
+- Psychiatre d’accueil / Employeur inquiet / Créancier du patient
+~ Demande manuscrite d’hospitalisation : qui a le droit de la rédiger ?
+
+@ r61-v71-015-18
+= Schizophrène stabilisé, consultations imposées : que permet le programme de soins ? ⇒ Soins obligés hors temps plein
+~ Consultations et hôpital de jour, réadmission si non-respect : quelle modalité ?
+~ Injection mensuelle au CMP, retour à son studio, mesure toujours en cours : quelle modalité ?
+- Contention au domicile / Hospitalisation libre / Peine de probation
+~ Levée de l’hospitalisation complète mais pas de la contrainte : quelle modalité ?
+
+@ r61-v71-015-19
+= Péril imminent sans tiers : qui l’hôpital informe-t-il dans la journée ? ⇒ La famille
+~ Tuteur ou proche à défaut, dans les 24 heures : qui informer ?
+~ Téléphone du patient déverrouillé, cadre de garde qui cherche « maman » dans les contacts : qui informer ?
+- La banque / Le syndic / L’université
+~ Admission pour péril imminent : quelle information est obligatoire sous 24 heures ?
+
+@ r61-v71-015-20
+= Isolement et contention prolongés : quel magistrat les contrôle ? ⇒ Juge judiciaire du siège
+~ Ancien rôle du juge des libertés, audience avant 12 jours : quel magistrat ?
+~ Salle d’audience au sein de l’hôpital, avocat commis d’office, patient en pyjama : quel magistrat ?
+- Juge d’instruction / Juge consulaire / Conseiller prud’homal
+~ Hospitalisation complète sans consentement : qui peut en ordonner la mainlevée ?
+
+@ r61-v71-020-13
+= Rapport standardisé de mortalité : quel quotient calcule-t-on ? ⇒ Décès observés sur décès attendus
+~ Égal à 1 s’il n’y a aucune différence avec la référence : quel quotient ?
+~ Tableur d’épidémiologiste, deux colonnes de chiffres, une division : quel quotient donne le SMR ?
+- Années perdues sur décès / Malades sur non-malades / Décès précoces sur tardifs
+~ SMR : que met-on au numérateur et au dénominateur ?
+
+@ r61-v71-020-14
+= Essai clinique : à quoi reconnaît-on le promoteur ? ⇒ Initiative et gestion de l’étude
+~ Assurance souscrite, financement vérifié : quel rôle distingue le promoteur de l’investigateur ?
+~ CHU dont le logo figure en tête du protocole, assurance à son nom : quel rôle ?
+- Prescription des soins courants / Tirage au sort des lits / Surveillance par un juge
+~ Laboratoire ou CHU qui lance une RIPH : quelles responsabilités prend-il ?
+
+@ r61-v71-020-15
+= Mortalité de la Creuse et du Val-d’Oise : pourquoi standardiser les taux ? ⇒ Comparer des structures d’âge différentes
+~ Population de référence choisie, facteur de confusion maîtrisé : pourquoi standardiser ?
+~ Carte de France en couleurs, élu alarmé par le rouge de la Creuse : pourquoi standardiser ?
+- Prouver une causalité / Réduire le nombre de sujets / Mesurer la qualité de vie
+~ Taux brut ou taux standardisé : que permet le second ?
+
+@ r61-v71-020-16
+= Mineurs de fond : cent quarante décès, cent attendus. Quelle lecture ? ⇒ 40 % de décès en excès
+~ SMR supérieur à 1, travailleurs sains au départ : comment lire cent quarante pour cent ?
+~ Registre d’une mine fermée, colonnes de décès, ingénieur qui conteste : comment lire ce résultat ?
+- 14 % de décès évités / 60 % de décès évités / 1,4 % de décès en excès
+~ Observés cent quarante, attendus cent : que conclure sur la mortalité du groupe ?
+
+@ r61-v71-024-47
+= Hémorragie de la délivrance : au-delà de quel délai le TXA perd-il son bénéfice ? ⇒ Après 3 heures
+~ Essai WOMAN, 1 g intraveineux lent : au-delà de quel délai est-ce inutile ?
+~ Horloge de la salle de naissance, ampoule oubliée sur le chariot : quel délai ?
+- Après 5 minutes / Après 12 heures / Après 45 minutes
+~ Antifibrinolytique et accouchement : jusqu’à quand l’injecter ?
+
+@ r61-v71-034-25
+= Fièvre du post-partum malgré les antibiotiques, veine ovarienne thrombosée : quoi ajouter ? ⇒ Héparine
+~ Scanner injecté montrant un thrombus pelvien : quel traitement ajouter ?
+~ Césarisée fébrile au dixième jour, hémocultures stériles, douleur du flanc droit : quel traitement ajouter ?
+- Diurétique / Antifongique / Utérotonique
+~ Thrombose de la veine ovarienne après l’accouchement : quel traitement s’impose ?
+
+@ r61-v71-034-26
+= Engorgement mammaire bilatéral à la montée de lait : que conseiller ? ⇒ Tétées plus fréquentes
+~ Expression manuelle, douche chaude, fièvre légère : quel conseil ajouter ?
+~ Seins durs comme du bois, bébé qui glisse du mamelon : que conseiller ?
+- Biberon de complément la nuit / Pansement alcoolisé / Restriction hydrique
+~ Stase lactée du troisième jour : quel est le premier conseil ?
+
+@ r61-v71-004-26
+= Hospitalisation à l’étranger dans l’année : quel dépistage à l’admission en France ? ⇒ Écouvillon rectal
+~ EPC et ERV recherchés, isolement contact en attendant : quel prélèvement ?
+~ Touriste opéré à Bangkok, avion sanitaire, chambre seule à l’arrivée : quel prélèvement ?
+- Biopsie cutanée / Ponction sternale / Frottis conjonctival
+~ Portage digestif de bactéries hautement résistantes : comment le chercher ?
+
+@ r61-v71-004-27
+= Porteur d’une bactérie hautement résistante qui change d’unité : que faire avant le départ ? ⇒ Informer le service d’aval
+~ Fiche de liaison et équipe d’hygiène : quelle étape avant un transfert ?
+~ Brancardier prêt, étiquette « EPC » sur le dossier, téléphone décroché : pour faire quoi ?
+- Doubler l’antibiotique / Brûler le linge / Fermer l’hôpital
+~ Transfert d’un patient porteur d’EPC : quelle mesure évite une épidémie ailleurs ?
+
+@ r61-v71-009-07
+= Don de rein entre sœurs : qui recueille le consentement de la donneuse ? ⇒ Président du tribunal judiciaire
+~ Comité d’experts également saisi, accord révocable à tout moment : quelle autorité ?
+~ Deux sœurs, l’une dialysée, convocation au palais de justice : devant qui ?
+- Procureur général de la Cour / Préfet du département / Juge des enfants
+~ Prélèvement d’organe sur donneur vivant : quelle autorité vérifie l’accord ?
+
+@ r61-v71-009-08
+= Sauvegarde, curatelle, tutelle : quel texte les a réformées ? ⇒ Loi du 5 mars 2007
+~ Nécessité, subsidiarité, proportionnalité : quel texte pose ces principes ?
+~ Étudiant en droit et en médecine, fiche sur la curatelle, date à retenir : quel texte ?
+- Loi du 13 août 2004 / Loi du 26 janvier 2016 / Loi du 22 avril 2005
+~ Création du mandat de protection future : par quel texte ?
+
+@ r61-v71-009-09
+= Curatelle ou tutelle prononcée : quelle durée initiale maximale en règle générale ? ⇒ 5 ans
+~ Certificat circonstancié, altération non irrémédiable : quelle durée initiale au plus ?
+~ Jugement plié dans le dossier d’une dame désorientée, prochaine révision notée : quelle durée ?
+- 3 mois / 30 ans / 2 ans
+~ Mesure de protection juridique : quand le juge doit-il au plus tard la réexaminer ?
+
+@ r61-v71-009-10
+= Mandat signé en bonne santé : à quel moment entre-t-il en application ? ⇒ Quand l’altération est médicalement constatée
+~ Certificat d’un médecin inscrit, visa du greffe : quand ce mandat s’applique-t-il ?
+~ Enveloppe chez le notaire, signataire encore vif à 80 ans : quand servira-t-elle ?
+- Dès le dépôt chez le notaire / À l’entrée en maison de retraite / Un an après la signature
+~ Mandat de protection future : quel événement le déclenche ?
+
+@ r61-v71-009-11
+= Opposition au don d’organes dite à table, jamais écrite : compte-t-elle ? ⇒ Valable si un proche en témoigne
+~ Retranscription écrite et signée par l’équipe : quelle valeur a une opposition orale ?
+~ Frère qui se souvient d’une conversation de vacances, coordinatrice qui prend note : quelle valeur ?
+- Nulle hors registre / Valable un an / Valable après accord du préfet
+~ Consentement présumé : que vaut un refus oral ?

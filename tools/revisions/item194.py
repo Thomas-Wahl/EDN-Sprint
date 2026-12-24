@@ -86,7 +86,7 @@ CEDEF = ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/pa
 SAPL = ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x")
 
 C(Carte("lup2-def", "194-01", "maladies", "Lupus systémique", "truefalse", 1,
-    "Lupus systémique : vrai ou faux ?",
+    "Qu’est-ce que le lupus systémique : vrai ou faux ?",
     ["Maladie auto-immune polymorphe non spécifique d’organe, à AAN"],
     ["Poussées et rémissions", "Systémique"],
     "Polymorphe",
@@ -356,7 +356,7 @@ C(Carte("lup-x-re3", "194-06", "biologie", "Indication de biopsie rénale", "sin
     "Au cours du lupus, une protéinurie ≥ 0,5 g/g (ou 50 mg/mmol), surtout avec hématurie ou insuffisance rénale, impose une biopsie rénale : la classe histologique guide le traitement.",
     SFNDT, saisie=unique("+Biopsie rénale", "Scanner abdominal", "Surveillance à un an", "Arrêt de l’hydroxychloroquine")))
 C(Carte("lup-x-hcq", "194-06", "medicaments", "Hydroxychloroquine", "truefalse", 5,
-    "Hydroxychloroquine dans le lupus : vrai ou faux ?",
+    "Place de l’hydroxychloroquine dans le lupus : vrai ou faux ?",
     ["Vrai"],
     ["Rétine", "Poussées", "Grossesse"],
     "Traitement de fond",
@@ -1563,3 +1563,59 @@ C(Carte("v71-194-49", "194-02", "maladies", "Tout se bouche à la fois", "unique
     "Forme",
     "Le traitement associe héparine, corticoïdes et échanges plasmatiques.",
     ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Catastrophique", "Séronégatif", "Obstétrical", "Néonatal")))
+C(Carte("v71-194-50", "194-08", "sante-publique", "Crème et chapeau", "unique", 1,
+    "Lupus avec atteinte de la peau : quelle éviction conseiller en premier ?",
+    ["Exposition solaire"],
+    ["Indice 50 toute l’année", "UVB"],
+    "Éviction",
+    "La vitamine D est alors à supplémenter.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Exposition solaire", "Exposition au froid", "Consommation de gluten", "Contact avec les animaux")))
+C(Carte("v71-194-51", "194-08", "signes", "Les sillons nasogéniens restent clairs", "unique", 1,
+    "Plaques rouges des deux joues et du nez dans le lupus : quel nom ?",
+    ["Vespertilio"],
+    ["Sillons nasogéniens épargnés", "Photosensibilité"],
+    "Nom",
+    "Il disparaît sans cicatrice.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Vespertilio", "Livedo", "Érythème noueux", "Érythrose")))
+C(Carte("v71-194-52", "194-08", "maladies", "Pustules et bouffées de chaleur", "unique", 1,
+    "Rougeurs du visage, flushs, papules et pustules : quel diagnostic plutôt que le lupus ?",
+    ["Rosacée"],
+    ["Alcool et épices déclenchants", "Après 30 ans"],
+    "Diagnostic",
+    "Les comédons sont absents.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Rosacée", "Psoriasis", "Eczéma", "Impétigo")))
+C(Carte("v71-194-53", "194-08", "maladies", "La levure des plis du nez", "unique", 1,
+    "Squames grasses des sillons nasogéniens et des sourcils : quel diagnostic ?",
+    ["Dermite séborrhéique"],
+    ["Kétoconazole local", "Stress et hiver"],
+    "Diagnostic",
+    "Elle touche précisément la zone que le lupus épargne.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermite séborrhéique", "Lupus cutané aigu", "Dermatomyosite", "Eczéma de contact")))
+C(Carte("v71-194-54", "194-08", "maladies", "Des paupières lilas", "unique", 2,
+    "Paupières violacées et gonflées, papules sur les phalanges : quelle maladie ?",
+    ["Dermatomyosite"],
+    ["CPK élevées", "Cancer à chercher"],
+    "Maladie",
+    "Chez l’adulte, un cancer est associé une fois sur quatre environ.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermatomyosite", "Sclérodermie systémique", "Lupus systémique", "Maladie de Still")))
+C(Carte("v71-194-55", "194-08", "signes", "Rien ne reste", "unique", 2,
+    "Lupus cutané discoïde ou aigu : que laisse la forme aiguë en guérissant ?",
+    ["Aucune trace"],
+    ["Contraire du discoïde", "Restitution complète"],
+    "Évolution",
+    "Le discoïde, lui, laisse une atrophie définitive.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Aucune trace", "Cicatrice atrophique", "Alopécie définitive", "Croûte épaisse")))
+C(Carte("v71-194-56", "194-08", "signes", "Pas de pus dans le lupus", "unique", 2,
+    "Rosacée ou lupus : quelle lésion élémentaire fait pencher pour la première ?",
+    ["Pustule"],
+    ["Papules inflammatoires associées", "Flushs"],
+    "Lésion",
+    "Le lupus cutané n’en comporte pas.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Pustule", "Squame fine", "Érythème", "Œdème")))
+C(Carte("v71-194-57", "194-08", "medicaments", "Une crème sur les joues", "unique", 2,
+    "Poussée cutanée limitée du lupus : que prescrire localement ?",
+    ["Dermocorticoïde"],
+    ["Durée courte sur le visage", "Hydroxychloroquine associée"],
+    "Topique",
+    "Le tacrolimus topique est une autre possibilité.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermocorticoïde", "Antifongique local", "Rétinoïde local", "Antibiotique local")))

@@ -183,7 +183,7 @@ C(Carte("oeso-m-fog1", "305-06", "imagerie", "Indications de la gastroscopie", "
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("oeso-r-his1", "305-01", "maladies", "Cancers de l’œsophage", "match", 4,
-    "Associer type histologique et caractéristique",
+    "Cancer de l’œsophage : associer type histologique et caractéristique",
     ["Associer"],
     ["Tiers", "Synergie"],
     "Histologie",

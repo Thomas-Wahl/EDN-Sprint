@@ -211,7 +211,7 @@ C(Carte("ssan-l-eta2", "016-10", "seuils", "Nombre d’établissements", "unique
     "La France compte environ 3 000 établissements de santé (≈ 1 350 publics, ≈ 650 ESPIC, ≈ 1 000 privés lucratifs) ; le public concentre la majorité des lits.",
     DREES, saisie=unique("+≈ 3 000", "≈ 300", "≈ 30 000", "≈ 800")))
 C(Carte("ssan-l-ine1", "016-16", "sante-publique", "Inégalités sociales de recours", "truefalse", 3,
-    "Inégalités sociales de santé : vrai ou faux ?",
+    "Position sociale et état de santé : vrai ou faux ?",
     ["Évaluer"],
     ["Gradient", "Catégories"],
     "Recours",

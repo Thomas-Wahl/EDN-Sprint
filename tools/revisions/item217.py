@@ -119,7 +119,7 @@ C(Carte("smn-w-frottis", "217-02", "biologie", "Frottis du syndrome mononucléos
     SFH, saisie=unique("+Polymorphes, hyperbasophiles", "Monomorphes, blastiques", "Petits, matures, nus", "Cellules à noyau clivé en fleur et monomorphes")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("smn-x-in1", "217-04", "etiologies", "Syndrome mononucléosique", "match", 5,
-    "Associe chaque élément d’interrogatoire à la cause évoquée.",
+    "Syndrome mononucléosique : associe chaque élément d’interrogatoire à la cause évoquée.",
     ["Viande peu cuite : toxoplasmose"],
     ["Exposition", "Contact", "Délai"],
     "Orientation",
@@ -156,7 +156,7 @@ C(Carte("smn-x-in5", "217-04", "biologie", "Syndrome mononucléosique", "single"
     "Le syndrome mononucléosique se définit au frottis par la présence de grands lymphocytes activés hyperbasophiles (plus de 10 % des leucocytes) ; il s’accompagne souvent d’une atteinte hépatique (cytolyse modérée).",
     SFH, saisie=unique("+Lymphocytes activés hyperbasophiles", "Blastes circulants", "Polynucléaires hypersegmentés", "Schizocytes nombreux avec haptoglobine effondrée")))
 C(Carte("smn-x-in6", "217-04", "etiologies", "Mononucléose infectieuse", "truefalse", 5,
-    "Mononucléose infectieuse : vrai ou faux ?",
+    "Mononucléose à EBV, transmission et signes : vrai ou faux ?",
     ["Vrai"],
     ["Adolescent", "Salive", "Amoxicilline"],
     "Particularités",
@@ -270,7 +270,7 @@ C(Carte("smn-c-eti3", "217-05", "biologie", "Démarche du syndrome mononucléosi
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("smn-s2-fro1", "217-02", "biologie", "Syndrome mononucléosique : frottis", "truefalse", 3,
-    "Frottis d’un syndrome mononucléosique : vrai ou faux ?",
+    "Lymphocytes du syndrome mononucléosique au frottis : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Frottis", "Lymphocytes"],
     "Cellules",

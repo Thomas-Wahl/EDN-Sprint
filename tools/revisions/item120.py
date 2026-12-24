@@ -237,7 +237,7 @@ C(Carte("imob-i-dec3", "120-04", "complications", "Attitudes vicieuses", "unique
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("imob-l-phy1", "120-05", "mecanismes", "Physiopathologie du décubitus", "match", 3,
-    "Complication et mécanisme : appariez.",
+    "Alitement prolongé, complication et mécanisme : appariez.",
     ["Appariement"],
     ["Alitement", "Immobilité"],
     "Mécanismes",

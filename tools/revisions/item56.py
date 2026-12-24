@@ -219,7 +219,7 @@ C(Carte("ehan-e3-aide1", "056-03", "prises-en-charge", "Handicap de l’enfant :
     "Enfant en situation de handicap : évaluation globale (développement, sensoriel, moteur, cognitif, comportement, retentissement familial) ; MDPH : AEEH (allocation d’éducation de l’enfant handicapé), PPS (projet personnalisé de scolarisation), AESH (accompagnant), orientation en établissement ; CAMSP de 0 à 6 ans.",
     LOI, saisie=appariement(("AEEH", "Allocation financière"), ("PPS", "Scolarisation adaptée"), ("AESH", "Accompagnant en classe"), ("CAMSP", "Prise en charge précoce de 0 à 6 ans"))))
 C(Carte("ehan-e3-str1", "056-05", "prises-en-charge", "Handicap : structures", "match", 2,
-    "Structure et public : appariez.",
+    "Enfant handicapé, structure et public : appariez.",
     ["Appariement"],
     ["Handicap", "Structures"],
     "Structures",

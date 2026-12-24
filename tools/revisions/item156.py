@@ -289,7 +289,7 @@ C(Carte("ioa-w-ponction-cristaux", "156-07", "biologie", "Ponction articulaire",
     COFER, saisie=unique("+Non", "Oui", "Oui si fièvre absente", "Non, sauf si l’uricémie est élevée")))
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("ioa-y-om1", "156-17", "signes", "Ostéomyélite aiguë de l’enfant", "truefalse", 4,
-    "Ostéomyélite aiguë de l’enfant : vrai ou faux ?",
+    "Enfant avec ostéomyélite aiguë : vrai ou faux ?",
     ["Vrai"],
     ["Métaphyse", "Radiographie", "Genou"],
     "Sémiologie",
@@ -507,7 +507,7 @@ C(Carte("ioa-l-epi1", "156-02", "seuils", "Épidémiologie des IOA", "truefalse"
     "L’arthrite septique touche environ 5 à 10 personnes pour 100 000 par an. Les IOA sont plus fréquentes aux âges extrêmes ; terrains à risque : patient porteur de prothèse articulaire, usager de drogue IV, immunodéprimé, diabétique. Les infections sur matériel augmentent avec le nombre de prothèses posées.",
     PILLY, saisie=vrai_faux("V ≈ 5 à 10 arthrites pour 100 000 par an | ≈ 5 à 10 arthrites pour 100 par an", "V Plus fréquentes aux âges extrêmes | Plus fréquentes entre 20 et 40 ans", "V Usage de drogue IV à risque | Usage de drogue IV sans effet")))
 C(Carte("ioa-l-mec1", "156-03", "mecanismes", "Mécanismes des IOA", "match", 3,
-    "Mécanisme et situation : appariez.",
+    "Infection osseuse, mécanisme et situation : appariez.",
     ["Appariement"],
     ["Os", "Contamination"],
     "Mécanismes",
@@ -523,7 +523,7 @@ C(Carte("ioa-l-mec2", "156-03", "mecanismes", "Biofilm", "unique", 3,
 
 # --- couverture 2026-12 (vague 24) ---
 C(Carte("ioa-n2-sd1", "156-14", "signes", "Spondylodiscite : présentation", "truefalse", 3,
-    "Spondylodiscite : vrai ou faux ?",
+    "Spondylodiscite, siège et imagerie : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Rachis", "Infection"],
     "Clinique",
@@ -1284,3 +1284,24 @@ C(Carte("v71-156-43", "156-10", "imagerie", "Une radio trompeuse", "unique", 2,
     "Aspect",
     "Le pincement n’apparaît qu’après une à deux semaines.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Une interligne conservée", "Un pincement complet", "Une ankylose osseuse", "Des géodes en miroir")))
+C(Carte("v71-156-44", "156-08", "prises-en-charge", "Sans appui, la plaie respire", "unique", 1,
+    "Mal perforant plantaire : quel principe local conditionne la cicatrisation ?",
+    ["Mise en décharge"],
+    ["Chaussure ou botte adaptée", "Béquilles"],
+    "Principe",
+    "Sans elle, aucun antibiotique ne suffit.",
+    ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Mise en décharge", "Bain de pieds quotidien", "Pommade antibiotique", "Marche rapide régulière")))
+C(Carte("v71-156-45", "156-19", "medicaments", "Dose élevée, voie veineuse", "unique", 3,
+    "Infection osseuse de l’enfant à staphylocoque sensible : quel antibiotique intraveineux d’abord ?",
+    ["Céfazoline"],
+    ["Forte dose", "Relais oral précoce"],
+    "Antibiotique",
+    "Elle couvre le staphylocoque et Kingella.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+Céfazoline", "Ceftazidime", "Azithromycine", "Gentamicine seule")))
+C(Carte("v71-156-46", "156-19", "germes", "La rate n’est plus là", "unique", 2,
+    "Drépanocytose et douleur osseuse fébrile : quel germe s’ajoute au staphylocoque ?",
+    ["Salmonella"],
+    ["Asplénie fonctionnelle", "Bacille à Gram négatif digestif"],
+    "Germe",
+    "La céphalosporine de troisième génération le couvre.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+Salmonella", "Pseudomonas", "Legionella", "Clostridium")))

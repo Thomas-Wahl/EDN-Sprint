@@ -407,7 +407,7 @@ C(Carte("tcan-c-cib1", "294-03", "medicaments", "Classes de traitements anticanc
     "Thérapies ciblées : agissent sur une anomalie moléculaire de la tumeur, anticorps monoclonaux (trastuzumab anti-HER2) ou inhibiteurs de tyrosine kinase (osimertinib anti-EGFR). Immunothérapie : inhibiteurs de points de contrôle immunitaire (anti-PD-1 pembrolizumab, anti-CTLA-4 ipilimumab) levant le frein des lymphocytes T. Hormonothérapie : tamoxifène, anti-aromatases.",
     CNEC, saisie=appariement(("Trastuzumab", "HER2"), ("Osimertinib", "EGFR muté"), ("Pembrolizumab", "PD-1"), ("Ipilimumab", "CTLA-4"))))
 C(Carte("tcan-c-cib2", "294-03", "medicaments", "Immunothérapie anticancéreuse", "truefalse", 3,
-    "Inhibiteurs de points de contrôle immunitaire : vrai ou faux ?",
+    "Immunothérapie anti-PD-1 ou anti-CTLA-4 : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Lymphocytes T", "Toxicité"],
     "Mécanisme",
@@ -489,7 +489,7 @@ C(Carte("tcan-e3-lys1", "294-14", "prises-en-charge", "Lyse tumorale : préventi
     "Syndrome de lyse tumorale : hyperkaliémie, hyperphosphorémie, hypocalcémie, hyperuricémie, insuffisance rénale aiguë ; risque : tumeurs à prolifération rapide et chimiosensibles (Burkitt, leucémie aiguë, forte masse tumorale, LDH élevées) ; prévention : hyperhydratation, rasburicase (haut risque) ou allopurinol, surveillance biologique rapprochée, pas d’apport de potassium.",
     SFRO, saisie=multiple("+Hyperhydratation", "+Rasburicase si haut risque", "+Surveillance biologique rapprochée", "Supplémentation potassique", "Restriction hydrique")))
 C(Carte("tcan-e3-ini1", "294-10", "methodologie", "Chimiothérapie : dispositif d’annonce", "multiple", 2,
-    "Dispositif d’annonce en cancérologie : composantes ?",
+    "Dispositif d’annonce d’un cancer : que comprend-il ?",
     ["Temps d’accompagnement soignant", "Accès aux soins de support", "Lien avec le médecin traitant"],
     ["Cancer", "Annonce"],
     "Annonce",
@@ -854,3 +854,10 @@ C(Carte("v71-294-16", "294-18", "prises-en-charge", "Reprendre après le médeci
     "Temps",
     "L’infirmière reformule et repère les besoins.",
     ("INCa · Dispositif d’annonce et réunion de concertation pluridisciplinaire (plan cancer)", "https://www.e-cancer.fr"), saisie=unique("+Accompagnement soignant", "Bilan éducatif scolaire", "Consentement notarié", "Bilan orthophonique")))
+C(Carte("v71-294-17", "294-01", "scores", "Au microscope, sept sur douze", "unique", 1,
+    "Compte rendu opératoire « pN2 » : quelle atteinte ce chiffre traduit-il ?",
+    ["Atteinte des ganglions"],
+    ["Curage", "Lettre N du TNM"],
+    "Atteinte",
+    "Le « p » signifie analyse par le pathologiste.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Atteinte des ganglions", "Taille de la tumeur", "Atteinte des organes à distance", "Atteinte des marges")))

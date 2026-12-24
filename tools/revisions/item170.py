@@ -249,7 +249,7 @@ C(Carte("palu-w-grave-bio", "170-04", "biologie", "Accès palustre grave", "mult
     "Critères biologiques de gravité : parasitémie > 4 %, hyperlactatémie ou acidose, hypoglycémie, insuffisance rénale, anémie profonde, hyperbilirubinémie. Un seul critère suffit.",
     SPILF, saisie=multiple("+Parasitémie à 6 %", "+Hypoglycémie", "+Acidose métabolique", "Thrombopénie isolée à 120 G/L", "CRP à 40 mg/L")))
 C(Carte("palu-w-pec-amb", "170-07", "prises-en-charge", "Prise en charge du paludisme", "truefalse", 6,
-    "Paludisme à falciparum non compliqué de l’adulte : vrai ou faux ?",
+    "Paludisme non compliqué, où le traiter : vrai ou faux ?",
     ["Ambulatoire possible sous conditions"],
     ["Domicile", "Contrôle", "Observance"],
     "Critères stricts",
@@ -304,7 +304,7 @@ C(Carte("palu-w-chimio-doxy", "170-12", "medicaments", "Chimioprophylaxie", "sin
     "Doxycycline : 1 prise/jour, débutée la veille du départ et poursuivie 4 semaines après le retour (photosensibilisation, contre-indiquée chez l’enfant de moins de 8 ans et la femme enceinte). Atovaquone-proguanil : 7 jours après le retour.",
     BEH, saisie=unique("+4 semaines", "7 jours", "3 mois", "48 heures après la dernière piqûre")))
 C(Carte("palu-w-chimio-vf", "170-12", "medicaments", "Chimioprophylaxie", "truefalse", 6,
-    "Chimioprophylaxie antipaludique : vrai ou faux ?",
+    "Voyage et prévention du paludisme : vrai ou faux ?",
     ["Ne protège pas à 100 %"],
     ["Fièvre", "Retour", "Efficacité"],
     "Pas de garantie",

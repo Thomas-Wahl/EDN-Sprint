@@ -215,7 +215,7 @@ C(Carte("tf2-nez-gravite", "335-24", "complications", "Fracture du nez : hémato
     "Critères de gravité d’une fracture des os nasaux : hématome de cloison (tuméfaction bleutée bilatérale obstruant les fosses nasales), qui impose un drainage chirurgical en urgence pour éviter l’abcès, la nécrose cartilagineuse et l’ensellure ; épistaxis abondante ; fracture ouverte ; rhinorrhée cérébrospinale. Fracture déplacée simple : réduction vers J5-J10, après fonte de l’œdème.",
     CMF, saisie=unique("+Drainage en urgence", "Réduction à J10", "Méchage simple et surveillance", "Antibiotique")))
 C(Carte("tf2-lefort-def", "335-25", "scores", "Classification de Le Fort", "match", 2,
-    "Associe chaque fracture de Le Fort à son trait.",
+    "Le Fort I, II, III : associe chaque fracture à son trait.",
     ["I horizontale basse, II pyramidale, III disjonction craniofaciale"],
     ["Étage moyen de la face", "Mobilité du maxillaire"],
     "Niveau du trait",
@@ -308,7 +308,7 @@ C(Carte("tf-v-mandibule-vf", "335-09", "signes", "Fractures de la mandibule", "t
                           "V Une otorragie peut accompagner une fracture du condyle | Une otorragie écarte une fracture du condyle",
                           "F L’hypoesthésie du menton touche le V2 | L’hypoesthésie du menton touche le V3")))
 C(Carte("tf-v-plancher-vf", "335-18", "signes", "Fracture du plancher de l’orbite", "truefalse", 5,
-    "Fracture du plancher de l’orbite : vrai ou faux ?",
+    "Signes d’une fracture du plancher orbitaire : vrai ou faux ?",
     ["Diplopie, élévation limitée, hypoesthésie V2"],
     ["Coup de poing", "Énophtalmie", "Sous-orbitaire"],
     "Orbite",
@@ -409,7 +409,7 @@ C(Carte("tf-w-examen-v2", "335-02", "signes", "Examen du traumatisé facial", "s
     "L’hypoesthésie de la joue, de l’aile du nez et de la lèvre supérieure traduit une atteinte du nerf infra-orbitaire (V2) : fracture du zygoma ou du plancher de l’orbite. Le nerf alvéolaire inférieur (V3) donne une hypoesthésie labio-mentonnière.",
     CMF, saisie=unique("+Nerf infra-orbitaire", "Nerf alvéolaire inférieur", "Nerf facial", "Nerf supra-orbitaire")))
 C(Carte("tf-w-dent-delai", "335-07", "prises-en-charge", "Traumatisme dentaire", "truefalse", 5,
-    "Expulsion d’une dent définitive : vrai ou faux ?",
+    "Dent expulsée par un choc : vrai ou faux ?",
     ["Réimplanter au plus vite en tenant la couronne"],
     ["Racine", "Lait", "Minutes"],
     "Délai court",
@@ -816,7 +816,7 @@ C(Carte("tf-i-zyg1", "335-13", "maladies", "Fracture du zygoma : définition", "
     "La fracture du zygoma (os malaire) est une disjonction de ses attaches : elle intéresse le plancher de l’orbite, le rebord orbitaire latéral (suture fronto-zygomatique), l’arcade zygomatique et le pilier canin (paroi antérieure du sinus maxillaire).",
     CMF, saisie=multiple("+Plancher de l’orbite", "+Pilier canin", "+Arcade zygomatique", "+Rebord orbitaire latéral", "Condyle mandibulaire", "Lame criblée")))
 C(Carte("tf-i-zyg2", "335-13", "signes", "Fracture du zygoma : signes", "multiple", 4,
-    "Fracture du zygoma : signes cliniques ?",
+    "Fracture du zygoma : que retrouve l’examen ?",
     ["Hypoesthésie sous-orbitaire", "Enfoncement de la pommette", "Diplopie", "Limitation de l’ouverture buccale"],
     ["V2", "Orbite"],
     "Clinique",
@@ -887,7 +887,7 @@ C(Carte("tf-n2-pec1", "335-31", "scores", "Traumatisme crânien de l’enfant", 
 
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("tf-u2-zyg1", "335-14", "signes", "Fracture du zygoma", "multiple", 3,
-    "Fracture du zygoma : signes cliniques ?",
+    "Fracture de l’os zygomatique : quels signes rechercher ?",
     ["Hémorragie sous-conjonctivale externe", "Ecchymose vestibulaire supérieure", "Hypoesthésie sous-orbitaire", "Limitation de l’ouverture buccale", "Otorragie"],
     ["Pommette", "Orbite"],
     "Clinique",
@@ -917,7 +917,7 @@ C(Carte("tf-w2-nez1", "335-24", "complications", "Gravité d’une fracture du n
     "Hématome de cloison : tuméfaction bleutée bilatérale obstruant les fosses nasales, à drainer chirurgicalement en urgence pour éviter l’abcès et la nécrose cartilagineuse (nez en selle). Fracture déplacée simple : réduction vers J5-J10 après fonte de l’œdème.",
     CMF, saisie=unique("+Hématome de cloison", "Déviation esthétique", "Épistaxis minime tarie", "Œdème des paupières")))
 C(Carte("tf-w2-man1", "335-08", "maladies", "Fracture de la mandibule", "truefalse", 2,
-    "Fracture de la mandibule : vrai ou faux ?",
+    "Mandibule fracturée : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Mâchoire", "Traumatisme"],
     "Foyers",

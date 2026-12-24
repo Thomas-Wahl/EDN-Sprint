@@ -9,7 +9,7 @@ LOT = Lot(items=[327], theme={327: "prevention"}, icone={327: "care"}, etiquette
 C = LOT.cartes.append
 
 C(Carte("mint-definitions", "327-01", "sante-publique", "Médecine intégrative et thérapies complémentaires", "match", 2,
-    "Associez chaque terme à sa définition.",
+    "Médecine intégrative : associez chaque terme à sa définition.",
     ["Médecine intégrative → associe soins conventionnels et complémentaires validés"],
     ["Thérapie complémentaire", "Médecine traditionnelle"],
     "Définitions",
@@ -44,7 +44,7 @@ C(Carte("mint-risques", "327-02", "complications", "Risques des thérapies compl
     "Risques : perte de chance par retard diagnostique ou abandon d’un traitement efficace (cancer : surmortalité des patients refusant les traitements conventionnels), interactions (millepertuis inducteur enzymatique : baisse d’efficacité des anticoagulants, immunosuppresseurs, contraceptifs ; pamplemousse), toxicité propre (plantes hépatotoxiques, acide aristolochique néphrotoxique), coût, dérives sectaires (signalement à la Miviludes). Le médecin doit interroger le patient sur ces pratiques sans jugement.",
     INSERM, saisie=multiple("+Retard au traitement efficace", "+Interaction du millepertuis", "+Dérives sectaires", "Pas d’interaction possible avec les plantes", "Efficacité prouvée")))
 C(Carte("mint-ancien", "327-02", "sante-publique", "Remboursement de l’homéopathie", "sort", 3,
-    "Ancienne règle ou règle actuelle ?",
+    "Médecines complémentaires : ancienne règle ou règle actuelle ?",
     ["Actuelle : homéopathie déremboursée"],
     ["2021", "HAS"],
     "Déremboursement",
@@ -77,7 +77,7 @@ C(Carte("mint-l-tc2", "327-02", "prises-en-charge", "Homéopathie", "truefalse",
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("mint-a-def1", "327-01", "sante-publique", "Médecine intégrative", "match", 3,
-    "Terme et définition : appariez.",
+    "Médecines complémentaires, terme et définition : appariez.",
     ["Appariement"],
     ["Complémentaire", "Coordination"],
     "Définitions",

@@ -127,7 +127,7 @@ C(Carte("pchr-o-eti1", "281-03", "etiologies", "Pancréatite chronique : alcool 
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("pchr-l-def1", "281-01", "maladies", "Pancréatite chronique : définition", "truefalse", 3,
-    "Pancréatite chronique : vrai ou faux ?",
+    "Évolution d’une pancréatite chronique : vrai ou faux ?",
     ["Évaluer"],
     ["Pancréas", "Fibrose"],
     "Définition",

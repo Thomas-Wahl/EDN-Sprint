@@ -203,7 +203,7 @@ C(Carte("epan-q-sep2", "200-06", "germes", "Germe le plus fréquent", "single", 
     "Staphylococcus aureus est le germe le plus fréquent des arthrites septiques de l’adulte, devant les streptocoques ; gonocoque chez l’adulte jeune sexuellement actif.",
     COFER, saisie=unique("+Staphylococcus aureus", "Escherichia coli", "Pseudomonas aeruginosa", "Mycobacterium tuberculosis")))
 C(Carte("epan-q-sep3", "200-06", "methodologie", "Cristaux et infection", "truefalse", 5,
-    "Monoarthrite aiguë : vrai ou faux ?",
+    "Monoarthrite aiguë, éliminer une infection : vrai ou faux ?",
     ["Infection jusqu’à preuve du contraire"],
     ["Prudence", "Prélèvement"],
     "Règle",
@@ -328,7 +328,7 @@ C(Carte("epan-n-def3", "200-01", "prises-en-charge", "Épanchement fébrile", "s
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("epan-m-art1", "200-02", "maladies", "Définition d’une arthrite", "match", 5,
-    "Associer terme et définition",
+    "Nombre d’articulations et durée : associer terme et définition",
     ["Associer"],
     ["Articulations", "Durée"],
     "Définitions",
@@ -458,7 +458,7 @@ C(Carte("epan-c3-diff1", "200-05", "signes", "Épanchement : différentiels", "m
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("epan-d3-liq1", "200-01", "biologie", "Liquide articulaire : types", "match", 2,
-    "Liquide articulaire et cause : appariez.",
+    "Aspect du liquide articulaire et cause : appariez.",
     ["Appariement"],
     ["Articulation", "Ponction"],
     "Liquides",

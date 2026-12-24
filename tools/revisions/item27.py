@@ -432,7 +432,7 @@ C(Carte("rfoet-o-vzv2", "027-18", "medicaments", "Vaccin varicelle chez la femme
     "Vaccin vivant atténué : 2 doses espacées de 4 à 8 semaines chez la femme en âge de procréer non immune ; éviter une grossesse dans le mois suivant chaque dose ; contre-indiqué pendant la grossesse ; possible en post-partum, y compris en allaitant.",
     VACC, saisie=vrai_faux("V Schéma à deux doses | Schéma à dose unique", "V Grossesse à éviter un mois après | Grossesse possible dès le lendemain", "V Possible pendant l’allaitement | Contre-indiqué pendant l’allaitement")))
 C(Carte("rfoet-o-vhb1", "027-16", "prises-en-charge", "Hépatite B maternelle : nouveau-né", "unique", 3,
-    "Mère AgHBs positive : prévention chez le nouveau-né ?",
+    "Nouveau-né de mère porteuse de l’AgHBs : quelle prévention ?",
     ["Sérovaccination dans les 12 h"],
     ["Naissance", "Deux sites"],
     "Prévention néonatale",
@@ -520,7 +520,7 @@ C(Carte("rfoet-i-saf1", "027-37", "complications", "Troubles causés par l’alc
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("rfoet-l-rou1", "027-10", "complications", "Rougeole et grossesse", "truefalse", 3,
-    "Rougeole pendant la grossesse : vrai ou faux ?",
+    "Femme enceinte et rougeole : vrai ou faux ?",
     ["Évaluer"],
     ["Morbillivirus", "Grossesse"],
     "Conséquences",
@@ -541,7 +541,7 @@ C(Carte("rfoet-l-rh2", "027-28", "biologie", "Génotypage fœtal RHD", "unique",
     "Le génotypage RHD fœtal sur ADN fœtal libre circulant est possible dès 11-12 SA ; si le fœtus est RhD négatif, la prophylaxie anti-D est inutile.",
     COLL, saisie=unique("+11-12 SA", "6 SA", "28 SA", "36 SA")))
 C(Carte("rfoet-l-vag1", "027-23", "medicaments", "Vaginose bactérienne et grossesse", "truefalse", 3,
-    "Vaginose bactérienne pendant la grossesse : vrai ou faux ?",
+    "Femme enceinte et vaginose bactérienne : vrai ou faux ?",
     ["Évaluer"],
     ["Gardnerella", "Grossesse"],
     "Traitement",

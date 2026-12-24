@@ -523,7 +523,7 @@ C(Carte("grip-g3-osel1", "166-06", "medicaments", "Grippe : oseltamivir", "truef
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("grip-j3-trans1", "166-13", "prises-en-charge", "Grippe : prévention de la transmission", "multiple", 2,
-    "Grippe : mesures limitant la transmission ?",
+    "Grippe saisonnière : comment limiter la transmission ?",
     ["Port du masque", "Aération des pièces", "Oseltamivir post-exposition chez une personne à risque"],
     ["Virus", "Hiver"],
     "Transmission",

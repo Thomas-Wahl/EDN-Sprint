@@ -10,7 +10,7 @@ LOT = Lot(items=[248], theme={248: "prevention"}, icone={248: "metabolism"}, eti
 C = LOT.cartes.append
 
 C(Carte("pnut-definitions", "248-01", "methodologie", "Activité physique, inactivité et sédentarité", "match", 1,
-    "Associez chaque notion à sa définition.",
+    "Activité physique et sédentarité : associez chaque notion à sa définition.",
     ["Sédentarité → position assise ou allongée éveillée"],
     ["Inactivité", "Condition physique"],
     "Distinguer",
@@ -208,7 +208,7 @@ C(Carte("pnut-a-pnns2", "248-09", "prises-en-charge", "PNNS : à augmenter", "mu
     "À augmenter : fruits et légumes, fruits à coque non salés, légumes secs, féculents complets, activité physique. À réduire : boissons sucrées, alcool, charcuterie, viande rouge, sel, produits ultra-transformés.",
     SPF, saisie=multiple("+Fruits à coque non salés", "+Féculents complets", "+Légumes secs", "Boissons sucrées", "Charcuterie")))
 C(Carte("pnut-a-def1", "248-01", "methodologie", "Activité physique et sédentarité", "match", 3,
-    "Notion et définition : appariez.",
+    "Activité physique, notion et définition : appariez.",
     ["Appariement"],
     ["Corps", "Énergie"],
     "Définitions",
@@ -252,7 +252,7 @@ C(Carte("pnut-c-ap1", "248-11", "prises-en-charge", "Activité physique selon l�
     "Adulte : 150 à 300 min d’intensité modérée par semaine et renforcement musculaire au moins 2 jours par semaine. Enfant de 5-17 ans : 60 min par jour, dont des activités renforçant muscles et os 3 fois par semaine. Enfant de 3-4 ans : au moins 3 heures d’activité par jour. Pas d’écran avant 3 ans ; limiter la sédentarité.",
     OMS, saisie=appariement(("Adulte", "150 à 300 min par semaine"), ("5 à 17 ans", "60 min par jour"), ("3 à 4 ans", "3 heures par jour"), ("Moins de 3 ans", "Pas d’écran"))))
 C(Carte("pnut-c-ap2", "248-11", "prises-en-charge", "Renforcement musculaire", "unique", 2,
-    "Adulte : fréquence recommandée du renforcement musculaire ?",
+    "Renforcement musculaire chez l’adulte : quelle fréquence est recommandée ?",
     ["Au moins 2 jours par semaine"],
     ["Muscles", "OMS"],
     "Recommandation",

@@ -149,7 +149,7 @@ C(Carte("opsy-a-mod1", "062-03", "prises-en-charge", "Structures de soins psychi
     "CATTP : activités thérapeutiques de groupe quelques heures par semaine. CMPP : consultations pour enfants (difficultés psychologiques et d’apprentissage). CAMSP : dépistage et prise en charge précoce des handicaps avant 6 ans. Maison des adolescents : accueil généraliste des 11-25 ans.",
     AESP, saisie=appariement(("CATTP", "Activités de groupe"), ("CAMSP", "Handicaps avant 6 ans"), ("Maison des adolescents", "Accueil des 11-25 ans"), ("CMPP", "Consultations pour enfants"))))
 C(Carte("opsy-a-pen1", "062-06", "prises-en-charge", "Psychiatrie pénitentiaire", "match", 3,
-    "Dispositif et rôle : appariez.",
+    "Psychiatrie en prison, dispositif et rôle : appariez.",
     ["Appariement"],
     ["Justice", "Prison"],
     "Pénitentiaire",

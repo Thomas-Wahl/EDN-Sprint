@@ -118,7 +118,7 @@ C(Carte("choc-v-remplissage", "332-08", "prises-en-charge", "Remplissage initial
     "Prise en charge immédiate d’un choc : appel à l’aide, scope, oxygène, deux voies veineuses, remplissage par cristalloïdes (500 mL en 15 min, renouvelé selon la réponse, ≈ 30 mL/kg dans le choc septique), vasopresseur (noradrénaline) si hypotension persistante, traitement de la cause. Pas d’amidons.",
     CMIR, saisie=unique("+Cristalloïdes 500 mL", "Albumine 20 %", "Glucosé 5 %", "Hydroxyéthylamidon en bolus")))
 C(Carte("choc-v-hemo", "332-09", "prises-en-charge", "Choc hémorragique", "truefalse", 6,
-    "Choc hémorragique traumatique : vrai ou faux ?",
+    "Choc hémorragique du traumatisé, traitement initial : vrai ou faux ?",
     ["Hypotension permissive, transfusion, hémostase"],
     ["Pression", "Sang", "Contrôle"],
     "Arrêter le saignement",
@@ -334,7 +334,7 @@ C(Carte("choc-r-eco1", "332-06", "imagerie", "Échographie et type de choc", "ma
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("choc-t-exp1", "332-07", "imagerie", "Exploration du choc hémorragique", "truefalse", 4,
-    "Choc hémorragique traumatique : vrai ou faux ?",
+    "Choc hémorragique du traumatisé, examens et surveillance : vrai ou faux ?",
     ["Évaluer"],
     ["Déchocage", "FAST"],
     "Examens",
@@ -425,7 +425,7 @@ C(Carte("choc-x2-sep1", "332-10", "prises-en-charge", "Choc septique", "truefals
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("choc-a3-pos1", "332-13", "prises-en-charge", "Anaphylaxie : position", "unique", 2,
-    "Anaphylaxie avec dyspnée sans hypotension : position ?",
+    "Anaphylaxie avec gêne respiratoire et tension conservée : comment installer le patient ?",
     ["Demi-assise"],
     ["Allergie", "Choc"],
     "Position",
@@ -523,7 +523,7 @@ C(Carte("v70-332-03", "332-02", "etiologies", "État de choc", "unique", 5,
     "Perte du tonus sympathique : hypotension et bradycardie, peau chaude.",
     ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Neurogénique", "Hémorragique", "Septique", "Anaphylactique")))
 C(Carte("v70-332-04", "332-02", "etiologies", "État de choc", "unique", 4,
-    "Choc cardiogénique : première cause ?",
+    "Choc cardiogénique : quelle cause est la plus fréquente ?",
     ["Infarctus du myocarde"],
     ["Coronarographie", "Ventricule gauche"],
     "Étiologie",

@@ -693,3 +693,24 @@ C(Carte("v71-053-27", "053-01", "mecanismes", "L’hormone qui ferme la croissan
     "Hormone",
     "Elle provient chez lui de la testostérone.",
     ("SFEDP · Courbes de croissance AFPA-CRESS-Inserm 2018 et démarche devant une petite taille", "https://www.sfedp.org"), saisie=unique("+Œstradiol", "Progestérone", "FSH", "Prolactine")))
+C(Carte("v71-053-28", "053-04", "signes", "La courbe décroche", "unique", 1,
+    "Enfant dont la taille change de couloir : que traduit cette anomalie ?",
+    ["Cassure de la vitesse de croissance"],
+    ["Tumeur ou maladie chronique à chercher", "Carnet de santé"],
+    "Anomalie",
+    "Elle impose de chercher une tumeur de la région hypophysaire.",
+    ("SFEDP · Courbes de croissance AFPA-CRESS-Inserm 2018 et démarche devant une petite taille", "https://www.sfedp.org"), saisie=unique("+Cassure de la vitesse de croissance", "Retard pubertaire simple", "Petite taille constitutionnelle", "Avance staturale")))
+C(Carte("v71-053-29", "053-04", "seuils", "Père, mère, puis un ajustement", "unique", 2,
+    "Tanner : combien ajouter pour un garçon à la taille moyenne des parents ?",
+    ["6,5 cm"],
+    ["À retrancher chez la fille", "Taille cible génétique"],
+    "Ajustement",
+    "Pour une fille, on retranche la même valeur.",
+    ("SFEDP · Courbes de croissance AFPA-CRESS-Inserm 2018 et démarche devant une petite taille", "https://www.sfedp.org"), saisie=unique("+6,5 cm", "1,5 cm", "10 cm", "13 cm")))
+C(Carte("v71-053-30", "053-04", "etiologies", "Tel père, tel fils", "unique", 1,
+    "Enfant petit, vitesse régulière, âge osseux normal, parents petits : quelle cause ?",
+    ["Petite taille familiale"],
+    ["Taille cible basse", "Examen normal"],
+    "Cause",
+    "La surveillance suffit.",
+    ("SFEDP · Courbes de croissance AFPA-CRESS-Inserm 2018 et démarche devant une petite taille", "https://www.sfedp.org"), saisie=unique("+Petite taille familiale", "Petite taille par déficit hormonal", "Petite taille syndromique", "Petite taille par malnutrition")))

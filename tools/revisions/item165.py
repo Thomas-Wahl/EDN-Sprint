@@ -113,7 +113,7 @@ C(Carte("orei-a-def1", "165-01", "maladies", "Oreillons", "truefalse", 2,
     "Les oreillons sont une infection virale aiguë contagieuse due au virus ourlien (paramyxovirus), caractérisée par une parotidite bilatérale le plus souvent, touchant surtout l’enfant et l’adulte jeune non ou incomplètement vacciné ; immunité durable après la maladie.",
     PILLY, saisie=vrai_faux("V Parotidite souvent bilatérale | Parotidite habituellement unilatérale", "V Immunité durable après la maladie | Réinfections fréquentes", "V Origine virale | Origine bactérienne")))
 C(Carte("orei-a-evo1", "165-04", "maladies", "Évolution des oreillons", "truefalse", 3,
-    "Oreillons : vrai ou faux ?",
+    "Évolution des oreillons : vrai ou faux ?",
     ["Évaluer"],
     ["Adolescent", "Collectivité"],
     "Évolution",
@@ -185,7 +185,7 @@ C(Carte("orei-a-cnf1", "165-07", "biologie", "Confirmation des oreillons", "mult
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("orei-c-tr1", "165-02", "germes", "Transmission des oreillons", "truefalse", 3,
-    "Oreillons : vrai ou faux ?",
+    "Contagion des oreillons : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Paramyxovirus", "Contagiosité"],
     "Transmission",
@@ -194,7 +194,7 @@ C(Carte("orei-c-tr1", "165-02", "germes", "Transmission des oreillons", "truefal
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("orei-y2-dg1", "165-03", "signes", "Diagnostic des oreillons", "truefalse", 2,
-    "Oreillons : vrai ou faux ?",
+    "Diagnostic des oreillons : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Parotide", "Enfant"],
     "Clinique",

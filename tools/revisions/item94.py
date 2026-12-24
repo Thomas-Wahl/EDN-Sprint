@@ -314,7 +314,7 @@ C(Carte("rch-x-ex3", "094-03", "signes", "Interrogatoire d’une rachialgie", "m
     "Interrogatoire d’une rachialgie : mode de début, ancienneté, horaire (mécanique ou inflammatoire), irradiation, drapeaux rouges, facteurs psychosociaux (drapeaux jaunes), retentissement fonctionnel et professionnel.",
     HAS, saisie=multiple("+Mode de début", "+Horaire de la douleur", "+Facteurs psychosociaux", "+Irradiation", "Groupe sanguin", "Vaccinations")))
 C(Carte("rch-x-qc1", "094-03", "complications", "Syndrome de la queue de cheval", "truefalse", 5,
-    "Syndrome de la queue de cheval : vrai ou faux ?",
+    "Syndrome de la queue de cheval révélé par une lombalgie : vrai ou faux ?",
     ["Vrai"],
     ["Urgence", "Imagerie", "Périnée"],
     "Urgence",

@@ -101,7 +101,7 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 ~ PFP : quelles situations font craindre une tumeur ou une cause centrale ?
 
 @ r61-pf-h3-cent1
-= Paralysie faciale centrale : vrai ou faux ? ⇒ Vrai/Faux
+= Paralysie faciale centrale, lésion et motricité : vrai ou faux ? ⇒ Vrai/Faux
 ~ Paralysie faciale d’origine cérébrale : que sais-tu ?
 ~ Atteinte faciale centrale : tri du vrai et du faux.
 + Le signe de Charles Bell est absent ⇄ Le signe de Charles Bell est présent
@@ -307,7 +307,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ Accident de vélo, visage aussitôt asymétrique, oreille qui saigne : quelle imagerie demander ?
 
 @ r61-pf-v-centrale-vf
-= Paralysie faciale centrale : vrai ou faux ? ⇒ Prédomine en bas, front respecté
+= Examen d’une paralysie faciale centrale : vrai ou faux ? ⇒ Prédomine en bas, front respecté
 ~ Bouche tombante et bras faible : vrai ou faux ?
 + La lésion est du côté opposé ⇄ La lésion est du même côté
 x Le goût est en général perdu ⇄ Le goût est en général conservé
@@ -369,7 +369,7 @@ x L’otalgie est absente ⇄ L’otalgie est souvent intense
 - Albumino-cytologique / Proximo-distale
 
 @ r61-pf-w-centrale-vf
-= Paralysie faciale centrale : vrai ou faux ? ⇒ Territoire inférieur, front respecté
+= Paralysie faciale centrale, signes et cause : vrai ou faux ? ⇒ Territoire inférieur, front respecté
 ~ Reconnaître une paralysie faciale venue du cerveau : vrai ou faux ?
 + Le bas du visage est le plus touché ⇄ Le haut du visage est le plus touché
 x Le signe de Charles Bell est présent ⇄ Le signe de Charles Bell est absent
@@ -442,7 +442,7 @@ x Un antibiotique est donné d’emblée ⇄ Aucun antibiotique n’est nécessa
 - Rouge et chaud / Contracturé
 
 @ r61-pf-w-peri-souffleur
-= Paralysie faciale périphérique : vrai ou faux ? ⇒ Signe du souffleur, effacement du sillon nasogénien
+= Signes d’une paralysie faciale périphérique : vrai ou faux ? ⇒ Signe du souffleur, effacement du sillon nasogénien
 ~ Visage d’une PFP : vrai ou faux ?
 + Les rides du front s’effacent du côté paralysé ⇄ Les rides du front persistent du côté paralysé
 x Le sourire spontané est conservé ⇄ Le sourire spontané est asymétrique
@@ -1204,7 +1204,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Vision double : quel geste sépare l’atteinte d’un œil de celle des deux ?
 
 @ r61-dipl-y-mb2
-= Causes de diplopie monoculaire ? ⇒ Cataracte ; Astigmatisme ; Luxation du cristallin
+= Diplopie persistante à l’occlusion d’un œil : quelles causes ? ⇒ Cataracte ; Astigmatisme ; Luxation du cristallin
 ~ Pourquoi voit-on double avec un seul œil ?
 ~ Diplopie d’un œil fermé l’autre : quelles causes dans l’œil ?
 ~ Image dédoublée qui persiste quand l’autre œil est caché : quelles anomalies oculaires ?
@@ -1822,7 +1822,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige continu depuis dix heures, trois tests des yeux : quelles réponses inquiètent ?
 
 @ r61-vert-imagerie
-= Associe chaque situation à l’imagerie indiquée ⇒ Appariement situation et imagerie
+= Vertige et imagerie : associe chaque situation à l’examen indiqué ⇒ Appariement situation et imagerie
 ~ Quelle imagerie pour quel vertige ?
 ~ Relie chaque vertige à l’examen nécessaire, ou à aucun.
 
@@ -1857,7 +1857,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 @ r61-vert-m-nys2
 = Lunettes de Frenzel : intérêt ? ⇒ Supprimer la fixation
 ~ Pourquoi mettre des lunettes de Frenzel à un patient vertigineux ?
-~ À quoi servent les lunettes de Frenzel ?
+~ Nystagmus vestibulaire recherché sous grosses lunettes grossissantes : dans quel but ?
 - Mesurer la tension de l’œil / Dilater la pupille
 
 @ r61-vert-m3-avc1
@@ -2117,7 +2117,7 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 - Facial / Endolymphatique
 
 @ r61-vert-w-vppb-vf
-= Vertige positionnel paroxystique bénin : vrai ou faux ? ⇒ Vertige bref déclenché par la position
+= Reconnaître un VPPB : vrai ou faux ? ⇒ Vertige bref déclenché par la position
 ~ Le VPPB : vrai ou faux ?
 + Une manœuvre libératoire le guérit ⇄ Il se traite par sédatifs vestibulaires au long cours
 x Il s’accompagne d’acouphènes ⇄ Il ne s’accompagne pas d’acouphènes
@@ -2388,7 +2388,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ NORB : que dire au patient sur la suite ?
 
 @ r61-sep-norb-fo
-= Névrite optique rétrobulbaire : vrai ou faux ? ⇒ Le patient ne voit rien, le médecin ne voit rien ; douleur et dyschromatopsie
+= Névrite optique, œil et douleur : vrai ou faux ? ⇒ Le patient ne voit rien, le médecin ne voit rien ; douleur et dyschromatopsie
 ~ La névrite optique du sujet jeune : vrai ou faux ?
 + La vision baisse en quelques jours ⇄ La vision baisse en quelques secondes
 x La baisse de vision est en général définitive ⇄ La vision remonte le plus souvent en quelques semaines
@@ -2508,7 +2508,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ Relie chaque imitatrice de la SEP à son indice.
 
 @ r61-sep-q2-norb1
-= Névrite optique rétrobulbaire : vrai ou faux ? ⇒ Vrai/Faux
+= Signes d’une névrite optique rétrobulbaire : vrai ou faux ? ⇒ Vrai/Faux
 ~ Nerf optique enflammé : que sais-tu ?
 ~ NORB : vrai ou faux ?
 + La vision des couleurs est altérée ⇄ Le fond d’œil montre une hémorragie en règle
@@ -2615,7 +2615,7 @@ x Une prise de sang suffit ⇄ Aucune prise de sang ne prouve une SEP
 ~ Trie ces signes : NORB classique ou drapeau rouge ?
 
 @ r61-sep-v2-norb-urg
-= Névrite optique rétrobulbaire : vrai ou faux ? ⇒ Urgence diagnostique, IRM rapide
+= Bilan et traitement d’une névrite optique : vrai ou faux ? ⇒ Urgence diagnostique, IRM rapide
 ~ Névrite optique : que faire ? Vrai ou faux ?
 + Une IRM cérébrale est demandée ⇄ Un scanner des sinus est demandé
 x Les bolus améliorent la vision finale ⇄ Les bolus ne changent pas la vision finale
@@ -2990,7 +2990,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 
 @ r61-v70-104-33
 = SEP : quel signe pupillaire après une névrite optique ? ⇒ Marcus Gunn
-~ Quel nom porte le déficit pupillaire afférent relatif ?
+~ Pupille qui se dilate quand la lampe passe sur elle : quel éponyme ?
 ~ Lampe passée d’un œil à l’autre, la pupille se dilate : quel nom de signe ?
 - Parinaud / Hutchinson / Collier
 
@@ -3335,7 +3335,7 @@ x Une crise myoclonique est focale par définition ⇄ Une crise myoclonique est
 ~ Malformation, traumatisme, AVC : à quel âge donnent-ils une épilepsie ?
 
 @ r61-epi-k3-eme1
-= État de mal épileptique : vrai ou faux ? ⇒ Vrai/Faux
+= État de mal convulsif, définition et traitement : vrai ou faux ? ⇒ Vrai/Faux
 ~ Crises en série : que sais-tu ?
 ~ EME convulsif : vrai ou faux ?
 + Un antiépileptique IV suit si la crise persiste ⇄ Un antiépileptique oral suit si la crise persiste
@@ -3410,7 +3410,7 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 - Incontinentia pigmenti / Vitiligo
 
 @ r61-epi-u-west3
-= Syndrome de West : vrai ou faux ? ⇒ Urgence, EEG et recherche de cause
+= Spasmes infantiles de West : vrai ou faux ? ⇒ Urgence, EEG et recherche de cause
 ~ Bébé qui fait des spasmes en salves : que sais-tu du syndrome de West ?
 ~ Spasmes infantiles : tri du vrai et du faux.
 + Le développement régresse ou stagne ⇄ Le développement reste normal
@@ -3449,7 +3449,7 @@ x Une imagerie cérébrale est faite d’emblée ⇄ Aucune imagerie n’est né
 
 @ r61-epi-v-eme-def
 = État de mal épileptique tonico-clonique : vrai ou faux ? ⇒ Crise > 5 min ou crises sans reprise de conscience
-~ Convulsions qui ne s’arrêtent pas : que sais-tu ?
+~ État de mal convulsif : quelles affirmations sont exactes ?
 ~ État de mal convulsif : quand et comment traiter ?
 + Le clonazépam ou le midazolam sont utilisés ⇄ Le phénobarbital est donné en premier
 
@@ -3492,7 +3492,7 @@ x On glisse un objet entre les dents ⇄ On ne met rien dans la bouche
 - Sclérose hippocampique congénitale / Métabolique héréditaire
 
 @ r61-epi-w-cf-pronostic
-= Convulsion fébrile simple : vrai ou faux ? ⇒ Pas de traitement de fond
+= Avenir d’un enfant après une convulsion fébrile simple : vrai ou faux ? ⇒ Pas de traitement de fond
 ~ Une convulsion avec fièvre, et après ? Vrai ou faux ?
 + Les parents apprennent la conduite à tenir ⇄ La conduite à tenir est réservée aux soignants
 x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est commencé
@@ -4259,7 +4259,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Main qui émiette du pain au repos : quelles affirmations sur ce tremblement sont exactes ?
 
 @ r61-pk-y-cl2
-= Akinésie parkinsonienne : signes à l’examen ? ⇒ Décrément d’amplitude aux mouvements rapides ; Voix monotone ; Demi-tour décomposé
+= Akinésie parkinsonienne : que constate l’examen ? ⇒ Décrément d’amplitude aux mouvements rapides ; Voix monotone ; Demi-tour décomposé
 ~ Lenteur du Parkinson : que voit-on à l’examen ?
 ~ Faire tapoter les doigts, parler, tourner : que révèle l’akinésie ?
 
@@ -4615,7 +4615,7 @@ x Un antidépresseur aggrave la mémoire à vie ⇄ La mémoire s’améliore so
 ~ Ventricules cérébraux dilatés sans hypertension : quel trépied clinique ?
 
 @ r61-alz-w-esa
-= Prise en charge non médicamenteuse de la maladie d’Alzheimer : vrai ou faux ? ⇒ Séances de réhabilitation à domicile sur prescription
+= Alzheimer, aides et soins sans médicament : vrai ou faux ? ⇒ Séances de réhabilitation à domicile sur prescription
 ~ Aider un malade d’Alzheimer à la maison : vrai ou faux ?
 + Les objets dangereux se rangent hors d’accès ⇄ Le logement n’a pas à être adapté
 x Il faut corriger chaque erreur du malade ⇄ On rassure sans confronter
@@ -4629,7 +4629,7 @@ x Il faut corriger chaque erreur du malade ⇄ On rassure sans confronter
 - Le médecin conseil / Le notaire
 
 @ r61-alz-w-memoire-gradient
-= Troubles de mémoire de la maladie d’Alzheimer : vrai ou faux ? ⇒ Souvenirs anciens préservés plus longtemps
+= Mémoire et maladie d’Alzheimer : vrai ou faux ? ⇒ Souvenirs anciens préservés plus longtemps
 ~ Qu’oublie-t-on dans l’Alzheimer ? Vrai ou faux ?
 + Le patient repose plusieurs fois la même question ⇄ Le patient garde le fil des conversations récentes
 x Les souvenirs d’enfance disparaissent en premier ⇄ Les souvenirs d’enfance sont longtemps préservés
@@ -4730,7 +4730,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 ~ 86 ans, désorientée depuis hier, scanner normal : quelles causes curables chercher ?
 
 @ r61-conf-def
-= Range chaque caractéristique : confusion ou démence ? ⇒ Confusion : brutale, fluctuante, troubles de vigilance ; démence : progressive, chronique, vigilance normale
+= Confusion ou démence : range chaque caractéristique ⇒ Confusion : brutale, fluctuante, troubles de vigilance ; démence : progressive, chronique, vigilance normale
 ~ Confusion ou démence : à laquelle appartient ce trait ?
 ~ Trie ces signes : trouble aigu ou chronique de la cognition ?
 ~ Installation en deux jours ou en deux ans : quel trouble cognitif ?
@@ -5026,7 +5026,7 @@ x Il a une forme biconvexe ⇄ Il a une forme de croissant
 - Artériographie cérébrale / Scintigraphie osseuse
 
 @ r61-conf-w-neuro-epi
-= Causes neurologiques de confusion : vrai ou faux ? ⇒ Un état de mal non convulsif peut se manifester par une confusion
+= Confusion d’origine neurologique : vrai ou faux ? ⇒ Un état de mal non convulsif peut se manifester par une confusion
 ~ Il est confus : que chercher dans le cerveau ? Vrai ou faux ?
 + Un déficit focal fait demander une imagerie ⇄ Un déficit focal dispense d’imagerie
 x Une confusion après une crise dure en général un mois ⇄ Une confusion après une crise cède en général en quelques heures
@@ -5079,9 +5079,9 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Sous le microscope, deux lésions d’Alzheimer : quelle protéine s’accumule dans chacune ?
 
 @ r61-conf2-h-hpn1
-= Triade de l’hydrocéphalie chronique de l’adulte ? ⇒ Troubles de la marche ; Troubles cognitifs ; Troubles urinaires
+= Hydrocéphalie à pression normale : quels troubles forment la triade ? ⇒ Troubles de la marche ; Troubles cognitifs ; Troubles urinaires
 ~ Il marche mal, oublie, urine sur lui : quelle triade ?
-~ Hydrocéphalie à pression normale : quels trois troubles ?
+~ Triade de Hakim et Adams : de quoi se compose-t-elle ?
 
 @ r61-conf2-h-nuc1
 = Démence atypique : intérêt de la TEP au FDG ? ⇒ Hypométabolisme topographique
@@ -6239,7 +6239,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 - Voix éteinte / Voix explosive
 
 @ r61-somm-s-sas1
-= Syndrome d’apnées obstructives du sommeil : vrai ou faux ? ⇒ Somnolence, réveils en suffocation, nycturie
+= Symptômes des apnées du sommeil : vrai ou faux ? ⇒ Somnolence, réveils en suffocation, nycturie
 ~ Syndrome d’apnées du sommeil : que sais-tu ?
 ~ SAOS : tri du vrai et du faux.
 + Il augmente le risque d’accident de la route ⇄ Il protège des accidents de la route
@@ -6841,7 +6841,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Bulles tendues ou flasques : relie tableau et diagnostic.
 
 @ r61-dbai-r-pb1
-= Pemphigoïde bulleuse : aspect typique ? ⇒ Bulles tendues ; Contenu clair ; Fond érythémateux ; Prurit
+= Pemphigoïde bulleuse : à quoi ressemblent les lésions ? ⇒ Bulles tendues ; Contenu clair ; Fond érythémateux ; Prurit
 ~ Bulles du sujet âgé : à quoi ressemble la pemphigoïde ?
 ~ Pemphigoïde : que voit-on sur la peau ?
 ~ 82 ans, démangeaisons depuis des semaines puis cloques : quelles lésions trouver ?
@@ -7127,7 +7127,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quelles éruptions fébriles menacent le fœtus ?
 
 @ r61-erd-h3-cplx1
-= Érythrodermie : complications générales ? ⇒ Déshydratation par pertes insensibles ; Insuffisance cardiaque à haut débit ; Dénutrition
+= Érythrodermie : quelles complications générales craindre ? ⇒ Déshydratation par pertes insensibles ; Insuffisance cardiaque à haut débit ; Dénutrition
 ~ Toute la peau est rouge et desquame : quels dangers ?
 ~ Érythrodermie : quel retentissement ?
 ~ Patient érythrodermique hospitalisé : quelles complications surveiller ?
@@ -7346,7 +7346,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quelle cellule immunitaire provoque un exanthème au dixième jour de traitement ?
 
 @ r61-toxi-dress
-= Éléments évocateurs d’un DRESS ? ⇒ Délai de 2 à 6 semaines après l’introduction ; Hyperéosinophilie ; Hépatite
+= DRESS : quels éléments orientent vers ce diagnostic ? ⇒ Délai de 2 à 6 semaines après l’introduction ; Hyperéosinophilie ; Hépatite
 ~ DRESS : quels indices orientent ?
 ~ Éruption tardive et foie malade : qu’est-ce qui fait penser au DRESS ?
 ~ Homme sous allopurinol, éruption et ganglions : quels arguments pour un DRESS ?
@@ -7377,7 +7377,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 
 @ r61-toxi-g3-dress1
 = DRESS : éléments évocateurs ? ⇒ Œdème du visage ; Hyperéosinophilie ; Délai de 2 à 8 semaines
-~ DRESS : à quoi le reconnaître ?
+~ Allopurinol récent, puis fièvre et éruption : quels traits confirment un DRESS ?
 ~ Éruption, visage gonflé, des semaines après un médicament : quels indices de DRESS ?
 ~ Carbamazépine depuis un mois, fièvre et éruption : quels éléments font craindre un DRESS ?
 
@@ -7447,7 +7447,7 @@ x Les lésions sont fixes pendant 7 jours ⇄ Les lésions sont fugaces, moins d
 
 @ r61-toxi-urticaire
 = Urticaire médicamenteuse : vrai ou faux ? ⇒ Papules fugaces, arrêt du médicament suspect, allergologie à distance
-~ Urticaire après un médicament : que sais-tu ?
+~ Urticaire médicamenteuse : quelles affirmations sont exactes ?
 ~ Urticaire après une prise médicamenteuse : tri du vrai et du faux.
 + Un angiœdème peut l’accompagner ⇄ Des bulles l’accompagnent en règle
 ~ L’urticaire après une prise d’antibiotique : vrai ou faux ?
@@ -7545,7 +7545,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ DRESS : quelles ordonnances récentes chercher ?
 
 @ r61-toxi-y-dr3
-= DRESS : vrai ou faux ? ⇒ Vrai
+= Évolution et traitement d’un DRESS : vrai ou faux ? ⇒ Vrai
 ~ Syndrome d’hypersensibilité médicamenteuse : que sais-tu ?
 ~ DRESS : évolution et soins, tri du vrai et du faux.
 + Le délai est de 2 à 6 semaines ⇄ Le délai est de quelques heures
@@ -7564,7 +7564,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 @ r61-toxi-y-ne3
 = Nécrolyse épidermique toxique : premières mesures ? ⇒ Arrêt des médicaments suspects ; Centre spécialisé ; Contre-indication définitive
 ~ Lyell : que faire dès la première heure ?
-~ Peau qui se décolle après un médicament : quelles mesures ?
+~ Syndrome de Lyell : quelles sont les premières décisions ?
 ~ Décollement cutané étendu chez un patient sous allopurinol : quelles priorités ?
 
 @ r61-toxi-z2-def1
@@ -8637,7 +8637,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Seins tendus ou muqueuse sèche : excès ou manque d’œstrogènes ?
 
 @ r61-meno-m-and1
-= Déficit androgénique lié à l’âge : vrai ou faux ? ⇒ Vrai/Faux
+= Baisse de testostérone de l’homme âgé : vrai ou faux ? ⇒ Vrai/Faux
 ~ Testostérone et vieillissement : que sais-tu ?
 ~ Andropause : vrai ou faux ?
 + Une baisse de libido est évocatrice ⇄ Une prise de muscle est évocatrice
@@ -9423,7 +9423,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 @ r61-osp-v-mhd
 = Mesures hygiéno-diététiques dans l’ostéoporose : vrai ou faux ? ⇒ Calcium alimentaire, vitamine D, activité, chutes
 ~ Protéger ses os au quotidien : que sais-tu ?
-~ Ostéoporose : quels conseils de vie ?
+~ Vivre avec des os fragiles : quelles affirmations sont exactes ?
 + L’alcool en excès fragilise l’os ⇄ L’alcool en excès renforce l’os
 
 @ r61-osp-v-radio
@@ -10248,7 +10248,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 @ r61-pag-r-vp1
 = Associer mode de vieillissement et définition ⇒ Associer
 ~ Vieillir : réussi, habituel, pathologique ?
-~ Relie chaque façon de vieillir à sa définition.
+~ Vieillissement réussi, habituel, pathologique : comment les différencier ?
 
 @ r61-pag-t-sem1
 = Sujet âgé : présentation atypique ? ⇒ Appariement
@@ -11123,7 +11123,7 @@ x Elle est inutile après 80 ans ⇄ Elle reste utile après 80 ans
 ~ Bilan sanguin d’un patient qui oublie : dosage de routine ou au cas par cas ?
 
 @ r61-tnc-z-df1
-= Diagnostics différentiels de la maladie d’Alzheimer : vrai ou faux ? ⇒ Vrai
+= Ce qui peut mimer une maladie d’Alzheimer : vrai ou faux ? ⇒ Vrai
 ~ Est-ce bien un Alzheimer ? Vrai ou faux ?
 + Une hypothyroïdie se recherche par la TSH ⇄ Le bilan sanguin est inutile
 x Une confusion aiguë suffit à parler d’Alzheimer ⇄ Une confusion est aiguë et fluctuante
@@ -12110,7 +12110,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 
 @ r61-alg-x2-nm1
 = Moyens non médicamenteux contre la douleur ? ⇒ Neurostimulation transcutanée ; Hypnose ; Kinésithérapie
-~ Soulager sans médicament : par quels moyens ?
+~ Douleur chronique : quelles techniques sans ordonnance de comprimés ?
 ~ Quelles techniques non pharmacologiques apaisent une douleur ?
 ~ Lombalgique qui refuse tout comprimé : que lui proposer ?
 
@@ -12315,7 +12315,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 
 @ r61-anst-o-mor2
 = Décès imputables à l’anesthésie : causes principales ? ⇒ Défaut de surveillance postopératoire ; Hypoventilation par morphiniques ; Inhalation
-~ Pourquoi meurt-on encore d’une anesthésie ?
+~ Décès liés à l’anesthésie : quelles causes évitables retrouve-t-on ?
 ~ Anesthésie : quelles causes de décès dominent ?
 ~ Revue nationale des morts liées à l’anesthésie : quels mécanismes reviennent le plus ?
 
@@ -12326,11 +12326,11 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 
 @ r61-anst-p-alr2
 = Toxicité systémique des anesthésiques locaux : signes ? ⇒ Goût métallique ; Convulsions ; Troubles du rythme
-~ Lidocaïne passée dans le sang : quels signes ?
+~ Anesthésie locorégionale, malaise dès l’injection : quels signes de toxicité systémique ?
 ~ Surdosage en anesthésique local : que ressent et présente le patient ?
 
 @ r61-anst-q-cpa1
-= Consultation pré-anesthésique : vrai ou faux ? ⇒ Examens selon l’évaluation
+= Consultation d’anesthésie avant une opération : vrai ou faux ? ⇒ Examens selon l’évaluation
 ~ Visite chez l’anesthésiste avant l’opération : que sais-tu ?
 ~ Consultation d’anesthésie : vrai ou faux ?
 + Les critères d’intubation difficile y sont cherchés ⇄ Le consentement chirurgical y est signé
@@ -12496,7 +12496,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ À quoi voit-on qu’un jeune enfant souffre ?
 
 @ r61-dlre-g-rep1
-= Douleur de l’enfant : vrai ou faux ? ⇒ Calme apparent possible malgré la douleur
+= Repérer la douleur d’un enfant : vrai ou faux ? ⇒ Calme apparent possible malgré la douleur
 ~ Enfant qui a mal : que sais-tu de ses signes ?
 ~ Repérer la douleur d’un enfant : tri du vrai et du faux.
 + Un enfant trop calme doit alerter ⇄ Un enfant trop calme va bien
@@ -12514,7 +12514,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 - 2/15 / 12/15
 
 @ r61-dlre-h-pec1
-= Douleur de l’enfant : vrai ou faux ? ⇒ Horaires fixes si douleur prévisible
+= Soulager la douleur d’un enfant : vrai ou faux ? ⇒ Horaires fixes si douleur prévisible
 ~ Calmer un enfant : que sais-tu ?
 ~ Antalgie de l’enfant : tri du vrai et du faux.
 + Le sucre et la succion aident le nouveau-né ⇄ Le nouveau-né ressent peu la douleur
@@ -13915,7 +13915,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Rhume, anaphylaxie, grossesse : faut-il renoncer au vaccin ?
 
 @ r61-vacc-def
-= Associe chaque terme à sa définition. ⇒ Vaccin : immunité active ; sérothérapie : immunité passive
+= Immunité et vaccins : associe chaque terme à sa définition. ⇒ Vaccin : immunité active ; sérothérapie : immunité passive
 ~ Vacciner, donner des anticorps : quels mots, quels sens ?
 ~ Relie chaque terme d’immunisation à sa définition.
 ~ Vaccin, sérothérapie, immunité de groupe : que désigne chacun ?
@@ -13946,7 +13946,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 ~ Calendrier vaccinal de la femme enceinte : quelles protections proposer ?
 
 @ r61-vacc-immunodeprime
-= Vaccination des populations particulières : vrai ou faux ? ⇒ Prématuré : âge chronologique ; immunodéprimé : vivants contre-indiqués, entourage vacciné
+= Vacciner prématurés et immunodéprimés : vrai ou faux ? ⇒ Prématuré : âge chronologique ; immunodéprimé : vivants contre-indiqués, entourage vacciné
 ~ Prématuré, immunodéprimé : que sais-tu de leurs vaccins ?
 ~ Vacciner une personne fragile : tri du vrai et du faux.
 + La femme enceinte peut recevoir le vaccin antigrippal ⇄ La femme enceinte ne doit pas recevoir le vaccin antigrippal
@@ -14048,7 +14048,7 @@ x Le BCG figure au calendrier de chaque nourrisson ⇄ Le BCG se réserve aux en
 ~ BCG, ROR, tétanos : vivant ou tué ?
 
 @ r61-vacc-u-pop1
-= Associe chaque vaccination à la population concernée. ⇒ Grippe : 65 ans ; rage : vétérinaire
+= Vaccins ciblés : associe chaque vaccination à la population concernée. ⇒ Grippe : 65 ans ; rage : vétérinaire
 ~ Quel vaccin pour qui ?
 ~ Relie chaque vaccin à la personne visée.
 ~ Métier ou âge : quel vaccin pour quelle personne ?
@@ -14181,7 +14181,7 @@ x Deux vaccins du même jour se mélangent dans la seringue ⇄ Deux vaccins du 
 
 @ r61-vacc-w-voie-im
 = Nourrisson : site d’injection intramusculaire recommandé ? ⇒ Face antérolatérale de cuisse
-~ Bébé de 2 mois : où piquer un vaccin intramusculaire ?
+~ Premier vaccin hexavalent : dans quel site l’injecter ?
 ~ Injection IM chez un nourrisson qui ne marche pas : à quel endroit ?
 - Mollet / Avant-bras
 
@@ -14683,7 +14683,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 - Cavum à l’aveugle / Narine après mouchage
 
 @ r61-sin-def
-= Associe chaque infection à sa définition ⇒ Appariement infections naso-sinusiennes
+= Infections ORL hautes : associe chaque infection à sa définition ⇒ Appariement infections naso-sinusiennes
 ~ Nez, gorge, oreille : comment nommer chaque infection ?
 ~ Relie chaque infection ORL à sa définition.
 ~ Cavum, amygdales, sinus, caisse du tympan : quel nom d’infection ?
@@ -14797,7 +14797,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Paupière supérieure gonflée et fièvre à 10 mois : vrai ou faux ?
 
 @ r61-sin-imagerie
-= Associe chaque situation à l’imagerie indiquée ⇒ Appariement situation et imagerie
+= Sinusite et imagerie : associe chaque situation à l’examen indiqué ⇒ Appariement situation et imagerie
 ~ Sinusite : quelle image, ou aucune, selon le cas ?
 ~ Relie chaque sinusite à l’image utile.
 ~ Rhinorrhée purulente, front ou sphénoïde douloureux : quelle imagerie pour chaque situation ?
@@ -15096,7 +15096,7 @@ x Un nez qui coule clair suffit au diagnostic ⇄ Un nez qui coule clair ne suff
 - Radiographie du crâne de profil / Angiographie à la fluorescéine
 
 @ r61-sin-w-eth-vf
-= Ethmoïdite aiguë de l’enfant : vrai ou faux ? ⇒ Œdème palpébral fébrile
+= Enfant avec ethmoïdite aiguë : vrai ou faux ? ⇒ Œdème palpébral fébrile
 ~ L’ethmoïdite, sinusite près de l’œil : vrai ou faux ?
 + L’enfant est hospitalisé si la forme est sévère ⇄ Une forme sévère se soigne à domicile
 x L’œil est à l’abri ⇄ L’œil peut être menacé
@@ -15459,7 +15459,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Garçon de 7 ans, polypose nasale et bronchites répétées : quelle maladie héréditaire dépister ?
 
 @ r61-v70-148-46
-= Sinusite sphénoïdale : où siège la douleur ? ⇒ Vertex
+= Sinusite sphénoïdale : quelle est la localisation de la douleur ? ⇒ Vertex
 ~ Quelle partie du crâne est douloureuse dans cette localisation ?
 ~ Céphalées rétro-orbitaires et du sommet, pus au cavum : où la douleur domine-t-elle ?
 - Mâchoire / Pommette / Aile du nez
@@ -15844,7 +15844,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 @ r61-ang-v-vesic
 = Associe chaque angine vésiculeuse à sa cause. ⇒ Herpangine : coxsackie ; gingivostomatite : HSV
 ~ Vésicules dans la bouche : quel virus ?
-~ Relie chaque angine à vésicules à son virus.
+~ Bouche couverte de petites vésicules : quel virus selon le tableau ?
 
 @ r61-ang-vesic
 = Aspect d’une angine vésiculeuse ? ⇒ Vésicules ; Érosions douloureuses ; Fièvre
@@ -16595,7 +16595,7 @@ x La clozapine est la plus pourvoyeuse ⇄ La clozapine donne peu de syndrome pa
 ~ Veuf depuis un mois, l’attitude du médecin traitant : vrai ou faux ?
 
 @ r61-meno-iop
-= Insuffisance ovarienne prématurée : vrai ou faux ? ⇒ Avant 40 ans, aménorrhée et FSH > 25 UI/L
+= Bilan d’une insuffisance ovarienne prématurée : vrai ou faux ? ⇒ Avant 40 ans, aménorrhée et FSH > 25 UI/L
 ~ Plus de règles à 34 ans, FSH élevée : vrai ou faux ?
 ~ Ménopause avant l’heure : vrai ou faux ?
 + Un traitement hormonal substitutif est proposé ⇄ Un traitement hormonal substitutif est contre-indiqué
@@ -16905,7 +16905,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 ~ Angine rouge à 8 ans : l’agent responsable, vrai ou faux ?
 
 @ r61-tnc-g3-sc1
-= Symptômes psycho-comportementaux des démences : vrai ou faux ? ⇒ Vrai/Faux
+= Démence avec troubles du comportement, traitement : vrai ou faux ? ⇒ Vrai/Faux
 ~ Patient dément qui crie et déambule : vrai ou faux ?
 ~ Comportement perturbé dans une maladie d’Alzheimer : vrai ou faux ?
 + Un changement de lieu peut le déclencher ⇄ Une benzodiazépine au long cours le prévient
@@ -16920,7 +16920,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 ~ Enrayage, repères sonores, moment de débuter : la rééducation du parkinsonien, vrai ou faux ?
 
 @ r61-dbai-x2-pb1
-= Pemphigoïde bulleuse : vrai ou faux ? ⇒ Vrai/Faux
+= Signes d’une pemphigoïde bulleuse : vrai ou faux ? ⇒ Vrai/Faux
 ~ Grosses bulles et démangeaisons à 82 ans : vrai ou faux ?
 ~ Bulles sur peau rouge du sujet âgé : vrai ou faux ?
 x Le signe de Nikolsky est positif ⇄ Le signe de Nikolsky est négatif
@@ -17265,7 +17265,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 ~ Âgé, sédaté ou polyhandicapé : quelle échelle quand il ne parle pas ?
 
 @ edn-116-01-v58
-= Associez chaque terme à sa définition. ⇒ Prurit aquagénique → déclenché par le contact avec l’eau
+= Vocabulaire du prurit : associez chaque terme à sa définition. ⇒ Prurit aquagénique → déclenché par le contact avec l’eau
 ~ Envie de se gratter : quel mot pour quelle situation ?
 ~ Relie chaque terme lié au prurit à son sens.
 ~ Prurit sine materia, prurit aquagénique : quel sens pour chaque terme ?
@@ -17287,7 +17287,7 @@ x La lévodopa est arrêtée d’un coup ⇄ La lévodopa est conservée à dose
 ~ Infection ou urgence abdominale sans les signes du livre : vrai ou faux ?
 
 @ r61-dfac-s2-ros1
-= Rosacée : vrai ou faux ? ⇒ Vrai/Faux
+= Rosacée, aspect et traitement : vrai ou faux ? ⇒ Vrai/Faux
 ~ Rougeur et papules du visage à 45 ans : vrai ou faux ?
 ~ Couperose et boutons des joues : vrai ou faux ?
 x L’isotrétinoïne est le premier choix ⇄ Le métronidazole local est une option
@@ -17530,7 +17530,7 @@ x La radiographie reflète bien la douleur ⇄ La douleur est mal corrélée à 
 ~ Genou de 65 ans qui craque et souffre : l’arthrose, vrai ou faux ?
 
 @ r61-dfac-u2-def1
-= Acné : vrai ou faux ? ⇒ Vrai/Faux
+= Physiopathologie de l’acné : vrai ou faux ? ⇒ Vrai/Faux
 ~ Boutons de l’adolescent : vrai ou faux ?
 ~ Follicule pilosébacé bouché : vrai ou faux ?
 x Le chocolat en est la cause principale ⇄ Les androgènes stimulent la glande sébacée
@@ -17578,7 +17578,7 @@ x Un hypnotique au long cours est la base ⇄ Un hypnotique se limite à 4 semai
 ~ Réveils à 3 heures depuis six mois : quel soin d’abord ? Vrai ou faux ?
 
 @ r61-erd-u2-scl1
-= Exanthème scarlatiniforme : vrai ou faux ? ⇒ Vrai/Faux
+= Aspect d’un exanthème scarlatiniforme : vrai ou faux ? ⇒ Vrai/Faux
 ~ Peau rugueuse et rouge vif d’un enfant fébrile : vrai ou faux ?
 ~ Éruption de type scarlatine : vrai ou faux ?
 x Des intervalles de peau saine la séparent ⇄ Les nappes sont sans intervalle de peau saine
@@ -17586,7 +17586,7 @@ x Un parvovirus en est la cause ⇄ Une toxine streptococcique en est la cause
 ~ Angine à streptocoque et peau en « papier de verre » : vrai ou faux ?
 
 @ r61-tnc-m3-lew1
-= Maladie à corps de Lewy : vrai ou faux ? ⇒ Vrai/Faux
+= Signes de la maladie à corps de Lewy : vrai ou faux ? ⇒ Vrai/Faux
 ~ Démence avec hallucinations et raideur : vrai ou faux ?
 ~ Corps de Lewy, le tableau : vrai ou faux ?
 + La cognition fluctue ⇄ La cognition est stable d’un jour à l’autre
@@ -17714,7 +17714,7 @@ x Un patient immunodéprimé en est dispensé ⇄ Un patient immunodéprimé est
 ~ Rougeurs et pellicules des ailes du nez, l’hiver : vrai ou faux ?
 
 @ r61-dfac-w2-ds1
-= Dermatite séborrhéique : vrai ou faux ? ⇒ Vrai/Faux
+= Dermatite séborrhéique, signes et traitement local : vrai ou faux ? ⇒ Vrai/Faux
 ~ Pellicules et rougeurs médiofaciales : vrai ou faux ?
 ~ Plaques grasses du visage : vrai ou faux ?
 x Un acarien en est la cause ⇄ Une levure Malassezia est impliquée
@@ -17945,7 +17945,7 @@ x L’acné fulminans est bénigne ⇄ L’acné fulminans est fébrile
 ~ Associations de malades et hôpital : quelles affirmations sont exactes ?
 
 @ r61-dlr-n2-neu1
-= Douleur neuropathique : vrai ou faux ? ⇒ Vrai/Faux
+= Reconnaître une douleur neuropathique : vrai ou faux ? ⇒ Vrai/Faux
 ~ Mal dû à une lésion nerveuse : vrai ou faux ?
 ~ Brûlures et décharges électriques : vrai ou faux ?
 x Le DN4 est positif dès 2 ⇄ Le DN4 est positif dès 4
@@ -17999,7 +17999,7 @@ x La grossesse est sans risque ⇄ La grossesse expose à l’anasarque
 ~ Mégalérythème épidémique : quelles affirmations sont exactes ?
 
 @ r61-tme-j3-hto1
-= Hypotension orthostatique : vrai ou faux ? ⇒ Vrai/Faux
+= Mesurer une hypotension orthostatique : vrai ou faux ? ⇒ Vrai/Faux
 ~ Tension qui chute au lever : vrai ou faux ?
 ~ Vertige en se levant : vrai ou faux ?
 + Un antihypertenseur peut en être la cause ⇄ Un corticoïde en est la cause habituelle
@@ -18209,7 +18209,7 @@ x L’audition est perdue en règle ⇄ L’audition est normale dans la névrit
 x Les bras dévient à gauche ⇄ Les bras dévient à droite
 
 @ r61-meno-y2-dala1
-= Déficit androgénique lié à l’âge : vrai ou faux ? ⇒ Vrai/Faux
+= Testostérone de l’homme âgé, comment doser : vrai ou faux ? ⇒ Vrai/Faux
 ~ Doser la testostérone d’un homme âgé : vrai ou faux ?
 ~ Testostérone basse à 70 ans : vrai ou faux ?
 x Un seul dosage suffit ⇄ Deux dosages sont nécessaires
@@ -18244,14 +18244,14 @@ x Le patient en a conscience ⇄ Le patient en a peu conscience
 x Elle équivaut à une hémianopsie ⇄ Elle se distingue d’une hémianopsie
 
 @ r61-dfac-y2-ds1
-= Dermatite séborrhéique : vrai ou faux ? ⇒ Vrai/Faux
+= Dermatite séborrhéique, levure et évolution : vrai ou faux ? ⇒ Vrai/Faux
 ~ Dermite des sillons nasogéniens : vrai ou faux ?
 ~ Levure et peau grasse : vrai ou faux ?
 x Le stress la calme ⇄ Le stress la déclenche
 x Un corticoïde fort est appliqué des mois ⇄ Un antifongique local est appliqué
 
 @ r61-dfac-l-phy2
-= Acné : vrai ou faux ? ⇒ Évaluer
+= Acné, contagion et hormones : vrai ou faux ? ⇒ Évaluer
 ~ Boutons de l’adolescent, vrai ou idées reçues ? Vrai ou faux ?
 ~ D’où vient l’acné ? Vrai ou faux ?
 x Le soleil la guérit ⇄ Le soleil l’améliore puis elle rebondit
@@ -19213,7 +19213,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 @ r61-erd-q3-def1
 = Érythrodermie : surface cutanée atteinte retenue dans la définition ? ⇒ Plus de 90 %
 ~ Érythrodermie : quelle proportion de peau rouge faut-il ?
-~ À partir de quelle surface parle-t-on d’érythrodermie ?
+~ Érythrodermie : quel pourcentage de peau atteinte la définit ?
 - Plus de 70 % / Plus de 60 % / Plus de 20 %
 ~ Rougeur et squames étendues : quel pourcentage du corps définit l’érythrodermie ?
 
@@ -19850,7 +19850,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 
 @ r61-reed-orthophonie
 = Indications de l’orthophonie ? ⇒ Aphasie ; Troubles de la déglutition ; Dyslexie ; Dysphonie
-~ Quand prescrire de l’orthophonie ?
+~ Adresser un patient à l’orthophoniste : dans quelles situations ?
 ~ Orthophoniste : quels troubles prend-il en charge ?
 ~ Parole, voix, lecture, repas : quelles difficultés confier à un orthophoniste ?
 
@@ -19921,7 +19921,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Fuites urinaires récentes à 66 ans : quels éléments demandent un avis spécialisé ?
 
 @ r61-anst-h3-ag1
-= Anesthésie générale : composantes ? ⇒ Hypnose ; Analgésie ; Curarisation éventuelle
+= Anesthésie générale : quels effets associe-t-elle ? ⇒ Hypnose ; Analgésie ; Curarisation éventuelle
 ~ Anesthésie générale : de quoi se compose-t-elle ?
 ~ Que recherche-t-on en associant plusieurs produits d’anesthésie ?
 ~ Dormir, ne pas souffrir, ne pas bouger : quels trois volets vise l’anesthésiste ?
@@ -20043,7 +20043,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 @ r61-anst-raac
 = Mesures de réhabilitation améliorée après chirurgie (RAAC) ? ⇒ Boisson sucrée jusqu’à 2 h avant ; Analgésie multimodale épargnant la morphine ; Réalimentation précoce
 ~ RAAC : quelles mesures la composent ?
-~ Récupérer plus vite après une opération : par quels moyens ?
+~ Réhabilitation améliorée après chirurgie : quelles mesures comprend-elle ?
 ~ Chirurgie colique et retour rapide à domicile : quelles mesures y contribuent ?
 
 @ r61-dipl-oin
@@ -20209,7 +20209,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Pustules du visage ou du tronc résistantes aux traitements : que discuter d’autre ?
 
 @ r61-tme-d3-psc1
-= Syndrome post-chute : signes ? ⇒ Rétropulsion ; Appui talonnier ; Peur de tomber
+= Syndrome post-chute : que montre l’examen ? ⇒ Rétropulsion ; Appui talonnier ; Peur de tomber
 ~ Aîné qui se rejette en arrière après une chute : quels autres signes ?
 ~ Syndrome post-chute : comment se traduit-il ?
 ~ Il n’ose plus marcher et part en arrière : quels signes reconnaître ?
@@ -20449,7 +20449,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Échographie dans une HBP : que renseigne-t-elle ?
 
 @ r61-vieil-k3-fried1
-= Critères de fragilité de Fried ? ⇒ Vitesse de marche lente ; Faible force de préhension ; Perte de poids involontaire
+= Phénotype de Fried : quels critères de fragilité ? ⇒ Vitesse de marche lente ; Faible force de préhension ; Perte de poids involontaire
 ~ Fragilité selon Fried : que recherche-t-on ?
 ~ Quels éléments composent le score de Fried ?
 ~ Fragilité physique du sujet âgé : quels critères mesure-t-on en consultation ?
@@ -20864,7 +20864,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 @ r61-erd-i-meg1
 = Mégalérythème épidémique : éruption ? ⇒ Érythème œdémateux des joues ; Épargne du pourtour de la bouche ; Éruption réticulée en guirlandes ; Recrudescence au soleil
 ~ Mégalérythème : que voit-on ?
-~ Cinquième maladie : quels traits ?
+~ Mégalérythème épidémique : quelle éruption attendre ?
 
 @ r61-hgio-angiome-plan
 = Caractéristiques d’un angiome plan ? ⇒ Présent dès la naissance ; Plan, non palpable ; Ne régresse pas
@@ -21152,7 +21152,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Hanche, cerveau, moelle cervicale après une chute : quel examen, dans quel but ?
 
 @ r61-incu-d3-type1
-= Type d’incontinence et mécanisme : appariez. ⇒ Appariement
+= Fuites d’urine, type d’incontinence et mécanisme : appariez. ⇒ Appariement
 ~ Incontinences : quel mécanisme pour chacune ?
 ~ Effort, urgence, regorgement : pourquoi fuit-on ?
 ~ En toussant, avant les toilettes, goutte à goutte : quelle incontinence ?
@@ -21359,7 +21359,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 @ r61-sedx-legal
 = Vrai ou faux sur le droit français de la fin de vie ? ⇒ La SPCMJD est un droit encadré
 ~ Que dit la loi Claeys-Leonetti ? Vrai ou faux ?
-~ Fin de vie : que permet la loi ? Vrai ou faux ?
+~ Cadre légal de la fin de vie en France : quelles affirmations sont exactes ?
 ~ Fin de vie : que prévoient les textes français ? Vrai ou faux ?
 
 @ r61-reed-prescription-kine
@@ -21532,7 +21532,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Habituelle, inhabituelle ou mondiale : quel terme pour chaque maladie ?
 
 @ r61-smit-epidemie
-= Associez chaque terme à sa définition. ⇒ Pandémie → épidémie sur plusieurs continents
+= Épidémie, endémie, pandémie : associez chaque terme à sa définition. ⇒ Pandémie → épidémie sur plusieurs continents
 ~ Mots de l’épidémie : associe chacun à son sens.
 ~ Endémie, épidémie, pandémie : quelle différence ?
 ~ Du cas isolé à la planète entière : quel mot ?
@@ -21760,7 +21760,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel cartilage s’use en premier selon le facteur favorisant ?
 
 @ r61-pk-classes
-= Associe chaque molécule à sa classe. ⇒ Lévodopa, agoniste, IMAO-B, ICOMT, amantadine
+= Médicaments de la maladie de Parkinson : associe chaque molécule à sa classe. ⇒ Lévodopa, agoniste, IMAO-B, ICOMT, amantadine
 ~ Antiparkinsoniens : à quelle classe appartient chacun ?
 ~ Relie chaque médicament du Parkinson à sa famille.
 ~ Quatre médicaments du Parkinson : à quelle famille rattacher chacun ?
@@ -21855,7 +21855,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Tache fraise, masse bleutée : à quelle forme d’hémangiome correspond l’aspect ?
 
 @ r61-smit-l-sur1
-= Structure et rôle : appariez. ⇒ Appariement
+= Surveillance des infections, structure et rôle : appariez. ⇒ Appariement
 ~ Surveillance des infections : quel rôle pour chaque structure ?
 ~ ARS, CNR, CPias, ECDC : que fait chacun ?
 ~ Cas groupés d’infection : quelle structure intervient, et pour quoi faire ?
@@ -21903,7 +21903,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Métacarpophalangiennes, hanche jeune : quelle cause sous chaque arthrose atypique ?
 
 @ r61-vieil-e3-ger1
-= Terme et définition : appariez. ⇒ Appariement
+= Vieillissement, terme et définition : appariez. ⇒ Appariement
 ~ Gérontologie, gériatrie, sénescence : quelle différence ?
 ~ Relie chaque mot du vieillissement à son sens.
 ~ Trois mots autour du grand âge : quelle définition pour chacun ?
@@ -21939,7 +21939,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Fauteuil, allocation, auxiliaire de vie : à quel type d’aide appartient chaque moyen ?
 
 @ r61-smit-indicateurs
-= Associez chaque indicateur à sa définition. ⇒ Létalité → décès parmi les malades
+= Mesurer une épidémie : associez chaque indicateur à sa définition. ⇒ Létalité → décès parmi les malades
 ~ Incidence, prévalence, létalité, R0 : que mesure chacun ?
 ~ Relie chaque indicateur épidémiologique à son sens.
 
@@ -22043,7 +22043,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Évaluation gériatrique : quelle échelle pour quelle question ?
 
 @ r61-vieil-y2-ger1
-= Associer chaque terme à sa définition. ⇒ Appariement
+= Gérontologie, gériatrie, démographie : associer chaque terme à sa définition. ⇒ Appariement
 ~ Trois mots du vieillissement : que désigne chacun ?
 ~ Gérontologie, gériatrie, démographie : relie chacune à son objet.
 ~ Vocabulaire du grand âge : quelle définition pour quel mot ?
@@ -22105,7 +22105,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Relie chaque suite d’angine à son mécanisme.
 
 @ r61-erd-o-meg1
-= Terrain et complication du parvovirus B19 : appariez. ⇒ Appariement
+= Parvovirus B19, terrain et complication : appariez. ⇒ Appariement
 ~ Mégalérythème : quelle complication sur chaque terrain ?
 ~ Parvovirus B19 : relie chaque patient à son risque.
 
@@ -22145,7 +22145,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Relie chaque érection prolongée à son origine.
 
 @ r61-imob-l-phy1
-= Complication et mécanisme : appariez. ⇒ Appariement
+= Alitement prolongé, complication et mécanisme : appariez. ⇒ Appariement
 ~ Patient alité : quel mécanisme pour chaque complication ?
 ~ Relie escarre, thrombose et atélectasie à leur cause.
 
@@ -22220,7 +22220,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Autonomie, indépendance, dépendance : quelle différence ?
 
 @ r61-smit-l-ind1
-= Indicateur et définition : appariez. ⇒ Appariement
+= Épidémie, indicateur et définition : appariez. ⇒ Appariement
 ~ Indicateurs d’épidémie : comment se calcule chacun ?
 ~ R0, attaque, mortalité, létalité : quelle définition ?
 
@@ -22331,7 +22331,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Relie chaque médicament au trouble moteur provoqué.
 
 @ r61-smit-i-se1
-= Indicateur et définition : appariez. ⇒ Appariement
+= Performance d’un test, indicateur et définition : appariez. ⇒ Appariement
 ~ Sensibilité, spécificité, VPP, VPN : que mesure chacune ?
 ~ Test diagnostique : relie chaque indicateur à son sens.
 
@@ -22422,7 +22422,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Femmes, hommes, sans incapacité : combien d’années ?
 
 @ r61-phan-c-heb1
-= Structure et public : appariez. ⇒ Appariement
+= Adulte handicapé ou âgé, structure et public : appariez. ⇒ Appariement
 ~ MAS, EHPAD, CDAPH : quel rôle pour chacun ?
 ~ Relie chaque structure du handicap ou de l’âge à sa fonction.
 
@@ -22613,7 +22613,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Un aîné tombe : terrain favorable ou élément déclencheur ?
 
 @ r61-marc-boiterie
-= Claudication artérielle ou neurogène ? ⇒ Soulagée en se penchant en avant : neurogène
+= Douleur à la marche : claudication artérielle ou neurogène ? ⇒ Soulagée en se penchant en avant : neurogène
 ~ Boiterie à l’effort : cause artérielle ou neurogène ?
 ~ Artère ou nerf : quelle claudication suggère chaque trait ?
 ~ Il s’arrête tous les 200 mètres : vaisseaux ou canal lombaire ?
@@ -22683,7 +22683,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Trie ces règles sur l’arthrose : anciennes ou actuelles.
 
 @ r61-sedx-ancien
-= Ancienne règle ou règle actuelle ? ⇒ Actuelle : directives anticipées contraignantes
+= Directives anticipées et sédation : ancienne règle ou règle actuelle ? ⇒ Actuelle : directives anticipées contraignantes
 ~ Fin de vie : loi d’hier ou d’aujourd’hui ?
 ~ Trie ces règles sur les directives et la sédation : anciennes ou actuelles.
 
@@ -23104,7 +23104,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 - II / V / IX
 
 @ r61-mchr-handicap
-= Selon la loi de 2005, le handicap est défini comme ? ⇒ Limitation d’activité ou participation
+= Handicap : quelle définition retient la loi de 2005 ? ⇒ Limitation d’activité ou participation
 ~ Comment la loi du 11 février 2005 définit-elle le handicap ?
 ~ Que recouvre le mot handicap dans la loi de 2005 ?
 - Maladie inscrite en ALD / Perte d’autonomie après 60 ans / Taux d’invalidité supérieur à 80 %
@@ -23158,7 +23158,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 - Retrancher 2 ng/mL / Diviser par quatre / Multiplier par dix
 
 @ r61-marc-b-boi1
-= Boiterie d’esquive : mécanisme ? ⇒ Appui raccourci côté douloureux
+= Boiterie d’esquive : comment l’expliquer ? ⇒ Appui raccourci côté douloureux
 ~ Quel est le principe d’une boiterie d’esquive ?
 ~ Hanche douloureuse : comment la marche se modifie-t-elle ?
 - Élargissement du polygone / Pas alternés sur la pointe / Balancement du tronc en arrière
@@ -23194,7 +23194,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 - Cortex moteur / Tronc cérébral bas / Noyau caudé
 
 @ r61-tme-o-hto2
-= Hypotension orthostatique : définition ? ⇒ Baisse PAS ≥ 20 ou PAD ≥ 10 mmHg
+= Hypotension orthostatique : quels seuils tensionnels la définissent ? ⇒ Baisse PAS ≥ 20 ou PAD ≥ 10 mmHg
 ~ Quels chiffres définissent l’hypotension orthostatique ?
 ~ Passage debout : quelle chute de pression est anormale ?
 - Baisse PAS ≥ 10 ou PAD ≥ 5 mmHg / Baisse PAS ≥ 50 mmHg / PAD debout < 80 mmHg
@@ -23923,7 +23923,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 @ r61-arth-w-fdr
 = Gonarthrose : facteur de risque modifiable principal ? ⇒ Surpoids
 ~ Arthrose du genou : sur quel facteur agir ?
-~ Quel facteur modifiable use le plus les genoux ?
+~ Gonarthrose débutante : sur quel facteur agir en priorité ?
 - Consommation de café / Sommeil court / Stress
 
 @ r61-incu-o-noc1
@@ -24345,7 +24345,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 
 @ r61-v71-127-02
 = Résection transurétrale de prostate au glycocolle : quel trouble ionique redouter ? ⇒ Hyponatrémie
-~ Quel trouble ionique définit le TURP syndrome ?
+~ Résection de prostate, réabsorption du glycocolle : quelle anomalie du sodium ?
 ~ Confusion et vomissements deux heures après une résection de prostate au glycocolle : quel ionogramme ?
 - Hypocalcémie / Hypernatrémie / Hypermagnésémie
 
@@ -28350,7 +28350,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 
 @ r61-v71-101-39
 = Éruption de la conque, surdité et rotation : quel nerf voisin du VII souffre ? ⇒ VIII
-~ Quel nerf partage le conduit auditif interne avec le facial ?
+~ Conduit auditif interne : quel nerf chemine à côté du VII ?
 ~ Cloques du pavillon, acouphènes, nystagmus : quel nerf est touché en plus ?
 - III / XI / I
 ~ Zona de l’oreille avec perte auditive : quel nerf crânien accompagne le VII ?
@@ -31574,3 +31574,213 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Étudiant guéri de sa gorge, puis frissons, poumons criblés d’abcès : quel germe ?
 - Corynebacterium diphtheriae / Moraxella catarrhalis / Neisseria gonorrhoeae
 ~ Thrombose septique de la jugulaire après une angine : quelle bactérie ?
+
+@ r61-v71-149-33
+= Fausses membranes : quel aspect plaide pour la mononucléose plutôt que la diphtérie ? ⇒ Luette respectée
+~ Dépôt blanchâtre des amygdales, adénopathies diffuses : quel détail oriente vers l’EBV ?
+~ Lycéen fébrile, gorge tapissée de blanc, abaisse-langue et lampe : quel détail rassure l’interne ?
+- Saignement au décollement / Atteinte nasale associée / Dépôt grisâtre très étendu
+~ EBV ou diphtérie devant une angine blanche : quel détail du palais les sépare ?
+
+@ r61-v71-149-34
+= Diphtérie : que donner sans attendre pour prévenir la myocardite ? ⇒ Sérum antitoxine
+~ Bacille de Klebs-Löffler suspecté : quel produit protège le cœur et les nerfs ?
+~ Enfant non vacciné, cou proconsulaire, prélèvement parti au CNR : quelle injection ajouter ?
+- Antihistaminique injectable / Aciclovir intraveineux / Colchicine à faible dose
+~ Paralysie du voile redoutée au cours d’une diphtérie : quel produit la prévient ?
+
+@ r61-v71-149-35
+= Corynebacterium diphtheriae : par quoi se transmet-il surtout d’homme à homme ? ⇒ Gouttelettes respiratoires
+~ Toux et parole d’un patient atteint de diphtérie : que projettent-elles de contagieux ?
+~ Famille serrée dans un studio, cousin fébrile à gorge blanche : quel mode de contagion ?
+- Aliments mal cuits / Griffure d’animal / Selles souillées
+~ Diphtérie pharyngée : quel est le véhicule de la contagion ?
+
+@ r61-v71-108-94
+= Confusion de l’âgé : quel raisonnement étiologique en 1 + 2 + 3 ? ⇒ Prédisposant + précipitants
+~ Fragilité cérébrale d’un côté, événement aigu de l’autre : quel modèle ?
+~ Trouble cognitif ancien, puis simple fécalome, et tout bascule : quel modèle l’explique ?
+- Hérédité + vieillissement / Isolement + ennui / Virus + bactérie
+~ Pourquoi un fécalome suffit-il à désorienter un malade fragile : quel modèle ?
+
+@ r61-v71-108-95
+= Oxybutynine puis confusion et bouche sèche : quel mécanisme ? ⇒ Effet anticholinergique
+~ Mydriase et rétention d’urine associées : quel mécanisme explique la confusion ?
+~ Grand-mère qui attrape des papillons invisibles, langue râpeuse, pupilles larges : quel mécanisme ?
+- Effet antabuse / Effet histaminique / Effet dopaminergique
+~ Tricyclique chez un sujet âgé désorienté : quelle propriété incriminer ?
+
+@ r61-v71-108-96
+= Radiographie de thorax et ECBU : quels foyers explore-t-on ainsi ? ⇒ Pulmonaire et urinaire
+~ Sujet âgé confus et fébrile : quels deux foyers explorer d’abord ?
+~ EHPAD, 38,5 °C, propos décousus, stéthoscope et bandelette sur le chariot : quels foyers ?
+- Cutané et articulaire / Pelvien et rectal / Endocardique et rachidien
+~ Fièvre et désorientation en gériatrie : quels foyers sont les plus rentables ?
+
+@ r61-v71-108-97
+= Opéré âgé agité et grimaçant : quel facteur corriger avant tout sédatif ? ⇒ Douleur mal traitée
+~ Échelle Algoplus, antalgique systématique : quel facteur de confusion corrige-t-on ?
+~ Mâchoires serrées, main qui repousse l’aide-soignante, plâtre frais : que chercher ?
+- Bruit du couloir / Lunettes propres / Télévision éteinte
+~ Agitation postopératoire d’un patient dément : quel facteur passe inaperçu ?
+
+@ r61-v71-108-98
+= Désorientation progressive sous ISRS : quel ion vérifier d’abord ? ⇒ Sodium
+~ SIADH probable, correction lente à prévoir : quel ion est en cause ?
+~ Veuve sous sertraline depuis dix jours, propos bizarres, tubes envoyés au laboratoire : quel ion ?
+- Zinc / Chlore / Bicarbonate
+~ Confusion sous antidépresseur du sujet âgé : quelle anomalie ionique chercher ?
+
+@ r61-v71-108-99
+= Cirrhotique qui saigne puis s’endort, tremblement d’attitude : quelle cause ? ⇒ Encéphalopathie hépatique
+~ Lactulose, facteur déclenchant à traiter : quelle cause de confusion ?
+~ Haleine douceâtre, jaunisse, montre dessinée de travers : quelle cause chez cet ancien buveur ?
+- Méningite à Listeria / Intoxication au lithium / État de mal non convulsif
+~ TIPS récent et somnolence : quelle complication neurologique ?
+
+@ r61-v71-108-100
+= Confusion, paresthésies et ballons d’inhalation : quelle carence ? ⇒ Vitamine B12
+~ Homocystéine élevée, sclérose combinée de la moelle : quelle carence ?
+~ Parking jonché de petites cartouches métalliques, démarche de canard, idées confuses : quelle carence ?
+- Vitamine C / Vitamine E / Vitamine A
+~ Gaz hilarant quotidien : quel cofacteur devient inefficace ?
+
+@ r61-v71-108-101
+= Confusion, peau sèche et 41 °C en août : quelle urgence ? ⇒ Coup de chaleur
+~ Refroidissement immédiat, neuroleptiques à arrêter : quelle urgence ?
+~ Appartement sous les toits, bouteilles vides, voisine qui appelle le 15 : quelle urgence ?
+- Encéphalite herpétique / Intoxication au CO / Hypothermie
+~ Hyperthermie sans sueur et troubles de conscience pendant une canicule : quel diagnostic ?
+
+@ r61-v71-108-102
+= Tremblements et zoopsies deux jours après l’entrée à l’hôpital : quel produit a manqué ? ⇒ Alcool
+~ Benzodiazépines, vitamine B1, score de Cushman : quel sevrage traite-t-on ?
+~ Fils embarrassé qui parle de « trois litres par semaine », père agité : quel produit ?
+- Chocolat / Cocaïne / Nicotine
+~ Delirium après une hospitalisation imprévue : quel sevrage envisager ?
+
+@ r61-v71-109-11
+= Rétropulsion et peur de tomber : qui remet le patient debout le jour même ? ⇒ Kinésithérapeute
+~ Premier lever accompagné, rééducation de l’équilibre : quel professionnel ?
+~ Fauteuil bloqué contre le mur, dame qui s’agrippe aux accoudoirs : qui appeler ?
+- Psychomotricien / Podologue / Orthophoniste
+~ Désadaptation psychomotrice : quel rééducateur prescrire en urgence ?
+
+@ r61-v71-112-17
+= Érosions douloureuses traînantes puis bulles flasques : où le pemphigus a-t-il débuté ? ⇒ Muqueuse buccale
+~ Gêne à l’alimentation, biopsie en bordure d’érosion : quel siège initial ?
+~ Dentiste perplexe devant des gencives à vif depuis trois mois : quel siège atteint ?
+- Région lombaire / Conduit auditif / Ongles
+~ Premier siège des lésions dans le pemphigus vulgaire : lequel ?
+
+@ r61-v71-112-18
+= Acantholyse à la biopsie : à quel niveau la peau se fend-elle ? ⇒ Dans l’épiderme
+~ Anticorps anti-desmogléines, bulle flasque : à quel niveau est le clivage ?
+~ Lame de verre, cellules rondes flottant dans la bulle : à quel niveau est la fente ?
+- Entre derme et hypoderme / Autour des follicules / Sous la jonction dermo-épidermique
+~ Signe de Nikolsky positif : à quel niveau se fait le décollement du pemphigus ?
+
+@ r61-v71-112-19
+= Tache brune résiduelle qui se ravive à chaque prise d’un comprimé : quel diagnostic ? ⇒ Érythème pigmenté fixe
+~ Lésion moins de 48 heures après la prise, lèvres et organes génitaux : quel diagnostic ?
+~ Rond brun-violet sur le gland, réveillé par chaque comprimé contre la migraine : quel diagnostic ?
+- Mélanome débutant / Lichen plan / Pityriasis rosé de Gibert
+~ Récidive au site exact après réintroduction d’un médicament : quel diagnostic ?
+
+@ r61-v71-115-25
+= Carbamazépine depuis 5 semaines, exanthème, adénopathies, foie touché : quel diagnostic ? ⇒ DRESS
+~ Éosinophilie et réactivation virale sous antiépileptique : quel diagnostic ?
+~ Goutteux au visage bouffi, ganglions partout, allopurinol commencé le mois dernier : quel diagnostic ?
+- Érythème polymorphe / Maladie sérique / Exanthème maculopapuleux simple
+~ Toxidermie tardive avec atteinte d’organes : laquelle ?
+
+@ r61-v71-115-26
+= DRESS : quelle atteinte d’organe menace le plus la vie ? ⇒ Hépatique
+~ ALAT surveillées chaque jour, transplantation parfois : quelle atteinte ?
+~ Interne qui recopie les transaminases de la nuit en grimaçant : quelle atteinte progresse ?
+- Surrénalienne / Vésicale / Labyrinthique
+~ Principale cause de décès d’un DRESS : quelle défaillance d’organe ?
+
+@ r61-v71-115-27
+= PCR sanguine répétée au cours d’un DRESS : quel virus cherche-t-elle surtout ? ⇒ HHV-6
+~ EBV et CMV parfois associés, rechutes après l’arrêt : quel virus en priorité ?
+~ Même virus que la sixième maladie du nourrisson, chez un adulte sous carbamazépine : lequel ?
+- VZV / HTLV-1 / VHE
+~ Réactivation virale typique d’une toxidermie à éosinophiles : quel virus ?
+
+@ r61-v71-115-28
+= Fatigue et palpitations 4 mois après un DRESS guéri : quelle maladie chercher ? ⇒ Thyroïdite
+~ TSH répétée, auto-immunité retardée : quelle maladie chercher ?
+~ Toxidermie oubliée depuis l’automne, mains moites, cou un peu gonflé : quelle maladie ?
+- Lupus subaigu / Polyarthrite / Vitiligo
+~ Séquelle auto-immune tardive d’un DRESS : quelle glande surveiller, pour quelle maladie ?
+
+@ r61-v71-115-29
+= DRESS avec cytolyse majeure : quel traitement s’ajoute à l’arrêt du médicament ? ⇒ Corticothérapie générale
+~ Décroissance lente sur des mois, risque de rechute : quel traitement ?
+~ Allopurinol jeté, transaminases à vingt fois la normale, avis spécialisé en nocturne : quel traitement ?
+- Aciclovir seul / Antihistaminique seul / Émollient seul
+~ Atteinte viscérale sévère d’une toxidermie à éosinophiles : quel traitement ?
+
+@ r61-v71-115-30
+= Éruption urticarienne après une injection : quel signe hémodynamique définit la gravité ? ⇒ Hypotension
+~ Adrénaline intramusculaire, jambes surélevées : quel signe a déclenché l’alerte ?
+~ Fauteuil du dentiste, plaques en quelques minutes, brassard qui ne capte plus rien : quel signe ?
+- Bradypnée isolée / Hypothermie / Tachycardie d’effort
+~ Réaction immédiate à un antibiotique : quel chiffre fait passer au choc ?
+
+@ r61-v71-115-31
+= Allergie prouvée à un médicament : que décider pour la suite ? ⇒ Contre-indication définitive
+~ Carte remise au patient, déclaration de pharmacovigilance : quelle décision pour la suite ?
+~ Tests cutanés nettement positifs, allergologue qui remplit un petit carton plastifié : quelle décision ?
+- Réintroduction à domicile / Pause de deux ans / Reprise par voie orale
+~ Prick-test positif à une molécule après une éruption immédiate : quelle décision ?
+
+@ r61-v71-115-32
+= Plaques prurigineuses migratrices sans signe de gravité : quel traitement ? ⇒ Antihistaminique H1
+~ Molécule de deuxième génération, peu sédative : quel traitement de l’urticaire ?
+~ Retour de pharmacie, comprimé quotidien de cétirizine, grattage calmé : quelle classe ?
+- Antileucotriène seul / Dermocorticoïde fort / Adrénaline inhalée
+~ Urticaire commune : quelle classe en première intention ?
+
+@ r61-v71-115-33
+= Aspirine et ibuprofène donnent la même urticaire : quel mécanisme commun ? ⇒ Blocage de la COX-1
+~ Leucotriènes en excès, coxib souvent toléré : quel mécanisme ?
+~ Mal de dos soulagé par trois marques d’anti-inflammatoires, trois poussées de plaques : quel mécanisme ?
+- Dépôt de complexes immuns / Déficit en C1 inhibiteur / Photosensibilisation
+~ Intolérance à plusieurs AINS de familles différentes : comment l’expliquer ?
+
+@ r61-v71-115-34
+= Éruption banale sous amoxicilline dans l’enfance : pourquoi faire des tests ? ⇒ Éviter une étiquette d’allergie abusive
+~ Tests négatifs neuf fois sur dix : quel est le but du bilan ?
+~ Dossier barré de rouge depuis la crèche, mère qui ignore pourquoi : que vise le bilan ?
+- Mesurer la gravité d’un asthme / Doser la tryptase de base / Remplacer le calendrier vaccinal
+~ Éruption ancienne sous bêtalactamine : que gagne-t-on à faire des tests ?
+
+@ r61-v71-115-35
+= Urticaire : quel délai une lésion ne dépasse-t-elle pas au même endroit ? ⇒ 24 heures
+~ Contour marqué au stylo, vascularite à évoquer au-delà : quel délai ?
+~ Trait de feutre autour d’une plaque, rien au même endroit le lendemain : quel délai ?
+- 7 jours / 1 mois / 72 heures
+~ Plaque ortiée fixe ou fugace : quel délai fait la différence ?
+
+@ r61-v71-115-36
+= Flush et prurit pendant une perfusion rapide de vancomycine : quel mécanisme ? ⇒ Histaminolibération directe
+~ Mastocytes activés sans IgE, perfusion à ralentir : quel mécanisme ?
+~ Cou écarlate peu après le début de la poche, débit doublé par erreur : quel mécanisme ?
+- Hypersensibilité retardée / Blocage de l’enzyme de conversion / Toxicité hépatique
+~ Morphine et démangeaisons sans allergie : quel mécanisme ?
+
+@ r61-v71-129-19
+= Deuxième et troisième métacarpo-phalangiennes usées, diabète, asthénie : quel dosage demander ? ⇒ Coefficient de saturation de la transferrine
+~ Au-delà de 45 %, on cherche la mutation C282Y : quel dosage ?
+~ Paysan breton au teint gris, poignée de main grimaçante, sucre dans le sang : quel dosage ?
+- Calcémie corrigée / Antigène HLA-B27 / Ferroportine urinaire
+~ Hémochromatose suspectée sur les mains : quel premier test sanguin ?
+
+@ r61-v71-129-20
+= Usure du coude ou de la cheville sans traumatisme : que faut-il évoquer ? ⇒ Arthrose secondaire
+~ Chondrocalcinose ou hémochromatose à chercher, patient jeune : que faut-il évoquer ?
+~ Peintre de 45 ans, épaule qui craque, radiographie usée, aucun accident : que penser ?
+- Arthrose liée à l’âge seul / Arthrose rachidienne / Arthrose du pouce
+~ Localisation inhabituelle d’une usure articulaire : que faut-il suspecter ?

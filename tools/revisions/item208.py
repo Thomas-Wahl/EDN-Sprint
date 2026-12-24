@@ -684,3 +684,24 @@ C(Carte("v71-208-16", "208-05", "seuils", "Des poumons trop petits", "unique", 1
     "Critère",
     "La spirométrie seule ne suffit pas à l’affirmer.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+CPT < 80 % théorique", "VR > 120 % théorique", "DLCO < 40 % théorique", "VEMS < 30 % théorique")))
+C(Carte("v71-208-17", "208-07", "prises-en-charge", "Le masque avant le tube", "unique", 1,
+    "BPCO décompensée, acidose persistante malgré les nébulisations : que mettre en place ?",
+    ["Ventilation non invasive"],
+    ["pH inférieur à 7,35", "Patient encore éveillé"],
+    "Support",
+    "Elle réduit l’intubation et la mortalité.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Ventilation non invasive", "Oxygène à haute concentration", "Sédation légère", "Antitussif opiacé")))
+C(Carte("v71-208-18", "208-07", "signes", "Le cœur droit déborde", "unique", 2,
+    "Cœur pulmonaire aigu au cours d’une BPCO : quels signes périphériques chercher ?",
+    ["Turgescence jugulaire, œdèmes"],
+    ["Reflux hépatojugulaire", "Foie sensible"],
+    "Signes",
+    "L’hypoxie augmente la pression artérielle pulmonaire.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Turgescence jugulaire, œdèmes", "Hippocratisme, cyanose", "Pâleur, marbrures", "Angiomes, ictère")))
+C(Carte("v71-208-19", "208-07", "seuils", "Un peu, pas trop", "unique", 1,
+    "Oxygène chez un bronchopathe hypercapnique : quelle saturation viser ?",
+    ["88 à 92 %"],
+    ["Petit débit", "Gaz du sang de contrôle"],
+    "Cible",
+    "Trop d’oxygène aggrave l’hypercapnie.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+88 à 92 %", "70 à 75 %", "80 à 84 %", "98 à 100 %")))

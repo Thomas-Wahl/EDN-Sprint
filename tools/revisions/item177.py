@@ -154,7 +154,7 @@ C(Carte("ainf-herpes", "177-18", "medicaments", "Antiviraux anti-herpès", "matc
     "Molécules actives sur HSV et VZV : aciclovir (IV pour l’encéphalite herpétique, la varicelle grave ou de l’immunodéprimé), valaciclovir et famciclovir per os (zona, herpès récurrent). En cas de résistance : foscarnet. Adapter la posologie à la fonction rénale ; hydrater lors de l’aciclovir IV (néphropathie cristalline).",
     PILLY, saisie=appariement(("Encéphalite herpétique", "Aciclovir intraveineux"), ("Zona ophtalmique de l’adulte", "Valaciclovir oral"), ("Herpès résistant à l’aciclovir", "Foscarnet"))))
 C(Carte("ainf-arv", "177-19", "prises-en-charge", "Principes du traitement antirétroviral", "truefalse", 2,
-    "Traitement antirétroviral : vrai ou faux ?",
+    "Traitement antirétroviral, début et arrêt : vrai ou faux ?",
     ["Trithérapie, dès le diagnostic quels que soient les CD4, à vie, charge virale indétectable"],
     ["I = I", "Interactions"],
     "Trithérapie",
@@ -1455,3 +1455,17 @@ C(Carte("v71-177-32", "177-08", "medicaments", "Une ampoule sans attendre", "uni
     "Antibiotique",
     "On l’injecte en IM si la voie veineuse échoue.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Ceftriaxone", "Azithromycine", "Gentamicine seule", "Ciprofloxacine")))
+C(Carte("v71-177-33", "177-30", "mecanismes", "Une dose, puis on attend", "unique", 2,
+    "Prématuré sous gentamicine : qu’est-ce qui prolonge la demi-vie du produit ?",
+    ["Rein immature"],
+    ["Filtration glomérulaire basse", "Dosage résiduel"],
+    "Explication",
+    "La filtration mûrit au fil des semaines.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Rein immature", "Foie hypertrophié", "Peau trop fine", "Digestion accélérée")))
+C(Carte("v71-177-34", "177-30", "medicaments", "La bilirubine délogée", "unique", 2,
+    "Ictère néonatal : quel antibiotique déplace la bilirubine de l’albumine ?",
+    ["Ceftriaxone"],
+    ["Incompatible avec le calcium IV", "Céfotaxime préféré"],
+    "Antibiotique",
+    "Le risque est l’ictère nucléaire.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Ceftriaxone", "Amoxicilline", "Céfotaxime", "Gentamicine")))

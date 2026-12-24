@@ -341,7 +341,7 @@ C(Carte("coma-b-gcs3", "336-03", "scores", "Glasgow pédiatrique", "single", 5,
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("coma-r-me1", "336-06", "maladies", "Mort encéphalique", "truefalse", 5,
-    "Constat de mort encéphalique : vrai ou faux ?",
+    "Confirmer une mort encéphalique : vrai ou faux ?",
     ["Évaluer"],
     ["Tronc", "Apnée"],
     "Critères",

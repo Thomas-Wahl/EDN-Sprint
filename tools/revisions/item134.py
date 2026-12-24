@@ -266,7 +266,7 @@ C(Carte("dlr-a-neu3", "134-02", "mecanismes", "Composantes de la douleur", "mult
 
 # --- couverture 2026-12 (vague 24) ---
 C(Carte("dlr-n2-neu1", "134-08", "signes", "Douleur neuropathique : définition", "truefalse", 3,
-    "Douleur neuropathique : vrai ou faux ?",
+    "Reconnaître une douleur neuropathique : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Douleur", "Nerf"],
     "Définition",

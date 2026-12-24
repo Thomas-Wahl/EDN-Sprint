@@ -393,7 +393,7 @@ C(Carte("dtp-x2-age1", "322-04", "medicaments", "Prescription chez la personne �
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("dtp-y2-sev1", "322-12", "prises-en-charge", "Sevrage des benzodiazépines", "truefalse", 2,
-    "Sevrage en benzodiazépines : vrai ou faux ?",
+    "Arrêter une benzodiazépine : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Dépendance", "Anxiolytique"],
     "Sevrage",
@@ -702,3 +702,24 @@ C(Carte("v71-322-14", "322-06", "mecanismes", "Un foie que l’on contourne", "u
     "Mécanisme",
     "On débute à faible dose.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Premier passage réduit", "Absorption gastrique doublée", "Élimination rénale bloquée", "Liaison aux protéines accrue")))
+C(Carte("v71-322-15", "322-09", "sante-publique", "Pas la veille au soir", "unique", 1,
+    "Opération prévue lundi : quel intervalle minimal après la consultation d’anesthésie ?",
+    ["48 heures"],
+    ["Obligation réglementaire", "Visite la veille ou le jour même en plus"],
+    "Intervalle",
+    "Le décret de 1994 l’impose hors urgence.",
+    ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+48 heures", "1 heure", "6 heures", "12 heures")))
+C(Carte("v71-322-16", "322-09", "scores", "Une classe de 1 à 6", "unique", 1,
+    "« ASA 3 » sur une feuille d’anesthésie : que décrit ce chiffre ?",
+    ["État de santé préopératoire"],
+    ["Maladie systémique sévère", "Risque de mortalité"],
+    "Sens",
+    "La classe 3 correspond à une maladie sévère non menaçante.",
+    ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+État de santé préopératoire", "Difficulté de la chirurgie", "Durée prévue de l’opération", "Profondeur du sommeil")))
+C(Carte("v71-322-17", "322-09", "signes", "Tirer la langue", "unique", 2,
+    "Bouche peu ouverte, cou court, luette invisible : que craindre à l’induction ?",
+    ["Intubation délicate"],
+    ["Distance thyromentonnière courte", "Vidéolaryngoscope prévu"],
+    "Crainte",
+    "Le matériel de secours est préparé.",
+    ("SFAR · Recommandations sur la consultation pré-anesthésique, le jeûne préopératoire et la gestion périopératoire des traitements", "https://sfar.org"), saisie=unique("+Intubation délicate", "Réveil retardé", "Allergie au latex", "Hypotension prolongée")))

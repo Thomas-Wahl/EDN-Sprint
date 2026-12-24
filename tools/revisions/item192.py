@@ -253,7 +253,7 @@ C(Carte("mai-b-org3", "192-06", "maladies", "Hashimoto", "single", 4,
     "Hashimoto : anti-TPO (et anti-thyroglobuline), destruction thyroïdienne, hypothyroïdie.",
     ASSIM, saisie=unique("+Anti-TPO", "Anti-récepteur de la TSH", "Anti-GAD", "Anti-transglutaminase")))
 C(Carte("mai-b-aan1", "192-09", "biologie", "Technique des AAN", "single", 4,
-    "Anticorps antinucléaires : technique de dépistage ?",
+    "Recherche d’anticorps antinucléaires : quelle technique de dépistage ?",
     ["Immunofluorescence sur HEp-2"],
     ["Titre", "Aspect"],
     "Technique",
@@ -299,7 +299,7 @@ C(Carte("mai-i-epi1", "192-02", "sante-publique", "Maladies auto-immunes : épid
     "Les MAI touchent environ 5 à 8 % de la population, ce qui en fait une cause majeure de morbidité ; les femmes représentent environ trois quarts des cas (jusqu’à 9 femmes pour 1 homme dans le lupus). Elles sont multifactorielles : terrain génétique, facteurs environnementaux, hormonaux.",
     ASSIM, saisie=multiple("+Prévalence d’environ 5 à 8 %", "+Femmes dans les trois quarts des cas", "+Origine multifactorielle", "+Cause majeure de morbidité", "Prédominance masculine", "Cause génétique monogénique dominante")))
 C(Carte("mai-i-epi2", "192-02", "seuils", "Lupus : sex-ratio", "unique", 3,
-    "Lupus systémique : sex-ratio ?",
+    "Lupus systémique : quel rapport entre les sexes ?",
     ["9 femmes pour 1 homme"],
     ["Sexe", "Hormones"],
     "Sex-ratio",

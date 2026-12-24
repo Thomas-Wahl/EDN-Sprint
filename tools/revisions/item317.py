@@ -80,7 +80,7 @@ C(Carte("smp-v-prurit", "317-03", "signes", "Clinique de la polyglobulie de Vaqu
     "Polyglobulie de Vaquez : érythrose faciale, prurit aquagénique, splénomégalie, thromboses, érythromélalgie. LMC : splénomégalie volumineuse, hyperleucocytose. Thrombocytémie essentielle : thromboses ou hémorragies, souvent découverte fortuite d’une thrombocytose.",
     SFH, saisie=unique("+Polyglobulie de Vaquez", "Urticaire au froid", "Thrombocytémie", "Mastocytose")))
 C(Carte("smp-v-def", "317-01", "maladies", "Définition des syndromes myéloprolifératifs", "truefalse", 6,
-    "Syndromes myéloprolifératifs : vrai ou faux ?",
+    "Prolifération dans les syndromes myéloprolifératifs : vrai ou faux ?",
     ["Prolifération clonale de cellules matures"],
     ["Clone", "Maturation", "Lignée"],
     "Classification",

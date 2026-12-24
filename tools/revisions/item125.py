@@ -356,7 +356,7 @@ C(Carte("incu-d3-post1", "125-01", "signes", "SBAU post-mictionnels", "unique", 
     "Les symptômes post-mictionnels sont la sensation de vidange incomplète et les gouttes retardataires ; la pollakiurie, la nycturie et l’urgenturie sont des symptômes de remplissage ; le jet faible et la dysurie sont des symptômes mictionnels.",
     CFU, saisie=unique("+Gouttes retardataires", "Urgenturie", "Pollakiurie diurne et nocturne", "Jet faible avec poussée abdominale")))
 C(Carte("incu-d3-type1", "125-02", "maladies", "Incontinence : types", "match", 1,
-    "Type d’incontinence et mécanisme : appariez.",
+    "Fuites d’urine, type d’incontinence et mécanisme : appariez.",
     ["Appariement"],
     ["Fuites", "Vessie"],
     "Types",

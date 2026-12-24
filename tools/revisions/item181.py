@@ -28,7 +28,7 @@ C(Carte("secs-crise", "181-02", "sante-publique", "Définition de la crise sanit
     "Crise sanitaire : événement, souvent brutal et inattendu, touchant ou menaçant la santé d’un grand nombre de personnes, qui dépasse les capacités habituelles de réponse du système de santé et nécessite une organisation exceptionnelle (dispositif ORSAN, plans blancs des établissements, cellules de crise de l’ARS et du ministère). Elle comporte une dimension médiatique, sociale et politique. Exemples : canicule de 2003, pandémie de COVID-19, attentats.",
     CSP, saisie=vrai_faux("V Elle dépasse les capacités habituelles de réponse | Elle reste dans les capacités habituelles de réponse", "V Les établissements disposent d’un plan blanc | Les établissements n’ont pas de plan prévu", "F Elle concerne un patient isolé", "F Elle se gère sans organisation particulière | Elle exige une organisation particulière")))
 C(Carte("secs-veille-vigilance", "181-03", "sante-publique", "Veille et vigilance sanitaires", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Veille, vigilance, alerte : associez chaque notion à sa définition.",
     ["Vigilance → surveillance des effets indésirables d’un produit"],
     ["Signal", "Produit"],
     "Veille et vigilance",
@@ -254,7 +254,7 @@ C(Carte("secs-l-def2", "181-01", "sante-publique", "Agences de sécurité sanita
     "ANSM : produits de santé. Santé publique France : surveillance, alerte, prévention. Agence de la biomédecine : greffes, procréation, génétique. Anses : alimentation, environnement, travail (dont compléments alimentaires).",
     CSP, saisie=appariement(("ANSM", "Produits de santé"), ("Santé publique France", "Surveillance et alerte"), ("Agence de la biomédecine", "Greffes et procréation"), ("Anses", "Alimentation et environnement"))))
 C(Carte("secs-l-vei1", "181-03", "sante-publique", "Veille et vigilance", "match", 3,
-    "Notion et définition : appariez.",
+    "Vigilances sanitaires, notion et définition : appariez.",
     ["Appariement"],
     ["Surveillance", "Déclaration"],
     "Définitions",
@@ -305,14 +305,14 @@ C(Carte("secs-a-idv1", "181-16", "sante-publique", "Identitovigilance", "multipl
     "L’identitovigilance est un système de surveillance et de prévention des erreurs et risques liés à l’identification des patients : recueil de l’identité sur pièce justificative (INS), question ouverte (« quels sont vos nom, prénom, date de naissance ? »), bracelet. Les erreurs d’identité sont une cause majeure d’événements indésirables graves.",
     HAS, saisie=multiple("+Identité vérifiée sur pièce justificative", "+Question ouverte : nom, date de naissance", "+Bracelet d’identification", "Question fermée « Vous êtes bien M. X ? »", "Identification par le numéro de chambre")))
 C(Carte("secs-a-pre1", "181-06", "sante-publique", "Principe de précaution", "truefalse", 3,
-    "Principe de précaution : vrai ou faux ?",
+    "Précaution en sécurité sanitaire : vrai ou faux ?",
     ["Évaluer"],
     ["Constitution", "Incertitude"],
     "Précaution",
     "Lorsqu’un dommage grave et irréversible est possible, l’absence de certitude scientifique ne doit pas retarder l’adoption de mesures effectives et proportionnées, accompagnées de recherches pour réduire l’incertitude. Inscrit dans la Constitution en 2005 (Charte de l’environnement). À distinguer de la prévention, qui porte sur un risque avéré.",
     CSP, saisie=vrai_faux("V Risque incertain | Risque avéré", "V Mesures proportionnées | Mesures maximales quel que soit le risque", "V Constitution depuis 2005 | Constitution depuis 1958")))
 C(Carte("secs-a-pre2", "181-06", "sante-publique", "Précaution ou prévention", "match", 3,
-    "Principe et risque visé : appariez.",
+    "Sécurité sanitaire, principe et risque visé : appariez.",
     ["Appariement"],
     ["Incertitude", "Sécurité"],
     "Distinction",
@@ -347,7 +347,7 @@ C(Carte("secs-a-imp3", "181-07", "sante-publique", "Site des déclarations", "un
     "Les déclarations publiques d’intérêts des experts sont publiées sur le site unique DPI-Santé ; les avantages versés par les industriels figurent sur Transparence-Santé.",
     CSP, saisie=unique("+DPI-Santé", "Ameli", "Légifrance", "Data.gouv")))
 C(Carte("secs-a-tra1", "181-08", "sante-publique", "Principe de transparence", "truefalse", 3,
-    "Principe de transparence : vrai ou faux ?",
+    "Transparence en sécurité sanitaire : vrai ou faux ?",
     ["Évaluer"],
     ["Agences", "Débat"],
     "Transparence",
@@ -559,7 +559,7 @@ C(Carte("secs-c-abm2", "181-23", "sante-publique", "Registre des refus", "unique
     "L’Agence de la biomédecine gère le registre des refus et la liste nationale d’attente, et répartit les greffons.",
     CSP, saisie=unique("+Agence de la biomédecine", "ANSM", "Établissement français du sang", "CNIL")))
 C(Carte("secs-c-eig1", "181-24", "sante-publique", "Déclaration d’un EIGS", "truefalse", 3,
-    "Événement indésirable grave associé aux soins : vrai ou faux ?",
+    "Déclarer un événement indésirable grave : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Signalement", "Analyse"],
     "EIGS",

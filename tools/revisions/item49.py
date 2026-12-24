@@ -16,7 +16,7 @@ C(Carte("pub-normal", "49-01", "seuils", "Âges normaux de la puberté", "truefa
     "Fille : premier signe, le développement des seins (thélarche), entre 8 et 13 ans (âge moyen environ 10,5-11 ans), puis pilosité pubienne, ménarche environ 2 ans après le début (âge moyen 12,5-13 ans). Garçon : premier signe, l’augmentation du volume testiculaire (≥ 4 mL ou longueur ≥ 25 mm), entre 9 et 14 ans (âge moyen environ 11,5-12 ans), puis pilosité pubienne, augmentation de la verge, mue de la voix, pilosité axillaire et faciale. La puberté dure 3 à 5 ans.",
     CNPU, saisie=vrai_faux("V Le premier signe chez la fille est le développement mammaire | Le premier signe chez la fille est la ménarche", "V Le premier signe chez le garçon est l’augmentation du volume testiculaire | Le premier signe chez le garçon est la mue de la voix", "V La ménarche survient environ 2 ans après le début de la puberté | La ménarche précède le développement mammaire", "F La pilosité pubienne est le premier signe chez le garçon", "F La ménarche marque le début de la puberté")))
 C(Carte("pub-definitions", "49-02", "signes", "Pubarche, thélarche, ménarche", "match", 1,
-    "Associez chaque terme à sa définition.",
+    "Étapes de la puberté : associez chaque terme à sa définition.",
     ["Thélarche → début du développement mammaire"],
     ["Seins", "Règles"],
     "Définitions",
@@ -345,7 +345,7 @@ C(Carte("pub-o-ao1", "049-25", "imagerie", "Âge osseux", "unique", 3,
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("pub-i-def1", "049-02", "signes", "Pubarche, thélarche, ménarche", "match", 3,
-    "Terme et définition : appariez.",
+    "Signes de la puberté, terme et définition : appariez.",
     ["Appariement"],
     ["Puberté", "Axe"],
     "Définitions",
@@ -410,7 +410,7 @@ C(Carte("pub-l-pp1", "049-23", "signes", "Puberté précoce de la fille", "multi
     "Devant un développement mammaire S3 avec pilosité pubienne et accélération de la vitesse de croissance chez une fille de 6 ans : âge osseux, test LHRH, échographie pelvienne (utérus et ovaires stimulés). Le bilan précise l’origine centrale ; IRM si centrale. Une forme centrale rapidement évolutive se traite par analogues de la GnRH jusqu’à l’âge normal de la puberté.",
     SFEDP, saisie=multiple("+Âge osseux", "+Test LHRH", "+Échographie pelvienne", "Caryotype", "Biopsie ovarienne")))
 C(Carte("pub-l-pp2", "049-13", "etiologies", "Causes de puberté précoce", "match", 4,
-    "Cause et mécanisme : appariez.",
+    "Puberté précoce, cause et mécanisme : appariez.",
     ["Appariement"],
     ["Axe", "Stéroïdes"],
     "Cadres",
@@ -661,7 +661,7 @@ C(Carte("pub-j3-pp1", "049-10", "signes", "Puberté précoce : interrogatoire et
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("pub-k3-croi1", "049-03", "seuils", "Croissance pubertaire", "truefalse", 2,
-    "Croissance pubertaire : vrai ou faux ?",
+    "Taille et puberté : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Puberté", "Taille"],
     "Gain",

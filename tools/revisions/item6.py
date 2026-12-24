@@ -82,7 +82,7 @@ for carte in LOT.cartes:
 # --- variantes 2026-12 ---
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("secp-i-urg1", "006-08", "sante-publique", "Organisation des urgences", "match", 3,
-    "Structure et rôle : appariez.",
+    "Urgences, structure et rôle : appariez.",
     ["Appariement"],
     ["Appel", "Centre 15"],
     "Urgences",

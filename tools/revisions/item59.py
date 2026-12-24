@@ -22,7 +22,7 @@ C(Carte("prc-def", "59-01", "sante-publique", "Définition de la précarité", "
     CESE, saisie=vrai_faux("V La précarité est l’absence d’une ou plusieurs sécurités | La précarité est une situation stable et définitive", "V L’emploi est l’une de ces sécurités | L’emploi ne fait pas partie de ces sécurités",
                            "F La précarité se définit par un seuil de revenu | La précarité ne se définit pas par un seuil de revenu", "V La précarité peut évoluer vers la grande pauvreté | La précarité ne peut pas évoluer vers la grande pauvreté")))
 C(Carte("prc-distinct", "59-02", "sante-publique", "Pauvreté, exclusion, précarité", "match", 3,
-    "Associe chaque notion à sa définition",
+    "Pauvreté, exclusion, précarité : associe chaque notion à sa définition",
     ["Pauvreté : revenu < 60 % du médian"],
     ["Notions distinctes", "Processus dynamique"],
     "Définitions",
@@ -249,7 +249,7 @@ C(Carte("prc-w-obligation", "059-07", "sante-publique", "Obligations du médecin
     "Le refus de soins à un bénéficiaire de l’AME ou de la C2S en raison de sa couverture est discriminatoire et sanctionnable (code de la santé publique, code de déontologie). Le secret professionnel s’applique pleinement.",
     CNOM, saisie=unique("+Refus de soins discriminatoire", "Droit de retrait légitime", "Clause de conscience", "Exercice normal de la profession")))
 C(Carte("prc-w-lhss", "059-10", "sante-publique", "Parcours de soins spécifiques", "match", 6,
-    "Associe chaque dispositif à sa mission.",
+    "PASS, EMPP, LAM : associe chaque dispositif à sa mission.",
     ["PASS : soins à l’hôpital ; EMPP : psychiatrie de rue ; LAM : soins lourds"],
     ["Sigles", "Rue", "Équipe mobile"],
     "Dispositifs dédiés",
@@ -504,7 +504,7 @@ C(Carte("prc-r-ren1", "059-16", "sante-publique", "Renoncement aux soins", "mult
     "Les personnes précaires consultent plus tard, à un stade plus grave ; renoncement surtout dentaire et optique, lié aux restes à charge, à la barrière de la langue, à la complexité administrative et à la méconnaissance des droits ; discontinuité des soins.",
     MSS, saisie=multiple("+Restes à charge", "+Barrière de la langue", "+Complexité administrative", "+Méconnaissance des droits", "Excès de rendez-vous", "Soins trop proches")))
 C(Carte("prc-r-def1", "059-02", "sante-publique", "Précarité et pauvreté", "match", 4,
-    "Associer notion et définition",
+    "Précarité et pauvreté : associer notion et définition",
     ["Associer"],
     ["Seuil", "Exclusion"],
     "Définitions",

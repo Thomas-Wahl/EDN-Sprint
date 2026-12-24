@@ -250,7 +250,7 @@ C(Carte("rmm-l-def1", "001-08", "methodologie", "Défenses du médecin à l’an
     "Mécanismes de défense des soignants (Ruszniewski) : mensonge, banalisation, esquive, fausse réassurance, rationalisation, évitement, dérision, fuite en avant (tout dire d’emblée), identification projective. Chez le patient : déni, isolation, déplacement, projection, régression, sublimation.",
     SHS, saisie=multiple("+Fausse réassurance", "+Fuite en avant", "+Rationalisation", "Déni du diagnostic par le soignant lui-même", "Sublimation")))
 C(Carte("rmm-l-def2", "001-08", "methodologie", "Défenses du patient", "match", 3,
-    "Mécanisme et exemple : appariez.",
+    "Mécanisme de défense et exemple : appariez.",
     ["Appariement"],
     ["Psychisme", "Annonce"],
     "Défenses",
@@ -312,7 +312,7 @@ C(Carte("rmm-x2-tra1", "001-02", "sante-publique", "Transfert et contre-transfer
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("rmm-y2-em1", "001-12", "methodologie", "Entretien motivationnel", "truefalse", 2,
-    "Entretien motivationnel : vrai ou faux ?",
+    "Conduire un entretien motivationnel : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Changement", "Patient"],
     "Style",

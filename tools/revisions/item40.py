@@ -636,3 +636,17 @@ C(Carte("v71-040-13", "040-04", "prises-en-charge", "Un ovaire à sauver", "uniq
     "Geste",
     "On détord l’ovaire en le conservant.",
     ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Cœlioscopie en urgence", "Contrôle échographique à 3 mois", "Pilule pendant un cycle", "Ponction par voie vaginale")))
+C(Carte("v71-040-14", "040-06", "biologie", "Un tube avant la sonde", "unique", 1,
+    "Douleur pelvienne et métrorragies, test urinaire douteux : que doser ?",
+    ["hCG plasmatiques"],
+    ["Grossesse extra-utérine à exclure", "Évolution à 48 heures"],
+    "Dosage",
+    "Le dosage est répété à 48 heures si besoin.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+hCG plasmatiques", "FSH plasmatique", "Progestérone urinaire", "Prolactine plasmatique")))
+C(Carte("v71-040-15", "040-06", "complications", "Pendant un rapport", "unique", 2,
+    "Douleur pelvienne soudaine après un rapport, épanchement, test de grossesse négatif : quelle cause ?",
+    ["Rupture hémorragique de kyste"],
+    ["Seconde moitié du cycle", "Surveillance de l’hémoglobine"],
+    "Cause",
+    "Un traitement anticoagulant aggrave le saignement.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Rupture hémorragique de kyste", "Endométrite aiguë", "Fibrome en nécrobiose", "Salpingite chronique")))

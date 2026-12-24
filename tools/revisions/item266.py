@@ -154,7 +154,7 @@ C(Carte("pkad-c-cpl3", "266-05", "medicaments", "Infection de kyste rénal", "tr
     "L’ECBU est parfois stérile ; antibiotiques diffusant dans les kystes (fluoroquinolones), durée prolongée ; TEP-scanner utile pour localiser.",
     CUEN, saisie=vrai_faux("V ECBU parfois stérile | ECBU positif dans chaque cas", "V Fluoroquinolones diffusent dans les kystes | Fluoroquinolones ne diffusent pas dans les kystes", "V Antibiothérapie de durée prolongée | Antibiothérapie de durée raccourcie")))
 C(Carte("pkad-c-epi1", "266-01", "sante-publique", "Prévalence de la polykystose", "truefalse", 3,
-    "Polykystose rénale autosomique dominante : vrai ou faux ?",
+    "Fréquence de la polykystose rénale dominante : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Hérédité", "Dialyse"],
     "Épidémiologie",

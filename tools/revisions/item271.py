@@ -414,3 +414,31 @@ C(Carte("v71-271-11", "271-02", "mecanismes", "Pas trop d’acide, mais au mauva
     "Sécrétion acide",
     "C’est la barrière du cardia qui est défaillante.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Normale", "Effondrée", "Multipliée par dix", "Absente la nuit")))
+C(Carte("v71-271-12", "271-04", "complications", "Une muqueuse qui change de nature", "unique", 1,
+    "Reflux ancien, obésité, biopsies étagées : quel type de cancer guette-t-on ?",
+    ["Adénocarcinome"],
+    ["Reflux ancien, obésité", "Biopsies étagées"],
+    "Type",
+    "Les biopsies suivent le protocole de Seattle.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Adénocarcinome", "Carcinome épidermoïde", "Lymphome du MALT", "Tumeur stromale")))
+C(Carte("v71-271-13", "271-04", "scores", "Quatre lettres, de A à D", "unique", 1,
+    "Pertes de substance du bas œsophage : quelle classification les cote de A à D ?",
+    ["Los Angeles"],
+    ["Longueur et circonférence", "Endoscopie"],
+    "Classification",
+    "Les formes sévères imposent un traitement au long cours.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Los Angeles", "Forrest", "Hinchey", "Child-Pugh")))
+C(Carte("v71-271-14", "271-04", "scores", "La forme la plus étendue", "unique", 1,
+    "Classification de Los Angeles : quelle forme est la plus sévère ?",
+    ["Grade D"],
+    ["Au moins trois quarts de la circonférence", "IPP au long cours"],
+    "Forme",
+    "Une endoscopie de contrôle est prévue.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Grade D", "Grade A", "Grade B", "Grade C")))
+C(Carte("v71-271-15", "271-04", "medicaments", "Garder son œsophage", "unique", 2,
+    "Muqueuse de Barrett en haut grade : que propose-t-on avant l’œsophagectomie ?",
+    ["Traitement endoscopique"],
+    ["Résection muqueuse, radiofréquence", "Relecture par un second pathologiste"],
+    "Stratégie",
+    "Deux pathologistes doivent être d’accord.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Traitement endoscopique", "Radiothérapie exclusive", "Chimiothérapie seule", "Simple surveillance à 5 ans")))

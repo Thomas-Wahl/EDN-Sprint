@@ -194,7 +194,7 @@ C(Carte("ivg-e-cause1", "037-02", "sante-publique", "IVG sous contraception", "s
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("ivg-m-cond1", "037-05", "sante-publique", "Conditions de l’IVG", "truefalse", 5,
-    "IVG en France : vrai ou faux ?",
+    "Conditions légales de l’IVG : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Délai", "Loi"],
     "Règles",
@@ -219,7 +219,7 @@ C(Carte("ivg-t-ci1", "037-09", "medicaments", "IVG médicamenteuse : précaution
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("ivg-o-epi1", "037-04", "sante-publique", "Épidémiologie de l’IVG", "truefalse", 3,
-    "IVG en France : vrai ou faux ?",
+    "Recours à l’IVG en France, âge et méthode : vrai ou faux ?",
     ["Évaluer"],
     ["DREES", "Recours"],
     "Épidémiologie",

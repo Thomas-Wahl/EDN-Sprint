@@ -301,7 +301,7 @@ C(Carte("dipl-y-mb1", "102-02", "signes", "Test d’occlusion", "single", 4,
     "On cache alternativement chaque œil : la diplopie binoculaire disparaît quel que soit l’œil caché ; la monoculaire persiste quand l’œil atteint reste ouvert et disparaît quand on le cache.",
     COUF, saisie=unique("+Cacher chaque œil alternativement", "Mesurer l’acuité visuelle de loin", "Faire un fond d’œil dilaté", "Tester le réflexe photomoteur")))
 C(Carte("dipl-y-mb2", "102-02", "etiologies", "Causes de diplopie monoculaire", "multi", 5,
-    "Causes de diplopie monoculaire ?",
+    "Diplopie persistante à l’occlusion d’un œil : quelles causes ?",
     ["Cataracte", "Astigmatisme", "Luxation du cristallin"],
     ["Lentille", "Cornée", "Ophtalmologie"],
     "Cause oculaire",

@@ -17,7 +17,7 @@ C(Carte("vacc-types", "146-01", "medicaments", "Types de vaccins", "sort", 2,
     "Vaccins vivants atténués : ROR, varicelle, BCG, fièvre jaune, rotavirus, zona vivant (ancien). Vaccins inactivés : entiers (hépatite A, polio injectable), sous-unités et protéines recombinantes (hépatite B, coqueluche acellulaire, HPV, zona recombinant), anatoxines (diphtérie, tétanos), polyosides conjugués (pneumocoque, méningocoque, Hib), ARN messager. Les vaccins vivants sont contre-indiqués pendant la grossesse et chez l’immunodéprimé.",
     PILLY, saisie=tri("Vivant atténué", "Inactivé", a=["Rougeole-oreillons-rubéole", "Fièvre jaune", "BCG"], b=["Hépatite B", "Tétanos", "Papillomavirus"])))
 C(Carte("vacc-def", "146-01", "mecanismes", "Vaccination et sérothérapie", "match", 2,
-    "Associe chaque terme à sa définition.",
+    "Immunité et vaccins : associe chaque terme à sa définition.",
     ["Vaccin : immunité active ; sérothérapie : immunité passive"],
     ["Immunoglobulines", "Immunité de groupe"],
     "Actif ou passif",
@@ -108,7 +108,7 @@ C(Carte("vacc-asplenie", "146-08", "prises-en-charge", "Vacciner un patient spl�
     "L’asplénie expose aux infections graves à germes encapsulés : vaccins contre le pneumocoque (conjugué), les méningocoques ACWY et B, Haemophilus influenzae b, et grippe annuelle, idéalement au moins 2 semaines avant une splénectomie programmée ; antibioprophylaxie par pénicilline et éducation sur la fièvre.",
     CAL, saisie=multiple("+Pneumocoque", "+Méningocoque B", "+Haemophilus influenzae b", "Rage", "BCG", "Fièvre jaune")))
 C(Carte("vacc-immunodeprime", "146-08", "prises-en-charge", "Vacciner un immunodéprimé ou un prématuré", "truefalse", 3,
-    "Vaccination des populations particulières : vrai ou faux ?",
+    "Vacciner prématurés et immunodéprimés : vrai ou faux ?",
     ["Prématuré : âge chronologique ; immunodéprimé : vivants contre-indiqués, entourage vacciné"],
     ["Pneumocoque renforcé", "Avant immunosuppression"],
     "Âge chronologique",
@@ -321,7 +321,7 @@ C(Carte("vacc-z-ty3", "146-01", "sante-publique", "Objectifs de la vaccination",
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("vacc-u-pop1", "146-04", "sante-publique", "Populations et vaccinations", "match", 5,
-    "Associe chaque vaccination à la population concernée.",
+    "Vaccins ciblés : associe chaque vaccination à la population concernée.",
     ["Grippe : 65 ans ; rage : vétérinaire"],
     ["Âge", "Métier", "Terrain"],
     "Populations",

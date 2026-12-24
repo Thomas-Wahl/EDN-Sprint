@@ -651,7 +651,7 @@ C(Carte("tox-w-co-femme", "337-17", "prises-en-charge", "Intoxication au monoxyd
     R2C, saisie=unique("+Oxygénothérapie hyperbare", "Oxygène aux lunettes à 2 L/min", "Abstention et surveillance", "Hydroxocobalamine IV")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("tox-x-opi1", "337-04", "medicaments", "Intoxication aux opioïdes", "truefalse", 5,
-    "Naloxone dans l’intoxication aux opioïdes : vrai ou faux ?",
+    "Emploi de la naloxone : vrai ou faux ?",
     ["Vrai"],
     ["Titration", "Demi-vie", "Méthadone"],
     "Antidote",

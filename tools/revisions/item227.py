@@ -125,7 +125,7 @@ C(Carte("ivc-w-fdr", "227-05", "etiologies", "Facteurs favorisant l’IVC", "sin
     "Facteurs favorisants : hérédité, âge, sexe féminin, grossesses, obésité, station debout prolongée, sédentarité, chaleur, antécédent de thrombose veineuse profonde.",
     CEMV, saisie=unique("+Hérédité", "Tabagisme", "Hypertension artérielle", "Diabète")))
 C(Carte("ivc-w-def", "227-01", "maladies", "Définition de l’IVC", "single", 6,
-    "Varice : définition ?",
+    "Varice des membres inférieurs : comment la définir ?",
     ["Veine sous-cutanée dilatée ≥ 3 mm"],
     ["Tortueuse", "Debout", "Calibre"],
     "Critère de calibre",
@@ -211,14 +211,14 @@ C(Carte("ivc-d-spt3", "227-03", "prises-en-charge", "Compression après TVP", "s
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("ivc-r-def1", "227-01", "maladies", "Insuffisance veineuse chronique", "match", 4,
-    "Associer terme et définition",
+    "Maladie veineuse : associer terme et définition",
     ["Associer"],
     ["Veines", "Stades"],
     "Définitions",
     "Insuffisance veineuse chronique : ensemble des manifestations liées à une hyperpression veineuse ambulatoire prolongée par anomalies fonctionnelles du système veineux (reflux et/ou obstruction), avec symptômes et troubles trophiques ; varice : veine sous-cutanée dilatée ≥ 3 mm en position debout, souvent tortueuse ; classification CEAP.",
     CEAP, saisie=appariement(("Varice", "Veine dilatée ≥ 3 mm"), ("IVC", "Hyperpression veineuse prolongée"), ("CEAP", "Classification"))))
 C(Carte("ivc-r-tt1", "227-10", "prises-en-charge", "Traitement de l’IVC", "truefalse", 5,
-    "Insuffisance veineuse chronique : vrai ou faux ?",
+    "Traitement de l’insuffisance veineuse chronique : vrai ou faux ?",
     ["Évaluer"],
     ["Compression", "IPS"],
     "Traitement",
@@ -243,7 +243,7 @@ C(Carte("ivc-i-eti2", "227-04", "seuils", "Varices primitives : part", "unique",
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("ivc-l-phy1", "227-02", "mecanismes", "Physiopathologie de l’IVC", "truefalse", 3,
-    "Insuffisance veineuse chronique : vrai ou faux ?",
+    "Mécanismes de l’insuffisance veineuse chronique : vrai ou faux ?",
     ["Évaluer"],
     ["Jambes", "Reflux"],
     "Mécanismes",
@@ -348,7 +348,7 @@ C(Carte("ivc-d3-ulc1", "227-08", "signes", "Ulcère veineux vs artériel", "mult
     "Ulcère veineux (variqueux) : région malléolaire interne, peu douloureux, grand, superficiel, à bords plans, fond fibrineux ou bourgeonnant, sur peau de dermite ocre et lipodermatosclérose, pouls perçus ; ulcère artériel : distal ou suspendu, douloureux (calmé jambe pendante), creusant, à l’emporte-pièce, nécrotique, pouls abolis.",
     CEMV, saisie=multiple("+Siège malléolaire interne", "+Peu douloureux", "+Dermite ocre périlésionnelle", "Aspect creusant à l’emporte-pièce", "Nécrose noire sèche des orteils")))
 C(Carte("ivc-d3-ceap1", "227-01", "maladies", "Classification CEAP", "match", 2,
-    "Classe clinique CEAP et signe : appariez.",
+    "Des télangiectasies à l’ulcère, classe CEAP et signe : appariez.",
     ["Appariement"],
     ["Veines", "Classification"],
     "CEAP",
@@ -364,7 +364,7 @@ C(Carte("ivc-g3-ulc1", "227-08", "prises-en-charge", "Ulcère veineux : traiteme
     "Ulcère veineux : compression veineuse forte (bandes multicouches, 30-40 mmHg) après vérification de l’IPS (> 0,8 pour une compression forte), soins locaux (détersion, pansements adaptés), surélévation des jambes, marche, traitement de la cause (varices : ablation), vaccination antitétanique.",
     CEMV, saisie=multiple("+Compression veineuse forte", "+Vérifier l’IPS avant compression", "+Vaccination antitétanique à jour", "Antibiothérapie locale prolongée", "Alitement strict prolongé")))
 C(Carte("ivc-g3-ceap1", "227-03", "scores", "Classification CEAP", "match", 3,
-    "Classe clinique CEAP et signe : appariez.",
+    "Des varices à l’ulcère, classe CEAP et signe : appariez.",
     ["Appariement"],
     ["Veine", "Classification"],
     "CEAP",

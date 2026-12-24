@@ -320,7 +320,7 @@ C(Carte("hemo-p-def2", "205-01", "signes", "Définition de l’hémoptysie", "un
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("hemo-w2-pec1", "205-08", "prises-en-charge", "Hémoptysie grave", "truefalse", 3,
-    "Hémoptysie de grande abondance : vrai ou faux ?",
+    "Traiter une hémoptysie abondante : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Saignement", "Bronches"],
     "Hiérarchie",

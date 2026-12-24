@@ -696,7 +696,7 @@ C(Carte("icut-l-pan2", "155-07", "maladies", "Panaris : définition", "truefalse
     "Le panaris est une infection aiguë des parties molles du doigt, souvent de la région périunguéale, après inoculation (piqûre, manucure) ; staphylocoque doré le plus souvent ; stade phlegmasique réversible puis collecté ; fièvre possible.",
     SPILF, saisie=vrai_faux("V Stade phlegmasique réversible | Stade phlegmasique déjà collecté", "V Manucure comme porte d’entrée | Porte d’entrée digestive", "V Staphylocoque doré le plus souvent | Candida le plus souvent")))
 C(Carte("icut-l-imp3", "155-27", "maladies", "Impétigo et impétiginisation", "match", 3,
-    "Notion et définition : appariez.",
+    "Impétigo et surinfections, notion et définition : appariez.",
     ["Appariement"],
     ["Enfant", "Contagion"],
     "Définitions",
@@ -1436,3 +1436,38 @@ C(Carte("v71-155-19", "155-36", "complications", "Le triangle de la face", "uniq
     "Complication",
     "Elle peut thromboser le sinus caverneux.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Staphylococcie maligne de la face", "Érysipèle banal", "Zona ophtalmique", "Rosacée fulminante")))
+C(Carte("v71-155-20", "155-18", "imagerie", "Quand le mollet pose question", "unique", 2,
+    "Grosse jambe rouge fébrile : dans quel cas demander un écho-Doppler ?",
+    ["Doute avec une TVP"],
+    ["Examen non systématique", "Facteurs de risque thrombotique"],
+    "Cas",
+    "Il n’est pas systématique.",
+    ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Doute avec une TVP", "Plaque étendue au dos du pied", "Fièvre au-delà de 38 °C", "Porte d’entrée absente")))
+C(Carte("v71-155-21", "155-18", "imagerie", "La peau crépite", "unique", 2,
+    "Fasciite nécrosante discutée : quelle anomalie du scanner la conforte ?",
+    ["Gaz sous-cutané"],
+    ["Fascias épaissis", "Ne pas retarder le bloc"],
+    "Anomalie",
+    "L’absence de cette anomalie n’élimine rien.",
+    ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Gaz sous-cutané", "Fracture de fatigue", "Calcifications artérielles", "Varices dilatées")))
+C(Carte("v71-155-22", "155-38", "signes", "La salive coule", "unique", 2,
+    "Cellulite dentaire mandibulaire : quel signe endobuccal précède l’asphyxie ?",
+    ["Langue soulevée"],
+    ["Plancher induré", "Trismus et dysphagie"],
+    "Signe",
+    "C’est l’angine de Ludwig.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Cellulites faciales", "https://www.sfscmfco.fr"), saisie=unique("+Langue soulevée", "Langue géographique", "Langue saburrale", "Luette bifide")))
+C(Carte("v71-155-23", "155-38", "medicaments", "L’automédication dangereuse", "unique", 1,
+    "Abcès dentaire : quelle classe d’antalgiques éviter sans antibiotique ?",
+    ["AINS"],
+    ["Diffusion de l’infection", "Ibuprofène en vente libre"],
+    "Classe",
+    "Le paracétamol suffit en attendant le dentiste.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Cellulites faciales", "https://www.sfscmfco.fr"), saisie=unique("+AINS", "Paracétamol", "Opioïdes faibles", "Néfopam")))
+C(Carte("v71-155-24", "155-18", "prises-en-charge", "Un trait au feutre", "unique", 1,
+    "Dermohypodermite sous amoxicilline : comment juger l’évolution à l’œil ?",
+    ["Suivre l’extension"],
+    ["Contour tracé le premier jour", "Réévaluation à 48-72 heures"],
+    "Repérage",
+    "La rougeur peut encore s’étendre un peu le premier jour.",
+    ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Suivre l’extension", "Compter les bulles", "Mesurer la température locale", "Photographier l’autre jambe")))

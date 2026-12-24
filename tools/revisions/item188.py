@@ -553,7 +553,7 @@ C(Carte("as-w-nc", "188-15", "etiologies", "Facteurs de non-contrôle", "single"
     GINA, saisie=unique("+Technique d’inhalation", "Dosage des IgE totales", "Scanner des sinus en urgence", "Doublement immédiat du corticoïde")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("as-x-rh1", "188-04", "signes", "Rhinite allergique", "truefalse", 4,
-    "Rhinite allergique : vrai ou faux ?",
+    "Signes d’une rhinite allergique : vrai ou faux ?",
     ["Vrai"],
     ["Côtés", "Exposition", "Saison"],
     "Sémiologie",
@@ -644,7 +644,7 @@ C(Carte("as-y-dg2", "188-05", "biologie", "Test à la méthacholine", "single", 
     "L’asthme se confirme par un trouble ventilatoire obstructif réversible ; si la spirométrie est normale, on peut recourir au test de provocation bronchique à la méthacholine (hyperréactivité bronchique).",
     GINA, saisie=unique("+Test à la méthacholine", "Scanner thoracique injecté", "Fibroscopie bronchique", "Scintigraphie pulmonaire")))
 C(Carte("as-y-dg3", "188-05", "etiologies", "Allergènes de l’asthme", "truefalse", 4,
-    "Bilan allergologique de l’asthme : vrai ou faux ?",
+    "Asthme et recherche d’une allergie : vrai ou faux ?",
     ["Vrai"],
     ["Peau", "Domicile", "Sensibilisation"],
     "Allergènes",

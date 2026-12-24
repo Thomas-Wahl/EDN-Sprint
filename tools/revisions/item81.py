@@ -187,7 +187,7 @@ C(Carte("vis-v2-dmla-def", "081-06", "maladies", "Formes de DMLA", "match", 5,
     "La DMLA est une maladie dégénérative de la macula après 50 ans. Forme atrophique (sèche) : évolution lente, pas de traitement curatif. Forme exsudative (humide) : néovaisseaux choroïdiens, baisse d’acuité et métamorphopsies rapides, urgence (OCT, angiographie) et injections intravitréennes d’anti-VEGF. Les drusen sont des lésions précoces (maculopathie liée à l’âge).",
     DMLA, saisie=appariement(("DMLA exsudative", "Anti-VEGF intravitréens"), ("DMLA atrophique", "Évolution lente"), ("Drusen", "Lésions précoces"))))
 C(Carte("vis-v2-cataracte", "081-09", "maladies", "Cataracte", "truefalse", 5,
-    "Cataracte : vrai ou faux ?",
+    "Cataracte, causes et traitement : vrai ou faux ?",
     ["Opacification du cristallin, surtout liée à l’âge"],
     ["Cristallin", "Éblouissement", "Chirurgie"],
     "Lentille opaque",
@@ -431,7 +431,7 @@ C(Carte("vis-l-dmla1", "081-07", "seuils", "Épidémiologie de la DMLA", "match"
     "La prévalence de la DMLA augmente avec l’âge : environ 1 % vers 50-55 ans, ≈ 10 % entre 65 et 75 ans, 25 % après 75 ans. Facteurs : âge, génétique (polymorphisme du facteur H du complément), tabac (principal facteur modifiable).",
     DMLA, saisie=appariement(("50-55 ans", "≈ 1 %"), ("65-75 ans", "≈ 10 %"), ("Après 75 ans", "≈ 25 %"))))
 C(Carte("vis-l-dmla2", "081-07", "etiologies", "Facteurs de risque de DMLA", "multiple", 3,
-    "DMLA : facteurs de risque ?",
+    "DMLA : qu’est-ce qui augmente le risque ?",
     ["Tabac", "Polymorphisme du facteur H", "Âge"],
     ["Macula", "Génétique"],
     "Facteurs",

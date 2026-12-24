@@ -13,7 +13,7 @@ LOT = Lot(items=[63], theme={63: "psy"}, icone={63: "brain"}, etiquette={63: "Sc
 C = LOT.cartes.append
 
 C(Carte("scz-defs", "63-01", "signes", "Idée délirante et hallucination", "match", 1,
-    "Associe chaque terme à sa définition",
+    "Symptômes de la schizophrénie : associe chaque terme à sa définition",
     ["Hallucination : perception sans objet"],
     ["Conviction inébranlable", "Psychosensorielle ou intrapsychique"],
     "Définitions",

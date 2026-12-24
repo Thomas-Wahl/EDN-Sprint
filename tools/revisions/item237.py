@@ -238,7 +238,7 @@ C(Carte("palp-z-jo2", "237-07", "medicaments", "Adénosine", "single", 5,
     "Après échec des manœuvres vagales : adénosine (ou ATP) IV en bolus sous scope en l’absence de contre-indication (asthme) ; choc électrique si mauvaise tolérance.",
     ESC, saisie=unique("+Adénosine IV", "Digoxine orale", "Amiodarone orale au long cours", "Atropine IV")))
 C(Carte("palp-z-jo3", "237-07", "seuils", "Fréquence", "single", 5,
-    "Tachycardie jonctionnelle : fréquence habituelle ?",
+    "Tachycardie jonctionnelle : à quelle fréquence bat le cœur ?",
     ["150 à 250/min"],
     ["Régulière", "Rapide", "Battements"],
     "ECG",

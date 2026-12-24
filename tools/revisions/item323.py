@@ -145,7 +145,7 @@ C(Carte("ebm-transposabilite", "323-19", "methodologie", "Transposabilité des r
     "La transposabilité (validité externe, extrapolation) est la possibilité d’appliquer les résultats à d’autres patients et contextes. Limites : critères d’inclusion très restrictifs (exclusion des sujets âgés, des comorbidités, des insuffisants rénaux), période de pré-inclusion excluant les non-observants, centres experts, suivi plus intensif que la pratique, traitement de référence différent, durée courte. Elle se discute toujours, même pour un essai à forte validité interne.",
     CNPRT, saisie=multiple("+Exclusion des patients âgés polypathologiques", "+Réalisation dans des centres experts", "+Suivi plus intensif qu’en pratique courante", "+Période de pré-inclusion excluant les non-observants", "Randomisation avec assignation secrète", "Analyse en intention de traiter")))
 C(Carte("ebm-validites", "323-20", "methodologie", "Validité interne, externe, cohérence", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Validité d’un essai : associez chaque notion à sa définition.",
     ["Validité interne → absence de biais"],
     ["Biais", "Autres études"],
     "Validités",
@@ -267,7 +267,7 @@ C(Carte("ebm-r-av1", "323-15", "methodologie", "Aveugle ou assignation secrète"
     "Aveugle : le patient, le soignant qui le prend en charge et/ou l’évaluateur du critère de jugement ignorent le traitement reçu ; il évite une prise en charge différente selon le groupe (traitements associés, sorties d’étude) et une évaluation biaisée. Il se distingue de l’assignation secrète, qui protège la randomisation avant l’inclusion.",
     CONSORT, saisie=appariement(("Assignation secrète", "Biais de sélection"), ("Aveugle de l’évaluateur", "Biais de mesure"), ("Aveugle du soignant", "Biais de suivi"))))
 C(Carte("ebm-r-val1", "323-20", "methodologie", "Validités d’un essai", "match", 5,
-    "Associer notion et définition",
+    "Validité interne, externe, cohérence : associer notion et définition",
     ["Associer"],
     ["Biais", "Généralisation"],
     "Validité",
@@ -484,7 +484,7 @@ C(Carte("ebm-d3-ass1", "323-17", "methodologie", "Assignation secrète vs aveugl
     "Assignation secrète (allocation concealment) : l’investigateur ne peut connaître le traitement attribué avant l’inclusion du patient (randomisation centralisée, enveloppes opaques scellées numérotées) ; prévient le biais de sélection ; toujours possible, contrairement à l’aveugle (insu), qui protège contre les biais de suivi et de mesure après la randomisation.",
     CONSORT, saisie=vrai_faux("V Prévient le biais de sélection | Prévient le biais de mesure", "V Avant l’inclusion | Après l’inclusion", "F Synonyme du double aveugle | Distincte du double aveugle")))
 C(Carte("ebm-d3-val1", "323-20", "methodologie", "Validité interne et externe", "match", 2,
-    "Notion et définition : appariez.",
+    "Validité d’une étude, notion et définition : appariez.",
     ["Appariement"],
     ["Essai", "Validité"],
     "Notions",
@@ -523,7 +523,7 @@ C(Carte("ebm-e3-pe1", "323-04", "methodologie", "Pharmaco-épidémiologie : sch�
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("ebm-j3-val1", "323-20", "methodologie", "Validités interne et externe", "match", 2,
-    "Associer chaque notion à sa définition",
+    "Lecture d’un essai : associer chaque notion à sa définition",
     ["Appariement"],
     ["Étude", "Biais"],
     "Validité",

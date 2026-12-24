@@ -17,10 +17,10 @@ EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationa
 
 | Repère | Valeur |
 | --- | --- |
-| Questions | 45 078, dont 8 506 ajoutées en v70 et 10 852 en v71 |
+| Questions | 45 414, dont 8 506 ajoutées en v70 et 11 188 en v71 |
 | Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
 | Rang des objectifs | A 2 717, B 2 155, LCA 7 |
-| Questions avec reformulations | 45 078, soit toutes |
+| Questions avec reformulations | 45 414, soit toutes |
 | Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
 
 `python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.
@@ -131,7 +131,7 @@ Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de troi
 | 70 % | 0,0 % (0,4) | 1,2 % (4,9) | 36,1 % (36,1) |
 | 90 % | 0,0 % (0,2) | 0,9 % (2,9) | 29,2 % (30,2) |
 
-Un écart d’un point sur « même énoncé » reste dans le bruit : à 10 % de réussite, un tirage isolé va de 3 à 7 %. Pour comparer deux versions, prendre au moins six graines. Les répétitions à l'identique viennent des questions sans déclinaison et des réponses à écrire, qui n'ont que leur énoncé à faire varier : ces dernières gagnent à avoir quatre reformulations. Les vrai/faux sont ceux dont l'énoncé revient le plus souvent, avec d'autres affirmations. Chaque question a maintenant au moins trois énoncés, et 4 618 en ont quatre ou plus. Toutes les questions sont déclinées. `tools/decliner.py liste saisie 0 100 3` montre les cartes les plus tirées qui ont au plus trois reformulations.
+Un écart d’un point sur « même énoncé » reste dans le bruit : à 10 % de réussite, un tirage isolé va de 3 à 7 %. Pour comparer deux versions, prendre au moins six graines. Les répétitions à l'identique viennent des questions sans déclinaison et des réponses à écrire, qui n'ont que leur énoncé à faire varier : ces dernières gagnent à avoir quatre reformulations. Les vrai/faux sont ceux dont l'énoncé revient le plus souvent, avec d'autres affirmations. Chaque question a maintenant au moins trois énoncés, et 23 729 en ont quatre ou plus (24 décembre 2026). Aucun énoncé ni reformulation n’est commun à deux questions. Toutes les questions sont déclinées. `tools/decliner.py liste saisie 0 100 3` montre les cartes les plus tirées qui ont au plus trois reformulations.
 
 ## 5. Écrire une question
 

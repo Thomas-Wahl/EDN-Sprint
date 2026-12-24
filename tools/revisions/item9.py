@@ -62,7 +62,7 @@ C(Carte("ethi-refus", "9-07", "prises-en-charge", "Refus de soins", "order", 2,
     "Le médecin respecte la volonté de la personne après l’avoir informée des conséquences de ses choix et de leur gravité. Si le refus met sa vie en danger, la personne doit réitérer sa décision dans un délai raisonnable ; le médecin peut faire appel à un autre membre du corps médical. Tout est inscrit au dossier médical. Le médecin assure la continuité des soins, notamment les soins palliatifs. Le mineur ou le majeur sous tutelle : si le refus des représentants légaux risque d’entraîner des conséquences graves, le médecin délivre les soins indispensables.",
     CSP, saisie=ordre("Informer des conséquences du refus", "Laisser un délai de réflexion", "Recueillir la réitération du refus", "Tracer la décision dans le dossier", "Poursuivre les soins, dont palliatifs")))
 C(Carte("ethi-confiance", "9-08", "prises-en-charge", "Personne de confiance", "truefalse", 1,
-    "Personne de confiance : vrai ou faux ?",
+    "Rôle de la personne de confiance : vrai ou faux ?",
     ["Désignée par écrit, révocable, avis consultatif prioritaire"],
     ["Loi 2002", "Majeur"],
     "Personne de confiance",
@@ -631,7 +631,7 @@ C(Carte("ethi-s2-prot1", "009-11", "sante-publique", "Mesures de protection juri
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("ethi-w2-def1", "009-01", "methodologie", "Éthique, droit et déontologie", "match", 2,
-    "Associer chaque notion à sa définition.",
+    "Éthique, droit, déontologie : associer chaque notion à sa définition.",
     ["Appariement"],
     ["Éthique", "Normes"],
     "Distinctions",
@@ -695,7 +695,7 @@ C(Carte("ethi-c3-sauv1", "009-11", "sante-publique", "Sauvegarde de justice méd
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("ethi-d3-def1", "009-01", "methodologie", "Éthique, morale, déontologie", "match", 2,
-    "Notion et définition : appariez.",
+    "Éthique, morale, déontologie, notion et définition : appariez.",
     ["Appariement"],
     ["Philosophie", "Médecine"],
     "Notions",
@@ -1017,3 +1017,38 @@ C(Carte("v71-009-06", "009-22", "sante-publique", "Première case de la loi", "u
     "Catégorie",
     "Il faut l’autorisation de l’ANSM et l’avis du CPP.",
     ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+1", "2", "3", "4")))
+C(Carte("v71-009-07", "009-23", "sante-publique", "Un magistrat pour un rein", "unique", 2,
+    "Don de rein entre sœurs : qui recueille le consentement de la donneuse ?",
+    ["Président du tribunal judiciaire"],
+    ["Comité d’experts également", "Révocable à tout moment"],
+    "Autorité",
+    "Le consentement reste révocable jusqu’au bout.",
+    ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Président du tribunal judiciaire", "Maire de la commune", "Notaire de famille", "Directeur de l’hôpital")))
+C(Carte("v71-009-08", "009-10", "sante-publique", "Le texte de référence", "unique", 3,
+    "Sauvegarde, curatelle, tutelle : quel texte les a réformées ?",
+    ["Loi du 5 mars 2007"],
+    ["Nécessité, subsidiarité, proportionnalité", "Mandat de protection future"],
+    "Texte",
+    "Elle a créé le mandat de protection future.",
+    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Loi du 5 mars 2007", "Loi du 4 mars 2002", "Loi du 17 janvier 1975", "Loi du 2 février 2016")))
+C(Carte("v71-009-09", "009-10", "seuils", "À renouveler devant le juge", "unique", 2,
+    "Curatelle ou tutelle prononcée : quelle durée initiale maximale en règle générale ?",
+    ["5 ans"],
+    ["Exception à 10 ans si altération irrémédiable", "Certificat circonstancié"],
+    "Durée",
+    "Elle peut atteindre 10 ans si l’altération est irrémédiable.",
+    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+5 ans", "6 mois", "1 an", "20 ans")))
+C(Carte("v71-009-10", "009-10", "sante-publique", "Un contrat qui dort", "unique", 2,
+    "Mandat signé en bonne santé : à quel moment entre-t-il en application ?",
+    ["Quand l’altération est médicalement constatée"],
+    ["Certificat d’un médecin inscrit", "Visa du greffe"],
+    "Moment",
+    "Le greffier du tribunal vise alors le mandat.",
+    ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Quand l’altération est médicalement constatée", "Dès la signature", "Au soixante-dixième anniversaire", "Après le décès du mandant")))
+C(Carte("v71-009-11", "009-23", "sante-publique", "Il l’avait dit à table", "unique", 2,
+    "Opposition au don d’organes dite à table, jamais écrite : compte-t-elle ?",
+    ["Valable si un proche en témoigne"],
+    ["Retranscription écrite et signée", "Circonstances précises"],
+    "Valeur",
+    "L’équipe retranscrit ce témoignage par écrit.",
+    ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Valable si un proche en témoigne", "Nulle sans acte notarié", "Nulle après 18 ans", "Valable pour le cœur seulement")))

@@ -177,7 +177,7 @@ C(Carte("med-opioides", "330-17", "medicaments", "Prévention de la constipation
     "La constipation sous opioïdes ne s’atténue pas : laxatif systématique. Surveiller sédation et fréquence respiratoire ; antidote : naloxone.",
     HAS, precisions=[P("Antidote d’une dépression respiratoire aux opioïdes ?", ["Naloxone"])]))
 C(Carte("med-opioides-titration", "330-17", "medicaments", "Paliers OMS", "match", 3,
-    "Associe chaque antalgique à son palier OMS",
+    "Trois paliers OMS : associe chaque antalgique au sien",
     ["Appariement des paliers OMS"],
     ["Palier 1 : non opioïdes", "Palier 2 : opioïdes faibles", "Palier 3 : opioïdes forts"],
     "Trois paliers",
@@ -271,7 +271,7 @@ C(Carte("med-v-insuline-types", "330-14", "medicaments", "Types d’insuline", "
     "Analogues rapides (lispro, asparte, glulisine) : début en 10-15 min, durée 3-4 h, injectés au moment du repas. Insuline humaine rapide : délai 30 min, durée 6 h. Analogues lents (glargine, détémir, dégludec) : couverture basale de 24 h ou plus. Effet indésirable principal : hypoglycémie ; lipodystrophies si les sites ne sont pas alternés.",
     HAS, saisie=appariement(("Insuline lispro", "Action ultrarapide au repas"), ("Insuline glargine", "Couverture basale"), ("Insuline dégludec", "Action au-delà de 24 h"))))
 C(Carte("med-v-paracetamol-vf", "330-16", "medicaments", "Paracétamol : risques", "truefalse", 5,
-    "Paracétamol : vrai ou faux ?",
+    "Bon usage du paracétamol : vrai ou faux ?",
     ["Hépatotoxique en surdosage"],
     ["Antidote", "Poids", "Alcool"],
     "Foie",
@@ -612,7 +612,7 @@ C(Carte("med-d-icc1", "330-05", "prises-en-charge", "Dihydropyridines", "multi",
     "Antagonistes calciques : dihydropyridines (amlodipine, nifédipine) par vasodilatation artérielle : œdèmes des membres inférieurs, céphalées, flush, tachycardie réflexe ; non dihydropyridines (vérapamil, diltiazem) bradycardisants, inotropes négatifs, contre-indiqués dans l’insuffisance cardiaque à FEVG réduite ; interactions CYP3A4.",
     VIDAL, saisie=multiple("+Œdèmes des membres inférieurs", "+Céphalées", "+Tachycardie réflexe", "Bradycardie sévère", "Toux sèche")))
 C(Carte("med-d-icc2", "330-05", "prises-en-charge", "Vérapamil et diltiazem", "single", 5,
-    "Vérapamil : contre-indication cardiaque ?",
+    "Vérapamil : quelle maladie cardiaque le contre-indique ?",
     ["IC à FEVG réduite"],
     ["Inotrope négatif", "Bradycardisant"],
     "Contre-indication",

@@ -242,7 +242,7 @@ C(Carte("taba-tabacologie", "75-32", "prises-en-charge", "Adresser en consultati
     "Adresser en tabacologie : échecs répétés malgré un traitement bien conduit, dépendance très forte, comorbidités psychiatriques ou autres addictions, grossesse, maladie grave liée au tabac (cancer, artériopathie, BPCO sévère), demande du patient.",
     HAS, saisie=multiple("+Échecs répétés malgré traitement", "+Comorbidité psychiatrique", "+Grossesse", "+Dépendance associée à l’alcool", "Premier conseil d’arrêt", "Consommation de 2 cigarettes par semaine")))
 C(Carte("taba-ancien", "75-31", "medicaments", "Ancienne règle ou règle actuelle ?", "sort", 3,
-    "Ancienne règle ou règle actuelle ?",
+    "Substituts nicotiniques : ancienne règle ou règle actuelle ?",
     ["Substituts désormais remboursés, associés, possibles en cas de grossesse et cardiopathie"],
     ["Forfait de 150 € remplacé", "Patch et forme orale"],
     "Évolution",

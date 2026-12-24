@@ -172,7 +172,7 @@ C(Carte("tpel-w-prol", "44-16", "signes", "Prolapsus génital", "single", 6,
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("tpel-h-tor1", "044-10", "imagerie", "Torsion : Doppler", "truefalse", 5,
-    "Torsion d’annexe : vrai ou faux ?",
+    "Torsion d’annexe, diagnostic et chirurgie : vrai ou faux ?",
     ["Doppler normal n’élimine pas"],
     ["Kyste", "Cœlioscopie"],
     "Diagnostic",
@@ -397,7 +397,7 @@ C(Carte("tpel-u2-fib1", "044-04", "signes", "Symptômes des fibromes", "match", 
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("tpel-w2-pro1", "044-12", "maladies", "Définition du prolapsus génital", "truefalse", 2,
-    "Prolapsus génital : vrai ou faux ?",
+    "Prolapsus génital, mécanisme et types : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Périnée", "Vagin"],
     "Définition",
@@ -447,7 +447,7 @@ C(Carte("tpel-d3-kys1", "044-07", "signes", "Masse annexielle : TV", "unique", 2
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("tpel-h3-tor1", "044-10", "prises-en-charge", "Torsion d’annexe : conduite", "truefalse", 2,
-    "Torsion d’annexe : vrai ou faux ?",
+    "Ovaire tordu : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Ovaire", "Douleur"],
     "Torsion",

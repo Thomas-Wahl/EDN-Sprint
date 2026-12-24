@@ -299,7 +299,7 @@ C(Carte("abzd-c3-prev1", "077-07", "prises-en-charge", "Benzodiazépines : prév
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("abzd-j3-comor1", "077-05", "complications", "Benzodiazépines : comorbidités", "truefalse", 2,
-    "Mésusage des benzodiazépines : vrai ou faux ?",
+    "Risques d’un mésusage des benzodiazépines : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Sédatif", "Dépendance"],
     "Comorbidités",

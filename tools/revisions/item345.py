@@ -140,7 +140,7 @@ C(Carte("mgn-m-def2", "345-04", "maladies", "BRUE", "single", 4,
 
 # --- couverture 2026-12 (vague 16) ---
 C(Carte("mgn-r-min1", "345-01", "maladies", "MIN et mort subite du nourrisson", "match", 5,
-    "Associer terme et définition",
+    "Mort inattendue du nourrisson : associer terme et définition",
     ["Associer"],
     ["Nourrisson", "Autopsie"],
     "Définitions",
@@ -213,7 +213,7 @@ C(Carte("mgn-s2-idt1", "345-05", "signes", "Malaise du nourrisson : identifier",
 
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("mgn-u2-cau1", "345-03", "etiologies", "Mort inattendue du nourrisson : causes", "truefalse", 3,
-    "Mort inattendue du nourrisson : vrai ou faux ?",
+    "Mort inattendue d’un nourrisson, causes et conduite : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Nourrisson", "Décès"],
     "Étiologies",

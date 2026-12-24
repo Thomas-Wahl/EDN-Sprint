@@ -283,7 +283,7 @@ C(Carte("ict-v2-examens", "278-12", "imagerie", "Examens de première intention 
     "Devant un ictère à bilirubine conjuguée, l’échographie abdominale est l’examen de première intention : elle distingue une cholestase extrahépatique (voies biliaires dilatées) d’une cholestase intrahépatique. Bili-IRM, écho-endoscopie ou scanner sont demandés ensuite selon l’orientation.",
     SNFGE, saisie=unique("+Échographie abdominale", "CPRE diagnostique", "Scanner thoraco-abdominal", "Ponction-biopsie hépatique")))
 C(Carte("ict-v2-nn-urgent", "278-02", "complications", "Ictère néonatal urgent", "truefalse", 6,
-    "Ictère du nouveau-né : vrai ou faux ?",
+    "Ictère néonatal, signes d’alerte : vrai ou faux ?",
     ["Avant 24 h ou au-dessus du seuil : urgence"],
     ["Hémolyse", "Ictère nucléaire", "Photothérapie"],
     "Urgence",
@@ -762,7 +762,7 @@ C(Carte("ict-d3-gil1", "278-06", "maladies", "Syndrome de Gilbert", "multiple", 
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("ict-f3-iha1", "278-11", "prises-en-charge", "Insuffisance hépatique aiguë : antidote", "unique", 2,
-    "Hépatite aiguë grave par paracétamol : antidote ?",
+    "Surdosage en paracétamol avec atteinte hépatique : quel antidote ?",
     ["N-acétylcystéine"],
     ["Foie", "Toxique"],
     "Antidote",

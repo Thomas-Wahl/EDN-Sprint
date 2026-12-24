@@ -271,7 +271,7 @@ C(Carte("irb-w-bronch-abx", "154-14", "medicaments", "Traitement de la bronchite
     "La bronchite aiguë de l’adulte sain est le plus souvent virale ; une expectoration purulente ne justifie pas d’antibiotique. Traitement symptomatique (antalgique, antipyrétique), sans AINS ni corticoïde.",
     HASB, saisie=unique("+Non", "Amoxicilline 7 jours", "Macrolide 5 jours", "Amoxicilline-acide clavulanique pendant 10 jours")))
 C(Carte("irb-w-bronch-vf", "154-14", "prises-en-charge", "Traitement de la bronchite aiguë", "truefalse", 6,
-    "Bronchite aiguë de l’adulte sain : vrai ou faux ?",
+    "Bronchite aiguë, traitement et durée : vrai ou faux ?",
     ["Traitement symptomatique"],
     ["Paracétamol", "Viral", "Évolution"],
     "Guérison spontanée",

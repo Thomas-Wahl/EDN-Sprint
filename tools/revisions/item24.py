@@ -1562,3 +1562,10 @@ C(Carte("v71-024-46", "024-08", "seuils", "Le palier dangereux", "unique", 2,
     "Seuil",
     "L’hémorragie cérébrale menace.",
     ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+160/110 mmHg", "120/80 mmHg", "130/85 mmHg", "220/140 mmHg")))
+C(Carte("v71-024-47", "024-06", "medicaments", "Le chronomètre du saignement", "unique", 2,
+    "Hémorragie de la délivrance : au-delà de quel délai le TXA perd-il son bénéfice ?",
+    ["Après 3 heures"],
+    ["Essai WOMAN", "1 g intraveineux lent"],
+    "Délai",
+    "Chaque quart d’heure perdu réduit l’efficacité.",
+    ("CNGOF 2014 · Hémorragie du post-partum", "https://doi.org/10.1016/j.jgyn.2014.10.003"), saisie=unique("+Après 3 heures", "Après 10 minutes", "Après 30 minutes", "Après 24 heures")))

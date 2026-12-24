@@ -264,7 +264,7 @@ C(Carte("frac-u-fp1", "363-03", "signes", "Fracture du fémur proximal", "single
     "Fracture déplacée du fémur proximal : douleur de hanche, impotence totale (impossibilité de décoller le talon du lit), raccourcissement, rotation externe et adduction ; une fracture non déplacée (engrenée) peut permettre la marche ; la luxation postérieure de hanche donne au contraire une rotation interne.",
     SOFCOT, saisie=unique("+Fracture déplacée du fémur proximal", "Luxation postérieure de la hanche", "Fracture du cadre obturateur homolatéral", "Contusion simple de la fesse")))
 C(Carte("frac-u-fp2", "363-03", "signes", "Fracture engrenée", "truefalse", 5,
-    "Fracture du fémur proximal : vrai ou faux ?",
+    "Fractures de la hanche du sujet âgé : vrai ou faux ?",
     ["Marche possible si engrenée"],
     ["Impotence", "Radiographie", "Chute"],
     "Piège",

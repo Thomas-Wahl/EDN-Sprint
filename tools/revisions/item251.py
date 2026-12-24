@@ -91,7 +91,7 @@ C(Carte("amgr-n-dem1", "251-07", "prises-en-charge", "Bilan d’un amaigrissemen
     "Raisonnement : appétit conservé (hyperthyroïdie, diabète, malabsorption) ou diminué (cancer, dépression, infection) ; bilan initial : NFS, CRP, ionogramme, créatinine, glycémie, bilan hépatique, TSH, électrophorèse des protéines, bandelette urinaire, radiographie thoracique ; scanner thoraco-abdomino-pelvien si orientation ; évaluer le retentissement en parallèle.",
     CDU, saisie=multiple("+NFS et CRP", "+TSH", "+Électrophorèse des protéines", "+Radiographie thoracique", "TEP-scanner d’emblée", "Coloscopie d’emblée")))
 C(Carte("amgr-n-dem2", "251-07", "maladies", "Amaigrissement avec appétit conservé", "multiple", 5,
-    "Amaigrissement avec appétit conservé : causes ?",
+    "Perte de poids malgré un bon appétit : quelles causes évoquer ?",
     ["Hyperthyroïdie", "Diabète", "Malabsorption"],
     ["Hyperphagie", "Catabolisme"],
     "Causes",

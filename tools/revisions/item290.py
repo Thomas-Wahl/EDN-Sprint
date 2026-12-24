@@ -84,7 +84,7 @@ C(Carte("kepi-poumon", "290-08", "sante-publique", "Épidémiologie du cancer du
     INCA, saisie=vrai_faux("V C’est la première cause de décès par cancer | C’est une cause rare de décès par cancer", "V Son incidence augmente chez la femme | Son incidence diminue chez la femme", "F Sa survie à 5 ans dépasse 60 % | Sa survie à 5 ans est inférieure à 25 %",
                            "V Le tabac en est la cause principale | Le tabac n’en est pas la cause principale")))
 C(Carte("kepi-ra", "290-09", "methodologie", "Risque attribuable et niveaux de risque", "match", 3,
-    "Associe chaque notion à sa définition",
+    "Risque et dépistage des cancers : associe chaque notion à sa définition",
     ["Fraction attribuable : part des cas due au facteur"],
     ["Trois niveaux de risque", "Moyen, élevé, très élevé"],
     "Risque",
@@ -245,7 +245,7 @@ C(Carte("kepi-w-ra", "290-09", "sante-publique", "Risque attribuable", "single",
     "Fraction attribuable : proportion des cas d’une maladie dans la population qui serait évitée si l’exposition au facteur était supprimée ; dépend du risque relatif et de la prévalence de l’exposition.",
     CIRC, saisie=unique("+Part des cas évitables sans ce facteur", "Risque relatif chez les exposés", "Incidence chez les non-exposés", "Nombre total de décès par cancer en un an")))
 C(Carte("kepi-w-fdr", "290-10", "etiologies", "Facteurs de risque de cancer", "single", 6,
-    "France : premier facteur de risque évitable de cancer ?",
+    "Cancers en France : quel facteur évitable arrive en tête ?",
     ["Tabac"],
     ["≈ 20 % des cancers", "Évitable", "Premier rang"],
     "Facteur principal",
@@ -550,7 +550,7 @@ C(Carte("kepi-m-sein2", "290-05", "seuils", "Incidence du cancer du sein", "sing
 
 # --- couverture 2026-12 (vague 17) ---
 C(Carte("kepi-t-pro1", "290-18", "etiologies", "Cancers respiratoires professionnels", "truefalse", 4,
-    "Cancers professionnels : vrai ou faux ?",
+    "Cancers et expositions au travail : vrai ou faux ?",
     ["Évaluer"],
     ["Tableaux", "Maladie professionnelle"],
     "Facteurs de risque",
@@ -683,7 +683,7 @@ C(Carte("kepi-n2-prof1", "290-11", "etiologies", "Cancers professionnels", "matc
 
 # --- couverture 2026-12 (vague 25) ---
 C(Carte("kepi-q2-ccr1", "290-14", "sante-publique", "Risque de cancer colorectal", "match", 3,
-    "Niveau de risque de cancer colorectal et dépistage : appariez.",
+    "Cancer colorectal, niveau de risque et dépistage : appariez.",
     ["Appariement"],
     ["Côlon", "Dépistage"],
     "Niveaux de risque",

@@ -141,7 +141,7 @@ C(Carte("pra-w-def", "097-01", "maladies", "Définition", "single", 6,
 
 # --- couverture 2026-12 (vague 4) ---
 C(Carte("pra-u-gb1", "097-03", "signes", "Guillain-Barré", "truefalse", 5,
-    "Syndrome de Guillain-Barré : vrai ou faux ?",
+    "Signes du syndrome de Guillain-Barré : vrai ou faux ?",
     ["Aréflexie, nerfs crâniens possibles"],
     ["Ascendant", "Symétrique", "Réflexes"],
     "Clinique",

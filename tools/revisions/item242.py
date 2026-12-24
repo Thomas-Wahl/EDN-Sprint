@@ -10,7 +10,7 @@ LOT = Lot(items=[242], theme={242: "endo"}, icone={242: "thyroid"}, etiquette={2
 C = LOT.cartes.append
 
 C(Carte("thyx-def", "242-01", "maladies", "Hyperthyroïdie et thyrotoxicose", "match", 2,
-    "Associe chaque terme à sa définition.",
+    "Excès d’hormones thyroïdiennes : associe chaque terme à sa définition.",
     ["Thyrotoxicose : excès d’hormones et ses effets ; hyperthyroïdie : hyperfonctionnement de la glande"],
     ["Thyroïdite", "Surdosage"],
     "Définitions",
@@ -129,7 +129,7 @@ C(Carte("thyx-v-crise", "242-04", "complications", "Crise aiguë thyrotoxique", 
     "Crise aiguë thyrotoxique : fièvre élevée, déshydratation, agitation, confusion ou coma, tachyarythmie, insuffisance cardiaque, troubles digestifs, ictère. Facteurs : chirurgie, iode, infection, arrêt des antithyroïdiens. Réanimation, antithyroïdiens, bêtabloquants, corticoïdes.",
     CEEDMM, saisie=unique("+Crise aiguë thyrotoxique", "Sepsis postopératoire", "Hypocalcémie", "Hématome cervical compressif")))
 C(Carte("thyx-v-clin", "242-03", "signes", "Clinique de la thyrotoxicose", "truefalse", 5,
-    "Signes de thyrotoxicose : vrai ou faux ?",
+    "Clinique de la thyrotoxicose : vrai ou faux ?",
     ["Tachycardie, amaigrissement, thermophobie, tremblement"],
     ["Chaleur", "Mains", "Transit"],
     "Hypermétabolisme",

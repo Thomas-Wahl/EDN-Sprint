@@ -38,7 +38,7 @@ C(Carte("acch-contractions", "31-04", "mecanismes", "Contractions utérines", "m
     "Les contractions utérines du travail sont involontaires, douloureuses, rythmées, de fréquence et d’intensité croissantes ; elles effacent et dilatent le col et font progresser le mobile fœtal. Surveillance : palpation et tocographie externe (fréquence, durée), capteur de pression intra-utérine si besoin. Fréquence normale en phase active : 3 à 5 contractions par 10 minutes. Une hypercinésie de fréquence (> 5/10 min) ou une hypertonie exposent à l’hypoxie fœtale.",
     CNGOF, saisie=multiple("+Elles dilatent le col", "+Elles font progresser le fœtus", "+Surveillance par tocographie externe", "+Plus de 5 par 10 minutes : hypercinésie", "Elles sont volontaires", "Une hypertonie est rassurante")))
 C(Carte("acch-types", "31-05", "maladies", "Types d’accouchement", "match", 1,
-    "Associez chaque terme à sa définition.",
+    "Types d’accouchement : associez chaque terme à sa définition.",
     ["Accouchement eutocique → spontané sans difficulté"],
     ["Terme", "Voie"],
     "Définitions",

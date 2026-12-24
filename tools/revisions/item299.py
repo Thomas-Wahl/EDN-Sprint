@@ -387,3 +387,17 @@ C(Carte("v71-299-13", "299-01", "maladies", "Cervelet de l’enfant", "unique", 
     "Tumeur",
     "L’astrocytome pilocytique, lui, est bénin et kystique.",
     ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Médulloblastome", "Astrocytome pilocytique", "Neuroblastome", "Méningiome")))
+C(Carte("v71-299-14", "299-02", "etiologies", "Une IRM à cause d’une boîte", "unique", 2,
+    "IRM cérébrale demandée avant de poursuivre un traitement hormonal : lequel ?",
+    ["Progestatifs au long cours"],
+    ["Acétate de cyprotérone, nomégestrol", "Attestation annuelle"],
+    "Classe",
+    "Le risque dépend de la dose cumulée.",
+    ("OMS · Classification des tumeurs du système nerveux central, 5e édition (Louis 2021), doi:10.1093/neuonc/noab106", "https://doi.org/10.1093/neuonc/noab106"), saisie=unique("+Progestatifs au long cours", "Corticoïdes au long cours", "Insuline au long cours", "Lévothyroxine au long cours")))
+C(Carte("v71-299-15", "299-02", "prises-en-charge", "Une tache calcifiée sans histoire", "unique", 1,
+    "Méningiome calcifié d’un centimètre chez un octogénaire : quelle attitude ?",
+    ["Surveillance par IRM"],
+    ["Sans symptôme ni œdème", "Croissance lente"],
+    "Attitude",
+    "La plupart grossissent très lentement.",
+    ("OMS · Classification des tumeurs du système nerveux central, 5e édition (Louis 2021), doi:10.1093/neuonc/noab106", "https://doi.org/10.1093/neuonc/noab106"), saisie=unique("+Surveillance par IRM", "Exérèse en urgence", "Radiothérapie de tout l’encéphale", "Chimiothérapie orale")))

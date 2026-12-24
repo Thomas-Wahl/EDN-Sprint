@@ -395,7 +395,7 @@ C(Carte("gu-g-chi1", "025-09", "methodologie", "GEU : salpingotomie et suivi", "
     "Cœlioscopie : voie de référence. Salpingectomie si trompe controlatérale saine ou GEU volumineuse ; salpingotomie si trompe controlatérale absente ou pathologique et que la patiente désire une grossesse, avec surveillance de l’hCG jusqu’à négativation (trophoblaste persistant).",
     CNGOF, saisie=unique("+hCG jusqu’à négativation", "Échographie à 6 mois", "Hystérosalpingographie à J8", "Simple consultation à 1 an")))
 C(Carte("gu-g-def1", "025-01", "etiologies", "GEU : facteurs de risque", "multi", 5,
-    "Facteurs de risque de grossesse extra-utérine ?",
+    "Grossesse extra-utérine : quels facteurs de risque ?",
     ["Antécédent de salpingite", "Tabac", "Antécédent de GEU"],
     ["Trompe", "Nidation"],
     "Définition",

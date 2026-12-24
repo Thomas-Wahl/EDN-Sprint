@@ -10,7 +10,7 @@ LOT = Lot(items=[164], theme={164: "ped"}, icone={164: "fever"}, etiquette={164:
 C = LOT.cartes.append
 
 C(Carte("exan-types", "164-01", "signes", "Types d’éruption", "match", 1,
-    "Associe chaque type d’exanthème à sa description.",
+    "Morbilliforme, roséoliforme, scarlatiniforme : associe chaque type d’exanthème à sa description.",
     ["Morbilliforme : maculopapules avec peau saine ; roséoliforme : macules rosées pâles ; scarlatiniforme : nappe sans peau saine"],
     ["Peau saine entre les éléments", "Granité"],
     "Éruption",
@@ -203,7 +203,7 @@ C(Carte("exan-z-ro2", "164-04", "maladies", "Chronologie de la rougeole", "order
     "Incubation de 10 à 12 jours, puis invasion (fièvre, catarrhe oculo-nasal, toux, signe de Köplik), puis exanthème morbilliforme débutant derrière les oreilles et descendant en 3 jours jusqu’aux pieds.",
     PILLY, saisie=ordre("Incubation silencieuse", "Catarrhe oculo-nasal fébrile", "Signe de Köplik", "Éruption rétro-auriculaire descendante")))
 C(Carte("exan-z-ro3", "164-04", "sante-publique", "Rougeole et santé publique", "truefalse", 5,
-    "Rougeole : vrai ou faux ?",
+    "Rougeole, déclaration et vaccin : vrai ou faux ?",
     ["Vrai"],
     ["Déclaration", "Vaccin", "Mortalité"],
     "Santé publique",
@@ -288,7 +288,7 @@ C(Carte("exan-q-vari2", "164-11", "complications", "Varicelle : surinfection", "
     "La surinfection cutanée (streptocoque A, staphylocoque) est la complication la plus fréquente de la varicelle ; elle peut être grave (dermohypodermite nécrosante, choc toxique), favorisée par les AINS.",
     PILLY, saisie=unique("+Surinfection cutanée bactérienne", "Pneumopathie varicelleuse", "Cérébellite aiguë", "Purpura thrombopénique")))
 C(Carte("exan-q-vari3", "164-11", "signes", "Varicelle : fièvre", "truefalse", 3,
-    "Varicelle de l’enfant : vrai ou faux ?",
+    "Varicelle chez l’enfant, signes et traitement : vrai ou faux ?",
     ["Fièvre modérée"],
     ["Température", "Prurit"],
     "Clinique",
@@ -401,7 +401,7 @@ C(Carte("exan-p-mni1", "164-08", "maladies", "Mononucléose et amoxicilline", "t
     "Mononucléose de l’adolescent et de l’adulte jeune ; éruption maculopapuleuse quasi constante si de l’amoxicilline est prescrite ; complications : obstruction des voies aériennes, anémie hémolytique, rupture de rate (éviter les sports de contact pendant quelques semaines).",
     PILLY, saisie=vrai_faux("V Éruption sous amoxicilline fréquente | Éruption sous amoxicilline exceptionnelle", "V Éviter les sports de contact | Sports de contact encouragés", "V Anémie hémolytique possible | Polyglobulie fréquente")))
 C(Carte("exan-p-b19a", "164-06", "complications", "Parvovirus B19", "match", 4,
-    "Terrain et complication du parvovirus B19 : appariez.",
+    "Mégalérythème et autres atteintes du parvovirus B19 : appariez.",
     ["Appariement"],
     ["Virus", "Terrain"],
     "Complications",

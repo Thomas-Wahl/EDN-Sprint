@@ -38,7 +38,7 @@ C(Carte("msp-priorites", "21-04", "sante-publique", "Priorités de santé publiq
     "Premières causes de décès en France : cancers (1re cause, surtout chez l’homme), maladies cardiovasculaires (1re cause chez la femme et le sujet âgé). Mortalité prématurée élevée en France, en grande partie évitable : tabac (≈ 75 000 décès par an), alcool (≈ 41 000), accidents, suicides. La Stratégie nationale de santé fixe les priorités (prévention, inégalités sociales et territoriales de santé, santé mentale, vieillissement, maladies chroniques).",
     CUESP, saisie=multiple("+Tabagisme", "+Consommation d’alcool", "Inégalités sociales en régression", "+Santé mentale et suicide", "Mortalité par paludisme autochtone", "Mortalité maternelle comme première cause de décès")))
 C(Carte("msp-criteres", "21-05", "sante-publique", "Critères de priorisation", "multi", 3,
-    "Critères pour définir une priorité de santé publique ?",
+    "Priorité de santé publique : sur quels critères la choisir ?",
     ["Ampleur, gravité, coût, interventions efficaces"],
     ["Ampleur", "Évitabilité"],
     "Critères",

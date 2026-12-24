@@ -210,7 +210,7 @@ C(Carte("droi-y-da4", "007-10", "methodologie", "Tutelle et directives", "single
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("droi-j-aut1", "007-08", "methodologie", "Autonomie et dépendance", "truefalse", 4,
-    "Autonomie et dépendance : vrai ou faux ?",
+    "Autonomie d’une personne dépendante : vrai ou faux ?",
     ["Deux notions distinctes"],
     ["Décision", "Physique"],
     "Distinction",
@@ -412,7 +412,7 @@ C(Carte("droi-j3-dev1", "007-03", "sante-publique", "Droits et devoirs du patien
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("droi-k3-info1", "007-04", "sante-publique", "Information médicale", "truefalse", 2,
-    "Information du patient : vrai ou faux ?",
+    "Informer le patient avant un acte : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Patient", "Entretien"],
     "Information",

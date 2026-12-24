@@ -248,7 +248,7 @@ C(Carte("athr-c-epi1", "221-04", "sante-publique", "Tendances cardiovasculaires"
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("athr-s2-pol1", "221-02", "prises-en-charge", "Malade polyathéromateux", "truefalse", 2,
-    "Patient polyathéromateux : vrai ou faux ?",
+    "Athérome de plusieurs territoires : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Athérome", "Risque"],
     "Définition",

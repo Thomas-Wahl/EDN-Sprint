@@ -230,7 +230,7 @@ C(Carte("myas-l-musk1", "098-04", "signes", "Myasthénie anti-MuSK", "multiple",
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("myas-a-phy1", "098-01", "mecanismes", "Myasthénie : mécanisme", "truefalse", 2,
-    "Myasthénie : vrai ou faux ?",
+    "Physiopathologie de la myasthénie : vrai ou faux ?",
     ["Évaluer"],
     ["Jonction", "Fatigabilité"],
     "Mécanisme",
@@ -339,7 +339,7 @@ C(Carte("myas-g3-ach1", "098-06", "biologie", "Myasthénie : anticorps", "unique
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("myas-h3-cpl1", "098-07", "complications", "Myasthénie : complications graves", "multiple", 2,
-    "Myasthénie : complications graves ?",
+    "Myasthénie généralisée : quelles complications graves craindre ?",
     ["Crise myasthénique avec détresse respiratoire", "Crise cholinergique", "Thymome invasif"],
     ["Muscle", "Respiration"],
     "Complications",

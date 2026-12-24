@@ -41,7 +41,7 @@ C(Carte("cert-itt-def", "13-03", "methodologie", "Définition de l’ITT", "true
     "L’ITT pénale évalue l’incapacité de la victime à effectuer les gestes de la vie courante (se laver, s’habiller, se déplacer, manger), en intégrant le retentissement physique et psychologique. Elle s’applique à toute victime, y compris un enfant ou un retraité, et ne correspond pas à l’arrêt de travail. Elle n’est pas forcément totale au sens strict.",
     ML, saisie=vrai_faux("V Elle concerne aussi un enfant ou un retraité | Elle ne concerne que les personnes qui travaillent", "F Elle correspond à la durée de l’arrêt de travail | Elle est indépendante de l’arrêt de travail", "V Elle intègre le retentissement psychologique | Elle ignore le retentissement psychologique", "V Elle conditionne la qualification pénale | Elle ne modifie pas la qualification pénale")))
 C(Carte("cert-lesions", "13-04", "signes", "Lésions traumatiques élémentaires", "match", 2,
-    "Associe chaque lésion à sa définition.",
+    "Lésions traumatiques de la peau : associe chaque lésion à sa définition.",
     ["Ecchymose : sang dans le derme ; hématome : collection ; excoriation : abrasion ; plaie contuse : bords irréguliers"],
     ["Instrument", "Datation prudente"],
     "Lésion",
@@ -267,7 +267,7 @@ C(Carte("cert-z-dg3", "013-14", "prises-en-charge", "Mort encéphalique", "singl
     "Chez un patient ventilé, la mort se diagnostique sur les critères de mort encéphalique : coma aréactif, abolition des réflexes du tronc cérébral, absence de ventilation spontanée, confirmés par deux EEG ou une angiographie.",
     DECES, saisie=unique("+Critères de mort encéphalique", "Lividités apparues après 2 h", "Rigidité de la nuque à l’examen", "Arrêt de la diurèse sur 24 heures")))
 C(Carte("cert-z-vc1", "013-08", "sante-publique", "Repérage systématique", "truefalse", 5,
-    "Violences conjugales : vrai ou faux ?",
+    "Dépister des violences conjugales : vrai ou faux ?",
     ["Vrai"],
     ["HAS", "Grossesse", "Signalement"],
     "Repérage",

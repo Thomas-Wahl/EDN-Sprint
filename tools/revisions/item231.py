@@ -1083,7 +1083,7 @@ C(Carte("ekg-h3-bav1", "231-09", "signes", "BAV : degrés", "match", 2,
     "BAV 1er degré : PR allongé > 200 ms ; 2e degré Luciani-Wenckebach : allongement progressif de PR jusqu’à l’onde P bloquée ; Mobitz 2 : onde P bloquée sans allongement préalable ; 3e degré : dissociation atrioventriculaire complète ; risque de syncope et de mort subite ; atropine puis stimulateur ; éliminer une cause réversible (hyperkaliémie, médicaments, maladie de Lyme).",
     PACE, saisie=appariement(("1er degré", "PR > 200 ms"), ("Luciani-Wenckebach", "Allongement progressif de PR"), ("Mobitz 2", "P bloquée sans allongement préalable"), ("3e degré", "Dissociation atrioventriculaire complète"))))
 C(Carte("ekg-h3-bav2", "231-09", "etiologies", "BAV : causes réversibles", "multiple", 2,
-    "BAV : causes réversibles à éliminer ?",
+    "Bloc auriculo-ventriculaire : quelles causes réversibles rechercher ?",
     ["Hyperkaliémie", "Maladie de Lyme", "Bêtabloquant"],
     ["Cœur", "ECG"],
     "Causes",

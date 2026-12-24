@@ -861,7 +861,7 @@ C(Carte("ist-x2-tar1", "162-24", "signes", "Syphilis tertiaire", "multiple", 2,
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("ist-y2-hpt1", "162-31", "prises-en-charge", "Traitement des condylomes", "multiple", 2,
-    "Condylomes anogénitaux : traitements possibles ?",
+    "Condylomes génitaux : quels traitements proposer ?",
     ["Cryothérapie", "Imiquimod", "Électrocoagulation"],
     ["Verrues", "Papillomavirus"],
     "Destruction",

@@ -379,7 +379,7 @@ C(Carte("peric-s2-cli1", "235-02", "signes", "Péricardite : clinique", "multipl
 
 # --- couverture 2026-12 (vague 32) ---
 C(Carte("peric-z2-tam1", "235-15", "prises-en-charge", "Tamponnade : conduite", "truefalse", 2,
-    "Tamponnade : vrai ou faux ?",
+    "Traiter une tamponnade : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Péricarde", "Choc"],
     "Conduite",
@@ -750,3 +750,24 @@ C(Carte("v71-235-14", "235-03", "prises-en-charge", "Une aiguille sous la xipho�
     "Traitement",
     "Un remplissage aide en attendant.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Drainage péricardique urgent", "Diurétique et surveillance", "Pontage coronaire", "Colchicine seule")))
+C(Carte("v71-235-15", "235-02", "maladies", "Penché en avant, il va mieux", "unique", 1,
+    "Douleur rétrosternale calmée par l’antéflexion après un syndrome grippal : quelle cause ?",
+    ["Péricardite aiguë virale"],
+    ["Frottement", "Fièvre modérée"],
+    "Cause",
+    "Les coxsackies sont souvent en cause.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+Péricardite aiguë virale", "Dissection aortique", "Embolie pulmonaire", "Péricardite tuberculeuse")))
+C(Carte("v71-235-16", "235-02", "imagerie", "Un ECG sans miroir", "unique", 2,
+    "Péricardite au premier stade : comment décrire le segment ST ?",
+    ["Sus-décalage diffus concave"],
+    ["Sous-décalage de PQ", "Pas de miroir"],
+    "Description",
+    "Le sous-décalage de PQ est un signe précoce.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+Sus-décalage diffus concave", "Sous-décalage localisé horizontal", "Sus-décalage localisé convexe", "Onde de Pardee en DII")))
+C(Carte("v71-235-17", "235-02", "medicaments", "Éviter la rechute", "unique", 2,
+    "Prévenir la récidive d’une première péricardite : combien de temps donner la colchicine ?",
+    ["3 mois"],
+    ["Associée à l’aspirine ou un AINS", "Dose selon le poids"],
+    "Durée",
+    "En cas de récidive, on poursuit six mois au moins.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+3 mois", "1 semaine", "10 jours", "2 ans")))

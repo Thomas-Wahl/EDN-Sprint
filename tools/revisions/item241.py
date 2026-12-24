@@ -301,7 +301,7 @@ C(Carte("nod-z-pb1", "241-08", "maladies", "Problématiques du nodule", "match",
     "Deux problématiques : le nodule est-il hyperfonctionnel (TSH, scintigraphie si TSH basse) ? Est-il malin (échographie EU-TIRADS, cytoponction classée selon Bethesda ; environ 5 % de cancers) ? La compression est une troisième question pour les gros nodules, évaluée par la clinique.",
     BETH, saisie=appariement(("Le nodule est-il hyperfonctionnel ?", "Dosage de la TSH"), ("Le nodule est-il malin ?", "Échographie puis cytoponction"), ("Le nodule est-il compressif ?", "Examen clinique"))))
 C(Carte("nod-z-pb2", "241-08", "seuils", "Proportion de cancers", "single", 5,
-    "Proportion approximative de cancers parmi les nodules thyroïdiens ?",
+    "Nodule thyroïdien : quelle probabilité de cancer ?",
     ["5 %"],
     ["Rare", "Fréquence", "Bénin"],
     "Épidémiologie",
@@ -1123,3 +1123,10 @@ C(Carte("v71-241-36", "241-01", "signes", "Un repère propre au malade", "unique
     "Repère",
     "On compare chaque lobe à ce repère.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Phalange du pouce du patient", "Taille d’un œuf", "Largeur de deux doigts du médecin", "Largeur du cou")))
+C(Carte("v71-241-37", "241-11", "prises-en-charge", "Suspect de malignité", "unique", 2,
+    "Cytoponction thyroïdienne suspecte de cancer papillaire : quelle suite ?",
+    ["Chirurgie"],
+    ["Risque de cancer de 60 à 75 %", "Lobectomie ou totale"],
+    "Suite",
+    "Un avis en RCP précise l’étendue du geste.",
+    ("Ali et al. · Système de Bethesda pour la cytologie thyroïdienne, Thyroid 2023", "https://doi.org/10.1089/thy.2023.0141"), saisie=unique("+Chirurgie", "Surveillance annuelle", "Iode 131 seul", "Levothyrox freinateur")))

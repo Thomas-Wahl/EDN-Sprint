@@ -140,7 +140,7 @@ for carte in LOT.cartes:
 
 # --- variantes 2026-12 ---
 C(Carte("dthx-v-detresse-vf", "230-02", "signes", "Détresse vitale et douleur thoracique", "truefalse", 5,
-    "Douleur thoracique aiguë : vrai ou faux ?",
+    "Douleur thoracique, premières minutes : vrai ou faux ?",
     ["Rechercher d’abord une détresse vitale"],
     ["Hémodynamique", "Respiration", "Conscience"],
     "Avant le diagnostic",

@@ -234,7 +234,7 @@ C(Carte("sal-w-lith-wharton", "090-01", "signes", "Lithiase salivaire", "single"
     "La palpation bidigitale (endobuccale et cervicale) du plancher buccal retrouve parfois le calcul sur le trajet du canal de Wharton. Le calcul parotidien siège dans le canal de Sténon.",
     CFORL, saisie=unique("+Plancher buccal", "Région prétragienne", "Fosse temporale", "Creux sus-claviculaire")))
 C(Carte("sal-w-lith-colique", "090-01", "signes", "Lithiase salivaire", "truefalse", 6,
-    "Lithiase salivaire : vrai ou faux ?",
+    "Calcul d’une glande salivaire : vrai ou faux ?",
     ["Hernie salivaire au repas"],
     ["Prandial", "Gonflement", "Douleur"],
     "Rétention",
@@ -273,7 +273,7 @@ C(Carte("sal-w-sialite-sujet-age", "090-07", "germes", "Causes de sialites", "si
     "La parotidite bactérienne suppurée du sujet âgé, déshydraté ou postopératoire est due surtout à S. aureus : réhydratation, sialagogues, antibiothérapie couvrant le staphylocoque, soins de bouche.",
     CFORL, saisie=unique("+Staphylococcus aureus", "Virus ourlien", "Candida albicans", "Mycobacterium tuberculosis")))
 C(Carte("sal-w-sialite-vf", "090-07", "maladies", "Causes de sialites", "truefalse", 6,
-    "Sialites : vrai ou faux ?",
+    "Inflammation des glandes salivaires : vrai ou faux ?",
     ["Oreillons : sialite virale, pas de pus"],
     ["Virus", "Ostium", "Bilatéral"],
     "Trois causes",

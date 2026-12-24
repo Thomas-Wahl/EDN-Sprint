@@ -287,7 +287,7 @@ C(Carte("dia-w-retent-iono", "176-09", "biologie", "Retentissement d’une diarr
     "Les diarrhées abondantes entraînent une hypokaliémie et une acidose métabolique (perte de bicarbonates), une déshydratation extracellulaire et une insuffisance rénale fonctionnelle.",
     PILLY, saisie=unique("+Hypokaliémie", "Hyperkaliémie", "Alcalose métabolique", "Hypercalcémie")))
 C(Carte("dia-w-def-aigue", "176-01", "maladies", "Définition de la diarrhée", "truefalse", 5,
-    "Définition de la diarrhée : vrai ou faux ?",
+    "Durée et aspect d’une diarrhée : vrai ou faux ?",
     ["Aiguë : moins de 2 semaines"],
     ["Durée", "Selles", "Consistance"],
     "Seuils",
@@ -734,7 +734,7 @@ C(Carte("dia-h3-tiac1", "176-15", "sante-publique", "TIAC : définition", "truef
     "TIAC : au moins 2 cas groupés d’une symptomatologie similaire, en général digestive, dont on peut rapporter la cause à une même origine alimentaire ; signalement à l’ARS, qui mène l’enquête épidémiologique avec les services vétérinaires (DDPP) ; prélèvements chez les malades ; conservation des repas témoins en restauration collective.",
     SPF, saisie=vrai_faux("V Au moins 2 cas groupés | Au moins 10 cas groupés", "V Signalement à l’ARS | Signalement au procureur", "F Repas témoins détruits après service | Repas témoins conservés en restauration collective")))
 C(Carte("dia-h3-urg1", "176-16", "signes", "Diarrhée aiguë : urgence", "multiple", 2,
-    "Diarrhée aiguë : situations à prendre en charge en urgence ?",
+    "Diarrhée aiguë : quand prendre en charge en urgence ?",
     ["Pli cutané persistant", "Fièvre au retour de zone d’endémie", "Patient immunodéprimé"],
     ["Intestin", "Déshydratation"],
     "Urgence",

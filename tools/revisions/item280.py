@@ -101,7 +101,7 @@ C(Carte("asci-v-carcino", "280-02", "etiologies", "Causes d’ascite", "single",
     "En France, les deux causes les plus fréquentes d’ascite sont la cirrhose (hypertension portale, gradient albumine sérum-ascite ≥ 11 g/L) et la carcinose péritonéale (gradient < 11 g/L, cellules malignes). Autres : insuffisance cardiaque, Budd-Chiari, tuberculose, syndrome néphrotique, pancréatite.",
     CDU, saisie=unique("+Carcinose péritonéale", "Cirrhose hépatique décompensée", "Insuffisance cardiaque droite", "Syndrome néphrotique")))
 C(Carte("asci-v-def", "280-01", "maladies", "Définition de l’ascite", "truefalse", 5,
-    "Ascite : vrai ou faux ?",
+    "Définition et examen d’une ascite : vrai ou faux ?",
     ["Liquide intrapéritonéal non sanglant"],
     ["Péritoine", "Percussion", "Sang"],
     "Définition",

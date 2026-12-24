@@ -115,7 +115,7 @@ C(Carte("pk-cogn", "106-07", "complications", "Déclin cognitif et comportementa
     CEN, saisie=multiple("+Syndrome dysexécutif", "+Hallucinations visuelles", "+Apathie", "Aphasie primaire progressive", "Aphasie de Wernicke inaugurale", "Amnésie antérograde pure au début")))
 
 C(Carte("pk-classes", "106-08", "medicaments", "Classes d’antiparkinsoniens", "match", 2,
-    "Associe chaque molécule à sa classe.",
+    "Médicaments de la maladie de Parkinson : associe chaque molécule à sa classe.",
     ["Lévodopa, agoniste, IMAO-B, ICOMT, amantadine"],
     ["Inhibiteur de la dopa-décarboxylase", "Dyskinésies"],
     "Classe",
@@ -312,7 +312,7 @@ C(Carte("pk-y-cl1", "106-12", "signes", "Tremblement parkinsonien", "truefalse",
                         "V Il disparaît au mouvement volontaire | Il apparaît surtout au mouvement volontaire",
                         "V Il est souvent unilatéral au début | Il est bilatéral et symétrique d’emblée")))
 C(Carte("pk-y-cl2", "106-12", "signes", "Akinésie parkinsonienne", "multi", 5,
-    "Akinésie parkinsonienne : signes à l’examen ?",
+    "Akinésie parkinsonienne : que constate l’examen ?",
     ["Décrément d’amplitude aux mouvements rapides", "Rareté du clignement", "Voix monotone", "Demi-tour décomposé"],
     ["Visage", "Marche", "Pianotage"],
     "Akinésie",

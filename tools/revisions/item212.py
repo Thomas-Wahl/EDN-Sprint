@@ -147,7 +147,7 @@ C(Carte("nfs-w-urg-neutro", "212-04", "biologie", "Hémogramme en urgence", "sin
     "Une fièvre sous chimiothérapie impose un hémogramme en urgence à la recherche d’une neutropénie (< 0,5 G/L) : la neutropénie fébrile est une urgence (hémocultures, antibiothérapie probabiliste dans l’heure).",
     HEMA, saisie=unique("+Hémogramme", "Électrophorèse des protides", "Bilan lipidique", "Dosage de la TSH")))
 C(Carte("nfs-w-urg-vf", "212-04", "biologie", "Hémogramme en urgence", "truefalse", 6,
-    "Hémogramme en urgence : vrai ou faux ?",
+    "Demander un hémogramme en urgence : vrai ou faux ?",
     ["Purpura : plaquettes en urgence"],
     ["Thrombopénie", "Saignement", "Muqueuses"],
     "Hémostase",
@@ -177,7 +177,7 @@ C(Carte("nfs-w-frottis", "212-05", "biologie", "Frottis sanguin", "single", 6,
     "Le frottis sanguin est indiqué devant une hyperleucocytose inexpliquée, des cytopénies, une suspicion de blastes, de schizocytes, d’hémolyse ou d’hémopathie, et quand l’automate signale une alarme.",
     HEMA, saisie=unique("+Frottis sanguin", "Électrophorèse de l’hémoglobine", "Dosage de la vitamine B12", "Ferritinémie")))
 C(Carte("nfs-w-lignees", "212-06", "biologie", "Anomalies des lignées", "match", 6,
-    "Associe chaque anomalie de l’hémogramme à une cause fréquente.",
+    "Hémogramme : associe chaque anomalie à une cause fréquente.",
     ["Polynucléose : bactérie ; éosinophilie : parasite ; lymphocytose : virus"],
     ["Germes", "Helminthe", "Lymphocytes"],
     "Lignées blanches",

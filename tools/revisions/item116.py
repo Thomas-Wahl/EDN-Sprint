@@ -8,7 +8,7 @@ LOT = Lot(items=[116], theme={116: "derm"}, icone={116: "skin"}, etiquette={116:
 C = LOT.cartes.append
 
 C(Carte("prur-definitions", "116-01", "signes", "Définitions du prurit", "match", 1,
-    "Associez chaque terme à sa définition.",
+    "Vocabulaire du prurit : associez chaque terme à sa définition.",
     ["Prurit aquagénique → déclenché par le contact avec l’eau"],
     ["Lésion", "Eau"],
     "Définitions",

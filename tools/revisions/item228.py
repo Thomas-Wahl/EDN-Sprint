@@ -142,7 +142,7 @@ C(Carte("ulj-v-ips", "228-10", "prises-en-charge", "Compression et IPS", "single
     "Compression : traitement de base de l’ulcère veineux (forte, 30-40 mmHg, si IPS entre 0,9 et 1,3), adaptée et réduite si IPS entre 0,6 et 0,9 (ulcère mixte), contre-indiquée si IPS < 0,6 (artériopathie sévère) ; IPS > 1,3 : artères incompressibles, mesurer l’index d’orteil.",
     HAS, saisie=unique("+Contre-indiquée", "Forte, 30-40 mmHg", "Moyenne", "Légère et adaptée")))
 C(Carte("ulj-v-soins", "228-14", "prises-en-charge", "Soins locaux d’un ulcère", "truefalse", 6,
-    "Soins locaux d’un ulcère de jambe : vrai ou faux ?",
+    "Soins locaux d’un ulcère, lavage et détersion : vrai ou faux ?",
     ["Eau, détersion, pansement adapté"],
     ["Sérum", "Fibrine", "Exsudat"],
     "Milieu humide",
@@ -888,3 +888,31 @@ C(Carte("v71-228-15", "228-04", "etiologies", "Ne pas serrer cette jambe", "uniq
     "Origine",
     "Une compression forte aggraverait l’ischémie.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Artérielle", "Veineuse", "Lymphatique", "Allergique")))
+C(Carte("v71-228-16", "228-05", "maladies", "L’index cheville-bras tranche", "unique", 2,
+    "Plaie distale hyperalgique avec IPS à 0,4 : quel diagnostic ?",
+    ["Ulcère artériel"],
+    ["Pied froid, peau dépilée", "Tabac et claudication"],
+    "Plaie",
+    "La compression y est contre-indiquée.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Ulcère artériel", "Ulcère veineux", "Mal perforant plantaire", "Escarre talonnière")))
+C(Carte("v71-228-17", "228-05", "signes", "Emporte-pièce", "unique", 2,
+    "Ulcère de l’ischémie, opposé à celui de l’insuffisance veineuse : quelle forme ?",
+    ["Creusant, à bords nets"],
+    ["Fond parfois nécrotique", "Petite taille, très douloureux"],
+    "Forme",
+    "Il peut mettre à nu un tendon.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Creusant, à bords nets", "Superficiel, à bords irréguliers", "Étendu, très suintant", "Bourgeonnant, à bords surélevés")))
+C(Carte("v71-228-18", "228-05", "prises-en-charge", "Pourquoi l’angioscanner", "unique", 2,
+    "Ulcère avec IPS effondré : dans quel but demander un angioscanner des membres inférieurs ?",
+    ["Bilan de revascularisation"],
+    ["Doppler artériel déjà fait", "Équipe vasculaire"],
+    "But",
+    "Sans apport de sang, la plaie ne cicatrise pas.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Bilan de revascularisation", "Recherche d’une thrombose veineuse", "Dépistage d’un cancer cutané", "Mesure de la densité osseuse")))
+C(Carte("v71-228-19", "228-05", "signes", "Dormir au fauteuil", "unique", 1,
+    "Artériopathie sévère : comment le patient place-t-il ses membres la nuit pour souffrir moins ?",
+    ["Jambes pendantes"],
+    ["Douleur de décubitus", "Œdème déclive associé"],
+    "Posture",
+    "La gravité aide le sang à descendre.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Jambes pendantes", "Jambes surélevées", "Genoux repliés sur le ventre", "Pieds croisés sous un coussin")))

@@ -315,7 +315,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 @ r61-v70-301-01
 = Quel gène est le plus souvent altéré au début de la filière adénome ? ⇒ APC
 ~ Première mutation de la séquence adénome-cancer : quel gène ?
-~ Quel gène est muté dans la polypose adénomateuse familiale ?
+~ Centaines de polypes coliques à 18 ans : quelle mutation rechercher ?
 - PKD1 / HFE / NF1
 
 @ r61-v70-301-02
@@ -1124,7 +1124,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Que révèle l’examen dans un cancer gastrique avancé ?
 
 @ r61-estm-n3-fdr1
-= Adénocarcinome gastrique : facteurs de risque ? ⇒ Helicobacter pylori ; Maladie de Biermer ; Syndrome de Lynch ; Gastrectomie partielle ancienne
+= Adénocarcinome de l’estomac : quels facteurs de risque ? ⇒ Helicobacter pylori ; Maladie de Biermer ; Syndrome de Lynch ; Gastrectomie partielle ancienne
 ~ Estomac : quelles infections, maladies ou chirurgies exposent au cancer ?
 ~ Adénocarcinome de l’estomac : quels terrains ?
 ~ Cancer de l’estomac : quels terrains infectieux, auto-immuns ou génétiques ?
@@ -1322,7 +1322,7 @@ x Un scanner sans injection suffit ⇄ Il faut une image injectée
 ~ Patient cirrhotique stable : quel examen de surveillance, à quel rythme ?
 
 @ r61-tfoie-h-met1
-= Métastases hépatiques : vrai ou faux ? ⇒ La biopsie précise l’origine
+= Métastases du foie, recherche du primitif : vrai ou faux ? ⇒ La biopsie précise l’origine
 ~ Métastases dans le foie : que sais-tu ?
 ~ Métastases du foie : tri du vrai et du faux.
 + Elles sont plus fréquentes que les tumeurs primitives ⇄ Elles sont plus rares que les tumeurs primitives
@@ -1868,7 +1868,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ Tumeur malpighienne de l’œsophage : quels antécédents ou habitudes chercher ?
 
 @ r61-oeso-r-his1
-= Associer type histologique et caractéristique ⇒ Associer
+= Cancer de l’œsophage : associer type histologique et caractéristique ⇒ Associer
 ~ Œsophage : quel cancer pour quel terrain ?
 ~ Relie chaque type de cancer de l’œsophage à ses traits.
 
@@ -3711,8 +3711,8 @@ x Un PSA normal exclut tout cancer ⇄ Un cancer est possible malgré un PSA nor
 - Finastéride préventif / Scintigraphie osseuse annuelle
 
 @ r61-pros-v-fdr-vf
-= Facteurs de risque du cancer de la prostate : vrai ou faux ? ⇒ Âge, origine africaine, antécédents familiaux
-~ Risque de cancer de la prostate : vrai ou faux ?
+= Cancer de la prostate, âge et gènes : vrai ou faux ? ⇒ Âge, origine africaine, antécédents familiaux
+~ Âge, gènes et cancer prostatique : quelles affirmations sont exactes ?
 + Un père atteint augmente le risque ⇄ Un père atteint ne change rien
 x La sédentarité en est la première cause ⇄ L’âge est le premier facteur de risque
 ~ Cancer prostatique, qui est à risque ? Vrai ou faux ?
@@ -3742,7 +3742,7 @@ x Le toucher rectal remplace les biopsies ⇄ Le toucher rectal ne remplace pas 
 @ r61-pros-w-epid
 = Épidémiologie du cancer de la prostate : vrai ou faux ? ⇒ Premier cancer de l’homme en incidence
 ~ Cancer de la prostate : que disent les chiffres ?
-~ Prostate et cancer : tri du vrai et du faux.
+~ Épidémiologie du cancer prostatique : quelles affirmations sont exactes ?
 + Il évolue souvent lentement ⇄ Il évolue en quelques semaines
 
 @ r61-pros-w-exam-biopsie
@@ -3793,7 +3793,7 @@ x Un dépistage organisé existe en France ⇄ Aucun dépistage organisé n’ex
 - Ganglions médiastinaux / Ganglions poplités
 
 @ r61-pros-w-fdr-afro
-= Facteurs de risque du cancer de la prostate : vrai ou faux ? ⇒ Origine africaine ou antillaise
+= Cancer de la prostate, hérédité et origine : vrai ou faux ? ⇒ Origine africaine ou antillaise
 ~ Prostate et hérédité : vrai ou faux ?
 + L’origine afro-caribéenne compte ⇄ L’origine est sans influence
 x Le tabac est le facteur dominant ⇄ L’âge est le facteur dominant
@@ -3825,7 +3825,7 @@ x Le tabac est le facteur dominant ⇄ L’âge est le facteur dominant
 - Lymphome / Séminome
 
 @ r61-pros-w-lesions-zone
-= Lésions de la prostate : vrai ou faux ? ⇒ Cancer : zone périphérique ; HBP : zone de transition
+= Zones de la prostate, adénome et cancer : vrai ou faux ? ⇒ Cancer : zone périphérique ; HBP : zone de transition
 ~ HBP et cancer : vrai ou faux ?
 + L’adénocarcinome est le type le plus fréquent ⇄ Le sarcome est le type le plus fréquent
 x L’HBP est une étape vers le cancer ⇄ L’HBP n’est pas une étape vers le cancer
@@ -4596,7 +4596,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 - Syndrome de Lynch / Néoplasie endocrinienne multiple
 
 @ r61-rein-paraneo
-= Associe chaque syndrome paranéoplasique à son mécanisme. ⇒ Polyglobulie, hypercalcémie, HTA, Stauffer
+= Cancer du rein : associe chaque syndrome paranéoplasique à son mécanisme. ⇒ Polyglobulie, hypercalcémie, HTA, Stauffer
 ~ Cancer du rein et anomalie à distance : par quelle substance ?
 ~ Relie chaque signe paranéoplasique du rein à sa cause.
 ~ Trop de globules rouges, de calcium, de tension : quelle substance rénale ?
@@ -5295,7 +5295,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 
 @ r61-sein-h3-phy1
 = Associer chaque lésion mammaire à sa présentation ⇒ Appariement
-~ Sein : quelle lésion bénigne pour quel tableau ?
+~ Mastologie : quel diagnostic bénin suggère chaque description ?
 ~ Relie la lésion du sein à ce que voit la patiente.
 ~ Écoulement, nodule, douleur : quelle lésion mammaire derrière chaque signe ?
 
@@ -5454,11 +5454,11 @@ x Le curage axillaire est fait d’emblée ⇄ Le curage axillaire n’est pas s
 - Écouvillon du mamelon / Mastectomie
 
 @ r61-sein-v-depistage-vf
-= Dépistage organisé du cancer du sein : vrai ou faux ? ⇒ 50-74 ans, mammographie tous les 2 ans
+= Dépistage mammographique organisé : vrai ou faux ? ⇒ 50-74 ans, mammographie tous les 2 ans
 ~ Le programme national de mammographies : vrai ou faux ?
 + La mammographie a lieu tous les 2 ans ⇄ La mammographie a lieu tous les 5 ans
 x Une seule lecture suffit si tout est normal ⇄ Une seconde lecture est faite si tout est normal
-~ Le dépistage national du cancer du sein : vrai ou faux ?
+~ Mammographie de dépistage organisé : quelles affirmations sont exactes ?
 ~ Cancer du sein, l’organisation du dépistage : vrai ou faux ?
 
 @ r61-sein-v-inflammatoire
@@ -5494,7 +5494,7 @@ x L’âge jeune exclut un cancer ⇄ L’âge jeune n’exclut pas un cancer
 ~ Relie chaque traitement hormonal à son danger.
 
 @ r61-sein-v-ttt-vf
-= Traitement du cancer du sein : vrai ou faux ? ⇒ Selon le stade et le sous-type
+= Chimiothérapie, hormonothérapie et cancer du sein : vrai ou faux ? ⇒ Selon le stade et le sous-type
 ~ Soigner un cancer du sein : vrai ou faux ?
 + Une tumeur HER2+ reçoit du trastuzumab ⇄ Une tumeur HER2+ ne reçoit pas de thérapie ciblée
 x Une tumeur triple négative reçoit du tamoxifène ⇄ Le tamoxifène est inutile dans une tumeur triple négative
@@ -5508,7 +5508,7 @@ x Une tumeur triple négative reçoit du tamoxifène ⇄ Le tamoxifène est inut
 - Biopsie cutanée / Ponction du ganglion sentinelle
 
 @ r61-sein-w-biop-vf
-= Biopsie mammaire : vrai ou faux ? ⇒ Preuve histologique avant tout traitement
+= Prélever une lésion du sein : vrai ou faux ? ⇒ Preuve histologique avant tout traitement
 ~ La biopsie d’un nodule du sein : vrai ou faux ?
 + Elle se fait sous anesthésie locale ⇄ Elle se fait sous anesthésie générale
 x Une cytologie négative exclut un cancer ⇄ Une cytologie négative n’exclut pas un cancer
@@ -5551,7 +5551,7 @@ x Une cytologie négative exclut un cancer ⇄ Une cytologie négative n’exclu
 - Biais d’avance au diagnostic / Vrai négatif
 
 @ r61-sein-w-dep-vf
-= Dépistage organisé du cancer du sein : vrai ou faux ? ⇒ Examen clinique associé à la mammographie
+= Organisation du dépistage du cancer du sein : vrai ou faux ? ⇒ Examen clinique associé à la mammographie
 ~ Le dépistage national du cancer du sein : vrai ou faux ?
 + La mammographie comporte deux incidences par sein ⇄ La mammographie comporte une seule incidence
 x Il s’arrête à 65 ans ⇄ Il va jusqu’à 74 ans
@@ -5716,7 +5716,7 @@ x Elle remplace la chirurgie en première intention ⇄ Elle complète la chirur
 ~ La radiothérapie mammaire, quand et pourquoi ? Vrai ou faux ?
 
 @ r61-sein-w-ttt-rcp
-= Traitement du cancer du sein : vrai ou faux ? ⇒ Décision en RCP, remise du PPS
+= Décider du traitement d’un cancer du sein : vrai ou faux ? ⇒ Décision en RCP, remise du PPS
 ~ Cancer du sein et parcours : vrai ou faux ?
 + Le dossier passe en RCP ⇄ Le chirurgien décide seul
 x Une contraception hormonale est conseillée ensuite ⇄ Une contraception hormonale est contre-indiquée ensuite
@@ -6997,7 +6997,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Macrocytose avec anémie centrale à 78 ans : quelles analyses avant le myélogramme ?
 
 @ r61-smdy-o-evo1
-= Syndromes myélodysplasiques : vrai ou faux ? ⇒ Évaluer
+= Évolution des myélodysplasies : vrai ou faux ? ⇒ Évaluer
 ~ Myélodysplasie : que sais-tu ?
 ~ Moelle qui produit mal : tri du vrai et du faux.
 + Le caryotype pèse sur le pronostic ⇄ Le caryotype est sans effet sur le pronostic
@@ -7009,7 +7009,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Dysplasie au myélogramme : quelles causes curables écarter d’abord ?
 
 @ r61-smdy-s2-def1
-= Syndromes myélodysplasiques : vrai ou faux ? ⇒ Vrai/Faux
+= Âge et hémogramme des myélodysplasies : vrai ou faux ? ⇒ Vrai/Faux
 ~ Moelle qui travaille mal : vrai ou faux ?
 + La maladie peut devenir une leucémie aiguë ⇄ La maladie reste en général stable à vie
 x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
@@ -7191,7 +7191,7 @@ x Ces maladies touchent surtout l’enfant ⇄ Ces maladies touchent surtout l�
 ~ Néoplasies myéloprolifératives, définition : vrai ou faux ?
 
 @ r61-smp-v-def
-= Syndromes myéloprolifératifs : vrai ou faux ? ⇒ Prolifération clonale de cellules matures
+= Prolifération dans les syndromes myéloprolifératifs : vrai ou faux ? ⇒ Prolifération clonale de cellules matures
 ~ Syndromes où la moelle produit trop : vrai ou faux ?
 + La maladie de Vaquez en fait partie ⇄ La maladie de Hodgkin en fait partie
 x Ils guérissent sans traitement ⇄ Ils évoluent sur des années
@@ -8493,7 +8493,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 
 @ r61-dtp-o-cpa2
 = Consultation pré-anesthésique : délai minimal avant un acte programmé ? ⇒ 48 heures
-~ Opération prévue : combien de temps avant voir l’anesthésiste ?
+~ Consultation d’anesthésie avant un geste programmé : quel délai légal minimal ?
 ~ Consultation d’anesthésie : quel délai au minimum ?
 - 2 semaines / 6 heures
 ~ Chirurgie programmée jeudi : quel intervalle légal après avoir vu l’anesthésiste ?
@@ -8875,9 +8875,9 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Armoire à pharmacie familiale : à quels accidents expose-t-elle ?
 
 @ r61-etpo-l-obs1
-= Notion et définition : appariez. ⇒ Appariement
+= Observance et alliance, notion et définition : appariez. ⇒ Appariement
 ~ Observance, adhésion, concordance : quelle différence ?
-~ Relie chaque terme à sa définition.
+~ Observance, concordance, alliance : quel sens pour chacune ?
 ~ Patient et prescription : que désigne chacun de ces mots ?
 
 @ r61-etpo-n3-aut1
@@ -8952,7 +8952,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 
 @ r61-iatr-a-oni1
 = Aléa thérapeutique : critères de gravité ouvrant l’ONIAM ? ⇒ DFP > 24 % ; Arrêt d’au moins 6 mois ; Troubles particulièrement graves
-~ Accident médical sans faute : quand l’ONIAM paie-t-il ?
+~ Accident médicamenteux non fautif : quels critères de gravité ouvrent droit à l’ONIAM ?
 ~ Aléa thérapeutique : quels seuils de gravité ?
 ~ Paralysie après une opération sans faute : quels seuils ouvrent l’indemnisation nationale ?
 
@@ -8963,7 +8963,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Liste nationale des événements qui ne devraient jamais arriver : quels médicaments y figurent ?
 
 @ r61-iatr-b-err2
-= Conciliation médicamenteuse : objectif ? ⇒ Corriger les divergences non intentionnelles
+= Conciliation des traitements à l’hôpital : quel objectif ? ⇒ Corriger les divergences non intentionnelles
 ~ Liste du domicile contre liste de l’hôpital : pourquoi les comparer ?
 ~ À quoi sert de concilier les médicaments d’un entrant ?
 - Tester l’observance par dosage / Obtenir un accord de remboursement
@@ -9634,7 +9634,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 
 @ r61-tf-pfc
 = Indications de la transfusion de plasma thérapeutique ? ⇒ Choc hémorragique avec transfusion massive ; Échanges plasmatiques d’un PTT ; CIVD avec saignement actif
-~ Quand transfuser du plasma ?
+~ Plasma frais congelé : dans quelles situations est-il indiqué ?
 ~ Plasma thérapeutique : dans quelles situations ?
 
 @ r61-tf-pretrans
@@ -10145,7 +10145,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 
 @ r61-v70-329-21
 = Fièvre isolée à 38,5 °C pendant une transfusion : cause la plus fréquente ? ⇒ Réaction fébrile non hémolytique
-~ Quel incident transfusionnel bénin est le plus courant ?
+~ Frissons et 38,5 °C pendant un concentré érythrocytaire : quel incident le plus probable ?
 - Purpura post-transfusionnel / GVH / Surcharge
 ~ Frissons et température à 38,4 °C sous CGR, bilan normal : quelle réaction ?
 ~ Fièvre transfusionnelle bénigne, diagnostic d’élimination : laquelle ?
@@ -10481,7 +10481,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Comprimé antihypertenseur vasodilatateur : quels désagréments le patient signale-t-il ?
 
 @ r61-med-d-icc2
-= Vérapamil : contre-indication cardiaque ? ⇒ IC à FEVG réduite
+= Vérapamil : quelle maladie cardiaque le contre-indique ? ⇒ IC à FEVG réduite
 ~ Quelle maladie du cœur interdit le vérapamil ?
 ~ Vérapamil : quel état du cœur le rend dangereux ?
 - Extrasystoles atriales / Hypertrophie septale
@@ -10594,7 +10594,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Oxycodone débutée : quelle classe évite l’arrêt du transit ?
 
 @ r61-med-opioides-titration
-= Associe chaque antalgique à son palier OMS ⇒ Appariement des paliers OMS
+= Trois paliers OMS : associe chaque antalgique au sien ⇒ Appariement des paliers OMS
 ~ Relie chaque antidouleur à son palier.
 ~ Paracétamol, tramadol, morphine : quel palier OMS ?
 ~ Trois paliers de l’OMS : où ranger chaque antalgique ?
@@ -10828,7 +10828,7 @@ x Le vérapamil est conseillé si le cœur est défaillant ⇄ Le vérapamil est
 + Des troubles sexuels sont possibles ⇄ Une agranulocytose est fréquente
 
 @ r61-med-v-paracetamol-vf
-= Paracétamol : vrai ou faux ? ⇒ Hépatotoxique en surdosage
+= Bon usage du paracétamol : vrai ou faux ? ⇒ Hépatotoxique en surdosage
 ~ Doliprane : vrai ou faux ?
 + Un surdosage détruit le foie ⇄ Un surdosage détruit la rétine
 x Il diminue l’inflammation d’une articulation ⇄ Il n’a pas d’effet anti-inflammatoire notable
@@ -11513,7 +11513,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 
 @ r61-acr-flow
 = Associe chaque durée à sa définition ⇒ No-flow : arrêt sans RCP
-~ No-flow et low-flow : que mesurent-ils ?
+~ Arrêt cardiaque : que signifie chaque durée ou chaque terme ?
 ~ Relie chaque durée à son nom.
 ~ Effondrement, début du massage, reprise du pouls : comment nomme-t-on chaque intervalle ?
 
@@ -12183,8 +12183,8 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 # --- item 332 ---
 
 @ r61-choc-a3-pos1
-= Anaphylaxie avec dyspnée sans hypotension : position ? ⇒ Demi-assise
-~ Allergie grave, il étouffe mais la tension tient : comment l’installer ?
+= Anaphylaxie avec gêne respiratoire et tension conservée : comment installer le patient ? ⇒ Demi-assise
+~ Choc allergique avec bronchospasme, pression conservée : quelle position donner ?
 ~ Anaphylaxie respiratoire : quelle position soulage ?
 - Debout / Jambes surélevées à plat dos
 ~ Anaphylaxie à forme bronchospastique : dans quelle posture placer le patient ?
@@ -12369,7 +12369,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 @ r61-choc-s-sig2
 = Diagnostic d’un état de choc : vrai ou faux ? ⇒ Hypotension parfois tardive
 ~ État de choc : comment le reconnaître ?
-~ Choc : tri du vrai et du faux.
+~ Reconnaître un état de choc débutant : quelles affirmations sont exactes ?
 + Les lactates montent ⇄ Les lactates baissent
 
 @ r61-choc-s2-eti1
@@ -12385,7 +12385,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Quels gestes dans la première heure d’un choc septique ?
 
 @ r61-choc-t-exp1
-= Choc hémorragique traumatique : vrai ou faux ? ⇒ Évaluer
+= Choc hémorragique du traumatisé, examens et surveillance : vrai ou faux ? ⇒ Évaluer
 ~ Traumatisé qui saigne : que sais-tu des examens ?
 ~ Hémorragie traumatique au déchocage : tri du vrai et du faux.
 + L’échographie FAST cherche un épanchement ⇄ L’IRM en urgence cherche un épanchement
@@ -12413,7 +12413,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Collapsus sur plaie artérielle : quel objectif avant tout ?
 
 @ r61-choc-v-hemo
-= Choc hémorragique traumatique : vrai ou faux ? ⇒ Hypotension permissive, transfusion, hémostase
+= Choc hémorragique du traumatisé, traitement initial : vrai ou faux ? ⇒ Hypotension permissive, transfusion, hémostase
 ~ Traumatisé qui saigne et choqué : que sais-tu ?
 ~ Hémorragie et traumatisme : vrai ou faux ?
 + Le réchauffement limite la coagulopathie ⇄ Le refroidissement limite la coagulopathie
@@ -12510,7 +12510,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 - Obstructif / Toxinique / Hypovolémique
 
 @ r61-v70-332-04
-= Choc cardiogénique : première cause ? ⇒ Infarctus du myocarde
+= Choc cardiogénique : quelle cause est la plus fréquente ? ⇒ Infarctus du myocarde
 ~ Débit effondré et OAP : quelle maladie chercher en premier ?
 ~ Quelle atteinte coronaire explique la plupart des chocs cardiogéniques ?
 - Extrasystoles / Bicuspidie / Hypertension artérielle pulmonaire
@@ -12953,7 +12953,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 
 @ r61-mb-n2-hem1
 = Traumatisé en choc hémorragique : gestes d’hémostase adaptés ? ⇒ Ceinture pelvienne ; Garrot ; Acide tranexamique ; Bloc si FAST positive et instable
-~ Traumatisé qui saigne : comment arrêter l’hémorragie ?
+~ Blessé de la route en choc hémorragique : quels gestes d’hémostase ?
 ~ Choc hémorragique : quels gestes pour stopper le sang ?
 ~ Motard exsangue, bassin instable, plaie de cuisse : quelles mesures pour tarir le saignement ?
 
@@ -13575,7 +13575,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 
 @ r61-tc-glasgow
 = Score de Glasgow d’un patient en coma grave justifiant l’intubation ? ⇒ 8
-~ Traumatisé crânien : à partir de quel Glasgow intuber ?
+~ Trauma crânien grave : quel score de Glasgow impose la protection des voies aériennes ?
 ~ Place le score de Glasgow du coma grave.
 ~ Traumatisme crânien grave : quel score impose la protection des voies aériennes ?
 
@@ -13757,7 +13757,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 ~ Fracture zygomatique : par où passent les traits ?
 
 @ r61-tf-i-zyg2
-= Fracture du zygoma : signes cliniques ? ⇒ Hypoesthésie sous-orbitaire ; Enfoncement de la pommette ; Diplopie ; Limitation de l’ouverture buccale
+= Fracture du zygoma : que retrouve l’examen ? ⇒ Hypoesthésie sous-orbitaire ; Enfoncement de la pommette ; Diplopie ; Limitation de l’ouverture buccale
 ~ Pommette cassée : quels signes ?
 ~ Fracture du zygoma : que constate-t-on ?
 
@@ -13992,8 +13992,8 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Cycliste tombé sur le menton, mâchoire déviée bouche ouverte : quelle fracture ?
 
 @ r61-tf-u2-zyg1
-= Fracture du zygoma : signes cliniques ? ⇒ Hémorragie sous-conjonctivale externe ; Ecchymose vestibulaire supérieure ; Hypoesthésie sous-orbitaire ; Limitation de l’ouverture buccale
-~ Pommette cassée : quels signes ?
+= Fracture de l’os zygomatique : quels signes rechercher ? ⇒ Hémorragie sous-conjonctivale externe ; Ecchymose vestibulaire supérieure ; Hypoesthésie sous-orbitaire ; Limitation de l’ouverture buccale
+~ Coup de poing sur la joue, relief aplati : quels signes de fracture zygomatique ?
 ~ Coup sur la joue : que voit-on si le zygoma cède ?
 ~ Pommette aplatie après une bagarre : quels signes chercher ?
 
@@ -14065,7 +14065,7 @@ x Un trouble de l’articulé dentaire est banal ⇄ Un trouble de l’articulé
 + Un muscle incarcéré chez l’enfant est une urgence ⇄ Un muscle incarcéré chez l’enfant peut attendre
 
 @ r61-tf-v-plancher-vf
-= Fracture du plancher de l’orbite : vrai ou faux ? ⇒ Diplopie, élévation limitée, hypoesthésie V2
+= Signes d’une fracture du plancher orbitaire : vrai ou faux ? ⇒ Diplopie, élévation limitée, hypoesthésie V2
 ~ Plancher de l’œil cassé : vrai ou faux ?
 + La joue peut être insensible ⇄ Une joue insensible écarte la fracture
 x Se moucher est conseillé ⇄ Se moucher est interdit
@@ -14093,7 +14093,7 @@ x Un antibiotique au long cours est la règle ⇄ L’antibiotique préventif n�
 - Lactates du mucus / Albumine urinaire
 
 @ r61-tf-w-dent-delai
-= Expulsion d’une dent définitive : vrai ou faux ? ⇒ Réimplanter au plus vite en tenant la couronne
+= Dent expulsée par un choc : vrai ou faux ? ⇒ Réimplanter au plus vite en tenant la couronne
 ~ Sauver une dent arrachée par un choc : vrai ou faux ?
 + Le sérum physiologique convient au transport ⇄ Le transport se fait dans l’alcool
 x Une dent sale est perdue ⇄ Une dent sale se rince brièvement
@@ -14301,7 +14301,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Traumatisé de la face : quels éléments menacent le pronostic vital ou visuel ?
 
 @ r61-tf2-lefort-def
-= Associe chaque fracture de Le Fort à son trait. ⇒ I horizontale basse, II pyramidale, III disjonction craniofaciale
+= Le Fort I, II, III : associe chaque fracture à son trait. ⇒ I horizontale basse, II pyramidale, III disjonction craniofaciale
 ~ Le Fort I, II ou III ?
 ~ Relie chaque type de Le Fort à son trait.
 ~ Palais mobile, pyramide nasale ou face entière : quel Le Fort ?
@@ -15314,7 +15314,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 
 @ r61-tox-f3-sym1
 = Charbon activé dans les intoxications : vrai ou faux ? ⇒ Vrai/Faux
-~ Charbon activé : quand est-il utile ?
+~ Charbon activé : quelles affirmations sur ses indications sont exactes ?
 ~ Donner du charbon : tri du vrai et du faux.
 x Il est donné au comateux non intubé ⇄ Il est évité chez le comateux non intubé
 ~ Un adsorbant noir à avaler contre un toxique : vrai ou faux ?
@@ -15497,7 +15497,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 
 @ r61-tox-q2-dig1
 = Intoxication digitalique : indications des anticorps antidigoxine ? ⇒ Troubles du rythme ventriculaire ; Hyperkaliémie > 5 mmol/L ; Bradycardie sévère ; Infarctus mésentérique
-~ Trop de digoxine : quand donner l’antidote ?
+~ Intoxication digitalique : quels critères justifient les anticorps antidigoxine ?
 ~ Intoxication à la digoxine : quels signes de gravité justifient les Fab ?
 
 @ r61-tox-q2-esm1
@@ -15668,7 +15668,7 @@ x La douche précède le déshabillage ⇄ Le déshabillage précède la douche
 
 @ r61-tox-v2-enfant-terrain
 = Intoxication de l’enfant : vrai ou faux ? ⇒ Quelques comprimés peuvent suffire à tuer
-~ Enfant qui avale un produit : vrai ou faux ?
+~ Ingestion accidentelle ou non avant 18 ans : quelles affirmations sont exactes ?
 + Le petit enfant s’intoxique par accident ⇄ Le petit enfant le fait exprès
 x Un verre de lait est l’antidote ⇄ Aucun aliment n’est un antidote
 ~ Ingestion accidentelle ou volontaire de l’enfant : vrai ou faux ?
@@ -15946,7 +15946,7 @@ x La SpO2 baisse nettement ⇄ La SpO2 est faussement normale
 ~ Intoxication au CO grave : quelles situations orientent vers l’hyperbarie ?
 
 @ r61-tox-x-opi1
-= Naloxone dans l’intoxication aux opioïdes : vrai ou faux ? ⇒ Vrai
+= Emploi de la naloxone : vrai ou faux ? ⇒ Vrai
 ~ Naloxone : que sais-tu ?
 ~ Naloxone et overdose : vrai ou faux ?
 + Le but est une respiration efficace ⇄ Le but est un réveil complet
@@ -16071,7 +16071,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 @ r61-v70-337-06
 = Acidose et trou anionique très élevé, cécité : quel toxique ? ⇒ Méthanol
 ~ Alcool frelaté et vision floue : quel produit ?
-~ Quel alcool toxique rend aveugle ?
+~ Alcool frelaté, vision floue, acidose : quel produit en cause ?
 - Butane / Acétone / Glycérol
 
 @ r61-v70-337-07
@@ -16705,7 +16705,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 - Certificat de vaccination / Projet pédagogique individuel
 
 @ r61-anaph-g3-bk1
-= Angiœdème bradykinique : caractéristiques ? ⇒ Absence d’urticaire ; Durée de plusieurs jours ; Résistance aux antihistaminiques
+= Angiœdème à bradykinine : quelles particularités cliniques ? ⇒ Absence d’urticaire ; Durée de plusieurs jours ; Résistance aux antihistaminiques
 ~ Gonflement du visage par bradykinine : comment le reconnaître ?
 ~ Angiœdème qui dure trois jours sans démanger : quels traits ?
 ~ Œdème blanc et ferme sans allergie : quels arguments pour la bradykinine ?
@@ -16736,7 +16736,7 @@ x Il est dû à un excès de bradykinine ⇄ Il est dû à une libération d’h
 
 @ r61-anaph-m-dg1
 = Anaphylaxie : vrai ou faux ? ⇒ Évaluer
-~ Reconnaître une anaphylaxie : vrai ou faux ?
+~ Diagnostic d’anaphylaxie : quelles affirmations sont exactes ?
 + Des vomissements peuvent en faire partie ⇄ Les signes digestifs l’excluent
 x Une urticaire est obligatoire ⇄ Une urticaire n’est pas obligatoire
 ~ Anaphylaxie, présentation et grades : vrai ou faux ?
@@ -17069,7 +17069,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 @ r61-v70-338-13
 = Allergie au latex : quels aliments éviter par réaction croisée ? ⇒ Banane, avocat, kiwi
 ~ Infirmier allergique aux gants : quels fruits surveiller ?
-~ Quels fruits partagent des protéines avec l’hévéa ?
+~ Allergique aux gants médicaux : quels fruits risquent de croiser ?
 - Pomme de terre, navet, chou / Sel, sucre, poivre / Riz, maïs, blé
 
 @ r61-v70-338-14
@@ -17848,7 +17848,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 @ r61-v70-339-10
 = Sous-décalage de V1 à V3 : quel infarctus rechercher ? ⇒ Postérieur
 ~ Miroir en V1-V3 : quelle paroi est en occlusion ?
-~ Quel infarctus se cache derrière un sous-décalage antérieur ?
+~ Sous-décalage de V1 à V3 : quel territoire explorer en V7-V9 ?
 - Apical / Antérieur / Inférieur droit
 
 @ r61-v70-339-11
@@ -18650,7 +18650,7 @@ x On fait baisser la tension sous 120 ⇄ La tension est respectée au début
 ~ Quels paramètres protéger après un infarctus cérébral ?
 
 @ r61-avc-x-un2
-= Bénéfice démontré de l’hospitalisation en unité neurovasculaire ? ⇒ Baisse de la mortalité et du handicap
+= Unité neurovasculaire : quel bénéfice démontré pour le patient ? ⇒ Baisse de la mortalité et du handicap
 ~ Que gagne un patient à être soigné en UNV ?
 ~ UNV contre service ordinaire : quel bénéfice prouvé ?
 - Suppression de toute rééducation / Disparition des récidives
@@ -18711,7 +18711,7 @@ x Il se calcule sur l’IRM ⇄ Il se calcule en examinant le patient
 - Hydrocéphalie / Atrophie de l’hippocampe
 
 @ r61-avc-z-ar1
-= Accident ischémique transitoire : vrai ou faux ? ⇒ Vrai
+= AIT, définition et risque : vrai ou faux ? ⇒ Vrai
 ~ AVC transitoire : vrai ou faux ?
 + Un bilan étiologique urgent est nécessaire ⇄ Le bilan peut attendre un mois
 x Tout AIT dure plus de 24 heures ⇄ Un AIT dure en général moins d’une heure
@@ -19301,7 +19301,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 @ r61-hmen-d3-tdm1
 = Scanner sans injection et HSA : vrai ou faux ? ⇒ Vrai/Faux
 ~ Scanner d’une hémorragie méningée : que sais-tu ?
-~ Coup de tonnerre et scanner : vrai ou faux ?
+~ Scanner cérébral et hémorragie sous-arachnoïdienne : quelles affirmations sont exactes ?
 + Le sang remplit les citernes de la base ⇄ Le sang remplit l’espace extradural
 ~ Sang spontanément dense et délai du scanner cérébral : vrai ou faux ?
 
@@ -20085,7 +20085,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Pâleur puis chute brève, récupération immédiate : que s’est-il passé dans le cerveau ?
 
 @ r61-syn-q-def2
-= État de mal épileptique : vrai ou faux ? ⇒ Définition opérationnelle
+= Critères d’un état de mal épileptique : vrai ou faux ? ⇒ Définition opérationnelle
 ~ Crise d’épilepsie qui dure : que sais-tu ?
 ~ État de mal : tri du vrai et du faux.
 + Une benzodiazépine est injectée d’abord ⇄ Un antipsychotique est injecté d’abord
@@ -20249,7 +20249,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Réflexe, orthostatique ou rythmique : où ranger chaque cause ?
 
 @ r61-syn-u2-def1
-= Associer chaque terme à sa définition. ⇒ Appariement
+= Syncope et malaises : associer chaque terme à sa définition. ⇒ Appariement
 ~ Malaise : que veut dire chaque mot ?
 ~ Relie chaque terme de malaise à sa définition.
 ~ Syncope, lipothymie, état de mal : quelle différence ?
@@ -20436,7 +20436,7 @@ x Une déshydratation ne la provoque pas ⇄ Une déshydratation peut la provoqu
 ~ Il ne se souvient de rien : vers qui se tourner pour comprendre son malaise ?
 
 @ r61-syn-w-suivi-hto
-= Hypotension orthostatique : vrai ou faux ? ⇒ Lever progressif, bas de contention
+= Conseils pour une hypotension orthostatique : vrai ou faux ? ⇒ Lever progressif, bas de contention
 ~ Vertige au lever : que sais-tu ?
 ~ Hypotension orthostatique, quels conseils ? Vrai ou faux ?
 + Un repas copieux peut l’aggraver ⇄ Un verre d’eau peut l’aggraver
@@ -21075,7 +21075,7 @@ x L’attention est intacte ⇄ L’attention est troublée
 
 @ r61-cfs-t-epi2
 = Forme de confusion la plus souvent méconnue ? ⇒ Hypoactive
-~ Quelle confusion passe inaperçue ?
+~ Vieille dame calme, ralentie, jugée « fatiguée » : quelle forme de confusion ?
 ~ Patient calme, ralenti, somnolent : quelle forme de confusion oublie-t-on ?
 - Postcritique / Hallucinatoire
 
@@ -21318,7 +21318,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Confusion hyperactive : à quoi s’attendre ?
 
 @ r61-cfs-y-gw1
-= Encéphalopathie de Gayet-Wernicke : signes ? ⇒ Confusion ; Ataxie ; Troubles oculomoteurs
+= Encéphalopathie de Gayet-Wernicke : quelle triade clinique ? ⇒ Confusion ; Ataxie ; Troubles oculomoteurs
 ~ Manque de vitamine B1 : quels signes au cerveau et aux yeux ?
 ~ Gayet-Wernicke : quelle triade ?
 
@@ -21772,7 +21772,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ HTA et protéinurie de la grossesse : quels examens ?
 
 @ r61-pe-l-fdr1
-= Prééclampsie : facteurs de risque ? ⇒ Maladie rénale chronique ; Long intervalle entre les grossesses ; Âge supérieur à 40 ans
+= Prééclampsie : quelles femmes sont à risque ? ⇒ Maladie rénale chronique ; Long intervalle entre les grossesses ; Âge supérieur à 40 ans
 ~ Quelles femmes risquent plus une pré-éclampsie ?
 ~ Âge, rein, écart entre deux grossesses : quels risques de pré-éclampsie ?
 ~ Consultation préconceptionnelle : quels éléments annoncent un risque de prééclampsie ?
@@ -22003,7 +22003,7 @@ x Un antiacide et le retour suffisent ⇄ L’hospitalisation est nécessaire
 ~ Relie les lettres de HELLP au résultat biologique.
 
 @ r61-pe-x-co3
-= Éclampsie : vrai ou faux ? ⇒ Vrai
+= Crise d’éclampsie : vrai ou faux ? ⇒ Vrai
 ~ Crise convulsive de la grossesse : vrai ou faux ?
 + La naissance est décidée une fois la mère stabilisée ⇄ La grossesse se poursuit jusqu’au terme
 x Elle survient plusieurs mois après l’accouchement ⇄ Elle peut survenir avant, pendant ou après
@@ -22339,7 +22339,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Nuits d’un nourrisson : quelles affirmations sur la prévention sont exactes ?
 
 @ r61-mgn-u2-cau1
-= Mort inattendue du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
+= Mort inattendue d’un nourrisson, causes et conduite : vrai ou faux ? ⇒ Vrai/Faux
 ~ Bébé mort sans signe avant-coureur : que sais-tu ?
 ~ MIN : vrai ou faux ?
 + Le couchage ventral est un facteur de risque ⇄ Le couchage sur le dos est un facteur de risque
@@ -22664,7 +22664,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Après la convulsion, un côté bouge moins : quel élément de gravité ?
 
 @ r61-v70-346-03
-= Convulsion fébrile simple : quel risque de récidive ? ⇒ Environ 30 %
+= Convulsion fébrile simple chez un enfant : quel risque de récidiver ? ⇒ Environ 30 %
 ~ Parents inquiets après la première crise fébrile : quel risque annoncer ?
 ~ Quelle proportion d’enfants refait une crise lors d’une fièvre ?
 - Environ 5 % / Environ 60 % / 1 sur 1 000
@@ -22815,7 +22815,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Impossibilité brutale d’uriner chez un homme : quels temps d’examen ?
 
 @ r61-rau-i-son2
-= Cathéter sus-pubien : contre-indications ? ⇒ Troubles de l’hémostase ; Cicatrice sous-ombilicale ; Pontage fémoral croisé ; Tumeur de vessie
+= Cathétérisme sus-pubien : quand est-il contre-indiqué ? ⇒ Troubles de l’hémostase ; Cicatrice sous-ombilicale ; Pontage fémoral croisé ; Tumeur de vessie
 ~ Cathéter sus-pubien : quand y renoncer ?
 ~ Ponctionner la vessie : qu’est-ce qui l’interdit ?
 
@@ -22856,7 +22856,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Qu’est-ce qui peut provoquer une rétention aiguë d’urine ?
 
 @ r61-rau-r2-pec1
-= Drainage d’une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
+= Drainer un globe vésical : vrai ou faux ? ⇒ Vrai/Faux
 ~ Drainer une vessie : que sais-tu ?
 ~ Sonde ou cathéter pour une RAU : vrai ou faux ?
 + Une hématurie interdit le cathéter sus-pubien ⇄ Une prostatite interdit le cathéter sus-pubien
@@ -22946,7 +22946,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 - Sonde double J / Massage prostatique
 
 @ r61-rau-w2-def1
-= Rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
+= Reconnaître une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
 ~ RAU : que sais-tu ?
 ~ Vessie bloquée d’un coup : vrai ou faux ?
 + L’HBP en est la première cause chez l’homme ⇄ Un calcul rénal en est la première cause chez l’homme
@@ -24043,7 +24043,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 
 @ r61-pmol-o-ino2
 = Panaris : portes d’entrée fréquentes ? ⇒ Arrachage de petites peaux ; Ongle incarné ; Piqûre ; Morsure
-~ Panaris : par où entre le germe ?
+~ Panaris : quels traumatismes minimes ouvrent la voie aux bactéries ?
 ~ Panaris : quelles petites lésions le précèdent ?
 
 @ r61-pmol-p-cpl1
@@ -24072,7 +24072,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 - Raideur du poignet / Fourmillements
 
 @ r61-pmol-q-pan2
-= Complications d’un panaris négligé ? ⇒ Ostéite phalangienne ; Phlegmon des gaines ; Arthrite
+= Panaris négligé : quelles complications craindre ? ⇒ Ostéite phalangienne ; Phlegmon des gaines ; Arthrite
 ~ Panaris laissé sans soin : que peut-il arriver ?
 ~ Un doigt infecté négligé : quelles suites ?
 
@@ -24188,7 +24188,7 @@ x On attend 48 heures sous antibiotique ⇄ On opère sans attendre
 @ r61-pmol-w-defpan
 = Panaris : définition ? ⇒ Infection aiguë d’un doigt
 ~ Qu’est-ce qu’un panaris ?
-~ Que désigne le mot « panaris » ?
+~ « Panaris » sur un certificat : de quelle affection s’agit-il ?
 - Brûlure de la pulpe / Fracture de la phalangette
 
 @ r61-pmol-w-germe
@@ -24229,7 +24229,7 @@ x On attend 48 heures sous antibiotique ⇄ On opère sans attendre
 - Attelle et antalgiques / Ultrasons
 
 @ r61-pmol-y-gr1
-= Signes locaux évoquant une dermohypodermite nécrosante ? ⇒ Douleur intense disproportionnée ; Bulles hémorragiques ; Crépitation ; Hypoesthésie
+= Dermohypodermite nécrosante : quels signes locaux doivent alerter ? ⇒ Douleur intense disproportionnée ; Bulles hémorragiques ; Crépitation ; Hypoesthésie
 ~ Peau rouge : quels signes font craindre la nécrose ?
 ~ Infection cutanée qui tue : à quoi la reconnaît-on ?
 
@@ -24756,7 +24756,7 @@ x L’absence de fièvre exclut une forme nécrosante ⇄ Une forme nécrosante 
 @ r61-gjr-w-fn-terr
 = Médicament qui favorise l’évolution nécrosante d’une dermohypodermite ? ⇒ AINS
 ~ Jambe rouge infectée : quels médicaments contre la douleur éviter ?
-~ Quelle automédication aggrave une infection de la peau ?
+~ Érysipèle : quel comprimé pris sans avis augmente le risque de fasciite ?
 - Tramadol / Antihistaminique
 
 @ r61-gjr-w-photo1
@@ -24809,7 +24809,7 @@ x L’absence de fièvre exclut une forme nécrosante ⇄ Une forme nécrosante 
 
 @ r61-gjr-x-al4
 = Diagnostic d’un érysipèle typique : vrai ou faux ? ⇒ Faux
-~ Érysipèle : que sais-tu ?
+~ Jambe rouge et fébrile à streptocoque : quelles affirmations sont exactes ?
 ~ L’érysipèle de jambe : tri du vrai et du faux.
 + L’amoxicilline est le traitement de référence ⇄ La gentamicine est le traitement de référence
 
@@ -25309,7 +25309,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Bouche déviée depuis 20 minutes, la filière d’urgence : vrai ou faux ?
 
 @ r61-avc2-urgence
-= Prise en charge initiale d’un AVC : vrai ou faux ? ⇒ Appel du 15, imagerie immédiate, thrombolyse et thrombectomie dans des délais courts
+= AVC suspecté, premières actions : vrai ou faux ? ⇒ Appel du 15, imagerie immédiate, thrombolyse et thrombectomie dans des délais courts
 ~ Bras lâché d’un coup, parole confuse : que faire ? Vrai ou faux ?
 ~ Les gestes de la première heure d’un AVC : vrai ou faux ?
 + La glycémie capillaire est mesurée d’emblée ⇄ La glycémie peut attendre le lendemain
@@ -25426,7 +25426,7 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 ~ Enfant pâle avec ecchymoses et blastes circulants : vrai ou faux ?
 
 @ r61-tf-w2-man1
-= Fracture de la mandibule : vrai ou faux ? ⇒ Vrai/Faux
+= Mandibule fracturée : vrai ou faux ? ⇒ Vrai/Faux
 ~ Coup sur la mâchoire : vrai ou faux ?
 ~ Os du menton cassé : vrai ou faux ?
 x Un cliché du crâne de profil suffit ⇄ Un panoramique dentaire est demandé
@@ -26016,7 +26016,7 @@ x La cuillère à café est une unité fiable ⇄ La pipette du flacon est propr
 ~ Fond de tiroir, internet, pharmacien : se soigner seul, vrai ou faux ?
 
 @ r61-iatr-r2-err1
-= Erreur médicamenteuse : vrai ou faux ? ⇒ Vrai/Faux
+= Définition d’une erreur médicamenteuse : vrai ou faux ? ⇒ Vrai/Faux
 ~ Mauvais médicament ou mauvaise dose donnée : vrai ou faux ?
 ~ Se tromper dans le circuit du médicament : vrai ou faux ?
 x Elle suppose une intention de nuire ⇄ Une omission de dose en fait partie
@@ -26650,7 +26650,7 @@ x Un choc électrique est délivré ⇄ Le massage est repris aussitôt
 @ r61-avc-q2-sec1
 = Prévention secondaire après AIT ou AVC ischémique : vrai ou faux ? ⇒ Vrai/Faux
 ~ Éviter un second AVC : vrai ou faux ?
-~ Après un AIT, quel traitement ? Vrai ou faux ?
+~ Prévention secondaire de l’AVC : quelles affirmations sont exactes ?
 x Une statine est inutile sans cholestérol élevé ⇄ Une statine vise un LDL < 0,7 g/L
 x La cible tensionnelle est de 160/90 ⇄ La cible tensionnelle est inférieure à 130/80
 
@@ -26813,7 +26813,7 @@ x L’automédication est rare en France ⇄ L’automédication est fréquente 
 + Une conservation de sperme est proposée ⇄ Une vasectomie est proposée
 
 @ r61-llcx-t-dia1
-= Leucémie lymphoïde chronique : vrai ou faux ? ⇒ Évaluer
+= Diagnostic d’une leucémie lymphoïde chronique : vrai ou faux ? ⇒ Évaluer
 ~ Prouver une LLC : vrai ou faux ?
 ~ Lymphocytose clonale, le diagnostic : vrai ou faux ?
 x CD5 est négatif ⇄ CD5 est positif
@@ -26885,7 +26885,7 @@ x La conciliation concerne la seule sortie ⇄ La conciliation concerne chaque t
 ~ Du stylo du médecin à la seringue de l’infirmière : vrai ou faux ?
 
 @ r61-dtp-y2-sev1
-= Sevrage en benzodiazépines : vrai ou faux ? ⇒ Vrai/Faux
+= Arrêter une benzodiazépine : vrai ou faux ? ⇒ Vrai/Faux
 ~ Le sevrage d’un somnifère ou d’un anxiolytique : vrai ou faux ?
 ~ Sevrage du bromazépam après 5 ans : vrai ou faux ?
 x Il dure 3 jours ⇄ Il dure 4 à 10 semaines ou plus
@@ -26977,7 +26977,7 @@ x Le transit suffit à trancher ⇄ L’histologie tranche
 + Les difficultés sont explorées ⇄ Les difficultés sont minimisées
 
 @ r61-tcut-a-nae2
-= Physiopathologie des nævus : vrai ou faux ? ⇒ Vrai/Faux
+= Vie d’un nævus : vrai ou faux ? ⇒ Vrai/Faux
 ~ Vie d’un grain de beauté : vrai ou faux ?
 ~ Grains de beauté, leur évolution : vrai ou faux ?
 x Chaque nævus devient un mélanome ⇄ La plupart des mélanomes naissent sur peau saine
@@ -27104,7 +27104,7 @@ x La NFS prouve la clonalité ⇄ La cytométrie prouve la clonalité
 x Les deux chaînes légères sont exprimées ⇄ Kappa ou lambda est exprimée
 
 @ r61-coma-r-me1
-= Constat de mort encéphalique : vrai ou faux ? ⇒ Évaluer
+= Confirmer une mort encéphalique : vrai ou faux ? ⇒ Évaluer
 ~ Preuves de la mort cérébrale : vrai ou faux ?
 ~ Tests d’un coma dépassé : vrai ou faux ?
 x Les réflexes du tronc sont présents ⇄ Les réflexes du tronc sont abolis
@@ -27295,7 +27295,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-tf2-zygoma-exam
 = Examen de référence devant une suspicion de fracture du zygoma ? ⇒ Scanner du massif facial
-~ Pommette enfoncée après un coup : quelle image ?
+~ Fracture du zygoma suspectée : quel examen avant d’opérer ?
 ~ Fracture du malaire suspectée : quel examen demander ?
 - Radiographie des dents / Scintigraphie osseuse / Arthroscanner temporo-mandibulaire
 ~ Effacement de la pommette et limitation buccale : quelle imagerie ?
@@ -27567,7 +27567,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Un MGUS devient myélome à quel rythme annuel ?
 
 @ r61-tpan-a3-cv1
-= Ictère et grosse vésicule palpable : nom du signe ? ⇒ Courvoisier-Terrier
+= Grosse vésicule palpable chez un patient ictérique : quel signe ? ⇒ Courvoisier-Terrier
 ~ Jaunisse et vésicule palpée : quel signe ?
 ~ Quel signe évoque une tumeur de la tête du pancréas à l’examen ?
 - Grey-Turner / McBurney / Kehr
@@ -28077,7 +28077,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Bord de l’ongle infecté depuis quatre jours : quel symptôme fait opérer ?
 
 @ r61-pmol-y2-ph2
-= Panaris collecté : traitement ? ⇒ Excision chirurgicale
+= Panaris au stade de collection : quel traitement ? ⇒ Excision chirurgicale
 ~ Panaris avec pus : que faire ?
 ~ Doigt pulsatile et insomniant : quel traitement ?
 - Pommade antibiotique seule / Infiltration de corticoïde / Attelle et repos
@@ -28462,7 +28462,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Ni le patient ni le médecin ne savent : quelles erreurs évite-t-on ?
 
 @ r61-ira-d3-dial1
-= IRA : indications de dialyse en urgence ? ⇒ Hyperkaliémie menaçante résistante ; OAP résistant aux diurétiques ; Péricardite urémique
+= Insuffisance rénale aiguë : quand dialyser en urgence ? ⇒ Hyperkaliémie menaçante résistante ; OAP résistant aux diurétiques ; Péricardite urémique
 ~ Quand dialyser en urgence une IRA ?
 ~ IRA : quelles situations imposent l’épuration extrarénale ?
 ~ Anurie, potassium à 7,2, poumons noyés : quand appeler la dialyse ?
@@ -28883,7 +28883,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Cytopénies inexpliquées à 78 ans : quels éléments du passé rechercher ?
 
 @ r61-smdy-d3-eti1
-= Syndrome myélodysplasique secondaire : causes ? ⇒ Agents alkylants ; Radiothérapie ; Benzène
+= Myélodysplasie secondaire : quelles expositions rechercher ? ⇒ Agents alkylants ; Radiothérapie ; Benzène
 ~ Myélodysplasie après un traitement ou un toxique : lesquels ?
 ~ Quels agents provoquent un SMD secondaire ?
 ~ Femme guérie d’un cancer, puis myélodysplasie dix ans après : quelles expositions accuser ?
@@ -29751,7 +29751,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Ventre, bassin, membre : comment stopper chaque hémorragie ?
 
 @ lot-324-06
-= Associez chaque notion à sa définition. ⇒ Observance → conformité aux prescriptions
+= Observance, concordance, alliance : associez chaque notion à sa définition. ⇒ Observance → conformité aux prescriptions
 ~ Observance, concordance, alliance : quelle nuance ?
 ~ Suivi du traitement : que signifie chaque mot ?
 ~ Obéir, décider ensemble, faire confiance : quel mot du suivi thérapeutique ?
@@ -30235,25 +30235,25 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Néoplasies myéloprolifératives : quel gène muté pour quelle maladie ?
 
 @ edn-327-01-v58
-= Associez chaque terme à sa définition. ⇒ Médecine intégrative → associe soins conventionnels et complémentaires validés
+= Médecine intégrative : associez chaque terme à sa définition. ⇒ Médecine intégrative → associe soins conventionnels et complémentaires validés
 ~ Médecines non conventionnelles : que désigne chaque terme ?
 ~ Intégrative, complémentaire, alternative, traditionnelle : quelle différence ?
 ~ Soins non conventionnels : quel mot pour quel usage ?
 
 @ lot-323-20
-= Associez chaque notion à sa définition. ⇒ Validité interne → absence de biais
+= Validité d’un essai : associez chaque notion à sa définition. ⇒ Validité interne → absence de biais
 ~ Lecture d’essai : que désigne chaque forme de validité ?
 ~ Validité interne, externe, cohérence : relie chacune à son sens.
 ~ Validités et cohérence d’une étude : quelle définition pour chacune ?
 
 @ r61-ebm-d3-val1
-= Notion et définition : appariez. ⇒ Appariement
+= Validité d’une étude, notion et définition : appariez. ⇒ Appariement
 ~ EBM : que recouvre chaque notion de validité ?
 ~ Relie chaque critère de lecture critique à son sens.
 ~ Juger une étude : quel mot pour quelle qualité ?
 
 @ r61-ebm-j3-val1
-= Associer chaque notion à sa définition ⇒ Appariement
+= Lecture d’un essai : associer chaque notion à sa définition ⇒ Appariement
 ~ Résultat d’essai : validité interne, externe ou cohérence ?
 ~ Relie chaque qualité d’une étude à ce qu’elle garantit.
 ~ Essai publié : quelle notion répond à quelle question du lecteur ?
@@ -30353,7 +30353,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Relie chaque néoplasie myéloproliférative à sa mutation.
 
 @ r61-mint-a-def1
-= Terme et définition : appariez. ⇒ Appariement
+= Médecines complémentaires, terme et définition : appariez. ⇒ Appariement
 ~ Médecines intégrative, traditionnelle, complémentaire : quelle différence ?
 ~ Relie chaque terme des soins non conventionnels à son sens.
 ~ Soins non conventionnels : quelle définition pour chaque adjectif ?
@@ -30540,7 +30540,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Relie chaque victime à sa priorité.
 
 @ r61-iatr-l-mec1
-= Mécanisme et exemple : appariez. ⇒ Appariement
+= Iatrogénie, mécanisme et exemple : appariez. ⇒ Appariement
 ~ Effets indésirables : quel exemple pour chaque mécanisme ?
 ~ Relie chaque mécanisme iatrogène à une conséquence.
 
@@ -30555,7 +30555,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Relie chaque hyperdensité traumatique à son nom.
 
 @ r61-mgn-r-min1
-= Associer terme et définition ⇒ Associer
+= Mort inattendue du nourrisson : associer terme et définition ⇒ Associer
 ~ Mort inattendue du nourrisson : que désigne chaque terme ?
 ~ Relie MIN, mort subite et âge à leur sens.
 
@@ -30615,7 +30615,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Relie chaque niveau d’organisation à son plan.
 
 @ r61-ebm-r-val1
-= Associer notion et définition ⇒ Associer
+= Validité interne, externe, cohérence : associer notion et définition ⇒ Associer
 ~ Validité interne, externe, cohérence : que veut dire chacune ?
 ~ Critiquer un essai : relie chaque notion à son sens.
 
@@ -30630,7 +30630,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Relie chaque argument à son type de critère.
 
 @ r61-tnmd-e3-orth1
-= Orthèse et indication : appariez. ⇒ Appariement
+= Appareillage, orthèse et indication : appariez. ⇒ Appariement
 ~ Appareillage : quelle orthèse pour quel problème ?
 ~ Relève-pied, attelle, corset : à quoi sert chacun ?
 
@@ -30898,7 +30898,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Trie ces dispositifs : petit ou grand appareillage.
 
 @ r61-mint-ancien
-= Ancienne règle ou règle actuelle ? ⇒ Actuelle : homéopathie déremboursée
+= Médecines complémentaires : ancienne règle ou règle actuelle ? ⇒ Actuelle : homéopathie déremboursée
 ~ Homéopathie et pratiques complémentaires : règle ancienne ou actuelle ?
 ~ Trie ces énoncés sur l’homéopathie : dépassés ou en vigueur.
 
@@ -31497,7 +31497,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-coma-d-def1
 = Coma : définition ? ⇒ Altération de l’éveil non corrigée par stimulation
-~ Qu’est-ce qu’un coma ?
+~ Patient que rien ne réveille : comment définir le coma ?
 ~ Quelle est la caractéristique d’un patient comateux ?
 - Perte de mémoire brève / Sommeil paradoxal prolongé / Mutisme volontaire
 
@@ -33590,7 +33590,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-v71-344-08
 = HELLP suspecté : quel examen voit les hématies fragmentées ? ⇒ Frottis sanguin
-~ Où cherche-t-on les schizocytes ?
+~ HELLP suspecté : sur quel examen voit-on des hématies fragmentées ?
 ~ Plaquettes à 70, ASAT à 300, 34 SA : quel examen au microscope ?
 - Hémoculture / Groupage / Dosage du fer
 
@@ -42518,7 +42518,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-v71-347-13
 = Agitation, besoin d’uriner impossible à satisfaire, masse sus-pubienne mate : que faire ? ⇒ Drainage vésical
-~ Sonde urétrale ou cathéter sus-pubien : quel est le but du geste ?
+~ Rétention aiguë d’urine : que cherche-t-on à obtenir par le sondage ?
 ~ 75 ans, plus une goutte depuis hier soir, ventre tendu sous l’ombilic : que faire ?
 - Lithotritie / Urographie / Antispasmodique
 ~ Vessie pleine et miction impossible : quel soulagement immédiat ?
@@ -43074,7 +43074,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Tiers de l’épaisseur du thorax, relâchement complet : et à quel tempo ?
 ~ Le secouriste masse un enfant et compte à voix haute : quelle cadence ?
 - 20 à 30 par minute / 200 à 220 par minute / 85 à 95 par minute
-~ Massage cardiaque pédiatrique : quelle cadence ?
+~ Enfant en arrêt cardiaque : à quel rythme comprimer le thorax ?
 
 @ r61-v71-340-77
 = Sourire asymétrique, parole pâteuse apparus au dîner : que faire dans la minute ? ⇒ Appeler le 15
@@ -44398,3 +44398,248 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Scope qui ralentit, bip, long silence, bip, petite main grise : quel geste ?
 - Refroidir / Perfuser du calcium / Défibriller
 ~ Bradycardie mal tolérée de l’enfant : quel geste immédiat ?
+
+@ r61-v71-301-30
+= Cancer du côlon : que sent la main si le foie est métastatique ? ⇒ Hépatomégalie nodulaire
+~ Bord inférieur bosselé, consistance dure : que décrit cet examen de l’hypochondre droit ?
+~ Doigts qui accrochent des bosses sous les côtes d’un patient opéré du sigmoïde : que noter ?
+- Vésicule tendue et indolore / Rate palpable / Foie mou et sensible
+~ Dissémination au foie d’un cancer colique : quel signe de palpation ?
+
+@ r61-v71-301-31
+= Tumeur rectale non perçue au toucher : quelle hauteur le doigt a-t-il explorée ? ⇒ 7 à 8 cm
+~ Moyen rectum en partie accessible, marge anale pour repère : quelle hauteur explorée ?
+~ Gant, vaseline, conclusion « rien au bout du doigt » : quelle hauteur a été vérifiée ?
+- 3 à 4 cm / 12 à 14 cm / 30 à 35 cm
+~ Limite du toucher rectal : jusqu’à quelle hauteur peut-on sentir une lésion ?
+
+@ r61-v71-301-32
+= Tumeur digestive disséminée : dans quel creux palper une adénopathie à distance ? ⇒ Sus-claviculaire gauche
+~ Terminaison du canal thoracique, ganglion de Virchow : quel creux palper ?
+~ Écharpe dénouée, bille dure sous le doigt, base du cou : quel siège ?
+- Poplité droit / Épitrochléen gauche / Rétro-auriculaire droit
+~ Ganglion de Troisier : où le chercher ?
+
+@ r61-v71-348-56
+= IRA avec astérixis et somnolence : quelle complication justifie la dialyse ? ⇒ Encéphalopathie
+~ Urée très élevée, foie sain, patient somnolent : quelle complication ?
+~ Mains qui retombent par à-coups, réponses au ralenti, diurèse nulle : quelle complication ?
+- Myélopathie / Névrite optique / Syndrome extrapyramidal
+~ Troubles de conscience au cours d’une IRA sévère : quel nom leur donner ?
+
+@ r61-v71-348-57
+= IRA avec acidose métabolique : quel pH fait discuter une épuration ? ⇒ < 7,15
+~ Bicarbonate insuffisant, réanimateur appelé : quel pH fait discuter la dialyse ?
+~ Gaz du sang tendu au néphrologue, machine de dialyse déjà amorcée : quel pH ?
+- < 7,30 / < 7,38 / < 7,42
+~ Dialyse en urgence pour acidose : à partir de quelle valeur de pH ?
+
+@ r61-v71-348-58
+= IRA sévère avec douleur thoracique positionnelle : que chercher à l’auscultation ? ⇒ Frottement péricardique
+~ Risque de tamponnade, dialyse sans héparine : quel bruit entend-on ?
+~ Patient penché en avant, bruit de cuir neuf sous le stéthoscope : que noter ?
+- Souffle continu / Galop protodiastolique / Claquement d’ouverture
+~ Dialyse sans héparine envisagée devant une IRA : quel bruit l’impose ?
+
+@ r61-v71-348-59
+= Acidose métabolique d’une IRA : à quoi ressemble la respiration ? ⇒ Polypnée ample
+~ Auscultation normale, CO2 éliminé en excès : quel type de respiration ?
+~ Drap qui se soulève amplement et vite, poumons muets : comment décrire la respiration ?
+- Respiration paradoxale / Tirage sus-sternal / Gasps espacés
+~ Dyspnée de Kussmaul : comment la décrire ?
+
+@ r61-v71-348-60
+= IRA à diurèse conservée : quel volume urinaire la définit ? ⇒ > 500 mL/24 h
+~ Aminosides ou produit de contraste, meilleur pronostic : quel volume urinaire ?
+~ Bocal presque plein au pied du lit, créatinine doublée : quel volume exige-t-on ?
+- > 100 mL/24 h / > 3 000 mL/24 h / > 20 mL/24 h
+~ Créatinine qui monte sans oligurie : à partir de quel volume urinaire le dit-on ?
+
+@ r61-v71-322-15
+= Opération prévue lundi : quel intervalle minimal après la consultation d’anesthésie ? ⇒ 48 heures
+~ Obligation réglementaire hors urgence : quel intervalle avant l’opération ?
+~ Secrétaire qui refuse un rendez-vous d’anesthésie la veille du bloc : quel intervalle est imposé ?
+- 30 minutes / 3 heures / 18 heures
+~ Décret de 1994 et anesthésie programmée : quel délai minimal ?
+
+@ r61-v71-322-16
+= « ASA 3 » sur une feuille d’anesthésie : que décrit ce chiffre ? ⇒ État de santé préopératoire
+~ Maladie systémique sévère cotée 3 : que décrit la classe ASA ?
+~ Diabétique essoufflé à l’escalier, chiffre entouré par l’anesthésiste : que cote-t-il ?
+- Qualité du réveil / Douleur attendue / Volume de sang perdu
+~ Classification de l’American Society of Anesthesiologists : qu’évalue-t-elle ?
+
+@ r61-v71-322-17
+= Bouche peu ouverte, cou court, luette invisible : que craindre à l’induction ? ⇒ Intubation délicate
+~ Distance thyromentonnière courte, vidéolaryngoscope prévu : que craint l’anesthésiste ?
+~ Barbu au menton fuyant, bouche ouverte, palais dur seul visible : que craindre ?
+- Ponction veineuse impossible / Hypothermie / Nausées tenaces
+~ Classe 4 de Mallampati : quelle difficulté annonce-t-elle ?
+
+@ r61-v71-334-40
+= Polytraumatisé stable au déchocage : quel examen fait le bilan lésionnel complet ? ⇒ Body-scanner
+~ Injection d’iode, bilan complet en moins de quinze minutes : quel examen ?
+~ Motard en coque, tension correcte, équipe qui pousse le brancard vers l’anneau : quel examen ?
+- TEP-scanner / Angiographie numérisée / Échographie des membres
+~ Accident à haute énergie, patient stabilisé : quelle imagerie de référence ?
+
+@ r61-v71-334-41
+= Hémopéritoine en décubitus dorsal : quel recoin droit se remplit tôt ? ⇒ Récessus de Morison
+~ Point déclive entre foie et rein : quel recoin regarder à la FAST ?
+~ Sonde sous les dernières côtes droites, fine bande noire à l’écran : quel recoin ?
+- Triangle de Calot / Hiatus de Winslow / Canal inguinal
+~ Espace hépatorénal en traumatologie : quel est son nom propre ?
+
+@ r61-v71-334-42
+= Grand brûlé : quelle formule calcule les apports du premier jour ? ⇒ Formule de Parkland
+~ Poids, surface atteinte, moitié en huit heures : quelle formule ?
+~ Calculette du SMUR, 80 kg, torse brûlé, poches de Ringer empilées : quelle formule ?
+- Formule de Devine / Formule de Lorentz / Formule de Mosteller
+~ Remplissage initial d’un brûlé étendu : quelle formule applique-t-on ?
+
+@ r61-v71-334-43
+= Ringer lactate chez un grand brûlé : quel volume pour les 24 premières heures ? ⇒ 4 mL/kg/% de surface brûlée
+~ Cristalloïde ajusté ensuite à la diurèse : quel volume calculé au départ ?
+~ Règle des 9 griffonnée sur un gant, pharmacien qui prépare les poches : quel volume ?
+- 0,1 mL/kg/% de surface brûlée / 20 mL/kg/% de surface brûlée / 10 mL/kg/% de surface brûlée
+~ Calcul de Baxter : quelle quantité par kilo et par pour cent atteint ?
+
+@ r61-v71-334-44
+= Remplissage d’un brûlé : quel débit d’urine montre qu’il suffit ? ⇒ 0,5-1 mL/kg/h
+~ Sonde vésicale posée, perfusion adaptée chaque heure : quel débit viser ?
+~ Infirmière qui vide l’urinomètre à chaque heure pile près d’un patient bandé : quel débit rassure ?
+- 0,01-0,02 mL/kg/h / 3-4 mL/kg/h / 25-30 mL/kg/h
+~ Efficacité du remplissage après une brûlure étendue : quel débit urinaire ?
+
+@ r61-v71-334-45
+= Brûlure de l’adulte : à partir de quelle étendue le choc hypovolémique menace-t-il ? ⇒ > 20 %
+~ Règle des 9 de Wallace, perfusion nécessaire : à partir de quelle étendue ?
+~ Barbecue rallumé à l’alcool, torse et bras atteints, SAMU au téléphone : quelle étendue alerte ?
+- > 2 % / > 8 % / > 60 %
+~ Surface corporelle atteinte et gravité chez l’adulte : quel seuil ?
+
+@ r61-v71-342-58
+= Vertige, main d’accoucheur et respiration rapide après une contrariété : quel malaise ? ⇒ Crise d’angoisse avec hyperventilation
+~ Alcalose respiratoire, examen par ailleurs normal : quel malaise ?
+~ Couloir du lycée avant l’oral, doigts crispés, « je n’arrive plus à respirer » : quel malaise ?
+- Migraine avec aura / Insolation avec fièvre / Vertige avec surdité
+~ Tétanie et sensation d’étouffement chez un sujet anxieux : quel malaise ?
+
+@ r61-v71-342-59
+= Malaise avec sueurs corrigé par du sucre : quelle cause ? ⇒ Hypoglycémie
+~ Triade de Whipple, chiffre bas au doigt : quelle cause ?
+~ Jardinier diabétique, repas sauté, jambes en coton, deux morceaux de sucre : quelle cause ?
+- Hyperkaliémie / Hypothermie / Hypovolémie
+~ Tremblements, faim impérieuse et troubles de concentration : quelle cause métabolique ?
+
+@ r61-v71-342-60
+= Maux de tête collectifs dans un logement en hiver : quel test rapide sur place ? ⇒ Mesure du CO expiré
+~ Chauffe-eau défectueux, HbCO à confirmer à l’hôpital : quel test sur place ?
+~ Brasero sur le balcon fermé, chat inerte, trois personnes nauséeuses : quel test rapide ?
+- Mesure du taux d’alcool / Mesure de la température / Mesure du radon
+~ Nausées simultanées de toute une famille : quel test au domicile ?
+
+@ r61-v71-348-61
+= IRA avec sodium urinaire effondré : quel mécanisme ? ⇒ Fonctionnelle
+~ Osmolarité urinaire élevée, réversible après remplissage : quel mécanisme ?
+~ Randonneuse vidée par une gastro-entérite, urines rares et foncées : quel mécanisme d’IRA ?
+- Vasculaire / Interstitielle / Néoplasique
+~ Na/K urinaire inférieur à 1 au cours d’une IRA : quel type ?
+
+@ r61-v71-348-62
+= Terlipressine et albumine, sédiment normal : quel syndrome ? ⇒ Hépatorénal
+~ Cirrhose, ascite réfractaire, créatinine qui ne baisse pas sous albumine : quel syndrome ?
+~ Ventre ponctionné la semaine passée, jaunisse, urines rares, échographie rénale normale : quel syndrome ?
+- Hémolytique et urémique / Néphritique / Réno-pulmonaire
+~ Vasoconstriction rénale intense du cirrhotique : quel syndrome ?
+
+@ r61-v71-348-63
+= Inhibiteur de l’enzyme de conversion : quel vaisseau du glomérule se relâche ? ⇒ Artériole efférente
+~ Angiotensine II bloquée, pression de filtration en baisse : quel vaisseau s’est relâché ?
+~ Schéma d’amphithéâtre, flèche du ramipril vers la sortie du glomérule : quel vaisseau ?
+- Artère rénale principale / Capillaire péritubulaire / Vasa recta
+~ Sartan et sténose rénale bilatérale : quel vaisseau perd son tonus ?
+
+@ r61-v71-348-64
+= Poussée d’insuffisance cardiaque et créatinine en hausse : quel syndrome ? ⇒ Cardiorénal
+~ Bas débit et congestion veineuse associés : quel syndrome ?
+~ FEVG à 20 %, jambes lourdes, interne qui hésite à augmenter le furosémide : quel syndrome ?
+- Hémophagocytaire / Néphritique / Paranéoplasique
+~ Rein congestif d’une FEVG effondrée : comment nommer cette association ?
+
+@ r61-v71-348-65
+= Ibuprofène chez un patient déshydraté : quel vaisseau glomérulaire se contracte ? ⇒ Artériole afférente
+~ Prostaglandines bloquées, filtration en chute : quel vaisseau s’est contracté ?
+~ Lumbago, trois comprimés d’anti-inflammatoire, canicule, urines rares : quel vaisseau s’est fermé ?
+- Vasa recta / Capillaire péritubulaire / Artère arquée
+~ Inhibition de la COX dans le rein : quel vaisseau n’est plus dilaté ?
+
+@ r61-v71-348-66
+= Déshydratation et créatinine en hausse : comment est le rapport urée sur créatinine plasmatiques ? ⇒ Élevé
+~ Réabsorption passive de l’urée sous ADH : comment devient ce rapport ?
+~ Dame retrouvée au sol, langue sèche, bilan qui s’affiche : comment est ce rapport ?
+- Inchangé / Négatif / Indosable
+~ IRA d’origine prérénale : dans quel sens varie urée/créatinine ?
+
+@ r61-v71-348-67
+= IRA par diarrhée : quel signe de la peau chercher à l’examen ? ⇒ Pli cutané
+~ Tachycardie, hypotension, perte de poids : quel signe chercher sur la peau ?
+~ Globes oculaires creux, langue rôtie, doigts qui soulèvent la peau du thorax : quel signe ?
+- Purpura / Xanthome / Prurigo
+~ Déshydratation extracellulaire : quel signe se cherche au doigt ?
+
+@ r61-v71-348-68
+= Nécrose tubulaire aiguë en dialyse : combien de temps dure en général l’oligurie ? ⇒ 1 à 3 semaines
+~ Régénération de l’épithélium en cours, diurèse attendue : quelle durée habituelle ?
+~ Épouse qui demande chaque matin « quand va-t-il uriner ? », machine qui ronronne : quelle durée annoncer ?
+- 6 à 12 mois / 2 à 4 mois / 12 à 24 heures
+~ Tubulopathie ischémique : combien de temps avant la reprise des urines ?
+
+@ r61-v71-348-69
+= Choc réanimé, tubules nécrosés, sans maladie rénale antérieure : quelle évolution attendre ? ⇒ Récupération complète
+~ Membrane basale tubulaire intacte, suivi à trois mois : quelle évolution attendre ?
+~ Dernière séance de dialyse, bocal de nouveau plein, sourire du néphrologue : quelle évolution prévoir ?
+- Atrophie des deux reins / Syndrome néphrotique durable / Lithiase récidivante
+~ Pronostic rénal d’une tubulopathie aiguë sur rein sain : lequel ?
+
+@ r61-v71-349-40
+= Doigt collecté : quel traitement est indispensable, avec ou sans antibiotique ? ⇒ Excision chirurgicale
+~ Prélèvement bactériologique, cicatrisation dirigée : quel traitement au stade de pus ?
+~ Fleuriste, nuit blanche, pulpe tendue et jaune au bord de l’ongle : quel traitement ?
+- Pansement alcoolisé / Pommade à l’acide fusidique / Glace trois fois par jour
+~ Pus sous l’ongle et nuit d’insomnie : quel geste est nécessaire ?
+
+@ r61-v71-349-41
+= Doigt rouge devenu pulsatile et insomniant : quel stade est atteint ? ⇒ Panaris collecté
+~ Pus constitué, bloc le jour même : quel stade ?
+~ Pianiste qui garde la main en l’air pour dormir, ongle bordé de jaune : quel stade ?
+- Panaris débutant / Panaris chronique à Candida / Panaris mélanique
+~ Douleur battante du doigt qui empêche de dormir : que traduit-elle ?
+
+@ r61-v71-349-42
+= Panaris dorsal de la dernière phalange : quelle complication de voisinage redouter ? ⇒ Arthrite septique
+~ Interphalangienne douloureuse, mobilisation impossible : quelle complication ?
+~ Plombier, doigt en fuseau, moindre mouvement insupportable cinq jours après une piqûre : quelle complication ?
+- Kyste mucoïde / Maladie de Dupuytren / Algodystrophie
+~ Infection du bout du doigt qui diffuse en profondeur : quelle atteinte articulaire ?
+
+@ r61-v71-349-43
+= Infection de la gaine des fléchisseurs opérée tard : quel résultat fonctionnel craindre ? ⇒ Doigt raide
+~ Adhérences tendineuses, rééducation précoce : quelle séquelle veut-on prévenir ?
+~ Couturière opérée au quatrième jour, poing qui ne se ferme plus : quelle séquelle ?
+- Doigt à ressaut / Doigt froid / Doigt mort
+~ Synovite purulente négligée : quelle perte de fonction ?
+
+@ r61-v71-349-44
+= Panaris qui ne guérit pas en deux semaines : quelle imagerie simple ? ⇒ Radiographie du doigt
+~ Ostéite de la phalange ou corps étranger à chercher : quelle imagerie simple ?
+~ Menuisier, index toujours suintant malgré deux cures, écharde soupçonnée : quelle imagerie simple ?
+- Panoramique dentaire / IRM du rachis / Densitométrie
+~ Fistule persistante près de l’ongle : quel cliché demander ?
+
+@ r61-v71-349-45
+= Herpès digital : quel geste chirurgical serait nuisible ? ⇒ Inciser
+~ Vésicules groupées, risque de surinfection : quel geste proscrire ?
+~ Assistante dentaire, petites bulles en grappe sur l’index, bistouri sorti : que refuser ?
+- Masser / Écraser / Congeler
+~ Vésicules du doigt chez un soignant : quel geste de chirurgien ne pas faire ?

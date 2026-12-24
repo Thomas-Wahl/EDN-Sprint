@@ -10,7 +10,7 @@ LOT = Lot(items=[108], theme={108: "geriatrie"}, icone={108: "brain"}, etiquette
 C = LOT.cartes.append
 
 C(Carte("conf-def", "108-02", "maladies", "Confusion vs démence", "sort", 3,
-    "Range chaque caractéristique : confusion ou démence ?",
+    "Confusion ou démence : range chaque caractéristique",
     ["Confusion : brutale, fluctuante, troubles de vigilance ; démence : progressive, chronique, vigilance normale"],
     ["Les deux peuvent coexister", "Confusion = urgence"],
     "Aigu ou chronique",
@@ -314,7 +314,7 @@ C(Carte("alz-w-aidant", "108-11", "prises-en-charge", "Aide aux aidants", "singl
     "L’accueil de jour reçoit le patient une ou plusieurs journées par semaine : stimulation et répit pour l’aidant. Autres solutions de répit : hébergement temporaire, plateformes d’accompagnement et de répit.",
     ALZ, saisie=unique("+Accueil de jour", "Unité de soins de longue durée", "Hôpital de jour de psychiatrie adulte", "Service de soins de suite cardiologiques")))
 C(Carte("alz-w-esa", "108-11", "prises-en-charge", "Équipe spécialisée Alzheimer", "truefalse", 6,
-    "Prise en charge non médicamenteuse de la maladie d’Alzheimer : vrai ou faux ?",
+    "Alzheimer, aides et soins sans médicament : vrai ou faux ?",
     ["Séances de réhabilitation à domicile sur prescription"],
     ["ESA", "Ergothérapeute", "Psychomotricien"],
     "Stade léger à modéré",
@@ -337,7 +337,7 @@ C(Carte("conf-w-neuro-hsd", "108-03", "etiologies", "Causes neurologiques de con
     "Un sujet âgé sous anticoagulant ou antiagrégant, chuteur, avec une confusion ou des troubles cognitifs d’aggravation progressive, doit faire évoquer un hématome sous-dural chronique : scanner cérébral sans injection.",
     CEN, saisie=unique("+Hématome sous-dural chronique", "Maladie d’Alzheimer débutante", "Hydrocéphalie à pression normale", "Démence frontotemporale comportementale")))
 C(Carte("conf-w-neuro-epi", "108-03", "etiologies", "Confusion d’origine épileptique", "truefalse", 6,
-    "Causes neurologiques de confusion : vrai ou faux ?",
+    "Confusion d’origine neurologique : vrai ou faux ?",
     ["Un état de mal non convulsif peut se manifester par une confusion"],
     ["EEG", "Crise", "Postcritique"],
     "Sans convulsions",
@@ -390,7 +390,7 @@ C(Carte("alz-w-memoire-indice", "108-09", "signes", "Mémoire dans la maladie d�
     "Dans la maladie d’Alzheimer, l’atteinte de la mémoire épisodique est de type hippocampique : rappel libre altéré, non amélioré par l’indiçage, intrusions. Un rappel amélioré par l’indice évoque un trouble de récupération (dépression, atteinte frontale).",
     CEN, saisie=unique("+Hippocampique", "Frontale exécutive", "Attentionnelle anxieuse", "Sous-corticale de récupération")))
 C(Carte("alz-w-memoire-gradient", "108-09", "signes", "Mémoire dans la maladie d’Alzheimer", "truefalse", 6,
-    "Troubles de mémoire de la maladie d’Alzheimer : vrai ou faux ?",
+    "Mémoire et maladie d’Alzheimer : vrai ou faux ?",
     ["Souvenirs anciens préservés plus longtemps"],
     ["Ribot", "Récent", "Ancien"],
     "Gradient temporel",
@@ -575,7 +575,7 @@ C(Carte("conf-s-neu2", "108-03", "etiologies", "Encéphalite herpétique", "sing
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("conf2-h-hpn1", "108-16", "signes", "Hydrocéphalie chronique : triade", "multi", 5,
-    "Triade de l’hydrocéphalie chronique de l’adulte ?",
+    "Hydrocéphalie à pression normale : quels troubles forment la triade ?",
     ["Troubles de la marche", "Troubles cognitifs", "Troubles urinaires"],
     ["Hakim", "Ponction"],
     "Clinique",
@@ -2213,3 +2213,66 @@ C(Carte("v71-108-93", "108-15", "seuils", "Une chute déjà oubliée", "unique",
     "Délai",
     "Le traumatisme est souvent banal et oublié.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+3 semaines ou plus", "3 heures ou moins", "24 à 48 heures", "5 à 7 jours")))
+C(Carte("v71-108-94", "108-04", "mecanismes", "Le terrain et l’étincelle", "unique", 2,
+    "Confusion de l’âgé : quel raisonnement étiologique en 1 + 2 + 3 ?",
+    ["Prédisposant + précipitants"],
+    ["Fragilité cérébrale", "Événement aigu"],
+    "Raisonnement",
+    "Plus le terrain est fragile, plus l’étincelle est petite.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Prédisposant + précipitants", "Génétique + environnement", "Infection + traumatisme", "Cause unique + hasard")))
+C(Carte("v71-108-95", "108-04", "medicaments", "L’ordonnance qui embrouille", "unique", 2,
+    "Oxybutynine puis confusion et bouche sèche : quel mécanisme ?",
+    ["Effet anticholinergique"],
+    ["Rétention d’urine, mydriase", "Score de charge médicamenteuse"],
+    "Mécanisme",
+    "Plusieurs médicaments s’additionnent souvent.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Effet anticholinergique", "Effet sérotoninergique", "Effet extrapyramidal", "Effet opioïde")))
+C(Carte("v71-108-96", "108-04", "etiologies", "Radio et bandelette", "unique", 1,
+    "Radiographie de thorax et ECBU : quels foyers explore-t-on ainsi ?",
+    ["Pulmonaire et urinaire"],
+    ["Radiographie de thorax", "ECBU sur signes d’appel"],
+    "Foyers",
+    "La colonisation urinaire simple ne suffit pas à conclure.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Pulmonaire et urinaire", "Méningé et osseux", "Dentaire et sinusien", "Cardiaque et biliaire")))
+C(Carte("v71-108-97", "108-04", "etiologies", "Il ne s’en plaint pas", "unique", 2,
+    "Opéré âgé agité et grimaçant : quel facteur corriger avant tout sédatif ?",
+    ["Douleur mal traitée"],
+    ["Échelle Algoplus", "Paracétamol systématique"],
+    "Facteur",
+    "Une hétéroévaluation la repère.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Douleur mal traitée", "Repas trop légers", "Chambre trop claire", "Visites trop longues")))
+C(Carte("v71-108-98", "108-04", "biologie", "Un ionogramme avant un scanner", "unique", 1,
+    "Désorientation progressive sous ISRS : quel ion vérifier d’abord ?",
+    ["Sodium"],
+    ["SIADH", "Correction lente"],
+    "Ion",
+    "Une correction trop rapide abîme le tronc cérébral.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Sodium", "Potassium", "Magnésium", "Phosphore")))
+C(Carte("v71-108-99", "108-04", "etiologies", "Une hémorragie qui empoisonne", "unique", 2,
+    "Cirrhotique qui saigne puis s’endort, tremblement d’attitude : quelle cause ?",
+    ["Encéphalopathie hépatique"],
+    ["Lactulose", "Facteur déclenchant à traiter"],
+    "Cause",
+    "Le sang digestif apporte des protéines aux bactéries du côlon.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Encéphalopathie hépatique", "Encéphalopathie de Wernicke", "Hématome sous-dural", "Hypoglycémie")))
+C(Carte("v71-108-100", "108-04", "etiologies", "Cartouches argentées", "unique", 2,
+    "Confusion, paresthésies et ballons d’inhalation : quelle carence ?",
+    ["Vitamine B12"],
+    ["Homocystéine élevée", "Sclérose combinée de la moelle"],
+    "Carence",
+    "Le gaz oxyde le cobalt de la molécule.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Vitamine B12", "Vitamine B9", "Vitamine D", "Vitamine K")))
+C(Carte("v71-108-101", "108-04", "etiologies", "Volets ouverts en plein mois d’août", "unique", 1,
+    "Confusion, peau sèche et 41 °C en août : quelle urgence ?",
+    ["Coup de chaleur"],
+    ["Refroidissement immédiat", "Neuroleptique aggravant"],
+    "Urgence",
+    "Il se complique de rhabdomyolyse et de CIVD.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Coup de chaleur", "Méningite bactérienne", "Crise thyrotoxique", "Accès palustre")))
+C(Carte("v71-108-102", "108-04", "etiologies", "Une question oubliée à l’entrée", "unique", 1,
+    "Tremblements et zoopsies deux jours après l’entrée à l’hôpital : quel produit a manqué ?",
+    ["Alcool"],
+    ["Cushman", "Benzodiazépines et vitamine B1"],
+    "Produit",
+    "L’interrogatoire de l’entourage est précieux.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Alcool", "Tabac", "Café", "Cannabis")))

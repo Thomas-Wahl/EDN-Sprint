@@ -9,7 +9,7 @@ LOT = Lot(items=[289], theme={289: "gastro"}, icone={289: "stomach"}, etiquette=
 C = LOT.cartes.append
 
 C(Carte("hern-definitions", "289-01", "maladies", "Hernie, éventration, éviscération", "match", 1,
-    "Associez chaque terme à sa définition.",
+    "Paroi abdominale : associez chaque terme à sa définition.",
     ["Éventration → hernie sur cicatrice"],
     ["Orifice naturel", "Cicatrice"],
     "Orifice",

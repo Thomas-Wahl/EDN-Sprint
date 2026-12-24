@@ -87,7 +87,7 @@ C(Carte("agra-enquete", "296-07", "etiologies", "Enquête étiologique", "multi"
     "Recenser tous les médicaments des semaines précédentes, y compris automédication, phytothérapie, toxiques (cocaïne coupée au lévamisole) ; établir la chronologie (imputabilité) ; éliminer les autres causes (infection virale, carence en B12 ou folates, hémopathie, auto-immunité) ; déclarer au centre régional de pharmacovigilance ; ne jamais réintroduire le médicament pour tester.",
     SFH, saisie=multiple("+Recenser l’automédication", "+Établir la chronologie des prises", "+Déclarer à la pharmacovigilance", "Réintroduire le médicament pour confirmer", "Test cutané au médicament", "Dosage des anticorps antinucléaires d’abord")))
 C(Carte("agra-culprits", "296-07", "medicaments", "Médicaments responsables", "multi", 1,
-    "Médicaments classiquement responsables d’agranulocytose ?",
+    "Agranulocytose aiguë : quels médicaments sont les plus souvent en cause ?",
     ["Métamizole, antithyroïdiens, clozapine, sulfasalazine, cotrimoxazole"],
     ["Pharmacovigilance", "Surveillance"],
     "Médicament",
@@ -334,7 +334,7 @@ C(Carte("agra-z-my2", "296-06", "biologie", "Indications", "multi", 5,
     "Le myélogramme est indiqué si une autre lignée est atteinte, s’il existe des cellules anormales au frottis, en l’absence de médicament imputable ou si la neutropénie ne se corrige pas après l’arrêt du médicament.",
     SFH, saisie=multiple("+Autre lignée atteinte", "+Cellules anormales au frottis", "+Absence de médicament imputable", "Fièvre isolée", "Neutropénie corrigée en 7 jours")))
 C(Carte("agra-z-pc1", "296-08", "prises-en-charge", "Après l’épisode", "truefalse", 5,
-    "Agranulocytose médicamenteuse : vrai ou faux ?",
+    "Après une agranulocytose médicamenteuse : vrai ou faux ?",
     ["Vrai"],
     ["Carte", "Déclaration", "Réintroduction"],
     "Suite",
@@ -432,7 +432,7 @@ C(Carte("agra-n2-def1", "296-01", "seuils", "Agranulocytose : seuils", "match", 
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("agra-y2-mec1", "296-02", "mecanismes", "Mécanismes de l’agranulocytose médicamenteuse", "truefalse", 3,
-    "Agranulocytose médicamenteuse : vrai ou faux ?",
+    "Mécanismes d’une agranulocytose médicamenteuse : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Neutrophile", "Médicament"],
     "Mécanisme",

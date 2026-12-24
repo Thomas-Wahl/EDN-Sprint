@@ -273,7 +273,7 @@ C(Carte("rau-i-son1", "347-10", "prises-en-charge", "Rétention aiguë : sondage
     "Sondage urétral : en première intention le plus souvent, en cas de troubles de l’hémostase, de cicatrice sous-ombilicale, de pontage vasculaire fémoral croisé, d’interposition digestive, de tumeur de vessie. Cathéter sus-pubien : prostatite aiguë, sténose urétrale, traumatisme de l’urètre, difficulté de sondage.",
     AFU, saisie=appariement(("Prostatite aiguë", "Ponction sus-pubienne"), ("Troubles de l’hémostase", "Sonde urétrale"), ("Traumatisme de l’urètre", "Cathéter sus-pubien"), ("Cicatrice sous-ombilicale", "Sondage par l’urètre"))))
 C(Carte("rau-i-son2", "347-10", "prises-en-charge", "Cathéter sus-pubien : contre-indications", "multiple", 4,
-    "Cathéter sus-pubien : contre-indications ?",
+    "Cathétérisme sus-pubien : quand est-il contre-indiqué ?",
     ["Troubles de l’hémostase", "Cicatrice sous-ombilicale", "Pontage fémoral croisé", "Tumeur de vessie"],
     ["Ponction", "Urologie"],
     "Contre-indications",
@@ -337,7 +337,7 @@ C(Carte("rau-q2-cau1", "347-03", "etiologies", "Causes de rétention aiguë d’
 
 # --- couverture 2026-12 (vague 26) ---
 C(Carte("rau-r2-pec1", "347-11", "prises-en-charge", "RAU : drainage", "truefalse", 3,
-    "Drainage d’une rétention aiguë d’urine : vrai ou faux ?",
+    "Drainer un globe vésical : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Vessie", "Sonde"],
     "Vidange",
@@ -348,7 +348,7 @@ C(Carte("rau-r2-pec1", "347-11", "prises-en-charge", "RAU : drainage", "truefals
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("rau-w2-def1", "347-01", "maladies", "Rétention aiguë d’urine", "truefalse", 2,
-    "Rétention aiguë d’urine : vrai ou faux ?",
+    "Reconnaître une rétention aiguë d’urine : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Vessie", "Miction"],
     "Tableau",

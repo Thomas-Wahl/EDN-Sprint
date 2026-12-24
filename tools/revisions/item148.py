@@ -10,7 +10,7 @@ LOT = Lot(items=[148], theme={148: "orl"}, icone={148: "ear"}, etiquette={148: "
 C = LOT.cartes.append
 
 C(Carte("sin-def", "148-01", "maladies", "Infections naso-sinusiennes", "match", 2,
-    "Associe chaque infection à sa définition",
+    "Infections ORL hautes : associe chaque infection à sa définition",
     ["Appariement infections naso-sinusiennes"],
     ["Fosses nasales, cavum, sinus", "Âge"],
     "Définitions",
@@ -129,7 +129,7 @@ C(Carte("sin-ethmo-tt", "148-09", "prises-en-charge", "Prise en charge de l’et
     SPILF, saisie=multiple("+Amoxicilline-acide clavulanique si forme non compliquée", "+Scanner si signe orbitaire", "Collyre antibiotique", "+Hospitalisation si forme sévère",
                            "Abstention thérapeutique", "Corticothérapie")))
 C(Carte("sin-imagerie", "148-10", "imagerie", "Imagerie des sinusites", "match", 4,
-    "Associe chaque situation à l’imagerie indiquée",
+    "Sinusite et imagerie : associe chaque situation à l’examen indiqué",
     ["Appariement situation et imagerie"],
     ["Pas d’imagerie si maxillaire simple", "Scanner"],
     "Imagerie",
@@ -231,7 +231,7 @@ C(Carte("sin-w-eth-diag", "148-06", "signes", "Diagnostic d’ethmoïdite", "sin
     "L’ethmoïdite aiguë du nourrisson et du jeune enfant se révèle par une fièvre élevée et un œdème palpébral inflammatoire débutant à l’angle interne de l’œil, sans conjonctivite purulente.",
     CFORL, saisie=unique("+Ethmoïdite aiguë", "Conjonctivite bactérienne", "Orgelet", "Dacryocystite aiguë du nouveau-né")))
 C(Carte("sin-w-eth-vf", "148-06", "signes", "Diagnostic d’ethmoïdite", "truefalse", 6,
-    "Ethmoïdite aiguë de l’enfant : vrai ou faux ?",
+    "Enfant avec ethmoïdite aiguë : vrai ou faux ?",
     ["Œdème palpébral fébrile"],
     ["Paupière", "Âge", "Orbite"],
     "Urgence",
@@ -1072,7 +1072,7 @@ C(Carte("v70-148-45", "148-14", "etiologies", "Sinusite", "unique", 7,
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-148-46", "148-08", "complications", "Sinusite", "unique", 6,
-    "Sinusite sphénoïdale : où siège la douleur ?",
+    "Sinusite sphénoïdale : quelle est la localisation de la douleur ?",
     ["Vertex"],
     ["Derrière les yeux aussi", "Antibiotique systématique"],
     "Anatomie",

@@ -308,7 +308,7 @@ C(Carte("tfoie-s-chc1", "304-07", "imagerie", "Diagnostic radiologique", "single
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("tfoie-h-met1", "304-06", "biologie", "Métastase : immunohistochimie", "truefalse", 5,
-    "Métastases hépatiques : vrai ou faux ?",
+    "Métastases du foie, recherche du primitif : vrai ou faux ?",
     ["La biopsie précise l’origine"],
     ["Primitif", "Scanner"],
     "Diagnostic",

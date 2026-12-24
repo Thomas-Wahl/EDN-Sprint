@@ -271,7 +271,7 @@ C(Carte("hta-v-enfant", "224-22", "biologie", "PA de l’enfant", "truefalse", 6
                           "V Un brassard trop petit surestime la PA | Un brassard trop petit sous-estime la PA",
                           "F L’HTA de l’enfant est le plus souvent essentielle avant 6 ans | L’HTA du jeune enfant est souvent secondaire")))
 C(Carte("hta-v-bio", "224-06", "biologie", "Bilan initial de l’HTA", "multi", 5,
-    "Examens de première intention chez un hypertendu ?",
+    "Hypertension artérielle récemment découverte : quels examens demander d’emblée ?",
     ["Kaliémie, créatinine, glycémie, lipides, ECG"],
     ["Rein", "Métabolique", "Cœur"],
     "Bilan OMS",
@@ -371,7 +371,7 @@ C(Carte("hta-w-mesure-bras", "224-04", "methodologie", "Mesure de la PA", "singl
 
 # --- couverture 2026-12 (vague 3) ---
 C(Carte("hta-z-ur1", "224-11", "prises-en-charge", "Urgence hypertensive", "truefalse", 5,
-    "Urgence hypertensive : vrai ou faux ?",
+    "Définition et traitement d’une urgence hypertensive : vrai ou faux ?",
     ["Vrai"],
     ["Organe", "Unité", "Rythme"],
     "Définition",
@@ -701,7 +701,7 @@ C(Carte("hta-w2-trs1", "224-20", "prises-en-charge", "Traitement des HTA seconda
     "Hyperaldostéronisme primaire : adénome unilatéral → surrénalectomie ; hyperplasie bilatérale → spironolactone. Phéochromocytome : chirurgie après préparation par alphabloquant. Sténose athéromateuse de l’artère rénale : traitement médical ; dysplasie fibromusculaire : angioplastie. SAOS : PPC.",
     SFHTA, saisie=appariement(("Hyperplasie surrénale bilatérale", "Spironolactone"), ("Phéochromocytome", "Chirurgie après alphabloquant"), ("Dysplasie fibromusculaire", "Angioplastie"), ("Apnées du sommeil", "Pression positive continue"))))
 C(Carte("hta-w2-enf1", "224-23", "etiologies", "HTA de l’enfant", "truefalse", 3,
-    "HTA de l’enfant : vrai ou faux ?",
+    "Hypertension artérielle de l’enfant : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Enfant", "Pression artérielle"],
     "Étiologies",

@@ -152,7 +152,7 @@
 = Les plus symptomatiques quittent surtout un bras de l’essai : quel biais ? ⇒ Biais d’attrition
 ~ Beaucoup de perdus de vue dans un seul bras : quel biais ?
 ~ Données manquantes déséquilibrées entre les bras : quel biais craindre ?
-~ 30 % de sorties d’étude dans un bras, 5 % dans l’autre : quel biais ?
+~ Perdus de vue bien plus nombreux dans un seul groupe : quel biais ?
 ~ Quel biais l’analyse en ITT limite-t-elle en gardant les perdus de vue ?
 
 @ edn-lca-pico
@@ -797,7 +797,7 @@ x Une AUC élevée prouve un bénéfice patient ⇄ Une AUC élevée ne prouve p
 ~ Objectif, effectif, flux, limites : dans quelle partie de l’article les lire ?
 
 @ r61-lca-incidence-calcul
-= Associe chaque mesure de fréquence à sa définition. ⇒ Prévalence, incidence cumulée, taux d’incidence
+= Prévalence et incidence : associe chaque mesure de fréquence à sa définition. ⇒ Prévalence, incidence cumulée, taux d’incidence
 ~ Compter les cas : quelle mesure pour quoi ?
 ~ Relie chaque mesure de fréquence à son calcul.
 ~ Registre d’une maladie chronique : quel indicateur compte quoi ?
@@ -1435,7 +1435,7 @@ x L’HbA1c est un critère clinique ⇄ L’HbA1c est un critère de substituti
 ~ Comparer deux populations, dépistée ou non : sur quel résultat juger ?
 
 @ r61-lca-tableau1
-= Tableau 1 d’un essai randomisé : vrai ou faux ? ⇒ Décrit les caractéristiques initiales ; les tests de comparaison y sont inutiles
+= À quoi sert le tableau 1 d’un essai : vrai ou faux ? ⇒ Décrit les caractéristiques initiales ; les tests de comparaison y sont inutiles
 ~ Le tableau des patients au départ : vrai ou faux ?
 + Il décrit les patients inclus ⇄ Il donne les résultats finaux
 x Une différence y prouve une triche ⇄ Une différence peut être due au hasard
@@ -1523,7 +1523,7 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 ~ Vingt analyses chez un volontaire sain : quelle probabilité d’une « anomalie » ?
 
 @ r61-lca-variable-types
-= Associe chaque variable à son type. ⇒ Quantitative continue, discrète, qualitative nominale, ordinale
+= Quantitative ou qualitative : associe chaque variable à son type. ⇒ Quantitative continue, discrète, qualitative nominale, ordinale
 ~ Nombre, catégorie, rang : quel type de variable ?
 ~ Relie chaque donnée à son type.
 ~ Tableau de données à coder : quelle nature a chaque variable ?
@@ -1774,7 +1774,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 @ r61-v69-lca-28
 = Revue systématique : qui sélectionne les articles ? ⇒ Deux lecteurs indépendants
 ~ Méta-analyse bien menée : par qui les articles sont-ils triés ?
-~ Comment limiter la subjectivité du tri des articles ?
+~ Revue systématique : comment fiabiliser la sélection des études ?
 - Le laboratoire / Dix experts votants / Le premier auteur
 ~ Revue de la littérature rigoureuse : qui trie les titres et résumés ?
 
@@ -2058,7 +2058,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Chercher un facteur de risque : quel type de question ?
 ~ Quel type de question étudie un lien de cause à effet ?
 - Descriptive / Pronostique / Qualitative
-~ « Les écrans favorisent-ils la myopie ? » Quel type de question ?
+~ Étude reliant heures d’écran et myopie : quel type de question scientifique ?
 
 @ r61-v70-lca-07
 = « Ce test sanguin repère-t-il l’infarctus ? » Quel type de question ? ⇒ Diagnostique
@@ -2982,7 +2982,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Diagramme en forêt : à quoi correspond le trait du milieu ?
 
 @ r61-v70-lca-76
-= Forest plot : que représente le losange ? ⇒ Effet global
+= Méta-analyse : que signifie le losange d’un forest plot ? ⇒ Effet global
 ~ Figure de méta-analyse : que lire dans le losange final ?
 ~ Quel symbole résume l’ensemble des études ?
 - Biais / Plus petite étude / Effectif total
@@ -4896,7 +4896,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 
 @ r61-v71-lca-213
 = Modèle parfait sur ses données, mauvais ailleurs : quel défaut ? ⇒ Sur-ajustement
-~ Trop de variables pour trop peu d’événements : quel défaut ?
+~ Modèle à quinze variables, vingt événements : quel problème statistique ?
 ~ Score de 18 critères bâti sur 40 décès, inefficace ailleurs : quel défaut ?
 - Sous-déclaration / Effet centre / Biais d’avance
 ~ Score excellent chez ses auteurs, décevant ailleurs : comment nommer ce défaut ?

@@ -218,7 +218,7 @@ C(Carte("ctr-v-proges", "036-03", "medicaments", "Contraceptions progestatives",
     "Contraceptions progestatives : pilule microprogestative (désogestrel, drospirénone, prise continue), implant à l’étonogestrel (3 ans), DIU au lévonorgestrel (3 à 8 ans selon le modèle), injection de médroxyprogestérone tous les 3 mois (12 semaines), réservée aux situations où les autres méthodes ne conviennent pas (perte osseuse, prise de poids).",
     HAS, saisie=unique("+12 semaines", "1 semaine", "52 semaines", "156 semaines")))
 C(Carte("ctr-v-barr", "036-06", "medicaments", "Contraceptions barrières et naturelles", "match", 5,
-    "Associe chaque méthode à sa caractéristique.",
+    "Contraceptions sans hormone : associe chaque méthode à sa caractéristique.",
     ["Préservatif : IST ; retrait : peu fiable"],
     ["IST", "Fiabilité", "Cycle"],
     "Méthodes non hormonales",
@@ -294,7 +294,7 @@ C(Carte("ctr-w-ei-op", "036-10", "medicaments", "Effets indésirables", "single"
     "Les œstroprogestatifs augmentent le risque thromboembolique veineux (surtout la première année, plus avec les 3e-4e générations) et, plus rarement, artériel (AVC, infarctus) chez la fumeuse ou l’hypertendue.",
     ANSM, saisie=unique("+Thrombose veineuse", "Aplasie médullaire", "Insuffisance surrénale", "Fibrose pulmonaire")))
 C(Carte("ctr-w-urg-diu", "036-13", "medicaments", "Contraception d’urgence", "single", 6,
-    "Contraception d’urgence la plus efficace ?",
+    "Contraception d’urgence : quelle méthode a la meilleure efficacité ?",
     ["DIU au cuivre"],
     ["Pose", "Cinq jours", "Efficacité"],
     "Méthode mécanique",
@@ -616,7 +616,7 @@ C(Carte("ctr-o-mec1", "036-05", "mecanismes", "Mécanismes des contraceptifs", "
     "Estroprogestatif : blocage de l’ovulation. DIU au cuivre : réaction inflammatoire toxique pour les gamètes. Microprogestatif lévonorgestrel : épaississement de la glaire. Ulipristal : retard de l’ovulation (urgence).",
     HAS, saisie=appariement(("Estroprogestatif", "Blocage de l’ovulation"), ("DIU au cuivre", "Inflammation toxique pour les gamètes"), ("Microprogestatif lévonorgestrel", "Glaire épaissie"), ("Ulipristal", "Ovulation retardée"))))
 C(Carte("ctr-o-urg1", "036-05", "medicaments", "Contraception d’urgence", "unique", 4,
-    "Contraception d’urgence la plus efficace ?",
+    "Après un rapport non protégé : quelle contraception d’urgence est la plus efficace ?",
     ["DIU au cuivre"],
     ["Rapport non protégé", "Cinq jours"],
     "Urgence",
@@ -1424,3 +1424,31 @@ C(Carte("v71-036-31", "036-16", "medicaments", "L’inducteur de la liste", "uni
     "Antituberculeux",
     "Elle accélère la destruction des hormones.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Rifampicine", "Isoniazide", "Pyrazinamide", "Éthambutol")))
+C(Carte("v71-036-32", "036-04", "prises-en-charge", "En attendant que la pilule agisse", "unique", 1,
+    "Lévonorgestrel pris, pilule reprise le lendemain : que faut-il ajouter ?",
+    ["Préservatif"],
+    ["7 jours de précaution", "Ovulation seulement décalée"],
+    "Précaution",
+    "L’ovulation peut survenir plus tard dans le cycle.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Préservatif", "Spermicide seul", "Seconde pilule du jour", "Douche vaginale")))
+C(Carte("v71-036-33", "036-04", "medicaments", "Un progestatif trop pressé", "unique", 3,
+    "Ulipristal pris hier : combien patienter avant un comprimé progestatif ?",
+    ["5 jours"],
+    ["Concurrence sur le récepteur", "Préservatif en attendant"],
+    "Attente",
+    "Les deux produits se disputent le même récepteur.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+5 jours", "12 heures", "1 jour", "21 jours")))
+C(Carte("v71-036-34", "036-04", "seuils", "Une dose diluée", "unique", 3,
+    "Pilule du lendemain au lévonorgestrel : dès quel IMC proposer plutôt un dispositif intra-utérin ?",
+    ["Dès 26 à 30"],
+    ["Concentration sanguine plus basse", "Baisse d’efficacité discutée"],
+    "Corpulence",
+    "Les données restent discutées, la prudence prévaut.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Dès 26 à 30", "Dès 14 à 16", "Dès 19 à 21", "Dès 40 à 45")))
+C(Carte("v71-036-35", "036-04", "medicaments", "Le poids compte", "unique", 2,
+    "IMC à 34, rapport à risque quatre jours plus tôt : quelle méthode choisir ?",
+    ["DIU au cuivre"],
+    ["Efficacité non liée au poids", "Pose jusqu’à 5 jours"],
+    "Méthode",
+    "Il assure ensuite une contraception durable.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+DIU au cuivre", "Lévonorgestrel à double dose", "Anneau vaginal", "Pilule œstroprogestative")))

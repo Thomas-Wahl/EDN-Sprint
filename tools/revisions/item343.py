@@ -361,7 +361,7 @@ C(Carte("cfs-x-ur6", "343-06", "scores", "Glasgow", "match", 4,
     CEN, saisie=appariement(("Valeur minimale", "3"), ("Valeur maximale", "15"), ("Seuil de discussion d’intubation", "8"))))
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("cfs-y-gw1", "343-06", "signes", "Gayet-Wernicke", "multi", 5,
-    "Encéphalopathie de Gayet-Wernicke : signes ?",
+    "Encéphalopathie de Gayet-Wernicke : quelle triade clinique ?",
     ["Confusion", "Ataxie", "Troubles oculomoteurs"],
     ["Alcool", "Thiamine", "Triade"],
     "Triade",

@@ -10,7 +10,7 @@ LOT = Lot(items=[243], theme={243: "endo"}, icone={243: "thyroid"}, etiquette={2
 C = LOT.cartes.append
 
 C(Carte("hypot-def", "243-01", "maladies", "Définition de l’hypothyroïdie", "match", 1,
-    "Associe chaque profil biologique au diagnostic.",
+    "TSH et T4L : associe chaque profil biologique au diagnostic.",
     ["TSH haute, T4L basse : avérée ; TSH haute, T4L normale : fruste ; T4L basse, TSH non élevée : centrale"],
     ["TSH en première intention", "Hypophyse"],
     "Définition",

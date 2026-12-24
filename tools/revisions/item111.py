@@ -382,7 +382,7 @@ C(Carte("dfac-l-phy1", "111-02", "mecanismes", "Physiopathologie de l’acné", 
     "Trois mécanismes : 1) hyperséborrhée par sensibilité de la glande sébacée aux androgènes, à taux circulants le plus souvent normaux ; 2) hyperkératinisation infundibulaire formant le comédon (microcomédon = lésion élémentaire) ; 3) inflammation liée à Cutibacterium acnes. L’acné n’est pas une maladie infectieuse transmissible ni une maladie de l’hygiène.",
     CEDEF, saisie=appariement(("Sensibilité aux androgènes", "Hyperséborrhée"), ("Hyperkératinisation infundibulaire", "Comédon"), ("Cutibacterium acnes", "Inflammation"))))
 C(Carte("dfac-l-phy2", "111-02", "mecanismes", "Idées fausses sur l’acné", "truefalse", 3,
-    "Acné : vrai ou faux ?",
+    "Acné, contagion et hormones : vrai ou faux ?",
     ["Évaluer"],
     ["Follicule", "Androgènes"],
     "Idées reçues",
@@ -430,7 +430,7 @@ C(Carte("dfac-n2-ros1", "111-12", "maladies", "Rosacée", "truefalse", 3,
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("dfac-s2-ros1", "111-11", "prises-en-charge", "Rosacée", "truefalse", 2,
-    "Rosacée : vrai ou faux ?",
+    "Rosacée, aspect et traitement : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Visage", "Rougeur"],
     "Diagnostic clinique",
@@ -439,7 +439,7 @@ C(Carte("dfac-s2-ros1", "111-11", "prises-en-charge", "Rosacée", "truefalse", 2
 
 # --- couverture 2026-12 (vague 28) ---
 C(Carte("dfac-u2-def1", "111-01", "maladies", "Définition de l’acné", "truefalse", 2,
-    "Acné : vrai ou faux ?",
+    "Physiopathologie de l’acné : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Follicule", "Adolescent"],
     "Pilosébacé",
@@ -448,7 +448,7 @@ C(Carte("dfac-u2-def1", "111-01", "maladies", "Définition de l’acné", "truef
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("dfac-w2-ds1", "111-15", "maladies", "Dermatite séborrhéique", "truefalse", 2,
-    "Dermatite séborrhéique : vrai ou faux ?",
+    "Dermatite séborrhéique, signes et traitement local : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Visage", "Squames"],
     "Sémiologie",
@@ -480,7 +480,7 @@ C(Carte("dfac-x2-for1", "111-06", "etiologies", "Acnés secondaires", "truefalse
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("dfac-y2-ds1", "111-13", "mecanismes", "Dermatite séborrhéique", "truefalse", 2,
-    "Dermatite séborrhéique : vrai ou faux ?",
+    "Dermatite séborrhéique, levure et évolution : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Peau", "Visage"],
     "Mécanisme",

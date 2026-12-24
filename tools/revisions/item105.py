@@ -234,7 +234,7 @@ C(Carte("epi-w-diff-cnep", "105-08", "maladies", "Diagnostics différentiels", "
     "Les crises non épileptiques psychogènes se caractérisent par des yeux fermés, des mouvements asynchrones ou de bassin, une durée longue, une fluctuation ; le diagnostic repose sur la vidéo-EEG. Elles peuvent coexister avec une épilepsie.",
     CEN, saisie=unique("+Crise non épileptique psychogène", "Syncope convulsivante", "Crise tonico-clonique", "Absence typique avec pointes-ondes à 3 Hz")))
 C(Carte("epi-w-cf-pronostic", "105-09", "maladies", "Convulsions fébriles", "truefalse", 6,
-    "Convulsion fébrile simple : vrai ou faux ?",
+    "Avenir d’un enfant après une convulsion fébrile simple : vrai ou faux ?",
     ["Pas de traitement de fond"],
     ["Récidive", "Épilepsie", "Pronostic"],
     "Bénigne",
@@ -317,7 +317,7 @@ C(Carte("epi-u-west2", "105-14", "etiologies", "Causes du syndrome de West", "si
     "Le syndrome de West impose une recherche de cause (IRM, examen cutané à la lampe de Wood) : sclérose tubéreuse de Bourneville (taches achromiques), malformations, séquelles anoxo-ischémiques, causes métaboliques ou génétiques.",
     CEN, saisie=unique("+Sclérose tubéreuse de Bourneville", "Neurofibromatose de type 2", "Syndrome de Sturge-Weber-Krabbe", "Ataxie-télangiectasie de Louis-Bar")))
 C(Carte("epi-u-west3", "105-14", "prises-en-charge", "Urgence du syndrome de West", "truefalse", 5,
-    "Syndrome de West : vrai ou faux ?",
+    "Spasmes infantiles de West : vrai ou faux ?",
     ["Urgence, EEG et recherche de cause"],
     ["Pronostic", "Hypsarythmie", "Délai"],
     "Prise en charge",
@@ -565,7 +565,7 @@ C(Carte("epi-h3-abs1", "105-15", "signes", "Épilepsie absence de l’enfant", "
 
 # --- couverture 2026-12 (vague 43) ---
 C(Carte("epi-k3-eme1", "105-13", "prises-en-charge", "État de mal épileptique : urgence", "truefalse", 2,
-    "État de mal épileptique : vrai ou faux ?",
+    "État de mal convulsif, définition et traitement : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Crise", "Urgence"],
     "EME",

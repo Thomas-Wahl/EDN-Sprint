@@ -140,7 +140,7 @@ C(Carte("anst-w-types", "136-05", "prises-en-charge", "Types d’anesthésie", "
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("anst-q-cpa1", "136-04", "methodologie", "Examens orientés", "truefalse", 5,
-    "Consultation pré-anesthésique : vrai ou faux ?",
+    "Consultation d’anesthésie avant une opération : vrai ou faux ?",
     ["Examens selon l’évaluation"],
     ["Bilan", "Prescription"],
     "Principe",
@@ -418,7 +418,7 @@ C(Carte("anst-g3-ob1", "136-11", "complications", "Péridurale : céphalée post
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("anst-h3-ag1", "136-06", "prises-en-charge", "Anesthésie générale : composantes", "multiple", 2,
-    "Anesthésie générale : composantes ?",
+    "Anesthésie générale : quels effets associe-t-elle ?",
     ["Hypnose", "Analgésie", "Curarisation éventuelle"],
     ["Anesthésie", "Bloc"],
     "Composantes",

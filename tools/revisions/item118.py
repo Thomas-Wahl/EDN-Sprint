@@ -320,7 +320,7 @@ C(Carte("phan-a-log2", "118-14", "sante-publique", "Financement du logement adap
 
 # --- couverture 2026-12 (vague 22) ---
 C(Carte("phan-c-heb1", "118-16", "prises-en-charge", "Hébergement des personnes handicapées", "match", 3,
-    "Structure et public : appariez.",
+    "Adulte handicapé ou âgé, structure et public : appariez.",
     ["Appariement"],
     ["Hébergement", "MDPH"],
     "Structures",

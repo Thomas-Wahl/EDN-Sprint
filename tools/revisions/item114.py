@@ -403,7 +403,7 @@ C(Carte("exan-m-rou3", "114-16", "signes", "Signe de Köplik", "single", 4,
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("erd-o-meg1", "114-04", "complications", "Parvovirus B19 : complications", "match", 4,
-    "Terrain et complication du parvovirus B19 : appariez.",
+    "Parvovirus B19, terrain et complication : appariez.",
     ["Appariement"],
     ["Cinquième maladie", "Érythrovirus"],
     "Terrains",
@@ -518,7 +518,7 @@ C(Carte("erd-u2-cau1", "114-17", "etiologies", "Causes d’érythrodermie", "mul
     "Causes d’érythrodermie de l’adulte : dermatoses préexistantes généralisées (psoriasis, dermatite atopique, plus rarement pityriasis rubra pilaire), toxidermie (DRESS : l’interrogatoire médicamenteux est essentiel), lymphome T cutané (syndrome de Sézary, érythrodermie prurigineuse), gale profuse.",
     CEDEF, saisie=multiple("+Psoriasis", "+Dermatite atopique", "+Toxidermie (DRESS)", "+Lymphome T cutané (Sézary)", "Urticaire aiguë", "Acné")))
 C(Carte("erd-u2-scl1", "114-20", "signes", "Exanthème scarlatiniforme", "truefalse", 2,
-    "Exanthème scarlatiniforme : vrai ou faux ?",
+    "Aspect d’un exanthème scarlatiniforme : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Streptocoque", "Éruption"],
     "Aspect",
@@ -667,7 +667,7 @@ C(Carte("erd-g3-ex1", "114-10", "maladies", "Exanthème : rougeole", "multiple",
 
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("erd-h3-cplx1", "114-06", "complications", "Érythrodermie : complications", "multiple", 2,
-    "Érythrodermie : complications générales ?",
+    "Érythrodermie : quelles complications générales craindre ?",
     ["Déshydratation par pertes insensibles", "Insuffisance cardiaque à haut débit", "Dénutrition"],
     ["Peau", "Rougeur"],
     "Systémique",

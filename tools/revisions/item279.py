@@ -319,7 +319,7 @@ C(Carte("cir-w-foie-vf", "279-04", "signes", "Examen du foie cirrhotique", "true
                            "F Un examen hépatique normal élimine la cirrhose | Un examen hépatique normal n’élimine pas la cirrhose",
                            "V Le foie peut être hypertrophique | Un gros foie écarte la cirrhose")))
 C(Carte("cir-w-fetor", "279-04", "signes", "Signes d’insuffisance hépatocellulaire", "sort", 5,
-    "Range chaque signe : insuffisance hépatocellulaire ou hypertension portale ?",
+    "Cirrhose : range chaque signe, insuffisance hépatocellulaire ou hypertension portale ?",
     ["IHC : fœtor, ongles blancs ; HTP : splénomégalie, varices"],
     ["Haleine", "Rate", "Peau"],
     "Deux mécanismes",
@@ -340,7 +340,7 @@ C(Carte("cir-w-def-causes", "279-01", "etiologies", "Causes de cirrhose", "multi
     "En France, les principales causes de cirrhose sont l’alcool, la stéatohépatite métabolique (MASH) et les hépatites virales chroniques B et C. Plus rares : hémochromatose, hépatite auto-immune, cholangite biliaire primitive, maladie de Wilson.",
     AFEF, saisie=multiple("+Alcool", "+Stéatohépatite métabolique", "+Hépatite C chronique", "+Hépatite B chronique", "Hépatite A", "Lithiase vésiculaire")))
 C(Carte("cir-w-def-vf", "279-01", "maladies", "Définition de la cirrhose", "truefalse", 6,
-    "Définition de la cirrhose : vrai ou faux ?",
+    "Cirrhose et stade de fibrose : vrai ou faux ?",
     ["Processus diffus, fibrose et nodules"],
     ["Histologie", "Foie entier", "METAVIR"],
     "Stade F4",

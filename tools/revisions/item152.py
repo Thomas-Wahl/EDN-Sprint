@@ -518,7 +518,7 @@ C(Carte("ei-w-def-duke", "152-01", "maladies", "Définition de l’endocardite",
     "Endocardite certaine selon Duke : 2 critères majeurs, ou 1 majeur + 3 mineurs, ou 5 mineurs (ou preuve anatomopathologique). Critères majeurs : microbiologie typique et lésion à l’imagerie.",
     ESC, saisie=unique("+Deux critères majeurs", "Un critère mineur", "Fièvre et souffle", "Deux critères mineurs")))
 C(Carte("ei-w-def-vf", "152-01", "maladies", "Définition de l’endocardite", "truefalse", 6,
-    "Endocardite infectieuse : vrai ou faux ?",
+    "Lésions de l’endocardite infectieuse : vrai ou faux ?",
     ["Infection de l’endocarde, valvulaire le plus souvent"],
     ["Tunique interne", "Valve", "Matériel"],
     "Localisation",
@@ -564,7 +564,7 @@ C(Carte("ei-w-prophy-geste", "152-18", "prises-en-charge", "Antibioprophylaxie d
     "Chez les patients à haut risque (prothèse, antécédent d’EI, cardiopathie cyanogène), l’antibioprophylaxie est indiquée pour les soins dentaires impliquant une manipulation de la gencive ou de la région périapicale (détartrage, extraction). Pas pour les gestes digestifs, urologiques ou une anesthésie locale simple.",
     ESC, saisie=unique("+Détartrage", "Coloscopie avec biopsies", "Cystoscopie diagnostique", "Anesthésie locale hors zone infectée")))
 C(Carte("ei-w-prophy-groupe", "152-18", "prises-en-charge", "Antibioprophylaxie de l’endocardite", "truefalse", 6,
-    "Antibioprophylaxie de l’endocardite : vrai ou faux ?",
+    "Antibioprophylaxie de l’endocardite avant un soin dentaire : vrai ou faux ?",
     ["Réservée au haut risque et aux soins dentaires"],
     ["Groupe A", "Dentaire", "Dose unique"],
     "Restreinte",
@@ -887,7 +887,7 @@ C(Carte("ei-z2-col1", "152-04", "imagerie", "Coloscopie dans l’endocardite", "
     "Endocardite à Streptococcus gallolyticus (bovis) ou à entérocoque : porte d’entrée digestive, coloscopie à la recherche d’une tumeur colique. Staphylocoques à coagulase négative : matériel, prothèse ; S. aureus : cutanée, toxicomanie IV ; streptocoques oraux : dentaire.",
     PILLY, saisie=multiple("+Streptococcus gallolyticus", "+Entérocoque", "Staphylococcus aureus", "Streptocoque oral")))
 C(Carte("ei-z2-hc1", "152-08", "biologie", "Volume des hémocultures", "unique", 2,
-    "Hémocultures : principal déterminant de la sensibilité ?",
+    "Sensibilité des hémocultures : de quoi dépend-elle surtout ?",
     ["Volume de sang prélevé"],
     ["Valve", "Bactériémie"],
     "Sensibilité",
@@ -2461,3 +2461,10 @@ C(Carte("v71-152-103", "152-08", "prises-en-charge", "Le bon moment est maintena
     "Moment",
     "La bactériémie d’une endocardite est continue.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Sans l’attendre", "Au sommet de la courbe", "Deux heures après", "Seulement au-dessus de 39 °C")))
+C(Carte("v71-152-104", "152-05", "germes", "Un biofilm sur la valve", "unique", 2,
+    "Prothèse valvulaire de moins d’un an infectée : quel germe à coloniser le matériel ?",
+    ["Staphylocoque à coagulase négative"],
+    ["Contamination peropératoire", "Biofilm"],
+    "Germe",
+    "Il résiste souvent à la méticilline.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Staphylocoque à coagulase négative", "Streptocoque oral", "Entérocoque fécal", "Streptocoque gallolyticus")))

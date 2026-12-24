@@ -406,7 +406,7 @@ C(Carte("v70-346-02", "346-02", "signes", "Convulsion fébrile", "unique", 4,
     "Focale, > 15 min, répétée en 24 h ou déficit postcritique.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Déficit focal", "Sommeil bref", "Pleurs", "Appel de la mère")))
 C(Carte("v70-346-03", "346-05", "sante-publique", "Convulsion fébrile", "unique", 4,
-    "Convulsion fébrile simple : quel risque de récidive ?",
+    "Convulsion fébrile simple chez un enfant : quel risque de récidiver ?",
     ["Environ 30 %"],
     ["Plus élevé avant 18 mois", "Antécédents familiaux"],
     "Proportion",

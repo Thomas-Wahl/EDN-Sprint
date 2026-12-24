@@ -648,7 +648,7 @@ C(Carte("psyt-w2-psy1", "074-24", "medicaments", "Psychostimulants", "truefalse"
 
 # --- couverture 2026-12 (vague 30) ---
 C(Carte("psyt-x2-hyp1", "074-17", "medicaments", "Hypnotiques", "truefalse", 2,
-    "Hypnotiques : vrai ou faux ?",
+    "Prescrire un hypnotique : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Sommeil", "Insomnie"],
     "Durée",

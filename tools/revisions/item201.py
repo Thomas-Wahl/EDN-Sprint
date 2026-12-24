@@ -206,7 +206,7 @@ C(Carte("trpl-x2-don1", "201-11", "sante-publique", "Don d’organe du vivant", 
 
 # --- couverture 2026-12 (vague 31) ---
 C(Carte("trpl-y2-me1", "201-07", "signes", "Critères de mort encéphalique", "truefalse", 2,
-    "Mort encéphalique : vrai ou faux ?",
+    "Mort encéphalique avant un don d’organes : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Coma", "Prélèvement"],
     "Constat",

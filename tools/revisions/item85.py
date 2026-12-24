@@ -203,7 +203,7 @@ C(Carte("refr-e3-amet1", "085-02", "mecanismes", "Amétropies : correction", "ma
 
 # --- couverture 2026-12 (vague 38) ---
 C(Carte("refr-f3-pres1", "085-01", "signes", "Presbytie : mécanisme", "unique", 2,
-    "Presbytie : mécanisme ?",
+    "Presbytie : comment expliquer la gêne en vision de près ?",
     ["Perte d’accommodation du cristallin"],
     ["Vision", "Âge"],
     "Mécanisme",

@@ -188,7 +188,7 @@ C(Carte("tsom-o-med1", "072-11", "medicaments", "Symptômes somatiques : psychot
     "Aucun médicament ne traite spécifiquement ces troubles. Antidépresseurs si dépression ou trouble anxieux associés, tricycliques à faible dose ou IRSNa en cas de douleurs ; éviter benzodiazépines (dépendance) et opioïdes (dépendance, hyperalgésie).",
     CNUP, saisie=vrai_faux("V Antidépresseur si dépression associée | Antidépresseur sans indication possible", "V Opioïdes à éviter | Opioïdes recommandés", "V Tricycliques à faible dose si douleurs | Tricycliques à forte dose d’emblée")))
 C(Carte("tsom-o-def1", "072-02", "maladies", "Symptômes somatiques et simulation", "match", 4,
-    "Situation et diagnostic : appariez.",
+    "Plaintes somatiques inexpliquées, situation et diagnostic : appariez.",
     ["Appariement"],
     ["Intention", "Bénéfice"],
     "Distinctions",
@@ -206,7 +206,7 @@ C(Carte("tsom-l-epi1", "072-03", "seuils", "Trouble à symptomatologie somatique
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("tsom-a-fac1", "072-05", "etiologies", "Troubles à symptomatologie somatique", "match", 3,
-    "Facteur et type : appariez.",
+    "Symptômes somatiques, facteur et type : appariez.",
     ["Appariement"],
     ["Somatisation", "Modèle"],
     "Facteurs",
@@ -285,7 +285,7 @@ C(Carte("tsom-k3-nm1", "072-10", "prises-en-charge", "Troubles somatoformes : no
 
 # --- couverture 2026-12 (vague 45) ---
 C(Carte("tsom-m3-sem1", "072-06", "maladies", "Troubles à symptomatologie somatique", "match", 2,
-    "Associer chaque trouble à sa caractéristique",
+    "Troubles somatoformes et factices : associer chaque trouble à sa caractéristique",
     ["Appariement"],
     ["Corps", "Symptôme"],
     "Sémiologie",

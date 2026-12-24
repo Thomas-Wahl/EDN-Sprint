@@ -23,7 +23,7 @@ C(Carte("sedx-legal", "141-01", "sante-publique", "Statut légal en France", "tr
     "La sédation profonde et continue maintenue jusqu’au décès (loi Claeys-Leonetti de 2016) est un droit du patient, sous conditions, après procédure collégiale : son intention est de soulager, non de faire mourir. La loi du 19 août 2026 crée en plus un droit à l’aide à mourir, sous cinq conditions ; son application attend les décrets. Hors de ce cadre, donner la mort reste interdit.",
     LOI, saisie=vrai_faux("V La SPCMJD est un droit encadré | La SPCMJD est interdite en France", "V Une loi de 2026 crée un droit à l’aide à mourir | L’aide à mourir n’est prévue par aucune loi", "F Une souffrance psychologique seule ouvre l’aide à mourir | Une souffrance psychologique seule n’ouvre pas l’aide à mourir", "F La sédation a pour but de provoquer la mort | La sédation a pour but de soulager")))
 C(Carte("sedx-ancien", "141-01", "sante-publique", "Loi Leonetti 2005 et Claeys-Leonetti 2016", "sort", 3,
-    "Ancienne règle ou règle actuelle ?",
+    "Directives anticipées et sédation : ancienne règle ou règle actuelle ?",
     ["Actuelle : directives anticipées contraignantes"],
     ["2005", "2016"],
     "Loi de 2016",

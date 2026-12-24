@@ -227,7 +227,7 @@ C(Carte("hgen-x-hi1", "043-01", "seuils", "Score de Higham", "single", 5,
     "Le score de Higham (pictogramme des protections hygiéniques) quantifie les ménorragies : un score > 100 correspond à des pertes > 80 mL par cycle. Le retentissement est jugé sur la tolérance (anémie, ferritine).",
     CNGOF, saisie=unique("+> 80 mL", "> 20 mL", "> 300 mL", "> 1 litre")))
 C(Carte("hgen-x-vo1", "043-01", "signes", "Vocabulaire des saignements", "match", 4,
-    "Associe chaque terme à sa définition.",
+    "Saignements génitaux : associe chaque terme à sa définition.",
     ["Métrorragies : en dehors des règles"],
     ["Cycle", "Menstruations", "Abondance"],
     "Définitions",

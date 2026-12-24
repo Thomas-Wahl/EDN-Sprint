@@ -375,7 +375,7 @@ C(Carte("tnc-y-az4", "132-02", "scores", "Test des 5 mots", "single", 5,
 
 # --- couverture 2026-12 (vague 3) ---
 C(Carte("tnc-z-df1", "132-05", "maladies", "Avant de retenir une cause neurodégénérative", "truefalse", 5,
-    "Diagnostics différentiels de la maladie d’Alzheimer : vrai ou faux ?",
+    "Ce qui peut mimer une maladie d’Alzheimer : vrai ou faux ?",
     ["Vrai"],
     ["Humeur", "Sens", "Marche"],
     "Différentiels",
@@ -690,7 +690,7 @@ C(Carte("tnc-g3-bio1", "132-08", "biologie", "TNC : bilan selon contexte", "mult
     "Bilan biologique d’un trouble neurocognitif : systématique : TSH, NFS, ionogramme, calcémie, glycémie, albumine, créatinine ; selon le contexte : vitamine B12, folates, bilan hépatique, sérologies syphilis, VIH, Lyme ; biomarqueurs du LCR (Aβ42, tau) dans les formes atypiques ou jeunes.",
     HAS, saisie=multiple("+Sérologie syphilitique", "+Sérologie VIH", "+Biomarqueurs du LCR", "Dosage de la ferritine", "Dosage de la troponine")))
 C(Carte("tnc-g3-sc1", "132-11", "prises-en-charge", "SPCD : traitement", "truefalse", 2,
-    "Symptômes psycho-comportementaux des démences : vrai ou faux ?",
+    "Démence avec troubles du comportement, traitement : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Démence", "Comportement"],
     "Traitement",
@@ -706,7 +706,7 @@ C(Carte("tnc-m3-pec1", "132-09", "prises-en-charge", "Troubles neurocognitifs : 
     "Les médicaments de la maladie d’Alzheimer (anticholinestérasiques, mémantine) ont été déremboursés le 1er août 2018 après un service médical rendu jugé insuffisant ; prise en charge des facteurs de risque vasculaire ; réviser l’ordonnance (anticholinergiques, benzodiazépines) ; prise en charge des symptômes psycho-comportementaux d’abord non médicamenteuse ; aides : équipe spécialisée Alzheimer à domicile, accueil de jour, aide aux aidants, mesures de protection juridique.",
     HAS_SMR, saisie=vrai_faux("V Déremboursement en 2018 | Remboursement renforcé en 2018", "V Symptômes comportementaux : non médicamenteux d’abord | Symptômes comportementaux : neuroleptiques d’abord", "F Anticholinergiques à privilégier | Anticholinergiques à éviter")))
 C(Carte("tnc-m3-lew1", "132-04", "maladies", "Maladie à corps de Lewy", "truefalse", 2,
-    "Maladie à corps de Lewy : vrai ou faux ?",
+    "Signes de la maladie à corps de Lewy : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Démence", "Hallucinations"],
     "Lewy",

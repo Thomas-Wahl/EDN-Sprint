@@ -45,7 +45,7 @@ C(Carte("etpo-prescription", "324-05", "prises-en-charge", "Argumenter une presc
     "Argumenter une prescription : expliquer le diagnostic, le but et le bénéfice attendu du traitement, les effets indésirables possibles et la conduite à tenir, la durée, le plan de prise (ordonnance claire, horaires) ; simplifier le schéma (une prise par jour, associations fixes) ; vérifier la compréhension (reformulation) ; tenir compte des préférences et des contraintes du patient ; programmer le suivi.",
     CNPT, saisie=multiple("+Expliquer le but du traitement", "+Prévenir des effets indésirables", "+Simplifier le schéma de prise", "+Vérifier la compréhension", "Multiplier les prises quotidiennes", "Ordonnance sans explication")))
 C(Carte("etpo-definitions", "324-06", "methodologie", "Observance, concordance, alliance", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Observance, concordance, alliance : associez chaque notion à sa définition.",
     ["Observance → conformité aux prescriptions"],
     ["Concordance", "Alliance"],
     "Trois notions",
@@ -235,7 +235,7 @@ C(Carte("etpo-i-def2", "324-01", "prises-en-charge", "ETP : définition", "vrai_
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("etpo-l-obs1", "324-06", "prises-en-charge", "Observance, concordance, alliance", "match", 3,
-    "Notion et définition : appariez.",
+    "Observance et alliance, notion et définition : appariez.",
     ["Appariement"],
     ["Traitement", "Relation"],
     "Définitions",

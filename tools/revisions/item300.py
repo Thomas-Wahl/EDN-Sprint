@@ -199,7 +199,7 @@ C(Carte("colu-w-col-clin", "300-07", "signes", "Cancer du col", "single", 6,
     "Cancer du col invasif : lésion bourgeonnante, ulcérée ou infiltrante, friable, saignant au contact. Biopsie pour preuve histologique (carcinome épidermoïde ≈ 80 %). Toucher vaginal et rectal pour l’extension (paramètres).",
     CNGOF, saisie=unique("+Lésion bourgeonnante saignant au contact", "Col normal", "Ectropion", "Kyste de Naboth isolé sur un col lisse et rosé")))
 C(Carte("colu-w-endo-dec", "300-12", "signes", "Cancer de l’endomètre", "single", 6,
-    "Cancer de l’endomètre : circonstance de découverte principale ?",
+    "Cancer de l’endomètre : quel symptôme le révèle le plus souvent ?",
     ["Métrorragies post-ménopausiques"],
     ["Ménopause", "Saignement", "Femme âgée"],
     "Symptôme d’alerte",

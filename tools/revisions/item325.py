@@ -410,7 +410,7 @@ C(Carte("iatr-b-err1", "325-17", "prises-en-charge", "Never events", "multiple",
     "Les « never events » font l’objet de règles spécifiques : méthotrexate oral quotidien par erreur au lieu d’hebdomadaire, chlorure de potassium injectable (erreur de dilution ou de débit), vincristine par voie intrathécale, insuline, anticoagulants. Prévention : limitation des interruptions de tâche lors de la préparation, double vérification, conciliation médicamenteuse pour corriger les divergences non intentionnelles.",
     HASI, saisie=multiple("+Méthotrexate oral quotidien", "+Chlorure de potassium injectable", "+Vincristine intrathécale", "Paracétamol à 1 g", "Amoxicilline orale")))
 C(Carte("iatr-b-err2", "325-17", "prises-en-charge", "Conciliation médicamenteuse", "single", 4,
-    "Conciliation médicamenteuse : objectif ?",
+    "Conciliation des traitements à l’hôpital : quel objectif ?",
     ["Corriger les divergences non intentionnelles"],
     ["Admission", "Liste"],
     "Objectif",
@@ -516,7 +516,7 @@ C(Carte("iatr-l-cir1", "325-04", "sante-publique", "Prévenir les erreurs du cir
     "Le circuit va de la prescription à la dispensation, la préparation, l’administration puis la surveillance des effets ; chaque interface est source d’erreurs. Prévention : prescription informatisée, analyse pharmaceutique, règle des 5 B (bon patient, bon médicament, bonne dose, bonne voie, bon moment), conciliation, culture de déclaration.",
     HASI, saisie=vrai_faux("V Chaque interface source d’erreurs | Erreurs limitées à la prescription", "V Culture de déclaration | Culture de sanction", "V Vérifier la bonne voie | Voie laissée au choix de l’infirmier")))
 C(Carte("iatr-l-mec1", "325-05", "mecanismes", "Mécanismes de la iatrogénie", "match", 4,
-    "Mécanisme et exemple : appariez.",
+    "Iatrogénie, mécanisme et exemple : appariez.",
     ["Appariement"],
     ["Médicament", "Effet"],
     "Mécanismes",
@@ -557,7 +557,7 @@ C(Carte("iatr-p-age1", "325-07", "medicaments", "EIM du sujet âgé", "multiple"
 
 # --- couverture 2026-12 (vague 26) ---
 C(Carte("iatr-r2-err1", "325-16", "sante-publique", "Erreur médicamenteuse", "truefalse", 2,
-    "Erreur médicamenteuse : vrai ou faux ?",
+    "Définition d’une erreur médicamenteuse : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Iatrogénie", "Signalement"],
     "Définition",

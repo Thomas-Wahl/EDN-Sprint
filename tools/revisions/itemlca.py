@@ -272,7 +272,7 @@ C(Carte("lca-section-trouver", "jo2023-lca-02", "methodologie", "Où trouver l�
     "Méthodes : schéma, randomisation, aveugle, critère principal, nombre de sujets, analyses prévues. Résultats : diagramme de flux, tableau 1 (caractéristiques initiales), résultats sur le critère principal. Discussion : limites, comparaison aux autres études, implications. Fin d’article : financement, conflits d’intérêts, enregistrement.",
     CONSORT, saisie=appariement(("Méthode de randomisation", "Méthodes"), ("Nombre de perdus de vue", "Résultats"), ("Limites reconnues par les auteurs", "Discussion"), ("Source de financement", "Fin de l’article"))))
 C(Carte("lca-tableau1", "jo2023-lca-02", "methodologie", "Tableau 1 d’un essai", "truefalse", 2,
-    "Tableau 1 d’un essai randomisé : vrai ou faux ?",
+    "À quoi sert le tableau 1 d’un essai : vrai ou faux ?",
     ["Décrit les caractéristiques initiales ; les tests de comparaison y sont inutiles"],
     ["Comparabilité des groupes", "Différences dues au hasard"],
     "Comparabilité",
@@ -735,7 +735,7 @@ C(Carte("lca-unilateral", "jo2023-lca-04", "methodologie", "Test unilatéral", "
     "À risque alpha égal, un test unilatéral concentre le risque dans un seul sens : la significativité est plus facile à atteindre (seuil équivalent à un p bilatéral de 0,10). Il doit être justifié a priori ; il est la règle en non-infériorité (au seuil de 2,5 %).",
     CNCI, saisie=unique("+Significativité plus facile", "Puissance réduite", "Pas de différence", "Effectif nécessaire doublé")))
 C(Carte("lca-variable-types", "jo2023-lca-04", "methodologie", "Types de variables", "match", 1,
-    "Associe chaque variable à son type.",
+    "Quantitative ou qualitative : associe chaque variable à son type.",
     ["Quantitative continue, discrète, qualitative nominale, ordinale"],
     ["Choix du test", "Description adaptée"],
     "Type",
@@ -1068,7 +1068,7 @@ C(Carte("lca-interaction-vs-confusion", "jo2023-lca-06", "methodologie", "Intera
     "Confusion : la mesure brute diffère de la mesure ajustée, mais l’effet est homogène entre strates ; on rapporte la mesure ajustée. Interaction (modification d’effet) : l’effet diffère selon les strates d’une variable (effet chez les hommes, pas chez les femmes) ; on rapporte des mesures par strate, après test d’interaction.",
     CNCI, saisie=tri("Confusion", "Interaction", a=["OR brut 2, OR ajusté 1,1", "Strates homogènes, brut différent de l’ajusté"], b=["OR 3 chez les fumeurs, 1 chez les non-fumeurs", "Test d’interaction significatif"])))
 C(Carte("lca-incidence-calcul", "jo2023-lca-06", "methodologie", "Prévalence et incidence", "match", 2,
-    "Associe chaque mesure de fréquence à sa définition.",
+    "Prévalence et incidence : associe chaque mesure de fréquence à sa définition.",
     ["Prévalence, incidence cumulée, taux d’incidence"],
     ["Personnes-années", "Instant donné"],
     "Fréquence",
@@ -2344,7 +2344,7 @@ C(Carte("v70-lca-75", "jo2023-lca-07", "methodologie", "Méta-analyse", "unique"
     "Ligne de non-effet : 1 (rapport) ou 0 (différence).",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Absence d’effet", "Effet global", "Étude la plus grosse", "Moyenne des âges")))
 C(Carte("v70-lca-76", "jo2023-lca-07", "methodologie", "Méta-analyse", "unique", 3,
-    "Forest plot : que représente le losange ?",
+    "Méta-analyse : que signifie le losange d’un forest plot ?",
     ["Effet global"],
     ["En bas", "Largeur : intervalle"],
     "Méthode",

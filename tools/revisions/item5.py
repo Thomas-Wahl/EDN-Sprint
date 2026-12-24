@@ -66,7 +66,7 @@ C(Carte("rmed-erreur", "5-08", "sante-publique", "Définition de l’erreur méd
     "L’erreur médicale est un acte ou une omission non intentionnel, écart entre ce qui a été fait et ce qui aurait dû être fait, pouvant ou non entraîner un dommage. Une erreur n’est pas forcément une faute au sens juridique (elle peut être excusable, par exemple un diagnostic difficile malgré une démarche conforme). Les erreurs sont surtout étudiées pour prévenir les événements indésirables associés aux soins.",
     HASR, saisie=unique("+Écart non intentionnel à l’attendu", "Synonyme de faute pénale", "Violation délibérée d’une règle", "Complication inévitable sans écart")))
 C(Carte("rmed-accident", "5-09", "sante-publique", "Accident médical et affection iatrogène", "match", 2,
-    "Associez chaque notion à sa définition.",
+    "Accident, affection iatrogène, infection : associez chaque notion à sa définition.",
     ["Affection iatrogène → dommage causé par un soin"],
     ["Soin", "Imprévu"],
     "Définitions",
@@ -211,7 +211,7 @@ C(Carte("resp-m-fau1", "005-07", "sante-publique", "Faute médicale", "truefalse
     "Le médecin a une obligation de moyens (soins consciencieux, attentifs, conformes aux données acquises de la science), mais une obligation de sécurité de résultat pour le matériel et les produits utilisés. Un résultat décevant n’est pas une faute. Fautes : technique, d’humanisme (défaut d’information, de consentement).",
     CML, saisie=vrai_faux("V Un résultat décevant n’est pas une faute | Un résultat décevant constitue une faute", "V L’obligation est de résultat pour le matériel | L’obligation est de moyens pour le matériel", "V Le défaut d’information est une faute d’humanisme | Le défaut d’information est une faute technique")))
 C(Carte("resp-m-acc1", "005-09", "sante-publique", "Accident médical", "match", 5,
-    "Associer terme et définition",
+    "Dommages liés aux soins : associer terme et définition",
     ["Associer"],
     ["Préjudice", "Causalité"],
     "Définitions",

@@ -17,7 +17,7 @@ C(Carte("allg-physio", "186-01", "mecanismes", "Hypersensibilité allergique ou 
     "L’hypersensibilité regroupe les symptômes reproductibles déclenchés par une exposition à une dose tolérée par les sujets normaux. Hypersensibilité allergique : mécanisme immunologique spécifique, IgE-dépendant (immédiat : anaphylaxie, urticaire, asthme allergique) ou non IgE-dépendant (lymphocytes T : eczéma de contact, toxidermies retardées). Hypersensibilité non allergique : sans mécanisme immunologique démontré (histaminolibération directe par les opiacés ou produits de contraste, intolérance à l’aspirine et aux AINS par inhibition de la cyclooxygénase).",
     ALLER, saisie=tri("Hypersensibilité allergique", "Hypersensibilité non allergique", a=["Anaphylaxie IgE-dépendante à l’arachide", "Eczéma de contact au nickel", "Rhinite aux pollens de graminées"], b=["Urticaire à la codéine par histaminolibération", "Asthme induit par l’aspirine", "Intolérance au lactose"])))
 C(Carte("allg-venin-epid", "186-02", "sante-publique", "Épidémiologie de l’allergie aux hyménoptères", "truefalse", 3,
-    "Allergie aux venins d’hyménoptères : vrai ou faux ?",
+    "Piqûres d’hyménoptères et réactions systémiques : vrai ou faux ?",
     ["Réactions systémiques chez quelques % des adultes, décès rares mais réels"],
     ["Abeille, guêpe, frelon", "Apiculteurs"],
     "Épidémiologie",

@@ -324,7 +324,7 @@ C(Carte("somm-w-amyg-photo", "110-23", "signes", "Photographie d’hypertrophie 
 
 # --- couverture 2026-12 (vague 5) ---
 C(Carte("somm-s-sas1", "110-17", "signes", "SAHOS", "truefalse", 5,
-    "Syndrome d’apnées obstructives du sommeil : vrai ou faux ?",
+    "Symptômes des apnées du sommeil : vrai ou faux ?",
     ["Somnolence, réveils en suffocation, nycturie"],
     ["Ronflement", "Concentration", "Libido"],
     "Clinique",

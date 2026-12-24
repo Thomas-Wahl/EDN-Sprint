@@ -1350,3 +1350,24 @@ C(Carte("v71-149-32", "149-11", "germes", "Une veine infectée au cou", "unique"
     "Germe",
     "C’est le syndrome de Lemierre.",
     ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Fusobacterium necrophorum", "Streptococcus pyogenes", "Epstein-Barr", "Haemophilus influenzae")))
+C(Carte("v71-149-33", "149-12", "signes", "Un voile du palais bien regardé", "unique", 2,
+    "Fausses membranes : quel aspect plaide pour la mononucléose plutôt que la diphtérie ?",
+    ["Luette respectée"],
+    ["Dépôt qui se décolle", "Adénopathies diffuses"],
+    "Détail de gorge",
+    "La diphtérie, elle, déborde sur la luette.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Luette respectée", "Luette recouverte", "Membranes adhérentes", "Extension vers le larynx")))
+C(Carte("v71-149-34", "149-12", "medicaments", "Protéger le cœur et les nerfs", "unique", 2,
+    "Diphtérie : que donner sans attendre pour prévenir la myocardite ?",
+    ["Sérum antitoxine"],
+    ["Urgence avant le résultat", "Associé à l’amoxicilline"],
+    "Traitement",
+    "L’antibiotique tue le bacille, pas ce qu’il a déjà libéré.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Sérum antitoxine", "Corticoïdes à forte dose", "Immunoglobulines polyvalentes", "Vaccin seul en rappel")))
+C(Carte("v71-149-35", "149-12", "sante-publique", "De malade à voisin", "unique", 1,
+    "Corynebacterium diphtheriae : par quoi se transmet-il surtout d’homme à homme ?",
+    ["Gouttelettes respiratoires"],
+    ["Toux, parole, éternuement", "Masque chirurgical pour le soignant"],
+    "Transmission",
+    "La forme cutanée se transmet, elle, par contact.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Gouttelettes respiratoires", "Eau de boisson souillée", "Piqûre de moustique", "Transfusion de sang")))

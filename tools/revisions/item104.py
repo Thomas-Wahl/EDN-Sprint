@@ -55,7 +55,7 @@ C(Carte("sep-norb", "104-04", "signes", "Névrite optique rétrobulbaire", "diag
     "La NORB associe baisse d’acuité unilatérale subaiguë, douleur à la mobilisation, dyschromatopsie rouge-vert, scotome central et déficit pupillaire afférent ; fond d’œil normal.",
     OPH, precisions=[P("Signe pupillaire caractéristique ?", ["Déficit pupillaire afférent relatif", "Marcus Gunn", "Signe de Marcus Gunn"])]))
 C(Carte("sep-norb-fo", "104-04", "signes", "Sémiologie de la NORB", "truefalse", 3,
-    "Névrite optique rétrobulbaire : vrai ou faux ?",
+    "Névrite optique, œil et douleur : vrai ou faux ?",
     ["Le patient ne voit rien, le médecin ne voit rien ; douleur et dyschromatopsie"],
     ["Fond d’œil normal", "Atrophie optique secondaire"],
     "Fond d’œil",
@@ -242,7 +242,7 @@ C(Carte("sep-v2-oin", "104-16", "signes", "Ophtalmoplégie internucléaire", "tr
                           "V L’œil abducteur présente un nystagmus | L’œil abducteur est immobile",
                           "F La convergence est abolie | La convergence est conservée")))
 C(Carte("sep-v2-norb-urg", "104-18", "prises-en-charge", "NORB : urgence", "truefalse", 6,
-    "Névrite optique rétrobulbaire : vrai ou faux ?",
+    "Bilan et traitement d’une névrite optique : vrai ou faux ?",
     ["Urgence diagnostique, IRM rapide"],
     ["Corticoïdes", "Pronostic visuel", "Diagnostic différentiel"],
     "Rapidité",
@@ -581,7 +581,7 @@ C(Carte("sep-q2-nmo1", "104-07", "maladies", "Différentiels de la SEP", "match"
     "NMOSD (anticorps anti-aquaporine 4) : myélite longitudinalement étendue sur ≥ 3 segments vertébraux, NORB sévère ; certains traitements de la SEP l’aggravent. MOGAD : anticorps anti-MOG. Maladies systémiques : Gougerot-Sjögren, lupus, sarcoïdose. Carences (B12), infections.",
     MCD, saisie=appariement(("NMOSD", "Anticorps anti-aquaporine 4"), ("Carence en B12", "Sclérose combinée"), ("Sarcoïdose", "Granulome sans nécrose"))))
 C(Carte("sep-q2-norb1", "104-20", "signes", "NORB ou autre baisse visuelle", "truefalse", 3,
-    "Névrite optique rétrobulbaire : vrai ou faux ?",
+    "Signes d’une névrite optique rétrobulbaire : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Œil", "Nerf optique"],
     "NORB",

@@ -179,7 +179,7 @@ C(Carte("smdy-m-eti2", "316-02", "seuils", "SMD secondaires", "single", 5,
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("smdy-o-evo1", "316-06", "maladies", "SMD : évolution et traitement", "truefalse", 4,
-    "Syndromes myélodysplasiques : vrai ou faux ?",
+    "Évolution des myélodysplasies : vrai ou faux ?",
     ["Évaluer"],
     ["IPSS-R", "Transformation"],
     "Évolution",
@@ -213,7 +213,7 @@ C(Carte("smdy-q2-dd1", "316-05", "biologie", "Dysmyélopoïèse : diagnostic dif
 
 # --- couverture 2026-12 (vague 27) ---
 C(Carte("smdy-s2-def1", "316-01", "maladies", "Syndromes myélodysplasiques", "truefalse", 3,
-    "Syndromes myélodysplasiques : vrai ou faux ?",
+    "Âge et hémogramme des myélodysplasies : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Moelle", "Sujet âgé"],
     "Définition",
@@ -258,7 +258,7 @@ C(Carte("smdy-c3-tox1", "316-03", "etiologies", "SMD : causes secondaires", "mul
 
 # --- couverture 2026-12 (vague 36) ---
 C(Carte("smdy-d3-eti1", "316-02", "etiologies", "SMD secondaires", "multiple", 2,
-    "Syndrome myélodysplasique secondaire : causes ?",
+    "Myélodysplasie secondaire : quelles expositions rechercher ?",
     ["Agents alkylants", "Radiothérapie", "Benzène"],
     ["Moelle", "Dysplasie"],
     "Causes",

@@ -244,7 +244,7 @@ C(Carte("purp-w-def", "215-01", "signes", "Définition du purpura", "single", 6,
     HEMA, saisie=unique("+Extravasation d’hématies dans le derme", "Vasodilatation capillaire", "Dépôt de mélanine", "Infiltration lymphocytaire de l’épiderme superficiel")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("purp-x-df1", "215-05", "signes", "Définition du purpura", "truefalse", 4,
-    "Purpura : vrai ou faux ?",
+    "Reconnaître un purpura : vrai ou faux ?",
     ["Vrai"],
     ["Hématies", "Pression", "Érythème"],
     "Définition",

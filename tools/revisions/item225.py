@@ -360,7 +360,7 @@ C(Carte("artm-q-tt3", "225-05", "medicaments", "AOMI : antiagrégant", "single",
 
 # --- couverture 2026-12 (vague 8) ---
 C(Carte("artm-h-ia1", "225-07", "signes", "Ischémie dépassée", "truefalse", 5,
-    "Ischémie aiguë de membre : vrai ou faux ?",
+    "Gravité d’une ischémie aiguë de membre : vrai ou faux ?",
     ["Ischémie dépassée : rigidité, marbrures fixes"],
     ["Revascularisation", "Déficit"],
     "Stades",
@@ -541,7 +541,7 @@ C(Carte("artm-n2-ips1", "225-04", "seuils", "Index de pression systolique", "mat
     "IPS normal 0,90-1,40 ; < 0,90 : AOMI ; < 0,50 : ischémie sévère ; > 1,40 : artères incompressibles (médiacalcose : diabète, insuffisance rénale) → index d’orteil. Compléter par écho-doppler, test de marche sur tapis, recherche d’anévrisme de l’aorte abdominale.",
     ESC, saisie=appariement(("IPS 1,10", "Normal"), ("IPS 0,75", "AOMI"), ("IPS 1,60", "Artères incompressibles"))))
 C(Carte("artm-n2-aaa1", "225-12", "signes", "Anévrisme de l’aorte abdominale", "truefalse", 3,
-    "Anévrisme de l’aorte abdominale : vrai ou faux ?",
+    "Anévrisme aortique sous-rénal : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Aorte", "Masse"],
     "Examen",

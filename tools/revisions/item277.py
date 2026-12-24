@@ -11,7 +11,7 @@ LOT = Lot(items=[277], theme={277: "gastro"}, icone={277: "stomach"}, etiquette=
 C = LOT.cartes.append
 
 C(Carte("bili-def", "277-01", "maladies", "Lithiase biliaire et complications", "match", 1,
-    "Associe chaque terme à sa définition.",
+    "Lithiase biliaire : associe chaque terme à sa définition.",
     ["Cholécystolithiase : calculs vésiculaires ; cholédocolithiase : calcul de la VBP ; cholécystite : inflammation de la vésicule"],
     ["Vésicule ou voie biliaire principale", "Complications"],
     "Définition",
@@ -829,7 +829,7 @@ C(Carte("bili-f3-chol1", "277-22", "prises-en-charge", "Lithiase biliaire : indi
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("bili-g3-chol2", "277-09", "imagerie", "Cholécystite : échographie", "multiple", 2,
-    "Cholécystite aiguë : signes échographiques ?",
+    "Cholécystite aiguë lithiasique : quels signes à l’imagerie ?",
     ["Paroi épaissie feuilletée", "Murphy échographique", "Épanchement périvésiculaire"],
     ["Vésicule", "Imagerie"],
     "Échographie",

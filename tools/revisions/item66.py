@@ -434,7 +434,7 @@ C(Carte("p66-trauma-imm", "66-53", "prises-en-charge", "Prise en charge immédia
     "Au décours immédiat : mise en sécurité, réponse aux besoins de base, soutien et écoute sans forcer le récit, information sur les réactions normales et les signes devant faire consulter, repérage des sujets à risque (dissociation, détresse), CUMP en cas d’événement collectif. Le débriefing psychologique systématique en séance unique et les benzodiazépines systématiques ne sont pas recommandés.",
     NICE_PTSD, saisie=vrai_faux("V La mise en sécurité est prioritaire | La mise en sécurité est secondaire", "F Un débriefing systématique en séance unique est recommandé | Un débriefing systématique en séance unique n’est pas recommandé", "F Une benzodiazépine est prescrite systématiquement | Une benzodiazépine n’est pas prescrite systématiquement", "V La dissociation péritraumatique est repérée | La dissociation péritraumatique est sans valeur pronostique")))
 C(Carte("p66-trauma-ancien", "66-53", "scores", "Ancienne règle ou règle actuelle ?", "sort", 3,
-    "Ancienne règle ou règle actuelle ?",
+    "Psychotraumatisme et deuil : ancienne règle ou règle actuelle ?",
     ["Débriefing, deuil et classification ont changé"],
     ["DSM-IV contre DSM-5", "Recommandations NICE"],
     "Évolution",
@@ -757,7 +757,7 @@ C(Carte("p66-s-suic2", "066-11", "prises-en-charge", "Urgence élevée", "single
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("p66-q-dep1", "066-05", "signes", "EDC : critères", "single", 4,
-    "Épisode dépressif caractérisé : durée minimale des symptômes ?",
+    "Diagnostic d’épisode dépressif : combien de temps de symptômes au minimum ?",
     ["2 semaines"],
     ["DSM-5", "Quotidien", "Critère"],
     "Durée",
@@ -1369,7 +1369,7 @@ C(Carte("p66-l-adp2", "066-67", "medicaments", "Antidépresseur et trouble de l�
     "Le traitement du trouble de l’adaptation repose sur la psychothérapie de soutien ; un antidépresseur ne se discute que si l’évolution se fait vers un EDC ou un trouble anxieux caractérisé ; anxiolytique bref possible.",
     HAS, saisie=unique("+Évolution vers un EDC", "Dès le diagnostic", "Si le stresseur persiste 1 semaine", "En prévention chez le patient hospitalisé")))
 C(Carte("p66-l-per1", "066-71", "seuils", "Prévalence des troubles de la personnalité", "match", 4,
-    "Population et prévalence : appariez.",
+    "Troubles de la personnalité, population et prévalence : appariez.",
     ["Appariement"],
     ["Personnalité", "Fréquence"],
     "Prévalences",
@@ -1841,14 +1841,14 @@ C(Carte("p66-f3-somat1", "066-05", "signes", "Dépression : signes somatiques", 
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("p66-g3-edc1", "066-01", "maladies", "Épisode dépressif : critères de durée", "unique", 2,
-    "Épisode dépressif caractérisé : durée minimale des symptômes ?",
+    "Épisode dépressif caractérisé : depuis quand doivent durer les symptômes ?",
     ["2 semaines"],
     ["Dépression", "Critères"],
     "Durée",
     "Épisode dépressif caractérisé (DSM-5) : au moins 5 symptômes sur 9 dont humeur dépressive ou perte d’intérêt, presque tous les jours depuis au moins 2 semaines, avec souffrance ou altération du fonctionnement ; trouble dépressif récurrent : au moins 2 épisodes séparés d’au moins 2 mois.",
     HAS, saisie=unique("+2 semaines", "3 jours", "1 semaine", "6 mois consécutifs")))
 C(Carte("p66-g3-psy1", "066-28", "prises-en-charge", "Dépression : avis psychiatrique", "multiple", 2,
-    "Épisode dépressif : situations justifiant un avis psychiatrique ?",
+    "Épisode dépressif : quand orienter vers un spécialiste ?",
     ["Caractéristiques psychotiques", "Suspicion de bipolarité", "Échec de deux traitements"],
     ["Dépression", "Orientation"],
     "Avis",
@@ -2065,7 +2065,7 @@ C(Carte("p66-n3-hos1", "066-66", "prises-en-charge", "Troubles anxieux : hospita
     "L’hospitalisation en psychiatrie est rare dans les troubles anxieux et le trouble de l’adaptation : risque suicidaire élevé, épisode dépressif sévère associé, isolement social ou contexte ne permettant pas une prise en charge ambulatoire, sevrage complexe (benzodiazépines, alcool), échec du traitement ambulatoire.",
     HAS, saisie=multiple("+Risque suicidaire élevé", "+Dépression sévère associée", "+Sevrage complexe", "+Échec de la prise en charge ambulatoire", "Première attaque de panique isolée", "Angoisse légère passagère")))
 C(Carte("p66-n3-tic1", "066-38", "maladies", "TOC de l’enfant : spécificités", "truefalse", 2,
-    "TOC de l’enfant et de l’adolescent : vrai ou faux ?",
+    "Trouble obsessionnel compulsif avant 18 ans : vrai ou faux ?",
     ["Vrai/Faux"],
     ["Enfant", "Rituels"],
     "Spécificités",
@@ -3073,3 +3073,10 @@ C(Carte("v71-066-80", "066-31", "prises-en-charge", "S’exposer pour guérir", 
     "Thérapie",
     "Elle repose sur l’exposition graduée.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Thérapie cognitivo-comportementale", "Hypnose de spectacle", "Psychanalyse de dix ans", "Thérapie de couple")))
+C(Carte("v71-066-81", "066-54", "prises-en-charge", "Laisser parler, sans forcer", "unique", 2,
+    "Survivants d’un accident collectif : quelle séance de groupe immédiate éviter ?",
+    ["Débriefing psychologique systématique"],
+    ["Récit détaillé imposé", "Risque d’aggraver le stress"],
+    "Pratique",
+    "Un soutien pragmatique est préféré.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Débriefing psychologique systématique", "Premiers secours psychologiques", "Information sur les réactions possibles", "Contact avec les proches")))

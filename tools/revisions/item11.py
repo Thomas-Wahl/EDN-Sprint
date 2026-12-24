@@ -60,7 +60,7 @@ C(Carte("vio-depist3", "11-03", "prises-en-charge", "Conduite après repérage",
     "Écouter sans juger et croire, évaluer le danger (scénario de protection), soigner les lésions, rédiger un certificat descriptif (ITT), informer des droits et orienter (3919, 119 pour les enfants, 17 en urgence, associations, unité médico-judiciaire), signaler si mineur, personne vulnérable ou danger immédiat avec emprise.",
     HAS_VC, saisie=ordre("Écouter et croire", "Évaluer le danger", "Soigner les lésions", "Rédiger un certificat descriptif", "Orienter et, si besoin, signaler")))
 C(Carte("vio-couple", "11-04", "mecanismes", "Cycle de la violence conjugale", "order", 2,
-    "Ordonne les phases du cycle de la violence conjugale",
+    "Violence conjugale : ordonne les phases du cycle",
     ["Tension, agression, justification, lune de miel"],
     ["Emprise", "Cycles de plus en plus rapprochés"],
     "Cycle",
@@ -199,7 +199,7 @@ C(Carte("vio-w-instit-ehpad", "011-08", "sante-publique", "Violences institution
     "Une organisation qui impose des pratiques portant atteinte à la dignité ou à l’autonomie (protections imposées, horaires rigides) constitue une maltraitance institutionnelle, même sans intention individuelle.",
     HAS_BT, saisie=unique("+Maltraitance institutionnelle", "Bientraitance", "Soin de confort", "Choix individuel du résident accepté par la famille")))
 C(Carte("vio-w-instit-vf", "011-08", "sante-publique", "Violences institutionnelles", "truefalse", 6,
-    "Violences institutionnelles : vrai ou faux ?",
+    "Violences en institution : vrai ou faux ?",
     ["Organisation qui maltraite"],
     ["Structure", "Bientraitance", "Signalement"],
     "Responsabilité collective",
@@ -281,7 +281,7 @@ C(Carte("vio-w-conflit-desc", "011-06", "prises-en-charge", "Violences dans la r
     ONVS, saisie=unique("+Désescalade verbale", "Contention immédiate", "Hausser le ton", "Ignorer le patient jusqu’à son tour")))
 # --- couverture 2026-12 (vague 1) ---
 C(Carte("vio-x-dp1", "011-03", "sante-publique", "Repérage des violences", "truefalse", 4,
-    "Repérage des violences conjugales : vrai ou faux ?",
+    "Parler des violences conjugales en consultation : vrai ou faux ?",
     ["Vrai"],
     ["Question", "Soignant", "Grossesse"],
     "Repérage",
