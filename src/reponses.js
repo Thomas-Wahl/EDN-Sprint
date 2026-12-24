@@ -799,14 +799,29 @@ const opposites = [/hypo/g, /hyper/g, /\bin/g, /\ba/g, /anti/g, /pre/g, /post/g,
 const typoGuard = (a, b) =>
   a.replace(/\D/g, '') !== b.replace(/\D/g, '') ||
   opposites.some((pattern) => (a.match(pattern) ?? []).length !== (b.match(pattern) ?? []).length);
-let knownAnswerKeys = null;
+// Toutes les réponses de la banque, préparées pendant les temps libres (warmUp, game.js).
+const knownAnswerKeys = new Set();
+const listKnownAnswers = inSteps(function* () {
+  const known = new Set();
+  let index = 0;
+  for (const labels of [...Object.values(answerCatalog), ...cards.map((card) => card.answers)]) {
+    for (const label of labels) {
+      if (known.has(label)) continue;
+      known.add(label);
+      knownAnswerKeys.add(normalizeAnswer(label));
+      if (++index % 50 === 0) yield;
+    }
+  }
+});
 function typoMatch(answer, card) {
   if (answer.length < 6) return null;
-  knownAnswerKeys ??= new Set(
-    Object.values(answerCatalog).flat().concat(cards.flatMap((c) => c.answers)).map(normalizeAnswer),
-  );
-  const own = new Set(card.answers.flatMap(answerKeys));
-  if (knownAnswerKeys.has(answer) && !own.has(answer)) return null;
+  const candidate = nearAnswer(answer, card);
+  if (candidate === null) return null;
+  // La saisie est elle-même une autre réponse connue : ce n’est pas une faute de frappe.
+  listKnownAnswers();
+  return knownAnswerKeys.has(answer) && !card.answers.flatMap(answerKeys).includes(answer) ? null : candidate;
+}
+function nearAnswer(answer, card) {
   for (const candidate of card.answers)
     for (const key of answerKeys(candidate)) {
       const limit = Math.min(key.length, answer.length) >= 14 ? 2 : 1;
@@ -849,12 +864,19 @@ function highlight() {
   if (selected < 0) el('answer').removeAttribute('aria-activedescendant');
   else el('answer').setAttribute('aria-activedescendant', 'option-' + selected);
 }
+// Propositions d’une catégorie avec leur texte de comparaison, préparées une seule fois.
+const suggestionTexts = new Map();
+function suggestionsFor(category) {
+  if (!suggestionTexts.has(category))
+    suggestionTexts.set(category, answerCatalog[category].map((value) => ({ value, text: normalizeAnswer(value) })));
+  return suggestionTexts.get(category);
+}
 function updateSuggestions() {
   closeSuggestions();
   const query = normalizeAnswer(el('answer').value);
   if (!query || !round?.active || round.current.input) return;
-  suggestions = (answerCatalog[round.current.category] ?? round.current.answers)
-    .map((value) => ({ value, text: normalizeAnswer(value) }))
+  const { category, answers } = round.current;
+  suggestions = (answerCatalog[category] ? suggestionsFor(category) : answers.map((value) => ({ value, text: normalizeAnswer(value) })))
     .filter((option) => option.text.includes(query))
     // Saisie exacte d’abord, puis les débuts de mot, puis les plus courtes.
     .sort(

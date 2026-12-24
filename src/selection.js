@@ -28,10 +28,11 @@ function effectiveDifficulty(card, history) {
 // décroît avec l’écart entre sa difficulté et le niveau. Quand aucune carte
 // n’atteint le niveau, l’écart se compte depuis les cartes les plus proches.
 const levelSpread = 1.5;
+// Retourne la proximité de chaque carte, dans l’ordre de la liste.
 function levelWeights(level, pool, history) {
   const gaps = pool.map((card) => Math.abs(effectiveDifficulty(card, history) - level));
   const nearest = gaps.reduce((best, gap) => Math.min(best, gap), Infinity);
-  return new Map(pool.map((card, i) => [card.id, Math.exp(-Math.max(0, gaps[i] - nearest) / levelSpread)]));
+  return gaps.map((gap) => Math.exp(-Math.max(0, gap - nearest) / levelSpread));
 }
 // Fenêtre de difficulté des combos : au moins ±2 autour du niveau, élargie
 // jusqu’aux cartes existantes les plus proches.
@@ -40,10 +41,8 @@ function comboRadius(level) {
   return Math.max(2, nearest + 1);
 }
 
-// Mots des réponses et des choix d’une carte (plus de 3 lettres), mis en cache.
-const answerWordsCache = new Map();
+// Mots des réponses et des choix d’une carte (plus de 3 lettres).
 function answerWords(card) {
-  if (answerWordsCache.has(card.id)) return answerWordsCache.get(card.id);
   const input = card.input ?? {};
   const labels = [
     ...card.answers,
@@ -53,26 +52,25 @@ function answerWords(card) {
     ...(input.items ?? []).map((entry) => entry[0]),
     ...(input.statements ?? []).map((entry) => entry[0]),
   ];
-  const words = new Set(labels.flatMap((label) => labelKey(String(label)).split(' ')).filter((w) => w.length > 3));
-  answerWordsCache.set(card.id, words);
-  return words;
+  return new Set(labels.flatMap((label) => labelKey(String(label)).split(' ')).filter((w) => w.length > 3));
 }
 
 // Cartes jumelles : deux items posent parfois la même question avec presque
 // les mêmes réponses. Elles ne reviennent pas dans la même fenêtre de variété.
-const twinsOf = (() => {
-  const words = answerWords;
+const twins = new Map();
+const findTwins = inSteps(function* () {
   const groups = new Map();
-  for (const card of cards) {
+  for (const [index, card] of cards.entries()) {
+    if (index % 50 === 49) yield;
     const key = labelKey(card.opening?.context ?? '');
     if (key.split(' ').length < 4) continue;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(card);
   }
-  const twins = new Map();
   for (const group of groups.values()) {
     if (group.length < 2 || group.length > 12) continue;
-    const sets = group.map(words);
+    yield;
+    const sets = group.map(answerWords);
     for (let a = 0; a < group.length; a++)
       for (let b = a + 1; b < group.length; b++) {
         const shared = [...sets[a]].filter((w) => sets[b].has(w)).length;
@@ -83,10 +81,18 @@ const twinsOf = (() => {
         }
       }
   }
-  return twins;
-})();
+});
+// Les calculs qui portent sur toute la banque (jumelles, parenté) avancent
+// pendant les temps libres (warmUp, game.js). Temps qu’un tirage peut encore leur
+// donner s’ils ne sont pas finis : sans limite pour le simulateur, quelques
+// millisecondes en jeu. Une partie lancée dès l’ouverture de la page fait donc
+// ses premiers tirages sur un calcul partiel plutôt que de figer l’écran.
+let drawPatience = Infinity;
+const drawDeadline = () => (drawPatience === Infinity ? Infinity : performance.now() + drawPatience);
+const twinsOf = (id) => twins.get(id) ?? [];
 function withTwins(ids) {
-  for (const id of [...ids]) for (const twin of twinsOf.get(id) ?? []) ids.add(twin);
+  findTwins(drawDeadline());
+  for (const id of [...ids]) for (const twin of twinsOf(id)) ids.add(twin);
   return ids;
 }
 function recentCardIds() {
@@ -181,7 +187,8 @@ for (const card of cards) {
 // réapprentissage ; de préférence jamais vue, et d’autant plus probable
 // qu’elle partage de mots-réponses avec la carte ratée (même notion, autre forme).
 function siblingFor(card, states, recent, now) {
-  const twins = new Set(twinsOf.get(card.id) ?? []);
+  countKinWords(drawDeadline());
+  const twins = new Set(twinsOf(card.id));
   const options = (cardsByObjective.get(card.objective) ?? []).filter((other) => {
     if (other.id === card.id || other.id === lastCard || twins.has(other.id) || recent.has(other.id)) return false;
     if (!playableCards.has(other.id)) return false;
@@ -202,28 +209,48 @@ const kinStop = new Set(
   ('chez dans pour avec sans sont quel quelle quels quelles vrai faux plus chaque associer associe classer classe ' +
     'ordonner ordonne ranger range entre leur leurs cette').split(' '),
 );
-function kinSets(card) {
-  if (!kinWords.size)
-    for (const each of cards) {
-      const input = each.input ?? {};
-      const right = [
-        ...(input.options?.filter((option) => option.correct).map((option) => option.label) ??
-          input.pairs?.flat() ?? input.steps ?? input.statements?.map(([text]) => text) ??
-          (input.items ? [...input.items.map(([label]) => label), ...input.columns] : each.answers.slice(0, 1))),
-      ];
-      const words = (texts) =>
-        texts.flatMap((text) => labelKey(String(text)).split(' '))
-          .filter((word) => (word.length > 3 || /\d/.test(word)) && !kinStop.has(word))
-          .map((word) => word.replace(/(ques|que|es|e|s|x)$/, ''));
-      const answer = new Set(words(right));
-      const all = new Set([...answer, ...words([each.opening?.context ?? ''])]);
-      kinWords.set(each.id, [answer, all]);
-      for (const word of all) kinCount.set(word, (kinCount.get(word) ?? 0) + 1);
+// Racines d’un mot de l’énoncé ; les mêmes mots reviennent sans cesse d’une carte à l’autre.
+const kinStems = new Map();
+function kinStemsOf(token) {
+  let stems = kinStems.get(token);
+  if (!stems) {
+    stems = labelKey(token)
+      .split(' ')
+      .filter((word) => (word.length > 3 || /\d/.test(word)) && !kinStop.has(word))
+      .map((word) => word.replace(/(ques|que|es|e|s|x)$/, ''));
+    kinStems.set(token, stems);
+  }
+  return stems;
+}
+function kinWordsOf(card) {
+  const input = card.input ?? {};
+  const right =
+    input.options?.filter((option) => option.correct).map((option) => option.label) ??
+    input.pairs?.flat() ?? input.steps ?? input.statements?.map(([text]) => text) ??
+    (input.items ? [...input.items.map(([label]) => label), ...input.columns] : card.answers.slice(0, 1));
+  const collect = (words, texts) => {
+    for (const text of texts) for (const token of String(text).split(' ')) for (const stem of kinStemsOf(token)) words.add(stem);
+    return words;
+  };
+  const answer = collect(new Set(), right);
+  return [answer, collect(new Set(answer), [card.opening?.context ?? ''])];
+}
+// Une carte sur cent, puis les suivantes : même inachevé, le compte reste
+// représentatif de toute la banque.
+let kinCounted = 0;
+const countKinWords = inSteps(function* () {
+  for (let start = 0; start < 100; start++)
+    for (let index = start; index < cards.length; index += 100) {
+      for (const word of kinWordsOf(cards[index])[1]) kinCount.set(word, (kinCount.get(word) ?? 0) + 1);
+      if (++kinCounted % 25 === 0) yield;
     }
-  return kinWords.get(card.id) ?? [new Set(), new Set()];
+});
+function kinSets(card) {
+  if (!kinWords.has(card.id)) kinWords.set(card.id, kinWordsOf(card));
+  return kinWords.get(card.id);
 }
 function kinship(card, other) {
-  const weigh = (words) => words.reduce((sum, word) => sum + Math.log(cards.length / kinCount.get(word)) ** 2, 0);
+  const weigh = (words) => words.reduce((sum, word) => sum + Math.log(Math.max(2, kinCounted) / (kinCount.get(word) ?? 1)) ** 2, 0);
   const cosine = (a, b) => {
     const norm = Math.sqrt(weigh([...a]) * weigh([...b]));
     return norm ? weigh([...a].filter((word) => b.has(word))) / norm : 0;
@@ -238,7 +265,8 @@ function kinship(card, other) {
 // espacée normalement sans que la question elle-même soit apprise par cœur.
 const KIN_THRESHOLD = 0.4;
 function relayFor(card, states, recent, now) {
-  const twins = new Set(twinsOf.get(card.id) ?? []);
+  countKinWords(drawDeadline());
+  const twins = new Set(twinsOf(card.id));
   const options = [];
   for (const other of cardsByObjective.get(card.objective) ?? []) {
     if (other.id === card.id || other.id === lastCard || twins.has(other.id) || recent.has(other.id)) continue;
@@ -298,10 +326,10 @@ function selectCard() {
   // reviennent presque que par la répétition espacée (dueReview), qui sait quand
   // les reposer et sous quelle variante.
   const closeness = levelWeights(level, pool, history);
-  return weightedPick(pool, (card) => {
+  return weightedPick(pool, (card, index) => {
     const record = history.get(card.id);
     const review = !record ? 4 : record.last.outcome === 'correct' ? 0.15 : 0.6;
-    return cardShare(card) * itemScale(card.item) * closeness.get(card.id) * review;
+    return card.drawWeight * closeness[index] * review;
   });
 }
 
@@ -334,6 +362,8 @@ const coveredItemWeight = (item) => coveredItemWeights.get(item) ?? 1e-5;
 const rawItemWeights = new Map();
 for (const card of cards) rawItemWeights.set(card.item, (rawItemWeights.get(card.item) ?? 0) + cardShare(card));
 const itemScale = (item) => coveredItemWeight(item) / (rawItemWeights.get(item) || 1);
+// Part fixe du poids d’une carte : elle ne dépend ni du joueur ni du niveau.
+for (const card of cards) card.drawWeight = cardShare(card) * itemScale(card.item);
 
 // Chaque candidat occupe une portion de la somme des poids. On tire un
 // point dans cette somme, puis on repère la portion correspondante.

@@ -145,6 +145,13 @@ Seconde relecture du 22 décembre 2026 (questions v70 sans chiffre)
     mot de l'énoncé et orientait mal (« Cadre légal » pour une douleur de la
     fosse iliaque droite, à cause du mot « droit »).
 
+Fluidité (24 décembre 2026)
+  Le jeu se figeait à chaque réponse sur un PC modeste : le tableau de
+  progression était reconstruit en entier, pour toute la banque. Il ne l'est
+  plus que s'il est à l'écran. Processeur ralenti 4 fois : 1,8 s de blocage
+  par réponse avant, environ 0,1 s après ; première révision, 4 s avant,
+  moins de 0,3 s après. Les tirages du simulateur sont inchangés.
+
 Affichage sur téléphone (22 décembre 2026)
   Le panneau de réponse cachait l'énoncé, puis le rappelait coupé sur une
     ligne. L'énoncé s'affiche maintenant en entier en haut du panneau, dès le

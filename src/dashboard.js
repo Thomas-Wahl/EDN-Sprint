@@ -50,15 +50,24 @@ let dashboardFilter = null;
 const normalizeSearch = (str) =>
   str.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('fr').trim();
 
+// Une liste de cartes couvre toujours les mêmes objectifs : le compte est gardé.
+const coveredObjectives = kept((linkedCards) => new Set(linkedCards.map((card) => card.objective)).size);
 function totalCoverage(goals, linkedCards, history) {
-  const covered = new Set(linkedCards.map((card) => card.objective));
-  const mastered = new Set(
-    linkedCards.filter((card) => history.get(card.id)?.correct > 0).map((card) => card.objective),
-  );
+  const mastered = new Set();
+  for (const card of linkedCards) if (history.get(card.id)?.correct > 0) mastered.add(card.objective);
   return {
     total: goals.length,
-    covered: covered.size,
+    covered: coveredObjectives(linkedCards),
     mastered: mastered.size,
+  };
+}
+// Les fiches du tableau ne changent pas pendant la partie, seuls leurs chiffres
+// changent : chacune est construite à son premier affichage, puis gardée.
+function kept(build) {
+  const cache = new Map();
+  return (source) => {
+    if (!cache.has(source)) cache.set(source, build(source));
+    return cache.get(source);
   };
 }
 
@@ -83,14 +92,15 @@ let mastery = { objectives: new Map(), memory: new Map() };
 function computeMastery(now = Date.now()) {
   const memory = memoryStates();
   const objectives = new Map();
-  for (const card of cards) {
-    const value = cardMemory(memory.get(card.id), now);
-    const entry = objectives.get(card.objective) ?? { green: 0, red: 0, n: 0, tested: 0 };
+  // Une carte jamais vue ne compte que dans le nombre de cartes de son objectif.
+  for (const [id, state] of memory) {
+    const { objective } = cardsById.get(id);
+    const value = cardMemory(state, now);
+    const entry = objectives.get(objective) ?? { green: 0, red: 0, n: cardsPerObjective.get(objective), tested: 0 };
     entry.green += value.green;
     entry.red += value.red;
-    entry.n++;
-    entry.tested += Number(memory.has(card.id));
-    objectives.set(card.objective, entry);
+    entry.tested++;
+    objectives.set(objective, entry);
   }
   for (const entry of objectives.values()) {
     entry.green /= entry.n;
@@ -199,7 +209,7 @@ function itemLabel(item) {
   return item.id === 'lca' ? name : 'Item ' + item.id + ' · ' + name;
 }
 
-function itemEntry(item) {
+const itemEntry = kept((item) => {
   const label = itemLabel(item);
   return {
     label,
@@ -254,7 +264,7 @@ function itemEntry(item) {
       return rows;
     },
   };
-}
+});
 // Une UE regroupe tous ses items, y compris ceux qui n’ont pas encore de carte.
 function sectionEntry(code, name) {
   const items = [...dashboardItems.values()].filter((item) => item.section === code);
@@ -284,8 +294,7 @@ function sectionEntry(code, name) {
 function subjectEntry(name, ids) {
   if (ids.has('lca')) {
     const entry = itemEntry(dashboardItems.get('lca'));
-    entry.search += ' LCA';
-    return entry;
+    return { ...entry, search: entry.search + ' LCA' };
   }
   const items = [...ids].map((id) => dashboardItems.get(id));
   const objectives = items.flatMap((item) => item.objectives);
@@ -342,12 +351,14 @@ function revisionDetail(detail, source) {
   return row;
 }
 
-function notionEntry(notion) {
+const notionEntry = kept((notion) => {
   const related = notion.cards.map((id) => cardsById.get(id));
-  const meanings = relatedAbbreviations([notion.label, ...related.flatMap((card) => card.answers)]);
+  const meanings = () => relatedAbbreviations([notion.label, ...related.flatMap((card) => card.answers)]);
   return {
     label: notion.label,
-    search: [notion.label, ...notion.items, ...meanings].join(' '),
+    get search() {
+      return [notion.label, ...notion.items, ...meanings()].join(' ');
+    },
     stats(history) {
       const count = notion.cards.length;
       const won = notion.cards.filter((id) => history.get(id)?.correct > 0).length;
@@ -365,31 +376,33 @@ function notionEntry(notion) {
       for (const { detail, source } of related) details.set(detail, source);
       if (notion.note) details.set(notion.note.detail, notion.note.source);
       return [
-        ...meanings.map((meaning) => dashboardNode('li', meaning, 'revision-abbreviation')),
+        ...meanings().map((meaning) => dashboardNode('li', meaning, 'revision-abbreviation')),
         ...[...details].map(([detail, source]) => revisionDetail(detail, source)),
         ...notion.items.map((id) => dashboardNode('li', itemLabel(dashboardItems.get(id)))),
       ];
     },
   };
-}
+});
 
 const playableIds = new Set(cards.map((card) => card.id));
 for (const notion of ednProgramme.notions) notion.cards = notion.cards.filter((id) => playableIds.has(id));
 const cataloguedCardIds = new Set(ednProgramme.notions.flatMap((notion) => notion.cards));
 
-function contextualEntry(card) {
+const contextualEntry = kept((card) => {
   return {
     id: card.id,
     label: fillTemplate(card.opening.context, false),
     kicker: card.opening.label,
     hue: themes[card.theme]?.hue,
-    search: [
-      card.subject,
-      itemLabel(dashboardItems.get(card.item)),
-      card.opening.label,
-      card.opening.context.replace(/[{}|]/g, ' '),
-      ...card.answers,
-    ].join(' '),
+    get search() {
+      return [
+        card.subject,
+        itemLabel(dashboardItems.get(card.item)),
+        card.opening.label,
+        card.opening.context.replace(/[{}|]/g, ' '),
+        ...card.answers,
+      ].join(' ');
+    },
     stats(history) {
       const mastered = Number(history.get(card.id)?.correct > 0);
       const memory = cardsMemory([card.id]);
@@ -409,51 +422,95 @@ function contextualEntry(card) {
       ];
     },
   };
-}
+});
+
+// Rubriques du tableau, construites à leur premier affichage.
+const programmeGroups = kept(() => ({
+  sections: Object.entries(ednProgramme.sections).map(([code, name]) => sectionEntry(code, name)),
+  subjects: new Map([...dashboardSubjects].map(([name, ids]) => [name, subjectEntry(name, ids)])),
+}));
+const contextualCards = kept(() => cards.filter((card) => !cataloguedCardIds.has(card.id)));
+const kindNotions = kept((kind) => {
+  const notions = ednProgramme.notions.filter((notion) => notion.kind === kind && notion.cards.length);
+  return { notions, cards: notions.flatMap((notion) => notion.cards) };
+});
+// Textes de recherche : longs à préparer pour toute la banque. Le calcul avance
+// dès que le champ de recherche est choisi (warmUp, game.js).
+const searchText = kept((entry) => normalizeSearch(entry.search));
+const prepareSearch = inSteps(function* () {
+  for (const [index, notion] of ednProgramme.notions.entries()) {
+    if (index % 10 === 9) yield;
+    if (notion.cards.length) searchText(notionEntry(notion));
+  }
+  for (const [index, card] of contextualCards().entries()) {
+    if (index % 20 === 19) yield;
+    searchText(contextualEntry(card));
+  }
+});
+
+// Le détail du tableau est sous la piste. Tant qu’il est hors de l’écran, il
+// n’est pas reconstruit à chaque réponse : il l’est quand le joueur y descend.
+let resultsVisible = false;
+let resultsStale = false;
+new IntersectionObserver(
+  (entries) => {
+    resultsVisible = entries.at(-1).isIntersecting;
+    if (resultsVisible && resultsStale) renderResults(historyIndex());
+  },
+  { rootMargin: '200px' },
+).observe(document.getElementById('results'));
 
 function renderDashboard(history) {
   computeMastery();
   renderMasteryHeader();
+  const won = new Set();
+  for (const [id, record] of history) {
+    const card = cardsById.get(id);
+    if (record.correct > 0 && inScope(card.item)) won.add(card.objective);
+  }
+  let covered = 0;
+  let total = 0;
+  for (const item of scopedItems()) {
+    total += item.objectives.length;
+    covered += coveredObjectives(item.cards);
+  }
+  el('coverage').textContent =
+    covered + ' / ' + total + ' objectifs couverts · ' + won.size + ' réussis au moins une fois';
+  if (resultsVisible || !el('results').childElementCount) renderResults(history);
+  else resultsStale = true;
+}
+// Fiches ajoutées à la fois dans une longue liste ; la suite arrive au défilement.
+const rowsPerPage = 60;
+function renderResults(history) {
+  resultsStale = false;
   const query = normalizeSearch(el('progressSearch').value ?? '');
   const gaps = el('onlyGaps').checked;
   const filter = JSON.stringify([query, gaps]);
   if (filter !== dashboardFilter) dashboardScroll.clear();
   dashboardFilter = filter;
-  const total = totalCoverage(
-    scopedItems().flatMap((item) => item.objectives),
-    cards.filter((card) => inScope(card.item)),
-    history,
-  );
-  el('coverage').textContent =
-    total.covered + ' / ' + total.total + ' objectifs couverts · ' +
-    total.mastered + ' réussis au moins une fois';
-  const sections = [
-    ['Programme', [
+  const programme = () => {
+    const { sections, subjects } = programmeGroups();
+    return [
       // Les 367 items, du plus au moins probable : la recherche les retrouve par numéro.
       ['priorites', 'Par item · du plus au moins probable aux EDN',
         scopedItems()
           .filter((item) => item.cards.length)
           .sort((a, b) => (itemShare(b.id) ?? 0) - (itemShare(a.id) ?? 0))
           .map(itemEntry)],
-      ['ue', 'Par UE · tout le programme',
-        Object.entries(ednProgramme.sections).map(([code, name]) => sectionEntry(code, name))],
+      ['ue', 'Par UE · tout le programme', sections],
       ['matieres', 'Par matière',
-        [...dashboardSubjects].filter(([, ids]) => [...ids].some(inScope)).map(([name, ids]) => subjectEntry(name, ids))],
-    ]],
-    ['Fiches de révision', conceptGroups.map(([kind, label]) => [
-      kind, label, ednProgramme.notions.filter((notion) => notion.kind === kind).map(notionEntry),
-    ])],
-    ['Cas pratiques', [
-      ['questions', 'Questions en contexte',
-        cards.filter((card) => !cataloguedCardIds.has(card.id)).map(contextualEntry)],
-    ]],
-  ];
+        [...dashboardSubjects].filter(([, ids]) => [...ids].some(inScope)).map(([name]) => subjects.get(name))],
+    ];
+  };
   const panels = [];
   function renderGroup([key, label, entries], forceOpen = false) {
     const filtered = entries
-      .filter((entry) => !query || normalizeSearch(entry.search).includes(query))
-      .map((entry) => ({ entry, tally: entry.stats(history) }))
-      .filter(({ tally }) => !gaps || (key === 'questions' ? tally.mastered === 0 : tally.covered < tally.total));
+      .filter((entry) => !query || searchText(entry).includes(query))
+      .filter((entry) => {
+        if (!gaps) return true;
+        const tally = entry.stats(history);
+        return key === 'questions' ? tally.mastered === 0 : tally.covered < tally.total;
+      });
     const details = dashboardNode('details', undefined, 'dashboard-group');
     details.open = forceOpen || (query ? filtered.length > 0 : dashboardOpen.has(key));
     const summary = dashboardNode('summary', label + ' · ' + filtered.length);
@@ -464,12 +521,16 @@ function renderDashboard(history) {
       body.setAttribute('role', 'region');
       body.setAttribute('aria-label', label);
       body.onscroll = () => {
-        if (body.isConnected && details.open) dashboardScroll.set(key, body.scrollTop);
+        if (!body.isConnected || !details.open) return;
+        dashboardScroll.set(key, body.scrollTop);
+        fillRows(body.scrollTop);
       };
     }
     details.append(summary, body);
-    function renderEntries() {
-      const rows = filtered.map(({ entry, tally }) => {
+    let shown = 0;
+    function addRows() {
+      const rows = filtered.slice(shown, shown + rowsPerPage).map((entry) => {
+        const tally = entry.stats(history);
         const nested = dashboardNode('details', undefined, 'dashboard-entry');
         const header = dashboardNode('summary');
         const line = lineMeters(entry.label, tally);
@@ -500,45 +561,52 @@ function renderDashboard(history) {
         };
         return nested;
       });
-      if (!rows.length) rows.push(dashboardNode('p', 'Aucun résultat.'));
-      body.replaceChildren(...rows);
+      shown += rows.length;
+      if (!filtered.length) rows.push(dashboardNode('p', 'Aucun résultat.'));
+      body.append(...rows);
+    }
+    // Garde toujours un écran d’avance sous la position de lecture.
+    function fillRows(position) {
+      while (shown < filtered.length && body.scrollHeight < position + 2 * body.clientHeight + 200) addRows();
     }
     details.ontoggle = () => {
       if (!details.isConnected) return;
       if (details.open) {
         if (!query) dashboardOpen.add(key);
-        if (!body.children.length) renderEntries();
-        body.scrollTop = dashboardScroll.get(key) ?? 0;
+        if (!body.children.length) addRows();
+        const position = dashboardScroll.get(key) ?? 0;
+        if (position) {
+          fillRows(position);
+          body.scrollTop = position;
+        }
       } else if (!query) dashboardOpen.delete(key);
     };
-    if (details.open) renderEntries();
+    if (details.open) addRows();
     panels.push(details);
     return details;
   }
   const fiches = conceptGroups.map(([kind, label]) => [
     kind,
     label,
-    ednProgramme.notions
-      .filter((notion) => notion.kind === kind && notion.cards.length)
-      .map(notionEntry),
+    kindNotions(kind).notions.map(notionEntry),
   ]);
   // À revoir : notions dont une question a été manquée lors du dernier essai.
   const missed = (id) => {
     const record = history.get(id);
     return record && record.last.outcome !== 'correct';
   };
-  const review = [
+  const review = () => [
     'revoir',
     'Questions manquées au dernier essai',
     [
       ...ednProgramme.notions.filter((notion) => notion.cards.some(missed)).map(notionEntry),
-      ...cards.filter((card) => !cataloguedCardIds.has(card.id) && missed(card.id)).map(contextualEntry),
+      ...contextualCards().filter((card) => missed(card.id)).map(contextualEntry),
     ],
   ];
   const session = sessionAttempts().filter((attempt) => attempt.date >= sessionSince && cardsById.has(attempt.card));
   const memory = memoryStates();
   const now = Date.now();
-  const dueIds = cards.filter((card) => memory.get(card.id)?.due <= now).map((card) => card.id);
+  const dueIds = [...memory].filter(([, state]) => state.due <= now).map(([id]) => id);
   if (session.length && !dashboardTabChosen) dashboardTab = 'session';
   const tabs = [
     ['session', 'Session · ' + session.length],
@@ -557,18 +625,22 @@ function renderDashboard(history) {
       dashboardTab = key;
       dashboardTabChosen = true;
       el('progressSearch').value = '';
-      renderDashboard(history);
+      renderResults(history);
     };
     nav.append(tab);
   }
   const content = [];
   if (query) {
     // Une recherche parcourt toutes les rubriques et n’affiche que celles qui répondent.
-    const groups = [...sections[0][1], ...fiches, ...sections[2][1]].map((group) => renderGroup(group));
+    const groups = [
+      ...programme(),
+      ...fiches,
+      ['questions', 'Questions en contexte', contextualCards().map(contextualEntry)],
+    ].map((group) => renderGroup(group));
     content.push(...groups.filter((group) => group.open));
     if (!content.length) content.push(dashboardNode('p', 'Aucun résultat.'));
   } else if (dashboardTab === 'programme') {
-    content.push(...sections[0][1].map((group) => renderGroup(group)));
+    content.push(...programme().map((group) => renderGroup(group)));
   } else if (dashboardTab === 'revoir') {
     content.push(...memorySummary(memory, now));
     if (dueIds.length)
@@ -580,7 +652,7 @@ function renderDashboard(history) {
       content.push(focusButton((ids.length > 1 ? 'Rejouer les ' + ids.length + ' questions manquées' : 'Rejouer la question manquée') + ' jusqu’à la réussite', {
         label: 'Questions manquées', mode: 'errors', ids: new Set(ids),
       }));
-    content.push(renderGroup(review, true));
+    content.push(renderGroup(review(), true));
   } else if (dashboardTab === 'session') {
     content.push(...sessionSummary(session, history));
     const wrong = new Map();
@@ -597,10 +669,7 @@ function renderDashboard(history) {
   } else {
     const grid = dashboardNode('div', undefined, 'notion-grid');
     fiches.forEach(([kind, label, entries], index) => {
-      const kindCards = ednProgramme.notions
-        .filter((notion) => notion.kind === kind)
-        .flatMap((notion) => notion.cards);
-      const memory = cardsMemory(kindCards);
+      const memory = cardsMemory(kindNotions(kind).cards);
       const tile = dashboardNode('button', undefined, 'notion-tile');
       tile.type = 'button';
       tile.style.setProperty('--tile-hue', String((index * 360) / fiches.length));
@@ -618,16 +687,14 @@ function renderDashboard(history) {
       );
       tile.onclick = () => {
         dashboardKind = dashboardKind === kind ? null : kind;
-        renderDashboard(history);
+        renderResults(history);
       };
       grid.append(tile);
     });
     content.push(grid);
     const chosen = fiches.find(([kind]) => kind === dashboardKind);
     if (chosen) {
-      const ids = new Set(
-        ednProgramme.notions.filter((notion) => notion.kind === dashboardKind).flatMap((notion) => notion.cards),
-      );
+      const ids = new Set(kindNotions(dashboardKind).cards);
       if (ids.size > 1)
         content.push(focusButton('S’entraîner sur « ' + chosen[1] + ' » · ' + ids.size + ' questions', {
           label: chosen[1], mode: 'theme', ids,

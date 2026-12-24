@@ -275,8 +275,37 @@ function animateBeat() {
     }
     el('course').dataset.phase = event.phase;
   }
-  el('course').style.setProperty('--beat', Math.max(0, 1 - (now - lastKick) * 5).toFixed(3));
-  el('course').style.setProperty('--drop', Math.max(0, 1 - (now - lastDrop) * 1.6).toFixed(3));
+  setPulse('--beat', Math.max(0, 1 - (now - lastKick) * 5).toFixed(3));
+  setPulse('--drop', Math.max(0, 1 - (now - lastDrop) * 1.6).toFixed(3));
+}
+// Une valeur inchangée n’est pas réécrite : chaque écriture fait recalculer le style de la piste.
+const pulses = {};
+function setPulse(name, value) {
+  if (pulses[name] === value) return;
+  pulses[name] = value;
+  el('course').style.setProperty(name, value);
+}
+const setText = (node, text) => {
+  if (node.textContent !== text) node.textContent = text;
+};
+
+// Calculs longs faits à l’avance, par tranches de quelques millisecondes : le jeu
+// n’attend plus leur résultat au milieu d’une question. Avant la partie, les
+// tranches s’enchaînent ; pendant, elles prennent surtout les temps libres, avec
+// un minimum pour avancer aussi sur une machine chargée.
+const warmUps = [];
+const whenIdle = window.requestIdleCallback
+  ? (task) => requestIdleCallback((idle) => task(idle.timeRemaining()), { timeout: 100 })
+  : (task) => setTimeout(() => task(4), 30);
+function warmUp(work) {
+  if (warmUps.includes(work)) return;
+  warmUps.push(work);
+  if (warmUps.length === 1) whenIdle(runWarmUps);
+}
+function runWarmUps(free) {
+  const budget = running ? Math.max(4, Math.min(8, free)) : 24;
+  if (warmUps[0](performance.now() + budget)) warmUps.shift();
+  if (warmUps.length) whenIdle(runWarmUps);
 }
 
 function resetBeatVisuals() {
@@ -285,11 +314,26 @@ function resetBeatVisuals() {
   visualBeats.length = 0;
   lastKick = lastDrop = -Infinity;
   el('course').dataset.phase = 'intro';
-  el('course').style.setProperty('--beat', 0);
-  el('course').style.setProperty('--drop', 0);
+  setPulse('--beat', '0');
+  setPulse('--drop', '0');
+}
+// Tailles relevées par le navigateur quand elles changent. Les lire à chaque
+// image, entre deux déplacements, l’obligeait à recalculer la page plusieurs fois.
+const courseSize = { width: el('course').clientWidth, height: el('course').clientHeight };
+new ResizeObserver(() => {
+  courseSize.width = el('course').clientWidth;
+  courseSize.height = el('course').clientHeight;
+}).observe(el('course'));
+const clueWidths = new WeakMap();
+const clueObserver = new ResizeObserver((entries) => {
+  for (const { target } of entries) if (target.offsetWidth) clueWidths.set(target, target.offsetWidth);
+});
+function clueWidth(node) {
+  if (!clueWidths.has(node)) clueWidths.set(node, node.offsetWidth);
+  return clueWidths.get(node);
 }
 function showCourse(now = gameTime()) {
-  const width = el('course').clientWidth;
+  const { width } = courseSize;
   drawObstacleTrack(offset, now, width);
   const topSpeed = speeds[maxLevel];
   // La vitesse converge vers la consigne. Le compteur affiche un entier.
@@ -311,9 +355,11 @@ function showCourse(now = gameTime()) {
   }
   for (const [i, node] of [...el('clues').children].entries()) {
     const age = (travel - i * clueSpacing) / clueSpacing;
-    node.hidden = i >= round.seen || age > 3.8;
-    const x = Math.round(Math.min(width * 0.68, width - node.offsetWidth - 9) - width * 0.3 * age);
-    node.style.transform = 'translateX(' + x + 'px)';
+    const hidden = i >= round.seen || age > 3.8;
+    if (node.hidden !== hidden) node.hidden = hidden;
+    if (i >= round.seen) continue;
+    const x = Math.round(Math.min(width * 0.68, width - clueWidth(node) - 9) - width * 0.3 * age);
+    if (!hidden) node.style.transform = 'translateX(' + x + 'px)';
     // Quand l’énoncé quitte la piste, il reste lisible au-dessus de la réponse.
     if (i === 0 && !round.recall && i < round.seen && (x < 0 || age > 3.8)) {
       round.recall = true;
@@ -347,7 +393,7 @@ function tick(timestamp) {
   if (round?.active) {
     round.distance = Math.min(round.length, round.distance + velocity * delta);
     el('timer').value = 1 - round.distance / round.length;
-    el('clock').textContent = Math.round(velocity) + ' px/s';
+    setText(el('clock'), Math.round(velocity) + ' px/s');
     showCourse(now);
     if (round.nextStepAt != null) {
       // Courte pause entre la réponse principale et la précision bonus.
@@ -453,6 +499,8 @@ function startRound() {
       return node;
     }),
   );
+  clueObserver.disconnect();
+  for (const node of el('clues').children) clueObserver.observe(node);
   el('response').parentElement.scrollTop = 0;
   el('answer').value = '';
   el('clueAnnouncement').textContent = '';
@@ -865,6 +913,7 @@ function finish(result) {
     review.textContent = 'Formulation à vérifier';
     review.onclick = () => {
       attempt.outcome = 'ungraded';
+      attemptEdited();
       title.textContent = 'Réponse non notée · ' + card.answers[0];
       review.remove();
       nextAt = gameTime() + correctionDuration(comboSuccess);
@@ -936,18 +985,17 @@ function updatePauseControls() {
 
 // Traînée du réacteur et ciel des phases secrètes, à la taille actuelle de la piste.
 function drawTrackEffects(delta, thrust = false) {
-  const course = el('course');
   const pace = Math.max(0, Math.min(1, (velocity - speeds[1]) / (speeds[maxLevel] - speeds[1])));
   drawWake(
     delta,
-    course.clientWidth,
-    course.clientHeight,
+    courseSize.width,
+    courseSize.height,
     pace,
     activeSecret?.def.hue ?? themes[round?.card.theme]?.hue ?? 190,
     thrust,
   );
   const kickGlow = sound && audio?.state === 'running' ? Math.max(0, 1 - (audio.currentTime - lastKick) * 5) : 0;
-  drawSecret(delta, course.clientWidth, course.clientHeight, pace, kickGlow);
+  drawSecret(delta, courseSize.width, courseSize.height, pace, kickGlow);
 }
 
 // En pause, la boucle d’animation est arrêtée : un changement de taille
@@ -1051,7 +1099,13 @@ el('stopDemo').onclick = el('demo').onclick;
 el('next').onclick = start;
 el('pause').onclick = togglePause;
 el('skip').onclick = () => finish('skipped');
-el('progressSearch').oninput = render;
+// La recherche attend une courte pause de la frappe.
+let searchTimer;
+el('progressSearch').oninput = () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(render, 180);
+};
+el('progressSearch').onfocus = () => warmUp(prepareSearch);
 el('onlyGaps').onchange = render;
 function submit(value) {
   if (!round?.active || round.nextStepAt != null) return;
@@ -1160,6 +1214,8 @@ const saveReady = loadSave().then(() => {
   el('export').disabled = el('importButton').disabled = Boolean(demoAttempts);
   resetRankBaseline();
   render();
+  drawPatience = 10;
+  for (const work of [findTwins, countKinWords, listKnownAnswers]) warmUp(work);
 });
 drawScenery(offset);
 

@@ -34,7 +34,6 @@ function drawWake(delta, width, height, pace, theme, thrust = false) {
   // En grand écran, la flamme et les particules grossissent avec le vaisseau.
   const growth = trackGrowth;
   context.scale(growth, growth);
-  const rider = el('rider');
   if (sound) music.reactorPace(pace, true);
   if (thrust) {
     wakeBoost = 0.24 + 0.35 * pace;
@@ -48,8 +47,8 @@ function drawWake(delta, width, height, pace, theme, thrust = false) {
   }
 
   const angle = (riderRotation * Math.PI) / 180;
-  const nozzleX = -rider.offsetWidth * (25 / 82);
-  const nozzleY = rider.offsetHeight / 48;
+  const nozzleX = -riderSize.width * (25 / 82);
+  const nozzleY = riderSize.height / 48;
   const x = (width * 0.15 + nozzleX * Math.cos(angle) - nozzleY * Math.sin(angle)) / growth;
   const y = (height * 0.92 - riderHeight * growth + nozzleX * Math.sin(angle) + nozzleY * Math.cos(angle)) / growth;
   if (thrust) {

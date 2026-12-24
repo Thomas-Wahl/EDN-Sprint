@@ -2,6 +2,17 @@
 
 // Prépare les index des cartes et assemble les indices, avec un indice discriminant obligatoire par variante.
 
+// Calcul long découpé en petites étapes (chaque « yield » en termine une). Il
+// avance pendant les temps libres (warmUp, game.js) ; appelé sans échéance, il
+// va au bout tout de suite. Retourne true quand il est fini.
+function inSteps(work) {
+  const steps = work();
+  let done = false;
+  return (deadline = Infinity) => {
+    while (!done && (deadline === Infinity || performance.now() < deadline)) done = steps.next().done;
+    return done;
+  };
+}
 const pick = (options) => options[Math.floor(Math.random() * options.length)];
 // Gabarits d’énoncé des mini-cas : « {a|b} » tire une formulation, « {55-75} »
 // un entier, « {7,05-7,20} » un décimal au même nombre de décimales. Les

@@ -81,12 +81,20 @@ function drawHorizon(travel) {
   }
 }
 
+// Taille du vaisseau, relevée quand elle change et non à chaque image.
+const riderElement = document.getElementById('rider');
+const riderSize = { width: riderElement.offsetWidth, height: riderElement.offsetHeight };
+new ResizeObserver(() => {
+  riderSize.width = riderElement.offsetWidth;
+  riderSize.height = riderElement.offsetHeight;
+}).observe(riderElement);
+
 // Une ombre plus large et plus légère lorsque le vaisseau prend de l’altitude.
 // Ses dimensions suivent le vaisseau, converties dans le repère du décor.
 function placeRiderShadow(height) {
   const altitude = Math.min(1, Math.max(0, height / 130));
   const shadow = document.getElementById('riderShadow');
-  const size = document.getElementById('rider').offsetWidth / 78 / sceneryView.unit;
+  const size = riderSize.width / 78 / sceneryView.unit;
   shadow.setAttribute('cx', (sceneryView.left + sceneryView.width * 0.15).toFixed(2));
   shadow.setAttribute('rx', ((20 + altitude * 14) * size).toFixed(2));
   shadow.setAttribute('ry', (10 * size).toFixed(2));

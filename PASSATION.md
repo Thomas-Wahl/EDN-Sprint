@@ -112,6 +112,14 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 
 `decors.js` est chargé juste après la piste, sans `defer`, pour que le décor soit juste dès le premier affichage. `secrets.js` doit précéder `game.js`.
 
+**Fluidité** (24 décembre 2026) : la banque est trop grande pour être parcourue en détail à chaque réponse. Règles à garder :
+
+- Ne rien construire pour les 49 000 cartes dans `finish`, `startRound` ou `render`. Le détail du tableau (`renderResults`, `dashboard.js`) n'est refait que s'il est à l'écran, seulement pour l'onglet ouvert, et 60 lignes à la fois.
+- `historyIndex`, `memoryStates` et `calculate` n'ajoutent que les nouvelles réponses (`runningTally`, `progression.js`). Le résultat est partagé : le lire sans le modifier. Après avoir corrigé une réponse déjà enregistrée, appeler `attemptEdited()`.
+- Un calcul sur toute la banque s'écrit avec `inSteps` (`questions.js`) et se confie à `warmUp` (`game.js`), qui l'avance pendant les temps libres.
+- Dans la boucle d'animation, ne pas lire `clientWidth` ou `offsetWidth` : utiliser `courseSize`, `riderSize` et `clueWidth`.
+- Pour mesurer : Chrome, outils de développement, Performance, CPU « 4x slowdown ».
+
 ## 4. Comment le jeu choisit une question
 
 - **Poids d'une question** = probabilité de son objectif aux EDN, partagée entre ses questions, × proximité entre le niveau et la difficulté × priorité aux questions jamais vues. Le niveau oriente le tirage, il ne ferme jamais une partie de la banque.

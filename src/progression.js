@@ -14,17 +14,46 @@ try {
   lcaEnabled = localStorage.getItem('edn-sprint-lca') !== 'off';
 } catch {}
 const inScope = (item) => lcaEnabled || item !== 'lca';
-function calculate() {
-  let accuracy = 0.78,
-    level = 2,
-    bestLevel = 2,
-    recovery = 0,
-    correctCount = 0,
-    streak = 0,
-    count = 0,
-    changed = 0,
-    score = 0;
-  for (const attempt of sessionAttempts()) {
+
+// Bilans de l’historique (niveau, réponses par carte, mémoire) : chacun garde son
+// résultat et n’ajoute que les nouvelles réponses, au lieu de tout relire
+// plusieurs fois par question. Il repart de zéro quand la liste change (démo,
+// import) ou quand une réponse déjà comptée est corrigée (attemptEdited).
+let attemptEdits = 0;
+const attemptEdited = () => attemptEdits++;
+function runningTally(begin, add) {
+  let list = null,
+    last = null,
+    seen = 0,
+    edits = 0,
+    tally;
+  return () => {
+    const all = sessionAttempts();
+    if (all !== list || edits !== attemptEdits || (seen && all[seen - 1] !== last)) {
+      list = all;
+      edits = attemptEdits;
+      seen = 0;
+      tally = begin();
+    }
+    for (; seen < all.length; seen++) add(tally, all[seen]);
+    last = all[seen - 1];
+    return tally;
+  };
+}
+const levelTally = runningTally(
+  () => ({
+    accuracy: 0.78,
+    level: 2,
+    bestLevel: 2,
+    recovery: 0,
+    correctCount: 0,
+    streak: 0,
+    count: 0,
+    changed: 0,
+    score: 0,
+  }),
+  (tally, attempt) => {
+    let { accuracy, level, bestLevel, recovery, correctCount, streak, count, changed, score } = tally;
     score += attempt.points;
     // Les anciens points restent dans le total. Seules les cartes actives calibrent la difficulté.
     if (
@@ -32,12 +61,17 @@ function calculate() {
       !attempt.timed ||
       (attempt.curve !== curveVersion && attempt.curve !== previousCurveVersion) ||
       attempt.outcome === 'ungraded'
-    )
-      continue;
+    ) {
+      tally.score = score;
+      return;
+    }
     // Série : bonnes réponses consécutives, rapides ou non.
     streak = attempt.outcome === 'correct' ? streak + 1 : 0;
     const legacy = attempt.curve === previousCurveVersion;
-    if (!graded.includes(attempt.outcome) || (legacy && attempt.outcome === 'skipped')) continue;
+    if (!graded.includes(attempt.outcome) || (legacy && attempt.outcome === 'skipped')) {
+      Object.assign(tally, { streak, score });
+      return;
+    }
 
     const correct = attempt.outcome === 'correct';
     count++;
@@ -52,16 +86,21 @@ function calculate() {
     const extra = newMilestone
       ? Math.max(0, Math.min(3, Math.round((0.96 - correctCount / count) * 16)))
       : 0;
-    if (!recovering && (count < 8 || count - changed < 7 + extra)) continue;
-    const change = recovering || accuracy > 0.85 ? 1 : accuracy < 0.7 ? -1 : 0;
-    const next = Math.max(1, Math.min(maxLevel, level + change));
-    if (next !== level) {
-      changed = count;
-      recovery = 0;
-      bestLevel = Math.max(bestLevel, next);
+    if (recovering || (count >= 8 && count - changed >= 7 + extra)) {
+      const change = recovering || accuracy > 0.85 ? 1 : accuracy < 0.7 ? -1 : 0;
+      const next = Math.max(1, Math.min(maxLevel, level + change));
+      if (next !== level) {
+        changed = count;
+        recovery = 0;
+        bestLevel = Math.max(bestLevel, next);
+      }
+      level = next;
     }
-    level = next;
-  }
+    Object.assign(tally, { accuracy, level, bestLevel, recovery, correctCount, streak, count, changed, score });
+  },
+);
+function calculate() {
+  const { level, bestLevel, recovery, streak, score } = levelTally();
   return {
     level,
     bestLevel,
@@ -88,10 +127,10 @@ function render() {
 
 // Regroupe les tentatives par identifiant de carte pour alimenter les vues
 // diagrammées sans rescanner tout l’historique pour chaque objectif.
-function historyIndex() {
-  const entries = new Map();
-  for (const attempt of sessionAttempts()) {
-    if (!cardsById.has(attempt.card)) continue;
+const historyIndex = runningTally(
+  () => new Map(),
+  (entries, attempt) => {
+    if (!cardsById.has(attempt.card)) return;
     if (!entries.has(attempt.card))
       entries.set(attempt.card, {
         correct: 0,
@@ -107,9 +146,8 @@ function historyIndex() {
       record.count = (record.count ?? 0) + 1;
       if (attempt.outcome === 'correct' && attempt.fast === false) record.slow = (record.slow ?? 0) + 1;
     }
-  }
-  return entries;
-}
+  },
+);
 
 // Mémoire par carte : courbe d’oubli à demi-vie, recalculée depuis l’historique
 // (aucun champ de sauvegarde en plus). Le rappel estimé vaut 2^(−t / demi-vie).
@@ -135,10 +173,10 @@ const relearnStep = (misses) => relearnSteps[Math.max(0, Math.min(relearnSteps.l
 // Variante réussie : la carte ratée revient plus tard, pour vérifier la notion
 // sous sa forme d’origine sans doubler la file des erreurs.
 const standInSuccessDelay = 30 * 60e3;
-function memoryStates() {
-  const states = new Map();
-  for (const attempt of sessionAttempts()) {
-    if (!cardsById.has(attempt.card) || attempt.outcome === 'ungraded') continue;
+const memoryStates = runningTally(
+  () => new Map(),
+  (states, attempt) => {
+    if (!cardsById.has(attempt.card) || attempt.outcome === 'ungraded') return;
     const state = states.get(attempt.card) ?? { half: 0, ok: 0, ko: 0, recalls: 0, misses: 0 };
     const ok = attempt.outcome === 'correct';
     // Variante posée à la place d’une carte ratée du même objectif : ce rappel
@@ -189,9 +227,8 @@ function memoryStates() {
     // variante attend au moins 10 min pour ne pas embouteiller les rappels.
     if (!ok && replaced && !replaced.lastOk) state.due = state.last + Math.max(10 * 60e3, relearnStep(state.misses));
     states.set(attempt.card, state);
-  }
-  return states;
-}
+  },
+);
 // Part verte (rappel estimé) et rouge (erreur récente) d’une carte, entre 0 et 1.
 function cardMemory(state, now = Date.now()) {
   if (!state) return { green: 0, red: 0 };
