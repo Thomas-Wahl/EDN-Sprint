@@ -579,3 +579,24 @@ C(Carte("v71-185-14", "185-03", "mecanismes", "Des messagers de l’inflammation
     "Médiateurs",
     "Elles agissent sur l’hypothalamus et le foie.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Cytokines pro-inflammatoires", "Hormones thyroïdiennes", "Histamine", "Endorphines")))
+C(Carte("v71-185-15", "185-04", "biologie", "Un marqueur qui oriente", "unique", 1,
+    "Procalcitonine à 12 ng/mL chez un fébrile : quelle origine privilégier ?",
+    ["Infection bactérienne systémique"],
+    ["Choc possible", "Peu élevée dans les viroses"],
+    "Orientation",
+    "Une chirurgie lourde ou un polytraumatisme l’élèvent aussi.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Infection bactérienne systémique", "Grippe simple", "Maladie auto-immune", "Allergie")))
+C(Carte("v71-185-16", "185-04", "biologie", "Une bosse large", "unique", 1,
+    "Polyarthrite active depuis des années : que montre la zone gamma à l’électrophorèse ?",
+    ["Hypergammaglobulinémie polyclonale"],
+    ["Aspect en dôme", "Albumine un peu basse"],
+    "Anomalie",
+    "Un pic étroit ferait chercher un myélome.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Hypergammaglobulinémie polyclonale", "Pic étroit monoclonal", "Hypogammaglobulinémie", "Bloc bêta-gamma isolé")))
+C(Carte("v71-185-17", "185-04", "biologie", "Prescrire ou s’abstenir", "unique", 2,
+    "Toux fébrile aux urgences : quel dosage peut éviter un antibiotique inutile ?",
+    ["Procalcitonine"],
+    ["Sous 0,25 ng/mL, plutôt viral", "Résultat rapide"],
+    "Marqueur",
+    "Elle aide, mais ne remplace pas l’examen clinique.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Procalcitonine", "D-dimères", "Ferritine", "Fibrinogène")))

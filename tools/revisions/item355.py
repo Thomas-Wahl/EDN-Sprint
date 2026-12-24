@@ -1236,3 +1236,38 @@ C(Carte("v71-355-41", "355-07", "etiologies", "Le foie derrière le sang", "uniq
     "Cause",
     "Un vasoactif et un antibiotique sont débutés avant l’endoscopie.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Hypertension portale", "Œsophagite peptique", "Cancer gastrique", "Syndrome de Mallory-Weiss")))
+C(Carte("v71-355-42", "355-03", "etiologies", "Remonter la piste noire", "unique", 1,
+    "Selles noires et fétides : d’où vient le sang ?",
+    ["Haute le plus souvent"],
+    ["Avant l’angle de Treitz", "Fibroscopie d’abord"],
+    "Origine",
+    "Un saignement du grêle ou du côlon droit est possible.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Haute le plus souvent", "Rectale", "Anale", "Vésicale")))
+C(Carte("v71-355-43", "355-03", "seuils", "Un petit verre", "unique", 2,
+    "Méléna : quelle quantité de sang avalé le produit ?",
+    ["50 à 100 mL"],
+    ["Digestion par les bactéries", "Pas toujours grave"],
+    "Volume",
+    "Une épistaxis déglutie peut suffire.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+50 à 100 mL", "1 à 2 mL", "500 à 1 000 mL", "2 à 3 L")))
+C(Carte("v71-355-44", "355-03", "etiologies", "Un pansement qui colore", "unique", 2,
+    "Trithérapie contre H. pylori et selles noires : quel composant accuser ?",
+    ["Bismuth"],
+    ["Pylera", "Hémoglobine stable"],
+    "Composant",
+    "Le fer oral et le charbon donnent le même aspect.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Bismuth", "Oméprazole", "Amoxicilline", "Clarithromycine")))
+C(Carte("v71-355-45", "355-03", "etiologies", "Rouge comme une salade", "unique", 1,
+    "Cuvette rouge ce matin, aucun symptôme : quel légume interroger ?",
+    ["Betterave"],
+    ["Urines roses aussi", "Bandelette négative"],
+    "Légume",
+    "La rifampicine colore aussi, mais plutôt les urines.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Betterave", "Poireau", "Aubergine", "Endive")))
+C(Carte("v71-355-46", "355-03", "mecanismes", "Du café sans café", "unique", 1,
+    "Sang noirâtre vomi : qui a transformé l’hémoglobine ?",
+    ["Acide gastrique"],
+    ["Saignement ancien ou lent", "Hématine"],
+    "Agent",
+    "Un saignement actif et abondant reste rouge.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Acide gastrique", "Bile", "Salive", "Suc pancréatique")))

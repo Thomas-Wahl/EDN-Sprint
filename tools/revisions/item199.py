@@ -1120,3 +1120,38 @@ C(Carte("v71-199-46", "199-06", "imagerie", "Les deux mains sur la même plaque"
     "Imagerie",
     "Une asymétrie discrète se voit mieux ainsi.",
     ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Radiographies comparatives", "Scanner injecté", "Écho-Doppler artériel", "Arthrographie")))
+C(Carte("v71-199-47", "199-05", "signes", "Le froid après le feu", "unique", 2,
+    "Main raide, violacée, glacée un an après un plâtre : à quelle phase du SDRC ?",
+    ["Forme froide"],
+    ["Troubles trophiques", "Rétractions"],
+    "Phase",
+    "Elle peut survenir d’emblée, surtout chez l’enfant.",
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Forme froide", "Forme chaude", "Forme pseudotumorale", "Forme infectée")))
+C(Carte("v71-199-48", "199-05", "sante-publique", "Une adolescente qui boite", "unique", 2,
+    "SDRC à 12 ans : quelle région est touchée le plus souvent ?",
+    ["Pied et cheville"],
+    ["Souvent froid d’emblée", "Fille anxieuse, traumatisme minime"],
+    "Siège",
+    "Le pronostic est meilleur que chez l’adulte.",
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Pied et cheville", "Épaule et main", "Rachis cervical", "Mâchoire")))
+C(Carte("v71-199-49", "199-05", "sante-publique", "Un nouveau nom", "unique", 2,
+    "« Algodystrophie » sans lésion nerveuse : quel terme officiel ?",
+    ["SDRC de type 1"],
+    ["Critères de Budapest", "Après une immobilisation"],
+    "Terme",
+    "Le type 2 suppose un nerf blessé.",
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+SDRC de type 1", "SDRC de type 2", "Causalgie", "Fibromyalgie")))
+C(Carte("v71-199-50", "199-05", "mecanismes", "Un nerf blessé", "unique", 2,
+    "Causalgie après une plaie du médian : quel élément définit ce type 2 ?",
+    ["Une lésion nerveuse"],
+    ["EMG perturbé", "Décharges"],
+    "Élément",
+    "Le traitement est voisin, avec des antalgiques de la douleur neuropathique.",
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Une lésion nerveuse", "Une infection", "Une fracture ouverte", "Une tumeur")))
+C(Carte("v71-199-51", "199-05", "signes", "Deux bouts, pas le milieu", "unique", 2,
+    "Bras immobilisé après un infarctus, doigts gonflés et bleus : quel nom ?",
+    ["Syndrome épaule-main"],
+    ["Coude épargné", "Phénobarbital aussi"],
+    "Nom",
+    "Une mobilisation précoce l’a rendu rare.",
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Syndrome épaule-main", "Syndrome du défilé", "Syndrome de Pancoast", "Syndrome de Dressler")))

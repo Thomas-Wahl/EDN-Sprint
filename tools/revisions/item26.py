@@ -576,3 +576,31 @@ C(Carte("v71-026-20", "026-01", "signes", "Une dilatation sans maladie", "unique
     "Dilatation",
     "L’utérus comprime l’uretère au détroit supérieur.",
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Voies urinaires droites", "Voies biliaires intrahépatiques", "Cavités cardiaques gauches", "Ventricules cérébraux")))
+C(Carte("v71-026-21", "026-04", "imagerie", "Ni rayons ni gadolinium", "unique", 2,
+    "Appendicite possible à 24 SA, échographie douteuse : quel examen ensuite ?",
+    ["IRM abdominale sans injection"],
+    ["Sans irradiation", "Appendice remonté"],
+    "Examen",
+    "Si elle n’est pas disponible vite, un scanner est licite.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+IRM abdominale sans injection", "Transit baryté", "Coloscopie", "Scintigraphie aux leucocytes")))
+C(Carte("v71-026-22", "026-04", "medicaments", "Protéger un cerveau de 1 200 g", "unique", 2,
+    "Naissance prévue dans l’heure à 29 SA : pourquoi perfuser la mère de magnésium ?",
+    ["Neuroprotection fœtale"],
+    ["Avant 32 SA", "Moins de paralysies cérébrales"],
+    "Intérêt",
+    "Les corticoïdes, eux, accélèrent la maturation des poumons.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Neuroprotection fœtale", "Maturation pulmonaire", "Arrêt des contractions", "Prévention des hémorragies")))
+C(Carte("v71-026-23", "026-04", "prises-en-charge", "Sauver l’une sauve l’autre", "unique", 1,
+    "Collapsus d’une femme enceinte de 30 SA : de qui s’occuper en premier ?",
+    ["Réanimation maternelle d’abord"],
+    ["Décubitus latéral gauche", "Remplissage"],
+    "Priorité",
+    "Le pronostic du fœtus dépend de celui de sa mère.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Réanimation maternelle d’abord", "Extraction fœtale immédiate", "Échographie morphologique", "Monitoring prolongé")))
+C(Carte("v71-026-24", "026-04", "imagerie", "Des rayons, si nécessaire", "unique", 2,
+    "Suspicion de perforation à 20 SA, pas d’IRM : que faire du scanner ?",
+    ["Le réaliser"],
+    ["Dose fœtale sous 100 mGy", "Bénéfice pour la mère"],
+    "Attitude",
+    "On informe la patiente et on limite le nombre de passages.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Le réaliser", "L’interdire", "Le reporter après l’accouchement", "Le remplacer par une sérologie")))

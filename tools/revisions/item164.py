@@ -937,3 +937,24 @@ C(Carte("v71-164-31", "164-05", "seuils", "Un bébé longtemps contagieux", "uni
     "Durée",
     "Des précautions sont prises à chaque hospitalisation.",
     ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+1 an environ", "1 semaine environ", "5 ans environ", "10 jours environ")))
+C(Carte("v71-164-32", "164-09", "signes", "Une peau de papier de verre", "unique", 1,
+    "Scarlatine : où l’éruption est-elle la plus marquée ?",
+    ["Prédominant aux plis"],
+    ["Aisselles, coudes, aines", "Peau granitée"],
+    "Topographie",
+    "La langue devient framboisée vers le sixième jour.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Prédominant aux plis", "Limitée aux paumes", "Limitée au cuir chevelu", "Prédominant aux chevilles")))
+C(Carte("v71-164-33", "164-09", "signes", "Des traits dans le coude", "unique", 2,
+    "Angine, éruption granitée, stries rouges au creux du bras : quel éponyme ?",
+    ["Signe de Pastia"],
+    ["Pli de flexion", "Pétéchies alignées"],
+    "Éponyme",
+    "Ces stries persistent parfois quand le reste s’efface.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Signe de Pastia", "Signe de Koplik", "Signe de Nikolsky", "Signe de Darier")))
+C(Carte("v71-164-34", "164-09", "signes", "Un masque autour des lèvres", "unique", 1,
+    "Joues écarlates de la scarlatine : quelle région reste pâle ?",
+    ["Pourtour de la bouche"],
+    ["Contraste avec les joues", "Masque de Filatov"],
+    "Région",
+    "Les joues donnent un aspect souffleté.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Pourtour de la bouche", "Sommet du front", "Bord des oreilles", "Racine du nez")))

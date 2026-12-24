@@ -1100,3 +1100,17 @@ C(Carte("v71-168-38", "168-05", "signes", "Une bouche en feu à 3 ans", "unique"
     "Tableau",
     "La déshydratation en est le risque immédiat.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Gingivostomatite herpétique", "Syndrome pieds-mains-bouche", "Muguet", "Angine streptococcique")))
+C(Carte("v71-168-39", "168-11", "signes", "Une première fois très douloureuse", "unique", 1,
+    "Premiers rapports, fièvre, vulve à vif : quel diagnostic devant des érosions en bouquet ?",
+    ["Primo-infection herpétique"],
+    ["Contours polycycliques", "Dysurie"],
+    "Diagnostic",
+    "Le traitement par valaciclovir dure 10 jours.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Primo-infection herpétique", "Candidose vulvaire", "Lichen scléreux", "Condylomes acuminés")))
+C(Carte("v71-168-40", "168-11", "signes", "Palper les aines", "unique", 1,
+    "Vésicules génitales inaugurales : que trouve la palpation des aines ?",
+    ["Adénopathies inguinales sensibles"],
+    ["Bilatérales", "Fièvre et céphalées"],
+    "Constat",
+    "Elles sont souvent discrètes lors des récurrences.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Adénopathies inguinales sensibles", "Hernie réductible", "Masse pulsatile", "Fluctuation")))

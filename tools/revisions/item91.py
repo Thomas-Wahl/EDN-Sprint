@@ -1104,3 +1104,31 @@ C(Carte("v71-091-34", "091-11", "prises-en-charge", "Guéri, vraiment ?", "uniqu
     "Conduite",
     "Un traitement immédiat réduit fortement le risque d’infarctus.",
     ("HAS · AVC : prise en charge précoce, 2009, et thrombectomie, 2018", "https://www.has-sante.fr"), saisie=unique("+Prise en charge en urgence", "Simple repos au domicile", "Rendez-vous dans trois mois", "Contrôle par téléphone")))
+C(Carte("v71-091-35", "091-07", "signes", "Une faiblesse d’emprunt", "unique", 2,
+    "Bras faible pendant deux heures après des convulsions : quel nom ?",
+    ["Paralysie de Todd"],
+    ["Régression complète", "Phase postcritique"],
+    "Nom",
+    "Si elle persiste, une imagerie cherche une lésion.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Paralysie de Todd", "Paralysie de Bell", "Paralysie périodique", "Paralysie pseudobulbaire")))
+C(Carte("v71-091-36", "091-07", "biologie", "Le doigt avant le scanner", "unique", 1,
+    "Hémiparésie brutale chez un diabétique : quelle anomalie du sang peut mimer un AVC ?",
+    ["Hypoglycémie"],
+    ["Glycémie capillaire", "Sueurs"],
+    "Anomalie",
+    "Le resucrage fait disparaître le déficit en quelques minutes.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Hypoglycémie", "Hyperuricémie", "Hypercholestérolémie", "Hypocalcémie")))
+C(Carte("v71-091-37", "091-07", "germes", "La prise de contraste en anneau", "unique", 2,
+    "Déficit qui s’aggrave en dix jours avec fièvre et sinusite : que craindre ?",
+    ["Abcès cérébral"],
+    ["IRM : anneau rehaussé", "Diffusion en hypersignal"],
+    "Diagnostic",
+    "On évite la ponction lombaire tant que l’imagerie n’est pas faite.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Abcès cérébral", "Migraine avec aura", "AIT", "Sclérose latérale amyotrophique")))
+C(Carte("v71-091-38", "091-07", "signes", "Tout un côté, à parts égales", "unique", 2,
+    "Visage, bras et jambe droits aussi faibles : où est la lésion ?",
+    ["Capsule interne"],
+    ["Déficit proportionnel", "Lacune chez l’hypertendu"],
+    "Siège",
+    "Une atteinte corticale prédomine sur la face et le bras ou sur la jambe.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Capsule interne", "Cortex pariétal", "Cervelet", "Moelle lombaire")))

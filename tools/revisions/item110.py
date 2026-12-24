@@ -1318,3 +1318,17 @@ C(Carte("v71-110-34", "110-01", "mecanismes", "Rêver sans mimer", "unique", 1,
     "État",
     "Sa perte annonce parfois une maladie de Parkinson.",
     ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Atonie", "Hypertonie", "Myoclonies rythmées", "Tremblement de repos")))
+C(Carte("v71-110-35", "110-11", "scores", "Huit situations, une note", "unique", 1,
+    "Questionnaire de somnolence d’Epworth : quelle note devient anormale ?",
+    ["10"],
+    ["Score sur 24", "Risque de s’assoupir au volant"],
+    "Seuil",
+    "Une note normale n’élimine pas un syndrome d’apnées.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+10", "4", "18", "24")))
+C(Carte("v71-110-36", "110-11", "scores", "Dormir partout", "unique", 2,
+    "Epworth : quelle note traduit une somnolence majeure ?",
+    ["> 16"],
+    ["Maximum 24", "Conduite déconseillée"],
+    "Note",
+    "Un test itératif d’endormissement objective la somnolence.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+> 16", "> 4", "> 8", "> 23")))

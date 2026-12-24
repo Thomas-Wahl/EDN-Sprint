@@ -1537,3 +1537,10 @@ C(Carte("v71-084-68", "084-01", "mecanismes", "Le filtre s’encrasse", "unique"
     "Structure",
     "Le laser en améliore la perméabilité.",
     ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Trabéculum", "Cristallin", "Choroïde", "Corps vitré")))
+C(Carte("v71-084-69", "084-05", "medicaments", "Une tension déjà normale", "unique", 2,
+    "Nerf optique excavé malgré 14 mmHg : que cherche le traitement ?",
+    ["Baisser la PIO"],
+    ["Réduction d’environ 30 %", "Collyre quotidien"],
+    "But",
+    "La pression supportée varie d’un nerf optique à l’autre.",
+    ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Baisser la PIO", "Dilater la pupille", "Stimuler les larmes", "Assécher la macula")))

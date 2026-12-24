@@ -1635,3 +1635,31 @@ C(Carte("v71-264-60", "264-17", "complications", "À force de se priver", "uniqu
     "Danger",
     "L’apport conseillé est de 0,6 à 0,8 g/kg/j.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Dénutrition", "Hyperuricémie", "Hypertension maligne", "Lithiase calcique")))
+C(Carte("v71-264-61", "264-14", "biologie", "La fuite qui prédit", "unique", 1,
+    "MRC : quel marqueur urinaire annonce le mieux la perte de fonction ?",
+    ["Albuminurie"],
+    ["Cible des IEC", "Classes A1 à A3"],
+    "Marqueur",
+    "La réduire de 30 % ralentit déjà la maladie.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Albuminurie", "Calciurie", "Glycosurie", "Natriurèse")))
+C(Carte("v71-264-62", "264-14", "prises-en-charge", "L’assiette qui use le rein", "unique", 1,
+    "DFG à 35 : quels excès alimentaires accélèrent la chute ?",
+    ["Protéines et sel en excès"],
+    ["Urée urinaire", "Natriurèse des 24 heures"],
+    "Excès",
+    "On vise 0,6 à 0,8 g/kg par jour de protéines et 6 g de sel.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Protéines et sel en excès", "Légumes et eau en excès", "Fibres et fruits en excès", "Pain et riz en excès")))
+C(Carte("v71-264-63", "264-14", "seuils", "Rester tamponné", "unique", 2,
+    "MRC et acidose : au-dessus de quel taux maintenir les bicarbonates ?",
+    ["Plus de 22 mmol/L"],
+    ["Gélules ou eau de Vichy", "Os et muscle protégés"],
+    "Taux",
+    "On surveille le sodium apporté et la pression artérielle.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Plus de 22 mmol/L", "Plus de 10 mmol/L", "Plus de 32 mmol/L", "Plus de 40 mmol/L")))
+C(Carte("v71-264-64", "264-14", "seuils", "Le chiffre de KDIGO", "unique", 3,
+    "Protéger un rein qui fuit : quel objectif strict de systolique depuis 2021 ?",
+    ["< 120 mmHg"],
+    ["Mesure standardisée", "Selon la tolérance"],
+    "Objectif",
+    "Les recommandations européennes acceptent 120 à 129 mmHg.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+< 120 mmHg", "< 90 mmHg", "< 150 mmHg", "< 160 mmHg")))

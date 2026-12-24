@@ -1429,3 +1429,17 @@ C(Carte("v71-075-38", "075-19", "seuils", "Trente ans de fumée", "unique", 1,
     "Total",
     "On multiplie les paquets quotidiens par les années.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+30 paquets-années", "18 paquets-années", "48 paquets-années", "600 paquets-années")))
+C(Carte("v71-075-39", "075-21", "signes", "Les premières heures sans tabac", "unique", 1,
+    "Dernière cigarette hier matin : quand commencent les signes de manque ?",
+    ["Dans les 24 heures"],
+    ["Irritabilité, fringales", "Pic vers le troisième jour"],
+    "Délai",
+    "Un substitut nicotinique débuté le jour même les atténue.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Dans les 24 heures", "Au bout d’une semaine", "Après un mois", "Dès la première minute")))
+C(Carte("v71-075-40", "075-21", "signes", "Tenir un mois", "unique", 2,
+    "Irritabilité et sommeil agité après l’arrêt du tabac : combien de temps cela dure-t-il ?",
+    ["2 à 4 semaines"],
+    ["Plus fort la première semaine", "Prise d’appétit plus durable"],
+    "Durée",
+    "L’envie de fumer, elle, peut resurgir par moments bien plus tard.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+2 à 4 semaines", "1 à 2 heures", "3 à 5 ans", "9 à 12 mois")))

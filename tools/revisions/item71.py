@@ -1843,3 +1843,31 @@ C(Carte("v71-071-34", "071-12", "prises-en-charge", "Tous autour de la table", "
     "Thérapie",
     "Elle est la mieux démontrée avant 18 ans.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Thérapie familiale", "Thérapie de groupe entre pairs", "Psychanalyse individuelle", "Hypnose")))
+C(Carte("v71-071-35", "071-34", "complications", "Des repas qui remontent", "unique", 2,
+    "Régurgitations volontaires répétées depuis des mois : quelle conséquence craindre ?",
+    ["Dénutrition"],
+    ["Courbe de poids qui casse", "Haleine acide"],
+    "Conséquence",
+    "Les érosions dentaires et l’œsophagite sont aussi possibles.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Dénutrition", "Obésité", "Diabète", "Goitre")))
+C(Carte("v71-071-36", "071-34", "sante-publique", "Un enfant qui rumine", "unique", 2,
+    "Mérycisme : quel trouble l’accompagne souvent chez l’enfant plus grand ?",
+    ["Déficience intellectuelle"],
+    ["Autostimulation", "Institution"],
+    "Terrain",
+    "Chez le nourrisson, une carence affective est l’autre situation classique.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Déficience intellectuelle", "Surdité", "Daltonisme", "Asthme")))
+C(Carte("v71-071-37", "071-31", "signes", "Manger trop, et rien après", "unique", 1,
+    "Crises alimentaires chez une femme obèse : quel élément écarte la boulimie ?",
+    ["Pas de compensation"],
+    ["Ni vomissements ni laxatifs", "Surpoids fréquent"],
+    "Élément",
+    "La souffrance après la crise est présente dans les deux troubles.",
+    ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Pas de compensation", "Pas de culpabilité", "Pas de perte de contrôle", "Pas de prise rapide")))
+C(Carte("v71-071-38", "071-31", "seuils", "Compter les crises", "unique", 2,
+    "Accès alimentaires sans purge : quel rythme minimal retient le DSM-5 ?",
+    ["Une fois par semaine, trois mois"],
+    ["Même règle que la boulimie", "Souffrance marquée"],
+    "Fréquence",
+    "La sévérité se cote ensuite selon le nombre de crises.",
+    ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Une fois par semaine, trois mois", "Une fois par jour, un an", "Une fois par an, cinq ans", "Cinq fois par semaine, six mois")))

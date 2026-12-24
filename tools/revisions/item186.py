@@ -1013,3 +1013,24 @@ C(Carte("v71-186-32", "186-10", "biologie", "Un mastocyte trop nombreux ?", "uni
     "Dosage",
     "Un taux de base élevé alourdit le pronostic.",
     ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+Tryptase", "Histamine urinaire", "IgG4", "Bradykinine")))
+C(Carte("v71-186-33", "186-07", "mecanismes", "La pomme et le bouleau", "unique", 1,
+    "Pollinose et lèvres qui piquent avec une noisette : quel mécanisme ?",
+    ["Allergie croisée pollens-aliments"],
+    ["Protéines PR-10", "Cuit, il est toléré"],
+    "Mécanisme",
+    "Les symptômes sont pires pendant la saison des pollens.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Allergie croisée pollens-aliments", "Intolérance enzymatique", "Toxi-infection", "Histamine libérée directement")))
+C(Carte("v71-186-34", "186-07", "sante-publique", "La liste du règlement", "unique", 1,
+    "Arachide, lait, œuf, gluten, écrits en gras : combien en tout ?",
+    ["14"],
+    ["Arachide, lait, œuf, gluten", "Écrits en gras"],
+    "Nombre",
+    "Les restaurants doivent aussi les signaler par écrit.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+14", "3", "7", "30")))
+C(Carte("v71-186-35", "186-07", "signes", "Seulement la bouche", "unique", 1,
+    "Lèvres et palais qui démangent dix minutes après un kiwi cru : quel nom ?",
+    ["Syndrome oral"],
+    ["Pas de signe général", "Fruits crus"],
+    "Nom",
+    "Une extension à la peau ou aux bronches change tout : c’est une anaphylaxie.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Syndrome oral", "Syndrome de Lyell", "Œsophagite à éosinophiles", "Dermite périorale")))

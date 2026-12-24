@@ -760,3 +760,38 @@ C(Carte("v71-295-25", "295-08", "medicaments", "Trois verrous contre les nausée
     "Association",
     "L’olanzapine peut s’y ajouter.",
     ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Sétron, corticoïde, anti-NK1", "Dompéridone, fer, laxatif", "Morphinique, statine, sétron", "Antihistaminique, antibiotique, fibrate")))
+C(Carte("v71-295-26", "295-06", "medicaments", "Un sixième à un dixième", "unique", 2,
+    "Sous 120 mg de morphine LP par jour : quelle dose de secours en cas d’accès ?",
+    ["10 à 20 mg"],
+    ["Un dixième à un sixième du total", "Libération immédiate"],
+    "Dose",
+    "Plus de quatre interdoses par jour font augmenter le traitement de fond.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+10 à 20 mg", "1 à 2 mg", "60 à 80 mg", "120 mg")))
+C(Carte("v71-295-27", "295-06", "scores", "Une réglette suffit", "unique", 1,
+    "Cancéreux qui parle et comprend : comment mesurer l’intensité de sa douleur ?",
+    ["Échelle visuelle analogique"],
+    ["Autoévaluation", "De 0 à 10"],
+    "Outil",
+    "On la refait une heure après une prise orale de morphine.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Échelle visuelle analogique", "Échelle Algoplus", "Échelle DOLOPLUS", "Score de Glasgow")))
+C(Carte("v71-295-28", "295-06", "medicaments", "Brûlures et décharges", "unique", 2,
+    "Tumeur du plexus brachial, brûlures sous morphine : quelle classe ajouter ?",
+    ["Antidépresseur tricyclique"],
+    ["Amitriptyline le soir", "DN4 ≥ 4"],
+    "Classe",
+    "Un gabapentinoïde est l’autre option.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Antidépresseur tricyclique", "Antispasmodique", "Antihistaminique", "Benzodiazépine")))
+C(Carte("v71-295-29", "295-06", "medicaments", "Un pic qui va plus vite que la morphine", "unique", 2,
+    "Accès brefs malgré un fond bien contrôlé : quel opioïde par la joue ?",
+    ["Fentanyl"],
+    ["Action en 10 à 15 minutes", "Fond ≥ 60 mg de morphine"],
+    "Opioïde",
+    "La dose efficace est trouvée par titration, sans lien avec le fond.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Fentanyl", "Codéine", "Tramadol", "Nalbuphine")))
+C(Carte("v71-295-30", "295-06", "medicaments", "Dix minutes sous l’appareil", "unique", 1,
+    "Métastase isolée du fémur, douleur tenace : quel traitement local soulage ?",
+    ["Radiothérapie"],
+    ["8 Gy en une séance", "Effet en deux à trois semaines"],
+    "Traitement local",
+    "Une chirurgie préventive se discute si la fracture menace.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Radiothérapie", "Électrostimulation", "Ultrasons", "Balnéothérapie")))

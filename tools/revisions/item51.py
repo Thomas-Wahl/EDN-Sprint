@@ -405,3 +405,24 @@ C(Carte("v71-051-16", "051-05", "medicaments", "Un remède qui ralentit tout", "
     "Effet",
     "Un rectum plein aggrave l’instabilité vésicale.",
     ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Constipation", "Diarrhée", "Hématémèse", "Hypersialorrhée")))
+C(Carte("v71-051-17", "051-03", "signes", "Il pousse pour uriner", "unique", 1,
+    "Attente devant la cuvette, jet mou, gouttes après coup : quelle orientation ?",
+    ["Obstruction sous-vésicale"],
+    ["Débitmètre aplati", "Résidu"],
+    "Orientation",
+    "Prostate, sténose de l’urètre et maladie du col sont à chercher.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Obstruction sous-vésicale", "Hyperactivité vésicale", "Incontinence d’effort", "Polyurie")))
+C(Carte("v71-051-18", "051-03", "signes", "Au bas du dos de l’enfant", "unique", 2,
+    "Fuites permanentes chez un enfant : quel indice lombaire trahit une anomalie médullaire ?",
+    ["Touffe de poils"],
+    ["Fossette, angiome aussi", "IRM médullaire"],
+    "Indice",
+    "On examine aussi les pieds et la marche.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Touffe de poils", "Tache café au lait isolée", "Vergeture", "Eczéma")))
+C(Carte("v71-051-19", "051-03", "prises-en-charge", "Une montre pour la vessie", "unique", 1,
+    "Écolier qui court aux toilettes et se croise les jambes : quelle première mesure ?",
+    ["Mictions à heures fixes"],
+    ["Traiter la constipation", "Calendrier rempli par les parents"],
+    "Mesure",
+    "L’oxybutynine ne vient qu’en cas d’échec.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 51 Troubles de la miction", "https://www.sfpediatrie.com"), saisie=unique("+Mictions à heures fixes", "Restriction hydrique sévère", "Sondage quotidien", "Couches de jour")))

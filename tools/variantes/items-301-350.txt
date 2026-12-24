@@ -804,7 +804,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Excroissance kératosique d’un écolier : quelles zones regarder d’abord ?
 
 @ r61-v70-302-02
-= Papules pigmentées du vulve ou du pénis, HPV 16 : quel diagnostic ? ⇒ Papulose bowénoïde
+= Papules pigmentées de la vulve ou du pénis, HPV 16 : quel diagnostic ? ⇒ Papulose bowénoïde
 ~ Petites papules brunes génitales du jeune, histologie dysplasique : quel nom ?
 ~ Quelle lésion génitale à HPV oncogène ressemble à des condylomes plats ?
 - Psoriasis inversé / Angiokératome / Herpès chronique
@@ -46206,3 +46206,521 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Chaud au réveil, convulse à midi : quelle chronologie typique illustre-t-il ?
 - Après l’apyrexie / Troisième semaine / Dixième jour
 ~ Enfant fébrile depuis trois jours qui convulse : de quelle période attendue s’écarte-t-on ?
+
+@ r61-v71-308-22
+= Cancer du pancréas opérable au scanner : quel examen traque des nodules à distance ? ⇒ IRM hépatique
+~ Séquence de diffusion, moins d’un mois avant l’opération : quel examen ?
+~ Petite masse céphalique, foie douteux au scanner : quel examen compléter ?
+- Transit œsogastrique / Coloscopie virtuelle / Échographie endovaginale
+~ Bilan préopératoire pancréatique : comment mieux voir le foie ?
+
+@ r61-v71-308-23
+= Tumeur du pancréas non opérable : comment obtenir des cellules avant la chimiothérapie ? ⇒ Écho-endoscopie
+~ Aiguille transgastrique, sous sédation : quel examen fournit la preuve ?
+~ Masse du corps du pancréas, veine cave envahie, chimiothérapie prévue : quel prélèvement ?
+- Lavage alvéolaire / Coloscopie / Cystoscopie
+~ Preuve d’un adénocarcinome pancréatique localement avancé : quel examen ?
+
+@ r61-v71-308-24
+= Cancer du pancréas : quel envahissement artériel fait renoncer à la chirurgie ? ⇒ > 180° de l’artère mésentérique
+~ Scanner en coupes fines, réunion de concertation : quel contact est rédhibitoire ?
+~ Tumeur céphalique de 4 cm, manchon autour d’un gros vaisseau : quel contact exclut l’opération ?
+- Envahissement du cholédoque / Contact gastrique / Contact avec la rate
+~ Tumeur localement avancée du pancréas : quel contact vasculaire la définit ?
+
+@ r61-v71-308-25
+= Pancréatectomie réussie à 60 ans, OMS 0 : quel protocole pendant six mois ? ⇒ FOLFIRINOX modifié
+~ Neuropathie à l’oxaliplatine, dans les 12 semaines : quelle chimiothérapie adjuvante ?
+~ Opéré du pancréas il y a deux mois, marche bien, mange bien : quelle chimiothérapie ?
+- Carboplatine-paclitaxel / Imatinib / Doxorubicine seule
+~ Adénocarcinome pancréatique opéré : quelle chimiothérapie adjuvante du patient en forme ?
+
+@ r61-v71-308-26
+= Ictère par cancer de la tête du pancréas : quelle bilirubine justifie une prothèse préopératoire ? ⇒ Plus de 250 µmol/L
+~ Angiocholite, autre indication, CPRE : quel taux conduit à drainer ?
+~ Orange comme une citrouille, chirurgie dans trois semaines : quel taux fait poser une prothèse ?
+- Plus de 35 µmol/L / Plus de 70 µmol/L / Plus de 900 µmol/L
+~ Drainage biliaire avant duodénopancréatectomie : au-dessus de quelle bilirubinémie ?
+
+@ r61-v71-325-39
+= Bronchospasme à la première dose d’un antibiotique : que dire d’un tel effet de type B ? ⇒ Imprévisible et peu dose-dépendant
+~ Allergie, idiosyncrasie, rare mais grave : quelle caractéristique ?
+~ Éruption bulleuse après deux comprimés d’allopurinol : comment qualifier cet effet ?
+- Bénin et fréquent / Voulu par le prescripteur / Propre au placebo
+~ Classer les effets indésirables en A et B : comment décrire le second ?
+
+@ r61-v71-325-40
+= Hausse des concentrations, ciclosporine aussi : quelle enzyme inhibée ? ⇒ CYP3A4
+~ Pamplemousse et simvastatine : quelle enzyme de l’intestin est bloquée ?
+~ Greffé, un verre de jus chaque matin, tacrolimus trop haut : quelle enzyme ?
+- CYP1A2 / Xanthine oxydase / Thymidylate synthase
+~ Interaction du pamplemousse : quelle isoforme de cytochrome est concernée ?
+
+@ r61-v71-325-41
+= Simvastatine plus macrolide, urines foncées et cuisses douloureuses : quel diagnostic ? ⇒ Rhabdomyolyse
+~ CPK très élevées, insuffisance rénale : quelle complication de l’interaction ?
+~ Angine traitée par clarithromycine, statine poursuivie, ne monte plus l’escalier : que craindre ?
+- Myasthénie / Phlébite / Tendinite d’Achille
+~ Statine surdosée par un inhibiteur enzymatique : quel accident musculaire ?
+
+@ r61-v71-325-42
+= Bouffées de chaleur sous tamoxifène, antidépresseur ajouté : quelle enzyme ne doit pas être inhibée ? ⇒ CYP2D6
+~ Endoxifène, préférer la venlafaxine : quelle enzyme active le tamoxifène ?
+~ Cancer du sein, paroxétine prescrite pour des bouffées de chaleur : quelle enzyme est gênée ?
+- CYP1A1 / Cyclo-oxygénase / Uricase
+~ Paroxétine et prodrogue anticancéreuse : quelle isoenzyme est inhibée ?
+
+@ r61-v71-308-27
+= Ictère nu, petite tumeur devant la veine porte, sans métastase : quelle chirurgie ? ⇒ Duodénopancréatectomie céphalique
+~ Trois anastomoses, Whipple : quelle intervention ?
+~ 64 ans, tête du pancréas, 2 cm, bon état général : quelle opération proposer ?
+- Colectomie droite / Cholécystectomie simple / Énucléation
+~ Traitement curatif d’un cancer de la tête du pancréas : quelle exérèse ?
+
+@ r61-v71-325-43
+= Azathioprine plus inhibiteur de la xanthine oxydase : que va montrer l’hémogramme ? ⇒ Aplasie médullaire
+~ 6-mercaptopurine accumulée, dose à réduire des trois quarts : quel danger ?
+~ Greffé, crise de goutte, allopurinol en ville, fièvre et pétéchies : quel accident ?
+- Leucocytose à blastes / Lymphocytose bénigne / Drépanocytose
+~ Allopurinol chez un patient sous azathioprine : quel effet indésirable grave ?
+
+@ r61-v71-309-72
+= Nodule de 2 cm sous la plèvre, fibroscopie blanche : quel prélèvement ? ⇒ Biopsie transthoracique
+~ Aiguille à travers la paroi, repérage par imagerie : quel prélèvement ?
+~ Lobe inférieur gauche, lésion périphérique fixant au TEP : comment avoir une preuve ?
+- Brossage nasal / Expectoration induite / Biopsie pleurale à l’aveugle
+~ Cancer pulmonaire périphérique suspecté : comment obtenir du tissu ?
+
+@ r61-v71-309-73
+= Ganglion 7 fixant au TEP : quel examen le ponctionne sans cicatrice ? ⇒ Écho-endoscopie bronchique
+~ EBUS, aiguille sous contrôle direct : quelle technique ?
+~ Cancer opérable, un doute sur un ganglion sous-carénaire : quel examen peu invasif ?
+- Laryngoscopie directe / Sternotomie / Angioscanner
+~ Stadification médiastinale peu invasive : quelle technique en premier ?
+
+@ r61-v71-309-74
+= Opacité du hile chez un fumeur, crachats striés de sang : quel examen prélève la tumeur ? ⇒ Fibroscopie bronchique
+~ Biopsies étagées, tumeur centrale : quel examen de preuve ?
+~ Bourgeon probable de l’arbre aérien au scanner : comment obtenir l’histologie ?
+- Pléthysmographie / Médiastinotomie / Thoracotomie exploratrice
+~ Tumeur centrale du poumon : quel examen donne l’histologie ?
+
+@ r61-v71-309-75
+= Cancer bronchique non à petites cellules : quelle protéine tumorale oriente vers le pembrolizumab ? ⇒ PD-L1
+~ Immunohistochimie, score en pourcentage : quel marqueur ?
+~ Cancer du poumon métastatique, pas de mutation ciblable : quel marqueur lire sur la biopsie ?
+- ACE / HER2 / Calcitonine
+~ Immunothérapie du cancer du poumon : quelle expression mesurer sur la tumeur ?
+
+@ r61-v71-309-76
+= Adénocarcinome bronchique de stade IV : que demander en plus de l’histologie ? ⇒ Recherche d’altérations moléculaires
+~ EGFR, ALK, KRAS, panel de séquençage : quelle analyse demander ?
+~ Femme jamais fumeuse, métastases cérébrales, adénocarcinome bronchique : quelle analyse sur la biopsie ?
+- Dosage des immunoglobulines / Test de Coombs / Recherche de BK
+~ Avant de traiter un adénocarcinome pulmonaire métastatique : quelle analyse tumorale ?
+
+@ r61-v71-309-77
+= Ponction d’un nodule pulmonaire à travers la paroi : quel incident arrive le plus souvent ? ⇒ Pneumothorax
+~ Radiographie de contrôle, emphysème à risque : quel incident ?
+~ Une heure après la biopsie sous scanner, essoufflement et tympanisme : quel incident ?
+- Pleurésie purulente / Fistule œsophagienne / Tamponnade
+~ Biopsie transpariétale du poumon : quelle complication guetter ?
+
+@ r61-v71-309-78
+= Pourquoi séquencer un cancer du poumon ? ⇒ Choisir une thérapie ciblée
+~ Osimertinib, alectinib, réponse souvent spectaculaire : à quoi sert le séquençage ?
+~ Compte rendu : EGFR muté, exon 19 : à quoi sert cette information ?
+- Dépister la famille / Calculer la survie / Fixer le stade TNM
+~ Mutation de l’EGFR dans une tumeur bronchique : que change-t-elle ?
+
+@ r61-v71-309-79
+= Biopsie liquide d’un cancer bronchique : que prélève-t-on ? ⇒ Sang
+~ ADN tumoral circulant, tube spécial, délai court : quel prélèvement ?
+~ Biopsie impossible, recherche de la mutation T790M : que prélever ?
+- Sueur / Selles / Larmes
+~ Rechercher une mutation de l’EGFR sans tissu : sur quel liquide ?
+
+@ r61-v71-309-80
+= Épanchement et tumeur bronchique : quelle analyse du liquide classe en stade IV ? ⇒ Cytologie pleurale
+~ Cellules malignes, classement M1a : quelle analyse ?
+~ Cancer du poumon opérable, lame d’eau au scanner ponctionnée : quelle analyse décide ?
+- Électrophorèse / Dosage des lipides / Examen parasitologique
+~ Liquide dans la plèvre d’un cancéreux bronchique : quel examen prouve l’envahissement ?
+
+@ r61-v71-309-81
+= Avant une ponction pulmonaire sous scanner : quel pourcentage de pneumothorax annoncer ? ⇒ Environ 20 %
+~ Drainage dans 5 % des cas, information écrite : quelle fréquence ?
+~ « Mon poumon peut se décoller ? », biopsie prévue demain : quel chiffre donner ?
+- Environ 90 % / Environ 40 % / Environ 60 %
+~ Biopsie transthoracique : combien de patients font un décollement pleural ?
+
+@ r61-v71-309-82
+= Nodule de la périphérie du poumon à piquer : sous quelle imagerie ? ⇒ Scanner
+~ Coupes en temps réel, apnée demandée : quelle imagerie guide l’aiguille ?
+~ Lésion de 15 mm entourée de poumon, radiologue prêt : sous quel contrôle piquer ?
+- Panoramique dentaire / Doppler / Arthrographie
+~ Biopsie d’une petite tumeur pulmonaire périphérique : quel repérage ?
+
+@ r61-v71-334-55
+= Sédaté, jambe tendue, examen impossible : comment confirmer l’ischémie musculaire ? ⇒ Mesure des pressions des loges
+~ Au-dessus de 30 mmHg, aponévrotomie : quel examen ?
+~ Polytraumatisé intubé, tibia cassé, mollet de bois : quel examen lève le doute ?
+- Électromyogramme / Artériographie / Capillaroscopie
+~ Doute sur une ischémie compartimentale : quel examen décide de l’aponévrotomie ?
+
+@ r61-v71-302-31
+= Crâne chauve couvert de kératoses : quel traitement agit sur toute la zone ? ⇒ Photothérapie dynamique
+~ Acide aminolévulinique, douleur pendant l’éclairage : quel traitement de champ ?
+~ Ancien marin, vingt lésions rugueuses du front : quel traitement couvre tout le champ ?
+- PUVAthérapie / Corticoïde local / Radiothérapie du cuir chevelu
+~ Champ de cancérisation du visage : quelle technique associe crème et lumière rouge ?
+
+@ r61-v71-302-32
+= Journée à la plage : à quel intervalle renouveler l’écran solaire ? ⇒ Toutes les 2 heures
+~ Et après chaque baignade, couche épaisse : quel rythme d’application ?
+~ Pique-nique de midi à 17 heures, crème mise à la maison : quand recommencer ?
+- Toutes les 8 heures / Une fois par semaine / Toutes les 12 heures
+~ Protection solaire : au bout de combien de temps réappliquer ?
+
+@ r61-v71-302-33
+= Transplanté rénal depuis dix ans : quel cancer cutané redouter le plus ? ⇒ Carcinome épidermoïde
+~ Risque multiplié par 65 à 100, HPV : quel cancer du greffé ?
+~ Greffé du cœur, plaie croûteuse de la lèvre qui grossit : quel cancer ?
+- Angiosarcome / Léiomyosarcome / Tumeur glomique
+~ Immunosuppression prolongée et soleil : quel cancer de la peau domine ?
+
+@ r61-v71-302-34
+= Roux, taches de rousseur, coups de soleil à chaque sortie : quel phototype ? ⇒ Phototype I
+~ Risque maximal de carcinome, yeux clairs : quel phototype ?
+~ Peau laiteuse, brûle en vingt minutes, ne hâle pas : comment la classer ?
+- Phototype V / Phototype II / Phototype IV sombre
+~ Fitzpatrick : quelle classe est la plus exposée au cancer cutané ?
+
+@ r61-v71-302-35
+= Carcinomes à répétition : quel comprimé vitaminique en réduit le nombre ? ⇒ Nicotinamide
+~ 500 mg deux fois par jour, vitamine B3 : quelle molécule ?
+~ Cinq carcinomes opérés en trois ans, demande une prévention orale : quelle molécule ?
+- Biotine / Thiamine / Tocophérol
+~ Prévention orale des cancers cutanés non mélaniques : quelle vitamine ?
+
+@ r61-v71-302-36
+= Plaque squameuse bien limitée de la jambe, stable depuis un an : quel carcinome in situ ? ⇒ Maladie de Bowen
+~ Biopsie, échec des dermocorticoïdes : quelle lésion ?
+~ 72 ans, « eczéma » unique du mollet traité depuis des mois sans effet : quel diagnostic ?
+- Granulome annulaire / Lichen plan / Pityriasis rosé
+~ Carcinome épidermoïde intraépidermique : quel éponyme ?
+
+@ r61-v71-302-37
+= Se protéger du soleil : quelle mesure passe avant l’écran solaire ? ⇒ Vêtements et ombre
+~ Chapeau, lunettes, éviter le milieu de journée : quelle mesure en premier ?
+~ Bébé de 8 mois à la plage, parents tube en main : quelle première protection ?
+- Huile solaire / Eau thermale / Cure de vitamine D
+~ Photoprotection : quels moyens simples viennent en tête ?
+
+@ r61-v71-302-38
+= Écran solaire pour un enfant de 4 ans : quel indice minimal ? ⇒ 50 ou plus
+~ UVA et UVB, couche généreuse : quel indice chez l’enfant ?
+~ Colonie de vacances, blondinet, rayon solaire de la pharmacie : quel indice choisir ?
+- 2 à 4 / 10 à 12 / 20 à 25
+~ Peau claire de l’enfant : quel facteur de protection conseiller ?
+
+@ r61-v71-302-39
+= Se surveiller la peau après un mélanome : tous les combien ? ⇒ Tous les 3 mois
+~ Règle ABCDE, conjoint pour le dos : à quel rythme s’examiner ?
+~ Père et sœur opérés d’un mélanome, peau claire : quel rythme d’autoexamen lui conseiller ?
+- Tous les 2 ans / Toutes les heures / Tous les 10 ans
+~ Sujet à haut risque de mélanome : à quel intervalle inspecter ses grains de beauté ?
+
+@ r61-v71-302-40
+= Combien de naevus faut-il pour parler de haut risque de mélanome ? ⇒ Plus de 40
+~ Naevus atypiques aussi, corps entier : quel nombre de grains de beauté ?
+~ Dos constellé de taches brunes, « j’en ai bien trop » : à partir de combien s’inquiéter ?
+- Plus de 2 / Plus de 20 / Plus de 500
+~ Nombre de grains de beauté : à partir de combien surveiller de près ?
+
+@ r61-v71-302-41
+= En été, quelle tranche horaire fuir au soleil ? ⇒ 12 h à 16 h
+~ UVB maximaux, ombre plus courte que soi : quelle tranche horaire ?
+~ Moniteur de voile qui prépare ses cours de juillet : quelles heures garder à l’abri ?
+- 8 h à 10 h / 18 h à 20 h / 6 h à 8 h
+~ Prévention solaire en France : quelles heures sont les plus dangereuses ?
+
+@ r61-v71-334-56
+= Avant-bras plâtré, douleur atroce quand on étend les doigts : quel diagnostic ? ⇒ Syndrome des loges
+~ Morphine sans effet, ouvrir le plâtre : quel diagnostic ?
+~ Tibia plâtré ce matin, orteils engourdis, crie quand on les bouge : quel diagnostic ?
+- Phlébite / Sciatique / Hématome du talon
+~ Douleur à l’étirement passif des orteils sous plâtre : que craindre ?
+
+@ r61-v71-334-57
+= Loge antérieure de jambe sous pression : que trouve-t-on en palpant le pied ? ⇒ Souvent présents
+~ Pression inférieure à l’artérielle, ne pas être rassuré : que dire des pouls ?
+~ Mollet de bois, douleur extrême, « le pied bat bien » dit l’interne : que valent ces pouls ?
+- Perdus en cinq minutes / Doublés / Irréguliers
+~ Ischémie des muscles d’une loge : comment sont les pouls ?
+
+@ r61-v71-336-20
+= Personne inconsciente au sol : quel dosage faire en trente secondes ? ⇒ Glycémie capillaire
+~ Correction immédiate, avant tout scanner : quel dosage ?
+~ Glasgow à 7 dans un hall de gare, aucun témoin : quel premier examen ?
+- Calcémie / Toxiques urinaires / Lactates
+~ Coma sans cause évidente : quel test au lit du patient en priorité ?
+
+@ r61-v71-336-21
+= Pression qui monte, pouls qui ralentit, respiration irrégulière : quel nom ? ⇒ Réaction de Cushing
+~ Engagement imminent, mannitol : quel nom porte cette triade ?
+~ Hématome extradural, 220/110, pouls à 44, pauses respiratoires : quel nom ?
+- Manœuvre de Valsalva / Syndrome de Horner / Réflexe de Cushny
+~ Hypertension intracrânienne qui dérègle le tronc cérébral : quel éponyme ?
+
+@ r61-v71-326-12
+= Rédiger une prescription de Skénan : sur quel support ? ⇒ Ordonnance sécurisée
+~ Papier filigrané, dose en toutes lettres : quelle ordonnance ?
+~ Métastases douloureuses, première boîte d’oxycodone : sur quoi écrire ?
+- Ordonnance de sortie simple / Carnet de santé / Formulaire d’accident
+~ Stupéfiants : quel support de prescription exige le pharmacien ?
+
+@ r61-v71-326-13
+= Ordonnance en deux parties : quels malades concerne-t-elle ? ⇒ Affection de longue durée
+~ Haut : pris en charge à 100 %, bas : taux habituel : quels patients ?
+~ Diabétique exonéré, insuline et sirop sur la même feuille : quel statut l’explique ?
+- Hospitalisation à domicile / Congé parental / Invalidité de guerre
+~ Séparer ce qui est exonéré et ce qui ne l’est pas : pour quel statut ?
+
+@ r61-v71-326-14
+= Maladie grave, pas d’alternative, avis de l’ANSM : quelle institution ? ⇒ Haute Autorité de santé
+~ Accès précoce à un médicament innovant : quelle institution décide ?
+~ Laboratoire, dossier d’AMM en cours, maladie grave sans traitement : à qui s’adresser ?
+- Conseil d’État / Santé publique France / Agence de la biomédecine
+~ Traitement présumé innovant avant commercialisation : quelle institution donne le feu vert ?
+
+@ r61-v71-326-15
+= Accès compassionnel : quelle agence répond au prescripteur ? ⇒ ANSM
+~ Médicament sans demande d’AMM, à titre nominatif : quelle agence ?
+~ Produit vendu seulement aux États-Unis, maladie orpheline d’un enfant : quelle agence saisir ?
+- INSERM / CNIL / CPAM
+~ Autorisation d’accès compassionnel : à qui l’hôpital la demande-t-il ?
+
+@ r61-v71-326-16
+= Prescrire hors AMM : quelles deux conditions réunir ? ⇒ Absence d’alternative et données
+~ Science à jour, patient informé : quelles conditions du hors AMM ?
+~ Maladie rare, aucun produit autorisé, trois études favorables : qu’est-ce qui permet de prescrire ?
+- Âge avancé et souhait / Prix bas et stock / Publicité et notoriété
+~ Usage d’un médicament en dehors de ses indications : qu’est-ce qui le justifie ?
+
+@ r61-v71-326-17
+= Prescription en dehors de l’autorisation : quelles obligations écrites et orales ? ⇒ Motiver dans le dossier, informer
+~ « Prescription hors AMM », non remboursé parfois : quelle obligation ?
+~ Baclofène, indication non prévue au Vidal, patient d’accord : que consigner et faire ?
+- Demander un rescrit, attendre / Saisir l’Ordre, patienter / Changer le nom, dater
+~ Hors AMM décidé : quelles formalités envers le malade ?
+
+@ r61-v71-330-109
+= Insuffisant cardiaque sous antialdostérone : quel ion peut le tuer ? ⇒ Hyperkaliémie
+~ IEC associé, rein fragile : quel trouble ionique redouter ?
+~ Aldactone et ramipril, créatinine à 180, ondes T pointues : quel trouble ?
+- Hypomagnésémie / Hypochlorémie / Hyperphosphatémie
+~ Diurétique antialdostérone : quel risque biologique ?
+
+@ r61-v71-330-110
+= Furosémide sans effet sur des œdèmes : que mesurer dans les urines de 24 heures ? ⇒ Apport sodé excessif
+~ Natriurèse élevée, plats préparés : quelle cause d’échec du diurétique ?
+~ Comprimés bien pris, charcuterie midi et soir, chevilles énormes : quelle explication ?
+- Boisson trop sucrée / Carence en potassium / Excès de fibres
+~ Œdèmes rebelles au diurétique de l’anse : quelle erreur alimentaire chercher ?
+
+@ r61-v71-330-111
+= Cotransporteur NKCC2 bloqué par le bumétanide : sur quelle partie du néphron ? ⇒ Anse de Henle
+~ Branche ascendante large, 25 % du sodium filtré : quel segment ?
+~ OAP, ampoule de Lasilix, urines abondantes : où le médicament agit-il ?
+- Tube contourné distal / Glomérule / Macula densa
+~ Diurétique le plus puissant : quel segment du néphron vise-t-il ?
+
+@ r61-v71-330-112
+= OAP, Lasilix injecté : quand attendre les premières urines ? ⇒ Quelques minutes
+~ Veinodilatation d’abord, durée d’action de deux heures : quel délai ?
+~ Assis, crépitants, sonde posée, 40 mg en IV à l’instant : quel délai avant la diurèse ?
+- Vingt-quatre heures / Six à huit heures / Trois jours
+~ Diurétique de l’anse en intraveineux : au bout de combien de temps agit-il ?
+
+@ r61-v71-330-113
+= Forte dose de furosémide poussée en deux minutes : quel sens menace-t-elle ? ⇒ Auditive
+~ Acouphènes, aminoside associé : quelle toxicité du furosémide ?
+~ Dialysé, 500 mg en bolus, bourdonnements puis surdité : quelle toxicité ?
+- Cutanée / Pulmonaire / Osseuse
+~ Diurétique de l’anse injecté trop vite : quelle toxicité sensorielle ?
+
+@ r61-v71-330-114
+= Seins gonflés chez un homme cirrhotique traité pour ascite : quel diurétique ? ⇒ Spironolactone
+~ Effet antiandrogène, éplérénone en relais : quel diurétique ?
+~ 68 ans, HTA résistante, nouveau comprimé, mamelons douloureux : quel médicament ?
+- Amiloride / Indapamide / Mannitol
+~ Gynécomastie iatrogène : quel antihypertenseur diurétique suspecter ?
+
+@ r61-v71-337-132
+= Larmes, salive, diarrhée, pouls à 40, pupilles serrées : quel toxidrome ? ⇒ Cholinergique
+~ Atropine, bronches inondées : quel toxidrome ?
+~ Agriculteur trouvé dans sa serre, trempé de sueur, râles, myosis : quel toxidrome ?
+- Adrénergique / Sédatif / Stabilisant de membrane
+~ Bradycardie avec hypersécrétions et myosis : quel syndrome toxique ?
+
+@ r61-v71-337-133
+= Coma par diazépam et tricyclique : pourquoi laisser le flumazénil dans l’armoire ? ⇒ Risque de convulsions
+~ Épileptique aussi, sevrage aigu : pourquoi éviter le flumazénil ?
+~ Boîtes de Laroxyl et de Valium vides, Glasgow 8 : que craindre du flumazénil ?
+- Risque d’embolie / Risque de cécité / Risque de surdité
+~ Antagoniste des benzodiazépines : quel danger limite son emploi ?
+
+@ r61-v71-337-134
+= Insecticide bu, salive abondante, muscles qui tressautent : quelle famille de toxiques ? ⇒ Organophosphorés
+~ Cholinestérases effondrées, pralidoxime : quel toxique ?
+~ Ouvrier agricole, bidon non étiqueté, vomit, tremble, pupilles en tête d’épingle : quelle famille ?
+- Digitaliques / Paraquat / Cyanures
+~ Attentat au gaz sarin : à quelle famille chimique appartient ce toxique ?
+
+@ r61-v71-302-42
+= Lésion plantaire grattée à la curette : quel détail signe la verrue ? ⇒ Points noirs
+~ Capillaires thrombosés, dermatoglyphes interrompus : quel détail ?
+~ Nageur, talon douloureux, corne enlevée au bistouri : que voit-on si c’est viral ?
+- Tunnel sinueux / Bulle claire / Fissure
+~ Verrue ou cor plantaire : que montre la lésion décapée ?
+
+@ r61-v71-302-43
+= Crêtes de coq génitales : quels HPV en cause ? ⇒ 6 et 11
+~ Bas risque oncogène, vaccin à 9 valences : quels types ?
+~ Excroissances molles du gland, partenaire récente : quels génotypes probables ?
+- 45 et 52 / 5 et 8 / 3 et 10
+~ Végétations vénériennes : quels génotypes de papillomavirus ?
+
+@ r61-v71-302-44
+= Petites lésions beiges, à peine en relief, du front d’un enfant : quel diagnostic ? ⇒ Verrues planes
+~ Phénomène de Koebner, HPV 3 et 10 : quel diagnostic ?
+~ 10 ans, dos des mains couvert de papules lisses alignées sur une griffure : quel diagnostic ?
+- Milium / Syringomes / Molluscum pendulum
+~ Papules lisses du visage dues à un HPV : quel nom ?
+
+@ r61-v71-302-45
+= Verrue commune, rugueuse et grise : où siège-t-elle d’ordinaire ? ⇒ Dos des mains et doigts
+~ HPV 2, ongles rongés : quel siège de la verrue vulgaire ?
+~ Écolière qui se ronge les ongles, excroissances cornées : où regarder ?
+- Cuir chevelu et nuque / Jambes et chevilles / Fesses et cuisses
+~ Verrue vulgaire : quelle région du corps examiner d’abord ?
+
+@ r61-v71-302-46
+= Nappe de petites verrues peu douloureuses de l’avant-pied : quelle forme ? ⇒ Mosaïque
+~ HPV 2, résiste aux traitements : quelle forme plantaire ?
+~ Judoka, plaque rugueuse de 3 cm sous le pied, peu gênante : quelle forme ?
+- Linéaire / Digitée / Pigmentée
+~ Verrues plantaires confluentes : comment nomme-t-on cette présentation ?
+
+@ r61-v71-302-47
+= Verrue ou durillon du pied : quel geste fait mal dans la verrue ? ⇒ Pincement latéral
+~ Le cor : l’appui direct, entre deux doigts : quel geste réveille la verrue ?
+~ Lésion plantaire, l’étudiante la presse puis la serre de côté : quel geste fait sursauter ?
+- Friction douce / Flexion de la cheville / Application de froid
+~ Distinguer une verrue plantaire d’un cor : quelle manœuvre douloureuse ?
+
+@ r61-v71-302-48
+= Sérologie VIH, lymphocytes : quel terrain derrière des verrues profuses ? ⇒ Immunodépression
+~ Adulte couvert de verrues qui résistent à tout : que chercher ?
+~ 44 ans, mains et visage envahis malgré un an d’azote : quel terrain rechercher ?
+- Hypothyroïdie / Alcoolisme / Atopie
+~ Papillomavirose cutanée diffuse et rebelle : quelle anomalie sous-jacente ?
+
+@ r61-v71-302-49
+= Lésions pigmentées veloutées de la vulve à 28 ans, dysplasie sévère : quel nom ? ⇒ Papulose bowénoïde
+~ HPV 16, sujet jeune : quel diagnostic devant des papules pigmentées ?
+~ Petites taches brunes en relief sur la verge, biopsie dysplasique : quel nom ?
+- Balanite de Zoon / Angiokératomes / Vitiligo
+~ Lésions génitales brunes à histologie de carcinome in situ : quelle entité ?
+
+@ r61-v71-302-50
+= Verrue de la main : quel produit appliquer chaque soir en premier ? ⇒ Acide salicylique
+~ Pommade sous pansement, limer entre les poses : quel kératolytique ?
+~ 9 ans, verrue du pouce, parents prêts à trois mois de soins : quel produit ?
+- Alcool à 70° / Talc / Huile essentielle
+~ Verrue banale : quel traitement kératolytique local ?
+
+@ r61-v71-315-17
+= Ganglions, pâleur et plaquettes basses chez un enfant : quel médicament peut masquer la leucémie ? ⇒ Corticoïdes
+~ Myélogramme d’abord, lyse des blastes : quel traitement s’interdire ?
+~ Enfant qui siffle, cou plein de ganglions, NFS anormale : que ne pas prescrire ?
+- Vitamine D / Antitussif / Amoxicilline
+~ Leucémie aiguë possible chez un enfant : quelle prescription repousser avant la preuve ?
+
+@ r61-v71-342-73
+= Malaise avec amnésie : qui appeler pour comprendre ? ⇒ Le témoin
+~ Durée, mouvements, couleur, téléphone ou vidéo : quelle source d’information ?
+~ Tombé au supermarché, ne se souvient de rien, caissière présente : qui interroger ?
+- Le voisin absent / Le garagiste / L’employeur
+~ Perte de connaissance : à qui demander le récit de la crise ?
+
+@ r61-v71-342-74
+= Muscles endoloris partout au lendemain d’un malaise nocturne : quelle cause ? ⇒ Crise tonicoclonique
+~ CPK élevées, langue mordue sur le côté : quelle cause de malaise ?
+~ Réveillé avec un lit mouillé, moulu, sans souvenir : quelle cause ?
+- Attaque de panique / Drop attack / Cataplexie
+~ Courbatures inexpliquées après une perte de connaissance : que suspecter ?
+
+@ r61-v71-342-75
+= Syncope : combien de temps dure la perte de connaissance ? ⇒ Moins d’une minute
+~ Retour rapide à la normale, pâleur : quelle durée de perte de connaissance ?
+~ Debout à la messe, voile noir, au sol, répond aussitôt : quelle durée typique ?
+- Vingt minutes / Trois à quatre heures / Une nuit
+~ Perte de connaissance brève par bas débit : quel ordre de durée ?
+
+@ r61-v71-342-76
+= Malaises répétés à 80 ans : quel document demander à la famille ? ⇒ Ordonnance
+~ Antihypertenseurs, alphabloquants, doses récentes : quel document ?
+~ 83 ans, tombe en se levant, sept boîtes sur la table : quel papier lire ?
+- Relevé de retraite / Certificat de naissance / Facture
+~ Bilan d’un malaise du sujet âgé : quel écrit apporte la clé ?
+
+@ r61-v71-342-77
+= Homme de 72 ans, syncope en se rasant : quelle manœuvre sous ECG ? ⇒ Massage du sinus carotidien
+~ Pause > 3 secondes, souffle : contre-indication : quelle manœuvre ?
+~ Il tombe en reculant sa voiture, cou tourné : quelle manœuvre reproduit le malaise ?
+- Hyperpnée / Épreuve doigt-nez / Manœuvre de Phalen
+~ Hypersensibilité sinocarotidienne : par quelle manœuvre la révéler ?
+
+@ r61-v71-342-78
+= Syncope brutale sans prodrome : quel passé cardiaque change tout ? ⇒ Infarctus ancien
+~ Tachycardie ventriculaire, échographie, FEVG : quel antécédent rechercher ?
+~ 69 ans, stent il y a six ans, s’écroule sans prévenir : quel antécédent inquiète ?
+- Varices opérées / Péricardite virale guérie / Communication fermée à 2 ans
+~ Malaise à risque rythmique : quelle maladie coronaire passée chercher ?
+
+@ r61-v71-342-79
+= « J’ai la tête qui tourne » : quelle question confirme un vertige vrai ? ⇒ « Les murs tournaient-ils ? »
+~ Illusion de mouvement, oreille interne : quelle question poser ?
+~ Dame qui dit « étourdissement » sans préciser : quelle question tranche ?
+- « Fumez-vous ? » / « Avez-vous soif ? » / « Portez-vous des lunettes ? »
+~ Malaise ou vertige rotatoire : que demander au patient ?
+
+@ r61-v71-342-80
+= Perte de connaissance avec secousses : quelle donnée d’après-coup fait la différence ? ⇒ Durée de la confusion
+~ Plusieurs minutes : crise, quelques secondes : syncope : quelle donnée ?
+~ Secousses dans la file d’attente, puis réponses incohérentes un quart d’heure : que mesure-t-on ?
+- Taille du témoin / Goût dans la bouche / Position des chaussures
+~ Crise ou syncope : quelle information sur le réveil demander ?
+
+@ r61-v71-347-17
+= Sondé hier pour un globe : quand prescrire le PSA ? ⇒ À distance de l’épisode
+~ Six à huit semaines, taux ininterprétable avant : à quel moment doser le PSA ?
+~ 71 ans, rétention levée cette nuit, interne qui coche PSA : que lui conseiller ?
+- Avant le sondage / Pendant la perfusion / Au retrait de la sonde
+~ PSA et rétention aiguë : à quel moment l’interpréter ?
+
+@ r61-v71-347-18
+= Globe de 1,5 L drainé, créatinine à 600 : que surveiller chaque heure ? ⇒ Polyurie de levée d’obstacle
+~ Diurèse horaire, compensation par sérum salé : quelle complication ?
+~ Sondé à midi, 5 litres d’urines à 20 heures, langue sèche : quel phénomène ?
+- Fistule vésicale / Diabète sucré / Syndrome néphrotique
+~ Insuffisance rénale obstructive drainée : quel risque dans les 24 premières heures ?
+
+@ r61-v71-347-19
+= PSA à 28 le jour d’un globe vésical : pourquoi n’en rien conclure ? ⇒ Faussement élevé
+~ Prostate congestive, recontrôle plus tard : que penser du PSA ?
+~ Inquiet de son PSA du jour de la sonde : que lui expliquer ?
+- Annulé par l’anesthésie / Remplacé par la CRP / Proportionnel à l’âge
+~ Dosage du PSA en pleine rétention d’urines : quelle erreur d’interprétation ?

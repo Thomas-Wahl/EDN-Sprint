@@ -871,3 +871,17 @@ C(Carte("v71-336-19", "336-13", "signes", "Une seule pupille", "unique", 2,
     "Orientation",
     "L’osmothérapie gagne du temps avant le bloc.",
     ("Collège national des enseignants de réanimation (CeMIR) · Coma non traumatique de l’adulte ; SFMU-SRLF", "https://www.srlf.org"), saisie=unique("+Lésion structurelle avec engagement", "Intoxication aux opiacés", "Coma postcritique simple", "Encéphalopathie hépatique")))
+C(Carte("v71-336-20", "336-08", "biologie", "Un doigt piqué d’abord", "unique", 1,
+    "Personne inconsciente au sol : quel dosage faire en trente secondes ?",
+    ["Glycémie capillaire"],
+    ["Correction immédiate", "Avant tout scanner"],
+    "Dosage",
+    "La thiamine précède le glucose chez le buveur chronique.",
+    ("Collège national des enseignants de réanimation (CeMIR) · Coma non traumatique de l’adulte ; SFMU-SRLF", "https://www.srlf.org"), saisie=unique("+Glycémie capillaire", "Gaz du sang", "Alcoolémie", "Ammoniémie")))
+C(Carte("v71-336-21", "336-08", "signes", "Le cerveau pousse", "unique", 2,
+    "Pression qui monte, pouls qui ralentit, respiration irrégulière : quel nom ?",
+    ["Réaction de Cushing"],
+    ["Engagement imminent", "Mannitol"],
+    "Nom",
+    "Elle est tardive : il ne faut pas l’attendre pour traiter.",
+    ("Collège national des enseignants de réanimation (CeMIR) · Coma non traumatique de l’adulte ; SFMU-SRLF", "https://www.srlf.org"), saisie=unique("+Réaction de Cushing", "Réflexe vagal", "Réaction de Jarisch-Herxheimer", "Phénomène de Raynaud")))

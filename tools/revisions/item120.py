@@ -531,3 +531,24 @@ C(Carte("v71-120-12", "120-07", "signes", "L’épiderme s’ouvre", "unique", 1
     "Aspect",
     "La perte de substance touche une partie du derme.",
     ("NPIAP/EPUAP/PPPIA · Prevention and Treatment of Pressure Ulcers/Injuries: International Guideline (2019)", "https://www.internationalguideline.com"), saisie=unique("+Phlyctène ou ulcération superficielle", "Rougeur persistante", "Os visible", "Nécrose noire")))
+C(Carte("v71-120-13", "120-02", "maladies", "Le tronc qui recule", "unique", 1,
+    "Assis au bord du lit, il part en arrière et se raidit : quel syndrome ?",
+    ["Désadaptation psychomotrice"],
+    ["Rétropulsion", "Peur du vide"],
+    "Syndrome",
+    "Chute, alitement et déshydratation le déclenchent.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Désadaptation psychomotrice", "Syndrome cérébelleux", "Syndrome vestibulaire", "Syndrome myasthénique")))
+C(Carte("v71-120-14", "120-02", "prises-en-charge", "Le lever le plus tôt possible", "unique", 1,
+    "Rétropulsion et peur de tomber après une chute : quelle urgence thérapeutique ?",
+    ["Rééducation précoce"],
+    ["Kinésithérapie quotidienne", "Réassurance"],
+    "Priorité",
+    "Quelques jours de lit suffisent à aggraver le tableau.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Rééducation précoce", "Alitement strict", "Contention au fauteuil", "Neuroleptique")))
+C(Carte("v71-120-15", "120-02", "signes", "Bord du lit, puis debout", "unique", 2,
+    "Repérer une désadaptation psychomotrice en deux minutes : que faire faire au patient ?",
+    ["S’asseoir et se lever"],
+    ["Projection en arrière", "Appui sur les talons"],
+    "Manœuvre",
+    "Le soignant se place devant pour rassurer et retenir.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+S’asseoir et se lever", "Compter à rebours", "Dessiner une horloge", "Serrer la main")))

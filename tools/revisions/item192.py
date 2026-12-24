@@ -785,3 +785,17 @@ C(Carte("v71-192-34", "192-07", "maladies", "Des débris non ramassés", "unique
     "Maladie",
     "Les complexes immuns et les débris cellulaires s’accumulent.",
     ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Lupus", "Maladie de Basedow", "Psoriasis", "Diabète de type 1")))
+C(Carte("v71-192-35", "192-05", "sante-publique", "Neuf fois sur dix", "unique", 1,
+    "Lupus, Sjögren, sclérodermie : quel profil de patient domine ?",
+    ["Femme jeune"],
+    ["Période d’activité génitale", "Rôle des hormones"],
+    "Profil",
+    "Le lupus touche neuf femmes pour un homme.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Femme jeune", "Homme âgé", "Garçon prépubère", "Homme jeune fumeur")))
+C(Carte("v71-192-36", "192-05", "etiologies", "La paupière lilas alerte", "unique", 1,
+    "Dermatomyosite à 60 ans : que faut-il chercher partout ?",
+    ["Cancer"],
+    ["Ovaire, poumon, sein", "Scanner et TEP"],
+    "Association",
+    "Le risque est maximal dans les trois ans autour du diagnostic.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Cancer", "Diabète", "Tuberculose", "Allergie")))

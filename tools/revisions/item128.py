@@ -1092,3 +1092,24 @@ C(Carte("v71-128-43", "128-01", "methodologie", "L’autre score de la DXA", "un
     "Référence",
     "Un Z-score très bas fait chercher une cause secondaire.",
     ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Au même âge et sexe", "À l’adulte jeune", "À sa propre mère", "À un ancien résultat")))
+C(Carte("v71-128-44", "128-04", "etiologies", "Des os et une panne", "unique", 1,
+    "Homme de 55 ans, vertèbre tassée, moins de désir : quelle cause endocrinienne ?",
+    ["Hypogonadisme"],
+    ["Testostérone du matin", "Gynécomastie"],
+    "Cause",
+    "L’alcool et les corticoïdes sont les autres grandes causes chez l’homme.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Hypogonadisme", "Acromégalie", "Phéochromocytome", "Hypoparathyroïdie")))
+C(Carte("v71-128-45", "128-04", "maladies", "Aucune cause retrouvée", "unique", 2,
+    "Fracture vertébrale à 34 ans, bilan complet négatif : comment nommer cette ostéoporose ?",
+    ["Idiopathique du sujet jeune"],
+    ["Diagnostic d’élimination", "Antécédent familial fréquent"],
+    "Forme",
+    "Elle touche surtout l’homme et impose un avis spécialisé.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Idiopathique du sujet jeune", "Sénile", "Cortisonique", "Post-traumatique")))
+C(Carte("v71-128-46", "128-04", "sante-publique", "Des règles arrêtées trop tôt", "unique", 1,
+    "Femme de 60 ans fracturée : quelle date de son histoire gynécologique compte ?",
+    ["Ménopause précoce"],
+    ["Avant 40 ans", "Carence œstrogénique longue"],
+    "Facteur",
+    "Un traitement hormonal est proposé dans ce cas jusqu’à 50 ans environ.",
+    ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Ménopause précoce", "Premières règles tardives", "Première grossesse", "Première contraception")))

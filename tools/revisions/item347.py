@@ -716,3 +716,24 @@ C(Carte("v71-347-16", "347-04", "prises-en-charge", "Un sondé trop jeune", "uni
     "Examen",
     "On cherche une compression médullaire ou une SEP.",
     ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Examen neurologique", "Dosage du PSA", "Coloscopie", "Spermogramme")))
+C(Carte("v71-347-17", "347-07", "biologie", "Laisser la prostate se calmer", "unique", 1,
+    "Sondé hier pour un globe : quand prescrire le PSA ?",
+    ["À distance de l’épisode"],
+    ["Six à huit semaines", "Taux ininterprétable avant"],
+    "Moment",
+    "Une prostatite impose le même délai.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+À distance de l’épisode", "Sur le tube des urgences", "Juste après la pose de sonde", "Le lendemain matin")))
+C(Carte("v71-347-18", "347-07", "complications", "Les vannes ouvertes", "unique", 1,
+    "Globe de 1,5 L drainé, créatinine à 600 : que surveiller chaque heure ?",
+    ["Polyurie de levée d’obstacle"],
+    ["Diurèse horaire", "Compensation par sérum salé"],
+    "Complication",
+    "On compense une partie des urines, puis on diminue.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Polyurie de levée d’obstacle", "Anurie définitive", "Hyperkaliémie retardée", "Crise de goutte")))
+C(Carte("v71-347-19", "347-07", "biologie", "Un chiffre gonflé", "unique", 2,
+    "PSA à 28 le jour d’un globe vésical : pourquoi n’en rien conclure ?",
+    ["Faussement élevé"],
+    ["Prostate congestive", "Recontrôle plus tard"],
+    "Explication",
+    "Un toucher rectal suspect garde, lui, toute sa valeur.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Faussement élevé", "Toujours abaissé", "Dégradé par la sonde", "Spécifique d’un cancer")))

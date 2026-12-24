@@ -571,3 +571,10 @@ C(Carte("v71-092-17", "092-04", "imagerie", "Un visage et un corps en désaccord
     "Siège",
     "C’est le syndrome de Wallenberg.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Bulbe latéral", "Thalamus droit", "Moelle cervicale", "Pont ventral")))
+C(Carte("v71-092-18", "092-02", "complications", "Il ne sent pas qu’il a mal", "unique", 1,
+    "Paraplégique alité : quel déficit associé augmente le plus le risque d’escarre ?",
+    ["Troubles sensitifs"],
+    ["Appui non ressenti", "Sacrum et talons"],
+    "Déficit associé",
+    "L’absence de douleur supprime les changements de position spontanés.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Troubles sensitifs", "Troubles du goût", "Troubles auditifs", "Troubles de la parole")))

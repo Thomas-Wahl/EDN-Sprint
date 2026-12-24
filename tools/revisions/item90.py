@@ -1664,3 +1664,31 @@ C(Carte("v71-090-77", "090-04", "maladies", "Le fumeur aux deux boules", "unique
     "Tumeur",
     "On l’appelle aussi cystadénolymphome.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Warthin", "Adénome pléomorphe", "Carcinome mucoépidermoïde", "Lymphome du MALT")))
+C(Carte("v71-090-78", "090-06", "germes", "Un enfant aux joues de hamster", "unique", 1,
+    "Quelle maladie virale gonfle les deux parotides et soulève les lobes ?",
+    ["Oreillons"],
+    ["Pas de vaccin ROR", "Orchite possible après la puberté"],
+    "Maladie",
+    "Une méningite lymphocytaire bénigne est fréquente.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Oreillons", "Rougeole", "Varicelle", "Scarlatine")))
+C(Carte("v71-090-79", "090-06", "signes", "Appuyer sur la joue", "unique", 2,
+    "Joue gonflée et fébrile, pus qui sort en regard des molaires : quel diagnostic ?",
+    ["Parotidite bactérienne"],
+    ["Sujet âgé déshydraté", "Staphylocoque doré"],
+    "Diagnostic",
+    "Réhydratation et antibiotique sont débutés rapidement.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Parotidite bactérienne", "Adénite sous-maxillaire", "Aphtose géante", "Cellulite dentaire")))
+C(Carte("v71-090-80", "090-06", "signes", "Une porte dans la joue", "unique", 2,
+    "Face à quelle dent la glande de la joue déverse-t-elle sa salive ?",
+    ["2e molaire supérieure"],
+    ["Canal de Sténon", "Papille visible"],
+    "Dent",
+    "On y cherche du pus ou un calcul en massant la parotide.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+2e molaire supérieure", "1re incisive inférieure", "Canine supérieure", "3e molaire inférieure")))
+C(Carte("v71-090-81", "090-06", "signes", "À table, le cou gonfle", "unique", 1,
+    "Boule sous la mâchoire à chaque repas, qui fond ensuite : quelle cause ?",
+    ["Lithiase submandibulaire"],
+    ["Hernie salivaire", "Palper le plancher buccal"],
+    "Cause",
+    "Le calcul est souvent senti au doigt dans le canal de Wharton.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Lithiase submandibulaire", "Lymphome cervical", "Tumeur de la thyroïde", "Kyste du tractus thyréoglosse")))

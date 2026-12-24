@@ -6698,7 +6698,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 
 @ r61-v70-214-01
 = Durée de vie normale d’une plaquette ? ⇒ 7 à 10 jours
-~ Combien de temps circule une plaquette ?
+~ Sortie de la moelle, combien de jours une plaquette survit-elle ?
 ~ L’aspirine agit une semaine : quelle est la durée de vie plaquettaire ?
 - 2 heures / 30 jours / 3 mois
 ~ Clopidogrel arrêté avant une chirurgie : quelle survie plaquettaire explique le délai ?
@@ -42955,3 +42955,500 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ 58 ans, étau depuis une heure, ancien ECG sans bloc : que redouter ?
 - Pneumothorax / Hyperthyroïdie / Rupture œsophagienne
 ~ BBG récent et serrement thoracique : quelle cause conduit au cathétérisme ?
+
+@ r61-v71-247-120
+= Lecteur de glycémie d’un patient sous insuline : au-dessous de quel chiffre se resucrer ? ⇒ 0,70 g/L
+~ 3,9 mmol/L, avec ou sans signes : quel seuil d’hypoglycémie ?
+~ Alarme du capteur à 3 heures du matin : sous quelle valeur sonne-t-elle ?
+- 0,20 g/L / 1,50 g/L / 0,95 g/L
+~ Diabète traité : quelle glycémie définit l’hypoglycémie ?
+
+@ r61-v71-247-121
+= Diabétique âgé, soif, pli cutané, glycémie à 8 g/L, pas de cétones : quel tableau ? ⇒ Syndrome hyperosmolaire
+~ Natrémie corrigée haute, infection déclenchante : quelle urgence du DT2 ?
+~ EHPAD, canicule, somnolence, glycémie illisible au lecteur : quel tableau ?
+- Coma alcoolique / Syndrome sérotoninergique / Crise surrénalienne
+~ Diabète de type 2, soif, glycémie à 9 g/L sans acidose : quelle complication ?
+
+@ r61-v71-247-122
+= Diabétique soudain agressif au bureau : quel signe d’hypoglycémie est-ce ? ⇒ Troubles du comportement
+~ Cerveau privé de glucose, confusion possible : quel signe neuroglucopénique ?
+~ Insuline à midi, repas oublié, tient des propos absurdes à 14 heures : quel signe ?
+- Fièvre / Prurit / Hoquet
+~ Manque de sucre au cerveau : quel changement l’entourage remarque-t-il ?
+
+@ r61-v71-247-123
+= Diabétique qui vomit, cétones à 5 : quels bicarbonates confirment l’acidocétose ? ⇒ < 18 mmol/L
+~ pH < 7,30, trou anionique élevé : quel taux de bicarbonates ?
+~ Ionogramme d’un diabétique essoufflé, haleine fruitée : sous quel taux de bicarbonates conclure ?
+- < 27 mmol/L / < 40 mmol/L / < 2 mmol/L
+~ Acidose métabolique du diabète : quelle limite pour les bicarbonates ?
+
+@ r61-v71-247-124
+= Glycémie à 9 g/L sans cétose : quelle osmolalité définit le coma ? ⇒ > 320 mOsm/kg
+~ 2 × Na + glycémie, conscience altérée : quelle osmolalité ?
+~ Résidente d’EHPAD, sodium à 155, somnolente : quelle osmolalité attendre au minimum ?
+- > 250 mOsm/kg / > 290 mOsm/kg / > 450 mOsm/kg
+~ Coma du DT2 déshydraté : au-delà de quelle osmolalité plasmatique ?
+
+@ r61-v71-247-125
+= Cétonémie faible, déshydratation majeure : quelle glycémie ? ⇒ ≥ 6 g/L
+~ Syndrome hyperosmolaire : quelle glycémie trouve-t-on habituellement ?
+~ EHPAD, canicule, langue rôtie, stupeur : quelle glycémie attendre au moins ?
+- ≥ 0,7 g/L / ≥ 1,8 g/L / ≥ 30 g/L
+~ Coma sans cétose du diabétique âgé : à partir de quelle glycémie ?
+
+@ r61-v71-247-126
+= Que sent l’haleine d’un diabétique en acidocétose ? ⇒ Pomme reinette
+~ Acétone exhalée, respiration de Kussmaul : quelle odeur ?
+~ 12 ans, soif, amaigri, souffle ample : quelle odeur flotte dans la pièce ?
+- Ail / Chlore / Poisson
+~ Cétones dans l’air expiré : à quel fruit pense-t-on ?
+
+@ r61-v71-247-127
+= Sueurs, glycémie à 0,55 g/L, il parle bien : que lui donner ? ⇒ 15 g de sucre rapide
+~ Trois morceaux, nouveau contrôle au quart d’heure : quel resucrage ?
+~ Cycliste sous insuline, tremble au bord de la route, conscient : que faire ?
+- Glucosé à 30 % IV / Un café noir / Un litre d’eau
+~ Hypoglycémie légère, patient capable d’avaler : quel resucrage ?
+
+@ r61-v71-247-128
+= Coma hyperosmolaire : combien de patients meurent environ ? ⇒ 10 à 20 %
+~ Sujet âgé, terrain fragile, facteur déclenchant grave : quelle mortalité ?
+~ Dame de 84 ans, glycémie à 11 g/L : quel risque de décès annoncer ?
+- 2 à 3 % / 35 à 45 % / Plus de 95 %
+~ Pronostic vital du coma hyperglycémique sans cétose : quel ordre de grandeur ?
+
+@ r61-v71-203-81
+= Cliché en expiration, un poumon qui ne se vide pas : comment l’interpréter ? ⇒ Piégeage aérien
+~ Corps étranger en clapet, asymétrie à l’expiration : quel phénomène ?
+~ 18 mois, pistaches à l’apéritif, wheezing droit, hyperclarté droite : quel phénomène ?
+- Œdème alvéolaire / Condensation / Calcification
+~ Hyperclarté d’un seul poumon à l’expiration : quel mécanisme ?
+
+@ r61-v71-203-82
+= Fausse route franche chez un enfant, radiographie normale : que faire ? ⇒ Endoscopie bronchique quand même
+~ Aliments transparents aux rayons, l’histoire suffit : quelle conduite ?
+~ 2 ans, étouffé avec une noisette hier, asymptomatique, cliché normal : quelle conduite ?
+- Aérosol de salbutamol / Test de la sueur / Contrôle dans un mois
+~ Syndrome de pénétration typique sans anomalie d’imagerie : quel examen imposer ?
+
+@ r61-v71-203-83
+= Obstacle à clapet : que montre le poumon sur un cliché en expiration ? ⇒ Reste gonflé et clair
+~ Côté sain opaque, lui, piégeage : quel aspect du poumon obstrué ?
+~ Radiologue qui demande « souffle fort ! » à un enfant étouffé hier : quel aspect cherche-t-il ?
+- Se calcifie / Se couvre de nodules / Devient réticulé
+~ Comparer inspiration et expiration : comment se comporte le poumon malade ?
+
+@ r61-v71-203-84
+= Hémithorax blanc et rétréci après une fausse route : que s’est-il passé ? ⇒ Atélectasie obstructive
+~ Médiastin attiré, côtes resserrées : comment interpréter une opacité ?
+~ Résident dément, bouchée de viande, poumon droit blanc, trachée déviée à droite : quelle interprétation ?
+- Hernie diaphragmatique / Infarctus pulmonaire / Abcès
+~ Bronche totalement bouchée : que devient le poumon en aval ?
+
+@ r61-v71-203-85
+= Médiastin poussé à droite, hémithorax opposé trop noir à 2 ans : quelle cause ? ⇒ Corps étranger bronchique gauche
+~ Syndrome de pénétration, clapet : quelle cause de distension pulmonaire ?
+~ Billes perdues, quinte, puis silence auscultatoire du côté du cœur : quelle cause ?
+- Pleurésie droite / Trachéomalacie / Reflux
+~ Distension d’un seul poumon apparue en jouant : que suspecter ?
+
+@ r61-v71-203-86
+= Cacahuète dans une bronche : pourquoi ce poumon devient-il trop clair ? ⇒ Air piégé à l’expiration
+~ Clapet à sens unique, bronche plus étroite quand on souffle : quelle explication ?
+~ Perle dans la bronche droite, poumon gonflé et noir : quel mécanisme ?
+- Muqueuse œdématiée / Sang retenu / Thorax trop pénétré
+~ Obstacle bronchique partiel : que se passe-t-il quand l’enfant souffle ?
+
+@ r61-v71-203-87
+= Air piégé dans le poumon gauche : de quel côté va le médiastin quand on souffle ? ⇒ Vers la droite
+~ Côté sain, repoussé par la distension : où va le médiastin ?
+~ Petite perle dans la bronche souche gauche, cliché en expiration : où est le cœur ?
+- Vers l’avant / Vers le bas / Vers la gauche puis au centre
+~ Piégeage gauche en expiration : quel déplacement médiastinal ?
+
+@ r61-v71-207-21
+= Pleurésie libre, cliché debout : comment nomme-t-on son bord supérieur ? ⇒ Ligne de Damoiseau
+~ Concave en haut et en dedans, cul-de-sac comblé : quel nom ?
+~ Opacité de la base gauche qui remonte vers l’aisselle : quel nom porte cette limite ?
+- Ligne de Skinner / Ligne blanche / Ligne de Sergent
+~ Opacité pleurale déclive : quel éponyme pour sa limite ?
+
+@ r61-v71-207-22
+= Pleurésie sur une radiographie debout : à partir de quelle quantité la voit-on ? ⇒ Environ 200 mL
+~ Cul-de-sac latéral émoussé, moins de profil : quel volume de liquide ?
+~ Matité discrète, cliché debout normal : quel volume a pu échapper ?
+- Environ 20 mL / Environ 2 000 mL / Environ 1 000 mL
+~ Épanchement pleural minime : quel volume faut-il pour le voir de face ?
+
+@ r61-v71-207-23
+= Pleurésie chez un patient allongé sur le dos : quel aspect radiologique ? ⇒ Grisaille diffuse de l’hémithorax
+~ Liquide étalé derrière le poumon, vaisseaux encore visibles : quel aspect ?
+~ Cliché au lit en réanimation, côté droit plus blanc que l’autre : quel aspect décrire ?
+- Image en grelot / Micronodules / Rayon de miel
+~ Radiographie couchée : comment se traduit un liquide pleural ?
+
+@ r61-v71-207-24
+= Transsudat vu à l’échographie : quel aspect a le liquide ? ⇒ Anéchogène
+~ Noir homogène, pas de cloison : quel aspect échographique ?
+~ Insuffisant cardiaque, sonde sur la base droite, zone toute noire : quel terme employer ?
+- Strié / En rayon de miel / Isoéchogène au foie
+~ Liquide pleural simple : quel qualificatif échographique ?
+
+@ r61-v71-207-25
+= Pleurésie abondante sans cause : à quel moment le scanner sera-t-il le plus utile ? ⇒ Après évacuation
+~ Poumon et plèvre visibles, injection : à quel moment le scanner ?
+~ Hémithorax blanc, 2 litres attendus, cancer possible : à quel moment demander le scanner ?
+- Dès l’arrivée au triage / À la guérison / Après six mois
+~ Chercher une tumeur derrière une pleurésie : quand passer au scanner ?
+
+@ r61-v71-207-26
+= Pleurésie fébrile, travées à l’échographie : que suspecter ? ⇒ Une infection
+~ pH bas, drainage nécessaire : quelle cause de cloisons ?
+~ Pneumonie il y a dix jours, fièvre qui revient, liquide compartimenté : que craindre ?
+- Une dialyse récente / Un myxœdème / Une embolie ancienne
+~ Épanchement pleural cloisonné : à quelle cause penser d’abord ?
+
+@ r61-v71-203-88
+= Bloc, anesthésie générale, permet de ventiler : quel instrument ? ⇒ Bronchoscope rigide
+~ Extraire une perle inhalée par un enfant : quel instrument ?
+~ 3 ans, cacahuète vue dans l’arbre aérien droit, ORL appelé : quel matériel préparer ?
+- Pince de Magill / Masque laryngé / Drain thoracique
+~ Corps étranger inhalé de l’enfant : avec quoi le retire-t-on ?
+
+@ r61-v71-207-27
+= Patient intubé, base grise : quel examen confirme un peu de liquide ? ⇒ Échographie pleurale
+~ Sans déplacement, guide la ponction : quel examen ?
+~ Réanimation, impossible à asseoir, matité droite : quel examen au chevet ?
+- Tomographie / Bronchographie / Spirométrie
+~ Petit épanchement chez un patient alité : quel examen de choix ?
+
+@ r61-v71-223-30
+= Triglycérides à 20 g/L et douleur épigastrique : que craindre ? ⇒ Pancréatite aiguë
+~ Lipase, seuil de danger : 10 g/L : quelle complication des triglycérides ?
+~ Homme de 38 ans, alcool, diabète, plasma blanc comme du lait : que craindre ?
+- Thyroïdite / Colite ischémique / Rupture de rate
+~ Hypertriglycéridémie majeure : quelle urgence abdominale ?
+
+@ r61-v71-223-31
+= Quelle part du cholestérol l’organisme fabrique-t-il lui-même ? ⇒ ≈ 70 %
+~ HMG-CoA réductase, peu d’effet du régime seul : quelle part est fabriquée ?
+~ Végétalien strict, LDL à 1,7 g/L, perplexe : quelle part vient de son foie ?
+- ≈ 10 % / ≈ 99 % / ≈ 30 %
+~ Cholestérol du sang : quelle proportion ne vient pas de l’assiette ?
+
+@ r61-v71-224-51
+= PA à 128/80 chez le médecin, 145/92 à la maison : quel diagnostic ? ⇒ HTA masquée
+~ Automesure ou MAPA, risque proche de l’hypertendu connu : quel diagnostic ?
+~ Fumeur stressé, médecin rassuré, tensiomètre de sa femme à 150/95 : quel diagnostic ?
+- HTA maligne / Prise tensionnelle normale / HTA systolique isolée
+~ Tension normale en consultation mais haute à domicile : de quoi s’agit-il ?
+
+@ r61-v71-223-32
+= Réduire les œufs contre le cholestérol : quel résultat attendre ? ⇒ Effet mineur
+~ Graisses saturées bien plus importantes, synthèse par le foie : que change le régime sans œufs ?
+~ « Docteur, j’ai arrêté les œufs ! », LDL inchangé : que valait cette mesure ?
+- Effet majeur en un mois / Effet inverse / Effet sur la glycémie
+~ Cholestérol alimentaire : quel poids a-t-il sur le LDL ?
+
+@ r61-v71-203-89
+= Essoufflée à l’effort, conjonctives pâles, auscultation pulmonaire normale : quelle cause ? ⇒ Anémie
+~ Hémogramme, tachycardie : quelle cause de dyspnée sans maladie du poumon ?
+~ Règles abondantes, souffle au cœur, fatiguée en haut des marches : quelle cause ?
+- Embolie pulmonaire / Emphysème / Pneumothorax
+~ Essoufflement d’effort à poumons clairs, teint cireux, cœur rapide : quelle cause ?
+
+@ r61-v71-203-90
+= Respiration de Kussmaul chez un jeune amaigri et assoiffé : quelle cause ? ⇒ Acidocétose
+~ pH bas, glycémie capillaire : quelle cause de polypnée ample ?
+~ 16 ans, vomit, boit sans arrêt, souffle fort, poumons libres : quelle cause ?
+- Pneumopathie / Coqueluche / Tamponnade
+~ Dyspnée ample et bruyante sans cyanose : quelle cause métabolique chercher ?
+
+@ r61-v71-203-91
+= Fourmillements et soupirs, jeune anxieuse : avant de parler d’hyperventilation, que faut-il ? ⇒ Avoir écarté une cause organique
+~ Embolie, asthme, cardiopathie, questionnaire de Nijmegen : quelle condition préalable ?
+~ 29 ans, « je manque d’air », mains crispées, examen normal : quelle condition avant ce diagnostic ?
+- Trois crises par semaine / Une spirométrie anormale / Un traitement d’épreuve
+~ Syndrome d’hyperventilation : à quelle condition l’affirmer ?
+
+@ r61-v71-203-92
+= Cyanose grise malgré l’oxygène, PaO2 normale : quelle anomalie de l’hémoglobine ? ⇒ Méthémoglobinémie
+~ Poppers, dapsone, bleu de méthylène : quelle anomalie de l’hémoglobine ?
+~ Sortie de boîte, lèvres bleues, saturation bloquée à 85 % : quelle cause ?
+- Sulfhydrisme / Hémoglobinose C / Polyglobulie
+~ SpO2 figée à 85 %, sang brun : quel diagnostic ?
+
+@ r61-v71-215-47
+= Purpura des fesses et des jambes, ventre et chevilles douloureux à 6 ans : quel diagnostic ? ⇒ Vascularite à IgA
+~ Plaquettes normales, bandelette urinaire : quel diagnostic devant ce purpura ?
+~ 5 ans, rhume récent, refuse de marcher, taches infiltrées aux mollets : quel diagnostic ?
+- Scorbut / Rougeole / Méningococcémie
+~ Purpura déclive palpable de l’enfant avec coliques : quelle maladie ?
+
+@ r61-v71-215-48
+= 4 ans, en pleine forme, pétéchies, plaquettes à 8 G/L isolément : quel diagnostic ? ⇒ Thrombopénie immunologique
+~ Virose récente, reste de l’hémogramme normal : quel diagnostic ?
+~ Varicelle il y a trois semaines, bulles dans la bouche, enfant souriant : quel diagnostic ?
+- Leucémie aiguë / Anémie de Fanconi / Coagulation intravasculaire
+~ Purpura brutal d’un enfant, plaquettes seules effondrées : quelle maladie ?
+
+@ r61-v71-215-49
+= Thaïlande il y a six jours, fièvre, courbatures, pétéchies : quel virus ? ⇒ Dengue
+~ Moustique Aedes, NS1 : quel virus donne ce purpura fébrile ?
+~ Retour de Bali, 40 °C, plaquettes à 70, douleur derrière les yeux : quel virus ?
+- Rougeole / Hépatite B / Mononucléose
+~ Fièvre du voyageur avec thrombopénie et rash, test palustre négatif : quel virus ?
+
+@ r61-v71-215-50
+= Purpura rhumatoïde disparu : quel contrôle simple répéter pendant des mois ? ⇒ Bandelette urinaire
+~ Protéinurie, hématurie, pression artérielle : quel suivi après la guérison ?
+~ 8 ans, plus de taches, plus mal au ventre, mère rassurée : quel examen poursuivre ?
+- Fond d’œil / Glycémie à jeun / Spirométrie
+~ Après une vascularite à IgA de l’enfant : quel dépistage régulier ?
+
+@ r61-v71-228-20
+= Plaie qui inonde ses compresses : quel pansement choisir ? ⇒ Alginate
+~ Issu d’algues, hémostatique aussi : quel pansement très absorbant ?
+~ Jambe qui coule, bas trempé deux fois par jour : quel pansement appliquer ?
+- Pansement gras / Sparadrap / Hydrocolloïde mince
+~ Ulcère de jambe qui suinte beaucoup : que poser dessus ?
+
+@ r61-v71-228-21
+= Ulcère bourgeonnant qui stagne après six mois de bandes : quel geste proposer ? ⇒ Greffe en pastilles
+~ Prélevées sur la cuisse, anesthésie locale : quelle option chirurgicale ?
+~ Plaie rouge vif et propre au mollet, compression bien suivie : quelle option ?
+- Injection de botox / Électrocoagulation / Lambeau libre d’emblée
+~ Accélérer la fermeture d’un ulcère veineux détergé : quelle technique ?
+
+@ r61-v71-231-43
+= Circuit autour de la tricuspide : à quelle fréquence bat l’oreillette ? ⇒ 300/min
+~ Une onde par grand carreau, conduction souvent 2/1 : quelle fréquence atriale ?
+~ Flutter, ventricules à 150, une onde sur deux passe : quelle fréquence atriale ?
+- 100/min / 200/min / 450/min
+~ Ondes F du flutter typique : quel rythme par minute ?
+
+@ r61-v71-231-44
+= Flutter où une onde sur deux passe : quel pouls ? ⇒ 150/min
+~ Tachycardie régulière, QRS fins : quelle fréquence évoque un flutter 2/1 ?
+~ Palpitations depuis hier, pouls parfaitement régulier, ondes F à 300 : quel pouls ?
+- 50/min / 180/min / 120/min
+~ Fréquence atriale à 300 avec bloc 2/1 : quelle fréquence ventriculaire ?
+
+@ r61-v71-231-45
+= Flutter typique : où tourne l’influx ? ⇒ Autour de l’anneau tricuspide
+~ Isthme cavotricuspide, ablation : où siège le circuit ?
+~ Ablation proposée à un patient en flutter commun : autour de quelle structure ?
+- Autour de l’anneau mitral / Dans le faisceau de Kent / Dans l’auricule gauche
+~ Macroréentrée atriale droite : quelle structure en fait le centre ?
+
+@ r61-v71-231-46
+= ECG : tachycardie régulière, ondes F négatives en DII, DIII, aVF : quel diagnostic ? ⇒ Flutter atrial commun
+~ Sens antihoraire, anticoagulation comme la FA : quel trouble du rythme ?
+~ BPCO, cœur à 150 régulier, activité atriale en toit d’usine : quel diagnostic ?
+- Tachycardie sinusale / Extrasystoles atriales / Torsades de pointes
+~ Activité des oreillettes régulière à 300 par minute : quelle arythmie ?
+
+@ r61-v71-231-47
+= Palpitations régulières à 150 : quel aspect ont les ondes atriales en DII ? ⇒ Dents de scie
+~ Pas de retour à la ligne de base, manœuvre vagale : quel aspect ?
+~ Adénosine injectée, ventricules ralentis, le tracé se dévoile : qu’aperçoit-on ?
+- Ondes delta / Pointes amples isolées / Ondes U géantes
+~ Flutter commun : comment décrire l’activité des oreillettes en inférieur ?
+
+@ r61-v71-241-38
+= Goitre qui plonge dans le thorax : quelle précaution pour le scanner ? ⇒ De préférence sans injection d’iode
+~ Risque de thyrotoxicose, TSH dosée avant : quelle modalité pour le scanner ?
+~ 74 ans, goitre ancien, dyspnée couchée, TSH à 0,2 : comment demander le scanner ?
+- En apnée forcée / Avec produit baryté / Après une scintigraphie osseuse
+~ Explorer un goitre endothoracique au scanner : avec ou sans produit de contraste ?
+
+@ r61-v71-241-39
+= EU-TIRADS 5 de 8 mm, sans ganglion : que proposer d’ordinaire ? ⇒ Surveillance échographique
+~ Contrôle à 6 ou 12 mois, ponction dès 10 mm : quelle conduite ?
+~ Petit nodule irrégulier et hypoéchogène de 7 mm, cou libre : quelle conduite ?
+- Lobectomie d’emblée / Alcoolisation / Abandon de tout suivi
+~ Micronodule thyroïdien très suspect : quelle attitude habituelle ?
+
+@ r61-v71-241-40
+= EU-TIRADS 3 : au-dessus de quel diamètre faire une cytoponction ? ⇒ > 20 mm
+~ Risque de cancer de 2 à 4 %, nodule isoéchogène : quelle taille ?
+~ Nodule ovale, isoéchogène, contours réguliers : quelle taille impose l’aiguille ?
+- > 2 mm / > 50 mm / > 7 mm
+~ Nodule thyroïdien à faible risque : dès quelle taille ponctionner ?
+
+@ r61-v71-241-41
+= Nodule qui capte tout le traceur, parenchyme éteint : quel terme ? ⇒ Nodule chaud
+~ TSH basse, rarement cancéreux : comment qualifier ce nodule ?
+~ Scintigraphie : une seule tache noire à droite, TSH à 0,05 : quel terme ?
+- Nodule indéterminé / Nodule folliculaire / Nodule médullaire
+~ Adénome toxique : comment apparaît-il en scintigraphie ?
+
+@ r61-v71-241-42
+= Légère hypoéchogénicité, risque de 6 à 17 % : quelle taille ? ⇒ > 15 mm
+~ EU-TIRADS 4 : à partir de quelle taille piquer ?
+~ Nodule un peu hypoéchogène, patiente inquiète : au-delà de quelle taille piquer ?
+- > 25 mm / > 45 mm / > 1 mm
+~ Nodule thyroïdien de risque intermédiaire : au-dessus de quel diamètre ponctionner ?
+
+@ r61-v71-241-43
+= Cliché du thorax d’un goitre qui gêne la respiration : quelle déviation chercher ? ⇒ Trachéale
+~ Opacité du médiastin supérieur, sténose : quelle déviation ?
+~ Stridor quand elle lève les bras, cou élargi : quelle déviation sur le cliché ?
+- Cardiaque / Claviculaire / Diaphragmatique
+~ Goitre endothoracique compressif : que voit-on se déplacer à la radiographie ?
+
+@ r61-v71-226-75
+= Mollet gonflé et douloureux d’un seul côté : quel examen d’abord ? ⇒ Écho-doppler veineux
+~ Sans irradiation, après probabilité clinique : quel examen ?
+~ Vol de douze heures, mollet tendu à droite, chaud : quel examen demander ?
+- IRM du genou / Capillaroscopie / Artériographie
+~ Phlébite de jambe suspectée : quelle imagerie en première intention ?
+
+@ r61-v71-226-76
+= Dyspnée et caillot fémoral à l’écho-doppler : que conclure ? ⇒ Retenir l’EP
+~ Même traitement, irradiation évitée : que conclure d’une TVP proximale ?
+~ Enceinte de 28 SA, essoufflée, veine poplitée incompressible : que conclure ?
+- Suspecter un asthme / Opérer la veine / Lever le doute par une radiographie
+~ Suspicion d’embolie et TVP proximale prouvée : faut-il poursuivre les examens ?
+
+@ r61-v71-226-77
+= Mollet douloureux, veines jambières mal vues : que proposer sans anticoaguler d’emblée ? ⇒ Contrôle à une semaine
+~ Extension proximale recherchée, bas risque d’embolie : quelle conduite après un examen douteux ?
+~ Écho-Doppler peu concluant sous le genou, patient valide : quel rendez-vous donner ?
+- Contrôle dans un an / Contrôle annuel / Arrêt de toute surveillance
+~ Thrombose surale incertaine : quand répéter l’imagerie ?
+
+@ r61-v71-226-78
+= Embolie suspectée, sonde aux aines et aux creux poplités : quel avantage ? ⇒ Évite l’irradiation
+~ Femme enceinte, pas de produit de contraste : quel avantage du doppler ?
+~ 28 ans, enceinte, dyspnée brutale, scanner redouté : qu’apporte la sonde sur les jambes ?
+- Remplace l’ECG / Guérit la thrombose / Chiffre le risque hémorragique
+~ Commencer par les veines plutôt que par l’angioscanner : pour quel bénéfice ?
+
+@ r61-v71-226-79
+= Ancienne phlébite poplitée, nouvelle douleur : quel élargissement veineux prouve la récidive ? ⇒ 4 mm
+~ Compression maximale, image antérieure nécessaire : quel élargissement ?
+~ Compte rendu de l’an dernier en main, le radiologue remesure la poplitée : quel écart compte ?
+- 1 mm / 30 mm / 15 mm
+~ Récidive de TVP dans un segment déjà atteint : quel critère de diamètre ?
+
+@ r61-v71-226-80
+= Six mois d’apixaban terminés après une TVP : pourquoi refaire une échographie ? ⇒ Image de référence
+~ Comparer en cas de récidive, caillot résiduel fréquent : quelle utilité de l’échographie ?
+~ Dernier comprimé dimanche, jambe normale, ordonnance d’écho-Doppler : dans quel but ?
+- Autorisation de voyager / Dosage indirect / Contrôle du foie
+~ Écho-Doppler à l’arrêt de l’anticoagulant : à quoi servira-t-il ?
+
+@ r61-v71-226-81
+= Échographie au pli de l’aine : quel signe affirme la phlébite ? ⇒ Veine incompressible sous la sonde
+~ Matériel échogène, dilatation : quel signe d’une TVP ?
+~ Le radiologue appuie, la poplitée reste ronde et pleine : que traduit cela ?
+- Valvule souple / Reflux bref / Flux triphasique
+~ Phlébite proximale à l’échographie : quel critère est le plus fiable ?
+
+@ r61-v71-211-28
+= Biopsie bronchique d’une sarcoïdose : quelle lésion lire ? ⇒ Granulome épithélioïde sans nécrose
+~ Cellules géantes, colorations de BAAR négatives : quelle lésion ?
+~ Compte rendu : cellules géantes, centre intact, pas de bacille : quelle lésion ?
+- Infiltrat à éosinophiles / Prolifération clonale / Corps asbestosiques
+~ Histologie typique de la maladie de Besnier-Boeck-Schaumann : quelle lésion ?
+
+@ r61-v71-211-29
+= Granulomes à la biopsie : quelle infection écarter avant les corticoïdes ? ⇒ Tuberculose
+~ IGRA, culture sur milieu de Löwenstein : quelle infection exclure ?
+~ Né en Haïti, adénopathies médiastinales, granulome épithélioïde : quelle maladie éliminer ?
+- Coqueluche / Légionellose / Mucoviscidose
+~ Avant de traiter une granulomatose pulmonaire : quel diagnostic infectieux exclure ?
+
+@ r61-v71-211-30
+= Vacances au soleil, puis soif et constipation dans une sarcoïdose : quelle anomalie ? ⇒ Hypercalcémie
+~ 1,25-OH-vitamine D haute, PTH basse : quelle anomalie ionique ?
+~ Sarcoïdose connue, colique néphrétique en août : quel trouble rechercher ?
+- Hyperphosphatémie isolée / Hypomagnésémie / Hyperchlorémie
+~ Macrophages activés d’une sarcoïdose : quel trouble métabolique provoquent-ils ?
+
+@ r61-v71-211-31
+= Sarcoïdose suspectée, ni peau ni ganglion à biopsier : que prélever sous anesthésie locale ? ⇒ Glandes salivaires accessoires
+~ Face interne de la lèvre, avant la bronchoscopie : quel site ?
+~ Adénopathies hilaires, examen cutané normal, patient inquiet du bloc : que biopsier d’abord ?
+- Moelle osseuse / Rate / Muscle cardiaque
+~ Prouver une sarcoïdose sans geste lourd : quelle biopsie simple ?
+
+@ r61-v71-211-32
+= LBA à 45 % d’une même population dans une sarcoïdose : laquelle ? ⇒ Lymphocytes CD4
+~ Rapport supérieur à 3,5, fibroscopie : quelles cellules ?
+~ Alvéolite chez un homme aux adénopathies hilaires symétriques : quelles cellules compter ?
+- Plasmocytes / Lymphocytes B / Cellules malpighiennes
+~ Alvéolite de la sarcoïdose : quel type cellulaire est en excès ?
+
+@ r61-v71-214-62
+= Plaquettes à 115 G/L découvertes avant la péridurale : quelle cause banale ? ⇒ Thrombopénie gestationnelle
+~ Pas d’antécédent, correction après l’accouchement : quelle cause ?
+~ 35 SA, tension normale, bilan hépatique normal, 105 G/L : quelle cause ?
+- Hypersplénisme / Dengue / Carence en B12
+~ Baisse modérée et isolée des plaquettes au neuvième mois : quel diagnostic ?
+
+@ r61-v71-214-63
+= Sous combien de plaquettes redouter une hémorragie cérébrale spontanée ? ⇒ < 20 G/L
+~ Bulles dans la bouche, pas d’injection intramusculaire : quel seuil de plaquettes ?
+~ Purpura diffus, épistaxis, bulles buccales : sous quel taux craint-on le pire ?
+- < 60 G/L / < 200 G/L / < 90 G/L
+~ Risque hémorragique grave sans choc ni chirurgie : quel taux de plaquettes ?
+
+@ r61-v71-214-64
+= Combien de temps circule une plaquette ? ⇒ 7 à 10 jours
+~ Destruction dans la rate, aspirine : effet aussi long : quelle durée de vie ?
+~ Aspirine arrêtée lundi, chirurgie prévue : quelle durée de vie plaquettaire explique le délai ?
+- 2 à 3 mois / 24 heures / 6 mois
+~ Renouveler tout le stock de plaquettes : en combien de temps ?
+
+@ r61-v71-214-65
+= Quelle cellule de la moelle libère les plaquettes ? ⇒ Mégacaryocytes
+~ Thrombopoïétine, très grande taille : quelles cellules ?
+~ Myélogramme d’une thrombopénie, cellules géantes nombreuses : lesquelles ?
+- Ostéoclastes / Monoblastes / Lymphocytes
+~ Thrombopénie centrale : quelle lignée médullaire manque ?
+
+@ r61-v71-227-12
+= Jambe gonflée et brune trois ans après une phlébite : que désigne le SPT ? ⇒ IVC secondaire à une thrombose profonde
+~ Valvules détruites, compression : comment définir le SPT ?
+~ Phlébite iliaque à 40 ans, lourdeur et varices depuis : que lui expliquer ?
+- Neuropathie post-chirurgicale / Embolie chronique / Insuffisance cardiaque droite
+~ Séquelle chronique d’une phlébite : en quoi consiste le SPT ?
+
+@ r61-v71-227-13
+= Phlébite guérie : quand guetter les premières séquelles veineuses ? ⇒ Mois ou années
+~ Souvent dans les deux ans, suivi prolongé : quel délai d’apparition du SPT ?
+~ TVP fémorale traitée en janvier dernier, chevilles lourdes depuis peu : quel délai habituel ?
+- Minutes ou heures / Une nuit / Trois à cinq jours
+~ Syndrome post-thrombotique : à quelle échéance se manifeste-t-il ?
+
+@ r61-v71-227-14
+= Lourdeur, crampes, œdème, pigmentation notés après une TVP : quel score ? ⇒ Villalta
+~ SPT à partir de 5, sévère si ulcère : quel score ?
+~ Un an après sa phlébite, prurit, jambe brune, douleur à la pression : quel score calculer ?
+- HAS-BLED / Caprini / Padua
+~ Chiffrer les séquelles d’une thrombose veineuse : avec quel score ?
+
+@ r61-v71-214-66
+= Thrombopénie de fin de grossesse banale : sous quel plancher ne descend-elle pas d’habitude ? ⇒ Au-dessus de 70-80 G/L
+~ Plus bas : chercher un PTI, péridurale possible : quel niveau de plaquettes ?
+~ 34 SA, plaquettes à 45 G/L, grossesse incriminée : quel niveau aurait-elle dû garder ?
+- Au-dessous de 40 G/L / Autour de 15 G/L / Autour de 25 G/L
+~ Plaquettes et grossesse normale : jusqu’où peuvent-elles baisser sans inquiéter ?
+
+@ r61-v71-227-15
+= Bas pendant deux ans pour éviter le SPT : que disent les essais ? ⇒ Discuté (SOX négative)
+~ Essai contre placebo, utile sur les symptômes : quel niveau de preuve ?
+~ Phlébite récente, jambe fine et indolore, « dois-je porter ces bas ? » : que valent-ils ?
+- Obligatoires à vie / Interdits après 60 ans / Réservés aux hommes
+~ Contention après une TVP pour prévenir les séquelles : quel bénéfice démontré ?
+
+@ r61-v71-228-22
+= Ulcère de jambe qui guérit : que voit-on à sa périphérie ? ⇒ Liseré rosé depuis les berges
+~ Plaie peu suintante, pansement non adhérent : quel aspect en phase d’épidermisation ?
+~ Infirmière contente du bourgeonnement, plaie réduite de moitié : quel bord décrit-elle ?
+- Bord en carte de géographie / Nécrose humide / Berge calleuse
+~ Dernière étape de cicatrisation d’une plaie : comment se présentent ses bords ?

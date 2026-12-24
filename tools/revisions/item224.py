@@ -1560,3 +1560,10 @@ C(Carte("v71-224-50", "224-15", "medicaments", "Un calcium qui grimpe", "unique"
     "Trouble",
     "La calciurie, elle, diminue.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Hypercalcémie", "Hyperkaliémie", "Hypernatrémie", "Hyperphosphorémie")))
+C(Carte("v71-224-51", "224-01", "maladies", "Parfaite au cabinet", "unique", 2,
+    "PA à 128/80 chez le médecin, 145/92 à la maison : quel diagnostic ?",
+    ["HTA masquée"],
+    ["Automesure ou MAPA", "Risque proche de l’hypertendu connu"],
+    "Diagnostic",
+    "Tabac, stress au travail et apnées du sommeil y exposent.",
+    ("SFHTA · Recommandations HTA de l’adulte", "https://www.sfhta.eu"), saisie=unique("+HTA masquée", "HTA blouse blanche", "HTA résistante", "Hypotension orthostatique")))

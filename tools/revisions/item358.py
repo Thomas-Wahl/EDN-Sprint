@@ -1055,3 +1055,24 @@ C(Carte("v71-358-29", "358-08", "complications", "La fièvre qui revient", "uniq
     "Période",
     "Une antibioprophylaxie systématique n’est pas utile.",
     ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Après la 2e semaine", "Dès la première heure", "Au deuxième jour", "Après un an")))
+C(Carte("v71-358-30", "358-03", "prises-en-charge", "Inutile de scanner aujourd’hui", "unique", 1,
+    "Barre épigastrique dans le dos, lipase à 900 : faut-il un scanner pour conclure ?",
+    ["Non, diagnostic acquis"],
+    ["Deux critères sur trois", "Échographie pour les calculs"],
+    "Réponse",
+    "Un scanner trop précoce sous-estime la nécrose.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Non, diagnostic acquis", "Oui, toujours", "Oui, avant la perfusion", "Oui, sans injection")))
+C(Carte("v71-358-31", "358-03", "imagerie", "Attendre la nécrose", "unique", 2,
+    "Pancréatite confirmée lundi : quand programmer le scanner de gravité ?",
+    ["À 72-96 heures"],
+    ["Nécrose visible", "Score de Balthazar"],
+    "Moment",
+    "On l’avance seulement en cas de doute ou d’aggravation.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+À 72-96 heures", "À la première heure", "À la troisième semaine", "Après la sortie")))
+C(Carte("v71-358-32", "358-03", "imagerie", "Trop d’images nuisent", "unique", 2,
+    "Tableau franc et lipase très élevée : quelle place pour l’imagerie initiale ?",
+    ["Inutile, sauf doute diagnostique"],
+    ["Douleur typique", "Lipase > 3 N"],
+    "Place",
+    "L’échographie reste faite, mais pour chercher une cause.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Inutile, sauf doute diagnostique", "Obligatoire chez tous", "Réservée aux femmes", "Répétée chaque jour")))

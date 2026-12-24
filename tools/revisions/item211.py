@@ -857,3 +857,38 @@ C(Carte("v71-211-27", "211-09", "etiologies", "Un alliage pour fusées", "unique
     "Métal",
     "C’est une maladie professionnelle indemnisable.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Béryllium", "Mercure", "Plomb", "Fer")))
+C(Carte("v71-211-28", "211-04", "signes", "Une pelote sans trou", "unique", 1,
+    "Biopsie bronchique d’une sarcoïdose : quelle lésion lire ?",
+    ["Granulome épithélioïde sans nécrose"],
+    ["Cellules géantes", "Colorations de BAAR négatives"],
+    "Lésion",
+    "La nécrose fait d’abord chercher une tuberculose.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Granulome épithélioïde sans nécrose", "Nécrose caséeuse", "Vascularite leucocytoclasique", "Dépôts amyloïdes")))
+C(Carte("v71-211-29", "211-04", "etiologies", "Le grand imitateur", "unique", 1,
+    "Granulomes à la biopsie : quelle infection écarter avant les corticoïdes ?",
+    ["Tuberculose"],
+    ["IGRA", "Culture sur milieu de Löwenstein"],
+    "Infection",
+    "Lymphome et maladie de Crohn donnent aussi des granulomes.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Tuberculose", "Grippe", "Varicelle", "Pneumocystose")))
+C(Carte("v71-211-30", "211-04", "biologie", "Le granulome fait de la vitamine D", "unique", 2,
+    "Vacances au soleil, puis soif et constipation dans une sarcoïdose : quelle anomalie ?",
+    ["Hypercalcémie"],
+    ["1,25-OH-vitamine D haute", "PTH basse"],
+    "Anomalie",
+    "On évite les suppléments de vitamine D sans contrôle.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Hypercalcémie", "Hypokaliémie", "Hyponatrémie", "Hypoglycémie")))
+C(Carte("v71-211-31", "211-04", "prises-en-charge", "Un petit geste dans la lèvre", "unique", 2,
+    "Sarcoïdose suspectée, ni peau ni ganglion à biopsier : que prélever sous anesthésie locale ?",
+    ["Glandes salivaires accessoires"],
+    ["Face interne de la lèvre", "Avant la bronchoscopie"],
+    "Site",
+    "Le rendement est d’environ un tiers des cas.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Glandes salivaires accessoires", "Médiastin par sternotomie", "Foie par laparotomie", "Rein")))
+C(Carte("v71-211-32", "211-04", "biologie", "Le lavage raconte", "unique", 2,
+    "LBA à 45 % d’une même population dans une sarcoïdose : laquelle ?",
+    ["Lymphocytes CD4"],
+    ["Rapport supérieur à 3,5", "Fibroscopie"],
+    "Cellules",
+    "Une pneumopathie d’hypersensibilité montre plutôt des CD8.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Lymphocytes CD4", "Neutrophiles", "Éosinophiles", "Mastocytes")))

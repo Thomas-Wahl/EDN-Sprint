@@ -696,3 +696,10 @@ C(Carte("v71-315-16", "315-06", "maladies", "L’urgence qui saigne", "unique", 
     "Type",
     "Le traitement débute dès la suspicion, avant la génétique.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Promyélocytaire", "Lymphoblastique", "Monoblastique", "Mégacaryoblastique")))
+C(Carte("v71-315-17", "315-09", "medicaments", "Ne pas effacer les preuves", "unique", 2,
+    "Ganglions, pâleur et plaquettes basses chez un enfant : quel médicament peut masquer la leucémie ?",
+    ["Corticoïdes"],
+    ["Myélogramme d’abord", "Lyse des blastes"],
+    "Médicament",
+    "Ils peuvent aussi déclencher un syndrome de lyse.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Corticoïdes", "Antipaludéens", "Paracétamol", "Fer")))

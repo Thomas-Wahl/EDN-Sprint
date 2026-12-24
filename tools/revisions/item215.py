@@ -1117,3 +1117,31 @@ C(Carte("v71-215-46", "215-01", "mecanismes", "Une palette de couleurs", "unique
     "Phénomène",
     "Les macrophages dégradent l’hémoglobine.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Biligénie locale", "Oxydation de la mélanine", "Infection secondaire", "Dépôt de fer dans l’épiderme")))
+C(Carte("v71-215-47", "215-08", "maladies", "Des taches qui se palpent", "unique", 1,
+    "Purpura des fesses et des jambes, ventre et chevilles douloureux à 6 ans : quel diagnostic ?",
+    ["Vascularite à IgA"],
+    ["Plaquettes normales", "Bandelette urinaire"],
+    "Diagnostic",
+    "On l’appelait purpura rhumatoïde.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Vascularite à IgA", "Leucémie aiguë", "Maladie de Kawasaki", "Hémophilie")))
+C(Carte("v71-215-48", "215-08", "maladies", "Il joue, couvert de bleus", "unique", 1,
+    "4 ans, en pleine forme, pétéchies, plaquettes à 8 G/L isolément : quel diagnostic ?",
+    ["Thrombopénie immunologique"],
+    ["Virose récente", "Reste de l’hémogramme normal"],
+    "Diagnostic",
+    "Huit fois sur dix, tout rentre dans l’ordre en moins de six mois.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Thrombopénie immunologique", "Aplasie médullaire", "Maladie de Willebrand", "Purpura fulminans")))
+C(Carte("v71-215-49", "215-08", "germes", "Des yeux qui font mal", "unique", 1,
+    "Thaïlande il y a six jours, fièvre, courbatures, pétéchies : quel virus ?",
+    ["Dengue"],
+    ["Moustique Aedes", "NS1"],
+    "Virus",
+    "Aspirine et anti-inflammatoires sont à proscrire.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Dengue", "Rage", "Fièvre jaune", "Poliovirus")))
+C(Carte("v71-215-50", "215-08", "prises-en-charge", "Des urines à surveiller", "unique", 1,
+    "Purpura rhumatoïde disparu : quel contrôle simple répéter pendant des mois ?",
+    ["Bandelette urinaire"],
+    ["Protéinurie, hématurie", "Pression artérielle"],
+    "Contrôle",
+    "La néphropathie peut se révéler plusieurs semaines après la peau.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Bandelette urinaire", "Radiographie des genoux", "Électrocardiogramme", "Audiogramme")))

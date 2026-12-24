@@ -267,3 +267,17 @@ C(Carte("v71-068-08", "068-01", "signes", "Une première gorgée", "unique", 2,
     "Interprétation",
     "On informe sans dramatiser.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Expérimentation possible", "Alcoolodépendance", "Usage nocif", "Trouble des conduites")))
+C(Carte("v71-068-09", "068-04", "maladies", "Des règles sans cesse bafouées", "unique", 1,
+    "Vols, fugues, bagarres et vandalisme depuis un an à 14 ans : quel diagnostic ?",
+    ["Trouble des conduites"],
+    ["Droits d’autrui violés", "Durée de plus de 12 mois"],
+    "Diagnostic",
+    "Le trouble oppositionnel ne comporte ni vol ni agression grave.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Trouble des conduites", "Trouble oppositionnel avec provocation", "Trouble de l’attention", "Trouble dépressif")))
+C(Carte("v71-068-10", "068-04", "prises-en-charge", "Aider les adultes d’abord", "unique", 2,
+    "Enfant de 8 ans qui frappe et vole : par quoi commencer le soin ?",
+    ["Guidance parentale"],
+    ["Règles claires, renforcement positif", "École associée"],
+    "Première étape",
+    "Un médicament ne se discute qu’en cas d’échec ou d’agressivité majeure.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Guidance parentale", "Neuroleptique retard", "Placement immédiat", "Hospitalisation en psychiatrie")))

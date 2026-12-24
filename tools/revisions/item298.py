@@ -1283,3 +1283,24 @@ C(Carte("v71-298-55", "298-03", "sante-publique", "Le cancer d’à côté", "un
     "Risque",
     "Le même terrain expose tout le carrefour aérodigestif.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+≈ 1 sur 5", "≈ 1 sur 100", "≈ 1 sur 50", "≈ 4 sur 5")))
+C(Carte("v71-298-56", "298-09", "imagerie", "Le bilan à distance", "unique", 2,
+    "Tumeur du pharynx de stade IV : quel examen explore tout le corps en une fois ?",
+    ["TEP-scanner"],
+    ["Fixation du FDG", "Second cancer aussi"],
+    "Examen",
+    "Le poumon est le premier siège de métastase.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+TEP-scanner", "Radiographie du thorax", "Échographie cervicale", "Panoramique dentaire")))
+C(Carte("v71-298-57", "298-09", "complications", "La bouche en carton", "unique", 1,
+    "Bouche sèche après les rayons du cou : quelle structure a souffert ?",
+    ["Glandes salivaires irradiées"],
+    ["Caries en série", "Gouttières fluorées"],
+    "Mécanisme",
+    "La modulation d’intensité épargne en partie la parotide.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Glandes salivaires irradiées", "Papilles gustatives brûlées", "Nerf facial coupé", "Muqueuse nasale atrophiée")))
+C(Carte("v71-298-58", "298-09", "imagerie", "Cartilages et ganglions", "unique", 2,
+    "Tumeur d’une corde vocale fixée : quelle imagerie avant la réunion de concertation ?",
+    ["Scanner cervicothoracique injecté"],
+    ["Lyse du cartilage thyroïde", "Poumon vu en même temps"],
+    "Imagerie",
+    "L’examen se fait si possible avant les biopsies, pour éviter l’œdème.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Scanner cervicothoracique injecté", "Échographie du plancher buccal", "Radiographie du larynx", "Scintigraphie osseuse")))

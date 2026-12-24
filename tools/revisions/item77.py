@@ -475,3 +475,10 @@ C(Carte("v71-077-11", "077-02", "medicaments", "L’inverse du but recherché", 
     "Effet",
     "Il faut arrêter le produit et non augmenter la dose.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Effet paradoxal", "Effet rebond", "Effet placebo", "Effet antabuse")))
+C(Carte("v71-077-12", "077-07", "medicaments", "Elle s’accumule la nuit", "unique", 1,
+    "Quelles benzodiazépines font le plus chuter après 75 ans ?",
+    ["Demi-vie longue"],
+    ["Accumulation", "Diazépam par exemple"],
+    "Caractéristique",
+    "Même les plus courtes augmentent le risque de chute et de confusion.",
+    ("HAS · Arrêt des benzodiazépines et médicaments apparentés : démarche du médecin traitant en ambulatoire (2015)", "https://www.has-sante.fr"), saisie=unique("+Demi-vie longue", "Forme orodispersible", "Prix élevé", "Nom générique")))

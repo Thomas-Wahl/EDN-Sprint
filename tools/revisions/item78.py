@@ -905,3 +905,10 @@ C(Carte("v71-078-27", "078-01", "scores", "La case de trop", "unique", 2,
     "Nombre",
     "On compte onze critères au total.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+6", "3", "9", "11")))
+C(Carte("v71-078-28", "078-09", "signes", "La nuit d’après", "unique", 1,
+    "Dernière injection d’héroïne à minuit : quand commence le manque ?",
+    ["6 à 12 heures"],
+    ["Bâillements, larmoiement", "Pic à 48 heures"],
+    "Délai",
+    "Avec la méthadone, le manque commence plus tard, vers 24 à 48 heures.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+6 à 12 heures", "30 à 60 minutes", "5 à 7 jours", "3 à 4 semaines")))

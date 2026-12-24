@@ -756,3 +756,24 @@ C(Carte("v71-223-29", "223-04", "seuils", "Le calcul qui déraille", "unique", 2
     "Seuil",
     "La formule estime le VLDL à partir des triglycérides.",
     ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+4 g/L", "1,5 g/L", "2 g/L", "10 g/L")))
+C(Carte("v71-223-30", "223-10", "complications", "Un sérum laiteux", "unique", 1,
+    "Triglycérides à 20 g/L et douleur épigastrique : que craindre ?",
+    ["Pancréatite aiguë"],
+    ["Lipase", "Seuil de danger : 10 g/L"],
+    "Complication",
+    "Régime sans graisse et sans alcool débutent le jour même.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Pancréatite aiguë", "Infarctus splénique", "Appendicite", "Cirrhose")))
+C(Carte("v71-223-31", "223-10", "mecanismes", "Une usine dans le foie", "unique", 2,
+    "Quelle part du cholestérol l’organisme fabrique-t-il lui-même ?",
+    ["≈ 70 %"],
+    ["HMG-CoA réductase", "Peu d’effet du régime seul"],
+    "Part",
+    "C’est cette synthèse que freinent les statines.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+≈ 70 %", "≈ 5 %", "≈ 20 %", "≈ 40 %")))
+C(Carte("v71-223-32", "223-10", "sante-publique", "Deux œufs le dimanche", "unique", 1,
+    "Réduire les œufs contre le cholestérol : quel résultat attendre ?",
+    ["Effet mineur"],
+    ["Graisses saturées bien plus importantes", "Synthèse par le foie"],
+    "Résultat",
+    "Charcuterie, beurre et fromage pèsent davantage.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Effet mineur", "Baisse de moitié du LDL", "Hausse du LDL", "Guérison")))
