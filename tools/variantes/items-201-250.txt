@@ -1176,6 +1176,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Quelle anomalie de l’hémoglobine donne un sang brun ?
 ~ Cyanose ardoisée après inhalation de poppers : quel diagnostic ?
 - Drépanocytose / Hémolyse / Hyperbilirubinémie
+~ Oxymètre bloqué à 85 %, PaO2 normale : quel trouble du sang ?
 
 @ r61-v70-203-32
 = Essoufflement inexpliqué malgré EFR et échocardiographie : quel examen ? ⇒ Épreuve d’effort métabolique
@@ -1307,6 +1308,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Quelle distance de marche correspond au stade 3 de l’échelle mMRC ?
 ~ Fait une pause à chaque pâté de maisons : quelle distance cote-t-on 3 ?
 - 50 centimètres / 2 kilomètres / 300 mètres
+~ Essoufflement coté 3 par mMRC : à quelle distance souffle-t-il à plat ?
 
 @ r61-v70-203-53
 = Dyspnée : que désigne la platypnée ? ⇒ Gêne majorée debout
@@ -1704,6 +1706,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Quelle cause cardiaque fait tousser la nuit en position allongée ?
 ~ 82 ans, tousse dès qu’elle se couche, jambes gonflées : quelle cause ?
 - Reflux / Sinusite / Corps étranger
+~ Trois oreillers pour dormir, toux mousseuse : quelle origine cardiaque ?
 
 @ r61-v70-204-10
 = Toux chronique : quel premier examen complémentaire ? ⇒ Radiographie thoracique
@@ -1723,6 +1726,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Quand un malade s’évanouit-il au cours d’une toux syncopale ?
 ~ Homme corpulent qui rit, tousse longuement et tombe : quel moment déclenche ?
 - En urinant / À jeun / En avalant
+~ Fumeur obèse qui s’évanouit en toussant : à quel moment précis ?
 
 @ r61-v70-204-13
 = Toux chronique de l’adulte non fumeur : quelles trois causes dominent ? ⇒ Asthme, reflux, rhinorrhée postérieure
@@ -2610,6 +2614,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 ~ Quelle forme prend la limite haute de l’opacité sur le cliché de face ?
 ~ Matité droite, opacité déclive qui remonte vers l’aisselle : quel bord ?
 - En ballon rond / Vertical / Étoilé
+~ Ligne de Damoiseau d’une pleurésie : quelle courbure ?
 
 @ r61-v70-206-21
 = Pleurésie : quel signe clinique traduit une gêne au retour veineux ? ⇒ Turgescence jugulaire
@@ -3589,6 +3594,7 @@ x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est poss
 ~ Hypercapnie compensée dans une exacerbation de BPCO : faut-il ventiler ?
 ~ BPCO avec PaCO2 à 55 mmHg mais pH à 7,38 : VNI ou non ?
 - Oui, dès PaO2 < 70 mmHg / Oui, chez tout BPCO hospitalisé
+~ Rétenteur chronique bien compensé : la ventilation au masque est-elle utile ?
 
 @ r61-bpco-paraclin
 = Examens complémentaires d’une exacerbation hospitalisée ? ⇒ Gaz du sang artériel ; Radiographie thoracique ; NFS et CRP
@@ -4059,6 +4065,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Quel antécédent néonatal expose à une obstruction bronchique adulte ?
 ~ Jamais fumé, né à 27 semaines, VEMS à 60 % : quel facteur ?
 - Ictère néonatal / Luxation de hanche / Pied bot
+~ Dysplasie bronchopulmonaire puis BPCO sans tabac : quel antécédent demander ?
 
 @ r61-v70-209-36
 = BPCO évoluée : que désigne le signe de Hoover ? ⇒ Rétraction costale inspiratoire
@@ -4079,12 +4086,14 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Sous quelle valeur l’acidose devient-elle critique ?
 ~ BPCO comateux après une heure de VNI : quel pH est attendu ?
 - < 7,42 / < 7,36 / > 7,50
+~ VNI depuis deux heures, BPCO épuisé : quel pH conduit à l’intuber ?
 
 @ r61-v70-209-39
 = Exacerbation de BPCO : quel masque à oxygène donne une FiO2 précise ? ⇒ Venturi
 ~ Quel dispositif titrer chez un malade hypercapnique ?
 ~ PaCO2 à 58, SpO2 à 84 %, on veut 24 % exactement : quel masque ?
 - Ballon autoremplisseur / Masque FFP2 / Tente à oxygène
+~ Bague de couleur pour choisir la FiO2 : quel masque pour ce malade hypercapnique ?
 
 @ r61-v70-209-40
 = Exacerbation de BPCO sous VNI : quand contrôler les gaz du sang ? ⇒ Après 1 à 2 heures
@@ -4134,12 +4143,14 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Quel électrolyte chute sous salbutamol nébulisé ?
 ~ Six nébulisations, crampes, onde U à l’ECG : quel électrolyte ?
 - Phosphore / Lithium / Sodium
+~ Salbutamol et corticoïdes à répétition : quel ion recharger ?
 
 @ r61-v70-209-48
 = Exacerbation de BPCO : gaz vecteur préféré pour nébuliser si hypercapnie ? ⇒ Air médical
 ~ Quel gaz faire passer dans le nébuliseur d’un retenteur de CO2 ?
 ~ PaCO2 58 mmHg, salbutamol prescrit : quel gaz pour l’aérosol ?
 - Argon / Oxygène à 15 L/min
+~ Aérosol chez un malade qui retient le CO2 : que choisir pour propulser ?
 
 @ r61-v70-209-49
 = BPCO : quelle classe orale réduit les exacerbations en cas de bronchite chronique ? ⇒ Inhibiteur de phosphodiestérase 4
@@ -4172,6 +4183,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Quel nombre de côtes visibles en avant est anormal ?
 ~ Fumeur, thorax en tonneau : combien de côtes antérieures sur le cliché ?
 - Moins de 2 / Plus de 4 / Plus de 15
+~ Poumons trop gonflés de face : combien de côtes antérieures au-dessus du diaphragme ?
 
 @ r61-v70-209-54
 = BPCO en France : combien de décès chaque année ? ⇒ ≈ 17 000 à 20 000
@@ -5196,6 +5208,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Quel arrêt brutal de la lignée rouge provoque le parvovirus B19 ?
 ~ Drépanocytaire de 8 ans, pâleur brutale, réticulocytes effondrés : quel mécanisme ?
 - Carence en fer / Hypersplénisme / Hémodilution
+~ Cinquième maladie dans la fratrie, drépanocytaire exsangue : que s’est-il produit ?
 
 # --- item 213 ---
 
@@ -5325,6 +5338,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Hémolyse affirmée : quel premier test pour en trouver la cause ?
 ~ Comment savoir si l’hémolyse est immunologique ?
 - Dosage de la ferritine / Biopsie ostéomédullaire
+~ LDH hautes, haptoglobine nulle : quel test cherche des anticorps sur les hématies ?
 
 @ r61-an-ov3-fer1
 = Anémie, VGM {65-76} fL, ferritine {3-12} µg/L : diagnostic ? ⇒ Carence martiale
@@ -5337,6 +5351,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Urines couleur porto et haptoglobine à zéro : où les globules éclatent-ils ?
 ~ Hémoglobinurie et ictère : quel mécanisme d’anémie ?
 - Hématurie glomérulaire / Porphyrie
+~ Bandelette positive au sang sans hématies au microscope : où sont détruits les globules ?
 
 @ r61-an-ov3-hypo1
 = VGM {100-108} fL, B12 et folates normaux, frilosité, bradycardie : cause ? ⇒ Hypothyroïdie
@@ -5355,18 +5370,21 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Anémie à VGM normal : quel examen vient ensuite ?
 ~ Moelle active ou non dans une anémie normocytaire : que doser ?
 - Folates / Électrophorèse de l’hémoglobine
+~ Destruction ou panne de fabrication : quel chiffre de la NFS départage ?
 
 @ r61-an-ov3-smd1
 = Sujet âgé, anémie macrocytaire arégénérative, B12 et folates normaux : examen ? ⇒ Myélogramme
 ~ Vieux patient, gros globules, vitamines normales : quel examen ?
 ~ Macrocytose sans carence ni alcool à {72-85} ans : comment chercher une myélodysplasie ?
 - Biopsie hépatique / Dosage de la vitamine C
+~ VGM à 108, vitamines normales, 80 ans : quel prélèvement osseux proposer ?
 
 @ r61-an-ov3-thal1
 = Origine {méditerranéenne|asiatique}, microcytose, ferritine normale : diagnostic ? ⇒ Thalassémie
 ~ Petits globules rouges sans manque de fer, origine {italienne|grecque|vietnamienne} : quelle maladie ?
 ~ Microcytose familiale à ferritine normale : que suspecter ?
 - Déficit en G6PD / Sphérocytose
+~ VGM à 62, fer normal, hémoglobine A2 haute : quelle maladie héréditaire ?
 
 @ r61-an-ov3-tol1
 = Hb {6-8} g/dL, confusion récente : signification ? ⇒ Signe de mauvaise tolérance
@@ -6171,18 +6189,21 @@ x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
 ~ Quel légume est interdit en cas de déficit enzymatique du globule rouge ?
 ~ Garçon de 5 ans, pâle et ictérique après un repas au marché : quel aliment ?
 - Épinards / Lentilles / Soja
+~ Déficit enzymatique méditerranéen : quelle légumineuse bannir ?
 
 @ r61-v70-213-52
 = Anémie de Blackfan-Diamond : quelle lignée est seule atteinte ? ⇒ Lignée rouge
 ~ Quelle lignée médullaire manque dans cette maladie du nourrisson ?
 ~ Nourrisson de 3 mois, Hb 5, réticulocytes 5 G/L, plaquettes normales : quelle lignée ?
 - Les trois lignées / Lignée mastocytaire / Lignée monocytaire
+~ Nourrisson pâle, globules blancs et plaquettes normaux, pouce à trois phalanges : quelle lignée ?
 
 @ r61-v70-213-53
 = Enfant, pancytopénie, petite taille et anomalie des pouces : quelle maladie ? ⇒ Anémie de Fanconi
 ~ Quelle aplasie constitutionnelle associe malformations et fragilité de l’ADN ?
 ~ 7 ans, plaquettes 60, Hb 8, radius court : quelle maladie ?
 - Purpura rhumatoïde / Bêta-thalassémie / Mononucléose
+~ Cassures chromosomiques provoquées, moelle vide, taches café au lait : quelle maladie ?
 
 @ r61-v70-213-54
 = Nouveau-né : en dessous de quelle hémoglobine parle-t-on d’anémie ? ⇒ 14 g/dL
@@ -6992,6 +7013,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Quel danger court un patient aux plaquettes faussement basses ?
 ~ Plaquettes à 20 G/L, aucun signe, opération annulée : quel était le vrai risque ?
 - Allergie / Rejet / Anémie
+~ Corticoïdes, transfusion, bloc annulé : à quoi expose un comptage trompeur ?
 
 @ r61-v70-214-40
 = Thrombopénie avec grosse rate et TP bas : quelle maladie chercher ? ⇒ Cirrhose
@@ -7028,12 +7050,14 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Quelle méthode manuelle donne le vrai chiffre ?
 ~ Amas sur EDTA et sur citrate, patient sans saignement : comment compter ?
 - Par échographie / Par électrophorèse / Par le temps de Quick
+~ Deux anticoagulants, deux échecs de l’automate : vers quelle méthode se tourner ?
 
 @ r61-v70-214-46
 = Tube citraté : pourquoi multiplier le chiffre des plaquettes par 1,1 ? ⇒ Dilution par l’anticoagulant
 ~ Quelle raison justifie ce coefficient de correction ?
 ~ Tube bleu à 180 G/L, le biologiste rend 198 : pourquoi ?
 - Hémolyse du tube / Âge du patient / Consommation par le caillot
+~ Coefficient ajouté par le laboratoire après un tube bleu : que corrige-t-il ?
 
 @ r61-v70-214-47
 = Thrombopénie et infection digestive ancienne : quelle bactérie rechercher dans un PTI ? ⇒ Helicobacter pylori
@@ -7652,6 +7676,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Quel organe augmenté oriente vers une hémopathie ou une cirrhose ?
 ~ Pétéchies diffuses, fatigue, adénopathies : quel organe palper ?
 - Fécalome / Pancréas / Utérus
+~ Purpura et fatigue : que cherchez-vous sous les côtes gauches ?
 
 @ r61-v70-215-32
 = Purpura fébrile : quel prélèvement sanguin microbiologique faire sans retarder l’antibiotique ? ⇒ Hémoculture
@@ -8078,6 +8103,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Plaquettes comptées sur tube bleu : quel facteur de correction ?
 ~ Tube bleu, un volume de liquide pour neuf de sang : quel coefficient appliquer ?
 - 1,5 / 3 / 0,9
+~ Un dixième de citrate dans le tube : quelle multiplication s’impose ?
 
 @ r61-v69-216-09
 = Plaquettes à 12 G/L avec bulles dans la bouche : attendre un contrôle ? ⇒ Non, hospitaliser tout de suite
@@ -8098,6 +8124,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Couronne de plaquettes autour des polynucléaires : comment l’appelle-t-on ?
 ~ Rosette plaquettaire au frottis, chiffre bas : quel phénomène de laboratoire ?
 - Coagulation du tube / Hémolyse / Schizocytose
+~ Plaquettes en couronne autour des granuleux : quel artefact du frottis ?
 
 @ r61-v69-216-12
 = AVK : au-delà de quel INR le risque de saignement grave monte-t-il nettement ? ⇒ 5
@@ -8386,18 +8413,21 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Quelle prescription injustifiée découle d’un faux diagnostic de PTI ?
 ~ Plaquettes à 25 G/L « résistantes », jamais une ecchymose : quel traitement était inutile ?
 - Antipaludéen / Fer injectable / Diurétique
+~ « On m’a soigné un PTI » mais les tubes mentaient : quel médicament subi pour rien ?
 
 @ r61-v70-216-41
 = Thrombopénie : quel signe buccal annonce un saignement grave ? ⇒ Bulles hémorragiques
 ~ Que chercher dans la bouche d’un patient très thrombopénique ?
 ~ Plaquettes 6 G/L, purpura des jambes : que chercher à l’intérieur des joues ?
 - Leucoplasie / Candidose / Aphtes
+~ Purpura « humide » : quelle lésion de la joue inquiète le plus ?
 
 @ r61-v70-216-42
 = Hémorragie sous apixaban ou rivaroxaban : quel concentré donner en France ? ⇒ CCP non activé
 ~ Quel produit du plasma tente de réverser un anti-Xa oral ?
 ~ Hématome cérébral, rivaroxaban il y a trois heures : quel produit ?
 - Idarucizumab / Desmopressine / Facteur XIII
+~ Saignement grave sous anti-Xa oral, pas d’antidote disponible : que perfuser ?
 
 @ r61-v70-216-43
 = Quel facteur initie la coagulation in vivo ? ⇒ Facteur tissulaire
@@ -8805,6 +8835,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Comment varie le taux d’éosinophiles au réveil ?
 ~ Deux hémogrammes discordants, 8 h et 20 h : quelle variation attendue ?
 - Nulle / Plus basse à minuit / Absente chez l’homme
+~ Cortisol au plus haut à 8 h : comment est alors l’éosinophilie ?
 
 @ r61-v70-218-07
 = Éosinophilie au retour des tropiques : quel traitement d’épreuve si bilan négatif ? ⇒ Ivermectine et albendazole
@@ -9112,6 +9143,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Manque de fer et aliments qui bloquent en haut de l’œsophage : quel syndrome ?
 ~ Membrane de l’œsophage cervical et ferritine basse : éponyme ?
 - Syndrome de Zollinger-Ellison / Syndrome de Boerhaave
+~ Femme ferriprive, langue lisse, blocage alimentaire cervical : quel syndrome ?
 
 @ r61-fer-s-sig2
 = Signes de carence martiale : vrai ou faux ? ⇒ Perlèche, chute des cheveux, souffle
@@ -9320,6 +9352,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Quelle fonction du jeune enfant pâtit d’un manque de fer ?
 ~ 2 ans, un litre de lait de vache par jour, pâle : que risque-t-il ?
 - Vision des couleurs / Taille géante / Odorat
+~ Ferritine à 5 chez un enfant de 18 mois : quelle conséquence scolaire à terme ?
 
 @ r61-v70-219-15
 = Ferritine 700, obésité, coefficient de saturation normal : quelle cause ? ⇒ Hépatosidérose dysmétabolique
@@ -9352,12 +9385,14 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Quelle boisson bloque l’absorption du fer non héminique ?
 ~ Végétarienne, boit cinq tasses au repas : quelle boisson déplacer ?
 - Limonade / Tisane de tilleul / Sirop
+~ Comprimé de fer du matin : avec quelle boisson chaude ne pas le prendre ?
 
 @ r61-v70-219-20
 = Donneur de sang régulier : quel risque hématologique ? ⇒ Carence en fer
 ~ Quel déficit menace celui qui donne quatre fois par an ?
 ~ Fatigué après son sixième don de l’année : quel déficit ?
 - Carence en B9 / Hémolyse / Neutropénie
+~ Six dons de sang par an : que surveiller par la ferritine ?
 
 @ r61-v70-219-21
 = Anémie microcytaire et CRP à 80 : sous quelle ferritine affirmer la carence ? ⇒ < 100 µg/L
@@ -10549,6 +10584,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 ~ Quelle quantité de sel ne pas dépasser chaque jour ?
 ~ Préhypertendu qui resale tout : quel plafond quotidien lui fixer ?
 - 1 g / 10 g / 25 g
+~ OMS et salière : combien de grammes au plus par jour ?
 
 @ r61-v70-222-28
 = Prévention : que veut dire un NNT de 50 ? ⇒ 50 traités, 1 événement évité
@@ -13115,12 +13151,14 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 ~ Quel seuil du rapport des ventricules signale une dysfonction droite ?
 ~ EP bilatérale, tension correcte, cavité droite plus large : quel rapport retenir ?
 - Supérieur à 2 / Inférieur à 0,2 / Supérieur à 5
+~ Ventricule droit dilaté sur le scanner d’une EP : au-dessus de quel rapport ?
 
 @ r61-v70-226-24
 = Scintigraphie : quelle image évoque une EP ? ⇒ Zone ventilée non perfusée
 ~ Quel défaut scintigraphique signe une embolie pulmonaire ?
 ~ Rein malade, dyspnée brutale : quelle discordance chercher en médecine nucléaire ?
 - Double contour / Zone hyperventilée et perfusée
+~ EP à la scintigraphie : comment décrire le territoire touché ?
 
 @ r61-v70-226-25
 = Bas de contention : à quel moment les enfiler ? ⇒ Avant de se lever
@@ -13331,6 +13369,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Dans quel stade CEAP range-t-on des plages cicatricielles blanches de cheville ?
 ~ Cheville scléreuse, taches ivoire, pas d’ulcère : quelle classe ?
 - C6 / C0 / C3
+~ Peau cartonnée et blanche au-dessus de la malléole : quelle classe CEAP ?
 
 @ r61-v70-227-03
 = Écho-Doppler : quelle durée de reflux saphène est pathologique ? ⇒ Plus de 0,5 seconde
@@ -13364,6 +13403,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ À quel objet compare-t-on une jambe indurée en bas ?
 ~ Varices anciennes, cheville dure et fine, mollet large : quelle comparaison ?
 - Fuseau / Patte d’éléphant / Colonne
+~ Sclérose du tiers inférieur, mollet conservé : quelle image emploie-t-on ?
 
 @ r61-v70-227-08
 = Quelle pompe assure surtout le retour veineux à la marche ? ⇒ Pompe musculaire du mollet
@@ -15171,12 +15211,14 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ FA et hypertension à {65-74} ans : que prescrire contre l’AVC ?
 ~ FA paroxystique avec CHA₂DS₂-VA à 2 : quel traitement antithrombotique ?
 - Héparine à vie / Clopidogrel seul
+~ Hypertendue de 70 ans en FA : aspirine, rien, ou quoi d’autre ?
 
 @ r61-fa-ov3-cha1
 = {75-90} ans, diabète, fibrillation atriale : score CHA2DS2-VA ? ⇒ 3
 ~ FA et diabète à {75-90} ans : combien de points au CHA₂DS₂-VA ?
 ~ Calculer le CHA₂DS₂-VA d’un diabétique de {75-90} ans ?
 - 6 / 0
+~ Âge deux points, diabète un point : quel total chez cet octogénaire en FA ?
 
 @ r61-fa-ov3-crea1
 = FA découverte, AOD envisagé : dosage indispensable avant ? ⇒ Créatinine avec clairance
@@ -15849,12 +15891,14 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Quelle part des patients non traités fait un infarctus cérébral chaque année ?
 ~ Refus de tout anticoagulant, score à 3 : quel ordre de risque par an ?
 - Environ 0,1 % / Environ 0,01 % / Environ 50 %
+~ « Que risque-t-on sans traitement de ma FA ? » : quel chiffre annuel donner ?
 
 @ r61-v70-232-50
 = HAS-BLED : quel facteur modifiable vaut un point ? ⇒ Alcool
 ~ Quelle consommation compte dans ce score de saignement ?
 ~ FA, six verres de vin par jour, ibuprofène : quelle habitude compter ?
 - Café / Tabac / Taille
+~ Drogue ou boisson à réduire pour baisser le HAS-BLED : laquelle compte ?
 
 @ r61-v70-232-51
 = FA non anticoagulée après ablation réussie : sur quoi décider l’anticoagulation au long cours ? ⇒ Le score de risque
@@ -15999,6 +16043,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ À partir de quelle surface aortique rapportée au corps le RA est-il serré ?
 ~ Femme de 1,48 m, surface 0,95 cm² : quel seuil indexé utiliser ?
 - Moins de 1,2 cm²/m² / Moins de 0,3 cm²/m² / Moins de 1 cm²/m²
+~ Petite femme et sténose aortique : quelle surface rapportée au gabarit retenir ?
 
 @ r61-v70-233-15
 = RA à gradient discordant, FE normale : quel examen sans injection tranche ? ⇒ Score calcique
@@ -16069,12 +16114,14 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Comment évolue l’écart entre systolique et diastolique ?
 ~ Tension à 160/45, artères du cou animées : que fait l’écart ?
 - Elle s’inverse / Elle oscille / Elle diminue
+~ Pouls de Corrigan : que fait la pression différentielle ?
 
 @ r61-v70-233-26
 = Bioprothèse : au bout de combien de temps se dégrade-t-elle en général ? ⇒ 10 à 15 ans
 ~ Quelle durée de vie a une valve animale ?
 ~ Désir de grossesse à 31 ans, valve biologique choisie : quand la réopérer ?
 - 6 mois / 60 ans / Jamais
+~ Valve porcine à 60 ans : quand une nouvelle opération est-elle probable ?
 
 @ r61-v70-233-27
 = Insuffisance aortique chronique : quelle surcharge du ventricule gauche ? ⇒ De volume et de pression
@@ -17535,6 +17582,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Quel parasite détruit le myocarde et le côlon ?
 ~ Bolivienne de 45 ans, cœur dilaté, anévrisme apical : quelle infection ?
 - Leishmaniose / Amibiase / Téniasis
+~ Punaise des maisons de terre, mégacôlon, cœur dilaté : quelle infection ?
 
 @ r61-v70-234-54
 = OAP sous furosémide : quel volume d’urines espérer à la 6e heure ? ⇒ Plus de 100 à 150 mL/h
@@ -17616,6 +17664,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Quelle pression capillaire exclut l’origine cardiaque ?
 ~ Pancréatite, poumons blancs, FEVG à 65 % : quelle pression d’occlusion ?
 - ≥ 30 mmHg / ≥ 35 mmHg / ≥ 50 mmHg
+~ SDRA ou OAP au cathéter droit : quelle pression plaide pour le premier ?
 
 @ r61-v70-234-67
 = FE préservée, macroglossie, parois épaisses, bas voltage : quelle maladie ? ⇒ Amylose cardiaque
@@ -18275,12 +18324,14 @@ x Un BAV complet est normal chez lui ⇄ Un BAV complet n’est jamais physiolog
 ~ Quelle granulomatose touche la conduction cardiaque ?
 ~ 38 ans, œil rouge, ganglions médiastinaux, pouls à 35 : quelle maladie ?
 - Sclérodermie / Glycogénose / Lupus
+~ BBS, enzyme de conversion haute et syncopes : quelle maladie du cœur ?
 
 @ r61-v70-236-16
 = Myopathie avec BAV fréquents : laquelle ? ⇒ Steinert
 ~ Quelle dystrophie myotonique impose un ECG chaque année ?
 ~ Mains lentes à se rouvrir, calvitie, PR allongé : quelle maladie ?
 - Lambert-Eaton / Polymyosite / Sclérose latérale
+~ Cataracte précoce, poignée de main qui ne lâche pas, bloc : quelle myopathie ?
 
 # --- item 237 ---
 
@@ -19326,6 +19377,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Quelle famille contre les crises de céphalées resserre les artères des doigts ?
 ~ Migraineuse traitée à la demande, doigts blancs plus fréquents : quelle cause ?
 - Valproate et lithium / Riboflavine et mélatonine / Flunarizine et bêtahistine
+~ Doigts blancs depuis un nouveau traitement de crise migraineuse : quelles molécules ?
 
 @ r61-v70-239-35
 = Érythermalgie : quels signes pendant la crise ? ⇒ Rougeur, chaleur, brûlure
@@ -19339,36 +19391,42 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Quel symptôme inaugural a le syndrome d’Achenbach ?
 ~ 61 ans, porte un sac, doigt bleu soudain, pouls normaux : quel début attendu ?
 - Paralysie / Gonflement indolent en mois / Brûlure au chaud
+~ Doigt qui bleuit en ouvrant un bocal : quelle sensation au tout début ?
 
 @ r61-v70-239-37
 = Orteils bleus après une coronarographie, pouls présents : quel diagnostic ? ⇒ Embolies de cholestérol
 ~ Quelle complication d’un cathétérisme aortique donne ces orteils ?
 ~ Trois semaines après une angioplastie, créatinine doublée, orteils violets : quel diagnostic ?
 - Thrombose veineuse / Phlegmon / Neuropathie
+~ Livedo des pieds et insuffisance rénale après cathétérisme : quelle cause ?
 
 @ r61-v70-239-38
 = Acrocyanose : quel terrain est typique ? ⇒ Jeune femme mince
 ~ Quelle patiente type a des mains bleues, moites et indolores ?
 ~ Mains violettes été comme hiver, sans douleur : quel terrain typique ?
 - Diabétique âgé / Coureur de fond / Alcoolique dénutri
+~ Mains froides et violacées depuis l’adolescence, sans crise : chez qui surtout ?
 
 @ r61-v70-239-39
 = Phénomène de Raynaud : quelles chimiothérapies peuvent l’induire ? ⇒ Bléomycine
 ~ Quel cytotoxique du séminome rend les doigts blancs au froid ?
 ~ 29 ans, tumeur du testicule traitée, doigts blancs depuis : quel produit ?
 - Rituximab / Trastuzumab / Létrozole
+~ Protocole BEP et doigts blancs : quel composant accuser ?
 
 @ r61-v70-239-40
 = Syndrome du marteau hypothénar : quelle artère est lésée ? ⇒ Ulnaire
 ~ Quel vaisseau du poignet souffre chez le mécanicien qui tape de la paume ?
 ~ Carreleur, annulaire et auriculaire droits froids : quelle artère ?
 - Interosseuse / Axillaire / Carotide externe
+~ Ouvrier qui frappe avec le talon de la main : quelle artère se thrombose ?
 
 @ r61-v70-239-41
 = Raynaud avec pouls radial absent d’un côté : quel examen demander ? ⇒ Écho-Doppler artériel
 ~ Quelle exploration des membres supérieurs devant une asymétrie des pouls ?
 ~ Doigts blancs à droite, 95 mmHg à droite et 130 à gauche : quel examen ?
 - Scintigraphie osseuse / Doppler veineux des jambes / IRM cérébrale
+~ Raynaud d’un seul côté, pouls faible : quelle imagerie des vaisseaux d’abord ?
 
 @ r61-v70-239-42
 = Sclérodermie : que devient l’ouverture de la bouche ? ⇒ Réduite
@@ -19846,6 +19904,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 ~ Quel accident métabolique craindre d’un glibenclamide à DFG bas ?
 ~ DFG à 28, gliclazide poursuivi, coma au réveil : quel accident ?
 - Ictère / Pancréatite / Hyperkaliémie
+~ Sulfamide accumulé quand le rein faiblit : quel accident ?
 
 @ r61-v70-240-18
 = Hypoglycémie, volumineuse tumeur du foie, insuline basse : quel facteur ? ⇒ IGF-2
@@ -19864,6 +19923,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 ~ Quel processus hépatique est freiné par l’éthanol ?
 ~ Sous insuline, apéritif sans dîner, malaise à 3 heures : quel mécanisme ?
 - Glycogénogenèse musculaire / Lipolyse excessive / Absorption intestinale accrue
+~ Vin sans repas sous insuline : quel effet sur le foie ?
 
 @ r61-v70-240-21
 = Insulinome : quelle maladie génétique rechercher ? ⇒ NEM 1
@@ -19883,6 +19943,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 ~ Quelle personne doit savoir injecter ou pulvériser ce traitement ?
 ~ Enfant de 9 ans sous pompe, rentrée des classes : qui former ?
 - Le livreur / Le diététicien / Le voisin de palier
+~ Diabétique inconscient chez lui : qui aurait dû apprendre l’injection ?
 
 @ r61-v70-240-24
 = Convulsion chez un nouveau-né de mère diabétique : quelle cause métabolique ? ⇒ Hyperinsulinisme
@@ -19901,6 +19962,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 ~ Quel anti-infectieux urinaire potentialise le gliclazide ?
 ~ Cystite traitée sous glimépiride, malaise au 2e jour : quel antibiotique en cause ?
 - Fosfomycine / Rifampicine / Pénicilline V
+~ Gliclazide et infection urinaire : quel antibiotique fait chuter le sucre ?
 
 # --- item 241 ---
 
@@ -20887,12 +20949,14 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 ~ Quel bêtabloquant bloque aussi la conversion périphérique de la T4 ?
 ~ Tempête thyroïdienne à 170/min : quelle molécule cardiaque ?
 - Nébivolol / Métoprolol / Esmolol
+~ Orage thyroïdien, cœur à 160, asthme exclu : quel bêtabloquant ?
 
 @ r61-v70-242-07
 = Quel score évalue la probabilité de crise thyrotoxique ? ⇒ Burch et Wartofsky
 ~ Quel score clinique confirme une tempête thyroïdienne ?
 ~ Fièvre, agitation et TSH effondrée : quel score calculer ?
 - Child-Pugh / Wells / qSOFA
+~ Température, pouls, conscience, digestif cotés chez une basedowienne : quel score ?
 
 @ r61-v70-242-08
 = Hyperthyroïdie sans goitre, scintigraphie blanche, thyroglobuline basse : quelle cause ? ⇒ Prise cachée d’hormones
@@ -22351,6 +22415,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Confus au réveil sous sulfamide : que penser d’abord ?
 ~ Patient de {76-88} ans sous sulfamide, comportement bizarre au matin : quelle cause ?
 - Hyponatrémie / Sepsis urinaire
+~ Mamie agressive à l’aube, comprimé antidiabétique la veille : que penser en premier ?
 
 @ r61-dt-ov3-res1
 = DT1 conscient, glycémie {0,45-0,65} g/L : quantité de sucre à prendre ? ⇒ 15 g
@@ -23471,6 +23536,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Que devient cet indice quand les cétones s’accumulent ?
 ~ pH 7,08, bicarbonates à 6, cétonémie à 6 : que donne le calcul ?
 - Nul / Variable selon l’âge / Normal
+~ Na moins Cl moins bicarbonates dans une acidocétose : quel résultat ?
 
 @ r61-v70-247-68
 = Capteur de glucose : que signifie une flèche vers le bas ? ⇒ Baisse rapide en cours
@@ -23495,6 +23561,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Quel analogue de la somatostatine limite les récidives ?
 ~ Insuffisant rénal sous glibenclamide, troisième rechute sous G10 : quel produit ajouter ?
 - Vasopressine / Dantrolène / N-acétylcystéine
+~ Glimépiride avalé par erreur, glucose qui rechute sans cesse : quel médicament ?
 
 @ r61-v70-247-72
 = Lipohypertrophie aux points d’injection : quelle consigne ? ⇒ Changer de zone
@@ -23513,12 +23580,14 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Quelle adaptation de dose avant une heure d’endurance ?
 ~ Course à 17 h, bolus du goûter à 16 h : quelle adaptation ?
 - Doubler la dose / Changer d’aiguille / Aucune insuline du jour
+~ Tennis deux heures après le déjeuner : que faire du bolus du repas ?
 
 @ r61-v70-247-75
 = Diabète de type 1 : quel objectif de temps passé dans la cible ? ⇒ > 70 %
 ~ Quelle part de la journée la glycémie doit-elle rester dans l’intervalle visé ?
 ~ Rapport de capteur sur 14 jours : quel pourcentage dans la cible viser ?
 - > 10 % / > 95 % / > 30 %
+~ « Vert » du capteur, intervalle visé : quel pourcentage de temps est satisfaisant ?
 
 @ r61-v70-247-76
 = Plaie du pied diabétique : quel délai pour un avis spécialisé ? ⇒ 48 heures
@@ -23618,6 +23687,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ À partir de quel chiffre glycémique suspecter cet état ?
 ~ EHPAD, confusion, pli cutané, cétonémie basse : quel dextro est attendu ?
 - > 5,5 mmol/L / > 18 mmol/L / > 100 mmol/L
+~ Osmolalité à 340 chez un vieux diabétique : quelle glycémie l’accompagne ?
 
 @ r61-v70-247-92
 = Enfant en acidocétose : quel ion ajouter dès le retour de la diurèse ? ⇒ Potassium
@@ -24069,6 +24139,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Quel test musculaire simple entre dans les critères de dénutrition ?
 ~ Amaigri, poignée de main molle : quelle force mesurer au dynamomètre ?
 - Force de toux / Force du cou / Force abdominale
+~ Dynamomètre à la consultation de nutrition : que quantifie-t-il ?
 
 @ r61-v70-250-13
 = Dénutrition : quelle masse corporelle le test de préhension explore-t-il ? ⇒ Masse musculaire
@@ -24094,12 +24165,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Quel rôle garde l’albumine dans la dénutrition ?
 ~ Perte de 8 % en un mois, albumine à 27 g/L : que précise ce chiffre ?
 - Mesurer le muscle / Chiffrer les apports / Suivre l’hydratation
+~ Critères de dénutrition remplis, albumine à 28 : à quoi sert ce dosage ?
 
 @ r61-v70-250-17
 = Masse musculaire : sur quelle vertèbre la mesurer au scanner ? ⇒ L3
 ~ À quel niveau lombaire coupe-t-on pour estimer le muscle ?
 ~ Scanner de bilan d’un cancer du pancréas : quelle vertèbre pour chiffrer le muscle ?
 - T12 / L5 / C2
+~ Coupe unique au scanner pour estimer une sarcopénie : à quel étage ?
 
 @ r61-v70-250-18
 = Enfant : quelle courbe se casse en premier dans la dénutrition ? ⇒ Poids
@@ -24124,6 +24197,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Apixaban et FA : sous quel poids un critère de réduction est-il rempli ?
 ~ À partir de quel poids bas compte-t-on un critère de réduction d’apixaban ?
 - ≤ 55 kg / ≤ 65 kg / ≤ 75 kg
+~ Dame menue de 81 ans sous apixaban : quel poids fait réduire la dose ?
 
 @ r61-v71-232-03
 = Réduction de dose de l’apixaban dans la FA : quel seuil de créatininémie compte ? ⇒ ≥ 133 µmol/L
@@ -24236,12 +24310,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Thrombose veineuse sur un cathéter central encore indispensable et fonctionnel : quelle conduite pour lui ?
 ~ PAC thrombosé mais utilisable, anticoagulé : que décider pour le matériel ?
 - Le retirer avant l’anticoagulant / Le remplacer par un PICC / Le clamper trois mois
+~ Phlébite du bras, chimiothérapie en cours, PAC qui reflue bien : qu’en faire ?
 
 @ r61-v71-226-11
 = EP et cancer digestif haut non opéré : pourquoi préférer une HBPM à un AOD ? ⇒ Saignements plus fréquents sous AOD
 ~ Cancer de l’estomac en place et phlébite : que craint-on sous AOD ?
 ~ Quel risque des AOD fait choisir une HBPM en cas de tumeur gastrique non réséquée ?
 - Hépatite fulminante / Rejet de la chimiothérapie / Ostéoporose accélérée
+~ Rivaroxaban et tumeur gastrique en place : quel inconvénient connu ?
 
 @ r61-v71-213-01
 = Carence en vitamine B12 : combien de temps tiennent les réserves du foie ? ⇒ Plusieurs années
@@ -24260,12 +24336,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Carence en B12 méconnue traitée par acide folique : que risque-t-on ?
 ~ Pourquoi exclure une carence en B12 avant de donner de la vitamine B9 ?
 - Causer une insuffisance rénale / Précipiter une crise de goutte / Masquer une leucémie
+~ Folates seuls chez un végétalien aux pieds engourdis : que craint-on ?
 
 @ r61-v71-213-04
 = Carence en vitamine B12 traitée : quand survient la crise réticulocytaire ? ⇒ Vers J5 à J7
 ~ Injection de B12 : à quel moment les réticulocytes montent-ils nettement ?
 ~ Quand contrôler les réticulocytes après le début d’un traitement par B12 ?
 - Vers J60 / Le jour même / Vers J45
+~ Biermer traité lundi dernier : quand attendre le pic des réticulocytes ?
 
 @ r61-v71-213-05
 = Maladie de Biermer : quelle voie choisir pour débuter la vitamine B12 ? ⇒ Intramusculaire
@@ -24292,18 +24370,21 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Quel antidote peut déclencher une hémolyse chez un déficitaire en G6PD ?
 ~ Méthémoglobinémie et déficit en G6PD : quel traitement éviter ?
 - Fomépizole / Naloxone / Sugammadex
+~ Poppers, sang brun, homme d’origine sarde : quel antidote usuel devient dangereux ?
 
 @ r61-v71-213-09
 = Suspicion de sphérocytose héréditaire : quel test en cytométrie en flux ? ⇒ Test à l’EMA
 ~ Anémie hémolytique familiale, Coombs négatif, CCMH élevée : quel test demander ?
 ~ Quel examen de cytométrie explore la membrane du globule rouge ?
 - Test de Kleihauer / Test au Synacthène / Test de Ham
+~ Minkowski-Chauffard suspecté : quelle technique de fluorescence sur le globule rouge ?
 
 @ r61-v71-213-10
 = Maladie des agglutinines froides : quelle classe d’anticorps en cause ? ⇒ IgM
 ~ Hémolyse aggravée par le froid : quelle immunoglobuline cherche-t-on ?
 ~ AHAI à anticorps froids : quel isotype est responsable ?
 - IgD / Chaînes légères libres / IgG4
+~ Acrocyanose hivernale, anémie, Coombs positif au complément : quel isotype ?
 
 @ r61-v71-213-11
 = Carence martiale de l’adulte : quelle dose quotidienne de fer élément par voie orale ? ⇒ 100 à 200 mg
@@ -24342,6 +24423,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ BPCO : quel exercice sert à calculer l’indice pronostique BODE ?
 ~ Lettre E du score BODE : quelle épreuve faut-il réaliser ?
 - Course sur tapis roulant / Test d’équilibre unipodal / Test de préhension
+~ Corridor, chronomètre, oxymètre : quelle épreuve nourrit le score BODE ?
 
 @ r61-v71-209-06
 = Emphysème très distendu malgré le traitement : quel geste endoscopique discuter ? ⇒ Valves unidirectionnelles

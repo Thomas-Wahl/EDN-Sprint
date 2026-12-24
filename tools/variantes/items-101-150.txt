@@ -210,6 +210,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ Bouche de travers depuis {1-3} h mais front normal : que faire ?
 ~ Paralysie faciale qui épargne le front : quel examen sans attendre ?
 - Audiogramme / Corticoïdes et contrôle à 10 jours
+~ Sourire de travers mais front ridé des deux côtés, à midi : quelle image ?
 
 @ r61-pf-ov4-lyme1
 = Enfant, PFP {en été|en automne}, promenades en forêt : examen ? ⇒ Sérologie de Lyme
@@ -235,12 +236,14 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ PFP qui récidive du même côté : quelle imagerie ?
 ~ Atteinte du VII récidivant du même côté : quel examen demander ?
 - Doppler des vaisseaux du cou / Électroencéphalogramme
+~ Bell trois fois à droite : quelle image cherche une tumeur du nerf ?
 
 @ r61-pf-ov4-trau1
 = Chute {à vélo|à scooter}, PFP immédiate, otorragie : imagerie ? ⇒ Scanner des rochers
 ~ Traumatisme crânien, sang dans l’oreille, face paralysée aussitôt : quel examen ?
 ~ Suspicion de fracture de l’os temporal : imagerie à demander ?
 - Radiographie du crâne de face / Panoramique dentaire
+~ Casque fendu, tympan bleu, joue inerte : quelle imagerie osseuse ?
 
 @ r61-pf-ov4-zona1
 = PFP, otalgie et vésicules de la conque : traitement ? ⇒ Valaciclovir et corticoïdes
@@ -806,12 +809,14 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Quelle étendue du trajet facial explorer devant une atteinte tumorale possible ?
 ~ Visage qui se paralyse en six semaines : quelle région couvrir en imagerie ?
 - Du thalamus au cortex / Du sinus au palais / Du chiasma à l’œil
+~ Schwannome du VII possible : de quel point à quel point suivre le nerf ?
 
 @ r61-v70-101-43
 = PFP idiopathique sans récupération : à quel délai refaire l’IRM ? ⇒ Après 6 mois
 ~ Première IRM normale, visage toujours paralysé : quand répéter l’examen ?
 ~ Paralysie a frigore qui n’évolue pas : quand prévoir une seconde IRM ?
 - Après 10 jours / Après 3 ans / Après 10 ans
+~ Paralysie de Bell figée : à quel moment répéter l’imagerie ?
 
 @ r61-v70-101-44
 = Photo : contractures et lèvre remontée après une PFP ancienne : quel nom ? ⇒ Spasme hémifacial
@@ -848,6 +853,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Quel état des sécrétions et de la gustation dans une atteinte supranucléaire ?
 ~ AVC ce matin, bouche déviée : comment sont goût et larmoiement ?
 - Excessifs / Inversés / Douloureux
+~ Lésion au-dessus du noyau du VII : dans quel état sont larmes et goût ?
 
 @ r61-v70-101-50
 = PFP immédiate après un choc sur la tempe : quelle fracture ? ⇒ Rocher
@@ -872,6 +878,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Que montre le gadolinium dans une paralysie de Bell banale ?
 ~ Compte rendu : nerf fin, prenant le contraste sans épaississement : quel aspect rassurant ?
 - Kyste / Calcification / Atrophie complète
+~ Paralysie de Bell sous gadolinium, aucun nodule : quel aspect du nerf ?
 
 @ r61-v70-101-54
 = Quel muscle ferme les paupières et lâche dans la PFP ? ⇒ Orbiculaire de l’œil
@@ -916,6 +923,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Quelle organisation du cortex explique le front mobile ?
 ~ AVC gauche, bouche déviée, sourcils levés : comment l’expliquer ?
 - Anastomose vasculaire / Réflexe cornéen / Récupération immédiate
+~ Pourquoi l’hémiplégique ferme-t-il encore l’œil du côté faible ?
 
 @ r61-v70-101-61
 = Zona auriculaire : où regarder les vésicules ? ⇒ Conque de l’oreille
@@ -953,6 +961,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Quels nerfs prennent le contraste dans le Ramsay-Hunt ?
 ~ Zona de la conque, bouche déviée, vertige : que montrerait l’IRM ?
 - Hématome sous-dural / AVC du pont / Lipome
+~ Zona de l’oreille avec vertige : quels nerfs brillent après gadolinium ?
 
 @ r61-v70-101-67
 = Zona auriculaire : quel pronostic facial comparé à la paralysie a frigore ? ⇒ Moins bon
@@ -2458,6 +2467,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ IRM avec plaques anciennes et récentes en plusieurs zones : que conclure ?
 ~ Lésions dans deux territoires, une seule prenant le gadolinium : critères de McDonald ?
 - Dissémination temporelle sans dissémination spatiale / IRM normale pour l’âge
+~ Plaques d’âges et de sièges variés au premier épisode : quels critères sont remplis ?
 
 @ r61-sep-ov3-dpa1
 = Baisse visuelle, déficit pupillaire afférent relatif : structure atteinte ? ⇒ Nerf optique
@@ -3030,6 +3040,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Que fait l’œil controlatéral dans une atteinte du faisceau longitudinal médian ?
 ~ Regard à droite : l’œil gauche s’arrête, que fait le droit ?
 - Il s’élève / Il converge / Il reste fixe
+~ Un œil n’adducte plus : quel mouvement fait son partenaire ?
 
 @ r61-v70-104-33
 = SEP : quel signe pupillaire après une névrite optique ? ⇒ Marcus Gunn
@@ -3078,12 +3089,14 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Combien de topographies de l’IRM faut-il pour affirmer l’espace ?
 ~ Une plaque médullaire, une périventriculaire : combien de sites exigeait-on ?
 - 0 / 8 / 6
+~ Quatre régions possibles à l’IRM dans McDonald : combien doivent être touchées ?
 
 @ r61-v70-104-41
 = SEP : quel syndrome associe ophtalmoplégie internucléaire et paralysie du regard horizontal ? ⇒ Un et demi
 ~ Quel syndrome ne laisse qu’un seul mouvement horizontal ?
 ~ Un œil immobile, l’autre ne va qu’en dehors : quel syndrome ?
 - Horton / Benedikt / Claude
+~ Lésion de la protubérance, un seul demi-mouvement latéral conservé : quel nom ?
 
 @ r61-v70-104-42
 = Poussée de SEP avec fièvre à 39 °C : que faire avant les corticoïdes ? ⇒ Chercher une infection
@@ -3109,6 +3122,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Quel vaisseau traverse les plaques démyélinisantes ?
 ~ Lésions ovalaires de la substance blanche, migraineuse : quel signe veineux trancherait ?
 - Anévrisme / Veine absente / Angiome caverneux
+~ Séquence de susceptibilité sur une plaque : quelle ligne sombre cherche-t-on ?
 
 @ r61-v70-104-46
 = Poussée de SEP : quelle durée habituelle du bolus de corticoïde ? ⇒ 3 à 5 jours
@@ -3133,6 +3147,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Quel anticorps chercher dans une névrite optique de l’enfant ?
 ~ 9 ans, deux yeux à 1/20, papilles gonflées : quel anticorps doser ?
 - ANCA
+~ Cécité douloureuse des deux yeux chez un écolier, récupération rapide : quel anticorps ?
 
 @ r61-v70-104-50
 = Neuropathie optique héréditaire de Leber : qui la transmet ? ⇒ La mère
@@ -3841,6 +3856,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quelle urgence épileptique se cache derrière une confusion sans convulsion ?
 ~ Hagard depuis deux heures, mâchonne, tracé critique permanent : quel diagnostic ?
 - Ictus amnésique / Migraine basilaire / Delirium tremens
+~ Regard absent, réponses à côté, aucune secousse : que révèle l’EEG ?
 
 @ r61-v70-105-35
 = Crise : tête et yeux tournés vers la gauche : où est le foyer ? ⇒ Lobe frontal droit
@@ -4498,6 +4514,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Quel syndrome akinétique peut induire cet antiépileptique ?
 ~ 77 ans, valproate depuis cinq ans, lenteur récente : quel effet ?
 - Chorée fixée / Paralysie périodique / Myoclonies du voile
+~ Épileptique âgé devenu lent et raide, sevrage qui l’améliore : quel effet du valproate ?
 
 # --- item 107 ---
 
@@ -4593,6 +4610,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Il voit des animaux, tremble et fluctue : quels médicaments l’aggravent ?
 ~ Maladie à corps de Lewy : quels médicaments sont dangereux ?
 - Laxatifs osmotiques / Vitamine D
+~ Agitation nocturne dans une maladie de Lewy : quelle classe peut tuer ?
 
 @ r61-alz-ov3-mmse1
 = Maladie d’Alzheimer, MMSE à {11-18}/30 : stade ? ⇒ Stade modéré
@@ -4885,6 +4903,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 ~ Pieds aimantés au sol, fuites urinaires, esprit lent : quel diagnostic ?
 ~ Triade d’Hakim et Adams : quelle maladie ?
 - Paralysie supranucléaire progressive / Myélopathie cervicarthrosique
+~ Ponction lombaire de 40 mL et la marche s’améliore : quelle maladie ?
 
 @ r61-conf-q2-hpn1
 = Hydrocéphalie chronique de l’adulte : signes en imagerie ? ⇒ Dilatation tétraventriculaire ; Élargissement des vallées sylviennes ; Angle calleux fermé
@@ -5579,12 +5598,14 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quelle variante de l’Alzheimer débute par des troubles visuospatiaux ?
 ~ Lecture et repérage des objets perdus, examen des yeux normal : quel diagnostic ?
 - Hydrocéphalie / DMLA / Creutzfeldt-Jakob
+~ Architecte de 57 ans qui ne sait plus lire un plan, yeux sains : quel diagnostic ?
 
 @ r61-v70-108-53
 = Difficulté croissante à trouver et comprendre les mots, mémoire des faits intacte : quel syndrome ? ⇒ Aphasie primaire progressive
 ~ Trouble du langage isolé et lentement évolutif à 60 ans : quel diagnostic ?
 ~ Quelle maladie dégénérative débute par la perte des mots ?
 - Surdité centrale / Mutisme / Syndrome de Korsakoff
+~ Deux ans de mots perdus, autonomie gardée : quel syndrome ?
 
 @ r61-v70-108-54
 = Activités de jour pour résidents d’EHPAD aux troubles modérés : quel sigle ? ⇒ PASA
@@ -5658,12 +5679,14 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quel délai après le dernier verre fait redouter ce tableau ?
 ~ Fracture de hanche opérée, araignées au mur, sueurs : quel jour attendu ?
 - Le 15e jour / Vers le 20e jour / Dans l’heure
+~ Dernier verre lundi matin : quel moment surveiller pour le delirium tremens ?
 
 @ r61-v70-108-66
 = Confusion et ophtalmoplégie chez un dénutri : quelle carence ? ⇒ Thiamine
 ~ Quel déficit vitaminique donne confusion, troubles oculaires et démarche instable ?
 ~ Vomissements gravidiques prolongés, nystagmus, confusion : quelle carence ?
 - Vitamine A / Zinc
+~ Perfusion de glucose chez un dénutri, puis yeux figés : que manquait-il ?
 
 @ r61-v70-108-67
 = Hypoactivité et somnolence chez un patient confus : pourquoi s’en méfier ? ⇒ Forme souvent méconnue
@@ -5694,6 +5717,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quelle préférence alimentaire nouvelle évoque cette démence ?
 ~ 58 ans, vide les paquets de bonbons, propos grivois : quel changement alimentaire typique ?
 - Goût du salé seul / Anorexie complète / Goût de la terre
+~ Lobes frontaux atrophiés, placards pleins de bonbons : quel comportement alimentaire ?
 
 @ r61-v70-108-72
 = Diagnostic de maladie d’Alzheimer : à qui l’annoncer d’abord ? ⇒ Au patient
@@ -7101,6 +7125,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quelle zone cutanée envoyer pour chercher les dépôts ?
 ~ Bulles tendues depuis deux jours, deux biopsies prévues : où faire celle d’immunofluorescence ?
 - Paume / Ongle / Cuir chevelu
+~ Deux punchs pour une pemphigoïde : où faire celui des anticorps ?
 
 @ r61-v70-112-09
 = Pemphigus : quel aspect en immunofluorescence directe ? ⇒ Résille
@@ -8242,6 +8267,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Quel dérèglement thermique accompagne une peau rouge à 95 % ?
 ~ Rouge de la tête aux pieds, frissonne, 35,4 °C : quel trouble ?
 - Fièvre quarte / Anhidrose isolée / Fièvre du soir seule
+~ Peau qui ne régule plus rien : quelle anomalie au thermomètre ?
 
 @ r61-v70-117-16
 = Plaque des plis, rouge vif, sans squames : quel psoriasis ? ⇒ Inversé
@@ -9793,6 +9819,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quel dosage hormonal complète le bilan d’une ostéoporose masculine ?
 ~ 45 ans, deux tassements, libido effondrée : quel dosage ?
 - Mélatonine / Aldostérone / Insuline
+~ Fracture vertébrale à 48 ans chez un homme sans cortisone : quelle hormone ?
 
 @ r61-v70-128-21
 = Ostéoporose : quelle eau de boisson conseiller ? ⇒ Eau riche en calcium
@@ -10579,6 +10606,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Quel score précède la fragilité constituée ?
 ~ Marche lente et fatigue, poids stable, force conservée : combien pour ce stade ?
 - 0 / 6 / 7
+~ Entre robuste et fragile chez Fried : combien de cases cochées ?
 
 @ r61-v70-130-24
 = Évaluation gériatrique : quel test chronomètre lever, marche et demi-tour ? ⇒ Timed Up and Go
@@ -11513,6 +11541,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quelle élévation ionique curable imite une démence ?
 ~ Apathie, constipation, soif, mémoire en baisse : quel dosage ne pas oublier ?
 - Zinc / Cuivre / Iode
+~ Hyperparathyroïdie et mémoire floue : quel ion mesurer ?
 
 # --- item 133 ---
 
@@ -12350,6 +12379,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Pendant combien de temps au plus prescrire ce palier 2 sans nouvelle ordonnance ?
 ~ Lombalgie chronique, demande six mois de Topalgic d’avance : que permet la règle ?
 - 28 jours / 24 semaines / 3 jours
+~ Palier 2 au long cours : au bout de combien de temps refaire l’ordonnance ?
 
 @ r61-v70-135-15
 = Kétamine à faible dose au bloc : quel récepteur bloque-t-elle ? ⇒ NMDA
@@ -12537,12 +12567,14 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Que mesure le capnographe exigé pendant toute anesthésie avec intubation ?
 ~ Courbe devenue plate juste après l’intubation : quel gaz manque ?
 - Ozone / Hélium / Ammoniac
+~ Preuve que la sonde est dans la trachée : quel gaz mesure-t-on ?
 
 @ r61-v70-136-04
 = Salle de réveil : combien de patients au plus par infirmier ? ⇒ 3
 ~ Quel ratio maximal impose la réglementation en SSPI ?
 ~ SSPI à six lits occupés : par infirmier, combien au maximum ?
 - 8 / 5 / 12
+~ Huit opérés réveillés ensemble : combien un infirmier peut-il en surveiller ?
 
 @ r61-v70-136-05
 = Anesthésie générale : quel traitement ne pas prendre le matin de l’opération ? ⇒ Metformine
@@ -12918,6 +12950,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Quels antalgiques exposent le plus un patient impulsif au mésusage ?
 ~ Automutilations passées, lombalgie, réclame plus fort : quels antalgiques limiter ?
 - Antispasmodiques / Emplâtres de lidocaïne / Homéopathie
+~ Scarifications, lombalgie, douleur cotée à dix : quels antalgiques rendent prudent ?
 
 @ r61-v70-138-06
 = Patient sous lithium, entorse douloureuse : quel antalgique éviter ? ⇒ AINS
@@ -12936,6 +12969,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Quelle grille cote la douleur d’un geste bref en maternité ?
 ~ Troisième jour de vie, dépistage au buvard, il grimace : quelle grille ?
 - McGill / Échelle numérique / FLACC adulte
+~ Guthrie, visage crispé, cris : quelle grille à trois items ?
 
 @ r61-v70-138-09
 = Échelle Doloplus : quels trois retentissements cote-t-elle ? ⇒ Somatique, psychomoteur, psychosocial
@@ -13966,6 +14000,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Quelle coopération cellulaire manque à un vaccin fait de sucres seuls ?
 ~ Vaccin 23-valent chez un bébé de 6 mois, aucune réponse : quelle cellule manque ?
 - Polynucléaire basophile / Plaquette / Mastocyte
+~ Avant 2 ans, un vaccin de sucre seul échoue : quelle cellule n’aide pas ?
 
 @ r61-v70-146-33
 = Vaccin vivant gelé puis décongelé par erreur : que faire ? ⇒ Le jeter
@@ -15518,6 +15553,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quel os sépare l’ethmoïde de l’orbite ?
 ~ Enfant fébrile, exophtalmie sur sinusite : quelle barrière a été franchie ?
 - Tente du cervelet / Septum nasal / Selle turcique
+~ Du sinus ethmoïdal à l’orbite : quelle cloison mince est franchie ?
 
 @ r61-v70-148-25
 = Ethmoïdite aiguë : quel prélèvement avant l’antibiotique IV ? ⇒ Hémocultures
@@ -15561,12 +15597,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quelle atteinte osseuse complique une sinusite mal soignée ?
 ~ Adolescent, bosse sus-orbitaire molle et fébrile après une sinusite : quelle complication ?
 - Lipome / Zona / Mucocèle ancienne
+~ Bosse molle au-dessus des yeux après un rhume traînant : quel os est touché ?
 
 @ r61-v70-148-32
 = Quelle sinusite de l’adulte est traitée d’emblée, même sans certitude ? ⇒ Sphénoïdale
 ~ Quelle localisation sinusienne impose l’antibiotique à cause de ses voisins ?
 ~ Céphalée profonde du vertex, pus au méat supérieur : quelle sinusite traiter vite ?
 - Maxillaire virale / Maxillaire débutante / Allergique
+~ Nerf optique et sinus caverneux tout proches : quelle sinusite traiter sans délai ?
 
 @ r61-v70-148-33
 = Nez qui coule comme de l’eau après un choc frontal : quelle protéine doser ? ⇒ Bêta-2-transferrine
@@ -15637,12 +15675,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quel aspect conjonctival oriente vers le sinus plutôt que l’œil ?
 ~ 2 ans, 40 °C, paupière gonflée en dedans, œil propre : que dit la conjonctive ?
 - Noire / Pigmentée / Couverte de vésicules
+~ Œil gonflé d’un petit fébrile : quel aspect conjonctival oriente vers une sinusite ?
 
 @ r61-v70-148-44
 = Sinusite sphénoïdale : où siège la douleur ? ⇒ Vertex ou rétro-orbitaire
 ~ Quelle douleur fait craindre une atteinte du sinus profond ?
 ~ Mal au sommet du crâne depuis cinq jours, pus postérieur : quelle localisation typique ?
 - Oreille / Nuque / Aile du nez
+~ Sinus profond infecté : quel point du crâne le patient montre-t-il ?
 
 @ r61-v70-148-45
 = Polypes nasaux chez un enfant : quelle maladie rechercher ? ⇒ Mucoviscidose
@@ -16686,6 +16726,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Combien de temps traiter une otite purulente du nourrisson ?
 ~ Tympan bombant à 11 mois : pour quelle durée prescrire l’amoxicilline ?
 - 1 jour / 14 jours / 30 jours
+~ Otite purulente à 9 mois : combien de temps l’amoxicilline ?
 
 @ r61-v70-150-07
 = Otite externe du nageur : quel germe est le plus fréquent ? ⇒ Pseudomonas
@@ -16704,18 +16745,21 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Où se situe le cône de lumière à l’otoscopie ?
 ~ Oreille droite saine, reflet vu en bas : dans quel quadrant ?
 - Membrane de Shrapnell / Attique / Central
+~ Reflet de l’otoscope sur une membrane saine : quel quart du tympan ?
 
 @ r61-v70-150-10
 = Otite purulente de l’enfant de plus de 2 ans : durée d’amoxicilline ? ⇒ 5 jours
 ~ Combien de jours d’antibiotique après le deuxième anniversaire ?
 ~ 4 ans, 40 °C, tympan bombé, amoxicilline décidée : combien de jours ?
 - 1 jour / 14 jours / 30 jours
+~ Otite purulente chez un écolier de 6 ans : pour combien de temps ?
 
 @ r61-v70-150-11
 = Pus coulant par un aérateur : quel traitement ? ⇒ Gouttes de fluoroquinolone
 ~ Que mettre dans l’oreille d’un enfant porteur de drain qui suppure ?
 ~ 5 ans, « yoyos » posés en mai, oreille qui coule après un rhume : que prescrire ?
 - Vinaigre dilué / Corticoïde oral / Rinçage à l’alcool
+~ Drain transtympanique et pus : voie orale ou autre, avec quel produit ?
 
 @ r61-v70-150-12
 = Mastoïdite : comment se déplace le pavillon ? ⇒ En avant et en bas
@@ -25548,6 +25592,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Pourquoi le rachis du sujet âgé paraît-il trop dense ?
 ~ 78 ans, fracture du col, T-score lombaire à plus 1 : qu’est-ce qui trompe ?
 - Déshydratation / Hypercalcémie / Obésité
+~ T-score du rachis trop beau chez une femme fracturée : quel coupable ?
 
 @ r61-v71-148-05
 = Comment appelle-t-on une rhinosinusite de plus de 12 semaines ? ⇒ Rhinosinusite chronique
@@ -26250,6 +26295,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle infection osseuse complique une sinusite et gonfle au-dessus des yeux ?
 ~ Garçon de 14 ans, sinusite traînante, bosse molle au-dessus du nez : quelle infection ?
 - Lipome infecté / Érysipèle / Pansinusite virale
+~ Tuméfaction décrite par Percivall Pott sur une sinusite : quelle infection ?
 
 @ r61-v71-104-06
 = Quelle maladie du cerveau cause le virus JC ? ⇒ Leucoencéphalopathie multifocale progressive
