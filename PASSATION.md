@@ -48,6 +48,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 - Pendant la correction, la musique peut ralentir mais ne perd pas ses couches.
 - La musique s'inspire de l'énergie de Geometry Dash et doit rester originale.
 - Phases secrètes : rares au début, plus fréquentes aux hautes difficultés, avec leurs propres décors, couleurs et musiques.
+- Un seul écran de pause pour le jeu et tous les mini-jeux : `createPauseScreen` dans `src/pause.js`, avec l'aspect de l'écran de départ (`.launch-overlay` et `.play-disc` dans `style.css`). Un nouveau jeu l'appelle, il ne refait pas le sien. « Quitter la partie » ramène à l'écran de départ sans compter la question en cours.
 - Touches : F plein écran, P pause, ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
 
 ## 3. Organisation
@@ -102,6 +103,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/progression.js` | Mémoire, score, niveau de difficulté |
 | `src/sauvegarde.js` | Lecture, écriture, export et import de la progression |
 | `src/reponses.js` | Tous les formats de réponse et leur correction |
+| `src/pause.js` | Écran de pause, commun à tous les jeux |
 | `src/game.js` | Déroulement d'une manche, clavier, panneau de réponse |
 | `src/dashboard.js` | Progression, grades, programme, statistiques |
 | `src/secrets.js`, `musique.js`, `decors.js`, `piste.js`, `propulsion.js`, `visuels.js` | Phases secrètes, son et rendu |

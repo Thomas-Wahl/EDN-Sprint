@@ -1139,6 +1139,21 @@ function updatePauseControls() {
   el('response').inert = paused;
   for (const id of ['brake', 'skip', 'validate']) el(id).disabled = paused || !round?.active;
   el('next').disabled = paused || !round || round.active;
+  showPause(paused);
+}
+// Écran de pause commun à tous les jeux (src/pause.js), posé sur la piste.
+// Quitter ramène à l'écran de départ ; la question en cours n'est pas comptée.
+const showPause = createPauseScreen(el('course'), {
+  resume: togglePause,
+  quit: () => {
+    if (demoAttempts) return el('demo').onclick();
+    resetTrack();
+    el('play').focus({ preventScroll: true });
+  },
+});
+// Hauteur que le panneau de réponse peut garder sur la piste pendant la pause.
+function fitPause() {
+  el('arena').style.setProperty('--pause-room', Math.max(0, el('course').clientHeight - 200) + 'px');
 }
 
 // Traînée du réacteur et ciel des phases secrètes, à la taille actuelle de la piste.
@@ -1162,6 +1177,7 @@ new ResizeObserver(() => {
   if (!running || pausedAt === null) return;
   requestAnimationFrame(() => {
     if (!running || pausedAt === null) return;
+    fitPause();
     showCourse(gameTime());
     drawTrackEffects(0);
   });
@@ -1171,6 +1187,7 @@ function togglePause() {
   if (!running) return;
   if (pausedAt === null) {
     pausedAt = performance.now();
+    fitPause();
     cancelAnimationFrame(frame);
     clearTimeout(beatTimer);
     visualBeats.length = 0;
@@ -1187,6 +1204,8 @@ function togglePause() {
   if (sound)
     music.bus.gain.setTargetAtTime(pausedAt === null ? 0.62 : 0, audio.currentTime, 0.02);
   updatePauseControls();
+  // Le bouton « reprendre » vient de disparaître : le focus revient à la question.
+  if (pausedAt === null && !demoAttempts) (round?.active ? round.response.focus : el('next')).focus({ preventScroll: true });
 }
 
 function resetTrack() {
