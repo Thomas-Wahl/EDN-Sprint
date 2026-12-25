@@ -254,6 +254,40 @@ function tracerColonne(c, { L, H, teinte }, battue, bat) {
     c.restore();
   }
 }
+// Un capteur de glucose : un point par temps, entre les deux bornes de la zone à viser, une bosse par repas.
+function tracerGlycemie(c, { L, H, teinte }, battue, bat) {
+  const pas = Math.max(15, H * 0.045),
+    haut = H * 0.26,
+    bas = H * 0.54,
+    avance = battue * 2,
+    // Une courbe de plusieurs bosses, qui ne se répète pas à l’identique ; elle sort parfois de la zone.
+    y = (k) =>
+      H * 0.42 -
+      H * 0.12 * (Math.sin(k * 0.26) + 0.45 * Math.sin(k * 0.11 + 1) + 0.2 * Math.sin(k * 0.7));
+  c.fillStyle = `hsl(${teinte} 60% 45% / .13)`;
+  c.fillRect(0, haut, L, bas - haut);
+  c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.3 + bat * 0.2})`;
+  c.lineWidth = 1.6;
+  c.setLineDash([9, 8]);
+  c.beginPath();
+  for (const b of [haut, bas]) {
+    c.moveTo(0, b);
+    c.lineTo(L, b);
+  }
+  c.stroke();
+  c.setLineDash([]);
+  const n = Math.ceil(L / pas) + 1,
+    debut = Math.floor(avance);
+  c.fillStyle = `hsl(${teinte} 83% 77% / .75)`;
+  c.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = L - (i + (avance % 1)) * pas,
+      r = i === 0 ? 3 + bat * 4 : 2.6;
+    c.moveTo(x + r, y(debut - i));
+    c.arc(x, y(debut - i), r, 0, 7);
+  }
+  c.fill();
+}
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
 const morceauxDe = (trait) => (typeof trait === 'string' ? [[trait]] : trait);
-const fonds = { hemato: tracerSang, rhumato: tracerColonne };
+const fonds = { hemato: tracerSang, rhumato: tracerColonne, endo: tracerGlycemie };
