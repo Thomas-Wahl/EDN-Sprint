@@ -147,7 +147,7 @@
           'Atorvastatine',
           'Apixaban',
         ],
-        retenir: 'Nausées : la dompéridone. Hallucinations : la clozapine, à petite dose.',
+        retenir: 'Parkinson : dompéridone contre les nausées, clozapine contre les hallucinations.',
       },
       {
         id: 'myasthenie',
@@ -204,7 +204,7 @@
           [imipraminiques, 'effet atropinique : il annule le donépézil'],
         ],
         garder: ['Mémantine', 'Paracétamol', 'Ramipril', 'Atorvastatine', 'Apixaban'],
-        retenir: 'Le donépézil garde l’acétylcholine, un atropinique la bloque : jamais ensemble.',
+        retenir: 'Le donépézil garde l’acétylcholine, un atropinique la bloque. Jamais ensemble.',
       },
       {
         id: 'bloc',
@@ -217,7 +217,8 @@
           [['Propranolol', 'Métoprolol'], 'il ralentit encore le cœur'],
         ],
         garder: ['Lévétiracétam', 'Paracétamol', 'Ramipril', 'Atorvastatine', 'Amlodipine'],
-        retenir: 'Un ECG avant : carbamazépine, lacosamide, donépézil et fingolimod.',
+        retenir:
+          'Conduction lente : un ECG avant carbamazépine, lacosamide, donépézil et fingolimod.',
       },
       {
         id: 'angle',
