@@ -225,6 +225,11 @@
     offertes = enfants(parent);
     if (partie) partie.retour = Infinity;
     armoire.dataset.n = offertes.length;
+    // Un mot de plus de 14 lettres ne tient pas dans un quart de largeur : la feuille de style le réduit.
+    armoire.classList.toggle(
+      'long',
+      offertes.some((k) => /[^\s­‑-]{15,}/.test(classes[k].nom)),
+    );
     armoire.innerHTML = offertes
       .map((k, i) => {
         const { nom, trace } = classes[k],

@@ -98,7 +98,39 @@ const schemas = (() => {
       trait: `${rond(134, 124, 60)}M40 70v30q0 10 10 10t10-10V70M50 70v110M222 70q-14 10-14 50h14V70v110`,
       cible,
       mots: mot && [[134, 34, mot]],
-    });
+    }),
+    // Un canal dans la membrane, ouvert en son milieu.
+    canal = (x) =>
+      `M${x - 36} 62q-14 4-14 14v44q0 12 14 16 14-4 14-16V76q0-10-14-14ZM${x + 36} 62q14 4 14 14v44q0 12-14 16-14-4-14-16V76q0-10 14-14Z`,
+    // Le canal chlore du GABA ; dessous, ses ouvertures au fil du temps.
+    canalChlore = (ouvertures) => ({
+      cadre: [4, 4, 252, 204],
+      trait: `M10 86h70M180 86h70M10 108h70M180 108h70${canal(130)}M130 40v104m-12-12 12 12 12-12`,
+      cible: ouvertures,
+      mots: [[130, 30, 'Cl⁻']],
+    }),
+    // Plusieurs cibles bloquées sur une même membrane : un récepteur, ou une recapture (flèche qui remonte).
+    bloquees = (...cibles) => {
+      const x = (i) => 130 + (i - (cibles.length - 1) / 2) * 88;
+      return {
+        cadre: [130 - cibles.length * 48, 34, cibles.length * 96, 158],
+        trait: `M${134 - cibles.length * 48} 100h${cibles.length * 96 - 8}M${134 - cibles.length * 48} 122h${cibles.length * 96 - 8}`,
+        cible: cibles
+          .map(([, recapture], i) =>
+            recapture
+              ? `M${x(i)} 156V48m-14 15 14-15 14 15`
+              : `M${x(i) - 30} 52q0 40 23 45v57M${x(i) + 30} 52q0 40-23 45v57`,
+          )
+          .join(''),
+        bloque: cibles.map(([, recapture], i) => [x(i), recapture ? 111 : 66]),
+        mots: cibles.map(([mot], i) => [x(i), 186, mot]),
+      };
+    },
+    eclair = 'M28.5 2l-4.5 7.5h5.5L25 17',
+    nuage =
+      'M22 12q-4 0-4-3.5 0-3 3-3.5 1-3.5 4.5-3.5 3.5 0 4.5 3 3.5.5 3.5 3.7 0 3.3-3.5 3.300ZM22 15.500l-1.5 3M26 15.500l-1.5 3M30 15.500l-1.5 3',
+    lit = 'M20 84v112M20 172h216v24M20 140h34q2-26 28-26h70q50 2 84 34v24M62 112a17 17 0 1 0 .1 0',
+    bouteille = 'M8 3h5v7q4 3 4 8v11H4V18q0-5 4-8Z';
   return {
     // ---------- Mécanismes ----------
     nkcc2: {
@@ -686,5 +718,140 @@ const schemas = (() => {
       cible: 'M24 172c10-60 20-74 44-74h180',
       mots: [[136, 208, '24 h']],
     },
+    // ---------- Psychiatrie et neurologie : mécanismes ----------
+    chlorePlusSouvent: canalChlore(
+      `M12 200${Array.from({ length: 9 }, () => 'h13v-30h11v30').join('')}h16`,
+    ),
+    chlorePlusLongtemps: canalChlore('M12 200h20v-30h84v30h24v-30h84v30h20'),
+    placePrise: {
+      ...mu(opioide, `${rond(176, 48, 20)}M156 60l-20 11`),
+      bloque: [[146, 66, 0.7]],
+      mots: [[38, 122, 'BZD']],
+    },
+    dormirZ: {
+      cadre: [12, 4, 232, 198],
+      trait: lit,
+      cible: 'M128 34h48l-48 52h48M194 20h34l-34 36h34',
+    },
+    serotonine: {
+      cadre: [16, 4, 238, 204],
+      trait: `${synapse}M20 186h230M20 204h230`,
+      cible: recapture,
+      bloque: [[84, 140]],
+      mots: [[202, 162, '5‑HT']],
+    },
+    deuxRecaptures: bloquees(['5‑HT', 1], ['NA', 1]),
+    deuxRecapturesEtPlus: bloquees(['5‑HT', 1], ['NA', 1], ['ACh']),
+    d2: bloquees(['D2']),
+    d2Et5ht2a: bloquees(['D2'], ['5‑HT2A']),
+    canalSodique: {
+      cadre: [4, 4, 252, 178],
+      trait: `M10 86h70M180 86h70M10 108h70M180 108h70${canal(130)}`,
+      cible: 'M130 40v128m-12-12 12 12 12-12',
+      bloque: [[130, 98]],
+      mots: [[130, 30, 'Na⁺']],
+    },
+    sv2a: {
+      cadre: [18, 2, 228, 212],
+      trait: `M112 4v28C54 50 30 82 30 128q0 24 24 24h152q24 0 24-24c0-46-24-78-82-96V4M24 194h216M24 212h216${rond(76, 116, 19)}${rond(184, 116, 19)}${rond(130, 170, 4)}${rond(96, 174, 4)}${rond(164, 174, 4)}`,
+      cible: `${rond(130, 92, 27)}${rond(120, 86, 3)}${rond(136, 82, 3)}${rond(140, 98, 3)}${rond(124, 102, 3)}M108 76l-10-9M130 65V52M152 76l10-9`,
+    },
+    plusieursCibles: {
+      cadre: [-4, 4, 268, 178],
+      trait: [
+        ['M2 86h22M100 86h60M236 86h22M2 108h22M100 108h60M236 108h22'],
+        [canal(130), -42, 0, 0.8],
+        [canal(130), 94, 0, 0.8],
+      ],
+      cible: 'M62 40v128m-12-12 12 12 12-12M198 40v128m-12-12 12 12 12-12',
+      bloque: [[62, 92]],
+      mots: [
+        [62, 30, 'Na⁺'],
+        [198, 30, 'GABA'],
+      ],
+    },
+    // ---------- Psychiatrie et neurologie : indications ----------
+    criseEpilepsie: picto(marks.brain, eclair, [1, 0, 30, 30]),
+    etatDeMal: picto(
+      [[marks.brain], [marks.needle, 33, 0, 0.5], [marks.needle, 33, 15, 0.5]],
+      eclair,
+      [1, 0, 48, 31],
+    ),
+    sevrageAlcool: picto(
+      `${bouteille}M4 20h13`,
+      'M22 9q3-3 6 0t6 0M22 16q3-3 6 0t6 0M22 23q3-3 6 0t6 0',
+      [2, 1, 34, 30],
+    ),
+    alcoolCirrhose: picto(
+      [[`${bouteille}M4 20h13`], [foie, 19, 4, 0.8]],
+      `${rond(25, 12, 1)}${rond(30, 10.5, 1)}${rond(27, 16.5, 1)}${rond(34, 13.5, 1)}`,
+      [2, 1, 43, 30],
+    ),
+    angoisseAgee: picto(marks.cane, 'M20 4q2-3 4 0t4 0M21 9q2-3 4 0t4 0', [3, 1, 28, 29]),
+    quatreSemaines: {
+      cadre: [12, 4, 232, 198],
+      trait: lit,
+      cible: 'M192 14a34 34 0 1 0 34 48 30 30 0 0 1-34-48Z',
+      mots: [[92, 60, '4 sem.']],
+    },
+    tropDeSomniferes: picto(
+      'M16 2a11 11 0 1 0 0 22 11 11 0 1 0 0-22M9.5 12q1.8 1.8 3.6 0m5.8 0q1.8 1.8 3.6 0M14 18.5h4',
+      pilule(8, 28, 0.09) + pilule(16, 28, 0.09) + pilule(24, 28, 0.09),
+      [2, 0, 29, 33],
+    ),
+    toc: picto(
+      'M16 10c-2 3-4.5 5.5-4.5 8a4.5 4.5 0 0 0 9 0c0-2.5-2.5-5-4.5-8Z',
+      'M4 16A12 12 0 0 1 25 8.500m1-5.500v6.500h-6.500M28 16A12 12 0 0 1 7 23.500m-1 5.500v-6.500h6.5',
+      [2, 1, 28, 30],
+    ),
+    adolescent: picto(
+      'M14 8a10.5 10.5 0 1 0 0 21 10.5 10.5 0 1 0 0-21m-4.5 9h1m7 0h1m-8.5 7q4-4 8 0',
+      nuage,
+      [2, 0, 34, 31],
+    ),
+    depression: picto([[marks.mind, -6, 4]], nuage, [-6, 0, 42, 34]),
+    gouttesLeSoir: picto(
+      'M9 13q0-3 3-3h3q3 0 3 3v13q0 2-2 2H11q-2 0-2-2ZM11.5 10V6h4v4M12 6q-1-4 1.5-4T15 6M9 17h9',
+      'M27 4a5.5 5.5 0 1 0 5 7.800A5 5 0 0 1 27 4ZM25 19q-1.8 2.6-1.8 3.800a1.8 1.8 0 0 0 3.6 0q0-1.2-1.8-3.800Z',
+      [7, 0, 27, 30],
+    ),
+    voix: picto(marks.mind, 'M31 9q3 4 0 8M34.5 6q5 7 0 14', [2, 2, 38, 28]),
+    voixResistantes: picto(
+      [[marks.mind], [pilule(46, 10, 0.14)], [pilule(46, 23, 0.14)]],
+      'M31 9q3 4 0 8M34.5 6q5 7 0 14M41 5l10 10M41 18l10 10',
+      [2, 2, 50, 28],
+    ),
+    manie: picto(
+      marks.mind,
+      'M31 6l5-3M33 12h6M31 18l5 3M24 0l2-4M14 0l-1-5M4 4 0 0',
+      [-1, -6, 41, 36],
+    ),
+    trijumeau: picto(
+      marks.mind,
+      'M4 15l-4 3.500h5L1 23M8 20.500l-3.5 3.500h4.500L6 28',
+      [-2, 3, 32, 27],
+    ),
+    bipolaire: {
+      cadre: [6, 10, 252, 196],
+      trait:
+        'M12 16v182M12 107h244M12 107c20 0 22-70 46-70s26 70 46 70M150 107c20 0 22-70 46-70s26 70 46 70',
+      cible: 'M104 107c12 0 12 62 23 62s11-62 23-62M127 200v-22',
+      bloque: [[127, 150]],
+    },
+    sansInteraction: {
+      cadre: [6, 22, 252, 170],
+      trait: `${pilule(62, 64, 0.8)}${pilule(208, 64, 0.8)}${pilule(208, 150, 0.8)}${pilule(62, 150, 0.8)}`,
+      cible: pilule(134, 108, 1.05),
+    },
+    nouveauNe: picto(
+      'M16 4a11 11 0 1 0 0 22 11 11 0 1 0 0-22m-5.5 10.5h2m7 0h2M13.5 20.5h5M16 4q-4 4 1 6',
+      eclair,
+      [3, 0, 28, 28],
+    ),
+    generalisee: picto(
+      marks.brain,
+      'M4 1l-3 5h4L2 11M28 1l3 5h-4l3 5M4 31l-3-5h4l-3-5M28 31l3-5h-4l3-5',
+      [0, 0, 32, 32],
+    ),
   };
 })();

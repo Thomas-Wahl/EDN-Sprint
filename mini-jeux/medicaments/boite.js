@@ -288,6 +288,75 @@ function tracerGlycemie(c, { L, H, teinte }, battue, bat) {
   }
   c.fill();
 }
+// Un réseau de neurones glisse lentement ; à chaque temps, un signal part d’une cellule et court vers la suivante.
+function tracerNeurones(c, { L, H, teinte }, battue, bat) {
+  const pas = Math.max(74, H * 0.2),
+    avance = battue * 0.12,
+    // Une place par cellule, tirée de son rang : toujours la même, sans hasard à retenir.
+    tirage = (k, n) => {
+      const v = Math.sin(k * 127.1 + n * 311.7) * 43758.5453;
+      return v - Math.floor(v);
+    },
+    cellule = (k) => [(k - avance + tirage(k, 1) * 0.5) * pas, H * (0.14 + 0.46 * tirage(k, 2))],
+    premier = Math.floor(avance) - 2,
+    dernier = Math.ceil(avance + L / pas) + 2;
+  c.lineCap = 'round';
+  c.lineWidth = 1.6;
+  // L’axone : une courbe qui rejoint la cellule d’après, et celle d’après encore.
+  const axone = (a, b, sens) => {
+      const [x1, y1] = cellule(a),
+        [x2, y2] = cellule(b),
+        creux = H * 0.09 * sens;
+      return [x1, y1, (x1 + x2) / 2, (y1 + y2) / 2 + creux, x2, y2, a];
+    },
+    liens = [];
+  for (let k = premier; k <= dernier; k++) {
+    liens.push(axone(k, k + 1, k % 2 ? 1 : -1));
+    if (k % 3 === 0) liens.push(axone(k, k + 2, -1.6));
+  }
+  c.strokeStyle = `hsl(${teinte} 83% 77% / .24)`;
+  c.beginPath();
+  for (const [x1, y1, mx, my, x2, y2] of liens) {
+    c.moveTo(x1, y1);
+    c.quadraticCurveTo(mx, my, x2, y2);
+  }
+  c.stroke();
+  // Les corps cellulaires et leurs dendrites.
+  c.beginPath();
+  for (let k = premier; k <= dernier; k++) {
+    const [x, y] = cellule(k),
+      r = pas * (0.07 + 0.03 * tirage(k, 3));
+    for (let i = 0; i < 6; i++) {
+      const a = (i + tirage(k, 4 + i) * 0.6) * (Math.PI / 3),
+        l = r * (1.9 + tirage(k, 10 + i));
+      c.moveTo(x + Math.cos(a) * r, y + Math.sin(a) * r);
+      c.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l);
+    }
+    c.moveTo(x + r, y);
+    c.arc(x, y, r, 0, 7);
+  }
+  c.fillStyle = `hsl(${teinte} 40% 30% / .4)`;
+  c.fill();
+  c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.3 + bat * 0.25})`;
+  c.stroke();
+  // Les signaux : un temps pour passer d’une cellule à l’autre.
+  const t = 1 - (1 - (battue % 1)) ** 2;
+  c.fillStyle = `hsl(${teinte} 90% 88% / ${0.95 - t * 0.5})`;
+  c.beginPath();
+  liens.forEach(([x1, y1, mx, my, x2, y2, k]) => {
+    if ((k + Math.floor(battue)) % 3) return;
+    const x = (1 - t) ** 2 * x1 + 2 * t * (1 - t) * mx + t * t * x2,
+      y = (1 - t) ** 2 * y1 + 2 * t * (1 - t) * my + t * t * y2;
+    c.moveTo(x + 4, y);
+    c.arc(x, y, 4, 0, 7);
+  });
+  c.fill();
+}
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
 const morceauxDe = (trait) => (typeof trait === 'string' ? [[trait]] : trait);
-const fonds = { hemato: tracerSang, rhumato: tracerColonne, endo: tracerGlycemie };
+const fonds = {
+  hemato: tracerSang,
+  rhumato: tracerColonne,
+  endo: tracerGlycemie,
+  psy: tracerNeurones,
+};

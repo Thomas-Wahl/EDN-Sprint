@@ -276,6 +276,12 @@
     font-size: 15px;
   }
 }
+/* Quatre familles aux longs noms (« Antipsychotiques »), qu’on ne peut pas couper. */
+@media (max-width: 900px) and (min-height: 561px) {
+  .armoire.long[data-n='4'] b {
+    font-size: clamp(11.5px, 3.35vw, 13px);
+  }
+}
 @media (max-width: 380px) {
   .tiroir {
     gap: 6px;
@@ -294,6 +300,16 @@
   }
   .armoire[data-n] b {
     font-size: 12px;
+  }
+  .armoire.long[data-n='4'] .tiroir {
+    gap: 4px;
+    padding: 4px 4px 7px 6px;
+  }
+  .armoire.long[data-n='4'] svg {
+    width: 16px;
+  }
+  .armoire.long[data-n='4'] b {
+    font-size: 11.5px;
   }
   .pastilles i {
     width: 6px;
