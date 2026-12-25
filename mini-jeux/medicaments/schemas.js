@@ -1,0 +1,131 @@
+'use strict';
+
+// Dessins du niveau « Mécanismes et indications » du tri. Chacun a son cadre [x, y, largeur, hauteur], un
+// tracé à la couleur de la matière, et en jaune ce qu’il faut regarder (« cible »). « bloque » : où poser le
+// signe d’arrêt. « mots » : [x, y, texte], centrés. Les mécanismes sont à l’échelle d’un cadre de 240 environ,
+// les indications sur la grille de 32 des pictogrammes du jeu principal (data/pictogrammes.js).
+const schemas = (() => {
+  const nephron =
+      'M17 44a17 17 0 1 0 34 0 17 17 0 1 0-34 0M26 40c4-8 8 8 12 0s5 8 6 6M27 50c4-6 8 6 13 0' +
+      'M51 42c12-22 16 22 26 0s14 6 14 22v96c0 22 34 22 34 0V82c0-34 14-14 20-28s14-6 18 4 12 12 24 8' +
+      'M187 20v36M187 76v130M221 20v186',
+    coeur = 'M120 204 32 118C-8 66 62 4 120 62 178 4 248 66 208 118Z',
+    rein = marks.kidney,
+    main =
+      'M10 29v-6l-4.5-6.5q-1-2 .8-2.7t3 1l1.7 2.7V7q0-1.7 1.6-1.7T14.2 7v7V4.7q0-1.7 1.6-1.7t1.6 1.7V14V6q0-1.7 1.6-1.7T20.6 6v9V9.5q0-1.6 1.5-1.6t1.5 1.6V20q0 3.5-2.6 5.5V29';
+  const picto = (trait, cible, cadre = [0, 0, 32, 32]) => ({ cadre, trait, cible });
+  return {
+    // ---------- Mécanismes ----------
+    nkcc2: { cadre: [12, 14, 214, 196], trait: nephron, cible: 'M125 158V86', bloque: [125, 122] },
+    nacl: {
+      cadre: [12, 14, 214, 196],
+      trait: nephron,
+      cible: 'M125 82c0-34 14-14 20-28s14-6 18 4 12 12 24 8',
+      bloque: [146, 52],
+    },
+    // L’hormone vient du sang, à droite du tube collecteur.
+    aldosterone: {
+      cadre: [12, 14, 272, 196],
+      trait: nephron,
+      cible: 'M221 92v76M262 116l12 7v14l-12 7-12-7v-14Z',
+      bloque: [221, 130],
+    },
+    enac: {
+      cadre: [12, 14, 272, 196],
+      trait: nephron,
+      cible: 'M187 92v76M148 130h24',
+      bloque: [187, 130],
+      mots: [[258, 137, 'Na⁺']],
+    },
+    beta1: { cadre: [6, 30, 228, 180], trait: coeur, bloque: [104, 116], mots: [[146, 124, 'β1']] },
+    conversion: {
+      cadre: [6, 50, 258, 120],
+      trait: 'M16 110a28 28 0 1 0 56 0 28 28 0 1 0-56 0M198 110a28 28 0 1 0 56 0 28 28 0 1 0-56 0',
+      cible: 'M82 110h102m-13-10 13 10-13 10',
+      bloque: [130, 110],
+      mots: [
+        [44, 118, 'I'],
+        [226, 118, 'II'],
+      ],
+    },
+    bradykinine: {
+      cadre: [6, 40, 248, 150],
+      trait: 'M10 70h170M10 170h170',
+      cible:
+        'M224 160V66m-15 17 15-17 15 17M28 122h.1M62 100h.1M66 142h.1M98 92h.1M102 120h.1M96 148h.1M128 96h.1M132 122h.1M126 148h.1M156 90h.1M160 110h.1M156 130h.1M160 150h.1',
+      gros: 'points',
+    },
+    at1: {
+      cadre: [6, 16, 258, 194],
+      trait:
+        'M107 44a28 28 0 1 0 56 0 28 28 0 1 0-56 0M10 158h100M160 158h100M10 180h100M160 180h100M96 116q2 32 39 34 37-2 39-34M126 150v54M144 150v54',
+      bloque: [135, 112],
+      mots: [[135, 52, 'II']],
+    },
+    arterioles: {
+      cadre: [6, 26, 258, 168],
+      trait: 'M10 90c50 0 62-52 125-52s75 52 125 52M10 130c50 0 62 52 125 52s75-52 125-52',
+      cible: 'M135 98V58m-13 14 13-14 13 14M135 122v40m-13-14 13 14 13-14',
+    },
+    noeud: {
+      cadre: [6, 30, 228, 180],
+      trait: `${coeur}M84 66a6 6 0 1 0 .1 0M90 76c8 5 14 11 19 18M120 118v20m0 0c-6 18-22 26-34 22m34-22c6 18 22 26 34 22`,
+      bloque: [120, 104],
+      mots: [[170, 111, 'Ca²⁺']],
+    },
+    // ---------- Indications ----------
+    oedeme: picto(
+      marks.lungs,
+      'M5.5 21q1.3-1.5 2.6 0t2.6 0M21.3 21q1.3-1.5 2.6 0t2.6 0M7 17.5q1-1.2 2 0t2 0M21 17.5q1-1.2 2 0t2 0',
+    ),
+    filtration: picto(rein, 'M28 4v13m-3.5-3.5L28 17l3.5-3.5', [4, 2, 29, 28]),
+    calculs: picto(
+      rein,
+      'M8.5 11l2.5-1 1 2.5-2.5 1ZM9.5 18l2.5-1 1 2.5-2.5 1ZM25 22.5l2-.6.7 2-2 .7Z',
+    ),
+    tension: picto(
+      'M14 3a10 10 0 1 0 0 20 10 10 0 1 0 0-20M7 13h1.5m11 0H21M14 6v1.5M9 8l1 1M14 23v2q0 4 4 4h3M21 27.5q0-3 4-3t4.5 3-4.5 3-4-3Z',
+      'M14 13l4.5-5.5',
+    ),
+    surrenales: picto(
+      'M12 13c-6-3-9.5 3-8.5 9 1 6 8 7 8.5 1 .2-2-2-3-1.5-5s2-3 1.5-5ZM20 13c6-3 9.5 3 8.5 9-1 6-8 7-8.5 1-.2-2 2-3 1.5-5s-2-3-1.5-5ZM12 18q3 1 3 5v6M20 18q-3 1-3 5v6',
+      'M3.5 11Q4 4 8 4t5 6.5Q8 8 3.5 11ZM28.5 11Q28 4 24 4t-5 6.5Q24 8 28.5 11Z',
+    ),
+    ascite: picto(
+      'M3 11c0-6 8-8 14-7 6 0 12 0 12 3 0 5-6 7-10 8-4 2-6 6-10 6-5 0-6-5-6-10ZM17 4q-1 4 1 7',
+      'M4 25q2.5-2.5 5 0t5 0 5 0 5 0 5 0M7 29q2.3-2 4.5 0t4.5 0 4.5 0 4.5 0',
+    ),
+    bronches: picto(marks.lungs, 'M16 3v11m0 0-5-5m5 5 5-5'),
+    tremblement: picto(
+      main,
+      'M3 6q-2.5 2.5 0 5M-.5 4.5q-4 4 0 8M27.5 6q2.5 2.5 0 5M31 4.5q4 4 0 8',
+      [-4, 1, 40, 30],
+    ),
+    varices: picto(
+      marks.stomach,
+      'M8 2.5q-1.8 1.8 0 3.6t0 3.6M9.3 12q.4 1.6 1.8 2.6',
+      [1, 0, 30, 30],
+    ),
+    thyroide: picto(marks.thyroid, 'M3 26h6l2-4 3 8 2.5-6 1.5 2h11', [2, 5, 28, 26]),
+    crise: picto(rein, 'M28.5 2l-4.5 7.5h5.5L25 17', [4, 1, 28, 29]),
+    toux: picto(marks.mind, 'M-1 20h-5M-.5 23.5l-4.5 2M-.5 16.5l-4.5-2', [-7, 3, 37, 27]),
+    association: picto(marks.drug, 'M7 3v8M3 7h8', [1, 1, 30, 30]),
+    doigts: picto(
+      main,
+      'M11 10.5V7q0-1.7 1.6-1.7T14.2 7v3.5M14.2 8.5V4.7q0-1.7 1.6-1.7t1.6 1.7v3.8M17.4 9.5V6q0-1.7 1.6-1.7T20.6 6v3.5M20.6 13V9.5q0-1.6 1.5-1.6t1.5 1.6V13',
+    ),
+    meninges: picto(marks.brain, 'M27 22q-3 4-3 6a3 3 0 0 0 6 0q0-2-3-6Z', [3, 1, 28, 31]),
+    grossesse: picto(
+      'M16 4a12 12 0 1 0 0 24 12 12 0 1 0 0-24M16.5 11a3.2 3.2 0 1 0 6.4 0 3.2 3.2 0 1 0-6.4 0M16.5 13c-6 1.5-7 9-1.5 11 5 1.5 8-2 6-5l-4-1.5 1.5-2.5',
+      'M1.5 11q-2 5 0 10M30.5 11q2 5 0 10',
+    ),
+    face: picto(
+      'M16 3a13 13 0 1 0 0 26 13 13 0 1 0 0-26M9.5 13.5a1 1 0 1 0 2 0 1 1 0 1 0-2 0M11 23q5-3.5 10 0',
+      'M21 13.5h.1M21 9V7M24.2 10.3l1.5-1.5M25.5 13.5h2M24.2 16.7l1.5 1.5M17.8 10.3l-1.5-1.5M17.8 16.7l-1.5 1.5',
+    ),
+    fibrillation: picto(
+      'M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17Z',
+      'M2 17h5l1.5-4 2 8 1.5-4h1.5l1.5-5 2 8 1-3h5l1.5-4 2 8 1-4H30',
+    ),
+  };
+})();

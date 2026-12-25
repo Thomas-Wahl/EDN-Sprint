@@ -98,8 +98,9 @@
     if (parent) classes[k].degre = classes[parent].degre + 2 * (enfants(parent).indexOf(k) + 1);
   }
 
-  // Gélules : [classe, texte, ce qu’il faut en retenir, avec aide la première fois].
+  // Gélules : [classe, texte, ce qu’il faut en retenir, avec aide la première fois, dessin, texte court].
   // Dans un nom, « | » sépare la terminaison commune à la classe ; sans « | », le nom est à savoir tel quel.
+  // Avec un dessin (schemas.js), la gélule ne porte que le texte court ; la phrase vient après la réponse.
   const niveaux = [
     {
       cle: 'edn-sprint-mini-tri-tension',
@@ -152,96 +153,226 @@
       depart:
         'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume et la carte revient plus tard.',
       gelules: [
-        ['anse', 'Bloque le cotransporteur NKCC2', 'Dans la branche large ascendante de Henle', 1],
-        ['anse', 'Œdème aigu du poumon', 'Furosémide par voie veineuse', 1],
+        [
+          'anse',
+          'Bloque le cotransporteur NKCC2',
+          'Dans la branche large ascendante de Henle',
+          1,
+          'nkcc2',
+          'Cotransporteur NKCC2',
+        ],
+        ['anse', 'Œdème aigu du poumon', 'Furosémide par voie veineuse', 1, 'oedeme', ''],
         [
           'anse',
           'Diurétique efficace quand le DFG est très bas',
           'Les thiazidiques ne le sont plus',
           1,
+          'filtration',
+          'Diurétique si DFG très bas',
         ],
         [
           'thiazidique',
           'Bloque le cotransporteur NaCl du tube distal',
           'Plus loin que l’anse de Henle',
           1,
+          'nacl',
+          'Cotransporteur NaCl',
         ],
         [
           'thiazidique',
           'Calculs calciques avec hypercalciurie',
           'Fait baisser le calcium des urines',
           1,
+          'calculs',
+          'Calculs, hypercalciurie',
         ],
         [
           'thiazidique',
           'Diurétique de l’hypertension simple',
           'Hydrochlorothiazide ou indapamide',
           1,
+          'tension',
+          'Diurétique de l’hypertension',
         ],
-        ['aldosterone', 'Bloque le récepteur de l’aldostérone', 'Spironolactone', 1],
-        ['enac', 'Bloque le canal sodique du tube collecteur', 'Amiloride', 1],
-        ['aldosterone', 'Hyperaldostéronisme primaire bilatéral', 'Spironolactone', 1],
+        [
+          'aldosterone',
+          'Bloque le récepteur de l’aldostérone',
+          'Spironolactone',
+          1,
+          'aldosterone',
+          'Récepteur de l’aldostérone',
+        ],
+        [
+          'enac',
+          'Bloque le canal sodique du tube collecteur',
+          'Amiloride',
+          1,
+          'enac',
+          'Canal sodique',
+        ],
+        [
+          'aldosterone',
+          'Hyperaldostéronisme primaire bilatéral',
+          'Spironolactone',
+          1,
+          'surrenales',
+          'Hyperaldostéronisme bilatéral',
+        ],
         [
           'aldosterone',
           'Ascite du cirrhotique, premier diurétique',
           'Spironolactone, avec ou sans furosémide',
           1,
+          'ascite',
+          'Ascite, premier diurétique',
         ],
-        ['selectif', 'Bloque surtout les récepteurs bêta‑1', 'Ceux du cœur', 1],
+        [
+          'selectif',
+          'Bloque surtout les récepteurs bêta‑1',
+          'Ceux du cœur',
+          1,
+          'beta1',
+          'Surtout les bêta‑1',
+        ],
         [
           'selectif',
           'Bêtabloquant possible en cas de BPCO',
           'Bisoprolol, métoprolol ou nébivolol',
           1,
+          'bronches',
+          'Bêtabloquant si BPCO',
         ],
-        ['nonselectif', 'Tremblement essentiel', 'Propranolol', 1],
+        ['nonselectif', 'Tremblement essentiel', 'Propranolol', 1, 'tremblement', ''],
         [
           'nonselectif',
           'Varices œsophagiennes, prévention du saignement',
           'Carvédilol, propranolol',
           1,
+          'varices',
+          'Varices œsophagiennes',
         ],
-        ['nonselectif', 'Palpitations de l’hyperthyroïdie', 'Propranolol', 1],
-        ['iec', 'Empêche de fabriquer l’angiotensine II', 'Bloque l’enzyme de conversion', 1],
-        ['iec', 'Laisse la bradykinine s’accumuler', 'D’où la toux sèche et l’angio-œdème', 1],
-        ['iec', 'Crise rénale sclérodermique', 'À débuter en urgence', 1],
-        ['ara', 'Bloque le récepteur AT1', 'C’est celui de l’angiotensine II', 1],
-        ['ara', 'Relais quand l’IEC fait tousser', 'Pas d’effet sur la bradykinine', 1],
-        ['ara', 'S’associe au sacubitril', 'Valsartan, dans l’insuffisance cardiaque', 1],
+        [
+          'nonselectif',
+          'Palpitations de l’hyperthyroïdie',
+          'Propranolol',
+          1,
+          'thyroide',
+          'Palpitations, hyperthyroïdie',
+        ],
+        [
+          'iec',
+          'Empêche de fabriquer l’angiotensine II',
+          'Bloque l’enzyme de conversion',
+          1,
+          'conversion',
+          'Angiotensine I → II',
+        ],
+        [
+          'iec',
+          'Laisse la bradykinine s’accumuler',
+          'D’où la toux sèche et l’angio-œdème',
+          1,
+          'bradykinine',
+          'Bradykinine en hausse',
+        ],
+        ['iec', 'Crise rénale sclérodermique', 'À débuter en urgence', 1, 'crise', ''],
+        [
+          'ara',
+          'Bloque le récepteur AT1',
+          'C’est celui de l’angiotensine II',
+          1,
+          'at1',
+          'Récepteur AT1',
+        ],
+        [
+          'ara',
+          'Relais quand l’IEC fait tousser',
+          'Pas d’effet sur la bradykinine',
+          1,
+          'toux',
+          'Relais si toux sous IEC',
+        ],
+        [
+          'ara',
+          'S’associe au sacubitril',
+          'Valsartan, dans l’insuffisance cardiaque',
+          1,
+          'association',
+          'Avec le sacubitril',
+        ],
         [
           'dihydro',
           'Dilate les artérioles sans freiner le cœur',
           'D’où les œdèmes des chevilles',
           1,
+          'arterioles',
+          'Artérioles, pas le cœur',
         ],
-        ['dihydro', 'Phénomène de Raynaud gênant', 'Nifédipine', 1],
-        ['dihydro', 'Prévention du vasospasme après hémorragie méningée', 'Nimodipine', 1],
-        ['dihydro', 'Menace d’accouchement prématuré', 'Nifédipine, pendant 48 heures', 1],
+        [
+          'dihydro',
+          'Phénomène de Raynaud gênant',
+          'Nifédipine',
+          1,
+          'doigts',
+          'Phénomène de Raynaud',
+        ],
+        [
+          'dihydro',
+          'Prévention du vasospasme après hémorragie méningée',
+          'Nimodipine',
+          1,
+          'meninges',
+          'Hémorragie méningée',
+        ],
+        [
+          'dihydro',
+          'Menace d’accouchement prématuré',
+          'Nifédipine, pendant 48 heures',
+          1,
+          'grossesse',
+          'Accouchement prématuré',
+        ],
         [
           'nondihydro',
           'Bloque le calcium dans le nœud auriculoventriculaire',
           'Freine la conduction',
           1,
+          'noeud',
+          'Nœud auriculoventriculaire',
         ],
         [
           'nondihydro',
           'Algie vasculaire de la face, traitement de fond',
           'Vérapamil, avec un ECG',
           1,
+          'face',
+          'Algie vasculaire de la face',
         ],
         [
           'nondihydro',
           'Ralentir une FA chez un asthmatique, FEVG normale',
           'Vérapamil ou diltiazem',
           1,
+          'fibrillation',
+          'FA et asthme',
         ],
       ],
     },
   ];
   for (const n of niveaux)
-    n.gelules = n.gelules.map(([classe, texte, retenir, aide]) => {
-      const [debut, fin = ''] = texte.split('|');
-      return { id: debut + fin, classe, debut, fin, retenir, aide: Boolean(aide) };
+    n.gelules = n.gelules.map(([classe, texte, retenir, aide, dessin, court]) => {
+      const [debut, fin = ''] = (court || texte).split('|');
+      return {
+        id: texte.replace('|', ''),
+        nom: debut + fin,
+        classe,
+        debut,
+        fin,
+        retenir,
+        aide: Boolean(aide),
+        dessin: schemas[dessin],
+        marques: Object.entries(marques[texte.replace('|', '')] ?? {}).sort((a, b) => b[1] - a[1]),
+      };
     });
 
   // ---------- Progression par niveau : « su » vaut 1 quand la gélule a été rangée du premier coup, sans aide ----------
@@ -733,7 +864,7 @@
       gauche = m.left - r.left - 10,
       large = L >= 560,
       px = large ? Math.min(30, Math.max(20, H / 11)) : 21,
-      noms = niveau.gelules.every((g) => !g.id.includes(' ')),
+      noms = niveau.gelules.every((g) => !g.nom.includes(' ')),
       corps = noms ? px : large ? Math.min(20, px) : 17,
       // Entre la pastille du thème et les compteurs quand l’écran est bas et large.
       place = Math.min(L - 40, large ? gauche - 84 : 340, 380);
@@ -742,7 +873,7 @@
       h = 0;
     tube = { corps, formes: new Map() };
     for (const g of niveau.gelules) {
-      const textes = noms ? [g.id] : lignes(g.id, place - 52);
+      const textes = noms ? [g.nom] : lignes(g.nom, place - 52);
       l = Math.max(l, ...textes.map((t) => c.measureText(t).width + (noms ? corps * 2.2 : 52)));
       h = Math.max(h, textes.length * corps * 1.2 + corps * 0.9);
       tube.formes.set(g, textes);
@@ -763,8 +894,101 @@
     });
     // Sur un grand écran, la formule a son propre écran à droite ; sinon elle se construit dans l’éprouvette.
     const g = x + l / 2 + 34,
-      e = { x: (g + L - 14) / 2, y: (haut + H * 0.8) / 2, l: L - 14 - g, h: H * 0.8 - haut };
-    tube.ecran = noms && large && e.l >= 190 && e.h >= 180 ? e : null;
+      bas = H * (noms ? 0.88 : 0.8), // la boîte est posée sur le comptoir
+      e = { x: (g + L - 14) / 2, y: (haut + bas) / 2, l: L - 14 - g, h: bas - haut };
+    tube.ecran = large && e.l >= 190 && e.h >= 180 ? e : null;
+    tube.etiquettes = new Map(
+      niveau.gelules
+        .filter((g) => g.marques.length)
+        .map((g) => [
+          g,
+          tube.ecran
+            ? etiquette(g, e.l - 28, Math.min(26, e.l / 9), 12.5)
+            : etiquette(g, l - 24, 16, 11),
+        ]),
+    );
+  }
+  // Noms commerciaux : la taille de chacun suit sa part des boîtes délivrées (marques.js).
+  function etiquette(g, large, base, mini) {
+    const rangs = [[]];
+    let reste = large;
+    for (const [marque, part] of g.marques) {
+      const px = Math.max(mini, base * Math.sqrt(part / g.marques[0][1])),
+        nom = marque.toUpperCase();
+      police(px, 800);
+      const l = c.measureText(nom).width + px * 0.6; // place du ®
+      if (l > reste && rangs.at(-1).length) {
+        rangs.push([]);
+        reste = large;
+      }
+      rangs.at(-1).push({ nom, px, l });
+      reste -= l + 10;
+    }
+    return {
+      rangs,
+      l: Math.max(...rangs.map((r) => r.reduce((somme, m) => somme + m.l + 10, -10))),
+      h: rangs.reduce((somme, r) => somme + r[0].px * 1.2, base * 0.7),
+    };
+  }
+  function ecrireMarques({ rangs, h }, x, y, centre) {
+    c.fillStyle = blanc;
+    c.textAlign = 'left';
+    c.textBaseline = 'alphabetic';
+    let bas = y - h / 2 + (h - rangs.reduce((somme, r) => somme + r[0].px * 1.2, 0)) / 2;
+    for (const r of rangs) {
+      let gauche = centre ? x - r.reduce((somme, m) => somme + m.l + 10, -10) / 2 : x;
+      bas += r[0].px * 1.2;
+      for (const { nom, px, l } of r) {
+        police(px, 800);
+        c.fillText(nom, gauche, bas - r[0].px * 0.24);
+        const fin = gauche + c.measureText(nom).width + 1;
+        police(px * 0.5, 700);
+        c.fillText('®', fin, bas - r[0].px * 0.24 - px * 0.36);
+        gauche += l + 10;
+      }
+    }
+  }
+  // Boîte du médicament : la formule sur la face, les noms commerciaux sur le bandeau.
+  function boiteDe(g) {
+    const { x, y, l, h } = tube.ecran,
+      gauche = x - l / 2,
+      haut = y - h / 2,
+      e = tube.etiquettes.get(g);
+    c.fillStyle = `hsl(${teinte} 45% 24%)`;
+    c.beginPath();
+    c.moveTo(gauche + 4, haut);
+    c.lineTo(gauche + 13, haut - 8);
+    c.lineTo(gauche + l + 9, haut - 8);
+    c.lineTo(gauche + l + 9, haut + h - 10);
+    c.lineTo(gauche + l, haut + h - 2);
+    c.fill();
+    c.save();
+    boite(x, y, l, h, 7);
+    c.fillStyle = '#0b1020';
+    c.fill();
+    c.clip();
+    c.fillStyle = accent;
+    c.fillRect(gauche, haut, l, 10);
+    c.fillStyle = `hsl(${teinte} 52% 34%)`;
+    c.fillRect(gauche, haut + h - e.h, l, e.h);
+    c.restore();
+    boite(x, y, l, h, 7);
+    c.strokeStyle = accent;
+    c.lineWidth = 2;
+    c.stroke();
+    ecrireMarques(e, gauche + 14, haut + h - e.h / 2);
+  }
+  // Sans écran à droite, les noms commerciaux sont sur une étiquette, en bas de l’éprouvette.
+  function etiquetteDe(g) {
+    const e = tube.etiquettes.get(g),
+      y = tube.bas - e.h / 2 - 8;
+    boite(tube.x, y, e.l + 20, e.h, 5);
+    c.fillStyle = `hsl(${teinte} 52% 34%)`;
+    c.fill();
+    c.strokeStyle = accent;
+    c.lineWidth = 1.4;
+    c.stroke();
+    ecrireMarques(e, tube.x, y, true);
   }
   const hauteurA = (b) => {
     const { haut, bas, h } = tube,
@@ -861,16 +1085,70 @@
     c.lineWidth = 1.8;
     c.stroke();
   }
-  // Formule développée (formules.js), au fond de l’éprouvette ; « part » : fraction déjà tracée.
-  function formule(g, part, { couleur = accent, alpha = 1 } = {}) {
-    const f = formules[g.id];
-    if (!f || alpha <= 0) return;
+  // Où se dessine la formule ou le schéma : son écran à droite, ou le fond de l’éprouvette, au-dessus des marques.
+  function cadre(g) {
     const { x, y, l, h } = tube.ecran ?? {
         x: tube.x,
         y: (tube.haut + tube.bas) / 2,
         l: tube.l,
         h: tube.bas - tube.haut,
       },
+      bande = tube.etiquettes.get(g)?.h ?? 0,
+      dessus = bande && tube.ecran ? 10 : 0;
+    return { x, y: y + (dessus - bande) / 2, l, h: h - bande - dessus };
+  }
+  // Schéma d’un mécanisme ou pictogramme d’une indication (schemas.js) ; « part » : la cible arrive en second.
+  function schema(g, part, { couleur = accent, alpha = 1 } = {}) {
+    if (alpha <= 0) return;
+    const {
+        cadre: [x0, y0, lx, hy],
+        trait,
+        cible,
+        bloque,
+        mots = [],
+        gros,
+      } = g.dessin,
+      { x, y, l, h } = cadre(g),
+      s = Math.min((l - 32) / lx, (h - 32) / hy, 190 / Math.min(lx, hy)),
+      jaune = couleur === accent ? '#ffe08a' : couleur,
+      net = Math.max(2.2, Math.min(3.4, l / 80));
+    c.save();
+    c.translate(x - (x0 + lx / 2) * s, y - (y0 + hy / 2) * s);
+    c.scale(s, s);
+    c.lineCap = c.lineJoin = 'round';
+    c.strokeStyle = couleur;
+    c.lineWidth = net / s;
+    c.globalAlpha = alpha * Math.min(1, part * 2);
+    c.stroke(new Path2D(trait));
+    c.globalAlpha = alpha * Math.max(0, part * 2 - 1);
+    c.strokeStyle = c.fillStyle = jaune;
+    if (cible) {
+      c.lineWidth = (net * (gros ? 2.6 : bloque ? 1.5 : 1)) / s;
+      c.stroke(new Path2D(cible));
+    }
+    police(22 * Math.max(1, 0.75 / s), 750);
+    c.textAlign = 'center';
+    for (const [a, b, mot] of mots) c.fillText(mot, a, b);
+    if (bloque) {
+      // Signe d’arrêt : la cible est bloquée. Pas de ✗, réservé aux erreurs.
+      const [a, b] = bloque;
+      c.beginPath();
+      c.arc(a, b, 14, 0, 7);
+      c.fillStyle = '#131b30';
+      c.fill();
+      c.lineWidth = 4;
+      c.moveTo(a - 9.5, b - 9.5);
+      c.lineTo(a + 9.5, b + 9.5);
+      c.stroke();
+    }
+    c.restore();
+  }
+  // Formule développée (formules.js) ; « part » : fraction déjà tracée.
+  function formule(g, part, { couleur = accent, alpha = 1 } = {}) {
+    if (g.dessin) return schema(g, part, { couleur, alpha });
+    const f = formules[g.id];
+    if (!f || alpha <= 0) return;
+    const { x, y, l, h } = cadre(g),
       s = Math.min(34, l / (f.l + 1.9), h / (f.h + 1.6)), // une marge pour les atomes du bord
       n = Math.ceil(f.t.length * part);
     c.save();
@@ -942,10 +1220,10 @@
   function gelule(g, x, y, { etat = '', e = 1, alpha = 1, terminaison = false } = {}) {
     const textes = tube.formes.get(g),
       { corps } = tube,
-      nom = textes.length === 1 && !g.id.includes(' ');
+      nom = textes.length === 1 && !g.nom.includes(' ');
     police(corps);
     const signe = etat === 'juste' ? '✓ ' : etat === 'faux' ? '✗ ' : '',
-      l = nom ? c.measureText(signe + g.id).width + corps * 1.7 : tube.l - 6,
+      l = nom ? c.measureText(signe + g.nom).width + corps * 1.7 : tube.l - 6,
       h = nom ? corps * 2.1 : textes.length * corps * 1.2 + corps * 0.9,
       couleur = etat === 'juste' ? vert : etat === 'faux' ? rouge : accent;
     c.save();
@@ -971,7 +1249,7 @@
     c.fillStyle = etat ? couleur : blanc;
     if (nom) {
       c.textAlign = 'left';
-      let gauche = -c.measureText(signe + g.id).width / 2;
+      let gauche = -c.measureText(signe + g.nom).width / 2;
       c.fillText(signe + g.debut, gauche, 1);
       gauche += c.measureText(signe + g.debut).width;
       if (g.fin) {
@@ -980,9 +1258,9 @@
       }
       if (terminaison) {
         // Terminaison soulignée ; le nom entier quand il n’y en a pas.
-        const a = g.fin ? gauche : -c.measureText(g.id).width / 2;
+        const a = g.fin ? gauche : -c.measureText(g.nom).width / 2;
         c.fillStyle = '#ffe1a1';
-        c.fillRect(a, corps * 0.62, c.measureText(g.fin || g.id).width, 2);
+        c.fillRect(a, corps * 0.62, c.measureText(g.fin || g.nom).width, 2);
       }
     } else {
       c.textAlign = 'center';
@@ -998,7 +1276,7 @@
     if (large) {
       // À gauche de l’éprouvette, si la place le permet.
       police(tube.corps);
-      const l = g.id.includes(' ') ? tube.l : c.measureText(g.id).width + tube.corps * 1.7,
+      const l = g.nom.includes(' ') ? tube.l : c.measureText(g.nom).width + tube.corps * 1.7,
         e = Math.min(0.62, (attente - 16) / l);
       if (e < 0.42) return;
       gelule(g, attente - (l * e) / 2 - 6, H * 0.6, { e, alpha: 0.6 });
@@ -1017,7 +1295,10 @@
     if (enJeu && !calme && t < partie.choc + 0.3) c.translate(Math.sin(t * 90) * 5, 0);
     ecg(calme ? 0 : battue, bat);
     eprouvette(bat, drop);
-    if (tube.ecran) {
+    const montree = partie?.active?.g ?? partie?.correction?.g,
+      marquee = tube.etiquettes.has(montree);
+    if (marquee && enJeu) (tube.ecran ? boiteDe : etiquetteDe)(montree);
+    else if (tube.ecran) {
       const { x, y, l, h } = tube.ecran;
       boite(x, y, l, h, 12);
       c.fillStyle = 'rgba(9,13,28,.86)';

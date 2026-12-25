@@ -1,0 +1,32 @@
+'use strict';
+
+// PROVISOIRE : parts à remplacer par les délivrances réelles.
+const marques = {
+  Furosémide: { Lasilix: 100 },
+  Bumétanide: { Burinex: 100 },
+  Hydrochlorothiazide: { Esidrex: 100 },
+  Indapamide: { Fludex: 100 },
+  Spironolactone: { Aldactone: 100 },
+  Éplérénone: { Inspra: 100 },
+  Finérénone: { Kerendia: 100 },
+  Amiloride: { Modamide: 100 },
+  Bisoprolol: { Cardensiel: 60, Detensiel: 30, Bisoce: 10 },
+  Métoprolol: { Seloken: 60, Lopressor: 40 },
+  Nébivolol: { Temerit: 60, Nebilox: 40 },
+  Propranolol: { Avlocardyl: 100 },
+  Carvédilol: { Kredex: 100 },
+  Labétalol: { Trandate: 100 },
+  Sotalol: { Sotalex: 100 },
+  Ramipril: { Triatec: 100 },
+  Périndopril: { Coversyl: 100 },
+  Énalapril: { Renitec: 100 },
+  Valsartan: { Tareg: 100 },
+  Candésartan: { Atacand: 50, Kenzen: 50 },
+  Losartan: { Cozaar: 100 },
+  Amlodipine: { Amlor: 100 },
+  Nifédipine: { Adalate: 100 },
+  Nicardipine: { Loxen: 100 },
+  Lercanidipine: { Zanidip: 50, Lercan: 50 },
+  Vérapamil: { Isoptine: 100 },
+  Diltiazem: { Tildiem: 100 },
+};
