@@ -134,12 +134,21 @@ Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque
 | `centre-de-vaccination` | un patient, dire quoi faire (consultation, urgences) |
 | `calendrier-efface` | un vaccin, retrouver ses âges et ses caractères |
 
+| Médicaments | Sens de restitution |
+| --- | --- |
+| `le-tri` | une molécule, un mécanisme ou une indication : trouver sa famille, puis sa classe, en rythme |
+
+Fichiers du tri : `formules.js` (formules développées, produites par un script, ne pas modifier à la main), `schemas.js` (dessins des mécanismes et des indications), `marques.js` (noms commerciaux et leur part des boîtes délivrées, source Open Medic).
+
 Règles de l'auteur, valables pour les prochains :
 
 - Peu de jeux par thème, chacun dans un sens de restitution différent, avec son morceau et sa façon de jouer, mais dans les couleurs et avec le moteur musical du jeu principal.
 - Restitution directe : pas de distracteurs, pas de réponse toujours fausse, pas de propositions qui s'excluent, pas de feuille blanche à remplir au clavier.
 - Juste est toujours vert avec ✓, faux toujours rouge avec ✗. Un clic ne compte jamais pour la question précédente. Nommer le produit exact.
 - Une durée en rapport avec le nombre de connaissances : on ne refait que ce qui n'est pas su.
+- Un thème qui correspond à une matière du jeu principal en reprend la couleur et l'emblème. Les morceaux restent propres à chaque mini-jeu.
+- Peu de boutons et peu de texte à la fois : du général au particulier avec les noms officiels des classes, un dessin plutôt qu'une phrase, la phrase complète après la réponse.
+- Médicaments : formule développée et noms commerciaux avec ®. Le nombre de noms et leur taille suivent les délivrances réelles.
 - Contenu vaccins : calendrier 2026, sources en tête de chaque fichier. Les généralités (voies d'injection, effets indésirables, douleur, carnet) restent dans le jeu principal.
 
 ## 4. Comment le jeu choisit une question
@@ -256,5 +265,5 @@ Par ordre d'intérêt :
 3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
 5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
-6. **Mini-jeux thématiques** : les vaccins sont faits (25 décembre 2026), les médicaments par classe viennent ensuite (choix de l'auteur).
+6. **Mini-jeux thématiques** : les vaccins sont faits (25 décembre 2026), les médicaments par classe sont en cours, en commençant par « Tension et cœur » : Le tri est fait, deux jeux suivent (choix de l'auteur).
 7. **Synchroniser la progression entre appareils** : aujourd'hui, Exporter puis Importer.
