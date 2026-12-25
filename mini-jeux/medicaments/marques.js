@@ -145,4 +145,5 @@ const marques = {
   Phénobarbital: { Gardénal: 66, Alepsal: 34 },
   Valproate: { Dépakine: 61, Dépakote: 18, Micropakine: 13, Divalcote: 9 },
   Topiramate: { Epitomax: 100 },
+  Lithium: { Téralithe: 100 },
 };
