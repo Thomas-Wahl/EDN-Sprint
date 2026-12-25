@@ -153,7 +153,7 @@
       },
       {
         id: 'clairance',
-        qui: 'Clairance à 20 mL/min',
+        qui: 'Clairance à 20\u00a0mL/min',
         image: 'rein',
         barrer: [
           [ains, 'il serre les artères du rein et le bloque'],
@@ -319,7 +319,7 @@
         ['Morphine'],
         'Cancer, après 3 semaines',
         'Voit des insectes au mur',
-        'Clairance à 20 mL/min',
+        'Clairance à 20\u00a0mL/min',
         'hallucination',
         'La morphine s’accumule. On passe à un autre opioïde, comme le fentanyl.',
       ],
@@ -339,7 +339,7 @@
         'Aucun effet',
         'Toujours mal',
         'sansEffet',
-        'Près d’une personne sur dix ne la transforme pas en morphine : on change d’antalgique.',
+        'Environ 7 personnes sur 100 ne la transforment pas en morphine : on change d’antalgique.',
       ],
       [
         'arreter',
