@@ -455,7 +455,7 @@ contenus.psy = {
       kick: 'x... x... x... x..x',
       snare: '.... x... ..x. x...',
       hat: '..xx ..x. ..xx x.x.',
-      bass: { synth: 'wobble', pattern: '0.0. .3.0 0.0. 5.4.' },
+      bass: { synth: 'saw', pattern: '0.0. .3.0 0.0. 5.4.' },
       arp: 'square',
       lead: 'saw',
       bright: 5600,
