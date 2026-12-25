@@ -8,91 +8,149 @@
   // Couleur, pictogramme et motifs d’arpège viennent de la matière du jeu principal (data/themes.js).
   const matiere = 'cardio',
     theme = themes[matiere];
-  // Une clé par tiroir ; l’ordre des tiroirs ne change jamais.
-  const tiroirs = {
-    anse: { nom: 'Diurétique de l’anse' },
-    thiazidique: { nom: 'Thiazidique' },
-    epargneur: { nom: 'Épargneur de potassium' },
-    beta: { nom: 'Bêtabloquant' },
-    iec: { nom: 'IEC' },
-    sartan: { nom: 'Sartan (ARA2)' },
-    dihydro: { nom: 'Dihydropyridine' },
-    frein: { nom: 'Calcique bradycardisant' },
+  // L’arbre des classes, du général au particulier, avec leurs noms officiels : un clic par étage, donc autant
+  // de clics que la classe en demande. « titre » nomme en entier une classe du bout, ligne par ligne ;
+  // « dit » est sa forme courte, quand il en faut une.
+  const classes = {
+    diuretiques: {
+      nom: 'Diurétiques',
+      degre: 0,
+      trace:
+        'M12 5c-7 0-9 6-8 12 1 7 5 11 10 10 4-1 3-5 1-8-2-2-1-4 1-5 4-3 1-9-4-9Zm3 12c6 0 7 5 8 10',
+    },
+    betabloquants: {
+      nom: 'Bêtabloquants',
+      degre: 2,
+      trace: 'M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17Z',
+    },
+    renine: {
+      nom: 'Système rénine-angiotensine',
+      degre: 3,
+      trace:
+        'M3 20a4 4 0 1 0 8 0 4 4 0 1 0-8 0m7-3 3-2m-1-3a4 4 0 1 0 8 0 4 4 0 1 0-8 0m7 3 3 2m-1 3a4 4 0 1 0 8 0 4 4 0 1 0-8 0',
+    },
+    calciques: {
+      nom: 'Inhibiteurs calciques',
+      degre: 4,
+      trace: 'M3 7c8 0 8 6 13 6s5-6 13-6M3 25c8 0 8-6 13-6s5 6 13 6M6 16h4m12 0h4',
+    },
+    anse: { parent: 'diuretiques', nom: 'De l’anse', titre: ['Diurétique', 'de l’anse'] },
+    thiazidique: {
+      parent: 'diuretiques',
+      nom: 'Thiazidiques et apparentés',
+      titre: ['Diurétique', 'thiazidique ou apparenté'],
+      dit: 'Thiazidique ou apparenté',
+    },
+    epargneurs: { parent: 'diuretiques', nom: 'Épargneurs de potassium' },
+    aldosterone: {
+      parent: 'epargneurs',
+      nom: 'Antagonistes du récepteur minéralo\u00adcorticoïde',
+      titre: ['Épargneur de potassium', 'antagoniste du récepteur', 'minéralocorticoïde'],
+      dit: 'Antagoniste minéralocorticoïde',
+    },
+    enac: {
+      parent: 'epargneurs',
+      nom: 'Inhibiteurs du canal ENaC',
+      titre: ['Épargneur de potassium', 'inhibiteur du canal ENaC'],
+      dit: 'Inhibiteur du canal ENaC',
+    },
+    selectif: {
+      parent: 'betabloquants',
+      nom: 'Cardiosélectifs',
+      titre: ['Bêtabloquant', 'cardiosélectif'],
+    },
+    nonselectif: {
+      parent: 'betabloquants',
+      nom: 'Non cardiosélectifs',
+      titre: ['Bêtabloquant', 'non cardiosélectif'],
+    },
+    iec: {
+      parent: 'renine',
+      nom: 'IEC',
+      titre: ['Système rénine-angiotensine', 'IEC'],
+      dit: 'IEC',
+    },
+    ara: {
+      parent: 'renine',
+      nom: 'ARA II',
+      titre: ['Système rénine-angiotensine', 'ARA II'],
+      dit: 'ARA II',
+    },
+    dihydro: {
+      parent: 'calciques',
+      nom: 'Dihydropyridines',
+      titre: ['Inhibiteur calcique', 'dihydropyridine'],
+      dit: 'Dihydropyridine',
+    },
+    nondihydro: {
+      parent: 'calciques',
+      nom: 'Non-dihydropyridines',
+      titre: ['Inhibiteur calcique', 'non-dihydropyridine'],
+      dit: 'Non-dihydropyridine',
+    },
   };
-  const ordre = Object.keys(tiroirs);
-  ordre.forEach((k, i) => (tiroirs[k].degre = [0, 2, 3, 4, 6, 7, 9, 10][i]));
+  const enfants = (k) => Object.keys(classes).filter((x) => classes[x].parent === k);
+  const chemin = (k) => (k ? [...chemin(classes[k].parent), k] : []);
+  const finales = Object.keys(classes).filter((k) => classes[k].titre);
+  // Chaque classe est une note : le clic suivant monte dans l’accord.
+  for (const k in classes) {
+    const { parent } = classes[k];
+    if (parent) classes[k].degre = classes[parent].degre + 2 * (enfants(parent).indexOf(k) + 1);
+  }
 
-  // Gélules : [tiroir, texte, ce qu’il faut en retenir, montrée avec les indices].
+  // Gélules : [classe, texte, ce qu’il faut en retenir, avec aide la première fois].
   // Dans un nom, « | » sépare la terminaison commune à la classe ; sans « | », le nom est à savoir tel quel.
   const niveaux = [
     {
-      cle: 'edn-sprint-mini-medicaments-tri-tension',
+      cle: 'edn-sprint-mini-tri-tension',
       nom: 'Molécules',
       titre: 'Molécules',
       quoi: ['molécule', 'molécules'],
       tempos: [112, 120, 128, 138],
       cran: 1, // temps de musique par cran de l’éprouvette
-      chutes: [11, 11, 9, 9], // crans avant le fond, à chaque tempo
-      depart: 'Chaque molécule dans sa classe, avec des indices puis de mémoire.',
-      indices: {
-        anse: 'furosémide, bumétanide',
-        thiazidique: '‑thiazide, indapamide',
-        epargneur: 'spironolactone, ‑rénone, amiloride',
-        beta: '‑olol, ‑alol, ‑dilol',
-        iec: '‑pril',
-        sartan: '‑sartan',
-        dihydro: '‑dipine',
-        frein: 'vérapamil, diltiazem',
-      },
+      chutes: [14, 14, 12, 12], // crans avant le fond, à chaque tempo
+      depart:
+        'La famille, puis la classe. Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
       gelules: [
         ['anse', 'Furosémide', 'Par voie veineuse, agit en quelques minutes', 1],
         ['anse', 'Bumétanide', 'Même action que le furosémide', 1],
         ['thiazidique', 'Hydrochloro|thiazide', 'Protéger la peau du soleil', 1],
-        ['thiazidique', 'Indapamide', 'Apparenté aux thiazidiques, à retenir tel quel', 1],
-        ['epargneur', 'Spironolactone', 'Peut donner une gynécomastie', 1],
-        ['epargneur', 'Éplé|rénone', 'Remplace la spironolactone si gynécomastie', 1],
-        ['epargneur', 'Finé|rénone', 'Diabète de type 2 avec albuminurie'],
-        ['epargneur', 'Amiloride', 'Bloque le canal sodique, pas l’aldostérone', 1],
-        ['beta', 'Bisopr|olol', 'Cardiosélectif', 1],
-        ['beta', 'Métopr|olol', 'Cardiosélectif'],
-        ['beta', 'Nébiv|olol', 'Cardiosélectif, et dilate les vaisseaux'],
-        ['beta', 'Propran|olol', 'Non cardiosélectif'],
-        ['beta', 'Carvé|dilol', 'Bloque aussi les récepteurs alpha', 1],
-        ['beta', 'Labét|alol', 'Bloque aussi les alpha, possible pendant la grossesse', 1],
-        ['beta', 'Sot|alol', 'Antiarythmique, risque de torsades de pointes'],
+        ['thiazidique', 'Indapamide', 'C’est un apparenté, à retenir tel quel', 1],
+        ['aldosterone', 'Spironolactone', 'Peut donner une gynécomastie', 1],
+        ['aldosterone', 'Éplé|rénone', 'Remplace la spironolactone si gynécomastie', 1],
+        ['aldosterone', 'Finé|rénone', 'Diabète de type 2 avec albuminurie', 1],
+        ['enac', 'Amiloride', 'Ne passe pas par l’aldostérone', 1],
+        ['selectif', 'Bisopr|olol', 'Prescrit dans l’insuffisance cardiaque', 1],
+        ['selectif', 'Métopr|olol', 'Vise surtout les récepteurs bêta‑1', 1],
+        ['selectif', 'Nébiv|olol', 'Dilate aussi les vaisseaux', 1],
+        ['nonselectif', 'Propran|olol', 'Interdit en cas d’asthme', 1],
+        ['nonselectif', 'Carvé|dilol', 'Bloque aussi les récepteurs alpha', 1],
+        ['nonselectif', 'Labét|alol', 'Bloque aussi les alpha, possible pendant la grossesse', 1],
+        ['nonselectif', 'Sot|alol', 'Antiarythmique, risque de torsades de pointes', 1],
         ['iec', 'Rami|pril', 'La terminaison ‑pril suffit', 1],
         ['iec', 'Périndo|pril', 'La terminaison ‑pril suffit'],
         ['iec', 'Énala|pril', 'La terminaison ‑pril suffit'],
-        ['sartan', 'Val|sartan', 'Associé au sacubitril dans l’insuffisance cardiaque', 1],
-        ['sartan', 'Candé|sartan', 'La terminaison ‑sartan suffit'],
-        ['sartan', 'Lo|sartan', 'La terminaison ‑sartan suffit'],
+        ['ara', 'Val|sartan', 'Associé au sacubitril dans l’insuffisance cardiaque', 1],
+        ['ara', 'Candé|sartan', 'La terminaison ‑sartan suffit'],
+        ['ara', 'Lo|sartan', 'La terminaison ‑sartan suffit'],
         ['dihydro', 'Amlo|dipine', 'Peut faire gonfler les chevilles', 1],
         ['dihydro', 'Nifé|dipine', 'Aussi dans la menace d’accouchement prématuré'],
         ['dihydro', 'Nicar|dipine', 'En perfusion dans l’urgence hypertensive'],
         ['dihydro', 'Lercani|dipine', 'La terminaison ‑dipine suffit'],
-        ['frein', 'Vérapamil', 'Finit en ‑mil, pas en ‑pril', 1],
-        ['frein', 'Diltiazem', 'Ralentit le cœur, comme le vérapamil', 1],
+        ['nondihydro', 'Vérapamil', 'Ralentit le cœur ; finit en ‑mil, pas en ‑pril', 1],
+        ['nondihydro', 'Diltiazem', 'Ralentit le cœur, comme le vérapamil', 1],
       ],
     },
     {
-      cle: 'edn-sprint-mini-medicaments-tri-tension-2',
+      cle: 'edn-sprint-mini-tri-tension-2',
       nom: 'Mécanismes et indications',
       titre: 'Mécanismes et indications',
       quoi: ['carte', 'cartes'],
       tempos: [152, 160, 172, 184],
       cran: 2,
-      chutes: [10, 10, 9, 9],
-      depart: 'À quelle classe penser en premier ? Avec des indices, puis de mémoire.',
-      indices: {
-        anse: 'NKCC2, œdème aigu, rein abîmé',
-        thiazidique: 'NaCl distal, calculs, HTA simple',
-        epargneur: 'aldostérone, ENaC, ascite',
-        beta: 'adrénaline, tremblement, varices',
-        iec: 'enzyme, bradykinine, sclérodermie',
-        sartan: 'récepteur AT1, toux, sacubitril',
-        dihydro: 'artérioles, Raynaud, vasospasme',
-        frein: 'nœud AV, algie, asthme',
-      },
+      chutes: [12, 12, 11, 11],
+      depart:
+        'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume et la carte revient plus tard.',
       gelules: [
         ['anse', 'Bloque le cotransporteur NKCC2', 'Dans la branche large ascendante de Henle', 1],
         ['anse', 'Œdème aigu du poumon', 'Furosémide par voie veineuse', 1],
@@ -120,25 +178,36 @@
           'Hydrochlorothiazide ou indapamide',
           1,
         ],
-        ['epargneur', 'Bloque le récepteur de l’aldostérone', 'Spironolactone, éplérénone', 1],
-        ['epargneur', 'Bloque le canal sodique ENaC', 'Amiloride', 1],
-        ['epargneur', 'Hyperaldostéronisme primaire bilatéral', 'Spironolactone', 1],
+        ['aldosterone', 'Bloque le récepteur de l’aldostérone', 'Spironolactone', 1],
+        ['enac', 'Bloque le canal sodique du tube collecteur', 'Amiloride', 1],
+        ['aldosterone', 'Hyperaldostéronisme primaire bilatéral', 'Spironolactone', 1],
         [
-          'epargneur',
+          'aldosterone',
           'Ascite du cirrhotique, premier diurétique',
           'Spironolactone, avec ou sans furosémide',
           1,
         ],
-        ['beta', 'Bloque l’effet de l’adrénaline sur le cœur', 'Récepteurs bêta-1', 1],
-        ['beta', 'Tremblement essentiel', 'Propranolol', 1],
-        ['beta', 'Varices œsophagiennes, prévention du saignement', 'Carvédilol ou propranolol', 1],
-        ['beta', 'Palpitations de l’hyperthyroïdie', 'Propranolol', 1],
+        ['selectif', 'Bloque surtout les récepteurs bêta‑1', 'Ceux du cœur', 1],
+        [
+          'selectif',
+          'Bêtabloquant possible en cas de BPCO',
+          'Bisoprolol, métoprolol ou nébivolol',
+          1,
+        ],
+        ['nonselectif', 'Tremblement essentiel', 'Propranolol', 1],
+        [
+          'nonselectif',
+          'Varices œsophagiennes, prévention du saignement',
+          'Carvédilol, propranolol',
+          1,
+        ],
+        ['nonselectif', 'Palpitations de l’hyperthyroïdie', 'Propranolol', 1],
         ['iec', 'Empêche de fabriquer l’angiotensine II', 'Bloque l’enzyme de conversion', 1],
         ['iec', 'Laisse la bradykinine s’accumuler', 'D’où la toux sèche et l’angio-œdème', 1],
         ['iec', 'Crise rénale sclérodermique', 'À débuter en urgence', 1],
-        ['sartan', 'Bloque le récepteur AT1', 'C’est celui de l’angiotensine II', 1],
-        ['sartan', 'Relais quand l’IEC fait tousser', 'Pas d’effet sur la bradykinine', 1],
-        ['sartan', 'S’associe au sacubitril', 'Valsartan, dans l’insuffisance cardiaque', 1],
+        ['ara', 'Bloque le récepteur AT1', 'C’est celui de l’angiotensine II', 1],
+        ['ara', 'Relais quand l’IEC fait tousser', 'Pas d’effet sur la bradykinine', 1],
+        ['ara', 'S’associe au sacubitril', 'Valsartan, dans l’insuffisance cardiaque', 1],
         [
           'dihydro',
           'Dilate les artérioles sans freiner le cœur',
@@ -149,25 +218,35 @@
         ['dihydro', 'Prévention du vasospasme après hémorragie méningée', 'Nimodipine', 1],
         ['dihydro', 'Menace d’accouchement prématuré', 'Nifédipine, pendant 48 heures', 1],
         [
-          'frein',
+          'nondihydro',
           'Bloque le calcium dans le nœud auriculoventriculaire',
           'Freine la conduction',
           1,
         ],
-        ['frein', 'Algie vasculaire de la face, traitement de fond', 'Vérapamil, avec un ECG', 1],
-        ['frein', 'Ralentir une FA chez un asthmatique, FEVG normale', 'Vérapamil ou diltiazem', 1],
+        [
+          'nondihydro',
+          'Algie vasculaire de la face, traitement de fond',
+          'Vérapamil, avec un ECG',
+          1,
+        ],
+        [
+          'nondihydro',
+          'Ralentir une FA chez un asthmatique, FEVG normale',
+          'Vérapamil ou diltiazem',
+          1,
+        ],
       ],
     },
   ];
   for (const n of niveaux)
-    n.gelules = n.gelules.map(([tiroir, texte, retenir, montree]) => {
+    n.gelules = n.gelules.map(([classe, texte, retenir, aide]) => {
       const [debut, fin = ''] = texte.split('|');
-      return { id: debut + fin, tiroir, debut, fin, retenir, montree: Boolean(montree) };
+      return { id: debut + fin, classe, debut, fin, retenir, aide: Boolean(aide) };
     });
 
-  // ---------- Progression par niveau : « su » vaut 1 quand la gélule a été rangée du premier coup, sans indice ----------
+  // ---------- Progression par niveau : « su » vaut 1 quand la gélule a été rangée du premier coup, sans aide ----------
   const lire = (n) => {
-    const vide = { su: {}, indices: true, tempo: 0, record: 0 };
+    const vide = { su: {}, aide: true, tempo: 0, record: 0 };
     try {
       return { ...vide, ...JSON.parse(localStorage.getItem(n.cle)) };
     } catch {
@@ -251,7 +330,6 @@
   };
   niveaux.forEach((n, i) => (n.morceau = { ...habillages[matiere][i], ...airs[i] }));
 
-  // Chaque tiroir est une note de leur gamme : bien ranger joue une mélodie. La série ajoute les couches.
   const volume = 0.55;
   let audio,
     musique,
@@ -270,7 +348,7 @@
   }
   function energie(t) {
     if (t < partie.coupee) return 0;
-    if (partie.passe === 0) return partie.serie >= 5 ? 2 : 1;
+    // La série ajoute les couches.
     return [2, 5, 9].filter((s) => partie.serie >= s).length + 1;
   }
   function jouerPas(pas, t) {
@@ -280,17 +358,17 @@
       energie(t),
       theme,
       niveau.morceau,
-      partie.passe && partie.serie >= 9 ? 4 : 1,
+      partie.serie >= 9 ? 4 : 1,
       t,
     );
     if (e.drop) partie.drops.push(t);
   }
-  // La note du tiroir part sur la prochaine double croche.
-  function noteDuTiroir(k) {
+  // La note de la classe part sur la prochaine double croche.
+  function noteDe(k) {
     const pas = 15 / partie.bpm,
       t = audio.currentTime + 0.01,
       quand = partie.debut + Math.ceil((t - partie.debut) / pas) * pas,
-      midi = scaleNote(niveau.morceau, tiroirs[k].degre) + 24;
+      midi = scaleNote(niveau.morceau, classes[k].degre) + 24;
     musique.synth('bell', midi, quand, pas * 3, 0.13, 'fx', 5000, true);
     musique.synth('triangle', midi - 12, quand, pas * 2, 0.1, 'fx');
   }
@@ -309,7 +387,7 @@
     enPause = false,
     finA = 0;
   const temps = () => 60 / partie.bpm;
-  // Ordre au hasard, sans deux gélules de suite du même tiroir tant que c’est possible.
+  // Ordre au hasard, sans deux gélules de suite de la même classe tant que c’est possible.
   function melanger(gelules) {
     const reste = gelules
       .map((g) => [Math.random(), g])
@@ -317,15 +395,22 @@
       .map((x) => x[1]);
     const file = [];
     while (reste.length) {
-      const avant = file.at(-1)?.tiroir,
-        n = (k) => reste.filter((g) => g.tiroir === k).length,
-        libres = reste.filter((g) => g.tiroir !== avant),
-        // Un tiroir trop plein passe en premier, sinon il finirait en série.
-        presse = libres.find((g) => n(g.tiroir) * 2 > reste.length);
+      const avant = file.at(-1)?.classe,
+        n = (k) => reste.filter((g) => g.classe === k).length,
+        libres = reste.filter((g) => g.classe !== avant),
+        // Une classe trop nombreuse passe en premier, sinon elle finirait en série.
+        presse = libres.find((g) => n(g.classe) * 2 > reste.length);
       const g = presse ?? libres[0] ?? reste[0];
       reste.splice(reste.indexOf(g), 1);
       file.push(g);
     }
+    // Une gélule sans aide se devine à sa terminaison : une autre de sa classe passe avant elle.
+    if (sauve.aide)
+      file.forEach((g, i) => {
+        if (g.aide || file.slice(0, i).some((x) => x.classe === g.classe)) return;
+        const j = file.findIndex((x) => x.classe === g.classe && x.aide);
+        [file[i], file[j]] = [file[j], g];
+      });
     return file;
   }
   // Prochain temps de la musique, au moins « delai » secondes plus tard.
@@ -341,11 +426,10 @@
       chute: niveau.chutes[sauve.tempo],
       debut: audio.currentTime + 0.12,
       pas: 0,
-      passe: sauve.indices ? 0 : 1, // 0 : indices sur les tiroirs ; 1 : de mémoire
-      file: [],
-      rangees: [],
+      file: melanger(niveau.gelules),
+      rangees: [], // de mémoire, sans aide
+      vues: new Set(),
       ratees: new Set(),
-      active: null,
       correction: null,
       envols: [],
       drops: [],
@@ -354,72 +438,82 @@
       serie: 0,
       points: 0,
       finie: false,
+      active: { attend: true },
+      retour: Infinity, // moment où les familles reviennent, après une bonne réponse
     };
     musique.resetArrangement();
     $('accueil').hidden = $('bilan').hidden = true;
     $('pause').disabled = false;
-    commencerPasse();
-  }
-  function commencerPasse() {
-    const montrees = partie.passe === 0;
-    partie.file = melanger(niveau.gelules.filter((g) => !montrees || g.montree));
-    partie.total = partie.file.length;
-    partie.rangees = [];
-    garnir(montrees);
+    partie.reprise = surLeTemps(1.6);
+    garnir();
     taille();
     annoncer(
-      montrees
-        ? 'Les indices sont écrits sur les tiroirs.'
-        : 'Plus d’indices : range chaque gélule de mémoire.',
+      sauve.aide
+        ? 'Si tu hésites, le bon bouton s’allume.'
+        : 'La famille, puis la classe, de mémoire.',
     );
-    partie.active = { attend: true };
-    partie.reprise = surLeTemps(1.6);
     mesurer();
   }
-  // La gélule suivante est cliquable tout de suite, puis elle tombe sur le temps.
-  function suivante(delai = 0.22) {
+  // La gélule suivante apparaît tout de suite, puis elle tombe sur le temps.
+  function suivante(attente = 0.18) {
     partie.correction = null;
-    for (const b of $('armoire').children) b.classList.remove('faux');
     const g = partie.file.shift();
     if (!g) {
       partie.active = null;
-      partie.passe === 0 ? passerDeMemoire() : finir();
+      finir();
       return;
     }
-    const t = audio.currentTime;
-    partie.active = { g, appel: t, libre: t + 0.18, t0: surLeTemps(delai) };
+    const t = audio.currentTime,
+      // Première rencontre : le bon bouton s’allume si la réponse tarde.
+      essai =
+        g.aide &&
+        !partie.vues.has(g.id) &&
+        (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[g.id]));
+    partie.vues.add(g.id);
+    partie.active = {
+      g,
+      chemin: chemin(g.classe),
+      etage: 0,
+      essai,
+      aidee: false,
+      allume: false,
+      secours: 3, // cran où le bouton s’allume
+      appel: t,
+      libre: t + attente,
+      t0: surLeTemps(0.22),
+    };
   }
-  function passerDeMemoire() {
-    sauve.indices = false;
-    garder();
-    partie.passe = 1;
-    partie.serie = 0;
-    feliciter('Sans les indices');
-    commencerPasse();
-  }
-  // Garnit l’armoire : nom, puis indice (première passe) ou une pastille par gélule à ranger.
-  function garnir(indices) {
-    $('armoire').innerHTML = ordre
+  // Garnit l’armoire avec les classes de l’étage : nom, puis une pastille par gélule à savoir.
+  let offertes = [];
+  function garnir(parent) {
+    const armoire = $('armoire'),
+      clavier = armoire.contains(document.activeElement),
+      faites = partie?.rangees ?? [],
+      ouvertes = chemin(parent);
+    offertes = enfants(parent);
+    if (partie) partie.retour = Infinity;
+    armoire.dataset.n = offertes.length;
+    armoire.innerHTML = offertes
       .map((k, i) => {
-        const bas = indices
-          ? `<small>${niveau.indices[k]}</small>`
-          : `<small class="pastilles">${'<i></i>'.repeat(niveau.gelules.filter((g) => g.tiroir === k).length)}</small>`;
-        // Sur un téléphone, « potassium » devient K⁺ pour tenir sur une ligne.
-        const nom = tiroirs[k].nom.replace(
-          'potassium',
-          '<span class="long">$&</span><span class="court">K⁺</span>',
-        );
-        return `<button class="tiroir" type="button" data-k="${k}"><b>${nom}</b>${bas}<kbd>${i + 1}</kbd></button>`;
+        const { nom, trace } = classes[k],
+          pastilles = niveau.gelules
+            .filter((g) => chemin(g.classe).includes(k))
+            .map((g) => faites.includes(g))
+            .sort((a, b) => b - a)
+            .map((f) => (f ? '<i class="plein"></i>' : '<i></i>'));
+        return `<button class="tiroir" type="button" data-k="${k}">${trace ? `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${trace}"/></svg>` : ''}<span><b>${nom}</b><small class="pastilles">${pastilles.join('')}</small></span><kbd>${i + 1}</kbd></button>`;
       })
       .join('');
+    $('fil').innerHTML =
+      ouvertes.map((k) => `<span>✓ ${classes[k].nom}</span>`).join('') +
+      `<b>${['Famille', 'Classe', 'Sous-classe'][ouvertes.length]}</b>`;
+    if (clavier) armoire.firstElementChild.focus({ preventScroll: true });
   }
   const bouton = (k) => $('armoire').querySelector(`[data-k="${k}"]`);
-  function eclairer(k, classe, duree) {
+  function eclairer(k, classe) {
     const b = bouton(k);
-    b.classList.remove('juste', 'faux');
-    void b.offsetWidth;
+    b.classList.remove('guide');
     b.classList.add(classe);
-    if (duree) b.addEventListener('animationend', () => b.classList.remove(classe), { once: true });
   }
   function feliciter(texte) {
     const b = $('bravo');
@@ -430,9 +524,7 @@
     b.className = 'vu';
   }
   function mesurer() {
-    $('mRangees').textContent = partie
-      ? `${partie.rangees.length} / ${partie.total}`
-      : `0 / ${niveau.gelules.length}`;
+    $('mRangees').textContent = `${partie?.rangees.length ?? 0} / ${niveau.gelules.length}`;
     $('mSerie').textContent = partie?.serie ?? 0;
     $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
@@ -441,62 +533,82 @@
     $('dit').className = genre;
   };
   // « Ramipril : IEC. La terminaison ‑pril suffit. »
+  const entier = (k) => classes[k].dit ?? classes[k].titre.join(' ');
   const fiche = (g) => {
-    const { nom } = tiroirs[g.tiroir];
-    return `${nom === 'IEC' ? nom : nom[0].toLowerCase() + nom.slice(1)}. ${g.retenir}.`;
+    const nom = entier(g.classe);
+    // Un sigle garde ses majuscules.
+    return `${/^[A-Z]{2}/.test(nom) ? nom : nom[0].toLowerCase() + nom.slice(1)}. ${g.retenir}.`;
   };
   const place = () => (audio.currentTime - partie.active.t0) / (temps() * niveau.cran); // crans parcourus
+  // Un clic par étage : la famille, puis la classe, parfois la sous-classe.
   function ranger(k) {
     if (!partie || partie.finie || enPause || partie.correction || !partie.active?.g) return;
-    const { g, libre } = partie.active,
+    const a = partie.active,
+      { g } = a,
       t = audio.currentTime;
-    // Un double appui sur la gélule d’avant ne range pas celle-ci.
-    if (t < libre) return;
-    if (k !== g.tiroir) return corriger(g, k);
+    // Un double appui ne répond ni à l’étage suivant, ni à la gélule suivante.
+    if (t < a.libre) return;
+    if (k !== a.chemin[a.etage]) return corriger(g, k);
+    noteDe(k);
+    if (++a.etage < a.chemin.length) {
+      a.libre = t + 0.2;
+      a.secours = Math.max(0, place()) + (a.allume ? 1 : 2);
+      a.allume = false;
+      garnir(k);
+      return;
+    }
     const r = bouton(k).getBoundingClientRect(),
       s = $('scene').getBoundingClientRect(),
       ecart = Math.abs((((((t - partie.debut) / temps() + 0.5) % 1) + 1) % 1) - 0.5) * temps(),
       enRythme = ecart < 0.08;
     partie.envols.push({ g, t, y: hauteur(), x: r.left + r.width / 2 - s.left });
-    partie.rangees.push(g);
     partie.serie++;
-    partie.points += 100 + (enRythme ? 50 : 0) + Math.min(20, partie.serie) * 10;
-    if (partie.passe) {
+    if (a.aidee) {
+      // Rangée grâce à l’aide : elle revient bientôt, de mémoire.
+      partie.points += 50;
+      partie.file.splice(Math.min(partie.file.length, 5), 0, g);
+    } else {
+      partie.rangees.push(g);
+      partie.points += 100 + (enRythme ? 50 : 0) + Math.min(20, partie.serie) * 10;
       if (!partie.ratees.has(g.id)) {
         sauve.su[g.id] = 1;
         garder();
       }
       bouton(k).querySelector('i:not(.plein)')?.classList.add('plein');
     }
-    noteDuTiroir(k);
-    eclairer(k, 'juste', true);
+    eclairer(k, 'juste');
     annoncer(`✓ ${g.id} : ${fiche(g)}`, 'oui');
-    if (partie.passe && partie.serie % 10 === 0) feliciter(`Série de ${partie.serie}`);
+    if (partie.serie % 10 === 0) feliciter(`Série de ${partie.serie}`);
     mesurer();
-    suivante();
+    // Le bouton juste reste vert un instant, puis les familles reviennent.
+    suivante(0.36);
+    partie.retour = t + 0.32;
   }
-  // Mauvais tiroir, ou gélule au fond : on montre le bon tiroir, puis elle revient un peu plus tard.
+  // Mauvaise classe, ou gélule au fond : on montre la bonne, puis la gélule revient un peu plus tard.
   function corriger(g, k) {
-    const t = audio.currentTime;
+    const t = audio.currentTime,
+      { chemin: voie, etage, essai } = partie.active;
     partie.correction = { g, k, y: hauteur(), fin: surLeTemps(2.4) };
     partie.serie = 0;
     partie.coupee = t + temps() * 4;
     partie.choc = t;
     partie.active = null;
     partie.file.splice(Math.min(partie.file.length, 4), 0, g);
-    if (partie.passe) {
+    // La première rencontre ne compte pas comme une erreur.
+    if (!essai) {
       partie.ratees.add(g.id);
       sauve.su[g.id] = 0;
       garder();
     }
     if (k) eclairer(k, 'faux');
-    eclairer(g.tiroir, 'juste');
+    eclairer(voie[etage], 'juste');
     sonFaux();
     annoncer(`${k ? '✗' : 'Trop tard.'} ${g.id} : ${fiche(g)}`, 'non');
     mesurer();
   }
   function finir() {
     partie.finie = true;
+    sauve.aide = false;
     const n = niveau.gelules.length,
       ratees = niveau.gelules.filter((g) => partie.ratees.has(g.id)),
       record = partie.points > sauve.record;
@@ -517,12 +629,12 @@
     $('texte').textContent =
       `${partie.points.toLocaleString('fr-FR')} points${record ? ', ton record' : ''}. ${suite}`;
     $('revoir').innerHTML = ratees.map((g) => `<li><b>✗ ${g.id}</b> : ${fiche(g)}</li>`).join('');
-    $('carnet').innerHTML = ordre
+    $('carnet').innerHTML = finales
       .map(
         (k) =>
-          `<tr><th>${tiroirs[k].nom}</th><td>` +
+          `<tr><th>${entier(k)}</th><td>` +
           niveau.gelules
-            .filter((g) => g.tiroir === k)
+            .filter((g) => g.classe === k)
             .map((g) =>
               partie.ratees.has(g.id)
                 ? `<span class="rate">✗ ${g.id}</span>`
@@ -550,12 +662,20 @@
     }
     if (partie.correction) {
       if (t >= partie.correction.fin) {
-        bouton(partie.correction.g.tiroir).classList.remove('juste');
+        garnir();
         suivante();
       }
     } else if (partie.active?.attend) {
       if (t >= partie.reprise) suivante();
     } else if (place() >= partie.chute) corriger(partie.active.g);
+    else {
+      const a = partie.active;
+      if (t >= partie.retour) garnir();
+      if (a.essai && !a.allume && place() >= a.secours) {
+        a.allume = a.aidee = true;
+        bouton(a.chemin[a.etage]).classList.add('guide');
+      }
+    }
     $('distance').value =
       partie.active?.g && !partie.finie ? 1 - Math.max(0, place()) / partie.chute : 1;
   }
@@ -910,7 +1030,7 @@
       c.restore();
       return;
     }
-    const montre = partie.passe === 0 && niveau === niveaux[0];
+    const montre = partie.active?.aidee && niveau === niveaux[0];
     if (!partie.correction || tube.large) enAttente(partie.file[0]);
     const a = partie.active;
     // La formule de la gélule rangée s’efface en vert ; la suivante se construit en quatre temps.
@@ -928,17 +1048,21 @@
     }
     if (partie.correction) {
       const { g } = partie.correction,
-        nom = tiroirs[g.tiroir].nom,
-        px = Math.min(18, tube.corps),
-        y = Math.min(partie.correction.y, tube.bas - tube.h / 2 - px * 2.6);
-      gelule(g, tube.x, Math.max(y, tube.haut + tube.h / 2 + 4), {
-        etat: 'faux',
-        terminaison: false,
-      });
+        lignes = classes[g.classe].titre.map((l, i) => (i ? l : `✓ ${l}`)),
+        px = Math.min(18, tube.corps);
       police(px, 750);
-      const l = c.measureText(`✓ ${nom}`).width + 26,
-        yn = Math.max(y, tube.haut + tube.h / 2 + 4) + tube.h / 2 + px * 1.35;
-      boite(tube.x, yn, l, px * 1.9, 9);
+      const large = Math.max(...lignes.map((l) => c.measureText(l).width)),
+        e = Math.min(1, (tube.l - 34) / large),
+        hl = px * e * 1.22,
+        hb = lignes.length * hl + px * 0.7,
+        y = Math.max(
+          tube.haut + tube.h / 2 + 4,
+          Math.min(partie.correction.y, tube.bas - tube.h / 2 - hb - 10),
+        ),
+        yn = y + tube.h / 2 + 7 + hb / 2;
+      gelule(g, tube.x, y, { etat: 'faux', terminaison: false });
+      police(px * e, 750);
+      boite(tube.x, yn, large * e + 26, hb, 9);
       c.fillStyle = '#173a2a';
       c.fill();
       c.strokeStyle = vert;
@@ -947,7 +1071,7 @@
       c.fillStyle = vert;
       c.textAlign = 'center';
       c.textBaseline = 'middle';
-      c.fillText(`✓ ${nom}`, tube.x, yn + 1);
+      lignes.forEach((l, i) => c.fillText(l, tube.x, yn + (i - (lignes.length - 1) / 2) * hl + 1));
     }
     c.restore();
     // Bien rangée : elle file vers son tiroir, avec quelques éclats.
@@ -1012,11 +1136,11 @@
   // Un appui parti pour la dernière gélule ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
   $('sans').onclick = () => {
-    sauve.indices = false;
+    sauve.aide = false;
     lancer();
   };
   $('raz').onclick = () => {
-    sauve.indices = true;
+    sauve.aide = 'toutes';
     lancer();
   };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
@@ -1071,17 +1195,17 @@
     }
     if (enPause) return;
     // La position de la touche compte autant que son caractère (AZERTY sans Maj).
-    const n = /^[1-8]$/.test(e.key) ? e.key : /^(?:Digit|Numpad)([1-8])$/.exec(e.code)?.[1];
+    const n = /^[1-4]$/.test(e.key) ? e.key : /^(?:Digit|Numpad)([1-4])$/.exec(e.code)?.[1];
     if (n) {
       e.preventDefault();
-      ranger(ordre[n - 1]);
+      if (offertes[n - 1]) ranger(offertes[n - 1]);
     }
   });
   function accueillir() {
     const n = sues(niveau, sauve),
       total = niveau.gelules.length;
-    garnir(true);
-    annoncer('Un tiroir par classe.');
+    garnir();
+    annoncer('Chaque gélule va dans sa classe.');
     mesurer();
     $('famille').textContent = theme.label;
     $('nomNiveau').textContent = `Le tri · ${niveau.titre}`;
@@ -1091,12 +1215,12 @@
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(v, lire(v))} / ${v.gelules.length} sues</small></button>`,
       )
       .join('');
-    $('reprise').textContent = sauve.indices
+    $('reprise').textContent = sauve.aide
       ? niveau.depart
       : n === total
-        ? `Tout est su sans indice. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
+        ? `Tout est su sans aide. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Tu ranges déjà ${n} ${niveau.quoi[n > 1 ? 1 : 0]} sur ${total} du premier coup.`;
-    $('sans').hidden = !sauve.indices;
+    $('sans').hidden = !sauve.aide;
     taille();
   }
   accueillir();
