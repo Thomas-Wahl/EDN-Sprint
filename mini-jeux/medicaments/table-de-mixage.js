@@ -4,334 +4,23 @@
   const $ = (id) => document.getElementById(id);
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // ---------- Contenu : famille « Tension et cœur » (objectifs 330-02 à 330-05) ----------
+  // ---------- Contenu : une famille de médicaments (dossier contenu/) ----------
   // Couleur, pictogramme et motifs d’arpège viennent de la matière du jeu principal (data/themes.js).
-  const matiere = 'cardio',
-    theme = themes[matiere];
-
-  // Une carte par classe : à chaque passage, un autre médicament de la classe est sur la boîte.
-  const classes = {
-    anse: ['Diurétique de l’anse', 'un diurétique de l’anse', 'Furosémide', 'Bumétanide'],
-    thiazidique: [
-      'Thiazidique ou apparenté',
-      'un thiazidique ou apparenté',
-      'Hydrochlorothiazide',
-      'Indapamide',
-    ],
-    aldosterone: [
-      'Antagoniste minéralocorticoïde',
-      'un antagoniste minéralocorticoïde',
-      'Spironolactone',
-      'Éplérénone',
-      'Finérénone',
-    ],
-    enac: ['Inhibiteur du canal ENaC', 'un inhibiteur du canal ENaC', 'Amiloride'],
-    selectif: [
-      'Bêtabloquant cardiosélectif',
-      'un bêtabloquant cardiosélectif',
-      'Bisoprolol',
-      'Métoprolol',
-      'Nébivolol',
-    ],
-    nonselectif: [
-      'Bêtabloquant non cardiosélectif',
-      'un bêtabloquant non cardiosélectif',
-      'Propranolol',
-      'Carvédilol',
-      'Labétalol',
-      'Sotalol',
-    ],
-    iec: ['IEC', 'un IEC', 'Ramipril', 'Périndopril', 'Énalapril'],
-    ara: ['ARA II', 'un ARA II', 'Valsartan', 'Candésartan', 'Losartan'],
-    dihydro: [
-      'Dihydropyridine',
-      'une dihydropyridine',
-      'Amlodipine',
-      'Nifédipine',
-      'Nicardipine',
-      'Lercanidipine',
-    ],
-    nondihydro: [
-      'Non-dihydropyridine',
-      'un inhibiteur calcique non-dihydropyridine',
-      'Vérapamil',
-      'Diltiazem',
-    ],
-  };
-
-  // Niveau 1 : les quatre pistes, toujours les mêmes. « voie » : la piste du morceau que le curseur ouvre.
-  const mesures = {
-    k: { nom: 'Potassium', symbole: 'K<sup>+</sup>', voie: 'bass' },
-    na: { nom: 'Sodium', symbole: 'Na<sup>+</sup>', voie: 'pad' },
-    ca: { nom: 'Calcium', symbole: 'Ca<sup>2+</sup>', voie: 'lead' },
-    pouls: { nom: 'Pouls', symbole: '♥', voie: 'drums' },
-  };
-  const MONTE = 1,
-    BAISSE = -1;
-
-  // Niveau 2 : les zones du corps, toujours les mêmes : place, puis pictogramme (24 × 24). « cote » et
-  // « ligne » placent le nom de l’effet à côté du corps, quand l’écran est assez large.
-  const zones = {
-    tete: {
-      nom: 'Tête',
-      x: 150,
-      y: 33,
-      cote: -1,
-      ligne: 22,
-      trace:
-        'M12 5.5A3.2 3.2 0 0 0 6.4 7 3.4 3.4 0 0 0 5 12.6 3.3 3.3 0 0 0 8 18a2.8 2.8 0 0 0 4 0Zm0 0A3.2 3.2 0 0 1 17.6 7 3.4 3.4 0 0 1 19 12.6 3.3 3.3 0 0 1 16 18a2.8 2.8 0 0 1-4 0',
-    },
-    oreille: {
-      nom: 'Oreille',
-      x: 84,
-      y: 86,
-      cote: -1,
-      ligne: 74,
-      trace:
-        'M7 10a5 5 0 1 1 9.5 2.5C15 14.5 14 15 14 17a3 3 0 0 1-5.5 1.5M10 10.5a2.2 2.2 0 1 1 3.5 1.8c-1 .7-1.5 1.2-1.5 2.2',
-    },
-    visage: {
-      nom: 'Visage',
-      x: 194,
-      y: 100,
-      cote: 1,
-      ligne: 90,
-      trace:
-        'M12 4c4.5 0 6.5 3.5 6.5 7.5S16 20 12 20s-6.5-4.5-6.5-8.5S7.5 4 12 4ZM9.5 11v.1m5-.1v.1M9.7 15.5q2.3 1.5 4.6 0',
-    },
-    bouche: {
-      nom: 'Bouche',
-      x: 148,
-      y: 126,
-      cote: -1,
-      ligne: 126,
-      trace: 'M4 12c3-4 5.5-4.5 8-2.5 2.5-2 5-1.5 8 2.5-3.5 5.5-12.5 5.5-16 0Zm0 0q8 2 16 0',
-    },
-    bronches: {
-      nom: 'Bronches',
-      x: 150,
-      y: 183,
-      cote: 1,
-      ligne: 156,
-      trace:
-        'M12 4v7m0 0-3 3m3-3 3 3M8.5 7.5C5.5 8.5 4 14 4 18.5c2.5 1 5 .5 5-2V9m6.5-1.5C18.5 8.5 20 14 20 18.5c-2.5 1-5 .5-5-2V9',
-    },
-    coeur: {
-      nom: 'Cœur',
-      x: 184,
-      y: 216,
-      cote: 1,
-      ligne: 222,
-      trace: 'M12 20 4.8 12.2C1.5 7 8.5 2.5 12 8c3.5-5.5 10.5-1 7.2 4.2Z',
-    },
-    seins: {
-      nom: 'Seins',
-      x: 116,
-      y: 216,
-      cote: -1,
-      ligne: 194,
-      trace: 'M8.5 20 15.5 9.5C17 6.5 15 4 12 4S7 6.5 8.5 9.5L15.5 20',
-    },
-    ventre: {
-      nom: 'Ventre',
-      x: 150,
-      y: 258,
-      cote: -1,
-      ligne: 246,
-      trace: 'M6 5h9.5a3.2 3.2 0 0 1 0 6.4h-7a3.2 3.2 0 0 0 0 6.4H17',
-    },
-    main: {
-      nom: 'Mains',
-      x: 52,
-      y: 272,
-      cote: -1,
-      ligne: 298,
-      trace:
-        'M8.5 20C6 18 4.5 15 4 12.5c1.5-1 3 0 4 2V6a1.3 1.3 0 0 1 2.6 0v5.5V4.8a1.3 1.3 0 0 1 2.6 0v6.7V5.5a1.3 1.3 0 0 1 2.6 0V12 8a1.3 1.3 0 0 1 2.6 0v6c0 3-1 4.5-2.4 6Z',
-    },
-    peau: {
-      nom: 'Peau',
-      x: 238,
-      y: 236,
-      cote: 1,
-      ligne: 288,
-      trace:
-        'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-5v2m0 14v2M3 12h2m14 0h2M5.6 5.6 7 7m10 10 1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4',
-    },
-    cheville: {
-      nom: 'Chevilles',
-      x: 118,
-      y: 352,
-      cote: -1,
-      ligne: 352,
-      trace:
-        'M9 3v8c0 3.5-4.5 4-4.5 7 0 1.5 1 2 2.5 2h10c2 0 3-1.5 2-3-1.5-2-3.5-2.5-3.5-6V3M8 15.5q3 1.5 4.5-1',
-    },
-    orteil: {
-      nom: 'Gros orteil',
-      x: 196,
-      y: 388,
-      cote: 1,
-      ligne: 386,
-      trace: 'M7.5 20V9.5a4.5 4.5 0 0 1 9 0V20M9.7 10V8.8a2.3 2.3 0 0 1 4.6 0V10Z',
-    },
-  };
-
-  // Cartes : [classe, réglages à trouver, phrase à retenir, options]. Options : « noms », médicaments à montrer
-  // si ce n’est pas toute la classe, avec le « nom » de la carte au bilan ; « aussi », deux zones pour un même effet ; « rares », ce qui peut arriver
-  // sans être à trouver ici, ni juste ni faux.
-  const ailleurs = 'Le cœur et le potassium se règlent dans Le bilan. Cherche une autre zone.',
-    possible = 'Possible aussi, mais ce n’est pas l’effet à trouver ici.',
-    commun = 'Vrai pour tous les bêtabloquants. Cherche ce qui est propre au sotalol.';
-  const niveaux = [
-    {
-      cle: 'edn-sprint-mini-table-tension',
-      nom: 'Le bilan',
-      quoi: 'Règle ce que chaque médicament fait monter ou baisser',
-      question: 'qu’est-ce qui monte, qu’est-ce qui baisse ?',
-      depart:
-        'Pousse un curseur si le médicament fait monter, tire-le s’il fait baisser. Un voyant sur la boîte par réglage à trouver, avant le drop.',
-      tempos: [120, 124, 128, 132],
-      cibles: mesures,
-      cartes: [
-        [
-          'anse',
-          { k: BAISSE, na: BAISSE, ca: BAISSE },
-          'Tout baisse, même le calcium : il part dans les urines.',
-        ],
-        [
-          'thiazidique',
-          { k: BAISSE, na: BAISSE, ca: MONTE },
-          'Le calcium monte, à l’inverse des diurétiques de l’anse.',
-        ],
-        [
-          'aldosterone',
-          { k: MONTE, na: BAISSE },
-          'Épargneur de potassium : il le garde et perd du sodium.',
-        ],
-        [
-          'enac',
-          { k: MONTE, na: BAISSE },
-          'Épargneur de potassium lui aussi, sans passer par l’aldostérone.',
-        ],
-        [
-          'selectif',
-          { pouls: BAISSE },
-          'Il ralentit le cœur.',
-          { rares: { k: [MONTE, 'Possible, mais peu marqué. Cherche l’effet principal.'] } },
-        ],
-        [
-          'nonselectif',
-          { pouls: BAISSE },
-          'Il ralentit le cœur, comme les cardiosélectifs.',
-          { rares: { k: [MONTE, 'Possible, mais peu marqué. Cherche l’effet principal.'] } },
-        ],
-        [
-          'iec',
-          { k: MONTE },
-          'Moins d’aldostérone, donc plus de potassium.',
-          { rares: { na: [BAISSE, 'Possible, mais rare. Cherche l’effet principal.'] } },
-        ],
-        [
-          'ara',
-          { k: MONTE },
-          'Comme un IEC : moins d’aldostérone, donc plus de potassium.',
-          { rares: { na: [BAISSE, 'Possible, mais rare. Cherche l’effet principal.'] } },
-        ],
-        [
-          'dihydro',
-          { pouls: MONTE },
-          'Les artères s’ouvrent et le cœur accélère par réflexe, surtout avec les formes rapides.',
-        ],
-        [
-          'nondihydro',
-          { pouls: BAISSE },
-          'Il freine le cœur : pas d’association avec un bêtabloquant.',
-        ],
-      ],
-    },
-    {
-      cle: 'edn-sprint-mini-table-tension-2',
-      nom: 'Le corps',
-      quoi: 'Touche le corps là où chaque médicament peut se faire sentir',
-      question: 'où peut-il se faire sentir ?',
-      depart:
-        'Touche la zone de chaque effet indésirable à connaître. Un voyant sur la boîte par effet à trouver, avant le drop.',
-      tempos: [130, 134, 138, 142],
-      cibles: zones,
-      cartes: [
-        [
-          'anse',
-          { oreille: 'Surdité', orteil: 'Goutte' },
-          'L’oreille craint les fortes doses, et l’acide urique monte.',
-          { rares: { peau: possible } },
-        ],
-        [
-          'thiazidique',
-          { peau: 'Photosensibilité', orteil: 'Goutte' },
-          'Cancers de la peau avec l’hydrochlorothiazide.',
-        ],
-        [
-          'aldosterone',
-          { seins: 'Gynécomastie' },
-          'L’éplérénone prend alors le relais.',
-          { nom: 'Spironolactone', noms: ['Spironolactone'] },
-        ],
-        [
-          'selectif',
-          { bronches: 'Bronchospasme', main: 'Extrémités froides', tete: 'Cauchemars' },
-          'Un effet de classe, cardiosélectif ou non. L’asthme est une contre-indication.',
-          {
-            nom: 'Bêtabloquant',
-            est: 'un bêtabloquant',
-            noms: ['Propranolol', 'Bisoprolol', 'Métoprolol', 'Nébivolol'],
-          },
-        ],
-        [
-          'nonselectif',
-          { coeur: 'Torsades de pointes' },
-          'Il allonge le QT : ECG et potassium à surveiller.',
-          {
-            nom: 'Sotalol',
-            noms: ['Sotalol'],
-            rares: { bronches: commun, main: commun, tete: commun },
-          },
-        ],
-        [
-          'iec',
-          { bronches: 'Toux sèche', visage: 'Angio-œdème' },
-          'La bradykinine s’accumule. Un sartan ne fait pas tousser.',
-          { aussi: { bouche: 'visage' } },
-        ],
-        [
-          'dihydro',
-          { cheville: 'Chevilles gonflées', visage: 'Bouffées de chaleur', tete: 'Céphalées' },
-          'Trois effets de la dilatation des artérioles.',
-          { rares: { bouche: 'Gencives épaissies : possible, mais rare.', seins: possible } },
-        ],
-        [
-          'nondihydro',
-          { ventre: 'Constipation' },
-          'L’intestin ralentit, comme le cœur.',
-          {
-            nom: 'Vérapamil',
-            noms: ['Vérapamil'],
-            rares: { cheville: possible, visage: possible, bouche: possible, seins: possible },
-          },
-        ],
-      ],
-    },
-  ];
-  const corps = niveaux[1];
+  // « cibles » d’un niveau : des mesures (curseurs qui montent ou baissent) ou des zones du corps à toucher.
+  const { matiere, classes, niveaux, courants, morceaux } = choisirFamille(),
+    theme = themes[matiere],
+    auCorps = (n) => Array.isArray(Object.values(n.cibles)[0]),
+    corps = niveaux.find(auCorps),
+    zones = corps.cibles,
+    mesures = niveaux.find((n) => n !== corps)?.cibles ?? {};
+  for (const k in zones) {
+    const [nom, x, y, cote, ligne] = zones[k];
+    zones[k] = { nom, x, y, cote, ligne, trace: organes[k] };
+  }
   for (const n of niveaux)
     n.cartes = n.cartes.map(([classe, effets, retenir, options = {}]) => {
       const [nom, est, ...noms] = classes[classe],
-        rares = { ...options.rares };
-      if (n === corps) {
-        // Un mal de tête ou de ventre peut arriver avec presque tous les médicaments.
-        for (const z of ['tete', 'ventre']) rares[z] ??= possible;
-        rares.coeur ??= ailleurs;
-      }
+        rares = { ...(n === corps ? courants : {}), ...options.rares };
       return { classe, nom, est, noms, effets, retenir, ...options, rares };
     });
 
@@ -351,64 +40,14 @@
       localStorage.setItem(niveau.cle, JSON.stringify(sauve));
     } catch {}
     noterBilan(
-      'table-de-mixage',
+      nomDuBilan('table-de-mixage'),
       niveaux.map((n) => [n.nom, sues(n, lire(n)), n.cartes.length]),
     );
   }
 
   // ---------- Musique ----------
-  // Deux morceaux propres à ce jeu. Chaque curseur commande une piste : d’abord étouffée, elle s’ouvre
-  // quand le réglage est bon, claire si la mesure monte, sourde si elle baisse. Au drop, tout s’ouvre.
-  const morceaux = [
-    // House filtrée, à la pulsation d’un cœur au repos : la caisse à chaque temps, un contretemps qui la suit.
-    {
-      id: 'table-sinusal',
-      key: 45,
-      scale: [0, 2, 3, 5, 7, 9, 10],
-      chords: [
-        [0, 3, 6, 3],
-        [5, 6, 0, 0],
-      ],
-      kick: 'x... x..x x... x...',
-      snare: '.... x... .... x...',
-      hat: '..x. ..x. ..x. .xx.',
-      bass: { synth: 'square', pattern: '0..0 ..4. .0.. 2.4.' },
-      arp: 'pluck',
-      lead: 'saw',
-      bright: 5600,
-      swing: 0.14,
-      stabs: true,
-      melodies: [
-        '4..2 ..0. 2--- .... 4..6 ..4. 2-0- ....',
-        '..0. 2.4. 6--- 4... ..4. 2.0. 2--- ....',
-        '7--- 6.4. ..2. 4--- 7--- 6.4. 2.0. 0---',
-      ],
-    },
-    // Two-step : la caisse saute un temps, comme un cœur qui trébuche.
-    {
-      id: 'table-galop',
-      key: 41,
-      scale: [0, 2, 3, 5, 7, 8, 10],
-      chords: [
-        [0, 5, 2, 6],
-        [3, 5, 6, 0],
-      ],
-      kick: 'x... .... ..x. ....',
-      snare: '.... x... .... x..x',
-      hat: 'x.x. ..xx x.x. ..x.',
-      bass: { synth: 'sub', pattern: '0--. ..0. ..4- 2.0.' },
-      arp: 'bell',
-      lead: 'square',
-      bright: 5200,
-      swing: 0.24,
-      pianoChords: true,
-      melodies: [
-        '..4. ..4. 2..0 .... ..4. ..6. 7--- 4---',
-        '7..6 ..4. ..2. 4--- 7..6 ..4. 2..0 ....',
-        '0..2 ..4. 6--- ..4. 0..2 ..4. 2--- 0---',
-      ],
-    },
-  ];
+  // Chaque curseur commande une piste du morceau : d’abord étouffée, elle s’ouvre quand le réglage est bon,
+  // claire si la mesure monte, sourde si elle baisse. Au drop, tout s’ouvre.
   niveaux.forEach((n, i) => (n.morceau = morceaux[i]));
 
   const volume = 0.5,
@@ -595,8 +234,11 @@
     tracer({});
     vider();
     emballer(partie.carte.nom);
-    dire(`${partie.carte.nom} : ${niveau.question}`);
+    $('mention').textContent = x.mention ?? '';
+    dire(`${titreDe(partie.carte.nom, x)} : ${niveau.question}`);
   }
+  // « Prednisone, 6 mois » : la durée compte autant que le nom.
+  const titreDe = (nom, x) => (x.mention ? `${nom}, ${x.mention}` : nom);
   const aTrouver = (a) => Object.keys(a.effets);
   const element = (k) => $(niveau === corps ? 'corps' : 'pistes').querySelector(`[data-k="${k}"]`);
 
@@ -705,7 +347,7 @@
     const liste = niveau === corps ? oublis.map((k) => a.effets[k].toLowerCase()).join(', ') : '';
     dire(
       liste
-        ? `✗ Oublié : ${liste}. ${a.nom}, ${a.x.est}.`
+        ? `✗ Oublié : ${liste}. ${a.nom}${liste.length > 50 ? '' : `, ${a.x.est}`}.`
         : `${rate ? '✗' : '✓'} ${presenter(a.nom, a.x)}`,
       rate ? 'non' : 'oui',
     );
@@ -1042,11 +684,14 @@
       }
     }
   }
-  // Ce que le tracé montre : pouls lent ou rapide ; onde T ample si le potassium monte, plate s’il baisse ;
+  // Ce que le tracé montre. En cardiologie : pouls lent ou rapide ; onde T ample si le potassium monte, plate s’il baisse ;
   // QT court si le calcium monte, long s’il baisse ; torsades de pointes avec le sotalol.
-  const trace = { rythme: 1, t: 0.26, large: 0.05, qt: 0.72, torsade: 0 };
-  function tracer({ k = 0, ca = 0, pouls = 0, coeur }) {
+  const trace = { rythme: 1, t: 0.26, large: 0.05, qt: 0.72, torsade: 0, calme: 0 };
+  function tracer(effets) {
+    const { k = 0, ca = 0, pouls = 0, coeur } = effets,
+      a = partie?.carte;
     Object.assign(trace, {
+      calme: a ? Object.keys(effets).length / aTrouver(a).length : 0,
       rythme: [0.5, 1, 2][pouls + 1],
       t: [0.05, 0.26, 0.8][k + 1],
       large: k > 0 ? 0.032 : 0.05,
@@ -1072,6 +717,17 @@
       bosse(trace.qt, trace.large, trace.t)
     );
   }
+  // En rhumatologie : l’influx de la douleur, des salves qui s’apaisent à chaque effet trouvé.
+  function influx(battue) {
+    const p = battue % 1;
+    let y = 0;
+    for (let i = 0; i < 5; i++) {
+      const d = (p - 0.12 - i * 0.11) / 0.018;
+      y += Math.exp(-(d * d)) - 0.32 * Math.exp(-((d - 1.9) ** 2));
+    }
+    return 0.12 + y * (0.88 - 0.72 * trace.calme);
+  }
+  const signal = { rhumato: influx }[matiere] ?? onde;
   function ecg(t) {
     const { x, l, h, points } = moniteur,
       n = points.length;
@@ -1079,14 +735,14 @@
     const vitesse = 150 / 1.5; // points par seconde
     if (calme || !partie) {
       // Sans mouvement : un tracé entier, refait à chaque réglage.
-      for (let i = 0; i < n; i++) points[i] = onde(((i / vitesse) * 120) / 60);
+      for (let i = 0; i < n; i++) points[i] = signal(((i / vitesse) * 120) / 60);
       moniteur.tete = n;
     } else {
       if (!moniteur.t || t - moniteur.t > 0.5 || t < moniteur.t) moniteur.t = t;
       const nouveaux = Math.floor((t - moniteur.t) * vitesse);
       for (let i = 1; i <= nouveaux; i++) {
         moniteur.tete = (moniteur.tete + 1) % n;
-        points[moniteur.tete] = onde(
+        points[moniteur.tete] = signal(
           Math.max(0, moniteur.t + i / vitesse - partie.debut) / temps(),
         );
       }
@@ -1343,13 +999,13 @@
     $('distance').value = 1;
     choisirPiste(null);
     $('dci').textContent = 'La table de mixage';
-    $('noms').innerHTML = '';
+    $('noms').innerHTML = $('mention').textContent = '';
     tracer({});
     vider();
     ajusterBoite($('dci'), $('noms'));
     dire(
       niveau === corps
-        ? 'Douze zones, toujours les mêmes.'
+        ? `${['Dix', 'Onze', 'Douze', 'Treize'][Object.keys(zones).length - 10]} zones, toujours les mêmes.`
         : 'Quatre curseurs, toujours les mêmes.',
     );
     mesurer();
@@ -1361,6 +1017,7 @@
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(v, lire(v))} / ${v.cartes.length} sues</small></button>`,
       )
       .join('');
+    $('niveaux').hidden = niveaux.length < 2;
     $('reprise').textContent = sauve.aide
       ? niveau.depart
       : n === total

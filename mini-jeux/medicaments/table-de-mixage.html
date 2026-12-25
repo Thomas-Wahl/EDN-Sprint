@@ -23,13 +23,14 @@
     </div>
     <progress id="distance" max="1" value="1" aria-label="Temps avant le drop"></progress>
     <div class="course" id="scene">
-      <canvas id="toile" role="img" aria-label="Un moniteur : le tracé du cœur suit les réglages"></canvas>
+      <canvas id="toile" role="img" aria-label="Un moniteur : le tracé suit les réglages"></canvas>
       <div class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17ZM3 17h7l3-4 3 8 3-5h10"/></svg><span id="famille"></span></div>
       <div class="metrics" id="mesures"><div class="metric"><small>Sues</small><b id="mSues"></b></div><div class="metric"><small>Série</small><b id="mSerie">0</b></div><div class="metric"><small>Tempo</small><b id="mTempo"></b></div></div>
       <div class="table" id="table">
         <div class="boite" id="boite">
           <div class="face"><canvas id="formule" role="img" aria-label="Formule développée"></canvas><div class="voyants" id="voyants" role="img"></div></div>
           <div class="bandeau"><b id="dci"></b><div id="noms"></div></div>
+          <span class="mention" id="mention"></span>
         </div>
         <div class="pistes" id="pistes"></div>
         <svg class="corps" id="corps" viewBox="0 0 300 420"></svg>
@@ -56,9 +57,13 @@
     <script src="../../src/musique.js?v=20261225b" defer></script>
     <script src="../../src/pause.js?v=20261225b" defer></script>
     <script src="../bilans.js?v=20261225b" defer></script>
+    <script src="../../data/pictogrammes.js?v=20261225b" defer></script>
     <script src="formules.js?v=20261225b" defer></script>
     <script src="marques.js?v=20261225b" defer></script>
     <script src="boite.js?v=20261225b" defer></script>
+    <script src="corps.js?v=20261225b" defer></script>
+    <script src="contenu/table-tension.js?v=20261225b" defer></script>
+    <script src="contenu/table-douleur.js?v=20261225b" defer></script>
     <script src="table-de-mixage.js?v=20261225b" defer></script>
   </body>
 </html>
