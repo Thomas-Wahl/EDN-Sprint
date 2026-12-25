@@ -688,9 +688,18 @@
   }
   // Ce que le tracé montre. En cardiologie : pouls lent ou rapide ; onde T ample si le potassium monte, plate s’il baisse ;
   // QT court si le calcium monte, long s’il baisse ; torsades de pointes avec le sotalol.
-  const trace = { rythme: 1, t: 0.26, large: 0.05, qt: 0.72, torsade: 0, calme: 0, sucre: 0 };
+  const trace = {
+    rythme: 1,
+    t: 0.26,
+    large: 0.05,
+    qt: 0.72,
+    torsade: 0,
+    calme: 0,
+    sucre: 0,
+    sommeil: 0,
+  };
   function tracer(effets) {
-    const { k = 0, ca = 0, pouls = 0, gly = 0, coeur } = effets,
+    const { k = 0, ca = 0, pouls = 0, gly = 0, vig = 0, coeur } = effets,
       a = partie?.carte;
     Object.assign(trace, {
       // Seul le niveau du corps apaise le tracé ; au bilan, il suit les mesures.
@@ -701,6 +710,7 @@
       qt: [0.82, 0.72, 0.64][ca + 1],
       torsade: coeur ? 1 : 0,
       sucre: gly,
+      sommeil: vig < 0,
     });
   }
   function onde(battue) {
@@ -740,7 +750,19 @@
       0.12 + 0.24 * trace.sucre + repas * (0.42 + 0.16 * trace.sucre) * (1 - 0.6 * trace.calme)
     );
   }
-  const signal = { rhumato: influx, endo: glycemie }[matiere] ?? onde;
+  // En psychiatrie et neurologie : l’électro-encéphalogramme. Serré quand la vigilance est bonne, lent et ample
+  // quand elle baisse ; au niveau du corps, des pointes-ondes qui s’apaisent à chaque effet trouvé.
+  function encephalogramme(battue) {
+    const vague = (f, d = 0) => Math.sin(battue * f + d),
+      eveil = (0.11 * vague(23) + 0.07 * vague(37, 1)) * (0.75 + 0.25 * vague(1.3)),
+      sommeil = 0.32 * vague(2.9) + 0.1 * vague(5.3, 2) + 0.04 * vague(29);
+    if (niveau !== corps) return 0.45 + (trace.sommeil ? sommeil : eveil);
+    const p = (battue * 1.5) % 1,
+      bosse = (centre, large) => Math.exp(-(((p - centre) / large) ** 2)),
+      crise = 0.85 * bosse(0.22, 0.045) - 0.3 * bosse(0.34, 0.05) + 0.4 * bosse(0.65, 0.13);
+    return 0.35 + eveil * trace.calme + crise * (partie?.carte ? 1 - trace.calme : 0.4);
+  }
+  const signal = { rhumato: influx, endo: glycemie, psy: encephalogramme }[matiere] ?? onde;
   function ecg(t) {
     const { x, l, h, points } = moniteur,
       n = points.length;
@@ -1018,7 +1040,7 @@
     ajusterBoite($('dci'), $('noms'));
     dire(
       niveau === corps
-        ? `${['Dix', 'Onze', 'Douze', 'Treize'][Object.keys(zones).length - 10]} zones, toujours les mêmes.`
+        ? `${['Dix', 'Onze', 'Douze', 'Treize', 'Quatorze'][Object.keys(zones).length - 10]} zones, toujours les mêmes.`
         : 'Quatre curseurs, toujours les mêmes.',
     );
     mesurer();
