@@ -3,6 +3,26 @@
 // Dessins partagés par les jeux de médicaments : la formule développée et les noms commerciaux.
 // « c » est le contexte 2D du jeu. À charger après formules.js et marques.js.
 
+// Contenu d’un jeu, une entrée par famille de médicaments (dossier contenu/). L’adresse choisit la famille,
+// par exemple « le-tri.html?famille=sang » ; sans rien, c’est « Tension et cœur ».
+const contenus = {};
+const famille = () => {
+  const f =
+    new URLSearchParams(location.search).get('famille') ?? document.documentElement.dataset.famille;
+  return contenus[f] ? f : 'tension';
+};
+// Rend le contenu de la famille et met la page à la couleur et à l’emblème de sa matière.
+function choisirFamille() {
+  const contenu = contenus[famille()],
+    { hue, emblem } = themes[contenu.matiere];
+  document.documentElement.style.setProperty('--subject-hue', hue);
+  document.querySelector('.badge path').setAttribute('d', marks[emblem]);
+  // Le décor animé de la matière ; à défaut, le pouls.
+  return { ...contenu, animer: fonds[contenu.matiere] ?? tracerPouls };
+}
+// Clé de la progression sur l’écran « Mini-jeux » : « le-tri », « le-tri-sang »…
+const nomDuBilan = (jeu) => (famille() === 'tension' ? jeu : `${jeu}-${famille()}`);
+
 const police = (c, px, gras = 700) => (c.font = `${gras} ${px}px system-ui, sans-serif`);
 
 // Formule développée (formules.js), centrée dans un cadre ; « part » : fraction déjà tracée.
@@ -161,3 +181,40 @@ function tracerPouls(c, { L, H, teinte, centre }, battue, bat) {
   c.lineWidth = 1.8;
   c.stroke();
 }
+// Des globules rouges passent dans un vaisseau, un cran par temps.
+function tracerSang(c, { L, H, teinte }, battue, bat) {
+  const y = H * 0.4,
+    rayon = H * 0.17,
+    pas = Math.max(64, H * 0.2),
+    // L’avancée suit le pouls : un élan sur le temps, puis presque rien.
+    avance = Math.floor(battue) + 1 - (1 - (battue % 1)) ** 3;
+  c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.35 + bat * 0.25})`;
+  c.lineWidth = 2;
+  c.beginPath();
+  for (const cote of [-1, 1]) {
+    c.moveTo(0, y + cote * (rayon + bat * 3));
+    c.lineTo(L, y + cote * (rayon + bat * 3));
+  }
+  c.stroke();
+  const n = Math.ceil(L / pas) + 2;
+  for (let i = 0; i < n; i++) {
+    // Chaque globule garde sa place dans le courant : son rang ne change pas quand il avance.
+    const rang = i - Math.floor(avance * 0.5),
+      hasard = (k) => Math.abs(Math.sin(rang * 12.99 + k * 78.23) * 43758.55) % 1,
+      x = (i - 1 + ((avance * 0.5) % 1) + hasard(1) * 0.5) * pas,
+      r = rayon * (0.24 + hasard(2) * 0.1);
+    c.save();
+    c.translate(x, y + (hasard(3) - 0.5) * rayon * 1.2);
+    c.rotate(hasard(4) * 3 + battue * 0.12);
+    c.beginPath();
+    c.ellipse(0, 0, r, r * (0.55 + hasard(5) * 0.4), 0, 0, 7);
+    c.fillStyle = `hsl(${teinte} 60% 42% / .55)`;
+    c.fill();
+    c.stroke();
+    c.beginPath();
+    c.ellipse(0, 0, r * 0.45, r * 0.25, 0, 0, 7);
+    c.stroke();
+    c.restore();
+  }
+}
+const fonds = { hemato: tracerSang };

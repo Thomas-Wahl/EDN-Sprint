@@ -73,12 +73,12 @@
         <section class="bloc" style="--subject-hue: 347">
           <header class="theme">
             <svg viewBox="0 0 32 32" aria-hidden="true">
-              <path d="M7 26a7 7 0 0 1 0-10l9-9a7 7 0 0 1 10 10l-9 9a7 7 0 0 1-10 0Zm5-15 9 9" />
+              <path d="M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17ZM3 17h7l3-4 3 8 3-5h10" />
             </svg>
-            <h2>Médicaments</h2>
-            <p>Tension et cœur : diurétiques, bêtabloquants, IEC, sartans, inhibiteurs calciques.</p>
+            <h2>Médicaments : tension et cœur</h2>
+            <p>Diurétiques, bêtabloquants, IEC, sartans, inhibiteurs calciques.</p>
           </header>
-          <nav class="cartes" aria-label="Mini-jeux sur les médicaments">
+          <nav class="cartes" aria-label="Mini-jeux sur les médicaments de la tension et du cœur">
             <a class="carte" href="medicaments/le-tri.html" data-jeu="le-tri">
               <svg viewBox="0 0 240 120" aria-hidden="true">
                 <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
@@ -124,6 +124,32 @@
               </svg>
               <strong>L’ordonnance</strong>
               <span>Un patient, quatre lignes : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="bloc" style="--subject-hue: 5">
+          <header class="theme">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3c-3 6-10 12-10 17a10 10 0 0 0 20 0c0-5-7-11-10-17Zm-5 17a5 5 0 0 0 5 5" />
+            </svg>
+            <h2>Médicaments : sang</h2>
+            <p>Antiagrégants, héparines, AVK, anticoagulants oraux directs, fibrinolytiques.</p>
+          </header>
+          <nav class="cartes" aria-label="Mini-jeux sur les médicaments du sang">
+            <a class="carte" href="medicaments/le-tri.html?famille=sang" data-jeu="le-tri-sang">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M137 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
               <span class="bilan"></span>
             </a>
           </nav>

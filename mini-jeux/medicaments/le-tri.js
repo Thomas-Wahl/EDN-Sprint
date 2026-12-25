@@ -4,361 +4,19 @@
   const $ = (id) => document.getElementById(id);
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // ---------- Contenu : famille « Tension et cœur » (objectifs 330-02 à 330-05) ----------
+  // ---------- Contenu : une famille de médicaments par fichier (contenu/tri-….js) ----------
   // Couleur, pictogramme et motifs d’arpège viennent de la matière du jeu principal (data/themes.js).
-  const matiere = 'cardio',
-    theme = themes[matiere];
-  // L’arbre des classes, du général au particulier, avec leurs noms officiels : un clic par étage, donc autant
-  // de clics que la classe en demande. « titre » nomme en entier une classe du bout, ligne par ligne ;
-  // « dit » est sa forme courte, quand il en faut une.
-  const classes = {
-    diuretiques: {
-      nom: 'Diurétiques',
-      degre: 0,
-      trace:
-        'M12 5c-7 0-9 6-8 12 1 7 5 11 10 10 4-1 3-5 1-8-2-2-1-4 1-5 4-3 1-9-4-9Zm3 12c6 0 7 5 8 10',
-    },
-    betabloquants: {
-      nom: 'Bêtabloquants',
-      degre: 2,
-      trace: 'M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17Z',
-    },
-    renine: {
-      nom: 'Système rénine-angiotensine',
-      degre: 3,
-      trace:
-        'M3 20a4 4 0 1 0 8 0 4 4 0 1 0-8 0m7-3 3-2m-1-3a4 4 0 1 0 8 0 4 4 0 1 0-8 0m7 3 3 2m-1 3a4 4 0 1 0 8 0 4 4 0 1 0-8 0',
-    },
-    calciques: {
-      nom: 'Inhibiteurs calciques',
-      degre: 4,
-      trace: 'M3 7c8 0 8 6 13 6s5-6 13-6M3 25c8 0 8-6 13-6s5 6 13 6M6 16h4m12 0h4',
-    },
-    anse: { parent: 'diuretiques', nom: 'De l’anse', titre: ['Diurétique', 'de l’anse'] },
-    thiazidique: {
-      parent: 'diuretiques',
-      nom: 'Thiazidiques et apparentés',
-      titre: ['Diurétique', 'thiazidique ou apparenté'],
-      dit: 'Thiazidique ou apparenté',
-    },
-    epargneurs: { parent: 'diuretiques', nom: 'Épargneurs de potassium' },
-    aldosterone: {
-      parent: 'epargneurs',
-      nom: 'Antagonistes du récepteur minéralo\u00adcorticoïde',
-      titre: ['Épargneur de potassium', 'antagoniste du récepteur', 'minéralocorticoïde'],
-      dit: 'Antagoniste minéralocorticoïde',
-    },
-    enac: {
-      parent: 'epargneurs',
-      nom: 'Inhibiteurs du canal ENaC',
-      titre: ['Épargneur de potassium', 'inhibiteur du canal ENaC'],
-      dit: 'Inhibiteur du canal ENaC',
-    },
-    selectif: {
-      parent: 'betabloquants',
-      nom: 'Cardiosélectifs',
-      titre: ['Bêtabloquant', 'cardiosélectif'],
-    },
-    nonselectif: {
-      parent: 'betabloquants',
-      nom: 'Non cardiosélectifs',
-      titre: ['Bêtabloquant', 'non cardiosélectif'],
-    },
-    iec: {
-      parent: 'renine',
-      nom: 'IEC',
-      titre: ['Système rénine-angiotensine', 'IEC'],
-      dit: 'IEC',
-    },
-    ara: {
-      parent: 'renine',
-      nom: 'ARA II',
-      titre: ['Système rénine-angiotensine', 'ARA II'],
-      dit: 'ARA II',
-    },
-    dihydro: {
-      parent: 'calciques',
-      nom: 'Dihydropyridines',
-      titre: ['Inhibiteur calcique', 'dihydropyridine'],
-      dit: 'Dihydropyridine',
-    },
-    nondihydro: {
-      parent: 'calciques',
-      nom: 'Non-dihydropyridines',
-      titre: ['Inhibiteur calcique', 'non-dihydropyridine'],
-      dit: 'Non-dihydropyridine',
-    },
-  };
+  const contenu = choisirFamille(),
+    { classes, niveaux } = contenu,
+    theme = themes[contenu.matiere];
   const enfants = (k) => Object.keys(classes).filter((x) => classes[x].parent === k);
   const chemin = (k) => (k ? [...chemin(classes[k].parent), k] : []);
-  const finales = Object.keys(classes).filter((k) => classes[k].titre);
   // Chaque classe est une note : le clic suivant monte dans l’accord.
   for (const k in classes) {
     const { parent } = classes[k];
     if (parent) classes[k].degre = classes[parent].degre + 2 * (enfants(parent).indexOf(k) + 1);
   }
 
-  // Gélules : [classe, texte, ce qu’il faut en retenir, avec aide la première fois, dessin, texte court].
-  // Dans un nom, « | » sépare la terminaison commune à la classe ; sans « | », le nom est à savoir tel quel.
-  // Avec un dessin (schemas.js), la gélule ne porte que le texte court ; la phrase vient après la réponse.
-  const niveaux = [
-    {
-      cle: 'edn-sprint-mini-tri-tension',
-      nom: 'Molécules',
-      titre: 'Molécules',
-      quoi: ['molécule', 'molécules'],
-      tempos: [112, 120, 128, 138],
-      cran: 1, // temps de musique par cran de l’éprouvette
-      chutes: [14, 14, 12, 12], // crans avant le fond, à chaque tempo
-      depart:
-        'La famille, puis la classe. Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
-      gelules: [
-        ['anse', 'Furosémide', 'Par voie veineuse, agit en quelques minutes', 1],
-        ['anse', 'Bumétanide', 'Même action que le furosémide', 1],
-        ['thiazidique', 'Hydrochloro|thiazide', 'Protéger la peau du soleil', 1],
-        ['thiazidique', 'Indapamide', 'C’est un apparenté, à retenir tel quel', 1],
-        ['aldosterone', 'Spironolactone', 'Peut donner une gynécomastie', 1],
-        ['aldosterone', 'Éplé|rénone', 'Remplace la spironolactone si gynécomastie', 1],
-        ['aldosterone', 'Finé|rénone', 'Diabète de type 2 avec albuminurie', 1],
-        ['enac', 'Amiloride', 'Ne passe pas par l’aldostérone', 1],
-        ['selectif', 'Bisopr|olol', 'Prescrit dans l’insuffisance cardiaque', 1],
-        ['selectif', 'Métopr|olol', 'Vise surtout les récepteurs bêta‑1', 1],
-        ['selectif', 'Nébiv|olol', 'Dilate aussi les vaisseaux', 1],
-        ['nonselectif', 'Propran|olol', 'Interdit en cas d’asthme', 1],
-        ['nonselectif', 'Carvé|dilol', 'Bloque aussi les récepteurs alpha', 1],
-        ['nonselectif', 'Labét|alol', 'Bloque aussi les alpha, possible pendant la grossesse', 1],
-        ['nonselectif', 'Sot|alol', 'Antiarythmique, risque de torsades de pointes', 1],
-        ['iec', 'Rami|pril', 'La terminaison ‑pril suffit', 1],
-        ['iec', 'Périndo|pril', 'La terminaison ‑pril suffit'],
-        ['iec', 'Énala|pril', 'La terminaison ‑pril suffit'],
-        ['ara', 'Val|sartan', 'Associé au sacubitril dans l’insuffisance cardiaque', 1],
-        ['ara', 'Candé|sartan', 'La terminaison ‑sartan suffit'],
-        ['ara', 'Lo|sartan', 'La terminaison ‑sartan suffit'],
-        ['dihydro', 'Amlo|dipine', 'Peut faire gonfler les chevilles', 1],
-        ['dihydro', 'Nifé|dipine', 'Aussi dans la menace d’accouchement prématuré'],
-        ['dihydro', 'Nicar|dipine', 'En perfusion dans l’urgence hypertensive'],
-        ['dihydro', 'Lercani|dipine', 'La terminaison ‑dipine suffit'],
-        ['nondihydro', 'Vérapamil', 'Ralentit le cœur ; finit en ‑mil, pas en ‑pril', 1],
-        ['nondihydro', 'Diltiazem', 'Ralentit le cœur, comme le vérapamil', 1],
-      ],
-    },
-    {
-      cle: 'edn-sprint-mini-tri-tension-2',
-      nom: 'Mécanismes et indications',
-      titre: 'Mécanismes et indications',
-      quoi: ['carte', 'cartes'],
-      tempos: [152, 160, 172, 184],
-      cran: 2,
-      chutes: [12, 12, 11, 11],
-      depart:
-        'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume et la carte revient plus tard.',
-      gelules: [
-        [
-          'anse',
-          'Bloque le cotransporteur NKCC2',
-          'Dans la branche large ascendante de Henle',
-          1,
-          'nkcc2',
-          'Cotransporteur NKCC2',
-        ],
-        ['anse', 'Œdème aigu du poumon', 'Furosémide par voie veineuse', 1, 'oedeme', ''],
-        [
-          'anse',
-          'Diurétique efficace quand le DFG est très bas',
-          'Les thiazidiques ne le sont plus',
-          1,
-          'filtration',
-          'Diurétique si DFG très bas',
-        ],
-        [
-          'thiazidique',
-          'Bloque le cotransporteur NaCl du tube distal',
-          'Plus loin que l’anse de Henle',
-          1,
-          'nacl',
-          'Cotransporteur NaCl',
-        ],
-        [
-          'thiazidique',
-          'Calculs calciques avec hypercalciurie',
-          'Fait baisser le calcium des urines',
-          1,
-          'calculs',
-          'Calculs, hypercalciurie',
-        ],
-        [
-          'thiazidique',
-          'Diurétique de l’hypertension simple',
-          'Hydrochlorothiazide ou indapamide',
-          1,
-          'tension',
-          'Diurétique de l’hypertension',
-        ],
-        [
-          'aldosterone',
-          'Bloque le récepteur de l’aldostérone',
-          'Spironolactone',
-          1,
-          'aldosterone',
-          'Récepteur de l’aldostérone',
-        ],
-        [
-          'enac',
-          'Bloque le canal sodique du tube collecteur',
-          'Amiloride',
-          1,
-          'enac',
-          'Canal sodique',
-        ],
-        [
-          'aldosterone',
-          'Hyperaldostéronisme primaire bilatéral',
-          'Spironolactone',
-          1,
-          'surrenales',
-          'Hyperaldostéronisme bilatéral',
-        ],
-        [
-          'aldosterone',
-          'Ascite du cirrhotique, premier diurétique',
-          'Spironolactone, avec ou sans furosémide',
-          1,
-          'ascite',
-          'Ascite, premier diurétique',
-        ],
-        [
-          'selectif',
-          'Bloque surtout les récepteurs bêta‑1',
-          'Ceux du cœur',
-          1,
-          'beta1',
-          'Surtout les bêta‑1',
-        ],
-        [
-          'selectif',
-          'Bêtabloquant possible en cas de BPCO',
-          'Bisoprolol, métoprolol ou nébivolol',
-          1,
-          'bronches',
-          'Bêtabloquant si BPCO',
-        ],
-        ['nonselectif', 'Tremblement essentiel', 'Propranolol', 1, 'tremblement', ''],
-        [
-          'nonselectif',
-          'Varices œsophagiennes, prévention du saignement',
-          'Carvédilol, propranolol',
-          1,
-          'varices',
-          'Varices œsophagiennes',
-        ],
-        [
-          'nonselectif',
-          'Palpitations de l’hyperthyroïdie',
-          'Propranolol',
-          1,
-          'thyroide',
-          'Palpitations, hyperthyroïdie',
-        ],
-        [
-          'iec',
-          'Empêche de fabriquer l’angiotensine II',
-          'Bloque l’enzyme de conversion',
-          1,
-          'conversion',
-          'Angiotensine I → II',
-        ],
-        [
-          'iec',
-          'Laisse la bradykinine s’accumuler',
-          'D’où la toux sèche et l’angio-œdème',
-          1,
-          'bradykinine',
-          'Bradykinine en hausse',
-        ],
-        ['iec', 'Crise rénale sclérodermique', 'À débuter en urgence', 1, 'crise', ''],
-        [
-          'ara',
-          'Bloque le récepteur AT1',
-          'C’est celui de l’angiotensine II',
-          1,
-          'at1',
-          'Récepteur AT1',
-        ],
-        [
-          'ara',
-          'Relais quand l’IEC fait tousser',
-          'Pas d’effet sur la bradykinine',
-          1,
-          'toux',
-          'Relais si toux sous IEC',
-        ],
-        [
-          'ara',
-          'S’associe au sacubitril',
-          'Valsartan, dans l’insuffisance cardiaque',
-          1,
-          'association',
-          'Avec le sacubitril',
-        ],
-        [
-          'dihydro',
-          'Dilate les artérioles sans freiner le cœur',
-          'D’où les œdèmes des chevilles',
-          1,
-          'arterioles',
-          'Artérioles, pas le cœur',
-        ],
-        [
-          'dihydro',
-          'Phénomène de Raynaud gênant',
-          'Nifédipine',
-          1,
-          'doigts',
-          'Phénomène de Raynaud',
-        ],
-        [
-          'dihydro',
-          'Prévention du vasospasme après hémorragie méningée',
-          'Nimodipine',
-          1,
-          'meninges',
-          'Hémorragie méningée',
-        ],
-        [
-          'dihydro',
-          'Menace d’accouchement prématuré',
-          'Nifédipine, pendant 48 heures',
-          1,
-          'grossesse',
-          'Accouchement prématuré',
-        ],
-        [
-          'nondihydro',
-          'Bloque le calcium dans le nœud auriculoventriculaire',
-          'Freine la conduction',
-          1,
-          'noeud',
-          'Nœud auriculoventriculaire',
-        ],
-        [
-          'nondihydro',
-          'Algie vasculaire de la face, traitement de fond',
-          'Vérapamil, avec un ECG',
-          1,
-          'face',
-          'Algie vasculaire de la face',
-        ],
-        [
-          'nondihydro',
-          'Ralentir une FA chez un asthmatique, FEVG normale',
-          'Vérapamil ou diltiazem',
-          1,
-          'fibrillation',
-          'FA et asthme',
-        ],
-      ],
-    },
-  ];
   for (const n of niveaux)
     n.gelules = n.gelules.map(([classe, texte, retenir, aide, dessin, court]) => {
       const [debut, fin = ''] = (court || texte).split('|');
@@ -371,6 +29,7 @@
         retenir,
         aide: Boolean(aide),
         dessin: schemas[dessin],
+        phrase: Boolean(dessin), // sinon, un nom de médicament
       };
     });
 
@@ -395,70 +54,13 @@
       localStorage.setItem(niveau.cle, JSON.stringify(sauve));
     } catch {}
     noterBilan(
-      'le-tri',
+      nomDuBilan('le-tri'),
       niveaux.map((n) => [n.nom, sues(n, lire(n)), n.gelules.length]),
     );
   }
 
   // ---------- Musique ----------
-  // Les airs (accords et mélodies) sont ceux du tri et ne servent nulle part ailleurs. L’habillage (tonalité,
-  // batterie, basse, timbres) suit la matière ; l’arpège joue son motif, comme dans le jeu principal.
-  const airs = [
-    {
-      chords: [
-        [0, 5, 3, 4],
-        [0, 2, 5, 6],
-      ],
-      melodies: [
-        '0..0.4-. 2..2.4-. 4..4.7-. 6-4-2-..',
-        '7..7.6-. 4..4.2-. 0..0.2-. 4-6-4-..',
-        '4..4.2-. 0..0.4-. 7..7.6-. 4-------',
-      ],
-    },
-    {
-      chords: [
-        [0, 3, 5, 4],
-        [5, 6, 0, 2],
-      ],
-      melodies: [
-        '0--4--2- ..4--7-- 6--4--2- 4-------',
-        '7--6--4- ..2--4-- 0--2--4- 6-4-2---',
-        '4--2--0- ..2--4-- 7--6--4- 2-------',
-      ],
-    },
-  ];
-  const mineur = [0, 2, 3, 5, 7, 8, 10];
-  const habillages = {
-    cardio: [
-      // Big room dont la grosse caisse bat comme un cœur : deux coups rapprochés, puis un silence.
-      {
-        id: 'tri-diastole',
-        key: 46,
-        scale: mineur,
-        kick: 'x..x .... x..x ....',
-        snare: '.... x... .... x...',
-        hat: '..x. ..x. ..x. ..xx',
-        bass: { synth: 'sub', pattern: '0..0 ..2. 0..0 ..z.' },
-        arp: 'pluck',
-        lead: 'supersaw',
-        bright: 6000,
-      },
-      // Drum & bass avec une extrasystole : un coup de grosse caisse en avance sur le temps.
-      {
-        id: 'tri-extrasystole',
-        key: 43,
-        scale: mineur,
-        kick: 'x... ...x ..x. ....',
-        snare: '.... x... .... x...',
-        hat: 'x.xx x.x. x.xx x.x.',
-        bass: { synth: 'reese', pattern: '0--- --.0 --4- 2---' },
-        arp: 'bell',
-        lead: 'supersaw',
-        bright: 5800,
-      },
-    ],
-  };
-  niveaux.forEach((n, i) => (n.morceau = { ...habillages[matiere][i], ...airs[i] }));
+  niveaux.forEach((n, i) => (n.morceau = contenu.morceaux[i]));
 
   const volume = 0.5;
   let audio,
@@ -635,7 +237,7 @@
       })
       .join('');
     $('fil').innerHTML =
-      ouvertes.map((k) => `<span>✓ ${classes[k].nom}</span>`).join('') +
+      ouvertes.map((k) => `<span>✓ ${classes[k].dit ?? classes[k].nom}</span>`).join('') +
       `<b>${['Famille', 'Classe', 'Sous-classe'][ouvertes.length]}</b>`;
     if (clavier) armoire.firstElementChild.focus({ preventScroll: true });
   }
@@ -759,7 +361,8 @@
     $('texte').textContent =
       `${partie.points.toLocaleString('fr-FR')} points${record ? ', ton record' : ''}. ${suite}`;
     $('revoir').innerHTML = ratees.map((g) => `<li><b>✗ ${g.id}</b> : ${fiche(g)}</li>`).join('');
-    $('carnet').innerHTML = finales
+    $('carnet').innerHTML = Object.keys(classes)
+      .filter((k) => niveau.gelules.some((g) => g.classe === k))
       .map(
         (k) =>
           `<tr><th>${entier(k)}</th><td>` +
@@ -862,7 +465,7 @@
       gauche = m.left - r.left - 10,
       large = L >= 560,
       px = large ? Math.min(30, Math.max(20, H / 11)) : 21,
-      noms = niveau.gelules.every((g) => !g.nom.includes(' ')),
+      noms = niveau.gelules.every((g) => !g.phrase),
       corps = noms ? px : large ? Math.min(20, px) : 17,
       // Entre la pastille du thème et les compteurs quand l’écran est bas et large.
       place = Math.min(L - 40, large ? gauche - 84 : 340, 380);
@@ -1014,7 +617,7 @@
         cadre: [x0, y0, lx, hy],
         trait,
         cible,
-        bloque,
+        bloque = [],
         mots = [],
         gros,
       } = g.dessin,
@@ -1033,7 +636,7 @@
     c.globalAlpha = alpha * Math.max(0, part * 2 - 1);
     c.strokeStyle = c.fillStyle = jaune;
     if (cible) {
-      c.lineWidth = (net * (gros ? 2.6 : bloque ? 1.5 : 1)) / s;
+      c.lineWidth = (net * (gros ? 2.6 : bloque.length ? 1.5 : 1)) / s;
       c.stroke(new Path2D(cible));
     }
     police(c, 22 * Math.max(1, 0.75 / s), 750);
@@ -1041,16 +644,15 @@
       c.textAlign = cote;
       c.fillText(mot, a, b);
     }
-    if (bloque) {
+    for (const [a, b, e = 1] of bloque) {
       // Signe d’arrêt : la cible est bloquée. Pas de ✗, réservé aux erreurs.
-      const [a, b] = bloque;
       c.beginPath();
-      c.arc(a, b, 14, 0, 7);
+      c.arc(a, b, 14 * e, 0, 7);
       c.fillStyle = '#131b30';
       c.fill();
-      c.lineWidth = 4;
-      c.moveTo(a - 9.5, b - 9.5);
-      c.lineTo(a + 9.5, b + 9.5);
+      c.lineWidth = 4 * e;
+      c.moveTo(a - 9.5 * e, b - 9.5 * e);
+      c.lineTo(a + 9.5 * e, b + 9.5 * e);
       c.stroke();
     }
     c.restore();
@@ -1104,7 +706,7 @@
   function gelule(g, x, y, { etat = '', e = 1, alpha = 1, terminaison = false } = {}) {
     const textes = tube.formes.get(g),
       { corps } = tube,
-      nom = textes.length === 1 && !g.nom.includes(' ');
+      nom = !g.phrase;
     police(c, corps);
     const signe = etat === 'juste' ? '✓ ' : etat === 'faux' ? '✗ ' : '',
       l = nom ? c.measureText(signe + g.nom).width + corps * 1.7 : tube.l - 6,
@@ -1160,7 +762,7 @@
     if (large) {
       // À gauche de l’éprouvette, si la place le permet.
       police(c, tube.corps);
-      const l = g.nom.includes(' ') ? tube.l : c.measureText(g.nom).width + tube.corps * 1.7,
+      const l = g.phrase ? tube.l : c.measureText(g.nom).width + tube.corps * 1.7,
         e = Math.min(0.62, (attente - 16) / l);
       if (e < 0.42) return;
       gelule(g, attente - (l * e) / 2 - 6, H * 0.6, { e, alpha: 0.6 });
@@ -1177,7 +779,7 @@
     c.drawImage(fond, 0, 0, L, H);
     c.save();
     if (enJeu && !calme && t < partie.choc + 0.3) c.translate(Math.sin(t * 90) * 5, 0);
-    tracerPouls(c, { L, H, teinte, centre: tube.x }, calme ? 0 : battue, bat);
+    contenu.animer(c, { L, H, teinte, centre: tube.x }, calme ? 0 : battue, bat);
     eprouvette(bat, drop);
     const montree = partie?.active?.g ?? partie?.correction?.g,
       marquee = tube.etiquettes.has(montree);

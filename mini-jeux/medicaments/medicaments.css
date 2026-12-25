@@ -273,6 +273,14 @@ h2 {
     height: 42px;
   }
 }
+@media (max-height: 640px) {
+  .niveaux button {
+    max-width: none;
+  }
+  .launch-overlay {
+    gap: 0.25rem;
+  }
+}
 @media (max-width: 500px) and (max-height: 600px) {
   .game-header,
   .badge,
