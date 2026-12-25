@@ -1,6 +1,10 @@
 'use strict';
 
-// PROVISOIRE : parts à remplacer par les délivrances réelles.
+// Noms commerciaux et part de chacun, en %, parmi les boîtes de marque délivrées en pharmacie de ville de
+// 2023 à 2025 (Open Medic, Assurance Maladie). Un nom sous 5 % n’est pas montré. Les déclinaisons d’un même
+// nom sont réunies : Mono-Tildiem et Bi-Tildiem comptent avec Tildiem. La part règle la taille du nom.
+// 0 : ancien nom, plus délivré mais encore employé, montré en petit.
+// Calcul : /mnt/project-files/mini-jeux/medicaments/marques/marques.py
 const marques = {
   Furosémide: { Lasilix: 100 },
   Bumétanide: { Burinex: 100 },
@@ -8,12 +12,12 @@ const marques = {
   Indapamide: { Fludex: 100 },
   Spironolactone: { Aldactone: 100 },
   Éplérénone: { Inspra: 100 },
-  Finérénone: { Kerendia: 100 },
+  Finérénone: { Kerendia: 100 }, // absente des données, nom unique
   Amiloride: { Modamide: 100 },
-  Bisoprolol: { Cardensiel: 60, Detensiel: 30, Bisoce: 10 },
-  Métoprolol: { Seloken: 60, Lopressor: 40 },
-  Nébivolol: { Temerit: 60, Nebilox: 40 },
-  Propranolol: { Avlocardyl: 100 },
+  Bisoprolol: { Cardensiel: 67, Bisoce: 24, Detensiel: 9 },
+  Métoprolol: { Lopressor: 48, Seloken: 46, Selozok: 6 },
+  Nébivolol: { Temerit: 78, Nebilox: 22 },
+  Propranolol: { Avlocardyl: 0 }, // Hemangiol, seul délivré, est réservé aux hémangiomes du nourrisson
   Carvédilol: { Kredex: 100 },
   Labétalol: { Trandate: 100 },
   Sotalol: { Sotalex: 100 },
@@ -21,12 +25,12 @@ const marques = {
   Périndopril: { Coversyl: 100 },
   Énalapril: { Renitec: 100 },
   Valsartan: { Tareg: 100 },
-  Candésartan: { Atacand: 50, Kenzen: 50 },
+  Candésartan: { Atacand: 57, Kenzen: 43 },
   Losartan: { Cozaar: 100 },
   Amlodipine: { Amlor: 100 },
-  Nifédipine: { Adalate: 100 },
+  Nifédipine: { Adalate: 0 },
   Nicardipine: { Loxen: 100 },
-  Lercanidipine: { Zanidip: 50, Lercan: 50 },
+  Lercanidipine: { Lercan: 80, Zanidip: 20 },
   Vérapamil: { Isoptine: 100 },
   Diltiazem: { Tildiem: 100 },
 };

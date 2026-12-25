@@ -461,7 +461,7 @@
   };
   niveaux.forEach((n, i) => (n.morceau = { ...habillages[matiere][i], ...airs[i] }));
 
-  const volume = 0.55;
+  const volume = 0.5;
   let audio,
     musique,
     voileSon,
@@ -896,14 +896,14 @@
     const g = x + l / 2 + 34,
       bas = H * (noms ? 0.88 : 0.8), // la boîte est posée sur le comptoir
       e = { x: (g + L - 14) / 2, y: (haut + bas) / 2, l: L - 14 - g, h: bas - haut };
-    tube.ecran = large && e.l >= 190 && e.h >= 180 ? e : null;
+    tube.ecran = large && e.l >= 190 && e.h >= 120 ? e : null;
     tube.etiquettes = new Map(
       niveau.gelules
         .filter((g) => g.marques.length)
         .map((g) => [
           g,
           tube.ecran
-            ? etiquette(g, e.l - 28, Math.min(26, e.l / 9), 12.5)
+            ? etiquette(g, e.l - 28, Math.min(26, e.l / 9, e.h / 7), 12)
             : etiquette(g, l - 24, 16, 11),
         ]),
     );
@@ -913,7 +913,7 @@
     const rangs = [[]];
     let reste = large;
     for (const [marque, part] of g.marques) {
-      const px = Math.max(mini, base * Math.sqrt(part / g.marques[0][1])),
+      const px = Math.max(mini, base * (part ? Math.sqrt(part / g.marques[0][1]) : 0.65)),
         nom = marque.toUpperCase();
       police(px, 800);
       const l = c.measureText(nom).width + px * 0.6; // place du ®
@@ -1127,8 +1127,10 @@
       c.stroke(new Path2D(cible));
     }
     police(22 * Math.max(1, 0.75 / s), 750);
-    c.textAlign = 'center';
-    for (const [a, b, mot] of mots) c.fillText(mot, a, b);
+    for (const [a, b, mot, cote = 'center'] of mots) {
+      c.textAlign = cote;
+      c.fillText(mot, a, b);
+    }
     if (bloque) {
       // Signe d’arrêt : la cible est bloquée. Pas de ✗, réservé aux erreurs.
       const [a, b] = bloque;

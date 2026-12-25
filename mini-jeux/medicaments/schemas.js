@@ -2,8 +2,8 @@
 
 // Dessins du niveau « Mécanismes et indications » du tri. Chacun a son cadre [x, y, largeur, hauteur], un
 // tracé à la couleur de la matière, et en jaune ce qu’il faut regarder (« cible »). « bloque » : où poser le
-// signe d’arrêt. « mots » : [x, y, texte], centrés. Les mécanismes sont à l’échelle d’un cadre de 240 environ,
-// les indications sur la grille de 32 des pictogrammes du jeu principal (data/pictogrammes.js).
+// signe d’arrêt. « mots » : [x, y, texte], centrés sur x, ou à partir de x avec 'left'. Les mécanismes sont à
+// l’échelle d’un cadre de 240 environ, les indications sur la grille de 32 de data/pictogrammes.js.
 const schemas = (() => {
   const nephron =
       'M17 44a17 17 0 1 0 34 0 17 17 0 1 0-34 0M26 40c4-8 8 8 12 0s5 8 6 6M27 50c4-6 8 6 13 0' +
@@ -35,9 +35,14 @@ const schemas = (() => {
       trait: nephron,
       cible: 'M187 92v76M148 130h24',
       bloque: [187, 130],
-      mots: [[258, 137, 'Na⁺']],
+      mots: [[238, 137, 'Na⁺', 'left']],
     },
-    beta1: { cadre: [6, 30, 228, 180], trait: coeur, bloque: [104, 116], mots: [[146, 124, 'β1']] },
+    beta1: {
+      cadre: [6, 30, 228, 180],
+      trait: coeur,
+      bloque: [104, 116],
+      mots: [[126, 124, 'β1', 'left']],
+    },
     conversion: {
       cadre: [6, 50, 258, 120],
       trait: 'M16 110a28 28 0 1 0 56 0 28 28 0 1 0-56 0M198 110a28 28 0 1 0 56 0 28 28 0 1 0-56 0',
@@ -71,7 +76,7 @@ const schemas = (() => {
       cadre: [6, 30, 228, 180],
       trait: `${coeur}M84 66a6 6 0 1 0 .1 0M90 76c8 5 14 11 19 18M120 118v20m0 0c-6 18-22 26-34 22m34-22c6 18 22 26 34 22`,
       bloque: [120, 104],
-      mots: [[170, 111, 'Ca²⁺']],
+      mots: [[142, 111, 'Ca²⁺', 'left']],
     },
     // ---------- Indications ----------
     oedeme: picto(
