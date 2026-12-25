@@ -928,7 +928,7 @@ contenus.neuro = {
       melodies: [
         '0..3 ..4. 7... 5.4. 3--- ..2. 0.2. ....',
         '7.9. ..7. 5..4 ..3. 4--- 2.3. 0--- ....',
-        '4.5. 7... 10--- 9.7. 5... 4.3. 2--- 0---',
+        '4.5. 7... a--- 9.7. 5... 4.3. 2--- 0---',
       ],
     },
     // Le souvenir : une boîte à musique au piano, la mélodie revient avec une note qui manque.

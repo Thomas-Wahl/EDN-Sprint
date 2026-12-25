@@ -5,10 +5,11 @@
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- Contenu : une famille par fichier (contenu/calendrier-….js) ----------
-  const { niveaux, matiere, durees, questions, morceaux } = choisirFamille(),
+  const { niveaux, matiere, titre, durees: communes, questions, morceaux } = choisirFamille(),
     theme = themes[matiere];
   for (const [i, n] of niveaux.entries()) {
     n.morceau = morceaux[i];
+    n.durees ??= communes; // les six durées de la famille, ou celles du niveau
     n.cartes = n.cartes.map(([id, noms, cas, question, justes, retenir]) => ({
       id,
       noms,
@@ -30,7 +31,7 @@
       return vide;
     }
   };
-  let niveau, sauve;
+  let niveau, sauve, durees;
   const sues = (n, s) => n.cartes.filter((x) => s.su[x.id]).length;
   function garder() {
     try {
@@ -159,7 +160,7 @@
     $('pause').disabled = false;
     dire(
       sauve.aide
-        ? 'Si tu hésites, la bonne durée s’allume en jaune.'
+        ? 'Si tu hésites, la bonne durée s’allume.'
         : 'Une boucle tourne : trouve la durée pour la libérer.',
     );
     mesurer();
@@ -254,7 +255,7 @@
     const reste = dateDe(n) - audio.currentTime;
     if (reste > 0.5) musique.riser(audio.currentTime, reste);
   }
-  // La bonne durée s’affiche toute seule, en jaune.
+  // La bonne durée s’affiche toute seule.
   function montrer() {
     const a = partie.carte;
     a.corrige = 0;
@@ -376,27 +377,31 @@
 
   // ---------- Plateau ----------
   const element = (k) => $('durees').children[k];
-  // Un petit calendrier : 28 jours, ou 12 mois.
-  const jours = ({ jours, sombre = 0 }) =>
-      Array.from(
-        { length: 28 },
+  // Un petit calendrier : 28 jours (42 pour les durées de plus de quatre semaines), ou 12 mois.
+  const jours = ({ jours, sombre = 0 }) => {
+      const rangs = jours > 28 ? 6 : 4,
+        pas = 52 / rangs;
+      return Array.from(
+        { length: rangs * 7 },
         (_, i) =>
-          `<rect class="${i < jours ? 'plein' : ''}${i < jours && i >= jours - sombre ? ' clair' : ''}" x="${(i % 7) * 13}" y="${Math.floor(i / 7) * 13}" width="10" height="10" rx="2"/>`,
-      ).join(''),
+          `<rect class="${i < jours ? 'plein' : ''}${i < jours && i >= jours - sombre ? ' clair' : ''}" x="${(i % 7) * 13}" y="${(Math.floor(i / 7) * pas).toFixed(1)}" width="10" height="${(pas - (rangs > 4 ? 2 : 3)).toFixed(1)}" rx="2"/>`,
+      ).join('');
+    },
     mois = ({ mois, suite }) =>
       Array.from(
         { length: 12 },
         (_, i) =>
           `<rect class="${i < mois ? 'plein' : ''}" x="${(i % 6) * 15.5}" y="${Math.floor(i / 6) * 19 + (suite ? 0 : 7)}" width="12.500" height="15" rx="2.500"/>`,
       ).join('') + (suite ? '<path d="M20 44h50m-6-4 6 4-6 4"/>' : '');
-  $('durees').innerHTML = durees
-    .map(
-      (d, i) =>
-        `<button class="duree" type="button" data-k="${i}"><svg viewBox="-1 -1 91 51" aria-hidden="true">${d.jours ? jours(d) : mois(d)}</svg><span>${d.nom}${d.note ? ` <small>${d.note}</small>` : ''}</span><kbd>${i + 1}</kbd></button>`,
-    )
-    .join('');
-  // Les questions du niveau, côte à côte : celle de la carte s’allume.
+  // Les durées et les questions du niveau, côte à côte : la question de la carte s’allume.
   function installer() {
+    durees = niveau.durees;
+    $('durees').innerHTML = durees
+      .map(
+        (d, i) =>
+          `<button class="duree" type="button" data-k="${i}"><svg viewBox="-1 -1 91 51" aria-hidden="true">${d.jours ? jours(d) : mois(d)}</svg><span>${d.nom}${d.note ? ` <small>${d.note}</small>` : ''}</span><kbd>${i + 1}</kbd></button>`,
+      )
+      .join('');
     $('questions').innerHTML = niveau.questions
       .map((q) => `<em data-q="${q}">${questions[q].nom}</em>`)
       .join('');
@@ -666,9 +671,9 @@
     $('noms').innerHTML = '';
     vider();
     ajusterBoite($('dci'), $('noms'));
-    dire('Six durées, toujours les mêmes.');
+    dire('Six durées, toujours à la même place.');
     mesurer();
-    $('famille').textContent = theme.label;
+    $('famille').textContent = titre ?? theme.label;
     $('nomNiveau').textContent = `Le calendrier · ${niveau.nom}`;
     $('niveaux').innerHTML = niveaux
       .map(

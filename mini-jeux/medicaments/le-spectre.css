@@ -1,0 +1,299 @@
+.tete {
+  margin-bottom: 0;
+}
+
+/* La boîte de l’antibiotique, puis les huit colonnes : toujours les mêmes bactéries, à la même place. */
+.table {
+  position: absolute;
+  inset: 74px 16px 16px;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(170px, 240px) minmax(0, 860px);
+  justify-content: center;
+  gap: clamp(12px, 2.4vw, 30px);
+}
+.spectre {
+  --violet: #c3a6ff;
+  --rose: #ff9ad5;
+  position: relative;
+  display: grid;
+  grid-template: 24px minmax(0, 1fr) / repeat(8, minmax(0, 1fr));
+  gap: 4px clamp(4px, 0.8vw, 9px);
+}
+/* La coloration de Gram, au-dessus de ses colonnes : violette ou rose, comme au microscope. */
+.gram {
+  align-self: end;
+  padding-bottom: 2px;
+  border-bottom: 3px solid var(--couleur);
+  color: var(--couleur);
+  font-size: 14.5px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+.gram.positif {
+  --couleur: var(--violet);
+  grid-area: 1 / 1 / auto / span 4;
+}
+.gram.negatif {
+  --couleur: var(--rose);
+  grid-area: 1 / 5 / auto / span 2;
+}
+.colonne {
+  --etat: hsl(var(--subject-hue) 46% 40%);
+  position: relative;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 5px 2px 7px;
+  border: 1.5px solid var(--etat);
+  border-radius: 11px;
+  background: #0b1020ee;
+  color: #f2f5fb;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+/* La place où poussent les bactéries, dessinées sur la toile « colonies ». */
+.culture {
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  min-height: 40px;
+}
+.colonne b {
+  display: grid;
+  align-content: center;
+  height: 2.5em;
+  font-size: 14.5px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  hyphens: manual;
+}
+.colonne kbd {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  z-index: 1;
+  min-width: 1.6em;
+  padding: 1px 3px;
+  border: 1px solid #8292af55;
+  border-radius: 5px;
+  background: #0b1020;
+  color: #8f9cb6;
+  font: 11.5px system-ui;
+}
+.etat {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--etat);
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+/* Le nom d’un état qui n’est pas une réponse, écrit le long de la colonne. */
+.etat small {
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+  font-size: 14px;
+  font-weight: 700;
+}
+#colonies {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  .colonne:not(.juste, .faux, .montre):hover {
+    border-color: #dfe6f5;
+  }
+}
+/* La tête de lecture : le temps qui passe d’une colonne à l’autre. */
+.colonne.passe {
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.colonne.juste {
+  --etat: #8ff0b2;
+  background: linear-gradient(#0f2a1fee, #1d5a3cee);
+}
+.colonne.juste.passe {
+  background: linear-gradient(#1d5a3c, #2f8a5c);
+  box-shadow: 0 0 18px #8ff0b288;
+}
+.colonne.faux {
+  --etat: #ff9b91;
+  background: #3a1016ee;
+}
+.colonne.refuse {
+  animation: refuse 0.3s;
+}
+.colonne.montre {
+  --etat: var(--montre);
+  background: linear-gradient(#0e1a2aee, var(--montre-clair));
+}
+.colonne.montre.passe {
+  box-shadow: 0 0 18px color-mix(in srgb, var(--montre) 55%, transparent);
+}
+.colonne.variable {
+  --etat: #b9c5de;
+  background: repeating-linear-gradient(-45deg, #ffffff12 0 5px, #0000 5px 12px), #0b1020ee;
+}
+.colonne.guide {
+  border-color: var(--montre);
+  background: var(--montre-clair);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--montre) 45%, transparent);
+}
+@keyframes refuse {
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+/* Au drop, tout le spectre s’allume. */
+.table.drop {
+  animation: drop 0.5s ease-out;
+}
+@keyframes drop {
+  12% {
+    transform: scale(1.02);
+    filter: brightness(1.4);
+  }
+}
+
+/* Bilan : le spectre de chaque antibiotique, une colonne par bactérie. */
+#carnet td,
+#carnet thead th {
+  width: 9%;
+  padding-inline: 2px;
+  text-align: center;
+}
+#carnet thead th {
+  border-top: 0;
+  color: var(--accent);
+  font-size: 12.5px;
+  hyphens: manual;
+}
+#carnet th:first-child {
+  width: 28%;
+  text-align: left;
+}
+#carnet td {
+  color: #7f8ca8;
+}
+#carnet .tue {
+  color: #8ff0b2;
+  font-weight: 800;
+}
+
+@media (max-width: 1000px) {
+  .colonne b {
+    font-size: 12px;
+  }
+}
+@media (max-width: 700px) {
+  .colonne kbd {
+    display: none;
+  }
+}
+/* En hauteur : la boîte devient un bandeau, puis deux rangées de quatre colonnes. */
+@media (max-width: 800px) and (orientation: portrait) {
+  .table {
+    inset: 66px 8px 8px;
+    grid-template: 104px minmax(0, 1fr) / minmax(0, 1fr);
+    gap: 10px;
+  }
+  .boite {
+    flex-direction: row;
+    align-self: stretch;
+    height: auto;
+    margin-right: 8px;
+    border-top-width: 2px;
+    border-left-width: 9px;
+  }
+  .face {
+    flex: 0 0 44%;
+  }
+  .bandeau {
+    flex: 1;
+    display: grid;
+    align-content: center;
+    padding: 6px 10px;
+  }
+  .voyants {
+    top: 6px;
+    right: 6px;
+  }
+  .spectre {
+    grid-template: 20px minmax(0, 1fr) 20px minmax(0, 1fr) / repeat(4, minmax(0, 1fr));
+    gap: 3px 6px;
+  }
+  .gram {
+    font-size: 13px;
+  }
+  .gram.negatif {
+    grid-area: 3 / 1 / auto / span 2;
+  }
+  .colonne:nth-of-type(n + 5) {
+    grid-row: 4;
+  }
+  .colonne b {
+    font-size: 13.5px;
+  }
+}
+@media (max-width: 380px) and (orientation: portrait) {
+  .face {
+    flex-basis: 36%;
+  }
+  .colonne b {
+    font-size: 12px;
+  }
+}
+@media (max-width: 700px) and (max-height: 700px) and (orientation: portrait) {
+  .table {
+    grid-template-rows: 76px minmax(0, 1fr);
+    gap: 7px;
+  }
+}
+@media (max-width: 500px) and (max-height: 600px) {
+  .table {
+    top: 14px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .table {
+    inset: 60px 12px 10px;
+    grid-template: minmax(0, 1fr) / minmax(140px, 190px) minmax(0, 700px);
+  }
+  .colonne b {
+    font-size: 12px;
+  }
+}
+@media (max-height: 560px) {
+  .tete {
+    height: 34px;
+  }
+  .colonne kbd {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .boite.entre,
+  .table.drop {
+    animation: none;
+  }
+  .colonne.refuse {
+    animation-timing-function: steps(1);
+  }
+}
+/* Très petit écran : les trois niveaux ne tiennent pas sur une ligne. */
+@media (max-width: 350px) {
+  .niveaux {
+    flex-wrap: wrap;
+  }
+}

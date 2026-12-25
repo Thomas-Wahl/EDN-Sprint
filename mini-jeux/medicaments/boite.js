@@ -368,6 +368,54 @@ function tracerNeurones(c, { L, H, teinte }, battue, bat) {
   });
   c.fill();
 }
+// Une culture de bacilles dérive lentement ; chacun s’allonge pendant quatre temps, s’étrangle, puis se divise.
+function tracerCulture(c, { L, H, teinte }, battue, bat) {
+  const pas = Math.max(88, H * 0.24),
+    avance = battue * 0.1,
+    tirage = (k, n) => {
+      const v = Math.sin(k * 127.1 + n * 311.7) * 43758.5453;
+      return v - Math.floor(v);
+    },
+    ep = H * 0.034;
+  c.lineWidth = 1.8;
+  c.lineJoin = 'round';
+  c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.3 + bat * 0.2})`;
+  c.fillStyle = `hsl(${teinte} 46% 34% / .4)`;
+  for (let k = Math.floor(avance) - 2; k <= Math.ceil(avance + L / pas) + 1; k++)
+    for (let rang = 0; rang < 2; rang++) {
+      const n = k * 2 + rang,
+        // Chacun à son tour : le quart d’entre eux se divise à chaque temps.
+        phase = (((battue + (n % 4) + 4) % 4) + 4) % 4,
+        part = 1 - (1 - (phase % 1)) ** 3,
+        long = ep * (1.7 + 0.55 * (Math.floor(phase) + part)),
+        taille = phase > 3 ? ep * 0.62 * part : 0, // l’étranglement
+        r = ep;
+      c.save();
+      c.translate(
+        (k - avance + rang * 0.5 + tirage(n, 1) * 0.35) * pas,
+        H * (0.12 + 0.24 * rang + 0.2 * tirage(n, 2)),
+      );
+      c.rotate((tirage(n, 3) - 0.5) * 2.2 + Math.sin(battue * 0.25 + n) * 0.06);
+      c.beginPath();
+      c.arc(-long / 2, 0, r, Math.PI / 2, (Math.PI * 3) / 2);
+      c.quadraticCurveTo(-long * 0.12, -r, 0, -r + taille);
+      c.quadraticCurveTo(long * 0.12, -r, long / 2, -r);
+      c.arc(long / 2, 0, r, -Math.PI / 2, Math.PI / 2);
+      c.quadraticCurveTo(long * 0.12, r, 0, r - taille);
+      c.quadraticCurveTo(-long * 0.12, r, -long / 2, r);
+      c.closePath();
+      c.fill();
+      c.stroke();
+      // Le chromosome, un noyau diffus par moitié.
+      c.beginPath();
+      for (const x of phase > 2 ? [-long * 0.32, long * 0.32] : [0]) {
+        c.moveTo(x + r * 0.55, 0);
+        c.ellipse(x, 0, r * 0.55, r * 0.3, 0, 0, 7);
+      }
+      c.stroke();
+      c.restore();
+    }
+}
 // Une ligne ne commence jamais par « : », « ? » ou « % », ni par une unité.
 const lier = (texte) => texte.replace(/ (?=[:;?!%»]|ms\b|°C)|(?<=«) /g, '\u00a0');
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
@@ -378,4 +426,5 @@ const fonds = {
   endo: tracerGlycemie,
   psy: tracerNeurones,
   neuro: tracerNeurones,
+  infectio: tracerCulture,
 };

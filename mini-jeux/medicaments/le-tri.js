@@ -282,7 +282,7 @@
   const fiche = (g) => {
     const nom = entier(g.classe);
     // Un sigle garde ses majuscules.
-    return `${/^[A-Z]{2}/.test(nom) ? nom : nom[0].toLowerCase() + nom.slice(1)}. ${g.retenir}.`;
+    return `${/^[A-Z][A-Z\d]/.test(nom) ? nom : nom[0].toLowerCase() + nom.slice(1)}. ${g.retenir}.`;
   };
   const place = () => (audio.currentTime - partie.active.t0) / (temps() * niveau.cran); // crans parcourus
   // Un clic par étage : la famille, puis la classe, parfois la sous-classe.

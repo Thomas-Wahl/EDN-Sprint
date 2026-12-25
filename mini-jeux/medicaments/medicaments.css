@@ -5,7 +5,7 @@
   --montre-clair: #3a3216;
   --montre-sombre: #262111;
 }
-:root[data-matiere='rhumato'] {
+:root:is([data-matiere='rhumato'], [data-matiere='infectio']) {
   --montre: #8fd8ff;
   --montre-clair: #173547;
   --montre-sombre: #102433;
