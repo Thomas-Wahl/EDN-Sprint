@@ -480,3 +480,10 @@
     animation-timing-function: steps(1);
   }
 }
+/* Un nom de mesure long, comme « Triglycérides », tient sur sa piste étroite. */
+@media (max-width: 900px) {
+  .piste b.long {
+    font-size: clamp(9.5px, 3.05vw, 12.5px);
+    line-height: 1.38;
+  }
+}

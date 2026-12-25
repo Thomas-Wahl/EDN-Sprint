@@ -244,6 +244,11 @@
 
   // Chaque réglage à trouver a sa réponse : un appui de plus ne compte pas.
   const complet = (a) => aTrouver(a).every((k) => a.etats[k]);
+  // « il monte », « elle baisse », « ils baissent » : le pronom vient de la mesure.
+  const verbe = (k, sens) => {
+    const { pronom = 'il' } = niveau.cibles[k];
+    return `${pronom} ${sens > 0 ? 'monte' : 'baisse'}${pronom.endsWith('s') ? 'nt' : ''}`;
+  };
 
   // Une réponse : un curseur et son sens, ou une zone du corps.
   function repondre(cle, sens) {
@@ -259,17 +264,14 @@
       etat(k, 'juste');
       noteDe(aTrouver(a).filter((q) => a.etats[q] === 'juste').length);
       ouvrirPiste(k, sens);
-      dire(
-        niveau === corps ? `✓ ${voulu}` : `✓ ${nom} : il ${sens > 0 ? 'monte' : 'baisse'}.`,
-        'oui',
-      );
+      dire(niveau === corps ? `✓ ${voulu}` : `✓ ${nom} : ${verbe(k, sens)}.`, 'oui');
       if (a.guide) {
         a.guide = null;
         eteindre();
       }
       a.secours = t + temps() * 2;
       verifier();
-    } else if (niveau === corps ? rare : rare?.[0] === sens) {
+    } else if (niveau === corps ? rare : rare?.[0] === sens || rare?.[0] === 0) {
       hesiter(k);
       dire(
         `${nom} : ${niveau === corps ? rare : rare[1]}`.replace(
@@ -289,8 +291,8 @@
         niveau === corps
           ? `✗ ${nom} : ce n’est pas un effet à retenir ici.`
           : voulu
-            ? `✗ ${nom} : c’est l’inverse, il ${voulu > 0 ? 'monte' : 'baisse'}.`
-            : `✗ ${nom} : il ne bouge pas ici.`,
+            ? `✗ ${nom} : c’est l’inverse, ${verbe(k, voulu)}.`
+            : `✗ ${nom} : pas d’effet à retenir ici.`,
         'non',
       );
       mesurer();
@@ -454,7 +456,7 @@
   $('pistes').innerHTML = Object.entries(mesures)
     .map(
       ([k, { nom, symbole }], i) =>
-        `<div class="piste" data-k="${k}" role="group" aria-label="${nom}"><span class="symbole" aria-hidden="true">${symbole}</span><div class="rail"><i class="niveau"></i><i class="fente"></i><i class="plein"></i><button class="cote haut" type="button" data-sens="1" aria-label="${nom} : monte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button><button class="cote bas" type="button" data-sens="-1" aria-label="${nom} : baisse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><i class="poignee"></i></div><b>${nom}</b><small class="etat"></small><kbd>${i + 1}</kbd></div>`,
+        `<div class="piste" data-k="${k}" role="group" aria-label="${nom}"><span class="symbole" aria-hidden="true">${symbole}</span><div class="rail"><i class="niveau"></i><i class="fente"></i><i class="plein"></i><button class="cote haut" type="button" data-sens="1" aria-label="${nom} : monte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button><button class="cote bas" type="button" data-sens="-1" aria-label="${nom} : baisse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><i class="poignee"></i></div><b${nom.length > 11 ? ' class="long"' : ''}>${nom}</b><small class="etat"></small><kbd>${i + 1}</kbd></div>`,
     )
     .join('');
   // Corps : des traits épais, tracés une fois en couleur puis une fois en sombre, un peu plus fins.
@@ -686,17 +688,19 @@
   }
   // Ce que le tracé montre. En cardiologie : pouls lent ou rapide ; onde T ample si le potassium monte, plate s’il baisse ;
   // QT court si le calcium monte, long s’il baisse ; torsades de pointes avec le sotalol.
-  const trace = { rythme: 1, t: 0.26, large: 0.05, qt: 0.72, torsade: 0, calme: 0 };
+  const trace = { rythme: 1, t: 0.26, large: 0.05, qt: 0.72, torsade: 0, calme: 0, sucre: 0 };
   function tracer(effets) {
-    const { k = 0, ca = 0, pouls = 0, coeur } = effets,
+    const { k = 0, ca = 0, pouls = 0, gly = 0, coeur } = effets,
       a = partie?.carte;
     Object.assign(trace, {
-      calme: a ? Object.keys(effets).length / aTrouver(a).length : 0,
+      // Seul le niveau du corps apaise le tracé ; au bilan, il suit les mesures.
+      calme: a && niveau === corps ? Object.keys(effets).length / aTrouver(a).length : 0,
       rythme: [0.5, 1, 2][pouls + 1],
       t: [0.05, 0.26, 0.8][k + 1],
       large: k > 0 ? 0.032 : 0.05,
       qt: [0.82, 0.72, 0.64][ca + 1],
       torsade: coeur ? 1 : 0,
+      sucre: gly,
     });
   }
   function onde(battue) {
@@ -727,7 +731,16 @@
     }
     return 0.12 + y * (0.88 - 0.72 * trace.calme);
   }
-  const signal = { rhumato: influx }[matiere] ?? onde;
+  // En endocrinologie : la glycémie et ses pics après les repas, plus haute ou plus basse selon le médicament.
+  function glycemie(battue) {
+    const p = (battue / 6) % 1,
+      bosse = (centre, large) => Math.exp(-(((p - centre) / large) ** 2)),
+      repas = bosse(0.2, 0.07) + 0.75 * bosse(0.36, 0.1) + 0.9 * bosse(0.74, 0.08);
+    return (
+      0.12 + 0.24 * trace.sucre + repas * (0.42 + 0.16 * trace.sucre) * (1 - 0.6 * trace.calme)
+    );
+  }
+  const signal = { rhumato: influx, endo: glycemie }[matiere] ?? onde;
   function ecg(t) {
     const { x, l, h, points } = moniteur,
       n = points.length;
