@@ -6,8 +6,8 @@
 
   // ---------- Contenu : famille « Tension et cœur » (objectifs 330-02 à 330-05) ----------
   // Couleur, pictogramme et motifs d’arpège viennent de la matière du jeu principal (data/themes.js).
-  const matiere = themes.cardio;
-  const morceau = (id) => musicBanks.find((b) => b.id === id);
+  const matiere = 'cardio',
+    theme = themes[matiere];
   // Une clé par tiroir ; l’ordre des tiroirs ne change jamais.
   const tiroirs = {
     anse: { nom: 'Diurétique de l’anse' },
@@ -30,7 +30,6 @@
       nom: 'Molécules',
       titre: 'Molécules',
       quoi: ['molécule', 'molécules'],
-      morceau: morceau('systole'),
       tempos: [112, 120, 128, 138],
       cran: 1, // temps de musique par cran de l’éprouvette
       chutes: [11, 11, 9, 9], // crans avant le fond, à chaque tempo
@@ -80,7 +79,6 @@
       nom: 'Mécanismes et indications',
       titre: 'Mécanismes et indications',
       quoi: ['carte', 'cartes'],
-      morceau: morceau('tachycardie'),
       tempos: [152, 160, 172, 184],
       cran: 2,
       chutes: [10, 10, 9, 9],
@@ -193,8 +191,68 @@
     );
   }
 
-  // ---------- Musique : les morceaux « Systole » et « Tachycardie » du jeu principal ----------
+  // ---------- Musique ----------
+  // Les airs (accords et mélodies) sont ceux du tri et ne servent nulle part ailleurs. L’habillage (tonalité,
+  // batterie, basse, timbres) suit la matière ; l’arpège joue son motif, comme dans le jeu principal.
+  const airs = [
+    {
+      chords: [
+        [0, 5, 3, 4],
+        [0, 2, 5, 6],
+      ],
+      melodies: [
+        '0..0.4-. 2..2.4-. 4..4.7-. 6-4-2-..',
+        '7..7.6-. 4..4.2-. 0..0.2-. 4-6-4-..',
+        '4..4.2-. 0..0.4-. 7..7.6-. 4-------',
+      ],
+    },
+    {
+      chords: [
+        [0, 3, 5, 4],
+        [5, 6, 0, 2],
+      ],
+      melodies: [
+        '0--4--2- ..4--7-- 6--4--2- 4-------',
+        '7--6--4- ..2--4-- 0--2--4- 6-4-2---',
+        '4--2--0- ..2--4-- 7--6--4- 2-------',
+      ],
+    },
+  ];
+  const mineur = [0, 2, 3, 5, 7, 8, 10];
+  const habillages = {
+    cardio: [
+      // Big room dont la grosse caisse bat comme un cœur : deux coups rapprochés, puis un silence.
+      {
+        id: 'tri-diastole',
+        key: 46,
+        scale: mineur,
+        kick: 'x..x .... x..x ....',
+        snare: '.... x... .... x...',
+        hat: '..x. ..x. ..x. ..xx',
+        bass: { synth: 'sub', pattern: '0..0 ..2. 0..0 ..z.' },
+        arp: 'pluck',
+        lead: 'supersaw',
+        bright: 6000,
+      },
+      // Drum & bass avec une extrasystole : un coup de grosse caisse en avance sur le temps.
+      {
+        id: 'tri-extrasystole',
+        key: 43,
+        scale: mineur,
+        kick: 'x... ...x ..x. ....',
+        snare: '.... x... .... x...',
+        hat: 'x.xx x.x. x.xx x.x.',
+        bass: { synth: 'reese', pattern: '0--- --.0 --4- 2---' },
+        arp: 'bell',
+        lead: 'supersaw',
+        bright: 5800,
+      },
+    ],
+  };
+  niveaux.forEach((n, i) => (n.morceau = { ...habillages[matiere][i], ...airs[i] }));
+
   // Chaque tiroir est une note de leur gamme : bien ranger joue une mélodie. La série ajoute les couches.
+  const volume = 0.55;
   let audio,
     musique,
     voileSon,
@@ -203,7 +261,7 @@
     if (audio) return;
     audio = new (window.AudioContext || window.webkitAudioContext)();
     musique = new SprintMusic(audio);
-    musique.bus.gain.value = muet ? 0 : 0.62;
+    musique.bus.gain.value = muet ? 0 : volume;
     // Filtre refermé un instant après une erreur.
     voileSon = audio.createBiquadFilter();
     voileSon.frequency.value = 18000;
@@ -220,7 +278,7 @@
       pas,
       15 / partie.bpm,
       energie(t),
-      matiere,
+      theme,
       niveau.morceau,
       partie.passe && partie.serie >= 9 ? 4 : 1,
       t,
@@ -506,7 +564,7 @@
   // ---------- Dessin : une éprouvette graduée où la formule se construit, sur le sol et le ciel de la piste ----------
   const toile = $('toile'),
     c = toile.getContext('2d');
-  const teinte = matiere.hue;
+  const teinte = theme.hue;
   const accent = `hsl(${teinte} 83% 77%)`,
     vert = '#8ff0b2',
     rouge = '#ff9b91',
@@ -986,7 +1044,7 @@
   $('son').onclick = () => {
     muet = !muet;
     $('son').setAttribute('aria-pressed', String(!muet));
-    if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : 0.62, audio.currentTime, 0.02);
+    if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : volume, audio.currentTime, 0.02);
   };
   $('plein').hidden = !document.fullscreenEnabled;
   const pleinEcran = () => {
@@ -1025,7 +1083,7 @@
     garnir(true);
     annoncer('Un tiroir par classe.');
     mesurer();
-    $('famille').textContent = matiere.label;
+    $('famille').textContent = theme.label;
     $('nomNiveau').textContent = `Le tri · ${niveau.titre}`;
     $('niveaux').innerHTML = niveaux
       .map(
