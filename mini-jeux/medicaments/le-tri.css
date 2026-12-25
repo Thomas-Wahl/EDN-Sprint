@@ -570,6 +570,10 @@ h2 {
   .armoire[data-n] b {
     font-size: 12px;
   }
+  .pastilles i {
+    width: 6px;
+    height: 6px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .tiroir.juste,
