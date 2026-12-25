@@ -6,9 +6,6 @@
 .tete {
   margin-bottom: 0;
 }
-#dit.doute {
-  color: #dfe6f5;
-}
 
 /* La table : la boîte du médicament, puis les pistes ou le corps. */
 .table {
@@ -18,31 +15,6 @@
   grid-template: minmax(0, 1fr) / minmax(170px, 240px) minmax(0, 620px);
   justify-content: center;
   gap: clamp(12px, 3vw, 34px);
-}
-
-/* Voyants : un par réglage à trouver. */
-.voyants {
-  position: absolute;
-  top: 8px;
-  right: 9px;
-  display: flex;
-  gap: 5px;
-}
-.voyants i {
-  width: 12px;
-  height: 12px;
-  border: 1.5px solid #cdd6ea;
-  border-radius: 50%;
-  background: #0b1020;
-}
-.voyants .juste {
-  border-color: #8ff0b2;
-  background: #8ff0b2;
-  box-shadow: 0 0 9px #8ff0b2;
-}
-.voyants .montre {
-  border-color: var(--montre);
-  background: var(--montre);
 }
 
 /* Niveau 1 : une piste par mesure du bilan. */

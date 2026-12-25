@@ -324,123 +324,6 @@
   }
 }
 
-/* Les tampons : un pour délivrer, trois ou quatre au retour, toujours les mêmes. */
-.tampons {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(0, 1fr);
-  gap: 8px;
-  height: 62px;
-}
-.tampons button {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  height: 100%;
-  padding: 6px 12px 9px;
-  border: 1px solid #8292af66;
-  border-radius: 10px;
-  background: linear-gradient(#17223b, #111a2f);
-  box-shadow: inset 0 -4px 0 #0a1020;
-  color: #e3eaf7;
-  font-size: 19px;
-  font-weight: 700;
-}
-.tampons svg {
-  flex: none;
-  width: 28px;
-  height: 28px;
-  fill: none;
-  stroke: var(--accent);
-  stroke-width: 2.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.tampons kbd {
-  position: absolute;
-  right: 8px;
-  top: 7px;
-  min-width: 1.6em;
-  padding: 1px 5px;
-  border: 1px solid #8292af55;
-  border-radius: 5px;
-  color: #8f9cb6;
-  font: 12px system-ui;
-}
-@media (hover: hover) {
-  .tampons button:not(:disabled):hover {
-    border-color: #c6d3ed;
-  }
-}
-.tampons button:disabled {
-  opacity: 0.45;
-}
-.tampons .presse {
-  transform: translateY(3px);
-  box-shadow: none;
-}
-.tampons .guide {
-  border-color: var(--montre);
-  background: linear-gradient(#3a3216, #262111);
-  box-shadow: 0 0 20px #ffe08a66;
-}
-.tampons .juste {
-  border-color: #8ff0b2;
-  background: #173a2a;
-  opacity: 1;
-}
-.tampons .faux {
-  border-color: #ff9b91;
-  background: #5a141c;
-  opacity: 1;
-}
-.tampons .montre {
-  border-color: var(--montre);
-  background: #262111;
-  opacity: 1;
-}
-.tampons :is(.juste, .faux, .montre)::after {
-  position: absolute;
-  right: 11px;
-  bottom: 9px;
-  font-size: 18px;
-  line-height: 1;
-}
-.tampons .juste::after {
-  content: '✓';
-  color: #8ff0b2;
-}
-.tampons .faux::after {
-  content: '✗';
-  color: #ff9b91;
-}
-
-@media (max-width: 700px) {
-  .tampons {
-    height: 54px;
-    gap: 6px;
-  }
-  .tampons button {
-    gap: 7px;
-    padding: 4px 6px 7px;
-    font-size: clamp(13px, 4vw, 17px);
-  }
-  .tampons svg {
-    width: 22px;
-    height: 22px;
-  }
-  .tampons kbd {
-    display: none;
-  }
-  .tampons :is(.juste, .faux, .montre)::after {
-    right: 6px;
-    top: 5px;
-    bottom: auto;
-    font-size: 15px;
-  }
-}
 /* En hauteur : le patient devient un bandeau, au-dessus de la feuille. */
 @media (max-width: 700px) and (orientation: portrait) {
   .comptoir {
@@ -488,23 +371,6 @@
     right: 24px;
   }
 }
-/* Trois tampons sur un écran étroit : le dessin passe au-dessus du mot. */
-@media (max-width: 480px) {
-  .tampons button:not(:only-child) {
-    flex-direction: column;
-    gap: 0;
-    font-size: 14px;
-  }
-  .tampons button:not(:only-child) svg {
-    width: 20px;
-    height: 20px;
-  }
-  /* Avec l’antidote, il y en a quatre. */
-  .tampons:has(:nth-child(4)) button {
-    padding-inline: 2px;
-    font-size: clamp(11.5px, 3.5vw, 14px);
-  }
-}
 @media (max-width: 700px) and (max-height: 700px) and (orientation: portrait) {
   .comptoir {
     grid-template-rows: 70px minmax(0, 1fr);
@@ -535,9 +401,6 @@
   }
   .cachet {
     font-size: 17px;
-  }
-  .tampons {
-    height: 46px;
   }
 }
 @media (max-width: 500px) and (max-height: 600px) {
@@ -571,28 +434,6 @@
   }
   .cachet {
     font-size: 18px;
-  }
-}
-@media (max-height: 560px) {
-  .tampons {
-    height: 40px;
-    gap: 6px;
-  }
-  .tampons button {
-    padding: 2px 10px 5px;
-    font-size: 15px;
-  }
-  .tampons svg {
-    width: 20px;
-    height: 20px;
-  }
-  .tampons kbd {
-    top: 4px;
-  }
-  .tampons :is(.juste, .faux, .montre)::after {
-    right: 40px;
-    bottom: 11px;
-    font-size: 15px;
   }
 }
 /* Écran bas : la feuille prend toute la hauteur, les compteurs passent au-dessus du patient. */

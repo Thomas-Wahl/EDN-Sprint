@@ -138,11 +138,12 @@ Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque
 | --- | --- |
 | `le-tri` | une molécule, un mécanisme ou une indication : trouver sa famille, puis sa classe, en rythme |
 | `table-de-mixage` | un médicament : régler ce qu'il fait monter ou baisser (potassium, sodium, calcium, pouls), puis toucher les zones du corps où il se fait sentir, avant le drop |
+| `la-cascade` | sang seulement : un médicament, poser le verrou sur le point de la coagulation qu'il bloque, avant que le caillot ferme le vaisseau ; puis l'analyse à demander et l'antidote. Remplace la table de mixage pour cette famille |
 | `ordonnance` | un patient : barrer les lignes dangereuses pour lui, puis délivrer ; au retour, continuer, remplacer, arrêter ou donner un antidote |
 
 Les médicaments sont rangés par famille : tension et cœur, sang, puis les suivantes. Un jeu garde une seule page ; `?famille=sang` dans l'adresse (ou `data-famille` sur `<html>`) choisit le contenu, « tension » par défaut. Le contenu d'une famille tient dans un fichier par jeu, `medicaments/contenu/<jeu>-<famille>.js` : matière (couleur, emblème, décor animé), classes, niveaux et morceaux. Le tri et L'ordonnance sont séparés ainsi. Pour ajouter une famille : ce fichier, ses dessins (dans `schemas.js` s'ils servent aux deux jeux, sinon dans le contenu), ses noms dans `marques.js`, ses formules, le script dans la page du jeu et une carte dans `mini-jeux/index.html`. L'ordonnance n'affiche que les tampons utilisés par la famille (« Antidote » seulement pour le sang).
 
-Fichiers communs aux jeux de médicaments : `formules.js` (formules développées, produites par un script, ne pas modifier à la main), `marques.js` (noms commerciaux et leur part des boîtes délivrées, source Open Medic), `boite.js` (choix de la famille, formule, nom et marques d'une boîte, décor, pouls ou vaisseau animé), `medicaments.css` (boîte, message, niveaux, bilan). `schemas.js` (dessins des mécanismes et des indications) sert au tri et à l'ordonnance.
+Fichiers communs aux jeux de médicaments : `formules.js` (formules développées, produites par un script, ne pas modifier à la main), `marques.js` (noms commerciaux et leur part des boîtes délivrées, source Open Medic), `boite.js` (choix de la famille, formule, nom et marques d'une boîte, décor, pouls ou vaisseau animé), `medicaments.css` (boîte, voyants, tampons, message, niveaux, bilan). `schemas.js` (dessins des mécanismes et des indications) sert au tri et à l'ordonnance.
 
 Règles de l'auteur, valables pour les prochains :
 
