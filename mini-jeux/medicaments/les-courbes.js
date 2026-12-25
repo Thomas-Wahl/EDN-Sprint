@@ -1202,7 +1202,7 @@
       rond(place(x), y(v), hors ? 7 : 4.5, hors ? '#0b1020' : blanc, blanc);
       c.fillStyle = blanc;
       police(c, hors ? 19 : 14, hors ? 800 : 650);
-      c.fillText(v.toFixed(1).replace('.', ','), px, y(v) + (v < 0.7 ? 25 : -13));
+      c.fillText(v.toFixed(1).replace('.', ','), px, y(v) + (hors ? (v < 1 ? 25 : -13) : 21));
     }
     lecture(a, t, (p) => y(glycemie(points, p)));
   }
