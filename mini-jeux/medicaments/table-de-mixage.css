@@ -1,0 +1,544 @@
+/* Teinte de la matière « Cardiologie » du jeu principal (data/themes.js). */
+:root {
+  --subject-hue: 347;
+  --montre: #ffe08a; /* ce que le jeu montre lui-même : aide ou correction */
+}
+.tete {
+  margin-bottom: 0;
+}
+#dit.doute {
+  color: #dfe6f5;
+}
+
+/* La table : la boîte du médicament, puis les pistes ou le corps. */
+.table {
+  position: absolute;
+  inset: 74px 16px 16px;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(170px, 240px) minmax(0, 620px);
+  justify-content: center;
+  gap: clamp(12px, 3vw, 34px);
+}
+
+/* Boîte : la formule sur la face, le nom et les marques sur le bandeau. */
+.boite {
+  position: relative;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  height: min(100%, 330px);
+  border: 2px solid var(--accent);
+  border-top-width: 11px;
+  border-radius: 7px;
+  background: #0b1020;
+  box-shadow:
+    4px -4px 0 -1px hsl(var(--subject-hue) 45% 28%),
+    8px -8px 0 -2px hsl(var(--subject-hue) 45% 24%);
+}
+.boite.entre {
+  animation: pose 0.32s ease-out;
+}
+@keyframes pose {
+  from {
+    opacity: 0;
+    transform: translateX(-46px) rotate(-3deg);
+  }
+}
+.face {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+.bandeau {
+  padding: 8px 12px 10px;
+  background: hsl(var(--subject-hue) 52% 34%);
+}
+#dci {
+  display: block;
+  font-size: 25px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+#noms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  min-height: 21px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+#noms sup {
+  margin-left: 1px;
+  font-size: 0.5em;
+  line-height: 0;
+}
+
+/* Voyants : un par réglage à trouver. */
+.voyants {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  display: flex;
+  gap: 5px;
+}
+.voyants i {
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid #cdd6ea;
+  border-radius: 50%;
+  background: #0b1020;
+}
+.voyants .juste {
+  border-color: #8ff0b2;
+  background: #8ff0b2;
+  box-shadow: 0 0 9px #8ff0b2;
+}
+.voyants .montre {
+  border-color: var(--montre);
+  background: var(--montre);
+}
+
+/* Niveau 1 : une piste par mesure du bilan. */
+.pistes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(6px, 1.4vw, 14px);
+  touch-action: none;
+}
+.piste {
+  --p: 0;
+  --etat: #dfe6f5;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 9px 6px 10px;
+  border: 1.5px solid hsl(var(--subject-hue) 46% 40%);
+  border-radius: 11px;
+  background: #0b1020ee;
+  text-align: center;
+}
+.symbole {
+  color: var(--accent);
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.1;
+}
+.symbole sup {
+  font-size: 0.62em;
+  line-height: 0;
+}
+.rail {
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  min-height: 90px;
+  margin: 5px 0 7px;
+  cursor: pointer;
+}
+.rail i {
+  position: absolute;
+  pointer-events: none;
+}
+.fente {
+  inset: 4% auto 4% calc(50% - 3px);
+  width: 6px;
+  border-radius: 3px;
+  background: linear-gradient(#0000 calc(50% - 1px), #dfe6f5 0 calc(50% + 1px), #0000 0), #33405f;
+}
+.plein {
+  left: calc(50% - 3px);
+  width: 6px;
+  top: calc(50% - max(var(--p), 0) * 36%);
+  bottom: calc(50% + min(var(--p), 0) * 36%);
+  background: var(--etat);
+  transition:
+    top 0.16s,
+    bottom 0.16s;
+}
+/* Niveau sonore de la piste. */
+.niveau {
+  top: 4%;
+  bottom: 4%;
+  left: 7%;
+  width: 7px;
+  background: linear-gradient(#ffe08a, var(--accent) 30%, hsl(var(--subject-hue) 60% 45%));
+  -webkit-mask: repeating-linear-gradient(#000 0 5px, #0000 5px 8px);
+  mask: repeating-linear-gradient(#000 0 5px, #0000 5px 8px);
+  clip-path: inset(calc(100% - var(--v, 0) * 100%) 0 0 0);
+}
+.poignee {
+  left: 50%;
+  top: calc(50% - var(--p) * 36%);
+  width: min(54px, 62%);
+  height: 28px;
+  translate: -50% -50%;
+  border: 2px solid var(--etat);
+  border-radius: 7px;
+  background:
+    linear-gradient(var(--etat), var(--etat)) center / 58% 2px no-repeat,
+    #26314d;
+  box-shadow: 0 5px 9px #0009;
+  transition: top 0.16s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.prise .poignee,
+.prise .plein {
+  transition: none;
+}
+.cote {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  display: flex;
+  justify-content: flex-end;
+  padding: 2px 3%;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  touch-action: none;
+}
+.haut {
+  top: 0;
+}
+.bas {
+  bottom: 0;
+  align-items: flex-end;
+}
+.cote svg {
+  width: clamp(17px, 24%, 26px);
+  height: 26px;
+  fill: none;
+  stroke: #b9c5de;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (hover: hover) {
+  .cote:hover {
+    background: #ffffff0f;
+  }
+  .cote:hover svg {
+    stroke: #fff;
+  }
+}
+.piste b {
+  font-size: 16px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.etat {
+  min-height: 1.3em;
+  color: var(--etat);
+  font-size: 14.5px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+.piste kbd {
+  position: absolute;
+  right: 7px;
+  top: 7px;
+  min-width: 1.6em;
+  padding: 1px 4px;
+  border: 1px solid #8292af55;
+  border-radius: 5px;
+  color: #8f9cb6;
+  font: 12px system-ui;
+}
+.piste.choisie {
+  border-color: #dfe6f5;
+}
+.piste.juste {
+  --etat: #8ff0b2;
+  border-color: #8ff0b2;
+  background: #10281eee;
+}
+.piste.faux {
+  --etat: #ff9b91;
+  border-color: #ff9b91;
+  background: #3a1016ee;
+  animation: refuse 0.3s;
+}
+.piste.montre {
+  --etat: var(--montre);
+  border-color: var(--montre);
+}
+.piste.juste .cote,
+.piste.faux .cote,
+.piste.montre .cote,
+.fini .cote {
+  visibility: hidden;
+}
+.fini .piste:not(.juste, .faux, .montre) {
+  opacity: 0.45;
+}
+.cote.guide {
+  background: #ffe08a2e;
+  box-shadow: inset 0 0 0 1.5px var(--montre);
+}
+.cote.guide svg {
+  stroke: var(--montre);
+}
+@keyframes refuse {
+  25% {
+    transform: translateX(-7px);
+  }
+  75% {
+    transform: translateX(7px);
+  }
+}
+
+/* Niveau 2 : le corps et ses zones, toujours les mêmes. */
+.corps {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.corps .bord {
+  stroke: var(--accent);
+}
+.corps .chair {
+  stroke: #141a30;
+}
+.corps .bord,
+.corps .chair {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.corps .visage {
+  fill: none;
+  stroke: hsl(var(--subject-hue) 40% 62%);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.zone {
+  --etat: #b9c5de;
+  cursor: pointer;
+  outline: none;
+}
+.zone .rond {
+  fill: #0b1020;
+  stroke: var(--etat);
+  stroke-width: 1.8;
+}
+.zone path {
+  fill: none;
+  stroke: var(--etat);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.zone text {
+  display: none;
+  fill: var(--etat);
+  font: 800 21px system-ui;
+  text-anchor: middle;
+}
+.zone:focus-visible .rond {
+  stroke: #ffd58d;
+  stroke-width: 3.5;
+}
+@media (hover: hover) {
+  .zone:hover {
+    --etat: #fff;
+  }
+}
+.zone.guide {
+  --etat: var(--montre);
+}
+.zone.guide .rond {
+  stroke-width: 3.5;
+  fill: #3a3216;
+}
+.zone.juste {
+  --etat: #8ff0b2;
+}
+.zone.juste .rond {
+  fill: #173a2a;
+}
+.zone.faux {
+  --etat: #ff9b91;
+}
+.zone.faux .rond {
+  fill: #5a141c;
+}
+.zone.montre {
+  --etat: var(--montre);
+}
+.zone:is(.juste, .faux, .montre) path {
+  display: none;
+}
+.zone:is(.juste, .faux, .montre) text {
+  display: block;
+}
+.fini .zone:not(.juste, .faux, .montre) {
+  opacity: 0.35;
+}
+.legende {
+  fill: none;
+  stroke: var(--etat);
+  stroke-width: 1.6;
+}
+.legende text {
+  fill: var(--etat);
+  stroke: #0b1020;
+  stroke-width: 4;
+  paint-order: stroke;
+  font: 750 var(--lettres, 18px) system-ui;
+}
+.legende.juste {
+  --etat: #8ff0b2;
+}
+.legende.montre {
+  --etat: var(--montre);
+}
+
+/* Au drop, toute la table s’allume. */
+.table.drop {
+  animation: drop 0.5s ease-out;
+}
+@keyframes drop {
+  12% {
+    transform: scale(1.025);
+    filter: brightness(1.5);
+  }
+}
+
+/* Bilan : une colonne par mesure. */
+#carnet.mesures td,
+#carnet.mesures thead th {
+  width: 14%;
+  padding-inline: 4px;
+  text-align: center;
+}
+#carnet.mesures thead th {
+  border-top: 0;
+  color: var(--accent);
+}
+#carnet.mesures th:first-child {
+  width: 44%;
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  /* Le tracé du moniteur prend la place du tempo. */
+  .metric:last-child {
+    display: none;
+  }
+  .piste {
+    padding: 8px 3px;
+  }
+  .piste b {
+    font-size: clamp(11.5px, 3.5vw, 15px);
+    letter-spacing: -0.03em;
+  }
+  .etat {
+    font-size: clamp(11px, 3.2vw, 14px);
+    letter-spacing: -0.02em;
+  }
+  .piste kbd {
+    display: none;
+  }
+}
+/* En hauteur : la boîte devient un bandeau, au-dessus des pistes. */
+@media (max-width: 700px) and (orientation: portrait) {
+  .table {
+    inset: 66px 8px 8px;
+    grid-template: 104px minmax(0, 1fr) / minmax(0, 1fr);
+    gap: 14px;
+  }
+  .boite {
+    flex-direction: row;
+    align-self: stretch;
+    height: auto;
+    margin-right: 8px;
+    border-top-width: 2px;
+    border-left-width: 9px;
+  }
+  .face {
+    flex: 0 0 44%;
+  }
+  .bandeau {
+    flex: 1;
+    display: grid;
+    align-content: center;
+    padding: 6px 10px;
+  }
+  .voyants {
+    top: 6px;
+    right: 6px;
+  }
+}
+@media (max-width: 700px) and (max-height: 700px) and (orientation: portrait) {
+  .table {
+    grid-template-rows: 84px minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+@media (max-width: 500px) and (max-height: 600px) {
+  .table {
+    top: 14px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .table {
+    inset: 60px 12px 10px;
+    grid-template: minmax(0, 1fr) / minmax(150px, 210px) minmax(0, 560px);
+  }
+}
+@media (max-height: 560px) {
+  .tete {
+    height: 34px;
+    margin-bottom: 0;
+  }
+  .piste {
+    padding: 4px 4px 5px;
+  }
+  .rail {
+    min-height: 60px;
+    margin: 3px 0 4px;
+  }
+  .symbole {
+    font-size: 17px;
+  }
+  .piste b {
+    font-size: 14px;
+  }
+  .etat {
+    font-size: 13px;
+    line-height: 1.2;
+  }
+  .piste kbd {
+    display: none;
+  }
+}
+/* Écran bas : le corps prend toute la hauteur, les compteurs passent au-dessus de la boîte. */
+@media (max-height: 560px) and (orientation: landscape) {
+  .au-corps .metrics {
+    right: auto;
+    left: 58px;
+  }
+  .au-corps .metric:last-child {
+    display: none;
+  }
+  .au-corps .table {
+    top: 6px;
+    bottom: 6px;
+  }
+  .au-corps .boite {
+    align-self: end;
+    height: calc(100% - 62px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .boite.entre,
+  .table.drop {
+    animation: none;
+  }
+  .piste.faux {
+    animation-timing-function: steps(1);
+  }
+}

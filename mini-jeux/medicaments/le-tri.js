@@ -371,7 +371,6 @@
         retenir,
         aide: Boolean(aide),
         dessin: schemas[dessin],
-        marques: Object.entries(marques[texte.replace('|', '')] ?? {}).sort((a, b) => b[1] - a[1]),
       };
     });
 
@@ -825,7 +824,6 @@
     H = 0,
     fond = null,
     tube = null;
-  const police = (px, gras = 700) => (c.font = `${gras} ${px}px system-ui, sans-serif`);
   const boite = (x, y, l, h, r) => {
     c.beginPath();
     c.roundRect(x - l / 2, y - h / 2, l, h, r);
@@ -868,7 +866,7 @@
       corps = noms ? px : large ? Math.min(20, px) : 17,
       // Entre la pastille du thème et les compteurs quand l’écran est bas et large.
       place = Math.min(L - 40, large ? gauche - 84 : 340, 380);
-    police(corps);
+    police(c, corps);
     let l = 0,
       h = 0;
     tube = { corps, formes: new Map() };
@@ -899,7 +897,7 @@
     tube.ecran = large && e.l >= 190 && e.h >= 120 ? e : null;
     tube.etiquettes = new Map(
       niveau.gelules
-        .filter((g) => g.marques.length)
+        .filter((g) => marques[g.id])
         .map((g) => [
           g,
           tube.ecran
@@ -908,14 +906,12 @@
         ]),
     );
   }
-  // Noms commerciaux : la taille de chacun suit sa part des boîtes délivrées (marques.js).
+  // Noms commerciaux, ligne par ligne.
   function etiquette(g, large, base, mini) {
     const rangs = [[]];
     let reste = large;
-    for (const [marque, part] of g.marques) {
-      const px = Math.max(mini, base * (part ? Math.sqrt(part / g.marques[0][1]) : 0.65)),
-        nom = marque.toUpperCase();
-      police(px, 800);
+    for (const [nom, px] of marquesDe(g.id, base, mini)) {
+      police(c, px, 800);
       const l = c.measureText(nom).width + px * 0.6; // place du ®
       if (l > reste && rangs.at(-1).length) {
         rangs.push([]);
@@ -939,10 +935,10 @@
       let gauche = centre ? x - r.reduce((somme, m) => somme + m.l + 10, -10) / 2 : x;
       bas += r[0].px * 1.2;
       for (const { nom, px, l } of r) {
-        police(px, 800);
+        police(c, px, 800);
         c.fillText(nom, gauche, bas - r[0].px * 0.24);
         const fin = gauche + c.measureText(nom).width + 1;
-        police(px * 0.5, 700);
+        police(c, px * 0.5, 700);
         c.fillText('®', fin, bas - r[0].px * 0.24 - px * 0.36);
         gauche += l + 10;
       }
@@ -1126,7 +1122,7 @@
       c.lineWidth = (net * (gros ? 2.6 : bloque ? 1.5 : 1)) / s;
       c.stroke(new Path2D(cible));
     }
-    police(22 * Math.max(1, 0.75 / s), 750);
+    police(c, 22 * Math.max(1, 0.75 / s), 750);
     for (const [a, b, mot, cote = 'center'] of mots) {
       c.textAlign = cote;
       c.fillText(mot, a, b);
@@ -1145,39 +1141,11 @@
     }
     c.restore();
   }
-  // Formule développée (formules.js) ; « part » : fraction déjà tracée.
+  // Formule développée ou schéma ; « part » : fraction déjà tracée.
   function formule(g, part, { couleur = accent, alpha = 1 } = {}) {
     if (g.dessin) return schema(g, part, { couleur, alpha });
-    const f = formules[g.id];
-    if (!f || alpha <= 0) return;
-    const { x, y, l, h } = cadre(g),
-      s = Math.min(34, l / (f.l + 1.9), h / (f.h + 1.6)), // une marge pour les atomes du bord
-      n = Math.ceil(f.t.length * part);
-    c.save();
-    c.translate(x, y);
-    c.globalAlpha = alpha;
-    c.strokeStyle = c.fillStyle = couleur;
-    c.lineWidth = Math.max(1.3, s * 0.075);
-    c.lineCap = 'round';
-    c.beginPath();
-    for (const [a, b, d, e] of f.t.slice(0, n)) {
-      c.moveTo(a * s, b * s);
-      c.lineTo(d * s, e * s);
-    }
-    c.stroke();
-    if (couleur === accent) c.fillStyle = blanc;
-    police(s * 0.5, 600);
-    c.textBaseline = 'middle';
-    for (const [a, b, symbole, hydrogenes, cote, rang] of f.a) {
-      if (rang >= n) continue;
-      c.textAlign = 'center';
-      c.fillText(symbole, a * s, b * s);
-      if (!hydrogenes) continue;
-      const bord = (c.measureText(symbole).width / 2) * [1, -1, 0, 0][cote];
-      c.textAlign = ['left', 'right', 'center', 'center'][cote];
-      c.fillText(hydrogenes, a * s + bord, b * s + [0, 0, -0.44, 0.44][cote] * s);
-    }
-    c.restore();
+    const atomes = couleur === accent ? blanc : couleur;
+    dessinerFormule(c, g.id, cadre(g), { part, trait: couleur, atomes, alpha });
   }
   function eprouvette(bat, drop) {
     const { x, l, haut, bas, h } = tube,
@@ -1223,7 +1191,7 @@
     const textes = tube.formes.get(g),
       { corps } = tube,
       nom = textes.length === 1 && !g.nom.includes(' ');
-    police(corps);
+    police(c, corps);
     const signe = etat === 'juste' ? '✓ ' : etat === 'faux' ? '✗ ' : '',
       l = nom ? c.measureText(signe + g.nom).width + corps * 1.7 : tube.l - 6,
       h = nom ? corps * 2.1 : textes.length * corps * 1.2 + corps * 0.9,
@@ -1277,7 +1245,7 @@
     const { large, attente, x, haut } = tube;
     if (large) {
       // À gauche de l’éprouvette, si la place le permet.
-      police(tube.corps);
+      police(c, tube.corps);
       const l = g.nom.includes(' ') ? tube.l : c.measureText(g.nom).width + tube.corps * 1.7,
         e = Math.min(0.62, (attente - 16) / l);
       if (e < 0.42) return;
@@ -1333,7 +1301,7 @@
       const { g } = partie.correction,
         lignes = classes[g.classe].titre.map((l, i) => (i ? l : `✓ ${l}`)),
         px = Math.min(18, tube.corps);
-      police(px, 750);
+      police(c, px, 750);
       const large = Math.max(...lignes.map((l) => c.measureText(l).width)),
         e = Math.min(1, (tube.l - 34) / large),
         hl = px * e * 1.22,
@@ -1344,7 +1312,7 @@
         ),
         yn = y + tube.h / 2 + 7 + hb / 2;
       gelule(g, tube.x, y, { etat: 'faux', terminaison: false });
-      police(px * e, 750);
+      police(c, px * e, 750);
       boite(tube.x, yn, large * e + 26, hb, 9);
       c.fillStyle = '#173a2a';
       c.fill();

@@ -137,8 +137,9 @@ Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque
 | Médicaments | Sens de restitution |
 | --- | --- |
 | `le-tri` | une molécule, un mécanisme ou une indication : trouver sa famille, puis sa classe, en rythme |
+| `table-de-mixage` | un médicament : régler ce qu'il fait monter ou baisser (potassium, sodium, calcium, pouls), puis toucher les zones du corps où il se fait sentir, avant le drop |
 
-Fichiers du tri : `formules.js` (formules développées, produites par un script, ne pas modifier à la main), `schemas.js` (dessins des mécanismes et des indications), `marques.js` (noms commerciaux et leur part des boîtes délivrées, source Open Medic).
+Fichiers communs aux jeux de médicaments : `formules.js` (formules développées, produites par un script, ne pas modifier à la main), `marques.js` (noms commerciaux et leur part des boîtes délivrées, source Open Medic), `boite.js` (dessin d'une formule, taille des marques), `medicaments.css` (message, niveaux, bilan). `schemas.js` ne sert qu'au tri (dessins des mécanismes et des indications).
 
 Règles de l'auteur, valables pour les prochains :
 
