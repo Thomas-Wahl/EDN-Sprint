@@ -174,7 +174,7 @@
         x.barrer.flatMap(([noms, raison]) => noms.map((nom) => ({ nom, raison }))),
       ),
       sures = auHasard(x.garder),
-      max = Math.min(x.max ?? 3, partie.aide ? 2 : 3, x.barrer.length + 1),
+      max = Math.min(x.max ?? 3, partie.aide ? 2 : 3, x.barrer.length + 1, dangers.length),
       voulu = 1 + Math.floor(Math.random() * max),
       lignes = [],
       groupe = (nom) => classes[classeDe(nom)][1];
@@ -542,12 +542,10 @@
           { nom } = a.lignes[i];
         b.textContent = nom;
         noms.innerHTML = marquesDe(nom, 15, 10)
-          .map(([marque, px]) => `<span data-px="${px}">${marque}<sup>®</sup></span>`)
+          .map(([marque, px, r]) => `<span data-px="${px}">${marque}<sup>${r}</sup></span>`)
           .join('');
-        // Un nom trop long pour la feuille se resserre ; ses marques aussi, de leur côté.
+        // Des marques trop longues pour la feuille se resserrent.
         const place = e.clientWidth - e.lastChild.offsetWidth - 16;
-        b.style.fontSize = '';
-        b.style.fontSize = `${parseFloat(getComputedStyle(b).fontSize) * Math.min(1, place / b.scrollWidth)}px`;
         let k = 1;
         do {
           for (const m of noms.children) m.style.fontSize = `${Math.max(9, m.dataset.px * k)}px`;
@@ -555,6 +553,9 @@
         } while (k > 0.6 && noms.scrollWidth > place);
         // Plutôt que des noms illisibles, les moins délivrés s’effacent.
         while (noms.children.length > 1 && noms.scrollWidth > place) noms.lastChild.remove();
+        // Le nom ensuite : sa largeur se mesure une fois les marques à leur place.
+        b.style.fontSize = '';
+        b.style.fontSize = `${parseFloat(getComputedStyle(b).fontSize) * Math.min(1, place / b.scrollWidth)}px`;
       });
   }
   const signes = { juste: '✓', faux: '✗', montre: '', livre: '✓' };
@@ -600,7 +601,6 @@
     $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
   // Pas de deux-points seuls en début de ligne.
-  const lier = (texte) => texte.replace(/ (?=[:?%]|ms\b)/g, '\u00a0');
   const dire = (texte, genre = '') => {
     $('dit').textContent = lier(texte);
     $('dit').className = genre;
@@ -801,7 +801,7 @@
     vider();
     dire(niveau === retour ? 'Les tampons sont toujours les mêmes.' : 'Un seul geste : barrer.');
     mesurer();
-    $('famille').textContent = theme.label;
+    $('famille').textContent = contenu.titre ?? theme.label;
     $('nomNiveau').textContent = `L’ordonnance · ${niveau.nom}`;
     $('niveaux').innerHTML = niveaux
       .map(

@@ -780,7 +780,7 @@
     $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
   const dire = (texte, genre = '') => {
-    $('dit').textContent = texte;
+    $('dit').textContent = lier(texte);
     $('dit').className = genre;
   };
 

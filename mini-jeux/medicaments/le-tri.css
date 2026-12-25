@@ -327,7 +327,7 @@
     gap: 1.5px;
   }
 }
-@media (max-width: 700px) {
+@media (max-width: 900px) {
   /* Une famille nombreuse tient sur une ligne. */
   .pastilles:has(i:nth-child(11)) i {
     width: 5px;

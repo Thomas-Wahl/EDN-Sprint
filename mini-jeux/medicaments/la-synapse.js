@@ -5,7 +5,7 @@
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- Contenu : une famille par fichier (contenu/synapse-….js) ----------
-  const { niveaux, matiere } = choisirFamille(),
+  const { niveaux, matiere, titre, objet = 'ce médicament' } = choisirFamille(),
     theme = themes[matiere];
   for (const n of niveaux) {
     // Les noms employés dans les phrases : « Récepteur D2 » plutôt que « D2 ».
@@ -245,7 +245,7 @@
     musique.dropBar = limite;
     vider();
     emballer(partie.carte.nom);
-    dire(`${partie.carte.nom} : où agit ce médicament\u00a0?`);
+    dire(`${partie.carte.nom} : où agit ${objet}\u00a0?`);
   }
   const complet = (a) => a.x.effets.every((k) => a.etats[k]);
 
@@ -504,7 +504,7 @@
     $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
   const dire = (texte, genre = '') => {
-    $('dit').textContent = texte;
+    $('dit').textContent = lier(texte);
     $('dit').className = genre;
   };
 
@@ -995,7 +995,7 @@
     niveau = n;
     sauve = lire(n);
     installer();
-    $('type').textContent = 'Touche l’endroit où ce médicament agit';
+    $('type').textContent = `Touche l’endroit où ${objet} agit`;
   }
   function accueillir() {
     const n = sues(niveau, sauve),
@@ -1007,7 +1007,7 @@
     ajusterBoite($('dci'), $('noms'));
     dire(`${niveau.accueil} Un verrou : il bloque. Un plus : il stimule.`);
     mesurer();
-    $('famille').textContent = theme.label;
+    $('famille').textContent = titre ?? theme.label;
     $('nomNiveau').textContent = `La synapse · ${niveau.nom}`;
     $('niveaux').innerHTML = niveaux
       .map(

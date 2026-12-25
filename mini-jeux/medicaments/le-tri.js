@@ -274,7 +274,7 @@
     $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
   const annoncer = (texte, genre = '') => {
-    $('dit').textContent = texte;
+    $('dit').textContent = lier(texte);
     $('dit').className = genre;
   };
   // « Ramipril : IEC. La terminaison ‑pril suffit. »
@@ -538,10 +538,10 @@
   function etiquette(g, large, base, mini) {
     const rangs = [[]];
     let reste = large;
-    for (let [nom, px] of marquesDe(g.id, base, mini)) {
+    for (let [nom, px, r] of marquesDe(g.id, base, mini)) {
       const largeur = () => {
         police(c, px, 800);
-        return c.measureText(nom).width + px * 0.6; // place du ®
+        return c.measureText(nom).width + (r ? px * 0.6 : 0); // place du ®
       };
       // Un nom plus long que la boîte se resserre.
       if (largeur() > large) px *= large / largeur();
@@ -550,7 +550,7 @@
         rangs.push([]);
         reste = large;
       }
-      rangs.at(-1).push({ nom, px, l });
+      rangs.at(-1).push({ nom, px, l, r });
       reste -= l + 10;
     }
     return {
@@ -567,12 +567,12 @@
     for (const r of rangs) {
       let gauche = centre ? x - r.reduce((somme, m) => somme + m.l + 10, -10) / 2 : x;
       bas += r[0].px * 1.2;
-      for (const { nom, px, l } of r) {
+      for (const { nom, px, l, r: signe } of r) {
         police(c, px, 800);
         c.fillText(nom, gauche, bas - r[0].px * 0.24);
         const fin = gauche + c.measureText(nom).width + 1;
         police(c, px * 0.5, 700);
-        c.fillText('®', fin, bas - r[0].px * 0.24 - px * 0.36);
+        c.fillText(signe, fin, bas - r[0].px * 0.24 - px * 0.36);
         gauche += l + 10;
       }
     }
@@ -672,9 +672,11 @@
       c.lineWidth = (net * (gros ? 2.6 : bloque.length ? 1.5 : 1)) / s;
       c.stroke(new Path2D(cible));
     }
-    police(c, 22 * Math.max(1, 0.75 / s), 750);
+    // Le quatrième terme d’un mot : son côté, ou son corps dans un petit dessin.
     for (const [a, b, mot, cote = 'center'] of mots) {
-      c.textAlign = cote;
+      const corps = cote > 0 ? cote : 22 * Math.max(1, 0.75 / s);
+      police(c, corps, 750);
+      c.textAlign = cote > 0 ? 'center' : cote;
       c.fillText(mot, a, b);
     }
     for (const [a, b, e = 1] of bloque) {
@@ -745,6 +747,7 @@
       l = nom ? c.measureText(signe + g.nom).width + corps * 1.7 : tube.l - 6,
       h = nom ? corps * 2.1 : textes.length * corps * 1.2 + corps * 0.9,
       couleur = etat === 'juste' ? vert : etat === 'faux' ? rouge : accent;
+    if (nom) e *= Math.min(1, tube.l / l); // un nom très long reste dans l’éprouvette
     c.save();
     c.translate(x, y);
     c.scale(e, e);
@@ -1008,7 +1011,7 @@
     garnir();
     annoncer('Chaque gélule va dans sa classe.');
     mesurer();
-    $('famille').textContent = theme.label;
+    $('famille').textContent = contenu.titre ?? theme.label;
     $('nomNiveau').textContent = `Le tri · ${niveau.titre}`;
     $('niveaux').innerHTML = niveaux
       .map(

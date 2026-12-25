@@ -60,21 +60,23 @@ function dessinerFormule(c, nom, { x, y, l, h }, { part = 1, trait, atomes = tra
 }
 
 // Noms commerciaux d’un médicament, du plus délivré au moins délivré, avec leur corps en pixels :
-// la taille de chacun suit sa part des boîtes délivrées (marques.js).
+// la taille de chacun suit sa part des boîtes délivrées (marques.js). « ecstasy » : un nom de rue, entre guillemets,
+// n’est ni en capitales ni suivi de ®.
 const marquesDe = (nom, base, mini) =>
   Object.entries(marques[nom] ?? {})
     .sort((a, b) => b[1] - a[1])
     .map(([marque, part], i, toutes) => [
-      marque.toUpperCase(),
+      marque[0] === '«' ? marque : marque.toUpperCase(),
       // Un nom sans chiffre est le plus petit, ou de taille moyenne s’il est seul.
       Math.max(mini, base * (toutes[0][1] ? Math.sqrt(part / toutes[0][1]) : 0.65)),
+      marque[0] === '«' ? '' : '®',
     ]);
 
 // Écrit le nom et les marques sur le bandeau d’une boîte (éléments « dci » et « noms »).
 function ecrireBoite(dci, noms, nom) {
   dci.textContent = nom;
   noms.innerHTML = marquesDe(nom, 19, 12)
-    .map(([marque, px]) => `<span data-px="${px}">${marque}<sup>®</sup></span>`)
+    .map(([marque, px, r]) => `<span data-px="${px}">${marque}<sup>${r}</sup></span>`)
     .join('');
   ajusterBoite(dci, noms);
 }
@@ -90,14 +92,21 @@ function ajusterBoite(dci, noms) {
       dci.style.whiteSpace = 'normal';
     }
   }
-  let echelle = 1;
-  do {
-    for (const x of noms.children) x.style.fontSize = `${x.dataset.px * echelle}px`;
+  const marques = [...noms.children],
+    deborde = () =>
+      noms.scrollWidth > noms.clientWidth ||
+      noms.scrollHeight > Math.min(48, noms.clientHeight + 1);
+  for (const x of marques) x.hidden = false;
+  for (let echelle = 1; ;) {
+    for (const x of marques) x.style.fontSize = `${x.dataset.px * echelle}px`;
+    if (echelle < 0.56 || !deborde()) break;
     echelle -= 0.05;
-  } while (
-    echelle > 0.5 &&
-    (noms.scrollWidth > noms.clientWidth || noms.scrollHeight > Math.min(48, noms.clientHeight + 1))
-  );
+    // Sur une très petite boîte, le nom le moins courant s’efface plutôt que de devenir illisible.
+    if (marques.length > 1 && marques.at(-1).dataset.px * echelle < 8.5) {
+      marques.pop().hidden = true;
+      echelle = 1;
+    }
+  }
 }
 
 // Décor commun : le ciel et les rails de la piste du jeu principal, à la teinte de la matière. « objets »
@@ -359,6 +368,8 @@ function tracerNeurones(c, { L, H, teinte }, battue, bat) {
   });
   c.fill();
 }
+// Une ligne ne commence jamais par « : », « ? » ou « % », ni par une unité.
+const lier = (texte) => texte.replace(/ (?=[:;?!%»]|ms\b|°C)|(?<=«) /g, '\u00a0');
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
 const morceauxDe = (trait) => (typeof trait === 'string' ? [[trait]] : trait);
 const fonds = {

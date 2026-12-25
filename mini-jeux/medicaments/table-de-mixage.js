@@ -7,7 +7,7 @@
   // ---------- Contenu : une famille de médicaments (dossier contenu/) ----------
   // Couleur, pictogramme et motifs d’arpège viennent de la matière du jeu principal (data/themes.js).
   // « cibles » d’un niveau : des mesures (curseurs qui montent ou baissent) ou des zones du corps à toucher.
-  const { matiere, classes, niveaux, courants, morceaux } = choisirFamille(),
+  const { matiere, titre, cardiaque, classes, niveaux, courants, morceaux } = choisirFamille(),
     theme = themes[matiere],
     auCorps = (n) => Array.isArray(Object.values(n.cibles)[0]),
     corps = niveaux.find(auCorps),
@@ -244,9 +244,10 @@
 
   // Chaque réglage à trouver a sa réponse : un appui de plus ne compte pas.
   const complet = (a) => aTrouver(a).every((k) => a.etats[k]);
-  // « il monte », « elle baisse », « ils baissent » : le pronom vient de la mesure.
+  // « il monte », « elle baisse », « ils baissent » : le pronom vient de la mesure. Avec « mots », « elles sont larges ».
   const verbe = (k, sens) => {
-    const { pronom = 'il' } = niveau.cibles[k];
+    const { pronom = 'il', mots } = niveau.cibles[k];
+    if (mots) return `${pronom} sont ${mots[sens > 0 ? 0 : 1]}`;
     return `${pronom} ${sens > 0 ? 'monte' : 'baisse'}${pronom.endsWith('s') ? 'nt' : ''}`;
   };
 
@@ -455,8 +456,8 @@
   // ---------- Table ----------
   $('pistes').innerHTML = Object.entries(mesures)
     .map(
-      ([k, { nom, symbole }], i) =>
-        `<div class="piste" data-k="${k}" role="group" aria-label="${nom}"><span class="symbole" aria-hidden="true">${symbole}</span><div class="rail"><i class="niveau"></i><i class="fente"></i><i class="plein"></i><button class="cote haut" type="button" data-sens="1" aria-label="${nom} : monte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button><button class="cote bas" type="button" data-sens="-1" aria-label="${nom} : baisse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><i class="poignee"></i></div><b${nom.length > 11 ? ' class="long"' : ''}>${nom}</b><small class="etat"></small><kbd>${i + 1}</kbd></div>`,
+      ([k, { nom, symbole, mots = ['monte', 'baisse'] }], i) =>
+        `<div class="piste" data-k="${k}" role="group" aria-label="${nom}"><span class="symbole" aria-hidden="true">${symbole}</span><div class="rail"><i class="niveau"></i><i class="fente"></i><i class="plein"></i><button class="cote haut" type="button" data-sens="1" aria-label="${nom} : ${mots[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button><button class="cote bas" type="button" data-sens="-1" aria-label="${nom} : ${mots[1]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><i class="poignee"></i></div><b${nom.length > 10 ? ' class="long"' : ''}>${nom}</b><small class="etat"></small><kbd>${i + 1}</kbd></div>`,
     )
     .join('');
   // Corps : des traits épais, tracés une fois en couleur puis une fois en sombre, un peu plus fins.
@@ -513,10 +514,11 @@
       e.querySelector('text').textContent = signe || '•';
       if (genre !== 'faux') legender(k, genre, voulu);
     } else {
-      const s = genre === 'faux' ? sens : (voulu ?? 0);
+      const s = genre === 'faux' ? sens : (voulu ?? 0),
+        { mots = ['monte', 'baisse'] } = mesures[k];
       e.style.setProperty('--p', s);
       e.querySelector('.etat').textContent =
-        `${signe} ${s > 0 ? 'monte' : s < 0 ? 'baisse' : 'stable'}`.trim();
+        `${signe} ${s > 0 ? mots[0] : s < 0 ? mots[1] : 'stable'}`.trim();
     }
     if (genre !== 'faux')
       tracer(
@@ -591,7 +593,7 @@
     $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
   const dire = (texte, genre = '') => {
-    $('dit').textContent = texte;
+    $('dit').textContent = lier(texte);
     $('dit').className = genre;
   };
 
@@ -762,7 +764,9 @@
       crise = 0.85 * bosse(0.22, 0.045) - 0.3 * bosse(0.34, 0.05) + 0.4 * bosse(0.65, 0.13);
     return 0.35 + eveil * trace.calme + crise * (partie?.carte ? 1 - trace.calme : 0.4);
   }
-  const signal = { rhumato: influx, endo: glycemie, psy: encephalogramme }[matiere] ?? onde;
+  const signalDe = { rhumato: influx, endo: glycemie, psy: encephalogramme }[matiere] ?? onde,
+    // « cardiaque » : au bilan, le tracé suit le pouls, quelle que soit la matière.
+    signal = (battue) => (cardiaque && niveau !== corps ? onde : signalDe)(battue);
   function ecg(t) {
     const { x, l, h, points } = moniteur,
       n = points.length;
@@ -1044,7 +1048,7 @@
         : 'Quatre curseurs, toujours les mêmes.',
     );
     mesurer();
-    $('famille').textContent = theme.label;
+    $('famille').textContent = titre ?? theme.label;
     $('nomNiveau').textContent = `La table de mixage · ${niveau.nom}`;
     $('niveaux').innerHTML = niveaux
       .map(
