@@ -1,9 +1,10 @@
 'use strict';
 
 // Dessins du niveau « Mécanismes et indications » du tri. Chacun a son cadre [x, y, largeur, hauteur], un
-// tracé à la couleur de la matière, et en jaune ce qu’il faut regarder (« cible »). « bloque » : où poser le
-// signe d’arrêt, un [x, y, taille] par cible. « mots » : [x, y, texte], centrés sur x, ou à partir de x avec 'left'. Les mécanismes sont à
-// l’échelle d’un cadre de 240 environ, les indications sur la grille de 32 de data/pictogrammes.js.
+// tracé à la couleur de la matière, et en jaune ce qu’il faut regarder (« cible »). Le tracé est un chemin, ou
+// une liste de [chemin, décalage x, décalage y, échelle]. « bloque » : où poser le signe d’arrêt, un
+// [x, y, taille] par cible. « mots » : [x, y, texte], centrés sur x, ou à partir de x avec 'left'. Les mécanismes
+// sont à l’échelle d’un cadre de 240 environ, les indications sur la grille de 32 de data/pictogrammes.js.
 const schemas = (() => {
   const nephron =
       'M17 44a17 17 0 1 0 34 0 17 17 0 1 0-34 0M26 40c4-8 8 8 12 0s5 8 6 6M27 50c4-6 8 6 13 0' +
@@ -14,13 +15,6 @@ const schemas = (() => {
     main =
       'M10 29v-6l-4.5-6.5q-1-2 .8-2.7t3 1l1.7 2.7V7q0-1.7 1.6-1.7T14.2 7v7V4.7q0-1.7 1.6-1.7t1.6 1.7V14V6q0-1.7 1.6-1.7T20.6 6v9V9.5q0-1.6 1.5-1.6t1.5 1.6V20q0 3.5-2.6 5.5V29';
   const picto = (trait, cible, cadre = [0, 0, 32, 32]) => ({ cadre, trait, cible });
-  // Plusieurs tracés dans un même cadre : [tracé, décalage x, décalage y, échelle].
-  const poser = (...morceaux) => {
-    const tout = new Path2D();
-    for (const [d, x = 0, y = 0, e = 1] of morceaux)
-      tout.addPath(new Path2D(d), new DOMMatrix([e, 0, 0, e, x, y]));
-    return tout;
-  };
   const rond = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0 ${r} ${r} 0 1 0-${2 * r} 0`,
     // Une chaîne d’héparine, un hexagone par sucre.
     sucres = (n) =>
@@ -259,13 +253,9 @@ const schemas = (() => {
       'M24 12q4-1.5 5 1.5t0 4.5-4 2-2-3.5 1-4.5Z',
       [0, 5, 32, 22],
     ),
-    phlebiteRein: picto(
-      poser([jambe], [rein, 17, 0]),
-      `${caillot}M14.5 2v5M14.5 13v7`,
-      [7, 1, 40, 30],
-    ),
+    phlebiteRein: picto([[jambe], [rein, 17, 0]], `${caillot}M14.5 2v5M14.5 13v7`, [7, 1, 40, 30]),
     phlebiteGrossesse: picto(
-      poser([jambe], [foetus, 22, 0]),
+      [[jambe], [foetus, 22, 0]],
       `${caillot}M14.5 2v5M14.5 13v7`,
       [7, 1, 44, 30],
     ),
@@ -274,8 +264,8 @@ const schemas = (() => {
       `M23 3q3 3 0 6.5t0 6.5 1 6${rond(23.5, 12.5, 1.7)}`,
       [6, 0, 22, 31],
     ),
-    tihRein: picto(poser([rein, -2]), chute, [2, 1, 42, 30]),
-    tihFoie: picto(poser([foie, 0, 3]), chute, [1, 2, 43, 29]),
+    tihRein: picto([[rein, -2]], chute, [2, 1, 42, 30]),
+    tihFoie: picto([[foie, 0, 3]], chute, [1, 2, 43, 29]),
     valve: picto(
       `${rond(16, 16, 13)}${rond(16, 16, 10)}`,
       'M12.5 7v18M19.5 7v18M12.5 16H9M19.5 16H23',
@@ -293,10 +283,10 @@ const schemas = (() => {
       [0, 4, 32, 35],
     ),
     embolieSimple: picto(
-      poser(
+      [
         [marks.lungs],
         ['M7 26a7 7 0 0 1 0-10l9-9a7 7 0 0 1 10 10l-9 9a7 7 0 0 1-10 0Zm5-15 9 9', 31, 8, 0.5],
-      ),
+      ],
       embole,
       [1, 2, 46, 28],
     ),
@@ -305,6 +295,6 @@ const schemas = (() => {
       'M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17Z',
       'M1 20h6l1.5-2.5L10 20h1.5l1-11q4-1.5 6.5 1.5T22 20h9',
     ),
-    avc: picto(poser([marks.brain, -1]), `${rond(29, 25, 5.5)}M29 21.8V25l2.3 1.5`, [2, 2, 34, 30]),
+    avc: picto([[marks.brain, -1]], `${rond(29, 25, 5.5)}M29 21.8V25l2.3 1.5`, [2, 2, 34, 30]),
   };
 })();

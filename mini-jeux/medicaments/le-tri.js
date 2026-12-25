@@ -632,7 +632,10 @@
     c.strokeStyle = couleur;
     c.lineWidth = net / s;
     c.globalAlpha = alpha * Math.min(1, part * 2);
-    c.stroke(new Path2D(trait));
+    const trace = new Path2D();
+    for (const [chemin, dx = 0, dy = 0, e = 1] of morceauxDe(trait))
+      trace.addPath(new Path2D(chemin), new DOMMatrix([e, 0, 0, e, dx, dy]));
+    c.stroke(trace);
     c.globalAlpha = alpha * Math.max(0, part * 2 - 1);
     c.strokeStyle = c.fillStyle = jaune;
     if (cible) {

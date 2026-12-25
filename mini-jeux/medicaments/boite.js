@@ -217,4 +217,6 @@ function tracerSang(c, { L, H, teinte }, battue, bat) {
     c.restore();
   }
 }
+// Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
+const morceauxDe = (trait) => (typeof trait === 'string' ? [[trait]] : trait);
 const fonds = { hemato: tracerSang };
