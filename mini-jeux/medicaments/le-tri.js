@@ -18,12 +18,15 @@
   }
 
   for (const n of niveaux)
-    n.gelules = n.gelules.map(([classe, texte, retenir, aide, dessin, court]) => {
-      const [debut, fin = ''] = (court || texte).split('|');
+    n.gelules = n.gelules.map(([reponses, texte, retenir, aide, dessin, court]) => {
+      const [debut, fin = ''] = (court || texte).split('|'),
+        [classe, ...aussi] = reponses.split('|');
       return {
         id: texte.replace('|', ''),
         nom: debut + fin,
         classe,
+        // « a|b » : deux classes justes. On corrige avec la première.
+        voies: [classe, ...aussi].map(chemin),
         debut,
         fin,
         retenir,
@@ -36,8 +39,10 @@
   // ---------- Progression par niveau : « su » vaut 1 quand la gélule a été rangée du premier coup, sans aide ----------
   const lire = (n) => {
     const vide = { su: {}, aide: true, tempo: 0, record: 0 };
+    const range = (cle) => JSON.parse(localStorage.getItem(cle));
     try {
-      return { ...vide, ...JSON.parse(localStorage.getItem(n.cle)) };
+      // Un niveau tiré d’un ancien garde ce qui y était su.
+      return { ...vide, ...(range(n.cle) ?? { su: range(n.reprend)?.su ?? {} }) };
     } catch {
       return vide;
     }
@@ -215,14 +220,17 @@
       t0: surLeTemps(0.22),
     };
   }
-  // Garnit l’armoire avec les classes de l’étage : nom, puis une pastille par gélule à savoir.
+  // Garnit l’armoire avec les classes de l’étage : nom, puis une pastille par gélule à savoir. Une classe sans
+  // gélule dans ce niveau n’est pas proposée : elle serait toujours fausse.
   let offertes = [];
   function garnir(parent) {
     const armoire = $('armoire'),
       clavier = armoire.contains(document.activeElement),
       faites = partie?.rangees ?? [],
       ouvertes = chemin(parent);
-    offertes = enfants(parent);
+    offertes = enfants(parent).filter((k) =>
+      niveau.gelules.some((g) => g.voies.some((voie) => voie.includes(k))),
+    );
     if (partie) partie.retour = Infinity;
     armoire.dataset.n = offertes.length;
     // Un mot de plus de 14 lettres ne tient pas dans un quart de largeur : la feuille de style le réduit.
@@ -285,7 +293,14 @@
       t = audio.currentTime;
     // Un double appui ne répond ni à l’étage suivant, ni à la gélule suivante.
     if (t < a.libre) return;
-    if (k !== a.chemin[a.etage]) return corriger(g, k);
+    const voie = g.voies.find(
+      (v) => v[a.etage] === k && a.chemin.slice(0, a.etage).every((x, i) => x === v[i]),
+    );
+    if (!voie) return corriger(g, k);
+    if (voie !== a.chemin) {
+      a.chemin = voie;
+      g.classe = voie.at(-1);
+    }
     noteDe(k);
     if (++a.etage < a.chemin.length) {
       a.libre = t + 0.2;
@@ -338,7 +353,8 @@
       garder();
     }
     if (k) eclairer(k, 'faux');
-    eclairer(voie[etage], 'juste');
+    const justes = g.voies.filter((v) => voie.slice(0, etage).every((x, i) => x === v[i]));
+    new Set(justes.map((v) => v[etage])).forEach((x) => eclairer(x, 'juste'));
     sonFaux();
     annoncer(`${k ? '✗' : 'Trop tard.'} ${g.id} : ${fiche(g)}`, 'non');
     mesurer();
@@ -811,7 +827,7 @@
       c.restore();
       return;
     }
-    const montre = partie.active?.aidee && niveau === niveaux[0];
+    const montre = partie.active?.aidee && !partie.active.g.phrase;
     if (!partie.correction || tube.large) enAttente(partie.file[0]);
     const a = partie.active;
     // La formule de la gélule rangée s’efface en vert ; la suivante se construit en quatre temps.

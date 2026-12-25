@@ -130,7 +130,35 @@ const schemas = (() => {
     nuage =
       'M22 12q-4 0-4-3.5 0-3 3-3.5 1-3.5 4.5-3.5 3.5 0 4.5 3 3.5.5 3.5 3.7 0 3.3-3.5 3.300ZM22 15.500l-1.5 3M26 15.500l-1.5 3M30 15.500l-1.5 3',
     lit = 'M20 84v112M20 172h216v24M20 140h34q2-26 28-26h70q50 2 84 34v24M62 112a17 17 0 1 0 .1 0',
-    bouteille = 'M8 3h5v7q4 3 4 8v11H4V18q0-5 4-8Z';
+    bouteille = 'M8 3h5v7q4 3 4 8v11H4V18q0-5 4-8Z',
+    // Une enzyme ouvre la bouche sur ce qu’elle détruit ; le médicament la lui ferme.
+    gobeur = (enzyme, proie, lieu) => ({
+      cadre: [6, 10, 246, 188],
+      trait: [['M84 104l48-34a60 60 0 1 0 0 68Z'], ...(lieu ? [lieu] : [])],
+      cible: `${rond(166, 104, 7)}${rond(196, 74, 7)}${rond(200, 134, 7)}${rond(232, 104, 7)}`,
+      bloque: [[120, 104]],
+      mots: [
+        [82, 192, enzyme],
+        [198, 40, proie],
+      ],
+    }),
+    // Un médicament prend la place du messager sur son récepteur, et l’active.
+    imite = (recepteur) => ({
+      cadre: [46, 26, 168, 168],
+      trait: 'M50 104h50M160 104h50M50 126h50M160 126h50M100 56q0 40 23 45v57M160 56q0 40-23 45v57',
+      cible: `${rond(130, 62, 23)}M172 44l14-8M176 66h16M88 44l-14-8M84 66H68`,
+      mots: [[130, 188, recepteur]],
+    }),
+    muscle = 'M1 16h5c4-8 16-8 20 0h5M6 16c4 8 16 8 20 0M11 16h10M12.500 13h7M12.500 19h7',
+    zigzag = 'M14 5.500l-4 6h5l-4 6',
+    tete = `${rond(16, 16, 12.5)}M12 23q4-2.500 8 0`,
+    // Une main qui tremble, et l’âge du patient.
+    mainTremble = (age) => ({
+      cadre: [0, 6, 226, 196],
+      trait: [[main, 20, 36, 5]],
+      cible: 'M26 62q-14 14 0 28M8 54q-22 22 0 44M168 62q14 14 0 28M186 54q22 22 0 44',
+      mots: [[100, 34, age]],
+    });
   return {
     // ---------- Mécanismes ----------
     nkcc2: {
@@ -744,6 +772,62 @@ const schemas = (() => {
     deuxRecapturesEtPlus: bloquees(['5‑HT', 1], ['NA', 1], ['ACh']),
     d2: bloquees(['D2']),
     d2Et5ht2a: bloquees(['D2'], ['5‑HT2A']),
+    recaptureDopamine: bloquees(['DA', 1], ['NA', 1]),
+    histamine: bloquees(['H1']),
+    recaptureEtRecepteurs: {
+      cadre: [16, 4, 238, 204],
+      trait: `${synapse}M20 204h84M156 204h84M104 178q0 26 26 26t26-26`,
+      cible: `${recapture}M130 196v-22m-8 8 8-8 8 8`,
+      bloque: [[84, 140]],
+      mots: [[202, 162, '5‑HT']],
+    },
+    // La lune prend place sur un récepteur, l’autre récepteur est bloqué.
+    imiteMelatonine: {
+      cadre: [22, 6, 216, 186],
+      trait:
+        'M28 122h22M112 122h36M210 122h22M28 144h22M112 144h36M210 144h22M50 92q0 34 31 34 31 0 31-34M66 122v38M96 122v38M148 92q0 34 31 34 31 0 31-34M164 122v38M194 122v38',
+      cible: 'M92 34a30 30 0 1 0 18 52 34 34 0 0 1-18-52Z',
+      bloque: [[179, 84]],
+      mots: [
+        [81, 188, 'MT'],
+        [179, 188, '5‑HT2C'],
+      ],
+    },
+    canalCalciqueNeurone: {
+      cadre: [4, 4, 252, 178],
+      trait: `M10 86h70M180 86h70M10 108h70M180 108h70${canal(130)}`,
+      cible: 'M130 40v128m-12-12 12 12 12-12',
+      bloque: [[130, 98]],
+      mots: [[130, 30, 'Ca²⁺']],
+    },
+    // Le récepteur alpha‑2 est sur le neurone qui libère : il freine, on le bloque.
+    freinAlpha2: {
+      cadre: [16, 4, 238, 204],
+      trait: `${synapse}M20 186h230M20 204h230`,
+      cible: `M62 98v18a22 22 0 0 0 44 0V98${[
+        [150, 122],
+        [172, 140],
+        [196, 124],
+        [150, 158],
+        [208, 156],
+        [178, 170],
+      ]
+        .map(([x, y]) => rond(x, y, 5))
+        .join('')}`,
+      bloque: [[84, 114]],
+      mots: [[52, 168, 'α2']],
+    },
+    // L’enzyme ouvre la bouche sur la sérotonine.
+    monoamineOxydase: {
+      cadre: [6, 10, 246, 188],
+      trait: 'M84 104l48-34a60 60 0 1 0 0 68Z',
+      cible: `${rond(166, 104, 7)}${rond(196, 74, 7)}${rond(200, 134, 7)}${rond(232, 104, 7)}`,
+      bloque: [[120, 104]],
+      mots: [
+        [58, 112, 'MAO'],
+        [204, 40, '5‑HT, NA'],
+      ],
+    },
     canalSodique: {
       cadre: [4, 4, 252, 178],
       trait: `M10 86h70M180 86h70M10 108h70M180 108h70${canal(130)}`,
@@ -770,8 +854,197 @@ const schemas = (() => {
         [198, 30, 'GABA'],
       ],
     },
-    // ---------- Psychiatrie et neurologie : indications ----------
-    criseEpilepsie: picto(marks.brain, eclair, [1, 0, 30, 30]),
+    // ---------- Neurologie : mécanismes ----------
+    gabaTransaminase: gobeur('GABA‑T', 'GABA'),
+    maoB: gobeur('MAO‑B', 'Dopamine'),
+    comt: gobeur('COMT', 'Lévodopa'),
+    achCerveau: gobeur('AChE', 'ACh', [marks.brain, 190, 146, 1.6]),
+    achMuscle: gobeur('AChE', 'ACh', [muscle, 178, 134, 2]),
+    imiteDopamine: imite('D2'),
+    cgrp: bloquees(['CGRP']),
+    nmda: bloquees(['NMDA']),
+    // La lévodopa passe du sang au cerveau, protégée par son inhibiteur.
+    dopaCerveau: {
+      cadre: [14, 14, 238, 180],
+      trait: [['M128 20v56M128 128v60M144 20v56M144 128v60'], [marks.brain, 172, 66, 2.3]],
+      cible: `${rond(56, 102, 17)}M56 56l36 12v32q0 28-36 42-36-14-36-42V68ZM98 102h66m-12-10 12 10-12 10`,
+      mots: [[56, 109, 'L']],
+    },
+    // Sans dopamine, la balance penche du côté de l’acétylcholine.
+    balanceAch: {
+      cadre: [14, 30, 226, 160],
+      trait: 'M130 44v128M96 172h68M56 92l148-38M204 54l-26 44h52ZM178 98q26 22 52 0',
+      cible: 'M56 92l-28 46h56ZM28 138q28 24 56 0',
+      bloque: [[56, 122]],
+      mots: [
+        [56, 184, 'ACh'],
+        [204, 140, 'DA'],
+      ],
+    },
+    resserreVaisseau: {
+      cadre: [6, 26, 258, 178],
+      trait: 'M10 56c50 0 62 40 125 40s75-40 125-40M10 174c50 0 62-40 125-40s75 40 125 40',
+      cible: 'M135 34v42m-13-14 13 14 13-14M135 196v-42m-13 14 13-14 13 14',
+    },
+    lymphocyteB: {
+      cadre: [26, 10, 212, 176],
+      trait: rond(130, 132, 44),
+      cible: 'M130 88V52L106 22M130 52l24-30M72 104l-18-12M68 148l-20 6M188 104l18-12M192 148l20 6',
+      mots: [
+        [130, 141, 'B'],
+        [152, 66, 'CD20', 'left'],
+      ],
+    },
+    // Des lymphocytes dans un vaisseau, le cerveau de l’autre côté de la paroi.
+    barriere: {
+      cadre: [14, 14, 232, 196],
+      trait: [
+        ['M18 20h224M18 108h84M158 108h84M18 124h84M158 124h84'],
+        [`${rond(60, 62, 19)}${rond(200, 66, 19)}`],
+        [marks.brain, 96, 146, 2.1],
+      ],
+      cible: `${rond(130, 58, 19)}M130 84v56m-11-11 11 11 11-11`,
+      bloque: [[130, 112]],
+    },
+    ganglion: {
+      cadre: [44, 26, 204, 170],
+      trait:
+        'M60 112c0-60 60-88 112-62 42 22 46 78 20 104M174 172c-28 14-42-10-66 2-32 14-48-22-48-62M192 154q24 12 46 2M174 172q26 20 58 10',
+      cible: `${rond(98, 96, 14)}${rond(140, 80, 14)}${rond(168, 116, 14)}${rond(122, 136, 14)}`,
+      bloque: [[196, 172]],
+    },
+    dhodh: {
+      cadre: [10, 26, 226, 156],
+      trait: `${rond(50, 104, 34)}${rond(196, 64, 30)}${rond(196, 144, 30)}`,
+      cible: 'M94 104h58m-12-10 12 10-12 10',
+      bloque: [[120, 104]],
+    },
+    // L’anticorps devrait être recyclé : la boucle est coupée.
+    fcrn: {
+      cadre: [52, 26, 172, 158],
+      trait: 'M86 64a62 62 0 1 1-14 60m-14 14 14-16 16 14',
+      cible: 'M130 142v-34l-24-28M130 108l24-28',
+      bloque: [[192, 104]],
+    },
+    complementC5: {
+      cadre: [6, 22, 248, 176],
+      trait: 'M10 128h80M170 128h80M10 150h80M170 150h80',
+      cible: 'M94 88h72v100H94ZM118 88v100M142 88v100',
+      bloque: [[130, 50]],
+      mots: [[164, 58, 'C5', 'left']],
+    },
+    moelleGaba: {
+      ...imite('GABA‑B'),
+      cadre: [-34, 26, 248, 168],
+      trait: [
+        ['M50 104h50M160 104h50M50 126h50M160 126h50M100 56q0 40 23 45v57M160 56q0 40-23 45v57'],
+        [marks.spine, -54, 40, 4],
+      ],
+    },
+    // Le réservoir de la fibre musculaire et sa porte ; dessous, les filaments.
+    calciumFibre: {
+      cadre: [24, 26, 212, 178],
+      trait: 'M112 100H30V34h200v66h-82M30 176h84M146 176h84M66 196h128',
+      cible: `M130 74v84m-12-12 12 12 12-12${rond(62, 66, 6)}${rond(92, 82, 6)}${rond(90, 52, 6)}`,
+      bloque: [[130, 104]],
+      mots: [[190, 76, 'Ca²⁺']],
+    },
+    nerfMuet: {
+      cadre: [16, 4, 238, 204],
+      trait: `${synapse}M20 170q115 24 230 0M20 190q115 24 230 0`,
+      cible: `${rond(96, 70, 9)}${rond(134, 56, 9)}${rond(172, 70, 9)}${rond(116, 82, 9)}${rond(154, 82, 9)}`,
+      bloque: [[135, 112]],
+      mots: [[204, 144, 'ACh']],
+    },
+    motoneurone: {
+      cadre: [20, 14, 226, 158],
+      trait: `${rond(100, 122, 28)}M128 122h100M228 122l14-14M228 122l14 14M80 142l-22 18M72 118H44M112 148l8 18`,
+      cible: `${rond(34, 40, 6)}${rond(58, 28, 6)}${rond(38, 66, 6)}${rond(66, 52, 6)}`,
+      bloque: [[86, 80]],
+      mots: [[84, 40, 'Glutamate', 'left']],
+    },
+    // ---------- Neurologie : indications ----------
+    absences: picto(
+      marks.child,
+      `${rond(25, 5, 0.8)}${rond(29, 3.5, 0.8)}${rond(33.5, 2.5, 0.8)}`,
+      [3, 1, 33, 30],
+    ),
+    west: picto(
+      'M16 4a11 11 0 1 0 0 22 11 11 0 1 0 0-22m-5.5 10.5h2m7 0h2M13.5 20.5h5M16 4q-4 4 1 6',
+      'M29 1l-2.500 4.500h3.500L27.500 10M35 4l-2.500 4.500h3.500L33.500 13M33 14l-2.500 4.500h3.500L31.500 23',
+      [3, 0, 34, 28],
+    ),
+    parkinsonAge: mainTremble('78 ans'),
+    parkinsonJeune: mainTremble('50 ans'),
+    apomorphineRelais: picto(
+      [[pilule(10, 16, 0.22)], [marks.needle, 20, 0]],
+      'M1 27 19 5',
+      [0, 1, 50, 30],
+    ),
+    raideurNeuroleptique: picto(
+      [[marks.motor], [pilule(43, 16, 0.2)]],
+      'M3 10v12M29 10v12M1 8h4M27 8h4M1 24h4M27 24h4',
+      [0, 1, 51, 30],
+    ),
+    dyskinesies: picto(
+      marks.motor,
+      'M2 10q-3 3 0 5t0 5M-2 9q-3 3.500 0 6t0 6M30 10q3 3 0 5t0 5M34 9q3 3.500 0 6t0 6',
+      [-5, 1, 42, 29],
+    ),
+    jambesSansRepos: {
+      cadre: [12, 4, 232, 198],
+      trait: lit,
+      cible:
+        'M168 92q9-12 18 0t18 0 18 0M176 70q9-12 18 0t18 0 18 0M92 24a26 26 0 1 0 26 37 23 23 0 0 1-26-37Z',
+    },
+    migraineDebut: picto([[marks.mind], [marks.clock, 30, 1, 0.62]], zigzag, [2, 1, 48, 30]),
+    migraineEchec: picto(
+      [[marks.mind], [pilule(40, 18, 0.2)]],
+      `${zigzag}M33 26 48 10`,
+      [2, 1, 47, 30],
+    ),
+    algieVasculaire: picto(
+      marks.mind,
+      'M1 6l-4 4.500h5.500L-1.500 15.500M4 19q-1.700 2.400-1.700 3.500a1.700 1.700 0 0 0 3.400 0q0-1.100-1.700-3.500Z',
+      [-5, 1, 35, 30],
+    ),
+    calendrierMigraine: picto(
+      'M3 6h26v23H3ZM3 12h26M9 3v5M23 3v5',
+      [8, 13.4, 18.7, 24].map((x) => rond(x, 17.5, 1.5) + rond(x, 23.7, 1.5)).join(''),
+    ),
+    deuxEchecs: picto(
+      [[pilule(10, 16, 0.24)], [pilule(32, 16, 0.24)]],
+      'M1 27 19 5M23 27 41 5',
+      [0, 3, 42, 26],
+    ),
+    nevriteOptique: picto(
+      [[marks.eye], [marks.eye, 32, 0]],
+      'M37 10l6 12M43 8.500l7 15M50 9l5.500 11',
+      [1, 4, 62, 24],
+    ),
+    vertige: picto(
+      tete,
+      'M11.500 13.500q0-1 1-1 1.600 0 1.600 1.600 0 2.600-2.600 2.600-3 0-3-3.200 0-3.600 3.800-3.600M20.500 13.500q0-1 1-1 1.600 0 1.600 1.600 0 2.600-2.600 2.600-3 0-3-3.200 0-3.600 3.800-3.600M0 8q-4 8 0 16M32 8q4 8 0 16',
+      [-3, 2, 38, 28],
+    ),
+    ptosis: picto(tete, 'M8.500 13h6M17.500 13h6M9.500 13q2 4 4 0M18.500 13q2 4 4 0'),
+    syndromeGrippal: picto(
+      [[marks.needle], [marks.fever, 28, 1]],
+      'M27 6l3 3M27 13h4M27 20l3-3',
+      [1, 1, 56, 31],
+    ),
+    fauteuil: picto(
+      `${rond(12, 5, 2.5)}${rond(13, 22, 7)}M12 8v8h9l4 9h3M12 11.500h7`,
+      'M31 12l-4 3h4l-4 3M30 25l3 3M26 28.500v3',
+      [4, 1, 30, 31],
+    ),
+    hyperthermie: {
+      cadre: [30, 14, 220, 180],
+      trait: [[marks.fever, 24, 24, 5]],
+      cible: 'M186 116l-16 26h22l-16 26',
+      mots: [[212, 76, '41 °C']],
+    },
+    unMuscle: picto(muscle, 'M11 3v5M16 1.500v5M21 3v5M11 29v-5M16 30.500v-5M21 29v-5'),
     etatDeMal: picto(
       [[marks.brain], [marks.needle, 33, 0, 0.5], [marks.needle, 33, 15, 0.5]],
       eclair,

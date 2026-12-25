@@ -359,4 +359,5 @@ const fonds = {
   rhumato: tracerColonne,
   endo: tracerGlycemie,
   psy: tracerNeurones,
+  neuro: tracerNeurones,
 };
