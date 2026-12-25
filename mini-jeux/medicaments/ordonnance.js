@@ -197,7 +197,11 @@
       if (!conflit && lignes.length + gardees.length < 4) gardees.push(nom);
     }
     // Peu de lignes sans danger pour ce patient : une de plus à barrer.
-    while (lignes.length + gardees.length < 4 && dangers.length && lignes.length < 2)
+    while (
+      lignes.length + gardees.length < 4 &&
+      dangers.length &&
+      lignes.length < Math.max(2, 4 - x.garder.length)
+    )
       lignes.push(dangers.shift());
     return auHasard([...lignes, ...gardees.map((nom) => ({ nom, raison: null }))]);
   }
@@ -546,9 +550,11 @@
         b.style.fontSize = `${parseFloat(getComputedStyle(b).fontSize) * Math.min(1, place / b.scrollWidth)}px`;
         let k = 1;
         do {
-          for (const m of noms.children) m.style.fontSize = `${Math.max(8, m.dataset.px * k)}px`;
+          for (const m of noms.children) m.style.fontSize = `${Math.max(9, m.dataset.px * k)}px`;
           k -= 0.05;
-        } while (k > 0.4 && noms.scrollWidth > place);
+        } while (k > 0.6 && noms.scrollWidth > place);
+        // Plutôt que des noms illisibles, les moins délivrés s’effacent.
+        while (noms.children.length > 1 && noms.scrollWidth > place) noms.lastChild.remove();
       });
   }
   const signes = { juste: '✓', faux: '✗', montre: '', livre: '✓' };
