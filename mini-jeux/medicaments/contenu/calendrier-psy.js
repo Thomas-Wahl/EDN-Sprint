@@ -266,10 +266,10 @@
           [
             'accord',
             ['Divalproate', 'Valpromide'],
-            'Femme de 25 ans, accord signé',
+            'Femme de 25 ans, attestation',
             'controle',
             [4],
-            'chaque année : avis du spécialiste et nouvel accord de soins signé.',
+            'chaque année : avis du spécialiste, et l’attestation d’information partagée signée à deux.',
           ],
           [
             'adolescent',

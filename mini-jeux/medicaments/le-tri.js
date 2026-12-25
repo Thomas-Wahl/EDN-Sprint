@@ -242,7 +242,7 @@
       .map((k, i) => {
         const { nom, trace } = classes[k],
           pastilles = niveau.gelules
-            .filter((g) => chemin(g.classe).includes(k))
+            .filter((g) => g.voies.some((v) => v.includes(k)))
             .map((g) => faites.includes(g))
             .sort((a, b) => b - a)
             .map((f) => (f ? '<i class="plein"></i>' : '<i></i>'));
@@ -326,7 +326,10 @@
         sauve.su[g.id] = 1;
         garder();
       }
-      bouton(k).querySelector('i:not(.plein)')?.classList.add('plein');
+      // Une gélule qui a deux classes justes a sa pastille dans les deux tiroirs.
+      for (const x of offertes)
+        if (g.voies.some((v) => v.includes(x)))
+          bouton(x).querySelector('i:not(.plein)')?.classList.add('plein');
     }
     eclairer(k, 'juste');
     annoncer(`✓ ${g.id} : ${fiche(g)}`, 'oui');

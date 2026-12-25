@@ -163,7 +163,7 @@ h3 {
 }
 
 @media (min-width: 800px) {
-  .cartes:has(> :nth-child(4)) {
+  .cartes:has(> :nth-child(4):last-child) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
@@ -236,7 +236,7 @@ h3 {
 
 .bilan {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: minmax(0, auto) minmax(20px, 1fr) auto;
   align-items: center;
   gap: 5px 8px;
   margin-top: auto;
@@ -244,11 +244,16 @@ h3 {
 }
 
 .bilan progress {
+  min-width: 0;
   margin: 0;
 }
 
 .bilan small {
   font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.bilan progress + small {
   white-space: nowrap;
 }
 
