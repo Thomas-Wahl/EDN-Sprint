@@ -232,7 +232,7 @@
           [['Tramadol'], 'trop de sérotonine d’un coup'],
         ],
         garder: ['Paracétamol', 'Lévétiracétam', 'Oxazépam', 'Atorvastatine', 'Ramipril'],
-        retenir: 'Deux semaines sans rien entre un IMAO et un antidépresseur.',
+        retenir: 'Après un IMAO : deux semaines d’attente avant un antidépresseur.',
       },
       {
         id: 'lithium',
@@ -342,7 +342,7 @@
         'Du lait coule des seins',
         'Prolactine très haute',
         'sein',
-        'L’aripiprazole ne fait pas monter la prolactine.',
+        'L’aripiprazole fait rarement monter la prolactine.',
       ],
       [
         'remplacer',
@@ -432,7 +432,7 @@
         'Coma, respire mal',
         'Aucun autre toxique',
         'inconscient',
-        'Flumazénil. Jamais avec un tricyclique ou une épilepsie : il ferait convulser.',
+        'Flumazénil. À éviter avec un tricyclique ou une épilepsie : il ferait convulser.',
       ],
       [
         'antidote',

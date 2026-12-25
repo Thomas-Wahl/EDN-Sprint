@@ -153,7 +153,7 @@
           [
             'valproate',
             { poids: MONTE },
-            'Le prévenir dès le début. Il fait aussi trembler.',
+            'À annoncer dès le début. Il fait aussi trembler.',
             { rares: { vig: [BAISSE, peu], na: [BAISSE, peu] } },
           ],
           [
@@ -347,7 +347,7 @@
           [
             'lamotrigine',
             { peau: 'Éruption grave' },
-            'On monte la dose très lentement, et moitié moins vite avec le valproate.',
+            'On monte la dose très lentement, encore plus avec le valproate.',
             {
               rares: {
                 sang: possible,
