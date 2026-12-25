@@ -30,5 +30,30 @@ function montrerBilans() {
           .join('')
       : '<small>Pas encore joué</small>';
   }
+  for (const matiere of document.querySelectorAll('.matiere')) {
+    const jeux = [...matiere.querySelectorAll('.carte')];
+    const joues = jeux.filter((carte) => bilans[carte.dataset.jeu]).length;
+    matiere.querySelector('.joues').textContent = joues
+      ? `${joues} / ${jeux.length} joués`
+      : `${jeux.length} jeux`;
+  }
 }
 addEventListener('pageshow', montrerBilans);
+
+// La matière dépliée le reste au retour d’un jeu. toggle part aussi quand le
+// navigateur referme une matière parce qu’une autre s’ouvre.
+const cleMatiere = 'edn-sprint-mini-matiere';
+for (const matiere of document.querySelectorAll('.matiere')) {
+  matiere.addEventListener('toggle', () => {
+    if (matiere.open) matiere.scrollIntoView({ block: 'nearest' });
+    try {
+      if (matiere.open) sessionStorage.setItem(cleMatiere, matiere.id);
+      else if (sessionStorage.getItem(cleMatiere) === matiere.id)
+        sessionStorage.removeItem(cleMatiere);
+    } catch {}
+  });
+}
+try {
+  const matiere = document.getElementById(sessionStorage.getItem(cleMatiere) ?? '');
+  if (matiere) matiere.open = true;
+} catch {}

@@ -128,6 +128,8 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 
 Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js` et `src/pause.*`, et entre eux que `commun.css` (habillage) et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
 
+L'écran « Mini-jeux » est rangé par rubrique (`section.bloc`) : Vaccins, Médicaments, puis les suivantes. Dans Médicaments, chaque matière est un `details.matiere` à déplier, une seule ouverte à la fois ; elle le reste au retour d'un jeu.
+
 | Vaccins | Sens de restitution |
 | --- | --- |
 | `une-vie` | un âge, trouver tous ses vaccins, en rythme |
@@ -272,5 +274,5 @@ Par ordre d'intérêt :
 3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
 5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
-6. **Mini-jeux thématiques** : les vaccins sont faits (25 décembre 2026), les médicaments par classe sont en cours, en commençant par « Tension et cœur » : Le tri est fait, deux jeux suivent (choix de l'auteur).
+6. **Mini-jeux thématiques** : en ligne, trois jeux sur les vaccins et 17 sur les médicaments (25 décembre 2026). Suite décidée par l'auteur : séparer psychiatrie et neurologie, puis les autres matières (médecine interne, rhumatologie et immunologie, infectiologie, ophtalmologie, gynécologie…) ; les stupéfiants pourront faire l'objet d'un jeu à part.
 7. **Synchroniser la progression entre appareils** : aujourd'hui, Exporter puis Importer.
