@@ -917,6 +917,7 @@
   const montrerPause = createPauseScreen($('scene'), {
     resume: () => pauser(false),
     quit: quitter,
+    button: $('pause'),
   });
   function pauser(oui) {
     if (!partie || partie.phase === 'bilan' || oui === enPause) return;
@@ -924,7 +925,7 @@
     montrerPause(oui);
     holdClock(audio, oui);
   }
-  $('pause').onclick = () => pauser(true);
+  $('pause').onclick = () => pauser(!enPause);
   function quitter() {
     partie = null;
     enPause = false;

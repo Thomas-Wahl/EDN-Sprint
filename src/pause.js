@@ -3,8 +3,9 @@
 // Écran de pause commun au jeu et à tous les mini-jeux : le voile, le gros
 // bouton pour reprendre, « Quitter la partie ». Chaque jeu le pose sur sa scène
 // et dit comment reprendre et comment quitter. L'aspect est celui de l'écran de
-// départ (.launch-overlay et .play-disc dans pause.css).
-function createPauseScreen(scene, { resume, quit }) {
+// départ (.launch-overlay et .play-disc dans pause.css). Le bouton du pupitre,
+// s'il est donné, devient « Reprendre » pendant la pause.
+function createPauseScreen(scene, { resume, quit, button }) {
   const screen = document.createElement('div');
   screen.className = 'launch-overlay pause-screen';
   screen.hidden = true;
@@ -19,6 +20,12 @@ function createPauseScreen(scene, { resume, quit }) {
   return (open) => {
     if (open !== screen.hidden) return;
     screen.hidden = !open;
+    if (button) {
+      const label = open ? 'Reprendre la partie' : 'Mettre en pause';
+      button.setAttribute('aria-label', label);
+      button.title = label + ' (P)';
+      button.querySelector('path').setAttribute('d', open ? 'M8 5v14l11-7z' : 'M8 5v14m8-14v14');
+    }
     if (open) resumeButton.focus({ preventScroll: true });
   };
 }
