@@ -179,6 +179,8 @@ const marques = {
   Vigabatrin: { Sabril: 86, Kigabeq: 14 },
   'Lévodopa + bensérazide': { Modopar: 100 },
   'Lévodopa + carbidopa': { Sinemet: 100 },
+  'Lévodopa + carbidopa + entacapone': { Stalevo: 100 },
+  Métoclopramide: { Primpéran: 65, Prokinyl: 35 },
   Ropinirole: { Requip: 100 },
   Pramipexole: { Sifrol: 100 },
   Rotigotine: { Neupro: 100 },

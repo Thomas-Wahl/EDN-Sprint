@@ -80,9 +80,16 @@ function ecrireBoite(dci, noms, nom) {
 }
 // Resserre le nom, puis les marques, pour tenir sur le bandeau ; les tailles relatives restent les mêmes.
 function ajusterBoite(dci, noms) {
-  dci.style.fontSize = '';
-  if (dci.scrollWidth > dci.clientWidth)
-    dci.style.fontSize = `${Math.floor(parseFloat(getComputedStyle(dci).fontSize) * (dci.clientWidth / dci.scrollWidth) * 10) / 10}px`;
+  dci.style.fontSize = dci.style.whiteSpace = '';
+  if (dci.scrollWidth > dci.clientWidth) {
+    const px = parseFloat(getComputedStyle(dci).fontSize) * (dci.clientWidth / dci.scrollWidth);
+    dci.style.fontSize = `${Math.floor(px * 10) / 10}px`;
+    // Trois molécules dans la même boîte : deux lignes plutôt que des lettres minuscules.
+    if (px < 10) {
+      dci.style.fontSize = '11.5px';
+      dci.style.whiteSpace = 'normal';
+    }
+  }
   let echelle = 1;
   do {
     for (const x of noms.children) x.style.fontSize = `${x.dataset.px * echelle}px`;

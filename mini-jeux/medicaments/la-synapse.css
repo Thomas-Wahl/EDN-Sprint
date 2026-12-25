@@ -1,0 +1,99 @@
+/* La synapse : le dessin occupe la toile, les points sont posés dessus par le jeu. */
+.synapse {
+  position: relative;
+}
+.synapse .point {
+  width: min(46%, 184px);
+  font-size: 17px;
+}
+.synapse.serre .point {
+  width: min(32%, 150px);
+}
+/* Le signe : un verrou quand le médicament bloque, un plus quand il stimule, ± quand il règle. */
+.elan {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 27px;
+  height: 27px;
+  translate: -50% -62%;
+  display: none;
+}
+.elan circle {
+  fill: var(--etat);
+}
+.elan path {
+  fill: none;
+  stroke: #0b1020;
+  stroke-width: 3.4;
+  stroke-linecap: round;
+}
+.regle .stimule,
+.point:not(.regle) .module {
+  display: none;
+}
+.point.plus:is(.juste, .montre) .verrou {
+  display: none;
+}
+.point.plus:is(.juste, .montre) .elan {
+  display: block;
+  animation: verrouille 0.2s ease-in;
+}
+/* Ce que montre le dessin : un messager, une cellule. */
+.nom {
+  position: absolute;
+  color: #dfe3f7;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  translate: -50% -50%;
+  text-shadow: 0 0 6px #0b1020;
+  pointer-events: none;
+}
+/* Pas de tampons sous la scène : la barre ne porte que le message. */
+.dock {
+  padding-block: 8px;
+}
+.tete {
+  margin-bottom: 0;
+}
+@media (max-width: 900px) {
+  .synapse .point {
+    font-size: 15px;
+  }
+}
+@media (max-width: 700px) {
+  .synapse .point {
+    font-size: clamp(11px, 3.2vw, 15px);
+  }
+  .nom {
+    font-size: 13px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .synapse .point {
+    font-size: min(14px, 1.75vw);
+  }
+  .nom {
+    font-size: 12px;
+  }
+}
+/* Points rapprochés : le signe passe sur le bord gauche, pour ne pas couvrir le point du dessus. */
+.synapse.rapproche .point :is(.verrou, .elan) {
+  left: 0;
+  top: 50%;
+  width: 21px;
+  height: 21px;
+  translate: -50% -50%;
+}
+@media (max-width: 400px) {
+  .face {
+    flex-basis: 36%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .point.plus:is(.juste, .montre) .elan {
+    animation: none;
+  }
+}
