@@ -539,7 +539,7 @@ contenus.antibiotiques = {
         [
           'cyclines',
           'Dents jaunies pour toujours chez l’enfant',
-          'Pas avant 8 ans, ni après le 3e mois de grossesse',
+          'Pas avant 8 ans ni après 3 mois de grossesse, sauf Lyme',
           1,
           'dentsJaunes',
           'Dents jaunies',
@@ -729,7 +729,7 @@ contenus.antibiotiques = {
         [
           'rifampicine',
           'Protège aussi l’entourage d’un méningocoque',
-          'Pendant 2 jours, après la ciprofloxacine',
+          'Pendant 2 jours ; ou ciprofloxacine, une prise',
           1,
           'entourage',
           'Méningocoque, entourage',

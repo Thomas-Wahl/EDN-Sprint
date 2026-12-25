@@ -304,13 +304,6 @@
   }
 }
 @media (max-width: 340px) {
-  .pastilles:has(i:nth-child(15)) {
-    gap: 1px;
-  }
-  .pastilles:has(i:nth-child(15)) i {
-    width: 5px;
-    height: 5px;
-  }
   .fil {
     font-size: 11.5px;
   }
@@ -336,6 +329,9 @@
 @media (max-width: 340px) {
   .pastilles:has(i:nth-child(14)) {
     gap: 1.5px;
+  }
+  .pastilles:has(i:nth-child(15)) {
+    gap: 1px;
   }
 }
 @media (max-width: 900px) {

@@ -186,9 +186,50 @@
 #carnet td {
   color: #7f8ca8;
 }
-#carnet .tue {
+#carnet .tue,
+#carnet caption b {
   color: #8ff0b2;
   font-weight: 800;
+}
+#carnet caption {
+  padding-bottom: 8px;
+  color: #a9b5cf;
+  font-size: 13px;
+  text-align: left;
+}
+
+#carnet i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid #a9b5cf;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #a9b5cf 50%, transparent 0);
+}
+/* Sur téléphone, les noms des bactéries s’écrivent de bas en haut. */
+@media (max-width: 600px) {
+  #carnet {
+    table-layout: fixed;
+  }
+  #carnet th:first-child {
+    width: 39%;
+    padding-right: 0;
+    font-size: 12px;
+  }
+  #carnet thead th {
+    vertical-align: bottom;
+  }
+  #carnet thead span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+  }
+}
+@media (max-width: 340px) {
+  #carnet th:first-child {
+    width: 41%;
+    font-size: 11px;
+  }
 }
 
 @media (max-width: 1000px) {

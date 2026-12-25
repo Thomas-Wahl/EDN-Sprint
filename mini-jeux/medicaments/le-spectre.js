@@ -318,7 +318,8 @@
       .map((x) => `<li><b>✗ ${nomDe(x)}</b> : ${lister(x.tue)}. ${lier(x.retenir)}</li>`)
       .join('');
     $('carnet').innerHTML =
-      `<thead><tr><th></th>${groupes.map((k) => `<th>${bacteries[k].nom}</th>`).join('')}</tr></thead>` +
+      '<caption><b>●</b> sensible, <i></i> variable, · résistant</caption>' +
+      `<thead><tr><th></th>${groupes.map((k) => `<th><span>${bacteries[k].nom}</span></th>`).join('')}</tr></thead>` +
       cartes
         .map(
           (x) =>
@@ -327,7 +328,7 @@
                 x.tue.includes(k)
                   ? '<td class="tue" aria-label="sensible">●</td>'
                   : x.variables[k]
-                    ? '<td aria-label="variable">◐</td>'
+                    ? '<td aria-label="variable"><i></i></td>'
                     : '<td aria-label="résistant">·</td>',
               )
               .join('')}</tr>`,

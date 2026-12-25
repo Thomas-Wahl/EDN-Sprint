@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261225f" />
-    <link rel="stylesheet" href="accueil.css?v=20261225f" />
+    <link rel="stylesheet" href="commun.css?v=20261225g" />
+    <link rel="stylesheet" href="accueil.css?v=20261225g" />
   </head>
   <body>
     <main>
@@ -557,11 +557,83 @@
                 </a>
               </nav>
             </details>
+            <details class="matiere" name="matiere" id="antibiotiques" style="--subject-hue: 48">
+              <summary class="theme">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M9 7h9a6 6 0 0 1 0 12H9A6 6 0 0 1 9 7ZM9 13h.1M14 11.500h.1M18 14.500h.1M23 9l5-3M24 14h5M22 18l4 4M4 18l-2 4M12 19v5q0 3 3 5" />
+                </svg>
+                <h3>Antibiotiques</h3>
+                <p>Bêtalactamines, macrolides, fluoroquinolones, aminosides, antituberculeux.</p>
+                <span class="joues"></span>
+              </summary>
+              <nav class="cartes" aria-label="Mini-jeux sur les antibiotiques">
+                <a class="carte" href="medicaments/le-tri.html?famille=antibiotiques" data-jeu="le-tri-antibiotiques">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                    <g class="trait">
+                      <rect x="92" y="22" width="56" height="24" rx="12" />
+                      <path d="M120 22v24" />
+                    </g>
+                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+                  </svg>
+                  <strong>Le tri</strong>
+                  <span>Une gélule tombe : trouve ce qu’elle attaque, puis sa classe exacte, en trois parties.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/le-spectre.html" data-jeu="le-spectre-antibiotiques">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M64 56a50 50 0 1 0 100 0 50 50 0 1 0-100 0M71 56a43 43 0 1 0 86 0 43 43 0 1 0-86 0" />
+                    <g class="trait">
+                      <path d="m80 40 8-5M78 62l9 3M88 82l8-5M136 26l8 5M144 46l8-3M146 68l-8 5M124 92l6-7M104 20l3 8" />
+                      <path d="M12 40h34M12 52h26M12 64h38M12 76h20M192 34h36M192 46h28M192 58h36M192 70h22" />
+                    </g>
+                    <path class="lueur" d="M94 56a22 22 0 1 0 44 0 22 22 0 1 0-44 0M109 56a7 7 0 1 0 14 0 7 7 0 1 0-14 0" />
+                  </svg>
+                  <strong>Le spectre</strong>
+                  <span>Un antibiotique tombe dans la culture : touche les bactéries qu’il tue.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/le-calendrier.html?famille=antibiotiques" data-jeu="le-calendrier-antibiotiques">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M78 48h42v26H78ZM128 48h42v26h-42ZM178 48h42v26h-42ZM78 82h42v26H78ZM128 82h42v26h-42ZM178 82h42v26h-42Z" />
+                    <g class="trait">
+                      <path d="M14 34h50v64H14ZM14 80h50M30 50l9-5 9 5v11l-9 5-9-5Z" />
+                      <path d="M86 14h126a9 9 0 0 1 0 18H86a9 9 0 0 1 0-18M92 14v18m10-18v18m10-18v18m10-18v18" />
+                      <path d="M86 58h26M86 65h26M136 61h12M186 61h26M86 95h26M136 92h26M136 99h26" />
+                    </g>
+                    <path class="lueur" d="M132 8v30M190 95h18m-5-4 5 4-5 4" />
+                  </svg>
+                  <strong>Le calendrier</strong>
+                  <span>Une infection, son antibiotique : trouve combien de jours il faut le prendre.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/ordonnance.html?famille=antibiotiques" data-jeu="ordonnance-antibiotiques">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                    <path class="porte" d="M112 14v78M206 14v78" />
+                    <g class="trait">
+                      <path d="M22 40h56v58H22Z" />
+                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                    </g>
+                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+                  </svg>
+                  <strong>L’ordonnance</strong>
+                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+                  <span class="bilan"></span>
+                </a>
+              </nav>
+            </details>
           </div>
         </section>
       </section>
     </main>
-    <script src="bilans.js?v=20261225f" defer></script>
-    <script src="accueil.js?v=20261225f" defer></script>
+    <script src="bilans.js?v=20261225g" defer></script>
+    <script src="accueil.js?v=20261225g" defer></script>
   </body>
 </html>
