@@ -1,17 +1,19 @@
 'use strict';
 
-// L’ordonnance, famille « Psychiatrie et neurologie » (objectifs 330-09 à 330-12). Même format que
+// L’ordonnance, famille « Psychiatrie » (objectifs 330-09 à 330-11). Même format que
 // ordonnance-tension.js. Les médicaments des quatre premières familles reviennent sur les ordonnances.
 {
-  const bzdCourtes = ['Oxazépam', 'Lorazépam', 'Alprazolam'],
-    bzdLongues = ['Diazépam', 'Bromazépam', 'Clonazépam'],
+  const bzdCourtes = ['Oxazépam', 'Lorazépam', 'Alprazolam', 'Lormétazépam', 'Loprazolam'],
+    bzdLongues = ['Diazépam', 'Bromazépam', 'Prazépam'],
     bzd = [...bzdCourtes, ...bzdLongues],
     apparentes = ['Zolpidem', 'Zopiclone'],
-    isrs = ['Sertraline', 'Escitalopram', 'Paroxétine', 'Fluoxétine'],
+    isrs = ['Sertraline', 'Escitalopram', 'Citalopram', 'Paroxétine', 'Fluoxétine'],
     irsna = ['Venlafaxine', 'Duloxétine'],
     imipraminiques = ['Amitriptyline', 'Clomipramine'],
     premiere = ['Halopéridol', 'Loxapine', 'Cyamémazine'],
     deuxieme = ['Rispéridone', 'Olanzapine', 'Quétiapine', 'Aripiprazole', 'Clozapine'],
+    h1 = ['Hydroxyzine', 'Doxylamine', 'Alimémazine'],
+    valproates = ['Divalproate', 'Valpromide'],
     ains = ['Ibuprofène', 'Kétoprofène', 'Naproxène', 'Célécoxib'];
   const rond = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0 ${r} ${r} 0 1 0-${2 * r} 0`,
     visage = rond(16, 15, 11);
@@ -27,38 +29,26 @@
       imipraminique: ['un imipraminique', 'antidepresseur', ...imipraminiques],
       premiere: ['un antipsychotique de 1re génération', 'antipsychotique', ...premiere],
       deuxieme: ['un antipsychotique de 2e génération', 'antipsychotique', ...deuxieme],
-      antiepileptique: [
-        'un antiépileptique',
+      agomelatine: ['un antidépresseur', 'antidepresseur', 'Agomélatine'],
+      thymoregulateur: [
+        'un antiépileptique thymorégulateur',
         'antiepileptique',
-        'Valproate',
+        ...valproates,
         'Lamotrigine',
-        'Lévétiracétam',
         'Carbamazépine',
-        'Phénytoïne',
-        'Phénobarbital',
-        'Topiramate',
       ],
+      h1: ['un antihistaminique H1', 'anxiolytique', ...h1],
+      etifoxine: ['une benzoxazine', 'anxiolytique', 'Étifoxine'],
+      psychostimulant: ['un psychostimulant', 'eveil', 'Méthylphénidate', 'Modafinil'],
       lithium: ['un thymorégulateur', 'lithium', 'Lithium'],
     },
     dessins: {
       ...contenus.metabolisme.dessins,
-      // Une plaquette de pilules.
-      pilule: {
-        cadre: [1, 5, 32, 22],
-        trait: 'M5 7h24q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V9q0-2 2-2Z',
-        cible: [9, 17, 25].map((x) => rond(x, 12.5, 2.2) + rond(x, 19.5, 2.2)).join(''),
-      },
       // Un dormeur, et son souffle qui s’arrête.
       apnee: {
         cadre: [1, 2, 38, 26],
         trait: visage + 'M9 13q2 2.5 4 0M18 13q2 2.5 4 0M13.5 20h5',
         cible: 'M30 10q2-3 4 0t4 0M30 16h8M30 22q2-3 4 0t4 0',
-      },
-      // Des paupières qui tombent.
-      paupieres: {
-        cadre: [3, 2, 26, 26],
-        trait: visage + 'M12.5 21q3.5-2 7 0',
-        cible: 'M8.5 12.5h5.5M18 12.5h5.5M9.5 12.5q1.7 3.5 3.5 0M19 12.5q1.7 3.5 3.5 0',
       },
       // Le lithium qui s’accumule.
       lithium: {
@@ -77,6 +67,23 @@
         cadre: [1, 6, 30, 20],
         trait: marks.eye,
         cible: 'M25 9.5l-3 2.5M7 9.5l3 2.5M16 14v4M14 16h4',
+      },
+      // Un dormeur debout, bras tendus.
+      somnambule: {
+        cadre: [2, 1, 38, 30],
+        trait: rond(11, 8, 5.5) + 'M8.5 8q1 1.5 2.2 0M13 8q1 1.5 2.2 0M11 14v9m0 0-3 7m3-7 3 7',
+        cible: 'M11 16.5h12M27 5h5l-5 6h5M34 13h4l-4 5h4',
+      },
+      tensionHaute: {
+        cadre: [2, 2, 38, 28],
+        trait: rond(15, 17, 11) + 'M7.5 20A8 8 0 0 1 22.5 20',
+        cible: 'M15 18l5-5.5M34 26V8m-4.5 5L34 8l4.5 5',
+      },
+      // Un cœur et sa déchirure.
+      infarctus: {
+        cadre: [2, 2, 28, 27],
+        trait: 'M16 28 5.6 16.6C1 9.3 11 3 16 10.6 21 3 31 9.3 26.4 16.6Z',
+        cible: 'M18 10.5l-4 5.5h5l-4 6.5',
       },
       // Un cou tordu, les yeux au plafond.
       torticolis: {
@@ -102,11 +109,6 @@
         trait: visage + 'M12 13h.1M20 13h.1',
         cible: rond(9.5, 18, 1.3) + rond(22, 18, 1.3) + rond(16, 8, 1.3) + 'M12.5 21q3.5-2.5 7 0',
       },
-      colere: {
-        cadre: [2, 2, 28, 26],
-        trait: visage + 'M12.5 21q3.5-2.5 7 0M12 15h.1M20 15h.1',
-        cible: 'M9 10l4.5 2.5M23 10l-4.5 2.5',
-      },
       triste: {
         cadre: [2, 2, 28, 26],
         trait: visage + 'M12 13h.1M20 13h.1',
@@ -124,28 +126,11 @@
         qui: 'Enceinte de 2 mois',
         image: 'grossesse',
         barrer: [
-          [['Valproate'], 'malformations, et un QI plus bas chez l’enfant'],
-          [['Topiramate'], 'il expose à une fente labiale et à un petit poids'],
-          [['Carbamazépine', 'Phénobarbital'], 'il expose à des malformations'],
+          [valproates, 'malformations, et un QI plus bas chez l’enfant'],
+          [['Carbamazépine'], 'elle expose à des malformations'],
         ],
-        garder: ['Lamotrigine', 'Lévétiracétam', 'Sertraline', 'Paracétamol', 'Labétalol'],
-        retenir:
-          'Grossesse : lamotrigine ou lévétiracétam. On remplace, on n’arrête jamais d’un coup.',
-      },
-      {
-        id: 'pilule',
-        qui: 'Prend la pilule',
-        image: 'pilule',
-        barrer: [
-          [
-            ['Carbamazépine', 'Phénytoïne', 'Phénobarbital'],
-            'il accélère le foie, la pilule ne protège plus',
-          ],
-          [['Topiramate'], 'il rend la pilule moins sûre'],
-        ],
-        garder: ['Lévétiracétam', 'Sertraline', 'Quétiapine', 'Paracétamol', 'Ibuprofène'],
-        retenir:
-          'Inducteur enzymatique : plutôt un stérilet. La pilule, elle, affaiblit la lamotrigine.',
+        garder: ['Lamotrigine', 'Sertraline', 'Quétiapine', 'Paracétamol', 'Labétalol'],
+        retenir: 'Trouble bipolaire et grossesse : aucun dérivé du valproate, sans exception.',
       },
       {
         id: 'apnee',
@@ -156,34 +141,23 @@
           [apparentes, 'même danger qu’une benzodiazépine'],
           [['Morphine', 'Oxycodone'], 'il freine la respiration'],
         ],
-        garder: ['Sertraline', 'Lévétiracétam', 'Paracétamol', 'Ramipril', 'Metformine'],
+        garder: ['Sertraline', 'Lamotrigine', 'Paracétamol', 'Ramipril', 'Metformine'],
         retenir: 'Apnée du sommeil : ni benzodiazépine, ni apparenté, même pour dormir.',
-      },
-      {
-        id: 'myasthenie',
-        qui: 'Myasthénie',
-        image: 'paupieres',
-        barrer: [
-          [bzd, 'il relâche des muscles déjà trop faibles'],
-          [apparentes, 'il relâche des muscles déjà trop faibles'],
-          [['Phénytoïne'], 'il aggrave la faiblesse des muscles'],
-          [['Bisoprolol', 'Propranolol'], 'il aggrave la faiblesse des muscles'],
-        ],
-        garder: ['Lévétiracétam', 'Sertraline', 'Paracétamol', 'Ramipril', 'Atorvastatine'],
-        retenir: 'Myasthénie : ni benzodiazépine, ni bêtabloquant, même en collyre.',
       },
       {
         id: 'qt',
         qui: 'QT à 490\u00a0ms',
         image: 'torsade',
         barrer: [
-          [['Escitalopram'], 'il allonge encore le QT'],
+          [['Escitalopram', 'Citalopram'], 'il allonge encore le QT'],
+          [['Hydroxyzine'], 'elle allonge encore le QT'],
           [['Halopéridol', 'Cyamémazine'], 'il allonge encore le QT'],
           [['Méthadone'], 'elle allonge encore le QT'],
           [['Sotalol'], 'il allonge encore le QT'],
         ],
-        garder: ['Oxazépam', 'Valproate', 'Paracétamol', 'Amlodipine', 'Ramipril'],
-        retenir: 'QT long : ni escitalopram, ni halopéridol. Le potassium se corrige d’abord.',
+        garder: ['Oxazépam', 'Divalproate', 'Paracétamol', 'Amlodipine', 'Ramipril'],
+        retenir:
+          'QT long : ni escitalopram, ni hydroxyzine, ni halopéridol. Le potassium se corrige d’abord.',
       },
       {
         id: 'chutes',
@@ -193,6 +167,7 @@
           [bzdLongues, 'demi-vie longue : il s’accumule, et c’est la chute'],
           [imipraminiques, 'il fait chuter la tension et embrouille l’esprit'],
           [['Cyamémazine'], 'il endort et fait chuter la tension'],
+          [['Hydroxyzine', 'Alimémazine'], 'effet atropinique : elle embrouille l’esprit'],
         ],
         garder: ['Paracétamol', 'Atorvastatine', 'Metformine', 'Apixaban'],
         retenir: 'Si une benzodiazépine est indispensable : demi-vie courte et demi-dose.',
@@ -205,25 +180,14 @@
           [imipraminiques, 'effet atropinique : l’angle se ferme'],
           [['Cyamémazine'], 'effet atropinique : l’angle se ferme'],
           [['Olanzapine'], 'effet atropinique : l’angle se ferme'],
-          [['Néfopam'], 'effet atropinique : l’angle se ferme'],
+          [h1, 'effet atropinique : l’angle se ferme'],
         ],
-        garder: ['Lévétiracétam', 'Lamotrigine', 'Paracétamol', 'Ramipril', 'Metformine'],
+        garder: ['Lithium', 'Lamotrigine', 'Paracétamol', 'Oxazépam', 'Metformine'],
         retenir: 'Angle fermé ou prostate bouchée : aucun médicament atropinique.',
       },
       {
-        id: 'parkinson',
-        qui: 'Maladie de Parkinson',
-        image: 'tremblement',
-        barrer: [
-          [premiere, 'il bloque la dopamine, qui manque déjà'],
-          [['Rispéridone', 'Olanzapine'], 'il bloque la dopamine, qui manque déjà'],
-        ],
-        garder: ['Clozapine', 'Lévétiracétam', 'Paracétamol', 'Atorvastatine', 'Apixaban'],
-        retenir: 'Hallucinations dans un Parkinson : la clozapine, à petite dose.',
-      },
-      {
         id: 'imao',
-        qui: 'Prend un IMAO',
+        qui: 'Sous iproniazide (IMAO)',
         image: 'gelule',
         barrer: [
           [isrs, 'trop de sérotonine d’un coup'],
@@ -231,8 +195,8 @@
           [imipraminiques, 'trop de sérotonine d’un coup'],
           [['Tramadol'], 'trop de sérotonine d’un coup'],
         ],
-        garder: ['Paracétamol', 'Lévétiracétam', 'Oxazépam', 'Atorvastatine', 'Ramipril'],
-        retenir: 'Après un IMAO : deux semaines d’attente avant un antidépresseur.',
+        garder: ['Paracétamol', 'Oxazépam', 'Atorvastatine', 'Ramipril', 'Metformine'],
+        retenir: 'Après cet IMAO : deux semaines d’attente avant un autre antidépresseur.',
       },
       {
         id: 'lithium',
@@ -251,21 +215,9 @@
         qui: 'Prend du tamoxifène',
         image: 'sein',
         barrer: [[['Paroxétine', 'Fluoxétine'], 'il empêche le tamoxifène de s’activer']],
-        garder: ['Venlafaxine', 'Oxazépam', 'Paracétamol', 'Lévétiracétam', 'Ramipril'],
+        garder: ['Venlafaxine', 'Oxazépam', 'Paracétamol', 'Lamotrigine', 'Ramipril'],
         max: 1,
         retenir: 'Ces deux ISRS bloquent le CYP2D6. La venlafaxine y touche peu.',
-      },
-      {
-        id: 'myoclonies',
-        qui: 'Myoclonies au réveil, 17 ans',
-        image: 'cerveau',
-        barrer: [
-          [['Carbamazépine', 'Phénytoïne'], 'il aggrave myoclonies et absences'],
-          [['Tramadol'], 'il abaisse le seuil des crises'],
-          [['Clomipramine', 'Clozapine'], 'il abaisse le seuil des crises'],
-        ],
-        garder: ['Lévétiracétam', 'Paracétamol', 'Ibuprofène', 'Clonazépam'],
-        retenir: 'Épilepsie généralisée : jamais de carbamazépine.',
       },
       {
         id: 'adolescent',
@@ -276,8 +228,47 @@
           [irsna, 'plus d’idées suicidaires à cet âge'],
           [imipraminiques, 'sans effet prouvé à cet âge, et mortel en surdosage'],
         ],
-        garder: ['Fluoxétine', 'Paracétamol', 'Ibuprofène', 'Lévétiracétam'],
+        garder: ['Fluoxétine', 'Paracétamol', 'Ibuprofène', 'Lamotrigine'],
         retenir: 'Avant 18 ans : la psychothérapie d’abord, puis la fluoxétine si besoin.',
+      },
+      {
+        id: 'foie',
+        qui: 'Cirrhose',
+        image: 'cirrhose',
+        barrer: [
+          [['Agomélatine'], 'elle peut détruire le foie'],
+          [['Duloxétine'], 'elle est toxique pour un foie malade'],
+          [valproates, 'il est toxique pour un foie malade'],
+          [bzdLongues, 'il s’accumule : l’encéphalopathie menace'],
+        ],
+        garder: ['Escitalopram', 'Propranolol', 'Spironolactone', 'Furosémide'],
+        retenir:
+          'Foie malade : ni agomélatine, ni duloxétine, ni valproate. Les autres, à petite dose.',
+      },
+      {
+        id: 'tension',
+        qui: 'Tension à 190/115',
+        image: 'tensionHaute',
+        barrer: [
+          [['Méthylphénidate'], 'il fait encore monter la tension'],
+          [['Modafinil'], 'il fait encore monter la tension'],
+          [irsna, 'il fait encore monter la tension'],
+        ],
+        garder: ['Sertraline', 'Oxazépam', 'Amlodipine', 'Ramipril', 'Quétiapine'],
+        retenir:
+          'On fait d’abord baisser la tension. Puis on la suit sous IRSNa ou psychostimulant.',
+      },
+      {
+        id: 'infarctus',
+        qui: 'Infarctus il y a 3 semaines',
+        image: 'infarctus',
+        barrer: [
+          [imipraminiques, 'il trouble le rythme d’un cœur fragile'],
+          [['Méthylphénidate'], 'il accélère un cœur fragile'],
+          [['Ibuprofène', 'Kétoprofène', 'Célécoxib'], 'il augmente le risque d’infarctus'],
+        ],
+        garder: ['Sertraline', 'Aspirine', 'Bisoprolol', 'Atorvastatine', 'Ramipril'],
+        retenir: 'Dépression après un infarctus : la sertraline, jamais un imipraminique.',
       },
     ],
     retours: [
@@ -318,13 +309,22 @@
         'Dans la cible, entre 0,5 et 0,8. Un tremblement fin est fréquent.',
       ],
       [
+        'continuer',
+        ['Méthylphénidate'],
+        'TDAH, 3e mois',
+        'Suit mieux en classe',
+        'Tension et poids stables',
+        'content',
+        'Pouls, tension, poids et taille : à revoir au moins tous les 6 mois.',
+      ],
+      [
         'remplacer',
-        ['Valproate'],
-        'Épilepsie, 26 ans',
+        ['Divalproate', 'Valpromide'],
+        'Trouble bipolaire, 26 ans',
         'Veut un enfant',
-        'Aucune crise',
+        'Humeur stable',
         'grossesse',
-        'On le remplace avant la grossesse, par la lamotrigine ou le lévétiracétam.',
+        'Interdit pendant la grossesse : on le remplace avant la conception.',
       ],
       [
         'remplacer',
@@ -346,15 +346,6 @@
       ],
       [
         'remplacer',
-        ['Lévétiracétam'],
-        'Épilepsie, 2e mois',
-        'Colères, idées noires',
-        'Aucune crise',
-        'colere',
-        'C’est un effet connu du lévétiracétam : un autre antiépileptique prend le relais.',
-      ],
-      [
-        'remplacer',
         ['Sertraline', 'Fluoxétine', 'Escitalopram'],
         'Dépression, 8e semaine',
         'Toujours aussi triste',
@@ -364,7 +355,7 @@
       ],
       [
         'arreter',
-        ['Lamotrigine', 'Carbamazépine'],
+        ['Lamotrigine', 'Carbamazépine', 'Étifoxine'],
         '3e semaine',
         'Éruption et fièvre',
         'Bouche et yeux abîmés',
@@ -379,6 +370,33 @@
         'Neutrophiles à 400/mm³',
         'gorge',
         'Sous 1\u00a0000 neutrophiles : arrêt immédiat, et définitif.',
+      ],
+      [
+        'arreter',
+        ['Agomélatine'],
+        '6e semaine',
+        'Prise de sang prévue',
+        'Transaminases à 5 fois la normale',
+        'hepatite',
+        'Au-delà de 3 fois la normale : arrêt immédiat, puis contrôle jusqu’au retour à la normale.',
+      ],
+      [
+        'arreter',
+        ['Zolpidem', 'Zopiclone'],
+        'Insomnie, 5e jour',
+        'A conduit en dormant',
+        'Ne se souvient de rien',
+        'somnambule',
+        'Somnambulisme : arrêt. Et jamais d’alcool avec ces médicaments.',
+      ],
+      [
+        'arreter',
+        ['Lormétazépam', 'Loprazolam'],
+        'Insomnie, 4e semaine',
+        'Dort bien',
+        'Demande une nouvelle boîte',
+        'horloge',
+        'Hypnotique : 4 semaines au plus, baisse comprise. Au-delà, il ne crée que la dépendance.',
       ],
       [
         'arreter',
@@ -397,15 +415,6 @@
         'Tremble, réflexes très vifs',
         'tremblement',
         'Syndrome sérotoninergique : on arrête les deux.',
-      ],
-      [
-        'arreter',
-        ['Valproate'],
-        '2e mois',
-        'Vomit, somnolent',
-        'Transaminases à 15 fois la normale',
-        'hepatite',
-        'Hépatite du valproate : arrêt immédiat, TP et ammoniémie en urgence.',
       ],
       [
         'arreter',

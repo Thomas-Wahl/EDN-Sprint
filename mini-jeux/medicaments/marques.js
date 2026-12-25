@@ -181,6 +181,9 @@ const marques = {
   'Lévodopa + carbidopa': { Sinemet: 100 },
   'Lévodopa + carbidopa + entacapone': { Stalevo: 100 },
   Métoclopramide: { Primpéran: 65, Prokinyl: 35 },
+  Dompéridone: { Motilium: 0 }, // n’est plus délivrée que sous son nom générique
+  Oxybutynine: { Ditropan: 100 },
+  Solifénacine: { Vésicare: 100 },
   Ropinirole: { Requip: 100 },
   Pramipexole: { Sifrol: 100 },
   Rotigotine: { Neupro: 100 },

@@ -1,7 +1,7 @@
 'use strict';
 
-// La table de mixage, famille « Psychiatrie et neurologie » (objectifs 330-09 à 330-12). Même format que
-// table-tension.js ; « pronom » d’une mesure : « elle monte ». Sens 0 dans « rares » : dans les deux sens.
+// La table de mixage, famille « Psychiatrie » (objectifs 330-09 à 330-11). Même format que table-tension.js ;
+// « pronom » d’une mesure : « elle monte ». Sens 0 dans « rares » : dans les deux sens.
 {
   const mesures = {
     vig: { nom: 'Vigilance', symbole: 'Zz', voie: 'pad', pronom: 'elle' },
@@ -12,16 +12,17 @@
   const zones = {
     tete: ['Tête', 150, 33, -1, 22],
     oeil: ['Œil', 177, 76, 1, 66],
-    bouche: ['Bouche', 148, 126, -1, 126],
-    bronches: ['Poumons', 126, 170, -1, 156],
-    coeur: ['Cœur', 176, 180, 1, 176],
-    seins: ['Seins', 114, 208, -1, 190],
-    foie: ['Foie', 134, 246, -1, 222],
-    sang: ['Prise de sang', 63, 242, -1, 254],
-    ventre: ['Intestin', 176, 250, 1, 260],
-    foetus: ['Grossesse', 151, 288, 1, 296],
-    vessie: ['Voies urinaires', 121, 324, -1, 304],
-    genital: ['Sexualité', 166, 332, -1, 340],
+    bouche: ['Bouche', 148, 116, -1, 112],
+    thyroide: ['Thyroïde', 151, 157, 1, 140],
+    bronches: ['Poumons', 116, 184, -1, 162],
+    coeur: ['Cœur', 184, 188, 1, 184],
+    seins: ['Seins', 112, 224, -1, 206],
+    foie: ['Foie', 152, 232, -1, 292],
+    sang: ['Prise de sang', 63, 242, -1, 250],
+    ventre: ['Intestin', 178, 266, 1, 272],
+    foetus: ['Grossesse', 140, 284, -1, 330],
+    vessie: ['Reins et vessie', 114, 324, -1, 366],
+    genital: ['Sexualité', 162, 332, 1, 316],
     muscle: ['Muscles', 184, 376, 1, 376],
     peau: ['Peau', 238, 236, 1, 230],
   };
@@ -50,15 +51,18 @@
         'Benzodiazépine ou apparenté',
         'une benzodiazépine ou un apparenté',
         'Alprazolam',
+        'Zolpidem',
         'Oxazépam',
+        'Lormétazépam',
         'Diazépam',
         'Zopiclone',
         'Bromazépam',
-        'Zolpidem',
+        'Loprazolam',
         'Lorazépam',
+        'Prazépam',
       ],
       isrs: ['ISRS', 'un ISRS', 'Sertraline', 'Paroxétine', 'Fluoxétine'],
-      escitalopram: ['Escitalopram', 'un ISRS', 'Escitalopram'],
+      escitalopram: ['Citalopram, escitalopram', 'un ISRS', 'Escitalopram', 'Citalopram'],
       irsna: ['IRSNa', 'un IRSNa', 'Venlafaxine', 'Duloxétine'],
       imipraminique: [
         'Imipraminique',
@@ -66,12 +70,20 @@
         'Amitriptyline',
         'Clomipramine',
       ],
+      mirtazapine: [
+        'Mirtazapine, miansérine',
+        'un antagoniste alpha‑2',
+        'Mirtazapine',
+        'Miansérine',
+      ],
+      agomelatine: ['Agomélatine', 'un antidépresseur', 'Agomélatine'],
       haloperidol: ['Halopéridol', 'un antipsychotique de 1re génération', 'Halopéridol'],
       sedatif: [
         'Loxapine, cyamémazine',
         'un antipsychotique de 1re génération',
         'Cyamémazine',
         'Loxapine',
+        'Lévomépromazine',
       ],
       atypique: [
         'Antipsychotique de 2e génération',
@@ -79,15 +91,24 @@
         'Olanzapine',
         'Quétiapine',
         'Clozapine',
-        'Rispéridone',
       ],
-      risperidone: ['Rispéridone', 'un antipsychotique de 2e génération', 'Rispéridone'],
+      amisulpride: ['Amisulpride', 'un antipsychotique de 2e génération', 'Amisulpride'],
+      risperidone: [
+        'Rispéridone, amisulpride',
+        'un antipsychotique de 2e génération',
+        'Rispéridone',
+        'Amisulpride',
+        'Palipéridone',
+      ],
+      aripiprazole: ['Aripiprazole', 'un antipsychotique de 2e génération', 'Aripiprazole'],
       clozapine: ['Clozapine', 'un antipsychotique de 2e génération', 'Clozapine'],
-      valproate: ['Valproate', 'un antiépileptique', 'Valproate'],
-      topiramate: ['Topiramate', 'un antiépileptique', 'Topiramate'],
+      lithium: ['Lithium', 'un thymorégulateur', 'Lithium'],
+      valproate: ['Divalproate, valpromide', 'un antiépileptique', 'Divalproate', 'Valpromide'],
       carbamazepine: ['Carbamazépine', 'un antiépileptique', 'Carbamazépine'],
       lamotrigine: ['Lamotrigine', 'un antiépileptique', 'Lamotrigine'],
-      levetiracetam: ['Lévétiracétam', 'un antiépileptique', 'Lévétiracétam'],
+      hydroxyzine: ['Hydroxyzine', 'un antihistaminique H1', 'Hydroxyzine'],
+      etifoxine: ['Étifoxine', 'une benzoxazine', 'Étifoxine'],
+      methylphenidate: ['Méthylphénidate', 'un psychostimulant', 'Méthylphénidate'],
     },
     niveaux: [
       {
@@ -133,6 +154,12 @@
             },
           ],
           [
+            'mirtazapine',
+            { vig: BAISSE, poids: MONTE },
+            'Elle fait dormir et donne faim. Fièvre : numération.',
+            { rares: { na: [BAISSE, peu], qt: [MONTE, peu] } },
+          ],
+          [
             'haloperidol',
             { qt: MONTE },
             'Un ECG avant de commencer. Il endort peu.',
@@ -151,15 +178,28 @@
             { rares: { qt: [MONTE, peu], na: [BAISSE, peu] } },
           ],
           [
+            'amisulpride',
+            { qt: MONTE },
+            'Jamais avec un autre médicament qui allonge le QT.',
+            { rares: { vig: [BAISSE, peu], poids: [MONTE, peu], na: [BAISSE, peu] } },
+          ],
+          [
+            'lithium',
+            { poids: MONTE },
+            'Sa marge est étroite : lithiémie 12 heures après la prise.',
+            {
+              rares: {
+                vig: [BAISSE, peu],
+                qt: [MONTE, peu],
+                na: [MONTE, 'Seulement si on perd trop d’eau. Cherche l’effet principal.'],
+              },
+            },
+          ],
+          [
             'valproate',
             { poids: MONTE },
             'À annoncer dès le début. Il fait aussi trembler.',
             { rares: { vig: [BAISSE, peu], na: [BAISSE, peu] } },
-          ],
-          [
-            'topiramate',
-            { poids: BAISSE, vig: BAISSE },
-            'L’inverse du valproate : il coupe l’appétit.',
           ],
           [
             'carbamazepine',
@@ -168,10 +208,15 @@
             { rares: { poids: [MONTE, peu] } },
           ],
           [
-            'levetiracetam',
-            { vig: BAISSE },
-            'Somnolence très fréquente au début. Le bilan sanguin, lui, bouge peu.',
-            { rares: { poids: [0, peu], na: [BAISSE, peu], qt: [MONTE, peu] } },
+            'hydroxyzine',
+            { vig: BAISSE, qt: MONTE },
+            'Contre-indiquée si le QT est déjà long. Personne âgée : 50 mg par jour au plus.',
+            { rares: { poids: [0, peu] } },
+          ],
+          [
+            'methylphenidate',
+            { vig: MONTE, poids: BAISSE },
+            'Il coupe la faim et le sommeil : on suit le poids et la taille de l’enfant.',
           ],
         ],
       },
@@ -261,6 +306,22 @@
             },
           ],
           [
+            'agomelatine',
+            { foie: 'Hépatite' },
+            'Transaminases avant, puis à 3, 6, 12 et 24 semaines.',
+            {
+              rares: {
+                tete: humeur,
+                sang: 'On y dose les transaminases. Touche l’organe qui souffre.',
+                oeil: possible,
+                peau: possible,
+                muscle: possible,
+                foetus: possible,
+                vessie: possible,
+              },
+            },
+          ],
+          [
             'haloperidol',
             { muscle: 'Raideur, tremblements', seins: 'Prolactine en hausse' },
             'Fièvre et raideur ensemble : syndrome malin, on arrête et on appelle.',
@@ -273,8 +334,19 @@
           [
             'risperidone',
             { muscle: 'Raideur, tremblements', seins: 'Prolactine en hausse' },
-            'La 2e génération qui ressemble le plus à la 1re.',
+            'Les deux de 2e génération qui ressemblent le plus à la 1re.',
             { rares: neuroleptique },
+          ],
+          [
+            'aripiprazole',
+            { muscle: 'Akathisie' },
+            'Impossible de tenir en place. Poids et prolactine, eux, bougent peu.',
+            {
+              rares: {
+                ...neuroleptique,
+                tete: 'Achats ou jeu sans frein, vrai aussi. Cherche une autre zone.',
+              },
+            },
           ],
           [
             'atypique',
@@ -283,7 +355,12 @@
             {
               nom: 'Olanzapine, quétiapine',
               noms: ['Olanzapine', 'Quétiapine'],
-              rares: { ...neuroleptique, sang: possible, muscle: possible, seins: possible },
+              rares: {
+                ...neuroleptique,
+                muscle: possible,
+                seins: possible,
+                thyroide: possible,
+              },
             },
           ],
           [
@@ -309,6 +386,26 @@
             },
           ],
           [
+            'lithium',
+            {
+              thyroide: 'Hypothyroïdie',
+              vessie: 'Soif et polyurie',
+              muscle: 'Tremblement',
+              foetus: 'Malformation du cœur',
+            },
+            'À suivre : lithiémie, créatinine, calcium et TSH.',
+            {
+              rares: {
+                sang: 'Le calcium peut monter, vrai aussi. Cherche une autre zone.',
+                coeur: 'Il peut ralentir, vrai aussi. Cherche une autre zone.',
+                peau: 'Acné et psoriasis, vrai aussi. Cherche une autre zone.',
+                bouche: possible,
+                oeil: possible,
+                genital: possible,
+              },
+            },
+          ],
+          [
             'valproate',
             { foie: 'Hépatite', foetus: 'Malformations' },
             'L’enfant exposé risque aussi un QI plus bas. Vomissements : bilan du foie.',
@@ -317,6 +414,7 @@
                 sang: 'Les plaquettes baissent, vrai aussi. Cherche une autre zone.',
                 muscle: 'Il fait trembler, vrai aussi. Cherche une autre zone.',
                 ventre: 'Pancréatite, vrai aussi. Cherche une autre zone.',
+                thyroide: possible,
                 genital: possible,
                 peau: possible,
                 bouche: possible,
@@ -338,6 +436,8 @@
                 coeur:
                   'Contre-indiquée si la conduction est bloquée, vrai aussi. Cherche une autre zone.',
                 foetus: 'À éviter aussi pendant la grossesse. Cherche une autre zone.',
+                thyroide: possible,
+                vessie: possible,
                 bouche: possible,
                 muscle: possible,
                 genital: possible,
@@ -359,30 +459,42 @@
             },
           ],
           [
-            'topiramate',
-            {
-              vessie: 'Calculs rénaux',
-              oeil: 'Glaucome aigu',
-              foetus: 'Malformations',
-            },
-            'Bien boire. Œil rouge et douloureux : on arrête.',
+            'hydroxyzine',
+            { bouche: 'Bouche sèche', oeil: 'Glaucome aigu', vessie: 'Rétention d’urine' },
+            'Elle a aussi des effets atropiniques.',
             {
               rares: {
-                tete: 'Il fait chercher ses mots, vrai aussi. Cherche une autre zone.',
-                sang: 'Acidose métabolique, vrai aussi. Cherche une autre zone.',
+                coeur: `Le QT peut s’allonger. ${bilan}`,
                 foie: possible,
                 peau: possible,
                 muscle: possible,
-                bouche: possible,
-                genital: possible,
+                foetus: possible,
+                bronches: possible,
               },
             },
           ],
           [
-            'levetiracetam',
-            { tete: 'Irritabilité, tristesse' },
-            'Il ne gêne pas la pilule. Dose à adapter au rein.',
-            { rares: { sang: possible, muscle: possible, peau: possible, vessie: possible } },
+            'etifoxine',
+            { peau: 'Éruption grave', foie: 'Hépatite' },
+            'Ni dépendance ni mémoire touchée, mais un antécédent de l’un des deux l’interdit.',
+            { rares: { sang: possible, genital: possible, foetus: possible } },
+          ],
+          [
+            'methylphenidate',
+            { coeur: 'Tension qui monte', tete: 'Insomnie, nervosité' },
+            'À suivre : pouls, tension, poids et taille.',
+            {
+              rares: {
+                muscle: 'Des tics, vrai aussi. Cherche une autre zone.',
+                bouche: possible,
+                oeil: possible,
+                peau: possible,
+                genital: possible,
+                sang: possible,
+                foie: possible,
+                foetus: possible,
+              },
+            },
           ],
         ],
       },

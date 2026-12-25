@@ -1040,7 +1040,7 @@
     ajusterBoite($('dci'), $('noms'));
     dire(
       niveau === corps
-        ? `${['Dix', 'Onze', 'Douze', 'Treize', 'Quatorze'][Object.keys(zones).length - 10]} zones, toujours les mêmes.`
+        ? `${['Dix', 'Onze', 'Douze', 'Treize', 'Quatorze', 'Quinze'][Object.keys(zones).length - 10]} zones, toujours les mêmes.`
         : 'Quatre curseurs, toujours les mêmes.',
     );
     mesurer();
