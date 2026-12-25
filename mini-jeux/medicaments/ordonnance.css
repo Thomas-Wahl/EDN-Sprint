@@ -1,7 +1,6 @@
 /* Teinte de la matière « Cardiologie » du jeu principal (data/themes.js). */
 :root {
   --subject-hue: 347;
-  --montre: #ffe08a; /* ce que le jeu montre lui-même : aide ou correction */
 }
 
 /* Le comptoir : le patient ou son médicament, puis la feuille. */
@@ -247,7 +246,7 @@
   --etat: var(--montre);
 }
 .ligne.guide {
-  background: #ffe08a26;
+  background: color-mix(in srgb, var(--montre) 15%, transparent);
   box-shadow: inset 0 0 0 1.5px var(--montre);
 }
 @media (hover: hover) {

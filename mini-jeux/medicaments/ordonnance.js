@@ -227,7 +227,7 @@
     $('pause').disabled = false;
     dire(
       sauve.aide
-        ? 'Si tu hésites, la réponse s’allume en jaune.'
+        ? 'Si tu hésites, la bonne réponse s’allume.'
         : 'Réponds avant la fin de la barre.',
     );
     mesurer();

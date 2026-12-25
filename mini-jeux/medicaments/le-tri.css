@@ -104,16 +104,19 @@
   border: 1px solid #8292af;
   border-radius: 50%;
 }
+.pastilles:has(i:nth-child(10)) {
+  gap: 2px;
+}
 .pastilles .plein {
   border-color: #8ff0b2;
   background: #8ff0b2;
 }
 .tiroir.guide {
-  border-color: #ffe08a;
-  background: linear-gradient(#3a3216, #262111);
+  border-color: var(--montre);
+  background: linear-gradient(var(--montre-clair), var(--montre-sombre));
   box-shadow:
-    0 0 0 1px #ffe08a,
-    0 0 20px #ffe08a66;
+    0 0 0 1px var(--montre),
+    0 0 20px color-mix(in srgb, var(--montre) 40%, transparent);
 }
 .tiroir.juste {
   border-color: #8ff0b2;
@@ -279,6 +282,10 @@
   }
   .tiroir svg {
     width: 20px;
+  }
+  .pastilles i {
+    width: 6px;
+    height: 6px;
   }
 }
 @media (max-width: 340px) {

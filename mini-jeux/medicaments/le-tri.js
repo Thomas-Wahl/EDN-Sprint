@@ -421,7 +421,8 @@
   const accent = `hsl(${teinte} 83% 77%)`,
     vert = '#8ff0b2',
     rouge = '#ff9b91',
-    blanc = '#f2f5fb';
+    blanc = '#f2f5fb',
+    montre = getComputedStyle(document.documentElement).getPropertyValue('--montre').trim();
   const voile = (a) => `hsl(${teinte} 83% 77% / ${a})`;
   let L = 0,
     H = 0,
@@ -513,9 +514,14 @@
   function etiquette(g, large, base, mini) {
     const rangs = [[]];
     let reste = large;
-    for (const [nom, px] of marquesDe(g.id, base, mini)) {
-      police(c, px, 800);
-      const l = c.measureText(nom).width + px * 0.6; // place du ®
+    for (let [nom, px] of marquesDe(g.id, base, mini)) {
+      const largeur = () => {
+        police(c, px, 800);
+        return c.measureText(nom).width + px * 0.6; // place du ®
+      };
+      // Un nom plus long que la boîte se resserre.
+      if (largeur() > large) px *= large / largeur();
+      const l = largeur();
       if (l > reste && rangs.at(-1).length) {
         rangs.push([]);
         reste = large;
@@ -623,7 +629,7 @@
       } = g.dessin,
       { x, y, l, h } = cadre(g),
       s = Math.min((l - 32) / lx, (h - 32) / hy, 190 / Math.min(lx, hy)),
-      jaune = couleur === accent ? '#ffe08a' : couleur,
+      vif = couleur === accent ? montre : couleur,
       net = Math.max(2.2, Math.min(3.4, l / 80));
     c.save();
     c.translate(x - (x0 + lx / 2) * s, y - (y0 + hy / 2) * s);
@@ -637,7 +643,7 @@
       trace.addPath(new Path2D(chemin), new DOMMatrix([e, 0, 0, e, dx, dy]));
     c.stroke(trace);
     c.globalAlpha = alpha * Math.max(0, part * 2 - 1);
-    c.strokeStyle = c.fillStyle = jaune;
+    c.strokeStyle = c.fillStyle = vif;
     if (cible) {
       c.lineWidth = (net * (gros ? 2.6 : bloque.length ? 1.5 : 1)) / s;
       c.stroke(new Path2D(cible));

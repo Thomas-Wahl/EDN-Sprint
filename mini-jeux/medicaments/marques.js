@@ -3,7 +3,7 @@
 // Noms commerciaux et part de chacun, en %, parmi les boîtes de marque délivrées en pharmacie de ville de
 // 2023 à 2025 (Open Medic, Assurance Maladie). Un nom sous 5 % n’est pas montré. Les déclinaisons d’un même
 // nom sont réunies : Mono-Tildiem et Bi-Tildiem comptent avec Tildiem. La part règle la taille du nom.
-// 0 : ancien nom, plus délivré mais encore employé, montré en petit.
+// 0 : nom absent des données mais employé (ancien, sans ordonnance, ou réservé à l’hôpital), montré en petit.
 // Calcul : /mnt/project-files/mini-jeux/medicaments/marques/marques.py
 const marques = {
   Furosémide: { Lasilix: 100 },
@@ -55,4 +55,31 @@ const marques = {
   Dabigatran: { Pradaxa: 100 },
   Altéplase: { Actilyse: 100 },
   Ténectéplase: { Metalyse: 100 },
+  // Douleur et inflammation. Advil compte Advilmed, Zamudol compte Orozamudol, Skenan et Actiskenan restent
+  // deux noms : l’un agit longtemps, l’autre tout de suite.
+  Ibuprofène: { Spifen: 81, Advil: 17, Nurofen: 0 },
+  Kétoprofène: { Kétum: 47, Profénid: 30, Profémigr: 17, Toprec: 6 },
+  Flurbiprofène: { Antadys: 100 },
+  Naproxène: { Antalnox: 59, Apranax: 20, Naprosyne: 19 },
+  Diclofénac: { Voltarène: 65, Flector: 35 },
+  Célécoxib: { Celebrex: 100 },
+  Étoricoxib: { Arcoxia: 100 },
+  Hydrocortisone: { Roussel: 100 }, // vendue sous son propre nom, suivi du laboratoire
+  Prednisone: { Cortancyl: 100 },
+  Prednisolone: { Solupred: 65, Hydrocortancyl: 35 },
+  Méthylprednisolone: { Solumédrol: 57, Médrol: 43 },
+  Dexaméthasone: { Dectancyl: 100 },
+  Bétaméthasone: { Diprostène: 89, Célestène: 10 },
+  Paracétamol: { Doliprane: 76, Dafalgan: 18, Efferalgan: 6 },
+  Néfopam: { Acupan: 100 },
+  Codéine: { 'Dafalgan codéine': 59, Codoliprane: 21, Klipal: 18 }, // toujours avec du paracétamol
+  Tramadol: { Ixprim: 29, Zamudol: 23, Monocrixo: 17, Topalgic: 15, Takadol: 6 },
+  'Poudre d’opium': { Lamaline: 51, Izalgi: 49 },
+  Morphine: { Actiskenan: 53, Skenan: 43 },
+  Oxycodone: { Oxynorm: 94, Oxycontin: 5 },
+  Hydromorphone: { Sophidone: 100 },
+  Fentanyl: { Durogesic: 50, Actiq: 28, Pecfent: 12 },
+  Méthadone: { Zoryon: 0 }, // délivrée presque toujours sous son propre nom
+  Buprénorphine: { Subutex: 94, Orobupré: 5 },
+  Naloxone: { Nyxoid: 63, Prenoxad: 37, Narcan: 0 },
 };

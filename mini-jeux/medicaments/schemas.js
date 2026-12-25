@@ -53,7 +53,38 @@ const schemas = (() => {
     // Les plaquettes chutent.
     chute =
       rond(35, 6, 2) + rond(41, 10, 2) + rond(35, 14, 1.6) + 'M39 17v12m-3.5-3.5L39 29l3.5-3.5',
-    embole = 'M22.5 17a1.9 2.5 0 1 0 3.8 0 1.9 2.5 0 1 0-3.8 0';
+    embole = 'M22.5 17a1.9 2.5 0 1 0 3.8 0 1.9 2.5 0 1 0-3.8 0',
+    flamme =
+      'M16 3c2 6 9 9 9 17a9 9 0 0 1-18 0c0-4 2-6 3.5-9.5 2 1.2 2.7 2.7 3 5 2-3.5 3-7.5 2.5-12.5Z',
+    // La COX‑1 protège l’estomac, la COX‑2 nourrit l’inflammation.
+    cyclooxygenases = (cible, bloque) => ({
+      cadre: [6, 4, 262, 212],
+      trait: [
+        [rond(52, 58, 44) + rond(52, 162, 44)],
+        ['M106 58h62m-13-10 13 10-13 10'],
+        ['M106 162h62m-13-10 13 10-13 10'],
+        [marks.stomach, 178, 12, 2.8],
+        [flamme, 178, 116, 2.8],
+      ],
+      cible,
+      bloque,
+      mots: [
+        [52, 66, 'COX‑1'],
+        [52, 170, 'COX‑2'],
+      ],
+    }),
+    // Deux neurones : la sérotonine et la noradrénaline remontent dans celui qui les a libérées.
+    synapse = 'M112 8v24C62 40 42 62 42 98h186c0-36-20-58-70-66V8',
+    recapture = `M84 166V108m-13 14 13-14 13 14${rond(116, 150, 5)}${rond(136, 126, 5)}${rond(150, 158, 5)}`,
+    // Le récepteur µ dans la membrane ; à droite, une jauge : ce que la cellule reçoit.
+    mu = (cible, extra = '') => ({
+      cadre: [6, 24, 256, 172],
+      trait: `M10 150h72M128 150h72M10 172h72M128 172h72M66 98q2 32 39 34 37-2 39-34M96 132v56M114 132v56M222 34h30v154h-30Z${extra}`,
+      cible,
+      mots: [[34, 122, 'µ']],
+    }),
+    jauge = (n) => Array.from({ length: n }, (_, i) => `M229 ${178 - i * 17}h16`).join(''),
+    opioide = rond(105, 82, 26);
   return {
     // ---------- Mécanismes ----------
     nkcc2: {
@@ -296,5 +327,150 @@ const schemas = (() => {
       'M1 20h6l1.5-2.5L10 20h1.5l1-11q4-1.5 6.5 1.5T22 20h9',
     ),
     avc: picto([[marks.brain, -1]], `${rond(29, 25, 5.5)}M29 21.8V25l2.3 1.5`, [2, 2, 34, 30]),
+    // ---------- Douleur et inflammation : mécanismes ----------
+    prostaglandines: {
+      cadre: [6, 60, 258, 100],
+      trait: rond(44, 110, 32) + rond(222, 110, 36),
+      cible: 'M84 110h94m-13-10 13 10-13 10',
+      bloque: [[128, 110]],
+      mots: [
+        [44, 118, 'AA'],
+        [222, 118, 'PG'],
+      ],
+    },
+    deuxCox: cyclooxygenases('M106 58h62m-13-10 13 10-13 10M106 162h62m-13-10 13 10-13 10', [
+      [130, 58],
+      [130, 162],
+    ]),
+    coxSeule: cyclooxygenases('M106 162h62m-13-10 13 10-13 10', [[130, 162]]),
+    plaquettesLibres: {
+      cadre: [0, 60, 270, 100],
+      trait:
+        rond(42, 110, 34) +
+        rond(228, 110, 34) +
+        'M76 98h12v24H76M194 98h-12v24h12M8 92-2 82M8 128l-10 10M262 92l10-10M262 128l10 10',
+      cible: `M100 110h70${rond(100, 110, 5)}${rond(170, 110, 5)}`,
+    },
+    noyau: {
+      cadre: [6, 22, 256, 176],
+      trait: `M10 110a124 84 0 1 0 248 0 124 84 0 1 0-248 0${rond(172, 110, 54)}`,
+      cible:
+        'M36 98l12-7 12 7v14l-12 7-12-7ZM68 105h52m-13-10 13 10-13 10M136 98c12-18 24-18 36 0s24 18 36 0M136 122c12 18 24 18 36 0s24-18 36 0M154 93v34M172 98v24M190 93v34',
+    },
+    glutathion: {
+      cadre: [30, 24, 226, 150],
+      trait: [[foie, 20, 16, 6]],
+      cible: 'M232 44v112m-14-14 14 14 14-14',
+      mots: [[102, 96, 'GSH']],
+    },
+    recapture: {
+      cadre: [16, 4, 238, 204],
+      trait: `${synapse}M20 186h230M20 204h230`,
+      cible: recapture,
+      bloque: [[84, 140]],
+    },
+    double: {
+      cadre: [16, 4, 238, 218],
+      trait: `${synapse}M20 200h146M234 200h16M20 218h146M234 218h16M164 162q2 28 36 30 34-2 36-30M192 192v26M208 192v26`,
+      cible: `${recapture}${rond(200, 150, 21)}`,
+      bloque: [[84, 140]],
+      mots: [[200, 158, 'µ']],
+    },
+    changeMorphine: {
+      cadre: [30, 18, 206, 196],
+      trait: [[foie, 38, 6, 5.6]],
+      cible: 'M132 138v40m-14-14 14 14 14-14',
+      mots: [[132, 208, 'Morphine']],
+    },
+    muPlein: mu(`${opioide}${jauge(9)}`),
+    muPartiel: mu(`${opioide}${jauge(3)}M212 118h50`),
+    muVide: {
+      ...mu(opioide, `${rond(176, 48, 20)}M156 60l-20 11`),
+      bloque: [[146, 66, 0.7]],
+    },
+    // ---------- Douleur et inflammation : indications ----------
+    colique: picto(rein, 'M9 24.5l2.5-1 1 2.5-2.5 1ZM28.5 2l-4.5 7.5h5.5L25 17', [4, 1, 28, 29]),
+    regles: picto(marks.uterus, 'M29 2l-4.5 7.5h5.5L25.5 17M16 18v5', [2, 1, 30, 28]),
+    spondyloarthrite: picto(
+      [[marks.spine, -4]],
+      'M26 8c1 3 4.5 4.5 4.5 8.5a4.5 4.5 0 0 1-9 0c0-2 1-3 1.7-4.7 1 .6 1.4 1.3 1.5 2.5 1-1.7 1.5-3.7 1.3-6.3Z',
+      [4, 1, 29, 30],
+    ),
+    infiltration: picto(
+      marks.joint,
+      'M30 1l-3 3m-2-3.5 5.5 5.5M24.5 3.5l4 4-5.5 5.5-4-4ZM20.5 11.5l-3 3',
+      [2, 0, 30, 29],
+    ),
+    surrenaleLente: picto(
+      'M12 13c-6-3-9.5 3-8.5 9 1 6 8 7 8.5 1 .2-2-2-3-1.5-5s2-3 1.5-5ZM20 13c6-3 9.5 3 8.5 9-1 6-8 7-8.5 1-.2-2 2-3 1.5-5s-2-3-1.5-5ZM12 18q3 1 3 5v6M20 18q-3 1-3 5v6',
+      'M3.5 11Q4 4 8 4t5 6.5Q8 8 3.5 11ZM28.5 11Q28 4 24 4t-5 6.5Q24 8 28.5 11ZM16 1v8m-2-2 2 2 2-2',
+      [2, 0, 28, 30],
+    ),
+    surrenaleAigue: picto(
+      'M12 13c-6-3-9.5 3-8.5 9 1 6 8 7 8.5 1 .2-2-2-3-1.5-5s2-3 1.5-5ZM20 13c6-3 9.5 3 8.5 9-1 6-8 7-8.5 1-.2-2 2-3 1.5-5s-2-3-1.5-5ZM12 18q3 1 3 5v6M20 18q-3 1-3 5v6M3.5 11Q4 4 8 4t5 6.5Q8 8 3.5 11ZM28.5 11Q28 4 24 4t-5 6.5Q24 8 28.5 11Z',
+      'M37 4l-5 9h6l-5 9M32 27h10',
+      [2, 2, 41, 28],
+    ),
+    horton: picto(
+      marks.mind,
+      'M22 21q1.5-4-.5-7.5t1.5-6.5M21.7 14.5q3 .5 5-1.5M22 10.5q-2.5-.5-3-3',
+    ),
+    sclerose: {
+      cadre: [2, 62, 262, 96],
+      trait: `${rond(34, 110, 20)}M20 96 6 80M20 124 6 140M54 110h210M76 90h48q8 0 8 8v24q0 8-8 8H76q-8 0-8-8V98q0-8 8-8ZM210 90h42q8 0 8 8v24q0 8-8 8h-42q-8 0-8-8V98q0-8 8-8Z`,
+      cible:
+        'M148 90h10m10 0h6m10 0h4M146 130h6m10 0h12m8 0h6M140 98v6m0 12v8M194 96v8m0 10v10M176 66l-10 17h12l-10 17',
+    },
+    maturation: picto(
+      [[foetus], [marks.lungs, 29, 0]],
+      [
+        [35.5, 19],
+        [38.8, 22.5],
+        [35.2, 24],
+        [54.5, 19],
+        [51.2, 22.5],
+        [54.8, 24],
+      ]
+        .map(([x, y]) => rond(x, y, 1.1))
+        .join(''),
+      [3, 1, 58, 28],
+    ),
+    meningite: picto(
+      [[marks.brain, -1]],
+      [
+        [29, 8],
+        [32.5, 10.5],
+        [30, 23],
+        [33.5, 20.5],
+      ]
+        .map(([x, y]) => rond(x, y, 2))
+        .join(''),
+      [2, 2, 35, 30],
+    ),
+    fievreGrossesse: picto([[foetus], [marks.fever, 23]], 'M40 10v13', [3, 1, 46, 29]),
+    palier: picto('M2 28v-7h9v-7h9v-7h10v21Z', 'M11 28V14h9v14Z', [0, 5, 32, 25]),
+    titration: picto([[marks.needle, -3]], 'M27 29h4v-4h4v-4h4v-4h4', [1, 2, 44, 29]),
+    patch: {
+      cadre: [30, 26, 212, 168],
+      trait:
+        'M52 34h168q14 0 14 14v104l-36 34H52q-14 0-14-14V48q0-14 14-14ZM234 152h-24q-12 0-12 12v22',
+      mots: [[134, 118, '72 h']],
+      cible: 'M70 62h128M70 150h100',
+    },
+    sirop: picto(
+      'M9 13q0-3 3-3h8q3 0 3 3v14q0 2-2 2H11q-2 0-2-2ZM12 10V5h8v5M11.5 5h9',
+      'M12 17h8M12 21h8M12 25h8',
+      [6, 3, 20, 28],
+    ),
+    langue: picto(
+      'M2 14q7-9 11-6l3 1.5L19 8q4-3 11 6-5 13-14 13T2 14ZM6 14q10-3 20 0M9 14.5q0 8 7 8t7-8M12 19q4-4 8 0',
+      rond(16, 20.5, 1.7),
+      [0, 4, 32, 26],
+    ),
+    surdose: picto(
+      'M2 13q14-18 28 0Q16 31 2 13ZM16 6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 1 0 0-13',
+      `${rond(16, 13, 1)}M2 28h9q2-4 4 0h15`,
+      [0, 2, 32, 29],
+    ),
   };
 })();

@@ -1,4 +1,15 @@
 /* Habillage commun aux jeux de médicaments : barre de message, choix du niveau, bilan. */
+/* Ce que le jeu montre lui-même, aide ou correction : jaune, ou bleu quand la matière est déjà jaune. */
+:root {
+  --montre: #ffe08a;
+  --montre-clair: #3a3216;
+  --montre-sombre: #262111;
+}
+:root[data-matiere='rhumato'] {
+  --montre: #8fd8ff;
+  --montre-clair: #173547;
+  --montre-sombre: #102433;
+}
 .dock {
   margin-top: 12px;
   padding: 12px;
@@ -82,8 +93,8 @@
 }
 .tampons .guide {
   border-color: var(--montre);
-  background: linear-gradient(#3a3216, #262111);
-  box-shadow: 0 0 20px #ffe08a66;
+  background: linear-gradient(var(--montre-clair), var(--montre-sombre));
+  box-shadow: 0 0 20px color-mix(in srgb, var(--montre) 40%, transparent);
 }
 .tampons .juste {
   border-color: #8ff0b2;
@@ -97,7 +108,7 @@
 }
 .tampons .montre {
   border-color: var(--montre);
-  background: #262111;
+  background: var(--montre-sombre);
   opacity: 1;
 }
 .tampons :is(.juste, .faux, .montre)::after {

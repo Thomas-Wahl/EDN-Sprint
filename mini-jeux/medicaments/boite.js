@@ -16,6 +16,7 @@ function choisirFamille() {
   const contenu = contenus[famille()],
     { hue, emblem } = themes[contenu.matiere];
   document.documentElement.style.setProperty('--subject-hue', hue);
+  document.documentElement.dataset.matiere = contenu.matiere;
   document.querySelector('.badge path').setAttribute('d', marks[emblem]);
   // Le décor animé de la matière ; à défaut, le pouls.
   return { ...contenu, animer: fonds[contenu.matiere] ?? tracerPouls };
@@ -65,7 +66,8 @@ const marquesDe = (nom, base, mini) =>
     .sort((a, b) => b[1] - a[1])
     .map(([marque, part], i, toutes) => [
       marque.toUpperCase(),
-      Math.max(mini, base * (part ? Math.sqrt(part / toutes[0][1]) : 0.65)),
+      // Un nom sans chiffre est le plus petit, ou de taille moyenne s’il est seul.
+      Math.max(mini, base * (toutes[0][1] ? Math.sqrt(part / toutes[0][1]) : 0.65)),
     ]);
 
 // Écrit le nom et les marques sur le bandeau d’une boîte (éléments « dci » et « noms »).
@@ -217,6 +219,41 @@ function tracerSang(c, { L, H, teinte }, battue, bat) {
     c.restore();
   }
 }
+// Une colonne vertébrale ondule d’un bord à l’autre, une demi-vague par temps fort.
+function tracerColonne(c, { L, H, teinte }, battue, bat) {
+  const pas = Math.max(46, H * 0.15),
+    haut = H * 0.13,
+    avance = Math.floor(battue) + 1 - (1 - (battue % 1)) ** 3,
+    vague = (x) => H * 0.4 + H * 0.11 * Math.sin((x / H) * 2.2 - avance * 0.8);
+  c.lineJoin = 'round';
+  for (let x = -pas / 2; x < L + pas; x += pas) {
+    const y = vague(x),
+      l = pas * 0.7;
+    c.save();
+    c.translate(x, y);
+    c.rotate(Math.atan2(vague(x + 4) - vague(x - 4), 8));
+    // Corps de la vertèbre, taille fine, puis l’épine en dessous et le disque à droite.
+    c.beginPath();
+    c.moveTo(-l / 2, -haut / 2);
+    c.quadraticCurveTo(0, -haut * 0.36, l / 2, -haut / 2);
+    c.lineTo(l / 2, haut / 2);
+    c.quadraticCurveTo(0, haut * 0.36, -l / 2, haut / 2);
+    c.closePath();
+    c.fillStyle = `hsl(${teinte} 40% 30% / .4)`;
+    c.fill();
+    c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.3 + bat * 0.25})`;
+    c.lineWidth = 2;
+    c.moveTo(-l * 0.2, haut * 0.62);
+    c.lineTo(-l * 0.05, haut * (1.02 + bat * 0.05));
+    c.lineTo(l * 0.22, haut * 0.98);
+    c.lineTo(l * 0.24, haut * 0.62);
+    c.stroke();
+    c.beginPath();
+    c.ellipse(pas / 2, 0, pas * 0.07, haut * (0.36 + bat * 0.05), 0, 0, 7);
+    c.stroke();
+    c.restore();
+  }
+}
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
 const morceauxDe = (trait) => (typeof trait === 'string' ? [[trait]] : trait);
-const fonds = { hemato: tracerSang };
+const fonds = { hemato: tracerSang, rhumato: tracerColonne };

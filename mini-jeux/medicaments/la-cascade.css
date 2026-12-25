@@ -1,7 +1,6 @@
 /* Teinte de la matière « Hématologie » du jeu principal (data/themes.js). */
 :root {
   --subject-hue: 5;
-  --montre: #ffe08a; /* ce que le jeu montre lui-même : aide ou correction */
 }
 
 /* Le plateau : la boîte du médicament, puis le vaisseau et la cascade. */
@@ -155,8 +154,8 @@
 }
 .point.guide {
   --etat: var(--montre);
-  background: #3a3216;
-  box-shadow: 0 0 20px #ffe08a66;
+  background: var(--montre-clair);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--montre) 40%, transparent);
 }
 .point.juste {
   --etat: #8ff0b2;
@@ -175,7 +174,7 @@
 }
 .point.montre {
   --etat: var(--montre);
-  background: #262111;
+  background: var(--montre-sombre);
 }
 .fini .point:not(.juste, .faux, .montre, .pose) {
   opacity: 0.5;
