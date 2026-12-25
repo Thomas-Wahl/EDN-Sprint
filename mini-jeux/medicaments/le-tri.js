@@ -852,7 +852,7 @@
     toile.height = Math.round(H * d);
     c.setTransform(d, 0, 0, d, 0, 0);
     mesurerTube(r);
-    peindreFond(d);
+    fond = peindreDecor(L, H, d, teinte, (p, u, rail) => flacons(p, u, rail, L, teinte));
     if (!partie || partie.finie) dessiner();
   }
   // Chaque gélule du niveau est mesurée une fois : l’éprouvette garde la même largeur toute la partie.
@@ -995,92 +995,6 @@
     return haut + h / 2 + 6 + ((bas - haut - h - 12) * Math.min(n, f >= n ? n : q)) / n;
   };
   const hauteur = () => (partie.active?.g ? hauteurA(place()) : tube.haut);
-  // Décor : ciel, horizon et rails de la piste, avec les flacons de l’officine. Peint une fois par taille d’écran.
-  function peindreFond(d) {
-    fond = document.createElement('canvas');
-    fond.width = Math.ceil(L * d);
-    fond.height = Math.ceil(H * d);
-    const p = fond.getContext('2d'),
-      u = H / 220,
-      rail = 177 * u;
-    p.scale(d, d);
-    const ciel = p.createLinearGradient(0, 0, 0, H);
-    ciel.addColorStop(0, `hsl(${teinte} 53% 19%)`);
-    ciel.addColorStop(1, `hsl(${teinte} 40% 7%)`);
-    p.fillStyle = ciel;
-    p.fillRect(0, 0, L, H);
-    const terre = p.createLinearGradient(0, rail, 0, H);
-    terre.addColorStop(0, `hsl(${teinte} 52% 21%)`);
-    terre.addColorStop(1, '#080d1a');
-    p.fillStyle = terre;
-    p.fillRect(0, rail, L, H - rail);
-    p.lineJoin = 'round';
-    p.lineWidth = 1.2;
-    p.strokeStyle = voile(0.18);
-    p.beginPath();
-    for (let x = -40 * u; x < L + 40 * u; x += 40 * u) {
-      p.moveTo(x, H);
-      p.lineTo(x + 41 * u, rail);
-    }
-    p.stroke();
-    const formes = [
-      [34, 46, 'M4 46V16q0-6 6-6V4h14v6q6 0 6 6v30ZM4 24h26M4 38h26M8 0h18v5H8Z'], // bocal
-      [24, 60, 'M3 60V26q0-7 6-9V6h6v11q6 2 6 9v34ZM3 34h18M3 50h18M7 0h10v7H7Z'], // flacon
-      [42, 34, 'M3 6h36q-1 28-14 28h-8Q4 34 3 6ZM0 0h42v7H0ZM30-14 22 14'], // mortier
-      [30, 40, 'M0 40V6h30v34ZM0 14h30M11 27h8m-4-4v8'], // boîte
-      [30, 38, 'M10 0h10v14l10 20q1 4-4 4H4q-5 0-4-4l10-20ZM6 26h18'], // fiole
-    ];
-    let x = 14 * u;
-    for (let i = 0; x < L; i++) {
-      const [l, h, dessin] = formes[(i * 3) % formes.length],
-        chemin = new Path2D(dessin);
-      p.save();
-      p.translate(x, rail - h * u);
-      p.scale(u, u);
-      p.fillStyle = `hsl(${teinte} 37% 16%)`;
-      p.fill(chemin);
-      p.strokeStyle = `hsl(${teinte} 46% 36%)`;
-      p.stroke(chemin);
-      p.restore();
-      x += (l + 18) * u;
-    }
-    p.strokeStyle = voile(0.7);
-    p.lineWidth = 1.8;
-    p.beginPath();
-    p.moveTo(0, rail);
-    p.lineTo(L, rail);
-    p.moveTo(0, 212 * u);
-    p.lineTo(L, 212 * u);
-    p.stroke();
-  }
-  // Le tracé d’ECG traverse la scène : un QRS par temps fort passe derrière l’éprouvette.
-  const onde = (p) => {
-    const bosse = (centre, large, haut) => haut * Math.exp(-(((p - centre) / large) ** 2));
-    return (
-      bosse(0.3, 0.035, 0.16) +
-      bosse(0.462, 0.012, -0.16) +
-      bosse(0.5, 0.016, 1) +
-      bosse(0.54, 0.014, -0.3) +
-      bosse(0.72, 0.05, 0.26)
-    );
-  };
-  function ecg(battue, bat) {
-    const y = H * 0.4,
-      haut = H * 0.2,
-      periode = Math.max(190, H * 0.8);
-    c.beginPath();
-    for (let x = 0; x <= L; x += 2) {
-      const p = (((x - tube.x) / periode + battue / 2 + 0.5) % 1) + 1;
-      c.lineTo(x, y - haut * onde(p % 1));
-    }
-    c.lineJoin = 'round';
-    c.strokeStyle = voile(0.14 + bat * 0.14);
-    c.lineWidth = 7;
-    c.stroke();
-    c.strokeStyle = voile(0.6);
-    c.lineWidth = 1.8;
-    c.stroke();
-  }
   // Où se dessine la formule ou le schéma : son écran à droite, ou le fond de l’éprouvette, au-dessus des marques.
   function cadre(g) {
     const { x, y, l, h } = tube.ecran ?? {
@@ -1263,7 +1177,7 @@
     c.drawImage(fond, 0, 0, L, H);
     c.save();
     if (enJeu && !calme && t < partie.choc + 0.3) c.translate(Math.sin(t * 90) * 5, 0);
-    ecg(calme ? 0 : battue, bat);
+    tracerPouls(c, { L, H, teinte, centre: tube.x }, calme ? 0 : battue, bat);
     eprouvette(bat, drop);
     const montree = partie?.active?.g ?? partie?.correction?.g,
       marquee = tube.etiquettes.has(montree);

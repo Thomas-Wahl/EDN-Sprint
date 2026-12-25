@@ -927,32 +927,12 @@
   // La boîte : formule, nom, puis noms commerciaux à la taille de leur fréquence.
   function emballer(nom) {
     const b = $('boite');
-    $('dci').textContent = nom;
-    $('noms').innerHTML = marquesDe(nom, 19, 12)
-      .map(([marque, px]) => `<span data-px="${px}">${marque}<sup>®</sup></span>`)
-      .join('');
-    ajusterNoms();
+    ecrireBoite($('dci'), $('noms'), nom);
     $('formule').setAttribute('aria-label', `Formule développée : ${nom}`);
     traceFormule = -1;
     b.classList.remove('entre');
     void b.offsetWidth;
     b.classList.add('entre');
-  }
-  // Resserre le nom, puis les marques, pour tenir sur le bandeau ; les tailles relatives restent les mêmes.
-  function ajusterNoms() {
-    const e = $('dci'),
-      n = $('noms');
-    e.style.fontSize = '';
-    if (e.scrollWidth > e.clientWidth)
-      e.style.fontSize = `${Math.floor(parseFloat(getComputedStyle(e).fontSize) * (e.clientWidth / e.scrollWidth) * 10) / 10}px`;
-    let echelle = 1;
-    do {
-      for (const x of n.children) x.style.fontSize = `${x.dataset.px * echelle}px`;
-      echelle -= 0.05;
-    } while (
-      echelle > 0.5 &&
-      (n.scrollWidth > n.clientWidth || n.scrollHeight > Math.min(48, n.clientHeight + 1))
-    );
   }
   function feliciter(texte) {
     const b = $('bravo');
@@ -993,7 +973,7 @@
     toile.width = Math.round(L * d);
     toile.height = Math.round(H * d);
     c.setTransform(d, 0, 0, d, 0, 0);
-    peindreFond(d);
+    fond = peindreDecor(L, H, d, teinte, enceintes);
     // Le tracé passe entre l’emblème et les compteurs.
     const table = $('table').getBoundingClientRect(),
       emblem = $('scene').querySelector('.badge').getBoundingClientRect(),
@@ -1032,41 +1012,13 @@
     $('formule').height = Math.round(face.height * d);
     f.setTransform(d, 0, 0, d, 0, 0);
     if (partie?.carte) {
-      ajusterNoms();
+      ajusterBoite($('dci'), $('noms'));
       traceFormule = -1;
     }
     dessiner();
   }
-  // Décor : ciel et rails de la piste, avec un mur d’enceintes. Peint une fois par taille d’écran.
-  function peindreFond(d) {
-    fond = document.createElement('canvas');
-    fond.width = Math.ceil(L * d);
-    fond.height = Math.ceil(H * d);
-    const p = fond.getContext('2d'),
-      u = H / 220,
-      rail = 177 * u,
-      voile = (a) => `hsl(${teinte} 83% 77% / ${a})`;
-    p.scale(d, d);
-    const ciel = p.createLinearGradient(0, 0, 0, H);
-    ciel.addColorStop(0, `hsl(${teinte} 53% 19%)`);
-    ciel.addColorStop(1, `hsl(${teinte} 40% 7%)`);
-    p.fillStyle = ciel;
-    p.fillRect(0, 0, L, H);
-    const terre = p.createLinearGradient(0, rail, 0, H);
-    terre.addColorStop(0, `hsl(${teinte} 52% 21%)`);
-    terre.addColorStop(1, '#080d1a');
-    p.fillStyle = terre;
-    p.fillRect(0, rail, L, H - rail);
-    p.lineJoin = 'round';
-    p.lineWidth = 1.2;
-    p.strokeStyle = voile(0.18);
-    p.beginPath();
-    for (let x = -40 * u; x < L + 40 * u; x += 40 * u) {
-      p.moveTo(x, H);
-      p.lineTo(x + 41 * u, rail);
-    }
-    p.stroke();
-    // Enceintes empilées, plus hautes sur les bords.
+  // Un mur d’enceintes, plus haut sur les bords.
+  function enceintes(p, u, rail) {
     const l = 34 * u;
     p.fillStyle = `hsl(${teinte} 37% 14%)`;
     p.strokeStyle = `hsl(${teinte} 46% 32%)`;
@@ -1089,14 +1041,6 @@
         }
       }
     }
-    p.strokeStyle = voile(0.7);
-    p.lineWidth = 1.8;
-    p.beginPath();
-    p.moveTo(0, rail);
-    p.lineTo(L, rail);
-    p.moveTo(0, 212 * u);
-    p.lineTo(L, 212 * u);
-    p.stroke();
   }
   // Ce que le tracé montre : pouls lent ou rapide ; onde T ample si le potassium monte, plate s’il baisse ;
   // QT court si le calcium monte, long s’il baisse ; torsades de pointes avec le sotalol.
@@ -1402,7 +1346,7 @@
     $('noms').innerHTML = '';
     tracer({});
     vider();
-    ajusterNoms();
+    ajusterBoite($('dci'), $('noms'));
     dire(
       niveau === corps
         ? 'Douze zones, toujours les mêmes.'

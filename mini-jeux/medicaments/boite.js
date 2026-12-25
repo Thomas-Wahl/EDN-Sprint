@@ -47,3 +47,117 @@ const marquesDe = (nom, base, mini) =>
       marque.toUpperCase(),
       Math.max(mini, base * (part ? Math.sqrt(part / toutes[0][1]) : 0.65)),
     ]);
+
+// Écrit le nom et les marques sur le bandeau d’une boîte (éléments « dci » et « noms »).
+function ecrireBoite(dci, noms, nom) {
+  dci.textContent = nom;
+  noms.innerHTML = marquesDe(nom, 19, 12)
+    .map(([marque, px]) => `<span data-px="${px}">${marque}<sup>®</sup></span>`)
+    .join('');
+  ajusterBoite(dci, noms);
+}
+// Resserre le nom, puis les marques, pour tenir sur le bandeau ; les tailles relatives restent les mêmes.
+function ajusterBoite(dci, noms) {
+  dci.style.fontSize = '';
+  if (dci.scrollWidth > dci.clientWidth)
+    dci.style.fontSize = `${Math.floor(parseFloat(getComputedStyle(dci).fontSize) * (dci.clientWidth / dci.scrollWidth) * 10) / 10}px`;
+  let echelle = 1;
+  do {
+    for (const x of noms.children) x.style.fontSize = `${x.dataset.px * echelle}px`;
+    echelle -= 0.05;
+  } while (
+    echelle > 0.5 &&
+    (noms.scrollWidth > noms.clientWidth || noms.scrollHeight > Math.min(48, noms.clientHeight + 1))
+  );
+}
+
+// Décor commun : le ciel et les rails de la piste du jeu principal, à la teinte de la matière. « objets »
+// dessine ce qui est posé sur l’horizon. Rend une image, peinte une fois par taille d’écran.
+function peindreDecor(L, H, d, teinte, objets) {
+  const fond = document.createElement('canvas');
+  fond.width = Math.ceil(L * d);
+  fond.height = Math.ceil(H * d);
+  const p = fond.getContext('2d'),
+    u = H / 220,
+    rail = 177 * u,
+    voile = (a) => `hsl(${teinte} 83% 77% / ${a})`;
+  p.scale(d, d);
+  const ciel = p.createLinearGradient(0, 0, 0, H);
+  ciel.addColorStop(0, `hsl(${teinte} 53% 19%)`);
+  ciel.addColorStop(1, `hsl(${teinte} 40% 7%)`);
+  p.fillStyle = ciel;
+  p.fillRect(0, 0, L, H);
+  const terre = p.createLinearGradient(0, rail, 0, H);
+  terre.addColorStop(0, `hsl(${teinte} 52% 21%)`);
+  terre.addColorStop(1, '#080d1a');
+  p.fillStyle = terre;
+  p.fillRect(0, rail, L, H - rail);
+  p.lineJoin = 'round';
+  p.lineWidth = 1.2;
+  p.strokeStyle = voile(0.18);
+  p.beginPath();
+  for (let x = -40 * u; x < L + 40 * u; x += 40 * u) {
+    p.moveTo(x, H);
+    p.lineTo(x + 41 * u, rail);
+  }
+  p.stroke();
+  objets(p, u, rail);
+  p.strokeStyle = voile(0.7);
+  p.lineWidth = 1.8;
+  p.beginPath();
+  p.moveTo(0, rail);
+  p.lineTo(L, rail);
+  p.moveTo(0, 212 * u);
+  p.lineTo(L, 212 * u);
+  p.stroke();
+  return fond;
+}
+// Flacons de l’officine, alignés sur l’horizon.
+function flacons(p, u, rail, L, teinte) {
+  const formes = [
+    [34, 46, 'M4 46V16q0-6 6-6V4h14v6q6 0 6 6v30ZM4 24h26M4 38h26M8 0h18v5H8Z'], // bocal
+    [24, 60, 'M3 60V26q0-7 6-9V6h6v11q6 2 6 9v34ZM3 34h18M3 50h18M7 0h10v7H7Z'], // flacon
+    [42, 34, 'M3 6h36q-1 28-14 28h-8Q4 34 3 6ZM0 0h42v7H0ZM30-14 22 14'], // mortier
+    [30, 40, 'M0 40V6h30v34ZM0 14h30M11 27h8m-4-4v8'], // boîte
+    [30, 38, 'M10 0h10v14l10 20q1 4-4 4H4q-5 0-4-4l10-20ZM6 26h18'], // fiole
+  ];
+  let x = 14 * u;
+  for (let i = 0; x < L; i++) {
+    const [l, h, dessin] = formes[(i * 3) % formes.length],
+      chemin = new Path2D(dessin);
+    p.save();
+    p.translate(x, rail - h * u);
+    p.scale(u, u);
+    p.fillStyle = `hsl(${teinte} 37% 16%)`;
+    p.fill(chemin);
+    p.strokeStyle = `hsl(${teinte} 46% 36%)`;
+    p.stroke(chemin);
+    p.restore();
+    x += (l + 18) * u;
+  }
+}
+// Le tracé d’ECG traverse la scène : un QRS par temps fort passe au point « centre ».
+function tracerPouls(c, { L, H, teinte, centre }, battue, bat) {
+  const y = H * 0.4,
+    haut = H * 0.2,
+    periode = Math.max(190, H * 0.8),
+    bosse = (p, milieu, large, h) => h * Math.exp(-(((p - milieu) / large) ** 2));
+  c.beginPath();
+  for (let x = 0; x <= L; x += 2) {
+    const p = ((((x - centre) / periode + battue / 2 + 0.5) % 1) + 1) % 1,
+      onde =
+        bosse(p, 0.3, 0.035, 0.16) +
+        bosse(p, 0.462, 0.012, -0.16) +
+        bosse(p, 0.5, 0.016, 1) +
+        bosse(p, 0.54, 0.014, -0.3) +
+        bosse(p, 0.72, 0.05, 0.26);
+    c.lineTo(x, y - haut * onde);
+  }
+  c.lineJoin = 'round';
+  c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.14 + bat * 0.14})`;
+  c.lineWidth = 7;
+  c.stroke();
+  c.strokeStyle = `hsl(${teinte} 83% 77% / .6)`;
+  c.lineWidth = 1.8;
+  c.stroke();
+}

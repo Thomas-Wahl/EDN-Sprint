@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>L’ordonnance · EDN Sprint</title>
+    <link rel="stylesheet" href="../../src/pause.css?v=20261225b" />
+    <link rel="stylesheet" href="../commun.css?v=20261225b" />
+    <link rel="stylesheet" href="medicaments.css?v=20261225b" />
+    <link rel="stylesheet" href="ordonnance.css?v=20261225b" />
+  </head>
+  <body>
+<main>
+  <header class="game-header"><h1>EDN Sprint</h1><small>Mini-jeu · L’ordonnance</small></header>
+  <section class="arena" id="jeu">
+    <div class="outils">
+      <small id="type"></small>
+      <div class="controls">
+        <button id="son" class="icon-control" type="button" aria-label="Son" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="muet" d="m16 9 5 6m0-6-5 6"/><path class="sonne" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
+        <button id="plein" class="icon-control" type="button" aria-label="Plein écran" title="Plein écran (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+        <button id="pause" class="icon-control" type="button" aria-label="Mettre en pause" title="Mettre en pause (P)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg></button>
+      </div>
+    </div>
+    <progress id="distance" max="1" value="1" aria-label="Temps avant la délivrance"></progress>
+    <div class="course" id="scene">
+      <canvas id="toile" role="img" aria-label="Le comptoir d’une officine, au rythme d’un cœur"></canvas>
+      <div class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17ZM3 17h7l3-4 3 8 3-5h10"/></svg><span id="famille"></span></div>
+      <div class="metrics" id="mesures"><div class="metric"><small id="quoi"></small><b id="mSues"></b></div><div class="metric"><small>Série</small><b id="mSerie">0</b></div><div class="metric"><small>Tempo</small><b id="mTempo"></b></div></div>
+      <div class="comptoir" id="comptoir">
+        <div class="patient" id="patient"><div class="image" id="image"></div><b id="qui"></b></div>
+        <div class="boite" id="boite">
+          <div class="face"><canvas id="formule" role="img" aria-label="Formule développée"></canvas></div>
+          <div class="bandeau"><b id="dci"></b><div id="noms"></div></div>
+        </div>
+        <div class="feuille" id="feuille"><div class="papier" id="papier"></div><div class="cachet" id="cachet" aria-hidden="true"></div></div>
+      </div>
+      <div id="bravo"></div>
+      <div class="launch-overlay" id="accueil">
+        <a class="bouton retour" href="../index.html">‹ Mini-jeux</a>
+        <button class="play-disc" id="aide" type="button" aria-label="Commencer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16l13-8z"/></svg></button>
+        <strong id="nomNiveau"></strong>
+        <p id="reprise"></p>
+        <div class="niveaux" id="niveaux" role="group" aria-label="Niveau"></div>
+        <button id="sans" type="button">Je connais, sans aide</button>
+      </div>
+    </div>
+    <div class="dock"><div class="tete"><div id="dit" role="status"></div></div><div class="tampons" id="tampons"></div></div>
+    <section id="bilan" hidden>
+      <h2 id="titre"></h2><p id="texte"></p>
+      <ul id="revoir"></ul><table id="carnet"></table>
+      <div class="suite"><button class="primary" id="encore" type="button">Rejouer</button><button id="suivant" type="button">Niveau suivant</button><button id="raz" type="button">Rejouer avec l’aide</button><a class="bouton" href="../index.html">Mini-jeux</a></div>
+    </section>
+  </section>
+</main>
+    <script src="../../data/themes.js?v=20261225b" defer></script>
+    <script src="../../src/musique.js?v=20261225b" defer></script>
+    <script src="../../src/pause.js?v=20261225b" defer></script>
+    <script src="../bilans.js?v=20261225b" defer></script>
+    <script src="../../data/pictogrammes.js?v=20261225b" defer></script>
+    <script src="formules.js?v=20261225b" defer></script>
+    <script src="schemas.js?v=20261225b" defer></script>
+    <script src="marques.js?v=20261225b" defer></script>
+    <script src="boite.js?v=20261225b" defer></script>
+    <script src="ordonnance.js?v=20261225b" defer></script>
+  </body>
+</html>
