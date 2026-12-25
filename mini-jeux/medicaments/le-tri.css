@@ -120,11 +120,13 @@
 }
 .pastilles {
   display: flex;
-  gap: 4px;
+  align-items: center;
+  gap: 3px;
 }
 .pastilles i {
-  flex: 0 1 8px;
-  aspect-ratio: 1;
+  flex: none;
+  width: 8px;
+  height: 8px;
   border: 1px solid #8292af;
   border-radius: 50%;
 }
@@ -532,7 +534,8 @@ h2 {
     letter-spacing: -0.02em;
   }
   .pastilles i {
-    flex-basis: 6px;
+    width: 6px;
+    height: 6px;
   }
   .niveaux button {
     max-width: none;
@@ -557,9 +560,6 @@ h2 {
   }
   .tiroir svg {
     width: 20px;
-  }
-  .pastilles {
-    gap: 3px;
   }
 }
 @media (max-width: 340px) {
