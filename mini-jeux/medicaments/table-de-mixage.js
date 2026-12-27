@@ -222,9 +222,10 @@
       essai:
         !partie.vues.has(x.classe) &&
         (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.classe])),
+      perdue: perdue(sauve, x.classe), // l’aide revient, plus tôt
       aidee: false,
       guide: null,
-      secours: quand + temps() * 4,
+      secours: quand + temps() * (perdue(sauve, x.classe) ? 2 : 4),
     };
     partie.vues.add(x.classe);
     partie.change = Infinity;
@@ -345,6 +346,7 @@
       partie.ratees.add(classe);
       sauve.su[classe] = 0;
     } else if (!rate && !a.aidee && !partie.ratees.has(classe)) sauve.su[classe] = 1;
+    compterErreur(sauve, classe, !rate, a.aidee);
     garder();
     // Sur le corps, les noms des effets oubliés passent avant la phrase à retenir.
     const liste = niveau === corps ? oublis.map((k) => a.effets[k].toLowerCase()).join(', ') : '';
@@ -374,7 +376,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues : règle-les' : 'Celle-ci n’est pas encore sue : règle-la'} du premier coup au prochain passage.`;
+      suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues : règle-les' : 'Celle-ci n’est pas encore sue : règle-la'} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -440,7 +442,7 @@
         etat(a.corrections.shift().k, 'montre');
         verifier();
       }
-      if (a.essai && !a.guide && t >= a.secours) {
+      if ((a.essai || a.perdue) && !a.guide && t >= a.secours) {
         a.guide = aTrouver(a).find((k) => !a.etats[k]);
         if (a.guide) {
           a.aidee = true;

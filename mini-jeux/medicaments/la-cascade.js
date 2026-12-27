@@ -487,6 +487,7 @@
       essai:
         !partie.vues.has(x.classe) &&
         (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.classe])),
+      perdue: perdue(sauve, x.classe), // l’aide revient, plus tôt
     };
     partie.vues.add(x.classe);
     partie.change = Infinity;
@@ -510,7 +511,7 @@
       plein: null, // taille du caillot quand la dernière réponse est tombée
       revele: false,
       guide: null,
-      secours: quand + temps() * 4,
+      secours: quand + temps() * (a.perdue ? 2 : 4),
     });
     musique.buildBar = musique.dropBar = null;
     deboucher(quand);
@@ -610,6 +611,7 @@
       partie.ratees.add(classe);
       sauve.su[classe] = 0;
     } else if (!a.rate && !a.aidee && !partie.ratees.has(classe)) sauve.su[classe] = 1;
+    compterErreur(sauve, classe, !a.rate, a.aidee);
     garder();
   }
   // « Xa et IIa », ou « INR ; antidote : vitamine K et CCP »
@@ -630,7 +632,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues : trouve-les' : 'Celle-ci n’est pas encore sue : trouve-la'} du premier coup au prochain passage.`;
+      suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues : trouve-les' : 'Celle-ci n’est pas encore sue : trouve-la'} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -678,7 +680,7 @@
     if (!a) return;
     if (a.sonne) {
       if (!a.revele && t >= a.sonne) reveler();
-    } else if (a.essai && !a.guide && t >= a.secours) {
+    } else if ((a.essai || a.perdue) && !a.guide && t >= a.secours) {
       a.guide = a.e.effets.find((k) => !a.etats[k]);
       if (a.guide) {
         a.aidee = true;

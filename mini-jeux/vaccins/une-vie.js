@@ -593,6 +593,10 @@
         ? `Prochain passage : ${dit.join(', ')}.`
         : 'L’aide reste en place pour le prochain passage.';
     }
+    // Plus d’un tiers des portes ratées : le tempo redescend d’un cran.
+    const manquees = partie.journal.filter((j) => j.manque.length || j.trop.length).length;
+    if (manquees * 3 > portes.length && sauve.tempo)
+      suite += ` Le tempo redescend à ${tempos[--sauve.tempo]}.`;
     garder();
     musique.releasePad();
     if (sansFaute) musique.jingle('promote', sauve.tempo);

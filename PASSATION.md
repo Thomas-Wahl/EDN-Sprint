@@ -159,6 +159,8 @@ Règles de l'auteur, valables pour les prochains :
 - Restitution directe : pas de distracteurs, pas de réponse toujours fausse, pas de propositions qui s'excluent, pas de feuille blanche à remplir au clavier.
 - Juste est toujours vert avec ✓, faux toujours rouge avec ✗. Un clic ne compte jamais pour la question précédente. Nommer le produit exact.
 - Une durée en rapport avec le nombre de connaissances : on ne refait que ce qui n'est pas su.
+- La difficulté suit le joueur dans les deux sens (28 décembre 2026). Après deux erreurs de suite sur une carte, même d'une partie à l'autre et même sans aide choisie, la réponse se rallume pour elle seule, deux fois plus tôt ; réussie ainsi, elle se retente de mémoire. Plus d'un tiers de cartes ratées : le tempo redescend d'un cran. Pour les médicaments, `perdue`, `compterErreur` et `ralentir` dans `boite.js` (champ `erreurs` de la progression) ; Une vie et Le centre rendaient déjà l'aide, la gomme du Calendrier n'efface plus que la moitié d'une ligne perdue.
+- Répondre juste demande d'avoir compris le cours : ni chance, ni indice sans rapport avec le programme.
 - Un thème qui correspond à une matière du jeu principal en reprend la couleur et l'emblème. Les morceaux restent propres à chaque mini-jeu.
 - Peu de boutons et peu de texte à la fois : du général au particulier avec les noms officiels des classes, un dessin plutôt qu'une phrase, la phrase complète après la réponse.
 - Médicaments : formule développée et noms commerciaux avec ®. Le nombre de noms et leur taille suivent les délivrances réelles.

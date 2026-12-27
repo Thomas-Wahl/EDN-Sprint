@@ -428,3 +428,20 @@ const fonds = {
   neuro: tracerNeurones,
   infectio: tracerCulture,
 };
+
+// ---------- Rien n’est acquis pour toujours ----------
+// Deux erreurs de suite sur une carte, d’une partie à l’autre : l’aide revient pour elle seule, et plus tôt.
+// Réussie avec l’aide, la carte se retente de mémoire ; réussie seule, elle est de nouveau acquise.
+const perdue = (sauve, id) => sauve.erreurs?.[id] > 1;
+function compterErreur(sauve, id, juste, aidee) {
+  const erreurs = (sauve.erreurs ??= {});
+  if (!juste) erreurs[id] = Math.min(2, (erreurs[id] ?? 0) + 1);
+  else if (!aidee) delete erreurs[id];
+  else if (erreurs[id]) erreurs[id] = 1;
+}
+// Plus d’un tiers des cartes ratées : le tempo redescend d’un cran. Rend la phrase du bilan.
+function ralentir(sauve, tempos, ratees, total) {
+  if (ratees * 3 <= total || !sauve.tempo) return '';
+  sauve.tempo--;
+  return ` Le tempo redescend à ${tempos[sauve.tempo]}.`;
+}

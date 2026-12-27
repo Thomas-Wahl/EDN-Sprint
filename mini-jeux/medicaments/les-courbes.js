@@ -520,8 +520,9 @@
       essai:
         !partie.vues.has(x.classe) &&
         (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.classe])),
+      perdue: perdue(sauve, x.classe), // l’aide revient, plus tôt
       aidee: false,
-      secours: quand + temps() * 5,
+      secours: quand + temps() * (perdue(sauve, x.classe) ? 2.5 : 5),
     };
     partie.vues.add(x.classe);
     partie.change = Infinity;
@@ -614,7 +615,7 @@
     a.passe = 0;
     a.rang++;
     a.libre = audio.currentTime + 0.05;
-    a.secours = audio.currentTime + temps() * 5;
+    a.secours = audio.currentTime + temps() * (a.perdue ? 2.5 : 5);
     boutons();
     dire(`${dit} ${question(true)}`, ton);
   }
@@ -667,6 +668,7 @@
         sauve.su[classe] = 0;
       }
     }
+    compterErreur(sauve, classe, bon, a.aidee);
     // Il manque un passage réussi sans aide : la carte revient un peu plus tard.
     const trouvees = partie.trouvees[classe] ?? 0,
       prevues = partie.file.filter((x) => x === a.x).length;
@@ -690,7 +692,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${niveau.reste[ratees.length > 1 ? 1 : 0]} du premier coup au prochain passage.`;
+      suite = `${niveau.reste[ratees.length > 1 ? 1 : 0]} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -751,7 +753,7 @@
         sonner();
       } else a.passe = t + 0.7;
     } else if (a.passe && t >= a.passe) avancer();
-    else if (a.essai && enCours() && !a.etats[a.rang] && t >= a.secours) allumer();
+    else if ((a.essai || a.perdue) && enCours() && !a.etats[a.rang] && t >= a.secours) allumer();
     const fin = partie.debut + a.drop * 16 * pas;
     $('distance').value = a.sonne ? 0 : Math.max(0, Math.min(1, (fin - t) / (fin - a.debut)));
   }

@@ -403,8 +403,9 @@
       essai:
         !partie.vues.has(x.classe) &&
         (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.classe])),
+      perdue: perdue(sauve, x.classe), // l’aide revient, plus tôt
       aidee: false,
-      secours: quand + temps() * 5,
+      secours: quand + temps() * (perdue(sauve, x.classe) ? 2.5 : 5),
     };
     partie.vues.add(x.classe);
     partie.change = Infinity;
@@ -488,6 +489,7 @@
         sauve.su[classe] = 0;
       }
     }
+    compterErreur(sauve, classe, bon, a.aidee);
     // Il manque une dose trouvée sans aide : le médicament revient, avec une autre dose si possible.
     const trouvees = partie.trouvees[classe] ?? 0,
       prevues = partie.file.filter((c) => c.x === a.x);
@@ -513,7 +515,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${ratees.length > 1 ? 'Ceux-ci ne sont pas encore sus : pèse-les' : 'Celui-ci n’est pas encore su : pèse-le'} du premier coup au prochain passage.`;
+      suite = `${ratees.length > 1 ? 'Ceux-ci ne sont pas encore sus : pèse-les' : 'Celui-ci n’est pas encore su : pèse-le'} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -564,7 +566,7 @@
       poser(a.justes[0], 'montre');
       pencherSon(0, t);
       sonner();
-    } else if (a.essai && !a.etat && !a.aidee && t >= a.secours) {
+    } else if ((a.essai || a.perdue) && !a.etat && !a.aidee && t >= a.secours) {
       a.aidee = true;
       $('crans').children[a.justes[0] / niveau.pas].classList.add('guide');
     }

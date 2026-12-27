@@ -205,16 +205,19 @@
       essai =
         g.aide &&
         !partie.vues.has(g.id) &&
-        (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[g.id]));
+        (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[g.id])),
+      // Deux erreurs de suite : l’aide revient, plus tôt.
+      aRevoir = perdue(sauve, g.id);
     partie.vues.add(g.id);
     partie.active = {
       g,
       chemin: chemin(g.classe),
       etage: 0,
       essai,
+      perdue: aRevoir,
       aidee: false,
       allume: false,
-      secours: 3, // cran où le bouton s’allume
+      secours: aRevoir ? 1 : 3, // cran où le bouton s’allume
       appel: t,
       libre: t + attente,
       t0: surLeTemps(0.22),
@@ -315,6 +318,7 @@
       enRythme = ecart < 0.08;
     partie.envols.push({ g, t, y: hauteur(), x: r.left + r.width / 2 - s.left });
     partie.serie++;
+    compterErreur(sauve, g.id, true, a.aidee);
     if (a.aidee) {
       // Rangée grâce à l’aide : elle revient bientôt, de mémoire.
       partie.points += 50;
@@ -322,15 +326,13 @@
     } else {
       partie.rangees.push(g);
       partie.points += 100 + (enRythme ? 50 : 0) + Math.min(20, partie.serie) * 10;
-      if (!partie.ratees.has(g.id)) {
-        sauve.su[g.id] = 1;
-        garder();
-      }
+      if (!partie.ratees.has(g.id)) sauve.su[g.id] = 1;
       // Une gélule qui a deux classes justes a sa pastille dans les deux tiroirs.
       for (const x of offertes)
         if (g.voies.some((v) => v.includes(x)))
           bouton(x).querySelector('i:not(.plein)')?.classList.add('plein');
     }
+    garder();
     eclairer(k, 'juste');
     annoncer(`✓ ${g.id} : ${fiche(g)}`, 'oui');
     if (partie.serie % 10 === 0) feliciter(`Série de ${partie.serie}`);
@@ -353,8 +355,9 @@
     if (!essai) {
       partie.ratees.add(g.id);
       sauve.su[g.id] = 0;
-      garder();
     }
+    compterErreur(sauve, g.id, false);
+    garder();
     if (k) eclairer(k, 'faux');
     const justes = g.voies.filter((v) => voie.slice(0, etage).every((x, i) => x === v[i]));
     new Set(justes.map((v) => v[etage])).forEach((x) => eclairer(x, 'juste'));
@@ -371,7 +374,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues' : 'Celle-ci n’est pas encore sue'} : range-${ratees.length > 1 ? 'les' : 'la'} du premier coup au prochain passage.`;
+      suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues' : 'Celle-ci n’est pas encore sue'} : range-${ratees.length > 1 ? 'les' : 'la'} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -428,7 +431,7 @@
     else {
       const a = partie.active;
       if (t >= partie.retour) garnir();
-      if (a.essai && !a.allume && place() >= a.secours) {
+      if ((a.essai || a.perdue) && !a.allume && place() >= a.secours) {
         a.allume = a.aidee = true;
         bouton(a.chemin[a.etage]).classList.add('guide');
       }

@@ -246,18 +246,21 @@
       // Première rencontre : la réponse s’allume si elle tarde.
       essai =
         !partie.vues.has(x.id) && (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.id])),
+      // Deux erreurs de suite : l’aide revient, plus tôt.
+      aRevoir = perdue(sauve, x.id),
       a = {
         x,
         essai,
+        perdue: aRevoir,
         debut: quand,
         libre: quand + 0.15, // un appui parti pour la carte précédente ne compte pas
-        fin: quand + mesureDe * (essai ? 7 : niveau === retour ? 4 : 5),
+        fin: quand + mesureDe * (essai || aRevoir ? 7 : niveau === retour ? 4 : 5),
         sonne: 0, // moment où l’ordonnance est délivrée, ou le tampon donné
         revele: false,
         fautes: 0,
         aidee: false,
         guide: null,
-        secours: quand + mesureDe * (niveau === retour ? 1.5 : 2.5),
+        secours: quand + (mesureDe * (niveau === retour ? 1.5 : 2.5)) / (aRevoir ? 2 : 1),
       };
     partie.vues.add(x.id);
     partie.change = Infinity;
@@ -373,6 +376,7 @@
       partie.ratees.add(x.id);
       sauve.su[x.id] = 0;
     } else if (!rate && !a.aidee && !partie.ratees.has(x.id)) sauve.su[x.id] = 1;
+    compterErreur(sauve, x.id, !rate, a.aidee);
     garder();
     dire(texte, rate ? 'non' : 'oui');
     mesurer();
@@ -396,7 +400,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${ratees.length > 1 ? 'Ceux-ci ne sont pas encore sus : réussis-les' : 'Celui-ci n’est pas encore su : réussis-le'} du premier coup au prochain passage.`;
+      suite = `${ratees.length > 1 ? 'Ceux-ci ne sont pas encore sus : réussis-les' : 'Celui-ci n’est pas encore su : réussis-le'} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -460,7 +464,7 @@
       etatTampon(a.x.geste, 'montre');
       cacheter(gestes[a.x.geste].fait, 'montre');
     }
-    if (a.essai && !a.sonne && !a.guide && t >= a.secours) {
+    if ((a.essai || a.perdue) && !a.sonne && !a.guide && t >= a.secours) {
       a.aidee = true;
       // La ligne à barrer s’allume ; quand il n’y en a plus, c’est « Délivrer ».
       if (a.lignes) {

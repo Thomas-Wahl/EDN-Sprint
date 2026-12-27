@@ -227,7 +227,7 @@
   // ---------- Progression par grille ----------
   // etape 0 : quelques cases effacées ; etape 1 : tout effacé, puis seulement les lignes qui ne sont pas encore sues.
   const cle = 'edn-sprint-mini-vaccins-calendrier';
-  let sauve = { etape: [0, 0], su: [{}, {}] };
+  let sauve = { etape: [0, 0], su: [{}, {}], erreurs: [{}, {}] };
   try {
     sauve = { ...sauve, ...JSON.parse(localStorage.getItem(cle)) };
   } catch {}
@@ -326,17 +326,21 @@
       .map((v) => [Math.random(), v])
       .sort((a, b) => a[0] - b[0])
       .map((x) => x[1]);
+  const perdue = (id) => sauve.erreurs[rang]?.[id] > 1;
   // Les cases à effacer : la moitié de chaque ligne au premier passage, puis des lignes entières.
   function preparer() {
     const { lignes } = grille,
       su = sauve.su[rang],
       tout = terminee(rang);
     return lignes.map((v) => {
-      const efface = !sauve.etape[rang]
+      // Deux erreurs de suite sur une ligne : la gomme n’en efface plus que la moitié, le temps de la retrouver.
+      const aidee = !sauve.etape[rang] || perdue(v.id);
+      const efface = aidee
         ? new Set(melange(v.bons).slice(0, Math.ceil(v.bons.length / 2)))
         : new Set(!tout && su[v.id] ? [] : v.bons);
       return {
         v,
+        aidee,
         efface,
         pleines: new Set(v.bons),
         mis: new Set(),
@@ -806,7 +810,14 @@
       avant = terminee(rang),
       premier = !sauve.etape[rang];
     if (premier) sauve.etape[rang] = 1;
-    else for (const l of jouees) sauve.su[rang][l.v.id] = propre(l);
+    else
+      for (const l of jouees) {
+        const { id } = l.v,
+          erreurs = (sauve.erreurs[rang] ??= {});
+        sauve.su[rang][id] = propre(l) && !l.aidee;
+        // Réussie à moitié effacée, la ligne se retente en entier ; réussie en entier, elle est acquise.
+        erreurs[id] = !propre(l) ? Math.min(2, (erreurs[id] ?? 0) + 1) : l.aidee ? 1 : 0;
+      }
     garder();
     musique.releasePad();
     const fini = terminee(rang),

@@ -186,9 +186,10 @@
       // Première rencontre : la réponse s’allume si elle tarde.
       essai:
         !partie.vues.has(x.cle) && (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.cle])),
+      perdue: perdue(sauve, x.cle), // l’aide revient, plus tôt
       aidee: false,
       guide: null,
-      secours: quand + temps() * 4,
+      secours: quand + temps() * (perdue(sauve, x.cle) ? 2 : 4),
     };
     partie.vues.add(x.cle);
     partie.change = Infinity;
@@ -276,6 +277,7 @@
       partie.ratees.add(x.cle);
       sauve.su[x.cle] = 0;
     } else if (!rate && !a.aidee && !partie.ratees.has(x.cle)) sauve.su[x.cle] = 1;
+    compterErreur(sauve, x.cle, !rate, a.aidee);
     garder();
     dire(
       `${rate ? '✗' : '✓'} ${oublis.length ? `Oublié : ${lister(oublis)}. ` : `${a.nom}, ${x.est}. `}${x.retenir}`,
@@ -300,7 +302,7 @@
     sauve.record = Math.max(sauve.record, partie.points);
     let suite;
     if (ratees.length)
-      suite = `${ratees.length > 1 ? 'Ceux-ci ne sont pas encore sus : trouve-les' : 'Celui-ci n’est pas encore su : trouve-le'} du premier coup au prochain passage.`;
+      suite = `${ratees.length > 1 ? 'Ceux-ci ne sont pas encore sus : trouve-les' : 'Celui-ci n’est pas encore su : trouve-le'} du premier coup au prochain passage.${ralentir(sauve, niveau.tempos, ratees.length, n)}`;
     else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
       suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
@@ -360,7 +362,7 @@
     if (!a) return;
     if (a.sonne) {
       if (!a.revele && t >= a.sonne) reveler();
-    } else if (a.essai && !a.guide && t >= a.secours) {
+    } else if ((a.essai || a.perdue) && !a.guide && t >= a.secours) {
       a.guide = a.x.tue.find((q) => !a.etats[q]);
       if (a.guide) {
         a.aidee = true;

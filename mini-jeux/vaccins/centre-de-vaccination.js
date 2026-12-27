@@ -1199,6 +1199,9 @@
       : `${n} situation${n > 1 ? 's' : ''} sur ${total} sue${n > 1 ? 's' : ''}. `;
     if (sansFaute && sauve.tempo[rang] < niveau.tempos.length - 1)
       suite += `Le tempo passe de ${partie.bpm} à ${niveau.tempos[++sauve.tempo[rang]]}. `;
+    // Plus d’un tiers des patients ratés : le tempo redescend d’un cran.
+    if ((partie.jour - parfaits) * 3 > partie.jour && sauve.tempo[rang])
+      suite += `Le tempo redescend à ${niveau.tempos[--sauve.tempo[rang]]}. `;
     if (sauve.jours[rang] === 1)
       suite += 'Demain, jusqu’à trois patients attendent en même temps, et moins longtemps.';
     garder();
