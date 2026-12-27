@@ -36,6 +36,7 @@ const cours = {
   opposees: [['Hypokaliémie', 'Hyperkaliémie']],
   // Colonne de gauche, puis colonne de droite.
   gauche: 3,
+  colonnes: '0.95fr 0.95fr 1.25fr', // sur téléphone, « Aldostérone » est le mot le plus long
   carnet: { renine: 'Rénine', aldosterone: 'Aldostérone', potassium: 'Potassium' },
   grandeurs: {
     volume: 'Volume de sang',

@@ -18,7 +18,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   const theme = themes[cours.matiere],
     { grandeurs, situations, duos, morceau } = cours,
     cles = Object.keys(grandeurs);
-  document.documentElement.style.setProperty('--subject-hue', theme.hue);
+  const racine = document.documentElement;
+  racine.dataset.matiere = cours.matiere;
+  racine.style.setProperty('--subject-hue', theme.hue);
+  if (cours.colonnes) racine.style.setProperty('--colonnes', cours.colonnes);
   $('embleme').setAttribute('d', marks[theme.emblem]);
 
   // ---------- Progression ----------
@@ -116,10 +119,13 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   const etat = Object.fromEntries(cles.map((k) => [k, { but: 0, v: 0, connu: true }]));
   // « figee » : la machine n’avance pas tant que le joueur n’a pas validé, sinon elle répondrait à sa place.
   let figee = false;
+  // Légende sans texte : la couleur des grains dessinés qui correspondent à la grandeur.
+  const puce = (k) =>
+    cours.puces?.[k] ? `<i class="puce" style="background:${cours.puces[k]}"></i>` : '';
   for (const k of cles)
     $(cles.indexOf(k) < cours.gauche ? 'chaine' : 'jauges').insertAdjacentHTML(
       'beforeend',
-      `<div class="noeud" id="n-${k}" data-k="${k}"><b>${grandeurs[k]}</b><em></em><span class="niveau" aria-hidden="true"><i></i></span></div>`,
+      `<div class="noeud" id="n-${k}" data-k="${k}"><b>${puce(k)}${grandeurs[k]}</b><em></em><span class="niveau" aria-hidden="true"><i></i></span></div>`,
     );
   const noeud = (k) => $(`n-${k}`);
   function habiller(k, classe = '', texte) {
@@ -136,6 +142,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     etat[k].connu = false;
     habiller(k);
   }
+  const machine = { regler, eteindre, poser: (cas) => scene.poser(cas) };
   // Machine au repos. « muette » : rien n’est encore connu du cas.
   function reposer(muette) {
     figee = false;
@@ -171,6 +178,9 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     $('dit').textContent = espacer(texte);
     $('dit').className = genre;
   };
+  // « Facteur V » perd sa majuscule dans une phrase, pas « ALAT » ni « TP ».
+  const minuscule = (nom) =>
+    /^\p{Lu}\p{Ll}/u.test(nom) ? nom[0].toLowerCase() + nom.slice(1) : nom;
   function montrer(lequel) {
     for (const id of ['glissiere', 'sens', 'choix', 'continuer']) $(id).hidden = id !== lequel;
   }
@@ -249,7 +259,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     $('curseur').value = g.depart;
     $('curseur').setAttribute('aria-label', g.curseur);
     $('curseur').disabled = false;
-    g.regler(+$('curseur').value, { regler, eteindre });
+    g.regler(+$('curseur').value, machine);
     montrer('glissiere');
     dire(g.consigne);
     partie.suivant = () => (n + 1 < gestes.length ? manipuler(n + 1) : predire());
@@ -259,7 +269,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.secours = Infinity;
     $('glissiere').classList.remove('guide');
     const x = +$('curseur').value;
-    partie.geste.regler(x, { regler, eteindre });
+    partie.geste.regler(x, machine);
     if (Math.floor(x / 10) !== partie.cran) {
       partie.cran = Math.floor(x / 10);
       musique.sfx('select', partie.cran);
@@ -461,7 +471,9 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       trios = dites.flatMap((a, i) =>
         dites.slice(i + 1).flatMap((b, j) => dites.slice(i + j + 2).map((d) => [a, b, d])),
       );
-    for (const vues of melanger(trios)) {
+    // Trois jauges stables n’apprennent rien, sauf quand rien ne bouge.
+    const parlants = trios.filter((vues) => vues.some((k) => cas.etat[k]));
+    for (const vues of melanger(parlants.length ? parlants : trios)) {
       const pieges = situations.filter((s) => s !== cas && contraire(s, cas, vues));
       if (pieges.length < 3) continue;
       // Les pièges les plus ressemblants d’abord.
@@ -528,7 +540,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const k = contraire(offre[i], cas, vues);
     habiller(k, 'montre');
     dire(
-      `✗ ${offre[i].nom} : ${grandeurs[k].toLowerCase()} ${mots[offre[i].etat[k]]}. Ici, ${mots[cas.etat[k]]}.`,
+      `✗ ${offre[i].nom} : ${minuscule(grandeurs[k])} ${mots[offre[i].etat[k]]}. Ici, ${mots[cas.etat[k]]}.`,
       'non',
     );
     minuter(1.1, () => partie.tour === tour && attendre(conclure));
@@ -814,7 +826,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     scene.dessiner();
     // Ce que chaque grandeur vaut, dans les petits tubes.
     for (const k of cles)
-      noeud(k).querySelector('i').style.transform = `scaleY(${0.5 + 0.42 * etat[k].v})`;
+      noeud(k).querySelector('.niveau i').style.transform = `scaleY(${0.5 + 0.42 * etat[k].v})`;
   }
   new ResizeObserver(taille).observe($('scene'));
   (function image(t) {

@@ -168,13 +168,14 @@ Règles de l'auteur, valables pour les prochains :
 
 ### Cours
 
-Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). Le premier, `mini-jeux/cours/robinet-du-rein`, sert de modèle aux suivants. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026). Pas encore de cours recommandé d'après les erreurs : attendre deux ou trois cours.
+Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). En ligne : `mini-jeux/cours/robinet-du-rein`, le modèle des autres, et `mini-jeux/cours/foie-et-bile`. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026). Pas encore de cours recommandé d'après les erreurs : attendre deux ou trois cours.
 
 - **Fichiers** : `moteur.js` (déroulé, paliers, questions finales, commandes) et `cours.css` sont communs. Chaque cours a sa page, son contenu (`contenu/<cours>.js`) et sa scène (`<cours>.js` : ce qu'elle dessine, et ce que le curseur y change).
 - **Trois temps** : manipuler (bouger une cause, tout suit), prédire (huit situations), vérifier (cinq questions de la banque, puis la machine rejoue le mécanisme).
 - **Quatre paliers par situation**, pour que la difficulté suive le joueur (demande de l'auteur) : un maillon à la fois ; toute la chaîne à régler puis à valider ; à l'envers, trouver la cause d'après trois jauges tirées au sort ; deux causes ensemble (`duos`). Réussie seul, une situation monte d'un palier. Trouvée avec l'aide, elle revient sans. Ratée, elle revient avec l'aide ; ratée deux fois de suite, elle redescend. Deux erreurs du jeu principal sur la même idée la font aussi redescendre. Qui trouve seul une situation nouvelle commence les autres au palier 2.
 - **Répondre juste sans comprendre** ne doit pas suffire : « sue » veut dire palier 2 réussi, soit 2 % de chance en moyenne au hasard, contre une réussite fréquente au palier 1. Tant que le joueur n'a pas validé, la machine reste figée, sinon elle répondrait à sa place. Les réponses opposées (`opposees`) tombent toujours par paires dans les questions finales.
-- **Contenu** : valeurs −1, 0, 1 et sources en tête de fichier. Une grandeur absente de `etat` reste éteinte, parce qu'elle varie selon le cas.
+- **Contenu** : valeurs −1, 0, 1 et sources en tête de fichier. Une grandeur absente de `etat` reste éteinte, parce qu'elle varie selon le cas. `colonnes` règle les largeurs sur téléphone, `puces` donne à une jauge la couleur des grains qu'elle compte dans le dessin.
+- **Le foie et la bile** ne traite qu'une idée : le foie vide la bilirubine et fabrique les facteurs, lequel des deux est en panne ? L'hypertension portale en est absente exprès : c'est une autre idée, donc un autre cours.
 - `contenu/<cours>-questions.js` est une copie de questions de la banque (la banque entière pèse 30 Mo). Corriger la banque, puis refaire la copie avec `questions-cours.cjs` (`/mnt/project-files/aide-et-cours/controles/`).
 - Le cours lit les erreurs du jeu principal dans IndexedDB, sans jamais y écrire. Sa propre progression est dans localStorage (`edn-sprint-cours-<cours>`).
 
