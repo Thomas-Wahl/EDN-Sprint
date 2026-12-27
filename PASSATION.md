@@ -164,6 +164,15 @@ Règles de l'auteur, valables pour les prochains :
 - Médicaments : formule développée et noms commerciaux avec ®. Le nombre de noms et leur taille suivent les délivrances réelles.
 - Contenu vaccins : calendrier 2026, sources en tête de chaque fichier. Les généralités (voies d'injection, effets indésirables, douleur, carnet) restent dans le jeu principal.
 
+### Cours
+
+Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). Le premier, `mini-jeux/cours/robinet-du-rein`, est un **essai** : attendre l'avis de l'auteur avant d'en faire d'autres, et avant de recommander des cours d'après les erreurs.
+
+- Trois temps : manipuler (bouger une cause, tout suit), prédire (huit situations ; au premier passage la bonne réponse s'allume après 4,5 s, puis la situation revient sans aide), vérifier (cinq questions de la banque, puis la machine rejoue le mécanisme).
+- `contenu/robinet-du-rein.js` : situations, valeurs (−1, 0, 1) et sources. Une grandeur absente de `etat` reste éteinte, parce qu'elle varie selon le cas.
+- `contenu/robinet-du-rein-questions.js` est une copie de questions de la banque (la banque entière pèse 30 Mo). Corriger la banque, puis refaire la copie avec `questions-cours.cjs` (`/mnt/project-files/aide-et-cours/controles/`).
+- Le cours lit les erreurs du jeu principal dans IndexedDB pour choisir ses questions, sans jamais y écrire. Sa propre progression est dans localStorage (`edn-sprint-cours-robinet`).
+
 ## 4. Comment le jeu choisit une question
 
 - **Poids d'une question** = probabilité de son objectif aux EDN, partagée entre ses questions, × proximité entre le niveau et la difficulté × priorité aux questions jamais vues. Le niveau oriente le tirage, il ne ferme jamais une partie de la banque.

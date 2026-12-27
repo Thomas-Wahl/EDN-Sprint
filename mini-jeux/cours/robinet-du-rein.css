@@ -1,0 +1,309 @@
+/* Cours « Le robinet du rein » : la chaîne à gauche, le tube au milieu, ce qui en sort à
+   droite. Sur un écran étroit, les trois s’empilent. */
+.cause {
+  position: absolute;
+  top: 12px;
+  left: 62px;
+  right: 62px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 2px;
+  min-height: 48px;
+  text-align: center;
+  line-height: 1.2;
+}
+.cause strong {
+  font-size: clamp(18px, 2.5vw, 26px);
+  letter-spacing: -0.02em;
+  text-shadow: 0 0 18px var(--accent);
+}
+.cause span {
+  color: #dfe6f5;
+}
+.cause.question strong {
+  max-width: 34em;
+  font-size: clamp(15px, 2vw, 20px);
+}
+.machine {
+  position: absolute;
+  inset: 78px 16px 16px;
+  display: grid;
+  grid-template-columns: minmax(150px, 210px) 1fr minmax(150px, 210px);
+  gap: clamp(20px, 5vw, 56px);
+}
+.colonne {
+  display: grid;
+  grid-auto-rows: minmax(0, 92px);
+  align-content: center;
+  gap: clamp(10px, 5vh, 34px);
+}
+.noeud {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 3px;
+  padding: 6px 34px 6px 14px;
+  border: 2px solid hsl(var(--subject-hue) 46% 42%);
+  border-radius: 12px;
+  background: #0b1225ee;
+  line-height: 1.2;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    opacity 0.2s;
+}
+.noeud b {
+  font-size: clamp(15px, 1.6vw, 19px);
+}
+.noeud em {
+  min-height: 1.2em;
+  color: #bcc6db;
+  font-style: normal;
+}
+/* Le niveau : un petit tube, le trait est la normale. */
+.niveau {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  bottom: 8px;
+  width: 14px;
+  overflow: hidden;
+  border: 1px solid #8292af88;
+  border-radius: 7px;
+  background: #050914;
+}
+.niveau i {
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  transform-origin: bottom;
+  transform: scaleY(0.5);
+}
+.niveau::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto;
+  border-top: 2px solid #f2f5fb;
+}
+.noeud.muet {
+  opacity: 0.45;
+}
+.noeud.frappe {
+  border-color: #f2f5fb;
+  box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+.noeud.demande {
+  border-color: var(--accent);
+  background: var(--tint);
+  box-shadow: 0 0 22px color-mix(in srgb, var(--accent) 55%, transparent);
+  opacity: 1;
+}
+.noeud.demande em {
+  color: #f2f5fb;
+  font-weight: 700;
+}
+.noeud.juste {
+  border-color: #8ff0b2;
+  background: #173a2a;
+}
+.noeud.montre {
+  border-color: var(--montre);
+  background: var(--montre-sombre);
+}
+.noeud.juste em {
+  color: #8ff0b2;
+}
+.noeud.montre em {
+  color: var(--montre);
+}
+
+.commandes {
+  display: grid;
+  align-items: center;
+  height: 62px;
+}
+.glissiere {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  font-weight: 700;
+}
+.glissiere input {
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: grab;
+  touch-action: none;
+}
+.glissiere.guide {
+  border-radius: 10px;
+  box-shadow: 0 0 20px color-mix(in srgb, var(--montre) 45%, transparent);
+}
+.glissiere.guide input {
+  accent-color: var(--montre);
+}
+.choix button {
+  line-height: 1.15;
+  font-size: clamp(13px, 1.5vw, 17px);
+}
+#continuer button {
+  border-color: var(--accent);
+}
+#carnet th {
+  width: 40%;
+}
+#carnet td span {
+  margin-right: 16px;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .cause {
+    top: 8px;
+    left: 56px;
+    right: 8px;
+  }
+  .cause span {
+    font-size: 15px;
+  }
+  .badge {
+    top: 10px;
+    left: 8px;
+  }
+  .machine {
+    inset: 84px 8px 8px;
+    grid-template: 74px 1fr 74px / 1fr;
+    gap: 22px;
+  }
+  .colonne {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-rows: 100%;
+    gap: 18px;
+  }
+  /* « Aldostérone » est le mot le plus long. */
+  #chaine {
+    grid-template-columns: 1fr 0.9fr 1.3fr;
+    grid-auto-columns: auto;
+  }
+  .noeud {
+    padding: 4px 22px 4px 7px;
+  }
+  .noeud b {
+    font-size: clamp(12px, 3.4vw, 15px);
+  }
+  .noeud em {
+    font-size: 13px;
+  }
+  .niveau {
+    right: 6px;
+    width: 11px;
+  }
+  .tete {
+    height: 62px;
+    margin-bottom: 6px;
+  }
+  #dit {
+    font-size: 15px;
+  }
+  .commandes {
+    height: 54px;
+  }
+  .commandes:has(.choix:not([hidden])) {
+    height: 104px;
+  }
+  .choix {
+    grid-auto-flow: row;
+    grid-template-columns: 1fr 1fr;
+    height: 104px;
+  }
+  .choix button {
+    font-size: 14px;
+  }
+}
+
+/* Écran bas, téléphone couché. */
+@media (max-height: 500px) {
+  main {
+    padding: 2px 0;
+  }
+  .game-header {
+    display: none;
+  }
+  .arena {
+    margin-top: 0;
+    padding: 4px 10px 6px;
+  }
+  .outils {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    z-index: 4;
+  }
+  .outils small,
+  .badge {
+    display: none;
+  }
+  progress {
+    margin: 2px 0 4px;
+  }
+  .cause {
+    top: 4px;
+    left: 12px;
+    right: 140px;
+    min-height: 40px;
+  }
+  .cause strong {
+    font-size: 17px;
+  }
+  .cause span {
+    font-size: 14px;
+  }
+  .machine {
+    inset: 48px 8px 6px;
+    grid-template: 1fr / 168px 1fr 168px;
+    gap: 34px;
+  }
+  .colonne {
+    grid-auto-flow: row;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: minmax(0, 44px);
+    gap: 17px;
+  }
+  #chaine {
+    grid-template-columns: none;
+  }
+  .noeud {
+    gap: 0;
+    padding: 2px 28px 2px 9px;
+  }
+  .noeud b,
+  .noeud em {
+    font-size: 13px;
+    line-height: 1.2;
+  }
+  .dock {
+    margin-top: 5px;
+    padding: 5px 10px;
+  }
+  .tete {
+    height: 34px;
+    margin-bottom: 4px;
+  }
+  #dit {
+    font-size: 14px;
+  }
+  .commandes,
+  .commandes:has(.choix:not([hidden])),
+  .tampons,
+  .choix {
+    height: 44px;
+  }
+  .choix {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+  }
+}

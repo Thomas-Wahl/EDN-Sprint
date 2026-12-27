@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261227c" />
-    <link rel="stylesheet" href="accueil.css?v=20261227c" />
+    <link rel="stylesheet" href="commun.css?v=20261227d" />
+    <link rel="stylesheet" href="accueil.css?v=20261227d" />
   </head>
   <body>
     <main>
@@ -15,6 +15,34 @@
         <a class="bouton" href="../index.html">Jeu principal</a>
       </header>
       <section class="arena">
+        <section class="bloc" style="--subject-hue: 210">
+          <header class="theme">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M4 12l12-6 12 6-12 6Zm4 2v7q8 6 16 0v-7m4-2v9" />
+            </svg>
+            <h2>Cours</h2>
+            <p>Une idée à manipuler, qui débloque beaucoup de questions. Premier essai.</p>
+          </header>
+          <nav class="cartes" aria-label="Cours">
+            <a class="carte" href="cours/robinet-du-rein.html" data-jeu="cours-robinet">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path
+                  class="sol"
+                  d="M0 14h240M0 46h84M108 46h36M172 46h68M0 78h84M108 78h36M172 78h68M0 110h240"
+                />
+                <path class="porte" d="M84 46v32M108 46v32M144 46v32M172 46v32" />
+                <g class="trait">
+                  <circle cx="126" cy="62" r="13" />
+                  <path d="M126 49v26M113 62h26" />
+                </g>
+                <path class="lueur" d="M96 24v76m-6-7 6 7 6-7M158 100V24m-6 7 6-7 6 7" />
+              </svg>
+              <strong>Le robinet du rein</strong>
+              <span>Tourne le robinet, prédis ce qui suit : sel, potassium, acidité, rénine.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
         <section class="bloc">
           <header class="theme">
             <svg viewBox="0 0 32 32" aria-hidden="true">
@@ -692,7 +720,7 @@
         </section>
       </section>
     </main>
-    <script src="bilans.js?v=20261227c" defer></script>
-    <script src="accueil.js?v=20261227c" defer></script>
+    <script src="bilans.js?v=20261227d" defer></script>
+    <script src="accueil.js?v=20261227d" defer></script>
   </body>
 </html>
