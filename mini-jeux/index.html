@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261225g" />
-    <link rel="stylesheet" href="accueil.css?v=20261225g" />
+    <link rel="stylesheet" href="commun.css?v=20261227" />
+    <link rel="stylesheet" href="accueil.css?v=20261227" />
   </head>
   <body>
     <main>
@@ -629,11 +629,70 @@
                 </a>
               </nav>
             </details>
+            <details class="matiere" name="matiere" id="virus" style="--subject-hue: 48">
+              <summary class="theme">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M12 9a5.5 5.5 0 1 0 0 11 5.5 5.5 0 1 0 0-11M12 9V5M12 24v-4M6.500 14.500h-4M21.500 14.500h-4M8 10.500 5 8M16 10.500 19 8M8 18.500 5 21M16 18.500l2 2M20 29q0-4 4-4.500t4-4-3-4 0-4 4-2.500" />
+                </svg>
+                <h3>Virus, champignons et parasites</h3>
+                <p>Herpès, grippe, hépatites, VIH, antifongiques, paludisme, vers, gale.</p>
+                <span class="joues"></span>
+              </summary>
+              <nav class="cartes" aria-label="Mini-jeux sur les virus, les champignons et les parasites">
+                <a class="carte" href="medicaments/le-tri.html?famille=virus" data-jeu="le-tri-virus">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                    <g class="trait">
+                      <rect x="92" y="22" width="56" height="24" rx="12" />
+                      <path d="M120 22v24" />
+                    </g>
+                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+                  </svg>
+                  <strong>Le tri</strong>
+                  <span>Une gélule tombe : trouve ce qu’elle attaque, puis sa classe exacte, en quatre parties.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/l-invasion.html" data-jeu="l-invasion-virus">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M62 60a58 48 0 1 0 116 0 58 48 0 1 0-116 0M68 60a52 42 0 1 0 104 0 52 42 0 1 0-104 0" />
+                    <path class="porte" d="M112 74a18 15 0 1 0 36 0 18 15 0 1 0-36 0" />
+                    <g class="trait">
+                      <path d="M22 26a9 9 0 1 0 18 0 9 9 0 1 0-18 0M31 17v-6M31 41v-6M22 26h-6M46 26h-6M24.500 19.500l-4-4M37.500 19.500l4-4M24.500 32.500l-4 4M37.500 32.500l4 4" />
+                      <path d="M196 30a7 7 0 1 0 14 0 7 7 0 1 0-14 0M203 23v-5M203 42v-5M196 30h-5M215 30h-5M206 84a7 7 0 1 0 14 0 7 7 0 1 0-14 0M213 77v-5M213 96v-5M206 84h-5M225 84h-5" />
+                      <path d="M118 71q6-5 12 0t12 0M118 78q6-5 12 0t12 0" />
+                    </g>
+                    <path class="lueur" d="M48 34 82 50q10 5 16 12M96 58h16v14H96ZM99 58v-5a5 5 0 0 1 10 0v5" />
+                  </svg>
+                  <strong>L’invasion</strong>
+                  <span>Un médicament arrive : ferme l’étape qu’il bloque avant que le microbe se multiplie.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/ordonnance.html?famille=virus" data-jeu="ordonnance-virus">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                    <path class="porte" d="M112 14v78M206 14v78" />
+                    <g class="trait">
+                      <path d="M22 40h56v58H22Z" />
+                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                    </g>
+                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+                  </svg>
+                  <strong>L’ordonnance</strong>
+                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+                  <span class="bilan"></span>
+                </a>
+              </nav>
+            </details>
           </div>
         </section>
       </section>
     </main>
-    <script src="bilans.js?v=20261225g" defer></script>
-    <script src="accueil.js?v=20261225g" defer></script>
+    <script src="bilans.js?v=20261227" defer></script>
+    <script src="accueil.js?v=20261227" defer></script>
   </body>
 </html>

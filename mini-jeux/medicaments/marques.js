@@ -410,4 +410,8 @@ const marques = {
   'Benzoate de benzyle': { Ascabiol: 100 },
   Pyriméthamine: { Daraprim: 60, Malocide: 40 },
   'Pyriméthamine + sulfadiazine': { Malocide: 0, Adiazine: 0 },
+  Amiodarone: { Cordarone: 100 },
+  Colchicine: { Colchimax: 100 },
+  Oméprazole: { Mopral: 97 },
+  Pantoprazole: { Inipomp: 66, Eupantol: 34 },
 };

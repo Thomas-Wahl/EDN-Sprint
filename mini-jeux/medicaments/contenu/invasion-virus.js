@@ -157,7 +157,7 @@ contenus.virus = {
     },
     {
       cle: 'edn-sprint-mini-invasion-virus-b',
-      nom: 'Autres virus',
+      nom: 'Herpès, foie, grippe',
       depart:
         'Herpès, grippe, hépatites : chacun a son chemin. Ferme les étapes que le médicament bloque.',
       accueil: 'Huit étapes : aucun virus ne passe par toutes.',

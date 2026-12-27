@@ -314,6 +314,10 @@ h2 {
   gap: 8px;
   margin-top: 16px;
 }
+.badge span {
+  max-width: 11.5em;
+  line-height: 1.15;
+}
 @media (max-width: 900px) {
   .badge span {
     display: none;
@@ -484,6 +488,15 @@ h2 {
   .launch-overlay:has(.niveaux :nth-child(5)) .play-disc {
     width: 34px;
     height: 34px;
+  }
+  .launch-overlay:has(.niveaux :nth-child(7)) {
+    gap: 0.1rem;
+  }
+  .niveaux:has(:nth-child(7)) {
+    gap: 1px 6px;
+  }
+  .niveaux:has(:nth-child(7)) button {
+    padding-block: 0;
   }
   .game-header,
   .badge,

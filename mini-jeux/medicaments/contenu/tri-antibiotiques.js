@@ -404,8 +404,8 @@ contenus.antibiotiques = {
     },
     {
       cle: 'edn-sprint-mini-tri-antibiotiques-c',
-      nom: '2. Autres classes',
-      titre: 'Les autres classes',
+      nom: '2. Paroi, ribosome, ADN',
+      titre: 'Paroi, ribosome, ADN',
       quoi: ['molécule', 'molécules'],
       tempos: [108, 116, 124, 134],
       cran: 1,
@@ -449,7 +449,7 @@ contenus.antibiotiques = {
     {
       cle: 'edn-sprint-mini-tri-antibiotiques-d',
       nom: '2. Signes, emplois',
-      titre: 'Les autres classes, signes et emplois',
+      titre: 'Paroi, ribosome, ADN : signes',
       quoi: ['carte', 'cartes'],
       tempos: [138, 146, 156, 166],
       cran: 2,
