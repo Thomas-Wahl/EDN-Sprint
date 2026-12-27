@@ -391,6 +391,35 @@ function showCourse(now = gameTime()) {
     }
   }
 }
+// Aide progressive (helpLevel, progression.js) : elle arrive quand le joueur hésite,
+// soit passé 62 % du temps, la limite d’une réponse rapide, et sans geste récent.
+// Chaque geste montré laisse au moins quatre secondes pour le faire.
+const HELP_AT = 0.62;
+function offerHelp(now) {
+  if (!round.help || round.phase !== 'core') return;
+  if (round.aided) {
+    if (round.aided === 2 || now < round.helpNext) return;
+  } else {
+    const calm = round.touched / round.length + 0.15;
+    if (round.distance < round.length * Math.min(0.85, Math.max(HELP_AT, calm))) return;
+  }
+  const shown = round.response.help(round.help);
+  if (!shown) {
+    if (!round.aided) round.help = 0;
+    return;
+  }
+  round.aided = round.help;
+  round.helpNext = now + 900;
+  if (shown === 'new') {
+    sfx('select');
+    round.length = Math.max(round.length, round.distance + velocity * 4);
+  }
+}
+const noteGesture = () => {
+  if (round?.active) round.touched = round.distance;
+};
+el('response').addEventListener('pointerdown', noteGesture, true);
+document.addEventListener('keydown', noteGesture, true);
 // Une seule horloge anime le décor, révèle les indices et fait avancer le chrono.
 // Le pas est borné pour qu’une reprise après un onglet inactif reste progressive.
 function tick(timestamp) {
@@ -424,6 +453,7 @@ function tick(timestamp) {
       if (now >= round.nextStepAt) beginPrecision();
     } else {
       if (demoAttempts && round.distance >= round.demoThinkUntil) playDemoAnswer();
+      if (round.active) offerHelp(now);
       if (round.active && round.distance >= round.length) finish('timeout');
     }
   } else {
@@ -539,6 +569,8 @@ function startRound() {
     : ednProgramme.priority[variant.item]
       ? 'Item repéré dans les annales'
       : 'Observe les indices sur la piste.';
+  // Les toutes premières questions disent comment marche l’aide.
+  if (!demoAttempts && attempts.length < 3) el('nextHint').textContent = 'Si tu hésites, la bonne réponse s’allume.';
   el('next').textContent = 'Question suivante';
   el('next').disabled = true;
   for (const id of ['brake', 'skip', 'validate']) el(id).disabled = false;
@@ -548,6 +580,8 @@ function startRound() {
   round.phase = 'core';
   round.current = variant;
   round.precisions = planPrecisions(variant, stats.level);
+  round.help = demoAttempts ? 0 : helpLevel(card);
+  round.touched = 0;
   round.bonus = 0;
   round.precisionLog = [];
   el('answerPrompt').hidden = true;
@@ -606,7 +640,7 @@ function resolveAnswer(fraction) {
     round.coreFraction = fraction;
     round.coreGiven = round.response.given?.();
     round.coreTypo = round.response.typo ?? null;
-    if (fraction === 1 && round.precisions.length) {
+    if (fraction === 1 && round.precisions.length && !round.aided) {
       round.nextStepAt = gameTime() + 550;
       round.stepIndex = 0;
       return;
@@ -851,7 +885,11 @@ function finish(result) {
   // Pendant les précisions, le temps écoulé ou « Passer » conservent la réponse principale.
   if (round.phase === 'precision' && typeof result === 'string') result = round.coreFraction;
   const fraction = typeof result === 'number' ? result : result === 'correct' ? 1 : 0;
-  const outcome = typeof result === 'string' ? result : fraction >= 0.75 ? 'correct' : 'incorrect';
+  const verdict = typeof result === 'string' ? result : fraction >= 0.75 ? 'correct' : 'incorrect';
+  // Trouvée avec l’aide : réussie à l’écran, « non notée » dans l’historique.
+  const aided = verdict === 'correct' ? (round.aided ?? 0) : 0;
+  const outcome = aided ? 'ungraded' : verdict;
+  for (const lit of document.querySelectorAll('#arena .guide')) lit.classList.remove('guide');
   const perfect = fraction === 1;
   round.active = false;
   el('answerPrompt').hidden = true;
@@ -885,10 +923,10 @@ function finish(result) {
         ? { label: typed, words: card.answers[0] }
         : (round.response.missed?.() ?? null);
   const elapsed = Math.max(0, gameTime() - start);
-  const fast = distance < length * 0.62;
+  const fast = !aided && distance < length * HELP_AT;
   const bonus = comboSuccess ? combo.path.length * 75 : 0;
   const bonusPoints = round.bonus * precisionPoints(card);
-  const earned = roundPoints(card, fraction, distance, length, seen) + bonusPoints;
+  const earned = Math.round(roundPoints(card, fraction, distance, length, seen) * (aided ? 0.5 : 1)) + bonusPoints;
   const points = earned ? earned + bonus : 0;
   const id = globalThis.crypto?.randomUUID?.() ?? Date.now() + '-' + Math.random();
   const attempt = {
@@ -912,6 +950,7 @@ function finish(result) {
     enonce: card.enonce || undefined,
     vu: card.vu,
     rate: missed ? textPrint(missed.source ?? missed.label) : undefined,
+    aide: round.aided || undefined,
   };
   standInFor.delete(card.id);
   relayedBy.delete(card.id);
@@ -948,7 +987,7 @@ function finish(result) {
   queuedCard = pendingLink?.card ?? next ?? selectCard();
   queuedCombo = pendingLink || next ? null : planRoundCombo(queuedCard);
   showObstacleResult(
-    outcome,
+    verdict,
     card,
     pendingLink,
     queuedCard,
@@ -973,6 +1012,7 @@ function finish(result) {
     incorrect: 'À revoir' + partial,
     timeout: 'Temps écoulé',
     skipped: 'Question passée',
+    ungraded: aided === 1 ? 'Trouvée avec l’aide' : 'Trouvée avec un coup de pouce',
   };
   const title = document.createElement('strong');
   title.textContent = label[outcome];
@@ -999,7 +1039,7 @@ function finish(result) {
   const reveal = revealAnswer(
     (multi && answeredGrid) || factOnly ? null : card.answers[0],
     round.precisionLog,
-    outcome === 'correct',
+    verdict === 'correct',
     timing,
     card.formParts,
   );
@@ -1050,7 +1090,9 @@ function finish(result) {
     notes.push(dashboardNode('p', (card.restLabel ?? 'À savoir aussi') + ' · ' + card.restAnswers.join(card.form === 'rang' ? ' → ' : ' ; '), 'rest-answers'));
   // Répétition espacée : quand la carte reviendra.
   const memory = memoryStates().get(card.id);
-  if (memory)
+  if (aided)
+    notes.push(dashboardNode('p', 'Mémoire · à retenir · elle reviendra bientôt, ' + (aided === 1 ? 'sans la réponse' : 'sans aide'), 'memory-note'));
+  else if (memory)
     notes.push(dashboardNode('p', !memory.lastOk
       ? 'Mémoire · notion en rouge · elle reviendra dans quelques questions'
       : 'Mémoire · acquise · ' + memory.ok + ' rappel' + (memory.ok > 1 ? 's' : '') +
@@ -1059,7 +1101,8 @@ function finish(result) {
     'memory-note' + (memory.lastOk ? '' : ' box-0')));
   el('feedback').replaceChildren(title, reveal.node, ...(answered ? [answered] : []), ...notes, detail, footer);
   if (answered) round.response.decorate?.(answered);
-  if (fraction < 1 && !demoAttempts) {
+  // Première rencontre : autant de temps pour lire l’explication qu’après une erreur.
+  if ((fraction < 1 || aided === 1) && !demoAttempts) {
     nextSpan = lessonDuration(
       [...el('feedback').querySelectorAll('p:not(.memory-note), .tf-rest')].reduce((sum, node) => sum + node.textContent.length, 0),
     );
@@ -1088,7 +1131,7 @@ function finish(result) {
   else if (pendingLink) celebrate('step', 'Relais ' + combo.done + ' / ' + combo.path.length);
   if (sound && audio?.state === 'running')
     music.result(
-      outcome === 'skipped' ? 'incorrect' : outcome,
+      verdict === 'skipped' ? 'incorrect' : verdict,
       comboSuccess
         ? 'combo'
         : level > previousLevel

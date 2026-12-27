@@ -4625,3 +4625,42 @@ body:not(.immersive) .arena[data-compact="true"] .course {
   background: #f5d27a2e;
   color: #fff4d2;
 }
+
+/* Aide progressive : jaune = montré par le jeu, bleu dans les matières déjà jaunes. */
+
+.arena {
+  --montre: #ffe08a;
+}
+
+.arena:is([data-theme="infectio"], [data-theme="rhumato"], [data-theme="geriatrie"]) {
+  --montre: #8fd8ff;
+}
+
+#arena .guide,
+#helpHint {
+  border-color: var(--montre) !important;
+  background: color-mix(in srgb, var(--montre) 32%, #10182a) !important;
+  color: #fff !important;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--montre) 35%, transparent),
+    0 0 22px color-mix(in srgb, var(--montre) 55%, transparent);
+}
+
+#helpHint {
+  justify-self: start;
+  margin: 0 0 8px;
+  padding: 6px 12px;
+  width: fit-content;
+  border: 1px solid;
+  border-radius: 10px;
+  font-weight: 650;
+}
+
+#helpHint[hidden] {
+  display: none;
+}
+
+#arena .choice-card[data-state="off"] {
+  opacity: 0.35;
+  border-style: dotted;
+  text-decoration: line-through;
+}

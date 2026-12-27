@@ -32,6 +32,23 @@ const modeHints = {
   match: 'Relie chaque élément à son partenaire · clique ou glisse',
   sort: 'Envoie chaque élément dans sa colonne avec les flèches',
 };
+// Aide progressive : chaque format a sa fonction help(cran), rappelée tant que le
+// joueur hésite. Cran 1 : elle allume le prochain geste juste. Cran 2 : un coup de
+// pouce, une fois. Elle retourne 'new' si elle vient d’allumer quelque chose, 'same'
+// si c’est déjà allumé, null si elle n’a rien à montrer.
+function light(...nodes) {
+  if (nodes.every((node) => node.classList.contains('guide'))) return 'same';
+  for (const lit of document.querySelectorAll('#arena .guide')) lit.classList.remove('guide');
+  for (const node of nodes) node.classList.add('guide');
+  return 'new';
+}
+function showHint(text) {
+  const hint = el('helpHint');
+  if (text && hint.textContent === text) return 'same';
+  hint.textContent = text;
+  hint.hidden = !text;
+  return 'new';
+}
 function prepareResponse(card, done) {
   const text = el('answer');
   const host = el('specialAnswer');
@@ -50,6 +67,7 @@ function prepareResponse(card, done) {
   host.dataset.mode = mode;
   el('answerHint').textContent = modeHints[mode];
   el('answerProgress').textContent = '';
+  showHint('');
   const builders = {
     text: () => ({
       live: false,
@@ -70,6 +88,8 @@ function prepareResponse(card, done) {
       given() {
         return this.typed;
       },
+      help: (step) =>
+        showHint(step === 1 ? 'Réponse · ' + card.answers[0] : 'Commence par « ' + [...card.answers[0]][0].toLocaleUpperCase('fr') + ' »'),
     }),
     single: () => prepareChoices(host, control.options, true, finish),
     multi: () => prepareChoices(host, control.options, false, finish),
@@ -146,6 +166,18 @@ function prepareChoices(host, options, single, finish) {
     // Temps écoulé ou question passée : les bonnes réponses non trouvées
     // apparaissent en pointillé, comme après une erreur.
     reveal: () => over || reveal(),
+    help(step) {
+      if (over) return null;
+      const next = cards.find(({ button, option }) => option.correct && !button.dataset.state);
+      if (step === 1) return light(next.button);
+      // Il reste toujours au moins un piège.
+      const traps = shuffledCopy(cards.filter(({ option }) => !option.correct)).slice(1, 3);
+      for (const { button } of traps) {
+        button.disabled = true;
+        button.dataset.state = 'off';
+      }
+      return traps.length ? 'new' : null;
+    },
     fill: (progress) => {
       const right = cards.filter(({ option }) => option.correct);
       const target = Math.ceil(right.length * progress);
@@ -180,6 +212,12 @@ function prepareTrueFalse(host, source, finish) {
   let index = 0;
   let over = false;
   let turning = false;
+  // Coup de pouce : le nombre d’affirmations vraies encore à venir.
+  let counted = false;
+  const truthsLeft = () => {
+    const left = order.slice(index).filter((i) => statements[i].truth).length;
+    return left ? 'encore ' + left + ' vraie' + (left > 1 ? 's' : '') : 'plus aucune vraie';
+  };
   const buttons = [true, false].map((value) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -203,11 +241,11 @@ function prepareTrueFalse(host, source, finish) {
   function show() {
     statement.textContent = statements[order[index]].text;
     pips.forEach((pip, i) => (pip.dataset.current = String(i === index)));
-    setProgress(index + 1 + ' / ' + order.length);
+    setProgress(index + 1 + ' / ' + order.length + (counted ? ' · ' + truthsLeft() : ''));
   }
   function settleButtons() {
     for (const button of buttons) {
-      button.classList.remove('juice-tf-right', 'juice-wrong');
+      button.classList.remove('juice-tf-right', 'juice-wrong', 'guide');
       button.blur();
     }
   }
@@ -280,6 +318,14 @@ function prepareTrueFalse(host, source, finish) {
     focus: box,
     check: null,
     missed: () => missed,
+    help(step) {
+      if (over) return null;
+      if (turning) return 'same';
+      if (step === 1) return light(buttons[statements[order[index]].truth ? 0 : 1]);
+      counted = true;
+      show();
+      return 'new';
+    },
     // Temps écoulé ou rafale passée : l’affirmation en cours est corrigée et
     // les boutons se figent, comme après une erreur.
     reveal() {
@@ -353,6 +399,19 @@ function prepareRange(host, fields) {
     live: false,
     given: () => sliders.map((slider, i) => formatQuantity(Number(slider.value), fields[i])).join(' · '),
     focus: sliders[0],
+    help(step) {
+      if (step === 1) return showHint('Réponse · ' + fields.map((field) => formatQuantity(field.value, field)).join(' · '));
+      // Un quart de l’échelle, placé au hasard autour de la réponse.
+      const zones = fields.map((field) => {
+        const count = Math.round((field.max - field.min) / field.step);
+        const size = Math.max(1, Math.round(count / 4));
+        const at = Math.round((field.value - field.min) / field.step);
+        const from = Math.max(0, Math.min(count - size, at - Math.floor(Math.random() * (size + 1))));
+        const edge = (n) => formatQuantity(Number((field.min + n * field.step).toFixed(6)), field);
+        return 'entre ' + edge(from) + ' et ' + edge(from + size);
+      });
+      return showHint('Cherche ' + zones.join(' · '));
+    },
     check: () =>
       sliders.filter(
         (slider, i) => Math.abs(Number(slider.value) - fields[i].value) < fields[i].step / 1000,
@@ -418,6 +477,16 @@ function prepareOrder(host, steps) {
   return {
     live: false,
     focus: buttons[0].button,
+    help() {
+      // Les étapes mal placées reviennent, puis la prochaine étape juste s’allume.
+      const wrong = chosen.findIndex((index, position) => index !== position);
+      if (wrong >= 0) {
+        chosen.splice(wrong);
+        refresh();
+      }
+      if (chosen.length === steps.length) return light(el('validate'));
+      return light(buttons.find(({ index }) => index === chosen.length).button);
+    },
     check: () =>
       chosen.length === steps.length
         ? chosen.filter((index, position) => index === position).length / steps.length
@@ -618,6 +687,19 @@ function prepareMatch(host, pairs) {
   return {
     live: false,
     focus: lefts[0].node,
+    help() {
+      if (drag) return 'same';
+      // Les liens faux se défont, puis les deux étiquettes d’une paire s’allument.
+      const wrong = lefts.filter((chip) => chip.link && chip.link.label !== chip.right);
+      for (const chip of wrong) {
+        chip.link.link = null;
+        chip.link = null;
+      }
+      if (wrong.length) refresh();
+      const chip = (selected && !selected.side && !selected.link && selected) || lefts.find(({ link }) => !link);
+      if (!chip) return light(el('validate'));
+      return light(chip.node, rights.find((right) => right.label === chip.right && !right.link).node);
+    },
     check: () =>
       lefts.every((chip) => chip.link)
         ? lefts.filter((chip) => chip.link.label === chip.right).length / lefts.length
@@ -708,6 +790,12 @@ function prepareSort(host, columns, items) {
   return {
     live: false,
     focus: rows[0].arrows[0],
+    help() {
+      // Les éléments mal rangés reviennent au centre, puis la bonne flèche s’allume.
+      for (const row of rows) if (row.chosen !== null && row.chosen !== row.column) place(row, null);
+      const row = rows.find(({ chosen }) => chosen === null);
+      return light(row ? row.arrows[row.column] : el('validate'));
+    },
     check: () =>
       rows.every((row) => row.chosen !== null)
         ? rows.filter((row) => row.chosen === row.column).length / rows.length
@@ -774,6 +862,12 @@ function prepareInterval(host, field) {
     live: false,
     given: () => value.textContent,
     focus: low.slider,
+    help: (step) =>
+      showHint(
+        step === 1
+          ? 'Réponse · ' + formatQuantity(field.low, field) + ' – ' + formatQuantity(field.high, field)
+          : 'Borne basse · ' + formatQuantity(field.low, field),
+      ),
     check: () => (Number(near(low.slider, field.low)) + Number(near(high.slider, field.high))) / 2,
     fill: (progress) => {
       const steps = (target, from) => from + Math.round(((target - from) / field.step) * progress) * field.step;

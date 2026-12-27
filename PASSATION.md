@@ -177,6 +177,11 @@ Règles de l'auteur, valables pour les prochains :
   - Le champ `rate` de la réponse garde l'empreinte de l'affirmation ou du piège raté : il fait partie du tirage suivant de la carte, si elle revient sous sa forme d'origine (`sampleMissed`).
   - Question suivante liée à l'erreur (`followUpFor`) : quand la mauvaise réponse donnée est la bonne réponse d'une autre question, celle-ci est posée juste après, sauf si elle a été vue depuis moins d'un jour. À sa correction, les deux notions sont mises côte à côte. Sinon, `contrastFor` cite seulement la question.
   - **Décision de l'auteur** : l'apprentissage se fait au moment de la réponse. Ne pas faire revenir plus souvent les mêmes questions pour cela (un retour au bout de 5 min a été essayé puis retiré).
+- **Aide progressive** (27 décembre 2026, trois crans choisis par l'auteur ; `helpLevel` dans `progression.js`, `offerHelp` dans `game.js`, `help` de chaque format dans `reponses.js`) :
+  - Elle arrive quand le joueur hésite : passé 62 % du temps (`HELP_AT`) et sans geste récent. Cran 1, la bonne réponse s'allume (jaune, ou bleu dans les matières jaunes) ; cran 2, un coup de pouce (deux pièges éteints, première lettre, nombre de vraies, quart de l'échelle) ; cran 3, rien.
+  - Le cran suit l'objectif du programme, pas la question. Réussite avec la réponse montrée : cran 2. Réussite avec un coup de pouce ou sans aide : cran 3. Erreur : un cran de moins. Matière réussie à plus de 80 % sur au moins 20 réponses : ses notions nouvelles commencent au cran 2. Une question déjà sue n'a jamais d'aide.
+  - Une réponse aidée est enregistrée `ungraded` avec `aide` à 1 ou 2 : moitié des points, ni niveau, ni grade, ni série. Elle revient au rythme d'une erreur (`rememberAided`), sans compter comme une erreur. Tester `wasAided` avant de traiter `ungraded` comme « à ignorer ».
+  - Un nouveau format de réponse doit fournir `help(cran)`.
 - **Révisions à long terme** : au plus 35 % des tirages.
 - **Quand une question revient**, le jeu tire jusqu'à dix fois pour trouver un affichage jamais montré, et peut changer sa forme (choix unique en saisie, choix multiple en vrai/faux, etc.).
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).

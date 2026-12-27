@@ -77,6 +77,7 @@ function cleanAttempt(a) {
     enonce: Number.isInteger(a.enonce) ? a.enonce : undefined,
     vu: typeof a.vu === 'string' ? a.vu : undefined,
     rate: typeof a.rate === 'string' ? a.rate : undefined,
+    aide: a.aide === 1 || a.aide === 2 ? a.aide : undefined,
   };
 }
 // Lit un fichier exporté ou l’ancienne sauvegarde. Une réponse illisible est

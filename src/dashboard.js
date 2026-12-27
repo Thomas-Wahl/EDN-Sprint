@@ -594,7 +594,7 @@ function renderResults(history) {
   // À revoir : notions dont une question a été manquée lors du dernier essai.
   const missed = (id) => {
     const record = history.get(id);
-    return record && record.last.outcome !== 'correct';
+    return record && record.last.outcome !== 'correct' && !wasAided(record.last);
   };
   const review = () => [
     'revoir',
@@ -714,8 +714,11 @@ function renderResults(history) {
 function sessionSummary(session, history) {
   const nodes = [];
   const graded = session.filter((attempt) => attempt.outcome !== 'ungraded');
+  const aided = session.filter(wasAided).length;
   if (!graded.length)
-    nodes.push(dashboardNode('p', 'Aucune question jouée depuis l’ouverture de la page.', 'dashboard-hint'));
+    nodes.push(dashboardNode('p', aided
+      ? aided + ' question' + (aided > 1 ? 's trouvées' : ' trouvée') + ' avec l’aide depuis l’ouverture de la page.'
+      : 'Aucune question jouée depuis l’ouverture de la page.', 'dashboard-hint'));
   else {
     const correct = graded.filter((attempt) => attempt.outcome === 'correct').length;
     let best = 0;
@@ -730,6 +733,7 @@ function sessionSummary(session, history) {
       : 0;
     const tiles = [
       [graded.length, 'questions'],
+      ...(aided ? [[aided, 'avec l’aide']] : []),
       [Math.round((100 * correct) / graded.length) + ' %', 'réussies'],
       [new Set(graded.map((attempt) => attempt.card)).size, 'notions vues'],
       [best, 'meilleure série'],
@@ -802,7 +806,7 @@ function activityStrip() {
 
 // Mémoire : où en est chaque carte dans la répétition espacée, et ce qui arrive.
 function memorySummary(memory, now) {
-  const counts = { due: 0, errors: 0, fading: 0, acquired: 0, fresh: 0 };
+  const counts = { due: 0, errors: 0, fading: 0, acquired: 0, aided: 0, fresh: 0 };
   for (const card of cards) {
     const state = memory.get(card.id);
     if (!state) {
@@ -811,7 +815,8 @@ function memorySummary(memory, now) {
     }
     if (state.due <= now) counts.due++;
     const value = cardMemory(state, now);
-    if (!state.lastOk) counts.errors++;
+    if (state.aided) counts.aided++;
+    else if (!state.lastOk) counts.errors++;
     else if (value.green >= reviewThreshold) counts.acquired++;
     else counts.fading++;
   }
@@ -821,6 +826,7 @@ function memorySummary(memory, now) {
     [counts.acquired, 'acquises (≥ 85 % consolidées)', 'mastered'],
     [counts.fading, 'en cours de consolidation', 'learned'],
     [counts.errors, 'en erreur', 'learning'],
+    ...(counts.aided ? [[counts.aided, 'vues avec l’aide', 'fresh']] : []),
     [counts.fresh, 'jamais vues', 'fresh'],
   ]) {
     const tile = dashboardNode('div', undefined, 'session-stat memory-' + tone);

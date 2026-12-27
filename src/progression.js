@@ -173,10 +173,68 @@ const relearnStep = (misses) => relearnSteps[Math.max(0, Math.min(relearnSteps.l
 // Variante réussie : la carte ratée revient plus tard, pour vérifier la notion
 // sous sa forme d’origine sans doubler la file des erreurs.
 const standInSuccessDelay = 30 * 60e3;
+// Réponse trouvée avec l’aide (1 : réponse allumée, 2 : coup de pouce). Elle est
+// enregistrée « non notée » : ni le niveau, ni le grade, ni la série ne bougent.
+const wasAided = (attempt) => attempt.outcome === 'ungraded' && Boolean(attempt.aide);
+// Aide progressive (Thomas, 2026-12-27), par objectif du programme : une question ne
+// revient presque jamais à l’identique, l’aide suit donc la notion.
+//   1 : si le joueur hésite, la bonne réponse s’allume ;
+//   2 : un coup de pouce (pièges éteints, première lettre…) ;
+//   3 : plus d’aide.
+// Une réussite avance d’un cran, jusqu’au bout si la réponse n’a pas été montrée ;
+// une erreur recule d’un cran. Dans une matière déjà bien sue, une notion nouvelle
+// commence au cran 2.
+const strongSubject = (record) => Boolean(record) && record.n >= 20 && record.ok / record.n > 0.8;
+const helpTally = runningTally(
+  () => ({ notions: new Map(), subjects: new Map() }),
+  ({ notions, subjects }, attempt) => {
+    const card = cardsById.get(attempt.card);
+    if (!card) return;
+    const step = notions.get(card.objective) ?? (strongSubject(subjects.get(card.subject)) ? 2 : 1);
+    if (wasAided(attempt)) notions.set(card.objective, attempt.aide === 1 ? Math.max(step, 2) : 3);
+    else if (attempt.outcome === 'correct') notions.set(card.objective, 3);
+    else if (attempt.outcome === 'incorrect' || attempt.outcome === 'timeout')
+      notions.set(card.objective, Math.max(1, step - 1));
+    if (attempt.outcome !== 'correct' && attempt.outcome !== 'incorrect' && attempt.outcome !== 'timeout') return;
+    const record = subjects.get(card.subject) ?? { n: 0, ok: 0 };
+    record.n++;
+    record.ok += Number(attempt.outcome === 'correct');
+    subjects.set(card.subject, record);
+  },
+);
+// Aide à proposer sur une carte : 1, 2, ou 0 s’il n’y en a pas.
+function helpLevel(card) {
+  if (memoryStates().get(card.id)?.lastOk) return 0;
+  const { notions, subjects } = helpTally();
+  const step = notions.get(card.objective) ?? (strongSubject(subjects.get(card.subject)) ? 2 : 1);
+  return step < 3 ? step : 0;
+}
+// Mémoire d’une carte trouvée avec l’aide : ni sue ni ratée. Elle revient au rythme
+// d’une erreur, d’abord par une autre question de la même notion.
+function rememberAided(states, attempt) {
+  const state = states.get(attempt.card) ?? { half: 0, ok: 0, ko: 0, recalls: -1, misses: 0 };
+  const replaced = attempt.standIn && states.get(attempt.standIn);
+  const pending = replaced && !replaced.lastOk;
+  if (pending) {
+    replaced.recalls++;
+    replaced.due = attempt.date + relearnStep(replaced.misses);
+  }
+  const relayed = attempt.relais && states.get(attempt.relais);
+  if (relayed?.lastOk) relayed.due = attempt.date + standInSuccessDelay;
+  state.recalls++;
+  state.misses++;
+  state.aided = !state.ko;
+  state.lastOk = false;
+  state.last = attempt.date;
+  state.due = attempt.date + Math.max(pending ? 10 * 60e3 : 0, relearnStep(state.misses));
+  states.set(attempt.card, state);
+}
 const memoryStates = runningTally(
   () => new Map(),
   (states, attempt) => {
-    if (!cardsById.has(attempt.card) || attempt.outcome === 'ungraded') return;
+    if (!cardsById.has(attempt.card)) return;
+    if (wasAided(attempt)) return rememberAided(states, attempt);
+    if (attempt.outcome === 'ungraded') return;
     const state = states.get(attempt.card) ?? { half: 0, ok: 0, ko: 0, recalls: 0, misses: 0 };
     const ok = attempt.outcome === 'correct';
     // Variante posée à la place d’une carte ratée du même objectif : ce rappel
@@ -207,7 +265,7 @@ const memoryStates = runningTally(
       // trouvée vite dès la première rencontre attend ≈ 1,4 jour au lieu de 11 h.
       const ease = attempt.fast === false ? 0.8 : 1.2;
       state.half = !state.half
-        ? (!state.ko && attempt.fast !== false ? knownHalfLife : firstHalfLife)
+        ? (!state.ko && !state.aided && attempt.fast !== false ? knownHalfLife : firstHalfLife)
         : state.half * (1.6 + 1.6 * (1 - recall)) * ease;
       state.ok++;
     } else {
@@ -219,6 +277,7 @@ const memoryStates = runningTally(
       state.misses = relearning ? state.misses + 1 : 1;
     }
     state.lastOk = ok;
+    state.aided = false;
     state.last = attempt.date;
     // Échéance : rappel estimé sous 85 %, ou 1 min à 1 jour après une erreur selon
     // les erreurs d’affilée (la sélection attend en plus trois autres questions).
@@ -231,7 +290,7 @@ const memoryStates = runningTally(
 );
 // Part verte (rappel estimé) et rouge (erreur récente) d’une carte, entre 0 et 1.
 function cardMemory(state, now = Date.now()) {
-  if (!state) return { green: 0, red: 0 };
+  if (!state || state.aided) return { green: 0, red: 0 };
   const age = Math.max(0, now - state.last);
   // « Acquis » = rappel estimé × consolidation. Une seule réussite (demi-vie de
   // 2 jours) ne compte qu’à ≈ 18 % ; il faut trois ou quatre rappels espacés
