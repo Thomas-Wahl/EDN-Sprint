@@ -34,11 +34,11 @@ C(Carte("ira-types", "348-02", "mecanismes", "Trois mécanismes d’IRA", "match
                              ("Choc septique prolongé", "Nécrose tubulaire aiguë"), ("Protéinurie et hématurie abondantes", "Glomérulaire"))))
 C(Carte("ira-epid", "348-03", "sante-publique", "Fréquence de l’IRA", "recall", 4,
     "Proportion approximative de patients de réanimation qui développent une IRA ?",
-    ["Plus de la moitié", "50 %", "Un sur deux"],
+    ["Environ 50 %"],
     ["≈ 20 % à l’hôpital", "Surmortalité", "Souvent multifactorielle"],
     "Réanimation",
     "L’IRA touche ≈ 20 % des hospitalisés et plus de 50 % des patients de réanimation ; elle est associée à une surmortalité.",
-    KDIGO))
+    KDIGO, saisie=unique("+Environ 50 %", "Environ 1 %", "Environ 5 %", "Environ 10 %")))
 C(Carte("ira-bilan", "348-04", "imagerie", "Échographie rénale", "imaging", 1,
     "Examen d’imagerie à faire devant toute IRA ?",
     ["Échographie rénale", "Échographie rénale et vésicale", "Échographie de l’appareil urinaire"],
@@ -160,11 +160,11 @@ C(Carte("ira-adapt", "348-15", "medicaments", "Adaptation des posologies", "mult
                           "Doubler les diurétiques", "Introduire un IEC")))
 C(Carte("ira-iode", "348-15", "prises-en-charge", "Prévention de la néphropathie aux produits de contraste", "action", 3,
     "Mesure préventive avant une injection d’iode chez un insuffisant rénal ?",
-    ["Hydratation", "Hydratation IV", "Hydratation par sérum salé isotonique"],
+    ["Hydratation"],
     ["Arrêt des néphrotoxiques", "Dose minimale", "Créatinine à 48-72 h"],
     "Prévention",
     "Avant une injection iodée : réévaluer l’indication, hydrater (sérum salé isotonique), suspendre néphrotoxiques et metformine, contrôler la créatinine à 48-72 h.",
-    KDIGO))
+    KDIGO, saisie=unique("+Hydratation", "Furosémide", "Restriction hydrique", "Dialyse préventive")))
 C(Carte("ira-obst-tt", "348-16", "prises-en-charge", "Dérivation des urines", "procedure", 2,
     "IRA obstructive par lithiase urétérale sur rein unique : quel traitement urgent ?",
     ["Dérivation des urines", "Sonde JJ", "Néphrostomie", "Drainage urinaire"],

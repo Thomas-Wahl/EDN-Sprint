@@ -285,7 +285,7 @@ C(Carte("vsx-x-ce1", "012-09", "medicaments", "Contraception d’urgence après 
     ["Délai", "Hormonal", "Dispositif"],
     "Fenêtres",
     "Contraception d’urgence : lévonorgestrel jusqu’à 72 h, ulipristal acétate jusqu’à 120 h, DIU au cuivre jusqu’à 5 jours (le plus efficace) ; βhCG de contrôle à 3 semaines.",
-    HAS_VC, saisie=appariement(("Lévonorgestrel", "72 heures"), ("Ulipristal acétate", "120 heures"), ("DIU au cuivre", "5 jours"))))
+    HAS_VC, saisie=appariement(("Lévonorgestrel", "72 heures"), ("Ulipristal acétate", "120 heures, en comprimé"), ("DIU au cuivre", "120 heures, le plus efficace"))))
 C(Carte("vsx-x-tp1", "012-09", "medicaments", "Prophylaxie après viol", "truefalse", 5,
     "Traitement post-exposition au VIH après viol : vrai ou faux ?",
     ["Vrai"],

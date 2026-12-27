@@ -2735,9 +2735,10 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 
 @ r61-kbp-epid
 = Rang du cancer du poumon parmi les causes de décès par cancer en France ? ⇒ Premier
-~ Cancer du poumon : combien d’autres cancers tuent davantage en France ? Donne son rang.
+~ Décès par cancer en France : à quelle place se situe le poumon ?
 ~ Mortalité par cancer en France : quel rang pour le poumon ?
 ~ Classement des cancers mortels : quelle place occupe le bronchique ?
+- Quatrième / Sixième / Dixième
 
 @ r61-kbp-fibro
 = Examen de preuve histologique d’une tumeur bronchique proximale ? ⇒ Fibroscopie bronchique
@@ -2869,6 +2870,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 ~ Petit cancer du poumon chez un patient en bon état : quel traitement ?
 ~ Stade I d’un cancer non à petites cellules, EFR correctes : que faire ?
 ~ Cancer bronchique non à petites cellules localisé : comment le traiter ?
+- Pneumonectomie d’emblée / Résection sans curage / Radiothérapie palliative
 
 @ r61-kbp-pec-meta
 = Range chaque traitement : selon la cible moléculaire ou en l’absence de cible ? ⇒ Cible : inhibiteur de tyrosine kinase ; sans cible : immunothérapie ± chimiothérapie
@@ -3683,13 +3685,15 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ PSA sous dutastéride depuis un an : comment l’interpréter ?
 ~ Inhibiteur de la 5-alpha-réductase : que faire du chiffre de PSA lu ?
 ~ Dutastéride au long cours : par quelle correction lire le PSA ?
+- Ajouter 1 ng/mL / Multiplier par dix / Soustraire 2 ng/mL
 
 @ r61-pros-asympto
-= Présentation la plus fréquente d’un cancer de la prostate localisé ? ⇒ Asymptomatique
+= Présentation la plus fréquente d’un cancer de la prostate localisé ? ⇒ Aucun symptôme
 ~ Cancer prostatique débutant : quels signes donne-t-il ?
 ~ Comment se présente le plus souvent un petit cancer de la prostate ?
 ~ Cancer localisé de la prostate : que ressent le patient en général ?
-~ Pourquoi découvre-t-on souvent un cancer prostatique par le PSA seul ?
+~ Cancer prostatique localisé découvert au PSA : de quoi se plaignait le patient ?
+- Brûlures mictionnelles / Sciatique hyperalgique / Hémospermie
 
 @ r61-pros-biopsie
 = Examen qui affirme le diagnostic de cancer de la prostate ? ⇒ Biopsies prostatiques
@@ -3725,12 +3729,14 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Hommes français : quelle place occupe le cancer de la prostate en nombre de cas ?
 ~ Nouveaux cancers masculins : quel rang pour la prostate ?
 ~ Prostate, poumon, côlon : quelle place a la première en incidence ?
+- Quatrième / Sixième / Dixième
 
 @ r61-pros-extension
 = Site métastatique le plus fréquent du cancer de la prostate et son aspect ? ⇒ Os, métastases condensantes
 ~ Cancer de la prostate disséminé : quelles lésions trouve-t-on le plus ?
 ~ Os blancs sur les radios d’un homme de 75 ans : quelles métastases ?
 ~ Mal de dos et PSA à {150-900} : quelles lésions chercher ?
+- Cerveau, métastases hémorragiques / Surrénales, masses nécrosées / Péritoine, carcinose
 
 @ r61-pros-fdr
 = Facteurs de risque reconnus du cancer de la prostate ? ⇒ Âge ; Origine afro-antillaise ; Antécédents familiaux ; Mutation BRCA2
@@ -3795,6 +3801,7 @@ x L’adénome de prostate devient un cancer ⇄ L’adénome et le cancer sont 
 ~ Grosse tumeur prostatique et reins qui s’arrêtent : pourquoi ?
 ~ Comment un cancer de la prostate peut-il donner une insuffisance rénale ?
 ~ Toucher rectal pierreux, urée haute, cavités rénales dilatées : quel mécanisme ?
+- Thrombose des veines rénales / Rhabdomyolyse / Déshydratation
 
 @ r61-pros-metastatique
 = Homme, douleurs rachidiennes et lombaires, PSA à 450 ng/mL : diagnostic ? ⇒ Cancer de la prostate métastatique
@@ -10153,10 +10160,11 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Urines rouges et choc sous transfusion : que s’est-il passé ?
 
 @ r61-tf-information
-= Document remis au patient après une transfusion ? ⇒ Document d’information post-transfusionnelle
-~ Transfusé, il rentre chez lui : que lui remet-on ?
+= Sortie d’un patient transfusé : que faut-il lui remettre ? ⇒ Une information écrite
+~ Transfusé, il rentre chez lui : que doit-il emporter ?
 ~ Quel papier signale au patient qu’il a reçu du sang ?
 ~ Après une transfusion : quelle trace écrite pour le patient ?
+- Une fiche d’incident / Une ordonnance de RAI mensuelle / Un bordereau de livraison
 
 @ r61-tf-j-psl1
 = Concentrés plaquettaires : durée de conservation ? ⇒ 7 jours
@@ -10351,6 +10359,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Hémorragie massive, groupe inconnu : quelle poche ?
 ~ Quel sang est donné à tous en extrême urgence ?
 ~ Donneur universel de globules : quel groupe ?
+- AB positif / B négatif / A positif
 
 @ r61-tf-regles-plasma
 = Règles de compatibilité ABO : vrai ou faux ? ⇒ CGR : anticorps du receveur ; plasma : anticorps du donneur
@@ -10364,6 +10373,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Femme de {20-40} ans à transfuser : quels antigènes en plus de l’ABO ?
 ~ Pour éviter une allo-immunisation, quel phénotype respecter ?
 ~ Avant ménopause : quels systèmes de groupe compatibiliser ?
+- Lewis et P1 / Duffy et MNS / HPA plaquettaires
 
 @ r61-tf-s3-abo1
 = Receveur de groupe A : groupes de CGR compatibles ? ⇒ A ou O
@@ -10380,10 +10390,11 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Jusqu’à quand peut-on utiliser un concentré de plaquettes ?
 
 @ r61-tf-surveillance
-= Période de surveillance la plus rapprochée au cours d’une transfusion ? ⇒ 15 premières minutes
+= Période de surveillance la plus rapprochée au cours d’une transfusion ? ⇒ Les 15 premières minutes
 ~ Transfusion : quand rester au lit du malade ?
 ~ À quel moment un accident ABO se voit-il ?
-~ Combien de temps surveille-t-on de près le début d’une poche ?
+~ Culot globulaire en cours : quelle phase impose une présence constante ?
+- Le milieu de la poche / Les 6 heures suivantes / La dernière minute
 
 @ r61-tf-t3-poc1
 = Réaction transfusionnelle grave : devenir de la poche et de la tubulure ? ⇒ Conservées et envoyées pour analyse
@@ -11214,7 +11225,8 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Surveillance biologique à l’instauration d’un IEC ? ⇒ Créatinine et kaliémie
 ~ Ramipril débuté : que doser ensuite ?
 ~ Quel bilan sanguin deux semaines après un IEC ?
-~ Rein et potassium sous IEC : quels dosages demander ?
+~ IEC dans l’insuffisance cardiaque : quel contrôle sanguin après chaque palier ?
+- Natrémie et glycémie / Troponine et BNP / INR et fibrinogène
 
 @ r61-med-iec-ci
 = IEC et ARA2 : vrai ou faux ? ⇒ Contre-indiqués pendant la grossesse ; pas d’association IEC-ARA2
@@ -12137,6 +12149,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Tracé plat chez l’adulte : combien d’adrénaline injecter ?
 ~ Adrénaline de l’arrêt cardiaque adulte : quelle dose toutes les 3-5 minutes ?
 ~ Une ampoule d’adrénaline dans l’arrêt : combien de mg ?
+- 0,5 mg / 3 mg / 2 mg
 
 @ r61-acr-algo
 = Ordonne la conduite du témoin face à un adulte inanimé ⇒ Sécurité, conscience, alerte et respiration, RCP, DAE
@@ -12446,6 +12459,7 @@ x Il faut attendre les secours pour masser ⇄ Le témoin masse avant l’arriv�
 ~ RCP de l’adulte : quel rythme entre massage et souffle ?
 ~ Arrêt cardiaque de l’adulte à deux sauveteurs : quel cycle ?
 ~ Après combien de compressions insuffle-t-on, et combien de fois ?
+- 5/1 / 50/2 / 10/1
 
 @ r61-acr-ventil2
 = Vrai ou faux sur la ventilation pendant la réanimation ⇒ Compressions seules acceptables pour le témoin non formé
@@ -13471,12 +13485,14 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Rate fissurée mais enfant stable : que faire ?
 ~ Enfant tombé de vélo, plaie de rate, tension normale : quelle attitude ?
 ~ Plaie de rate chez un enfant stable : quel choix préserve l’organe ?
+- Embolisation préventive / Transfusion préventive / Drainage percutané
 
 @ r61-abd-suspect
-= Ecchymose abdominale transversale après accident ceinturé : quelles lésions craindre ? ⇒ Lésion d’organe creux
-~ Marque de la ceinture sur le ventre : que peut-il être percé ?
-~ Signe de la ceinture : quelle lésion abdominale chercher ?
+= Ecchymose abdominale transversale après accident ceinturé : quelle lésion craindre surtout ? ⇒ Une lésion d’organe creux
+~ Marque de la ceinture sur le ventre : quelle lésion chercher d’abord ?
+~ Accident frontal, trace de ceinture sous le nombril : quelle blessure interne redouter ?
 ~ Décélération et ecchymose sous l’ombilic : que redouter dans l’abdomen ?
+- Une torsion splénique / Une hernie hiatale / Un abcès sous-phrénique
 
 @ r61-abd-w-img
 = Traumatisme abdominal, patient stable : examen de référence ? ⇒ Scanner abdomino-pelvien injecté
@@ -13536,6 +13552,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Petite brûlure à l’instant : que faire en premier ?
 ~ Main brûlée par une casserole : quel premier geste ?
 ~ Eau bouillante sur l’avant-bras il y a deux minutes : que faire ?
+- Désinfecter à l’alcool / Couvrir de coton / Appliquer un antibiotique local
 
 @ r61-brul-mm
 = Range chaque signe : brûlure superficielle ou profonde ? ⇒ Superficielle : rouge, douloureuse ; profonde : blanche, insensible
@@ -13711,6 +13728,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Os long peut-être cassé : quels clichés ?
 ~ Radiographier une fracture : quelle règle ?
 ~ Suspicion de fracture diaphysaire : comment demander les radiographies ?
+- Un cliché centré sur la douleur / Des clichés en stress / Deux trois-quarts
 
 @ r61-mb-j3-tc1
 = Traumatisme crânien léger : indications du scanner ? ⇒ Perte de connaissance avec âge > 65 ans ; Amnésie rétrograde > 30 min ; Suspicion de fracture ouverte
@@ -13836,7 +13854,8 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Principe de la prise en charge initiale d’une fracture déplacée d’un membre ? ⇒ Antalgie, alignement, immobilisation
 ~ Jambe tordue après une chute : que faire tout de suite ?
 ~ Fracture de membre sur la route : quels gestes ?
-~ Attelle, morphine, axe rétabli : comment résumer ces premiers gestes ?
+~ Avant-bras visiblement déformé aux urgences : par quoi commencer ?
+- Attente du gonflement, puis plâtre / Repos, chaleur, élévation / Réduction, appui, marche
 
 @ r61-mb-q2-asia1
 = Grade ASIA et description : appariez. ⇒ Appariement
@@ -13881,10 +13900,11 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Sang dans le drain heure après heure : quel débit fait ouvrir le thorax ?
 
 @ r61-mb-vasc-neuro
-= Examen indispensable avant et après toute réduction d’une fracture ? ⇒ Vasculonerveux d’aval
+= Examen indispensable avant et après toute réduction d’une fracture ? ⇒ Examen vasculonerveux d’aval
 ~ Avant de remettre un os en place : que vérifier en dessous ?
-~ Pouls, motricité, sensibilité sous la fracture : quel bilan ?
+~ Poignet cassé très déplacé : quel examen noter avant de réduire ?
 ~ Fracture réduite : que contrôler aussitôt au bout du membre ?
+- Testing ligamentaire / Radiographie comparative / Électromyogramme
 
 @ r61-mb-w-frac
 = Fracture déplacée d’un membre : premier geste avant le transport ? ⇒ Alignement et immobilisation
@@ -13973,12 +13993,14 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Blessé inconscient sur la chaussée : comment le relever ?
 ~ Quels dispositifs protègent le rachis pendant le transport ?
 ~ Tout traumatisé inconscient a le cou suspect : que poser ?
+- Minerve souple seule / Écharpe et contre-écharpe / Brancard souple sans collier
 
 @ r61-rach-pec
-= Lésion médullaire incomplète par compression : principe du traitement ? ⇒ Décompression et stabilisation chirurgicale
-~ Moelle comprimée mais pas détruite : que faire ?
+= Traumatisme du rachis, déficit médullaire incomplet : quel traitement ? ⇒ Décompression et stabilisation chirurgicale
+~ Luxation vertébrale, moelle atteinte mais pas détruite : que faire ?
 ~ Tétraplégie incomplète et fragment osseux dans le canal : quel traitement ?
-~ Déficit médullaire partiel après un choc : que fait-on au bloc ?
+~ Déficit médullaire partiel après un choc : quelle prise en charge rapide ?
+- Repos strict trois semaines / Ponction lombaire évacuatrice / Surveillance par IRM
 
 @ r61-rach-q-med1
 = Traumatisé, respiration abdominale paradoxale isolée : lésion évoquée ? ⇒ Section de la moelle cervicale
@@ -15944,6 +15966,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Dix personnes prises du même malaise en même temps : que craindre ?
 ~ Métro évacué, yeux qui piquent chez tous : quel type d’événement ?
 ~ Bureau de poste, dix agents qui larmoient ensemble : quel accident envisager ?
+- Carence alimentaire / Épidémie de gale / Crises d’épilepsie
 
 @ r61-co-diag
 = Céphalées et nausées chez plusieurs personnes d’un logement chauffé : quel diagnostic ? ⇒ Intoxication au monoxyde de carbone
@@ -16084,10 +16107,11 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Nuage de chlore en ville, soignants volontaires : quelles précautions prendre ?
 
 @ r61-psy
-= Intoxication médicamenteuse volontaire : quel avis est systématique avant la sortie ? ⇒ Évaluation psychiatrique
-~ Suicidant guéri de son intoxication : qui doit le voir avant la sortie ?
+= Intoxication médicamenteuse volontaire : quel avis est systématique avant la sortie ? ⇒ Avis psychiatrique
+~ Suicidant guéri de son intoxication : quel avis avant la sortie ?
 ~ Avant de laisser partir un suicidant : quelle étape ?
-~ Quel entretien évalue le risque de récidive suicidaire ?
+~ Tentative de suicide, bilan toxicologique rassurant : quel avis reste obligatoire ?
+- Avis néphrologique / Entretien diététique / Avis neurologique
 
 @ r61-symptomatique
 = Quels gestes de traitement symptomatique en phase initiale d’une intoxication grave ? ⇒ Glycémie capillaire ; ECG ; Position latérale de sécurité si coma
@@ -20967,9 +20991,10 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 
 @ r61-syn-avis
 = Perte de connaissance suivie d’un déficit moteur persistant : quel avis urgent ? ⇒ Neurologique
-~ Il se réveille d’un malaise avec un bras faible : quel spécialiste appeler ?
-~ Déficit focal après un malaise : à qui demander un avis ?
-~ Malaise puis aphasie qui dure : quelle spécialité en urgence ?
+~ Il se réveille d’un malaise avec un bras faible : quel avis demander ?
+~ Déficit focal après un malaise : quel avis prendre ?
+~ Malaise puis aphasie qui dure : quel avis en urgence ?
+- Endocrinologique / Rhumatologique / Ophtalmologique
 
 @ r61-syn-b3-bil1
 = Syncope : bilan initial de première intention ? ⇒ ECG ; Pression artérielle couché-debout ; Glycémie capillaire
@@ -21121,8 +21146,9 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 @ r61-syn-effort
 = Syncope survenant pendant l’effort : quelle origine craindre ? ⇒ Cardiaque
 ~ Il s’effondre en courant : quelle origine redouter ?
-~ Perte de connaissance en plein match : quel organe explorer ?
+~ Perte de connaissance en plein match : quelle origine explorer d’abord ?
 ~ Syncope d’effort et souffle systolique : quel type de cause ?
+- Orthostatique / Métabolique / Migraineuse
 
 @ r61-syn-eme-def
 = Durée d’une crise tonico-clonique définissant l’état de mal épileptique opérationnel ? ⇒ 5 minutes
@@ -21225,8 +21251,9 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 @ r61-syn-mecanisme
 = Mécanisme commun à toute syncope ? ⇒ Hypoperfusion cérébrale globale transitoire
 ~ Qu’est-ce qui éteint la conscience dans toute syncope ?
-~ Syncope : que manque-t-il au cerveau pendant quelques secondes ?
+~ Syncope : que se passe-t-il dans le cerveau ?
 ~ Vagale, rythmique ou orthostatique : quel point commun à ces syncopes ?
+- Hypertension intracrânienne / Dépression corticale propagée / Blocage neuromusculaire
 
 @ r61-syn-n-sec1
 = Syncope : associer suspicion et examen de seconde intention ⇒ Associer
@@ -21426,12 +21453,14 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Vertiges au lever chez un patient de {76-88} ans à 9 médicaments : par quoi commencer ?
 ~ Tension qui chute debout : que regarder d’abord chez une personne âgée ?
 ~ Alphabloquant, diurétique et hypotension debout : que faire d’abord ?
+- Débuter de la midodrine / Faire une coronarographie / Conseiller le repos au lit
 
 @ r61-syn-suivi-reflexe
 = Prise en charge d’une syncope vasovagale typique isolée ? ⇒ Éducation et retour à domicile
 ~ Malaise vagal typique à la vue du sang : quelle suite ?
 ~ Jeune évanoui debout à la chaleur, ECG normal : que faire ?
 ~ Syncope réflexe bénigne : quelle prise en charge ?
+- Scanner cérébral et EEG / Bêtabloquant au long cours / Arrêt de la conduite un an
 
 @ r61-syn-suivi-rythmique
 = Syncope par BAV complet paroxystique : quel traitement ? ⇒ Pacemaker
@@ -21440,10 +21469,11 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Quel boîtier évite les pauses d’un BAV III ?
 
 @ r61-syn-sympto
-= Premier geste devant un patient pâle et en sueurs qui fait un malaise vagal ? ⇒ Allonger jambes surélevées
+= Premier geste devant un patient pâle et en sueurs qui fait un malaise vagal ? ⇒ Allonger, jambes surélevées
 ~ Il pâlit, transpire et va s’évanouir : que faire ?
-~ Malaise vagal qui commence : quelle position ?
+~ Malaise vagal qui commence : quel geste ?
 ~ Comment faire remonter le sang au cerveau lors d’un malaise vagal ?
+- Injecter de l’atropine / Masser le sinus carotidien / Faire souffler dans un sac
 
 @ r61-syn-t-hto1
 = Hypotension orthostatique : médicaments, hydratation, midodrine ? ⇒ Évaluer
@@ -22174,10 +22204,11 @@ x On attend le lendemain ⇄ C’est une urgence
 ~ Enfant confus, que chercher ? Vrai ou faux ?
 
 @ r61-cfs-epid
-= Fréquence approximative de la confusion chez les patients âgés hospitalisés ? ⇒ Un patient sur trois
+= Fréquence approximative de la confusion chez les patients âgés hospitalisés ? ⇒ Environ 30 %
 ~ À l’hôpital, combien de personnes âgées sont confuses ?
 ~ Quelle part des patients âgés hospitalisés fait une confusion ?
 ~ Confusion chez les plus de 70 ans admis : quelle fréquence ?
+- Environ 1 % / Environ 60 % / Environ 95 %
 
 @ r61-cfs-f3-cam1
 = Confusion Assessment Method : critères obligatoires ? ⇒ Début brutal et fluctuant ; Trouble de l’attention
@@ -24558,10 +24589,11 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Créatinine élevée à 2 ans : à quelles maladies penser ?
 
 @ r61-ira-epid
-= Proportion approximative de patients de réanimation qui développent une IRA ? ⇒ Plus de la moitié
+= Proportion approximative de patients de réanimation qui développent une IRA ? ⇒ Environ 50 %
 ~ En réanimation, combien de patients font une IRA ?
 ~ IRA et réanimation : quelle fréquence ?
 ~ Quelle proportion des malades de réanimation a les reins qui lâchent ?
+- Environ 2 % / Environ 20 % / Environ 95 %
 
 @ r61-ira-f-sui1
 = Après une IRA parenchymateuse guérie : risque augmenté à long terme ? ⇒ Événements cardiovasculaires
@@ -24611,6 +24643,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Scanner injecté chez un rénal : comment protéger le rein ?
 ~ DFG à {22-29} mL/min et iode : que faire avant l’injection ?
 ~ Avant et après l’iode, quelle mesure simple ?
+- Corticoïdes / Jeûne de 24 heures / Mannitol
 
 @ r61-ira-levee
 = Polyurie de plusieurs litres après drainage d’une rétention chronique : quel syndrome ? ⇒ Syndrome de levée d’obstacle

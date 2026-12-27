@@ -1681,6 +1681,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Bébé possiblement maltraité : que faire tout de suite pour le protéger ?
 ~ Doute sérieux de violences sur un nourrisson : première décision du médecin ?
 ~ Ecchymoses chez un bébé de 3 mois, récit incohérent : quelle décision ce soir ?
+- Radiographies en ville / Retour avec surveillance / Appel au médecin scolaire
 
 @ r61-ip
 = Enfant en risque de danger, sans urgence : quelle démarche ? ⇒ Information préoccupante
@@ -7848,10 +7849,11 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Trouble alimentaire le plus mortel de l’adolescente : lequel ?
 
 @ r61-am-evol
-= Proportion approximative de guérison d’une anorexie mentale à long terme ? ⇒ Environ la moitié
+= Proportion approximative de guérison d’une anorexie mentale à long terme ? ⇒ Environ 50 %
 ~ Anorexie mentale : quelle part de malades guérit à long terme ?
 ~ Combien d’anorexiques guérissent après plusieurs années ?
-~ Pronostic au long cours de l’anorexie mentale : proportion de guérisons ?
+~ Pronostic au long cours de l’anorexie mentale : quelle proportion de guérisons ?
+- Environ 1 % / Environ 10 % / Environ 85 %
 
 @ r61-am-f3-bou1
 = Boulimie avec vomissements : complications à surveiller ? ⇒ Hypokaliémie ; Érosions dentaires ; Alcalose métabolique
@@ -8181,10 +8183,11 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quel trouble alimentaire abîme les dents sans faire maigrir ?
 
 @ r61-bou-epid
-= Âge habituel de début de la boulimie ? ⇒ Fin de l’adolescence
+= Âge habituel de début de la boulimie ? ⇒ Vers 18 ans
 ~ À quel âge commence la boulimie ?
-~ Boulimie : quelle période de la vie voit les premières crises ?
-~ Dépister les crises de boulimie : à quelle période de la vie être le plus attentif ?
+~ Boulimie : à quel âge apparaissent les premières crises ?
+~ Dépister la boulimie : autour de quel âge être le plus attentif ?
+- Vers 5 ans / Vers 28 ans / Vers 60 ans
 
 @ r61-bou-evol
 = Évolution de la boulimie : vrai ou faux ? ⇒ Évolution chronique fluctuante ; la TCC améliore la majorité
@@ -8256,6 +8259,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Que conseiller sur le rythme alimentaire d’une boulimique ?
 ~ Boulimie : quelle mesure nutritionnelle casse le cycle restriction-crise ?
 ~ Jeûner entre deux crises les entretient : quel objectif alimentaire fixer ?
+- Substituts de repas / Pesée quotidienne / Régime hyperprotéiné
 
 @ r61-bou-pec
 = Traitement de première intention de la boulimie ? ⇒ Thérapie cognitivo-comportementale
@@ -8444,8 +8448,9 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 @ r61-tca-physio
 = Modèle étiopathogénique des troubles des conduites alimentaires ? ⇒ Multifactoriel
 ~ D’où viennent les troubles alimentaires : quel type de modèle causal ?
-~ Anorexie, boulimie : une cause unique ou quel modèle ?
-~ Gènes, psychisme et société se combinent : comment qualifier cette origine ?
+~ Anorexie et boulimie : quel type d’origine ?
+~ Adolescente anorexique, parents culpabilisés : quelle origine leur expliquer ?
+- Carentiel / Toxique / Dégénératif
 
 @ r61-tca-pica
 = Ingestion répétée de substances non nutritives (terre, craie) depuis plus d’un mois ? ⇒ Pica
@@ -14554,6 +14559,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Pus au Sténon chez un sujet âgé qui boit peu : que prescrire ?
 ~ Parotidite bactérienne en gériatrie : quel traitement ?
 ~ Joue gonflée, 87 ans, bouche sèche, pus au canal : quel traitement associer ?
+- Antifongique local / Radiothérapie / Abstention et contrôle
 
 @ r61-sal-parot-lith
 = Canal excréteur de la parotide où siègent les calculs parotidiens ? ⇒ Canal de Sténon
@@ -16698,7 +16704,8 @@ x La moelle descend jusqu’au sacrum ⇄ La moelle finit bien au-dessus du sacr
 = À quel niveau vertébral se termine la moelle spinale chez l’adulte ? ⇒ L1-L2
 ~ Où finit la moelle épinière de l’adulte ?
 ~ Cône médullaire de l’adulte : en face de quelles vertèbres ?
-~ Sous quel niveau lombaire peut-on ponctionner sans toucher la moelle ?
+~ Pointe de la moelle adulte : en regard de quel disque ?
+- C7-T1 / L4-L5 / T8-T9
 
 @ r61-decompression
 = Syndrome de la queue de cheval par hernie discale : quel traitement ? ⇒ Décompression chirurgicale

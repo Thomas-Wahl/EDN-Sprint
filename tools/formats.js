@@ -1,0 +1,106 @@
+// Contrôle des formats de réponse : node tools/formats.js [--liste]
+// Vérifie sur toute la banque que chaque forme convient à la réponse (PASSATION.md, section 4) :
+//  - un choix unique ne devient jamais une rafale vrai/faux ;
+//  - une réponse chiffrée ne s’écrit jamais au clavier, elle se règle au curseur ;
+//  - une réponse n’est à écrire que si c’est une notion de data/notions.js ;
+//  - une rafale vrai/faux tirée d’un QRM a au moins deux vraies et une fausse ;
+//  - une forme « associations » ne montre jamais deux fois un vis-à-vis unique.
+// --liste montre aussi les cartes à écrire d’origine absentes de data/notions.js.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+
+const root = path.join(__dirname, '..');
+const read = (file) => fs.readFileSync(path.join(root, file), 'utf8').replace(/'use strict';/g, '');
+const inert = () =>
+  new Proxy(function () {}, { get: (_, key) => (key === Symbol.toPrimitive ? () => '' : inert()), set: () => true, apply: () => inert() });
+const context = {
+  console,
+  document: inert(),
+  navigator: inert(),
+  addEventListener() {},
+  localStorage: { getItem: () => null, setItem() {}, removeItem() {} },
+  el: () => inert(),
+  renderDashboard() {},
+  renderSecretCollection() {},
+  secretLevelBoost: () => 0,
+  activeSecret: null,
+};
+context.window = context;
+vm.createContext(context);
+const before = [
+  'data/offline-data.js',
+  'data/offline-data-2.js',
+  'data/offline-data-3.js',
+  'data/offline-programme.js',
+  'data/offline-variantes.js',
+  'data/themes.js',
+  'data/notions.js',
+  'src/questions.js',
+];
+const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js'];
+vm.runInContext(
+  before.map(read).join('\n') +
+    '\nconst maxLevel = 12, curveVersion = 7; let lastCard = null;' +
+    'const formatQuantity = (value, field) => (field.crans ? field.crans[value] : String(value));' +
+    'function shuffledCopy(list) { return shuffled(list); }\n' +
+    after.map(read).join('\n') +
+    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey };',
+  context,
+);
+const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey } = context.game;
+
+const seen = { correct: 1, last: { outcome: 'correct' } };
+const faults = [];
+const counts = {};
+const unlisted = [];
+const count = (key) => (counts[key] = (counts[key] ?? 0) + 1);
+for (const card of cards) {
+  if (!card.input && !notionOf(card.answers[0])) unlisted.push(card.id + ' · ' + card.opening.context + ' ⇒ ' + card.answers[0]);
+  const enriched = enrichCard(card);
+  const forms = formsFor(enriched, seen).map(([form]) => form);
+  const mode = card.input?.mode ?? 'texte';
+  if (!forms.length) count(mode + ' · sans autre forme');
+  for (const form of forms) {
+    count(mode + ' · ' + form);
+    const shown = buildForm(enriched, form);
+    if (!shown) {
+      if (form !== 'curseur') faults.push(card.id + ' : forme ' + form + ' impossible');
+      else count('single · curseur sans échelle (reste en choix unique)');
+      continue;
+    }
+    if (mode === 'single' && form === 'vf') faults.push(card.id + ' : choix unique en vrai/faux');
+    if (form === 'rappel' && (/^\D{0,12}\d+([.,]\d+)?\D{0,12}$/.test(shown.answers[0]) && quantityOf(card)))
+      faults.push(card.id + ' : chiffre au clavier');
+    if (form === 'rappel' && !notionOf(shown.answers[0])) faults.push(card.id + ' : « ' + shown.answers[0] + ' » n’est pas une notion');
+    if (form === 'curseur') {
+      const [field] = shown.input.fields;
+      const right = field.crans.slice(field.low, field.high + 1);
+      if (!right.length || field.value < field.low || field.value > field.high) faults.push(card.id + ' : curseur sans cran juste');
+      if (new Set(field.crans).size !== field.crans.length) faults.push(card.id + ' : deux crans identiques');
+    }
+    if (mode === 'multi' && form === 'vf') {
+      const right = shown.input.statements.filter(([, truth]) => truth).length;
+      if (right < 2 || right === shown.input.statements.length) faults.push(card.id + ' : rafale déductible');
+    }
+    if (form === 'liens') {
+      const rights = shown.input.statements.map(([text]) => text.split(' → ').pop());
+      const unique = new Set(card.input.pairs.map((pair) => pair[1])).size === card.input.pairs.length;
+      if (unique && new Set(rights).size !== rights.length) faults.push(card.id + ' : vis-à-vis répété');
+    }
+  }
+}
+// Deux lignes de data/notions.js ne portent pas le même nom.
+const names = new Map();
+for (const lines of Object.values(ednNotions))
+  for (const line of lines.trim().split('\n'))
+    for (const name of line.split(' = ')) {
+      if (names.has(labelKey(name))) faults.push('notion en double : ' + name);
+      names.set(labelKey(name), line);
+    }
+console.log(counts);
+console.log(names.size + ' noms de notions, ' + unlisted.length + ' cartes à écrire hors liste');
+if (process.argv.includes('--liste')) console.log(unlisted.join('\n'));
+console.log(faults.length ? faults.length + ' défauts\n' + faults.slice(0, 40).join('\n') : 'aucun défaut');
+process.exitCode = faults.length ? 1 : 0;

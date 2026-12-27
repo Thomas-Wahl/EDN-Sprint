@@ -33,12 +33,12 @@ C(Carte("dysp-gravite", "203-04", "signes", "Signes de gravité d’une dyspnée
     CEP, saisie=multiple("+Respiration abdominale paradoxale", "Extrémités chaudes", "+Troubles de la vigilance", "+Impossibilité de parler",
                          "Toux sèche", "Fréquence respiratoire à 16/min")))
 C(Carte("dysp-epuisement", "203-15", "signes", "Épuisement respiratoire", "diagnosis", 3,
-    "Bradypnée et somnolence chez un patient en détresse respiratoire : quel signe ?",
-    ["Épuisement respiratoire", "Épuisement", "Arrêt respiratoire imminent"],
+    "Bradypnée et somnolence au cours d’une détresse respiratoire : que craindre ?",
+    ["Un épuisement"],
     ["Pause respiratoire", "Normalisation trompeuse de la FR", "Hypercapnie"],
     "Signe de gravité extrême",
     "Une bradypnée ou des pauses chez un patient en détresse annoncent l’épuisement et l’arrêt respiratoire : ventilation immédiate.",
-    CEP))
+    CEP, saisie=unique("+Un épuisement", "Une amélioration", "Une crise de panique", "Un sommeil réparateur")))
 C(Carte("dysp-hypercapnie", "203-11", "signes", "Signes d’hypercapnie", "diagnosis", 3,
     "Sueurs, flapping tremor, céphalées et somnolence chez un BPCO : quel trouble ?",
     ["Hypercapnie", "Acidose hypercapnique", "Encéphalopathie hypercapnique"],

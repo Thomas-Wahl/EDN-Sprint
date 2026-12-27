@@ -167,11 +167,11 @@ C(Carte("app-pec-complic", "356-05", "prises-en-charge", "Prise en charge des fo
                              ("Plastron", "Antibiothérapie et chirurgie à distance"))))
 C(Carte("app-pec-enfant", "356-01", "signes", "Douleur abdominale de l’enfant", "action", 3,
     "Enfant avec douleur de fosse iliaque droite, examen douteux, biologie normale : conduite ?",
-    ["Surveillance et réexamen", "Réévaluation clinique", "Échographie et surveillance"],
+    ["Surveillance et réexamen"],
     ["Examen répété", "Imagerie non irradiante", "Antalgiques autorisés"],
     "Réévaluer",
     "En cas de doute chez l’enfant, échographie et réexamen clinique répété (idéalement par le même examinateur) ; les antalgiques ne masquent pas le diagnostic et sont recommandés.",
-    PED))
+    PED, saisie=unique("+Surveillance et réexamen", "Appendicectomie d’emblée", "Antibiotiques sept jours", "Retour sans consigne")))
 
 LOT.combos += [
     ("Diagnostiquer", ["app-def", "app-signes", "app-mcburney", "app-contre", "app-bio", "app-imagerie"]),

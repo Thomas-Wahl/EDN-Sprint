@@ -6,6 +6,8 @@
 const unitFor = (value, unit) =>
   Math.abs(value) < 2 && /^\p{L}+s$/u.test(unit) && !/(mois|fois|pas)$/.test(unit) ? unit.slice(0, -1) : unit;
 function formatQuantity(value, field) {
+  // Curseur à crans nommés (chiffres.js) : la valeur est le rang du cran.
+  if (field.crans) return field.crans[value];
   if (field.display !== 'duration' || value < 60)
     return (
       value.toLocaleString('fr-FR', { maximumFractionDigits: 6 }) +
@@ -89,7 +91,7 @@ function prepareResponse(card, done) {
         return this.typed;
       },
       help: (step) =>
-        showHint(step === 1 ? 'Réponse · ' + card.answers[0] : 'Commence par « ' + [...card.answers[0]][0].toLocaleUpperCase('fr') + ' »'),
+        showHint(step === 1 ? 'Réponse · ' + card.answers[0] : 'Commence par « ' + [...bareName(card.answers[0])][0].toLocaleUpperCase('fr') + ' »'),
     }),
     single: () => prepareChoices(host, control.options, true, finish),
     multi: () => prepareChoices(host, control.options, false, finish),
@@ -400,7 +402,7 @@ function prepareRange(host, fields) {
     given: () => sliders.map((slider, i) => formatQuantity(Number(slider.value), fields[i])).join(' · '),
     focus: sliders[0],
     help(step) {
-      if (step === 1) return showHint('Réponse · ' + fields.map((field) => formatQuantity(field.value, field)).join(' · '));
+      if (step === 1) return showHint('Réponse · ' + fields.map((field) => field.answer ?? formatQuantity(field.value, field)).join(' · '));
       // Un quart de l’échelle, placé au hasard autour de la réponse.
       const zones = fields.map((field) => {
         const count = Math.round((field.max - field.min) / field.step);
@@ -413,9 +415,11 @@ function prepareRange(host, fields) {
       return showHint('Cherche ' + zones.join(' · '));
     },
     check: () =>
-      sliders.filter(
-        (slider, i) => Math.abs(Number(slider.value) - fields[i].value) < fields[i].step / 1000,
-      ).length / sliders.length,
+      sliders.filter((slider, i) => {
+        // Fourchette ou ordre de grandeur : plusieurs crans sont justes (chiffres.js).
+        const { value, step, low = value, high = value } = fields[i];
+        return Number(slider.value) > low - step / 1000 && Number(slider.value) < high + step / 1000;
+      }).length / sliders.length,
     fill: (progress) =>
       sliders.forEach((slider, i) => {
         const field = fields[i];
@@ -997,9 +1001,14 @@ function highlight() {
 const suggestionTexts = new Map();
 function suggestionsFor(category) {
   if (!suggestionTexts.has(category))
-    suggestionTexts.set(category, answerCatalog[category].map((value) => ({ value, text: normalizeAnswer(value) })));
+    suggestionTexts.set(
+      category,
+      answerCatalog[category].map((value) => ({ value, text: [value, ...otherNames(value)].map(normalizeAnswer).join(' | ') })),
+    );
   return suggestionTexts.get(category);
 }
+// Une notion peut avoir plusieurs noms (« SIADH »), séparés par des barres : chacun la fait sortir.
+const isName = (option, query) => option.text.split(' | ').includes(query);
 function updateSuggestions() {
   closeSuggestions();
   const query = normalizeAnswer(el('answer').value);
@@ -1011,9 +1020,9 @@ function updateSuggestions() {
     // Saisie exacte d’abord, puis les débuts de mot, puis les plus courtes.
     .sort(
       (a, b) =>
-        Number(b.text === query) - Number(a.text === query) ||
+        Number(isName(b, query)) - Number(isName(a, query)) ||
         Number(b.text.startsWith(query)) - Number(a.text.startsWith(query)) ||
-        a.text.length - b.text.length,
+        a.value.length - b.value.length,
     )
     .slice(0, innerWidth < 700 ? 3 : 6)
     .map((option) => option.value);

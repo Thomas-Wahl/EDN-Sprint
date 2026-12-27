@@ -115,7 +115,7 @@ C(Carte("microanevrismes", "247-11", "imagerie", "Microanévrismes", "recall", 4
     HAS))
 C(Carte("proliferante", "247-27", "prises-en-charge", "Panphotocoagulation rétinienne", "action", 6,
     "Rétinopathie diabétique proliférante : quel traitement ?",
-    ["Panphotocoagulation rétinienne", "PPR", "Photocoagulation au laser"],
+    ["Panphotocoagulation rétinienne", "Photocoagulation panrétinienne", "Photocoagulation au laser"],
     ["Néovaisseaux", "Risque d’hémorragie intravitréenne", "Anti-VEGF pour l’œdème maculaire"],
     "Néovascularisation",
     "La panphotocoagulation rétinienne traite la rétinopathie proliférante ; l’œdème maculaire relève des anti-VEGF.",

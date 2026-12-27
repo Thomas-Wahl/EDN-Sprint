@@ -73,11 +73,11 @@ C(Carte("ip", "57-25", "sante-publique", "Information préoccupante à la CRIP",
     AGIR, precisions=[P("Cellule destinataire ?", ["CRIP", "Cellule de recueil des informations préoccupantes"])]))
 C(Carte("hospitalisation", "57-27", "prises-en-charge", "Hospitalisation de protection", "recall", 4,
     "Suspicion de maltraitance d’un nourrisson : quelle mesure immédiate de protection ?",
-    ["Hospitalisation", "Hospitalisation de l’enfant", "Mise à l’abri à l’hôpital"],
+    ["Hospitalisation"],
     ["Permet le bilan", "Ordonnance de placement provisoire si refus"],
     "Protection",
     "L’hospitalisation met l’enfant à l’abri et permet le bilan ; en cas d’opposition, le procureur peut ordonner un placement provisoire.",
-    AGIR))
+    AGIR, saisie=unique("+Hospitalisation", "Convocation des parents", "Rendez-vous à une semaine", "Courrier à la PMI")))
 C(Carte("mal-epidemio", "57-24", "seuils", "Maltraitance : environ un enfant tué tous les 5 jours", "value", 6,
     "En France, combien de jours en moyenne entre deux décès d’enfants par maltraitance intrafamiliale ?",
     ["5 jours"],

@@ -63,12 +63,12 @@ C(Carte("ei-gallolyticus", "152-05", "imagerie", "Coloscopie", "exam", 4,
     "S. gallolyticus impose de rechercher une lésion colique (polype, cancer) par coloscopie.",
     PILLY, historique="lot-152-05"))
 C(Carte("ei-strepto-oral", "152-05", "etiologies", "Porte d’entrée bucco-dentaire", "recall", 3,
-    "Porte d’entrée habituelle d’une endocardite à streptocoque oral ?",
-    ["Bucco-dentaire", "Dentaire", "Porte d’entrée dentaire", "Foyer dentaire"],
+    "Endocardite à Streptococcus sanguinis : quelle porte d’entrée habituelle ?",
+    ["Bucco-dentaire"],
     ["Environ 20 % des endocardites", "Aussi pour le groupe HACEK"],
     "Streptocoques viridans",
     "Les streptocoques oraux et les bactéries du groupe HACEK proviennent de la cavité bucco-dentaire.",
-    PILLY))
+    PILLY, saisie=unique("+Bucco-dentaire", "Digestive", "Urinaire", "Cutanée")))
 C(Carte("ei-enterocoque", "152-05", "etiologies", "Portes d’entrée de l’endocardite à entérocoque", "signs", 5,
     "Endocardite à entérocoque : quelles portes d’entrée rechercher ?",
     ["Digestive et urinaire"],
@@ -185,18 +185,18 @@ C(Carte("ei-ic", "152-19", "complications", "Insuffisance cardiaque", "recall", 
     PILLY))
 C(Carte("ei-embole-cerebral", "152-19", "complications", "Embolie cérébrale", "recall", 5,
     "Localisation embolique de l’endocardite qui est la deuxième cause de décès ?",
-    ["Cérébrale", "Embolie cérébrale", "AVC", "Accident vasculaire cérébral"],
+    ["Cérébrale"],
     ["Environ 25 % des patients", "Parfois silencieuse"],
     "Emboles du cœur gauche",
     "Les emboles cérébraux concernent environ 25 % des patients et sont la deuxième cause de décès.",
-    PILLY))
+    PILLY, saisie=unique("+Cérébrale", "Splénique", "Rénale", "Mésentérique")))
 C(Carte("ei-tricuspide", "152-13", "complications", "Embolies pulmonaires septiques", "recall", 5,
     "Endocardite tricuspide du toxicomane IV : où migrent les emboles ?",
-    ["Poumons", "Embolies pulmonaires septiques", "Embolies pulmonaires"],
+    ["Poumons"],
     ["Cœur droit", "Toux et dyspnée"],
     "Circulation",
     "Les endocardites du cœur droit donnent des emboles pulmonaires multiples.",
-    PILLY, historique="lot-152-13"))
+    PILLY, historique="lot-152-13", saisie=unique("+Poumons", "Cerveau", "Rate", "Reins")))
 C(Carte("ei-anevrisme", "152-19", "complications", "Anévrisme mycotique", "recall", 6,
     "Dilatation artérielle d’origine infectieuse compliquant une endocardite ?",
     ["Anévrisme mycotique", "Anévrisme infectieux"],

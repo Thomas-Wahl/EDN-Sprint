@@ -35,11 +35,11 @@ C(Carte("irb-germe1", "154-02", "germes", "Premier germe des pneumonies", "recal
     SPILF))
 C(Carte("irb-physio", "154-03", "mecanismes", "Physiopathologie des IRB", "recall", 4,
     "Mode de contamination principal des pneumonies communautaires ?",
-    ["Inhalation", "Micro-inhalation", "Voie aérienne"],
+    ["Inhalation"],
     ["Colonisation oropharyngée", "Défenses altérées", "Hématogène rare"],
     "Colonisation oropharyngée préalable",
     "Les infections respiratoires basses résultent surtout de la micro-inhalation de germes colonisant l’oropharynx ou de l’inhalation d’aérosols, favorisée par l’altération des défenses.",
-    SPILF))
+    SPILF, saisie=unique("+Inhalation", "Voie hématogène", "Voie lymphatique", "Contiguïté pleurale")))
 C(Carte("irb-diag-pneu", "154-04", "maladies", "Pneumonie aiguë communautaire", "diagnosis", 1,
     "Fièvre, toux, douleur thoracique, crépitants localisés : quel diagnostic ?",
     ["Pneumonie aiguë communautaire", "PAC", "Pneumonie"],

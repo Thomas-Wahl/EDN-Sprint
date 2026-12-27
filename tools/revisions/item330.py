@@ -45,11 +45,11 @@ C(Carte("med-bb", "330-03", "medicaments", "Contre-indications des bêtabloquant
     precisions=[P("Risque d’un arrêt brutal chez le coronarien ?", ["Effet rebond", "Syndrome coronarien aigu", "Angor de rebond"])]))
 C(Carte("med-iec", "330-04", "medicaments", "Surveillance des IEC et ARA2", "exam", 2,
     "Surveillance biologique à l’instauration d’un IEC ?",
-    ["Créatinine et kaliémie", "Ionogramme et créatininémie", "Kaliémie et créatinine"],
+    ["Créatinine et kaliémie"],
     ["Avant puis à 1-2 semaines", "Hyperkaliémie", "Insuffisance rénale fonctionnelle"],
     "Biologie de contrôle",
     "IEC et ARA2 : créatinine et kaliémie avant, 1 à 2 semaines après l’instauration et chaque augmentation ; toux (IEC), angio-œdème, tératogènes.",
-    HAS, precisions=[P("Effet indésirable spécifique de l’IEC absent sous ARA2 ?", ["Toux sèche", "Toux"])]))
+    HAS, precisions=[P("Effet indésirable spécifique de l’IEC absent sous ARA2 ?", ["Toux sèche", "Toux"])], saisie=unique("+Créatinine et kaliémie", "Transaminases et bilirubine", "Hémogramme et ferritine", "TSH et calcémie")))
 C(Carte("med-iec-ci", "330-04", "medicaments", "Contre-indications des IEC", "truefalse", 3,
     "IEC et ARA2 : vrai ou faux ?",
     ["Contre-indiqués pendant la grossesse ; pas d’association IEC-ARA2"],

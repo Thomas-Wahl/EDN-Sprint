@@ -49,11 +49,11 @@ C(Carte("gen-mosaique", "45-01", "mecanismes", "Mosaïque germinale", "recall", 
     POLY))
 C(Carte("gen-parentele", "45-03", "sante-publique", "Information de la parentèle", "recall", 5,
     "Anomalie génétique grave et prévenable : qui doit informer les apparentés ?",
-    ["Le patient", "Le patient lui-même", "La personne testée"],
+    ["Le patient"],
     ["Obligation légale", "Peut mandater le médecin"],
     "Information de la parentèle",
     "La personne testée doit informer ses apparentés lorsque des mesures de prévention ou de soins sont possibles ; elle peut demander au médecin de le faire.",
-    ETHIQUE))
+    ETHIQUE, saisie=unique("+Le patient", "Le laboratoire", "Le médecin traitant", "L’Assurance maladie")))
 C(Carte("gen-consentement", "45-03", "sante-publique", "Consentement écrit à l’examen génétique", "recall", 3,
     "Examen des caractéristiques génétiques : quelle forme de consentement exiger ?",
     ["Consentement écrit", "Consentement écrit et éclairé"],
@@ -124,18 +124,18 @@ C(Carte("t21-age", "45-05", "etiologies", "Âge maternel avancé", "recall", 2,
     T21))
 C(Carte("t21-libre", "45-07", "mecanismes", "Trisomie 21 libre et homogène", "recall", 4,
     "Mécanisme chromosomique le plus fréquent de la trisomie 21 ?",
-    ["Trisomie libre", "Trisomie 21 libre et homogène", "Non-disjonction méiotique"],
+    ["Non-disjonction méiotique"],
     ["Environ 95 % des cas", "Récurrence faible"],
     "Chromosome 21 surnuméraire",
     "Environ 95 % des trisomies 21 sont libres et homogènes, par non-disjonction méiotique, le plus souvent maternelle.",
-    T21))
+    T21, saisie=unique("+Non-disjonction méiotique", "Translocation robertsonienne", "Mosaïque post-zygotique", "Duplication partielle")))
 C(Carte("t21-formule", "45-08", "biologie", "Formule chromosomique 47,XY,+21", "recall", 5,
     "Formule du caryotype d’un garçon porteur d’une trisomie 21 libre ?",
     ["47,XY,+21"],
     ["47 chromosomes", "Notation internationale ISCN"],
     "Garçon trisomique",
     "Trisomie 21 libre chez un garçon : 47,XY,+21 (47,XX,+21 chez une fille).",
-    T21))
+    T21, saisie=unique("+47,XY,+21", "47,XX,+21", "46,XY", "47,XXY")))
 C(Carte("t21-translocation", "45-07", "biologie", "Caryotype parental", "exam", 5,
     "Trisomie 21 par translocation robertsonienne : quel examen chez les parents ?",
     ["Caryotype parental", "Caryotype des parents"],

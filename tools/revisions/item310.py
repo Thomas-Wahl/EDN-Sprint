@@ -19,11 +19,11 @@ C(Carte("pros-lesions", "310-01", "maladies", "Lésions de la prostate", "sort",
                     b=["Adénocarcinome acinaire", "Carcinome neuroendocrine"])))
 C(Carte("pros-epid", "310-02", "sante-publique", "Épidémiologie du cancer de la prostate", "recall", 2,
     "Rang du cancer de la prostate en incidence chez l’homme en France ?",
-    ["Premier", "1er", "Premier cancer de l’homme"],
+    ["Premier"],
     ["≈ 60 000 cas par an", "Âge médian ≈ 70 ans", "Mortalité faible rapportée à l’incidence"],
     "Incidence",
     "Premier cancer de l’homme en incidence (≈ 60 000 cas/an), 3e cause de décès par cancer masculin ; survie à 5 ans > 90 %.",
-    AFU))
+    AFU, saisie=unique("+Premier", "Deuxième", "Troisième", "Cinquième")))
 C(Carte("pros-fdr", "310-03", "etiologies", "Facteurs de risque du cancer de la prostate", "multi", 2,
     "Facteurs de risque reconnus du cancer de la prostate ?",
     ["Âge, origine africaine ou antillaise, antécédents familiaux, BRCA2"],
@@ -55,18 +55,18 @@ C(Carte("pros-fdr-chlordecone", "310-03", "etiologies", "Chlordécone", "recall"
     AFU))
 C(Carte("pros-extension", "310-04", "mecanismes", "Métastases osseuses condensantes", "diagnosis", 2,
     "Site métastatique le plus fréquent du cancer de la prostate et son aspect ?",
-    ["Os, métastases condensantes", "Métastases osseuses condensantes", "Os", "Squelette axial"],
+    ["Os, métastases condensantes"],
     ["Rachis, bassin", "Ostéocondensantes", "Ganglions pelviens d’abord"],
     "Ostéocondensation",
     "Extension locale (capsule, vésicules séminales), ganglionnaire pelvienne puis osseuse (rachis, bassin) avec métastases typiquement condensantes.",
-    AFU))
+    AFU, saisie=unique("+Os, métastases condensantes", "Os, métastases lytiques", "Foie, métastases nodulaires", "Poumon, lâcher de ballons")))
 C(Carte("pros-asympto", "310-05", "signes", "Cancer de prostate localisé", "recall", 2,
     "Présentation la plus fréquente d’un cancer de la prostate localisé ?",
-    ["Asymptomatique", "Découverte sur PSA", "Aucun symptôme"],
+    ["Aucun symptôme"],
     ["Détection précoce", "Toucher rectal souvent normal", "Les troubles urinaires relèvent de l’HBP"],
     "Silencieux",
     "Le cancer localisé est asymptomatique : il est découvert par le PSA ou le toucher rectal ; les troubles urinaires traduisent le plus souvent une HBP.",
-    AFU))
+    AFU, saisie=unique("+Aucun symptôme", "Hématurie macroscopique", "Douleurs osseuses", "Rétention aiguë d’urines")))
 C(Carte("pros-tr", "310-05", "signes", "Toucher rectal suspect", "diagnosis", 2,
     "Toucher rectal : nodule dur, irrégulier, non douloureux d’un lobe prostatique ?",
     ["Cancer de la prostate", "Adénocarcinome prostatique", "Cancer prostatique"],
@@ -83,11 +83,11 @@ C(Carte("pros-metastatique", "310-05", "signes", "Cancer métastatique révélat
     AFU, precisions=[P("Urgence neurologique à redouter ?", ["Compression médullaire", "Compression médullaire métastatique"])]))
 C(Carte("pros-local-avance", "310-05", "complications", "Obstruction urétérale", "diagnosis", 4,
     "Cancer prostatique localement avancé et créatinine élevée : quel mécanisme ?",
-    ["Obstacle urétéral bilatéral", "Insuffisance rénale obstructive", "Compression urétérale"],
+    ["Obstacle urétéral bilatéral"],
     ["Envahissement du trigone", "Échographie : dilatation", "Néphrostomie ou sonde JJ"],
     "Voies excrétrices",
     "Un envahissement du trigone vésical peut obstruer les uretères : insuffisance rénale obstructive avec dilatation des cavités à l’échographie.",
-    AFU))
+    AFU, saisie=unique("+Obstacle urétéral bilatéral", "Sténose des artères rénales", "Nécrose tubulaire toxique", "Glomérulonéphrite")))
 C(Carte("pros-psa", "310-06", "biologie", "PSA", "exam", 1,
     "Marqueur sanguin de la détection précoce du cancer de la prostate ?",
     ["PSA", "Antigène prostatique spécifique", "PSA total"],
@@ -105,11 +105,11 @@ C(Carte("pros-psa-pratique", "310-06", "biologie", "Bon usage du PSA", "truefals
                           "V Une prostatite aiguë élève transitoirement le PSA | Une prostatite aiguë ne modifie pas le PSA", "F Le 5-ARI ne modifie pas le PSA | Le 5-ARI diminue le PSA d’environ moitié")))
 C(Carte("pros-5ari", "310-06", "biologie", "PSA sous inhibiteur de la 5-alpha-réductase", "recall", 4,
     "Correction du PSA chez un patient sous finastéride depuis plus de 6 mois ?",
-    ["Multiplier par deux", "×2", "Doubler la valeur"],
+    ["Multiplier par deux"],
     ["Finastéride, dutastéride", "Divisent le PSA par deux", "Piège d’interprétation"],
     "Correction",
     "Les inhibiteurs de la 5-alpha-réductase divisent le PSA par deux après 6 mois : il faut doubler la valeur mesurée.",
-    AFU))
+    AFU, saisie=unique("+Multiplier par deux", "Diviser par deux", "Garder la valeur lue", "Multiplier par quatre")))
 C(Carte("pros-irm", "310-06", "imagerie", "IRM prostatique multiparamétrique", "imaging", 2,
     "Examen à réaliser avant les biopsies devant un PSA élevé ?",
     ["IRM prostatique multiparamétrique", "IRM prostatique", "IRM multiparamétrique"],

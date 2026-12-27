@@ -24,9 +24,10 @@ const FICHIERS_AVANT = [
   'data/offline-programme.js',
   'data/offline-variantes.js',
   'data/themes.js',
+  'data/notions.js',
   'src/questions.js',
 ];
-const FICHIERS_APRES = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/formes.js'];
+const FICHIERS_APRES = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js'];
 const lire = (nom) => fs.readFileSync(path.join(racine, nom), 'utf8');
 
 function simuler(reussite, parJour, jours, graine) {

@@ -135,11 +135,11 @@ C(Carte("thr-fo", "214-13", "imagerie", "Fond d’œil", "exam", 4,
     PNDS))
 C(Carte("thr-pti-tt", "214-07", "medicaments", "Traitement du PTI grave", "treatment", 3,
     "Traitement d’un PTI de l’adulte avec saignement muqueux et plaquettes à 8 G/L ?",
-    ["Corticoïdes et immunoglobulines IV", "Immunoglobulines intraveineuses", "Corticothérapie"],
+    ["Corticoïdes et immunoglobulines IV"],
     ["Prednisone 1 mg/kg", "IgIV si hémorragie grave", "Transfusion seulement si menace vitale"],
     "PTI grave",
     "PTI avec saignement : corticoïdes (prednisone 1 mg/kg/j) ± immunoglobulines IV si saignement muqueux ou viscéral ; transfusion de plaquettes réservée aux hémorragies menaçantes.",
-    PNDS))
+    PNDS, saisie=unique("+Corticoïdes et immunoglobulines IV", "Splénectomie en urgence", "Transfusion plaquettaire seule", "Échanges plasmatiques")))
 
 LOT.combos += [
     ("Reconnaître", ["thr-def", "thr-fausse", "thr-clinique", "thr-purpura", "thr-bulle", "thr-gravite"]),

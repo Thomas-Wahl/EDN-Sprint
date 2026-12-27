@@ -6,10 +6,11 @@
 // la notion et réussit moins bien les questions nouvelles des examinateurs
 // (surapprentissage). Une carte déjà réussie revient donc souvent sous une
 // autre forme, construite à partir de ses propres données :
-//  - QRU → rappel : la réponse s’écrit, avec des suggestions tirées de toute
-//    la banque (même case de notion) au lieu des quatre options habituelles ;
-//  - QRU ou QRM → vrai/faux : chaque proposition est jugée seule, sans pouvoir
-//    éliminer par comparaison ni compter les bonnes réponses ;
+//  - QRU dont la réponse est une notion de cours (syndrome, score, signe, germe,
+//    médicament…) → rappel : la réponse s’écrit, avec pour suggestions d’autres
+//    notions de la même famille (data/notions.js) ;
+//  - QRU chiffré → curseur (chiffres.js) ;
+//  - QRM → vrai/faux : chaque proposition est jugée seule ;
 //  - appariement → QRU sur une paire, dans un sens ou dans l’autre ;
 //  - tri → vrai/faux sur la colonne de chaque élément, ou choix de tous les
 //    éléments d’une colonne ;
@@ -17,6 +18,9 @@
 //  - appariement → vrai/faux sur des associations justes ou échangées ;
 //  - ordre → quelle étape vient en premier (ou en dernier) parmi quelques-unes ;
 //  - curseur → choix entre la bonne valeur et trois valeurs voisines.
+// Règles de l’auteur (2026-12-28) : la forme doit convenir à la réponse. Jamais de
+// vrai/faux à partir d’un choix unique (la vraie trouvée, tout le reste est faux) ;
+// jamais de chiffre ni de réponse trop précise au clavier.
 // La tentative reste notée sur la carte (répétition espacée inchangée), avec
 // le champ « form » ; le tableau de bord en tire la mesure « Transfert », qui
 // règle à son tour la part des révisions posées sous une autre forme.
@@ -79,7 +83,7 @@ function enrichCard(card) {
 // Tirage du contenu affiché dans le vivier d’une carte complétée.
 function drawContent(card, original) {
   const input = card.input;
-  if (!input) return card;
+  if (!input) return { ...card, ...writtenAnswer(card, card.answers) };
   const again = card.seenBefore;
   const whole = keepsCount(original) || keepsCount(card);
   const next = { ...card };
@@ -168,6 +172,8 @@ function presentCard(card, linked = false) {
 
 const formHints = {
   rappel: 'Autre forme · écris la réponse, sans liste de choix (suggestions en tapant)',
+  curseur: 'Règle le curseur sur la bonne valeur (flèches ou −/+) puis valide',
+  zone: 'Règle le curseur sur une valeur juste (plusieurs crans acceptés) puis valide',
   vf: 'Autre forme · juge chaque proposition seule pour cette question (← Vrai, → Faux)',
   paire: 'Autre forme · une seule paire à retrouver · clique ou tape son numéro',
   tri: 'Autre forme · chaque élément est-il dans la bonne colonne ? (← Vrai, → Faux)',
@@ -187,59 +193,64 @@ const fullWords = (text) =>
     .filter((word) => word.length >= 5)
     .map(formStem);
 
-// Réponses à écrire : celles qui tiennent en peu de mots et ne prennent sens
-// qu’avec une liste (oui/non, augmenté/diminué, « moins de… ») restent en QRU.
-const recallStoplist = new Set([
-  'oui', 'non', 'vrai', 'faux', 'aucun', 'aucune', 'normal', 'normale', 'normaux', 'augmente', 'augmentee',
-  'diminue', 'diminuee', 'eleve', 'elevee', 'bas', 'basse', 'les deux', 'aucun des deux', 'tous', 'toutes',
-]);
+// Notions qui se répondent au clavier (data/notions.js), par nom ; chaque ligne
+// donne le nom affiché puis les autres noms acceptés.
+const bareName = (label) => label.replace(/^(?:les? |la |l[’'])(?=\S)/i, '');
+const notionBook = new Map();
+for (const [family, lines] of Object.entries(ednNotions))
+  for (const line of lines.trim().split('\n')) {
+    const names = line.split(' = ');
+    for (const name of names) notionBook.set(labelKey(name), { names, family });
+  }
+const notionOf = (label) => notionBook.get(labelKey(bareName(label ?? '')));
+const otherNames = (label) => notionOf(label)?.names.filter((name) => name !== label) ?? [];
+
+// Une réponse s’écrit de mémoire si c’est une notion connue et si la question en
+// demande le nom ; « que faire », « pourquoi » ou « quelle conduite » laissent trop
+// de réponses possibles.
 const negativeStem = /\b(sauf|faux|fausse|exception|n est pas|ne sont pas|pas un|pas une|inexact|ne doit pas)\b/;
+const looseQuestion =
+  /\b(pourquoi|a quoi|en quoi|conduite|attitude|precaution|consequence|interet|avantage|inconvenient|conseil|conseiller|element|situation|contexte|terrain|explication|raison|objectif|role|particularite|caracteristique|interpretation|signification|orientation|outre|en plus)\b/;
+const openVerb = /\b(que|qu|comment)\b/;
+const namingVerb = /\b(suspecter|suspectes?|evoquer|evoques?|craindre|redouter|diagnostiquer|signifie|designe|nomme|nommer|appelle|appeler|s agit il)\b/;
 function recallEligible(card) {
-  const correct = card.input.options.find((option) => option.correct)?.label ?? '';
-  const key = labelKey(correct);
-  const words = key.split(' ');
+  const context = labelKey(card.opening?.context ?? '');
   return (
-    words.length <= 4 &&
-    key.length >= 4 &&
-    !recallStoplist.has(key) &&
-    !/^(moins|plus|environ|au moins|entre|superieur|inferieur|pas)\b/.test(key) &&
-    !/[<>≤≥]/.test(correct) &&
-    !negativeStem.test(labelKey(card.opening?.context ?? ''))
+    Boolean(notionOf(card.input.options.find((option) => option.correct)?.label)) &&
+    !negativeStem.test(context) &&
+    !looseQuestion.test(context) &&
+    (!openVerb.test(context) || namingVerb.test(context))
   );
 }
 
-// Viviers de suggestions pour le rappel : toutes les étiquettes (bonnes et
-// pièges) des QRU et QRM de la même case de notion, dans toute la banque. Le
-// vivier est enregistré dans answerCatalog sous une clé propre à la forme.
+// Suggestions pendant la frappe : les notions de la même famille que la réponse.
 function* recallPools() {
-  const pools = new Map();
-  const add = (key, label) => {
-    if (!pools.has(key)) pools.set(key, new Set());
-    pools.get(key).add(label);
-  };
-  for (const [index, card] of cards.entries()) {
-    if (index % 500 === 499) yield;
-    const key = recallCategory(card);
-    for (const option of card.input?.options ?? []) add(key, option.label);
-    if (!card.input) for (const answer of card.answers) add(key, answer);
-  }
-  for (const [key, labels] of pools) answerCatalog[key] = [...labels];
+  for (const [family, lines] of Object.entries(ednNotions))
+    answerCatalog['forme:' + family] = lines.trim().split('\n').map((line) => line.split(' = ')[0]);
+  yield;
 }
-const recallCategory = (card) => 'forme:' + (kindByCard.get(card.id) ?? card.item);
+// Carte à écrire : toutes les façons de nommer la réponse sont acceptées.
+function writtenAnswer(card, answers) {
+  const notion = notionOf(answers[0]);
+  if (!notion) return { answers };
+  return { answers: [...new Set([...answers, bareName(answers[0]), ...notion.names])], category: 'forme:' + notion.family };
+}
 
-// Formes possibles d’une carte, avec leur poids. Le rappel pèse plus une fois
-// la carte réussie deux fois (difficulté désirable sur une notion consolidée).
+// Formes possibles d’une carte, avec leur poids. Un choix unique n’a que la forme
+// qui lui convient ; sinon il revient avec un autre énoncé et d’autres pièges.
 function formsFor(card, record) {
   const mode = card.input?.mode;
   if (mode === 'single') {
-    const forms = [['vf', 1]];
-    if (recallEligible(card)) forms.push(['rappel', (record?.correct ?? 0) >= 2 ? 2 : 1]);
-    return forms;
+    if (quantityOf(card)) return [['curseur', 1]];
+    return record && recallEligible(card) ? [['rappel', 1]] : [];
   }
   const context = labelKey(card.opening?.context ?? '');
   if (mode === 'multi') {
     const right = card.input.options.filter((option) => option.correct).length;
-    return right >= 3 && !negativeStem.test(context) ? [['vf', 1], ['intrus', 1]] : [['vf', 1]];
+    const forms = right >= 3 && !negativeStem.test(context) ? [['intrus', 1]] : [];
+    // Énoncé qui annonce le nombre de réponses : le compte ferait deviner la fin de la rafale.
+    if (right >= 2 && right < card.input.options.length && !keepsCount(card)) forms.push(['vf', 1]);
+    return forms;
   }
   if (mode === 'match' && card.input.pairs.length >= 3) return [['paire', 1], ['liens', 1]];
   if (mode === 'sort' && card.input.items.length >= 3) return [['tri', 1], ['colonne', 1]];
@@ -265,33 +276,35 @@ function formCard(card, form, fields) {
   next.formHint = formHints[form];
   return next;
 }
-function buildForm(card, form, missed = false) {
+function buildForm(card, form) {
   const input = card.input;
   if (form === 'rappel') {
     const correct = input.options.find((option) => option.correct).label;
     const answers = [correct, ...card.answers.filter((answer) => labelKey(answer) !== labelKey(correct))];
     // Écrire prend plus de temps que cliquer : charge de réponse 1,8 (QRU ≈ 1,1).
-    return formCard(card, form, { input: undefined, answers, category: recallCategory(card), formLoad: 1.8 });
+    return formCard(card, form, { input: undefined, ...writtenAnswer(card, answers), formLoad: 1.8 });
+  }
+  if (form === 'curseur') {
+    const field = quantityField(card);
+    if (!field) return null;
+    const next = formCard(card, form, { input: { mode: 'range', fields: [field] }, answers: [field.answer], formParts: [field.answer] });
+    if (field.high > field.low) next.formHint = formHints.zone;
+    return next;
   }
   if (form === 'vf') {
-    // QRU : trois propositions sur quatre, si bien que la bonne n’y est pas
-    // toujours (sauf après une erreur, où elle est presque toujours à retrouver) ;
-    // QRM : quatre sur sept, nombre de vraies variable.
-    const size = input.mode === 'single' ? Math.min(3, input.options.length) : Math.min(4, input.options.length);
-    const sought = missed && input.mode === 'single' && Math.random() < 0.85;
-    const picked = sought
-      ? shuffledCopy([...input.options.filter((option) => option.correct), ...sample(input.options.filter((option) => !option.correct), size - 1)])
-      : sample(input.options, size);
-    const right = input.options.filter((option) => option.correct).map((option) => option.label);
+    // Trois à cinq propositions tirées des bonnes réponses et des pièges d’un QRM :
+    // au moins deux vraies et une fausse, sans nombre fixe, si bien qu’aucune réponse
+    // trouvée n’en fait deviner une autre.
+    const right = sample(input.options.filter((option) => option.correct), 4);
+    const wrong = sample(input.options.filter((option) => !option.correct), 3);
+    const shownRight = randomInt(2, Math.min(4, right.length));
+    const shownWrong = randomInt(1, Math.min(wrong.length, 5 - shownRight));
+    const picked = shuffledCopy([...right.slice(0, shownRight), ...wrong.slice(0, shownWrong)]);
+    const parts = input.options.filter((option) => option.correct).map((option) => option.label);
     return formCard(card, form, {
-      input: { mode: 'truefalse', statements: picked.map((option) => [
-        option.label,
-        option.correct,
-        undefined,
-        input.mode === 'single' ? 'Réponse · ' + right[0] : undefined,
-      ]) },
-      answers: [right.join(' ; ')],
-      formParts: right,
+      input: { mode: 'truefalse', statements: picked.map((option) => [option.label, option.correct]) },
+      answers: [parts.join(' ; ')],
+      formParts: parts,
     });
   }
   if (form === 'paire') {
@@ -335,12 +348,16 @@ function buildForm(card, form, missed = false) {
   }
   if (form === 'liens') {
     const picked = sample(input.pairs, Math.min(4, input.pairs.length));
-    const statements = picked.map(([left, right]) => {
-      if (Math.random() < 0.5) return [left + ' → ' + right, true];
-      // Deux éléments peuvent partager le même vis-à-vis : l’échange doit être faux.
-      const [other] = sample(input.pairs.filter((pair) => pair[1] !== right), 1);
-      return other ? [left + ' → ' + other[1], false, undefined, left + ' → ' + right] : [left + ' → ' + right, true];
+    // Une partie des associations échangent leur vis-à-vis. Chaque vis-à-vis n’est
+    // montré qu’une fois : le revoir ailleurs dirait que l’une des deux est fausse.
+    const swapped = sample([...picked.keys()], [0, 2, 2, 3][randomInt(0, 3)]);
+    const shown = picked.map(([, right], i) => {
+      const at = swapped.indexOf(i);
+      return at < 0 ? right : picked[swapped[(at + 1) % swapped.length]][1];
     });
+    const statements = picked.map(([left, right], i) =>
+      shown[i] === right ? [left + ' → ' + right, true] : [left + ' → ' + shown[i], false, undefined, left + ' → ' + right],
+    );
     const parts = picked.map(([left, right]) => left + ' → ' + right);
     return formCard(card, form, {
       input: { mode: 'truefalse', statements },
@@ -485,13 +502,16 @@ function formShare() {
 // jamais par écrit : la notion n’est pas encore acquise, mais relire la même
 // question une minute plus tard apprendrait surtout à la reconnaître.
 const MISSED_FORM_SHARE = 0.35;
+const SLIDER_SHARE = 0.7;
 function reviewForm(card) {
   if (focusPlan && focusPlan.mode === 'errors') return card;
   const record = historyIndex().get(card.id);
-  if (!record) return card;
-  const missed = record.last.outcome !== 'correct';
-  const forms = formsFor(card, record).filter(([form]) => !missed || form !== 'rappel');
-  if (!forms.length || Math.random() >= (missed ? MISSED_FORM_SHARE : formShare())) return card;
+  const missed = record && record.last.outcome !== 'correct';
+  const forms = formsFor(card, record).filter(([form]) => form === 'curseur' || (record && !(missed && form === 'rappel')));
+  if (!forms.length) return card;
+  // Un chiffre se règle au curseur le plus souvent, dès la première rencontre.
+  const share = forms[0][0] === 'curseur' ? SLIDER_SHARE : missed ? MISSED_FORM_SHARE : formShare();
+  if (Math.random() >= share) return card;
   const [form] = weightedPick(forms, ([, weight]) => weight);
-  return buildForm(card, form, missed) ?? card;
+  return buildForm(card, form) ?? card;
 }

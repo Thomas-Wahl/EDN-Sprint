@@ -16,10 +16,11 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 ~ Du tronc cérébral au visage : quel chemin suit le VII ?
 
 @ r61-pf-avc
-= PF centrale brutale avec aphasie : conduite à tenir ? ⇒ Alerte AVC
-~ Bouche déviée brutalement et parole troublée, front mobile : que faire ?
+= PF centrale brutale avec aphasie : conduite à tenir ? ⇒ Appel du 15
+~ Bouche déviée brutalement et parole troublée, front mobile : que faire d’abord ?
 ~ Suspicion d’AVC devant une asymétrie du bas du visage : geste immédiat ?
-~ Aphasie et face paralysée depuis 20 minutes : qui appeler ?
+~ Aphasie et face paralysée depuis 20 minutes : quelle première décision ?
+- Sérologie de Lyme / Aciclovir oral / Occlusion de l’œil et repos
 
 @ r61-pf-b-par1
 = PF périphérique progressive sur plus de 72 h avec masse parotidienne : diagnostic ? ⇒ Tumeur maligne parotidienne
@@ -1978,10 +1979,11 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige continu depuis ce matin, HINTS et imagerie : vrai ou faux ?
 
 @ r61-vert-meca
-= Mécanisme d’un syndrome vestibulaire aigu périphérique ? ⇒ Asymétrie du tonus vestibulaire
-~ Pourquoi un vestibule lésé donne-t-il un vertige ?
-~ Névrite vestibulaire : quel déséquilibre provoque le vertige ?
-~ Que devient l’équilibre entre les deux oreilles internes quand une seule est lésée ?
+= Grand vertige aigu d’origine périphérique : quel mécanisme ? ⇒ Asymétrie du tonus vestibulaire
+~ Oreille interne lésée d’un côté : pourquoi un vertige ?
+~ Névrite d’un nerf VIII : par quel mécanisme tout se met-il à tourner ?
+~ Labyrinthite d’un seul côté : d’où vient la sensation de rotation ?
+- Hyperpression du LCS / Décharge temporale / Trouble de la convergence
 
 @ r61-vert-menière
 = Crises vertigineuses de quelques heures avec surdité fluctuante, acouphènes et plénitude d’oreille ? ⇒ Maladie de Ménière
@@ -2342,7 +2344,8 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Deux principes du diagnostic de sclérose en plaques ? ⇒ Dissémination spatiale et temporelle
 ~ SEP : que doivent montrer les lésions pour poser le diagnostic ?
 ~ Critères de McDonald : quels deux axes ?
-~ Plusieurs endroits, plusieurs moments : comment nomme-t-on ces critères ?
+~ Première poussée neurologique : que doit montrer l’IRM pour affirmer une SEP ?
+- Aggravation à la chaleur et fatigue / Atteinte motrice et sensitive / Atrophie et démence
 
 @ r61-sep-dis
 = Range chaque critère IRM : dissémination spatiale ou temporelle ? ⇒ Spatiale : lésions dans ≥ 2 zones typiques ; temporelle : lésions d’âges différents
@@ -2374,6 +2377,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ À quoi servent interféron, natalizumab ou ocrélizumab dans la SEP ?
 ~ Traitement de fond de SEP : quel bénéfice en attendre ?
 ~ Que cherche-t-on à éviter avec un traitement de fond de la SEP ?
+- Corriger les troubles urinaires / Remyéliniser les axones / Prévenir les infections
 
 @ r61-sep-formes
 = Associe chaque forme évolutive à sa description ⇒ Appariement formes évolutives
@@ -2519,6 +2523,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ Après une NORB, la vue revient-elle ?
 ~ Pronostic visuel d’une première névrite optique ?
 ~ NORB : que dire au patient sur la suite ?
+- Récupération en quelques heures / Stabilité du déficit / Rétrécissement du champ visuel
 
 @ r61-sep-norb-fo
 = Névrite optique, œil et douleur : vrai ou faux ? ⇒ Le patient ne voit rien, le médecin ne voit rien ; douleur et dyschromatopsie
@@ -2533,6 +2538,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ Vue d’un œil qui baisse en 3 jours avec douleur : sous quel délai consulter ?
 ~ NORB suspectée en ville : quand l’adresser ?
 ~ Baisse visuelle douloureuse unilatérale : quand voir l’ophtalmologiste ?
+- Après un traitement d’épreuve / Si la vue ne revient pas / Sous six semaines
 
 @ r61-sep-o3-ba1
 = Associer chaque baisse visuelle à fond d’œil initialement normal à sa cause ⇒ Appariement
@@ -2619,7 +2625,8 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 = Mécanisme lésionnel de la sclérose en plaques ? ⇒ Démyélinisation inflammatoire auto-immune
 ~ SEP : que subissent les gaines des axones ?
 ~ Quelle lésion de la substance blanche caractérise la SEP ?
-~ Que détruit l’inflammation dans la sclérose en plaques ?
+~ Sclérose en plaques : par quel mécanisme la conduction nerveuse est-elle altérée ?
+- Compression des fibres / Dégénérescence du motoneurone / Carence en vitamine B12
 
 @ r61-sep-pl
 = Anomalie du LCS en faveur d’une SEP ? ⇒ Bandes oligoclonales

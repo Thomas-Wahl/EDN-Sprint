@@ -47,7 +47,7 @@ C(Carte("ctr-urg", "36-04", "medicaments", "Contraception d’urgence", "match",
     ["Le plus tôt possible", "DIU au cuivre : la plus efficace"],
     "Délai",
     "Lévonorgestrel 1,5 mg : jusqu’à 72 h. Ulipristal acétate 30 mg : jusqu’à 120 h. DIU au cuivre : jusqu’à 5 jours, méthode la plus efficace. Délivrance en pharmacie sans ordonnance, gratuite.",
-    HAS, saisie=appariement(("Lévonorgestrel 1,5 mg", "72 heures"), ("Ulipristal acétate", "120 heures"), ("DIU au cuivre", "5 jours"))))
+    HAS, saisie=appariement(("Lévonorgestrel 1,5 mg", "72 heures"), ("Ulipristal acétate", "120 heures, en comprimé"), ("DIU au cuivre", "120 heures, le plus efficace"))))
 C(Carte("ctr-urg2", "36-04", "prises-en-charge", "Contraception d’urgence : modalités", "truefalse", 2,
     "Vrai ou faux sur la contraception d’urgence",
     ["Sans ordonnance, gratuite"],
@@ -605,7 +605,7 @@ C(Carte("ctr-r-urg1", "036-04", "medicaments", "Contraception d’urgence : dél
     ["Rapport", "Précoce"],
     "Urgence",
     "DIU au cuivre jusqu’à 5 jours (le plus efficace) ; ulipristal jusqu’à 120 h ; lévonorgestrel jusqu’à 72 h ; méthodes hormonales d’autant plus efficaces que la prise est précoce ; préservatif jusqu’aux règles suivantes ; test de grossesse en cas de retard.",
-    HAS, saisie=appariement(("Lévonorgestrel", "72 h"), ("Ulipristal", "120 h"), ("DIU au cuivre", "5 jours"))))
+    HAS, saisie=appariement(("Lévonorgestrel", "72 h"), ("Ulipristal", "120 h, en comprimé"), ("DIU au cuivre", "120 h, le plus efficace"))))
 
 # --- couverture 2026-12 (vague 18) ---
 C(Carte("ctr-o-mec1", "036-05", "mecanismes", "Mécanismes des contraceptifs", "match", 4,

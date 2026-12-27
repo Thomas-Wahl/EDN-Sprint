@@ -173,11 +173,11 @@ C(Carte("charbon", "337-21", "prises-en-charge", "Charbon activé", "truefalse",
                           "V Les voies aériennes doivent être protégées | Les voies aériennes n’ont pas à être protégées")))
 C(Carte("psy", "337-13", "prises-en-charge", "Évaluation psychiatrique systématique", "action", 2,
     "Intoxication médicamenteuse volontaire : quel avis est systématique avant la sortie ?",
-    ["Évaluation psychiatrique", "Avis psychiatrique", "Consultation psychiatrique"],
+    ["Avis psychiatrique"],
     ["Risque de récidive suicidaire", "Après stabilisation somatique"],
     "Geste suicidaire",
     "Toute intoxication volontaire impose une évaluation psychiatrique avant la sortie.",
-    R2C))
+    R2C, saisie=unique("+Avis psychiatrique", "Avis cardiologique", "Visite du médecin du travail", "Expertise judiciaire")))
 C(Carte("ethylisme", "337-18", "prises-en-charge", "Intoxication alcoolique aiguë", "signs", 4,
     "Intoxication alcoolique aiguë : que rechercher ou prévenir ?",
     ["Hypoglycémie, traumatisme crânien, inhalation ; vitamine B1"],
@@ -204,11 +204,11 @@ C(Carte("drogues", "337-22", "complications", "Complications des drogues récré
                             ("Héroïne", "Dépression respiratoire"))))
 C(Carte("chimique", "337-07", "sante-publique", "Événement chimique de grande ampleur", "recall", 6,
     "Plusieurs victimes simultanées avec les mêmes signes : quel événement suspecter ?",
-    ["Événement chimique", "Attentat chimique", "Exposition chimique collective"],
+    ["Événement chimique"],
     ["Myosis, hypersécrétions : organophosphorés", "Ne pas s’exposer", "Décontaminer avant de soigner"],
     "Victimes multiples",
     "Des victimes multiples et simultanées avec un même tableau imposent de suspecter un événement chimique.",
-    R2C))
+    R2C, saisie=unique("+Événement chimique", "Épidémie de grippe", "Réactions allergiques isolées", "Coup de chaleur")))
 C(Carte("protection", "337-20", "sante-publique", "Protection face à un risque chimique", "signs", 6,
     "Événement chimique : quelles mesures de protection pour les soignants ?",
     ["Équipement de protection, zone d’exclusion, décontamination des victimes"],

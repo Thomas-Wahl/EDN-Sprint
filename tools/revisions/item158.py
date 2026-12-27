@@ -136,11 +136,11 @@ C(Carte("sep3-pct", "158-10", "biologie", "CRP et procalcitonine", "truefalse", 
                           "F La CRP est spécifique d’une infection bactérienne | La CRP n’est pas spécifique d’une infection bactérienne", "V L’antibiothérapie ne doit pas attendre leurs résultats | L’antibiothérapie attend leurs résultats")))
 C(Carte("sep3-causes", "158-11", "etiologies", "Foyers infectieux du sepsis", "recall", 3,
     "Premier foyer infectieux responsable de choc septique chez l’adulte ?",
-    ["Pulmonaire", "Pneumonie", "Poumon"],
+    ["Pulmonaire"],
     ["Puis abdominal et urinaire", "Enfant : méningocoque, pneumocoque", "Peau"],
     "Fréquence",
     "Chez l’adulte : pulmonaire, puis abdominal, urinaire, cutané ; chez l’enfant : méningocoque, pneumocoque, streptocoque A, et infections néonatales (streptocoque B, E. coli).",
-    SSC))
+    SSC, saisie=unique("+Pulmonaire", "Urinaire", "Cutané", "Méningé")))
 C(Carte("sep3-bundle", "158-14", "prises-en-charge", "Prise en charge de la première heure", "order", 2,
     "Ordonne les mesures de la première heure d’un choc septique",
     ["Lactates, hémocultures, antibiotiques, remplissage, noradrénaline"],
@@ -187,11 +187,11 @@ C(Carte("sep3-source", "158-16", "prises-en-charge", "Contrôle de la source", "
                          "+Drainage d’un abcès", "Corticothérapie à forte dose", "Antipyrétiques")))
 C(Carte("sep3-nosoc", "158-17", "medicaments", "Sepsis associé aux soins", "treatment", 4,
     "Choc septique nosocomial sous ventilation mécanique : antibiothérapie probabiliste ?",
-    ["Bêtalactamine antipyocyanique et amikacine", "Pipéracilline-tazobactam et amikacine", "Céfépime et amikacine"],
+    ["Bêtalactamine antipyocyanique et amikacine"],
     ["Pseudomonas, entérobactéries résistantes", "Écologie du service", "Désescalade"],
     "Associé aux soins",
     "Un sepsis associé aux soins impose de couvrir Pseudomonas et les BMR selon l’écologie (pipéracilline-tazobactam ou céfépime, ou carbapénème si BLSE, + amikacine ± anti-SARM), puis désescalade.",
-    PILLY))
+    PILLY, saisie=unique("+Bêtalactamine antipyocyanique et amikacine", "Amoxicilline et gentamicine", "Ceftriaxone et spiramycine", "Cloxacilline et rifampicine")))
 C(Carte("sep3-pronostic", "158-18", "complications", "Mortalité du choc septique", "range", 4,
     "Mortalité hospitalière approximative du choc septique ?",
     ["40 %", "30 à 50 %"],

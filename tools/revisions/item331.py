@@ -59,11 +59,11 @@ C(Carte("acr-flow", "331-05", "maladies", "No-flow et low-flow", "match", 3,
                             ("Pouls et pression artérielle retrouvés", "Reprise d’activité circulatoire spontanée"))))
 C(Carte("acr-ventil", "331-06", "seuils", "Rapport compressions-insufflations", "recall", 1,
     "Rapport compressions/insufflations chez l’adulte ?",
-    ["30/2", "30 pour 2", "30:2", "30 compressions pour 2 insufflations"],
+    ["30/2"],
     ["Insufflation de 1 seconde", "Soulèvement du thorax"],
     "Compressions avant tout",
     "Adulte : 30 compressions pour 2 insufflations d’environ 1 s, chacune soulevant le thorax (≈ 500 à 600 mL), en oxygène pur dès que possible. Après intubation : 10 insufflations par minute sans interrompre les compressions.",
-    ERC_BLS, precisions=[P("Fréquence des insufflations après intubation ?", ["10 par minute", "10/min", "10"])]))
+    ERC_BLS, precisions=[P("Fréquence des insufflations après intubation ?", ["10 par minute", "10/min", "10"])], saisie=unique("+30/2", "15/2", "30/5", "15/1")))
 C(Carte("acr-ventil2", "331-06", "prises-en-charge", "Ventilation pendant la RCP", "truefalse", 2,
     "Vrai ou faux sur la ventilation pendant la réanimation",
     ["Compressions seules acceptables pour le témoin non formé"],
@@ -111,11 +111,11 @@ C(Carte("acr-voies", "331-09", "prises-en-charge", "Voies d’abord en urgence",
     precisions=[P("Voie d’abord abandonnée pour l’adrénaline ?", ["Intratrachéale", "Voie intratrachéale", "Endotrachéale"])]))
 C(Carte("acr-adre", "331-10", "medicaments", "Adrénaline dans les rythmes non choquables", "recall", 2,
     "Dose d’adrénaline IV au cours d’une asystolie chez l’adulte ?",
-    ["1 mg", "1 milligramme", "1 mg IV"],
+    ["1 mg"],
     ["Dès que possible", "Toutes les 3 à 5 minutes"],
     "Dose fixe adulte",
     "Rythme non choquable : adrénaline 1 mg IV ou IO dès que possible, puis toutes les 3 à 5 minutes (un cycle sur deux), sans interrompre la RCP.",
-    ERC, precisions=[P("Intervalle entre deux injections ?", ["3 à 5 minutes", "3-5 min", "Toutes les 4 minutes"])]))
+    ERC, precisions=[P("Intervalle entre deux injections ?", ["3 à 5 minutes", "3-5 min", "Toutes les 4 minutes"])], saisie=unique("+1 mg", "0,1 mg", "5 mg", "10 mg")))
 C(Carte("acr-med", "331-11", "medicaments", "Médicaments des rythmes choquables", "match", 3,
     "FV persistante : associe chaque médicament à son moment",
     ["Après le 3e choc : adrénaline et amiodarone 300 mg"],

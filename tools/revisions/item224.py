@@ -116,11 +116,11 @@ C(Carte("hta-maligne", "224-11", "maladies", "HTA maligne", "diagnosis", 3,
     ESC))
 C(Carte("hta-resistante", "224-12", "maladies", "HTA résistante", "recall", 3,
     "Définition de l’HTA résistante ?",
-    ["Échec d’une trithérapie avec diurétique", "Trithérapie avec diurétique", "Échec d’une trithérapie à dose optimale"],
+    ["Échec d’une trithérapie avec diurétique"],
     ["Confirmée en MAPA ou automesure", "Vérifier l’observance", "Ajouter la spironolactone"],
     "Trois classes",
     "HTA non contrôlée malgré une trithérapie à dose optimale incluant un diurétique thiazidique, confirmée hors cabinet, après vérification de l’observance ; rechercher une HTA secondaire, ajouter la spironolactone.",
-    ESC, precisions=[P("Quatrième médicament recommandé ?", ["Spironolactone", "Antialdostérone"])]))
+    ESC, precisions=[P("Quatrième médicament recommandé ?", ["Spironolactone", "Antialdostérone"])], saisie=unique("+Échec d’une trithérapie avec diurétique", "Échec d’une monothérapie bien prise", "Échec d’une bithérapie à demi-dose", "Échec des mesures hygiéno-diététiques")))
 C(Carte("hta-annonce", "224-13", "prises-en-charge", "Consultation d’annonce de l’HTA", "multi", 3,
     "Objectifs de la consultation d’annonce de l’HTA ?",
     ["Expliquer la maladie et ses risques, objectifs tensionnels, règles hygiéno-diététiques, automesure, adhésion au traitement"],
@@ -193,11 +193,11 @@ C(Carte("hta-sec-tt", "224-20", "prises-en-charge", "Traitement d’une HTA seco
                               ("Dysplasie fibromusculaire de l’artère rénale", "Angioplastie"), ("SAOS sévère", "Pression positive continue"))))
 C(Carte("hta-enfant-def", "224-21", "seuils", "HTA de l’enfant", "recall", 3,
     "Définition de l’HTA chez l’enfant de moins de 13 ans ?",
-    ["PA ≥ 95e percentile", "95e percentile", "Supérieure au 95e percentile pour l’âge, le sexe et la taille"],
+    ["PA ≥ 95e percentile"],
     ["Abaques pédiatriques", "À 3 reprises", "Dès 13 ans : seuils adultes"],
     "Distribution de référence",
     "Chez l’enfant, l’HTA est une PA ≥ 95e percentile pour l’âge, le sexe et la taille, à 3 reprises ; à partir de 13 ans, le seuil adulte de 130/80 s’applique.",
-    PED))
+    PED, saisie=unique("+PA ≥ 95e percentile", "PA ≥ 140/90 mmHg", "PA ≥ 75e percentile", "PA ≥ 130/80 mmHg")))
 C(Carte("hta-enfant-mesure", "224-22", "signes", "Mesure chez l’enfant", "truefalse", 4,
     "Mesure de la PA de l’enfant : vrai ou faux ?",
     ["Brassard adapté (2/3 du bras), au calme, au bras droit, une fois par an dès 3 ans"],

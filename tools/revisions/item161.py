@@ -78,11 +78,11 @@ C(Carte("iu-grave", "161-13", "prises-en-charge", "Pyélonéphrite grave", "sign
                            "+Drainage d’un obstacle", "Fosfomycine monodose", "Abstention thérapeutique en attendant l’ECBU")))
 C(Carte("iu-obstacle", "161-13", "prises-en-charge", "PNA obstructive", "recall", 5,
     "PNA avec dilatation des cavités rénales : quelle urgence ?",
-    ["Drainage des urines", "Drainage en urgence", "Sonde JJ", "Néphrostomie"],
+    ["Drainage des urines"],
     ["Urgence urologique", "Antibiothérapie seule insuffisante"],
     "Obstacle sur la voie excrétrice",
     "Une pyélonéphrite sur obstacle impose un drainage urgent (sonde JJ ou néphrostomie).",
-    PILLY))
+    PILLY, saisie=unique("+Drainage des urines", "Lithotritie extracorporelle", "Néphrectomie", "Hyperhydratation")))
 C(Carte("iu-homme", "161-14", "prises-en-charge", "Infection urinaire masculine", "truefalse", 5,
     "Vrai ou faux : infection urinaire de l’homme.",
     ["ECBU systématique, pas de fosfomycine monodose, prostate souvent atteinte"],

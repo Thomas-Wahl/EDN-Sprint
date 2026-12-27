@@ -158,11 +158,11 @@ C(Carte("brul-vas", "334-17", "signes", "Brûlure des voies aériennes", "multi"
     BRUL, saisie=multiple("+Suies dans la cavité buccale", "+Voix rauque", "+Vibrisses brûlées", "+Stridor", "Brûlure de la jambe", "Bradycardie")))
 C(Carte("brul-local", "334-18", "prises-en-charge", "Refroidissement d’une brûlure", "action", 1,
     "Premier geste devant une brûlure thermique récente et peu étendue ?",
-    ["Refroidir à l’eau", "Eau tiède 15 minutes", "Refroidissement", "Rinçage à l’eau"],
+    ["Refroidir à l’eau"],
     ["Température et durée", "Un quart d’heure", "Pas de glace"],
     "Règle des 15",
     "Refroidir sous l’eau à 15 °C pendant 15 minutes dans les 15 premières minutes, retirer bijoux et vêtements, puis pansement gras ; vérifier la vaccination antitétanique.",
-    BRUL, precisions=[P("Prévention infectieuse systématique ?", ["Vaccination antitétanique", "Tétanos", "Vérifier le tétanos"])]))
+    BRUL, precisions=[P("Prévention infectieuse systématique ?", ["Vaccination antitétanique", "Tétanos", "Vérifier le tétanos"])], saisie=unique("+Refroidir à l’eau", "Appliquer de la glace", "Percer les phlyctènes", "Étaler un corps gras")))
 C(Carte("brul-remplissage", "334-19", "prises-en-charge", "Remplissage du brûlé", "recall", 4,
     "Formule de remplissage des premières 24 heures du brûlé ?",
     ["Formule de Parkland", "Parkland", "Baxter", "4 mL/kg/% SCB"],
@@ -239,12 +239,12 @@ C(Carte("abd-physio", "334-28", "mecanismes", "Organes pleins et creux", "sort",
     "Organes pleins (rate, foie, rein, pancréas) : hémorragie ; organes creux (grêle, côlon, estomac) : péritonite, parfois retardée.",
     ATLS, saisie=tri("Organe plein", "Organe creux", a=["Rate", "Foie", "Rein"], b=["Intestin grêle", "Côlon", "Duodénum"])))
 C(Carte("abd-suspect", "334-29", "signes", "Signe de la ceinture de sécurité", "diagnosis", 3,
-    "Ecchymose abdominale transversale après accident ceinturé : quelles lésions craindre ?",
-    ["Lésion d’organe creux", "Perforation digestive", "Lésion intestinale et rachidienne"],
+    "Ecchymose abdominale transversale après accident ceinturé : quelle lésion craindre surtout ?",
+    ["Une lésion d’organe creux"],
     ["Signe de la ceinture", "Fracture de Chance", "Mésentère"],
     "Ecchymose en bande",
     "Le signe de la ceinture de sécurité fait suspecter une lésion du grêle ou du mésentère et une fracture de Chance du rachis lombaire.",
-    ATLS))
+    ATLS, saisie=unique("+Une lésion d’organe creux", "Une contusion surrénalienne", "Un hématome du psoas", "Une rupture d’anévrisme aortique")))
 C(Carte("abd-fast", "334-30", "imagerie", "Échographie FAST", "imaging", 2,
     "Échographie rapide qui recherche un épanchement péritonéal chez un traumatisé instable ?",
     ["FAST", "Échographie FAST", "Focused Assessment with Sonography for Trauma"],
@@ -261,11 +261,11 @@ C(Carte("abd-hemostase", "334-31", "prises-en-charge", "Laparotomie d’hémosta
     SFAR))
 C(Carte("abd-pec", "334-32", "prises-en-charge", "Traitement non opératoire de la rate", "treatment", 4,
     "Contusion splénique isolée chez un enfant stable : quel traitement ?",
-    ["Traitement non opératoire", "Surveillance", "Traitement conservateur"],
+    ["Traitement non opératoire"],
     ["Rate conservée chez l’enfant stable", "Embolisation possible", "Vaccins si splénectomie"],
     "Stable",
     "Chez le patient stable, une lésion de rate ou de foie relève d’un traitement non opératoire surveillé, avec embolisation si fuite active.",
-    SFAR))
+    SFAR, saisie=unique("+Traitement non opératoire", "Splénectomie totale", "Splénectomie partielle", "Laparotomie exploratrice")))
 
 # Membres et bassin
 C(Carte("mb-meca", "334-33", "mecanismes", "Mécanismes lésionnels", "match", 4,
@@ -292,18 +292,18 @@ C(Carte("mb-suspect", "334-35", "signes", "Signes de fracture", "multi", 1,
     COLL, saisie=multiple("+Impotence fonctionnelle", "+Déformation", "+Douleur exquise à la palpation", "Fièvre", "Prurit")))
 C(Carte("mb-vasc-neuro", "334-36", "complications", "Examen vasculonerveux d’aval", "action", 2,
     "Examen indispensable avant et après toute réduction d’une fracture ?",
-    ["Vasculonerveux d’aval", "Examen vasculonerveux", "Pouls et sensibilité"],
+    ["Examen vasculonerveux d’aval"],
     ["Vascularisation", "Nerfs", "Consigné dans le dossier"],
     "Aval",
     "Pouls, recoloration, sensibilité et motricité en aval sont notés avant et après toute manœuvre ; une ischémie impose une réduction urgente.",
-    COLL))
+    COLL, saisie=unique("+Examen vasculonerveux d’aval", "Scanner du foyer", "Mesure de la pression des loges", "Écho-doppler artériel")))
 C(Carte("mb-imagerie", "334-37", "imagerie", "Radiographies d’une fracture", "exam", 1,
     "Règle des radiographies devant une suspicion de fracture d’un os long ?",
-    ["Deux incidences orthogonales", "Face et profil", "Articulations sus et sous-jacentes"],
+    ["Deux incidences orthogonales"],
     ["Étendue des clichés", "Avant toute réduction si possible", "Scanner si articulaire"],
     "Orthogonalité",
     "Radiographies de face et de profil prenant les articulations sus et sous-jacentes ; scanner pour les fractures articulaires et du bassin.",
-    COLL))
+    COLL, saisie=unique("+Deux incidences orthogonales", "Une incidence de face", "Deux clichés comparatifs", "Un scanner corps entier")))
 C(Carte("mb-semio", "334-38", "imagerie", "Description d’une fracture", "order", 4,
     "Ordonne la description radiologique d’une fracture diaphysaire",
     ["Os, siège, trait, déplacement"],
@@ -327,11 +327,11 @@ C(Carte("mb-loges", "334-40", "complications", "Syndrome des loges", "diagnosis"
     COLL, precisions=[P("Premier geste sous plâtre ?", ["Fendre le plâtre", "Retirer le plâtre", "Ablation du plâtre"])]))
 C(Carte("mb-pec", "334-41", "prises-en-charge", "Immobilisation d’une fracture", "action", 2,
     "Principe de la prise en charge initiale d’une fracture déplacée d’un membre ?",
-    ["Antalgie, alignement, immobilisation", "Immobilisation", "Réalignement et attelle"],
+    ["Antalgie, alignement, immobilisation"],
     ["Prendre les articulations", "Retirer les bagues", "Jeûne"],
     "Initial",
     "Antalgie, retrait des bijoux, réalignement prudent, immobilisation prenant les articulations sus et sous-jacentes, jeûne, vérification vasculonerveuse.",
-    COLL))
+    COLL, saisie=unique("+Antalgie, alignement, immobilisation", "Traction, massage, mobilisation", "Glaçage, bande, reprise d’appui", "Garrot, plâtre, surélévation")))
 C(Carte("mb-ouverte", "334-42", "prises-en-charge", "Fracture ouverte", "multi", 3,
     "Mesures urgentes devant une fracture ouverte ?",
     ["Antibioprophylaxie, tétanos, parage chirurgical, couverture"],
@@ -380,11 +380,11 @@ C(Carte("rach-suspect", "334-47", "signes", "Signes de lésion médullaire", "mu
     ATLS, saisie=multiple("+Niveau sensitif", "+Priapisme", "+Déficit moteur des 4 membres", "+Rétention urinaire", "Mydriase", "Otorragie")))
 C(Carte("rach-immob", "334-48", "prises-en-charge", "Immobilisation du rachis", "action", 2,
     "Immobilisation lors du ramassage d’un traumatisé inconscient ?",
-    ["Collier cervical et matelas à dépression", "Matelas coquille", "Immobilisation en rectitude"],
+    ["Collier cervical et matelas à dépression"],
     ["Axe tête-cou-tronc", "Retrait du casque à deux", "Jusqu’à l’imagerie"],
     "Axe",
     "Tout traumatisé inconscient ou suspect est immobilisé en rectitude (maintien tête-cou-tronc, collier cervical, matelas à dépression) jusqu’à l’imagerie.",
-    ATLS))
+    ATLS, saisie=unique("+Collier cervical et matelas à dépression", "Position latérale et couverture", "Attelle de traction", "Position demi-assise")))
 C(Carte("rach-imagerie", "334-49", "imagerie", "Scanner du rachis cervical", "imaging", 3,
     "Imagerie du rachis cervical chez un traumatisé à risque ?",
     ["Scanner", "Scanner du rachis cervical", "TDM cervicale"],
@@ -393,12 +393,12 @@ C(Carte("rach-imagerie", "334-49", "imagerie", "Scanner du rachis cervical", "im
     "Le scanner est l’imagerie de référence du rachis traumatique ; IRM si déficit neurologique ; les règles canadiennes ou NEXUS évitent l’imagerie inutile.",
     NEXUS, precisions=[P("Examen si déficit neurologique ?", ["IRM médullaire", "IRM", "IRM du rachis"])]))
 C(Carte("rach-pec", "334-50", "prises-en-charge", "Décompression chirurgicale", "treatment", 5,
-    "Lésion médullaire incomplète par compression : principe du traitement ?",
-    ["Décompression et stabilisation chirurgicale", "Chirurgie de décompression", "Décompression"],
+    "Traumatisme du rachis, déficit médullaire incomplet : quel traitement ?",
+    ["Décompression et stabilisation chirurgicale"],
     ["Précoce", "Pas de corticoïdes", "PAM maintenue"],
     "Délai",
     "Une compression médullaire traumatique relève d’une décompression-stabilisation précoce ; maintien de la PAM ; pas de corticoïdes.",
-    ATLS))
+    ATLS, saisie=unique("+Décompression et stabilisation chirurgicale", "Corset et rééducation", "Corticoïdes à forte dose seuls", "Traction cervicale prolongée")))
 
 # Crâne
 C(Carte("tc-def", "334-51", "scores", "Gravité d’un traumatisme crânien", "match", 2,

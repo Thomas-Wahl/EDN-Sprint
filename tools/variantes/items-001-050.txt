@@ -14335,6 +14335,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 = Anomalie génétique grave et prévenable : qui doit informer les apparentés ? ⇒ Le patient
 ~ Variante génétique à risque découverte : à qui revient l’annonce à la famille ?
 ~ Apparentés à risque : qui les prévient en premier lieu ?
+- L’Agence de la biomédecine / Le procureur / Le centre de référence
 
 @ r61-gen-retentissement
 = Quels retentissements familiaux un diagnostic génétique entraîne-t-il ? ⇒ Culpabilité du parent transmetteur ; Dépistage proposé aux apparentés ; Questions sur les grossesses futures
@@ -14495,7 +14496,8 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Formule du caryotype d’un garçon porteur d’une trisomie 21 libre ? ⇒ 47,XY,+21
 ~ Comment s’écrit le caryotype d’un garçon trisomique 21 ?
 ~ Notation cytogénétique : garçon avec trois chromosomes 21 ?
-~ Écris la formule chromosomique d’une trisomie 21 libre masculine.
+~ Quelle formule chromosomique a une trisomie 21 libre masculine ?
+- 47,XY,+18 / 45,X / 47,XY,+13
 
 @ r61-t21-g3-car1
 = Amniocentèse : précautions et risques ? ⇒ Consentement écrit ; Anti-D si femme Rh négatif ; Risque de fausse couche
@@ -14515,10 +14517,11 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Suivi d’un adulte porteur de trisomie 21 : quels points contrôler ?
 
 @ r61-t21-libre
-= Mécanisme chromosomique le plus fréquent de la trisomie 21 ? ⇒ Trisomie libre
-~ Trisomie 21 : anomalie chromosomique dans 95 % des cas ?
-~ Erreur de ségrégation des chromosomes 21 à la méiose : quel type de trisomie ?
-~ Trois chromosomes 21 séparés au caryotype : comment nommer cette trisomie ?
+= Mécanisme chromosomique le plus fréquent de la trisomie 21 ? ⇒ Non-disjonction méiotique
+~ Trisomie 21 : quel accident chromosomique dans 95 % des cas ?
+~ Enfant trisomique 21, parents au caryotype normal : quel mécanisme habituel ?
+~ Trois chromosomes 21 séparés au caryotype : quel mécanisme ?
+- Isochromosome 21 / Expansion de triplets / Disomie uniparentale
 
 @ r61-t21-n2-fmr1
 = X fragile et prémutation : vrai ou faux ? ⇒ Vrai/Faux

@@ -20,11 +20,11 @@ C(Carte("sep-epid", "104-01", "sante-publique", "Épidémiologie de la SEP", "tr
                           "V C’est la première cause de handicap non traumatique du jeune | C’est une cause rare de handicap chez le jeune")))
 C(Carte("sep-physio", "104-02", "mecanismes", "Physiopathologie de la SEP", "recall", 3,
     "Mécanisme lésionnel de la sclérose en plaques ?",
-    ["Démyélinisation inflammatoire auto-immune", "Démyélinisation", "Inflammation auto-immune du SNC"],
+    ["Démyélinisation inflammatoire auto-immune"],
     ["Lymphocytes T et B", "Substance blanche du SNC", "Neurodégénérescence axonale"],
     "Myéline",
     "La SEP est une maladie inflammatoire auto-immune du système nerveux central, avec démyélinisation multifocale et perte axonale progressive ; facteurs génétiques (HLA-DR15) et environnementaux (EBV, tabac, vitamine D).",
-    CEN, precisions=[P("Virus le plus associé au risque de SEP ?", ["EBV", "Virus d’Epstein-Barr"])]))
+    CEN, precisions=[P("Virus le plus associé au risque de SEP ?", ["EBV", "Virus d’Epstein-Barr"])], saisie=unique("+Démyélinisation inflammatoire auto-immune", "Ischémie des petits vaisseaux", "Dépôts de protéine tau", "Infection virale des neurones")))
 C(Carte("sep-symptomes", "104-03", "signes", "Symptômes révélateurs de la SEP", "multi", 2,
     "Symptômes révélateurs fréquents d’une SEP ?",
     ["NORB, troubles sensitifs, déficit moteur, diplopie, ataxie, troubles urinaires"],
@@ -71,11 +71,11 @@ C(Carte("sep-poussee", "104-05", "seuils", "Définition d’une poussée", "rang
     MCD, saisie=curseur("Durée minimale", 24, 6, 72, 6, "heures")))
 C(Carte("sep-diag", "104-06", "scores", "Critères diagnostiques de SEP", "recall", 2,
     "Deux principes du diagnostic de sclérose en plaques ?",
-    ["Dissémination spatiale et temporelle", "Dissémination dans l’espace et le temps"],
+    ["Dissémination spatiale et temporelle"],
     ["Absence de meilleure explication", "IRM", "Bandes oligoclonales"],
     "Critères de McDonald",
     "Le diagnostic repose sur la dissémination dans l’espace et dans le temps des lésions, et l’absence d’autre explication (critères de McDonald 2017).",
-    MCD, precisions=[P("Nom des critères diagnostiques ?", ["McDonald", "Critères de McDonald"])]))
+    MCD, precisions=[P("Nom des critères diagnostiques ?", ["McDonald", "Critères de McDonald"])], saisie=unique("+Dissémination spatiale et temporelle", "Âge jeune et sexe féminin", "Fatigue et troubles urinaires", "Fièvre et syndrome méningé")))
 C(Carte("sep-dis", "104-14", "imagerie", "Dissémination spatiale et temporelle à l’IRM", "sort", 4,
     "Range chaque critère IRM : dissémination spatiale ou temporelle ?",
     ["Spatiale : lésions dans ≥ 2 zones typiques ; temporelle : lésions d’âges différents"],
@@ -123,18 +123,18 @@ C(Carte("sep-bilan-norb", "104-17", "imagerie", "Bilan d’une NORB", "multi", 3
                          "Angiographie coronaire", "Électromyogramme")))
 C(Carte("sep-norb-urgence", "104-18", "prises-en-charge", "NORB : urgence diagnostique", "action", 2,
     "Délai de prise en charge d’une baisse visuelle évoquant une NORB ?",
-    ["En urgence", "Avis ophtalmologique et neurologique urgent", "Urgence diagnostique"],
+    ["En urgence"],
     ["Éliminer un diagnostic différentiel grave", "Corticoïdes si invalidant", "IRM rapide"],
     "Sans attendre",
     "Une NORB menace la vision : bilan en urgence pour éliminer une compression, une neuropathie ischémique (Horton) et rechercher une SEP ; bolus de corticoïdes si invalidant.",
-    OPH))
+    OPH, saisie=unique("+En urgence", "Sous un mois", "Sous trois mois", "À la prochaine visite annuelle")))
 C(Carte("sep-norb-evol", "104-19", "complications", "Évolution d’une NORB", "recall", 4,
     "Évolution habituelle de l’acuité visuelle après une NORB ?",
-    ["Récupération en quelques semaines", "Récupération spontanée", "Bonne récupération"],
+    ["Récupération en quelques semaines"],
     ["Corticoïdes accélèrent sans changer le pronostic", "Risque de SEP selon l’IRM", "Pâleur papillaire séquellaire"],
     "Pronostic",
     "La récupération visuelle est habituellement bonne en quelques semaines ; le risque de SEP ultérieure dépend du nombre de lésions IRM.",
-    OPH))
+    OPH, saisie=unique("+Récupération en quelques semaines", "Cécité définitive", "Baisse progressive sur dix ans", "Perte de l’autre œil en un mois")))
 C(Carte("sep-norb-ddx", "104-20", "maladies", "Diagnostics différentiels de la NORB", "match", 4,
     "Associe chaque baisse visuelle à fond d’œil normal à sa cause",
     ["Appariement causes de baisse visuelle à FO normal"],
@@ -182,11 +182,11 @@ C(Carte("sep-poussee-tt", "104-11", "medicaments", "Traitement de la poussée", 
     HAS, precisions=[P("Examen à faire avant le bolus ?", ["Bandelette urinaire", "ECBU", "BU"])]))
 C(Carte("sep-fond", "104-11", "medicaments", "Traitements de fond", "recall", 4,
     "Objectif des traitements de fond de la SEP rémittente ?",
-    ["Réduire les poussées et le handicap", "Réduire la fréquence des poussées", "Immunomodulation"],
+    ["Réduire les poussées et le handicap"],
     ["Interférons, tériflunomide", "Natalizumab, anti-CD20", "Risque de LEMP sous natalizumab"],
     "Fond",
     "Les traitements de fond (interféron bêta, tériflunomide, natalizumab, anti-CD20…) réduisent la fréquence des poussées et l’accumulation du handicap ; ils ne guérissent pas.",
-    HAS))
+    HAS, saisie=unique("+Réduire les poussées et le handicap", "Guérir la maladie", "Calmer la spasticité", "Traiter la poussée en cours")))
 C(Carte("sep-complic", "104-12", "complications", "Complications de la SEP", "multi", 3,
     "Complications fréquentes de la SEP évoluée ?",
     ["Troubles vésico-sphinctériens, spasticité, fatigue, dépression, troubles cognitifs, douleurs"],

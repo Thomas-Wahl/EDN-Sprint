@@ -11,11 +11,11 @@ C = LOT.cartes.append
 
 C(Carte("cone", "93-01", "mecanismes", "Terminaison de la moelle en L1-L2", "recall", 4,
     "À quel niveau vertébral se termine la moelle spinale chez l’adulte ?",
-    ["L1-L2", "L1", "L1 L2", "Disque L1-L2"],
+    ["L1-L2"],
     ["Cône terminal", "En dessous : racines de la queue de cheval", "Atteinte périphérique sous ce niveau"],
     "Fin de la moelle",
     "La moelle se termine au cône terminal, en regard de L1-L2 ; en dessous, les racines forment la queue de cheval (atteinte périphérique).",
-    COLL))
+    COLL, saisie=unique("+L1-L2", "T10-T11", "L3-L4", "S1-S2")))
 C(Carte("trois-syndromes", "93-02", "signes", "Syndromes rachidien, lésionnel et sous-lésionnel", "match", 4,
     "Associe chaque syndrome de compression médullaire à ses signes.",
     ["Rachidien : douleur et raideur ; lésionnel : radiculalgie ; sous-lésionnel : pyramidal, sensitif, sphinctérien"],

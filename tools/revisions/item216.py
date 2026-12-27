@@ -113,11 +113,11 @@ C(Carte("hem-fibri", "216-06", "biologie", "Fibrinogène", "range", 3,
     SFH, saisie=curseur("Fibrinogène", 1, 0, 4, 0.5, "g/L")))
 C(Carte("hem-urgence", "216-06", "prises-en-charge", "Saignement sous AVK", "treatment", 3,
     "Hémorragie grave sous AVK : traitement immédiat ?",
-    ["CCP et vitamine K", "Concentré de complexe prothrombinique", "PPSB et vitamine K"],
+    ["CCP et vitamine K"],
     ["25 UI/kg", "INR cible < 1,5", "Associer un traitement plus lent"],
     "Antagonisation",
     "Hémorragie grave sous AVK : concentrés de complexe prothrombinique (CCP, 25 UI/kg) et vitamine K 10 mg, contrôle de l’INR à 30 minutes.",
-    GFHT))
+    GFHT, saisie=unique("+CCP et vitamine K", "Plasma frais congelé seul", "Sulfate de protamine", "Acide tranexamique")))
 C(Carte("hem-const-acq", "216-07", "etiologies", "Déficits constitutionnels ou acquis", "sort", 4,
     "Range chaque situation : déficit constitutionnel ou acquis ?",
     ["Constitutionnel : hémophilie, Willebrand ; acquis : AVK, insuffisance hépatique, CIVD"],

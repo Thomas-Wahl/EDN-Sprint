@@ -378,10 +378,11 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Fièvre, polypnée, crépitants à 4 ans : quelle imagerie d’abord ?
 
 @ r61-dysp-epuisement
-= Bradypnée et somnolence chez un patient en détresse respiratoire : quel signe ? ⇒ Épuisement respiratoire
-~ Patient dyspnéique qui respire de moins en moins vite et s’endort : que craindre ?
+= Bradypnée et somnolence au cours d’une détresse respiratoire : que craindre ? ⇒ Un épuisement
+~ Patient dyspnéique qui respire de moins en moins vite et s’endort : comment l’interpréter ?
 ~ Ralentissement respiratoire avec somnolence dans une détresse : que traduit-il ?
 ~ Détresse respiratoire puis respiration lente et somnolence : que signifie ce tournant ?
+- Une réponse au traitement / Une fièvre débutante / Une hyperventilation d’angoisse
 
 @ r61-dysp-etio-aigue
 = Associe chaque tableau à sa cause de dyspnée aiguë ⇒ Appariement des causes de dyspnée aiguë
@@ -3595,7 +3596,8 @@ x Un antibiotique est donné à chaque fois ⇄ Un antibiotique se donne surtout
 = Critère spirométrique qui définit la BPCO ? ⇒ VEMS/CVF < 0,7 après bronchodilatateur
 ~ Quel rapport spirométrique prouve une BPCO ?
 ~ EFR après salbutamol : quel seuil retient-on pour la BPCO ?
-~ Tiffeneau et BPCO : quelle valeur ?
+~ Fumeur de 60 ans qui s’essouffle : quel résultat d’EFR affirme la BPCO ?
+- VEMS/CVF < 0,9 avant bronchodilatateur / Gain de VEMS de 200 mL / CPT < 80 %
 
 @ r61-bpco-diag
 = Éléments du diagnostic de BPCO ? ⇒ Dyspnée d’effort ; Toux et expectoration chroniques ; Spirométrie obstructive
@@ -6725,6 +6727,7 @@ x Le PTI de l’enfant devient souvent chronique ⇄ Le PTI de l’enfant guéri
 ~ PTI qui saigne des gencives, plaquettes à 8 G/L : que donner ?
 ~ Purpura immunologique hémorragique de l’adulte : quels médicaments en premier ?
 ~ Bulles buccales, 6 G/L de plaquettes, moelle riche : quelle association débuter ?
+- Rituximab seul / Acide folique / Héparine et antiagrégant
 
 @ r61-thr-purpura
 = Caractéristiques d’un purpura thrombopénique ? ⇒ Ne s’efface pas à la vitropression ; Plan, non infiltré ; Pétéchies et ecchymoses
@@ -8234,6 +8237,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Patient sous warfarine qui fait un hématome cérébral : que perfuser ?
 ~ Comment annuler en urgence l’effet d’un AVK ?
 ~ INR à 6 et hémorragie intracrânienne : quel traitement administrer ?
+- Vitamine K orale seule / Idarucizumab / Concentré de fibrinogène
 
 @ r61-hem-v-citrate
 = Plaquettes à 40 G/L sur EDTA, aucun saignement : premier examen ? ⇒ Tube citraté
@@ -11613,6 +11617,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ Enfant de {4-12} ans : quand sa tension est-elle trop haute ?
 ~ HTA pédiatrique : quel repère remplace 140/90 ?
 ~ Courbes de tension de l’enfant : au-dessus de quelle valeur est-il hypertendu ?
+- PA ≥ 50e percentile / PA ≥ 120/70 mmHg / PA ≥ 60e percentile
 
 @ r61-hta-enfant-mesure
 = Mesure de la PA de l’enfant : vrai ou faux ? ⇒ Brassard adapté (2/3 du bras), au calme, au bras droit, une fois par an dès 3 ans
@@ -11852,6 +11857,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ À partir de quand une HTA est-elle dite résistante ?
 ~ Tension encore haute malgré combien de médicaments parle-t-on de résistance ?
 ~ HTA résistante : quels médicaments ont échoué ?
+- Échec d’une trithérapie sans diurétique / Échec de deux classes associées / Échec d’un bêtabloquant seul
 
 @ r61-hta-s-ei1
 = IEC : contre-indication vasculaire ? ⇒ Sténose bilatérale des artères rénales

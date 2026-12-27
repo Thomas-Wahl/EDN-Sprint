@@ -19,11 +19,11 @@ C(Carte("kbp-histo", "309-01", "maladies", "Types histologiques des cancers bron
                             ("Carcinome à petites cellules", "Neuroendocrine, très évolutif"))))
 C(Carte("kbp-epid", "309-02", "sante-publique", "Mortalité par cancer du poumon", "recall", 2,
     "Rang du cancer du poumon parmi les causes de décès par cancer en France ?",
-    ["Premier", "1er", "Première cause"],
+    ["Premier"],
     ["≈ 33 000 décès par an", "Hausse chez la femme", "Diagnostic souvent tardif"],
     "Mortalité",
     "Le cancer du poumon est la première cause de décès par cancer (≈ 33 000/an) ; son incidence augmente chez la femme ; survie à 5 ans ≈ 20 %.",
-    INCA))
+    INCA, saisie=unique("+Premier", "Deuxième", "Troisième", "Cinquième")))
 C(Carte("kbp-tabac", "309-03", "etiologies", "Tabac", "recall", 1,
     "Premier facteur de risque du cancer bronchique ?",
     ["Tabac", "Tabagisme", "Tabagisme actif"],
@@ -142,11 +142,11 @@ C(Carte("kbp-molec", "309-10", "biologie", "Biologie moléculaire de l’adénoc
     IFCT, saisie=multiple("+Mutation EGFR", "+Réarrangement ALK", "+Expression de PD-L1", "+Réarrangement ROS1", "Mutation JAK2", "Mutation HFE")))
 C(Carte("kbp-pec-local", "309-11", "prises-en-charge", "Lobectomie avec curage", "procedure", 3,
     "Traitement de référence d’un cancer non à petites cellules localisé chez un patient opérable ?",
-    ["Lobectomie avec curage ganglionnaire", "Chirurgie", "Lobectomie"],
+    ["Lobectomie avec curage ganglionnaire"],
     ["Stades I-II", "Radiothérapie stéréotaxique si inopérable", "Chimiothérapie adjuvante selon le stade"],
     "Localisé",
     "Stades localisés : lobectomie avec curage médiastinal ; radiothérapie stéréotaxique si inopérable ; stade III : radiochimiothérapie puis immunothérapie.",
-    IFCT))
+    IFCT, saisie=unique("+Lobectomie avec curage ganglionnaire", "Chimiothérapie seule", "Immunothérapie seule", "Surveillance par scanner")))
 C(Carte("kbp-pec-meta", "309-11", "prises-en-charge", "Cancer bronchique métastatique", "sort", 4,
     "Range chaque traitement : selon la cible moléculaire ou en l’absence de cible ?",
     ["Cible : inhibiteur de tyrosine kinase ; sans cible : immunothérapie ± chimiothérapie"],

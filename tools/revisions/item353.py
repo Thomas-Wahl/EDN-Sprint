@@ -40,11 +40,11 @@ C(Carte("sui-urgence", "353-05", "signes", "Urgence suicidaire élevée", "signs
                            "Demande d’aide spontanée", "Projets d’avenir")))
 C(Carte("sui-hospit", "353-09", "prises-en-charge", "Hospitalisation en cas d’urgence élevée", "action", 3,
     "Urgence suicidaire élevée : quelle orientation ?",
-    ["Hospitalisation", "Hospitalisation en urgence"],
+    ["Hospitalisation"],
     ["Ne pas laisser le patient seul", "Sans consentement si refus", "Retrait des moyens létaux"],
     "Orientation",
     "Une urgence élevée impose l’hospitalisation, sans laisser le patient seul ; en cas de refus avec risque imminent, soins sans consentement.",
-    CRISE, precisions=[P("Mesure si refus et danger imminent ?", saisie=unique("+Soins psychiatriques sans consentement", "Sortie contre avis médical", "Rendez-vous à une semaine"))]))
+    CRISE, precisions=[P("Mesure si refus et danger imminent ?", saisie=unique("+Soins psychiatriques sans consentement", "Sortie contre avis médical", "Rendez-vous à une semaine"))], saisie=unique("+Hospitalisation", "Rendez-vous sous quinze jours", "Ordonnance d’antidépresseur", "Rappel le lendemain")))
 C(Carte("sui-question", "353-07", "prises-en-charge", "Parler du suicide", "truefalse", 3,
     "Entretien avec un patient suicidaire : vrai ou faux ?",
     ["Demander directement les idées suicidaires n’augmente pas le risque"],
@@ -85,11 +85,11 @@ C(Carte("sui-recontact", "353-06", "prises-en-charge", "Recontact après tentati
     ADO))
 C(Carte("sui-moyens", "353-06", "sante-publique", "Restriction des moyens létaux", "recall", 4,
     "Mesure de prévention primaire du suicide la plus efficace en population ?",
-    ["Restriction des moyens létaux", "Restriction de l’accès aux moyens", "Limiter l’accès aux moyens"],
+    ["Restriction des moyens létaux"],
     ["Armes, médicaments, ponts", "Conditionnement des médicaments", "Sécurisation des lieux"],
     "Prévention",
     "Limiter l’accès aux moyens (armes, médicaments, lieux) est l’une des mesures de prévention les plus efficaces.",
-    ADO))
+    ADO, saisie=unique("+Restriction des moyens létaux", "Antidépresseurs en prévention", "Affiches dans les écoles", "Dépistage par questionnaire")))
 
 SPF = ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide")
 

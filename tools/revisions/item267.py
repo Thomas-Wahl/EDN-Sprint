@@ -173,11 +173,11 @@ C(Carte("k-ecg-sequence", "267-13", "imagerie", "Séquence ECG de l’hyperkali�
                        "Aspect sinusoïdal")))
 C(Carte("k-faiblesse", "267-12", "signes", "Faiblesse musculaire de l’hyperkaliémie", "recall", 5,
     "Quel signe neuromusculaire accompagne une hyperkaliémie sévère ?",
-    ["Faiblesse musculaire", "Paralysie flasque", "Faiblesse musculaire flasque"],
+    ["Faiblesse musculaire"],
     ["Paresthésies", "Atteinte ascendante"],
     "Membres inférieurs d’abord",
     "L’hyperkaliémie sévère peut donner paresthésies et faiblesse musculaire voire paralysie flasque ascendante.",
-    UKKA, historique="edn-267-faiblesse-k-haut"))
+    UKKA, historique="edn-267-faiblesse-k-haut", saisie=unique("+Faiblesse musculaire", "Tétanie", "Myoclonies", "Rigidité")))
 C(Carte("k-medicaments", "267-14", "etiologies", "Médicaments hyperkaliémiants", "signs", 4,
     "Quels médicaments favorisent une hyperkaliémie ?",
     ["IEC, ARA II, spironolactone, AINS, triméthoprime"],
@@ -312,11 +312,11 @@ C(Carte("na-causes", "267-26", "etiologies", "Causes d’hyponatrémie", "signs"
                         "Diabète insipide", "Hyperaldostéronisme primaire"), historique="edn-267-sodium-thiazide"))
 C(Carte("na-mecanisme", "267-24", "mecanismes", "Hyperhydratation intracellulaire", "recall", 6,
     "Quel secteur est hyperhydraté dans une hyponatrémie hypotonique ?",
-    ["Intracellulaire", "Hyperhydratation intracellulaire", "Secteur intracellulaire"],
+    ["Intracellulaire"],
     ["L’eau suit l’osmolalité", "Œdème cérébral"],
     "Hypotonie plasmatique",
     "Une hyponatrémie hypotonique fait entrer l’eau dans les cellules : hyperhydratation intracellulaire, d’où l’œdème cérébral.",
-    NA, historique="edn-267-sodium-glucose"))
+    NA, historique="edn-267-sodium-glucose", saisie=unique("+Intracellulaire", "Extracellulaire", "Plasmatique", "Interstitiel")))
 C(Carte("na-hypertonique", "267-27", "medicaments", "Sérum salé hypertonique (NaCl 3 %)", "treatment", 5,
     "Hyponatrémie avec convulsions : quel soluté administrer en urgence ?",
     ["Sérum salé hypertonique", "NaCl hypertonique", "NaCl hypertonique à 3 %", "Chlorure de sodium hypertonique"],
@@ -354,11 +354,11 @@ C(Carte("na-hyper-seuil", "267-29", "seuils", "Hypernatrémie : Na⁺ > 145 mmol
     NA, saisie=curseur("Natrémie", 145, 130, 160, 1, "mmol/L"), historique="edn-267-hypernatremie-seuil"))
 C(Carte("na-deshydratation-ic", "267-30", "mecanismes", "Déshydratation intracellulaire", "recall", 4,
     "Quel secteur est déshydraté dans une hypernatrémie ?",
-    ["Intracellulaire", "Déshydratation intracellulaire", "Secteur intracellulaire"],
+    ["Intracellulaire"],
     ["Bilan d’eau négatif", "Soif intense"],
     "Hyperosmolalité plasmatique",
     "L’hypernatrémie traduit un déficit en eau : l’eau sort des cellules, d’où la déshydratation intracellulaire.",
-    NA, historique="edn-267-deficit-eau"))
+    NA, historique="edn-267-deficit-eau", saisie=unique("+Intracellulaire", "Extracellulaire", "Plasmatique", "Interstitiel")))
 C(Carte("na-hyper-signes", "267-31", "signes", "Signes de gravité de l’hypernatrémie", "signs", 5,
     "Quels signes témoignent d’une hypernatrémie grave ?",
     ["Troubles de conscience, convulsions, hémorragies cérébrales"],
@@ -384,11 +384,11 @@ C(Carte("na-hyper-causes", "267-32", "etiologies", "Causes d’hypernatrémie", 
                         "+Hyperglycémie avec glycosurie", "SIADH", "Potomanie")))
 C(Carte("na-hyper-ttt", "267-33", "prises-en-charge", "Traitement de l’hypernatrémie", "action", 5,
     "Hypernatrémie sans choc : quel principe de traitement ?",
-    ["Apport d’eau", "Apport d’eau libre", "Soluté glucosé à 5 %"],
+    ["Apport d’eau"],
     ["Correction progressive", "Per os si possible"],
     "Compenser le déficit en eau",
     "Apport d’eau libre (per os, ou glucosé 5 % IV), correction progressive ; en cas de choc, restaurer d’abord la volémie par du sérum salé isotonique.",
-    NA, historique="edn-267-choc-hypernatremie"))
+    NA, historique="edn-267-choc-hypernatremie", saisie=unique("+Apport d’eau", "Restriction hydrique", "Sérum salé hypertonique", "Furosémide seul")))
 C(Carte("osmolalite", "267-24", "scores", "Osmolalité plasmatique calculée", "recall", 5,
     "Comment nomme-t-on 2 × Na⁺ + glycémie (mmol/L) ?",
     ['Osmolalité', 'Osmolalité plasmatique calculée', 'Osmolalité calculée', 'Osmolarité calculée'],
@@ -414,11 +414,11 @@ C(Carte("ca-ionise", "267-34", "biologie", "Calcium ionisé", "exam", 4,
     CA, historique="edn-267-calcium-ionise"))
 C(Carte("ca-alcalose", "267-35", "mecanismes", "Alcalose et baisse du calcium ionisé", "recall", 7,
     "Pourquoi une alcalose aiguë provoque-t-elle une tétanie à calcémie totale normale ?",
-    ["Baisse du calcium ionisé", "Liaison accrue du calcium à l’albumine"],
+    ["Baisse du calcium ionisé"],
     ["Hyperventilation", "Calcémie mesurée normale"],
     "pH",
     "L’alcalose augmente la liaison du calcium à l’albumine et diminue le calcium ionisé.",
-    CA, historique="edn-267-alcalose-calcium"))
+    CA, historique="edn-267-alcalose-calcium", saisie=unique("+Baisse du calcium ionisé", "Fuite urinaire de calcium", "Carence en vitamine D", "Hausse du magnésium")))
 C(Carte("ca-signes", "267-36", "signes", "Signes cliniques de l’hypocalcémie", "signs", 4,
     "Quels signes cliniques évoquent une hypocalcémie ?",
     ["Paresthésies, tétanie, signes de Chvostek et de Trousseau"],

@@ -37,11 +37,11 @@ C(Carte("mtev-echodoppler", "226-07", "imagerie", "Écho-doppler veineux", "imag
     ESC))
 C(Carte("mtev-haut-risque", "226-05", "maladies", "EP à haut risque", "diagnosis", 3,
     "EP avec choc ou hypotension persistante : quelle catégorie de risque ?",
-    ["Haut risque", "EP à haut risque", "EP grave"],
+    ["Haut risque"],
     ["Ex-« EP massive »", "Échocardiographie au lit", "Thrombolyse"],
     "Instabilité",
     "L’EP à haut risque associe choc ou hypotension persistante ; l’échocardiographie au lit montre une dysfonction VD et la thrombolyse est indiquée.",
-    ESC, precisions=[P("Traitement de reperfusion ?", ["Thrombolyse", "Fibrinolyse", "Thrombolyse systémique"])]))
+    ESC, precisions=[P("Traitement de reperfusion ?", ["Thrombolyse", "Fibrinolyse", "Thrombolyse systémique"])], saisie=unique("+Haut risque", "Faible risque", "Risque intermédiaire faible", "Risque intermédiaire élevé")))
 C(Carte("mtev-pesi", "226-09", "scores", "Score sPESI", "recall", 4,
     "Score pronostique qui identifie l’EP pouvant être traitée en ambulatoire ?",
     ["sPESI", "PESI", "PESI simplifié"],

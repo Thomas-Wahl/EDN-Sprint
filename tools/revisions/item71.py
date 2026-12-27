@@ -20,11 +20,11 @@ C(Carte("tca-def", "71-01", "maladies", "Troubles des conduites alimentaires", "
                     b=["Boulimie", "Hyperphagie boulimique"])))
 C(Carte("tca-physio", "71-02", "mecanismes", "Physiopathologie des TCA", "recall", 4,
     "Modèle étiopathogénique des troubles des conduites alimentaires ?",
-    ["Multifactoriel", "Biopsychosocial", "Modèle biopsychosocial"],
+    ["Multifactoriel"],
     ["Prédisposition génétique", "Facteurs déclenchants", "Facteurs de maintien : dénutrition"],
     "Plurifactoriel",
     "Modèle biopsychosocial : vulnérabilité génétique et neurobiologique, traits de personnalité (perfectionnisme), facteurs déclenchants (régime, puberté) et facteurs d’entretien (effets de la dénutrition).",
-    AESP))
+    AESP, saisie=unique("+Multifactoriel", "Infectieux", "Monogénique", "Auto-immun")))
 C(Carte("am-epid", "71-03", "sante-publique", "Épidémiologie de l’anorexie mentale", "truefalse", 3,
     "Anorexie mentale : vrai ou faux ?",
     ["Femme jeune, début à l’adolescence, mortalité la plus élevée des troubles psychiatriques"],
@@ -72,11 +72,11 @@ C(Carte("am-comorb", "71-07", "maladies", "Comorbidités de l’anorexie", "mult
                           "Trouble bipolaire de type 1", "Schizophrénie")))
 C(Carte("am-evol", "71-08", "complications", "Évolution de l’anorexie mentale", "recall", 4,
     "Proportion approximative de guérison d’une anorexie mentale à long terme ?",
-    ["Environ la moitié", "50 %", "Un sur deux"],
+    ["Environ 50 %"],
     ["Un tiers d’améliorations partielles", "20 % de chronicisation", "Mortalité ≈ 5 % à 10 ans"],
     "Pronostic",
     "≈ 50 % de guérison, 30 % d’améliorations partielles, 20 % de formes chroniques ; la prise en charge précoce améliore le pronostic.",
-    HAS))
+    HAS, saisie=unique("+Environ 50 %", "Environ 5 %", "Environ 15 %", "Environ 95 %")))
 C(Carte("am-bilan", "71-09", "biologie", "Bilan de l’anorexie mentale", "multi", 3,
     "Examens complémentaires du bilan d’une anorexie mentale ?",
     ["Ionogramme, phosphore, glycémie, NFS, bilan hépatique, ECG, ostéodensitométrie"],
@@ -124,11 +124,11 @@ C(Carte("am-sri", "71-14", "complications", "Syndrome de renutrition inappropri�
     HAS, precisions=[P("Vitamine à donner avant la renutrition ?", ["Thiamine", "Vitamine B1"])]))
 C(Carte("bou-epid", "71-15", "sante-publique", "Épidémiologie de la boulimie", "recall", 3,
     "Âge habituel de début de la boulimie ?",
-    ["Fin de l’adolescence", "18-20 ans", "Adulte jeune"],
+    ["Vers 18 ans"],
     ["Prévalence ≈ 1,5 %", "Femmes surtout", "Poids normal le plus souvent"],
     "Début",
     "La boulimie touche ≈ 1,5 % des femmes, débute à la fin de l’adolescence ou chez l’adulte jeune, souvent après une période de restriction.",
-    HASB))
+    HASB, saisie=unique("+Vers 18 ans", "Vers 8 ans", "Vers 35 ans", "Vers 50 ans")))
 C(Carte("bou-diag", "71-16", "maladies", "Boulimie", "diagnosis", 2,
     "Crises d’hyperphagie avec perte de contrôle suivies de vomissements provoqués, poids normal ?",
     ["Boulimie", "Boulimie nerveuse"],
@@ -203,11 +203,11 @@ C(Carte("bou-medic", "71-25", "medicaments", "Fluoxétine dans la boulimie", "tr
     HASB))
 C(Carte("bou-nutri", "71-26", "prises-en-charge", "Principes nutritionnels de la boulimie", "recall", 3,
     "Principe nutritionnel central de la prise en charge de la boulimie ?",
-    ["Régularisation des repas", "Trois repas et collations", "Rythme alimentaire régulier"],
+    ["Régularisation des repas"],
     ["Arrêter la restriction", "La restriction entretient les crises", "Diététicien"],
     "Structure",
     "La restriction entretient les crises : rétablir trois repas et des collations réguliers, sans aliments interdits, avec un diététicien.",
-    HASB))
+    HASB, saisie=unique("+Régularisation des repas", "Régime hypocalorique", "Suppression des sucres", "Jeûne du lendemain")))
 C(Carte("hb-epid", "71-27", "sante-publique", "Épidémiologie de l’hyperphagie boulimique", "recall", 3,
     "TCA le plus fréquent dans la population générale ?",
     ["Hyperphagie boulimique", "Binge eating disorder"],

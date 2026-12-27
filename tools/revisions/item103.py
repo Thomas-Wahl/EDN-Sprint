@@ -10,12 +10,12 @@ LOT = Lot(items=[103], theme={103: "orl"}, icone={103: "ear"}, etiquette={103: "
 C = LOT.cartes.append
 
 C(Carte("vert-meca", "103-01", "mecanismes", "Syndrome vestibulaire aigu", "recall", 4,
-    "Mécanisme d’un syndrome vestibulaire aigu périphérique ?",
-    ["Asymétrie du tonus vestibulaire", "Déséquilibre entre les deux vestibules", "Asymétrie vestibulaire"],
+    "Grand vertige aigu d’origine périphérique : quel mécanisme ?",
+    ["Asymétrie du tonus vestibulaire"],
     ["Nystagmus vers le côté sain", "Compensation centrale", "Déviation vers le côté atteint"],
     "Déséquilibre",
     "Une atteinte vestibulaire unilatérale crée une asymétrie de tonus : nystagmus battant vers le côté sain, déviations posturales vers le côté lésé ; le cerveau compense en quelques semaines.",
-    CFORL))
+    CFORL, saisie=unique("+Asymétrie du tonus vestibulaire", "Lésion du cervelet", "Chute du débit carotidien", "Excitation des deux cochlées")))
 C(Carte("vert-def", "103-02", "signes", "Vertige", "diagnosis", 1,
     "Illusion de mouvement rotatoire de l’environnement ou de soi : quel symptôme ?",
     ["Vertige"],

@@ -25,11 +25,11 @@ C(Carte("syn-eme-def", "342-01", "seuils", "Définition opérationnelle de l’�
     SFMU, saisie=curseur("Durée", 5, 1, 30, 1, "min")))
 C(Carte("syn-mecanisme", "342-02", "mecanismes", "Hypoperfusion cérébrale globale", "recall", 3,
     "Mécanisme commun à toute syncope ?",
-    ["Hypoperfusion cérébrale globale transitoire", "Hypoperfusion cérébrale", "Baisse du débit sanguin cérébral"],
+    ["Hypoperfusion cérébrale globale transitoire"],
     ["Chute tensionnelle", "Pompe ou vaisseaux", "Quelques secondes suffisent"],
     "Mécanisme",
     "La syncope résulte d’une hypoperfusion cérébrale globale transitoire, par baisse du débit cardiaque ou des résistances périphériques.",
-    ESC))
+    ESC, saisie=unique("+Hypoperfusion cérébrale globale transitoire", "Décharge neuronale excessive", "Ischémie d’un territoire carotidien", "Hypoglycémie brutale")))
 C(Carte("syn-interro", "342-03", "signes", "Interrogatoire d’une perte de connaissance", "multi", 2,
     "Éléments d’interrogatoire à recueillir après une perte de connaissance ?",
     ["Circonstances, prodromes, témoins, récupération, antécédents, traitements"],
@@ -89,11 +89,11 @@ C(Carte("syn-causes", "342-07", "etiologies", "Causes de syncope", "match", 3,
                             ("Brutale, sans prodrome, BAV sur l’ECG", "Rythmique"))))
 C(Carte("syn-effort", "342-10", "signes", "Syncope d’effort", "diagnosis", 2,
     "Syncope survenant pendant l’effort : quelle origine craindre ?",
-    ["Cardiaque", "Origine cardiaque", "Syncope cardiaque"],
+    ["Cardiaque"],
     ["Rétrécissement aortique", "Cardiomyopathie hypertrophique", "Trouble du rythme"],
     "Pendant l’effort",
     "Une syncope pendant l’effort est cardiaque jusqu’à preuve du contraire (RA serré, CMH, trouble du rythme) : hospitalisation et échocardiographie.",
-    ESC, precisions=[P("Examen à faire en urgence ?", ["Échocardiographie", "ETT", "Échographie cardiaque"])]))
+    ESC, precisions=[P("Examen à faire en urgence ?", ["Échocardiographie", "ETT", "Échographie cardiaque"])], saisie=unique("+Cardiaque", "Réflexe", "Psychogène", "Épileptique")))
 C(Carte("syn-gravite", "342-10", "signes", "Syncope à haut risque", "multi", 3,
     "Éléments de haut risque d’une syncope imposant une hospitalisation ?",
     ["Syncope d’effort ou couchée, palpitations, cardiopathie, ECG anormal"],
@@ -133,11 +133,11 @@ C(Carte("syn-holter", "342-13", "imagerie", "Moniteur implantable", "exam", 4,
     ESC, precisions=[P("Test qui reproduit une syncope vasovagale ?", ["Tilt-test", "Test d’inclinaison", "Table basculante"])]))
 C(Carte("syn-avis", "342-14", "prises-en-charge", "Avis spécialisé en urgence", "action", 3,
     "Perte de connaissance suivie d’un déficit moteur persistant : quel avis urgent ?",
-    ["Neurologique", "Avis neurologique", "Alerte thrombolyse", "Neurologue"],
+    ["Neurologique"],
     ["Ce n’est pas une syncope", "Imagerie cérébrale urgente", "AVC ou paralysie de Todd"],
     "Déficit persistant",
     "Un déficit neurologique persistant après un malaise impose une alerte AVC et un avis neurologique ; un ECG à risque impose un avis cardiologique ; un état de mal, le réanimateur.",
-    ESC))
+    ESC, saisie=unique("+Neurologique", "Cardiologique", "ORL", "Psychiatrique")))
 C(Carte("syn-crise-gestes", "342-15", "prises-en-charge", "Gestes devant une crise généralisée", "order", 2,
     "Ordonne les gestes devant une crise tonico-clonique en cours",
     ["Protéger, chronométrer, PLS, glycémie"],
@@ -184,11 +184,11 @@ C(Carte("syn-crise-pec2", "342-21", "prises-en-charge", "Antiépileptique au lon
     ILAE, precisions=[P("Molécule contre-indiquée sauf échec des alternatives ?", ["Valproate", "Acide valproïque", "Dépakine"])]))
 C(Carte("syn-suivi-reflexe", "342-18", "prises-en-charge", "Prise en charge de la syncope réflexe", "action", 3,
     "Prise en charge d’une syncope vasovagale typique isolée ?",
-    ["Éducation et retour à domicile", "Rassurer et informer", "Retour à domicile"],
+    ["Éducation et retour à domicile"],
     ["Éviter les facteurs déclenchants", "Hydratation", "Contre-pression"],
     "Bénigne",
     "Une syncope réflexe typique, sans critère de gravité, relève d’un retour à domicile avec explications, éviction des déclencheurs et manœuvres de contre-pression.",
-    ESC))
+    ESC, saisie=unique("+Éducation et retour à domicile", "Holter ECG et hospitalisation", "Pose d’un pacemaker", "Traitement antiépileptique")))
 C(Carte("syn-suivi-rythmique", "342-17", "prises-en-charge", "Stimulateur cardiaque", "treatment", 4,
     "Syncope par BAV complet paroxystique : quel traitement ?",
     ["Pacemaker", "Stimulateur cardiaque", "Stimulation cardiaque définitive"],
@@ -198,18 +198,18 @@ C(Carte("syn-suivi-rythmique", "342-17", "prises-en-charge", "Stimulateur cardia
     ESC))
 C(Carte("syn-sympto", "342-16", "prises-en-charge", "Traitement symptomatique d’un malaise", "action", 2,
     "Premier geste devant un patient pâle et en sueurs qui fait un malaise vagal ?",
-    ["Allonger jambes surélevées", "Décubitus dorsal jambes surélevées", "Allonger le patient"],
+    ["Allonger, jambes surélevées"],
     ["Améliore le retour veineux", "Puis glycémie capillaire", "PLS si inconscient qui respire"],
     "Position",
     "Devant un malaise, allonger le patient jambes surélevées, contrôler pouls, pression artérielle et glycémie capillaire ; PLS si inconscient avec respiration.",
-    ESC))
+    ESC, saisie=unique("+Allonger, jambes surélevées", "Faire marcher lentement", "Asseoir, tête en arrière", "Donner un verre d’eau debout")))
 C(Carte("syn-suivi-hto", "342-19", "prises-en-charge", "Prise en charge de l’hypotension orthostatique", "action", 4,
     "Première mesure devant une hypotension orthostatique symptomatique d’un sujet âgé ?",
-    ["Réviser les traitements", "Revoir l’ordonnance", "Arrêt des médicaments hypotenseurs"],
+    ["Réviser les traitements"],
     ["Lever en plusieurs temps", "Hydratation, bas de contention", "Midodrine en dernier recours"],
     "Iatrogénie",
     "Revoir l’ordonnance (antihypertenseurs, alphabloquants, psychotropes), lever progressif, hydratation, contention veineuse ; midodrine si échec.",
-    ESC))
+    ESC, saisie=unique("+Réviser les traitements", "Prescrire de la fludrocortisone", "Poser un holter ECG", "Restreindre le sel")))
 
 LOT.combos += [
     ("Analyser le malaise", ["syn-def", "syn-interro", "syn-ecg", "syn-ecg-anomalies", "syn-gravite"]),

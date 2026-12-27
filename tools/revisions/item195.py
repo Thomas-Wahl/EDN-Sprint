@@ -47,11 +47,11 @@ C(Carte("acg-dose", "195-09", "seuils", "Dose initiale de prednisone", "value", 
     PNDS, saisie=curseur("Prednisone", 0.7, 0.1, 2, 0.1, "mg/kg/j")))
 C(Carte("acg-bio", "195-07", "biologie", "Biologie de l’ACG", "recall", 2,
     "Anomalie biologique quasi constante dans l’ACG ?",
-    ["Syndrome inflammatoire", "CRP élevée", "VS et CRP élevées"],
+    ["CRP élevée"],
     ["Marqueurs de l’inflammation", "Hémogramme", "Thrombocytose"],
     "Biologie",
     "Un syndrome inflammatoire (CRP, VS) est quasi constant, souvent avec anémie inflammatoire et thrombocytose.",
-    PNDS))
+    PNDS, saisie=unique("+CRP élevée", "ANCA positifs", "Facteur rhumatoïde positif", "CPK élevées")))
 C(Carte("acg-confirm", "195-08", "imagerie", "Confirmation de l’ACG", "match", 4,
     "Associe chaque examen à ce qu’il montre dans l’ACG.",
     ["Biopsie : panartérite granulomateuse ; écho-doppler : signe du halo ; TEP : aortite"],

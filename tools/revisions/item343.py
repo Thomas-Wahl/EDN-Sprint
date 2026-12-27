@@ -26,11 +26,11 @@ C(Carte("cfs-vs-demence", "343-01", "signes", "Confusion ou démence", "sort", 2
                     b=["Installation sur des années", "Vigilance normale", "Évolution progressive"])))
 C(Carte("cfs-epid", "343-02", "sante-publique", "Fréquence de la confusion", "recall", 4,
     "Fréquence approximative de la confusion chez les patients âgés hospitalisés ?",
-    ["Un patient sur trois", "20 à 30 %", "30 %"],
+    ["Environ 30 %"],
     ["Plus en postopératoire", "Plus en réanimation", "Sous-diagnostiquée"],
     "Hospitalisation",
     "La confusion touche 20 à 30 % des patients âgés hospitalisés, jusqu’à 50 % après chirurgie de hanche et plus de 70 % en réanimation ; elle est souvent méconnue (forme hypoactive).",
-    HAS))
+    HAS, saisie=unique("+Environ 30 %", "Environ 2 %", "Environ 5 %", "Environ 80 %")))
 C(Carte("cfs-clinique", "343-03", "signes", "Signes de la confusion", "multi", 2,
     "Signes cliniques d’un syndrome confusionnel ?",
     ["Inattention, désorientation, troubles de vigilance, propos incohérents, hallucinations, inversion du cycle"],

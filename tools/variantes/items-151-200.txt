@@ -1245,6 +1245,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Endocardite droite : où partent les emboles ?
 ~ Usager de drogues fébrile, valve tricuspide infectée : quel organe reçoit les emboles ?
 ~ Opacités excavées multiples et endocardite tricuspide : dans quel organe ?
+- Foie / Membres inférieurs / Rétine
 
 @ lot-152-14
 = Endocardite suspectée : quand débuter l’antibiothérapie dès les hémocultures prélevées ? ⇒ Sepsis ou choc septique ; Forte suspicion avec échographie évocatrice ; Indication chirurgicale urgente
@@ -1378,9 +1379,10 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 
 @ r61-ei-embole-cerebral
 = Localisation embolique de l’endocardite qui est la deuxième cause de décès ? ⇒ Cérébrale
-~ Endocardite : dans quel organe l’embole tue-t-il le plus ?
+~ Endocardite : quelle localisation d’embole tue le plus ?
 ~ Endocardite et hémiplégie brutale : quel territoire d’embolie ?
 ~ Quelle embolie systémique est la plus redoutée dans l’endocardite gauche ?
+- Fémorale / Rétinienne / Coronaire
 
 @ r61-ei-enterocoque
 = Endocardite à entérocoque : quelles portes d’entrée rechercher ? ⇒ Digestive ; Urinaire
@@ -1677,10 +1679,11 @@ x Une fièvre bien tolérée impose de traiter à l’aveugle ⇄ Une fièvre bi
 ~ Patient guéri d’une endocardite, soin dentaire prévu : quel niveau de risque ?
 
 @ r61-ei-strepto-oral
-= Porte d’entrée habituelle d’une endocardite à streptocoque oral ? ⇒ Bucco-dentaire
+= Endocardite à Streptococcus sanguinis : quelle porte d’entrée habituelle ? ⇒ Bucco-dentaire
 ~ Streptocoque viridans sur une valve : d’où vient-il ?
-~ Germe commensal de la bouche dans le sang : quelle porte d’entrée ?
+~ Valve infectée par un streptocoque viridans : quel foyer d’origine traiter ?
 ~ Endocardite à Streptococcus mutans : quelle porte d’entrée ?
+- Génitale / Pulmonaire / Cathéter veineux
 
 @ r61-ei-t-epi1
 = Endocardite infectieuse : vrai ou faux ? ⇒ Évaluer
@@ -3146,6 +3149,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Mode de contamination principal des pneumonies communautaires ? ⇒ Inhalation
 ~ Comment le germe d’une pneumonie arrive-t-il au poumon ?
 ~ Pneumonie communautaire : par quelle voie le microbe entre-t-il ?
+- Voie transcutanée / Traumatisme thoracique / Passage transdiaphragmatique
 
 @ r61-irb-pleuro-enfant
 = Enfant fébrile, opacité basale avec ligne bordante et comblement du cul-de-sac ? ⇒ Pleuropneumopathie
@@ -5575,9 +5579,10 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 
 @ r61-sep3-causes
 = Premier foyer infectieux responsable de choc septique chez l’adulte ? ⇒ Pulmonaire
-~ Quel organe est la source la plus fréquente d’un choc septique ?
+~ Quel foyer est la source la plus fréquente d’un choc septique ?
 ~ Choc septique de l’adulte : premier foyer à chercher ?
-~ Réanimation : quelle infection cause le plus de chocs septiques ?
+~ Réanimation : quel site infecté cause le plus de chocs septiques ?
+- Digestif / Osseux / Dentaire
 
 @ r61-sep3-complic
 = Examens qui recherchent les défaillances d’organe du choc septique ? ⇒ Créatinine ; Plaquettes ; Bilirubine
@@ -5709,8 +5714,9 @@ x Une CRP haute prouve une bactérie ⇄ Une CRP haute peut avoir d’autres cau
 @ r61-sep3-nosoc
 = Choc septique nosocomial sous ventilation mécanique : antibiothérapie probabiliste ? ⇒ Bêtalactamine antipyocyanique et amikacine
 ~ Pneumopathie sous ventilateur avec choc : quels antibiotiques d’emblée ?
-~ Choc septique acquis en réanimation : quelle association ?
+~ Choc septique acquis en réanimation : quels antibiotiques débuter ?
 ~ Comment couvrir P. aeruginosa et les BGN résistants dans un choc nosocomial ?
+- Métronidazole et ofloxacine / Amoxicilline-acide clavulanique / Linézolide seul
 
 @ r61-sep3-ov2-drep
 = Drépanocytose homozygote : mécanisme du risque d’infection fulminante à pneumocoque ? ⇒ Asplénie fonctionnelle
@@ -7670,6 +7676,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Fièvre et obstacle urétéral : quel geste en urgence ?
 ~ Pyélonéphrite sur calcul obstructif : que faire avant tout ?
 ~ PNA avec rein dilaté et tension basse : quel geste sauve le patient ?
+- Alpha-bloquant et tamisage / AINS et surveillance / Dialyse
 
 @ r61-iu-ov4-bu1
 = Homme, brûlures mictionnelles, bandelette urinaire négative : conduite ? ⇒ Demander un ECBU
@@ -22589,10 +22596,11 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ Que peut-on dire de l’évolution d’une PPR ?
 
 @ r61-acg-bio
-= Anomalie biologique quasi constante dans l’ACG ? ⇒ Syndrome inflammatoire
+= Anomalie biologique quasi constante dans l’ACG ? ⇒ CRP élevée
 ~ Que montre presque toujours la prise de sang dans une ACG ?
-~ Quel résultat normal ferait douter d’une ACG ?
-~ VS et ACG : quelle anomalie attend-on ?
+~ Quelle anomalie sanguine, si elle manque, fait douter d’une ACG ?
+~ Homme de 78 ans, ACG débutante : quelle anomalie au bilan sanguin ?
+- Anticorps anti-ADN positifs / Hypercalcémie / Thrombopénie
 
 @ r61-acg-c-def1
 = Artérite à cellules géantes : vrai ou faux ? ⇒ Vrai/Faux

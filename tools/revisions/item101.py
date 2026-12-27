@@ -158,11 +158,11 @@ C(Carte("pf-lyme", "101-05", "germes", "Borrelia burgdorferi", "recall", 3,
     CEN))
 C(Carte("pf-avc", "101-02", "maladies", "PF centrale d’AVC", "action", 2,
     "PF centrale brutale avec aphasie : conduite à tenir ?",
-    ["Alerte AVC", "Appel du 15", "Alerte thrombolyse"],
+    ["Appel du 15"],
     ["Front épargné", "Course contre la montre", "IRM en urgence"],
     "Brutal",
     "Une PF centrale brutale avec déficit associé est un AVC jusqu’à preuve du contraire : appel du 15 et filière neurovasculaire.",
-    CEN))
+    CEN, saisie=unique("+Appel du 15", "Corticoïdes dans les 72 heures", "Avis ORL sous huit jours", "Électromyogramme en urgence")))
 C(Carte("pf-otite", "101-05", "maladies", "PFP sur otite", "diagnosis", 4,
     "PFP progressive chez un patient avec otorrhée fétide chronique ?",
     ["Cholestéatome", "Otite chronique cholestéatomateuse"],

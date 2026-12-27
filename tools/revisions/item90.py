@@ -106,11 +106,11 @@ C(Carte("sal-sialites", "90-07", "etiologies", "Trois causes de sialites", "mult
                            "Adénome pléomorphe", "Hypothyroïdie")))
 C(Carte("sal-parot-bact", "90-07", "maladies", "Parotidite bactérienne", "treatment", 3,
     "Parotidite suppurée du sujet âgé déshydraté : traitement ?",
-    ["Antibiotiques et réhydratation", "Amoxicilline-acide clavulanique", "Antibiothérapie"],
+    ["Antibiotiques et réhydratation"],
     ["Pus au Sténon", "Staphylocoque", "Sialagogues"],
     "Hyposialie",
     "La parotidite bactérienne (staphylocoque) survient sur hyposialie : réhydratation, sialagogues, antibiothérapie (amoxicilline-acide clavulanique), soins de bouche.",
-    CFORL))
+    CFORL, saisie=unique("+Antibiotiques et réhydratation", "Antiviral et repos", "Parotidectomie d’emblée", "Corticoïdes et anticholinergique")))
 C(Carte("sal-lith-tt", "90-08", "prises-en-charge", "Traitement de la lithiase salivaire", "order", 4,
     "Ordonne la prise en charge d’une lithiase submandibulaire",
     ["Traiter la surinfection, puis sialendoscopie, puis chirurgie si échec"],

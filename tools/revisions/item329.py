@@ -18,18 +18,18 @@ C(Carte("tf-abo", "329-01", "mecanismes", "Système ABO", "match", 2,
     EFS, saisie=appariement(("Groupe A", "Anti-B"), ("Groupe B", "Anti-A"), ("Groupe O", "Anti-A et anti-B"), ("Groupe AB", "Aucun"))))
 C(Carte("tf-rh", "329-01", "mecanismes", "Système Rhésus et Kell", "recall", 3,
     "Antigènes érythrocytaires à respecter, avec l’ABO, chez une femme jeune ?",
-    ["RH et Kell", "Phénotype RH-Kell", "Rhésus et Kell"],
+    ["RH et Kell"],
     ["D, C, E, c, e", "Antigène très immunogène", "Prévenir l’allo-immunisation"],
     "Prévention des allo-anticorps",
     "On respecte l’ABO, le RH1 (D) et, chez la femme en âge de procréer et le polytransfusé, le phénotype RH-Kell complet pour prévenir l’allo-immunisation.",
-    EFS))
+    EFS, saisie=unique("+RH et Kell", "Duffy et Kidd", "MNS et Lewis", "HLA de classe I")))
 C(Carte("tf-regles", "329-02", "mecanismes", "Compatibilité ABO des CGR", "recall", 2,
     "Groupe de CGR transfusable en urgence vitale immédiate sans groupe connu ?",
-    ["O négatif", "O RH-1", "O Rh négatif", "O"],
+    ["O négatif"],
     ["Pas d’antigène A ni B", "Donneur universel de globules", "Plasma universel : AB"],
     "Donneur universel",
     "En urgence vitale immédiate, on transfuse des CGR O RH-1 (O positif chez l’homme) ; le plasma universel est AB.",
-    EFS, precisions=[P("Groupe du plasma universel ?", ["AB", "Plasma AB"])]))
+    EFS, precisions=[P("Groupe du plasma universel ?", ["AB", "Plasma AB"])], saisie=unique("+O négatif", "O positif", "AB négatif", "A négatif")))
 C(Carte("tf-regles-plasma", "329-02", "mecanismes", "Compatibilité du plasma", "truefalse", 3,
     "Règles de compatibilité ABO : vrai ou faux ?",
     ["CGR : anticorps du receveur ; plasma : anticorps du donneur"],
@@ -114,12 +114,12 @@ C(Carte("tf-rai", "329-09", "seuils", "Validité des RAI", "range", 3,
     "La RAI est valable 72 heures ; ce délai peut être étendu à 21 jours en l’absence de transfusion, grossesse ou greffe dans les 6 mois.",
     EFS, saisie=curseur("Validité", 72, 12, 168, 12, "heures")))
 C(Carte("tf-information", "329-09", "sante-publique", "Information du patient transfusé", "recall", 3,
-    "Document remis au patient après une transfusion ?",
-    ["Document d’information post-transfusionnelle", "Information écrite", "Attestation de transfusion"],
+    "Sortie d’un patient transfusé : que faut-il lui remettre ?",
+    ["Une information écrite"],
     ["Obligation légale", "Suivi", "Remis à la sortie"],
     "Traçabilité",
     "Le patient est informé avant, et reçoit après la transfusion un document précisant les produits reçus ; la traçabilité est obligatoire.",
-    ANSM))
+    ANSM, saisie=unique("+Une information écrite", "Une carte de groupe provisoire", "Une fiche de distribution nominative", "Un formulaire de don")))
 C(Carte("tf-ultime", "329-10", "biologie", "Contrôle ultime au lit", "order", 2,
     "Ordonne le contrôle au lit du patient avant transfusion de CGR",
     ["Identité, concordance documentaire, test de compatibilité ABO"],
@@ -130,11 +130,11 @@ C(Carte("tf-ultime", "329-10", "biologie", "Contrôle ultime au lit", "order", 2
                       "Débuter lentement et surveiller")))
 C(Carte("tf-surveillance", "329-10", "prises-en-charge", "Surveillance transfusionnelle", "recall", 2,
     "Période de surveillance la plus rapprochée au cours d’une transfusion ?",
-    ["15 premières minutes", "Premières minutes", "Début de transfusion"],
+    ["Les 15 premières minutes"],
     ["Pouls, PA, température", "Débit lent au départ", "Fiche de transfusion"],
     "Accidents précoces",
     "Surveillance clinique rapprochée les 15 premières minutes (accident ABO, anaphylaxie), puis régulière ; constantes avant, pendant et après.",
-    EFS))
+    EFS, saisie=unique("+Les 15 premières minutes", "La deuxième heure", "La dernière demi-heure", "Le lendemain matin")))
 C(Carte("tf-hemolyse", "329-11", "complications", "Accident hémolytique ABO", "diagnosis", 2,
     "Frissons, douleurs lombaires, hypotension dès le début d’une transfusion de CGR ?",
     ["Accident hémolytique ABO", "Incompatibilité ABO", "Hémolyse aiguë"],

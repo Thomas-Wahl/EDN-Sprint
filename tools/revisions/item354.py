@@ -78,11 +78,11 @@ C(Carte("occ-causes", "354-06", "etiologies", "Causes d’occlusion de l’adult
                               ("Grabataire constipé, météorisme asymétrique", "Volvulus du sigmoïde"), ("Masse inguinale douloureuse irréductible", "Hernie étranglée"))))
 C(Carte("occ-hernie", "354-06", "signes", "Orifices herniaires", "action", 1,
     "Examen à ne jamais oublier devant un syndrome occlusif ?",
-    ["Orifices herniaires", "Palpation des orifices herniaires", "Recherche de hernie"],
+    ["Orifices herniaires"],
     ["Inguinale, crurale, ombilicale", "Femme âgée : crurale", "Plus toucher rectal"],
     "Cause à ne pas manquer",
     "La palpation des orifices herniaires (inguinaux, cruraux, ombilical, cicatrices) est systématique : une hernie étranglée est une cause fréquente et curable.",
-    SNFGE))
+    SNFGE, saisie=unique("+Orifices herniaires", "Fosses lombaires", "Creux sus-claviculaires", "Point de McBurney")))
 C(Carte("occ-interro", "354-07", "signes", "Interrogatoire de l’occlusion", "multi", 2,
     "Éléments d’interrogatoire utiles devant une occlusion ?",
     ["Antécédents chirurgicaux, mode de début, transit antérieur, médicaments, AEG"],
@@ -120,11 +120,11 @@ C(Carte("occ-pec", "354-10", "prises-en-charge", "Traitement médical de l’occ
     SNFGE, saisie=multiple("+Sonde nasogastrique en aspiration", "+Réhydratation IV", "+Correction de la kaliémie", "+Mise à jeun", "Laxatif stimulant", "Lavement baryté")))
 C(Carte("occ-bride", "354-10", "prises-en-charge", "Occlusion sur bride", "treatment", 3,
     "Occlusion du grêle sur bride sans signe de gravité : quelle prise en charge ?",
-    ["Traitement médical et test aux hydrosolubles", "Gastrografine", "Traitement médical initial"],
+    ["Traitement médical et test aux hydrosolubles"],
     ["Valeur diagnostique et thérapeutique", "Chirurgie si échec ou gravité", "Surveillance rapprochée"],
     "Sans gravité",
     "Une occlusion sur bride sans gravité peut être traitée médicalement avec test aux hydrosolubles (gastrografine) ; chirurgie en cas d’échec à 48-72 h ou de signe de strangulation.",
-    SNFGE))
+    SNFGE, saisie=unique("+Traitement médical et test aux hydrosolubles", "Laparotomie en urgence", "Coloscopie de détorsion", "Laxatifs et retour à domicile")))
 C(Carte("occ-volvulus", "354-10", "prises-en-charge", "Volvulus du sigmoïde", "procedure", 3,
     "Volvulus du sigmoïde sans signe d’ischémie : premier geste ?",
     ["Détorsion endoscopique", "Exsufflation endoscopique", "Rectosigmoïdoscopie"],

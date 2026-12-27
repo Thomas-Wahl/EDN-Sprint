@@ -11,11 +11,11 @@ C = LOT.cartes.append
 
 C(Carte("bpco-def", "209-01", "seuils", "Définition spirométrique de la BPCO", "recall", 1,
     "Critère spirométrique qui définit la BPCO ?",
-    ["VEMS/CVF < 0,7 après bronchodilatateur", "VEMS/CVF < 70 %", "Trouble ventilatoire obstructif non réversible"],
+    ["VEMS/CVF < 0,7 après bronchodilatateur"],
     ["Après test pharmacologique", "Persistant", "Classification GOLD"],
     "Obstruction persistante",
     "La BPCO est définie par un trouble ventilatoire obstructif persistant : VEMS/CVF < 0,7 après bronchodilatateur, chez un patient exposé avec symptômes.",
-    GOLD, precisions=[P("Mesure qui classe la sévérité (GOLD 1 à 4) ?", ["VEMS", "VEMS en % de la théorique"])]))
+    GOLD, precisions=[P("Mesure qui classe la sévérité (GOLD 1 à 4) ?", ["VEMS", "VEMS en % de la théorique"])], saisie=unique("+VEMS/CVF < 0,7 après bronchodilatateur", "VEMS < 80 % de la théorique", "CVF < 80 % de la théorique", "DLCO < 70 %")))
 C(Carte("bpco-gold", "209-01", "scores", "Stades GOLD", "match", 3,
     "Associe chaque VEMS post-bronchodilatateur au stade GOLD",
     ["Appariement VEMS et stade GOLD"],

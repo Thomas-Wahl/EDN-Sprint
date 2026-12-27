@@ -63,6 +63,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 | `data/annales.txt`, `data/apriori-expert.txt` | Codage des sujets 2023-2026 et notes par item | Oui |
 | `data/referentiel.json` | Programme officiel (items, objectifs, rangs) | Seulement si le programme change |
 | `data/sigles.json`, `themes.js`, `pictogrammes.js`, `banques-musicales.js`, `obstacles.js` | Sigles, matières, icônes, musiques, piste | Oui |
+| `data/notions.js` | Notions de cours à écrire au clavier, avec leurs autres noms, par famille | Oui |
 | `data/relations*.json`, `notions.json`, `retirees.json` | Banque assemblée par `appliquer.py` | Non |
 | `data/offline-*.js`, `couverture.csv` | Fichiers chargés par le jeu | Non |
 | `data/modele.json` | Probabilités produites par `tools/build_model.py` | Non |
@@ -99,6 +100,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | --- | --- |
 | `src/questions.js` | Index de la banque, gabarits d'énoncé, choix des indices |
 | `src/formes.js` | Reformulations et changements de forme quand une question revient |
+| `src/chiffres.js` | Questions chiffrées réglées au curseur : lecture des propositions, échelle, valeurs acceptées |
 | `src/selection.js` | Tirage, révisions espacées, retour des erreurs, combos |
 | `src/progression.js` | Mémoire, score, niveau de difficulté |
 | `src/sauvegarde.js` | Lecture, écriture, export et import de la progression |
@@ -200,6 +202,10 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
   - Un nouveau format de réponse doit fournir `help(cran)`.
 - **Révisions à long terme** : au plus 35 % des tirages.
 - **Quand une question revient**, le jeu tire jusqu'à dix fois pour trouver un affichage jamais montré, et peut changer sa forme (choix unique en saisie, choix multiple en vrai/faux, etc.).
+- **Le format convient à la réponse** (demande de l'auteur, 28 décembre 2026 ; `formsFor` dans `formes.js`, contrôle `node tools/formats.js`) :
+  - Un choix unique ne devient jamais une rafale vrai/faux : la vraie trouvée, tout le reste serait faux. Une rafale vient d'un choix multiple (au moins deux vraies et une fausse, en nombre imprévisible) ou d'affirmations indépendantes.
+  - Un seuil, une dose, un délai ou une proportion se règle au curseur (`chiffres.js`), dès la première rencontre sept fois sur dix. L'échelle vient des propositions de la carte ; une fourchette ou un ordre de grandeur accepte plusieurs crans. Jamais de chiffre au clavier.
+  - Le clavier sert à nommer une notion générale du cours : syndrome, score, signe, germe, médicament, examen. La liste est `data/notions.js`, relue à la main, une notion par ligne avec ses autres noms acceptés. Une réponse absente de cette liste reste en choix unique ; pour l'écrire au clavier, l'ajouter à la liste. Les suggestions sont les notions de la même famille.
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).
 
 Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de trois tirages (graines 1, 2 et 3). Entre parenthèses, la version 70 mesurée de la même façon :
