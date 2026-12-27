@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261227e" />
-    <link rel="stylesheet" href="accueil.css?v=20261227e" />
+    <link rel="stylesheet" href="commun.css?v=20261227f" />
+    <link rel="stylesheet" href="accueil.css?v=20261227f" />
   </head>
   <body>
     <main>
@@ -716,11 +716,69 @@
                 </a>
               </nav>
             </details>
+            <details class="matiere" name="matiere" id="immuno" style="--subject-hue: 65">
+              <summary class="theme">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M14 29V16L4.500 6.500M18 29V16l9.500-9.500M2 11l8.500 8.500M30 11l-8.500 8.500M14 23h4" />
+                </svg>
+                <h3>Immunité</h3>
+                <p>Immunosuppresseurs, anticorps contre les cytokines et les lymphocytes, inhibiteurs de JAK.</p>
+                <span class="joues"></span>
+              </summary>
+              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de l’immunité">
+                <a class="carte" href="medicaments/le-tri.html?famille=immuno" data-jeu="le-tri-immuno">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                    <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                    <g class="trait">
+                      <path d="M117 50V32l-14-14M123 50V32l14-14M98 24l13 13M142 24l-13 13M117 42h6" />
+                    </g>
+                    <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
+                  </svg>
+                  <strong>Le tri</strong>
+                  <span>Une gélule ou un anticorps tombe : trouve ce qu’il bloque, puis sa classe exacte, en trois parties.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/table-de-mixage.html?famille=immuno" data-jeu="table-de-mixage-immuno">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
+                    <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
+                    <g class="trait">
+                      <path d="M16 34h58v64H16ZM16 80h58" />
+                      <path d="M43 74V60L33 50M47 74V60l10-10M29 54l9 9M61 54l-9 9" />
+                      <path d="M101 80h16M135 36h16M169 40h16M203 34h16" />
+                    </g>
+                    <path class="lueur" d="M109 74V59m34-17v17m34-13v13m34-19v19" />
+                  </svg>
+                  <strong>La table de mixage</strong>
+                  <span>Règle neutrophiles, créatinine, transaminases et cholestérol, puis touche le corps là où le médicament peut faire du mal.</span>
+                  <span class="bilan"></span>
+                </a>
+                <a class="carte" href="medicaments/ordonnance.html?famille=immuno" data-jeu="ordonnance-immuno">
+                  <svg viewBox="0 0 240 120" aria-hidden="true">
+                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                    <path class="porte" d="M112 14v78M206 14v78" />
+                    <g class="trait">
+                      <path d="M22 40h56v58H22Z" />
+                      <path d="M34 52 50 68M40 47l15 15M48 74a7 7 0 1 0 12-7M55 77l10 13M61 71l10 13" />
+                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                    </g>
+                    <path class="lueur" d="M118 28l56-4M118 68l48-4" />
+                  </svg>
+                  <strong>L’ordonnance</strong>
+                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+                  <span class="bilan"></span>
+                </a>
+              </nav>
+            </details>
           </div>
         </section>
       </section>
     </main>
-    <script src="bilans.js?v=20261227e" defer></script>
-    <script src="accueil.js?v=20261227e" defer></script>
+    <script src="bilans.js?v=20261227f" defer></script>
+    <script src="accueil.js?v=20261227f" defer></script>
   </body>
 </html>

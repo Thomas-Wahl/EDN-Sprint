@@ -170,6 +170,17 @@ const schemas = (() => {
     }),
     muscle = 'M1 16h5c4-8 16-8 20 0h5M6 16c4 8 16 8 20 0M11 16h10M12.500 13h7M12.500 19h7',
     zigzag = 'M14 5.500l-4 6h5l-4 6',
+    // Immunité : un anticorps, une rougeur en ailes de papillon, une bouche, un nez, un pot, un nombre de jours.
+    ig = (x, y, k = 1) =>
+      `M${x - 1.2 * k} ${y + 11 * k}V${y}l${-6 * k} ${-8 * k}M${x + 1.2 * k} ${y + 11 * k}V${y}l${6 * k} ${-8 * k}M${x - 4.4 * k} ${y}l${-4.6 * k} ${-6.2 * k}M${x + 4.4 * k} ${y}l${4.6 * k} ${-6.2 * k}`,
+    ailes =
+      'M6.500 13.800l2.500 4.500M10.800 13l2.500 4.500M25.500 13.800l-2.500 4.500M21.200 13l-2.500 4.500M14.500 12.500q1.500-1 3 0',
+    yeux = 'M11.500 9h.1M20.500 9h.1',
+    levres = 'M2 14c4-6 8-7 13-4 5-3 9-2 13 4-6 9-20 9-26 0Zm0 0q13 3 26 0',
+    nez = 'M13 3c0 8-7 11-7 17 0 4 4 5 7 3 1.500 2 3 2 4 0 3 2 7 1 7-3 0-6-7-9-7-17',
+    pot = 'M5 4h18v24H5Z',
+    coeurPetit = 'M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17Z',
+    jours = Array.from({ length: 7 }, (_, i) => `M${6.7 + i * 3.1} 20.500h.1`),
     // Virus, champignons et parasites : un virus à piquants, un filament, une levure, un moustique, une goutte.
     virion = (x, y, r = 5) =>
       rond(x, y, r) +
@@ -1962,5 +1973,256 @@ const schemas = (() => {
       'M38 12a4 5.500 0 1 0 8 0 4 5.500 0 1 0-8 0M38 9l-4-3M46 9l4-3M38 13h-5M46 13h5M38.500 16l-4 4M45.500 16l4 4M42 6.500V3',
       [4, 1, 48, 31],
     ),
+    // ---------- Immunité : traitements synthétiques ----------
+    uneParSemaine: picto(calendrier + jours.join(''), rond(12.9, 20.5, 3.2)),
+    surdosageBouche: picto(
+      [[calendrier], [levres, 36, 1]],
+      `${jours.join('')}M45 11h.1M51 11.500h.1M57 11h.1M48 17h.1M54 17h.1`,
+      [2, 2, 64, 28],
+    ),
+    lavageGrossesse: picto(
+      [[verre], [foetus, 34]],
+      'M8 13h16M10 18h.1M14 20h.1M19 17h.1M13 24h.1M18 23h.1M27 16h8m-3-3 3 3-3 3',
+      [5, 2, 58, 28],
+    ),
+    avecAllopurinol: {
+      ...picto(
+        [[pilule(13, 16, 0.34)], ['M8 2v13q0 4-3 7-3 5 2 6h20q5-1 2.500-5Q22 20 18 15V2', 40]],
+        rond(66, 24.5, 3),
+        [0, 1, 74, 29],
+      ),
+      bloque: [[34, 16, 0.42]],
+    },
+    tpmt: {
+      ...picto(
+        'M9 3h9M10.500 3v22a3 3 0 0 0 6 0V3',
+        'M10.500 14h6M10.500 18h6M10.500 22h6',
+        [6, 1, 58, 30],
+      ),
+      mots: [[42, 21, 'TPMT', 12]],
+    },
+    pancreatite: picto([[pancreas, -2, 0, 0.2]], 'M22 1l-4.500 7h6l-4.500 6.500', [0, 0, 52, 32]),
+    ovules: picto(
+      `${rond(12, 16, 8)}${rond(12, 16, 3)}M30 9a2.600 3.600 0 1 0 5 0 2.600 3.600 0 1 0-5 0M32.500 13q-3 4 0 7t0 7`,
+      'M50 7v18M42.200 11.500l15.600 9M57.800 11.500l-15.600 9',
+      [2, 3, 58, 26],
+    ),
+    greffonTension: {
+      ...picto(rein, `${monte(36, 24)}${monte(66, 24)}`, [3, 2, 69, 28]),
+      mots: [[51, 21, 'PA', 12]],
+    },
+    gencives: picto(
+      'M5 15v8q0 3 3.500 3t3.500-3v-8M12.500 15v8q0 3 3.500 3t3.500-3v-8M20 15v8q0 3 3.500 3t3.500-3v-8M34 27h20',
+      'M4 5v11q4 6 8 1 4 5 8 0 4 5 8-1V5ZM37 27q2-8-1-15M42 27q2-8-1-17M47 27q2-8-1-16M52 27q2-8-1-14',
+      [2, 3, 54, 27],
+    ),
+    trembleSucre: picto(
+      [[main5, 3], [glucose(48, 17, 9)]],
+      `M2 9q-2.500 4 0 8M30 6q2.500 4 0 8${monte(64, 24)}`,
+      [0, 1, 70, 30],
+    ),
+    plaieOuverte: {
+      ...picto(
+        `M2 13h34v15H2ZM9 24h.1M17 26h.1M28 24h.1`,
+        `M8 13q11-7 22 0-11 8-22 0ZM13 8v3M19 7v3M25 8v3${monte(66, 25)}`,
+        [1, 2, 71, 28],
+      ),
+      mots: [[50, 21, 'LDL', 10]],
+    },
+    phlebiteComprime: picto(
+      [[jambe], [pilule(38, 15, 0.32)]],
+      `${caillot}M14.500 2v5M14.500 13v7`,
+      [7, 1, 45, 30],
+    ),
+    soixanteCinq: {
+      ...picto(
+        [[marks.cane], [cigarette(30, 22)]],
+        'M48 20q-2.500-2 0-3.500t0-3.500',
+        [3, 0, 50, 32],
+      ),
+      mots: [[39, 11, '65 ans', 8]],
+    },
+    lupusEnceinte: picto([[tete + yeux], [foetus, 30]], ailes, [2, 2, 57, 28]),
+    panneauSulfamide: {
+      ...picto('M27 2l13 21H14Z', 'M27 9v7M27 19.500h.1', [3, 0, 48, 34]),
+      mots: [[27, 32.5, 'sulfamides', 8]],
+    },
+    urinesVives: {
+      ...picto(pot, 'M5 13h18M9 17.500h10M9 22h10', [3, 2, 50, 28]),
+      mots: [[41, 20, 'OK', 11]],
+    },
+    psoriasisKilos: picto(
+      'M26 7h20v20H26ZM31 14a5 5 0 0 1 10 0ZM36 14l2-3',
+      `M3 12l4-4 6 1 5 5-1 7-6 4-6-3ZM7 12l3 2M11 17l3-1M7 18l3 1${baisse(54, 9)}`,
+      [1, 4, 59, 26],
+    ),
+    // ---------- Immunité : cytokines ----------
+    tuberculoseReveil: picto(
+      marks.lungs,
+      `${bacille(9, 17, 6, 3)}${bacille(36, 7, 10, 4)}${bacille(41, 16, 10, 4)}${bacille(34, 24, 9, 4)}`,
+      [2, 1, 51, 30],
+    ),
+    coeurFaible: picto(coeurPetit, `M9 13l3 3M20 20l3-3${baisse(40, 9)}`, [0, 3, 46, 27]),
+    papillon: {
+      ...picto(tete + yeux, ailes, [2, 2, 64, 28]),
+      mots: [
+        [48, 14, 'anti‑', 9],
+        [48, 25, 'ADN', 10],
+      ],
+    },
+    fistule: picto(
+      intestin,
+      'M17 25v6M14 25v4M20 25v4M10 9.500h.1M15 9.500h.1M22 19.500h.1M14 19.500h.1',
+      [2, 2, 30, 30],
+    ),
+    placentaFerme: picto(
+      [[ig(10, 13)], [foetus, 28]],
+      'M25.500 3v26M25.500 3q-3 13 0 26',
+      [0, 2, 57, 28],
+    ),
+    crpZero: {
+      ...picto(marks.lungs, `${rond(8.5, 20, 2.6)}M7 16l3-1`, [2, 2, 64, 28]),
+      mots: [[50, 20, 'CRP 2', 10]],
+    },
+    colonPerce: picto(
+      'M8 29V11q0-8 8-8h9q8 0 8 8v11q0 4-4 4h-5v4M15 29V13q0-3 3-3h5q3 0 3 3v5q0 1-1.500 1H18v11',
+      `${rond(6, 13, 2)}${rond(6, 19, 2)}M3 24h.1M1 27h.1M5 27.500h.1M45 3l-6 10h7l-5 10`,
+      [0, 1, 48, 30],
+    ),
+    carT: {
+      ...picto(
+        `${rond(16, 16, 10)}M6 16H2M26 16h4M16 6V2M16 26v4`,
+        `M41 3l-6 10h7l-5 11${baisse(52, 9)}`,
+        [0, 0, 58, 32],
+      ),
+      mots: [[16, 20, 'T', 12]],
+    },
+    goutteSansChoix: {
+      ...picto(
+        [['M8 2v13q0 4-3 7-3 5 2 6h20q5-1 2.500-5Q22 20 18 15V2'], [pilule(52, 15, 0.34)]],
+        `${rond(26, 24.5, 3)}M31.500 20l3-2M33 25h3`,
+        [1, 1, 66, 29],
+      ),
+      bloque: [[52, 15, 0.44]],
+    },
+    fievreMediterranee: picto(
+      [[marks.fever], ['M26 27q3.500-4 7 0t7 0 7 0M26 22q3.500-4 7 0t7 0 7 0']],
+      `${rond(37, 9, 4)}M37 1.500v1.500M30 9h1.500M42.500 9H44M32 4l1 1M42 4l-1 1`,
+      [3, 0, 46, 31],
+    ),
+    still: picto(
+      marks.fever,
+      `M38 3a9 9 0 1 0 8 14A8.500 8.500 0 0 1 38 3ZM31 25h.1M36 27h.1M41 25h.1M45 28h.1`,
+      [3, 1, 45, 30],
+    ),
+    boucheBlanche: picto(
+      [
+        [`${rond(16, 16, 13.5)}M9.500 12q2-2 4 0M18.500 12q2-2 4 0M9 18q7-3 14 0-1 8-7 8t-7-8Z`],
+        [marks.needle, 31],
+      ],
+      'M12.500 21h.1M16 20h.1M19.500 21h.1M14 23.500h.1M18 23.500h.1',
+      [1, 1, 60, 30],
+    ),
+    crohnNon: {
+      ...picto(
+        [[marks.needle], [intestin, 32]],
+        'M42 9.500h.1M47 9.500h.1M54 19.500h.1M46 19.500h.1M50 9.500h.1',
+        [2, 2, 62, 28],
+      ),
+      bloque: [[16, 15, 0.5]],
+    },
+    psoriasisEspace: {
+      ...picto([[marks.needle], [calendrier, 32]], 'M4 28l3-3', [3, 1, 60, 30]),
+      mots: [[48, 25, '2 à 3', 9]],
+    },
+    yeuxRouges2: picto(
+      [[oeil], [rond(16, 16, 4.5)]],
+      'M5 14.500l4 1M5 18l4-1M27 14.500l-4 1M27 18l-4-1M13 25q-3 3-1 5M20 25q3 3 1 5',
+      [1, 7, 30, 25],
+    ),
+    troisAtopies: picto(
+      [[marks.lungs], [nez, 31]],
+      `${rond(43, 21, 1.8)}${rond(48, 21, 1.8)}M62 10h.1M68 8h.1M74 11h.1M64 16h.1M71 15h.1M77 17h.1M61 22h.1M67 21h.1M74 22h.1M69 26h.1`,
+      [2, 1, 78, 30],
+    ),
+    // ---------- Immunité : lymphocytes, complément ----------
+    anticorpsBas: picto(
+      [[ig(12, 13)], [ig(32, 16, 0.7)], [ig(46, 19, 0.45)]],
+      baisse(58, 9),
+      [0, 2, 64, 28],
+    ),
+    ancaOvaires: {
+      ...picto(marks.uterus, `${rond(5, 12, 2.2)}${rond(27, 12, 2.2)}`, [1, 2, 62, 28]),
+      mots: [[47, 21, 'ANCA', 10]],
+    },
+    bulles: picto(
+      'M2 25h48M8 29h.1M20 30h.1M33 29h.1M44 30h.1',
+      'M6 25q-1-9 6-9t6 9M22 25q-1-14 9-14t9 14M43 25q0-6 3.500-6t3.500 6',
+      [1, 6, 51, 26],
+    ),
+    lupusActif: picto(
+      [[tete + yeux], [marks.joint, 30]],
+      `${ailes}M48 2l-4 7h5l-4 7`,
+      [2, 1, 62, 30],
+    ),
+    zonaThorax: picto(
+      'M12 2v4q0 3-8 5v18M22 2v4q0 3 8 5v18M17 9v20',
+      `${rond(20, 16, 1.3)}${rond(24, 15, 1.3)}${rond(27.5, 17, 1.3)}${rond(22, 20, 1.3)}${rond(26, 21, 1.3)}`,
+      [2, 1, 30, 29],
+    ),
+    bpco: picto(
+      [[marks.lungs], [cigarette(35, 22)]],
+      `${fumee(53, 20)}${fumee(47, 20)}`,
+      [2, 1, 56, 30],
+    ),
+    ebvNegatif: { ...picto(rein, 'M32 25h32', [3, 1, 64, 30]), mots: [[48, 20, 'EBV –', 10]] },
+    perfusionMois: {
+      ...picto([[poche], [calendrier, 26], [rein, 58]], 'M4 13h13', [3, 1, 88, 30]),
+      mots: [[42, 26, '1', 13]],
+    },
+    jourGreffe: {
+      ...picto([[rein], [calendrier, 30]], '', [3, 1, 58, 31]),
+      mots: [[46, 25, 'J0', 11]],
+    },
+    rejet: picto(
+      rein,
+      `${rond(38, 8, 3)}${rond(44, 16, 3)}${rond(38, 24, 3)}M34 9.500 28 12m2.500-3L28 12l3.500 1M40.500 16H33m3-2.500-3 2.500 3 2.500M34 22.500 29 21m3-1.500L29 21l2 2.500`,
+      [3, 2, 45, 28],
+    ),
+    serique: {
+      ...picto(
+        `M10 14Q5 2 9 2t4 11M20 14q5-12 1-12t-4 11${rond(15, 21, 8)}M12 19.500h.1M18 19.500h.1M15 22.500v1.500`,
+        'M34 26h.1M39 28h.1M44 26h.1M49 28h.1',
+        [5, 0, 50, 32],
+      ),
+      mots: [[42, 18, 'J10', 11]],
+    },
+    intestinSeul: picto(intestin, 'M16.500 .500a14.500 14.500 0 1 0 .1 0', [0, -1, 33, 32]),
+    vaccinMeningo: {
+      ...picto([[marks.vaccine], [calendrier, 32]], 'M4 28l3-3', [2, 1, 61, 30]),
+      mots: [[48, 25, '2 sem.', 7.5]],
+    },
+    urinesNoires: picto(
+      pot,
+      `M5 11h18M5 14h18M5 17h18M5 20h18M5 23h18M5 26h18${rond(40, 15, 5)}M40 5v2M40 23v2M30 15h2M48 15h2M33 8l1.500 1.500M47 8l-1.500 1.500`,
+      [3, 2, 49, 28],
+    ),
+    shu: picto(rein, `${chute}M50 6l5 2-3 4ZM55 16l4-1-1 5ZM49 21l5 3-5 2Z`, [3, 1, 58, 30]),
+    kawasaki: {
+      ...picto(
+        [[marks.fever], [marks.child, 26]],
+        'M38 22v3q0 4 4 4t4-4v-3M41 25h.1M43.500 26h.1',
+        [3, 1, 78, 31],
+      ),
+      mots: [[70, 20, 'J5', 12]],
+    },
+    plaquettesGencives: {
+      ...picto([[levres]], `${goutteDe(12, 20)}${chute}`, [1, 2, 72, 29]),
+      mots: [[60, 20, '5 G/L', 9]],
+    },
+    sansAnticorps: {
+      ...picto([[marks.child], [ig(46, 14)]], '', [2, 2, 58, 28]),
+      bloque: [[46, 13, 0.5]],
+    },
   };
 })();

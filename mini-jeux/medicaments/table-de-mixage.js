@@ -457,7 +457,7 @@
   $('pistes').innerHTML = Object.entries(mesures)
     .map(
       ([k, { nom, symbole, mots = ['monte', 'baisse'] }], i) =>
-        `<div class="piste" data-k="${k}" role="group" aria-label="${nom}"><span class="symbole" aria-hidden="true">${symbole}</span><div class="rail"><i class="niveau"></i><i class="fente"></i><i class="plein"></i><button class="cote haut" type="button" data-sens="1" aria-label="${nom} : ${mots[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button><button class="cote bas" type="button" data-sens="-1" aria-label="${nom} : ${mots[1]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><i class="poignee"></i></div><b${nom.length > 10 ? ' class="long"' : ''}>${nom}</b><small class="etat"></small><kbd>${i + 1}</kbd></div>`,
+        `<div class="piste" data-k="${k}" role="group" aria-label="${nom}"><span class="symbole" aria-hidden="true">${symbole}</span><div class="rail"><i class="niveau"></i><i class="fente"></i><i class="plein"></i><button class="cote haut" type="button" data-sens="1" aria-label="${nom} : ${mots[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></button><button class="cote bas" type="button" data-sens="-1" aria-label="${nom} : ${mots[1]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button><i class="poignee"></i></div><b${nom.length > 10 ? ` class="long${nom.length > 12 ? ' tres' : ''}"` : ''}>${nom}</b><small class="etat"></small><kbd>${i + 1}</kbd></div>`,
     )
     .join('');
   // Corps : des traits épais, tracés une fois en couleur puis une fois en sombre, un peu plus fins.
