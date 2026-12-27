@@ -524,7 +524,7 @@ contenus.virus = {
         [
           'integrase',
           'À prendre loin du fer et du calcium',
-          'Dolutégravir : mal absorbé sinon',
+          'Dolutégravir : 2 h avant, ou en mangeant',
           1,
           'loinDuFer',
           'Loin du fer, du calcium',
