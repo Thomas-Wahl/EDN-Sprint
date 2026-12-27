@@ -181,13 +181,16 @@ const wasAided = (attempt) => attempt.outcome === 'ungraded' && Boolean(attempt.
 //   1 : si le joueur hésite, la bonne réponse s’allume ;
 //   2 : un coup de pouce (pièges éteints, première lettre…) ;
 //   3 : plus d’aide.
-// Une réussite avance d’un cran, jusqu’au bout si la réponse n’a pas été montrée ;
-// une erreur recule d’un cran. Dans une matière déjà bien sue, une notion nouvelle
-// commence au cran 2.
-const strongSubject = (record) => Boolean(record) && record.n >= 20 && record.ok / record.n > 0.8;
+// Une réussite avance d’un cran, jusqu’au bout si la réponse n’a pas été montrée.
+// Rien n’est acquis pour toujours (Thomas, 2026-12-28) : une erreur recule d’un cran,
+// donc deux erreurs de suite rallument la réponse sur une notion qui était sue, même
+// pour une question déjà réussie. À partir de deux erreurs de suite, l’aide arrive
+// aussi plus tôt (helpDelay). Dans une matière bien sue ces derniers temps (moyenne
+// glissante sur une trentaine de réponses), une notion nouvelle commence au cran 2.
+const strongSubject = (record) => Boolean(record) && record.n >= 20 && record.share > 0.8;
 const helpTally = runningTally(
-  () => ({ notions: new Map(), subjects: new Map() }),
-  ({ notions, subjects }, attempt) => {
+  () => ({ notions: new Map(), slips: new Map(), subjects: new Map() }),
+  ({ notions, slips, subjects }, attempt) => {
     const card = cardsById.get(attempt.card);
     if (!card) return;
     const step = notions.get(card.objective) ?? (strongSubject(subjects.get(card.subject)) ? 2 : 1);
@@ -196,19 +199,24 @@ const helpTally = runningTally(
     else if (attempt.outcome === 'incorrect' || attempt.outcome === 'timeout')
       notions.set(card.objective, Math.max(1, step - 1));
     if (attempt.outcome !== 'correct' && attempt.outcome !== 'incorrect' && attempt.outcome !== 'timeout') return;
-    const record = subjects.get(card.subject) ?? { n: 0, ok: 0 };
+    const ok = attempt.outcome === 'correct';
+    slips.set(card.objective, ok ? 0 : (slips.get(card.objective) ?? 0) + 1);
+    const record = subjects.get(card.subject) ?? { n: 0, share: 0 };
     record.n++;
-    record.ok += Number(attempt.outcome === 'correct');
+    record.share += (Number(ok) - record.share) / Math.min(record.n, 30);
     subjects.set(card.subject, record);
   },
 );
 // Aide à proposer sur une carte : 1, 2, ou 0 s’il n’y en a pas.
 function helpLevel(card) {
-  if (memoryStates().get(card.id)?.lastOk) return 0;
   const { notions, subjects } = helpTally();
   const step = notions.get(card.objective) ?? (strongSubject(subjects.get(card.subject)) ? 2 : 1);
   return step < 3 ? step : 0;
 }
+// Part du temps à attendre avant l’aide : 62 %, la limite d’une réponse rapide ; 35 %
+// après deux erreurs de suite sur la notion, sinon celui qui répond vite et se trompe
+// ne la verrait jamais.
+const helpDelay = (card) => (helpTally().slips.get(card.objective) >= 2 ? 0.35 : 0.62);
 // Mémoire d’une carte trouvée avec l’aide : ni sue ni ratée. Elle revient au rythme
 // d’une erreur, d’abord par une autre question de la même notion.
 function rememberAided(states, attempt) {
@@ -224,6 +232,8 @@ function rememberAided(states, attempt) {
   state.recalls++;
   state.misses++;
   state.aided = !state.ko;
+  // Carte autrefois sue qui a eu besoin d’aide : elle est à consolider, comme après une erreur.
+  if (state.lastOk) state.half = Math.max(day / 2, state.half / 3);
   state.lastOk = false;
   state.last = attempt.date;
   state.due = attempt.date + Math.max(pending ? 10 * 60e3 : 0, relearnStep(state.misses));

@@ -392,7 +392,7 @@ function showCourse(now = gameTime()) {
   }
 }
 // Aide progressive (helpLevel, progression.js) : elle arrive quand le joueur hésite,
-// soit passé 62 % du temps, la limite d’une réponse rapide, et sans geste récent.
+// soit passé 62 % du temps, la limite d’une réponse rapide (helpDelay), et sans geste récent.
 // Chaque geste montré laisse au moins quatre secondes pour le faire.
 const HELP_AT = 0.62;
 function offerHelp(now) {
@@ -401,7 +401,7 @@ function offerHelp(now) {
     if (round.aided === 2 || now < round.helpNext) return;
   } else {
     const calm = round.touched / round.length + 0.15;
-    if (round.distance < round.length * Math.min(0.85, Math.max(HELP_AT, calm))) return;
+    if (round.distance < round.length * Math.min(0.85, Math.max(round.helpAt, calm))) return;
   }
   const shown = round.response.help(round.help);
   if (!shown) {
@@ -581,6 +581,7 @@ function startRound() {
   round.current = variant;
   round.precisions = planPrecisions(variant, stats.level);
   round.help = demoAttempts ? 0 : helpLevel(card);
+  round.helpAt = helpDelay(card);
   round.touched = 0;
   round.bonus = 0;
   round.precisionLog = [];
