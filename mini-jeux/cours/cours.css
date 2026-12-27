@@ -1,4 +1,4 @@
-/* Cours « Le robinet du rein » : la chaîne à gauche, le tube au milieu, ce qui en sort à
+/* Commun aux cours : une colonne de jauges à gauche, la machine dessinée au milieu, une autre à
    droite. Sur un écran étroit, les trois s’empilent. */
 .cause {
   position: absolute;
@@ -24,6 +24,43 @@
 .cause.question strong {
   max-width: 34em;
   font-size: clamp(15px, 2vw, 20px);
+}
+/* Les paliers réussis pour la situation en cours : quatre points. */
+.paliers i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin: 0 3px;
+  border: 1.5px solid #8292af;
+  border-radius: 50%;
+}
+.paliers i.plein {
+  border-color: #8ff0b2;
+  background: #8ff0b2;
+}
+.paliers i.gagne {
+  animation: gagne 0.6s ease-out;
+}
+@keyframes gagne {
+  40% {
+    transform: scale(2);
+    box-shadow: 0 0 14px #8ff0b2;
+  }
+}
+/* Sous l’emblème, pour laisser la place aux titres longs. */
+.cause .paliers {
+  position: absolute;
+  top: 45px;
+  left: -52px;
+  width: 44px;
+  line-height: 10px;
+  text-align: center;
+  white-space: nowrap;
+}
+.cause .paliers i {
+  width: 8px;
+  height: 8px;
+  margin: 0 1.5px;
 }
 .machine {
   position: absolute;
@@ -103,6 +140,22 @@
   color: #f2f5fb;
   font-weight: 700;
 }
+.noeud.reglable {
+  opacity: 1;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.noeud.faux {
+  border-color: #ff9b91;
+  background: #5a141c;
+}
+.noeud.faux em {
+  color: #ff9b91;
+}
+.tampons .choisi {
+  border-color: var(--accent);
+  background: var(--tint);
+}
 .noeud.juste {
   border-color: #8ff0b2;
   background: #173a2a;
@@ -155,6 +208,9 @@
 #carnet th {
   width: 40%;
 }
+#carnet .paliers {
+  white-space: nowrap;
+}
 #carnet td span {
   margin-right: 16px;
   white-space: nowrap;
@@ -168,6 +224,9 @@
   }
   .cause span {
     font-size: 15px;
+  }
+  .cause .paliers {
+    left: -50px;
   }
   .badge {
     top: 10px;
@@ -186,7 +245,7 @@
   }
   /* « Aldostérone » est le mot le plus long. */
   #chaine {
-    grid-template-columns: 1fr 0.9fr 1.3fr;
+    grid-template-columns: 0.95fr 0.95fr 1.25fr;
     grid-auto-columns: auto;
   }
   .noeud {
@@ -255,6 +314,10 @@
     left: 12px;
     right: 140px;
     min-height: 40px;
+  }
+  .cause .paliers {
+    top: 6px;
+    left: 0;
   }
   .cause strong {
     font-size: 17px;

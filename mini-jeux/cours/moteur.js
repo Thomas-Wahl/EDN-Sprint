@@ -1,0 +1,928 @@
+'use strict';
+
+// Moteur commun aux cours : manipuler, prédire (quatre paliers), vérifier. Chaque cours apporte son
+// contenu (contenu/<cours>.js) et sa scène : ce qu’elle dessine et ce que le curseur y change.
+//
+// Difficulté (Thomas, 2026-12-28) : elle suit le joueur, situation par situation.
+//   1 : un maillon à la fois, et la bonne réponse s’allume s’il hésite ;
+//   2 : toute la chaîne à régler, puis à valider ;
+//   3 : à l’envers, trouver la cause d’après les jauges ;
+//   4 : deux causes ensemble ; 5 : tout est trouvé, le palier est tiré au sort.
+// Réussie seul, une situation monte d’un palier. Ratée, elle revient dans la partie avec l’aide ;
+// ratée deux fois de suite, elle redescend d’un palier. Rien n’est acquis pour toujours, et le
+// joueur n’est jamais dans une impasse. « Sue » veut dire palier 2 réussi : au palier 1, répondre
+// au hasard suffit parfois.
+function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
+  const $ = (id) => document.getElementById(id);
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const theme = themes[cours.matiere],
+    { grandeurs, situations, duos, morceau } = cours,
+    cles = Object.keys(grandeurs);
+  document.documentElement.style.setProperty('--subject-hue', theme.hue);
+  $('embleme').setAttribute('d', marks[theme.emblem]);
+
+  // ---------- Progression ----------
+  const cle = `edn-sprint-cours-${nomCours}`;
+  const vide = { palier: {}, fautes: {}, alertes: {}, quand: {}, posees: {}, justes: {}, finis: 0 };
+  let sauve = structuredClone(vide);
+  try {
+    const { su, ...ancien } = JSON.parse(localStorage.getItem(cle)) ?? {};
+    sauve = { ...sauve, ...ancien };
+    // Première version du cours : « su » voulait dire un maillon à la fois, soit le palier 1.
+    for (const id in su) {
+      sauve.palier[id] ??= su[id] ? 2 : 1;
+      sauve.quand[id] ??= Date.now();
+    }
+  } catch {}
+  const sue = (cas) => sauve.palier[cas.id] >= 3,
+    compterSues = () => situations.filter(sue).length;
+  function garder() {
+    try {
+      localStorage.setItem(cle, JSON.stringify(sauve));
+    } catch {}
+    noterBilan(`cours-${nomCours}`, [['Situations', compterSues(), situations.length]]);
+  }
+  function descendre(id, palier) {
+    sauve.palier[id] = Math.max(1, palier - 1);
+    sauve.fautes[id] = 1; // l’aide reste là
+    sauve.alertes[id] = 0;
+    sauve.quand[id] = Date.now();
+  }
+  // Deux erreurs sur la même idée depuis la dernière réussite, ici ou dans le jeu principal, la font
+  // aussi redescendre.
+  let erreurs = [];
+  function regresser() {
+    for (const { id } of situations) {
+      if (!sauve.palier[id]) continue;
+      const { posees, proches } = questions[id],
+        liees = new Set([...posees.map((q) => q.id), ...proches]),
+        depuis = sauve.quand[id] ?? 0,
+        n = erreurs.filter((a) => liees.has(a.card) && a.date > depuis).length;
+      if (n + (sauve.alertes[id] ?? 0) >= 2) descendre(id, sauve.palier[id]);
+    }
+  }
+  // Les questions déjà ratées dans le jeu principal. Sa sauvegarde est lue, jamais modifiée ; si elle
+  // n’existe pas encore, l’ouverture est annulée pour ne pas en créer une vide.
+  const ratees = new Map();
+  try {
+    const demande = indexedDB.open('edn-sprint');
+    demande.onupgradeneeded = () => demande.transaction.abort();
+    demande.onsuccess = () => {
+      const base = demande.result;
+      if (!base.objectStoreNames.contains('reponses')) return base.close();
+      const lecture = base.transaction('reponses').objectStore('reponses').getAll();
+      lecture.onsuccess = () => {
+        erreurs = lecture.result.filter((a) => ['incorrect', 'timeout'].includes(a.outcome));
+        for (const a of erreurs) ratees.set(a.card, (ratees.get(a.card) ?? 0) + 1);
+        base.close();
+        regresser();
+        if (!partie) accueillir();
+      };
+    };
+  } catch {}
+
+  // ---------- Musique ----------
+  const volume = 0.5,
+    bpm = 92,
+    pasMusique = 15 / bpm;
+  let audio,
+    musique,
+    muet = false,
+    prochain = 0,
+    pas = 0;
+  function ouvrirSon() {
+    if (audio) return;
+    audio = new (window.AudioContext || window.webkitAudioContext)();
+    musique = new SprintMusic(audio);
+    musique.bus.gain.value = muet ? 0 : volume;
+  }
+  // Plus le joueur enchaîne, plus le morceau se remplit ; pendant une lecture, il s’allège.
+  function couche() {
+    if (partie.phase === 'manipuler') return 1;
+    return Math.min(4, 2 + Math.floor(partie.serie / 4)) - (partie.attend ? 1 : 0);
+  }
+  function jouer() {
+    const t = audio.currentTime;
+    if (prochain < t - 0.2) prochain = t + 0.05;
+    while (prochain < t + 0.12) {
+      musique.pulse(pas++, pasMusique, couche(), theme, morceau, 1, prochain);
+      prochain += pasMusique;
+    }
+  }
+
+  // ---------- Machine : ce que chaque grandeur vaut, et ce qu’elle affiche ----------
+  const signe = (v) => (v > 0.25 ? 1 : v < -0.25 ? -1 : 0),
+    mots = { 1: '↑ monte', 0: '= stable', '-1': '↓ baisse' };
+  const etat = Object.fromEntries(cles.map((k) => [k, { but: 0, v: 0, connu: true }]));
+  // « figee » : la machine n’avance pas tant que le joueur n’a pas validé, sinon elle répondrait à sa place.
+  let figee = false;
+  for (const k of cles)
+    $(cles.indexOf(k) < cours.gauche ? 'chaine' : 'jauges').insertAdjacentHTML(
+      'beforeend',
+      `<div class="noeud" id="n-${k}" data-k="${k}"><b>${grandeurs[k]}</b><em></em><span class="niveau" aria-hidden="true"><i></i></span></div>`,
+    );
+  const noeud = (k) => $(`n-${k}`);
+  function habiller(k, classe = '', texte) {
+    const e = etat[k];
+    noeud(k).className = `noeud ${e.connu ? '' : 'muet'} ${classe}`;
+    noeud(k).querySelector('em').textContent = texte ?? (e.connu ? mots[signe(e.but)] : '');
+  }
+  function regler(k, but, classe) {
+    etat[k].but = but;
+    etat[k].connu = true;
+    habiller(k, classe);
+  }
+  function eteindre(k) {
+    etat[k].connu = false;
+    habiller(k);
+  }
+  // Machine au repos. « muette » : rien n’est encore connu du cas.
+  function reposer(muette) {
+    figee = false;
+    scene.poser(null);
+    for (const k of cles) {
+      etat[k].but = 0;
+      etat[k].connu = !muette;
+      habiller(k, '', muette ? '' : 'normal');
+    }
+  }
+  function installer(cas) {
+    reposer(true);
+    scene.poser(cas);
+    for (const [k, v] of Object.entries(cas.donne)) regler(k, v, 'frappe');
+  }
+  function achever(cas) {
+    figee = false;
+    for (const k of cles) if (cas.etat[k] !== undefined && !etat[k].connu) regler(k, cas.etat[k]);
+  }
+
+  // ---------- Partie ----------
+  let partie = null,
+    enPause = false,
+    finA = 0;
+  const melanger = (liste) =>
+    liste
+      .map((x) => [Math.random(), x])
+      .sort((a, b) => a[0] - b[0])
+      .map((x) => x[1]);
+  const espacer = (texte) =>
+    texte.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/(\d) (mmol|g|%)/g, '$1\u00a0$2');
+  const dire = (texte, genre = '') => {
+    $('dit').textContent = espacer(texte);
+    $('dit').className = genre;
+  };
+  function montrer(lequel) {
+    for (const id of ['glissiere', 'sens', 'choix', 'continuer']) $(id).hidden = id !== lequel;
+  }
+  // « Suite » : le joueur lit à son rythme.
+  function attendre(ensuite, texte = 'Suite') {
+    partie.attend = ensuite;
+    partie.libre = performance.now() + 500; // un double appui ne passe pas la lecture
+    $('suite').textContent = texte;
+    setTimeout(() => {
+      if (partie?.attend !== ensuite) return;
+      montrer('continuer');
+      if (!enPause) $('suite').focus({ preventScroll: true });
+    }, 450);
+  }
+  function poursuivre() {
+    if (!partie?.attend || enPause || performance.now() < partie.libre) return;
+    const ensuite = partie.attend;
+    partie.attend = null;
+    ensuite();
+  }
+  function annoncer(nom, coup = '', question = false) {
+    $('nomCas').textContent = espacer(nom);
+    $('coup').textContent = espacer(coup);
+    $('cause').classList.toggle('question', question);
+    pointer(0);
+  }
+  // Quatre points sous le nom : les paliers déjà réussis pour cette situation.
+  const points = (n) =>
+    [1, 2, 3, 4].map((p) => `<i class="${p <= n ? 'plein' : ''}"></i>`).join('');
+  function pointer(palier, gagne) {
+    $('paliers').innerHTML = palier ? points(palier - 1) : '';
+    if (gagne) $('paliers').children[palier - 2]?.classList.add('gagne');
+  }
+  function avancer(fait, total, partDebut, partFin) {
+    $('avancement').value = partDebut + (partFin - partDebut) * Math.min(1, fait / total);
+  }
+  async function lancer() {
+    ouvrirSon();
+    await holdClock(audio, false);
+    prochain = 0;
+    pas = 0;
+    musique.resetArrangement();
+    partie = {
+      phase: '',
+      mode: '',
+      serie: 0,
+      attend: null,
+      libre: 0,
+      demande: null,
+      reussies: {},
+      manquees: {},
+      vus: new Set(),
+      elan: false,
+    };
+    $('accueil').hidden = $('bilan').hidden = true;
+    $('pause').disabled = false;
+    if (sauve.finis) predire();
+    else manipuler(0);
+  }
+
+  // ---------- 1. Manipuler ----------
+  function manipuler(n) {
+    const g = gestes[n];
+    Object.assign(partie, {
+      phase: 'manipuler',
+      geste: g,
+      gesteFini: false,
+      secours: audio.currentTime + 5,
+    });
+    $('etape').textContent = '1 · Manipuler';
+    avancer(n, gestes.length, 0, 0.12);
+    if (!g.suite) reposer(false);
+    annoncer(g.nom, g.coup);
+    $('moins').textContent = g.bouts[0];
+    $('plus').textContent = g.bouts[1];
+    $('curseur').value = g.depart;
+    $('curseur').setAttribute('aria-label', g.curseur);
+    $('curseur').disabled = false;
+    g.regler(+$('curseur').value, { regler, eteindre });
+    montrer('glissiere');
+    dire(g.consigne);
+    partie.suivant = () => (n + 1 < gestes.length ? manipuler(n + 1) : predire());
+  }
+  $('curseur').oninput = () => {
+    if (partie?.phase !== 'manipuler' || partie.gesteFini || enPause) return;
+    partie.secours = Infinity;
+    $('glissiere').classList.remove('guide');
+    const x = +$('curseur').value;
+    partie.geste.regler(x, { regler, eteindre });
+    if (Math.floor(x / 10) !== partie.cran) {
+      partie.cran = Math.floor(x / 10);
+      musique.sfx('select', partie.cran);
+    }
+    if (!partie.geste.but(x)) return;
+    partie.gesteFini = true;
+    $('curseur').disabled = true;
+    musique.sfx('right', 2, 3);
+    dire(partie.geste.retenir, 'oui');
+    // La réaction en chaîne a le temps de se voir.
+    attendre(partie.suivant);
+  };
+
+  // ---------- 2. Prédire ----------
+  const noms = ['', 'un maillon à la fois', 'toute la chaîne', 'à l’envers', 'deux causes'];
+  function predire() {
+    partie.phase = 'predire';
+    // La première fois, du plus simple au plus fin ; ensuite, au hasard.
+    partie.file = (sauve.finis ? melanger(situations) : [...situations]).map((cas) => ({ cas }));
+    partie.total = partie.file.length;
+    partie.faites = 0;
+    situer();
+  }
+  function situer() {
+    const tour = partie.file.shift();
+    if (!tour) return verifier();
+    const { cas } = tour,
+      { id } = cas;
+    tour.passage ??= 1;
+    // Une situation jamais vue commence au palier 1, ou au palier 2 si le joueur trouve tout seul.
+    tour.neuve ??= !sauve.palier[id];
+    tour.palier ??= sauve.palier[id] ?? (partie.elan ? 2 : 1);
+    if (tour.palier > 4) tour.palier = 2 + Math.floor(Math.random() * 3);
+    tour.aide ??= tour.palier === 1 || sauve.fautes[id] > 0;
+    tour.pour = [cas];
+    tour.sujet = cas;
+    if (tour.palier === 4) {
+      const possibles = melanger(duos.filter((d) => d.pour.includes(id)));
+      tour.sujet = tour.duo ??= possibles.find((d) => !partie.vus.has(d.id)) ?? possibles[0];
+      partie.vus.add(tour.sujet.id);
+      // Un duo compte pour ses deux situations, si elles en sont toutes les deux là.
+      const autres = partie.file.filter(
+        (t) => t.cas !== cas && tour.sujet.pour.includes(t.cas.id) && sauve.palier[t.cas.id] === 4,
+      );
+      partie.file = partie.file.filter((t) => !autres.includes(t));
+      tour.pour.push(...autres.map((t) => t.cas));
+    }
+    Object.assign(partie, { tour, rang: 0, propre: true, juste: true, guidee: false });
+    $('etape').textContent = `2 · Prédire : ${noms[tour.palier]}`;
+    avancer(partie.faites, partie.total, 0.12, 0.72);
+    if (tour.palier === 3) return renverser();
+    installer(tour.sujet);
+    annoncer(tour.sujet.nom, tour.sujet.coup);
+    pointer(tour.palier);
+    if (tour.palier === 1) demander();
+    else enchainer();
+  }
+  const secourir = (delai) =>
+    (partie.secours = partie.tour.aide ? audio.currentTime + delai : Infinity);
+  function ouvrirSens() {
+    for (const b of $('sens').children) b.className = '';
+    montrer('sens');
+  }
+
+  // Palier 1 : un maillon à la fois.
+  function demander() {
+    const demande = partie.tour.sujet.demandes[partie.rang];
+    if (!demande) return conclure();
+    partie.mode = 'maillon';
+    partie.demande = demande;
+    partie.libre = performance.now() + 200;
+    secourir(4.5);
+    ouvrirSens();
+    habiller(demande[0], 'demande', '?');
+    dire(`${grandeurs[demande[0]]} : que se passe-t-il ?`);
+  }
+  function repondre(v) {
+    if (!partie?.demande || enPause || performance.now() < partie.libre) return;
+    if (partie.mode === 'chaine') return poserJauge(v);
+    const [k, juste, pourquoi] = partie.demande,
+      bouton = $('sens').children[v + 1];
+    partie.demande = null;
+    partie.secours = Infinity;
+    for (const b of $('sens').children) b.classList.remove('guide');
+    if (partie.guidee) partie.propre = false;
+    partie.rang++;
+    if (v === juste) {
+      bouton.classList.add('juste');
+      if (!partie.guidee) partie.serie++;
+      musique.sfx('right', partie.rang - 1, partie.tour.sujet.demandes.length);
+      regler(k, juste, 'juste');
+      dire(`✓ ${pourquoi}`, 'oui');
+      const { tour, rang } = partie;
+      partie.guidee = false;
+      // Assez pour voir la machine réagir ; la phrase complète vient à la fin du cas.
+      minuter(
+        Math.max(1.4, pourquoi.length * 0.032),
+        () => partie.tour === tour && partie.rang === rang && demander(),
+      );
+    } else {
+      partie.guidee = false;
+      partie.propre = partie.juste = false;
+      partie.serie = 0;
+      bouton.classList.add('faux');
+      musique.sfx('wrong');
+      regler(k, juste, 'montre');
+      dire(`✗ ${grandeurs[k]} ${mots[juste][0]}. ${pourquoi}`, 'non');
+      attendre(demander);
+    }
+  }
+
+  // Paliers 2 et 4 : toute la chaîne, dans l’ordre où elle réagit. Rien n’est corrigé avant « Valider ».
+  function enchainer() {
+    const { demandes, aussi = [] } = partie.tour.sujet;
+    partie.chaine = [...demandes, ...aussi].sort((a, b) => cles.indexOf(a[0]) - cles.indexOf(b[0]));
+    partie.poses = {};
+    partie.mode = 'chaine';
+    figee = true;
+    for (const [k] of partie.chaine) habiller(k, 'reglable', '?');
+    cibler(partie.chaine[0]);
+    dire(`Règle les ${partie.chaine.length} jauges, puis valide.`);
+  }
+  function cibler(demande) {
+    for (const [k] of partie.chaine)
+      if (k !== demande[0])
+        habiller(k, 'reglable', partie.poses[k] === undefined ? '?' : undefined);
+    partie.attend = null;
+    partie.demande = demande;
+    partie.libre = performance.now() + 120;
+    secourir(6);
+    ouvrirSens();
+    const pose = partie.poses[demande[0]];
+    habiller(demande[0], 'reglable demande', pose === undefined ? '?' : undefined);
+    if (pose !== undefined) $('sens').children[pose + 1].classList.add('choisi');
+    dire(`${grandeurs[demande[0]]} ?`);
+  }
+  function poserJauge(v) {
+    const [k] = partie.demande;
+    if (partie.guidee) partie.propre = partie.guidee = false;
+    partie.poses[k] = v;
+    musique.sfx('select', v + 2);
+    regler(k, v, 'reglable');
+    const reste = partie.chaine.find(([autre]) => partie.poses[autre] === undefined);
+    if (reste) return cibler(reste);
+    partie.demande = null;
+    partie.secours = Infinity;
+    dire('Touche une jauge pour la changer.');
+    attendre(valider, 'Valider');
+  }
+  // Toucher une jauge la remet en jeu ; les flèches passent de l’une à l’autre.
+  function reprendre(k) {
+    if (partie?.mode !== 'chaine' || enPause) return;
+    const demande = partie.chaine.find(([autre]) => autre === k);
+    if (demande) cibler(demande);
+  }
+  function parcourir(sens) {
+    const { chaine, demande } = partie,
+      n = demande ? chaine.indexOf(demande) : sens > 0 ? -1 : chaine.length;
+    cibler(chaine[(n + sens + chaine.length) % chaine.length]);
+  }
+  function valider() {
+    const { chaine, poses, tour } = partie,
+      fausses = chaine.filter(([k, juste]) => poses[k] !== juste);
+    partie.mode = '';
+    figee = false;
+    for (const [k, juste] of chaine) {
+      const bon = poses[k] === juste;
+      regler(k, juste, bon ? 'juste' : 'faux');
+      if (!bon) noeud(k).querySelector('em').textContent = `✗ ${mots[poses[k]].slice(2)}`;
+    }
+    if (!fausses.length) {
+      partie.serie += partie.propre ? chaine.length : 0;
+      musique.sfx('right', 2, 3);
+      return conclure();
+    }
+    partie.propre = partie.juste = false;
+    partie.serie = 0;
+    musique.sfx('wrong');
+    minuter(1.1, () => {
+      if (partie.tour !== tour) return;
+      for (const [k] of fausses) habiller(k, 'montre');
+    });
+    // La première erreur entraîne souvent les suivantes : deux explications suffisent.
+    const expliquer = (n) => {
+      if (n >= Math.min(2, fausses.length)) return conclure();
+      const [k, juste, pourquoi] = fausses[n];
+      dire(`✗ ${grandeurs[k]} ${mots[juste][0]}. ${pourquoi}`, 'non');
+      attendre(() => expliquer(n + 1));
+    };
+    expliquer(0);
+  }
+
+  // Palier 3 : trois jauges, tirées au sort, et il faut trouver la cause. Chaque piège contredit au
+  // moins une jauge affichée. Tirer les jauges évite d’apprendre l’image au lieu du raisonnement.
+  const contraire = (piege, cas, vues = cles) =>
+    vues.find((k) => cas.etat[k] !== undefined && (piege.etat[k] ?? cas.etat[k]) !== cas.etat[k]);
+  function cacher(cas) {
+    const dites = Object.keys(cas.etat),
+      trios = dites.flatMap((a, i) =>
+        dites.slice(i + 1).flatMap((b, j) => dites.slice(i + j + 2).map((d) => [a, b, d])),
+      );
+    for (const vues of melanger(trios)) {
+      const pieges = situations.filter((s) => s !== cas && contraire(s, cas, vues));
+      if (pieges.length < 3) continue;
+      // Les pièges les plus ressemblants d’abord.
+      const pareil = (s) => vues.filter((k) => s.etat[k] === cas.etat[k]).length + Math.random();
+      return {
+        vues,
+        pieges: pieges
+          .map((s) => [pareil(s), s])
+          .sort((a, b) => b[0] - a[0])
+          .slice(0, 3)
+          .map((x) => x[1]),
+      };
+    }
+  }
+  function renverser() {
+    const { cas } = partie.tour,
+      { vues, pieges } = cacher(cas);
+    partie.mode = 'envers';
+    partie.vues = vues;
+    partie.offre = melanger([cas, ...pieges]);
+    reposer(true);
+    figee = true;
+    for (const k of vues) regler(k, cas.etat[k]);
+    annoncer('Quelle est la cause ?', 'Lis les jauges.');
+    pointer(3);
+    dire('Une seule de ces causes explique les trois jauges.');
+    proposer(partie.offre.map((s) => s.nom));
+    secourir(9);
+  }
+  function proposer(noms) {
+    $('choix').innerHTML = noms
+      .map(
+        (r, i) => `<button type="button" data-r="${i}">${espacer(r)}<kbd>${i + 1}</kbd></button>`,
+      )
+      .join('');
+    partie.libre = performance.now() + 300;
+    montrer('choix');
+  }
+  function accuser(i) {
+    const { tour, offre, vues } = partie,
+      { cas } = tour,
+      bouton = $('choix').children[i];
+    if (enPause || performance.now() < partie.libre || !bouton || bouton.disabled) return;
+    partie.mode = '';
+    partie.secours = Infinity;
+    if (partie.guidee) partie.propre = false;
+    partie.guidee = false;
+    const bon = offre[i] === cas;
+    bouton.classList.add(bon ? 'juste' : 'faux');
+    figee = false;
+    scene.poser(cas);
+    achever(cas);
+    annoncer(cas.nom, cas.coup);
+    pointer(3);
+    if (bon) {
+      if (partie.propre) partie.serie += 3;
+      musique.sfx('right', 2, 3);
+      return minuter(0.7, () => partie.tour === tour && conclure());
+    }
+    partie.propre = partie.juste = false;
+    partie.serie = 0;
+    musique.sfx('wrong');
+    $('choix').children[offre.indexOf(cas)].classList.add('montre');
+    const k = contraire(offre[i], cas, vues);
+    habiller(k, 'montre');
+    dire(
+      `✗ ${offre[i].nom} : ${grandeurs[k].toLowerCase()} ${mots[offre[i].etat[k]]}. Ici, ${mots[cas.etat[k]]}.`,
+      'non',
+    );
+    minuter(1.1, () => partie.tour === tour && attendre(conclure));
+  }
+
+  // Fin d’une situation : elle monte, revient avec ou sans aide, ou redescend.
+  function conclure() {
+    const { tour, propre, juste } = partie,
+      { palier, passage } = tour;
+    achever(tour.sujet);
+    dire(`${propre ? '✓ ' : ''}${tour.sujet.retenir}`, juste ? 'oui' : '');
+    let suivant = null;
+    for (const { id } of tour.pour) {
+      const atteint = sauve.palier[id] ?? palier;
+      if (propre) {
+        sauve.palier[id] = atteint > 4 ? 5 : palier + 1;
+        sauve.fautes[id] = sauve.alertes[id] = 0;
+        sauve.quand[id] = Date.now();
+        partie.reussies[id] = true;
+      } else if (juste) {
+        // Trouvée avec l’aide : elle revient sans.
+        sauve.palier[id] = atteint;
+        sauve.fautes[id] = 0;
+        if (id === tour.cas.id) suivant = { palier, aide: false };
+      } else {
+        partie.manquees[id] = true;
+        partie.reussies[id] = false;
+        sauve.palier[id] = atteint;
+        sauve.fautes[id] = (sauve.fautes[id] ?? 0) + 1;
+        const chute = sauve.fautes[id] > 1 || (tour.neuve && palier > 1 && passage === 1);
+        if (chute) descendre(id, palier);
+        if (id === tour.cas.id)
+          suivant = { palier: chute ? Math.max(1, palier - 1) : palier, aide: true };
+      }
+    }
+    if (propre) {
+      if (tour.neuve && passage === 1) partie.elan = true;
+      pointer(palier + 1, true);
+      musique.sfx('bonus', Math.min(4, partie.faites));
+    } else if (!juste) partie.elan = false;
+    // Trois passages au plus dans la même partie.
+    if (suivant && passage < 3) {
+      const [cas, ...autres] = tour.pour;
+      partie.file.push({
+        cas,
+        neuve: tour.neuve,
+        passage: passage + 1,
+        ...suivant,
+        ...(suivant.palier === 4 && { duo: tour.duo }),
+      });
+      partie.faites += autres.length;
+    } else partie.faites += tour.pour.length;
+    garder();
+    attendre(situer);
+  }
+
+  // ---------- 3. Vérifier : cinq questions de la banque ----------
+  const nombre = 5;
+  function verifier() {
+    partie.phase = 'verifier';
+    $('etape').textContent = '3 · Vérifier';
+    // D’abord ce qui a été raté dans le jeu principal, puis dans ce cours, puis le moins posé.
+    const poids = (cas) => {
+      const { posees, proches } = questions[cas.id],
+        fautes = [...posees.map((q) => q.id), ...proches].reduce(
+          (n, id) => n + (ratees.get(id) ?? 0),
+          0,
+        ),
+        vues = posees.reduce((n, q) => n + (sauve.posees[q.id] ?? 0), 0);
+      return fautes * 10 + (partie.manquees[cas.id] ? 3 : 0) - vues * 2 + Math.random();
+    };
+    const choisies = [];
+    for (const [, cas] of situations
+      .map((cas) => [poids(cas), cas])
+      .sort((a, b) => b[0] - a[0])
+      .slice(0, nombre)) {
+      const deja = (q) => choisies.some((x) => x.q.reponses[0] === q.reponses[0]);
+      const [q] = melanger(questions[cas.id].posees).sort(
+        (a, b) =>
+          deja(a) - deja(b) ||
+          (sauve.posees[a.id] ?? 0) - (sauve.posees[b.id] ?? 0) ||
+          (ratees.get(b.id) ?? 0) - (ratees.get(a.id) ?? 0),
+      );
+      choisies.push({ cas, q });
+    }
+    partie.questions = equilibrer(choisies);
+    partie.bonnes = 0;
+    partie.fautives = [];
+    reposer(true);
+    annoncer('Cinq vraies questions', 'La même idée, sans la machine.');
+    dire(cours.rappel);
+    avancer(0, nombre, 0.72, 1);
+    attendre(() => interroger(0), 'C’est parti');
+  }
+  // Réponses opposées (Hypo…, Hyper…) : jamais l’une sans l’autre, sinon il suffit de retenir celle
+  // qui revient. La question la moins utile, en fin de liste, laisse sa place.
+  function equilibrer(liste) {
+    const reponse = (x) => x.q.reponses[0];
+    for (const paire of cours.opposees ?? []) {
+      const la = paire.filter((mot) => liste.some((x) => reponse(x).startsWith(mot)));
+      if (la.length !== 1) continue;
+      const manque = paire.find((mot) => mot !== la[0]),
+        autre = melanger(
+          situations.flatMap((cas) => questions[cas.id].posees.map((q) => ({ cas, q }))),
+        ).find((x) => reponse(x).startsWith(manque)),
+        libre = liste.findLastIndex((x) => !reponse(x).startsWith(la[0]));
+      if (autre) liste[libre < 0 ? liste.length - 1 : libre] = autre;
+    }
+    // La première reste en tête : c’est l’idée la plus ratée.
+    return [liste[0], ...melanger(liste.slice(1))];
+  }
+  function interroger(n) {
+    const x = partie.questions[n];
+    if (!x) return finir();
+    partie.question = n;
+    reposer(true);
+    annoncer(x.q.question, '', true);
+    dire(`Question ${n + 1} sur ${nombre}`);
+    x.ordre = melanger(x.q.reponses);
+    proposer(x.ordre);
+    partie.mode = 'question';
+  }
+  function choisir(i) {
+    if (partie?.mode === 'envers') return accuser(i);
+    const x = partie?.questions?.[partie.question];
+    if (partie?.mode !== 'question' || enPause || performance.now() < partie.libre || !x.ordre[i])
+      return;
+    partie.mode = '';
+    const juste = x.ordre.indexOf(x.q.reponses[0]),
+      boutons = $('choix').children,
+      bon = i === juste;
+    sauve.posees[x.q.id] = (sauve.posees[x.q.id] ?? 0) + 1;
+    sauve.justes[x.q.id] = bon ? 1 : 0;
+    boutons[i].classList.add(bon ? 'juste' : 'faux');
+    if (bon) {
+      partie.bonnes++;
+      partie.serie++;
+      musique.sfx('right', partie.question, nombre);
+    } else {
+      partie.serie = 0;
+      sauve.alertes[x.cas.id] = (sauve.alertes[x.cas.id] ?? 0) + 1;
+      regresser();
+      partie.fautives.push(x);
+      boutons[juste].classList.add('montre');
+      musique.sfx('wrong');
+    }
+    garder();
+    // La machine rejoue le mécanisme derrière la question.
+    installer(x.cas);
+    achever(x.cas);
+    dire(`${bon ? '✓' : '✗'} ${x.cas.retenir}`, bon ? 'oui' : 'non');
+    avancer(partie.question + 1, nombre, 0.72, 1);
+    const n = partie.question + 1,
+      cette = partie;
+    minuter(1.4, () => partie === cette && attendre(() => interroger(n)));
+  }
+  function finir() {
+    partie.phase = 'fin';
+    sauve.finis++;
+    garder();
+    musique.releasePad();
+    if (partie.bonnes === nombre) musique.jingle('promote', 2);
+    $('titre').textContent = `${partie.bonnes} sur ${nombre} aux vraies questions`;
+    $('texte').textContent = espacer(cours.idee);
+    $('revoir').innerHTML = partie.fautives
+      .map((x) => `<li><b>✗ ${x.q.question}</b> ${x.q.reponses[0]}</li>`)
+      .join('');
+    $('carnet').innerHTML = situations
+      .map((cas) => {
+        const ok = partie.reussies[cas.id],
+          fleches = Object.keys(cours.carnet)
+            .filter((k) => cas.etat[k] !== undefined)
+            .map((k) => `<span>${cours.carnet[k]} ${mots[cas.etat[k]][0]}</span>`)
+            .join(' '),
+          reussis = sauve.palier[cas.id] - 1;
+        return `<tr><th><span class="${ok ? 'su' : 'rate'}">${ok ? '✓' : '✗'} ${cas.nom}</span></th><td class="paliers" title="${reussis} palier${reussis > 1 ? 's' : ''} sur 4">${points(reussis)}</td><td>${fleches}</td></tr>`;
+      })
+      .join('');
+    $('pause').disabled = true;
+    $('bilan').hidden = false;
+    $('bilan').scrollTop = 0;
+    finA = performance.now();
+    $('encore').focus({ preventScroll: true });
+  }
+
+  // ---------- Horloge : celle du son, qui s’arrête avec la pause ----------
+  let rendezVous = [];
+  const minuter = (duree, action) => rendezVous.push([audio.currentTime + duree, action]);
+  setInterval(() => {
+    if (!partie || partie.phase === 'fin' || enPause) return;
+    jouer();
+    const t = audio.currentTime,
+      prets = rendezVous.filter(([quand]) => quand <= t);
+    rendezVous = rendezVous.filter(([quand]) => quand > t);
+    for (const [, action] of prets) action();
+    if (!partie || t < partie.secours) return;
+    // Il hésite : la bonne réponse s’allume, et le cas reviendra sans aide.
+    partie.secours = Infinity;
+    if (partie.phase === 'manipuler') $('glissiere').classList.add('guide');
+    else if (partie.demande) {
+      partie.guidee = true;
+      $('sens').children[partie.demande[1] + 1].classList.add('guide');
+    } else if (partie.mode === 'envers') {
+      // À l’envers, deux pièges s’éteignent.
+      partie.guidee = true;
+      const { cas } = partie.tour;
+      for (const i of melanger([0, 1, 2, 3].filter((i) => partie.offre[i] !== cas)).slice(0, 2))
+        $('choix').children[i].disabled = true;
+    }
+  }, 25);
+
+  // ---------- Dessin ----------
+  const toile = $('toile'),
+    c = toile.getContext('2d'),
+    teinte = theme.hue,
+    accent = `hsl(${teinte} 83% 77%)`;
+  let L = 0,
+    H = 0,
+    avant = 0;
+  function fleche(points, couleur, epaisseur, tirets) {
+    c.strokeStyle = c.fillStyle = couleur;
+    c.lineWidth = epaisseur;
+    c.setLineDash(tirets ?? []);
+    c.beginPath();
+    points.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y)));
+    c.stroke();
+    c.setLineDash([]);
+    const [a, b] = points.slice(-2);
+    c.save();
+    c.translate(b[0], b[1]);
+    c.rotate(Math.atan2(b[1] - a[1], b[0] - a[0]));
+    c.beginPath();
+    c.moveTo(2, 0);
+    c.lineTo(-8, -6);
+    c.lineTo(-8, 6);
+    c.fill();
+    c.restore();
+  }
+  // Panneau « stop » : quelque chose coupe le passage à cet endroit.
+  function stopper(x, y, r) {
+    c.beginPath();
+    for (let i = 0; i < 8; i++)
+      c.lineTo(
+        x + r * Math.cos((i + 0.5) * (Math.PI / 4)),
+        y + r * Math.sin((i + 0.5) * (Math.PI / 4)),
+      );
+    c.closePath();
+    c.fillStyle = '#0b1020';
+    c.fill();
+    c.strokeStyle = '#f2f5fb';
+    c.lineWidth = 2.5;
+    c.stroke();
+    c.beginPath();
+    c.moveTo(x - r * 0.5, y);
+    c.lineTo(x + r * 0.5, y);
+    c.lineWidth = 4;
+    c.stroke();
+  }
+  const scene = creerScene({ c, etat, cles, teinte, accent, calme, fleche, stopper });
+  function taille() {
+    const s = $('scene').getBoundingClientRect(),
+      d = Math.min(2, devicePixelRatio || 1);
+    L = s.width;
+    H = s.height;
+    if (!L || !H) return;
+    toile.width = Math.round(L * d);
+    toile.height = Math.round(H * d);
+    c.setTransform(d, 0, 0, d, 0, 0);
+    const place = (e) => {
+      const r = e.getBoundingClientRect();
+      return { x: r.left - s.left, y: r.top - s.top, l: r.width, h: r.height };
+    };
+    scene.placer(place($('tube')), Object.fromEntries(cles.map((k) => [k, place(noeud(k))])));
+    dessiner();
+  }
+  function dessiner() {
+    if (!L || !H) return;
+    const ciel = c.createLinearGradient(0, 0, 0, H);
+    ciel.addColorStop(0, `hsl(${teinte} 53% 17%)`);
+    ciel.addColorStop(1, `hsl(${teinte} 40% 6%)`);
+    c.fillStyle = ciel;
+    c.fillRect(0, 0, L, H);
+    scene.dessiner();
+    // Ce que chaque grandeur vaut, dans les petits tubes.
+    for (const k of cles)
+      noeud(k).querySelector('i').style.transform = `scaleY(${0.5 + 0.42 * etat[k].v})`;
+  }
+  new ResizeObserver(taille).observe($('scene'));
+  (function image(t) {
+    requestAnimationFrame(image);
+    const dt = Math.min(0.05, (t - avant) / 1000 || 0);
+    avant = t;
+    if (enPause || partie?.phase === 'fin' || document.hidden) return;
+    scene.avancer(dt, { figee, geste: partie?.phase === 'manipuler' ? partie.geste : null });
+    dessiner();
+  })(0);
+
+  // ---------- Commandes ----------
+  function auDoigt(zone, cible, action) {
+    zone.addEventListener('pointerdown', (e) => {
+      const b = e.target.closest(cible);
+      if (!b) return;
+      e.preventDefault();
+      action(b);
+    });
+    // Au clavier, « Entrée » sur un bouton : un clic sans pointeur.
+    zone.addEventListener('click', (e) => {
+      const b = e.target.closest(cible);
+      if (b && e.detail === 0) action(b);
+    });
+  }
+  auDoigt($('sens'), 'button', (b) => repondre(+b.dataset.v));
+  auDoigt($('choix'), 'button', (b) => choisir(+b.dataset.r));
+  auDoigt($('scene'), '.reglable', (n) => reprendre(n.dataset.k));
+  $('suite').onclick = poursuivre;
+  $('commencer').onclick = lancer;
+  $('encore').onclick = () => performance.now() - finA > 600 && lancer();
+  // L’écran de pause est commun à tous les jeux (src/pause.js).
+  const montrerPause = createPauseScreen($('scene'), {
+    resume: () => pauser(false),
+    quit: quitter,
+    button: $('pause'),
+  });
+  function pauser(oui) {
+    if (!partie || partie.phase === 'fin' || oui === enPause) return;
+    enPause = oui;
+    montrerPause(oui);
+    holdClock(audio, oui);
+  }
+  $('pause').onclick = () => pauser(!enPause);
+  function quitter() {
+    partie = null;
+    enPause = false;
+    rendezVous = [];
+    montrerPause(false);
+    musique.releasePad();
+    $('pause').disabled = true;
+    accueillir();
+  }
+  $('son').onclick = () => {
+    muet = !muet;
+    $('son').setAttribute('aria-pressed', String(!muet));
+    if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : volume, audio.currentTime, 0.02);
+  };
+  $('plein').hidden = !document.fullscreenEnabled;
+  const pleinEcran = () => {
+    if (!document.fullscreenEnabled) return;
+    (document.fullscreenElement
+      ? document.exitFullscreen()
+      : document.documentElement.requestFullscreen()
+    ).catch(() => {});
+  };
+  $('plein').onclick = pleinEcran;
+  document.addEventListener('visibilitychange', () => document.hidden && pauser(true));
+  document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+    if (e.key.toLowerCase() === 'f') {
+      e.preventDefault();
+      pleinEcran();
+      return;
+    }
+    if (!partie || partie.phase === 'fin') return;
+    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+      e.preventDefault();
+      pauser(!enPause);
+      return;
+    }
+    if (enPause) return;
+    // La position de la touche compte autant que son caractère (AZERTY sans Maj).
+    const n = /^[1-9]$/.test(e.key) ? e.key : /^(?:Digit|Numpad)([1-9])$/.exec(e.code)?.[1];
+    const cote = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (cote && partie.mode === 'chaine') {
+      e.preventDefault();
+      parcourir(cote);
+    } else if (partie.demande) {
+      const v = { ArrowDown: -1, ArrowUp: 1 }[e.key] ?? (n && n <= 3 ? n - 2 : null);
+      if (v === null) return;
+      e.preventDefault();
+      repondre(v);
+    } else if (n) choisir(n - 1);
+  });
+  function accueillir() {
+    $('accueil').hidden = false;
+    $('avancement').value = 0;
+    $('etape').textContent = '';
+    annoncer('');
+    reposer(false);
+    montrer('sens');
+    dire('Une seule idée, beaucoup de questions.');
+    const n = compterSues();
+    $('reprise').textContent = sauve.finis
+      ? `Tu trouves seul toute la chaîne de ${n} situation${n > 1 ? 's' : ''} sur ${situations.length}.`
+      : cours.accroche;
+  }
+  accueillir();
+  taille();
+}
