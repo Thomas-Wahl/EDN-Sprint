@@ -21,7 +21,8 @@ function surChemin(chemin, d) {
 // Difficulté (Thomas, 2026-12-28) : elle suit le joueur, situation par situation.
 //   1 : un maillon à la fois, et la bonne réponse s’allume s’il hésite ;
 //   2 : toute la chaîne à régler, puis à valider ;
-//   3 : à l’envers, trouver la cause d’après les jauges ;
+//   3 : à l’envers, trouver la cause d’après les jauges, ou en choisissant les examens un par un
+//       quand le cours a un « arbre » (arbre.js) ;
 //   4 : deux causes ensemble ; 5 : tout est trouvé, le palier est tiré au sort.
 // Réussie seul, une situation monte d’un palier. Ratée, elle revient dans la partie avec l’aide ;
 // ratée deux fois de suite, elle redescend d’un palier. Rien n’est acquis pour toujours, et le
@@ -136,13 +137,15 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   // Un cours peut avoir ses propres mots, chacun avec un petit dessin (« signes ») : « PR long » au
   // lieu de « PR ↑ monte ».
   const signes = cours.signes,
+    long = (k) => cours.longs?.[k] ?? grandeurs[k],
     mot = (k, v) => signes?.[k][v + 1][0] ?? mots[v],
     bref = (k, v) => signes?.[k][v + 1][0] ?? mots[v][0],
     dessin = (trait) =>
       `<svg class="signe" viewBox="0 0 48 20" aria-hidden="true"><path d="${trait}" /></svg>`;
   const etat = Object.fromEntries(cles.map((k) => [k, { but: 0, v: 0, connu: true }]));
   // « figee » : la machine n’avance pas tant que le joueur n’a pas validé, sinon elle répondrait à sa place.
-  let figee = false;
+  let figee = false,
+    enquete = false; // l’arbre des examens prend la place de la machine
   // Légende sans texte : la couleur des grains dessinés qui correspondent à la grandeur.
   const puce = (k) =>
     cours.puces?.[k] ? `<i class="puce" style="background:${cours.puces[k]}"></i>` : '';
@@ -163,10 +166,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
         .querySelector('path')
         .setAttribute('d', e.connu && texte !== '?' ? signes[k][signe(e.but) + 1][1] : '');
   }
-  function regler(k, but, classe) {
+  function regler(k, but, classe, texte) {
     etat[k].but = but;
     etat[k].connu = true;
-    habiller(k, classe);
+    habiller(k, classe, texte);
   }
   function eteindre(k) {
     etat[k].connu = false;
@@ -175,7 +178,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   const machine = { regler, eteindre, poser: (cas) => scene.poser(cas) };
   // Machine au repos. « muette » : rien n’est encore connu du cas.
   function reposer(muette) {
-    figee = false;
+    figee = enquete = false;
     scene.poser(null);
     for (const k of cles) {
       etat[k].but = 0;
@@ -314,7 +317,13 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   };
 
   // ---------- 2. Prédire ----------
-  const noms = ['', 'un maillon à la fois', 'toute la chaîne', 'à l’envers', 'deux causes'];
+  const noms = [
+    '',
+    'un maillon à la fois',
+    'toute la chaîne',
+    cours.arbre ? 'l’enquête' : 'à l’envers',
+    'deux causes',
+  ];
   function predire() {
     partie.phase = 'predire';
     // La première fois, du plus simple au plus fin ; ensuite, au hasard. Un cours long n’en prend
@@ -355,7 +364,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     Object.assign(partie, { tour, rang: 0, propre: true, juste: true, guidee: false });
     $('etape').textContent = `2 · Prédire : ${noms[tour.palier]}`;
     avancer(partie.faites, partie.total, 0.12, 0.72);
-    if (tour.palier === 3) return renverser();
+    if (tour.palier === 3) return cours.arbre ? explorer() : renverser();
     installer(tour.sujet);
     annoncer(tour.sujet.nom, tour.sujet.coup);
     pointer(tour.palier);
@@ -384,7 +393,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     secourir(4.5);
     ouvrirSens(demande[0]);
     habiller(demande[0], 'demande', '?');
-    dire(`${grandeurs[demande[0]]} ${signes ? '?' : ': que se passe-t-il ?'}`);
+    dire(`${long(demande[0])} ${signes ? '?' : ': que se passe-t-il ?'}`);
   }
   function repondre(v) {
     if (!partie?.demande || enPause || performance.now() < partie.libre) return;
@@ -416,7 +425,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       bouton.classList.add('faux');
       musique.sfx('wrong');
       regler(k, juste, 'montre');
-      dire(`✗ ${grandeurs[k]} ${bref(k, juste)}. ${pourquoi}`, 'non');
+      dire(`✗ ${long(k)} ${bref(k, juste)}. ${pourquoi}`, 'non');
       attendre(demander);
     }
   }
@@ -444,7 +453,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const pose = partie.poses[demande[0]];
     habiller(demande[0], 'reglable demande', pose === undefined ? '?' : undefined);
     if (pose !== undefined) $('sens').children[pose + 1].classList.add('choisi');
-    dire(`${grandeurs[demande[0]]} ?`);
+    dire(`${long(demande[0])} ?`);
   }
   function poserJauge(v) {
     const [k] = partie.demande;
@@ -501,7 +510,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const expliquer = (n) => {
       if (n >= Math.min(2, fausses.length)) return conclure();
       const [k, juste, pourquoi] = fausses[n];
-      dire(`✗ ${grandeurs[k]} ${bref(k, juste)}. ${pourquoi}`, 'non');
+      dire(`✗ ${long(k)} ${bref(k, juste)}. ${pourquoi}`, 'non');
       attendre(() => expliquer(n + 1));
     };
     expliquer(0);
@@ -539,6 +548,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.mode = 'envers';
     partie.vues = vues;
     partie.offre = melanger([cas, ...pieges]);
+    partie.attendu = cas;
     reposer(true);
     figee = true;
     for (const k of vues) regler(k, cas.etat[k]);
@@ -557,18 +567,30 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.libre = performance.now() + 300;
     montrer('choix');
   }
-  function accuser(i) {
-    const { tour, offre, vues } = partie,
-      { cas } = tour,
+  // Une proposition touchée : null si elle ne compte pas, sinon juste ou faux.
+  function trancher(i) {
+    const { offre, attendu } = partie,
       bouton = $('choix').children[i];
-    if (enPause || performance.now() < partie.libre || !bouton || bouton.disabled) return;
+    if (enPause || performance.now() < partie.libre || !bouton || bouton.disabled) return null;
     partie.mode = '';
     partie.secours = Infinity;
     if (partie.guidee) partie.propre = false;
     partie.guidee = false;
-    const bon = offre[i] === cas;
+    const bon = offre[i] === attendu;
     bouton.classList.add(bon ? 'juste' : 'faux');
-    figee = false;
+    if (bon) return true;
+    partie.propre = partie.juste = false;
+    partie.serie = 0;
+    musique.sfx('wrong');
+    $('choix').children[offre.indexOf(attendu)].classList.add('montre');
+    return false;
+  }
+  function accuser(i) {
+    const { tour, offre, vues } = partie,
+      { cas } = tour,
+      bon = trancher(i);
+    if (bon === null) return;
+    figee = enquete = false;
     scene.poser(cas);
     achever(cas);
     annoncer(cas.nom, cas.coup);
@@ -578,17 +600,119 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       musique.sfx('right', 2, 3);
       return minuter(0.7, () => partie.tour === tour && conclure());
     }
-    partie.propre = partie.juste = false;
-    partie.serie = 0;
-    musique.sfx('wrong');
-    $('choix').children[offre.indexOf(cas)].classList.add('montre');
-    const k = contraire(offre[i], cas, vues);
-    habiller(k, 'montre');
-    dire(
-      `✗ ${offre[i].nom} : ${minuscule(grandeurs[k])} ${mot(k, offre[i].etat[k])}. Ici, ${mot(k, cas.etat[k])}.`,
-      'non',
-    );
+    if (cours.arbre) dire(`✗ ${offre[i].nom} : ${dementir(offre[i], partie.vu)}`, 'non');
+    else {
+      const k = contraire(offre[i], cas, vues);
+      habiller(k, 'montre');
+      dire(
+        `✗ ${offre[i].nom} : ${minuscule(grandeurs[k])} ${mot(k, offre[i].etat[k])}. Ici, ${mot(k, cas.etat[k])}.`,
+        'non',
+      );
+    }
     minuter(1.1, () => partie.tour === tour && attendre(conclure));
+  }
+
+  // Palier 3 d’un cours à « arbre » : la numération est connue, le joueur demande les examens un par
+  // un, et la bille descend vers le résultat. Quand il n’en faut plus, il nomme la cause.
+  const arbre = cours.arbre,
+    issues = (k) => arbre.examens[k]?.issues ?? signes[k].map(([nom]) => nom),
+    // Une jauge vaut -1, 0 ou 1 ; les autres examens donnent le rang de leur résultat.
+    resultat = (k, v) => issues(k)[arbre.examens[k]?.issues ? v : v + 1],
+    // Ce qu’un examen peut donner dans une situation : une ou plusieurs valeurs, ou rien de connu.
+    possibles = (cas, k) => [cas.enquete?.[k] ?? cas.etat[k] ?? []].flat(),
+    // Un résultat connu que cette cause n’explique pas.
+    dedit = (cas, vu) =>
+      Object.keys(vu).find((k) => possibles(cas, k).length && !possibles(cas, k).includes(vu[k]));
+  function dementir(cas, vu) {
+    const k = dedit(cas, vu),
+      attendus = possibles(cas, k)
+        .map((v) => resultat(k, v))
+        .join(' ou '),
+      nom = minuscule(arbre.examens[k]?.nom ?? grandeurs[k]);
+    return grandeurs[k]
+      ? `${nom} ${attendus}. Ici, ${resultat(k, vu[k])}.`
+      : `${nom}, « ${attendus} ». Ici, « ${resultat(k, vu[k])} ».`;
+  }
+  function relever(k, classe) {
+    const { cas } = partie.tour,
+      v = melanger(possibles(cas, k))[0];
+    partie.vu[k] = v;
+    if (grandeurs[k]) regler(k, v, classe);
+    return v;
+  }
+  function explorer() {
+    partie.vu = {};
+    partie.etapes = [];
+    reposer(true);
+    figee = enquete = true;
+    for (const k of arbre.depart) relever(k, 'frappe');
+    const [k] = arbre.depart;
+    descendreArbre(k, 'depart');
+    annoncer('Mène l’enquête', 'La numération est faite.');
+    pointer(3);
+    prescrire();
+  }
+  function descendreArbre(k, genre) {
+    partie.etapes.push({
+      nom: grandeurs[k] ?? arbre.examens[k].nom,
+      issues: signes[k] ?? issues(k).map((nom) => [nom]),
+      choisie: arbre.examens[k]?.issues ? partie.vu[k] : partie.vu[k] + 1,
+      genre,
+    });
+    vueArbre.montrer(partie.etapes);
+  }
+  function prescrire() {
+    const { vu } = partie,
+      k = arbre.suivant(vu);
+    if (!k) return deduire();
+    const { sauf = [] } = arbre.examens[k],
+      autres = Object.keys(arbre.examens).filter(
+        (e) => e !== k && vu[e] === undefined && !sauf.includes(e),
+      );
+    partie.mode = 'examen';
+    partie.attendu = k;
+    partie.offre = melanger([k, ...melanger(autres).slice(0, 3)]);
+    dire('Quel examen demandes-tu ?');
+    proposer(partie.offre.map((e) => arbre.examens[e].nom));
+    secourir(9);
+  }
+  function demanderExamen(i) {
+    const { tour, attendu: k, etapes } = partie,
+      bon = trancher(i);
+    if (bon === null) return;
+    const { nom, pourquoi } = arbre.examens[k];
+    relever(k, bon ? 'juste' : 'montre');
+    descendreArbre(k, bon ? 'juste' : 'montre');
+    dire(
+      bon ? `✓ ${pourquoi}` : `✗ Il fallait : ${minuscule(nom)}. ${pourquoi}`,
+      bon ? 'oui' : 'non',
+    );
+    if (!bon) return minuter(1.1, () => partie.tour === tour && attendre(prescrire));
+    musique.sfx('right', etapes.length - 2, 4);
+    // Le temps de lire, et de voir la bille arriver au résultat.
+    minuter(Math.max(2, pourquoi.length * 0.036), () => partie.tour === tour && prescrire());
+  }
+  function deduire() {
+    const { cas } = partie.tour,
+      { vu } = partie,
+      pareil = (s) =>
+        Object.keys(vu).filter((k) => possibles(s, k).includes(vu[k])).length + Math.random();
+    partie.mode = 'envers';
+    partie.attendu = cas;
+    partie.offre = melanger([
+      cas,
+      ...situations
+        .filter((s) => s !== cas && dedit(s, vu))
+        .map((s) => [pareil(s), s])
+        .sort((a, b) => b[0] - a[0])
+        .slice(0, 3)
+        .map((x) => x[1]),
+    ]);
+    annoncer('Quelle est la cause ?', 'Les examens suffisent.');
+    pointer(3);
+    dire('Relis le chemin de la bille.');
+    proposer(partie.offre.map((s) => s.nom));
+    secourir(9);
   }
 
   // Fin d’une situation : elle monte, revient avec ou sans aide, ou redescend.
@@ -711,6 +835,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   }
   function choisir(i) {
     if (partie?.mode === 'envers') return accuser(i);
+    if (partie?.mode === 'examen') return demanderExamen(i);
     const x = partie?.questions?.[partie.question];
     if (partie?.mode !== 'question' || enPause || performance.now() < partie.libre || !x.ordre[i])
       return;
@@ -792,11 +917,11 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     else if (partie.demande) {
       partie.guidee = true;
       $('sens').children[partie.demande[1] + 1].classList.add('guide');
-    } else if (partie.mode === 'envers') {
+    } else if (partie.mode === 'envers' || partie.mode === 'examen') {
       // À l’envers, deux pièges s’éteignent.
       partie.guidee = true;
-      const { cas } = partie.tour;
-      for (const i of melanger([0, 1, 2, 3].filter((i) => partie.offre[i] !== cas)).slice(0, 2))
+      const { offre, attendu } = partie;
+      for (const i of melanger([0, 1, 2, 3].filter((i) => offre[i] !== attendu)).slice(0, 2))
         $('choix').children[i].disabled = true;
     }
   }, 25);
@@ -848,7 +973,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     c.lineWidth = 4;
     c.stroke();
   }
-  const scene = creerScene({ c, etat, cles, teinte, accent, calme, fleche, stopper });
+  const scene = creerScene({ c, etat, cles, teinte, accent, calme, fleche, stopper }),
+    vueArbre = arbre && creerArbre({ c, accent, calme });
   function taille() {
     const s = $('scene').getBoundingClientRect(),
       d = Math.min(2, devicePixelRatio || 1);
@@ -863,6 +989,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       return { x: r.left - s.left, y: r.top - s.top, l: r.width, h: r.height };
     };
     scene.placer(place($('tube')), Object.fromEntries(cles.map((k) => [k, place(noeud(k))])));
+    vueArbre?.placer(place($('tube')));
     dessiner();
   }
   function dessiner() {
@@ -872,7 +999,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     ciel.addColorStop(1, `hsl(${teinte} 40% 6%)`);
     c.fillStyle = ciel;
     c.fillRect(0, 0, L, H);
-    scene.dessiner();
+    (enquete ? vueArbre : scene).dessiner();
     // Ce que chaque grandeur vaut, dans les petits tubes.
     if (!signes)
       for (const k of cles)
@@ -884,7 +1011,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const dt = Math.min(0.05, (t - avant) / 1000 || 0);
     avant = t;
     if (enPause || partie?.phase === 'fin' || document.hidden) return;
-    scene.avancer(dt, { figee, geste: partie?.phase === 'manipuler' ? partie.geste : null });
+    if (enquete) vueArbre.avancer(dt);
+    else scene.avancer(dt, { figee, geste: partie?.phase === 'manipuler' ? partie.geste : null });
     dessiner();
   })(0);
 

@@ -56,6 +56,16 @@ const courses = [
     wrong: /flutter|fibrillation (atriale|auriculaire)|bouveret|tachycardie (jonctionnelle|ventriculaire|sinusale|atriale)|wolff|extrasystole|\bbav\b|bloc (de branche|auriculo ?ventriculaire|atrio ?ventriculaire|sino)|mobitz|wenckebach/,
   },
   {
+    key: 'cours-fabrique',
+    name: 'La fabrique du sang',
+    page: 'cours/fabrique-du-sang.html',
+    theme: 'hemato',
+    items: ['192', '212', '213', '214', '219', '264', '275', '278', '303', '316', '355'],
+    idea: /reticulocyt|regenerative|microcyt|macrocyt|normocyt|\bvgm\b|ferritin|martial|ferriprive|transferrine|hepcidine|haptoglobine|coombs|schizocyt|microangiopathi|\bptt\b|biermer|facteur intrinseque|\bb12\b|folates|folique|erythroblastopeni|parvovirus|thalassemi|electrophorese de l hemoglobine|anemie (hemolytique|inflammatoire|auto immune)|hemolyse|erythropoietine|\bepo\b|myelodysplasi|\bsmd\b|(anemie|hemoglobine).*(hemorragi|hemodilution|insuffisance renale|\bdfg\b|\birc\b|\bmrc\b)|(hemorragi|insuffisance renale|\birc\b|\bmrc\b).*anemie/,
+    except: /transfus|\bcgr\b|culot|hemochromatose|hepatosiderose|surcharge|saignee|nouveau ne|neonat|nourrisson|bebe|maternite|grossesse|enceinte|heure|premier jour|1er jour|conflit abo|methotrexate|vaccin|\bhellp\b|hypomethylant|azacitidine|\bipss|score|pronostic|chromosom|deletion|benzene|sideroblast|favoris|secondaire a|professionnel|hebdomadaire|premiere ligne|dysplasie medullaire|pylori|meckel|cancer|papille|ampullome|cholestase|\bg6pd\b|feves|dysphagie|langue|levres|ongle|cheveu|\bpica\b|perleche|sommeil|jambes sans repos|gamma gt|agglutinine|ferroportine|par injection|insuffisance cardiaque|\bic\b|lait|enfant.*(expose|situations|risque|retentissement)|scolaire|monde|adamts|sjogren|\bmai\b|surveillance|rhesus|allergi|cible|classification/,
+    wrong: /carence martiale|manque de fer|anemie|biermer|thalassemi|hemolyse|hemolytique|erythroblastopeni|microangiopathi|myelodysplasi|aplasie medullaire|carence en (b12|folates|vitamine b12)|reticulocyt|ferritin|haptoglobine|coombs/,
+  },
+  {
     key: 'centre-de-vaccination',
     name: 'Le centre de vaccination',
     page: 'vaccins/centre-de-vaccination.html',
