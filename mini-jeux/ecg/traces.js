@@ -11,6 +11,7 @@
 //   coeur.mesures(); // fréquence, PR, QRS, QT, QTc, axe : les valeurs exactes, pas une lecture
 //   coeur.regler({ fc: 60 }); // change un réglage en marche, à partir du battement suivant
 //   ECG.tracer('sinusal', { bruit: 0.02 }, 7); // les douze dérivations d’un coup, échantillonnées
+//   ECG.tracer('blocGauche', { patient: true }, 7); // un patient crédible, appris sur de vrais ECG
 //
 // Un type n’est qu’un lot de réglages ; plusieurs types s’additionnent, le dernier l’emporte.
 // Oreillettes, nœud, branches et foyers se règlent à part, comme dans le cœur.
@@ -38,10 +39,26 @@ const ECG = (() => {
   const derivations = Object.keys(projections);
   // Le quatrième nombre d’un vecteur est sa part gauche-droite vue du thorax : quand l’axe tourne
   // dans le plan des membres, les précordiales changent bien moins.
-  const projeter = (nom, [x, y, z, h]) => {
-    const [a, b, d] = projections[nom];
-    return a * (nom[0] === 'V' ? h : x) + b * y + d * z;
+  // Un vecteur peut porter en plus, de 4 à 11, les tensions propres à D1, D2 et V1 à V6 : les battements
+  // appris sur de vrais ECG ne tiennent pas dans un seul vecteur. Einthoven donne les autres.
+  const membres = {
+    D1: [1, 0],
+    D2: [0, 1],
+    D3: [-1, 1],
+    aVR: [-0.5, -0.5],
+    aVL: [1, -0.5],
+    aVF: [-0.5, 1],
   };
+  const projeter = (nom, v) => {
+    const [x, y, z, h] = v,
+      [a, b, d] = projections[nom],
+      dipole = a * (nom[0] === 'V' ? h : x) + b * y + d * z;
+    if (v.length < 12) return dipole;
+    return nom[0] === 'V'
+      ? dipole + v[5 + +nom[1]]
+      : dipole + membres[nom][0] * v[4] + membres[nom][1] * v[5];
+  };
+  const propres = ['D1', 'D2', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'];
 
   // ---------- Réglages ----------
   const repos = {
@@ -51,8 +68,12 @@ const ECG = (() => {
     pause: null, // { apres: battements, duree: secondes } : le nœud sinusal s’arrête
     p: 1, // amplitude de P
     dureeP: 0.1,
-    noeud: 'passe', // ou 'wenckebach', 'bloque' (une onde sur « rapport »), 'coupe' (aucune)
-    rapport: 4, // une onde P sur quatre est bloquée ; dans le flutter, un QRS toutes les n ondes F
+    // 'passe', 'wenckebach', 'bloque' (une onde sur « rapport »), 'hautDegre' (une seule passe sur
+    // « rapport »), 'coupe' (aucune)
+    noeud: 'passe',
+    cycleF: 0.2, // durée d’une onde de flutter : 300 par minute
+    // Une onde P sur quatre est bloquée ; dans le flutter, un QRS toutes les n ondes F, ou 'variable'.
+    rapport: 4,
     pr: 0.16,
     kent: false, // faisceau accessoire : PR court et onde delta
     branche: '', // ou 'droite', 'gauche', 'alternante' (chacune son tour)
@@ -60,7 +81,9 @@ const ECG = (() => {
     qrs: 0.09,
     axe: 50, // en degrés
     qtc: 0.41, // en secondes
-    st: [0, 0, 0], // décalage de ST, en millivolts, vecteur (gauche, pieds, avant)
+    // Décalage de ST, en millivolts : vecteur (gauche, pieds, avant), ou { D1, D2, V1, … V6 }.
+    st: [0, 0, 0],
+    formeSt: '', // '' : plateau qui s’efface ; ou 'dome', 'pente', 'cupule', 'horizontal'
     t: 1, // amplitude de T
     pointue: 0, // 1 : ondes T étroites, amples et symétriques
     u: 0, // onde U, en millivolts
@@ -68,8 +91,26 @@ const ECG = (() => {
     // 'noeud', ou un ventricule ; « retro » : retard de l’onde P rétrograde, en secondes.
     foyer: null,
     capture: 0, // part des ondes P qui passent entre deux battements d’une tachycardie ventriculaire
+    esa: 0, // une extrasystole atriale tous les n battements
+    suiteEsa: 'conduite', // ou 'bloquee' (aucun QRS), 'aberrante' (bloc de branche droit pour elle seule)
     esv: 0, // une extrasystole ventriculaire tous les n battements
     origineEsv: 'droit',
+    // ---------- Avec « patient » seulement ----------
+    patient: false, // vrai : formes apprises sur de vrais ECG (patients.js) ; un nom : cette population-là
+    atrium: 'normal', // onde P : ou 'atriumGauche', 'atriumDroit'
+    axeVise: null, // tourne le QRS et T dans le plan des membres jusqu’à cet axe
+    taille: 1, // amplitude des QRS et de T : microvoltage
+    alternance: 0, // part que perd un QRS sur deux : cœur qui balance dans un épanchement
+    tPar: null, // { V1: 0, … } : ce que l’on garde du ST-T du patient, dérivation par dérivation
+    tPlus: null, // onde T ajoutée à celle du patient, même écriture que st
+    qrsPlus: null, // [{ place, large, v }, …] : bosses ajoutées au QRS, place et largeur en part de sa durée
+    pq: null, // décalage du segment PQ, même écriture
+    segment: 1, // durée du segment ST, T gardant la sienne : calcium
+    ventricules: '', // 'fibrillation' : plus aucun battement ; « maille » en millivolts
+    maille: 0.35,
+    acces: null, // { fin, pause } en secondes : la fibrillation atriale s’arrête, le sinus tarde à repartir
+    torsade: null, // { debut, fin } en secondes : la pointe des QRS tourne autour de la ligne
+    spicules: '', // stimulateur : 'atrial', 'ventriculaire', 'double'
     bruit: 0, // en millivolts
     derive: 0, // ondulation de la ligne de base, en millivolts
   };
@@ -109,7 +150,7 @@ const ECG = (() => {
 
   // ---------- Formes ----------
   // Une bosse : nulle hors de [centre - avant, centre + apres], donc un début et une fin exacts.
-  // « allure » : 'ronde', 'molle' (elle monte en douceur, comme T) ou 'dent' (dent de scie).
+  // « allure » : 'ronde', 'molle' (elle monte en douceur, comme T), 'pointe' (une tente) ou 'dent' (dent de scie).
   const bosse = (centre, avant, apres, vecteur, allure = 'ronde') => ({
     centre,
     avant,
@@ -121,6 +162,9 @@ const ECG = (() => {
     const u = (t - b.centre) / (t < b.centre ? b.avant : b.apres);
     if (u <= -1 || u >= 1) return 0;
     if (b.allure === 'dent') return 1 - Math.abs(u) ** 1.1;
+    if (b.allure === 'apprise') return (1 - u * u) ** 2;
+    // Une tente : flancs presque droits, sommet à peine arrondi.
+    if (b.allure === 'pointe') return Math.max(0, (1 - Math.hypot(u, 0.12)) / 0.88) ** 1.3;
     return (1 - u * u) ** (b.allure === 'molle' && u < 0 ? 2.3 : 1.5);
   };
   const doux = (u) => (u <= 0 ? 0 : u >= 1 ? 1 : u * u * (3 - 2 * u));
@@ -137,6 +181,9 @@ const ECG = (() => {
   const fois = (v, k) => v.map((n) => n * k);
   const plus = (a, b) => a.map((n, i) => n + b[i]);
   const plein = ([x, y, z, h = x]) => [x, y, z, h];
+  // Un décalage écrit en vecteur ou dérivation par dérivation.
+  const etendu = (v) =>
+    Array.isArray(v) ? plein(v) : [0, 0, 0, 0, ...propres.map((d) => v[d] ?? 0)];
 
   // Les ventricules, en temps relatif à la durée du QRS : [centre, avant, apres, vecteur].
   // « fixe » : cette part ne tourne pas avec l’axe. « tardif » : elle ne compte pas dans l’axe, qui se
@@ -211,6 +258,57 @@ const ECG = (() => {
     };
   }
 
+  // ---------- Patients appris ----------
+  // Une onde est une somme de bosses régulièrement espacées de son début (0) à sa fin (1).
+  const grille = (n) =>
+    Array.from({ length: n }, (_, k) => {
+      const c = (k + 1) / (n + 1);
+      return [c, Math.min(2 / (n + 1), c, 1 - c)];
+    });
+  const lues = new Map();
+  function population(genre, nom) {
+    const cle = genre + nom;
+    if (!lues.has(cle)) {
+      const { moyenne, echelles, axes } = moteur.apprises[genre][nom],
+        octets = (b) => Uint8Array.from(atob(b), (c) => c.charCodeAt(0));
+      lues.set(cle, {
+        moyenne: new Int16Array(octets(moyenne).buffer),
+        echelles,
+        axes: new Int8Array(octets(axes).buffer),
+      });
+    }
+    return lues.get(cle);
+  }
+  // Une personne de cette population : la moyenne, plus un peu de chacune de ses variations.
+  // Rend un tableau de bosses, chacune avec ses huit tensions, en millivolts.
+  function personne(genre, nom, hasard) {
+    const { moyenne, echelles, axes } = population(genre, nom),
+      n = moyenne.length,
+      total = Float64Array.from(moyenne);
+    echelles.forEach((e, k) => {
+      let g;
+      do g = Math.sqrt(-2 * Math.log(1 - hasard())) * Math.cos(2 * Math.PI * hasard());
+      while (Math.abs(g) > 1.9);
+      for (let i = 0; i < n; i++) total[i] += g * e * axes[k * n + i];
+    });
+    return Array.from({ length: n / 8 }, (_, b) =>
+      Array.from(total.subarray(b * 8, b * 8 + 8), (x) => x / 1000),
+    );
+  }
+  const angleDe = (bosses, largeurs) => {
+    const [d1, d2] = [0, 1].map((j) => bosses.reduce((n, b, k) => n + b[j] * largeurs[k], 0));
+    return (Math.atan2((d2 - d1 / 2) / pied, d1) * 180) / Math.PI;
+  };
+  // Tourne D1 et D2 ensemble, dans le plan des membres ; les précordiales ne bougent pas.
+  const tourner = (bosses, degres) => {
+    const a = (degres * Math.PI) / 180;
+    return bosses.map(([d1, d2, ...v]) => {
+      const y = (d2 - d1 / 2) / pied,
+        x = d1 * Math.cos(a) - y * Math.sin(a);
+      return [x, x / 2 + pied * (d1 * Math.sin(a) + y * Math.cos(a)), ...v];
+    });
+  };
+
   // ---------- Le cœur ----------
   function creer(noms = 'sinusal', reglages = {}, graine = Math.floor(Math.random() * 2 ** 32)) {
     const hasard = semer(graine),
@@ -224,6 +322,10 @@ const ECG = (() => {
       p: entre(0.85, 1.15),
       phases: [hasard(), hasard(), hasard()],
     };
+    // Son propre hasard : le même patient garde les mêmes formes quel que soit son rythme.
+    const inne = semer(graine ^ 0x2f6b1c3d),
+      formesApprises = {};
+    const apprise = (genre, nom) => (formesApprises[genre + nom] ??= personne(genre, nom, inne));
     const ondes = [],
       battements = []; // { t, origine, pr, qrs, qt, rr }
     // Le cœur bat déjà quand le tracé commence.
@@ -237,13 +339,58 @@ const ECG = (() => {
       avale = false, // l’onde P qui suit une extrasystole ne passe pas
       rang = 0, // place dans le cycle de Wenckebach, de Mobitz 2 ou du flutter
       depuisEsv = 0,
+      depuisEsa = 0,
+      prematuree = false, // la prochaine onde P est une extrasystole atriale
+      aberrante = false, // le prochain QRS descend par la seule branche gauche
+      visee = 0, // flutter variable : ondes F avant le prochain QRS
       depuisPause = 0;
 
+    // Les oreillettes fibrillent-elles à cet instant ? Un accès a une fin.
+    const fibrillent = (t) => (r.acces ? t < r.acces.fin : r.oreillettes === 'fibrillation');
     const onde = (genre, debut, fin, bosses, origine, battement = battements.length) =>
       ondes.push({ genre, battement, origine, debut, fin, bosses });
 
+    // Le stimulateur : une décharge d’une milliseconde ou deux, sans épaisseur sur le papier.
+    const spicule = (t, ou) =>
+      onde(
+        'spicule',
+        t - 0.003,
+        t + 0.003,
+        [
+          bosse(t, 0.003, 0.003, [
+            0,
+            0,
+            0,
+            0,
+            ...(ou === 'atrial'
+              ? [0.1, 0.32, 0.1, 0.18, 0.2, 0.22, 0.2, 0.18]
+              : [-0.2, -0.75, -0.25, -0.4, -0.5, -0.6, -0.6, -0.5]),
+          ]),
+        ],
+        ou,
+      );
+
     // ---------- Oreillettes ----------
-    function allumerP(t, taille, retrograde) {
+    function allumerP(t, taille, retrograde, ectopique) {
+      if (r.patient) {
+        let formes = apprise('p', r.atrium);
+        // Née ailleurs que dans le sinus, l’onde P change de sens.
+        if (ectopique)
+          formes = tourner(formes, 125).map(([a, b, ...v]) => [a, b, ...fois(v, -0.8)]);
+        const e = t + r.dureeP,
+          bosses = grille(moteur.apprises.bosses.P).map(([c, l], i) =>
+            bosse(
+              t + c * r.dureeP,
+              l * r.dureeP,
+              l * r.dureeP,
+              [0, 0, 0, 0, ...fois(formes[i], taille * (retrograde ? -1 : 1))],
+              'apprise',
+            ),
+          );
+        if (r.spicules === 'atrial' || r.spicules === 'double') spicule(t - 0.012, 'atrial');
+        onde('P', t, e, bosses, retrograde ? 'retrograde' : ectopique ? 'ectopique' : 'sinus');
+        return;
+      }
       const d = r.dureeP,
         k = taille * corps.p,
         // L’oreillette droite d’abord, vers l’avant ; la gauche ensuite, vers l’arrière.
@@ -257,35 +404,62 @@ const ECG = (() => {
           bosse(t + d * 0.38, d * 0.38, d * 0.4, plein(fois(droite, k))),
           bosse(t + d * 0.62, d * 0.4, d * 0.38, plein(fois(gauche, k))),
         ],
-        retrograde ? 'retrograde' : 'sinus',
+        retrograde ? 'retrograde' : ectopique ? 'ectopique' : 'sinus',
       );
     }
     function oreillette(t) {
       if (r.oreillettes === 'flutter') {
         // Dents de scie : une descente lente, une remontée brusque, sans ligne plate entre deux.
-        const d = 0.2;
+        const d = r.cycleF;
         onde('F', t, t + d, [
           bosse(t + d * 0.68, d * 0.68, d * 0.32, plein([-0.03, -0.24, 0.13]), 'dent'),
         ]);
         prochaineP = t + d;
-        if (++rang >= r.rapport && !prochainQrs && r.noeud !== 'coupe') {
-          rang = 0;
-          descendre(t + 0.22);
+        const but =
+          r.rapport === 'variable'
+            ? (visee ||= [2, 2, 3, 4, 4][Math.floor(hasard() * 5)])
+            : r.rapport;
+        if (++rang >= but && !prochainQrs && r.noeud !== 'coupe') {
+          rang = visee = 0;
+          descendre(t + (d + 0.02));
         }
         return;
       }
-      if (r.oreillettes === 'fibrillation') {
+      if (fibrillent(t)) {
         const d = entre(0.09, 0.17),
           k = entre(0.35, 1) * (hasard() < 0.5 ? -1 : 1);
         onde('f', t, t + d, [
           bosse(t + d / 2, d / 2, d / 2, plein([0.02 * k, 0.05 * k, 0.075 * k])),
         ]);
         prochaineP = t + d;
+        if (r.acces && prochaineP >= r.acces.fin) prochaineP = r.acces.fin + r.acces.pause;
         return;
       }
       const cycle = 60 / r.fc;
-      if (r.p) allumerP(t, r.p);
+      if (prematuree) {
+        // Une onde P en avance, d’une autre forme ; le sinus se recale sur elle.
+        prematuree = false;
+        allumerP(t, 1, false, true);
+        prochaineP = t + cycle * entre(1.02, 1.1);
+        if (r.suiteEsa !== 'bloquee') {
+          aberrante = r.suiteEsa === 'aberrante';
+          descendre(t + r.pr, r.pr);
+        }
+        return;
+      }
+      const cachee = r.torsade && t > r.torsade.debut - 0.1 && t < r.torsade.fin;
+      if (r.p && !cachee) allumerP(t, r.p);
       prochaineP = t + cycle * (1 + r.respiration * Math.sin(t * 1.6) + entre(-0.005, 0.005));
+      if (r.esa && ++depuisEsa >= r.esa) {
+        depuisEsa = 0;
+        prematuree = true;
+        prochaineP =
+          t +
+          Math.max(
+            r.suiteEsa === 'bloquee' ? 0.3 : 0.4,
+            cycle * (r.suiteEsa === 'bloquee' ? 0.42 : entre(0.56, 0.66)),
+          );
+      }
       if (r.pause && ++depuisPause >= r.pause.apres) {
         depuisPause = 0;
         prochaineP = t + r.pause.duree;
@@ -296,6 +470,7 @@ const ECG = (() => {
       }
       const place = rang;
       rang = (rang + 1) % r.rapport;
+      if (r.noeud === 'hautDegre' && place !== 0) return;
       if (r.noeud === 'coupe') return;
       if (r.noeud === 'bloque' && place === r.rapport - 1) return;
       let pr = r.kent ? Math.min(r.pr, 0.1) : r.pr;
@@ -345,8 +520,10 @@ const ECG = (() => {
     }
     function battre(t, origine, pr) {
       if (t < sourds) return false;
+      if (r.torsade && t > r.torsade.debut - 0.1 && t < r.torsade.fin + 0.25) return false;
+      if (r.patient) return battreAppris(t, origine, pr);
       const rr = t - dernier,
-        fibrille = r.oreillettes === 'fibrillation',
+        fibrille = fibrillent(t),
         degre = r.kent && origine === 'sinus' ? (fibrille ? entre(0.15, 1.3) : 0.8) : 0,
         paire = battements.length % 2,
         branche =
@@ -443,6 +620,11 @@ const ECG = (() => {
         branche,
         axe: (Math.atan2(ay, ax) * 180) / Math.PI,
       });
+      suivre(t, origine, numero);
+      return true;
+    }
+    // Ce qui suit un battement : les oreillettes prises à revers, l’extrasystole à venir.
+    function suivre(t, origine, numero) {
       dernier = t;
       sourds = t + (r.kent ? 0.19 : 0.26);
 
@@ -456,13 +638,260 @@ const ECG = (() => {
         depuisEsv = 0;
         prochaineEsv = t + Math.max(0.3, Math.min(0.5, 0.56 * (60 / r.fc)));
       }
+    }
+    // Un battement appris : QRS et ST-T viennent du même patient, donc s’accordent entre eux.
+    function battreAppris(t, origine, pr) {
+      const rr = t - dernier,
+        fibrille = fibrillent(t),
+        ectopique = origine in foyers,
+        numero = battements.length,
+        branche = ectopique
+          ? ''
+          : r.branche === 'alternante'
+            ? ['gauche', 'droite'][numero % 2]
+            : aberrante
+              ? 'droite'
+              : r.branche;
+      aberrante = false;
+      let nom = typeof r.patient === 'string' ? r.patient : 'normal';
+      // Un foyer dans le nœud d’un cœur appareillé : c’est la sonde qui commande.
+      if (ectopique) nom = origine === 'droit' ? 'esvDroite' : 'esvGauche';
+      else if (branche === 'gauche') nom = 'blocGauche';
+      else if (branche === 'droite')
+        nom = r.hemibloc === 'anterieur' ? 'bifasciculaire' : 'blocDroit';
+      else if (r.hemibloc) nom = 'hemibloc' + r.hemibloc[0].toUpperCase() + r.hemibloc.slice(1);
+      let delta = 0; // part prise par le faisceau accessoire
+      let duree = ectopique ? Math.max(0.13, r.foyer?.qrs ?? 0.145) : r.qrs;
+      if (branche) duree = Math.max(0.126, duree);
+      let bosses = apprise('qrs', nom);
+      if (r.kent && !ectopique) {
+        // Entre le chemin normal et le faisceau accessoire : plus il prend d’avance, plus c’est large.
+        const degre = origine !== 'sinus' ? 0 : fibrille ? entre(0.25, 1.45) : 1,
+          kent = apprise('qrs', 'preexcitation');
+        bosses = bosses.map((b, i) => plus(fois(b, 1 - degre), fois(kent[i], degre)));
+        duree = 0.09 + 0.035 * degre;
+        delta = Math.min(1, degre);
+      }
+      const nQrs = moteur.apprises.bosses.QRS,
+        nT = moteur.apprises.bosses.T,
+        largeurs = grille(nQrs).map(([, l]) => l);
+      if (r.axeVise !== null && !ectopique) {
+        // Dans un bloc droit, seul tourne ce qui précède le retard.
+        const tourne = (i) => branche !== 'droite' || ((i + 1) / (nQrs + 1)) * duree < 0.08,
+          debut = bosses.slice(0, nQrs).filter((_, i) => tourne(i)),
+          ecart = r.axeVise - angleDe(debut, largeurs),
+          tour = ((ecart + 540) % 360) - 180,
+          tournees = tourner(bosses, tour),
+          adoucies = tourner(bosses, 0.75 * tour);
+        bosses = bosses.map((b, i) => (i >= nQrs ? adoucies[i] : tourne(i) ? tournees[i] : b));
+      }
+      const k = r.taille * entre(0.98, 1.02) * (numero % 2 ? 1 - r.alternance : 1),
+        fin = t + duree,
+        // Le QT se règle sur le cycle d’avant ; un QRS large le prolonge d’autant.
+        cycle = fibrille ? 60 / r.fc : Math.min(rr, 2.5),
+        base = r.qtc * (cycle < 1 ? Math.sqrt(cycle) : Math.cbrt(cycle)),
+        entier = Math.max(duree + 0.13, base + Math.max(0, duree - 0.1)),
+        // Le calcium ne change que le segment ST ; T garde sa durée.
+        jt = entier - duree,
+        borne = 0.36 * jt,
+        ajout = borne * (r.segment - 1),
+        qt = entier + ajout,
+        etirer = (x) => (x < 0 ? x : x < borne ? x * r.segment : x + ajout);
+      if (!ectopique && (r.spicules === 'ventriculaire' || r.spicules === 'double'))
+        spicule(t - 0.008, 'ventriculaire');
+      const large = duree + 0.016,
+        // L’onde delta prend le début : le reste du QRS se serre derrière elle.
+        avance = 0.3 * delta,
+        ventriculaires = grille(nQrs).map(([c, l], i) =>
+          bosse(
+            t + (avance + c * (1 - avance)) * large,
+            l * (1 - avance) * large,
+            l * (1 - avance) * large,
+            [0, 0, 0, 0, ...fois(bosses[i], k)],
+            'apprise',
+          ),
+        );
+      // Le faisceau accessoire allume un bout de ventricule, de cellule en cellule : une pente lente
+      // qui rejoint la grande déflexion, dans le même sens qu’elle.
+      if (delta) {
+        // Il part avant le septum : les premières bosses, celles de l’onde q, s’effacent.
+        ventriculaires.slice(0, 4).forEach((b, i) => {
+          b.vecteur = fois(b.vecteur, 1 - delta * (1 - 0.22 * i));
+        });
+        const sommet = ventriculaires.reduce((a, b) =>
+          Math.hypot(...b.vecteur) > Math.hypot(...a.vecteur) ? b : a,
+        ).centre;
+        ventriculaires.push(
+          bosse(
+            sommet,
+            sommet - t,
+            0.75 * (fin - sommet),
+            fois(cime(ventriculaires), 0.42 * delta),
+            'dent',
+          ),
+        );
+      }
+      if (!ectopique)
+        for (const { place, large: l, v } of r.qrsPlus ?? [])
+          ventriculaires.push(
+            bosse(
+              t + place * duree,
+              Math.min(l, place) * duree,
+              Math.min(l, 1.08 - place) * duree,
+              fois(etendu(v), k),
+              'apprise',
+            ),
+          );
+      onde('QRS', t, fin, ventriculaires, origine, numero);
+      // ST-T : de douze millisecondes avant la fin du QRS à vingt après la fin de T, qui s’éteint en douceur.
+      const retouche = !ectopique,
+        depart = -0.012,
+        // Le pied de T dure autant à toutes les fréquences : il ne rétrécit pas avec le cycle.
+        long = jt + 0.032 - Math.max(0, 0.11 * (0.355 - jt)),
+        garder = propres.map((d) => (retouche ? r.t * (r.tPar?.[d] ?? 1) : 1)),
+        ondesT = [];
+      grille(nT).forEach(([c, l], i) => {
+        const m = depart + c * long,
+          a = etirer(m - l * long),
+          b = etirer(m),
+          z = etirer(m + l * long);
+        ondesT.push(
+          bosse(
+            fin + b,
+            b - a,
+            z - b,
+            [0, 0, 0, 0, ...bosses[nQrs + i].map((x, j) => x * k * garder[j])],
+            'apprise',
+          ),
+        );
+      });
+      const reste = qt - duree,
+        sommet = t + qt - 0.3 * reste;
+      if (retouche && r.pointue) {
+        // Potassium haut : T devient étroite, ample et symétrique, dans son sens d’avant.
+        const large = Math.min(0.12, 0.4 * reste),
+          pic = cime(ondesT);
+        for (const b of ondesT) b.vecteur = fois(b.vecteur, 1 - 0.93 * r.pointue);
+        ondesT.push(bosse(t + qt - large, large, large, fois(pic, 2.7 * r.pointue), 'pointe'));
+      }
+      if (retouche && r.tPlus)
+        ondesT.push(bosse(sommet, 0.36 * reste, 0.28 * reste, etendu(r.tPlus), 'molle'));
+      const st = retouche ? etendu(r.st) : [0];
+      if (st.some(Boolean)) {
+        // Un plateau s’efface vers T ; un dôme l’emporte avec lui ; une pente descend dès le point J ;
+        // une cupule se creuse puis remonte ; l’horizontal reste plat, puis laisse voir T.
+        const [montee, descente, duree = 1] = {
+            dome: [0.035, 0.62],
+            pente: [0.02, 0.92],
+            horizontal: [0.03, 0.26, 0.66],
+          }[r.formeSt] ?? [0.03, 0.55],
+          forme =
+            r.formeSt === 'cupule'
+              ? [bosse(fin + 0.36 * reste, 0.5 * reste, 0.4 * reste, st)]
+              : // Au point J, le décalage est entier.
+                [plateau(fin - montee, fin + duree * reste, montee, descente * reste, st)];
+        // Ce que le segment du patient monte vers T, l’horizontal le reprend.
+        if (r.formeSt === 'horizontal')
+          forme.push(bosse(fin + 0.34 * reste, 0.34 * reste, 0.26 * reste, fois(st, 0.45)));
+        onde('ST', fin, t + qt - 0.45 * reste, forme, origine, numero);
+      }
+      onde('T', fin + depart, t + qt, ondesT, origine, numero);
+      if (r.u)
+        onde(
+          'U',
+          t + qt - 0.01,
+          t + qt + 0.17,
+          [bosse(t + qt + 0.075, 0.085, 0.095, plein([0.35 * r.u, 0.3 * r.u, 0.6 * r.u]))],
+          origine,
+          numero,
+        );
+      if (retouche && r.pq && pr)
+        onde(
+          'PQ',
+          t - pr + 0.5 * r.dureeP,
+          t,
+          [plateau(t - pr + 0.45 * r.dureeP, t + 0.02, 0.05, 0.025, etendu(r.pq))],
+          origine,
+          numero,
+        );
+      battements.push({
+        t,
+        origine,
+        pr,
+        qrs: duree,
+        qt,
+        rr,
+        visible: r.p > 0,
+        branche,
+        axe: axeLu(
+          branche === 'droite'
+            ? ventriculaires.filter((b) => b.centre < t + 0.085)
+            : ventriculaires,
+        ),
+      });
+      suivre(t, origine, numero);
       return true;
+    }
+    // L’axe d’un bloc droit se lit avant le retard : les premiers centièmes de seconde.
+    const axeLu = (bosses) =>
+      angleDe(
+        bosses.map((b) => b.vecteur.slice(4)),
+        bosses.map((b) => b.avant + b.apres),
+      );
+    // La plus grande valeur que prend une onde T, avec son sens dans chaque dérivation.
+    function cime(bosses) {
+      let mieux = [0];
+      for (const { centre } of bosses) {
+        const v = new Array(12).fill(0);
+        for (const b of bosses) {
+          const n = hauteur(b, centre);
+          if (n) b.vecteur.forEach((x, j) => (v[j] += n * x));
+        }
+        if (Math.hypot(...v) > Math.hypot(...mieux)) mieux = v;
+      }
+      return mieux;
     }
 
     // ---------- Déroulé ----------
+    // Chaque ventricule tremble pour son compte : trois oscillations qui dérivent, une par direction.
+    const derives = Array.from({ length: 6 }, () => [inne(), inne(), inne(), inne()]);
+    function tremblement(t, total) {
+      const avant = total[0];
+      if (r.ventricules === 'fibrillation')
+        for (let j = 0; j < 6; j++) {
+          const [a, b, c, d] = derives[j],
+            // La cadence et la force changent sans cesse : aucun cycle ne ressemble au précédent.
+            phase =
+              (3.6 + 3 * a) * t +
+              0.55 * Math.sin(2.3 * t + 6.3 * b) +
+              0.33 * Math.sin(6.1 * t + 6.3 * c) +
+              0.16 * Math.sin(11.3 * t + 6.3 * d),
+            force =
+              0.55 + 0.3 * Math.sin((1.1 + b) * t + 6.3 * d) + 0.25 * Math.sin((4.3 + 2 * c) * t),
+            onde1 = Math.sin(6.283 * phase) + 0.3 * Math.sin(12.566 * phase + 6.3 * c);
+          total[j % 3] += r.maille * [0.8, 0.8, 0.45][j % 3] * force * (j < 3 ? 1 : 0.75) * onde1;
+        }
+      if (r.torsade && t > r.torsade.debut && t < r.torsade.fin) {
+        // Une onde large et rapide dont l’amplitude passe d’un côté à l’autre de la ligne.
+        const { debut, fin, fc = 220 } = r.torsade,
+          u = t - debut,
+          bord = doux(u / 0.35) * doux((fin - t) / 0.2),
+          x = (u * fc) / 60 + 0.22 * Math.sin(1.9 * u),
+          oscille = Math.sin(6.283 * x) + 0.28 * Math.sin(12.566 * x + 0.9);
+        [0, 1, 2].forEach((j) => {
+          total[j] +=
+            bord *
+            [0.55, 0.8, 0.75][j] *
+            oscille *
+            Math.cos(1.75 * u + derives[j][0] * 1.6 + j * 0.8);
+        });
+      }
+      total[3] += total[0] - avant;
+    }
+
     function etendre(jusqua) {
       while (calcule < jusqua) {
-        const fibrille = r.oreillettes === 'fibrillation' && r.noeud !== 'coupe',
+        const fibrille = fibrillent(prochainHasard) && r.noeud !== 'coupe',
           possibles = [
             [r.oreillettes === 'muettes' ? Infinity : prochaineP, 'p'],
             [prochainQrs?.t ?? Infinity, 'qrs'],
@@ -501,13 +930,14 @@ const ECG = (() => {
 
     // ---------- Lecture ----------
     function vecteur(t) {
-      const total = [0, 0, 0, 0];
+      const total = new Array(r.patient ? 12 : 4).fill(0);
       // Une onde ne dure jamais plus d’une seconde ; la liste est triée.
       for (let i = debutDe(t + 0.05) - 1; i >= 0 && ondes[i].debut > t - 1.2; i--)
         for (const b of ondes[i].bosses) {
           const n = niveau(b, t);
-          if (n) for (let j = 0; j < 4; j++) total[j] += n * b.vecteur[j];
+          if (n) for (let j = 0; j < b.vecteur.length; j++) total[j] += n * b.vecteur[j];
         }
+      if (r.ventricules || r.torsade) tremblement(t, total);
       if (r.derive) {
         const [a, b, d] = corps.phases;
         total[0] += r.derive * Math.sin(1.5 * t + a * 6.3);
@@ -573,16 +1003,30 @@ const ECG = (() => {
     }
     // Les ondes d’un seul battement, sans celles des oreillettes ni du battement voisin.
     function seul(battement, t) {
+      return battementSeul(battement)(t);
+    }
+    function battementSeul(battement) {
       const numero = battements.indexOf(battement),
-        total = [0, 0, 0, 0];
-      for (const o of ondes)
-        if (o.battement === numero && 'QRSTSTU'.includes(o.genre))
+        siennes = ondes.filter((o) => o.battement === numero && 'QRSTSTU'.includes(o.genre));
+      return (t) => {
+        const total = new Array(r.patient ? 12 : 4).fill(0);
+        for (const o of siennes)
           for (const b of o.bosses) {
             const n = niveau(b, t);
-            for (let j = 0; j < 4; j++) total[j] += n * b.vecteur[j];
+            if (n) for (let j = 0; j < b.vecteur.length; j++) total[j] += n * b.vecteur[j];
           }
-      return total;
+        return total;
+      };
     }
+    // Une onde toute seule : P, F, f.
+    const ondeSeule = (o) => (t) => {
+      const total = new Array(12).fill(0);
+      for (const b of o.bosses) {
+        const n = niveau(b, t);
+        if (n) b.vecteur.forEach((x, j) => (total[j] += n * x));
+      }
+      return total;
+    };
     // Oublie ce qui est passé : utile à un tracé qui défile sans fin.
     function oublier(avant) {
       const n = ondes.findIndex((o) => o.fin > avant);
@@ -596,6 +1040,8 @@ const ECG = (() => {
       etendre,
       vecteur,
       valeur,
+      battementSeul,
+      ondeSeule,
       mesures,
       oublier,
       reglages: () => ({ ...r }),
@@ -652,6 +1098,17 @@ const ECG = (() => {
     };
   }
 
-  return { derivations, types, repos, projeter, creer, tracer };
+  const moteur = {
+    semer,
+    derivations,
+    propres,
+    types,
+    repos,
+    projeter,
+    creer,
+    tracer,
+    apprises: null,
+  };
+  return moteur;
 })();
 if (typeof module !== 'undefined') module.exports = ECG;
