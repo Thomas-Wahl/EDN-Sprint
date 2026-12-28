@@ -206,6 +206,17 @@ const schemas = (() => {
     main5 =
       'M8 29v-7l-3.500-6q-.5-2 1-2t3 2.500V6.500q0-1.500 1.500-1.500T11.500 6.500V13V4.500q0-1.500 1.700-1.500t1.700 1.500V13V6q0-1.500 1.600-1.500T18 6v8V9.500Q18 8 19.500 8T21 9.500V20q0 3-2.500 5v4',
     tete = `${rond(16, 16, 12.5)}M12 23q4-2.500 8 0`,
+    // Os et goutte : un os, trois vertèbres, une seringue, un pied, un bonhomme debout, une horloge, un tube.
+    osLong =
+      'M12 8a3.500 3.500 0 1 1 4-5 3.500 3.500 0 1 1 4 5v16a3.500 3.500 0 1 1-4 5 3.500 3.500 0 1 1-4-5Z',
+    vertebre = (y) => `M5 ${y}h15v6H5ZM20 ${y + 1.5}l6 2.500`,
+    vertebreTassee = (y) => `M5 ${y + 4}l15-3.500V${y + 6}H5ZM20 ${y + 2}l6 2`,
+    pied = 'M8 2v13q0 4-3 7-3 5 2 6h20q5-1 2.500-5Q22 20 18 15V2',
+    debout = `${rond(8, 5, 3.2)}M8 8.200V19M2.500 12.500h11M8 19l-4 10M8 19l4 10`,
+    horloge = (x, y, r = 7) => `${rond(x, y, r)}M${x} ${y - r * 0.6}V${y}l${r * 0.45} ${r * 0.3}`,
+    tubeSang = 'M9 3h9M10.500 3v22a3 3 0 0 0 6 0V3',
+    fleche = (x, y, l = 9) => `M${x} ${y}h${l}m-3.500-3.500 3.500 3.500-3.500 3.500`,
+    assiette = `${rond(16, 16, 11)}${rond(16, 16, 6.5)}`,
     // Une main qui tremble, et l’âge du patient.
     mainTremble = (age) => ({
       cadre: [0, 6, 226, 196],
@@ -2223,6 +2234,279 @@ const schemas = (() => {
     sansAnticorps: {
       ...picto([[marks.child], [ig(46, 14)]], '', [2, 2, 58, 28]),
       bloque: [[46, 13, 0.5]],
+    },
+    // ---------- Os et goutte : la prise ----------
+    deboutVerre: picto([[debout], [verre, 18]], `M22 13h16${horloge(56, 16, 8)}`, [1, 1, 64, 30]),
+    perfusionAn: {
+      ...picto([[poche], [rein, 46]], '', [3, 2, 74, 29]),
+      mots: [[34, 22, '1 an', 11]],
+    },
+    osReserve: picto(
+      osLong,
+      `${rond(16, 12, 1.4)}${rond(15, 17, 1.4)}${rond(17.5, 21, 1.4)}${rond(13, 5, 1.2)}${rond(19, 27, 1.2)}`,
+      [6, 0, 20, 32],
+    ),
+    arretVertebres: {
+      ...picto(
+        [[calendrier], [vertebre(2), 34], [vertebreTassee(11), 34], [vertebreTassee(20), 34]],
+        'M66 6v18m-4-4.500 4 4.500 4-4.500',
+        [2, 1, 70, 29],
+      ),
+      mots: [[16, 25, 'fin', 11]],
+    },
+    piqureJour: {
+      ...picto([[marks.needle]], '', [3, 1, 66, 30]),
+      mots: [
+        [49, 14, 'chaque jour', 7],
+        [49, 25, '18 mois', 8],
+      ],
+    },
+    deuxPiqures: {
+      ...picto([[marks.needle], [marks.needle, 14]], '', [3, 1, 79, 30]),
+      mots: [
+        [64, 14, 'par mois', 7],
+        [64, 25, '1 an', 8],
+      ],
+    },
+    calciumQuatreHeures: {
+      ...picto([[marks.needle], [horloge(43, 16, 8)]], monte(82, 24), [3, 1, 85, 30]),
+      mots: [[64, 19, 'Ca²⁺', 9]],
+    },
+    bebeGouttes: picto(marks.child, `${goutteDe(37, 4)}${goutteDe(37, 19)}`, [4, 1, 40, 30]),
+    ampouleTroisMois: {
+      ...picto(
+        [['M12 2h6v6q4 2 4 7v13H8V15q0-5 4-7Z'], [calendrier, 28]],
+        'M8 18h14',
+        [5, 1, 54, 30],
+      ),
+      mots: [[44, 25, '3 mois', 7]],
+    },
+    foieFait: {
+      ...picto(
+        [['M3 11c0-6 8-8 14-7 6 0 12 0 12 3 0 5-6 7-10 8-4 2-6 6-10 6-5 0-6-5-6-10Z', 0, 4]],
+        fleche(33, 15),
+        [2, 4, 70, 24],
+      ),
+      mots: [[58, 18.5, 'OH', 9]],
+    },
+    reinAbime: {
+      ...picto([[rein]], `M17 3l-3 6 5 4-4 6 4 5${fleche(33, 15)}`, [4, 1, 72, 30]),
+      mots: [[60, 18.5, 'OH', 9]],
+    },
+    repasPhosphore: {
+      ...picto(
+        [[assiette, 4], ['M3 4v9M1 4v6q2 3 4 0V4M3 13v15M37 4v24M37 4q4 3 4 12h-4']],
+        pilule(20, 16, 0.11),
+        [0, 3, 72, 27],
+      ),
+      mots: [[58, 20, 'PO₄', 11]],
+    },
+    deuxHeures: {
+      ...picto(
+        [[pilule(12, 16, 0.3)], [pilule(62, 16, 0.3)]],
+        'M25 16h24m-20-3.500L25 16l4 3.500M45 12.500l4 3.500-4 3.500',
+        [1, 1, 72, 30],
+      ),
+      mots: [[37, 10, '2 h', 9]],
+    },
+    // ---------- Os et goutte : dangers et emplois de l’os ----------
+    oesophageBrule: picto(
+      [['M9 2v8q0 4 3 6v14M23 2v8q0 4-3 6v14']],
+      `${pilule(16, 11, 0.13)}M35 6l-4 6.500h6L33 19M13.500 19q2.500 2 5 0M13.500 23q2.500 2 5 0`,
+      [6, 1, 33, 30],
+    ),
+    perfusionFievre: {
+      ...picto([[poche], [marks.fever, 40, 1]], 'M66 14h4M66 20l3-3', [3, 1, 70, 31]),
+      mots: [[34, 21, 'J1', 11]],
+    },
+    osPaget: picto(
+      [[debout], ['M34 3q12 13 0 26M44 3q14 13 0 26M34 3q5-4 10 0M34 29q5 3.500 10 0']],
+      'M41 8q6 8 0 16M46 9q4 7 0 14',
+      [1, 0, 54, 33],
+    ),
+    calciumCancer: {
+      ...picto(
+        [[osLong]],
+        `${rond(16, 12, 2.6)}${rond(15.5, 20, 2)}${rond(19, 27, 1.5)}${monte(68, 24)}`,
+        [6, 0, 68, 32],
+      ),
+      mots: [[45, 20, 'Ca²⁺', 12]],
+    },
+    machoireNue: picto(
+      'M2 13h9M27 13h9M4 13V5q3 3 6 0v8M28 13V5q3 3 6 0v8M2 28h34',
+      'M11 13q8 9 16 0M15 17.500v4M19 18.500v4M23 17.500v4M20 1l-3 4.500h4.500L18.500 10',
+      [1, 0, 36, 30],
+    ),
+    femurCuisse: picto(osLong, 'M10 15h12M10 18h12M28 9l-3 5h5l-3 5', [6, 0, 26, 32]),
+    dialyseCalcium: {
+      ...picto([[rein]], `${rond(37, 10, 5)}M32 10h-4M37 15v6h-9${baisse(76, 9)}`, [4, 1, 78, 30]),
+      mots: [[58, 20, 'Ca²⁺', 9]],
+    },
+    vertebresSein: picto(
+      [[osLong, 62], ['M34 4q0 8 5 11 1 6-4 8M54 4q0 8-5 11-1 6 4 8M34 23q0 4 1 6M54 23q0 4-1 6']],
+      `${vertebre(2)}${vertebre(11)}${vertebre(20)}${rond(39.5, 17, 4)}${rond(48.5, 17, 4)}`,
+      [3, 0, 84, 32],
+    ),
+    bouffeeRouge: picto(
+      [[tete + yeux]],
+      'M8 15h3M21 15h3M34 6q3 3 0 6t0 6 0 6M40 8q3 3 0 6t0 6 0 4',
+      [2, 2, 42, 28],
+    ),
+    osRayons: picto(
+      [[osLong, 26]],
+      `${rond(9, 16, 1.5)}M9 12.500 6.500 8a9 9 0 0 1 5 0ZM12 17.800l5 .2a9 9 0 0 1-2.500 4.300ZM6 17.800l-5 .2a9 9 0 0 0 2.500 4.300ZM21 10l9 3M21 16h9M21 22l9-3`,
+      [0, 0, 52, 32],
+    ),
+    coeurCerveau: picto(
+      [[coeurPetit], [marks.brain, 34]],
+      'M1 20h6l1.500-2.500L10 20h1.500l1-11q4-1.500 6.500 1.500T22 20h9M53 20a6 6 0 1 0 .1 0M53 22.500V26l2.500 1.500',
+      [1, 2, 66, 32],
+    ),
+    sansParathyroides: {
+      ...picto(
+        [[marks.thyroid, 0, 5]],
+        `${monte(66, 25)}M9.500 11.500h.1M9 19h.1M22.500 11.500h.1M23 19h.1`,
+        [3, 4, 68, 24],
+      ),
+      mots: [[47, 21, 'Ca²⁺', 10]],
+    },
+    tetanie: picto(
+      [[main5]],
+      'M2 11q-2 3.500 0 7M24 10q2 3.500 0 7M31 24h4l1.500-14 2 17 1.500-3h6q5-7 10 0h4',
+      [0, 1, 61, 30],
+    ),
+    jambesArquees: {
+      ...picto(
+        'M6 2h16M8 2q-8 12 1 27h-6M20 2q8 12-1 27h6M14 2v5',
+        `${baisse(58, 9)}`,
+        [1, 0, 64, 31],
+      ),
+      mots: [[42, 20, 'PO₄', 10]],
+    },
+    vertebresTassees: picto(
+      [[vertebre(2)], [debout, 40]],
+      `${vertebreTassee(11)}${vertebreTassee(20)}${baisse(33, 9)}`,
+      [3, 1, 54, 30],
+    ),
+    osMou: picto(
+      [
+        [
+          'M12 8a3.500 3.500 0 1 1 4-5 3.500 3.500 0 1 1 4 5q-5 8 0 16a3.500 3.500 0 1 1-4 5 3.500 3.500 0 1 1-4-5q-5-8 0-16Z',
+        ],
+        [nuage, 14, 5],
+      ],
+      'M9.500 16l4-1M17.500 18l-3-1',
+      [6, 0, 46, 32],
+    ),
+    // ---------- Goutte ----------
+    diarrheeGoutte: picto(
+      [[intestin], [pilule(48, 15, 0.3)]],
+      'M5 28.500v3M10 28.500v3M15 28.500v3M20 28.500v3',
+      [2, 2, 58, 31],
+    ),
+    avecMacrolide: {
+      ...picto([[pilule(13, 16, 0.3)], ['M36 8h34v16H36Z']], 'M27 16h6M30 13v6', [2, 4, 70, 24]),
+      mots: [[53, 19, '‑mycine', 8]],
+    },
+    unPuisDemi: {
+      ...picto(
+        [[`${rond(9, 16, 7)}M4 16h10`], [horloge(30, 16, 7)], ['M44 16a7 7 0 0 0 14 0Z']],
+        '',
+        [-1, 1, 66, 30],
+      ),
+      mots: [
+        [9, 6, '1 mg', 6],
+        [51, 11, '0,5 mg', 6],
+      ],
+    },
+    sixMoisGoutte: {
+      ...picto(
+        [[calendrier], [pied, 32]],
+        `${rond(58, 24.5, 3)}M63.500 20l3-2M65 25h3.500`,
+        [2, 1, 68, 29],
+      ),
+      mots: [[16, 26, '6', 13]],
+    },
+    pericarde: picto(
+      'M16 25 7 16.500C1 9.500 10 4.500 16 11.500 22 4.500 31 9.500 25 16.500Z',
+      'M16 31 3 18.500C-6 7 7-3 16 4.500 25-3 38 7 29 18.500ZM36 6l-3 5h5l-3 5',
+      [-3, 0, 43, 32],
+    ),
+    reinEstomac: {
+      ...picto(
+        [[rein], [marks.stomach, 28]],
+        `M64 16q-3 4-3 6a3 3 0 0 0 6 0q0-2-3-6Z`,
+        [4, 1, 66, 30],
+      ),
+      mots: [],
+    },
+    criseRein: {
+      ...picto(
+        [[pied], [rein, 38]],
+        `${rond(26, 24.5, 3)}M31.500 20l3-2M55 3l-3 6 5 4-4 6 4 5`,
+        [1, 1, 70, 30],
+      ),
+    },
+    visageGonfle: {
+      ...picto(
+        [
+          ['M16 4c10 0 15 5 14 13-1 7-7 11-14 11S3 24 2 17C1 9 6 4 16 4ZM12 21q4-1.500 8 0'],
+          [marks.fever, 34, 1],
+        ],
+        'M8.500 11.500q3 2 5 0M18.500 11.500q3 2 5 0M7 17h.1M10 19h.1M23 18h.1M25.500 15.500h.1M16 7.500h.1',
+        [0, 1, 66, 31],
+      ),
+    },
+    doseEscalier: {
+      ...picto('M3 28h10v-6h10v-6h10v-6h10v18', 'M9 13l14-9m-5.500 0H23l-2 5', [2, 2, 72, 28]),
+      mots: [[56, 21, '360', 9]],
+    },
+    criseAuDebut: {
+      ...picto(
+        [[calendrier], [pied, 32]],
+        `${rond(58, 24.5, 3)}M63.500 20l3-2M65 25h3.500`,
+        [2, 1, 68, 29],
+      ),
+      mots: [[16, 25, '1er mois', 6]],
+    },
+    reinTrente: {
+      ...picto([[rein]], '', [4, 1, 68, 30]),
+      mots: [[52, 20, 'DFG 25', 10]],
+    },
+    uriqueSort: picto(
+      [[rein]],
+      'M12 9l2.500-1.500 1.500 2.500-2.500 1.500ZM13 17l2.500-1.500 1.500 2.500-2.500 1.500ZM36 10l2.500-1.500 1.500 2.500-2.500 1.500ZM34 18l2.500-1.500 1.500 2.500-2.500 1.500ZM30 24v5m-3-3 3 3 3-3',
+      [4, 1, 38, 31],
+    ),
+    quatreHeuresZero: {
+      ...picto([[tubeSang], [horloge(34, 16, 8)]], '', [8, 1, 54, 30]),
+      mots: [[53, 21, '0', 15]],
+    },
+    globuleEclate: {
+      ...picto(
+        [
+          [
+            'M16 5q3 2 6-1 2 3 5 2-1 4 2 6-3 3-1 6-4 0-5 3-3-2-6 1-1-4-5-3 1-4-3-5 3-2 1-6 5 0 6-3Z',
+            -2,
+            2,
+          ],
+        ],
+        `${rond(14, 15.5, 3)}M3 6l2 2M2 25l3-2M29 27l-2-2`,
+        [1, 3, 72, 26],
+      ),
+      mots: [[53, 20, 'G6PD', 11]],
+    },
+    tubeGlace: picto(
+      [[tubeSang, 6]],
+      'M4 17l5 2v6l-5 2-5-2v-6ZM-1 19l5 2 5-2M4 21v6M31 13l5 2v6l-5 2-5-2v-6ZM26 15l5 2 5-2M31 17v6',
+      [-2, 1, 40, 30],
+    ),
+    celluleEclate: {
+      ...picto(
+        [[`${rond(13, 16, 5)}M4 10q2-6 9-6M22 10q-2-6-9-6M3 20q2 8 10 8M23 20q-2 8-10 8`]],
+        'M30 8l3-1.500 1.500 3-3 1.500ZM29 16l3-1.500 1.500 3-3 1.500ZM30 24l3-1.500 1.500 3-3 1.500ZM24 12l3-1M25 18h2M24 23l3 1',
+        [2, 2, 34, 28],
+      ),
     },
   };
 })();

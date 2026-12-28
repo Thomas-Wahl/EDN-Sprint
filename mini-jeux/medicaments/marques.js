@@ -465,4 +465,22 @@ const marques = {
   Éculizumab: { Soliris: 0, Bekemv: 0 }, // hôpital
   Anifrolumab: { Saphnelo: 100 },
   'Immunoglobulines polyvalentes': { Privigen: 0, Clairyg: 0, Hizentra: 0 }, // hôpital
+  // Os et goutte.
+  Alendronate: { Fosavance: 61, Adrovance: 19, Fosamax: 10, Steovess: 10 },
+  Risédronate: { Actonel: 100 },
+  'Acide zolédronique': { Aclasta: 51, Zometa: 49 },
+  Dénosumab: { Xgeva: 51, Prolia: 49 },
+  Raloxifène: { Evista: 100 },
+  Tériparatide: { Forsteo: 36, Movymia: 36, Terrosa: 14, Livogiva: 9 },
+  Romosozumab: { Evenity: 100 }, // hôpital
+  Cholécalciférol: { ZymaD: 55, Uvedose: 30, Posexona: 13 },
+  Ergocalciférol: { Stérogyl: 100 },
+  Calcifédiol: { Dédrogyl: 67, Luzadel: 33 },
+  Alfacalcidol: { 'Un‑Alfa': 100 },
+  Calcitriol: { Rocaltrol: 100 },
+  'Carbonate de calcium': { Orocal: 32, Calcidose: 26, Cacit: 21, Caltrate: 8, Calcidia: 5 },
+  Probénécide: { Santuril: 100 },
+  Rasburicase: { Fasturtec: 100 }, // hôpital
+  Estradiol: { Estreva: 34, Oestrodose: 29, Provames: 18, Dermestril: 11 },
+  Digoxine: { Hémigoxine: 100 },
 };
