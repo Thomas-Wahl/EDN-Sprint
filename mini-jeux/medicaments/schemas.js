@@ -217,6 +217,16 @@ const schemas = (() => {
     tubeSang = 'M9 3h9M10.500 3v22a3 3 0 0 0 6 0V3',
     fleche = (x, y, l = 9) => `M${x} ${y}h${l}m-3.500-3.500 3.500 3.500-3.500 3.500`,
     assiette = `${rond(16, 16, 11)}${rond(16, 16, 6.5)}`,
+    // Contraception et grossesse : une plaquette, un biberon, des contractions, un bras, un ruban, un stérilet.
+    blister = (pleines = 12) =>
+      'M3 5h27v23H3Z' +
+      Array.from({ length: 12 }, (_, i) =>
+        rond(8 + (i % 4) * 5.7, 10.5 + Math.floor(i / 4) * 6, i < pleines ? 2 : 0.4),
+      ).join(''),
+    contractions = 'M2 25h3q3 0 4.500-9t3-9 3 9 4.500 9h3q3 0 4.500-9t3-9 3 9 4.500 9h3',
+    biberon = 'M8 11h13v15q0 3-3 3h-7q-3 0-3-3ZM10 11q0-4 3-5 0-4 1.500-4t1.500 4q3 1 3 5',
+    lune = (x, y) => `M${x} ${y}a8 8 0 1 0 9 11 7 7 0 0 1-9-11Z`,
+    sterilet = 'M7 9h18M16 9v16M16 25l-1.500 5M16 25l1.500 5',
     // Une main qui tremble, et l’âge du patient.
     mainTremble = (age) => ({
       cadre: [0, 6, 226, 196],
@@ -2508,5 +2518,317 @@ const schemas = (() => {
         [2, 2, 34, 28],
       ),
     },
+    // ---------- Contraception et grossesse : pilules, implant, stérilets, urgence ----------
+    auraSeule: picto(marks.mind, zigzag, [2, 1, 28, 30]),
+    jambeCaillot: picto(jambe, `M14.500 2v26${caillot}`, [4, 1, 24, 31]),
+    tensionGrossesse: {
+      ...picto(foetus, '', [2, 2, 62, 28]),
+      mots: [[47, 20, '15/10', 10]],
+    },
+    accoucheeTension: {
+      ...picto([[marks.uterus]], `${goutteDe(35, 4)}${goutteDe(41, 15)}`, [2, 1, 76, 30]),
+      mots: [[63, 21, '17/11', 10]],
+    },
+    allaiteSeul: picto([[marks.child], [biberon, 30]], '', [3, 1, 50, 30]),
+    extraUterine: picto(
+      marks.uterus,
+      'M23.500 6.500a3.200 3.200 0 1 0 6.400 0 3.200 3.200 0 1 0-6.400 0',
+      [2, 1, 30, 30],
+    ),
+    migraineAura: picto([[marks.mind], [blister(), 40]], zigzag, [2, 1, 70, 30]),
+    fumeuse38: {
+      ...picto([[cigarette(4, 19)]], fumee(22, 15), [2, 2, 66, 26]),
+      mots: [[50, 20, '38 ans', 9]],
+    },
+    sixSemainesBebe: {
+      ...picto([[marks.child]], '', [3, 1, 62, 30]),
+      mots: [[48, 20, '6 sem.', 9]],
+    },
+    lamotrigineBaisse: picto(
+      [[marks.brain], [blister(), 34]],
+      `${eclair}${baisse(74, 9)}`,
+      [2, 1, 78, 30],
+    ),
+    premierePilule: { ...picto([[blister()]], '', [2, 3, 56, 27]), mots: [[46, 21, '1ʳᵉ', 13]] },
+    phlebitesDouble: {
+      ...picto([[jambe]], `M14.500 2v26${caillot}`, [4, 1, 52, 31]),
+      mots: [[41, 21, '× 2', 15]],
+    },
+    pauseSept: {
+      ...picto([[blister(8)]], goutteDe(40, 8), [2, 3, 64, 27]),
+      mots: [[56, 20, '7 j', 11]],
+    },
+    sansPause: picto(
+      [[blister()], [blister(), 38]],
+      'M30.500 16.500h7m-3-3 3 3-3 3',
+      [2, 3, 68, 27],
+    ),
+    brasTroisAns: {
+      ...picto([['M3 6h26q4 0 4 4M3 17h24q3 0 5 4']], 'M9 11.500h13', [1, 3, 64, 22]),
+      mots: [[51, 16, '3 ans', 10]],
+    },
+    tachesCalendrier: picto(
+      calendrier,
+      [
+        [8, 16],
+        [12, 16.5],
+        [22, 19],
+        [10, 24],
+        [19, 25],
+        [25, 24.5],
+      ]
+        .map(([x, y], i) => rond(x, y, 1 + (i % 3) * 0.6))
+        .join(''),
+    ),
+    reglesMoins: picto([[marks.uterus]], `${goutteDe(38, 8)}${baisse(49, 9)}`, [2, 1, 53, 30]),
+    reglesPlus: picto(
+      [[marks.uterus]],
+      `${goutteDe(36, 3)}${goutteDe(44, 14)}${goutteDe(35, 17)}M57 3l-5 8h6l-4 8`,
+      [2, 1, 58, 31],
+    ),
+    piqureDouze: {
+      ...picto([[marks.needle], [calendrier, 32]], '', [3, 1, 60, 30]),
+      mots: [[48, 24, '12', 11]],
+    },
+    osPoids: picto(
+      [[osLong], ['M34 26h26v-4q-13-5-26 0ZM47 19.500v-3']],
+      `M10 15h12M11 18l4-2 3 3 3-2${monte(70, 23)}`,
+      [6, 0, 70, 32],
+    ),
+    urgenceCinq: { ...picto([[marks.urgent]], '', [6, 1, 48, 31]), mots: [[41, 22, '5 jours', 8]] },
+    seinRuban: picto(
+      [['M6 3q0 9 6 14-3 5 1 12M30 3q0 9-6 14 3 5-1 12']],
+      `${rond(18, 20, 5)}M18 20h.1M43 4q6 3 3 10l-7 14M43 4q-6 3-3 10l7 14`,
+      [4, 1, 48, 30],
+    ),
+    malgreInducteur: picto([[marks.brain], [marks.shield, 34]], eclair, [2, 1, 62, 30]),
+    urgenceBouche5: {
+      ...picto([[levres], [pilule(48, 14, 0.2)]], '', [1, 3, 84, 24]),
+      mots: [[70, 18, '5 j', 11]],
+    },
+    urgenceBouche3: {
+      ...picto([[levres], [pilule(48, 14, 0.2)]], '', [1, 3, 84, 24]),
+      mots: [[70, 18, '3 j', 11]],
+    },
+    laitJete: {
+      ...picto(
+        [['M24 5l9 10-11 10q-2 2-4 0l-6-7q-2-2 0-4ZM24 5q3-3 5 0 3-2 4 0t0 4q3 2 0 6']],
+        `${goutteDe(10, 20)}${goutteDe(4, 12)}`,
+        [-1, 1, 58, 30],
+      ),
+      mots: [[47, 20, '7 j', 11]],
+    },
+    colOuvert: picto(
+      [[marks.uterus], [pilule(44, 16, 0.24)]],
+      'M11 27H5m3-3-3 3 3 3M21 27h6m-3-3 3 3-3 3',
+      [1, 1, 53, 31],
+    ),
+    allaite21: {
+      ...picto([[marks.child], [biberon, 28]], '', [3, 1, 74, 30]),
+      mots: [[65, 20, 'J21', 10]],
+    },
+    potassiumCousine: {
+      ...picto([[rein]], monte(66, 23), [4, 1, 68, 30]),
+      mots: [[47, 21, 'K⁺', 14]],
+    },
+    asthmeCortisone: picto([[marks.lungs], [pilule(47, 16, 0.24)]], eclair, [2, 1, 56, 30]),
+    // ---------- Grossesse et accouchement ----------
+    sortieEpaule: picto(
+      [['M4 28q2-9 9-10 2 5 8 5 7 1 8 5']],
+      `${rond(14, 10, 6)}${goutteDe(38, 5)}${goutteDe(46, 15)}`,
+      [2, 2, 52, 28],
+    ),
+    septContractions: {
+      ...picto(contractions, '', [1, 1, 78, 29]),
+      mots: [
+        [59, 14, '7', 13],
+        [59, 26, '10 min', 8],
+      ],
+    },
+    eauSodium: {
+      ...picto([[goutteDe(11, 3)], [goutteDe(20, 13)]], baisse(66, 9), [4, 1, 68, 29]),
+      mots: [[45, 21, 'Na⁺', 13]],
+    },
+    uterusMou: {
+      ...picto(
+        [['M4 8q-2 9 5 10 1 9 8 9t8-9q7-1 5-10M9 18q8-4 16 0']],
+        `${goutteDe(38, 5)}${goutteDe(38, 18)}`,
+        [1, 4, 74, 28],
+      ),
+      mots: [[60, 20, '30 min', 8]],
+    },
+    puisPilule: {
+      ...picto(
+        [[pilule(9, 18, 0.22)], [pilule(62, 18, 0.22)]],
+        'M21 21h28m-4-3.500 4 3.500-4 3.500',
+        [0, 4, 72, 24],
+      ),
+      mots: [[35, 14, '1 à 2 j', 8]],
+    },
+    cicatriceUterus: picto(
+      marks.uterus,
+      'M10 17h12M12 14.500v5M16 14.500v5M20 14.500v5',
+      [2, 1, 28, 30],
+    ),
+    colFerme: picto(
+      [[marks.uterus], [marks.clock, 32, 6, 0.7]],
+      'M12.500 24h7M12.500 27h7',
+      [2, 1, 54, 30],
+    ),
+    vaisseauxSerres: picto(
+      [['M2 4q15 0 16 9 1-9 16-9M2 28q15 0 16-9 1 9 16 9']],
+      `M18 1v7m-3-3 3 3 3-3M18 31v-7m-3 3 3-3 3 3${monte(44, 23)}`,
+      [1, 0, 49, 32],
+    ),
+    contractions48: {
+      ...picto([[contractions]], '', [1, 1, 76, 28]),
+      mots: [[60, 21, '48 h', 11]],
+    },
+    contractionsTete: picto(
+      [[contractions], [tete + yeux, 42]],
+      `M75 2l-4 7h5l-4 6${baisse(83, 14)}`,
+      [1, 1, 86, 30],
+    ),
+    contractionsCoeur: picto([[contractions], [marks.heart, 42]], '', [1, 2, 74, 28]),
+    asthmeTension: picto(
+      [[marks.lungs], [foetus, 34]],
+      `${eclair}${monte(72, 23)}`,
+      [2, 1, 76, 30],
+    ),
+    foieGlobules: picto(
+      [[foie, 0, 4]],
+      `${rond(38, 10, 4)}${rond(47, 17, 4)}M35 23l4-3 1 4M43 27l5-2`,
+      [2, 3, 51, 26],
+    ),
+    tensionPerfusion: {
+      ...picto([[foetus], [poche, 30]], '', [2, 2, 84, 28]),
+      mots: [[66, 20, '17/11', 11]],
+    },
+    reflexesPartis: picto(
+      [['M3 6h14q5 0 6 5l3 14M3 16h10q3 0 4 3l3 9']],
+      'M36 4l10 5-3 5-10-5ZM38.500 11.500 31 26M50 24h12M50 28h12',
+      [1, 2, 63, 28],
+    ),
+    convulsionsGrossesse: {
+      ...picto([[foetus], [marks.brain, 30]], 'M65 2l-5 8h6l-4 8', [2, 1, 66, 30]),
+    },
+    cerveauPrema: {
+      ...picto([[foetus], [marks.brain, 34]], '', [2, 1, 90, 30]),
+      mots: [[80, 20, '32 SA', 8]],
+    },
+    rhesus28: {
+      ...picto([[foetus], [marks.needle, 28]], '', [2, 1, 84, 30]),
+      mots: [
+        [72, 14, 'A −', 11],
+        [72, 26, '28 SA', 8],
+      ],
+    },
+    saignement72: {
+      ...picto([[foetus]], goutteDe(36, 8), [2, 1, 70, 30]),
+      mots: [[57, 20, '72 h', 11]],
+    },
+    soirPreeclampsie: picto([[foetus], [pilule(66, 19, 0.17)]], lune(44, 7), [2, 1, 73, 30]),
+    avantConception: {
+      ...picto([[calendrier], [foetus, 48]], 'M32 17h12m-4-3.500 4 3.500-4 3.500', [2, 1, 76, 30]),
+      mots: [[16, 24, '−1 mois', 5.6]],
+    },
+    spinaBifida: {
+      ...picto([[marks.spine]], 'M12 21q-5 3 0 6', [6, 1, 56, 30]),
+      mots: [[45, 20, '5 mg', 11]],
+    },
+    // ---------- Ménopause, règles et fertilité ----------
+    patchPhlebite: picto(
+      [[jambe, 34], ['M4 9h20q3 0 3 3v8q0 3-3 3H4q-3 0-3-3v-8q0-3 3-3Z']],
+      'M8 13h.1M14 13h.1M20 13h.1M8 19h.1M14 19h.1M20 19h.1',
+      [0, 1, 58, 31],
+    ),
+    chaleurOs: picto(
+      [[tete + yeux], [osLong, 44]],
+      'M34 6q3 3 0 6t0 6 0 6M40 8q3 3 0 6t0 6 0 4',
+      [2, 0, 70, 33],
+    ),
+    cremeVagin: picto(
+      [['M4 8h20l5 4v8l-5 4H4ZM29 13h4v6h-4']],
+      `${goutteDe(42, 10)}`,
+      [2, 3, 48, 26],
+    ),
+    endometrePousse: picto(
+      [[marks.uterus]],
+      `M13 13q3-2 6 0M13 16q3-2 6 0M14 19h4${monte(38, 23)}`,
+      [2, 1, 42, 30],
+    ),
+    uterusPlus: { ...picto([[marks.uterus]], 'M43 9v14M36 16h14', [2, 1, 52, 30]) },
+    coucherPilule: picto([[pilule(13, 16, 0.26)]], `${lune(38, 5)}M52 6h5l-5 6h5`, [0, 1, 60, 30]),
+    irmMeningiome: picto(
+      crane,
+      `${rond(23, 10, 3.2)}M36 16h8m-3-3 3 3-3 3M50 5h18v22H50ZM59 10a5 6 0 1 0 0 12 5 6 0 1 0 0-12`,
+      [3, 3, 67, 28],
+    ),
+    endometriose: picto(
+      marks.uterus,
+      `${rond(5, 22, 1.5)}${rond(27, 21, 1.8)}${rond(25, 26, 1.2)}${rond(8, 27, 1.2)}${rond(28, 14.5, 1.2)}`,
+      [2, 1, 29, 30],
+    ),
+    poilsAcne: picto(
+      [[tete + yeux]],
+      'M10 18l-1.500 2M13 18.500l-1 2M19 18.500l1 2M22 18l1.500 2M9 13h.1M23 13.500h.1M7.500 15.500h.1',
+      [2, 2, 29, 28],
+    ),
+    pousseePuisRien: picto('M3 3v26h40', 'M4 20h5q3-15 7-13 3 2 5 12 2 7 6 7h14', [1, 1, 43, 30]),
+    puberteTot: {
+      ...picto([[marks.child], [calendrier, 32]], '', [3, 1, 60, 30]),
+      mots: [[48, 24.5, '7 ans', 7]],
+    },
+    eteintDeSuite: picto('M3 3v26h40', 'M4 14h6q2 0 3 6t4 6h24', [1, 1, 43, 30]),
+    fivBlocage: picto(
+      [[rond(12, 16, 10) + rond(12, 16, 3)], [marks.clock, 30, 4, 0.75]],
+      'M25 5v22',
+      [1, 3, 54, 26],
+    ),
+    fibromeSaigne: picto(marks.uterus, `${rond(21, 12.5, 3.2)}${goutteDe(38, 10)}`, [2, 1, 42, 30]),
+    chaleurNuit: picto(
+      [[tete + yeux]],
+      `M34 6q3 3 0 6t0 6 0 6M40 8q3 3 0 6t0 6 0 4${lune(56, 7)}`,
+      [2, 2, 66, 28],
+    ),
+    foieTroisMois: {
+      ...picto(
+        [
+          [foie, 0, 4],
+          [calendrier, 34],
+        ],
+        '',
+        [2, 1, 62, 30],
+      ),
+      mots: [[50, 24.5, '3 mois', 6.5]],
+    },
+    cinqJoursCycle: picto(
+      calendrier,
+      [7, 11.5, 16, 20.5, 25].map((x) => rond(x, 17, 1.6)).join('') +
+        'M7 24h.1M11.500 24h.1M16 24h.1M20.500 24h.1M25 24h.1',
+    ),
+    visionFloueComprime: picto(
+      [[marks.eye], [pilule(46, 16, 0.22)]],
+      'M5 5q3 3 6 0t6 0 6 0 6 0M5 27q3-3 6 0t6 0 6 0 6 0',
+      [1, 1, 55, 30],
+    ),
+    ovairesEnormes: picto(
+      [['M4 6q-2 7 6 8h3m15-8q2 7-6 8h-3M11 11q5-3 10 0 2 7-2 10v8h-6v-8q-4-3-2-10Z', 14]],
+      `${rond(11, 14, 9)}${rond(8, 11, 2.5)}${rond(14, 17, 2.5)}${rond(49, 14, 9)}${rond(46, 11, 2.5)}${rond(52, 17, 2.5)}`,
+      [1, 2, 58, 29],
+    ),
+    ovulation36: {
+      ...picto(
+        [[marks.needle], [rond(42, 16, 8)]],
+        `${rond(54, 9, 2)}M49 11l3-1.300`,
+        [3, 1, 84, 30],
+      ),
+      mots: [[72, 20, '36 h', 11]],
+    },
+    hypophyseMuette: picto(
+      [[marks.brain], [rond(52, 16, 9)]],
+      `${rond(16, 28, 2)}M34 16h2M38 16h2`,
+      [2, 1, 61, 31],
+    ),
   };
 })();

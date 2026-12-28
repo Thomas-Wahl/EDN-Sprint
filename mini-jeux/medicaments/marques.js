@@ -483,4 +483,60 @@ const marques = {
   Rasburicase: { Fasturtec: 100 }, // hôpital
   Estradiol: { Estreva: 34, Oestrodose: 29, Provames: 18, Dermestril: 11 },
   Digoxine: { Hémigoxine: 100 },
+  // Contraception et grossesse. Les pilules de 3ᵉ et 4ᵉ génération, le patch et l’anneau ne sont pas remboursés :
+  // noms tirés de la liste du Vidal (novembre 2026), sans chiffre.
+  'Éthinylestradiol + lévonorgestrel': {
+    Leeloo: 30,
+    Optilova: 24,
+    Optidril: 12,
+    Minidril: 9,
+    Ludéal: 8,
+    Daily: 8,
+  },
+  'Éthinylestradiol + désogestrel': { Mercilon: 0, Varnoline: 0 },
+  'Éthinylestradiol + gestodène': { Minesse: 0, Carlin: 0 },
+  'Éthinylestradiol + norgestimate': { Optikinzy: 0, Triafemi: 0 },
+  'Éthinylestradiol + norelgestromine': { Evra: 0 },
+  'Éthinylestradiol + étonogestrel': { NuvaRing: 0 },
+  'Éthinylestradiol + drospirénone': { Jasmine: 0, Yaz: 0 },
+  'Éthinylestradiol + chlormadinone': { Belara: 0 },
+  'Estradiol + diénogest': { Qlaira: 0 },
+  'Estradiol + nomégestrol': { Zoely: 0 },
+  Désogestrel: { Optimizette: 91, Antigone: 7 },
+  'Lévonorgestrel 30 µg': { Microval: 100 },
+  Drospirénone: { Slinda: 0 },
+  Étonogestrel: { Nexplanon: 100 },
+  'DIU au lévonorgestrel': { Mirena: 52, Kyleena: 44 },
+  Médroxyprogestérone: { 'Depo‑Provera': 100 },
+  'Lévonorgestrel 1,5 mg': { NorLevo: 67, Levosolo: 18, Levunique: 15 },
+  Ulipristal: { EllaOne: 100 },
+  Mifépristone: { Mifégyne: 0 }, // hôpital, ville sur bon de commande
+  Ocytocine: { Syntocinon: 0 }, // hôpital
+  Carbétocine: { Pabal: 0 }, // hôpital
+  Misoprostol: { Gymiso: 0, MisoOne: 0 },
+  Dinoprostone: { Propess: 0, Prostine: 0 }, // hôpital
+  Sulprostone: { Nalador: 0 }, // hôpital
+  Méthylergométrine: { Methergin: 0 }, // hôpital
+  Atosiban: { Tractocile: 0 }, // hôpital
+  Méthyldopa: { Aldomet: 100 },
+  'Immunoglobuline anti‑D': { Rhophylac: 100 },
+  'Acide tranexamique': { Exacyl: 89, Spotof: 11 },
+  'Acide folique': { Fertifol: 54, Spéciafoldine: 46 },
+  Estriol: { Gydrelle: 53, Trophicrème: 38, Physiogine: 9 },
+  Promestriène: { Colpotrophine: 100 },
+  Progestérone: { Progestan: 67, Estima: 20, Progestogel: 9, Utrogestan: 4 }, // Utrogestan : le nom que tout le monde connaît
+  Dydrogestérone: { Duphaston: 100 },
+  Diénogest: { Sawis: 54, Dimetrum: 29, Endovela: 16 },
+  Nomégestrol: { Lutényl: 100 },
+  Chlormadinone: { Lutéran: 100 },
+  Cyprotérone: { Androcur: 100 },
+  Triptoréline: { Décapeptyl: 99 },
+  Leuproréline: { Enantone: 76, Eligard: 19 },
+  Ganirélix: { Fyremadel: 57, Orgalutran: 43 },
+  Cétrorélix: { Cetrotide: 99 },
+  'Relugolix + estradiol + noréthistérone': { Ryeqo: 100 },
+  Fézolinétant: { Veoza: 0 },
+  Clomifène: { Clomid: 100 },
+  Follitropine: { Bemfola: 60, 'Gonal‑F': 25, Ovaleap: 10, Puregon: 6 },
+  Choriogonadotropine: { Ovitrelle: 100 },
 };

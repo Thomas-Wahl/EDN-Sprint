@@ -143,6 +143,14 @@ const courses = [
     theme: 'rhumato',
     drugs: /\b(bisphosphonates?|alendronate|risedronate|acide zoledronique|denosumab|raloxifene|teriparatide|romosozumab|vitamine d|cholecalciferol|calcifediol|alfacalcidol|calcitriol|colchicine|allopurinol|febuxostat|rasburicase)\b/,
   },
+  {
+    key: 'le-tri-gyneco',
+    name: 'Le tri',
+    family: 'Contraception et grossesse',
+    page: 'medicaments/le-tri.html?famille=gyneco',
+    theme: 'gyn',
+    drugs: /\b(o?estroprogestatifs?|progestatifs?|ethinylestradiol|levonorgestrel|desogestrel|etonogestrel|drospirenone|ulipristal|contraception d urgence|contraception (o?estro)?progestative|diu|dispositifs? intra uterins?|mifepristone|misoprostol|dinoprostone|sulprostone|prostaglandines?|ocytocine|atosiban|tocoly\w+|sulfate de magnesium|methyldopa|acide folique|(immunoglobulines?|gammaglobulines?) anti (rh )?d|estradiol|progesterone|traitement hormonal( substitutif)? de la menopause|thm|clomifene|gonadotrophines?|(agonistes?|analogues?|antagonistes?) de la (gnrh|lh rh)|triptoreline|leuproreline|fezolinetant)\b/,
+  },
 ];
 const courseWindow = 28 * day;
 // Une erreur isolée ne dit rien : rien n’est proposé avant la deuxième, et la correction
