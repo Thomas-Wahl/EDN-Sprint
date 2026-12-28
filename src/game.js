@@ -627,6 +627,8 @@ function start() {
 // plusieurs questions de précision. Leur fréquence et leur nombre augmentent
 // avec la difficulté, avec une part de hasard.
 function planPrecisions(card, level) {
+  const whatIf = demoAttempts ? null : whatIfStep(card);
+  if (whatIf) return [whatIf];
   const available = card.precisions ?? [];
   if (!available.length) return [];
   const crystal = activeSecret?.def.id === 'cristal';
@@ -658,7 +660,7 @@ function resolveAnswer(fraction) {
     round.bonus++;
     juice(marker, 'precision');
     juice(el('answerPrompt'), 'precision');
-    celebrate('step', 'Précision réussie');
+    celebrate('step', round.precisions[round.stepIndex].whatIf ? 'Et si… bien vu' : 'Précision réussie');
     if (round.stepIndex + 1 < round.precisions.length) {
       round.stepIndex++;
       round.nextStepAt = gameTime() + 450;
@@ -687,12 +689,17 @@ function beginPrecision() {
     );
   el('precisionTrack').children[round.stepIndex].dataset.state = 'active';
   el('answerPrompt').hidden = false;
-  el('answerPrompt').textContent = 'Précision bonus · ' + step.prompt;
+  el('answerPrompt').textContent = step.whatIf ? '' : 'Précision bonus · ' + step.prompt;
+  // « Et si… » : le cas de départ reste lisible au-dessus du détail qui change.
+  if (step.whatIf)
+    el('answerPrompt').append(dashboardNode('small', round.card.clues[0].text), dashboardNode('span', step.prompt));
+  el('answerPrompt').classList.toggle('what-if', Boolean(step.whatIf));
   el('answerPrompt').title = step.prompt;
-  el('obstacleLabel').textContent = precisionTypeLabel(step, round.card);
+  el('obstacleLabel').textContent = step.whatIf ? 'Un détail change, la réponse aussi ?' : precisionTypeLabel(step, round.card);
   juice(el('answerPrompt'), 'bonus', round.stepIndex, round.precisions.length);
   // Chaque précision ouvre une courte fenêtre supplémentaire sur la piste.
-  const extra = round.spacing * Math.max(1, answerLoad(step.input) * 0.9);
+  // « Et si… » demande de reprendre le raisonnement : le double de temps.
+  const extra = round.spacing * Math.max(1, answerLoad(step.input) * 0.9) * (step.whatIf ? 2 : 1);
   round.length = round.distance + extra;
   if (demoAttempts) {
     round.demoThinkUntil = round.distance + extra * 0.25;
@@ -771,7 +778,7 @@ function revealAnswer(text, precisionLog, success, timing = null, parts = null) 
   // Une autre forme (formes.js) fournit ses sous-réponses toutes prêtes.
   const items = text ? (parts ?? splitAnswer(text)).map((part) => ({ text: part, kind: 'main' })) : [];
   for (const { step, ok } of precisionLog)
-    items.push({ text: step.prompt.replace(/\s*\?$/, '') + ' · ' + preciseAnswer(step), kind: ok ? 'bonus' : 'missed' });
+    items.push({ text: (step.whatIf ? step.prompt + ' ' : step.prompt.replace(/\s*\?$/, '') + ' · ') + preciseAnswer(step), kind: ok ? 'bonus' : 'missed' });
   const gap = timing ? timing.gap : items.length > 1 ? Math.max(140, Math.min(320, 1300 / items.length)) : 0;
   const start = timing ? timing.start : 0;
   items.forEach((item, index) => {
@@ -895,7 +902,11 @@ function correctionDuration(comboSuccess) {
 function finish(result) {
   if (pausedAt !== null || !round?.active) return;
   // Pendant les précisions, le temps écoulé ou « Passer » conservent la réponse principale.
-  if (round.phase === 'precision' && typeof result === 'string') result = round.coreFraction;
+  if (round.phase === 'precision' && typeof result === 'string') {
+    const step = round.precisions[round.stepIndex];
+    if (step.whatIf && result !== 'ungraded') round.precisionLog.push({ step, ok: false });
+    result = round.coreFraction;
+  }
   const fraction = typeof result === 'number' ? result : result === 'correct' ? 1 : 0;
   const verdict = typeof result === 'string' ? result : fraction >= 0.75 ? 'correct' : 'incorrect';
   // Trouvée avec l’aide : réussie à l’écran, « non notée » dans l’historique.
@@ -967,6 +978,7 @@ function finish(result) {
     piege: card.confusion?.key,
     pieges: shownTraps(card),
     eclair: outcome === 'correct' && !demoAttempts ? skimmed(card, elapsed) : undefined,
+    etsi: round.precisionLog.find(({ step }) => step.whatIf)?.ok,
   };
   round.attempt = attempt;
   standInFor.delete(card.id);
@@ -1023,7 +1035,10 @@ function finish(result) {
   nextSpan = correctionDuration(comboSuccess);
   el('next').textContent = 'Question suivante';
   const partial = fraction > 0 && fraction < 1 ? ' · ' + Math.round(fraction * 100) + ' % réussi' : '';
-  const precisionLabel = round.bonus ? ' · ' + round.bonus + ' précision' + (round.bonus > 1 ? 's' : '') : '';
+  const whatIf = round.precisionLog.find(({ step }) => step.whatIf);
+  const precisionLabel = whatIf
+    ? whatIf.ok ? ' · « Et si » réussi' : ' · « Et si » à revoir'
+    : round.bonus ? ' · ' + round.bonus + ' précision' + (round.bonus > 1 ? 's' : '') : '';
   const label = {
     correct: 'Correct' + partial + precisionLabel,
     incorrect: 'À revoir' + partial,
@@ -1102,6 +1117,7 @@ function finish(result) {
   // Question liée à l’erreur précédente : les deux notions côte à côte.
   if (round.followed)
     notes.push(dashboardNode('p', 'À distinguer de « ' + round.followed.answer + ' » · ' + round.followed.question, 'contrast'));
+  if (whatIf) notes.push(dashboardNode('p', (whatIf.step.same ? 'La réponse ne change pas. ' : 'La réponse change. ') + whatIf.step.why, 'contrast'));
   const confusion = confusionNote(card.confusion, attempt);
   if (confusion) notes.push(dashboardNode('p', confusion, 'contrast'));
   // Bonnes réponses de la carte que ce tirage n’affichait pas.
@@ -1124,7 +1140,7 @@ function finish(result) {
   el('feedback').replaceChildren(title, reveal.node, ...(answered ? [answered] : []), ...notes, detail, footer);
   if (answered) round.response.decorate?.(answered);
   // Première rencontre : autant de temps pour lire l’explication qu’après une erreur.
-  if ((fraction < 1 || aided === 1) && !demoAttempts) {
+  if ((fraction < 1 || aided === 1 || whatIf) && !demoAttempts) {
     nextSpan = lessonDuration(
       [...el('feedback').querySelectorAll('p:not(.memory-note), .tf-rest')].reduce((sum, node) => sum + node.textContent.length, 0),
     );
@@ -1399,7 +1415,7 @@ function toggleReport() {
     el('nextHint').textContent = 'Signalement annulé.';
   } else {
     if (round.active) finish('ungraded');
-    addReport(card, round.coreGiven ?? round.attempt.faux, Math.round(round.attempt.elapsed / 100) / 10);
+    addReport(card, round.coreGiven ?? round.attempt.faux, Math.round(round.attempt.elapsed / 100) / 10, round.phase === 'precision' ? round.precisions[round.stepIndex] : undefined);
     round.unreported = round.attempt.outcome;
     if (round.attempt.outcome !== 'correct') correctAttempt('ungraded');
     el('nextHint').textContent = 'Signalée · elle ne reviendra pas avant d’être corrigée. Appuie encore pour annuler.';

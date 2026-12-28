@@ -141,6 +141,7 @@ const historyIndex = runningTally(
     (record.enonces ??= []).push(attempt.enonce ?? 0);
     if (attempt.vu) (record.vus ??= []).push(attempt.vu);
     if (attempt.outcome === 'correct') record.correct++;
+    if (attempt.etsi) record.whatIfs = (record.whatIfs ?? 0) + 1; // « Et si… » réussis
     // Réponses notées et réussites lentes : elles ajustent la difficulté ressentie.
     if (attempt.outcome !== 'ungraded') {
       record.count = (record.count ?? 0) + 1;

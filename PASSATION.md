@@ -64,6 +64,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 | `data/referentiel.json` | Programme officiel (items, objectifs, rangs) | Seulement si le programme change |
 | `data/sigles.json`, `themes.js`, `pictogrammes.js`, `banques-musicales.js`, `obstacles.js` | Sigles, matières, icônes, musiques, piste | Oui |
 | `data/notions.js` | Notions de cours à écrire au clavier, avec leurs autres noms, par famille | Oui |
+| `data/etsi.js` | Questions « Et si… », une ligne par question | Oui |
 | `data/relations*.json`, `notions.json`, `retirees.json` | Banque assemblée par `appliquer.py` | Non |
 | `data/offline-*.js`, `couverture.csv` | Fichiers chargés par le jeu | Non |
 | `data/modele.json` | Probabilités produites par `tools/build_model.py` | Non |
@@ -101,6 +102,9 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/questions.js` | Index de la banque, gabarits d'énoncé, choix des indices |
 | `src/formes.js` | Reformulations et changements de forme quand une question revient |
 | `src/chiffres.js` | Questions chiffrées réglées au curseur : lecture des propositions, échelle, valeurs acceptées |
+| `src/confusions.js` | Confusions du joueur, reposées comme pièges |
+| `src/envers.js` | Question à l'envers : le nom est donné, choisir la description |
+| `src/etsi.js` | « Et si… » : un détail du cas change après une bonne réponse |
 | `src/cours.js` | Cours et mini-jeux proposés d'après les erreurs |
 | `src/selection.js` | Tirage, révisions espacées, retour des erreurs, combos |
 | `src/progression.js` | Mémoire, score, niveau de difficulté |
@@ -228,6 +232,12 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
   - Le clavier sert à nommer une notion générale du cours : syndrome, score, signe, germe, médicament, examen. La liste est `data/notions.js`, relue à la main, une notion par ligne avec ses autres noms acceptés. Une réponse absente de cette liste reste en choix unique ; pour l'écrire au clavier, l'ajouter à la liste. Les suggestions sont les notions de la même famille.
   - Une liste « que ranger dans… » ou un tri vrai/faux garde un énoncé qui nomme les deux colonnes, jamais une reformulation qui n'en vise qu'une (`neutralStem`). « Premier » ou « dernier » s'entend « dans cette liste » (`rankStem`).
 - **Relecture en joueur** (28 décembre 2026) : environ 1 000 pièges absurdes remplacés (« Daltonisme », « Cure thermale », « Couleur des yeux »). Un piège est une réponse qu'un étudiant pourrait donner : même type, même domaine. L'énoncé demande la nature exacte de la réponse, au bon genre : pas de « quelle région ? » pour « Frontal », ni de « combien ? » pour « Semestrielle ».
+- **Cinq idées approuvées par l'auteur** (28 décembre 2026) :
+  - **Confusions** (`confusions.js`) : une mauvaise réponse choisie ou écrite (champ `faux`) forme une paire avec la bonne. La paire revient dans une autre question où la banque propose déjà ce piège (on sait alors qu'il est faux), au bout de dix minutes au moins, jusqu'à deux réussites à un jour d'écart.
+  - **Question bizarre** : le drapeau (ou la touche B) retire la question du tirage et la range dans « À corriger » (`signalements.js`). En recevant la liste, corriger aussi les questions qui ont le même défaut.
+  - **Question à l'envers** (`envers.js`) : « Péricardite : quelle description correspond le mieux ? », avec quatre descriptions tirées de la banque. Rien à écrire ni à régénérer : tout est calculé dans le navigateur. Les trois autres descriptions viennent de notions que la banque oppose déjà à la bonne réponse dans un même choix unique, jamais d'une notion de la même famille de noms, et aucune ne cite le nom donné.
+  - **« Et si… »** (`data/etsi.js`, `src/etsi.js`) : après une bonne réponse trouvée sans aide, un seul détail du cas change et le joueur dit si la réponse change aussi. Règles d'écriture : la question convient à tous les énoncés de la carte ; quatre choix, dont toujours la réponse de départ ; environ trois réponses sur dix ne changent pas (« = »), sinon « ça change » se devine ; l'explication tient en une phrase. Ratée, la question revient au passage suivant de la carte ; elle ne fait pas perdre la réussite de la carte (champ `etsi`). Environ 6 % des tirages choisissent une carte qui en a une.
+  - **Repérage automatique** (`signalements.js`) : les pièges jamais choisis (champ `pieges`) et les questions réussies trop vite (champ `eclair`) s'ajoutent à « À corriger ».
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).
 
 Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de trois tirages (graines 1, 2 et 3). Entre parenthèses, la version 70 mesurée de la même façon :

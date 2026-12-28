@@ -23,7 +23,7 @@ function cardPrint(id) {
   if (typeof ednVariantes === 'undefined') return null;
   if (!cardPrints.has(id)) {
     const card = cardsById.get(id);
-    cardPrints.set(id, card ? textPrint(JSON.stringify([card.opening?.context, card.input, card.answers, variantsOf(card)])) : 'retirée');
+    cardPrints.set(id, card ? textPrint(JSON.stringify([card.opening?.context, card.input, card.answers, variantsOf(card), ...(whatIfs.get(id) ?? [])])) : 'retirée');
   }
   return cardPrints.get(id);
 }
@@ -40,14 +40,14 @@ function shownContent(card) {
   if (input.statements) return input.statements.map(([text, right]) => (right ? 'V ' : 'F ') + text).join(' / ');
   return [input.mode, ...(input.steps ?? input.pairs?.map((pair) => pair.join(' → ')) ?? input.items?.map(([label]) => label) ?? [])].join(' / ');
 }
-function addReport(card, given, seconds) {
+function addReport(card, given, seconds, step) {
   removeReport(card.id);
   reports.push({
     card: card.id,
     date: Date.now(),
     print: cardPrint(card.id) ?? undefined,
     question: card.clues?.[0]?.text ?? card.opening.context,
-    contenu: shownContent(card),
+    contenu: shownContent(card) + (step?.whatIf ? ' :: ' + step.prompt + ' ' + shownContent(step) : ''),
     forme: card.form ?? card.input?.mode ?? 'texte',
     reponse: given || undefined,
     secondes: seconds,

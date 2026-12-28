@@ -5,7 +5,9 @@
 //  - une réponse n’est à écrire que si c’est une notion de data/notions.js ;
 //  - une rafale vrai/faux tirée d’un QRM a au moins deux vraies et une fausse ;
 //  - une question à l’envers montre quatre descriptions de noms différents, sans le nom donné ;
-//  - une forme « associations » ne montre jamais deux fois un vis-à-vis unique.
+//  - une forme « associations » ne montre jamais deux fois un vis-à-vis unique ;
+//  - « Et si… » (data/etsi.js) : cartes à choix unique, quatre choix différents, textes courts,
+//    et assez de réponses qui ne changent pas pour que « ça change » ne se devine pas.
 // --liste montre aussi les cartes à écrire d’origine absentes de data/notions.js.
 'use strict';
 const fs = require('fs');
@@ -40,17 +42,17 @@ const before = [
   'data/notions.js',
   'src/questions.js',
 ];
-const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js'];
+const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js', 'data/etsi.js', 'src/etsi.js'];
 vm.runInContext(
   before.map(read).join('\n') +
     '\nconst maxLevel = 12, curveVersion = 7; let lastCard = null;' +
     'const formatQuantity = (value, field) => (field.crans ? field.crans[value] : String(value));' +
     'function shuffledCopy(list) { return shuffled(list); }\n' +
     after.map(read).join('\n') +
-    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes };',
+    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes, whatIfs, whatIfStep };',
   context,
 );
-const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes } = context.game;
+const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes, whatIfs, whatIfStep } = context.game;
 listCaseHomes();
 
 const seen = { correct: 1, last: { outcome: 'correct' } };
@@ -107,7 +109,26 @@ for (const lines of Object.values(ednNotions))
       if (names.has(labelKey(name))) faults.push('notion en double : ' + name);
       names.set(labelKey(name), line);
     }
+const words = (text) => text.split(/[ ’'-]+/).filter(Boolean).length;
+const asked = new Map();
+for (const [id, list] of whatIfs) {
+  const card = cards.find((card) => card.id === id);
+  if (card?.input?.mode !== 'single') faults.push(id + ' : « Et si… » sur une carte absente ou sans choix unique');
+  else
+    for (const step of list) {
+      const { prompt, answer, traps, why } = step;
+      const labels = whatIfStep({ id }) && [card.input.options.find((option) => option.correct).label, ...traps, ...(answer === '=' ? [] : [answer])];
+      asked.set(prompt + answer, answer === '=');
+      if (labels.length !== 4 || new Set(labels.map(labelKey)).size !== 4) faults.push(id + ' : « ' + prompt + ' » n’a pas quatre choix différents');
+      if (!/^Et si .*\u00a0\?$/.test(prompt) || prompt.split(' ').length > 15) faults.push(id + ' : « ' + prompt + ' » trop long ou mal formé');
+      if (labels.some((label) => words(label) > 9)) faults.push(id + ' : « ' + prompt + ' » a un choix trop long');
+      if (!why?.endsWith('.')) faults.push(id + ' : « ' + prompt + ' » sans explication');
+    }
+}
+const same = [...asked.values()].filter(Boolean).length / asked.size;
+if (same < 0.2 || same > 0.5) faults.push('« Et si… » : ' + Math.round(same * 100) + ' % de réponses inchangées');
 console.log(counts);
+console.log(asked.size + ' questions « Et si… » sur ' + whatIfs.size + ' cartes, réponse inchangée ' + Math.round(same * 100) + ' %');
 console.log(names.size + ' noms de notions, ' + unlisted.length + ' cartes à écrire hors liste');
 if (process.argv.includes('--liste')) console.log(unlisted.join('\n'));
 console.log(faults.length ? faults.length + ' défauts\n' + faults.slice(0, 40).join('\n') : 'aucun défaut');

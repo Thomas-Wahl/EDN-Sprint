@@ -27,7 +27,7 @@ const FICHIERS_AVANT = [
   'data/notions.js',
   'src/questions.js',
 ];
-const FICHIERS_APRES = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js'];
+const FICHIERS_APRES = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js', 'data/etsi.js', 'src/etsi.js'];
 const lire = (nom) => fs.readFileSync(path.join(racine, nom), 'utf8');
 
 function simuler(reussite, parJour, jours, graine) {

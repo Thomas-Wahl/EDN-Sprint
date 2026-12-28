@@ -316,7 +316,8 @@ function selectCard() {
   const recent = recentCardIds();
   const isFresh = (card) => card.id !== lastCard && !recent.has(card.id) && !isReported(card.id);
   let pool = playable().filter(isFresh);
-  if (!pool.length) {
+  if (pool.length) pool = whatIfPool(pool, history);
+  else {
     const alternatives = playable().filter((card) => card.id !== lastCard);
     const candidates = alternatives.length ? alternatives : playable();
     return candidates.reduce((oldest, card) =>

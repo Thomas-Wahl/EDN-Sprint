@@ -4656,6 +4656,25 @@ body:not(.immersive) .arena[data-compact="true"] .course {
   flex: 1;
 }
 
+/* « Et si… » : le cas de départ en petit, le détail qui change en grand */
+.head-line #answerPrompt.what-if {
+  display: grid;
+  gap: 3px;
+  white-space: normal;
+  font-size: clamp(16px, 1.3vw, 20px);
+  line-height: 1.25;
+}
+
+.head-line #answerPrompt.what-if[hidden] {
+  display: none;
+}
+
+.what-if small {
+  font-size: 0.8em;
+  font-weight: 500;
+  color: #dfe6f5;
+}
+
 .arena[data-compact="true"] .head-line > #answerHint {
   opacity: 1;
 }

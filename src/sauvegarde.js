@@ -82,6 +82,7 @@ function cleanAttempt(a) {
     piege: typeof a.piege === 'string' ? a.piege : undefined,
     pieges: typeof a.pieges === 'string' ? a.pieges : undefined,
     eclair: typeof a.eclair === 'string' ? a.eclair : undefined,
+    etsi: typeof a.etsi === 'boolean' ? a.etsi : undefined,
   };
 }
 // Lit un fichier exporté ou l’ancienne sauvegarde. Une réponse illisible est
