@@ -4,6 +4,7 @@
 //  - une réponse chiffrée ne s’écrit jamais au clavier, elle se règle au curseur ;
 //  - une réponse n’est à écrire que si c’est une notion de data/notions.js ;
 //  - une rafale vrai/faux tirée d’un QRM a au moins deux vraies et une fausse ;
+//  - une question à l’envers montre quatre descriptions de noms différents, sans le nom donné ;
 //  - une forme « associations » ne montre jamais deux fois un vis-à-vis unique.
 // --liste montre aussi les cartes à écrire d’origine absentes de data/notions.js.
 'use strict';
@@ -39,17 +40,18 @@ const before = [
   'data/notions.js',
   'src/questions.js',
 ];
-const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js'];
+const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js'];
 vm.runInContext(
   before.map(read).join('\n') +
     '\nconst maxLevel = 12, curveVersion = 7; let lastCard = null;' +
     'const formatQuantity = (value, field) => (field.crans ? field.crans[value] : String(value));' +
     'function shuffledCopy(list) { return shuffled(list); }\n' +
     after.map(read).join('\n') +
-    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey };',
+    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes };',
   context,
 );
-const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey } = context.game;
+const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes } = context.game;
+listCaseHomes();
 
 const seen = { correct: 1, last: { outcome: 'correct' } };
 const faults = [];
@@ -79,6 +81,12 @@ for (const card of cards) {
       const right = field.crans.slice(field.low, field.high + 1);
       if (!right.length || field.value < field.low || field.value > field.high) faults.push(card.id + ' : curseur sans cran juste');
       if (new Set(field.crans).size !== field.crans.length) faults.push(card.id + ' : deux crans identiques');
+    }
+    if (form === 'envers') {
+      const names = shown.input.options.map((option) => labelKey(notionOf(option.name).names[0]));
+      if (new Set(names).size !== 4) faults.push(card.id + ' : à l’envers, deux descriptions du même nom');
+      const given = notionOf(shown.input.options[0].name);
+      if (shown.input.options.some((option) => namesIn(option.label, given))) faults.push(card.id + ' : à l’envers, une description cite le nom');
     }
     if (mode === 'multi' && form === 'vf') {
       const right = shown.input.statements.filter(([, truth]) => truth).length;

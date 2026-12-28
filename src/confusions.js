@@ -17,12 +17,13 @@ const CONFUSION_WINS = 2;
 // Mauvaise réponse gardée avec la tentative (champ « faux »). Une réponse écrite
 // ne compte que si c’est une notion connue.
 function confusedLabel(card, missed, typed) {
-  if (!missed || (card.form && card.form !== 'rappel')) return undefined;
+  if (!missed || (card.form && !['rappel', 'envers'].includes(card.form))) return undefined;
   const origin = cardsById.get(card.id);
   const right = origin && rightLabel(origin);
   if (!right || (origin.input && quantityOf(origin))) return undefined;
   if (typed ? !notionOf(typed) : origin.input?.mode !== 'single') return undefined;
-  const label = typed ? notionOf(typed).names[0] : missed.label;
+  // À l’envers, choisir la description d’une angine pour « péricardite » confond les deux noms.
+  const label = typed ? notionOf(typed).names[0] : (missed.name ?? missed.label);
   return notionKey(label) === notionKey(right) ? undefined : label;
 }
 

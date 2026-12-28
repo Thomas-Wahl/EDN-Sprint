@@ -2003,6 +2003,15 @@ button:disabled {
 .choice-card:disabled {
   cursor: default;
 }
+/* Question à l’envers : les autres descriptions restent lisibles avec leur nom. */
+#feedback .answered .choice-card:has(.choice-name):disabled {
+  opacity: 0.85;
+}
+.choice-card .choice-name {
+  display: block;
+  margin-top: 2px;
+  font-weight: 700;
+}
 
 /* Vrai / faux */
 

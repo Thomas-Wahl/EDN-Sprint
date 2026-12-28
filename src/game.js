@@ -1494,6 +1494,7 @@ const saveReady = loadSave().then(() => {
   refreshLaunchCourses();
   drawPatience = 10;
   for (const work of [fillCatalog, findTwins, countKinWords, listKnownAnswers, listAnswerHomes]) warmUp(work);
+  variantsReady.then(() => warmUp(listCaseHomes));
 });
 drawScenery(offset);
 

@@ -135,6 +135,8 @@ function prepareChoices(host, options, single, finish) {
     for (const { button, option } of cards) {
       button.disabled = true;
       if (option.correct && button.dataset.state !== 'right') button.dataset.state = 'missed';
+      // Question à l’envers : chaque description retrouve son nom.
+      if (option.name) button.append(dashboardNode('small', option.name, 'choice-name'));
     }
   }
   function pickChoice(button, option) {
@@ -153,7 +155,7 @@ function prepareChoices(host, options, single, finish) {
       button.dataset.state = 'wrong';
       juice(button, 'wrong');
       // Ce qui a trompé le joueur : la correction l’explique (lessonFor, game.js).
-      missed = { label: option.label, pair: option.pair, words: option.label };
+      missed = { label: option.label, name: option.name, pair: option.pair, words: option.label };
       reveal();
       finish(single ? 0 : found / total);
     }

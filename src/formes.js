@@ -9,6 +9,8 @@
 //  - QRU dont la réponse est une notion de cours (syndrome, score, signe, germe,
 //    médicament…) → rappel : la réponse s’écrit, avec pour suggestions d’autres
 //    notions de la même famille (data/notions.js) ;
+//  - QRU dont l’énoncé décrit un cas → question à l’envers : le nom est donné, il
+//    faut retrouver sa description parmi quatre (envers.js) ;
 //  - QRU chiffré → curseur (chiffres.js) ;
 //  - QRM → vrai/faux : chaque proposition est jugée seule ;
 //  - appariement → QRU sur une paire, dans un sens ou dans l’autre ;
@@ -181,6 +183,7 @@ const formHints = {
   rappel: 'Autre forme · écris la réponse, sans liste de choix (suggestions en tapant)',
   curseur: 'Règle le curseur sur la bonne valeur (flèches ou −/+) puis valide',
   zone: 'Règle le curseur sur une valeur juste (plusieurs crans acceptés) puis valide',
+  envers: 'Autre forme · le nom est donné, retrouve sa description · clique ou tape son numéro',
   vf: 'Autre forme · juge chaque proposition seule pour cette question (← Vrai, → Faux)',
   paire: 'Autre forme · une seule paire à retrouver · clique ou tape son numéro',
   tri: 'Autre forme · chaque élément est-il dans la bonne colonne ? (← Vrai, → Faux)',
@@ -249,7 +252,10 @@ function formsFor(card, record) {
   const mode = card.input?.mode;
   if (mode === 'single') {
     if (quantityOf(card)) return [['curseur', 1]];
-    return record && recallEligible(card) ? [['rappel', 1]] : [];
+    const forms = record && recallEligible(card) ? [['rappel', 1]] : [];
+    // Peu de cartes ont une question à l’envers : elle passe un peu devant.
+    if (reverseChoices(card)) forms.push(['envers', 1.5]);
+    return forms;
   }
   const context = labelKey(card.opening?.context ?? '');
   if (mode === 'multi') {
@@ -291,6 +297,7 @@ function buildForm(card, form) {
     // Écrire prend plus de temps que cliquer : charge de réponse 1,8 (QRU ≈ 1,1).
     return formCard(card, form, { input: undefined, ...writtenAnswer(card, answers), formLoad: 1.8 });
   }
+  if (form === 'envers') return reverseForm(card);
   if (form === 'curseur') {
     const field = quantityField(card);
     if (!field) return null;
@@ -532,14 +539,16 @@ function formShare() {
 // question une minute plus tard apprendrait surtout à la reconnaître.
 const MISSED_FORM_SHARE = 0.35;
 const SLIDER_SHARE = 0.7;
+// Seule la question à l’envers peut servir de première rencontre.
+const FIRST_REVERSE_SHARE = 0.5;
 function reviewForm(card) {
   if (focusPlan && focusPlan.mode === 'errors') return card;
   const record = historyIndex().get(card.id);
   const missed = record && record.last.outcome !== 'correct';
-  const forms = formsFor(card, record).filter(([form]) => form === 'curseur' || (record && !(missed && form === 'rappel')));
+  const forms = formsFor(card, record).filter(([form]) => form === 'curseur' || (record ? !(missed && form === 'rappel') : form === 'envers'));
   if (!forms.length) return card;
   // Un chiffre se règle au curseur le plus souvent, dès la première rencontre.
-  const share = forms[0][0] === 'curseur' ? SLIDER_SHARE : missed ? MISSED_FORM_SHARE : formShare();
+  const share = forms[0][0] === 'curseur' ? SLIDER_SHARE : !record ? FIRST_REVERSE_SHARE : missed ? MISSED_FORM_SHARE : formShare();
   if (Math.random() >= share) return card;
   const [form] = weightedPick(forms, ([, weight]) => weight);
   return buildForm(card, form) ?? card;
