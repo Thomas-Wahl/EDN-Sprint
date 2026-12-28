@@ -814,12 +814,17 @@ const listAnswerHomes = inSteps(function* () {
   }
   answerHomesReady = true;
 });
+// Réponses trop banales pour désigner une autre question.
+const plainAnswers = new Set([
+  'oui', 'non', 'vrai', 'faux', 'aucun', 'aucune', 'normal', 'normale', 'normaux', 'augmente', 'augmentee',
+  'diminue', 'diminuee', 'eleve', 'elevee', 'bas', 'basse', 'les deux', 'aucun des deux', 'tous', 'toutes',
+]);
 // Hors de l’item, seules ces cases donnent un rappel utile (« 10 % » ou « Tous les
 // ans » répondent à trop de questions sans rapport).
 const contrastKinds = new Set(['maladies', 'germes', 'medicaments', 'imagerie', 'biologie', 'signes', 'scores', 'mecanismes']);
 function contrastFor(label, card, usable = () => true) {
   const key = labelKey(label);
-  if (!answerHomesReady || key.length < 3 || recallStoplist.has(key)) return null;
+  if (!answerHomesReady || key.length < 3 || plainAnswers.has(key)) return null;
   if (card.answers.some((answer) => labelKey(answer) === key)) return null;
   const kind = kindByCard.get(card.id);
   let best = null;
