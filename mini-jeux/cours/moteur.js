@@ -1,5 +1,20 @@
 'use strict';
 
+// Pour les scènes : le point à la distance d le long d’une ligne brisée, ou rien passé le bout.
+function surChemin(chemin, d) {
+  for (let i = 1; i < chemin.length; i++) {
+    const [ax, ay] = chemin[i - 1],
+      [bx, by] = chemin[i],
+      long = Math.hypot(bx - ax, by - ay);
+    if (d <= long) {
+      const part = long && d / long;
+      return [ax + (bx - ax) * part, ay + (by - ay) * part];
+    }
+    d -= long;
+  }
+  return null;
+}
+
 // Moteur commun aux cours : manipuler, prédire (quatre paliers), vérifier. Chaque cours apporte son
 // contenu (contenu/<cours>.js) et sa scène : ce qu’elle dessine et ce que le curseur y change.
 //
@@ -22,6 +37,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   racine.dataset.matiere = cours.matiere;
   racine.style.setProperty('--subject-hue', theme.hue);
   if (cours.colonnes) racine.style.setProperty('--colonnes', cours.colonnes);
+  if (cours.colonnesBas) racine.style.setProperty('--colonnes-bas', cours.colonnesBas);
+  if (cours.ecart) racine.style.setProperty('--ecart', cours.ecart);
   $('embleme').setAttribute('d', marks[theme.emblem]);
 
   // ---------- Progression ----------

@@ -207,18 +207,7 @@
         ]);
       }
     }
-    function lieu(g) {
-      let reste = g.d;
-      for (let i = 1; i < g.chemin.length; i++) {
-        const [ax, ay] = g.chemin[i - 1],
-          [bx, by] = g.chemin[i],
-          long = Math.hypot(bx - ax, by - ay);
-        if (reste <= long)
-          return [ax + ((bx - ax) * reste) / long, ay + ((by - ay) * reste) / long];
-        reste -= long;
-      }
-      return null;
-    }
+    const lieu = (g) => surChemin(g.chemin, g.d);
     function couler(dt) {
       temps += dt;
       // Pendant que le joueur règle les jauges, rien ne coule : la machine attend sa réponse.
@@ -399,6 +388,8 @@
         if (cas?.id) grains = [];
       },
       avancer(dt, options) {
+        // La machine à l’arrêt ne garde rien du cas précédent.
+        if (options.figee && !figee) grains = [];
         figee = options.figee;
         const colle = 1 - Math.exp(-dt * 5);
         for (const k of cles) etat[k].v += (etat[k].but - etat[k].v) * colle;
