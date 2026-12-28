@@ -46,6 +46,16 @@ const courses = [
     wrong: /nephrotique|nephritique|glomerul|nephrite|necrose tubulaire|insuffisance renale (aigue|obstructive|organique)|proteinuri|hematuri/,
   },
   {
+    key: 'cours-courant',
+    name: 'Le courant du cœur',
+    page: 'cours/courant-du-coeur.html',
+    theme: 'cardio',
+    items: ['231', '232', '236', '237', '267', '330', '342', '354'],
+    idea: /\bqrs\b|\bbav\b|bloc (auriculo ?ventriculaire|atrio ?ventriculaire|de branche|alternant|du (premier|deuxieme|troisieme) degre)|\bondes? [fp]\b|\brr\b|espace pr\b|\bpr (long|court|fixe|qui)|dents de scie|flutter|wenckebach|mobitz|dissociation|echappement|wolff|\bwpw\b|pre ?excit|kent|voie accessoire|faisceau accessoire|bouveret|jonctionnelle|reentree|manoeuvres? vagal|stimulation vagale|\badenosine|tachycardie (ventriculaire|sinusale|reguliere|irreguliere|a qrs)|complexes de capture|extrasystole|bigeminisme|bradycardie.*(stimula|gravite|atropine|isoprenaline|hyperkaliemi)|(fibrillation|\bfa\b).*(aspect|\becg\b|electrocardio|\brr\b|lent|reguli|bav|qrs)|(kaliemi|potassium).*(\becg\b|electrocardio|\bonde|\bqrs\b)|(\becg\b|electrocardio).*(kaliemi|potassium)|pauses sinusales|bradycardie tachycardie|bradycardie sinusale|maladie rythmique|irregulierement irregulier|\bbb[gd]\b/,
+    except: /pericard|infarctus|\bidm\b|sus ?decal|hypertrophi|brugada|torsade|qt (long|corrige)|allongement du qt|fibrillation ventriculaire|holter|implantable|anticoagul|cha2ds2|ablation|multifocale|hemibloc|\bax(e|iale)\b|ischemi|occlusion|syncopes? (rare|inexpli|recidiv)|lyme|steinert|causes? de tachycardie sinusale|calcemi|post operatoire|grossesse|prothese|valvul|bilan de premiere|perfusion|formes? de (fa\b|fibrillation)|(modes?|types?) de stimulation|activite physique|obese|prelevement|garrot|chlorure de potassium|per os|montre connectee|fortuite|infiltrative|cafeine|examens? de premiere intention devant des palpitations|traitements imposant|revelation|avis (urgent|cardiolog)|deficit de pouls/,
+    wrong: /flutter|fibrillation (atriale|auriculaire)|bouveret|tachycardie (jonctionnelle|ventriculaire|sinusale|atriale)|wolff|extrasystole|\bbav\b|bloc (de branche|auriculo ?ventriculaire|atrio ?ventriculaire|sino)|mobitz|wenckebach/,
+  },
+  {
     key: 'centre-de-vaccination',
     name: 'Le centre de vaccination',
     page: 'vaccins/centre-de-vaccination.html',

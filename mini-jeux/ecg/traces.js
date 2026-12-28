@@ -55,7 +55,7 @@ const ECG = (() => {
     rapport: 4, // une onde P sur quatre est bloquée ; dans le flutter, un QRS toutes les n ondes F
     pr: 0.16,
     kent: false, // faisceau accessoire : PR court et onde delta
-    branche: '', // ou 'droite', 'gauche'
+    branche: '', // ou 'droite', 'gauche', 'alternante' (chacune son tour)
     hemibloc: '', // ou 'anterieur', 'posterieur'
     qrs: 0.09,
     axe: 50, // en degrés
@@ -64,7 +64,9 @@ const ECG = (() => {
     t: 1, // amplitude de T
     pointue: 0, // 1 : ondes T étroites, amples et symétriques
     u: 0, // onde U, en millivolts
-    foyer: null, // { fc, origine, retro } : il commande dès qu’il va plus vite que ce qui arrive
+    // { fc, origine, qrs, retro } : il commande dès qu’il va plus vite que ce qui arrive. « origine » :
+    // 'noeud', ou un ventricule ; « retro » : retard de l’onde P rétrograde, en secondes.
+    foyer: null,
     capture: 0, // part des ondes P qui passent entre deux battements d’une tachycardie ventriculaire
     esv: 0, // une extrasystole ventriculaire tous les n battements
     origineEsv: 'droit',
@@ -82,7 +84,7 @@ const ECG = (() => {
     jonctionnelle: { oreillettes: 'muettes', foyer: { fc: 185, origine: 'noeud', retro: 0.05 } },
     // Il descend par le nœud et remonte par le faisceau accessoire.
     orthodromique: { oreillettes: 'muettes', foyer: { fc: 190, origine: 'noeud', retro: 0.12 } },
-    tachycardieVentriculaire: { fc: 82, qrs: 0.16, foyer: { fc: 170, origine: 'gauche' } },
+    tachycardieVentriculaire: { fc: 82, foyer: { fc: 170, origine: 'gauche', qrs: 0.16 } },
     extrasystoleVentriculaire: { fc: 72, esv: 3 },
     bav1: { pr: 0.28 },
     wenckebach: { noeud: 'wenckebach', rapport: 4, pr: 0.2 },
@@ -303,21 +305,28 @@ const ECG = (() => {
         pr += [0, 0.09, 0.14, 0.17][Math.min(place, 3)];
       }
       if (r.foyer && r.foyer.origine !== 'noeud' && 60 / r.foyer.fc < cycle) {
-        // Le nœud vient d’être pris à revers : rien ne passe, sauf une capture.
+        // Le nœud vient d’être pris à revers : rien ne passe, sauf une capture, jamais deux de suite.
         const arrive = t + pr,
           suivant = dernier + 60 / r.foyer.fc;
-        if (hasard() >= r.capture || arrive < sourds || arrive > suivant - 0.03) return;
+        if (
+          hasard() >= r.capture ||
+          arrive < sourds ||
+          arrive > suivant - 0.03 ||
+          battements.slice(-4).some((b) => b.origine === 'sinus')
+        )
+          return;
       }
       descendre(t + pr, pr);
     }
     const descendre = (t, pr) => (prochainQrs = { t, pr });
 
     // ---------- Ventricules ----------
-    function complexe(origine, degre) {
-      if (origine in foyers) return { forme: depuis(origine), duree: Math.max(0.15, r.qrs) };
-      if (r.branche)
+    function complexe(origine, branche, degre) {
+      if (origine in foyers)
+        return { forme: depuis(origine), duree: Math.max(0.15, r.qrs, r.foyer?.qrs ?? 0) };
+      if (branche)
         return {
-          forme: orienter(formes[r.branche], r.axe),
+          forme: orienter(formes[branche], r.axe),
           duree: Math.max(0.14, r.qrs),
         };
       const forme = orienter(formes[r.hemibloc || (r.qrs >= 0.12 ? 'diffus' : 'normal')], r.axe);
@@ -339,7 +348,14 @@ const ECG = (() => {
       const rr = t - dernier,
         fibrille = r.oreillettes === 'fibrillation',
         degre = r.kent && origine === 'sinus' ? (fibrille ? entre(0.15, 1.3) : 0.8) : 0,
-        { forme, duree } = complexe(origine, degre),
+        paire = battements.length % 2,
+        branche =
+          origine in foyers
+            ? ''
+            : r.branche === 'alternante'
+              ? ['gauche', 'droite'][paire]
+              : r.branche,
+        { forme, duree } = complexe(origine, branche, degre),
         large = duree >= 0.12 || degre > 0,
         k = corps.qrs * entre(0.98, 1.02),
         fin = t + duree;
@@ -368,13 +384,13 @@ const ECG = (() => {
         ),
         reste = qt - duree,
         net = vecteurs
-          .filter((v) => r.branche !== 'droite' || origine in foyers || v[4] === 'tardif')
+          .filter((v) => branche !== 'droite' || v[4] === 'tardif')
           .reduce((n, [, a, b, v]) => plus(n, fois(v, (a + b) / 1.2)), [0, 0, 0, 0]);
       const normale = plein([0.2, 0.17, 0.13]),
         inverse = fois(net, -0.42);
       let repolarisation = normale;
-      if (origine in foyers || r.branche === 'gauche') repolarisation = inverse;
-      else if (r.branche === 'droite')
+      if (origine in foyers || branche === 'gauche') repolarisation = inverse;
+      else if (branche === 'droite')
         // Négative en V1 et V2 ; à gauche, elle garde son sens.
         repolarisation = [normale[0], normale[1], normale[2] - 0.75 * net[2], normale[3]];
       else if (degre)
@@ -424,6 +440,7 @@ const ECG = (() => {
         qt,
         rr,
         visible: r.p > 0,
+        branche,
         axe: (Math.atan2(ay, ax) * 180) / Math.PI,
       });
       dernier = t;
@@ -515,14 +532,15 @@ const ECG = (() => {
 
     // Les valeurs du tracé rendu sur une fenêtre, sans bruit ni ondulation. Durées en millisecondes,
     // décalages en millivolts. Le PR est nul quand aucune onde P ne commande les ventricules ; quand
-    // des battements de deux origines se mêlent, QRS, QT, axe et ST sont ceux des battements conduits.
+    // des battements de deux origines se mêlent, QRS, QT, axe et ST sont ceux des plus nombreux.
     function mesures(de = 0, a = calcule) {
       const dedans = battements.filter((b) => b.t >= de && b.t + b.qt <= a),
         rr = dedans.slice(1).map((b) => b.rr),
         moyenne = (l) => (l.length ? l.reduce((n, x) => n + x, 0) / l.length : null),
         ms = (s) => (s === null ? null : Math.round(s * 1000)),
         conduits = dedans.filter((b) => b.origine === 'sinus'),
-        principaux = conduits.length ? conduits : dedans,
+        autres = dedans.filter((b) => b.origine !== 'sinus'),
+        principaux = conduits.length >= autres.length ? conduits : autres,
         prs = conduits.filter((b) => b.pr && b.visible).map((b) => b.pr),
         cycle = moyenne(rr),
         qt = moyenne(principaux.map((b) => b.qt)),

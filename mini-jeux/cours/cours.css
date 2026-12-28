@@ -136,6 +136,51 @@
   inset: 50% 0 auto;
   border-top: 2px solid #f2f5fb;
 }
+/* Un cours qui a ses propres mots montre un bout de tracé au lieu du tube. */
+.signe {
+  width: 60px;
+  height: 25px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.noeud:has(.signe) {
+  grid-template-columns: 1fr auto;
+  column-gap: 6px;
+  padding-right: 10px;
+}
+.noeud .signe {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  align-self: center;
+  color: #dfe6f5;
+}
+.noeud.juste .signe {
+  color: #8ff0b2;
+}
+.noeud.faux s {
+  display: block;
+  color: #ff9b91;
+}
+.noeud.faux:has(s) em {
+  color: var(--montre);
+}
+.noeud.faux .signe {
+  display: none;
+}
+.noeud.faux:has(s) {
+  grid-template-columns: 1fr;
+}
+.noeud.montre .signe {
+  color: var(--montre);
+}
+.tampons .signe {
+  width: 58px;
+  height: 24px;
+  stroke-width: 1.8;
+}
 .noeud.muet {
   opacity: 0.45;
 }
@@ -293,6 +338,28 @@
     right: 5px;
     width: 11px;
   }
+  .noeud:has(.signe) {
+    grid-template-columns: 1fr;
+    gap: 1px;
+    padding-right: 7px;
+  }
+  .noeud .signe {
+    grid-row: auto;
+    grid-column: 1;
+    justify-self: start;
+    width: 48px;
+    height: 20px;
+  }
+  .tampons button:has(.signe) {
+    flex-direction: column;
+    gap: 0;
+    padding: 2px 4px 6px;
+    font-size: 14px;
+  }
+  .tampons .signe {
+    width: 48px;
+    height: 20px;
+  }
   .tete {
     height: 62px;
     margin-bottom: 6px;
@@ -380,6 +447,16 @@
   .noeud em {
     font-size: 13px;
     line-height: 1.2;
+  }
+  .noeud.faux:has(s) b,
+  .noeud.faux:has(s) em {
+    font-size: 12px;
+    line-height: 1.05;
+  }
+  .noeud .signe,
+  .tampons .signe {
+    width: 48px;
+    height: 20px;
   }
   .dock {
     margin-top: 5px;

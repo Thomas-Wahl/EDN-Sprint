@@ -133,6 +133,13 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   // ---------- Machine : ce que chaque grandeur vaut, et ce qu’elle affiche ----------
   const signe = (v) => (v > 0.25 ? 1 : v < -0.25 ? -1 : 0),
     mots = { 1: '↑ monte', 0: '= stable', '-1': '↓ baisse' };
+  // Un cours peut avoir ses propres mots, chacun avec un petit dessin (« signes ») : « PR long » au
+  // lieu de « PR ↑ monte ».
+  const signes = cours.signes,
+    mot = (k, v) => signes?.[k][v + 1][0] ?? mots[v],
+    bref = (k, v) => signes?.[k][v + 1][0] ?? mots[v][0],
+    dessin = (trait) =>
+      `<svg class="signe" viewBox="0 0 48 20" aria-hidden="true"><path d="${trait}" /></svg>`;
   const etat = Object.fromEntries(cles.map((k) => [k, { but: 0, v: 0, connu: true }]));
   // « figee » : la machine n’avance pas tant que le joueur n’a pas validé, sinon elle répondrait à sa place.
   let figee = false;
@@ -142,13 +149,19 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   for (const k of cles)
     $(cles.indexOf(k) < cours.gauche ? 'chaine' : 'jauges').insertAdjacentHTML(
       'beforeend',
-      `<div class="noeud" id="n-${k}" data-k="${k}"><b>${puce(k)}${grandeurs[k]}</b><em></em><span class="niveau" aria-hidden="true"><i></i></span></div>`,
+      `<div class="noeud" id="n-${k}" data-k="${k}"><b>${puce(k)}${grandeurs[k]}</b><em></em>${
+        signes ? dessin('') : '<span class="niveau" aria-hidden="true"><i></i></span>'
+      }</div>`,
     );
   const noeud = (k) => $(`n-${k}`);
   function habiller(k, classe = '', texte) {
     const e = etat[k];
     noeud(k).className = `noeud ${e.connu ? '' : 'muet'} ${classe}`;
-    noeud(k).querySelector('em').textContent = texte ?? (e.connu ? mots[signe(e.but)] : '');
+    noeud(k).querySelector('em').textContent = texte ?? (e.connu ? mot(k, signe(e.but)) : '');
+    if (signes)
+      noeud(k)
+        .querySelector('path')
+        .setAttribute('d', e.connu && texte !== '?' ? signes[k][signe(e.but) + 1][1] : '');
   }
   function regler(k, but, classe) {
     etat[k].but = but;
@@ -304,8 +317,13 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   const noms = ['', 'un maillon à la fois', 'toute la chaîne', 'à l’envers', 'deux causes'];
   function predire() {
     partie.phase = 'predire';
-    // La première fois, du plus simple au plus fin ; ensuite, au hasard.
-    partie.file = (sauve.finis ? melanger(situations) : [...situations]).map((cas) => ({ cas }));
+    // La première fois, du plus simple au plus fin ; ensuite, au hasard. Un cours long n’en prend
+    // qu’une part (« parPartie ») : les moins sues, donc les nouvelles d’abord.
+    const rang = (cas) => sauve.palier[cas.id] ?? 0,
+      retenues = (
+        sauve.finis ? melanger(situations).sort((a, b) => rang(a) - rang(b)) : situations
+      ).slice(0, cours.parPartie);
+    partie.file = (sauve.finis ? melanger(retenues) : retenues).map((cas) => ({ cas }));
     partie.total = partie.file.length;
     partie.faites = 0;
     situer();
@@ -346,8 +364,13 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   }
   const secourir = (delai) =>
     (partie.secours = partie.tour.aide ? audio.currentTime + delai : Infinity);
-  function ouvrirSens() {
-    for (const b of $('sens').children) b.className = '';
+  function ouvrirSens(k) {
+    for (const b of $('sens').children) {
+      b.className = '';
+      if (!signes) continue;
+      const [nom, trait] = signes[k][+b.dataset.v + 1];
+      b.innerHTML = `${dessin(trait)}${nom}<kbd>${+b.dataset.v + 2}</kbd>`;
+    }
     montrer('sens');
   }
 
@@ -359,9 +382,9 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.demande = demande;
     partie.libre = performance.now() + 200;
     secourir(4.5);
-    ouvrirSens();
+    ouvrirSens(demande[0]);
     habiller(demande[0], 'demande', '?');
-    dire(`${grandeurs[demande[0]]} : que se passe-t-il ?`);
+    dire(`${grandeurs[demande[0]]} ${signes ? '?' : ': que se passe-t-il ?'}`);
   }
   function repondre(v) {
     if (!partie?.demande || enPause || performance.now() < partie.libre) return;
@@ -393,7 +416,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       bouton.classList.add('faux');
       musique.sfx('wrong');
       regler(k, juste, 'montre');
-      dire(`✗ ${grandeurs[k]} ${mots[juste][0]}. ${pourquoi}`, 'non');
+      dire(`✗ ${grandeurs[k]} ${bref(k, juste)}. ${pourquoi}`, 'non');
       attendre(demander);
     }
   }
@@ -417,7 +440,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.demande = demande;
     partie.libre = performance.now() + 120;
     secourir(6);
-    ouvrirSens();
+    ouvrirSens(demande[0]);
     const pose = partie.poses[demande[0]];
     habiller(demande[0], 'reglable demande', pose === undefined ? '?' : undefined);
     if (pose !== undefined) $('sens').children[pose + 1].classList.add('choisi');
@@ -455,7 +478,12 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     for (const [k, juste] of chaine) {
       const bon = poses[k] === juste;
       regler(k, juste, bon ? 'juste' : 'faux');
-      if (!bon) noeud(k).querySelector('em').textContent = `✗ ${mots[poses[k]].slice(2)}`;
+      if (bon) continue;
+      const faute = `✗ ${mot(k, poses[k]).replace(/^[↑=↓] /, '')}`,
+        dit = noeud(k).querySelector('em');
+      // Sans tube pour montrer le bon niveau, le bon mot s'écrit sous le mauvais.
+      if (signes) dit.innerHTML = `<s>${faute}</s>${mot(k, juste)}`;
+      else dit.textContent = faute;
     }
     if (!fausses.length) {
       partie.serie += partie.propre ? chaine.length : 0;
@@ -473,7 +501,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const expliquer = (n) => {
       if (n >= Math.min(2, fausses.length)) return conclure();
       const [k, juste, pourquoi] = fausses[n];
-      dire(`✗ ${grandeurs[k]} ${mots[juste][0]}. ${pourquoi}`, 'non');
+      dire(`✗ ${grandeurs[k]} ${bref(k, juste)}. ${pourquoi}`, 'non');
       attendre(() => expliquer(n + 1));
     };
     expliquer(0);
@@ -557,7 +585,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const k = contraire(offre[i], cas, vues);
     habiller(k, 'montre');
     dire(
-      `✗ ${offre[i].nom} : ${minuscule(grandeurs[k])} ${mots[offre[i].etat[k]]}. Ici, ${mots[cas.etat[k]]}.`,
+      `✗ ${offre[i].nom} : ${minuscule(grandeurs[k])} ${mot(k, offre[i].etat[k])}. Ici, ${mot(k, cas.etat[k])}.`,
       'non',
     );
     minuter(1.1, () => partie.tour === tour && attendre(conclure));
@@ -631,6 +659,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     };
     const choisies = [];
     for (const [, cas] of situations
+      .filter((cas) => sauve.palier[cas.id])
       .map((cas) => [poids(cas), cas])
       .sort((a, b) => b[0] - a[0])
       .slice(0, nombre)) {
@@ -728,11 +757,12 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       .map((x) => `<li><b>✗ ${x.q.question}</b> ${x.q.reponses[0]}</li>`)
       .join('');
     $('carnet').innerHTML = situations
+      .filter((cas) => sauve.palier[cas.id])
       .map((cas) => {
-        const ok = partie.reussies[cas.id],
+        const ok = partie.reussies[cas.id] ?? sue(cas),
           fleches = Object.keys(cours.carnet)
             .filter((k) => cas.etat[k] !== undefined)
-            .map((k) => `<span>${cours.carnet[k]} ${mots[cas.etat[k]][0]}</span>`)
+            .map((k) => `<span>${cours.carnet[k]} ${bref(k, cas.etat[k])}</span>`)
             .join(' '),
           reussis = sauve.palier[cas.id] - 1;
         return `<tr><th><span class="${ok ? 'su' : 'rate'}">${ok ? '✓' : '✗'} ${cas.nom}</span></th><td class="paliers" title="${reussis} palier${reussis > 1 ? 's' : ''} sur 4">${points(reussis)}</td><td>${fleches}</td></tr>`;
@@ -844,8 +874,9 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     c.fillRect(0, 0, L, H);
     scene.dessiner();
     // Ce que chaque grandeur vaut, dans les petits tubes.
-    for (const k of cles)
-      noeud(k).querySelector('.niveau i').style.transform = `scaleY(${0.5 + 0.42 * etat[k].v})`;
+    if (!signes)
+      for (const k of cles)
+        noeud(k).querySelector('.niveau i').style.transform = `scaleY(${0.5 + 0.42 * etat[k].v})`;
   }
   new ResizeObserver(taille).observe($('scene'));
   (function image(t) {
