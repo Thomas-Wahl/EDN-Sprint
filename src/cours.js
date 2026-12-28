@@ -1,0 +1,294 @@
+'use strict';
+
+// Cours et mini-jeux proposés d’après les erreurs (Thomas, 2026-12-28) : sur l’écran de
+// départ, sur la pause, et une ligne dans la correction. Chaque erreur est reliée à ce
+// qui l’explique ; le tirage est proportionnel aux erreurs, donc le premier n’est pas
+// toujours le même. Une erreur perd la moitié de son poids en 7 jours et s’oublie au bout
+// de 28. La mauvaise réponse choisie compte pour moitié : répondre « cytolyse » à une
+// question d’hématologie veut dire que le foie n’est pas clair.
+//
+// Textes comparés sans accents ni ponctuation (labelKey). Pour un cours :
+//   items, idea : l’item, puis l’énoncé et la bonne réponse, disent que l’idée est en jeu ;
+//   except : même vocabulaire, autre idée ;
+//   wrong : mauvaises réponses qui trahissent l’idée mal comprise.
+// Pour un mini-jeu : drugs reconnaît le médicament, dans une question qui en demande un.
+// Nouveau cours : ajouter une entrée ici, puis relire un échantillon des questions reliées
+// (/mnt/project-files/aide-et-cours/controles/liens.cjs).
+const courses = [
+  {
+    key: 'cours-robinet',
+    name: 'Le robinet du rein',
+    page: 'cours/robinet-du-rein.html',
+    theme: 'nephro',
+    items: ['71', '90', '224', '231', '234', '237', '244', '245', '251', '257', '258', '264', '267', '269', '274', '279', '280', '330', '348', '354'],
+    idea: /renine|aldosteron|natriurese|kaliurese|pre ?renal|(insuffisance renale|\bira) (aigue )?fonctionnelle|alcalose (metabolique|hypo)|perte de sel|fraction d excretion|(surrenal|addison|corticotrope|\bacth\b).*(natremi|kaliemi|ionogramme|deshydrat|\bsel\b|hypotension|fludrocortisone|choc)|(\biec\b|\bara ?2\b|sartan|\w+pril\b|diuretique|furosemide|thiazid|spironolactone|vomi|laxatif|pylore|reglisse|\bhta\b|hypertension|boulimi|purges?\b).*(kaliemi|trouble ionique|ionogramme|\bk \d|\bcreatinine\b)|kaliemi.*(\biec\b|\bara ?2\b|\w+pril\b|diuretique|thiazid|spironolactone|vomi|reglisse|\bhta\b|hypertension|surrenal)/,
+    except: /epuration|dialyser|rhabdomyolyse|salbutamol|bronchodilat|lyse\b|digital|torsade|hypercalcemi|hospitalis|\bimc\b|acidose tubulaire|hepatorenal|preeclampsie|pre eclampsie|lithium/,
+    wrong: /aldosteron|renine|insuffisance surrenal|addison|alcalose metabolique|hypokaliemi|hyperkaliemi|insuffisance renale fonctionnelle/,
+  },
+  {
+    key: 'cours-foie',
+    name: 'Le foie et la bile',
+    page: 'cours/foie-et-bile.html',
+    theme: 'gastro',
+    items: ['24', '116', '167', '213', '214', '215', '216', '251', '277', '278', '279', '304', '330', '337', '344', '358'],
+    idea: /bilirubin|ictere|cholestas|cytolyse|haptoglobine|gilbert|\b(asat|alat|ggt)\b|transaminas|phosphatases alcalines|voies? biliaires?|angiocholite|cholangite|insuffisance hepatocell|malabsorption.*vitamine k|selles decolorees|urines foncees|facteur v\b|\btp\b|taux de prothrombine|paracetamol|hepatite (aigue|fulminante|grave)|anti ?mitochondri/,
+    except: /nouveau ne|neonat|nourrisson|bebe|phototherapie|semaines de vie|maternite|methotrexate|sulfate de magnesium|serolog|vaccin|\baghbs\b|ag hbs|palier|antalgi|douleur (aigue|chronique|moderee)|\bfievre\b.*paracetamol|statine|colique hepatique|tumeur de l ampoule|cephalhematome/,
+    wrong: /cholestas|cytolyse|hemolyse|gilbert|bilirubin|insuffisance hepato|hepatite (aigue|medicament|alcool|fulminante)|angiocholite|cholangite/,
+  },
+  {
+    key: 'cours-filtre',
+    name: 'Le filtre du rein',
+    page: 'cours/filtre-du-rein.html',
+    theme: 'nephro',
+    items: ['24', '155', '190', '191', '194', '224', '247', '257', '258', '259', '260', '261', '262', '263', '264', '310', '314', '320', '330', '334', '341', '347', '348'],
+    idea: /proteinuri|albuminuri|hematuri|leucocyturi|nephrotique|nephritique|glomerul|tubulaire|nephrite interstit|tubulo ?interstit|necrose tub|fraction d excretion|natriurese|cavites pyelo|pyelocalic|anurie|insuffisance renale (aigue|fonctionnelle|organique)|\bira\b|cylindre|hypoalbuminemi|creatinine.*(fonctionnel|obstacle|globe|prostat|interstitiel|gastro enterite|deshydrat)|globe.*(obstacle|polyurie|sonde|creatinine)|levee d obstacle|obstacle (ureteral|urinaire)|tumeurs? de (la )?vessie|cancer de (la )?vessie|urine rouge|reins dilates/,
+    except: /pyelonephrite|sonde (a |3 )|bcg|cystectomie|tnm|resection|lavage|proportion|frequence|formules d estimation|respiration|apres une ira|alport|dexamethasone|histologique|full house|glitazone|debit de filtration glomerulaire (estime|normal)|physiologique|dialyser|hypercalcemi|contraception|colique nephretique|tolvaptan|biopsie|kaliemie/,
+    wrong: /nephrotique|nephritique|glomerul|nephrite|necrose tubulaire|insuffisance renale (aigue|obstructive|organique)|proteinuri|hematuri/,
+  },
+  {
+    key: 'centre-de-vaccination',
+    name: 'Le centre de vaccination',
+    page: 'vaccins/centre-de-vaccination.html',
+    theme: 'prevention',
+    items: ['146'],
+    idea: /./,
+  },
+  {
+    key: 'le-spectre-antibiotiques',
+    name: 'Le spectre',
+    family: 'Antibiotiques',
+    page: 'medicaments/le-spectre.html',
+    theme: 'infectio',
+    drugs: /(cilline|penicillines?|penem|cycline|micine|mycine|floxacine|ceftri\w+|cefo\w+|cefa\w+|cefi\w+|cefepime|ceftazidime|cephalosporines?|\bc3g|\bc1g|acide clavulanique|tazobactam|sulfamethoxazole|cotrimoxazole|fosfomycine|nitrofurantoine|metronidazole|rifampicine|vancomycine|linezolide|daptomycine|colistine|aztreonam|macrolides?|aminosides?|fluoroquinolones?|beta ?lactamines?|glycopeptides?)\b/,
+  },
+  {
+    key: 'la-cascade',
+    name: 'La cascade',
+    family: 'Caillot',
+    page: 'medicaments/la-cascade.html',
+    theme: 'hemato',
+    drugs: /\b(heparines?|hbpm|hnf|enoxaparine|tinzaparine|fondaparinux|danaparoide|argatroban|warfarine|fluindione|avk|anti ?vitamines? k|aod|apixaban|rivaroxaban|dabigatran|idarucizumab|clopidogrel|ticagrelor|prasugrel|antiagregants?|anticoagul\w+|thrombolyse|fibrinolyse|fibrinolytiques?|alteplase|tenecteplase|protamine)\b/,
+  },
+  {
+    key: 'le-tri',
+    name: 'Le tri',
+    family: 'Tension et cœur',
+    page: 'medicaments/le-tri.html',
+    theme: 'cardio',
+    drugs: /\b(iec|ara ?2|ara ii|sartans?|\w+pril|\w+sartan|furosemide|diuretiques?|thiazidiques?|\w*thiazide|indapamide|spironolactone|eplerenone|amiloride|beta ?bloquants?|bisoprolol|propranolol|carvedilol|sotalol|labetalol|atenolol|inhibiteurs? calciques?|amlodipine|nicardipine|nifedipine|verapamil|diltiazem)\b/,
+  },
+  {
+    key: 'le-tri-metabolisme',
+    name: 'Le tri',
+    family: 'Métabolisme',
+    page: 'medicaments/le-tri.html?famille=metabolisme',
+    theme: 'endo',
+    drugs: /\b(statines?|\w+vastatine|ezetimibe|fibrates?|fenofibrate|anti pcsk9|metformine|sulfamides? hypoglycemiants?|gliclazide|repaglinide|\w*gliptines?|glp 1|\w+glutide|\w*gliflozines?|i?sglt2|insulines?|insulinotherapie)\b/,
+  },
+  {
+    key: 'le-tri-douleur',
+    name: 'Le tri',
+    family: 'Douleur et inflammation',
+    page: 'medicaments/le-tri.html?famille=douleur',
+    theme: 'rhumato',
+    drugs: /\b(ains|ibuprofene|ketoprofene|naproxene|diclofenac|\w*coxibs?|corticoides?|corticotherapie|prednisone|\w*prednisolone|dexamethasone|betamethasone|hydrocortisone|opioides?|opiaces?|morphine|morphiniques?|oxycodone|fentanyl|tramadol|codeine|nefopam|paracetamol)\b/,
+  },
+  {
+    key: 'le-tri-psy',
+    name: 'Le tri',
+    family: 'Psychiatrie',
+    page: 'medicaments/le-tri.html?famille=psy',
+    theme: 'psy',
+    drugs: /\b(antipsychotiques?|neuroleptiques?|haloperidol|loxapine|cyamemazine|risperidone|olanzapine|quetiapine|aripiprazole|amisulpride|clozapine|antidepresseurs?|isrs|irsna|fluoxetine|paroxetine|sertraline|(es)?citalopram|venlafaxine|duloxetine|amitriptyline|clomipramine|imipraminiques?|tricycliques?|imao|mirtazapine|mianserine|lithium|thymoregulateurs?|benzodiazepines?|oxazepam|lorazepam|diazepam|hydroxyzine|zolpidem|zopiclone|methylphenidate|flumazenil)\b/,
+  },
+  {
+    key: 'le-tri-neuro',
+    name: 'Le tri',
+    family: 'Neurologie',
+    page: 'medicaments/le-tri.html?famille=neuro',
+    theme: 'neuro',
+    drugs: /\b(antiepileptiques?|carbamazepine|lamotrigine|phenytoine|ethosuximide|gabapentine|pregabaline|phenobarbital|clobazam|clonazepam|vigabatrin|levetiracetam|valproate|topiramate|levodopa|agonistes? dopaminergiques?|ropinirole|pramipexole|apomorphine|entacapone|amantadine|\w*triptans?|natalizumab|ocrelizumab|fingolimod|interferon beta|anticholinesterasiques?|pyridostigmine|donepezil|rivastigmine|memantine|baclofene|toxine botulique|riluzole)\b/,
+  },
+  {
+    key: 'le-tri-virus',
+    name: 'Le tri',
+    family: 'Virus, champignons',
+    page: 'medicaments/le-tri.html?famille=virus',
+    theme: 'infectio',
+    drugs: /\b(\w*ciclovir|foscarnet|oseltamivir|nirmatrelvir|remdesivir|ribavirine|sofosbuvir|entecavir|tenofovir|emtricitabine|lamivudine|abacavir|zidovudine|dolutegravir|bictegravir|darunavir|efavirenz|antiretroviral|antiretroviraux|prep|\w+conazole|amphotericine b|caspofungine|echinocandines?|terbinafine|antifongiques?|antiviral|antiviraux|artesunate|artemether|artenimol|atovaquone|mefloquine|primaquine|albendazole|ivermectine|praziquantel|permethrine)\b/,
+  },
+  {
+    key: 'le-tri-immuno',
+    name: 'Le tri',
+    family: 'Immunité',
+    page: 'medicaments/le-tri.html?famille=immuno',
+    theme: 'rhumato',
+    drugs: /\b(methotrexate|azathioprine|mycophenolate|leflunomide|cyclophosphamide|ciclosporine|tacrolimus|sirolimus|everolimus|inhibiteurs? de jak|tofacitinib|baricitinib|hydroxychloroquine|sulfasalazine|anti tnf\w*|infliximab|adalimumab|etanercept|anakinra|tocilizumab|ustekinumab|secukinumab|dupilumab|rituximab|belimumab|abatacept|eculizumab|immunosuppresseurs?|immunoglobulines? polyvalentes?)\b/,
+  },
+  {
+    key: 'le-tri-os',
+    name: 'Le tri',
+    family: 'Os et goutte',
+    page: 'medicaments/le-tri.html?famille=os',
+    theme: 'rhumato',
+    drugs: /\b(bisphosphonates?|alendronate|risedronate|acide zoledronique|denosumab|raloxifene|teriparatide|romosozumab|vitamine d|cholecalciferol|calcifediol|alfacalcidol|calcitriol|colchicine|allopurinol|febuxostat|rasburicase)\b/,
+  },
+];
+const courseWindow = 28 * day;
+// Une erreur isolée ne dit rien : rien n’est proposé avant la deuxième, et la correction
+// n’en parle qu’à partir de la troisième.
+const minCourseErrors = 2;
+const courseNoteFrom = 3;
+const isMiss = (attempt) => attempt.outcome === 'incorrect' || attempt.outcome === 'timeout';
+
+// Ce qui explique une question : les cours d’abord, sinon les mini-jeux.
+const coursesByCard = new Map();
+function coursesOf(card) {
+  let found = coursesByCard.get(card.id);
+  if (found) return found;
+  const right = labelKey(
+    [...card.answers, ...(card.input?.options ?? []).filter((option) => option.correct).map((option) => option.label)].join(' ; '),
+  );
+  const text = labelKey(card.opening?.context ?? '') + ' ' + right;
+  found = courses.filter(
+    ({ items, idea, except }) => items?.includes(String(card.item)) && idea.test(text) && !except?.test(text),
+  );
+  if (!found.length && kindByCard.get(card.id) === 'medicaments')
+    found = courses.filter(({ drugs }) => drugs?.test(right));
+  coursesByCard.set(card.id, found);
+  return found;
+}
+// Ce qui explique la mauvaise réponse donnée : gardée en clair (confusions.js), sinon
+// retrouvée parmi les propositions.
+function coursesOfWrongAnswer(card, { faux, rate }) {
+  const chosen =
+    faux ?? (rate && card.input?.options?.find((option) => !option.correct && textPrint(option.label) === rate)?.label);
+  if (!chosen) return [];
+  const label = labelKey(chosen);
+  return courses.filter(({ wrong, drugs }) => (wrong ?? drugs)?.test(label));
+}
+
+// Progression des cours et des mini-jeux, tenue par leurs pages. Un cours réussi efface
+// les erreurs d’avant ; un mini-jeu pèse d’autant moins qu’il est su.
+function readStored(key) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? {};
+  } catch {
+    return {};
+  }
+}
+function courseTally(now = Date.now()) {
+  if (demoAttempts) return [];
+  const games = readStored('edn-sprint-mini-bilans');
+  const tally = new Map(
+    courses.map((course) => {
+      const levels = course.key.startsWith('cours-') ? [] : (games[course.key] ?? []);
+      const total = levels.reduce((sum, level) => sum + level[2], 0);
+      return [
+        course,
+        {
+          course,
+          errors: 0,
+          weight: 0,
+          since: readStored('edn-sprint-' + course.key).reussi ?? 0,
+          left: total ? 1 - levels.reduce((sum, level) => sum + level[1], 0) / total : 1,
+        },
+      ];
+    }),
+  );
+  for (let index = attempts.length - 1; index >= 0; index--) {
+    const attempt = attempts[index];
+    if (now - attempt.date > courseWindow) break;
+    const card = isMiss(attempt) && cardsById.get(attempt.card);
+    if (!card) continue;
+    const direct = coursesOf(card);
+    const indirect = coursesOfWrongAnswer(card, attempt).filter((course) => !direct.includes(course));
+    const recent = 2 ** (-Math.max(0, now - attempt.date) / errorHalfLife);
+    for (const [list, share] of [[direct, 1], [indirect, 0.5]])
+      for (const course of list) {
+        const entry = tally.get(course);
+        if (attempt.date <= entry.since) continue;
+        entry.errors++;
+        entry.weight += recent * share * entry.left;
+      }
+  }
+  return [...tally.values()].filter((entry) => entry.errors >= minCourseErrors && entry.weight > 0);
+}
+
+// Tirage sans remise, en proportion des erreurs. « kept » : ce que l’écran montrait déjà.
+function drawCourses(tally, kept = []) {
+  const drawn = kept.flatMap((course) => tally.find((entry) => entry.course === course) ?? []);
+  while (drawn.length < Math.min(3, tally.length))
+    drawn.push(weightedPick(tally.filter((entry) => !drawn.includes(entry)), (entry) => entry.weight));
+  return drawn;
+}
+const coursePage = (course) => 'mini-jeux/' + course.page;
+function courseRow({ course, errors }, newTab) {
+  const row = dashboardNode('a', undefined, 'course-link');
+  row.href = coursePage(course);
+  // Depuis une partie en pause, le cours s’ouvre à côté : la partie attend.
+  if (newTab) row.target = '_blank';
+  row.style.setProperty('--theme-hue', themes[course.theme].hue);
+  row.style.setProperty('--share', Math.min(100, errors * 5) + '%');
+  const name = dashboardNode('strong', course.name);
+  if (course.family) name.append(' ', dashboardNode('small', course.family));
+  row.append(glyph(themes[course.theme].emblem), name, dashboardNode('span', errors + ' erreurs', 'course-errors'), dashboardNode('i'));
+  return row;
+}
+
+// Un bloc par écran (départ, pause). Il montre ce que la place permet, du plus au moins
+// d’erreurs : trois lignes au plus, sans jamais pousser le bouton hors de l’écran.
+function createCourseLinks(screen, newTab) {
+  const box = dashboardNode('nav', undefined, 'course-links');
+  box.setAttribute('aria-label', 'Cours proposés d’après tes erreurs');
+  screen.append(box);
+  let shown = [];
+  const fit = () => {
+    const title = dashboardNode('small', 'D’après tes erreurs récentes');
+    for (let count = shown.length; count >= 0; count--) {
+      const rows = shown.slice(0, count).sort((a, b) => b.errors - a.errors);
+      // Une ligne seule se passe de titre si la place manque.
+      for (const heading of count === 1 ? [[title], []] : [count ? [title] : []]) {
+        box.replaceChildren(...heading, ...rows.map((entry) => courseRow(entry, newTab)));
+        box.hidden = !count;
+        const edge = screen.getBoundingClientRect().top + 6;
+        if (screen.firstElementChild.getBoundingClientRect().top >= edge) return;
+      }
+    }
+  };
+  const refresh = (fresh) => {
+    shown = drawCourses(courseTally(), fresh ? [] : shown.map((entry) => entry.course));
+    fit();
+  };
+  // L’écran vient de s’ouvrir : nouveau tirage. Il a changé de taille : mêmes lignes.
+  let open = false;
+  new ResizeObserver(() => {
+    const visible = screen.clientHeight > 0;
+    if (visible && saveLoaded) open ? fit() : refresh(true);
+    open = visible;
+  }).observe(screen);
+  // De retour d’un cours, ouvert ici ou à côté : ses erreurs sont effacées.
+  const back = () => document.visibilityState === 'visible' && open && refresh(false);
+  addEventListener('pageshow', back);
+  document.addEventListener('visibilitychange', back);
+  return () => open && refresh(true);
+}
+const refreshLaunchCourses = createCourseLinks(document.getElementById('launch'), false);
+
+// Une ligne dans la correction, quand la même idée fait trébucher pour la troisième fois
+// au moins. La partie n’est jamais interrompue.
+function courseNote(attempt) {
+  if (demoAttempts || !isMiss(attempt)) return null;
+  const linked = coursesOf(cardsById.get(attempt.card));
+  const entry = courseTally()
+    .filter(({ course, errors }) => linked.includes(course) && errors >= courseNoteFrom)
+    .sort((a, b) => b.weight - a.weight)[0];
+  if (!entry) return null;
+  const note = dashboardNode('p', entry.errors + ' erreurs récentes sur ce sujet · ', 'contrast');
+  const link = dashboardNode('a', entry.course.name + (entry.course.family ? ' · ' + entry.course.family : ''));
+  link.href = coursePage(entry.course);
+  link.target = '_blank';
+  link.onclick = () => pausedAt === null && togglePause(); // la partie attend
+  note.append(link);
+  return note;
+}

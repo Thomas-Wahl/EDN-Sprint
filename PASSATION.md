@@ -101,6 +101,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/questions.js` | Index de la banque, gabarits d'énoncé, choix des indices |
 | `src/formes.js` | Reformulations et changements de forme quand une question revient |
 | `src/chiffres.js` | Questions chiffrées réglées au curseur : lecture des propositions, échelle, valeurs acceptées |
+| `src/cours.js` | Cours et mini-jeux proposés d'après les erreurs |
 | `src/selection.js` | Tirage, révisions espacées, retour des erreurs, combos |
 | `src/progression.js` | Mémoire, score, niveau de difficulté |
 | `src/sauvegarde.js` | Lecture, écriture, export et import de la progression |
@@ -170,7 +171,7 @@ Règles de l'auteur, valables pour les prochains :
 
 ### Cours
 
-Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). En ligne : `mini-jeux/cours/robinet-du-rein`, le modèle des autres, `mini-jeux/cours/foie-et-bile` et `mini-jeux/cours/filtre-du-rein`. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026). Pas encore de cours recommandé d'après les erreurs : attendre deux ou trois cours.
+Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). En ligne : `mini-jeux/cours/robinet-du-rein`, le modèle des autres, `mini-jeux/cours/foie-et-bile` et `mini-jeux/cours/filtre-du-rein`. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026).
 
 - **Fichiers** : `moteur.js` (déroulé, paliers, questions finales, commandes) et `cours.css` sont communs. Chaque cours a sa page, son contenu (`contenu/<cours>.js`) et sa scène (`<cours>.js` : ce qu'elle dessine, et ce que le curseur y change).
 - **Trois temps** : manipuler (bouger une cause, tout suit), prédire (huit situations), vérifier (cinq questions de la banque, puis la machine rejoue le mécanisme).
@@ -181,6 +182,11 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
 - **Le filtre du rein** : ce qu'on trouve dans l'urine dit où est la panne (avant, filtre, tubule, après). Une protéinurie de moins de 1 g/g compte comme « stable », puisque le filtre n'y est pour rien.
 - `contenu/<cours>-questions.js` est une copie de questions de la banque (la banque entière pèse 30 Mo). Corriger la banque, puis refaire la copie avec `questions-cours.cjs` (`/mnt/project-files/aide-et-cours/controles/`).
 - Le cours lit les erreurs du jeu principal dans IndexedDB, sans jamais y écrire. Sa propre progression est dans localStorage (`edn-sprint-cours-<cours>`).
+- **Cours proposés d'après les erreurs** (`src/cours.js`, choix de l'auteur, 28 décembre 2026) : trois lignes au plus sur l'écran de départ et sur la pause, et une ligne dans la correction à partir de la troisième erreur sur le même sujet. La partie n'est jamais interrompue.
+  - Le tirage est proportionnel aux erreurs. Une erreur perd la moitié de son poids en 7 jours et s'oublie après 28. La mauvaise réponse choisie compte pour moitié. Rien n'est proposé pour une erreur isolée.
+  - Un cours réussi (4 sur 5 aux questions finales, champ `reussi`) efface les erreurs d'avant. Un mini-jeu pèse d'autant moins qu'il est su.
+  - **Nouveau cours ou nouvelle famille de mini-jeux : ajouter une entrée à `courses`**, puis relire un échantillon des questions reliées (`liens.cjs`) et lancer `cours-proposes.cjs`, tous deux dans `/mnt/project-files/aide-et-cours/controles/`.
+- L'historique du joueur garde `card.history` quand la question en a un, pas l'identifiant de la banque.
 
 ## 4. Comment le jeu choisit une question
 

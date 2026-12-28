@@ -3339,6 +3339,84 @@ button:disabled {
   text-decoration: none;
 }
 
+/* Cours proposés d’après les erreurs (src/cours.js), sur l’écran de départ et la pause */
+.course-links {
+  display: grid;
+  gap: 6px;
+  width: min(420px, calc(100vw - 70px));
+  justify-items: center;
+}
+
+.course-links[hidden] {
+  display: none;
+}
+
+.course-links > small {
+  color: #c7d0e3;
+}
+
+.course-link {
+  --theme-hue: 190;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 3px 12px;
+  width: 100%;
+  padding: 5px 11px 7px;
+  border: 1px solid hsl(var(--theme-hue) 60% 60% / 0.65);
+  border-radius: 9px;
+  background: hsl(var(--theme-hue) 45% 14% / 0.9);
+  color: #f2f6ff;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.course-link:hover {
+  background: hsl(var(--theme-hue) 45% 21%);
+}
+
+.course-link svg {
+  grid-row: span 2;
+  width: 24px;
+  fill: none;
+  stroke: hsl(var(--theme-hue) 85% 78%);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.course-link strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.course-link strong small {
+  margin-left: 0.5em;
+  color: #c7d0e3;
+  font-weight: 400;
+}
+
+.course-errors {
+  color: hsl(var(--theme-hue) 85% 80%);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Une barre pleine : vingt erreurs. */
+.course-link i {
+  grid-column: 2 / -1;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(hsl(var(--theme-hue) 85% 72%) 0 0) 0 / var(--share) 100% no-repeat #ffffff24;
+}
+
+.contrast a {
+  color: inherit;
+  font-weight: 700;
+}
+
 /* Grade d’une matière : annonce compacte, avec son pictogramme et sa couleur */
 #subjectRank {
   --theme-hue: 190;

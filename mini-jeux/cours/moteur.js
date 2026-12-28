@@ -717,6 +717,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   function finir() {
     partie.phase = 'fin';
     sauve.finis++;
+    // Cours réussi : le jeu principal oublie les erreurs d’avant (src/cours.js).
+    if (partie.bonnes >= nombre - 1) sauve.reussi = Date.now();
     garder();
     musique.releasePad();
     if (partie.bonnes === nombre) musique.jingle('promote', 2);

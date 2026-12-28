@@ -121,7 +121,7 @@ const questionsDuCours = {
       },
     ],
     proches: [
-      'r61-snep-def',
+      'edn-259-definition',
       'r61-snep-s3-def1',
       'r61-snep-w-eval2',
       'r61-v70-259-18',

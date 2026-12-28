@@ -1107,6 +1107,9 @@ function finish(result) {
   // Bonnes réponses de la carte que ce tirage n’affichait pas.
   if (card.restAnswers)
     notes.push(dashboardNode('p', (card.restLabel ?? 'À savoir aussi') + ' · ' + card.restAnswers.join(card.form === 'rang' ? ' → ' : ' ; '), 'rest-answers'));
+  // Troisième erreur sur la même idée : le cours qui l’explique (cours.js).
+  const lesson = courseNote(attempt);
+  if (lesson) notes.push(lesson);
   // Répétition espacée : quand la carte reviendra.
   const memory = memoryStates().get(card.id);
   if (aided)
@@ -1213,9 +1216,12 @@ const showPause = createPauseScreen(el('course'), {
     el('play').focus({ preventScroll: true });
   },
 });
-// Hauteur que le panneau de réponse peut garder sur la piste pendant la pause.
+createCourseLinks(el('course').querySelector('.pause-screen'), true);
+// Hauteur que le panneau de réponse peut garder sur la piste pendant la pause : elle
+// laisse voir au moins une ligne de cours proposé, s’il y en a.
 function fitPause() {
-  el('arena').style.setProperty('--pause-room', Math.max(0, el('course').clientHeight - 200) + 'px');
+  const screen = courseTally().length ? 236 : 200;
+  el('arena').style.setProperty('--pause-room', Math.max(0, el('course').clientHeight - screen) + 'px');
 }
 
 // Traînée du réacteur et ciel des phases secrètes, à la taille actuelle de la piste.
@@ -1485,6 +1491,7 @@ const saveReady = loadSave().then(() => {
   el('export').disabled = el('importButton').disabled = Boolean(demoAttempts);
   resetRankBaseline();
   render();
+  refreshLaunchCourses();
   drawPatience = 10;
   for (const work of [fillCatalog, findTwins, countKinWords, listKnownAnswers, listAnswerHomes]) warmUp(work);
 });

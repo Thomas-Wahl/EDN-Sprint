@@ -86,7 +86,7 @@ const questionsDuCours = {
       },
     ],
     proches: [
-      'r61-isur-revelatrice',
+      'edn-245-revelation',
       'r61-isur-b-enf2',
       'r61-isur-a-phy2',
       'r61-isur-u2-enf1',
@@ -127,7 +127,7 @@ const questionsDuCours = {
       },
     ],
     proches: [
-      'r61-isur-corticotrope',
+      'edn-245-aldosterone',
       'r61-isur-e-cort1',
       'r61-v70-245-05',
       'r61-v71-245-09',
