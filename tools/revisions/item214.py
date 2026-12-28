@@ -861,7 +861,7 @@ C(Carte("v70-214-19", "214-10", "etiologies", "Thrombopénie", "unique", 5,
     ["Moins de 3 semaines", "Héparine, quinine"],
     "Risque",
     "Héparine, sulfamides, quinine, antiépileptiques, chimiothérapie : chronologie.",
-    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Médicaments", "Voyages en train", "Sommeil", "Vêtements")))
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Médicaments", "Voyages en train", "Sommeil", "Logement")))
 C(Carte("v70-214-20", "214-10", "germes", "Thrombopénie", "unique", 5,
     "Thrombopénie isolée de l’adulte : virus à dépister ?",
     ["VIH, VHC, VHB"],
@@ -1037,7 +1037,7 @@ C(Carte("v70-214-43", "214-04", "signes", "Thrombopénie", "unique", 7,
     ["1 à 3 semaines avant", "PTI aigu"],
     "Sémiologie",
     "Guérison spontanée habituelle.",
-    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Infection virale", "Intoxication au plomb", "Piqûre de tique", "Voyage en avion")))
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Infection virale", "Intoxication au plomb", "Piqûre de tique", "Coup de soleil étendu")))
 C(Carte("v70-214-44", "214-06", "prises-en-charge", "Purpura muqueux", "unique", 7,
     "Bulles hémorragiques de la bouche : quelle voie d’injection proscrire ?",
     ["Intramusculaire"],
@@ -1335,7 +1335,7 @@ C(Carte("v71-214-35", "214-04", "etiologies", "Le rhume d’il y a quinze jours"
     ["Deux à trois semaines avant", "Évolution souvent spontanée"],
     "Événement",
     "Une vaccination récente se recherche aussi.",
-    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Infection virale", "Fracture", "Changement de lait", "Voyage en avion")))
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Infection virale", "Fracture", "Changement de lait", "Piqûre de méduse")))
 C(Carte("v71-214-36", "214-03", "signes", "Là où la pesanteur appuie", "unique", 3,
     "Purpura pétéchial d’un patient debout toute la journée : quelle topographie domine ?",
     ["Jambes et points d’appui"],

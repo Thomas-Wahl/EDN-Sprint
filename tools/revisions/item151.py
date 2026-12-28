@@ -1878,7 +1878,7 @@ C(Carte("v71-151-64", "151-02", "signes", "Couché dos à la lumière", "unique"
     ["Dos tourné à la fenêtre", "Attitude antalgique"],
     "Attitude",
     "Le malade tourne souvent le dos à la lumière.",
-    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+En chien de fusil", "En opisthotonos", "En grenouille", "En trépied")))
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+En chien de fusil", "En opisthotonos", "En flexion plantaire forcée", "En trépied")))
 C(Carte("v71-151-65", "151-02", "signes", "Oui bloqué, non libre", "unique", 1,
     "Syndrome méningé : le menton n’atteint plus le sternum. Quel mouvement est douloureux ?",
     ["Flexion"],

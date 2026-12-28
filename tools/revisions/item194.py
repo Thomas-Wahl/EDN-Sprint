@@ -881,7 +881,7 @@ C(Carte("v70-194-06", "194-05", "signes", "Lupus", "unique", 5,
     ["Atrophie", "Définitive"],
     "Sémiologie",
     "Le lupus discoïde laisse des cicatrices : perte définitive des cheveux.",
-    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Alopécie cicatricielle", "Calvitie réversible", "Poux", "Canitie")))
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Alopécie cicatricielle", "Calvitie réversible", "Poux", "Hyperpilosité")))
 C(Carte("v70-194-07", "194-05", "signes", "Lupus", "unique", 5,
     "Lupus discoïde : quel relief au centre des plaques ?",
     ["Squames épaisses folliculaires"],
@@ -1569,7 +1569,7 @@ C(Carte("v71-194-50", "194-08", "sante-publique", "Crème et chapeau", "unique",
     ["Indice 50 toute l’année", "UVB"],
     "Éviction",
     "La vitamine D est alors à supplémenter.",
-    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Exposition solaire", "Exposition au froid", "Consommation de gluten", "Contact avec les animaux")))
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Exposition solaire", "Exposition au froid", "Consommation de gluten", "Aliments riches en iode")))
 C(Carte("v71-194-51", "194-08", "signes", "Les sillons nasogéniens restent clairs", "unique", 1,
     "Plaques rouges des deux joues et du nez dans le lupus : quel nom ?",
     ["Vespertilio"],

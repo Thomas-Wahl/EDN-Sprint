@@ -1374,7 +1374,7 @@ C(Carte("v70-047-21", "047-41", "sante-publique", "Suivi de l’enfant", "unique
     ["Moins de 6 ans, à portée de main", "Barrière de piscine"],
     "Santé publique",
     "Noyade silencieuse, 20 cm d’eau suffisent.",
-    ("Santé publique France · Accidents de la vie courante", "https://www.santepubliquefrance.fr"), saisie=unique("+Surveillance rapprochée", "Bouée", "Brassards", "Bonnet de bain")))
+    ("Santé publique France · Accidents de la vie courante", "https://www.santepubliquefrance.fr"), saisie=unique("+Surveillance rapprochée", "Bouée", "Brassards", "Interdiction de toute baignade")))
 C(Carte("v70-047-22", "047-41", "sante-publique", "Suivi de l’enfant", "unique", 7,
     "Voiture : jusqu’à quel âge un dispositif de retenue est-il obligatoire ?",
     ["10 ans"],

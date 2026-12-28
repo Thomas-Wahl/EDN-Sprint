@@ -1290,7 +1290,7 @@ C(Carte("v70-279-65", "279-10", "signes", "Cirrhose", "unique", 7,
     "Grade 1 de West Haven.",
     ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Trouble du tracé", "Écriture agrandie", "Cécité", "Mutisme")))
 C(Carte("v70-279-66", "279-12", "sante-publique", "Encéphalopathie hépatique", "unique", 7,
-    "Cirrhose : combien de protéines pour prévenir l’encéphalopathie ?",
+    "Cirrhose : que faire des protéines pour prévenir l’encéphalopathie ?",
     ["Apport maintenu"],
     ["1,2 à 1,5 g/kg/j", "Dénutrition délétère"],
     "Biologie",

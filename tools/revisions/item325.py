@@ -951,7 +951,7 @@ C(Carte("v70-325-17", "325-04", "sante-publique", "Circuit du médicament", "uni
     ["Administration infirmière", "Prévention des erreurs"],
     "Santé publique",
     "Et traçabilité.",
-    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Bonne voie", "Bon prix", "Bon laboratoire", "Bon emballage")))
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Bonne voie", "Bon prix", "Bon laboratoire", "Bon fabricant")))
 C(Carte("v70-325-18", "325-04", "sante-publique", "Circuit du médicament", "unique", 7,
     "Potassium concentré injectable : quelle règle de stockage ?",
     ["Hors des chariots, à part"],
@@ -1098,7 +1098,7 @@ C(Carte("v71-325-18", "325-17", "sante-publique", "Une virgule mal placée", "un
     ["Virgule", "Double contrôle"],
     "Erreur",
     "Un double contrôle des calculs est recommandé.",
-    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Facteur 10", "Arrondi au milligramme", "Oubli du prénom", "Inversion des yeux")))
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Facteur 10", "Arrondi au milligramme", "Erreur de 10 %", "Inversion des yeux")))
 C(Carte("v71-325-19", "325-17", "sante-publique", "Deux listes à comparer", "unique", 1,
     "Domicile, urgences, service : quelle démarche évite les oublis de traitement au transfert ?",
     ["Conciliation médicamenteuse"],

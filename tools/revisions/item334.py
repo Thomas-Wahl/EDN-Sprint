@@ -2233,7 +2233,7 @@ C(Carte("v70-334-09", "334-26", "prises-en-charge", "Traumatisé grave", "unique
     ["Ischémie au-delà de deux heures", "Visible de tous"],
     "Prise en charge",
     "Ne pas desserrer avant le bloc.",
-    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Heure de pose", "Nom du fabricant", "Couleur", "Groupe sanguin du témoin")))
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Heure de pose", "Nom du fabricant", "Largeur", "Groupe sanguin du témoin")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-334-10", "334-06", "sante-publique", "Traumatisé sévère", "unique", 7,

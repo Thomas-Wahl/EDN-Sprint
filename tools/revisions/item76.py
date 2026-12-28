@@ -565,7 +565,7 @@ C(Carte("alc-n-rpib2", "076-14", "prises-en-charge", "Contenu de l’interventio
     ["Empathie", "AUDIT"],
     "Contenu",
     "L’intervention brève restitue le résultat du repérage, échange sur les avantages d’une réduction, donne des conseils pratiques et une documentation, avec une attitude empathique et non moralisatrice.",
-    HAS, saisie=multiple("+Restitution du score", "+Avantages d’une réduction", "+Conseils pratiques", "+Documentation", "Prescription de baclofène", "Sermon sur les dangers")))
+    HAS, saisie=multiple("+Restitution du score", "+Avantages d’une réduction", "+Conseils pratiques", "+Documentation", "Prescription de baclofène", "Menace de sanction")))
 
 # --- couverture 2026-12 (vague 15) ---
 C(Carte("adro-m-def1", "076-02", "maladies", "Usages de substances", "match", 5,
@@ -745,7 +745,7 @@ C(Carte("alc-f3-rep1", "076-04", "sante-publique", "Alcool : jours sans consomma
     ["Boisson", "Prévention"],
     "Repère",
     "Repères de consommation d’alcool à moindre risque (Santé publique France 2017) : maximum 10 verres standard par semaine, maximum 2 verres par jour, avoir des jours dans la semaine sans consommation ; verre standard = 10 g d’alcool pur ; zéro alcool pendant la grossesse, avant la conduite, chez le mineur.",
-    BEH, saisie=unique("+Plusieurs jours", "Zéro jour", "Un jour par mois", "Seulement le dimanche")))
+    BEH, saisie=unique("+Plusieurs jours", "Zéro jour", "Un jour par mois", "Aucun si les doses sont faibles")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("alc-g3-iaa1", "076-08", "seuils", "Intoxication alcoolique : élimination", "unique", 3,
@@ -784,7 +784,7 @@ C(Carte("alc-h3-audit1", "076-06", "scores", "AUDIT-C : items", "multiple", 2,
     ["Alcool", "Dépistage"],
     "AUDIT-C",
     "Repérage du mésusage : verre standard = 10 g d’alcool pur quelle que soit la boisson servie au bar (25 cL de bière, 10 cL de vin) ; AUDIT-C (3 questions) : fréquence de consommation, quantité habituelle par occasion, fréquence des consommations de 6 verres ou plus en une occasion ; il repère le mésusage et conduit à une intervention brève.",
-    SFA, saisie=multiple("+Fréquence de consommation", "+Quantité habituelle", "+6 verres ou plus en une occasion", "Âge de la première ivresse", "Couleur des boissons")))
+    SFA, saisie=multiple("+Fréquence de consommation", "+Quantité habituelle", "+6 verres ou plus en une occasion", "Âge de la première ivresse", "Marque des boissons")))
 
 # --- couverture 2026-12 (vague 41) ---
 C(Carte("alc-i3-sev1", "076-17", "medicaments", "Sevrage d’alcool encadré", "truefalse", 2,
@@ -1078,7 +1078,7 @@ C(Carte("v70-076-15", "076-16", "prises-en-charge", "Entretien motivationnel", "
     ["Changement de comportement", "Outil visuel"],
     "Prise en charge",
     "« Pourquoi 4 et pas 0 ? » fait exprimer au patient ses propres raisons de changer.",
-    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+Importance et confiance", "Douleur et anxiété", "Quantité d’alcool bue", "Sincérité du patient")))
+    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+Importance et confiance", "Douleur et anxiété", "Quantité d’alcool bue", "Gravité de la dépendance")))
 
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-076-16", "076-01", "sante-publique", "Alcool", "unique", 6,
@@ -1212,7 +1212,7 @@ C(Carte("v70-076-33", "076-13", "sante-publique", "Alcool", "unique", 7,
     ["Cinéma aussi", "Message sanitaire ailleurs"],
     "Cadre légal",
     "Loi de 1991.",
-    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Télévision", "Affichage", "Presse pour adultes", "Radio la nuit")))
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Télévision", "Affichage", "Presse pour adultes", "Radio en soirée")))
 C(Carte("v70-076-34", "076-19", "sante-publique", "Alcool", "unique", 7,
     "Alcooliques anonymes : quel principe fondateur ?",
     ["Abstinence et entraide"],
@@ -1485,7 +1485,7 @@ C(Carte("v71-076-37", "076-13", "sante-publique", "Un écran sans vin", "unique"
     ["Loi de 1991", "Protection des jeunes"],
     "Média",
     "La loi Évin autorise certains supports, avec un contenu encadré.",
-    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Télévision", "Affichage urbain", "Presse pour adultes", "Radio la nuit")))
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Télévision", "Affichage urbain", "Presse pour adultes", "Affichage dans les bars")))
 C(Carte("v71-076-38", "076-12", "complications", "Un pont abîmé", "unique", 3,
     "Quelle complication rare de l’alcool détruit les fibres unissant les deux hémisphères ?",
     ["Marchiafava-Bignami"],
@@ -1660,7 +1660,7 @@ C(Carte("v71-076-62", "076-14", "prises-en-charge", "Pas besoin d’un centre sp
     ["Médecin traitant", "Quelques minutes"],
     "Lieu",
     "L’attitude reste empathique et sans jugement.",
-    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+En soins primaires", "En réanimation", "En cure thermale", "En prison seulement")))
+    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+En soins primaires", "En réanimation", "En centre de postcure", "En prison seulement")))
 C(Carte("v71-076-63", "076-06", "scores", "Quarante points au plus", "unique", 7,
     "AUDIT sur 40 points : quel seuil masculin oriente vers l’alcoolodépendance ?",
     ["13 chez l’homme"],
@@ -1688,7 +1688,7 @@ C(Carte("v71-076-66", "076-04", "sante-publique", "Ni au volant, ni enceinte", "
     ["Avec l’INCa", "Deux verres, pas tous les jours"],
     "Organisme",
     "Ils ne valent ni pendant la grossesse ni avant de conduire.",
-    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+Santé publique France", "La Sécurité routière", "L’Académie des vins", "Les ARS")))
+    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+Santé publique France", "La Sécurité routière", "La Haute Autorité de santé", "Les ARS")))
 C(Carte("v71-076-67", "076-11", "biologie", "Le temps des globules", "unique", 5,
     "Marqueurs biologiques de consommation d’alcool : quand le VGM se normalise-t-il après l’arrêt ?",
     ["En environ 3 mois"],

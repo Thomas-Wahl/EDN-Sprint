@@ -963,7 +963,7 @@ C(Carte("v70-105-45", "105-10", "prises-en-charge", "Crise convulsive", "unique"
     ["Vidéo utile", "Début focal éventuel"],
     "Prise en charge",
     "Récupération progressive ou non.",
-    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Durée et déroulement", "Couleur des vêtements", "Marque du repas", "Tension artérielle")))
+    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Durée et déroulement", "Dernier repas pris", "Marque du repas", "Tension artérielle")))
 C(Carte("v70-105-46", "105-13", "medicaments", "État de mal", "unique", 7,
     "État de mal : quel barbiturique de deuxième ligne ?",
     ["Phénobarbital"],
@@ -1203,14 +1203,14 @@ C(Carte("v71-105-32", "105-10", "prises-en-charge", "Ne pas lutter", "unique", 1
     ["Risque de fracture", "Laisser faire les secousses"],
     "Réflexe dangereux",
     "On protège la tête et on laisse les secousses se faire.",
-    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Maintenir la personne de force", "Écarter les meubles", "Glisser une veste sous la nuque", "Chronométrer la durée")))
+    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Maintenir la personne de force", "Écarter les meubles", "Tourner sur le côté", "Chronométrer la durée")))
 C(Carte("v71-105-33", "105-10", "prises-en-charge", "La cuillère inutile", "unique", 1,
     "Un passant tend une cuillère pendant une convulsion : que glisser entre les dents ?",
     ["Rien"],
     ["Risque dentaire", "Langue impossible à avaler"],
     "Objet",
     "Un objet casse les dents et obstrue le passage de l’air.",
-    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Rien", "Un mouchoir roulé", "Un doigt ganté", "Une canule de fortune")))
+    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Rien", "Un mouchoir roulé", "Un doigt ganté", "Une cuillère en bois")))
 C(Carte("v71-105-34", "105-10", "seuils", "La montre du témoin", "unique", 1,
     "Convulsion généralisée qui se prolonge : à quel moment parler d’état de mal ?",
     ["5 minutes"],
@@ -1245,7 +1245,7 @@ C(Carte("v71-105-38", "105-10", "signes", "Un récit précieux", "unique", 1,
     ["Début focal ou non", "Vidéo possible"],
     "Renseignements",
     "Une vidéo aide beaucoup le neurologue.",
-    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Durée et déroulement", "Marque du téléphone", "Repas de la veille", "Couleur des vêtements")))
+    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Durée et déroulement", "Marque du téléphone", "Repas de la veille", "Dernier repas pris")))
 C(Carte("v71-105-39", "105-02", "sante-publique", "Une urgence qui tue", "unique", 2,
     "Convulsions généralisées sans fin : quelle part des adultes en meurt ?",
     ["10 à 20 %"],
@@ -1301,7 +1301,7 @@ C(Carte("v71-105-46", "105-12", "prises-en-charge", "Jamais seul dans l’eau", 
     ["Noyade", "Douche plutôt que bain"],
     "Activité",
     "La douche est préférée au bain.",
-    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Baignade", "Lecture", "Marche en ville", "Jardinage")))
+    ("HAS · Épilepsies : prise en charge des enfants et des adultes (2020)", "https://www.has-sante.fr"), saisie=unique("+Baignade", "Vélo d’appartement", "Marche en ville", "Randonnée en plaine")))
 C(Carte("v71-105-47", "105-12", "seuils", "Reprendre le volant", "unique", 1,
     "Conducteur épileptique de voiture : combien de temps sans crise avant l’avis favorable ?",
     ["1 an"],

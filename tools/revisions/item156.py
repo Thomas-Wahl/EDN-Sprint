@@ -1220,7 +1220,7 @@ C(Carte("v71-156-34", "156-07", "prises-en-charge", "Où ne pas piquer", "unique
     ["Risque d’inoculation", "Autre voie d’abord"],
     "Situation",
     "Traverser cette zone inoculerait des germes dans l’articulation.",
-    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Peau infectée", "Cicatrice ancienne", "Bronzage", "Varicosités")))
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Peau infectée", "Cicatrice ancienne", "Peau sèche", "Varicosités")))
 C(Carte("v71-156-35", "156-07", "sante-publique", "Rassurer avant de piquer", "unique", 1,
     "Prélèvement articulaire aseptique : quel risque d’arthrite septique annoncer ?",
     ["≈ 1 sur 10 000"],

@@ -417,7 +417,7 @@ C(Carte("ethi-m-pri1", "009-04", "sante-publique", "Principes de Beauchamp et Ch
     ["Beauchamp", "Arbitrer"],
     "Principes",
     "Les quatre principes de Beauchamp et Childress : autonomie, bienfaisance, non-malfaisance (primum non nocere), justice. Ils peuvent entrer en conflit ; l’éthique consiste à les arbitrer au cas par cas.",
-    COLL, saisie=multiple("+Autonomie", "+Bienfaisance", "+Non-malfaisance", "+Justice", "Rentabilité", "Obéissance")))
+    COLL, saisie=multiple("+Autonomie", "+Bienfaisance", "+Non-malfaisance", "+Justice", "Rentabilité", "Prudence")))
 C(Carte("ethi-m-pri2", "009-04", "sante-publique", "Primum non nocere", "single", 4,
     "« Primum non nocere » : principe ?",
     ["Non-malfaisance"],

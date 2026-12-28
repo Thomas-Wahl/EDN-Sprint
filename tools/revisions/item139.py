@@ -730,7 +730,7 @@ C(Carte("v71-139-27", "139-10", "prises-en-charge", "Alléger la feuille", "uniq
     ["Prescriptions relues", "Voie sous-cutanée"],
     "Suppressions",
     "On garde les antalgiques et les soins de bouche.",
-    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Examens biologiques et traitements inutiles", "Morphine et midazolam", "Soins de bouche et présence", "Musique et lumière douce")))
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Examens biologiques et traitements inutiles", "Morphine et midazolam", "Soins de bouche et présence", "Visites des proches")))
 C(Carte("v71-139-28", "139-11", "prises-en-charge", "Un boîtier sous la peau", "unique", 5,
     "Défibrillateur implantable chez un mourant : que programmer avec le cardiologue ?",
     ["L’arrêt des chocs"],

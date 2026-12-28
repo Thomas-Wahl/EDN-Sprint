@@ -675,7 +675,7 @@ C(Carte("v71-193-23", "193-10", "seuils", "Tenir la rémission", "unique", 3,
     "Une perfusion est faite tous les six mois.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+18 à 24 mois", "3 à 6 mois", "6 à 9 mois", "8 à 10 ans")))
 C(Carte("v71-193-24", "193-10", "medicaments", "Traiter le virus avant tout", "unique", 3,
-    "Périartérite noueuse avec antigène HBs : quelle classe est au centre du traitement ?",
+    "Périartérite noueuse avec antigène HBs : quel médicament est au centre du traitement ?",
     ["Antiviral"],
     ["Échanges plasmatiques", "Corticoïdes brefs"],
     "Classe",

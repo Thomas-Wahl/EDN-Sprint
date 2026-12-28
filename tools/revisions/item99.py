@@ -994,7 +994,7 @@ C(Carte("v70-099-18", "099-15", "medicaments", "Migraine", "unique", 7,
 
 # --- questions nouvelles v70, lot 8 ---
 C(Carte("v70-099-19", "099-14", "prises-en-charge", "Migraine", "unique", 7,
-    "Migraine : après combien de temps sans effet reprendre un triptan ?",
+    "Migraine : un triptan sans effet peut-il être repris ?",
     ["Pas pour la même crise"],
     ["Échec de la première prise", "Récidive : reprise après 2 heures"],
     "Prise en charge",

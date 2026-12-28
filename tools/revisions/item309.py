@@ -737,7 +737,7 @@ C(Carte("v70-309-06", "309-03", "sante-publique", "Cancer du poumon", "unique", 
     ["Sol granitique", "Aération"],
     "Santé publique",
     "Gaz radioactif lourd issu du sol : Bretagne, Massif central, Corse.",
-    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Sous-sol et rez-de-chaussée", "Grenier et combles", "Toit-terrasse", "Garage ouvert")))
+    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Sous-sol et rez-de-chaussée", "Grenier et combles", "Toit-terrasse", "Étage élevé")))
 C(Carte("v70-309-07", "309-03", "sante-publique", "Cancer du poumon", "unique", 5,
     "Cancer bronchique et amiante : durée d’exposition du tableau 30 bis ?",
     ["10 ans"],
@@ -1400,7 +1400,7 @@ C(Carte("v71-309-41", "309-03", "sante-publique", "Un gaz du granite", "unique",
     ["Aération", "Bretagne, Massif central"],
     "Pièces",
     "L’aération suffit souvent à le réduire.",
-    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Sous-sol et rez-de-chaussée", "Grenier et combles", "Salle de bains à l’étage", "Terrasse")))
+    ("INCa · Cancer du poumon", "https://www.cancer.fr"), saisie=unique("+Sous-sol et rez-de-chaussée", "Grenier et combles", "Salle de bains à l’étage", "Étages élevés")))
 C(Carte("v71-309-42", "309-03", "mecanismes", "Au poste de soudure", "unique", 2,
     "Soudeur d’inox et cancer bronchique : quel métal hexavalent incriminer ?",
     ["Chrome"],

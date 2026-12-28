@@ -780,7 +780,7 @@ C(Carte("qs-i-iqss2", "004-49", "sante-publique", "Exemples d’IQSS", "unique",
     ["Infection", "Chirurgie"],
     "Exemples",
     "Exemples d’IQSS : infections du site opératoire après prothèse de hanche ou de genou, événements thromboemboliques après prothèse, consommation de solutions hydro-alcooliques, qualité de la lettre de liaison, satisfaction (e-Satis).",
-    HAS, saisie=unique("+ISO après prothèse de hanche", "Nombre de lits", "Chiffre d’affaires", "Nombre de parkings")))
+    HAS, saisie=unique("+ISO après prothèse de hanche", "Nombre de lits", "Chiffre d’affaires", "Consommation de solution hydroalcoolique")))
 
 # --- couverture 2026-12 (vague 20) ---
 C(Carte("qs-l-prec1", "004-19", "sante-publique", "Principe de précaution", "unique", 4,
@@ -803,7 +803,7 @@ C(Carte("qs-l-tra1", "004-21", "sante-publique", "Transparence : outils", "uniqu
     ["Usagers", "Publication"],
     "Outil",
     "Le principe de transparence (loi du 4 mars 2002, droits des usagers) impose de rendre publics les résultats qualité et sécurité : la HAS les diffuse sur Qualiscope (indicateurs, certification). Transparence.gouv recense les liens d’intérêts des professionnels.",
-    HAS, saisie=unique("+Qualiscope", "Ameli", "Doctolib", "Base Thériaque")))
+    HAS, saisie=unique("+Qualiscope", "Ameli", "Transparence-Santé", "Base Thériaque")))
 C(Carte("qs-l-tra2", "004-21", "sante-publique", "Transparence des liens d’intérêts", "truefalse", 3,
     "Principe de transparence : vrai ou faux ?",
     ["Évaluer"],

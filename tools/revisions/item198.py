@@ -875,7 +875,7 @@ C(Carte("v71-198-07", "198-19", "prises-en-charge", "Une bouteille sur la table"
     ["Synthèse de purines", "Bière à supprimer aussi"],
     "Type",
     "Son métabolisme hépatique produit de l’acide urique.",
-    ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Sucré au fructose", "Gazeux et minéral", "Infusé à la menthe", "Lacté et écrémé")))
+    ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Sucré au fructose", "Gazeux et minéral", "Gazeux non sucré", "Lacté et écrémé")))
 C(Carte("v71-198-08", "198-12", "biologie", "Un cristal en petit bâton", "unique", 1,
     "Pseudo-goutte d’une octogénaire : quels cristaux cherche le laboratoire dans le liquide articulaire ?",
     ["Pyrophosphate de calcium"],

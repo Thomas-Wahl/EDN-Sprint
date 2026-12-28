@@ -882,7 +882,7 @@ C(Carte("v71-243-31", "243-04", "signes", "Un sourcil à moitié effacé", "uniq
     ["Tiers externe", "Cheveux secs et cassants"],
     "Signe",
     "Les cheveux sont aussi secs et cassants.",
-    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Queue du sourcil raréfiée", "Cils blanchis", "Moustache épaissie", "Front dégarni en golfes")))
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Queue du sourcil raréfiée", "Cils blanchis", "Lèvres amincies", "Front dégarni en golfes")))
 C(Carte("v71-243-32", "243-01", "etiologies", "Une thyroïde attaquée", "unique", 1,
     "Hypothyroïdie d’une Française de 50 ans : quelle origine est la plus courante ?",
     ["Thyroïdite auto-immune"],

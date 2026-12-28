@@ -584,7 +584,7 @@ C(Carte("allg-m3-all1", "186-07", "etiologies", "Allergie alimentaire : allergè
     ["Aliment", "Allergie"],
     "Allergènes",
     "La réglementation européenne impose l’étiquetage de 14 allergènes majeurs dans les aliments préemballés : céréales contenant du gluten, crustacés, mollusques, œufs, poissons, arachide, soja, lait, fruits à coque, céleri, moutarde, sésame, lupin, sulfites ; allergies croisées : bouleau-pomme (rosacées), latex-fruits ; syndrome d’entérocolite : vomissements répétés 1 à 4 h après.",
-    EAACI, saisie=multiple("+Moutarde", "+Mollusques", "+Lupin", "Fraise", "Tomate")))
+    EAACI, saisie=multiple("+Moutarde", "+Mollusques", "+Lupin", "Fraise", "Maïs")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("allg-o3-ali1", "186-07", "etiologies", "Allergie alimentaire : allergènes", "match", 2,

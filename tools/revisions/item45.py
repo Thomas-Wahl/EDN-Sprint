@@ -2194,7 +2194,7 @@ C(Carte("v70-045-99", "045-20", "signes", "X fragile", "unique", 7,
     ["Regard fuyant", "Stéréotypies"],
     "Sémiologie",
     "Un tiers à la moitié ont un TSA associé.",
-    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Battements des mains", "Mensonge répété", "Jeux de rôle riches", "Bavardage social adapté")))
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Battements des mains", "Mensonge répété", "Langage très précoce", "Bavardage social adapté")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-045-100", "045-04", "mecanismes", "Diagnostic prénatal", "unique", 7,

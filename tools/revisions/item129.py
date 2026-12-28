@@ -1186,7 +1186,7 @@ C(Carte("v71-129-47", "129-05", "etiologies", "Trente ans de rugby", "unique", 1
     ["Microtraumatismes", "Genou"],
     "Facteur",
     "Une activité modérée est au contraire bénéfique.",
-    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Le sport intensif", "La lecture", "La natation douce", "Le jardinage occasionnel")))
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Le sport intensif", "La marche en plaine", "La natation douce", "Le jardinage occasionnel")))
 C(Carte("v71-129-48", "129-08", "mecanismes", "Un nerf pour deux articulations", "unique", 7,
     "Quel nerf innerve à la fois la hanche et la face interne du genou ?",
     ["Nerf obturateur"],

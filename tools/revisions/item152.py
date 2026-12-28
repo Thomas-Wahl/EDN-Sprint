@@ -892,7 +892,7 @@ C(Carte("ei-z2-hc1", "152-08", "biologie", "Volume des hémocultures", "unique",
     ["Valve", "Bactériémie"],
     "Sensibilité",
     "Le volume de sang est le principal déterminant de la sensibilité des hémocultures (10 mL par flacon chez l’adulte) ; 3 paires sur ponctions veineuses distinctes, prélevées à des moments différents, avant tout antibiotique ; germes à croissance difficile : prolonger l’incubation.",
-    PILLY, saisie=unique("+Volume de sang prélevé", "Pic fébrile au prélèvement", "Heure de la journée", "Couleur du bouchon du flacon")))
+    PILLY, saisie=unique("+Volume de sang prélevé", "Pic fébrile au prélèvement", "Heure de la journée", "Type de flacon utilisé")))
 C(Carte("ei-z2-eto1", "152-10", "imagerie", "Sensibilité de l’ETO", "unique", 2,
     "Végétations : sensibilité de l’ETO comparée à l’ETT ?",
     ["Supérieure à 90 %"],

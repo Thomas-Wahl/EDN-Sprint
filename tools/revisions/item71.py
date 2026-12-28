@@ -1856,7 +1856,7 @@ C(Carte("v71-071-36", "071-34", "sante-publique", "Un enfant qui rumine", "uniqu
     ["Autostimulation", "Institution"],
     "Terrain",
     "Chez le nourrisson, une carence affective est l’autre situation classique.",
-    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Déficience intellectuelle", "Surdité", "Daltonisme", "Asthme")))
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Déficience intellectuelle", "Surdité", "Trouble du langage isolé", "Asthme")))
 C(Carte("v71-071-37", "071-31", "signes", "Manger trop, et rien après", "unique", 1,
     "Crises alimentaires chez une femme obèse : quel élément écarte la boulimie ?",
     ["Pas de compensation"],
@@ -1884,7 +1884,7 @@ C(Carte("v71-071-40", "071-07", "maladies", "Une dépendance peut en cacher une 
     ["Alcool", "Laxatifs détournés"],
     "Comorbidité",
     "On l’évalue comme la dépression et l’anxiété.",
-    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+L’usage de substances", "L’achat compulsif de livres", "La pratique d’un instrument", "Le refus de l’écran")))
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+L’usage de substances", "Le jeu d’argent en ligne", "La pratique d’un instrument", "Le refus de l’écran")))
 C(Carte("v71-071-41", "071-18", "imagerie", "Des vomissements qui viennent de la tête", "unique", 3,
     "Boulimie, diagnostics différentiels : quel examen devant des signes neurologiques ?",
     ["Une IRM cérébrale"],

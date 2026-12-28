@@ -1207,7 +1207,7 @@ C(Carte("v71-219-46", "219-18", "medicaments", "Ni thé ni café", "unique", 2,
     ["Estomac vide", "Absorption meilleure"],
     "Moment",
     "La prise un jour sur deux améliore aussi l’absorption.",
-    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+À distance des repas", "Pendant le dîner", "Avec le thé du matin", "Juste après le fromage")))
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+À distance des repas", "Pendant le dîner", "Avec le thé du matin", "Pendant le petit déjeuner lacté")))
 C(Carte("v71-219-47", "219-01", "biologie", "Trancher malgré la CRP", "unique", 6,
     "Rhumatisme inflammatoire, ferritine à 90 : quel paramètre bas prouve le manque de fer ?",
     ["La saturation de la transferrine"],
@@ -1286,7 +1286,7 @@ C(Carte("v71-219-57", "219-05", "signes", "La nuit, il faut bouger", "unique", 5
     "On vise une ferritine au-dessus de 75 µg/L.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Les jambes sans repos", "L’apnée centrale", "La narcolepsie", "Le somnambulisme")))
 C(Carte("v71-219-58", "219-05", "signes", "Plus aucun relief", "unique", 5,
-    "Bouche d’une anémie ferriprive : quel aspect a la langue ?",
+    "Bouche d’une anémie ferriprive : comment est la langue ?",
     ["Lisse et dépapillée"],
     ["Glossite", "Brûlures à table"],
     "Aspect",

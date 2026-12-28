@@ -1249,7 +1249,7 @@ C(Carte("v71-032-39", "032-06", "prises-en-charge", "Proche mais pas ensemble", 
     "Elle est conseillée pendant les six premiers mois.",
     ("Santé publique France · 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+Chambre des parents, lit séparé", "Chambre seule, porte fermée", "Canapé du salon", "Couette commune")))
 C(Carte("v71-032-40", "032-06", "mecanismes", "Avant et après la naissance", "unique", 2,
-    "Cigarette et mort inattendue du nourrisson : quelles expositions comptent ?",
+    "Cigarette et mort inattendue du nourrisson : quel tabagisme compte ?",
     ["Anténatal et postnatal"],
     ["Effet proportionnel à la dose", "Deux parents concernés"],
     "Exposition",

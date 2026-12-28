@@ -72,7 +72,7 @@ C(Carte("prc-reperage2", "59-06", "signes", "Repérage de la précarité en cons
     ["Questions systématiques", "Couverture"],
     "Repérage",
     "Le repérage est systématique : logement, ressources, emploi, couverture maladie et complémentaire, isolement, renoncement aux soins, difficultés de langue ou de lecture.",
-    EPICES, saisie=multiple("+Conditions de logement", "+Existence d’une complémentaire santé", "+Isolement social", "+Renoncement aux soins", "Groupe sanguin", "Couleur des yeux")))
+    EPICES, saisie=multiple("+Conditions de logement", "+Existence d’une complémentaire santé", "+Isolement social", "+Renoncement aux soins", "Groupe sanguin", "Rang dans la fratrie")))
 C(Carte("prc-obligation", "59-07", "sante-publique", "Obligation de soins et secret", "truefalse", 2,
     "Vrai ou faux : devoirs du médecin envers une personne précaire",
     ["Soigner sans discrimination"],
@@ -591,7 +591,7 @@ C(Carte("prc-a3-rsa1", "059-12", "sante-publique", "RSA : conditions d’âge", 
     ["Revenu", "Solidarité"],
     "Exception",
     "RSA : à partir de 25 ans, ou plus jeunes avec enfant à charge (ou à naître) ou jeunes actifs ; AAH attribuée par la CDAPH (≥ 80 %, ou 50-79 % avec restriction durable d’accès à l’emploi) ; ASPA : minimum vieillesse.",
-    CESE, saisie=unique("+Enfant à charge ou à naître", "Diplôme du baccalauréat obtenu", "Logement indépendant depuis un an", "Inscription dans une école supérieure")))
+    CESE, saisie=unique("+Enfant à charge ou à naître", "Études supérieures en cours", "Logement indépendant depuis un an", "Inscription dans une école supérieure")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("prc-b3-pass1", "059-05", "sante-publique", "PASS", "unique", 1,
@@ -904,7 +904,7 @@ C(Carte("v70-059-20", "059-07", "sante-publique", "Refus de soins", "unique", 6,
     ["Code de la santé publique", "Sanction ordinale"],
     "Santé publique",
     "La clause de conscience ne couvre pas le statut social.",
-    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Discrimination", "Abus de faiblesse", "Exercice illégal", "Escroquerie")))
+    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Discrimination", "Abus de faiblesse", "Exercice illégal", "Faute de tarification")))
 C(Carte("v70-059-21", "059-07", "sante-publique", "Précarité et secret", "unique", 7,
     "Assistante sociale hors équipe de soins : que faut-il pour lui parler ?",
     ["Accord du patient"],
@@ -973,7 +973,7 @@ C(Carte("v70-059-29", "059-01", "sante-publique", "Précarité", "unique", 7,
     "Seuil de précarité : 30 points sur 100.",
     ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Précarité individuelle", "Dépendance à l’alcool", "Risque suicidaire", "Autonomie du sujet âgé")))
 C(Carte("v70-059-30", "059-02", "sante-publique", "Précarité", "unique", 7,
-    "Pauvreté définie par des privations de biens courants : quel adjectif ?",
+    "Pauvreté définie par des privations de biens courants : comment la qualifier ?",
     ["Matérielle et sociale"],
     ["Au moins 5 sur 13", "Chauffage, repas, vacances"],
     "Santé publique",
@@ -985,7 +985,7 @@ C(Carte("v70-059-31", "059-08", "sante-publique", "Inégalités de santé", "uni
     ["Gradient continu", "Insee"],
     "Risque",
     "13 ans d’écart entre les hommes les plus riches et les plus pauvres.",
-    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Niveau de vie et diplôme", "Lieu de naissance du père", "Nombre de frères", "Religion")))
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Niveau de vie et diplôme", "Lieu de naissance du père", "Nombre de frères", "Consommation de sel")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-059-32", "059-02", "maladies", "Précarité", "unique", 7,
@@ -1001,7 +1001,7 @@ C(Carte("v70-059-33", "059-03", "etiologies", "Précarité", "unique", 7,
     ["Monoparentalité", "Perte de revenus"],
     "Étiologie",
     "Pension parfois non versée.",
-    ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Séparation conjugale", "Changement de médecin", "Retraite à taux plein", "Mariage")))
+    ("Conseil économique et social · Rapport Wresinski (1987)", "https://www.lecese.fr"), saisie=unique("+Séparation conjugale", "Changement de médecin", "Retraite à taux plein", "Naissance d’un petit-enfant")))
 C(Carte("v70-059-34", "059-03", "etiologies", "Précarité", "unique", 7,
     "« Travailleur pauvre » : quel type d’emploi expose le plus ?",
     ["Temps partiel subi"],
@@ -1043,7 +1043,7 @@ C(Carte("v70-059-39", "059-06", "sante-publique", "Précarité", "unique", 7,
     ["Posée sans jugement", "Ou paiement de l’énergie"],
     "Santé publique",
     "À tous les patients.",
-    ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Avez-vous sauté des repas ?", "Quel est votre signe ?", "Avez-vous voyagé ?", "Aimez-vous cuisiner ?")))
+    ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Avez-vous sauté des repas ?", "Quel est votre signe ?", "Avez-vous voyagé ?", "Avez-vous une épargne retraite ?")))
 C(Carte("v70-059-40", "059-07", "sante-publique", "Précarité", "unique", 7,
     "Bénéficiaire de l’AME : que facture un médecin de secteur 2 ?",
     ["Tarif opposable"],
@@ -1071,7 +1071,7 @@ C(Carte("v70-059-43", "059-10", "sante-publique", "Précarité", "unique", 7,
     ["Troubles psychiques sévères", "Équipe d’accompagnement"],
     "Santé publique",
     "Programme issu de « Housing First ».",
-    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Logement sans condition préalable", "Sevrage avant logement", "Dortoir collectif", "Hôtel payant")))
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Logement sans condition préalable", "Sevrage avant logement", "Dortoir collectif", "Logement après trois mois d’abstinence")))
 C(Carte("v70-059-44", "059-11", "sante-publique", "Précarité", "unique", 7,
     "C2S : pendant combien de temps les droits sont-ils ouverts ?",
     ["1 an"],
@@ -1120,14 +1120,14 @@ C(Carte("v70-059-50", "059-16", "sante-publique", "Précarité", "unique", 7,
     ["Reste à charge nul", "Complémentaire responsable"],
     "Cadre légal",
     "Depuis 2021 pour l’ensemble.",
-    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Lunettes, dents, audition", "Vaccins, dentifrice, sport", "Cure, massage, yoga", "Chirurgie, IRM, scanner")))
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Lunettes, dents, audition", "Vaccins, dentifrice, sport", "Podologie, orthophonie, kinésithérapie", "Chirurgie, IRM, scanner")))
 C(Carte("v70-059-51", "059-16", "signes", "Précarité", "unique", 7,
     "Abandon de traitement chez un patient précaire : quelle question d’abord ?",
     ["Ses obstacles concrets"],
     ["Coût, transport, langue", "Sans jugement"],
     "Sémiologie",
     "Adapter l’ordonnance ensuite.",
-    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Ses obstacles concrets", "Son niveau d’études", "Sa religion", "Son vote")))
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Ses obstacles concrets", "Son niveau d’études", "Son diplôme", "Son vote")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-059-52", "059-04", "sante-publique", "Précarité", "unique", 7,
@@ -1199,7 +1199,7 @@ C(Carte("v71-059-09", "059-07", "sante-publique", "Médecin et couverture social
     ["CPAM aussi", "Conciliation puis sanction"],
     "Démarche",
     "Un testing peut servir de preuve.",
-    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Plainte auprès de l’Ordre", "Grève de la faim", "Changement de nom", "Recours à l’ambassade")))
+    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Plainte auprès de l’Ordre", "Grève de la faim", "Paiement comptant", "Recours à l’ambassade")))
 C(Carte("v71-059-10", "059-07", "sante-publique", "Urgence sans papiers", "unique", 6,
     "Accouchement d’une femme sans AME : quel budget rembourse l’hôpital ?",
     ["Fonds des soins urgents"],
@@ -1241,7 +1241,7 @@ C(Carte("v71-059-15", "059-11", "sante-publique", "Avant que l’AME soit possib
     ["Fonds versé à l’établissement", "Grossesse comprise"],
     "Prestations",
     "Après trois mois, il pourra demander l’AME.",
-    ("Assurance maladie · PUMa, C2S et AME", "https://www.ameli.fr"), saisie=unique("+Soins urgents et vitaux", "Cures thermales prescrites", "Soins dentaires prothétiques", "Rééducation au long cours")))
+    ("Assurance maladie · PUMa, C2S et AME", "https://www.ameli.fr"), saisie=unique("+Soins urgents et vitaux", "Soins de suite programmés", "Soins dentaires prothétiques", "Rééducation au long cours")))
 C(Carte("v71-059-16", "059-11", "sante-publique", "Au moment de payer", "unique", 3,
     "Bénéficiaire de la complémentaire solidaire : quel reste à charge en consultation ?",
     ["Rien"],
@@ -1458,7 +1458,7 @@ C(Carte("v71-059-46", "059-16", "sante-publique", "Trois paniers sans surprise",
     ["Classe A", "Complémentaire responsable"],
     "Équipements",
     "Il faut une complémentaire responsable.",
-    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Lunettes, dents, audition", "Vaccins, pilules, préservatifs", "Cures, massages, ostéopathie", "Lits, fauteuils, cannes")))
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Lunettes, dents, audition", "Vaccins, pilules, préservatifs", "Podologie, orthophonie, kinésithérapie", "Lits, fauteuils, cannes")))
 C(Carte("v71-059-47", "059-16", "prises-en-charge", "Demander avant de juger", "unique", 1,
     "Traitement interrompu chez un patient hébergé en foyer : par quoi commencer l’entretien ?",
     ["Ses obstacles concrets"],
@@ -1500,7 +1500,7 @@ C(Carte("v71-059-52", "059-06", "scores", "Du cinéma dans un score", "unique", 
     ["Isolement culturel", "Avec sport et vacances"],
     "Question",
     "Les autres items portent sur le logement, l’argent et l’entourage.",
-    ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Spectacles sur 12 mois", "Repas au restaurant hebdomadaires", "Visites au musée enfant", "Voyages en avion")))
+    ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Spectacles sur 12 mois", "Repas au restaurant hebdomadaires", "Visites au musée enfant", "Repas en famille")))
 C(Carte("v71-059-53", "059-06", "signes", "Un sourire abîmé", "unique", 1,
     "Quel constat dans la bouche oriente vers un renoncement aux soins ?",
     ["Dents manquantes ou cariées"],
@@ -1514,7 +1514,7 @@ C(Carte("v71-059-54", "059-06", "signes", "Une question toute simple", "unique",
     ["Insécurité alimentaire", "Poser sans juger"],
     "Question",
     "On propose ensuite l’épicerie sociale ou l’aide alimentaire.",
-    ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Avez-vous sauté des repas ?", "Aimez-vous cuisiner ?", "Avez-vous un jardin ?", "Mangez-vous épicé ?")))
+    ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Avez-vous sauté des repas ?", "Avez-vous une épargne retraite ?", "Avez-vous une voiture ?", "Mangez-vous épicé ?")))
 C(Carte("v71-059-55", "059-05", "sante-publique", "Trois chiffres pour un toit", "unique", 1,
     "Une famille dort dans sa voiture ce soir : quel numéro composer ?",
     ["115"],

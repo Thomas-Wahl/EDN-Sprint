@@ -1211,7 +1211,7 @@ C(Carte("v71-195-17", "195-06", "signes", "Vue double du sujet âgé", "unique",
     ["Transitoire", "Corticoïdes le jour même"],
     "Trouble",
     "Elle est due à une ischémie des muscles ou des nerfs de l’œil.",
-    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Diplopie", "Daltonisme", "Presbytie", "Photophobie")))
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Diplopie", "Astigmatisme", "Presbytie", "Photophobie")))
 C(Carte("v71-195-18", "195-06", "signes", "Papille sans sang", "unique", 7,
     "Quel aspect a la papille dans la neuropathie ischémique du Horton ?",
     ["Papille œdémateuse et pâle"],

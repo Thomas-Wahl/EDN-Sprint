@@ -202,7 +202,7 @@ C(Carte("dtp-n-enf1", "322-02", "prises-en-charge", "Médicaments chez l’enfan
     ["Immaturité", "Surface corporelle"],
     "Principes",
     "Chez l’enfant : posologie au poids ou selon la surface corporelle, formes galéniques adaptées, pipettes doseuses dédiées ; immaturité enzymatique hépatique et rénale du nouveau-né (syndrome du bébé gris au chloramphénicol).",
-    CNPM, saisie=multiple("+Dose au poids", "+Formes galéniques adaptées", "+Pipettes doseuses", "Dose adulte divisée par deux", "Cuillère à soupe de cuisine")))
+    CNPM, saisie=multiple("+Dose au poids", "+Formes galéniques adaptées", "+Pipettes doseuses", "Dose adulte divisée par deux", "Doses fixes selon l’âge scolaire")))
 C(Carte("dtp-n-enf2", "322-02", "complications", "Bébé gris", "single", 5,
     "Syndrome du bébé gris : médicament ?",
     ["Chloramphénicol"],

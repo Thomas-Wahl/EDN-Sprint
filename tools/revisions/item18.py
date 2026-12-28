@@ -91,7 +91,7 @@ C(Carte("snum-nouveaux-outils", "18-11", "methodologie", "Usage des nouveaux out
     ["Organisation", "Utilisateurs"],
     "Juridique, organisationnel, technique",
     "Avant d’adopter un outil (logiciel, téléconsultation, IA) : aspects juridiques (conformité RGPD, hébergeur HDS, marquage CE si dispositif médical, responsabilité, information du patient), organisationnels (intégration au parcours et au dossier, interopérabilité, temps médical), techniques (sécurité, authentification e-CPS, sauvegardes, cybersécurité), humains (formation, acceptabilité, accessibilité pour les patients), économiques (coût, prise en charge).",
-    CNIL, saisie=multiple("+Conformité RGPD et HDS", "+Interopérabilité avec le dossier", "+Formation des utilisateurs", "Popularité sur les réseaux", "Absence de sauvegarde")))
+    CNIL, saisie=multiple("+Conformité RGPD et HDS", "+Interopérabilité avec le dossier", "+Formation des utilisateurs", "Nombre de téléchargements", "Absence de sauvegarde")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -190,7 +190,7 @@ C(Carte("snum-c-out1", "018-11", "methodologie", "Adopter un outil numérique", 
     ["Déploiement", "Pratique"],
     "Prérequis",
     "Aspects juridiques (RGPD, hébergement agréé, marquage CE si dispositif médical), organisationnels (intégration au parcours, temps médical, prise en charge financière), techniques (interopérabilité, sécurité) et pédagogiques (formation des professionnels et des patients).",
-    CNIL, saisie=multiple("+Aspects juridiques", "+Intégration au parcours", "+Formation des utilisateurs", "Couleur de l’interface", "Notoriété de l’éditeur")))
+    CNIL, saisie=multiple("+Aspects juridiques", "+Intégration au parcours", "+Formation des utilisateurs", "Taille de l’écran", "Notoriété de l’éditeur")))
 C(Carte("snum-c-sit1", "018-01", "methodologie", "Qualité d’un site de santé", "truefalse", 3,
     "Information de santé en ligne : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -229,7 +229,7 @@ C(Carte("snum-k3-outil1", "018-11", "sante-publique", "Outils numériques : poin
     ["Numérique", "Logiciel"],
     "Adoption",
     "Avant d’adopter un outil : aspects juridiques (conformité RGPD, hébergement de données de santé, marquage CE si dispositif médical), sécurité, interopérabilité, prise en charge financière (téléconsultation), impact sur le temps médical et l’organisation, formation, éthique.",
-    CNIL, saisie=multiple("+Conformité RGPD", "+Marquage CE si dispositif médical", "+Impact sur le temps médical", "Nombre de téléchargements grand public", "Couleur de l’interface")))
+    CNIL, saisie=multiple("+Conformité RGPD", "+Marquage CE si dispositif médical", "+Impact sur le temps médical", "Nombre de téléchargements grand public", "Taille de l’écran")))
 
 # --- couverture 2026-12 (vague 53) ---
 C(Carte("snum-u3-res1", "018-09", "sante-publique", "Médias sociaux : cas patient", "unique", 2,
@@ -275,7 +275,7 @@ C(Carte("v71-018-04", "018-09", "sante-publique", "Secret et réseaux", "unique"
     ["Nom, date, visage", "Secret professionnel"],
     "Condition",
     "Nom, date, tatouage ou anecdote suffisent parfois à reconnaître quelqu’un. Une messagerie sécurisée est préférable.",
-    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Aucune donnée identifiante", "Groupe de moins de dix personnes", "Photo en couleur", "Accord du chef de service")))
+    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Aucune donnée identifiante", "Groupe de moins de dix personnes", "Photo en basse définition", "Accord du chef de service")))
 C(Carte("v71-018-05", "018-03", "sante-publique", "L’algorithme et le médecin", "unique", 3,
     "IA en médecine : quel principe impose un contrôle par un soignant ?",
     ["La garantie humaine"],

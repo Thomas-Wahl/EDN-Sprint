@@ -535,7 +535,7 @@ C(Carte("v70-040-12", "040-08", "signes", "Douleur pelvienne", "unique", 7,
     ["Aggravée assis", "Critères de Nantes"],
     "Geste",
     "Pas de réveil nocturne.",
-    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Assise sur les toilettes", "Assise en voiture", "Accroupie longtemps", "À vélo")))
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Assise sur les toilettes", "Assise en voiture", "Accroupie longtemps", "Assise sur une chaise dure")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-040-13", "040-05", "biologie", "Infection génitale haute", "unique", 7,
@@ -579,7 +579,7 @@ C(Carte("v71-040-05", "040-08", "signes", "Un siège qui soulage", "unique", 3,
     ["Nerf pudendal", "Aggravée par la selle"],
     "Posture",
     "Le périnée n’y est plus comprimé.",
-    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Assise sur les toilettes", "Assise sur une chaise dure", "Debout penché en avant", "À genoux sur le lit")))
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Assise sur les toilettes", "En position assise prolongée", "Debout penché en avant", "À genoux sur le lit")))
 C(Carte("v71-040-06", "040-08", "signes", "Un nodule derrière l’utérus", "unique", 3,
     "Nodule d’endométriose entre vagin et tube digestif : quel organe risque l’infiltration ?",
     ["Rectum"],

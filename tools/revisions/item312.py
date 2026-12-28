@@ -1509,7 +1509,7 @@ C(Carte("v70-312-53", "312-12", "medicaments", "Cancer du sein", "unique", 4,
     ["Reprise sinon", "Anatomopathologie"],
     "Traitement",
     "Pas de tumeur sur l’encre : sinon reprise chirurgicale.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Marges saines", "Poids supérieur à 100 g", "Couleur homogène", "Absence de graisse")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Marges saines", "Poids supérieur à 100 g", "Poids suffisant", "Absence de graisse")))
 C(Carte("v70-312-54", "312-12", "medicaments", "Cancer du sein", "unique", 4,
     "Quand préférer une mastectomie à une chirurgie conservatrice ?",
     ["Tumeur multicentrique"],
@@ -1855,7 +1855,7 @@ C(Carte("v70-312-101", "312-12", "complications", "Cancer du sein", "unique", 7,
     ["Antécédent de cancer du sein", "Risque de récidive"],
     "Complication",
     "Paroxétine à éviter avec le tamoxifène.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Traitement par acupuncture", "Relaxation")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Traitement hormonal substitutif", "Venlafaxine", "Hydratation vaginale", "Relaxation")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-312-102", "312-03", "sante-publique", "Cancer du sein", "unique", 7,

@@ -679,7 +679,7 @@ C(Carte("v70-244-23", "244-01", "signes", "Adénome hypophysaire", "unique", 7,
     ["Accrochages en voiture", "Acuité conservée"],
     "Sémiologie",
     "Champ visuel à faire même sans plainte.",
-    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Heurte les objets latéraux", "Voit double de près", "Ne lit plus les couleurs", "Éblouissement nocturne")))
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Heurte les objets latéraux", "Voit double de près", "Ne distingue plus le rouge", "Éblouissement nocturne")))
 C(Carte("v70-244-24", "244-02", "signes", "Hypersécrétion hypophysaire", "unique", 7,
     "Acromégalie : quel signe demander au conjoint ?",
     ["Ronflements"],

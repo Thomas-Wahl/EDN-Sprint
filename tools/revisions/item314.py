@@ -248,7 +248,7 @@ C(Carte("v70-314-01", "314-01", "etiologies", "Tumeur vésicale", "unique", 7,
     ["Amines aromatiques", "Maladie professionnelle"],
     "Étiologie",
     "Tabac : première cause.",
-    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Teinture et caoutchouc", "Boulangerie", "Bijouterie", "Pressage de vin")))
+    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Teinture et caoutchouc", "Boulangerie", "Bâtiment et maçonnerie", "Pressage de vin")))
 C(Carte("v70-314-02", "314-05", "signes", "Tumeurs de la vessie", "unique", 7,
     "Hématurie : à quelle fréquence révèle-t-elle une tumeur de vessie ?",
     ["Dans 80 % des cas"],

@@ -1425,7 +1425,7 @@ C(Carte("v70-340-52", "340-15", "prises-en-charge", "AVC", "unique", 7,
     ["SMUR si coma ou instabilité", "Appel de l’équipe"],
     "Prise en charge",
     "Prévenir l’UNV avant l’arrivée.",
-    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Ambulance vers l’UNV", "Taxi vers le médecin", "Voiture vers le laboratoire", "SMUR systématique")))
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Ambulance vers l’UNV", "Véhicule personnel vers les urgences proches", "Voiture vers le laboratoire", "SMUR systématique")))
 C(Carte("v70-340-53", "340-16", "medicaments", "AVC", "unique", 7,
     "Ténectéplase : quel avantage pratique sur l’altéplase ?",
     ["Bolus unique"],
@@ -1462,7 +1462,7 @@ C(Carte("v70-340-57", "340-15", "etiologies", "AVC", "unique", 7,
     ["Conditionne la thrombolyse", "Boîte à emporter"],
     "Étiologie",
     "AOD de moins de 48 heures : thrombolyse discutée.",
-    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Heure de la dernière prise", "Marque de la boîte", "Couleur du comprimé", "Date de la première ordonnance")))
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Heure de la dernière prise", "Marque de la boîte", "Marque du pilulier", "Date de la première ordonnance")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-340-58", "340-06", "signes", "Dissection artérielle", "unique", 7,
@@ -2133,7 +2133,7 @@ C(Carte("v71-340-81", "340-15", "prises-en-charge", "La bonne porte", "unique", 
     ["Prévenir le neurologue", "IRM dès l’arrivée"],
     "Orientation",
     "Le neurologue de garde est prévenu avant l’arrivée.",
-    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Ambulance vers l’UNV", "Taxi vers la maison médicale", "Hélicoptère vers la dialyse", "Voiture familiale vers la clinique")))
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Ambulance vers l’UNV", "Ambulance vers la maison médicale", "Hélicoptère vers la dialyse", "Voiture familiale vers la clinique")))
 C(Carte("v71-340-82", "340-15", "prises-en-charge", "Le mauvais bras", "unique", 2,
     "Côté hémiplégique et pose d’un cathéter en ambulance : que ne pas faire ?",
     ["Y poser la perfusion"],
@@ -2224,7 +2224,7 @@ C(Carte("v71-340-94", "340-09", "etiologies", "Une migraine mal accompagnée", "
     ["Risque multiplié, pas seulement additionné", "Autre contraception à choisir"],
     "Facteurs",
     "Une autre contraception est choisie.",
-    ("HAS · Prévention vasculaire après infarctus cérébral", "https://www.has-sante.fr/jcms/c_1252051/fr/prevention-vasculaire-apres-un-infarctus-cerebral-ou-un-accident-ischemique-transitoire"), saisie=unique("+Tabac et œstrogènes", "Café et chocolat", "Sport et jeûne", "Aspirine et triptan")))
+    ("HAS · Prévention vasculaire après infarctus cérébral", "https://www.has-sante.fr/jcms/c_1252051/fr/prevention-vasculaire-apres-un-infarctus-cerebral-ou-un-accident-ischemique-transitoire"), saisie=unique("+Tabac et œstrogènes", "Sport et déshydratation", "Sport et jeûne", "Aspirine et triptan")))
 C(Carte("v71-340-95", "340-12", "imagerie", "Des semaines d’enregistrement", "unique", 2,
     "AVC embolique, ECG et vingt-quatre heures de scope normaux : quel examen du rythme poursuivre ?",
     ["Holter ECG prolongé"],
@@ -2350,14 +2350,14 @@ C(Carte("v71-340-112", "340-02", "etiologies", "Trois facteurs qui se multiplien
     ["Œstrogènes", "Contre-indication"],
     "Trio",
     "Toute contraception œstroprogestative est contre-indiquée en cas d’aura.",
-    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Pilule, tabac et migraine", "Grossesse, fer et calcium", "Obésité, sport et café", "Asthme, jeûne et stress")))
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Pilule, tabac et migraine", "Grossesse, fer et calcium", "Hypotension, anémie et migraine", "Asthme, jeûne et stress")))
 C(Carte("v71-340-113", "340-03", "prises-en-charge", "La montre du témoin", "unique", 1,
     "AVC suspecté, premières actions : quelle information doit être notée ?",
     ["L’heure de début"],
     ["Thrombolyse possible ou non", "Témoin"],
     "Information",
     "À défaut, on retient la dernière fois où le patient allait bien.",
-    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+L’heure de début", "Le numéro de sécurité sociale", "Le menu du midi", "La pointure")))
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+L’heure de début", "Le numéro de sécurité sociale", "L’heure du dernier repas", "La pointure")))
 C(Carte("v71-340-114", "340-03", "seuils", "Tension trop haute pour thrombolyser", "unique", 2,
     "Prise en charge d’un AVC avant thrombolyse : sous quelle PA ?",
     ["< 185/110 mmHg"],

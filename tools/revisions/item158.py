@@ -860,7 +860,7 @@ C(Carte("sep3-i3-foy1", "158-05", "signes", "Sepsis : recherche du foyer", "mult
     ["Fièvre", "Examen"],
     "Foyer",
     "Le foyer se cherche par l’interrogatoire (signes fonctionnels : toux, brûlures mictionnelles, douleur abdominale) et l’examen complet : inflammation cutanée, souffle cardiaque (endocardite), matériel (cathéter, prothèse), syndrome méningé, plaies.",
-    SSC, saisie=multiple("+Brûlures mictionnelles", "+Souffle cardiaque nouveau", "+Cathéter en place", "Groupe sanguin", "Couleur des yeux")))
+    SSC, saisie=multiple("+Brûlures mictionnelles", "+Souffle cardiaque nouveau", "+Cathéter en place", "Groupe sanguin", "Taille du patient")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("sep3-j3-cau1", "158-11", "etiologies", "Sepsis : infections en cause", "match", 3,
@@ -1169,7 +1169,7 @@ C(Carte("v70-158-23", "158-13", "prises-en-charge", "Purpura fulminans", "unique
     ["Réanimation d’emblée", "Appel du 15"],
     "Prise en charge",
     "Le choc peut survenir pendant le trajet.",
-    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+SMUR", "Taxi", "Voiture familiale", "Ambulance simple")))
+    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+SMUR", "Ambulance non médicalisée", "Voiture familiale", "Ambulance simple")))
 C(Carte("v70-158-24", "158-13", "sante-publique", "Purpura fulminans", "unique", 7,
     "Méningocoque : quels contacts reçoivent la rifampicine ?",
     ["Proches à moins d’un mètre"],
@@ -1536,7 +1536,7 @@ C(Carte("v71-158-35", "158-13", "prises-en-charge", "Un médecin à bord", "uniq
     ["Appel du 15", "Remplissage en route"],
     "Transport",
     "Un arrêt peut survenir pendant le trajet.",
-    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+SMUR", "Voiture des parents", "Taxi conventionné", "Ambulance simple")))
+    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+SMUR", "Voiture des parents", "Ambulance non médicalisée", "Ambulance simple")))
 C(Carte("v71-158-36", "158-13", "sante-publique", "Le premier cercle", "unique", 2,
     "Prophylaxie autour d’un cas de méningocoque : qui est concerné ?",
     ["Proches à moins d’un mètre"],
@@ -1585,7 +1585,7 @@ C(Carte("v71-158-42", "158-10", "biologie", "Une fausse alerte", "unique", 2,
     ["Brûlures étendues aussi", "Répéter le dosage"],
     "Circonstance",
     "Les brûlures étendues ont le même effet.",
-    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Chirurgie lourde", "Vaccination antigrippale", "Voyage en avion", "Séance de kinésithérapie")))
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Chirurgie lourde", "Vaccination antigrippale", "Rhinite allergique", "Séance de kinésithérapie")))
 C(Carte("v71-158-43", "158-10", "mecanismes", "L’usine de l’inflammation", "unique", 1,
     "Protéines de l’inflammation : quel organe les produit sous l’effet de l’IL-6 ?",
     ["Foie"],

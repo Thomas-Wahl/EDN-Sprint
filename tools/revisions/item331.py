@@ -1569,7 +1569,7 @@ C(Carte("v71-331-71", "331-02", "prises-en-charge", "Appeler, puis appuyer", "un
     "Chaque minute sans lui fait perdre environ 10 % de chances de survie.",
     ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Le massage cardiaque", "Le transport en voiture", "La prise de tension", "La position demi-assise")))
 C(Carte("v71-331-72", "331-16", "medicaments", "L’antiarythmique attend son tour", "unique", 7,
-    "Fibrillation ventriculaire d’un enfant de 6 ans : après combien de chocs l’amiodarone ?",
+    "Fibrillation ventriculaire d’un enfant de 6 ans : à quel moment l’amiodarone ?",
     ["Après le troisième choc"],
     ["5 mg/kg", "Adrénaline au même moment"],
     "Moment",
@@ -1632,7 +1632,7 @@ C(Carte("v71-331-80", "331-16", "prises-en-charge", "Du souffle d’abord", "uni
     "Le massage suit, au rythme de 15:2 pour les soignants.",
     ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Faire 5 insufflations", "Faire 1 insufflation", "Donner de l’oxygène au masque", "Intuber")))
 C(Carte("v71-331-81", "331-16", "medicaments", "L’os quand la veine manque", "unique", 5,
-    "Enfant en arrêt cardiaque : quel accès vasculaire poser après un échec veineux d’une minute ?",
+    "Enfant en arrêt cardiaque : quelle voie poser après une minute d’échec veineux ?",
     ["Intra-osseuse"],
     ["Tibia proximal", "Adrénaline 10 µg/kg"],
     "Voie",

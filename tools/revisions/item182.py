@@ -15,7 +15,7 @@ C(Carte("hst-cursus", "182-01", "methodologie", "Évoquer une origine profession
     ["Chronologie", "Cas groupés"],
     "Étiologies professionnelles",
     "Toute pathologie doit faire poser la question du métier. L’interrogatoire professionnel retrace le cursus laboris (tous les postes occupés, même anciens : latence de 30 à 40 ans pour les cancers de l’amiante), les tâches réelles, les produits manipulés (fiches de données de sécurité), les protections. Arguments d’imputabilité : rythme professionnel (amélioration pendant les week-ends et congés, aggravation à la reprise, typique de l’asthme professionnel et des dermatoses), collègues atteints, chronologie compatible. Contacter le médecin du travail avec l’accord du patient.",
-    INRS, saisie=multiple("+Reconstitution du cursus laboris complet", "+Amélioration pendant les congés", "+Collègues présentant les mêmes symptômes", "+Produits manipulés au poste", "Âge de début des symptômes avant 20 ans", "Couleur des cheveux")))
+    INRS, saisie=multiple("+Reconstitution du cursus laboris complet", "+Amélioration pendant les congés", "+Collègues présentant les mêmes symptômes", "+Produits manipulés au poste", "Âge de début des symptômes avant 20 ans", "Groupe sanguin")))
 C(Carte("hst-expositions", "182-01", "etiologies", "Expositions professionnelles et maladies", "match", 1,
     "Associez chaque exposition professionnelle à la maladie qu’elle provoque.",
     ["Amiante → mésothéliome"],
@@ -134,7 +134,7 @@ C(Carte("hst-x-cu1", "182-01", "sante-publique", "Recherche d’une origine prof
     ["Carrière", "Produits", "Description"],
     "Interrogatoire",
     "Cursus laboris : tous les postes occupés, même anciens, avec les tâches réelles (pas seulement l’intitulé du poste), les produits manipulés (fiches de données de sécurité), les protections, et le rythme des symptômes avec le travail (amélioration en congés).",
-    INRS, saisie=multiple("+Tous les postes occupés", "+Postes anciens", "Tâches théoriques du contrat", "+Fiches de données de sécurité", "Salaire perçu", "Intitulé du poste actuel")))
+    INRS, saisie=multiple("+Tous les postes occupés", "+Postes anciens", "Tâches théoriques du contrat", "+Fiches de données de sécurité", "Nombre d’enfants à charge", "Intitulé du poste actuel")))
 C(Carte("hst-x-cu2", "182-01", "sante-publique", "Recherche d’une origine professionnelle", "truefalse", 5,
     "Origine professionnelle d’une maladie : vrai ou faux ?",
     ["Vrai"],

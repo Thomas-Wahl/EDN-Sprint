@@ -814,7 +814,7 @@ C(Carte("v70-298-36", "298-05", "signes", "Cancers des VADS", "unique", 7,
     ["Langue fixée", "Hypersalivation"],
     "Sémiologie",
     "Protraction linguale limitée.",
-    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Voix empâtée", "Bégaiement", "Voix de fausset", "Écholalie")))
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Voix empâtée", "Bégaiement", "Voix bitonale", "Écholalie")))
 C(Carte("v70-298-37", "298-10", "sante-publique", "Cancers des VADS", "unique", 7,
     "Cancer nasosinusien professionnel : quelle poussière en cause ?",
     ["Bois"],

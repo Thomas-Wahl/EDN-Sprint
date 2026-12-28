@@ -1361,7 +1361,7 @@ C(Carte("v70-335-02", "335-02", "signes", "Traumatisme facial", "unique", 4,
     ["Nerf optique", "Chaque œil"],
     "Sémiologie",
     "Tester chaque œil avant l’œdème palpébral : plaie du globe, nerf optique.",
-    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Baisse d’acuité", "Daltonisme", "Strabisme ancien", "Photophobie isolée")))
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Baisse d’acuité", "Larmoiement clair", "Strabisme ancien", "Photophobie isolée")))
 C(Carte("v70-335-03", "335-03", "imagerie", "Traumatisme facial", "unique", 4,
     "Traumatisme facial : une injection est-elle nécessaire au scanner osseux ?",
     ["Non, fenêtre osseuse suffisante"],
@@ -2367,7 +2367,7 @@ C(Carte("v71-335-85", "335-31", "signes", "La bosse mal placée", "unique", 2,
     ["Os plus fin", "Bosse frontale banale"],
     "Siège",
     "La bosse frontale est, elle, banale.",
-    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Temporal ou pariétal", "Frontal", "Sourcilier", "Mentonnier")))
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Temporal ou pariétal", "Frontal", "Occipital médian", "Mentonnier")))
 C(Carte("v71-335-86", "335-31", "prises-en-charge", "La salle d’attente comme traitement", "unique", 2,
     "Traumatisme crânien de l’enfant, risque intermédiaire : quelle durée d’observation avant de conclure ?",
     ["4 à 6 heures"],
@@ -2689,7 +2689,7 @@ C(Carte("v71-335-131", "335-16", "signes", "Regarder dans toutes les directions"
     ["Regard vers le haut", "Plancher à explorer"],
     "Trouble",
     "Le scanner du massif facial précise les lésions.",
-    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Une diplopie", "Une myopie", "Un daltonisme", "Un chalazion")))
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Une diplopie", "Une myopie", "Un strabisme ancien", "Un chalazion")))
 C(Carte("v71-335-132", "335-10", "complications", "La bouche qui se referme", "unique", 4,
     "Fracture du condyle : quelle séquelle évite la rééducation précoce en ouverture buccale ?",
     ["Une ankylose de l’articulation"],

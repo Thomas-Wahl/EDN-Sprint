@@ -28,7 +28,7 @@ C(Carte("fpro-clinique", "190-03", "signes", "Enquête clinique", "multi", 2,
     ["Médicaments", "Entourage"],
     "Interrogatoire",
     "Interrogatoire : terrain (immunodépression, valve, prothèse), voyages, contact animal, profession, contage tuberculeux, comportements à risque (sexuels, drogues), médicaments récents, courbe thermique, signes associés (sueurs, amaigrissement, arthralgies, céphalées). Examen complet et répété : souffle cardiaque, adénopathies, splénomégalie, éruption, foyers dentaires et ORL, artères temporales, toucher rectal, examen des seins et des testicules, palpation thyroïdienne.",
-    PILLY, saisie=multiple("+Voyages", "+Contact animal", "+Prise médicamenteuse récente", "+Contage tuberculeux", "Groupe sanguin", "Pointure de chaussures")))
+    PILLY, saisie=multiple("+Voyages", "+Contact animal", "+Prise médicamenteuse récente", "+Contage tuberculeux", "Groupe sanguin", "Nombre d’enfants à charge")))
 C(Carte("fpro-infections", "190-04", "germes", "Infections responsables de fièvre prolongée", "multi", 1,
     "Infections classiques de fièvre prolongée ?",
     ["Tuberculose"],

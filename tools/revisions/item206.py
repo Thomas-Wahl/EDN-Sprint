@@ -613,7 +613,7 @@ C(Carte("v71-206-02", "206-07", "imagerie", "Ce que fait le médiastin", "unique
     ["Repoussé ou attiré", "Trachée"],
     "Repère",
     "Repoussé : liquide. Attiré : atélectasie. Centré : les deux, ou une tumeur.",
-    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Position du médiastin", "Taille du cœur", "Couleur des côtes", "Bulle gastrique")))
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Position du médiastin", "Taille du cœur", "Densité des côtes", "Bulle gastrique")))
 C(Carte("v71-206-03", "206-07", "imagerie", "Pleurésie couchée", "unique", 6,
     "Comment se voit du liquide pleural chez un patient allongé ?",
     ["Grisaille diffuse"],
@@ -900,7 +900,7 @@ C(Carte("v71-206-43", "206-06", "imagerie", "Une lentille entre deux peaux", "un
     ["Split pleura sign", "Lentille"],
     "Signe",
     "L’abcès garde une paroi épaisse et irrégulière.",
-    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Le clivage des feuillets rehaussés", "Un nodule cavitaire", "Un arbre en bourgeon", "Un verre dépoli")))
+    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Le clivage des feuillets rehaussés", "Un nodule cavitaire", "Un épaississement bronchique", "Un verre dépoli")))
 C(Carte("v71-206-44", "206-05", "seuils", "Un sucre dévoré", "unique", 7,
     "Épanchement parapneumonique : quel glucose pleural impose le drain ?",
     ["< 2,2 mmol/L"],

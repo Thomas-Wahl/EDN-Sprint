@@ -697,7 +697,7 @@ C(Carte("v70-301-12", "301-12", "signes", "Cancer colorectal", "unique", 7,
     ["Mobilité", "Tonus du sphincter"],
     "Sémiologie",
     "Une tumeur fixée évoque un stade T4.",
-    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Distance à la marge anale", "Température locale", "Couleur du sang", "Nombre de selles")))
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Distance à la marge anale", "Température locale", "Volume de la prostate", "Nombre de selles")))
 
 # --- questions nouvelles v70, lot 6 ---
 C(Carte("v70-301-13", "301-04", "signes", "Polyposes", "unique", 7,

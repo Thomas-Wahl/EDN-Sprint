@@ -373,7 +373,7 @@ function buildForm(card, form) {
     if (counts[side] < 2) return null;
     const right = input.items.filter(([, column]) => column === side).map(([label]) => label);
     return formCard(card, form, {
-      opening: { ...card.opening, context: 'Uniquement « ' + input.columns[side] + ' » · ' + card.opening.context },
+      opening: { ...card.opening, context: 'Que faut-il ranger dans « ' + input.columns[side] + ' » ? · ' + neutralStem(card) },
       input: { mode: 'multi', options: input.items.map(([label, column]) => ({ label, correct: column === side })) },
       answers: [right.join(' ; ')],
       formParts: right,
@@ -386,7 +386,7 @@ function buildForm(card, form) {
     const last = Math.random() < 0.5;
     const target = last ? steps.at(-1) : steps[0];
     return formCard(card, form, {
-      opening: { ...card.opening, context: (last ? 'Uniquement le dernier · ' : 'Uniquement le premier · ') + card.opening.context },
+      opening: { ...card.opening, context: rankStem(card, last) },
       input: { mode: 'single', options: steps.map((label) => ({ label, correct: label === target })) },
       answers: [target],
       formParts: [target],
@@ -418,6 +418,7 @@ function buildForm(card, form) {
     });
     const parts = picked.map(([label, column]) => label + ' → ' + input.columns[column]);
     return formCard(card, form, {
+      opening: { ...card.opening, context: neutralStem(card) },
       input: { mode: 'truefalse', statements },
       answers: [parts.join(' ; ')],
       formParts: parts,
@@ -425,6 +426,27 @@ function buildForm(card, form) {
     });
   }
   return null;
+}
+
+// Énoncé d’un tri qui nomme les deux colonnes ou demande de trier. Une
+// reformulation tournée vers une seule colonne (« quel signe trahit une
+// embolie ? ») contredirait la forme qui demande l’autre : l’énoncé d’origine
+// la remplace.
+function neutralStem(card) {
+  const stem = card.opening.context;
+  if (/ ou |^(?:trie|classe|range|sépare|répartis|à quel)/i.test(stem)) return stem;
+  return cardsById.get(card.id)?.opening.context ?? stem;
+}
+
+// Énoncé d’un ordre dont on ne demande que le premier ou le dernier élément.
+// Le sujet (avant les deux-points) suffit : la suite de l’énoncé demande
+// l’ordre entier (« que faire d’abord, puis ensuite ? »).
+function rankStem(card, last) {
+  const question = 'qu’est-ce qui vient en ' + (last ? 'dernier' : 'premier') + ' ?';
+  const at = card.opening.context.indexOf(' : ');
+  const subject = at > 0 ? card.opening.context.slice(0, at) : '';
+  if (subject && !/premier|dernier|début|fin\b|ordonne|classe|range|remets/i.test(subject)) return subject + ' : dans cette liste, ' + question;
+  return 'Dans cette liste, ' + question + ' · ' + (cardsById.get(card.id)?.opening.context ?? card.opening.context);
 }
 
 // Indices d’une forme : ceux de la carte d’origine, sauf ceux qui citeraient

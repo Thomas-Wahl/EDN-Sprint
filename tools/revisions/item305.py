@@ -480,7 +480,7 @@ C(Carte("v71-305-15", "305-02", "etiologies", "Ce que voit le pathologiste", "un
     ["Biopsies étagées", "Bas ou haut grade"],
     "Facteur",
     "La longueur atteinte compte aussi.",
-    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+La présence de dysplasie", "La couleur de la muqueuse", "Le nombre d’anneaux", "Le pH gastrique")))
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+La présence de dysplasie", "Le nombre de biopsies", "Le nombre d’anneaux", "Le pH gastrique")))
 C(Carte("v71-305-16", "305-02", "seuils", "Trois ans de répit", "unique", 8,
     "Endobrachyœsophage de 4 cm, biopsies sans dysplasie : quand revenir ?",
     ["Dans 3 ans"],

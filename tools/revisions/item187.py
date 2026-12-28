@@ -1507,7 +1507,7 @@ C(Carte("v71-187-13", "187-17", "signes", "Dos sans corticoïde", "unique", 5,
     ["Faux négatifs", "Une semaine"],
     "Produit",
     "Un corticoïde par voie orale à plus de 10 mg gêne aussi. Les antihistaminiques non.",
-    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermocorticoïde", "Savon", "Eau thermale", "Vaseline")))
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dermocorticoïde", "Savon", "Émollient neutre", "Vaseline")))
 C(Carte("v71-187-14", "187-07", "medicaments", "Anticorps de l’urticaire", "unique", 6,
     "Quel anticorps monoclonal traite l’urticaire chronique rebelle ?",
     ["Omalizumab"],
@@ -1521,7 +1521,7 @@ C(Carte("v71-187-15", "187-07", "scores", "Questionnaire de sept jours", "unique
     ["Sept jours de suite", "Sur 42"],
     "Éléments",
     "Un score sous 7 montre une maladie contrôlée.",
-    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Plaques et prurit", "Fièvre et douleur", "Surface et épaisseur", "Sommeil et humeur")))
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Plaques et prurit", "Fièvre et douleur", "Surface et épaisseur", "Œdème et essoufflement")))
 C(Carte("v71-187-16", "187-07", "prises-en-charge", "Prise de sang inutile", "unique", 3,
     "Urticaire aiguë isolée : quelle est la place des examens ?",
     ["Aucun"],
@@ -1668,7 +1668,7 @@ C(Carte("v71-187-36", "187-06", "prises-en-charge", "Un plongeon mortel", "uniqu
     ["Choc dans l’eau", "Noyade"],
     "Conseil",
     "Un choc survenant dans l’eau conduit à la noyade.",
-    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Pas de baignade seul", "Pas de voyage en avion", "Aucune douche", "Aucun sport en salle")))
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Pas de baignade seul", "Pas de coton sur la peau", "Aucune douche", "Aucun sport en salle")))
 C(Carte("v71-187-37", "187-06", "maladies", "Quand la sueur déclenche tout", "unique", 2,
     "Quelle urticaire apparaît après un bain chaud, un effort ou une émotion ?",
     ["Cholinergique"],

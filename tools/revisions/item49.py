@@ -639,7 +639,7 @@ C(Carte("pub-e3-env1", "049-07", "etiologies", "Puberté : facteurs environnemen
     ["Puberté", "Environnement"],
     "Facteurs",
     "Âge de la puberté : génétique (50 à 80 % de la variance, âge pubertaire des parents, gène MKRN3 des pubertés précoces centrales familiales) et environnement : état nutritionnel et masse grasse (leptine : obésité avance, dénutrition et sport intensif retardent), maladies chroniques, perturbateurs endocriniens, adoption internationale, stress.",
-    CNPU, saisie=multiple("+Obésité", "+Sport intensif", "+Perturbateurs endocriniens", "Groupe sanguin", "Couleur des yeux")))
+    CNPU, saisie=multiple("+Obésité", "+Sport intensif", "+Perturbateurs endocriniens", "Groupe sanguin", "Rang dans la fratrie")))
 
 # --- couverture 2026-12 (vague 39) ---
 C(Carte("pub-g3-rp1", "049-16", "seuils", "Retard pubertaire du garçon", "unique", 2,

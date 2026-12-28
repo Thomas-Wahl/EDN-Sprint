@@ -1392,7 +1392,7 @@ C(Carte("v70-093-33", "093-18", "sante-publique", "Queue de cheval", "unique", 5
     ["Retard diagnostique fréquent", "Examen périnéal"],
     "Santé publique",
     "Le retard diagnostique est une cause fréquente de plainte : consigner sensibilité périnéale et tonus anal.",
-    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Risque médico-légal", "Facturation", "Statistiques", "Tradition")))
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Risque médico-légal", "Facturation", "Statistiques", "Obligation du PMSI")))
 C(Carte("v70-093-34", "093-19", "complications", "Séquelles médullaires", "unique", 5,
     "Paraplégique spastique : premier médicament oral antispastique ?",
     ["Baclofène"],

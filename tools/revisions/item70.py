@@ -309,7 +309,7 @@ C(Carte("v71-070-05", "070-05", "maladies", "Dépression tardive", "unique", 7,
     ["Refus alimentaire", "Sous anesthésie générale"],
     "Traitement",
     "L’âge n’est pas une contre-indication. Elle est proposée en première ligne si le pronostic vital est en jeu.",
-    ("Collège national des universitaires de psychiatrie · Référentiel, item 70 Troubles psychiques du sujet âgé", "https://www.asso-aesp.fr"), saisie=unique("+Électroconvulsivothérapie", "Luminothérapie seule", "Benzodiazépines", "Phytothérapie")))
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 70 Troubles psychiques du sujet âgé", "https://www.asso-aesp.fr"), saisie=unique("+Électroconvulsivothérapie", "Luminothérapie seule", "Benzodiazépines", "Lithium seul")))
 C(Carte("v71-070-06", "070-05", "maladies", "Déjà mort, dit-il", "unique", 2,
     "« Je n’ai plus d’intestins, je suis déjà mort » : quel tableau mélancolique ?",
     ["Syndrome de Cotard"],

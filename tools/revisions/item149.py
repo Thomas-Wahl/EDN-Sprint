@@ -1202,7 +1202,7 @@ C(Carte("v71-149-11", "149-03", "signes", "Le test de l’abaisse-langue", "uniq
     ["Saignement au décollement", "Extension au voile"],
     "Réaction",
     "Leur décollement fait saigner la muqueuse.",
-    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Elles sont adhérentes", "Elles se dissolvent", "Elles s’effritent aussitôt", "Elles changent de couleur")))
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Elles sont adhérentes", "Elles se dissolvent", "Elles s’effritent aussitôt", "Elles se détachent sans saigner")))
 C(Carte("v71-149-12", "149-03", "signes", "L’œil ne suffit pas", "unique", 1,
     "Virus ou streptocoque : quel aspect de gorge ne permet pas de trancher ?",
     ["Rouge ou à points blancs"],

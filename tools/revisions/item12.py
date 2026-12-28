@@ -862,7 +862,7 @@ C(Carte("v70-012-27", "012-04", "signes", "Violences conjugales", "unique", 7,
     ["Crispation, dissociation", "Demander l’accord à chaque geste"],
     "Sémiologie",
     "Proposer l’auto-insertion ou reporter l’examen.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Refus de l’examen au spéculum", "Examen demandé sans motif", "Règles régulières", "Choix du prénom")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Refus de l’examen au spéculum", "Examen demandé sans motif", "Règles régulières", "Demande de contraception d’urgence")))
 C(Carte("v70-012-28", "012-07", "prises-en-charge", "Agression sexuelle", "unique", 6,
     "Viol récent, victime non immunisée : quelle hépatite prévenir ?",
     ["Hépatite B"],
@@ -1274,7 +1274,7 @@ C(Carte("v71-012-42", "012-04", "sante-publique", "Neuf mois à haut risque", "u
     ["Entretien prénatal précoce", "Coups sur le ventre"],
     "Période",
     "L’entretien prénatal précoce est un bon moment pour en parler.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Grossesse", "Promotion professionnelle", "Vacances d’été", "Retraite")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Grossesse", "Promotion professionnelle", "Achat d’un logement", "Retraite")))
 C(Carte("v71-012-43", "012-04", "maladies", "Il parle pour elle", "unique", 1,
     "Consultations retardées, bleus du ventre, mari omniprésent : que suspecter ?",
     ["Violences du conjoint"],
@@ -1484,7 +1484,7 @@ C(Carte("v71-012-72", "012-09", "prises-en-charge", "Ne pas la laisser seule", "
     ["Isolement", "Culpabilité"],
     "Risque",
     "On prévient aussi grossesse, VIH et hépatite B.",
-    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Le risque suicidaire", "Le risque de démence", "Le risque de tics", "Le risque d’addiction au jeu")))
+    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Le risque suicidaire", "Le risque de démence", "Le risque de tics", "Le risque de schizophrénie")))
 C(Carte("v71-012-73", "012-09", "medicaments", "Cinq jours, un comprimé", "unique", 2,
     "Contraception d’urgence : quel comprimé agit jusqu’à 120 heures ?",
     ["L’ulipristal acétate"],

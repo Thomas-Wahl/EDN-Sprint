@@ -331,7 +331,7 @@ C(Carte("meno-o-dala1", "124-18", "maladies", "Déficit androgénique lié à l�
     ["Testostérone", "Andropause"],
     "Différentiels",
     "Avant de retenir un déficit androgénique lié à l’âge : éliminer un hypogonadisme organique (tumeur hypophysaire, hyperprolactinémie, hémochromatose, syndrome de Klinefelter), une cause iatrogène (analogues de la GnRH, opioïdes, corticoïdes), un syndrome d’apnées du sommeil, une dépression, une obésité ; interpréter la testostérone selon la SHBG (baisse de la SHBG dans l’obésité).",
-    CEEDMM, saisie=multiple("+Syndrome d’apnées du sommeil", "+Tumeur hypophysaire", "+Syndrome de Klinefelter", "+Traitement par analogue de la GnRH", "Hypertrophie bénigne de prostate", "Calvitie")))
+    CEEDMM, saisie=multiple("+Syndrome d’apnées du sommeil", "+Tumeur hypophysaire", "+Syndrome de Klinefelter", "+Traitement par analogue de la GnRH", "Hypertrophie bénigne de prostate", "Hypothyroïdie")))
 
 # --- couverture 2026-12 (vague 19) ---
 C(Carte("meno-i-thm1", "124-09", "medicaments", "THM : principes", "multiple", 4,

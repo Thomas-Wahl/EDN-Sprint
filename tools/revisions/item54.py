@@ -424,7 +424,7 @@ C(Carte("v71-054-07", "054-01", "signes", "Refus de poser le pied", "unique", 3,
     "On explore comme si l’enfant boitait.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Équivalent de boiterie", "Caprice", "Retard moteur", "Peur du noir")))
 C(Carte("v71-054-08", "054-01", "signes", "Bassin qui penche", "unique", 4,
-    "Fessier trop faible : quel nom donne-t-on à la marche ?",
+    "Fessier trop faible : quelle marche ?",
     ["Dandinante"],
     ["Trendelenburg", "Luxation de hanche ou myopathie"],
     "Marche",

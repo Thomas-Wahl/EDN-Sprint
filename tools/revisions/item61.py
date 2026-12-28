@@ -86,7 +86,7 @@ C(Carte("clsm-a-cat2", "061-05", "maladies", "Catégories diagnostiques", "multi
     ["Classification", "Chapitres"],
     "Catégories",
     "Grandes catégories : troubles neurodéveloppementaux, spectre de la schizophrénie, troubles bipolaires, dépressifs, anxieux, obsessionnels-compulsifs, liés aux traumatismes et au stress, des conduites alimentaires, de l’usage de substances, de la personnalité, neurocognitifs.",
-    AESP, saisie=multiple("+Troubles liés aux traumatismes", "+Troubles des conduites alimentaires", "+Troubles neurodéveloppementaux", "Troubles de l’humeur politique", "Névrose d’argent")))
+    AESP, saisie=multiple("+Troubles liés aux traumatismes", "+Troubles des conduites alimentaires", "+Troubles neurodéveloppementaux", "Troubles de la maturité affective", "Névrose d’argent")))
 C(Carte("clsm-a-cat3", "061-05", "maladies", "Limites catégorielles", "unique", 3,
     "Approche catégorielle : limite principale ?",
     ["Grande hétérogénéité entre patients"],

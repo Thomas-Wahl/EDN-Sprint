@@ -309,7 +309,7 @@ C(Carte("v70-008-04", "008-01", "maladies", "Discrimination", "unique", 5,
     ["Maladie mentale, handicap", "Étiquette"],
     "Diagnostic",
     "Stigmate : attribut qui jette un discrédit.",
-    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Stigmate", "Habitus", "Anomie", "Charisme")))
+    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Stigmate", "Habitus", "Anomie", "Préjugé")))
 C(Carte("v70-008-05", "008-01", "sante-publique", "Discrimination", "unique", 4,
     "Quelle autorité indépendante aide les victimes de discrimination ?",
     ["Défenseur des droits"],
@@ -450,7 +450,7 @@ C(Carte("v70-008-23", "008-01", "sante-publique", "Discriminations", "unique", 7
     ["Souvent non intentionnelle", "Effet cumulatif"],
     "Santé publique",
     "Exemple : « vous parlez bien français ».",
-    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Remarque blessante banalisée", "Coup porté sans lésion", "Insulte publique répétée", "Bousculade involontaire")))
+    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Remarque blessante banalisée", "Coup porté sans lésion", "Insulte publique répétée", "Refus d’embauche écrit")))
 C(Carte("v70-008-24", "008-01", "sante-publique", "Discriminations", "unique", 7,
     "Discrimination par association : qui en est victime ?",
     ["Le proche d’une personne visée"],
@@ -639,7 +639,7 @@ C(Carte("v71-008-25", "008-01", "mecanismes", "La norme du corps valide", "uniqu
     ["Corps « normal » pris pour modèle", "Aussi appelé capacitisme"],
     "Terme",
     "On dit aussi capacitisme.",
-    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Validisme", "Sexisme", "Élitisme", "Corporatisme")))
+    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Validisme", "Sexisme", "Élitisme", "Paternalisme")))
 C(Carte("v71-008-26", "008-03", "sante-publique", "Un appel fictif", "unique", 2,
     "Appels fictifs aux cabinets : quelle pratique illégale ont-ils révélée ?",
     ["Refus de patients à la C2S"],
@@ -681,7 +681,7 @@ C(Carte("v71-008-31", "008-03", "sante-publique", "Un petit traducteur", "unique
     ["Charge émotionnelle", "Pudeur des parents"],
     "Garanties",
     "L’enfant porte aussi une charge émotionnelle.",
-    ("Défenseur des droits · Discriminations et refus de soins, rapports 2019-2024", "https://www.defenseurdesdroits.fr"), saisie=unique("+Exactitude et confidentialité", "Rapidité et gratuité", "Politesse et écoute", "Cotation et traçabilité")))
+    ("Défenseur des droits · Discriminations et refus de soins, rapports 2019-2024", "https://www.defenseurdesdroits.fr"), saisie=unique("+Exactitude et confidentialité", "Rapidité et gratuité", "Consentement et traçabilité", "Cotation et traçabilité")))
 C(Carte("v71-008-32", "008-03", "mecanismes", "L’étiquette qui cache", "unique", 2,
     "Cancer découvert tard chez un patient psychotique : quel phénomène l’explique ?",
     ["Masquage diagnostique"],

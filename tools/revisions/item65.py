@@ -340,4 +340,4 @@ C(Carte("v71-065-12", "065-02", "signes", "Des voix discrètes", "unique", 3,
     ["Peu intenses", "Fonctionnement préservé"],
     "Hallucinations",
     "Si elles dominent, on pense à une schizophrénie.",
-    ("American Psychiatric Association · DSM-5-TR, Delusional disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+Rares et liées au thème", "Permanentes et bizarres", "Visuelles et colorées", "Hypnagogiques et joyeuses")))
+    ("American Psychiatric Association · DSM-5-TR, Delusional disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+Rares et liées au thème", "Permanentes et bizarres", "Visuelles et colorées", "Hypnagogiques seulement")))

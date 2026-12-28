@@ -229,7 +229,7 @@ C(Carte("tcut-w-prev-mel", "302-13", "sante-publique", "Prévention du mélanome
     ["UV artificiels", "Cancérogène", "Mineurs"],
     "Exposition artificielle",
     "Prévention du mélanome : éviter les coups de soleil (surtout dans l’enfance), les UV artificiels (cabines interdites aux mineurs, cancérogènes certains), photoprotection, autosurveillance et examen cutané des sujets à risque (phototype clair, nævus nombreux, antécédents).",
-    INCA, saisie=unique("+Cabines de bronzage", "Crème solaire", "Port d’un chapeau", "Exposition à l’ombre aux heures chaudes")))
+    INCA, saisie=unique("+Cabines de bronzage", "Crème solaire", "Autosurveillance de la peau", "Exposition à l’ombre aux heures chaudes")))
 C(Carte("tcut-w-princ", "302-01", "maladies", "Principales tumeurs cutanées", "single", 6,
     "Cancer cutané le plus fréquent ?",
     ["Carcinome basocellulaire"],

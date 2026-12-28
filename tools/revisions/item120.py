@@ -405,7 +405,7 @@ C(Carte("v70-120-02", "120-06", "prises-en-charge", "Décubitus", "unique", 5,
     ["Rétraction du triceps", "Mobilisation"],
     "Prise en charge",
     "Postures et arceau évitent la rétraction du triceps sural ; coussin sous le genou à éviter (flessum).",
-    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Attelle à angle droit", "Semelle compensée", "Chaussette serrée", "Coussin sous le genou")))
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Attelle à angle droit", "Semelle compensée", "Arceau de lit seul", "Coussin sous le genou")))
 
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-120-03", "120-01", "sante-publique", "Immobilisation", "unique", 7,

@@ -516,7 +516,7 @@ C(Carte("v69-311-02", "311-04", "scores", "Petite tumeur du rein", "unique", 6,
     "T1a : ≤ 4 cm ; T1b : 4 à 7 cm ; T2 : > 7 cm limité au rein ; T3 : extension à la graisse ou à la veine rénale.",
     ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+T1a", "T2", "T3a", "T4")))
 C(Carte("v69-311-03", "311-04", "signes", "Moment du saignement", "unique", 5,
-    "Hématurie d’un cancer du rein : à quel temps de la miction ?",
+    "Hématurie d’un cancer du rein : comment est-elle au cours de la miction ?",
     ["Totale"],
     ["Indolore", "Caillots possibles"],
     "Du début à la fin",

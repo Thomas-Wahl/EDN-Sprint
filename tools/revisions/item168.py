@@ -1078,7 +1078,7 @@ C(Carte("v71-168-35", "168-05", "etiologies", "Le bouton des vacances", "unique"
     ["Stick protecteur", "Fièvre, règles, stress aussi"],
     "Déclencheur",
     "La fièvre, les règles et le stress jouent aussi.",
-    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Soleil", "Altitude seule", "Fromage fondu", "Effort musculaire")))
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Soleil", "Altitude seule", "Déshydratation", "Effort musculaire")))
 C(Carte("v71-168-36", "168-05", "mecanismes", "Endormi dans un nerf", "unique", 1,
     "Entre deux boutons de fièvre : où se cache le virus herpès simplex 1 ?",
     ["Ganglion trigéminé"],
@@ -1148,7 +1148,7 @@ C(Carte("v71-168-45", "168-18", "prises-en-charge", "Travailler avec des tout-pe
     ["Petite enfance", "Sérologie négative"],
     "Professionnelle",
     "L’adolescent sans antécédent de varicelle est aussi concerné.",
-    ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+L’infirmière de crèche", "La comptable", "La bibliothécaire", "La jardinière municipale")))
+    ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+L’infirmière de crèche", "La comptable", "La secrétaire médicale", "La jardinière municipale")))
 C(Carte("v71-168-46", "168-18", "prises-en-charge", "Deux piqûres après soixante-cinq ans", "unique", 2,
     "Zona : quelle est la règle actuelle de prévention après 65 ans ?",
     ["Vaccin recombinant en deux doses"],

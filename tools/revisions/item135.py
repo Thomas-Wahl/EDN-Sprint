@@ -1045,7 +1045,7 @@ C(Carte("v71-135-04", "135-02", "scores", "Mots plutôt que chiffres", "unique",
     ["Absente, faible, modérée, intense", "Sujet âgé"],
     "Réponse",
     "Elle dépanne quand l’échelle numérique est mal comprise.",
-    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Un mot", "Un chiffre", "Un visage", "Une couleur")))
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Un mot", "Un chiffre", "Un visage", "Une durée")))
 C(Carte("v71-135-05", "135-02", "seuils", "Baisse qui compte", "unique", 5,
     "Quelle baisse d’intensité fait juger un antalgique utile ?",
     ["30 %"],
@@ -1346,7 +1346,7 @@ C(Carte("v71-135-47", "135-01", "sante-publique", "Souffrir n’est pas une fata
     ["Information et évaluation", "CLUD"],
     "Statut",
     "Le code dit : prévenue, évaluée, prise en compte et traitée.",
-    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Droit du patient", "Faveur du médecin", "Option payante", "Règle de politesse")))
+    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Droit du patient", "Faveur du médecin", "Option payante", "Recommandation sans valeur légale")))
 C(Carte("v71-135-48", "135-08", "medicaments", "Deux portes d’entrée", "unique", 6,
     "Paracétamol et AINS prescrits ensemble : comment qualifier cette analgésie ?",
     ["Multimodale"],

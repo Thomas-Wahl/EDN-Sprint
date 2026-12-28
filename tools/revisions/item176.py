@@ -933,7 +933,7 @@ C(Carte("v70-176-09", "176-17", "signes", "Réhydratation", "unique", 5,
     ["Dernier relevé connu", "En %"],
     "Sémiologie",
     "< 5 % légère, 5-10 % modérée, > 10 % sévère.",
-    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Perte de poids", "Soif", "Couleur des selles", "Pouls")))
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Perte de poids", "Soif", "Nombre de selles", "Pouls")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-176-10", "176-11", "medicaments", "Réhydratation", "unique", 3,
@@ -1528,7 +1528,7 @@ C(Carte("v71-176-59", "176-01", "signes", "Pas seulement compter", "unique", 1,
     ["Molle", "Liquide"],
     "Critère",
     "Trois selles moulées par jour ne font pas une diarrhée.",
-    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+La consistance", "La couleur", "L’odeur", "L’horaire")))
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+La consistance", "La présence de gaz", "L’odeur", "L’horaire")))
 C(Carte("v71-176-60", "176-15", "sante-publique", "Déclarer sans attendre", "unique", 1,
     "Toxi-infection alimentaire collective : quelle preuve n’est pas requise avant déclaration ?",
     ["Une confirmation microbiologique"],
@@ -1577,7 +1577,7 @@ C(Carte("v71-176-66", "176-17", "prises-en-charge", "Quand la bouche ne suffit p
     ["Vomissements incoercibles", "Léthargie"],
     "Motif",
     "Une perte de poids de 10 % ou plus en est un autre motif.",
-    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+L’échec de la SRO", "La fièvre isolée", "La couleur verte des selles", "L’âge de plus de 2 ans")))
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+L’échec de la SRO", "La fièvre isolée", "Le nombre de couches salies", "L’âge de plus de 2 ans")))
 C(Carte("v71-176-67", "176-17", "prises-en-charge", "Par le nez plutôt que la veine", "unique", 7,
     "SRO refusé par un enfant de 14 mois encore conscient : quel matériel utiliser ?",
     ["Une sonde nasogastrique"],
@@ -1633,4 +1633,4 @@ C(Carte("v71-176-74", "176-16", "seuils", "Huit pour cent du poids", "unique", 6
     ["Âge inférieur à 3 mois", "Réhydratation surveillée"],
     "Lieu",
     "Au-delà de 10 %, la déshydratation est sévère.",
-    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+À l’hôpital, rapidement", "À domicile avec du riz", "Chez le pédiatre dans trois jours", "Au cabinet infirmier")))
+    ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+À l’hôpital, rapidement", "À domicile, contrôle le lendemain", "Chez le pédiatre dans trois jours", "Au cabinet infirmier")))

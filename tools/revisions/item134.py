@@ -504,7 +504,7 @@ C(Carte("v70-134-07", "134-10", "signes", "Douleur", "unique", 7,
     ["Cris, refus de soins, repli", "Test antalgique"],
     "Sémiologie",
     "Globe vésical et fécalome à chercher.",
-    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Trouble récent du comportement", "Couleur des yeux", "Mémoire ancienne", "Accent")))
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Trouble récent du comportement", "Ralentissement ancien de la marche", "Mémoire ancienne", "Accent")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-134-08", "134-02", "mecanismes", "Douleur", "unique", 7,

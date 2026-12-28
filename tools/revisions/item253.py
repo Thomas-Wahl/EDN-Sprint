@@ -668,7 +668,7 @@ C(Carte("obes-l3-ali1", "253-10", "prises-en-charge", "Obésité : évaluation a
     ["Repas", "Poids"],
     "Évaluation",
     "Évaluation des habitudes alimentaires : rythme des repas, prises extra-prandiales (grignotage), taille des portions, densité énergétique, boissons sucrées et alcool, rapport émotionnel à l’alimentation ; l’hyperphagie boulimique (binge eating disorder : épisodes récurrents de consommation d’une grande quantité de nourriture avec perte de contrôle, sans comportement compensatoire) doit être recherchée car elle modifie la prise en charge et constitue une contre-indication relative à la chirurgie si non stabilisée.",
-    HAS, saisie=multiple("+Prises extra-prandiales", "+Taille des portions", "+Hyperphagie boulimique", "Dosage de la leptine", "Couleur des yeux")))
+    HAS, saisie=multiple("+Prises extra-prandiales", "+Taille des portions", "+Hyperphagie boulimique", "Dosage de la leptine", "Groupe sanguin")))
 
 # --- couverture 2026-12 (vague 46) ---
 C(Carte("obes-n3-reb1", "253-04", "signes", "Rebond d’adiposité précoce", "unique", 2,
@@ -686,7 +686,7 @@ C(Carte("obes-o3-ali1", "253-10", "signes", "Obésité : évaluation alimentaire
     ["Alimentation", "Poids"],
     "Évaluation",
     "Évaluation des habitudes alimentaires : rythme et structure des repas, prises extra-prandiales (grignotage), densité énergétique, boissons sucrées, les sensations de faim et de satiété, restriction cognitive ; l’hyperphagie boulimique (binge eating disorder) associe des épisodes récurrents de consommation d’une grande quantité de nourriture avec perte de contrôle, doit être recherchée car elle modifie la prise en charge et constitue une contre-indication relative à la chirurgie si non stabilisée.",
-    HAS, saisie=multiple("+Prises extra-prandiales", "+Boissons sucrées", "+Sensations de faim et de satiété", "+Crises d’hyperphagie", "Groupe sanguin", "Couleur des yeux")))
+    HAS, saisie=multiple("+Prises extra-prandiales", "+Boissons sucrées", "+Sensations de faim et de satiété", "+Crises d’hyperphagie", "Groupe sanguin", "Rang dans la fratrie")))
 
 # --- couverture 2026-12 (vague 50) ---
 C(Carte("obes-r3-obj1", "253-11", "prises-en-charge", "Obésité : objectif de perte de poids", "unique", 2,

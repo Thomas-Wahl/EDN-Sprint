@@ -532,7 +532,7 @@ C(Carte("v71-284-17", "284-02", "signes", "Plus souvent, ou moins", "unique", 2,
     ["Un jour par semaine", "Trois mois"],
     "Critère",
     "Un aspect différent et le lien à la défécation sont les deux autres.",
-    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Une fréquence des selles modifiée", "Une couleur des urines modifiée", "Un goût modifié", "Une tension artérielle modifiée")))
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Une fréquence des selles modifiée", "Un appétit modifié", "Un goût modifié", "Une tension artérielle modifiée")))
 C(Carte("v71-284-18", "284-02", "signes", "Soulagé en sortant", "unique", 2,
     "Intestin irritable : à quel acte la douleur est-elle liée selon Rome IV ?",
     ["À la défécation"],
@@ -553,7 +553,7 @@ C(Carte("v71-284-20", "284-08", "prises-en-charge", "Une aide pour la tête et l
     ["Hypnose", "Axe cerveau-intestin"],
     "Principe",
     "On y recourt après l’échec des traitements de première ligne.",
-    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Thérapies cognitivo-comportementales", "Cure thermale annuelle", "Jeûne hebdomadaire", "Lavements quotidiens")))
+    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Thérapies cognitivo-comportementales", "Jeûne prolongé", "Jeûne hebdomadaire", "Lavements quotidiens")))
 C(Carte("v71-284-21", "284-01", "scores", "Bristol au bout de l’échelle", "unique", 6,
     "SII diarrhéique : quelle part des selles doit être liquide ou molle ?",
     ["Plus de 25 %"],

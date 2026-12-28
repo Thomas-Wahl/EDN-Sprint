@@ -278,7 +278,7 @@ C(Carte("somm-w-prev", "110-07", "prises-en-charge", "Prévention des troubles d
     ["Rituel", "Autonomie", "Endormissement"],
     "Conditionnement",
     "Prévention chez l’enfant : rituel du coucher, coucher l’enfant éveillé dans son lit, horaires réguliers, pas d’écran dans la chambre, alternance jour-nuit marquée.",
-    PED, saisie=unique("+Coucher éveillé dans son lit", "Endormir dans les bras", "Biberon au lit", "Télévision allumée dans la chambre")))
+    PED, saisie=unique("+Coucher éveillé dans son lit", "Endormir dans les bras", "Biberon au lit", "Tétée à chaque réveil")))
 C(Carte("somm-w-insom", "110-10", "prises-en-charge", "Règles contre l’insomnie", "single", 6,
     "Insomnie chronique : règle de contrôle du stimulus ?",
     ["Se lever si l’éveil dure"],
@@ -1191,14 +1191,14 @@ C(Carte("v71-110-16", "110-03", "prises-en-charge", "Lumière bleue", "unique", 
     ["Lumière bleue", "Téléphone hors de la chambre"],
     "Conseil",
     "La lumière bleue retarde la sécrétion de mélatonine.",
-    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Les arrêter avant le coucher", "Baisser seulement le son", "Changer la couleur de la coque", "Dormir avec la télévision")))
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Les arrêter avant le coucher", "Baisser seulement le son", "Réduire la taille des caractères", "Les utiliser en mode nuit")))
 C(Carte("v71-110-17", "110-03", "mecanismes", "Mélatonine retardée", "unique", 1,
     "Quel objet du quotidien freine la mélatonine avec sa lumière bleue ?",
     ["Écran"],
     ["Téléphone", "Rétine"],
     "Objet",
     "Son usage au lit décale l’horloge interne.",
-    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Écran", "Radio-réveil éteint", "Livre en papier", "Bougie")))
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Écran", "Radio-réveil éteint", "Livre en papier", "Ventilateur")))
 C(Carte("v71-110-18", "110-23", "scores", "Quand les amygdales se touchent", "unique", 1,
     "Amygdales de l’enfant qui se touchent presque : quel grade de Friedman ?",
     ["Grade 4"],
@@ -1247,7 +1247,7 @@ C(Carte("v71-110-24", "110-22", "signes", "Turbulent plutôt que somnolent", "un
     ["Somnolence rare à cet âge", "Résultats en baisse"],
     "Signe",
     "Contrairement à l’adulte, il est rarement somnolent.",
-    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hyperactivité, troubles de l’attention", "Mutisme, repli sur soi", "Vols, mensonges répétés", "Tics vocaux, compulsions")))
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hyperactivité, troubles de l’attention", "Mutisme, repli sur soi", "Refus de parler à l’école", "Tics vocaux, compulsions")))
 C(Carte("v71-110-25", "110-15", "signes", "Le mètre ruban autour du col", "unique", 2,
     "Ronfleur somnolent : quelle mesure au ruban, en plus de l’IMC, fait craindre des apnées ?",
     ["Tour de cou élevé"],
@@ -1359,7 +1359,7 @@ C(Carte("v71-110-40", "110-07", "prises-en-charge", "Dans une gigoteuse", "uniqu
     ["Matelas ferme", "Rien dans le lit"],
     "Équipement",
     "On le couche toujours sur le dos.",
-    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Une turbulette", "Un édredon", "Un oreiller plat", "Un drap serré")))
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Une turbulette", "Un drap et une couverture", "Un oreiller plat", "Un drap serré")))
 C(Carte("v71-110-41", "110-07", "prises-en-charge", "À portée de bras", "unique", 2,
     "Couchage du nourrisson : où placer son lit les six premiers mois ?",
     ["Dans la chambre des parents"],

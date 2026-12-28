@@ -395,7 +395,7 @@ C(Carte("v71-143-15", "143-03", "prises-en-charge", "Avant la maladie", "unique"
     ["Activités du quotidien", "Un mois plus tôt"],
     "Critère",
     "L’âge seul ne doit pas décider.",
-    ("SRLF · Limitation et arrêt des traitements en réanimation adulte, actualisation des recommandations (2010) ; loi n° 2016-87 du 2 février 2016", "https://www.srlf.org"), saisie=unique("+Autonomie", "Religion", "Profession passée", "Niveau d’études")))
+    ("SRLF · Limitation et arrêt des traitements en réanimation adulte, actualisation des recommandations (2010) ; loi n° 2016-87 du 2 février 2016", "https://www.srlf.org"), saisie=unique("+Autonomie", "Lieu de naissance", "Profession passée", "Niveau d’études")))
 C(Carte("v71-143-16", "143-02", "prises-en-charge", "Quand continuer n’a plus de sens", "unique", 2,
     "Arrêt cardiaque récupéré, réanimation poursuivie malgré tout : quel état rend cela déraisonnable ?",
     ["Coma post-anoxique de pronostic catastrophique"],

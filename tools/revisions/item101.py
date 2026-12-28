@@ -1432,7 +1432,7 @@ C(Carte("v71-101-29", "101-07", "signes", "Pleurer devant l’assiette", "unique
     ["Repas", "Repousse nerveuse aberrante"],
     "Séquelle",
     "C’est une réinnervation aberrante, traitée parfois par toxine botulique.",
-    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Crocodile", "Chouette", "Éléphant", "Tortue")))
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Crocodile", "Requin", "Dauphin", "Tortue")))
 C(Carte("v71-101-30", "101-07", "signes", "Un geste en entraîne un autre", "unique", 2,
     "Mouvement involontaire accompagnant un mouvement volontaire du visage : quel terme ?",
     ["Syncinésie"],

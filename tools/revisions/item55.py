@@ -610,7 +610,7 @@ C(Carte("v70-055-11", "055-04", "signes", "Développement", "unique", 7,
     ["Quelques secondes d’équilibre", "Dyspraxie possible"],
     "Sémiologie",
     "Bilan psychomoteur.",
-    ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Ne tient pas à cloche-pied", "Ne nage pas", "Ne fait pas ses lacets seul", "Ne sait pas patiner")))
+    ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Ne tient pas à cloche-pied", "Ne nage pas", "Ne fait pas ses lacets seul", "Ne saute pas à la corde")))
 C(Carte("v70-055-12", "055-05", "sante-publique", "Développement", "unique", 7,
     "Jusqu’à quel âge le lait infantile de croissance est-il conseillé ?",
     ["3 ans"],
@@ -717,7 +717,7 @@ C(Carte("v71-055-09", "055-04", "signes", "L’équilibre de grande section", "u
     ["Test au cabinet", "Bilan psychomoteur"],
     "Incapacité",
     "Un trouble du développement de la coordination peut s’annoncer ainsi.",
-    ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Ne tient pas à cloche-pied", "Ne saute pas à la corde", "Ne roule pas sans petites roues", "Ne jongle pas à trois balles")))
+    ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Ne tient pas à cloche-pied", "Ne saute pas à la corde", "Ne roule pas sans petites roues", "Ne marche pas sur une poutre")))
 C(Carte("v71-055-10", "055-05", "mecanismes", "Encore des couches la nuit", "unique", 1,
     "Sommeil et propreté de l’enfant : à quel âge les nuits sèches ?",
     ["Vers 3 à 4 ans"],

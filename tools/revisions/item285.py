@@ -816,7 +816,7 @@ C(Carte("v71-285-20", "285-17", "prises-en-charge", "Une bouchée de trop", "uni
     ["Diététicien", "Anticorps persistants"],
     "Cause",
     "Les écarts sont souvent involontaires.",
-    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Une mauvaise observance", "Une allergie au riz", "Une résistance génétique", "Un excès de lait")))
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Une mauvaise observance", "Une allergie au lait", "Une résistance génétique", "Un excès de lait")))
 C(Carte("v71-285-21", "285-17", "complications", "Deux ans après", "unique", 2,
     "Régime sans gluten bien suivi : que montrent les biopsies de contrôle ?",
     ["Une repousse villositaire"],

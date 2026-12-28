@@ -2048,7 +2048,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 
 @ r61-v70-lca-05
 = L’investigateur n’impose aucune exposition : comment qualifier l’étude ? ⇒ Observationnelle
-~ Étude sans intervention du chercheur : quel adjectif ?
+~ Étude sans intervention du chercheur : comment la nommer ?
 ~ Cohorte et cas-témoins : dans quelle grande famille ?
 - Quasi expérimentale / Factorielle / Croisée
 ~ Le chercheur recueille sans rien prescrire : de quel type d’étude s’agit-il ?
@@ -2101,7 +2101,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = Où comparer les caractéristiques initiales des deux groupes ? ⇒ Tableau 1
 ~ Quel élément de l’article décrit les patients à l’inclusion ?
 ~ Doute sur l’équilibre des bras pour l’âge et le diabète : où regarder ?
-- Remerciements / Introduction / Annexe des auteurs
+- Introduction / Annexe des auteurs
 ~ Groupes comparables à l’inclusion ? Quel élément des résultats permet de le vérifier ?
 
 @ r61-v70-lca-102
@@ -2178,7 +2178,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 @ r61-v70-lca-111
 = Distribution normale : quelle part entre − 2 et + 2 écarts-types ? ⇒ Environ 95 %
 ~ Quelle proportion de sujets sains est dans l’intervalle de référence ?
-~ Norme biologique construite sur la moyenne ± 2 écarts-types : qui est « normal » ?
+~ Norme biologique construite sur la moyenne ± 2 écarts-types : quelle part est « normale » ?
 - Environ 5 % / Environ 30 % / Environ 60 %
 ~ Courbe en cloche : quelle proportion entre les deux bornes à deux écarts-types ?
 
@@ -2320,7 +2320,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = Où lire le calcul du nombre de sujets nécessaires ? ⇒ Méthodes
 ~ Effectif prévu et puissance : quelle section les donne ?
 ~ Dans quelle section trouver la justification de l’effectif ?
-- Conclusion / Remerciements / Bibliographie
+- Conclusion / Bibliographie
 ~ Lecteur qui veut vérifier la puissance prévue : quelle partie de l’article ouvrir ?
 ~ Puissance à 80 %, risque alpha à 5 % : dans quelle partie l’écrit-on ?
 
@@ -2356,7 +2356,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = « Effet boule de neige » vers l’avant : que cherche-t-on ? ⇒ Les articles qui citent l’étude
 ~ Quelles publications trouve-t-on par la recherche de citations prospective ?
 ~ Article clé de 2015, on veut sa suite : que suit-on ?
-- Les brouillons / Les brevets expirés / Les erreurs corrigées
+- Les articles rétractés / Les brevets expirés / Les erreurs corrigées
 ~ « Cité par » sous une publication : que trouve-t-on en cliquant ?
 
 @ r61-v70-lca-135
@@ -2693,7 +2693,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Critère quantitatif très dispersé : quel effet sur le nombre de sujets ?
 ~ Quel effet de l’écart-type sur la taille de l’essai ?
 - Il est divisé par dix / Il devient impair / Il ne dépend que de l’alpha
-~ Mesures très variables d’un patient à l’autre : combien de sujets faut-il inclure ?
+~ Mesures très variables d’un patient à l’autre : que devient l’effectif nécessaire ?
 
 @ r61-v70-lca-36
 = Passer la puissance de 80 à 90 % : quel effet sur l’effectif ? ⇒ Il augmente
@@ -2766,9 +2766,9 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Verriers exposés à un solvant peu utilisé : quel type d’étude ?
 
 @ r61-v70-lca-46
-= Quel plan mesure la prévalence d’une maladie ? ⇒ Transversale
-~ Combien d’asthmatiques aujourd’hui en France : quel plan ?
-~ Quel plan photographie une population à un moment donné ?
+= Quelle étude mesure la prévalence d’une maladie ? ⇒ Transversale
+~ Combien d’asthmatiques aujourd’hui en France : quelle étude ?
+~ Quelle étude photographie une population à un moment donné ?
 - Essai randomisé / Croisé / Par paliers
 ~ Sondage national un jour donné sur le diabète : quel type d’étude ?
 
@@ -3041,7 +3041,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = Annoncer « risque divisé par deux » de 2 à 1 pour mille : quel défaut ? ⇒ Risque absolu caché
 ~ Publicité « − 50 % d’infarctus » : que manque-t-il ?
 ~ Quelle information omise rend un bénéfice trompeur ?
-- Âge des auteurs / Couleur du graphique / Nom de la revue
+- Âge des auteurs / Effectif trop grand / Test bilatéral
 ~ « Deux fois moins de décès », de 2 à 1 pour mille : où est le piège ?
 ~ « Réduit le risque de moitié », dit la brochure : que tait-elle ?
 
@@ -3085,7 +3085,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = Critère de substitution : que doit-il prédire pour être valide ? ⇒ Un bénéfice clinique
 ~ À quelle condition un marqueur biologique peut-il remplacer un événement ?
 ~ L’HbA1c baisse, les infarctus restent inconnus : que faut-il avoir démontré ?
-- La bonne humeur du patient / L’aveugle / Un effet immédiat
+- La satisfaction du patient / L’aveugle / Un effet immédiat
 ~ Tension abaissée ou infarctus évités : que doit garantir le critère intermédiaire ?
 ~ Antiarythmique qui supprime les extrasystoles : que faut-il prouver pour l’adopter ?
 ~ Remplacer les décès par un marqueur sanguin : quelle preuve exiger d’abord ?
@@ -3505,7 +3505,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Coefficient kappa égal à 0 : que signifie-t-il ? ⇒ Accord dû au hasard
 ~ Quel accord traduit un kappa nul ?
 ~ Deux dermatologues classent cent nævus, kappa à 0,02 : que dire de leur accord ?
-- Accord très bon / Erreur de calcul / Juges identiques
+- Accord très bon / Erreur de calcul
 ~ Deux radiologues, kappa proche de zéro : comment qualifier leur concordance ?
 
 @ r61-v71-lca-15
@@ -3758,7 +3758,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ « NNT = 30 » : quelle information indispensable réclamer ?
 ~ NNT de 40 dans un essai, 60 dans l’autre : que vérifier avant de comparer ?
 - Le facteur d’impact / Le nombre de pages / Le pays
-~ Traiter combien de personnes, certes, mais avec quelle autre donnée à côté ?
+~ Un nombre de sujets à traiter est publié : quelle donnée doit l’accompagner ?
 
 @ r61-v71-lca-51
 = Risque relatif de 1,3 : comment le traduire en pourcentage ? ⇒ Risque augmenté de 30 %
@@ -3946,7 +3946,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Essai comparatif de 3 000 malades avant l’AMM : quel but ? ⇒ Prouver l’efficacité
 ~ Dernière étape avant la demande d’AMM : que cherche-t-on ?
 ~ Multicentrique, double aveugle, critère clinique, 40 hôpitaux : quel but poursuit l’essai ?
-- Fixer le prix / Repérer les effets rares / Choisir le nom
+- Fixer le prix / Repérer les effets rares / Choisir la dose
 ~ Quel est le but d’un essai de phase III ?
 
 @ r61-v71-lca-78
@@ -4394,7 +4394,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Mêmes soins et mêmes mesures dans les deux bras : que préserve l’aveugle ? ⇒ La comparabilité
 ~ Ce que la randomisation a créé, l’insu le maintient : quoi ?
 ~ Investigateur qui devine le bras et surveille davantage certains patients : que perd-on ?
-- La légalité / La représentativité / La ponctualité
+- La légalité / La représentativité
 ~ À quoi sert l’aveugle une fois les groupes constitués ?
 
 @ r61-v71-lca-142
@@ -4499,7 +4499,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Nouvel anticoagulant dans la phlébite : contre quoi le tester ? ⇒ Traitement de référence
 ~ Que prendre comme contrôle quand un soin efficace existe ?
 ~ Nouvel antibiotique pour la pneumonie : quel comparateur choisir ?
-- Homéopathie / Observation seule / Vitamine C
+- Observation seule / Vitamine C
 ~ Placebo contraire à l’éthique : que donner au bras contrôle ?
 
 @ r61-v71-lca-157
@@ -4573,11 +4573,11 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Critère principal survenant souvent : quel avantage pour l’effectif ?
 
 @ r61-v71-lca-167
-= Suivre des femmes qui ont choisi elles-mêmes leur contraception : quel genre d’étude ? ⇒ Observationnelle
-~ Le chercheur regarde sans rien imposer : quel genre d’étude ?
-~ Suivi de marathoniens et de sédentaires, sans consigne donnée : quel genre d’étude ?
+= Suivre des femmes qui ont choisi elles-mêmes leur contraception : quelle étude ? ⇒ Observationnelle
+~ Le chercheur regarde sans rien imposer : quelle étude ?
+~ Suivi de marathoniens et de sédentaires, sans consigne donnée : quelle étude ?
 - Interventionnelle / Factorielle / Adaptative
-~ Cohorte de fumeurs et de non-fumeurs suivie sans consigne : quel genre d’étude ?
+~ Cohorte de fumeurs et de non-fumeurs suivie sans consigne : quelle étude ?
 
 @ r61-v71-lca-168
 = « Les écrans favorisent-ils la myopie ? » Quel type de question ? ⇒ Étiologique
@@ -4674,14 +4674,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Soupçon de biais de publication : quelle source consulter ? ⇒ Registre d’essais
 ~ Où repérer une étude terminée mais jamais parue ?
 ~ Méta-analyse de cinq études toutes favorables : où chercher les manquantes ?
-- Annuaire hospitalier / Manuel de référence / Réseau social
+- Résumés de congrès non publiés / Manuel de référence / Réseau social
 ~ Études négatives restées dans un tiroir : où retrouver leur trace ?
 
 @ r61-v71-lca-182
 = Thèses, rapports et congrès oubliés d’une revue : quelles sources manquent ? ⇒ Littérature grise
 ~ Quel nom porte ce qui circule hors des éditeurs scientifiques ?
 ~ Rapport de la HAS et poster de congrès dans une bibliographie : quel type de sources ?
-- Presse grand public / Archives nationales / Livres scolaires
+- Presse grand public / Archives nationales
 ~ Thèses, rapports, résumés de congrès : sous quel nom les regroupe-t-on ?
 
 @ r61-v71-lca-183
@@ -4737,7 +4737,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Critères d’inclusion et tests statistiques : quelle partie de l’article ? ⇒ Méthodes
 ~ Quelle section permet de refaire l’étude à l’identique ?
 ~ Lecteur cherchant comment les patients ont été tirés au sort : quelle section ?
-- Résumé / Références / Remerciements
+- Résumé / Références
 ~ Critère de jugement et calcul d’effectif : dans quelle section les trouver ?
 
 @ r61-v71-lca-191
@@ -5122,7 +5122,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = « Moitié moins de cancers », 2 cas au lieu de 4 pour dix mille : que cache-t-on ? ⇒ Le risque absolu
 ~ Que cache une réduction relative annoncée seule ?
 ~ « − 50 % » en gros titre, événement rarissime : quelle donnée réclamer ?
-- Le grade de l’auteur / La couleur du placebo / Le nombre de pages
+- Le grade de l’auteur / La durée de recrutement / Le nombre de pages
 ~ Publicité ne donnant qu’un pourcentage de réduction : quel chiffre manque au lecteur ?
 
 @ r61-v71-lca-246
@@ -5276,7 +5276,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = NNT de 20 : quelle précision change toute sa portée ? ⇒ La durée de suivi
 ~ Quelle précision doit accompagner tout nombre de sujets à traiter ?
 ~ Deux NNT de 30, à six mois et à cinq ans : quel élément les sépare ?
-- La couleur du comprimé / La revue / Le statisticien
+- Le nombre de centres / La revue / Le statisticien
 ~ « Il faut en traiter 40 », dit la publicité : quelle précision exiger aussitôt ?
 
 @ r61-v71-lca-268
@@ -5549,7 +5549,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = « 80 % de mes patients guérissent » : que manque-t-il pour conclure ? ⇒ Un groupe contrôle
 ~ Qu’est-ce qui montre l’évolution sans le traitement ?
 ~ Rhume guéri en sept jours sous tisane chez cent patients : que manque-t-il ?
-- Un cofinancement / Un titre anglais / Un critère secondaire
+- Un cofinancement / Un comité de lecture / Un critère secondaire
 ~ Série de malades traités, tous améliorés : quel élément fait défaut ?
 
 @ r61-v71-lca-307
@@ -5658,11 +5658,11 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Moins de la moitié des patients sont décédés : que dire de la survie médiane ?
 
 @ r61-v71-lca-322
-= Patiente vue en mai, vivante, étude arrêtée en juin : quel statut ? ⇒ Censurée
-~ Quel statut a un malade vivant à la date de point ?
-~ Homme perdu de vue après un an sans récidive : quel statut dans Kaplan-Meier ?
+= Patiente vue en mai, vivante, étude arrêtée en juin : comment est sa donnée ? ⇒ Censurée
+~ Malade vivant à la date de point : comment est sa donnée ?
+~ Homme perdu de vue sans récidive : comment est sa donnée dans Kaplan-Meier ?
 - Récidivante / Appariée / Répondeuse
-~ Petit trait vertical sur une courbe de survie : quel statut du patient ?
+~ Petit trait vertical sur une courbe de survie : quelle donnée signale-t-il ?
 
 @ r61-v71-lca-323
 = Tension moyenne sous quatre régimes différents : quel test global ? ⇒ ANOVA
@@ -6267,11 +6267,11 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Recruter davantage pour atteindre 90 % de puissance : quelle erreur reste possible ?
 
 @ r61-v71-lca-409
-= Courbe de survie : quel statut pour un sujet sans événement à la date de point ? ⇒ Censurée
-~ Quel statut un petit trait vertical signale-t-il sur une courbe de survie ?
+= Courbe de survie, sujet sans événement à la date de point : comment est sa donnée ? ⇒ Censurée
+~ Quelle observation un petit trait vertical signale-t-il sur une courbe de survie ?
 ~ Suivie huit mois, en pleine forme quand l’étude ferme : comment la coder ?
 - Guérie / Randomisée / Contaminée
-~ Observation arrêtée avant tout événement : quel adjectif emploie le statisticien ?
+~ Observation arrêtée avant tout événement : comment la nomme le statisticien ?
 
 @ r61-v71-lca-410
 = Que chiffre l’indice de fragilité d’un essai positif ? ⇒ Événements suffisant à perdre la significativité
@@ -6550,7 +6550,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Signature d’un article biomédical : où figure en général le directeur du laboratoire ? ⇒ La dernière
 ~ Quelle place reste au directeur quand la première va à qui a fait le travail ?
 ~ Doctorante, deux internes, ingénieure, professeur : où écrit-on ce professeur ?
-- La troisième / L’avant-première / Dans les remerciements
+- La troisième / L’avant-première
 ~ Liste de huit auteurs : à quel rang cherche-t-on le responsable de l’équipe ?
 
 @ r61-v71-lca-450
@@ -6690,7 +6690,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Pour quel sujet préférer l’entretien individuel au focus group ? ⇒ Vécu d’un avortement
 ~ Intimité, confidentialité : quel sujet ?
 ~ La participante ne parlerait pas devant dix inconnus : quel thème l’explique ?
-- Goûts pour une application / Avis sur une affiche / Usage d’un parking
+- Avis sur un dépliant / Avis sur une affiche / Avis sur un horaire
 ~ Thème sensible en recherche qualitative : lequel impose le tête-à-tête ?
 
 @ r61-v71-lca-470
@@ -6767,7 +6767,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Évaluation d’un algorithme d’IA diagnostique : quelles données réserver à l’étape finale ? ⇒ Un jeu de test distinct
 ~ Fuite de données, surapprentissage : quelle règle ?
 ~ Les mêmes images ont servi à apprendre et à noter : qu’aurait-il fallu ?
-- Un jeu réduit à dix images / Un jeu annoté par la machine / Un jeu publicitaire
+- Un jeu réduit à dix images / Un jeu annoté par la machine / Le jeu d’entraînement
 ~ Comment éviter de surestimer un modèle d’apprentissage ?
 
 @ r61-v71-lca-481
@@ -6872,7 +6872,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Effet Hawthorne : d’où vient le changement de comportement ? ⇒ Un changement dû à l’observation
 ~ Usine, hygiène des mains : d’où vient ce phénomène ?
 ~ L’auditeur entre, tout le monde se lave les mains : quel mécanisme ?
-- Un changement dû au salaire / Un changement dû au hasard seul / Un changement dû à la maladie
+- Un changement dû au hasard seul / Un changement dû à la maladie
 ~ Soignants plus rigoureux pendant l’audit : comment l’expliquer ?
 
 @ r61-v71-lca-496
@@ -6998,7 +6998,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Restituer le résultat d’un essai : que préciser à part l’effet et ses limites ? ⇒ La population étudiée
 ~ Qui, critères d’inclusion : que préciser ?
 ~ « Le traitement réduit les récidives » : que manque-t-il à cette phrase ?
-- Le nombre de pages / Le délai de relecture / Le logo du promoteur
+- Le nombre de pages / Le délai de relecture / Le nom des investigateurs
 ~ Résumer un article à un collègue : par quoi commencer ?
 
 @ r61-v71-lca-514
@@ -7124,21 +7124,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Registre d’essais : quelle manœuvre permet-il de détecter ? ⇒ Un changement de critère principal
 ~ ClinicalTrials.gov, avant l’inclusion : quelle manœuvre ?
 ~ Registre : mortalité ; article : douleur : que vient-on de découvrir ?
-- Un changement de logo / Une fusion d’hôpitaux / Un retard de traduction
+- Un changement d’investigateur / Une fusion d’hôpitaux / Un retard de traduction
 ~ Enregistrement préalable : que compare le lecteur soupçonneux ?
 
 @ r61-v71-lca-532
 = Revue prédatrice : comment recrute-t-elle ses auteurs ? ⇒ Des sollicitations par courriel
 ~ Flatteries, publication en trois jours : quelle méthode ?
 ~ « Cher éminent docteur, soumettez avant vendredi » : quel procédé reconnaître ?
-- Une petite annonce / Une bourse doctorale / Un jury de pairs
+- Une petite annonce / Une bourse doctorale / Un appel d’offres public
 ~ Journal douteux : quel premier contact doit alerter ?
 
 @ r61-v71-lca-533
 = Étapes de publication d’un article : qui évalue le manuscrit avant les pairs ? ⇒ L’éditeur
 ~ Rejet immédiat, adéquation à la revue : qui juge ?
 ~ Refus en 48 heures sans aucun commentaire d’expert : qui a tranché ?
-- Le comité d’éthique / Le financeur / Le bibliothécaire
+- Le comité d’éthique / Le financeur / Le statisticien
 ~ Étapes d’une publication : qui décide d’envoyer le texte aux experts ?
 
 @ r61-v71-lca-534
@@ -7349,7 +7349,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comprimés identiques, placebo : qui ignore le traitement ?
 ~ Ni l’un en avalant, ni l’autre en examinant ne connaît la boîte : qui sont-ils ?
 - Le pharmacien seul / La famille et le voisin / Le comité d’éthique
-~ Double insu : à combien de personnes et lesquelles cache-t-on le bras ?
+~ Double insu : à qui cache-t-on le bras ?
 
 @ r61-v71-lca-564
 = Objectif principal : quand doit-il être fixé ? ⇒ Avant le début de l’étude
@@ -7362,14 +7362,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Objectif principal d’une étude : que fonde-t-il ? ⇒ Le calcul du nombre de sujets
 ~ Effet attendu, puissance : que détermine-t-il ?
 ~ Mortalité ou douleur ? Le statisticien attend la réponse : pour faire quoi ?
-- La date du congrès / La couleur des comprimés / La liste des relecteurs
+- La date du congrès / L’ordre des signataires / La liste des relecteurs
 ~ Critère principal choisi : quelle opération devient possible ?
 
 @ r61-v71-lca-566
 = Quelle bibliothèque est la référence des revues systématiques ? ⇒ La Cochrane Library
 ~ Méta-analyses, protocoles publiés : quelle base ?
 ~ Une synthèse déjà faite sur le zinc et le rhume : où la chercher en premier ?
-- Wikipédia / ORCID / Zotero
+- EMBASE / ORCID / Zotero
 ~ Trouver une revue de haute qualité : quelle source consulter en premier ?
 
 @ r61-v71-lca-567
@@ -7481,7 +7481,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 = Revues systématiques des soins de santé : quelle source consulter d’abord ? ⇒ La Cochrane Library
 ~ Mise à jour régulière, groupe international : quelle source ?
 ~ Interne cherchant une méta-analyse sur les corticoïdes du prématuré : quel site ouvrir ?
-- Le Quotidien du médecin / Améli / Doctissimo
+- Le Quotidien du médecin / Améli / ClinicalTrials.gov
 ~ Synthèses méthodiques d’essais, protocole publié d’avance : quelle bibliothèque ?
 
 @ r61-v71-lca-583

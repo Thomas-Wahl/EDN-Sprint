@@ -165,7 +165,7 @@ C(Carte("acp-x-fi4", "293-03", "prises-en-charge", "Fiche de demande d’examen 
     ["Fils", "Limites", "Chirurgien"],
     "Marges",
     "Les repères d’orientation (fils, encre) posés par le chirurgien et décrits sur la fiche permettent au pathologiste de situer les marges d’exérèse et de dire quelle berge est envahie.",
-    ACP, saisie=unique("+Repères d’orientation", "Poids du patient", "Heure du repas", "Groupe sanguin du patient")))
+    ACP, saisie=unique("+Repères d’orientation", "Poids du patient", "Nom du chirurgien", "Groupe sanguin du patient")))
 
 # --- couverture 2026-12 (vague 9) ---
 C(Carte("acp-g-mol1", "293-05", "biologie", "Biologie moléculaire : fixateur", "single", 6,
@@ -222,7 +222,7 @@ C(Carte("acp-c-fic1", "293-03", "methodologie", "Fiche de renseignements anatomo
     ["Pathologiste", "Prélèvement"],
     "Contenu",
     "Identité, renseignements cliniques, traitement antérieur (chimiothérapie néoadjuvante : le pathologiste doit en être informé pour évaluer la réponse thérapeutique), repères d’orientation décrits sur la fiche permettant de situer les marges d’exérèse, heure de prélèvement et de fixation (durée d’ischémie froide < 1 h idéalement, durée de fixation conditionnant l’immunohistochimie). Une fiche incomplète expose à des erreurs d’interprétation.",
-    ACP, saisie=multiple("+Traitement néoadjuvant reçu", "+Orientation de la pièce", "+Heure de fixation", "Numéro de mutuelle", "Taille des chaussures")))
+    ACP, saisie=multiple("+Traitement néoadjuvant reçu", "+Orientation de la pièce", "+Heure de fixation", "Numéro de mutuelle", "Profession des parents")))
 C(Carte("acp-c-fic3", "293-03", "methodologie", "Chimiothérapie néoadjuvante et pathologiste", "unique", 3,
     "Pourquoi signaler une chimiothérapie préopératoire au pathologiste ?",
     ["Évaluer la réponse thérapeutique"],
@@ -646,4 +646,4 @@ C(Carte("v71-293-25", "293-03", "prises-en-charge", "Une lame sans histoire", "u
     ["Antécédents, localisation, traitements", "Identité vérifiée"],
     "Renseignement",
     "La même lame se lit différemment selon l’histoire du patient.",
-    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Contexte et hypothèse du prescripteur", "Numéro de chambre", "Groupe sanguin", "Nom de l’anesthésiste")))
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Contexte et hypothèse du prescripteur", "Numéro de chambre", "Groupe sanguin", "Type d’anesthésie")))

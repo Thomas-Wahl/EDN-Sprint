@@ -206,7 +206,10 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
 - **Le format convient à la réponse** (demande de l'auteur, 28 décembre 2026 ; `formsFor` dans `formes.js`, contrôle `node tools/formats.js`) :
   - Un choix unique ne devient jamais une rafale vrai/faux : la vraie trouvée, tout le reste serait faux. Une rafale vient d'un choix multiple (au moins deux vraies et une fausse, en nombre imprévisible) ou d'affirmations indépendantes.
   - Un seuil, une dose, un délai ou une proportion se règle au curseur (`chiffres.js`), dès la première rencontre sept fois sur dix. L'échelle vient des propositions de la carte ; une fourchette ou un ordre de grandeur accepte plusieurs crans. Jamais de chiffre au clavier.
+  - « Environ un tiers », « neuf sur dix » se règlent en pour cent ; un rapport rare (« 1 sur 250 », « 1/160 ») se règle tel quel (`readProportion`, `readOdds`).
   - Le clavier sert à nommer une notion générale du cours : syndrome, score, signe, germe, médicament, examen. La liste est `data/notions.js`, relue à la main, une notion par ligne avec ses autres noms acceptés. Une réponse absente de cette liste reste en choix unique ; pour l'écrire au clavier, l'ajouter à la liste. Les suggestions sont les notions de la même famille.
+  - Une liste « que ranger dans… » ou un tri vrai/faux garde un énoncé qui nomme les deux colonnes, jamais une reformulation qui n'en vise qu'une (`neutralStem`). « Premier » ou « dernier » s'entend « dans cette liste » (`rankStem`).
+- **Relecture en joueur** (28 décembre 2026) : environ 1 000 pièges absurdes remplacés (« Daltonisme », « Cure thermale », « Couleur des yeux »). Un piège est une réponse qu'un étudiant pourrait donner : même type, même domaine. L'énoncé demande la nature exacte de la réponse, au bon genre : pas de « quelle région ? » pour « Frontal », ni de « combien ? » pour « Semestrielle ».
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).
 
 Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de trois tirages (graines 1, 2 et 3). Entre parenthèses, la version 70 mesurée de la même façon :

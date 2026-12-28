@@ -744,7 +744,7 @@ C(Carte("v70-083-14", "083-03", "etiologies", "Hémorragie sous-conjonctivale", 
     ["Manœuvre de Valsalva", "Rupture d’un petit vaisseau"],
     "Étiologie",
     "Régresse spontanément.",
-    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Toux ou vomissements", "Port de chapeau", "Marche lente", "Écran")))
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Toux ou vomissements", "Montée d’escaliers", "Marche lente", "Écran")))
 C(Carte("v70-083-15", "083-03", "signes", "Hémorragie sous-conjonctivale", "unique", 7,
     "Hémorragie sous-conjonctivale : comment est l’acuité visuelle ?",
     ["Conservée"],
@@ -851,7 +851,7 @@ C(Carte("v71-083-09", "083-12", "prises-en-charge", "Un traitement à surveiller
     ["Risque de glaucome", "Cataracte aussi"],
     "Surveillance",
     "Une hausse peut survenir en quelques semaines.",
-    ("ANSM · Collyres antibiotiques et corticoïdes, bon usage", "https://ansm.sante.fr"), saisie=unique("+Tension oculaire", "Pupille au laser", "Longueur de l’œil", "Couleur de l’iris")))
+    ("ANSM · Collyres antibiotiques et corticoïdes, bon usage", "https://ansm.sante.fr"), saisie=unique("+Tension oculaire", "Pupille au laser", "Longueur de l’œil", "Taille de la pupille")))
 C(Carte("v71-083-10", "083-12", "complications", "Trop d’anesthésique", "unique", 1,
     "Soudeur qui s’instille un anesthésique pendant une semaine : que montrera la lampe à fente ?",
     ["Ulcère de cornée"],

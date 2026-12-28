@@ -37,7 +37,7 @@ C(Carte("vert-interro", "103-04", "signes", "Interrogatoire du vertigineux", "mu
     ["Classer : unique prolongé, récurrent, positionnel", "Fondamental"],
     "Anamnèse",
     "Durée (secondes, heures, jours), déclenchement positionnel, unique ou récurrent, signes cochléaires (surdité, acouphènes), signes neurologiques, céphalées, facteurs de risque vasculaire, médicaments.",
-    CFORL, saisie=multiple("+Durée de la crise", "+Déclenchement par les changements de position", "+Hypoacousie ou acouphènes", "Couleur des yeux",
+    CFORL, saisie=multiple("+Durée de la crise", "+Déclenchement par les changements de position", "+Hypoacousie ou acouphènes", "Rang dans la fratrie",
                            "Groupe sanguin", "Vaccinations")))
 C(Carte("vert-classes", "103-04", "maladies", "Classification selon la durée", "match", 2,
     "Associe chaque profil de vertige à sa cause typique",
@@ -256,7 +256,7 @@ C(Carte("vert-w-interro-duree", "103-04", "signes", "Interrogatoire du vertige",
     ["Secondes", "Heures", "Jours"],
     "Chronologie",
     "L’interrogatoire précise la durée, le caractère unique ou récurrent, le facteur déclenchant (position), les signes auditifs et neurologiques associés.",
-    CFORL, saisie=unique("+Durée des crises", "Couleur des vomissements", "Heure du repas", "Antécédents de fracture du poignet")))
+    CFORL, saisie=unique("+Durée des crises", "Nombre de vomissements", "Heure du repas", "Antécédents de fracture du poignet")))
 C(Carte("vert-w-interro-migr", "103-04", "etiologies", "Interrogatoire du vertige", "single", 6,
     "Femme jeune, vertiges récurrents de quelques heures avec photophobie et céphalées : cause ?",
     ["Migraine vestibulaire"],
@@ -1610,7 +1610,7 @@ C(Carte("v71-103-67", "103-06", "signes", "Dans le noir, d’un côté à l’au
     ["Quelques secondes", "Fatigable"],
     "Action",
     "Lever la tête vers une étagère le déclenche aussi.",
-    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Se tourner au lit", "Lire à la lampe", "Respirer fort", "Avaler sa salive")))
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Se tourner au lit", "Boire au lit", "Respirer fort", "Avaler sa salive")))
 C(Carte("v71-103-68", "103-02", "mecanismes", "Quand la pièce tourne", "unique", 6,
     "Illusion de rotation de l’environnement : quel système est atteint ?",
     ["Le système vestibulaire"],

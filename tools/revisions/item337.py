@@ -1758,7 +1758,7 @@ C(Carte("v70-337-39", "337-20", "prises-en-charge", "Événement chimique", "uni
     ["ORSEC", "SAMU pour les soins"],
     "Acteur",
     "Directeur des opérations de secours : préfet (maire si événement local).",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le préfet", "Le maire voisin", "Le doyen", "Le directeur du CHU")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le préfet", "Le maire voisin", "Le chef du SAMU", "Le directeur du CHU")))
 C(Carte("v70-337-40", "337-23", "sante-publique", "Intoxication de l’enfant", "unique", 4,
     "Intoxication accidentelle du petit enfant : combien de produits en général ?",
     ["Un seul"],
@@ -1835,7 +1835,7 @@ C(Carte("v70-337-50", "337-25", "prises-en-charge", "Intoxication de l’enfant"
     ["Emballage gardé", "Appel au 15"],
     "Prise en charge",
     "Produit exact, dose maximale, heure, poids, symptômes.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Produit, quantité, heure, poids", "Groupe sanguin et religion", "Vaccins et école", "Assurance et adresse")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Produit, quantité, heure, poids", "Groupe sanguin et vaccins", "Vaccins et école", "Assurance et adresse")))
 C(Carte("v70-337-51", "337-26", "sante-publique", "Intoxication de l’enfant", "unique", 4,
     "Quel dispositif prévient l’intoxication au CO à la maison ?",
     ["Entretien annuel de la chaudière"],
@@ -1888,7 +1888,7 @@ C(Carte("v70-337-57", "337-26", "sante-publique", "Prévention des intoxications
     ["Composition", "Heure de la prise"],
     "Santé publique",
     "Ne pas faire vomir ni donner à boire.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le flacon ou l’emballage", "Les vêtements propres", "Le carnet scolaire", "Le repas du jour")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le flacon ou l’emballage", "Le reste du repas", "Le carnet scolaire", "Le repas du jour")))
 C(Carte("v70-337-58", "337-26", "sante-publique", "Prévention des intoxications", "unique", 7,
     "Monoxyde de carbone : quel appareil avertit la famille endormie ?",
     ["Détecteur de CO"],
@@ -2495,7 +2495,7 @@ C(Carte("v71-337-54", "337-25", "prises-en-charge", "Avant de décrocher", "uniq
     ["Emballage en main", "Symptômes éventuels"],
     "Informations",
     "Garder l’emballage sous la main.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Produit, quantité, heure, poids", "Prix, marque, magasin, date d’achat", "Vaccins, allergies, école, fratrie", "Taille, groupe sanguin, régime, sommeil")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Produit, quantité, heure, poids", "Marque, couleur, odeur, date d’achat", "Vaccins, allergies, école, fratrie", "Taille, groupe sanguin, régime, sommeil")))
 C(Carte("v71-337-55", "337-25", "complications", "Une bulle dans les bronches", "unique", 3,
     "Capsule hydrosoluble croquée, toux et vomissements : quel danger principal ?",
     ["Mousse et inhalation"],
@@ -2658,7 +2658,7 @@ C(Carte("v71-337-77", "337-21", "medicaments", "Du white-spirit", "unique", 1,
     "Faire vomir est tout aussi dangereux.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Contre-indiqué", "Recommandé à double dose", "Utile après deux heures", "Obligatoire")))
 C(Carte("v71-337-78", "337-21", "medicaments", "Un seul gobelet", "unique", 1,
-    "Intoxication médicamenteuse vue tôt : combien de fois donner le charbon ?",
+    "Intoxication médicamenteuse vue tôt : quel schéma pour le charbon ?",
     ["Dose unique"],
     ["Sauf cycle entéro-hépatique", "Selles noires"],
     "Schéma",
@@ -3076,7 +3076,7 @@ C(Carte("v71-337-137", "337-26", "prises-en-charge", "Le ramoneur et le gaz", "u
     ["Professionnel qualifié", "Aération libre"],
     "Précaution",
     "Le ramonage des conduits complète cette mesure.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Entretien annuel de la chaudière", "Obturer les aérations", "Baisser les volets", "Peindre les radiateurs")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Entretien annuel de la chaudière", "Obturer les aérations", "Baisser les volets", "Purger les radiateurs")))
 C(Carte("v71-337-138", "337-26", "prises-en-charge", "Anticiper d’une étape", "unique", 2,
     "Conseils de sécurité domestique : à quel stade du développement les donner ?",
     ["Avant la marche"],
@@ -3097,7 +3097,7 @@ C(Carte("v71-337-140", "337-26", "prises-en-charge", "À glisser dans le sac", "
     ["Composition", "Quantité restante"],
     "Objet",
     "Le centre antipoison identifie ainsi les substances.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+L’emballage du produit", "Le carnet de notes", "La carte de groupe", "Le doudou lavé")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+L’emballage du produit", "Le carnet de notes", "La carte de groupe", "Le repas de midi")))
 C(Carte("v71-337-141", "337-26", "prises-en-charge", "Une alarme la nuit", "unique", 1,
     "Appareil à combustion dans l’appartement : quel dispositif sonne à temps ?",
     ["Détecteur de CO"],
@@ -3195,7 +3195,7 @@ C(Carte("v71-337-154", "337-17", "prises-en-charge", "Quelqu’un doit venir vé
     ["Professionnel qualifié", "Après signalement"],
     "Mesure",
     "L’ARS est prévenue pour l’enquête.",
-    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Contrôle de l’installation", "Remise en marche surveillée", "Nettoyage au vinaigre", "Peinture du conduit")))
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Contrôle de l’installation", "Remise en marche surveillée", "Nettoyage au vinaigre", "Remplacement du détecteur")))
 C(Carte("v71-337-155", "337-17", "imagerie", "Un tracé malgré l’oxygène", "unique", 2,
     "Intoxication au CO : pourquoi faire un ECG ?",
     ["Rechercher une atteinte cardiaque"],

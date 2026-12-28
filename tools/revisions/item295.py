@@ -373,7 +373,7 @@ C(Carte("canc-b3-eval1", "295-04", "prises-en-charge", "Évaluation du patient c
     ["Cancer", "Évaluation"],
     "Bilan",
     "L’évaluation du patient comprend : état général (performance status OMS : 0 normal à 4 totalement dépendant), état nutritionnel, comorbidités, la situation sociale, évaluation gériatrique (G8) chez le sujet âgé, douleur et symptômes ; le performance status conditionne la faisabilité des traitements ; un PS à 4 oriente vers les soins de support.",
-    INCA, saisie=multiple("+Comorbidités", "+Situation sociale", "+État nutritionnel", "Groupe sanguin", "Couleur des yeux")))
+    INCA, saisie=multiple("+Comorbidités", "+Situation sociale", "+État nutritionnel", "Groupe sanguin", "Rang dans la fratrie")))
 C(Carte("canc-b3-mor1", "295-06", "medicaments", "Morphine : titration", "multiple", 2,
     "Douleur cancéreuse sous morphine orale : mesures associées ?",
     ["Laxatif", "Surveillance de la sédation", "Antiémétique les premiers jours"],
@@ -794,7 +794,7 @@ C(Carte("v71-295-30", "295-06", "medicaments", "Dix minutes sous l’appareil", 
     ["8 Gy en une séance", "Effet en deux à trois semaines"],
     "Traitement local",
     "Une chirurgie préventive se discute si la fracture menace.",
-    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Radiothérapie", "Électrostimulation", "Ultrasons", "Balnéothérapie")))
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Radiothérapie", "Électrostimulation", "Ultrasons", "Cryothérapie cutanée")))
 C(Carte("v71-295-31", "295-03", "sante-publique", "Qui appeler ?", "unique", 2,
     "Programme personnalisé de soins : quelles coordonnées doit-il contenir ?",
     ["Celles de l’équipe référente"],
@@ -808,7 +808,7 @@ C(Carte("v71-295-32", "295-03", "sante-publique", "Le travail, la maison", "uniq
     ["Emploi", "Aides à domicile"],
     "Dimension",
     "Une assistante sociale peut être sollicitée dès l’annonce.",
-    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Le volet social", "Le volet religieux", "Le volet électoral", "Le volet sportif de haut niveau")))
+    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+Le volet social", "Le volet judiciaire", "Le volet scolaire", "Le volet sportif de haut niveau")))
 C(Carte("v71-295-33", "295-03", "sante-publique", "Le fil avec la ville", "unique", 2,
     "À quel soignant de ville le PPS est-il transmis ?",
     ["Au médecin traitant"],

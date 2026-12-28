@@ -283,7 +283,7 @@ C(Carte("v71-254-08", "254-06", "prises-en-charge", "Un saladier au robinet", "u
     ["Terre souillée", "Cuisson de la viande"],
     "Précaution",
     "Les oocystes viennent des déjections de chat.",
-    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Laver fruits et légumes", "Congeler le pain", "Peler les œufs", "Tremper le riz")))
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Laver fruits et légumes", "Congeler les salades", "Peler les œufs", "Rincer à l’eau salée")))
 C(Carte("v71-254-09", "254-07", "medicaments", "Une vitamine en excès", "unique", 6,
     "Vitamine A en excès pendant la grossesse : quel danger ?",
     ["Des malformations fœtales"],

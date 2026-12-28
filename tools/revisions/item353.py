@@ -75,7 +75,7 @@ C(Carte("sui-ado-signes", "353-10", "signes", "Signes d’alerte chez l’adoles
     "Repérage",
     "Repli, chute des résultats scolaires, irritabilité, conduites à risque, consommations, scarifications et propos de mort doivent alerter.",
     ADO, saisie=multiple("+Repli sur soi", "+Chute des résultats scolaires", "+Conduites à risque", "+Propos sur la mort",
-                         "Bonne humeur stable", "Projets d’avenir")))
+                         "Projets précis pour l’année suivante", "Projets d’avenir")))
 C(Carte("sui-recontact", "353-06", "prises-en-charge", "Recontact après tentative", "recall", 5,
     "Dispositif qui garde le lien avec le suicidant après sa sortie des urgences ?",
     ["Recontact", "VigilanS", "Dispositif de recontact"],
@@ -657,7 +657,7 @@ C(Carte("v70-353-05", "353-03", "signes", "Crise suicidaire", "unique", 4,
     ["Rupture avec l’entourage", "Incurie"],
     "Sémiologie",
     "Isolement, désinvestissement, changement de comportement.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Repli", "Voyage prévu", "Promotion", "Mariage")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Repli", "Voyage prévu", "Promotion", "Nouvelle adresse")))
 C(Carte("v70-353-06", "353-03", "prises-en-charge", "Crise suicidaire", "unique", 4,
     "Crise suicidaire : comment poser les questions au patient ?",
     ["Seul à seul d’abord"],
@@ -839,7 +839,7 @@ C(Carte("v70-353-31", "353-11", "etiologies", "Suicide", "unique", 4,
     ["Première année", "Homme"],
     "Étiologie",
     "Veuvage récent, maladie, entrée en institution.",
-    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Veuvage", "Naissance", "Mariage", "Retraite de l’enfant")))
+    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Veuvage", "Naissance", "Changement de médecin", "Retraite de l’enfant")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-353-32", "353-01", "methodologie", "Suicide", "unique", 7,
@@ -892,7 +892,7 @@ C(Carte("v70-353-38", "353-11", "signes", "Suicide du sujet âgé", "unique", 7,
     ["Rejet des traitements", "Glissement"],
     "Sémiologie",
     "Rechercher une dépression, parfois masquée par la plainte physique.",
-    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Refus alimentaire", "Marche quotidienne", "Sieste", "Jeu de cartes")))
+    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Refus alimentaire", "Marche quotidienne", "Sieste", "Insomnie du petit matin")))
 C(Carte("v70-353-39", "353-11", "sante-publique", "Suicide du sujet âgé", "unique", 7,
     "Quelle classe d’antidépresseurs préférer chez l’âgé déprimé et suicidaire ?",
     ["ISRS"],
@@ -947,14 +947,14 @@ C(Carte("v70-353-45", "353-03", "signes", "Crise suicidaire", "unique", 7,
     ["Rangement de ses affaires", "Lettre éventuelle"],
     "Sémiologie",
     "À explorer directement.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Adieux masqués", "Tri printanier", "Manie débutante", "Générosité ordinaire")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Adieux masqués", "Tri printanier", "Manie débutante", "Accès maniaque")))
 C(Carte("v70-353-46", "353-03", "signes", "Crise suicidaire", "unique", 7,
     "Quel sentiment décrit la phase aiguë d’une crise suicidaire ?",
     ["Être sans issue"],
     ["Rétrécissement des solutions", "Souffrance intolérable"],
     "Sémiologie",
     "La mort devient la seule solution.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Être sans issue", "Ennui passager", "Colère joyeuse", "Culpabilité légère")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Être sans issue", "Tristesse passagère", "Être tout-puissant", "Culpabilité légère")))
 C(Carte("v70-353-47", "353-03", "scores", "Crise suicidaire", "unique", 7,
     "Quelle échelle standard gradue idées et comportements suicidaires ?",
     ["C-SSRS"],
@@ -1003,7 +1003,7 @@ C(Carte("v70-353-53", "353-05", "signes", "Suicide", "unique", 7,
     ["Date, lieu, moyen", "Question directe"],
     "Sémiologie",
     "N’induit pas le geste.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Avez-vous fixé un moment ?", "Avez-vous des allergies ?", "Mangez-vous sainement ?", "Travaillez-vous à temps plein ?")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Avez-vous fixé un moment ?", "Avez-vous des allergies ?", "Mangez-vous sainement ?", "Prenez-vous un traitement ?")))
 C(Carte("v70-353-54", "353-08", "prises-en-charge", "Suicide", "unique", 7,
     "Arme à feu au domicile d’un suicidaire : quelle mesure ?",
     ["La faire retirer"],
@@ -1227,7 +1227,7 @@ C(Carte("v71-353-28", "353-04", "sante-publique", "La contagion du récit", "uni
     ["Imitation", "Recommandations aux médias"],
     "Effet",
     "Le programme Papageno forme les journalistes.",
-    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Effet Werther", "Effet Papageno", "Effet Streisand", "Effet Pygmalion")))
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Effet Werther", "Effet Papageno", "Effet plafond", "Effet Pygmalion")))
 C(Carte("v71-353-29", "353-04", "sante-publique", "Plus de tentatives ici, plus de décès là", "unique", 2,
     "Quel sexe consulte moins et décède plus, chez les jeunes ?",
     ["Garçons"],
@@ -1241,7 +1241,7 @@ C(Carte("v71-353-30", "353-04", "sante-publique", "Les terres hypothéquées", "
     ["Isolement", "Agri’écoute"],
     "Facteur",
     "La MSA propose une ligne d’écoute dédiée.",
-    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Surendettement", "Impôt sur la fortune", "Retraite précoce", "Prime tardive")))
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Surendettement", "Baisse du prix des terres", "Retraite précoce", "Prime tardive")))
 C(Carte("v71-353-31", "353-04", "sante-publique", "Une année à protéger", "unique", 2,
     "Suicide des mères dans l’année suivant la naissance : quelle place parmi leurs décès ?",
     ["Premier rang"],
@@ -1360,7 +1360,7 @@ C(Carte("v71-353-47", "353-03", "signes", "Des cadeaux troublants", "unique", 1,
     ["Affaires mises en ordre", "Demander sans détour"],
     "Sens",
     "Il faut interroger directement sur les idées de mort.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Adieux masqués", "Générosité maniaque", "Envie de changer de décor", "Remerciement banal")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Adieux masqués", "Générosité maniaque", "Envie de changer de décor", "Trouble de la mémoire")))
 C(Carte("v71-353-48", "353-03", "signes", "Le tunnel", "unique", 1,
     "Quel vécu pousse le suicidaire à voir la mort comme une solution ?",
     ["Être sans issue"],
@@ -1388,7 +1388,7 @@ C(Carte("v71-353-51", "353-03", "signes", "Moins de liens", "unique", 1,
     ["Messages sans réponse", "Loisirs abandonnés"],
     "Comportement",
     "L’entourage est souvent le premier à le remarquer.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Repli", "Sociabilité accrue", "Bavardage", "Séduction")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Repli", "Sociabilité accrue", "Recherche de contacts", "Séduction")))
 C(Carte("v71-353-52", "353-03", "medicaments", "L’énergie avant l’humeur", "unique", 1,
     "Quelle classe peut lever l’inhibition avant de soulager la tristesse ?",
     ["Antidépresseur"],
@@ -1458,7 +1458,7 @@ C(Carte("v71-353-61", "353-05", "signes", "Ce qu’il a sous la main", "unique",
     ["Arme", "Stock de médicaments"],
     "Élément",
     "Un scénario précis et une date fixée comptent aussi.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Un moyen létal accessible", "Un voisin bruyant", "Un logement étroit", "Un animal malade")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Un moyen létal accessible", "Un voisin bruyant", "Un logement étroit", "Un logement partagé")))
 C(Carte("v71-353-62", "353-05", "etiologies", "Boire pour ne plus penser", "unique", 1,
     "Évaluer un risque suicidaire : quelle comorbidité de consommation l’augmente ?",
     ["Les addictions"],
@@ -1570,7 +1570,7 @@ C(Carte("v71-353-77", "353-05", "sante-publique", "Les murs fermés", "unique", 
     ["Premiers jours d’incarcération", "Isolement"],
     "Lieu",
     "La sortie d’hôpital psychiatrique est une autre période à risque.",
-    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+La prison", "Le monastère", "L’internat scolaire", "Le sous-marin")))
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+La prison", "La caserne", "L’internat scolaire", "Le sous-marin")))
 C(Carte("v71-353-78", "353-05", "etiologies", "Une histoire de famille", "unique", 4,
     "Suicide d’un parent proche : comment évolue le risque de l’entourage endeuillé ?",
     ["Il augmente"],

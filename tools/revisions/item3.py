@@ -491,7 +491,7 @@ C(Carte("rais-e3-log1", "003-09", "methodologie", "Logique thérapeutique", "mul
     ["Traitement", "Décision"],
     "Balance",
     "Logique thérapeutique : définir l’objectif (guérir, prévenir, soulager, retarder), lister les options (dont l’abstention), évaluer la balance bénéfice-risque (efficacité démontrée sur un critère clinique, effets indésirables, terrain, interactions, contraintes, coût), décision partagée avec le patient, réévaluation programmée.",
-    HAS, saisie=multiple("+Efficacité sur un critère clinique", "+Effets indésirables", "+Interactions médicamenteuses", "Notoriété de la molécule", "Couleur du comprimé")))
+    HAS, saisie=multiple("+Efficacité sur un critère clinique", "+Effets indésirables", "+Interactions médicamenteuses", "Notoriété de la molécule", "Ancienneté du laboratoire")))
 C(Carte("rais-e3-si1", "003-21", "sante-publique", "Système d’information de santé", "match", 2,
     "Élément du numérique en santé et fonction : appariez.",
     ["Appariement"],
@@ -590,7 +590,7 @@ C(Carte("v71-003-02", "003-18", "sante-publique", "Un programme sous contrôle",
     ["Dispositif médical numérique", "Classe selon le risque"],
     "Certification",
     "C’est un dispositif médical, classé selon son risque.",
-    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Marquage CE", "Label bio", "Brevet américain", "Visa publicitaire")))
+    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Marquage CE", "Label bio", "Brevet américain", "Label d’un syndicat médical")))
 C(Carte("v71-003-03", "003-05", "mecanismes", "Deux têtes valent mieux", "unique", 1,
     "Raisonnement clinique bloqué : quel recours humain peut soutenir le médecin ?",
     ["Le second avis d’un confrère"],

@@ -169,7 +169,7 @@ C(Carte("sexn-e3-int1", "058-04", "signes", "Trouble sexuel : interrogatoire", "
     ["Sexualité", "Interrogatoire"],
     "Questions",
     "Interrogatoire d’un trouble de la sexualité : ancienneté et mode d’installation, caractère primaire ou secondaire, situationnel ou généralisé, phase atteinte (désir, excitation, orgasme, douleur), retentissement et demande, contexte de couple, médicaments (antidépresseurs, bêtabloquants), facteurs de risque cardiovasculaire, consommations, antécédents (chirurgie pelvienne).",
-    CNUP, saisie=multiple("+Caractère situationnel ou généralisé", "+Médicaments en cours", "+Contexte de couple", "Groupe sanguin", "Couleur des yeux")))
+    CNUP, saisie=multiple("+Caractère situationnel ou généralisé", "+Médicaments en cours", "+Contexte de couple", "Groupe sanguin", "Rang dans la fratrie")))
 
 # --- couverture 2026-12 (vague 41) ---
 C(Carte("sexn-i3-org1", "058-06", "etiologies", "Dysfonctions sexuelles : causes organiques", "match", 2,

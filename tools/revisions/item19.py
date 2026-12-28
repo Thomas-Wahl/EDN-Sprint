@@ -36,7 +36,7 @@ C(Carte("secu-financement", "19-04", "sante-publique", "Financement de la protec
     ["Impôts affectés", "Fiscalisation"],
     "Financement",
     "Financement : cotisations sociales des employeurs et des salariés (encore la première ressource, ≈ 55-60 %), impôts et taxes affectés (CSG, première d’entre eux, CRDS, taxes sur le tabac et l’alcool, fraction de TVA), contributions publiques de l’État. La part fiscale a fortement progressé depuis la création de la CSG en 1991 (fiscalisation).",
-    DREES, saisie=multiple("+Cotisations sociales", "+CSG", "+Taxes sur le tabac", "Recettes des cliniques privées", "Dons des mutuelles", "Recettes publicitaires")))
+    DREES, saisie=multiple("+Cotisations sociales", "+CSG", "+Taxes sur le tabac", "Recettes des cliniques privées", "Dons des mutuelles", "Droits de succession")))
 C(Carte("secu-regime-general", "19-05", "sante-publique", "Régime général", "truefalse", 1,
     "Régime général de la Sécurité sociale : vrai ou faux ?",
     ["Couvre la grande majorité de la population"],
@@ -495,7 +495,7 @@ C(Carte("v71-019-21", "019-08", "sante-publique", "Un héritage de l’histoire"
     ["90 % des consultations", "Hérité de Bismarck"],
     "Territoire",
     "Une cotisation supplémentaire le finance.",
-    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Alsace-Moselle", "Bretagne-Vendée", "Corse-du-Sud", "Savoie-Dauphiné")))
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Alsace-Moselle", "Bretagne-Vendée", "Corse-du-Sud", "Nord-Pas-de-Calais")))
 C(Carte("v71-019-22", "019-12", "sante-publique", "Une liste officielle", "unique", 4,
     "Affections de longue durée exonérantes : combien de groupes dans la liste ?",
     ["30 environ"],

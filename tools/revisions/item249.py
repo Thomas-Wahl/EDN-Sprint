@@ -128,7 +128,7 @@ C(Carte("mtmv-i-cps1", "249-03", "prises-en-charge", "Compétences psychosociale
     ["Changement durable", "Mode de vie"],
     "Compétences",
     "Renforcer les compétences psychosociales aide au changement durable du mode de vie : capacité à résoudre des problèmes et à prendre des décisions, esprit critique face à la publicité, gestion du stress et des émotions, affirmation de soi, anticipation des situations à risque. Moyens : entretien motivationnel, valoriser les réussites, thérapies cognitivo-comportementales.",
-    HAS, saisie=multiple("+Capacité à résoudre des problèmes", "+Esprit critique face à la publicité", "+Anticipation des situations à risque", "+Gestion du stress", "Obéissance aux consignes", "Évitement des émotions")))
+    HAS, saisie=multiple("+Capacité à résoudre des problèmes", "+Esprit critique face à la publicité", "+Anticipation des situations à risque", "+Gestion du stress", "Capacité à mémoriser des listes", "Évitement des émotions")))
 C(Carte("mtmv-i-cps2", "249-03", "prises-en-charge", "Renforcer les compétences : moyens", "multiple", 4,
     "Renforcer les compétences psychosociales : moyens ?",
     ["Valoriser les réussites", "Thérapies cognitivo-comportementales", "Entretien motivationnel", "Ateliers d’éducation"],
@@ -281,7 +281,7 @@ C(Carte("v71-249-05", "249-05", "prises-en-charge", "Moins de viande", "unique",
     ["0,8 g/kg/j", "Pas de dénutrition"],
     "Conseil",
     "En dialyse, les besoins remontent au contraire.",
-    ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+Des apports protidiques modérés", "Des apports protidiques doublés", "Aucun apport animal ni végétal", "Des apports limités au soir")))
+    ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+Des apports protidiques modérés", "Des apports protidiques doublés", "Un régime sans aucune protéine", "Des apports limités au soir")))
 C(Carte("v71-249-06", "249-05", "prises-en-charge", "Le régime qui baisse la tension", "unique", 2,
     "Quel modèle alimentaire porte le nom d’un essai sur l’hypertension ?",
     ["Le régime DASH"],
@@ -302,7 +302,7 @@ C(Carte("v71-249-08", "249-05", "prises-en-charge", "Lentilles plutôt que riz b
     ["Légumes secs", "Pain complet"],
     "Critère",
     "Les fibres ralentissent l’absorption.",
-    ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+Un index glycémique bas", "Un indice de masse élevé", "Une couleur claire", "Un prix modéré")))
+    ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+Un index glycémique bas", "Un indice de masse élevé", "Une cuisson prolongée", "Un prix modéré")))
 C(Carte("v71-249-09", "249-05", "prises-en-charge", "Moins de sodas", "unique", 1,
     "Diabète de type 2 : quelle mesure alimentaire est prioritaire ?",
     ["La limitation des sucres simples"],

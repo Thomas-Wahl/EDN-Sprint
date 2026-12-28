@@ -1197,7 +1197,7 @@ C(Carte("v70-342-16", "342-16", "medicaments", "Malaise", "unique", 4,
     ["Boire 2 L", "Lever en deux temps"],
     "Traitement",
     "Contention, hydratation, sel, tête du lit surélevée.",
-    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Bas de contention", "Ceinture serrée au cou", "Chaussures ouvertes", "Gants chauds")))
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Bas de contention", "Ceinture serrée au cou", "Ceinture lombaire", "Gants chauds")))
 C(Carte("v70-342-17", "342-16", "medicaments", "Malaise", "unique", 5,
     "Hypotension orthostatique réfractaire : quel sympathomimétique ?",
     ["Midodrine"],
@@ -1998,7 +1998,7 @@ C(Carte("v71-342-80", "342-03", "signes", "Combien de temps pour revenir ?", "un
     ["Plusieurs minutes : crise", "Quelques secondes : syncope"],
     "Donnée",
     "Une syncope peut donner quelques clonies, sans épilepsie.",
-    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Durée de la confusion", "Couleur des vêtements", "Heure du repas", "Saison")))
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Durée de la confusion", "Heure du dernier repas", "Heure du repas", "Saison")))
 C(Carte("v71-342-81", "342-16", "prises-en-charge", "Ne pas le remettre debout", "unique", 1,
     "Malaise vagal : quelle erreur éviter devant le patient au sol ?",
     ["Remettre vite debout"],

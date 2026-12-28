@@ -1673,14 +1673,14 @@ C(Carte("v70-057-55", "057-26", "sante-publique", "Enfant en danger", "unique", 
     ["Conseil départemental", "CRIP"],
     "Acteur",
     "Il fait le lien avec les services sociaux.",
-    ("HAS · Enfant en danger", "https://www.has-sante.fr/jcms/pprd_2974602/fr/maltraitance-chez-l-enfant-comment-agir-pour-le-proteger"), saisie=unique("+Médecin référent de protection", "Le médecin-conseil", "Le notaire", "Le pédicure")))
+    ("HAS · Enfant en danger", "https://www.has-sante.fr/jcms/pprd_2974602/fr/maltraitance-chez-l-enfant-comment-agir-pour-le-proteger"), saisie=unique("+Médecin référent de protection", "Le médecin-conseil", "Le notaire", "Le délégué des parents")))
 C(Carte("v70-057-56", "057-28", "sante-publique", "Enfant en danger", "unique", 6,
     "Enfant maltraité hospitalisé : quel motif donner aux parents ?",
     ["Bilan des lésions"],
     ["Mise à l’abri", "Parole prudente"],
     "Santé publique",
     "Le motif médical évite un départ précipité.",
-    ("Code pénal, art. 226-14 · Levée du secret", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047595466"), saisie=unique("+Bilan des lésions", "Placement judiciaire", "Punition", "Vaccination")))
+    ("Code pénal, art. 226-14 · Levée du secret", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047595466"), saisie=unique("+Bilan des lésions", "Placement judiciaire", "Placement immédiat", "Vaccination")))
 C(Carte("v70-057-57", "057-29", "signes", "Abus sexuel", "unique", 7,
     "Abus sexuel d’un enfant : quel changement scolaire alerte ?",
     ["Chute des résultats"],
@@ -1859,7 +1859,7 @@ C(Carte("v70-057-81", "057-26", "sante-publique", "Enfance en danger", "unique",
     ["Hospitalisation-protection", "Appel au pédiatre d’astreinte"],
     "Santé publique",
     "Motif médical présenté aux parents.",
-    ("HAS · Enfant en danger", "https://www.has-sante.fr/jcms/pprd_2974602/fr/maltraitance-chez-l-enfant-comment-agir-pour-le-proteger"), saisie=unique("+L’adresser à l’hôpital", "Convoquer les parents", "Attendre le lundi", "Retour à domicile encadré")))
+    ("HAS · Enfant en danger", "https://www.has-sante.fr/jcms/pprd_2974602/fr/maltraitance-chez-l-enfant-comment-agir-pour-le-proteger"), saisie=unique("+L’adresser à l’hôpital", "Convoquer les parents", "Revoir l’enfant à une semaine", "Retour à domicile encadré")))
 C(Carte("v70-057-82", "057-27", "imagerie", "Enfance en danger", "unique", 7,
     "Suspicion de maltraitance avant 2 ans : quelle imagerie du squelette ?",
     ["Radiographies du corps entier"],
@@ -2323,7 +2323,7 @@ C(Carte("v71-057-60", "057-28", "sante-publique", "Dire vrai sans enflammer", "u
     ["Parler calmement", "Pas d’accusation"],
     "Motif",
     "On n’accuse personne, on explique la nécessité d’examens.",
-    ("Code pénal, art. 226-14 · Levée du secret", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047595466"), saisie=unique("+Bilan des lésions", "Enquête de police en cours", "Erreur de lit", "Punition")))
+    ("Code pénal, art. 226-14 · Levée du secret", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047595466"), saisie=unique("+Bilan des lésions", "Enquête de police en cours", "Erreur de lit", "Placement immédiat")))
 C(Carte("v71-057-61", "057-28", "sante-publique", "Se tromper de bonne foi", "unique", 1,
     "Signalement classé sans suite : quelle sanction pour le médecin sincère ?",
     ["Aucune si bonne foi"],
@@ -2379,7 +2379,7 @@ C(Carte("v71-057-68", "057-19", "mecanismes", "Une ligne trop nette", "unique", 
     ["Plis épargnés", "Eau très chaude"],
     "Mécanisme",
     "Les plis de flexion sont épargnés.",
-    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Immersion forcée", "Projection de soupe", "Coup de soleil", "Contact avec un radiateur")))
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Immersion forcée", "Projection d’eau chaude", "Coup de soleil", "Contact avec un radiateur")))
 C(Carte("v71-057-69", "057-19", "signes", "Qui ne bouge pas ne se cogne pas", "unique", 1,
     "Bleu du tronc à 3 mois : comment le considérer ?",
     ["Suspecte de maltraitance"],
@@ -2393,14 +2393,14 @@ C(Carte("v71-057-70", "057-19", "mecanismes", "Un petit rond bien net", "unique"
     ["Diamètre de 8 à 10 mm", "Impétigo à éliminer"],
     "Objet",
     "L’impétigo peut y ressembler.",
-    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Cigarette", "Fer à repasser", "Ampoule", "Allumette éteinte")))
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Cigarette", "Fer à repasser", "Bouilloire renversée", "Allumette éteinte")))
 C(Carte("v71-057-71", "057-19", "mecanismes", "Le centre est pâle", "unique", 2,
     "Deux lignes rouges séparées d’une bande claire sur la cuisse : quel mécanisme ?",
     ["Coup de baguette"],
     ["Objet cylindrique", "Vibices"],
     "Mécanisme",
     "Un objet cylindrique chasse le sang sur les côtés.",
-    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Coup de baguette", "Chute de vélo", "Piqûre d’ortie", "Frottement du pantalon")))
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Coup de baguette", "Chute de vélo", "Piqûre d’ortie", "Chute sur une marche")))
 C(Carte("v71-057-72", "057-19", "mecanismes", "Mesurer l’arcade", "unique", 2,
     "Marque de dents, distance intercanine de 36 mm : quel type d’auteur ?",
     ["Un adulte"],
@@ -2638,7 +2638,7 @@ C(Carte("v71-057-105", "057-04", "prises-en-charge", "Le poser et sortir", "uniq
     ["Sur le dos, au lit", "Appeler un proche"],
     "Conseil",
     "Pleurer dans son lit est sans danger pour lui.",
-    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Coucher l’enfant et s’éloigner", "Le bercer plus fort", "Le nourrir encore", "Le promener en voiture de nuit")))
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Coucher l’enfant et s’éloigner", "Le bercer plus fort", "Le nourrir encore", "Le confier à son frère aîné")))
 C(Carte("v71-057-106", "057-01", "mecanismes", "La tête part en tous sens", "unique", 2,
     "Bébé secoué : quel mécanisme cause les lésions ?",
     ["Une accélération-décélération rotatoire"],
@@ -2771,7 +2771,7 @@ C(Carte("v71-057-124", "057-29", "signes", "Le carnet de notes", "unique", 7,
     ["Changement soudain", "Repli"],
     "Signal",
     "Il s’associe souvent à des troubles du sommeil.",
-    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Chute des résultats", "Bavardages en classe", "Oubli du cahier", "Nouvel ami")))
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Chute des résultats", "Baisse en une seule matière", "Oubli du cahier", "Rhume prolongé")))
 C(Carte("v71-057-125", "057-29", "sante-publique", "L’inconnu du parc", "unique", 7,
     "Agresseur d’un mineur : inconnu ou autre, que montrent les enquêtes ?",
     ["Un proche"],

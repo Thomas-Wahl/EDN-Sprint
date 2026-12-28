@@ -203,7 +203,7 @@
 
 @ r61-hyg-m-ant2
 = Antisepsie : durée de l’effet ? ⇒ Momentanée
-~ Combien de temps agit un antiseptique ?
+~ Quelle est la durée d’action d’un antiseptique ?
 ~ Peau désinfectée : que dire de la durée de l’effet ?
 - Permanente sous pansement / D’un mois
 
@@ -770,7 +770,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = DPC : quels trois types d’actions associer ? ⇒ Formation, évaluation, gestion des risques
 ~ Quelles familles d’actions composent un parcours de DPC ?
 ~ Médecin qui fait son bilan triennal : quelles actions doit-il réunir ?
-- Voyage, revue, conférence / Cours, garde, thèse / Audit, facture, stock
+- Voyage, revue, conférence / Cours, garde, thèse / Audit, tutorat, évaluation annuelle
 ~ Développement professionnel continu : que doit contenir un programme triennal ?
 
 @ r61-v70-004-22
@@ -895,7 +895,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 
 @ r61-resp-r-adm2
 = Praticien hospitalier, faute personnelle d’une extrême gravité : responsabilité ? ⇒ Civile, sur ses propres deniers
-~ Faute détachable du service : qui paie ?
+~ Faute détachable du service : quelle responsabilité, sur quels fonds ?
 ~ Un médecin hospitalier commet une faute inexcusable : quelle responsabilité ?
 - Aucune, l’hôpital couvre tout / Celle du chef de pôle
 ~ Chirurgien du CHU opérant ivre : sur quelle responsabilité peut-il être condamné ?
@@ -972,7 +972,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Range chaque situation : refus de soins légitime ou illégal ? ⇒ Le patient peut refuser ; le médecin ne peut refuser pour un motif discriminatoire
 ~ Refuser un soin : la situation est-elle permise ou interdite au médecin ?
 ~ Trie ces refus de soins selon leur légalité.
-~ « Je ne vous soigne pas » : dans quel cas est-ce permis ?
+~ « Je ne vous soigne pas » : est-ce permis ou interdit ici ?
 
 @ lot-007-01
 = Droits individuels du patient reconnus par la loi du 4 mars 2002 ? ⇒ Accès direct au dossier médical ; Soulagement de la douleur ; Libre choix du praticien ; Respect du secret
@@ -1181,7 +1181,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 @ r61-droi-v-da
 = Directives anticipées : durée de validité ? ⇒ Illimitée
 ~ Directives écrites il y a longtemps : quand expirent-elles ?
-~ Directives anticipées écrites il y a dix ans : combien de temps restent-elles valables ?
+~ Directives anticipées écrites il y a dix ans : quelle durée de validité ?
 - Dix ans / Jusqu’à la prochaine hospitalisation
 ~ Volontés de fin de vie rédigées en 2014, jamais modifiées : quelle validité aujourd’hui ?
 
@@ -1246,7 +1246,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Partage d’informations entre soignants de la même équipe de soins : condition ? ⇒ Patient averti, sans opposition
 ~ À quelle condition l’équipe partage-t-elle des données médicales ?
 ~ Deux soignants du même service parlent d’un malade : que faut-il ?
-- Signature d’un huissier / Demande de la mutuelle
+- Demande de la mutuelle
 ~ Staff du matin, dossier discuté par toute l’équipe de soins : à quelle condition ?
 
 @ r61-droi-w-refus
@@ -1335,7 +1335,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Capacité de faire seul ses gestes quotidiens : quelle autonomie ? ⇒ Fonctionnelle
 ~ Patient qui s’habille et mange seul : quel type d’autonomie ?
 ~ Quelle autonomie mesure la grille AGGIR ?
-- Juridique / Spirituelle / Politique
+- Juridique / Spirituelle
 ~ Toilette, repas, transferts réalisés sans aide : quelle forme d’autonomie est conservée ?
 
 @ r61-v70-007-07
@@ -1346,11 +1346,11 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Du grec autos et nomos : quelle idée porte ce principe éthique ?
 
 @ r61-v70-007-08
-= Refus d’un traitement vital : combien de temps laisser avant la confirmation ? ⇒ Délai raisonnable
+= Refus d’un traitement vital : quel délai avant la confirmation ? ⇒ Délai raisonnable
 ~ Patient lucide qui refuse la dialyse : quel temps de réflexion prévoir ?
 ~ Quel délai légal avant d’acter un refus mettant la vie en danger ?
 - Dix minutes / Deux ans
-~ Entre le premier refus vital et sa réitération : combien de temps selon la loi ?
+~ Entre le premier refus vital et sa réitération : quel délai selon la loi ?
 
 @ r61-v70-007-09
 = Refus de soins : où le tracer ? ⇒ Dossier médical
@@ -1368,7 +1368,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 
 @ r61-v70-007-11
 = Litige sur l’information donnée : à qui revient la charge de la preuve ? ⇒ Au professionnel de santé
-~ Qui doit prouver que l’information a été délivrée ?
+~ À qui de prouver que l’information a été délivrée ?
 ~ En cas de procès, qui démontre que le patient a été informé ?
 - Au juge / Au médecin conseil / À l’avocat du patient
 ~ Patient au tribunal pour défaut d’information : à qui incombe la preuve ?
@@ -1390,14 +1390,14 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Patient majeur sous tutelle : que devient son droit à l’information ? ⇒ Il le garde, de façon adaptée
 ~ Quelle information donner à une personne sous tutelle ?
 ~ Homme sous tutelle, examen invasif prévu : que devient son droit de savoir ?
-- Il attend un an / Il est réservé au maire / Il est facturé
+- Il attend un an / Il est réservé au maire / Il passe à son notaire
 ~ Curatelle ou tutelle : que reste-t-il au malade en matière d’information ?
 
 @ r61-v70-007-15
 = Quels actes de soin exigent un accord écrit du patient ? ⇒ Recherche, don, IVG
 ~ Dans quelles situations la loi exige-t-elle une signature ?
 ~ Donneur vivant de rein : dans quelle liste d’actes écrits se trouve ce don ?
-- Suture, attelle, bandage / Échographie, scanner, poids / Coiffure, repas, visite
+- Suture, attelle, bandage / Échographie, scanner, poids
 ~ Accord oral ou signé : pour quels trois actes la signature s’impose-t-elle ?
 
 @ r61-v70-007-16
@@ -1411,7 +1411,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Dépendance physique, choix intact : quelle autonomie est atteinte ? ⇒ Fonctionnelle
 ~ Quelle forme d’autonomie perd une personne lucide aidée pour tout ?
 ~ Tétraplégique qui dirige lui-même ses soins : quelle autonomie est réduite ?
-- Politique / Financière / Affective
+- Financière / Affective
 ~ Il choisit tout mais ne peut plus rien faire seul : quelle forme d’autonomie manque ?
 
 @ r61-v70-007-18
@@ -1582,7 +1582,7 @@ x Toute différence de traitement est une discrimination ⇄ Une différence de 
 = Refus de recevoir un patient bénéficiaire de la complémentaire santé solidaire : qualification ? ⇒ Refus de soins discriminatoire
 ~ Médecin qui n’accepte pas les patients à la C2S : comment qualifier cet acte ?
 ~ Rendez-vous refusé parce que le patient a la C2S : qualification juridique ?
-- Simple faute de courtoisie / Dépassement d’honoraires
+- Dépassement d’honoraires
 
 @ r61-discr-x-df4
 = Associe chaque forme de discrimination à son mécanisme. ⇒ Systémique : processus institutionnels cumulés
@@ -1668,7 +1668,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Marque sociale qui dévalorise une personne : quel concept de Goffman ? ⇒ Stigmate
 ~ Patient réduit à son étiquette de « schizophrène » : quel concept ?
 ~ Quel concept sociologique décrit l’étiquetage dévalorisant ?
-- Totem / Capital culturel / Résilience
+- Statut / Capital culturel / Résilience
 
 @ r61-v70-008-05
 = Quelle autorité indépendante aide les victimes de discrimination ? ⇒ Défenseur des droits
@@ -1707,7 +1707,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Discrimination fondée sur l’âge : quel terme ? ⇒ Âgisme
 ~ Traitement non proposé « à cause de l’âge » : quel mot ?
 ~ Quel mot désigne les préjugés envers les personnes âgées ?
-- Grossophobie / Racisme / Élitisme
+- Grossophobie / Racisme
 ~ Vieux patient tutoyé et infantilisé : quel terme désigne cette attitude ?
 
 @ r61-v70-008-11
@@ -1809,7 +1809,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 @ r61-v70-008-25
 = Discrimination : comment la charge de la preuve est-elle aménagée au civil ? ⇒ Au défendeur de se justifier
 ~ À qui revient de démontrer l’absence de discrimination devant les prud’hommes ?
-~ Statistiques d’embauche troublantes produites par la salariée : qui doit s’expliquer ?
+~ Statistiques d’embauche troublantes produites par la salariée : à qui la suite ?
 - Au Défenseur des droits / À l’inspecteur du travail / Au syndicat
 ~ Refus de logement jugé raciste, indices réunis : que prévoit le tribunal civil ?
 
@@ -2171,7 +2171,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Défaut d’information avant un acte : quel préjudice est indemnisé ? ⇒ Perte de chance
 ~ Quel dommage le juge répare-t-il quand un risque n’a pas été annoncé ?
 ~ Paralysie après chirurgie, risque jamais évoqué : quel préjudice invoquer ?
-- Préjudice d’agrément seul / Escroquerie / Mise en danger
+- Préjudice d’agrément seul / Perte de revenus / Mise en danger
 ~ Avertie, elle aurait peut-être refusé l’opération : comment nomme-t-on ce dommage ?
 
 @ r61-v70-009-12
@@ -2268,14 +2268,14 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Enfant qui se débat pour un soin : quelle alternative à la contention forcée ? ⇒ MEOPA et distraction
 ~ Suture chez un petit terrorisé : que proposer au lieu de le tenir ?
 ~ Prélèvement impossible sans forcer l’enfant : quelle autre solution ?
-- Punition après le geste / Morphine à forte dose / Report sans explication
+- Sédation profonde systématique / Morphine à forte dose / Report sans explication
 ~ Enfant agité avant une suture : que proposer pour ne pas le maintenir de force ?
 
 @ r61-v69-011-02
 = Toucher vaginal d’apprentissage sous anesthésie générale : quelle condition ? ⇒ Accord de la patiente avant
 ~ Étudiant au bloc, femme endormie : que faut-il pour un examen gynécologique ?
 ~ Apprendre un geste intime sur une femme endormie : à quelle condition ?
-- Autorisation du doyen / Silence de l’équipe / Accord du mari
+- Accord du chef de service / Silence de l’équipe / Accord du mari
 
 @ r61-v70-011-01
 = Gifles et coups répétés : quelle forme de violence ? ⇒ Physique
@@ -2362,7 +2362,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Examen gynécologique : que recueillir avant chaque geste ? ⇒ L’accord de la patiente
 ~ Avant de poser un spéculum : quelle étape orale ?
 ~ Quel préalable est indispensable à un examen intime ?
-- Le silence / Un antalgique / Une photographie
+- Le silence / Un antalgique / L’accord du conjoint
 ~ Toucher vaginal ou spéculum : que demander juste avant ?
 
 @ r61-v70-011-14
@@ -2532,7 +2532,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Violence vicariante : que désigne-t-elle ? ⇒ Atteindre l’autre à travers l’enfant
 ~ Quelle forme de violence utilise un tiers aimé comme instrument ?
 ~ « Tu ne reverras jamais les petits » après la rupture : quelle violence ?
-- Se venger d’un patron / Imiter un film / Maltraiter un animal errant
+- Se blesser soi-même volontairement / Humilier en public / Contrôler les dépenses
 ~ Il menace le chat et les petits pour la faire souffrir : que vise-t-il ?
 
 @ r61-v70-011-39
@@ -2546,7 +2546,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Danger immédiat d’une victime de violences conjugales : quel objet augmente le plus le risque ? ⇒ Arme à feu
 ~ Quelle présence au domicile est un critère majeur de létalité ?
 ~ Conjoint chasseur, menaces la semaine dernière : quel élément demander ?
-- Alcool fort / Chien de garde / Outils de jardin
+- Alcool fort / Chien de garde / Téléphone partagé
 ~ Évaluer la dangerosité d’un conjoint violent : que rechercher à la maison ?
 
 @ r61-v70-011-41
@@ -3078,7 +3078,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 = Mariage : crée-t-il un devoir de relations sexuelles ? ⇒ Non, chaque acte exige un accord
 ~ Époux qui invoque le devoir conjugal : a-t-il raison ?
 ~ Le statut d’épouse suppose-t-il un consentement permanent ?
-- Oui, la première année / Non, sauf religion / Oui, au domicile
+- Oui, la première année / Oui, sauf en cas de maladie / Oui, au domicile
 ~ Mari réclamant un rapport sexuel « dû » : le droit lui donne-t-il raison ?
 
 @ r61-v70-012-04
@@ -3331,7 +3331,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 = Excision : qui propose la réparation du clitoris ? ⇒ Équipe pluridisciplinaire
 ~ Quelle prise en charge globale propose-t-on à ces femmes ?
 ~ 29 ans, douleurs, envie de « redevenir entière » : vers qui l’orienter ?
-- Notaire / Esthéticienne / Médecin scolaire
+- Notaire / Médecin du travail / Médecin scolaire
 ~ Chirurgien, sexologue, psychologue ensemble autour d’une femme excisée : comment nommer cette offre ?
 
 @ r61-v70-012-41
@@ -4362,7 +4362,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Conjoint qui coupe sa compagne de sa famille et de ses amis : quel mécanisme ? ⇒ Isolement
 ~ Interdire à sa conjointe de voir ses proches : quelle étape de l’emprise ?
 ~ Quel procédé prive la victime de tout soutien extérieur ?
-- Inversion de la faute / Menace de suicide / Chantage affectif
+- Inversion de la faute / Menace de suicide / Dévalorisation
 ~ Téléphone surveillé, amis éloignés, famille interdite : quelle stratégie de l’agresseur ?
 
 @ r61-v70-013-13
@@ -4483,7 +4483,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Couple : quel moment augmente le risque de violence grave ? ⇒ Séparation
 ~ Quelle période de rupture est la plus dangereuse ?
 ~ Vient d’annoncer son départ, reçoit des menaces : quel moment à risque ?
-- Mariage / Déménagement joyeux / Rentrée scolaire
+- Déménagement joyeux / Rentrée scolaire
 ~ Féminicides : à quelle étape de la vie du couple surviennent-ils surtout ?
 
 @ r61-v70-013-31
@@ -5206,7 +5206,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Téléconsultation d’un patient inconnu : que vérifier en premier ? ⇒ Son identité
 ~ Quelle vérification ouvre toute consultation à distance ?
 ~ Visage nouveau à l’écran : que confirmer avant l’interrogatoire ?
-- Son mode de paiement / Sa mutuelle / Son navigateur
+- Son mode de paiement / Sa mutuelle
 ~ Début d’un acte par vidéo avec quelqu’un jamais rencontré : quel contrôle préalable ?
 
 @ r61-v70-017-03
@@ -5344,7 +5344,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Régime local plus favorable : dans quelle région ? ⇒ Alsace-Moselle
 ~ Consultation remboursée à 90 % sans mutuelle : quelle région ?
 ~ Quel territoire a un régime complémentaire obligatoire hérité de 1871 ?
-- Normandie / Outre-mer / Pays basque
+- Outre-mer / Pays basque
 ~ Où les assurés cotisent-ils davantage pour un ticket modérateur réduit ?
 
 @ r61-v70-019-05
@@ -6561,7 +6561,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 @ r61-v70-023-19
 = Femme enceinte salariée : que risque l’employeur s’il la licencie ? ⇒ La rupture est nulle
 ~ Quelle sanction frappe un licenciement lié à la grossesse ?
-- Doublement du salaire / Fermeture de l’entreprise / Mutation
+- Une amende sans autre effet / Fermeture de l’entreprise / Mutation
 ~ Licenciée une semaine après l’annonce de sa grossesse : que devient cette décision ?
 ~ Employée enceinte renvoyée par courrier : quelle conséquence juridique ?
 
@@ -8959,7 +8959,7 @@ x Le plomb ne traverse pas le placenta ⇄ Le plomb traverse le placenta
 = Exposition reprotoxique sans reclassement possible : conséquence ? ⇒ Suspension du contrat rémunérée
 ~ Femme enceinte, risque reprotoxique, aucun autre poste : quelle mesure ?
 ~ Aucun poste sûr pour une salariée enceinte : que se passe-t-il ?
-- Rupture conventionnelle obligatoire / Télétravail imposé sans salaire
+- Rupture conventionnelle obligatoire
 ~ Ni poste sûr ni reclassement avant le congé maternité : que devient la salariée ?
 
 @ r61-rpro-w-risq1
@@ -9021,7 +9021,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Contrat suspendu pour risque reprotoxique : comment la salariée est-elle indemnisée ?
 ~ Grossesse et suspension du contrat faute de reclassement : quel revenu ?
 - Pension d’invalidité / Prime unique de l’Assurance maladie
-~ Enceinte, écartée de son poste faute de reclassement : qui compense la perte de salaire ?
+~ Enceinte, écartée de son poste faute de reclassement : quelles ressources ?
 
 @ r61-v69-029-01
 = Salariée enceinte qui travaille la nuit : que peut-elle obtenir ? ⇒ Un poste de jour payé pareil
@@ -9220,7 +9220,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Ancienne ou actuelle pratique face au risque d’infection néonatale ? ⇒ Surveillance clinique standardisée : actuelle
 ~ Bébé à risque d’infection : règle ancienne ou actuelle ?
 ~ Trie les pratiques face à l’infection néonatale.
-~ Bébé né d’une mère fébrile : quelles pratiques ont changé ?
+~ Bébé né d’une mère fébrile : pratique ancienne ou actuelle ?
 
 @ r61-prem-p-def1
 = Terme de naissance et degré de prématurité : appariez. ⇒ Appariement
@@ -9396,7 +9396,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 @ r61-v70-030-01
 = RCIU précoce et harmonieux : quelle famille de causes évoquer d’abord ? ⇒ Causes fœtales
 ~ Tous les paramètres fœtaux petits dès 20 SA : origine probable ?
-~ RCIU symétrique du 2e trimestre : du côté de qui chercher la cause ?
+~ RCIU symétrique du 2e trimestre : quelles causes chercher d’abord ?
 - Cause placentaire tardive / Diabète gestationnel / Erreur de mesure
 ~ Fœtus petit, périmètre crânien, abdomen et fémur également réduits : quelle origine d’abord ?
 
@@ -10010,7 +10010,7 @@ x Il prédit l’intelligence future ⇄ Il ne prédit pas le développement
 @ r61-nn-x-bn1
 = Nouveau-né à domicile : fréquence du bain recommandée ? ⇒ Pas forcément quotidien
 ~ À quel rythme baigner un nouveau-né ?
-~ Combien de fois laver un nouveau-né dans la baignoire ?
+~ Bain du nouveau-né : quel rythme ?
 - Après chaque change / Une fois par mois
 ~ Peau fragile du nouveau-né : quelle fréquence de bain conseiller ?
 
@@ -10219,9 +10219,9 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 @ r61-v70-032-16
 = Quel tabagisme augmente le risque de mort inattendue du nourrisson ? ⇒ Anténatal et postnatal
 ~ Mort inattendue du nourrisson : quand le tabac des parents est-il nocif ?
-~ Tabac et mort subite du bébé : quelle période d’exposition compte ?
+~ Tabac et mort subite du bébé : quel tabagisme compte ?
 - Avant la conception / Après 1 an seulement / Aucun
-~ Parents fumeurs et mort inattendue : pendant quelles périodes le risque s’accroît-il ?
+~ Parents fumeurs et mort inattendue : quel tabagisme accroît le risque ?
 
 @ r61-v70-032-17
 = Nourrisson secoué : lésion intracrânienne caractéristique ? ⇒ Hématome sous-dural plurifocal
@@ -10233,7 +10233,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Figure d’attachement : que cherche le nourrisson auprès d’elle en cas de détresse ? ⇒ Une base de sécurité
 ~ Théorie de l’attachement : quel rôle joue l’adulte de référence ?
 ~ Que représente la figure d’attachement pour un bébé inquiet ?
-- Un jeu / Un partenaire de langage / Un rival
+- Une consigne / Un partenaire de langage / Un rival
 ~ Bébé effrayé qui rejoint son parent : que trouve-t-il auprès de lui ?
 
 @ r61-v70-032-19
@@ -10493,7 +10493,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Bébé qui cherche sa main et tourne la tête : que signale-t-il ? ⇒ Faim
 ~ Quel besoin expriment succion et fouissement ?
 ~ Nouveau-né de trois jours, langue qui sort, poing à la bouche : quel besoin ?
-- Froid / Sommeil / Ennui
+- Froid / Sommeil
 ~ Avant même de pleurer, il ouvre la bouche et tourne la tête : que veut-il ?
 
 @ r61-v70-032-57
@@ -11281,7 +11281,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Contraception : ancienne règle ou règle actuelle ? ⇒ Actuelle : DIU possible chez la nullipare
 ~ Contraception : cette règle est-elle encore valable ?
 ~ Trie les règles de contraception : dépassée ou actuelle.
-~ Stérilet, examen, pilule : quelles habitudes de prescription sont dépassées ?
+~ Stérilet, examen, pilule : habitude dépassée, ou toujours valable ?
 
 @ r61-ctr-b-ei1
 = Estroprogestatif : progestatifs au risque veineux le plus élevé ? ⇒ 3e-4e génération
@@ -11722,7 +11722,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 
 @ r61-ctr-t3-tut1
 = Stérilisation contraceptive chez un majeur protégé : condition ? ⇒ Décision du juge des tutelles
-~ Majeur protégé qui veut une ligature : qui l’autorise ?
+~ Majeur protégé qui veut une ligature : quelle autorisation ?
 ~ Stériliser une personne protégée : quel accord faut-il ?
 - Accord du maire / Accord du conjoint
 ~ Vasectomie d’un adulte juridiquement protégé : quelle instance se prononce ?
@@ -11985,7 +11985,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 = Quelle question ouvre une consultation de contraception ? ⇒ « Qu’en attendez-vous ? »
 ~ Quelle question ouverte recueille les attentes d’une patiente ?
 ~ Femme de 21 ans, première demande : par quelle question commencer ?
-- « Avez-vous mal ? » / « Travaillez-vous ? » / « Dormez-vous bien ? »
+- « Avez-vous mal ? » / « Quelle pilule prenez-vous ? » / « Dormez-vous bien ? »
 ~ Interne en planning familial, patiente silencieuse : par quelle phrase ouvrir l’entretien ?
 
 @ r61-v70-036-17
@@ -12006,7 +12006,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 = Préservatif masculin : quel produit le fragilise ? ⇒ Lubrifiant gras
 ~ Quel type de lubrifiant abîme le latex ?
 ~ Préservatif déchiré, huile de massage : quel est le coupable ?
-- Spermicide / Eau thermale
+- Spermicide / Gel à base d’eau
 ~ Vaseline et latex : quel type de produit proscrire ?
 
 @ r61-v70-036-20
@@ -13911,8 +13911,8 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 
 @ r61-v70-044-09
 = Fibrome de quel type FIGO donne le plus d’hémorragies ? ⇒ Sous-muqueux
-~ Quelle localisation fait le plus saigner ?
-~ Ménorragies, Hb 8,2, lacune dans la cavité : quelle localisation ?
+~ Quel fibrome fait le plus saigner ?
+~ Ménorragies, Hb 8,2, lacune dans la cavité : quel fibrome ?
 - Cervical externe / Intramural de 1 cm / Parasite
 
 @ r61-v70-044-10
@@ -14996,8 +14996,8 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 
 @ r61-v70-045-04
 = Maladie transmise par la mère à tous ses enfants, jamais par le père : hérédité ? ⇒ Mitochondriale
-~ Surdité et diabète transmis seulement par les mères : quel mode d’hérédité ?
-~ Quel mode de transmission exclut toute descendance atteinte d’un père malade ?
+~ Surdité et diabète transmis seulement par les mères : quelle hérédité ?
+~ Quelle hérédité exclut toute descendance atteinte d’un père malade ?
 - Multifactorielle / Dominante autosomique / Récessive liée à l’X
 
 @ r61-v70-045-05
@@ -15451,7 +15451,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 
 @ r61-v70-045-55
 = X fragile confirmé chez un garçon : quelle démarche familiale ? ⇒ Conseil génétique maternel
-~ Garçon atteint d’X fragile : qui dépister dans la famille ?
+~ Garçon atteint d’X fragile : quelle démarche dans la famille ?
 ~ Après un diagnostic d’X fragile, quelle consultation organiser ?
 - Échographie des frères / Vaccination familiale / Aucune
 ~ Mutation FMR1 complète chez un petit garçon, parents voulant un autre bébé : quelle consultation ?
@@ -15801,7 +15801,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 @ r61-xf-q-mec2
 = Prémutation FMR1 : transmission exposant à une mutation complète ? ⇒ Transmission maternelle
 ~ Quel parent peut transmettre un X fragile complet à partir d’une prémutation ?
-~ Expansion d’une prémutation FMR1 : par qui passe-t-elle ?
+~ Expansion d’une prémutation FMR1 : lors de quelle transmission ?
 - Transmission par les deux parents à la fois / Transmission par le grand-père seul
 
 @ r61-xf-s-form1
@@ -16897,7 +16897,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 ~ Diversification commencée : durée d’allaitement selon l’OMS ?
 ~ Allaitement après 6 mois : quelle durée totale est recommandée ?
 - Arrêt à 12 mois au plus tard / Arrêt dès la reprise du travail
-~ Après le sixième mois, purées et lait maternel : combien de temps continuer ?
+~ Après le sixième mois, purées et lait maternel : jusqu’à quand continuer ?
 
 @ r61-nour-x-app1
 = Règle d’Appert : formule du volume quotidien de lait ? ⇒ Poids en grammes / 10 + 250 mL
@@ -17231,7 +17231,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Nitrates : quels légumes limiter chez le petit nourrisson ? ⇒ Épinards et betteraves
 ~ Quels légumes feuilles et racines peuvent bleuir un bébé ?
 ~ 5 mois, teint gris après une purée gardée deux jours : quels légumes suspecter ?
-- Bananes et abricots / Riz et semoule / Pommes de terre et navets
+- Bananes et abricots / Pommes de terre et navets
 ~ Méthémoglobinémie du nourrisson : quels légumes riches en nitrates éviter ?
 
 # --- item 49 ---
@@ -20817,7 +20817,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Sur quoi porte l’antisepsie ? ⇒ Tissus vivants
 ~ Antiseptique : sur quoi l’appliquer ?
 ~ Quelle est la cible d’une antisepsie ?
-- Eau du réseau / Vaisselle des patients / Sols et paillasses
+- Eau du réseau / Sols et paillasses
 ~ Une antisepsie : que traite-t-elle ?
 
 @ r61-qs-w2-ats2
@@ -21179,7 +21179,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 @ r61-dage-p3-vit1
 = Femme enceinte, douleur abdominale aiguë et choc : quelle priorité ? ⇒ Réanimation maternelle d’abord
 ~ Enceinte, choquée et douloureuse : par quoi commencer ?
-~ Grossesse et état de choc abdominal : qui stabiliser d’abord ?
+~ Grossesse et état de choc abdominal : quelle priorité ?
 - Césarienne avant toute perfusion / Transfert en maternité sans traitement / Corticoïdes pour le fœtus d’abord
 ~ Hémorragie interne à 30 SA, mère en choc : quel est le premier objectif ?
 
@@ -21250,7 +21250,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Définition de l’éthique en médecine ? ⇒ Réflexion sur les valeurs guidant l’action
 ~ Qu’est-ce que l’éthique médicale ?
 ~ Éthique : en quoi se distingue-t-elle du droit ?
-- Ensemble des sanctions ordinales / Protocole de recherche écrit / Tradition religieuse du soignant
+- Ensemble des sanctions ordinales / Protocole de recherche écrit / Règlement intérieur d’un hôpital
 ~ Ni loi ni code : comment définir la démarche éthique du soignant ?
 
 @ r61-valp-a-deo1
@@ -24750,7 +24750,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Transilluminable ou non transilluminable ? ⇒ Transilluminable : hydrocèle, kyste du cordon, spermatocèle
 ~ Bourse : la lumière passe-t-elle ?
 ~ Masse scrotale : transilluminable ou non ?
-~ Lampe posée contre la bourse : quelles masses laissent passer la lumière ?
+~ Lampe posée contre la bourse : lumière qui passe, ou arrêtée ?
 
 @ r61-pub-retard-def
 = Classez chaque situation : retard pubertaire ou non ? ⇒ Fille sans seins à 13 ans → retard
@@ -24809,7 +24809,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Échographie scrotale indiquée ou non ? ⇒ Adulte : écho pour éliminer une tumeur ; enfant typique : pas d’écho
 ~ Hydrocèle : faut-il une échographie ?
 ~ Trie ces hydrocèles : échographie scrotale indiquée ou non.
-~ Grosse bourse transparente à la lumière : dans quels cas passer la sonde ?
+~ Grosse bourse transparente à la lumière : échographie utile, ou superflue ?
 
 @ r61-ifer-oms-ancien
 = Seuil de spermogramme : OMS 2010 ou OMS 2021 ? ⇒ Concentration 16 M/mL : OMS 2021
@@ -24819,7 +24819,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-cg-htag-ttt
 = Range chaque antihypertenseur : autorisé ou contre-indiqué pendant la grossesse ? ⇒ Autorisés : labétalol, nicardipine ; interdits : IEC, ARA2
-~ Femme enceinte hypertendue : quels médicaments sont permis ?
+~ Femme enceinte hypertendue : médicament permis ou interdit ?
 ~ Antihypertenseur et grossesse : autorisé ou contre-indiqué ?
 ~ Enceinte sous traitement pour la tension : que garder, que proscrire ?
 
@@ -24850,7 +24850,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Échantillonnage probabiliste ou non probabiliste ? ⇒ Probabiliste : tirage au sort ; non probabiliste : convenance, quotas
 ~ Échantillon : tiré au sort ou non ?
 ~ Trie ces méthodes d’échantillonnage : probabilistes ou non.
-~ Grappes, quotas, strates : quelles méthodes reposent sur le hasard ?
+~ Grappes, quotas, strates : tirage au hasard ou non ?
 
 @ r61-ampx-techniques-preservation
 = Technique de préservation possible avant ou après la puberté ? ⇒ Congélation de tissu testiculaire : avant
@@ -24872,7 +24872,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ lot-031-16
 = Contraception possible ou à éviter dans les 6 semaines du post-partum ? ⇒ Œstroprogestatif : à éviter
-~ Juste après l’accouchement : quelles contraceptions sont possibles ?
+~ Juste après l’accouchement : contraception possible ou à éviter ?
 ~ Post-partum de moins de 6 semaines : contraception permise ou à éviter ?
 ~ Visite de sortie de maternité : quelles méthodes contraceptives autoriser ou différer ?
 
@@ -25896,7 +25896,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Béance antérieure de l’enfant : cause classique ? ⇒ Succion prolongée du pouce
 ~ Pourquoi les incisives d’un enfant ne se rejoignent-elles plus ?
 ~ Quelle habitude crée une béance antérieure ?
-- Consommation de sucre / Mastication d’un seul côté / Port d’un bonnet serré
+- Consommation de sucre / Mastication d’un seul côté / Respiration nasale
 
 @ r61-pub-b-ret1
 = Retard pubertaire : cause la plus fréquente chez le garçon ? ⇒ Retard simple constitutionnel
@@ -25944,7 +25944,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Garçon : signe du début pubertaire ? ⇒ Testicules ≥ 4 mL
 ~ Par quel signe débute la puberté du garçon ?
 ~ Garçon : premier signe clinique de puberté ?
-- Moustache / Acné / Gynécomastie
+- Acné / Gynécomastie
 
 @ r61-resp-l-bar2
 = Modèle de Reason : mécanisme de l’accident ? ⇒ Alignement de failles successives
@@ -26549,7 +26549,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-resp-m-alea2
 = Commission de conciliation et d’indemnisation : coût pour le patient ? ⇒ Gratuite
-~ Combien coûte au patient une procédure devant la CCI ?
+~ Procédure devant la CCI : quel coût pour le patient ?
 ~ Saisir la CCI : quels frais pour la victime ?
 - Avancée par l’hôpital puis remboursée / 10 % de l’indemnité / Timbre fiscal de 225 €
 
@@ -26798,7 +26798,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels sont les deux grands facteurs influençant l’âge de la puberté ? ⇒ Génétique et environnement
 ~ De quoi dépend l’âge des premiers signes pubertaires ?
 ~ Âge de la puberté : quelles influences dominent ?
-- Climat et altitude / Prénom et religion / Vaccins et antibiotiques
+- Climat et altitude / Vaccins et antibiotiques
 
 @ r61-cg-ov4-iec1
 = HTA sous {ramipril|périndopril}, grossesse de {5-8} SA : conduite ? ⇒ Relais par labétalol
@@ -27248,7 +27248,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Douze malades améliorés par un traitement, sans autre patient : que manque-t-il ? ⇒ Groupe comparateur
 ~ Pourquoi « tous mes patients vont mieux » ne prouve-t-il rien ?
 ~ Vingt migraineux soulagés par une plante, aucun témoin : que manque-t-il ?
-- Une photographie / Un dosage / Un sponsor
+- Un test statistique / Un dosage / Un sponsor
 
 @ r61-v71-032-03
 = Ophtalmoscope tenu à distance du visage d’un nouveau-né : que vérifie-t-on ? ⇒ Reflet rouge pupillaire
@@ -27482,7 +27482,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Photo de radiographie partagée sur un groupe de messagerie : quelle condition ? ⇒ Aucune donnée identifiante
 ~ Que faut-il retirer avant de demander un avis en ligne ?
 ~ Interne postant « cas du jour » avec la date et la ville : que devait-il respecter ?
-- Texte en anglais / Publication la nuit / Compte vérifié
+- Message effacé le lendemain / Publication la nuit / Compte vérifié
 
 @ r61-v71-023-01
 = Longueur cranio-caudale à 12 SA : à quoi sert-elle surtout ? ⇒ Dater la grossesse
@@ -28151,7 +28151,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quel instrument laisse une plaie nette sans pont de tissu ? ⇒ Instrument tranchant
 ~ Quel type d’objet explique une plaie linéaire à berges franches ?
 ~ Avant-bras, trois plaies fines parallèles aux bords réguliers : quel type d’objet ?
-- Marteau / Chute au sol / Bâton
+- Chute au sol / Bâton
 
 @ r61-v71-034-04
 = Quel signe est un pouls qui accélère sans fièvre après l’accouchement ? ⇒ Signe de Mahler
@@ -28216,7 +28216,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels soins continue-t-on malgré un refus de traitement ? ⇒ Soulagement et suivi
 ~ Que doit-on encore au patient qui refuse son opération ?
 ~ Refuse la chimiothérapie, souffre, rentre chez lui : que lui devez-vous ?
-- Une facture / Un signalement / Une tutelle
+- Une hospitalisation forcée / Un signalement / Une tutelle
 ~ Opération refusée en toute connaissance : que garde le médecin à sa charge ?
 
 @ r61-v71-050-10
@@ -28416,7 +28416,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-v71-045-14
 = Maladie mitochondriale : quel mode de passage à la descendance ? ⇒ Transmission maternelle
-~ Par qui passe une expansion de FMR1 vers la mutation complète ?
+~ Lors de quelle transmission FMR1 passe-t-il à la mutation complète ?
 ~ Grand-mère porteuse, mère porteuse, fils déficient : quelle transmission ?
 - Transmission virale / Transmission dominante liée au sexe / Transmission horizontale
 
@@ -28465,13 +28465,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Sur quoi se fonde le droit aux soins sans activité professionnelle ? ⇒ Résidence stable en France
 ~ Protection universelle maladie d’un sans-emploi : quel critère remplace le travail ?
 ~ Artiste sans contrat, vit à Lyon depuis quatre ans : quel critère ouvre ses droits ?
-- Mariage / Casier vierge / Diplôme
+- Casier vierge / Diplôme
 
 @ r61-v71-013-06
 = Victime de violences conjugales : quand le danger de mort est-il maximal ? ⇒ Séparation
 ~ Quel événement précède souvent un féminicide ?
 ~ Elle a trouvé un appartement et part lundi : pourquoi ce moment est-il risqué ?
-- Déménagement commun / Naissance d’un neveu / Changement d’emploi
+- Déménagement commun / Changement d’emploi
 ~ Conjoint violent : quelle étape de la rupture multiplie le risque de meurtre ?
 
 @ r61-v71-013-07
@@ -28650,7 +28650,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quelle date demander à la victime pour interpréter une trace d’ADN étranger ? ⇒ Date du dernier rapport consenti
 ~ Deux profils génétiques retrouvés : quel renseignement éclaire le résultat ?
 ~ Victime mariée, sperme retrouvé au prélèvement : que faut-il avoir noté ?
-- Date du mariage / Date du dernier frottis / Date de la plainte
+- Date du dernier frottis / Date de la plainte
 ~ Avant les écouvillons vaginaux : quelle question sur la vie intime noter au dossier ?
 
 @ r61-v71-012-15
@@ -28917,7 +28917,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Stades de Kübler-Ross : pourquoi ne pas les attendre dans l’ordre ? ⇒ Étapes non linéaires
 ~ Quelle limite reconnaît-on au modèle de Kübler-Ross ?
 ~ Il acceptait hier, il nie aujourd’hui : quelle limite du modèle ?
-- Étapes trop nombreuses / Étapes propres aux croyants / Étapes toujours douloureuses
+- Étapes trop nombreuses / Étapes abandonnées depuis 1990 / Étapes toujours douloureuses
 ~ Attendre la colère avant l’acceptation : pourquoi est-ce une erreur ?
 
 @ r61-v71-014-12
@@ -28959,14 +28959,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Toilettes à 5 heures pour tous, sans discuter : quel principe caractérise cette violence ? ⇒ Règle placée avant la personne
 ~ Que se passe-t-il quand l’organisation prime sur le résident ?
 ~ Coucher à 18 heures pour arranger le planning : quel principe est à l’œuvre ?
-- Vengeance d’un soignant / Pénurie de médicaments / Erreur de diagnostic
+- Colère d’un soignant épuisé / Pénurie de médicaments / Erreur de diagnostic
 ~ Violence dite institutionnelle en EHPAD : sur quelle inversion repose-t-elle ?
 
 @ r61-v71-011-04
 = Étudiants au bloc : que faut-il avant un examen gynécologique pédagogique ? ⇒ Accord de la patiente avant
 ~ Qu’exige la loi pour un toucher réalisé pendant une anesthésie ?
 ~ L’externe est invité à examiner une femme endormie : que vérifier d’abord ?
-- Avis du doyen / Autorisation du directeur / Charte affichée au bloc
+- Accord du chef de service / Autorisation du directeur / Charte affichée au bloc
 ~ Toucher rectal d’apprentissage sous anesthésie : quelle condition préalable ?
 
 @ r61-v71-011-05
@@ -29328,7 +29328,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Rédiger pour le parquet : que faut-il consigner ? ⇒ Faits constatés et propos cités
 ~ Quels éléments objectifs contient un signalement bien rédigé ?
 ~ Ecchymoses vues, « papa m’a tapé » : qu’écrire au procureur ?
-- Témoignage des voisins / Conclusions juridiques / Rumeurs du village
+- Témoignage des voisins / Conclusions juridiques / Avis personnel sur le coupable
 ~ Écrit adressé à la justice pour un enfant battu : quel contenu ?
 
 @ r61-v71-012-38
@@ -29378,7 +29378,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle admission sans consentement s’applique aussi aux moins de 18 ans ?
 ~ 16 ans, voix qui ordonnent de tuer, parents d’accord ou non : quelle voie ?
 - Vote du conseil de famille / Mandat du maire seul / Demande du médecin traitant
-~ Mineur dangereux pour autrui par trouble mental : qui ordonne ses soins ?
+~ Mineur dangereux pour autrui par trouble mental : par quelle voie le soigner ?
 
 @ r61-v71-015-05
 = Mère demandant une SDT pour son fils de 16 ans : est-ce possible ? ⇒ Non, réservés aux majeurs
@@ -29453,7 +29453,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Poings serrés, insultes, mots apaisants inefficaces : que fait le soignant ? ⇒ Appeler la sécurité
 ~ Quelle action suit l’échec du dialogue avec un visiteur menaçant ?
 ~ Une chaise vole dans la salle de soins : quel réflexe ?
-- Hausser le ton / Filmer la scène / Continuer le soin
+- Hausser le ton / Poursuivre le soin / Continuer le soin
 ~ Un proche menace toute l’équipe et refuse de sortir : que faire maintenant ?
 
 @ r61-v71-011-13
@@ -29541,9 +29541,9 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 @ r61-v71-036-08
 = Majeure protégée, projet de ligature des trompes : quelle autorisation obtenir ? ⇒ Décision du juge des tutelles
 ~ Quelle autorisation protège une personne vulnérable contre une stérilisation imposée ?
-~ Déficience intellectuelle, famille demandant une contraception définitive : qui tranche ?
+~ Déficience intellectuelle, famille demandant une contraception définitive : que faut-il obtenir ?
 - Vote de la famille / Accord du médecin traitant / Accord de la mairie
-~ Femme protégée par la loi, ligature envisagée par ses parents : qui doit autoriser ?
+~ Femme protégée par la loi, ligature envisagée par ses parents : quelle condition ?
 
 @ r61-v71-050-18
 = Garçon de 3 ans, bille liquidienne au-dessus d’un testicule normal : quelle lésion ? ⇒ Kyste du cordon
@@ -29584,7 +29584,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Taille minimale exigée à l’embauche, qui écarte surtout des femmes : que doit prouver l’employeur ? ⇒ Justification objective
 ~ Quelle preuve rend licite une règle neutre défavorable à un groupe ?
 ~ Règlement interdisant tout couvre-chef au bloc : qu’est-ce qui le rend licite ?
-- Tradition de la maison / Ancienneté du texte / Vote majoritaire
+- Accord du syndicat / Ancienneté du texte / Vote majoritaire
 ~ Critère neutre mais désavantageux pour certains : à quelle condition reste-t-il légal ?
 
 @ r61-v71-008-10
@@ -29605,7 +29605,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = « Les Méditerranéens exagèrent leur douleur » : comment nommer cette idée toute faite ? ⇒ Stéréotype
 ~ Quel terme désigne une croyance généralisée sur un groupe ?
 ~ « Les vieux sont tous sourds », plaisante un externe : de quoi s’agit-il ?
-- Phobie / Rumeur / Lapsus
+- Phobie / Stigmate / Lapsus
 ~ « Les jeunes sont fragiles », répète un chef : quel nom porte cette idée ?
 
 @ r61-v71-008-13
@@ -29661,7 +29661,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = « À son âge, on ne va pas l’opérer », sans autre examen : quelle attitude ? ⇒ Âgisme
 ~ Quelle discrimination prive des seniors en forme d’un traitement curatif ?
 ~ Dépression d’un homme de 80 ans jugée « normale » : quelle discrimination ?
-- Eugénisme / Nihilisme / Élitisme
+- Eugénisme / Nihilisme / Validisme
 ~ Écarter un patient d’un essai pour sa seule date de naissance : quel terme ?
 
 @ r61-v71-008-21
@@ -30584,7 +30584,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quel soutien proposer quand l’entourage minimise la perte ? ⇒ Accompagnement psychologique
 ~ GEU opérée : quel soutien proposer pour le deuil de cette grossesse ?
 ~ Pleure chaque soir, trompe opérée il y a un mois : que lui proposer ?
-- Coaching sportif / Sophrologie seule / Changement de médecin
+- Bilan génétique du couple / Antidépresseur systématique / Changement de médecin
 ~ Après une GEU, tristesse et culpabilité : quelle aide offrir ?
 
 @ r61-v71-027-09
@@ -30683,7 +30683,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle durée de THM protège l’os d’une femme castrée à 30 ans ?
 ~ 33 ans, FSH à 80, patch et progestérone débutés : jusqu’à quand ?
 - Pendant un an / Jusqu’à 40 ans / Trois cycles
-~ Insuffisance ovarienne avant 40 ans : combien de temps substituer ?
+~ Insuffisance ovarienne avant 40 ans : jusqu’à quand substituer ?
 
 @ r61-v71-045-71
 = Dépistage de trisomie à risque élevé, 16 SA : quel geste pour le caryotype ? ⇒ Amniocentèse
@@ -30781,7 +30781,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle démarche vaut même si l’acte a eu lieu à l’étranger ?
 ~ Retour de vacances, cicatrice vulvaire récente, huit ans : quelle démarche ?
 - Médiation familiale / Attente de la majorité / Main courante
-~ Excision d’une enfant : qui le médecin doit-il alerter ?
+~ Excision d’une enfant : quelle démarche pour le médecin ?
 
 @ r61-v71-012-52
 = Femme excisée, demande une chirurgie : par qui être accompagnée ? ⇒ Équipe pluridisciplinaire
@@ -31263,7 +31263,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Excision d’une enfant jugée en France : de quelle catégorie d’infraction s’agit-il ? ⇒ Crime
 ~ Quelle catégorie d’infraction punit-on même commise à l’étranger ?
 ~ Exciseuse et parents d’une petite de 4 ans renvoyés aux assises : quelle infraction ?
-- Tapage / Litige familial / Infraction douanière
+- Manquement déontologique / Litige familial / Infraction au Code de la santé
 ~ Mutiler une enfant de moins de 15 ans : quelle qualification juridique ?
 
 @ r61-v71-011-23
@@ -31561,11 +31561,11 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Prévenir la mort inattendue : où installer le berceau ?
 
 @ r61-v71-032-40
-= Cigarette et mort inattendue du nourrisson : quelles expositions comptent ? ⇒ Anténatal et postnatal
-~ Quelles expositions comptent si l’on inclut le tabac du second parent ?
-~ Elle a fumé enceinte, lui fume au salon : quelles expositions additionner ?
+= Cigarette et mort inattendue du nourrisson : quel tabagisme compte ? ⇒ Anténatal et postnatal
+~ Quel tabagisme compte si l’on inclut celui du second parent ?
+~ Elle a fumé enceinte, lui fume au salon : quel tabagisme prendre en compte ?
 - Préconceptionnel seulement / Adolescent / Anténatal précoce
-~ Tabac parental et décès au berceau : à quelles périodes agit-il ?
+~ Tabac parental et décès au berceau : à quels moments agit-il ?
 
 @ r61-v71-032-41
 = Secousses violentes d’un nourrisson : que montre l’imagerie cérébrale ? ⇒ Hématome sous-dural plurifocal
@@ -31655,7 +31655,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Poings à la bouche, succion dans le vide : quel besoin exprime le bébé ? ⇒ Faim
 ~ De quel besoin les pleurs sont-ils un signe tardif ?
 ~ Deux semaines, il lèche ses lèvres et fouit le pull de son père : quel besoin ?
-- Jeu / Solitude / Change
+- Solitude / Change
 ~ Fouissement et langue qui sort : que demande le nouveau-né ?
 
 @ r61-v71-032-54
@@ -31767,7 +31767,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Enfant traducteur en consultation : quelles garanties perd-on ? ⇒ Exactitude et confidentialité
 ~ Quelles garanties manquent, outre la charge émotionnelle pour l’enfant ?
 ~ Neuf ans, elle doit annoncer un cancer à sa mère : que n’assure-t-elle pas ?
-- Ponctualité et silence / Tarif et délai / Empathie et rythme
+- Neutralité et gratuité / Tarif et délai / Empathie et rythme
 ~ Faire traduire par la fille de la patiente : quels risques ?
 
 @ r61-v71-008-32
@@ -31851,7 +31851,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Salariée renvoyée quinze jours après avoir annoncé sa grossesse : quelle conséquence ? ⇒ La rupture est nulle
 ~ Que vaut un renvoi pendant une protection prolongée après le congé maternité ?
 ~ Lettre reçue à 12 SA, certificat envoyé dans les quinze jours : quelle conséquence ?
-- Le contrat devient à mi-temps / Le salaire baisse / Le poste est supprimé
+- Le contrat devient à mi-temps / Un avertissement à l’employeur / Le poste est supprimé
 ~ Licencier une femme enceinte : quelle est la valeur de cette décision ?
 
 @ r61-v71-023-23
@@ -32125,7 +32125,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel intervalle sépare, selon le code, la première décision de sa confirmation ?
 ~ Il veut arrêter la dialyse aujourd’hui même : quel intervalle prévoit la loi ?
 - Délai de 48 heures / Délai de quinze jours / Délai fixé par l’ARS
-~ Décision qui engage la vie : combien de temps laisser au malade pour réfléchir ?
+~ Décision qui engage la vie : quel temps de réflexion laisser au malade ?
 
 @ r61-v71-007-11
 = Un fœtus en danger autorise-t-il à opérer une femme contre sa volonté ? ⇒ Non, son refus prime
@@ -32173,7 +32173,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = À qui transmettre l’imprimé signé qui annonce la grossesse ? ⇒ Assurance maladie et CAF
 ~ Quels organismes ouvrent les droits d’une femme enceinte ?
 ~ Enceinte de dix semaines, elle demande où part son formulaire : que répondre ?
-- Trésor public et mutuelle / Employeur et inspection du travail / Pharmacie et laboratoire
+- Mairie et employeur / Employeur et inspection du travail / Pharmacie et laboratoire
 ~ Prime de naissance et soins remboursés : quels organismes prévenir ?
 
 @ r61-v71-023-28
@@ -32271,7 +32271,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Violences conjugales : quel risque une arme au domicile multiplie-t-elle ? ⇒ Homicide
 ~ Quel danger rechercher quand le conjoint violent possède un fusil ?
 ~ « Il a sorti son fusil devant moi », dit-elle : quel risque évaluer ?
-- Addiction aux jeux / Expulsion locative / Isolement social
+- Dépendance à l’alcool / Expulsion locative / Isolement social
 ~ Conjoint violent, menaces et fusil : à quoi la victime est-elle exposée ?
 
 @ r61-v71-013-20
@@ -32321,7 +32321,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Aucun poste sûr pour une femme enceinte : comment son salaire est-il garanti ?
 ~ Peintre enceinte de 12 SA, atelier sans autre place : de quoi vit-elle ?
 - Revenu de solidarité et aide au logement / Prestation d’accueil et prime d’activité / Indemnité de rupture et assurance chômage
-~ Exposition reprotoxique, reclassement refusé faute de place : qui verse quoi à la salariée ?
+~ Exposition reprotoxique, reclassement impossible faute de place : quelles ressources pour la salariée ?
 
 @ r61-v71-029-13
 = Nuits et grossesse : que garantit le Code du travail ? ⇒ Un poste de jour payé pareil
@@ -33118,7 +33118,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Témoins de Jéhovah refusant une transfusion vitale pour leur fille : que fait le médecin ? ⇒ Délivre les soins indispensables
 ~ Que permet la loi quand le refus des parents menace la vie de l’enfant ?
 ~ Méningite de l’écolier, père hostile aux antibiotiques : que décide le pédiatre ?
-- Laisse sortir contre avis / Exige un jugement préalable / Propose une homéopathie
+- Laisse sortir contre avis / Exige un jugement préalable / Attend l’avis du préfet
 ~ Autorité parentale contre vie de l’enfant : quelle décision prend le soignant ?
 
 @ r61-v71-007-15
@@ -34021,7 +34021,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Hôpitaux comparés sur les complications : quel indicateur suit les infections en orthopédie ? ⇒ ISO après prothèse de hanche
 ~ Calculé à partir du PMSI, diffusé au public : quel indicateur de résultat ?
 ~ Site public, étoiles et lettres devant chaque clinique : quel résultat d’orthopédie y lit-on ?
-- Taux de dossiers informatisés / Temps de parking / Budget de pharmacie
+- Taux de dossiers informatisés / Consommation de solution hydroalcoolique / Budget de pharmacie
 ~ Résultats chirurgicaux comparés entre établissements : quel indicateur d’infection ?
 
 @ r61-v71-004-24
@@ -34061,7 +34061,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-v71-007-23
 = « On ne m’avait rien dit des risques » : devant le juge, qui doit prouver l’information ? ⇒ Professionnel de santé
-~ Preuve par tout moyen, entretien tracé au dossier : à la charge de qui ?
+~ Preuve par tout moyen, entretien tracé au dossier : qui en a la charge ?
 ~ Tribunal, dossier feuilleté, une ligne : « risques expliqués, schéma remis » : qui l’a écrite pour se défendre ?
 - Avocat du plaignant / Expert judiciaire / Personne de confiance
 ~ Défaut d’information allégué : sur qui pèse la charge de la preuve ?
@@ -34266,7 +34266,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Péril imminent sans tiers : qui l’hôpital informe-t-il dans la journée ? ⇒ La famille
 ~ Tuteur ou proche à défaut, dans les 24 heures : qui informer ?
 ~ Téléphone du patient déverrouillé, cadre de garde qui cherche « maman » dans les contacts : qui informer ?
-- La banque / Le syndic / L’université
+- La banque / Le médecin du travail / L’université
 ~ Admission pour péril imminent : quelle information est obligatoire sous 24 heures ?
 
 @ r61-v71-015-20
@@ -34448,7 +34448,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Lycéenne brillante devenue absente, triste, scarifiée : quelle cause cachée évoquer ? ⇒ Violences subies
 ~ Rupture brutale, entretien sans les parents : quelle cause ?
 ~ Quinze ans, manches longues en juin, notes en chute libre : que redouter ?
-- Dyslexie / Crise de croissance / Ennui scolaire
+- Dyslexie / Crise de croissance / Hyperthyroïdie
 ~ Changement brutal de comportement à l’adolescence : que rechercher avec tact ?
 
 @ r61-v71-011-51
@@ -34469,7 +34469,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Révélation de coups par une patiente en pleurs : quelle phrase dire d’abord ? ⇒ « Je vous crois »
 ~ Écoute sans jugement, rappeler que la loi l’interdit : quelle phrase ?
 ~ Long silence, « il m’a étranglée », mouchoir froissé : que répondre en premier ?
-- « Il faut pardonner » / « Calmez-vous d’abord » / « Cela arrive à tous »
+- « Êtes-vous sûre de vous ? » / « Calmez-vous d’abord » / « Cela arrive à tous »
 ~ Accueillir une confidence de violences : par quels mots commencer ?
 
 @ r61-v71-011-54
@@ -34511,7 +34511,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Évaluer le risque de féminicide : la présence de quel objet pèse le plus ? ⇒ Arme à feu
 ~ Saisie possible, menaces de mort : quel objet ?
 ~ Chasseur jaloux, séparation annoncée, menaces répétées : quel objet s’inquiéter de trouver ?
-- Téléphone du conjoint / Trousse d’outils / Animal dressé
+- Téléphone du conjoint / Trousse d’outils / Alcool au domicile
 ~ Menaces de mort par un ex-conjoint : quelle présence au domicile faire préciser ?
 
 @ r61-v71-012-60
@@ -34994,7 +34994,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Refus d’un soin vital : quel recours la loi ouvre-t-elle au praticien ? ⇒ Appel à un autre médecin
 ~ Reformuler l’information, avis extérieur : quel recours ?
 ~ Refus de l’amputation, chirurgien seul face au patient : quelle aide demander ?
-- Appel à la police / Appel au maire / Appel à l’assureur
+- Appel au maire / Appel à l’assureur
 ~ Praticien face à un refus de traitement vital : quelle aide professionnelle solliciter ?
 
 @ r61-v71-009-18
@@ -35166,7 +35166,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Prématurité imminente et sulfate de magnésium : quel bénéfice pour l’enfant ?
 
 @ r61-v71-026-23
-= Collapsus d’une femme enceinte de 30 SA : de qui s’occuper en premier ? ⇒ Réanimation maternelle d’abord
+= Collapsus d’une femme enceinte de 30 SA : quelle priorité ? ⇒ Réanimation maternelle d’abord
 ~ Décubitus latéral gauche, remplissage : quelle priorité devant ce choc ?
 ~ 29 SA, ventre dur, tension imprenable, équipe obstétricale affolée : quelle priorité ?
 - Tocolyse intraveineuse / Transfert en ambulance simple / Dosage des hCG
@@ -35365,7 +35365,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Ex-conjoint interdit de contact qui rôde encore : que peut attribuer le procureur ? ⇒ Téléphone grave danger
 ~ Plateforme d’assistance, six mois renouvelables : quel dispositif ?
 ~ Ordonnance de protection obtenue, il la suit au travail : que lui confier ?
-- Sifflet d’urgence / Porte blindée / Gilet réfléchissant
+- Bracelet de géolocalisation personnel / Porte blindée / Alarme murale
 ~ Victime de violences conjugales séparée : quel appareil relié à une plateforme ?
 
 @ r61-v71-011-63
@@ -35449,14 +35449,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Causes du décès sur le certificat : dans quelle partie confidentielle sont-elles notées ? ⇒ Volet médical
 ~ Anonyme, statistiques : quelle partie du certificat ?
 ~ Famille qui voudrait lire la cause du décès en mairie : où est-elle inscrite ?
-- Volet notarial / Volet judiciaire / Volet assurantiel
+- Volet d’état civil / Volet judiciaire / Volet assurantiel
 ~ Certificat de décès : quelle partie échappe à la mairie ?
 
 @ r61-v71-013-36
 = Décès à domicile, médecin indisponible : quel professionnel formé peut le certifier ? ⇒ Infirmier
 ~ Diplômé depuis trois ans, volontaire : quel professionnel ?
 ~ Village sans médecin, mort attendue d’un patient de 95 ans : qui peut signer ?
-- Kinésithérapeute / Maire / Policier
+- Kinésithérapeute / Maire / Secrétaire médicale
 ~ Constater un décès sans être médecin : quel soignant y est autorisé ?
 
 @ r61-v71-013-37
@@ -35596,7 +35596,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Raisonnement clinique bloqué : quel recours humain peut soutenir le médecin ? ⇒ Le second avis d’un confrère
 ~ Collégialité, RCP : quel recours ?
 ~ Cas complexe, il décroche son téléphone pour en parler : que cherche-t-il ?
-- Le témoignage d’un voisin / Le courrier du laboratoire / L’accord du syndic
+- Le témoignage d’un voisin / Le courrier du laboratoire / L’avis de la secrétaire
 ~ Doute persistant après l’examen : à qui demander de l’aide ?
 
 @ r61-v71-003-04
@@ -35708,7 +35708,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = RCP : qui, en dehors de l’hôpital, peut y prendre part ? ⇒ Le médecin traitant peut participer
 ~ Visioconférence, connaissance du patient : qui peut y prendre part ?
 ~ Un généraliste demande le lien pour discuter de son malade : a-t-il sa place ?
-- Le voisin peut témoigner / Le journaliste peut enregistrer / Le maire peut présider
+- Le voisin peut témoigner / Le maire peut présider
 ~ Dossier discuté entre spécialistes : quel praticien de ville peut se joindre à eux ?
 
 @ r61-v71-001-08
@@ -35778,7 +35778,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Certificats obligatoires de l’enfant : à quoi servent-ils pour la collectivité ? ⇒ Au suivi épidémiologique
 ~ 8 jours, 9 et 24 mois, PMI : quelle finalité collective ?
 ~ Statistiques départementales d’allaitement et de vaccination : d’où viennent ces chiffres, et pour quoi ?
-- À la délivrance du passeport / Au choix de l’école / À la prime de naissance
+- Au calcul des allocations / Au choix de l’école / À la prime de naissance
 ~ Feuillets détachés du carnet de santé : quel usage pour la santé publique ?
 
 @ r61-v71-007-26
@@ -36044,7 +36044,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Agression sexuelle en droit pénal : quels quatre moyens la caractérisent ? ⇒ Violence, contrainte, menace ou surprise
 ~ Absence de consentement, un seul suffit : quels moyens ?
 ~ Elle dormait quand il l’a touchée : dans quelle liste le juge cherche-t-il ?
-- Ruse, vol, abandon ou fuite / Dette, chantage, loyer ou cadeau / Fatigue, ennui, gêne ou hâte
+- Ruse, vol, abandon ou fuite / Ruse, insistance, alcool ou promesse / Fatigue, alcool, gêne ou peur
 ~ Que doit établir l’enquête pour qualifier l’agression d’un adulte ?
 
 @ r61-v71-047-41
@@ -36170,7 +36170,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Alimentation du nourrisson : quel aliment reste principal la 1re année ? ⇒ Le lait
 ~ 500 mL par jour, calcium : quel aliment ?
 ~ Dix mois, trois repas solides, plus aucun biberon : que réintroduire ?
-- Le pain / Les fruits / Les œufs
+- Les fruits / Les œufs
 ~ « Il mange de tout maintenant » : que garder au moins à 500 mL ?
 
 @ r61-v71-048-36
@@ -36247,7 +36247,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Grossesse : quel agent physique professionnel cause des malformations ? ⇒ Rayonnements ionisants à forte dose
 ~ Dosimètre, scopie : quel agent ?
 ~ Manipulatrice en salle de coronarographie, test positif ce matin : que craindre pour l’embryon ?
-- Les ondes wifi / Le froid sec / Les vibrations faibles
+- L’échographie diagnostique / Le froid sec / Les vibrations faibles
 ~ Pourquoi une radiologue enceinte quitte-t-elle la salle interventionnelle ?
 
 @ r61-v71-029-28
@@ -36289,7 +36289,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Certificats médicaux prévus par les textes : lequel précède une curatelle ? ⇒ Pour une mesure de protection juridique
 ~ Médecin inscrit sur une liste, juge : quel certificat ?
 ~ Mère démente, chèques signés à des inconnus, le fils saisit le tribunal : quel document joindre ?
-- Pour une cure thermale / Pour une mutation professionnelle / Pour un crédit immobilier
+- Pour un arrêt de travail / Pour une mutation professionnelle / Pour un crédit immobilier
 ~ Médecin inscrit sur la liste du procureur : que rédige-t-il pour une tutelle ?
 
 @ r61-v71-004-32
@@ -36359,7 +36359,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Dépistage systématique auprès de toute patiente en couple : quelle phrase dire ? ⇒ Avez-vous déjà subi des violences ?
 ~ Seule avec elle, ton neutre : quelle question ?
 ~ Troisième cystite et insomnie, le mari attend dehors : que lui demander ?
-- Que lui avez-vous dit ? / Voulez-vous divorcer bientôt ? / Buvez-vous de l’alcool ?
+- Que lui avez-vous dit ? / Votre conjoint boit-il de l’alcool ? / Buvez-vous de l’alcool ?
 ~ Entretien sans le conjoint, à la fin du suivi gynécologique : que demander ?
 
 @ r61-v71-021-14
@@ -36436,7 +36436,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Insuffisance vélaire : quel trouble de la voix ? ⇒ Une rhinolalie ouverte
 ~ Souffle nasal, orthophonie : quel trouble ?
 ~ Il dit « ma-ma » pour « pa-pa », un miroir sous le nez s’embue : quel trouble ?
-- Une voix rauque / Une aphonie / Une voix de fausset
+- Une voix rauque / Une aphonie / Une voix chuchotée
 ~ Voile trop court : comment nommer cette voix nasonnée ?
 
 @ r61-v71-032-82
@@ -36583,7 +36583,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Kinésithérapeute et médecin d’un même service : à quoi tient le secret partagé ? ⇒ Patient informé, sans opposition
 ~ Loi de 2016, même équipe : quelle condition ?
 ~ L’aide-soignante lit le compte rendu dans le couloir : qu’est-ce qui l’y autorise ?
-- Demande de la famille / Accord de la CPAM / Signature du maire
+- Demande de la famille / Accord de la CPAM
 ~ « Ne le dites pas à l’aide-soignante » : sur quoi repose le partage en équipe ?
 
 @ r61-v71-009-29
@@ -37003,7 +37003,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Malade face à la mort : comment lui révéler le pronostic ? ⇒ La vérité, au rythme du patient
 ~ Questions ouvertes, entretiens répétés : quelle manière ?
 ~ « Docteur, c’est grave ? », puis elle parle d’autre chose : comment avancer ?
-- La famille, à sa place / La statistique, d’emblée / Le mensonge, s’il rassure
+- La famille, à sa place / La statistique, d’emblée / Le silence, sauf si la famille insiste
 ~ Fin de vie et déni : quelle règle pour la suite des annonces ?
 
 @ r61-v71-025-69
@@ -37129,7 +37129,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Prévenir les violences liées au soin : que respecter pendant un examen intime ? ⇒ La pudeur
 ~ Paravent, accord redemandé : que respecter ?
 ~ Porte entrouverte, patiente dénudée, trois étudiants : qu’a-t-on oublié ?
-- La facturation / La ponctualité / La tenue de l’interne
+- La facturation / La présence du conjoint / La tenue de l’interne
 ~ Couvrir la partie du corps non examinée : quel besoin du patient protège-t-on ?
 
 @ r61-v71-016-01
@@ -37437,7 +37437,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Communication avec le patient : quelle pratique aide à être compris ? ⇒ Un langage clair, sans jargon
 ~ Faire reformuler, phrases courtes : quelle pratique ?
 ~ « Il m’a parlé de sténose et de FEVG, j’ai hoché la tête » : qu’a-t-il manqué ?
-- Un ton solennel / Une brochure en anglais / Une consultation sans regard
+- Un ton solennel / Une liste complète des risques / Une consultation sans regard
 ~ Expliquer un infarctus à un maçon de 60 ans : quelle règle de vocabulaire ?
 
 @ r61-v71-003-08
@@ -37507,7 +37507,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Infirmière enrhumée : quelle protection porter face au patient ? ⇒ Masque
 ~ Précautions standard, hygiène respiratoire : quelle protection ?
 ~ Novembre, l’externe éternue en entrant chez une patiente greffée : que doit-il mettre ?
-- Tablier plastique / Gants de ménage / Casaque plombée
+- Tablier plastique / Gants stériles / Casaque plombée
 ~ Hygiène respiratoire du soignant qui mouche : quel équipement simple ?
 
 @ r61-v71-004-45
@@ -37955,7 +37955,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Lycéenne aux règles invalidantes : quelle répercussion scolaire rechercher ? ⇒ Absentéisme
 ~ À quantifier, qualité de vie : quelle répercussion ?
 ~ Caissière alitée deux jours à chaque cycle, employeur mécontent : quelle conséquence de l’endométriose ?
-- Phobie sociale / Troubles de la mémoire / Daltonisme
+- Phobie sociale / Troubles de la mémoire
 ~ Dispensée de sport et de cours chaque mois : quel retentissement noter au dossier ?
 
 @ r61-v71-045-186
@@ -38067,7 +38067,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Emprunter la carte Vitale d’un cousin à l’hôpital : quel devoir du patient bafoue-t-on ? ⇒ Donner son identité exacte
 ~ Sécurité des soins, admission : quel devoir du patient ?
 ~ Résultats sanguins qui ne collent pas avec le dossier du patient : quel devoir a-t-il oublié ?
-- Payer la totalité des frais / Confier ses bijoux / Accepter chaque traitement
+- Payer la totalité des frais / Régler ses frais d’avance / Accepter chaque traitement
 ~ « Appelez-moi comme vous voulez », dit-il à l’accueil : que lui rappeler ?
 
 @ r61-v71-007-34
@@ -38284,7 +38284,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Mucoviscidose : quel résultat décide d’une trithérapie par modulateurs ? ⇒ Le génotype
 ~ Au moins un allèle F508del, deux allèles à connaître : quel résultat ?
 ~ Avant l’elexacaftor, le pharmacien demande une donnée : laquelle ?
-- Le poids / L’élastase fécale / La couleur des crachats
+- Le poids / L’élastase fécale
 ~ Deux frères atteints, un seul éligible au nouveau traitement : quelle donnée les sépare ?
 
 @ r61-v71-048-43
@@ -38368,7 +38368,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Mort suspecte signalée au certificat : quelle opération funéraire irréversible est bloquée ? ⇒ Crémation
 ~ Détruirait les preuves, autorisation du parquet : quelle opération ?
 ~ Intoxication suspecte, volonté écrite d’être incinéré : que doit-on faire attendre ?
-- Lecture du testament / Déclaration à la mairie / Annonce à la famille
+- Pose des scellés / Déclaration à la mairie / Annonce à la famille
 ~ Pourquoi les cendres sont-elles interdites tant que le procureur n’a pas tranché ?
 
 @ r61-v71-028-19

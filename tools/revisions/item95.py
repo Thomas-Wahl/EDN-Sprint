@@ -1355,7 +1355,7 @@ C(Carte("v71-095-27", "095-08", "prises-en-charge", "Au contact de la racine", "
     ["Corticoïde local", "Arrêt des anticoagulants à discuter"],
     "Geste",
     "Elle dépose un corticoïde près de la racine.",
-    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Infiltration épidurale", "Chimionucléolyse à la papaïne", "Mésothérapie", "Ponction lombaire")))
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Infiltration épidurale", "Chimionucléolyse à la papaïne", "Cimentoplastie", "Ponction lombaire")))
 C(Carte("v71-095-28", "095-08", "medicaments", "Une cure courte", "unique", 2,
     "Prednisone quelques jours pour une radiculalgie : quel bénéfice attendre ?",
     ["Modeste"],

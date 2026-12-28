@@ -1411,7 +1411,7 @@ C(Carte("v71-090-41", "090-02", "etiologies", "Un faciès trompeur", "unique", 2
     ["Foie augmenté de volume", "Dénutrition"],
     "Cause",
     "Une dénutrition s’y ajoute souvent.",
-    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Alcoolisme", "Tabagisme", "Végétarisme", "Caféisme")))
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Alcoolisme", "Tabagisme", "Végétarisme", "Consommation de réglisse")))
 C(Carte("v71-090-42", "090-02", "maladies", "Fièvre uvéo-parotidienne", "unique", 5,
     "Paralysie faciale, yeux rouges et grosses parotides chez un jeune : quel syndrome ?",
     ["Heerfordt"],
@@ -1628,7 +1628,7 @@ C(Carte("v71-090-72", "090-08", "medicaments", "Faire saliver", "unique", 1,
     ["Acide", "Avant les repas"],
     "Aliment",
     "Le flux de salive pousse le calcul vers l’orifice.",
-    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Citron", "Lait", "Miel", "Menthe")))
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Citron", "Lait", "Miel", "Thé noir")))
 C(Carte("v71-090-73", "090-08", "prises-en-charge", "En dernier recours", "unique", 2,
     "Calcul de Wharton inaccessible à l’endoscopie, infections répétées : quelle chirurgie ?",
     ["Submandibulectomie"],

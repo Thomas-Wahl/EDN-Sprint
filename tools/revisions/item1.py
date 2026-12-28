@@ -50,7 +50,7 @@ C(Carte("rmm-information", "1-06", "methodologie", "Facteurs influençant l’in
     ["Compréhension", "Affects"],
     "Adapter",
     "L’information (obligation légale, loi du 4 mars 2002 : loyale, claire, appropriée) est influencée par : les attentes et le souhait de savoir du patient (droit de ne pas savoir), son état émotionnel (l’anxiété réduit la mémorisation), son niveau de littératie et de langue, ses représentations, la gravité de la maladie, le temps disponible, les propres émotions et mécanismes de défense du médecin, la présence d’un proche. Vérifier la compréhension par la reformulation.",
-    SHS, saisie=multiple("+Souhait du patient de savoir", "+État émotionnel", "+Niveau de littératie", "+Émotions du médecin", "Statut socioprofessionnel du médecin", "Couleur de la salle d’attente")))
+    SHS, saisie=multiple("+Souhait du patient de savoir", "+État émotionnel", "+Niveau de littératie", "+Émotions du médecin", "Statut socioprofessionnel du médecin", "Marque du logiciel médical")))
 C(Carte("rmm-coping", "1-07", "mecanismes", "Ajustement au stress (coping)", "sort", 2,
     "Stratégie d’ajustement centrée sur le problème ou sur l’émotion ?",
     ["Rechercher des informations : problème"],
@@ -220,7 +220,7 @@ C(Carte("rmm-l-inf1", "001-06", "methodologie", "Information du patient : facteu
     ["Mémorisation", "Annonce"],
     "Facteurs",
     "L’information est influencée par le patient (anxiété qui réduit la mémorisation, représentations, littératie), par la maladie (gravité) et par le médecin (mécanismes de défense, temps). Elle est une obligation légale (loi du 4 mars 2002) ; on vérifie la compréhension par la reformulation.",
-    SHS, saisie=multiple("+Anxiété du patient", "+Gravité de la maladie", "+Mécanismes de défense du médecin", "Groupe sanguin du patient", "Couleur du bureau")))
+    SHS, saisie=multiple("+Anxiété du patient", "+Gravité de la maladie", "+Mécanismes de défense du médecin", "Groupe sanguin du patient", "Date de création du dossier")))
 C(Carte("rmm-l-inf2", "001-06", "methodologie", "Vérifier la compréhension", "unique", 3,
     "Information : comment vérifier la compréhension ?",
     ["Reformulation par le patient"],
@@ -370,7 +370,7 @@ C(Carte("v71-001-05", "001-05", "sante-publique", "Ce que le patient croit", "un
     ["Cause, évolution, contrôle", "Influence l’observance"],
     "Notion",
     "Les explorer améliore l’adhésion au traitement.",
-    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Croyances du patient sur sa maladie", "Délire de persécution", "Mensonge volontaire", "Diagnostic médical")))
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Croyances du patient sur sa maladie", "Délire de persécution", "Alliance thérapeutique avec le médecin", "Diagnostic médical")))
 C(Carte("v71-001-06", "001-01", "sante-publique", "Un texte fondateur", "unique", 1,
     "Accès direct au dossier et consentement : quel texte les garantit ?",
     ["Loi du 4 mars 2002"],
@@ -412,11 +412,11 @@ C(Carte("v71-001-11", "001-07", "sante-publique", "Un bien dans le mal", "unique
     ["Croissance personnelle", "Conscient"],
     "Action",
     "C’est une stratégie volontaire, à la différence d’un mécanisme de défense.",
-    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Trouver un sens favorable", "Nier la maladie", "Chercher un coupable", "Attendre un miracle")))
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Trouver un sens favorable", "Nier la maladie", "Chercher un coupable", "S’informer sans cesse")))
 C(Carte("v71-001-12", "001-14", "prises-en-charge", "Un patient qui hoche la tête", "unique", 2,
     "Communication avec le patient : quelle pratique aide à être compris ?",
     ["Un langage clair, sans jargon"],
     ["Faire reformuler", "Phrases courtes"],
     "Pratique",
     "S’asseoir à sa hauteur et baisser le bruit comptent aussi.",
-    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Un langage clair, sans jargon", "Un débit rapide et précis", "Un schéma en latin", "Un silence prolongé")))
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Un langage clair, sans jargon", "Un débit rapide et précis", "Un compte rendu brut remis sans mot", "Un silence prolongé")))

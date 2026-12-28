@@ -494,7 +494,7 @@ C(Carte("v71-275-20", "275-10", "prises-en-charge", "La consigne de la carte", "
     ["Carte d’asplénique", "Comprimés gardés sur soi"],
     "Consigne",
     "Le sepsis peut tuer en quelques heures.",
-    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Antibiotique immédiat et urgences", "Paracétamol et repos au lit", "Hémocultures en ville sous trois jours", "Appel du médecin le lundi")))
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Antibiotique immédiat et urgences", "Paracétamol et repos au lit", "Hémocultures en ville sous trois jours", "Consultation sous 72 heures")))
 C(Carte("v71-275-21", "275-10", "germes", "Une capsule redoutable", "unique", 1,
     "Quelle bactérie cause plus de la moitié des sepsis foudroyants sans rate ?",
     ["Pneumocoque"],

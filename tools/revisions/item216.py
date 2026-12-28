@@ -882,7 +882,7 @@ C(Carte("v70-216-36", "216-04", "biologie", "Exploration de l’hémostase", "un
     ["Trop d’anticoagulant pour le plasma", "TCA faussement long"],
     "Biologie",
     "Prévenir le laboratoire.",
-    ("GFHT · Groupe français d’études sur l’hémostase et la thrombose", "https://site.geht.org"), saisie=unique("+Le volume de citrate", "La couleur du bouchon", "Le calibre de l’aiguille", "Le moment du repas")))
+    ("GFHT · Groupe français d’études sur l’hémostase et la thrombose", "https://site.geht.org"), saisie=unique("+Le volume de citrate", "La durée de centrifugation", "Le calibre de l’aiguille", "Le moment du repas")))
 C(Carte("v70-216-37", "216-04", "biologie", "Exploration de l’hémostase", "unique", 7,
     "Déficit acquis en facteur V avec facteurs VII et X bas : quelle origine ?",
     ["Insuffisance hépatique"],

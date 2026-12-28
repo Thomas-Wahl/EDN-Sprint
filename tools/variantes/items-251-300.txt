@@ -547,7 +547,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 
 @ r61-v70-253-01
 = Obésité chez l’homme jeune : quelle graisse est la plus dangereuse ? ⇒ Viscérale
-~ Quel dépôt adipeux augmente le plus le risque cardiovasculaire ?
+~ Quelle graisse augmente le plus le risque cardiovasculaire ?
 ~ Tour de taille élevé : quelle graisse reflète-t-il ?
 - Fessière / Du dos des mains / Orbitaire
 ~ Graisse abdominale profonde ou sous-cutanée : laquelle menace les artères ?
@@ -752,10 +752,10 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 
 @ r61-nfec-n-lt2
 = Grossesse, toxoplasmose non immunisée : sérologie ? ⇒ Mensuelle
-~ Enceinte, toxoplasmose négative : tous les combien refaire le test ?
-~ Femme enceinte séronégative pour la toxoplasmose : quel rythme de contrôle ?
+~ Enceinte, toxoplasmose négative : quelle périodicité pour le test ?
+~ Femme enceinte séronégative pour la toxoplasmose : quelle périodicité de contrôle ?
 - Tous les 2 mois / Deux fois pendant la grossesse
-~ IgG et IgM antitoxoplasmiques négatives à 8 SA : à quel rythme refaire la sérologie ?
+~ IgG et IgM antitoxoplasmiques négatives à 8 SA : quelle périodicité pour la sérologie ?
 
 @ r61-nfec-n-ris2
 = Vomissements incoercibles : encéphalopathie à prévenir ? ⇒ Gayet-Wernicke
@@ -1548,7 +1548,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 
 @ r61-v70-257-26
 = Œdème matinal des paupières, mou et blanc : quelle origine ? ⇒ Rénale
-~ Quel organe explorer devant des paupières gonflées au réveil ?
+~ Paupières gonflées au réveil : quelle origine explorer ?
 ~ 5 ans, yeux bouffis, +3 kg, protéinurie 4+ : quelle origine ?
 - Thyroïdienne / Lymphatique / Allergique
 
@@ -2671,10 +2671,10 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 
 @ r61-v70-260-16
 = Épreuve des trois verres : le sang dans tous les verres : quelle origine ? ⇒ Rénale
-~ Quel étage saigne si l’urine est rouge du début à la fin ?
-~ Trois verres rouges, sans douleur : quel étage vérifier ?
+~ Urine rouge du début à la fin : quelle origine ?
+~ Trois verres rouges, sans douleur : quelle origine vérifier ?
 - Prostatique / Périnéale / Scrotale
-~ Hématurie totale avec cylindres : de quel étage vient-elle ?
+~ Hématurie totale avec cylindres : quelle origine ?
 
 @ r61-v70-260-17
 = Urines brunes « Coca-Cola » avec œdèmes : quelle origine ? ⇒ Glomérulaire
@@ -2692,7 +2692,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 
 @ r61-v70-260-19
 = Épreuve des trois verres : hématurie au premier verre seul, quelle origine ? ⇒ Urétrale
-~ Quel segment saigne quand seul le début du jet est rouge ?
+~ Seul le début du jet est rouge : quelle origine ?
 ~ Traumatisme périnéal, début du jet rosé puis clair : quelle origine ?
 - Glomérulaire / Pyélique / Calicielle
 ~ Trois gobelets alignés, seul le premier est rouge : d’où vient le sang ?
@@ -3155,7 +3155,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = NIC : quelle plante chinoise néphrotoxique ? ⇒ Aristoloche
 ~ Cure amincissante aux plantes puis insuffisance rénale : quelle plante ?
 ~ Quelle plante cause fibrose interstitielle et tumeur urothéliale ?
-- Ginkgo / Valériane / Thé vert
+- Ginkgo / Thé vert
 ~ Néphropathie « des herbes chinoises » : quel végétal en est responsable ?
 
 @ r61-v70-262-04
@@ -3850,7 +3850,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 @ r61-irc-w-pca-pth
 = IRC stade 4 : évolution habituelle de la PTH ? ⇒ Augmentée
 ~ DFG à {17-27} mL/min : que fait la parathormone ?
-~ MRC avancée : dans quel sens va la PTH ?
+~ MRC avancée : comment est la PTH ?
 - Variable d’heure en heure / Absente
 ~ Calcitriol en baisse, phosphore en hausse : comment évolue la parathormone ?
 
@@ -4856,7 +4856,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 @ r61-ca-u-hypo2
 = Hypocalcémie : range chaque cause selon la phosphatémie. ⇒ Phosphore élevé : hypoparathyroïdie, IRC ; bas : vitamine D
 ~ Calcium bas : phosphore haut ou bas ? Trie les causes.
-~ Quelle cause d’hypocalcémie élève le phosphore ?
+~ Hypocalcémie : phosphore haut ou bas selon la cause ?
 ~ Calcémie basse : classe chaque maladie selon le phosphore du sang.
 
 @ r61-ca-vitd
@@ -6368,7 +6368,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 = Hyperkaliémie sous ramipril : quel assaisonnement suspecter ? ⇒ Sel de régime
 ~ Quel substitut de cuisine apporte beaucoup de potassium ?
 ~ Hypertendu zélé, K+ à 5,9, « je ne sale plus normalement » : qu’a-t-il acheté ?
-- Poivre / Curcuma / Sucre roux
+- Poivre / Sucre roux
 ~ « Faux sel » du supermarché et IEC : quel produit est en cause ?
 
 @ r61-v70-267-52
@@ -6463,11 +6463,11 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Myélinolyse centropontine : quel type cellulaire est détruit ?
 
 @ r61-v70-267-65
-= Hypernatrémie du nourrisson : quel aspect a la peau du pli cutané ? ⇒ Pâteuse
+= Hypernatrémie du nourrisson : quelle peau au pli cutané ? ⇒ Pâteuse
 ~ Quelle consistance cutanée est décrite chez le bébé déshydraté ?
 ~ 7 mois, diarrhée, lait trop concentré, natrémie à 165 : quelle consistance ?
 - Sclérodermique / Granuleuse / Lisse et brillante
-~ Peau « comme du beurre » d’un bébé en hypernatrémie : quel adjectif médical ?
+~ Peau « comme du beurre » d’un bébé en hypernatrémie : comment la qualifier ?
 
 @ r61-v70-267-66
 = Hypernatrémie avec hypervolémie : quelle cause iatrogène ? ⇒ Apport massif de sodium
@@ -7356,7 +7356,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 
 @ r61-dab-asp-ancien
 = Imagerie de l’abdomen aigu : ancienne pratique ou recommandation actuelle ? ⇒ Actuel : scanner, ASP abandonné en première intention
-~ Abdomen aigu : quel réflexe d’imagerie est dépassé ?
+~ Abdomen aigu : réflexe d’imagerie dépassé, ou toujours valable ?
 ~ Trie les pratiques d’imagerie : hier ou aujourd’hui.
 ~ Radio de l’abdomen, scanner, échographie : pratique abandonnée ou actuelle ?
 
@@ -7859,7 +7859,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 
 @ r61-dab-y-en3
 = Enfant de {7-12} ans avec douleur abdominale : type d’évaluation à privilégier ? ⇒ Auto-évaluation
-~ Enfant de {7-12} ans qui a mal au ventre : qui cote la douleur ?
+~ Enfant de {7-12} ans qui a mal au ventre : quelle méthode pour coter ?
 ~ À l’âge scolaire, comment mesurer la douleur ?
 - Examen biologique / Avis de l’enseignant
 
@@ -8231,7 +8231,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 @ r61-rgoh-ancien
 = Ancienne pratique ou recommandation actuelle pour le RGO du nourrisson ? ⇒ Proclive dorsal à 30° : ancienne
 ~ Bébé qui régurgite : hier ou aujourd’hui ? Trie les conseils.
-~ Reflux du nourrisson : quelle règle est dépassée ?
+~ Reflux du nourrisson : règle dépassée, ou toujours valable ?
 ~ Reflux du bébé : quels conseils sont abandonnés, lesquels actuels ?
 
 @ r61-rgoh-i-ipp1
@@ -8349,7 +8349,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 @ r61-ugd-ancien
 = Traitement de H. pylori : ancienne règle ou règle actuelle ? ⇒ Ancienne : trithérapie probabiliste clarithromycine 7 jours
 ~ H. pylori : hier ou aujourd’hui ? Trie les règles.
-~ Traiter Helicobacter : quelle pratique est dépassée ?
+~ Traiter Helicobacter : pratique dépassée, ou toujours valable ?
 ~ Vieux polycopié sur H. pylori : quelles règles garder, lesquelles rayer ?
 
 @ r61-ugd-d-dl1
@@ -8770,8 +8770,8 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 
 @ r61-dysph-q-def2
 = Dysphagie avec fausses routes et toux à la déglutition : niveau ? ⇒ Oropharyngée
-~ Il s’étouffe dès qu’il avale : à quel niveau est le problème ?
-~ Toux et liquide par le nez en buvant : quel étage ?
+~ Il s’étouffe dès qu’il avale : quelle dysphagie ?
+~ Toux et liquide par le nez en buvant : quelle dysphagie ?
 - Intestinale / Cardiale
 ~ Il tousse au milieu de chaque gorgée : quelle dysphagie ?
 
@@ -8813,7 +8813,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 @ r61-dysph-v-lesion
 = Dysphagie progressive des solides vers les liquides, amaigrissement. Orientation ? ⇒ Lésionnelle
 ~ Les solides coincent, puis les liquides, avec perte de poids : quelle origine ?
-~ Dysphagie qui s’aggrave en quelques semaines : quel mécanisme ?
+~ Dysphagie qui s’aggrave en quelques semaines : quelle origine ?
 - Neurologique / Allergique
 ~ Fumeur, pain puis soupe qui ne passent plus, 8 kg perdus : quel type de dysphagie ?
 
@@ -8876,7 +8876,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 @ r61-v70-273-02
 = Fausses routes et toux dès le début de la déglutition : quel type de dysphagie ? ⇒ Oropharyngée
 ~ Toux en avalant et reflux par le nez : où siège le trouble ?
-~ Quel temps de la déglutition est atteint après un AVC ?
+~ Après un AVC : quelle phase de la déglutition est atteinte ?
 - Cardiale / Du tiers inférieur / Diaphragmatique
 
 @ r61-v70-273-03
@@ -9119,7 +9119,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Suspicion d’hémolyse auto-immune : quel test direct ? ⇒ Coombs
 ~ Quel test détecte des anticorps fixés aux globules rouges ?
 ~ Ictère, haptoglobine effondrée, réticulocytes à 250 G/L : quel test ?
-- Schilling / Rose Bengale / Paul-Bunnell
+- Schilling / Paul-Bunnell
 ~ Pâleur et ictère sous méthyldopa : quel examen montre l’IgG collée aux hématies ?
 
 @ r61-v70-275-06
@@ -9326,7 +9326,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Angiocholite : sur quoi se juge la gravité ? ⇒ Défaillances d’organe
 ~ Angiocholite : qu’est-ce qui la rend grave ?
 ~ Comment juger la sévérité d’une angiocholite ?
-- Nombre de calculs / Couleur des selles
+- Nombre de calculs / Durée de l’ictère
 
 @ r61-bili-i3-cpl1
 = Cholécystite qui s’aggrave malgré les antibiotiques : complications infectieuses ? ⇒ Péritonite biliaire ; Abcès sous-hépatique ; Cholécystite emphysémateuse du diabétique
@@ -10409,7 +10409,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 = Photothérapie du nouveau-né : quelle protection indispensable ? ⇒ Lunettes opaques
 ~ Nouveau-né sous lumière bleue : que protéger ?
 ~ Quel accessoire porte le bébé pendant la photothérapie ?
-- Masque chirurgical / Pyjama épais / Moufles
+- Masque chirurgical / Moufles
 ~ Avant d’allumer la lampe bleue : quel matériel poser sur le visage ?
 
 @ r61-v70-278-09
@@ -10708,7 +10708,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 = Ictère physiologique : quelle mesure simple favorise l’élimination ? ⇒ Tétées fréquentes
 ~ Quel conseil donner aux parents pour accélérer la baisse ?
 ~ J3, ictère modéré, perte de 6 % du poids : quel conseil ?
-- Tisane / Suppositoire quotidien / Lait de vache
+- Exposition au soleil direct / Suppositoire quotidien / Lait de vache
 
 @ r61-v70-278-53
 = Nouveau-né à terme : quel taux de bilirubine est toujours alarmant ? ⇒ > 350 à 400 µmol/L
@@ -11752,7 +11752,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 = Élastométrie du foie : quelle préparation du patient ? ⇒ Être à jeun
 ~ FibroScan demain : quelle consigne donner ?
 ~ Quelle condition fiabilise la mesure de dureté du foie ?
-- Prendre un laxatif / Marcher une heure / Retirer ses bijoux
+- Prendre un laxatif / Marcher une heure
 
 @ r61-v70-279-26
 = Cirrhose de cause inconnue chez un jeune : quel test ophtalmologique ? ⇒ Lampe à fente
@@ -12014,7 +12014,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 = Cirrhose : quelle quantité d’alcool est tolérée ? ⇒ Aucune
 ~ Quelle consommation conseiller au patient, même virale ?
 ~ Cirrhose virale C guérie, demande pour les fêtes : quelle quantité permettre ?
-- 1 verre par jour / Bière sans limite / 5 verres le week-end
+- 1 verre par jour / 5 verres le week-end
 ~ « Une bière le dimanche, docteur ? », demande un cirrhotique : quelle quantité ?
 
 @ r61-v70-279-65
@@ -12025,7 +12025,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Dessiner une étoile à chaque visite d’un cirrhotique : que guette-t-on ?
 
 @ r61-v70-279-66
-= Cirrhose : combien de protéines pour prévenir l’encéphalopathie ? ⇒ Apport maintenu
+= Cirrhose : que faire des protéines pour prévenir l’encéphalopathie ? ⇒ Apport maintenu
 ~ Quelle consigne protéique donner au cirrhotique ?
 ~ Ancienne confusion, a supprimé viande et œufs, maigrit : que conseiller ?
 - Régime sans gluten / Végétaux exclusifs / Restriction à 0,3 g/kg
@@ -12679,7 +12679,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 
 @ r61-sii-rome-ancien
 = Critère du SII : Rome III ou Rome IV ? ⇒ Inconfort abdominal : Rome III
-~ Côlon irritable : quel critère a changé ?
+~ Côlon irritable : critère de Rome III ou de Rome IV ?
 ~ Trie les critères : ancienne ou nouvelle version de Rome.
 ~ Rome III et Rome IV : quel libellé vient de quelle version ?
 
@@ -12767,7 +12767,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Intestin irritable supposé : quel horaire de diarrhée doit alerter ? ⇒ La nuit
 ~ À quel moment des selles liquides plaident-elles contre un trouble fonctionnel ?
 ~ « Ça me réveille à 3 heures » dit-elle : pourquoi explorer ?
-- Pendant les vacances / En fin de semaine / Au lever
+- Au réveil / En fin de semaine / Au lever
 ~ Diarrhée chronique étiquetée fonctionnelle : quel moment de survenue remet en cause l’étiquette ?
 
 @ r61-v70-284-07
@@ -13029,7 +13029,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 @ r61-diar-b-def3
 = Diarrhée depuis 3 semaines : terme ? ⇒ Persistante
 ~ Diarrhée qui dure depuis 3 semaines : comment la qualifier ?
-~ Entre 2 et 4 semaines de diarrhée : quel terme ?
+~ Diarrhée de 2 à 4 semaines : comment la qualifier ?
 - Fonctionnelle / Fulminante
 ~ Ni aiguë ni chronique : comment nomme-t-on une diarrhée de 20 jours ?
 
@@ -13334,7 +13334,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = SRO : comment préparer le sachet ? ⇒ Dans 200 mL d’eau
 ~ Quel volume d’eau pour un sachet de réhydratation ?
 ~ Parents avec un sachet de SRO : quelle dilution leur indiquer ?
-- Dans 50 mL d’eau / Dans 500 mL de soupe / Dans du sirop
+- Dans 50 mL d’eau / Dans du sirop
 ~ Solution de réhydratation orale : combien d’eau par sachet ?
 
 @ r61-v70-286-03
@@ -13409,7 +13409,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 
 @ r61-v70-286-13
 = Diarrhée aiguë en France : quelle cause domine l’hiver ? ⇒ Virale
-~ Quel type d’agent provoque l’épidémie de janvier ?
+~ Épidémie de gastro-entérites de janvier : quelle cause ?
 ~ Trois collègues malades la même semaine de janvier, sans fièvre : quelle cause ?
 - Fongique / Toxique / Allergique
 ~ Gastro-entérite de décembre à février, guérie en trois jours : quelle nature ?
@@ -13508,7 +13508,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 
 @ r61-div-d-def2
 = Diverticulite perforée avec matières dans le péritoine : type de péritonite ? ⇒ Stercorale
-~ Le côlon percé déverse des selles dans le ventre : quel nom ?
+~ Le côlon percé déverse des selles dans le ventre : quelle péritonite ?
 ~ Péritonite avec matières fécales : comment la qualifier ?
 - Granulomateuse / Urineuse
 
@@ -13833,7 +13833,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Diverticulite simple à domicile : quel antalgique éviter ? ⇒ AINS
 ~ Quelle classe antidouleur favorise la perforation diverticulaire ?
 ~ Sigmoïdite au scanner, retour à la maison : quels comprimés retirer ?
-- Néfopam / Alvérine / Tisane de mélisse
+- Néfopam / Alvérine / Paracétamol en suppositoire
 ~ Sigmoïdite traitée en ville : quelle classe d’antidouleurs barrer de l’ordonnance ?
 
 @ r61-v70-287-13
@@ -14279,7 +14279,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 
 @ r61-kepi-b3-alc1
 = Alcool et risque de cancer : relation avec la dose ? ⇒ Risque dès les faibles doses
-~ Alcool et cancer : à partir de combien ?
+~ Alcool et cancer : à partir de quelle consommation existe-t-il un danger ?
 ~ Un verre par jour : que dire du risque de cancer ?
 - Risque après 20 ans d’alcoolisme / Risque nul sous 3 verres
 ~ Relation dose-effet entre alcool et cancers : existe-t-il un seuil ?
@@ -14889,7 +14889,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Cancer du col : quel comportement double le risque chez la femme infectée ? ⇒ Tabagisme
 ~ Quel mode de vie freine l’élimination du papillomavirus ?
 ~ HPV 16 persistant, veut réduire son risque : quel comportement cesser ?
-- Café / Voyages / Natation
+- Café / Voyages / Alcool occasionnel
 ~ Cofacteur du cancer du col autre que le virus : quelle habitude arrêter ?
 
 @ r61-v70-290-15
@@ -15610,7 +15610,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Biopsie mammaire après chimiothérapie néoadjuvante : quelle information est indispensable pour le pathologiste ? ⇒ La cure déjà reçue
 ~ Sein traité par chimiothérapie puis biopsié : que dire au pathologiste ?
 ~ Demande d’examen du sein : quel antécédent change la lecture ?
-- La taille de la patiente / L’heure du repas
+- Le nombre de grossesses / La latéralité manuelle
 ~ Pièce mammaire après traitement systémique préalable : quelle donnée signaler au laboratoire ?
 
 @ r61-acp-g-frais1
@@ -15736,7 +15736,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Pièce d’exérèse tumorale : élément permettant d’évaluer les marges ? ⇒ Repères d’orientation
 ~ Tumeur retirée : comment le pathologiste sait-il où est le haut ?
 ~ Marges d’une tumeur : que doit poser le chirurgien sur la pièce ?
-- Un pansement coloré / La photo du patient
+- Un numéro de chambre / La photo du patient
 ~ Fils posés sur la pièce opératoire : à quoi servent-ils au pathologiste ?
 
 @ r61-v70-293-01
@@ -16386,7 +16386,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 = Quel jus de fruit perturbe plusieurs thérapies ciblées orales ? ⇒ Pamplemousse
 ~ Quel agrume augmente la concentration des inhibiteurs de kinase ?
 ~ Imatinib, œdèmes et nausées depuis une cure d’agrumes : quel jus en cause ?
-- Tomate / Ananas / Cassis
+- Citron / Fraise / Cassis
 
 @ r61-v70-295-19
 = Dispositif d’annonce du cancer : combien de temps le compose ? ⇒ 4
@@ -17317,7 +17317,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 
 @ r61-v70-298-04
 = Cancer de la pointe de langue : quel relais ganglionnaire ? ⇒ Sous-mental
-~ Ganglion sous le menton : quelle zone de la bouche examiner ?
+~ Ganglion sous le menton : quel groupe ganglionnaire ?
 ~ Où draine la partie antérieure de la langue ?
 - Médiastinal / Spinal bas / Axillaire
 ~ Tumeur linguale antérieure : quel premier groupe de ganglions palper ?
@@ -17595,7 +17595,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 = Cancer du cavum : quelle origine géographique est la plus touchée ? ⇒ Asie du Sud-Est
 ~ Dans quelle région du monde l’UCNT est-il endémique ?
 ~ Otite séreuse unilatérale de l’adulte : quelle origine renforce la crainte d’un UCNT ?
-- Islande / Argentine / Écosse
+- Europe du Nord / Argentine / Écosse
 ~ Epstein-Barr, poisson salé et cancer du nasopharynx : quelle région du monde ?
 
 @ r61-v70-298-46
@@ -18011,7 +18011,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 
 @ r61-ticr-b-tab3
 = Apathie et désinhibition progressives à 60 ans : localisation tumorale ? ⇒ Frontale
-~ Il se néglige et devient grossier en quelques mois : quel lobe ?
+~ Il se néglige et devient grossier en quelques mois : quelle localisation ?
 ~ Tumeur et changement de personnalité : quelle localisation ?
 - Pariétale / Tronc cérébral
 
@@ -18094,7 +18094,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Quelle crise monte de la main vers le bras puis la face ?
 ~ 55 ans, secousses du pouce gagnant l’épaule : quel type de crise ?
 - Myoclonie d’endormissement / Atonique / Absence
-~ Clonies qui marchent des doigts au visage : quel éponyme ?
+~ Clonies qui marchent des doigts au visage : quelle crise ?
 
 @ r61-v70-299-07
 = Pourquoi différer les corticoïdes devant un lymphome cérébral possible ? ⇒ Biopsie faussée
@@ -18443,7 +18443,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 = Quel comportement toxique favorise le cancer du col avec l’HPV ? ⇒ Tabagisme
 ~ Quel cofacteur évitable aggrave une infection à HPV du col ?
 ~ HPV persistant à 38 ans : quelle habitude faire arrêter ?
-- Sédentarité / Sauna / Lait entier
+- Sédentarité / Lait entier
 ~ Lésion HPV du col qui ne régresse pas : quel facteur modifiable aborder en consultation ?
 
 @ r61-v70-300-12
@@ -25537,7 +25537,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 
 @ r61-crea-s-q1
 = Diabétique de type 2 : fréquence du dosage de la créatininémie ? ⇒ Au moins annuelle
-~ Tous les combien doser la créatinine d’un diabétique ?
+~ Créatinine d’un diabétique : quelle périodicité de dosage ?
 ~ DT2 sans complication : rythme de la surveillance rénale ?
 - Tous les 3 ans / À l’initiation seulement / Tous les 10 ans
 
@@ -27655,7 +27655,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Gastro-entérite à 8 mois : quelle boisson prescrire dès les premières selles ? ⇒ Soluté de réhydratation orale
 ~ Quel sachet dilué dans 200 mL évite les hospitalisations pour diarrhée ?
 ~ Bébé de 7 kg, six selles liquides depuis ce matin, vif : que donner à boire ?
-- Lait de vache / Jus de pomme / Tisane
+- Lait de vache / Jus de pomme / Eau de riz
 ~ Diarrhée du nourrisson : que proposer au biberon pour éviter la déshydratation ?
 
 @ r61-v71-286-08
@@ -28002,7 +28002,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quelle habitude aide le papillomavirus à persister dans le col ? ⇒ Tabagisme
 ~ Quel cofacteur évitable aggrave une infection à HPV ?
 ~ HPV 16 depuis deux ans, un paquet par jour : quelle habitude changer ?
-- Thé vert / Bains chauds / Travail de nuit
+- Alcool occasionnel / Bains chauds / Travail de nuit
 ~ Lésion cervicale qui ne régresse pas, HPV à haut risque : quel comportement modifier ?
 
 @ r61-v71-280-12
@@ -28291,7 +28291,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quel geste révèle une appendicite pelvienne quand le ventre est souple ? ⇒ Toucher rectal
 ~ Comment trouver la douleur d’un appendice pelvien ?
 ~ 19 ans, fièvre, pollakiurie, ECBU stérile, fosse iliaque peu sensible : quel geste ?
-- Auscultation / Test à la bougie / Palpation des aines
+- Auscultation / Test de Giordano / Palpation des aines
 ~ Douleur basse, brûlures urinaires, bandelette négative, ventre souple : quel examen manuel ?
 
 @ r61-v71-269-07
@@ -28397,7 +28397,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Dans quelle région du monde la maladie de Berger est-elle la plus fréquente ? ⇒ Asie de l’Est
 ~ Quelle population est la plus touchée par la néphropathie à IgA ?
 ~ Congrès : un pays où l’on dépiste les urines à l’école. Quelle région ?
-- Moyen-Orient / Océanie / Caraïbes
+- Moyen-Orient / Caraïbes
 
 @ r61-v71-290-18
 = Quel mécanisme relie obésité et cancer de l’endomètre ? ⇒ Hyperœstrogénie
@@ -28775,7 +28775,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quel en-cas riche en potassium déconseiller à un dialysé ? ⇒ Fruits secs
 ~ Quel aliment de randonnée concentre le potassium ?
 ~ Dialysé, 6,1 mmol/L de potassium, grignote des dattes et des noix : quoi supprimer ?
-- Yaourt nature / Biscottes / Compote
+- Yaourt nature / Compote
 ~ Mélange étudiant posé sur la table d’un insuffisant rénal : que lui interdire ?
 
 @ r61-v71-257-12
@@ -29341,7 +29341,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Agriculteurs et marins : quelle exposition abîme leur lèvre inférieure ? ⇒ Soleil
 ~ Chéilite actinique puis carcinome labial : quel agent en cause ?
 ~ Marin pêcheur, croûte de la lèvre du bas depuis trois mois : quel agent ?
-- Vent / Poussière / Peinture
+- Vent / Poussière / Sel marin
 ~ Carcinome de la lèvre inférieure : quel facteur environnemental l’explique ?
 
 @ r61-v71-298-26
@@ -30300,7 +30300,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quel traitement change la forme de la bilirubine à travers la peau ? ⇒ Photothérapie
 ~ Bilirubine au-dessus de la courbe à 60 heures de vie : quel traitement ?
 ~ Bébé en couche, lunettes sur les yeux, berceau lumineux : quel traitement ?
-- Oxygénothérapie / Kangourou / Aérosol
+- Oxygénothérapie / Ventilation assistée / Aérosol
 ~ Ictère néonatal au-dessus du seuil : par quoi le traiter ?
 
 @ r61-v71-278-42
@@ -30415,7 +30415,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Enfant réveillé par sa jambe gauche chaque nuit : quel détail doit alerter ? ⇒ Siège unilatéral fixe
 ~ Quel trait d’une douleur nocturne de jambe fait demander une radiographie ?
 ~ 7 ans, tibia droit douloureux depuis six semaines : quel trait inquiète ?
-- Douleur bilatérale / Jeux conservés / Bien-être au réveil
+- Douleur bilatérale / Appétit conservé / Bien-être au réveil
 ~ Douleurs de croissance ou tumeur : quel caractère de la douleur fait pencher ?
 
 @ r61-v71-287-05
@@ -30594,7 +30594,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Sous la lampe bleue : que porte toujours le bébé ? ⇒ Lunettes opaques
 ~ Quel accessoire préserve la rétine pendant le traitement d’un ictère ?
 ~ Vous installez un nouveau-né nu sous une rampe lumineuse : que vérifier en premier ?
-- Casque antibruit / Chaussons / Masque à oxygène
+- Casque antibruit / Gants / Masque à oxygène
 ~ Tunnel de lumière bleue : quelle protection poser avant d’allumer ?
 
 @ r61-v71-278-75
@@ -30650,7 +30650,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Enfant ayant eu 450 µmol/L à J4 : quel déficit sensoriel dépister ? ⇒ Surdité
 ~ Quel déficit accompagne l’athétose des anciens ictères graves ?
 ~ Deux ans, athétose, ne répond pas à son nom, ictère néonatal sévère : quel déficit ?
-- Daltonisme / Nystagmus / Hypoesthésie
+- Perte de la sensibilité / Nystagmus / Hypoesthésie
 ~ Suivi d’un ancien ictère nucléaire : que recherchent les potentiels évoqués auditifs ?
 
 @ r61-v71-278-83
@@ -31012,7 +31012,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Statine, ciclosporine, ibrutinib : quel agrume éviter ? ⇒ Pamplemousse
 ~ Quel fruit bloque le CYP3A4 de l’intestin ?
 ~ Sous inhibiteur de tyrosine kinase, boit un verre amer chaque matin : quel fruit ?
-- Ananas / Pomme / Raisin
+- Pomme / Raisin
 ~ Thérapie ciblée par comprimés : quel aliment en augmente la concentration ?
 
 @ r61-v71-279-77
@@ -31131,7 +31131,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quelle période de la vie féminine laisse souvent des kilos en trop ? ⇒ Grossesse
 ~ Quelle circonstance expose à un gain de poids durable avant 40 ans ?
 ~ 32 ans, 58 kg avant sa fille, 71 kg aujourd’hui : quelle circonstance ?
-- Mariage / Déménagement / Jeûne
+- Déménagement / Jeûne
 ~ Prise de poids chez la femme jeune : quel événement la précède souvent ?
 
 @ r61-v71-296-18
@@ -31222,7 +31222,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Patient sous AINS au long cours : comment se présente souvent un ulcère ? ⇒ Peu symptomatique
 ~ Pourquoi un ulcère sous anti-inflammatoire se découvre-t-il lors d’une hémorragie ?
 ~ 78 ans, naproxène depuis un an, méléna sans douleur : quelle présentation de l’ulcère ?
-- Douloureux la nuit / Vomitif / Constipant
+- Douloureux la nuit / Vomitif / Révélé par un ictère
 ~ Ulcère sous AINS chez un patient âgé : quelle en est l’expression clinique ?
 
 @ r61-v71-278-85
@@ -31306,7 +31306,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cirrhose virale guérie : quelle consommation d’alcool conseiller ? ⇒ Zéro verre
 ~ Quelle dose d’alcool est sans risque quand le foie est fibreux ?
 ~ Cirrhose métabolique, un apéritif le dimanche : quelle quantité conseiller ?
-- Un verre de vin / Bière légère / Cidre
+- Un verre de vin
 ~ Cirrhotique qui aime le vin : quelle quantité lui autoriser ?
 
 @ r61-v71-279-84
@@ -31370,7 +31370,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle graisse le tour de taille cherche-t-il à estimer ?
 ~ IMC à 28, jambes fines, ventre dur et proéminent : quelle graisse en excès ?
 - Glutéale / Faciale / Plantaire
-~ Obésité de type androïde : quel dépôt de graisse abîme les artères ?
+~ Obésité de type androïde : quelle graisse abîme les artères ?
 
 @ r61-v71-253-23
 = IMC à 55 : quel terme dépasse l’obésité de grade 3 ? ⇒ Superobésité
@@ -32105,7 +32105,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel délai évite la dégradation des ARN ?
 ~ Biopsie posée sur une compresse humide à 11 h, coursier appelé : quel délai viser ?
 - Avant minuit / Sous 72 heures / Après le week-end
-~ Ganglion transmis sans fixateur : combien de temps peut-il attendre ?
+~ Ganglion transmis sans fixateur : quel délai d’acheminement ?
 
 @ r61-v71-293-11
 = Biopsie ordinaire destinée à la paraffine : quel liquide verser dans le pot ? ⇒ Formol
@@ -33574,7 +33574,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Mobilité de la langue réduite par une tumeur : comment sonne la parole ? ⇒ Voix empâtée
 ~ Articulation gênée sans enrouement : quel trouble de la parole ?
 ~ Ulcère sous la langue, on dirait qu’il parle la bouche pleine : quel trouble ?
-- Voix de fausset / Bégaiement / Mutisme
+- Bégaiement / Mutisme
 ~ Langue fixée au plancher buccal : quel changement de la parole ?
 
 @ r61-v71-283-14
@@ -33680,7 +33680,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Hypertension d’une NIC face à celle d’une glomérulopathie : comment survient-elle ?
 ~ DFG à 35, NIC connue, 125/75 sans traitement : comment l’HTA apparaît-elle ici ?
 - Paroxystique / Révélatrice / Maligne d’emblée
-~ Atteinte tubulo-interstitielle : à quel stade l’HTA apparaît-elle ?
+~ Atteinte tubulo-interstitielle : comment survient l’HTA ?
 
 @ r61-v71-262-12
 = Régime désodé et malaises dans une NIC : quel mécanisme rénal ? ⇒ Perte de sel urinaire
@@ -33693,7 +33693,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cure d’amaigrissement à base de plantes chinoises, fibrose rénale rapide : quelle plante ? ⇒ Aristoloche
 ~ Plante confondue avec une herbe amincissante en Belgique dans les années 1990 : laquelle ?
 ~ Gélules « minceur » achetées en ligne, créatinine à 400 en un an : quelle plante redouter ?
-- Séné / Valériane / Ginkgo
+- Séné / Ginkgo
 ~ Quelle plante a rendu dialysées des patientes d’une clinique d’amaigrissement ?
 
 @ r61-v71-262-14
@@ -33882,7 +33882,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Tamis remis à la sortie après une crise néphrétique : dans quel but ? ⇒ Analyser le calcul
 ~ Spectrophotométrie infrarouge : que permet-elle après une crise lithiasique ?
 ~ « Urinez à travers ce filtre », dit l’infirmière à un lithiasique soulagé : pourquoi ?
-- Vérifier la couleur / Doser le sucre / Compter les cristaux d’urate
+- Mesurer le volume / Doser le sucre / Compter les cristaux d’urate
 ~ Petit caillou recueilli dans un filtre : que va-t-on en faire ?
 
 @ r61-v71-294-05
@@ -34100,7 +34100,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Barrière du cardia défaillante : que dire de la quantité d’acide produite par l’estomac ?
 ~ « Mon estomac fabrique trop d’acide », dit-elle, pyrosis depuis des années : est-ce vrai ? Quelle sécrétion ?
 - Doublée / Nulle / Très abaissée
-~ Pyrosis chronique : l’estomac produit-il plus d’acide que chez un autre ? Quel niveau ?
+~ Pyrosis chronique : comment est la sécrétion acide de l’estomac ?
 
 @ r61-v71-274-20
 = Vomissements de l’enfant, un antiémétique, puis yeux révulsés et mâchoire crispée : quel accident ? ⇒ Syndrome extrapyramidal
@@ -34152,11 +34152,11 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Cancer de l’œsophage : quel signe général manque rarement ?
 
 @ r61-v71-273-07
-= Aliments qui refluent par le nez, toux au premier temps, après un AVC : quel étage ? ⇒ Oropharyngée
+= Aliments qui refluent par le nez, toux immédiate, après un AVC : quelle dysphagie ? ⇒ Oropharyngée
 ~ Voix mouillée, bilan orthophonique : de quelle dysphagie s’agit-il ?
 ~ Verre d’eau, toux immédiate, voix gargouillante, hémiplégique de la veille : quelle dysphagie ?
 - Œsophagienne basse / Hiatale / Médiastinale
-~ SLA et fausses routes : quel étage de la déglutition ?
+~ SLA et fausses routes : quelle phase de la déglutition ?
 
 @ r61-v71-273-08
 = Mauvaise haleine, gargouillis du cou, toux nocturne à 78 ans : quelle poche ? ⇒ Diverticule de Zenker
@@ -34252,9 +34252,9 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 @ r61-v71-264-42
 = DFG à 22 mL/min, calcémie basse, phosphatémie haute : comment est la PTH ? ⇒ Augmentée
 ~ Hyperparathyroïdie secondaire du rein malade : que devient la PTH ?
-~ Bilan phosphocalcique d’un futur dialysé, flèches rouges sur la feuille : dans quel sens la PTH ?
+~ Bilan phosphocalcique d’un futur dialysé, flèches rouges : comment est la PTH ?
 - Diminuée de moitié / Inchangée / Variable selon l’heure
-~ Calcitriol insuffisant et phosphore retenu : quel effet sur la PTH ?
+~ Calcitriol insuffisant et phosphore retenu : que devient la PTH ?
 
 @ r61-v71-264-43
 = Dialysé, phosphatémie à 2,3 mmol/L, artères calcifiées : quel chélateur sans calcium ? ⇒ Sévélamer
@@ -34372,7 +34372,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Nourrisson qui a la diarrhée : quelle boisson pétillante souvent donnée à tort l’aggrave ? ⇒ Soda
 ~ Osmolarité élevée, sodium quasi absent : quelle boisson déconseiller ?
 ~ « On lui a donné la canette dégazée, comme faisait mamie » : quelle boisson bannir ?
-- Lait infantile habituel / Eau en bouteille / Tisane non sucrée
+- Lait infantile habituel / Eau en bouteille / Eau faiblement minéralisée
 ~ Croyance populaire et gastro-entérite : quelle boisson du commerce éviter ?
 
 @ r61-v71-286-21
@@ -35129,7 +35129,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Prédominance au visage le matin, bandelette positive : quelle origine ?
 ~ Enfant aux yeux bouffis au petit déjeuner, chaussettes marquées le soir : quelle origine ?
 - Lymphatique / Allergique / Veineuse
-~ Bouffissure matinale du visage : quel organe est en cause ?
+~ Bouffissure matinale du visage : quelle origine ?
 
 @ r61-v71-260-31
 = Sang rouge avec caillots dans les urines, sans protéinurie : quelle origine ? ⇒ Urologique
@@ -35140,10 +35140,10 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 
 @ r61-v71-260-32
 = Sang au tout début de la miction, urines claires ensuite : quelle origine ? ⇒ Urétrale
-~ Premier verre seul teinté : quel siège suspecter, hors prostate ?
-~ Trois gobelets alignés sur la paillasse, seul le premier est rose : quel siège ?
+~ Premier verre seul teinté : quelle origine suspecter, hors prostate ?
+~ Trois gobelets alignés sur la paillasse, seul le premier est rose : quelle origine ?
 - Pyélique / Calicielle / Glomérulaire
-~ Hématurie initiale : quel segment saigne ?
+~ Hématurie initiale : quelle origine ?
 
 @ r61-v71-264-52
 = Créatinine en hausse chez un homme prostatique : quelle cause éliminer par échographie ? ⇒ Obstacle urinaire
@@ -35485,7 +35485,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = HPV persistant et col utérin : quelle habitude de vie favorise l’évolution cancéreuse ? ⇒ Tabagisme
 ~ Doublement du risque, immunité locale affaiblie : quel cofacteur ?
 ~ Frottis anormal, paquet entamé dans le sac, « ça n’a rien à voir » : quel cofacteur ?
-- Bains chauds / Sport intensif / Thé vert
+- Bains chauds / Sport intensif / Alcool occasionnel
 ~ Cofacteur évitable de la carcinogenèse cervicale : lequel proposer d’arrêter ?
 
 @ r61-v71-300-24
@@ -35534,7 +35534,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Âge, sexe, DFG et albuminurie dans un calculateur : que prédit l’équation de Tangri ? ⇒ Risque d’IRC terminale
 ~ À 2 et à 5 ans, KFRE : quelle prédiction ?
 ~ Néphrologue qui affiche « 34 % à cinq ans » sur l’écran : de quoi parle-t-il ?
-- Chance de guérison / Risque de néphrocalcinose / Débit urinaire futur
+- Âge probable de la ménopause / Risque de néphrocalcinose / Débit urinaire futur
 ~ Équation à quatre variables en néphrologie : quel événement estime-t-elle ?
 
 @ r61-v71-264-59
@@ -35948,7 +35948,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Épargne digestive, récidive au-dessus de l’anastomose : quel segment ?
 ~ Obstruction répétée, valvule rétrécie, fumeuse de 27 ans : quel segment opérer ?
 - Côlon transverse / Angle splénique / Duodénum
-~ Chirurgie de la maladie de Crohn : quelle est la pièce opératoire la plus courante ?
+~ Chirurgie de la maladie de Crohn : quel segment retire-t-on le plus souvent ?
 
 @ r61-v71-282-23
 = Cholangite sclérosante et rectocolite : à quel rythme surveiller le côlon ? ⇒ Tous les ans
@@ -36458,7 +36458,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Chez qui voit-on le plus d’hypernatrémies ? ⇒ Sujet âgé dépendant
 ~ Soif émoussée, canicule : quel terrain de l’hypernatrémie ?
 ~ Service d’urgences en août, sodium à 158 : quel profil de patient imaginer ?
-- Coureur de fond / Buveur de bière / Jeune opéré
+- Coureur de fond / Patient obèse sous metformine / Jeune opéré
 ~ Accès à l’eau limité : quel patient risque l’hypernatrémie ?
 
 @ r61-v71-267-126
@@ -36514,7 +36514,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Métastase isolée du fémur, douleur tenace : quel traitement local soulage ? ⇒ Radiothérapie
 ~ 8 Gy en une séance, effet en deux à trois semaines : quel traitement antalgique ?
 ~ Cancer du sein, une vertèbre douloureuse, pas de signe neurologique : quel traitement local ?
-- Acupuncture / Mésothérapie / Cryolipolyse
+- Corticoïde local / Neurostimulation / Cryolipolyse
 ~ Douleur d’une localisation osseuse unique : quel traitement antalgique ciblé ?
 
 @ r61-v71-283-17
@@ -36871,7 +36871,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = PPS : quelle dimension non médicale doit-il aborder ? ⇒ Le volet social
 ~ Emploi, aides à domicile : quelle dimension ?
 ~ Mère seule, deux emplois, chimiothérapie dans dix jours : quel volet du PPS l’aide ?
-- Le volet généalogique / Le volet publicitaire / Le volet immobilier
+- Le volet généalogique / Le volet commercial / Le volet immobilier
 ~ Plan de traitement du cancer : que contient-il au-delà des soins ?
 
 @ r61-v71-295-33
@@ -36899,7 +36899,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quelle plainte d’un adolescent impose une radiographie de l’os ? ⇒ Une douleur osseuse nocturne persistante
 ~ Ostéosarcome, genou : quelle plainte ?
 ~ Réveillé trois fois par semaine, il se tient le genou depuis un mois : quelle alerte ?
-- Un craquement indolore / Une fatigue du vendredi / Une ampoule au talon
+- Un craquement indolore / Une douleur de croissance bilatérale
 ~ Cancer de l’adolescent : quel symptôme d’un membre fait prescrire des radios ?
 
 @ r61-v71-267-132
@@ -37410,7 +37410,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Hyperkaliémie chronique modérée de l’insuffisant rénal : quel médicament digestif ? ⇒ Une résine échangeuse de potassium
 ~ Poudre orale, côlon : quel médicament ?
 ~ MRC stade 4, K⁺ à 5,8, régime suivi : que lui faire boire ?
-- Un laxatif stimulant / Un extrait de réglisse / Un jus de tomate
+- Un laxatif stimulant / Un extrait de réglisse
 ~ Kayexalate : de quel type de médicament s’agit-il ?
 
 @ r61-v71-272-52
@@ -37606,7 +37606,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Traitements antérieurs sur la fiche ACP : lequel donne des atypies trompeuses ? ⇒ Une radiothérapie
 ~ Noyaux monstrueux, champ irradié : quel traitement signaler ?
 ~ Biopsie rectale deux ans après un cancer du col traité par rayons : que préciser ?
-- Un collyre / Une homéopathie / Un antihistaminique
+- Un collyre / Une vaccination / Un antihistaminique
 ~ Cicatrice de sein irradiée, biopsie de contrôle : quel oubli induit le pathologiste en erreur ?
 
 @ r61-v71-293-22
@@ -38555,7 +38555,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Biopsie liquide quand le tissu manque : quelle analyse demander en priorité ?
 
 @ r61-v71-290-58
-= PSA et statistiques nationales : à quelle place se situe la prostate ? ⇒ Premier
+= PSA et statistiques nationales : à quel rang se situe la prostate ? ⇒ Premier
 ~ Près de 60 000 cas, usage du PSA : quel rang ?
 ~ Homme de 55 ans, PSA demandé : à quel rang de fréquence est ce cancer ?
 - Quatrième / Sixième / Dixième
@@ -38635,7 +38635,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Lithiase oxalocalcique : que répondre au patient qui supprime les laitages ? ⇒ En garder un apport normal
 ~ Trois portions par jour, oxalate absorbé : quel conseil ?
 ~ « J’ai banni le yaourt depuis ma colique, docteur » : que lui dire ?
-- Les limiter au dimanche / Les prendre en gélules / Les cuire longuement
+- Les prendre en gélules / Les cuire longuement
 ~ Coliques à répétition, régime sans fromage trouvé en ligne : que faire de ces aliments ?
 
 @ r61-v71-267-163
@@ -38937,7 +38937,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Toux au repas, atteinte bulbaire : quel type de dysphagie ?
 ~ Langue qui fascicule, eau qui ressort par le nez : quel type ?
 - Une sténose peptique / Une compression extrinsèque / Une œsophagite
-~ Fausses routes aux liquides avec voix nasonnée : à quel étage se situe le trouble ?
+~ Fausses routes aux liquides avec voix nasonnée : quelle dysphagie ?
 
 @ r61-v71-277-38
 = Calcul vésiculaire découvert par hasard, sans symptôme : quelle conduite ? ⇒ Ni traitement ni surveillance
@@ -39328,7 +39328,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cirrhose virale compensée : que conseiller sur la consommation d’alcool ? ⇒ Aucune
 ~ Abstinence complète, même hors cause alcoolique : quelle quantité ?
 ~ « Mon foie est malade d’un virus, l’apéritif ne compte pas » : quelle dose permise ?
-- Un verre le week-end / Cinq verres par semaine / Une bière sans mousse
+- Un verre le week-end / Cinq verres par semaine
 ~ Foie fibreux au stade F4 : quelle dose d’alcool est sans danger ?
 
 @ r61-v71-293-25

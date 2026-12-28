@@ -843,7 +843,7 @@ C(Carte("v70-222-36", "222-10", "prises-en-charge", "Activité physique", "uniqu
     "Chaque pas compte.",
     ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+En quittant la sédentarité", "En doublant un marathon", "Au-delà de 10 heures par semaine", "Avec la seule musculation")))
 C(Carte("v70-222-37", "222-10", "mecanismes", "Activité physique", "unique", 7,
-    "Endurance régulière : quel effet sur la sensibilité à l’insuline ?",
+    "Endurance régulière : que devient la sensibilité à l’insuline ?",
     ["Augmentée"],
     ["Captation musculaire du glucose", "Dure 48 heures"],
     "Mécanisme",
@@ -1083,7 +1083,7 @@ C(Carte("v71-222-27", "222-10", "prises-en-charge", "Pédaler sous surveillance"
     ["Mortalité réduite", "Vingt séances"],
     "Programme",
     "Elle réduit mortalité et réhospitalisations.",
-    ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Réadaptation cardiaque", "Repos strict", "Télésurveillance", "Cure thermale")))
+    ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Réadaptation cardiaque", "Repos strict", "Télésurveillance", "Consultation de nutrition isolée")))
 C(Carte("v71-222-28", "222-10", "sante-publique", "Un tiers de risque en moins", "unique", 2,
     "Actifs contre sédentaires : quel pourcentage de risque cardiovasculaire évité ?",
     ["20 à 35"],

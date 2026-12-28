@@ -620,7 +620,7 @@ C(Carte("v70-338-02", "338-03", "signes", "Anaphylaxie", "unique", 4,
     ["Pâleur, pleurs", "Après un aliment"],
     "Sémiologie",
     "Nourrisson : apathie, pleurs inconsolables, vomissements, pâleur.",
-    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+Léthargie soudaine", "Bavardage inhabituel", "Appétit accru", "Sommeil paisible")))
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+Léthargie soudaine", "Faim soudaine", "Appétit accru", "Sommeil paisible")))
 C(Carte("v70-338-03", "338-03", "etiologies", "Anaphylaxie", "unique", 4,
     "Anaphylaxie de l’enfant : quelle cause domine ?",
     ["Aliments"],
@@ -1320,7 +1320,7 @@ C(Carte("v71-338-61", "338-05", "signes", "La voix change", "unique", 6,
     ["Dysphagie", "Stridor plus tardif"],
     "Signe",
     "La gêne à avaler sa salive a la même valeur.",
-    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Une dysphonie", "Un bégaiement", "Une voix chantante", "Une écholalie")))
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Une dysphonie", "Un bégaiement", "Une voix nasonnée", "Une écholalie")))
 C(Carte("v71-338-62", "338-08", "medicaments", "La même famille interdite", "unique", 6,
     "Après un angiœdème bradykinique sous énalapril : quelle mesure pour toute la classe ?",
     ["Un arrêt définitif des IEC"],

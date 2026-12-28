@@ -45,7 +45,7 @@ C(Carte("risque-suicidaire", "66-11", "signes", "Évaluation du risque suicidair
     "Urgence suicidaire",
     "Évaluer idées, intentionnalité, scénario, accès aux moyens, antécédents de tentative, facteurs de risque et de protection.",
     AESP, saisie=multiple("+Existence d’un scénario", "+Accès aux moyens", "+Antécédent de tentative", "+Isolement social",
-                          "Poser la question augmente le risque", "Couleur préférée du patient")))
+                          "Poser la question augmente le risque", "Groupe sanguin du patient")))
 C(Carte("isrs", "66-01", "medicaments", "Inhibiteurs sélectifs de la recapture de la sérotonine", "treatment", 2,
     "Classe d’antidépresseurs de première intention ?",
     ["ISRS", "Inhibiteurs sélectifs de la recapture de la sérotonine"],
@@ -1756,7 +1756,7 @@ C(Carte("p66-d3-emdr1", "066-55", "prises-en-charge", "EMDR", "unique", 2,
     ["Trauma", "Psychothérapie"],
     "Signification",
     "TSPT : psychothérapies de première intention : TCC centrée sur le trauma (exposition, restructuration cognitive) et EMDR (Eye Movement Desensitization and Reprocessing : désensibilisation et retraitement par les mouvements oculaires), associées si besoin aux médicaments (ISRS).",
-    NICE_PTSD, saisie=unique("+Retraitement par mouvements oculaires", "Exposition mentale prolongée en groupe", "Débriefing émotionnel précoce collectif", "Thérapie par mouvement et danse")))
+    NICE_PTSD, saisie=unique("+Retraitement par mouvements oculaires", "Exposition mentale prolongée en groupe", "Débriefing émotionnel précoce collectif", "Restructuration des schémas précoces")))
 C(Carte("p66-d3-toc1", "066-40", "signes", "TOC : critères", "multiple", 2,
     "TOC selon le DSM-5 : critères ?",
     ["Plus d’1 heure par jour", "Souffrance significative", "Non dus à une substance"],
@@ -1950,7 +1950,7 @@ C(Carte("p66-j3-enf1", "066-23", "signes", "Anxiété de l’enfant", "multiple"
     ["Enfant", "Peur"],
     "Enfant",
     "Chez l’enfant, l’anxiété s’exprime souvent par des plaintes somatiques (douleurs abdominales, céphalées le matin d’école), des troubles du sommeil, de l’irritabilité, un refus scolaire anxieux.",
-    HAS_ENF, saisie=multiple("+Céphalées le matin d’école", "+Refus scolaire anxieux", "+Irritabilité", "Hallucinations visuelles", "Bonne humeur stable")))
+    HAS_ENF, saisie=multiple("+Céphalées le matin d’école", "+Refus scolaire anxieux", "+Irritabilité", "Hallucinations visuelles", "Appétit conservé")))
 C(Carte("p66-j3-tspt1", "066-51", "signes", "TSPT de l’enfant", "truefalse", 3,
     "Trouble de stress post-traumatique de l’enfant : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -2396,7 +2396,7 @@ C(Carte("v70-066-30", "066-41", "etiologies", "TOC", "unique", 7,
     ["Égodystonie", "Lutte anxieuse"],
     "Étiologie",
     "La personnalité, elle, est vécue comme normale.",
-    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Symptômes jugés absurdes", "Absence de rituels", "Début après 60 ans", "Bonne humeur")))
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Symptômes jugés absurdes", "Absence de rituels", "Début après 60 ans", "Souci du détail")))
 C(Carte("v70-066-31", "066-47", "mecanismes", "Psychotraumatisme", "unique", 7,
     "TSPT : quel antécédent augmente le plus le risque de le développer ?",
     ["Traumatisme antérieur"],
@@ -2447,7 +2447,7 @@ C(Carte("v70-066-37", "066-16", "prises-en-charge", "Traitements non médicament
     ["10 000 lux", "Le matin"],
     "Prise en charge",
     "30 minutes par jour.",
-    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Luminothérapie", "ECT", "Cryothérapie", "Balnéothérapie")))
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Luminothérapie", "ECT", "Cryothérapie", "Stimulation magnétique transcrânienne")))
 C(Carte("v70-066-38", "066-25", "signes", "Trouble anxieux généralisé", "unique", 7,
     "TAG : combien de symptômes suffisent chez l’enfant ?",
     ["1"],
@@ -2925,7 +2925,7 @@ C(Carte("v71-066-59", "066-16", "medicaments", "Quand le soleil manque", "unique
     ["10 000 lux le matin", "Trente minutes"],
     "Traitement",
     "On s’expose trente minutes le matin.",
-    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Luminothérapie", "Acupuncture", "Musicothérapie", "Cryothérapie")))
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Luminothérapie", "Privation de sommeil", "Stimulation magnétique transcrânienne", "Cryothérapie")))
 C(Carte("v71-066-60", "066-73", "maladies", "Seul par goût", "unique", 1,
     "Vivre isolé sans en souffrir ni idées bizarres : quelle personnalité ?",
     ["Schizoïde"],
@@ -3072,7 +3072,7 @@ C(Carte("v71-066-80", "066-31", "prises-en-charge", "S’exposer pour guérir", 
     ["Exposition graduée", "12 à 20 séances"],
     "Thérapie",
     "Elle repose sur l’exposition graduée.",
-    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Thérapie cognitivo-comportementale", "Hypnose de spectacle", "Psychanalyse de dix ans", "Thérapie de couple")))
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Thérapie cognitivo-comportementale", "Débriefing collectif", "Psychanalyse de dix ans", "Thérapie de couple")))
 C(Carte("v71-066-81", "066-54", "prises-en-charge", "Laisser parler, sans forcer", "unique", 2,
     "Survivants d’un accident collectif : quelle séance de groupe immédiate éviter ?",
     ["Débriefing psychologique systématique"],
@@ -3086,7 +3086,7 @@ C(Carte("v71-066-82", "066-46", "prises-en-charge", "Résister à l’envie de l
     ["Prévention de la réponse", "Parents associés"],
     "Psychothérapie",
     "Un ISRS s’ajoute si la forme est sévère.",
-    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+TCC avec exposition", "Psychanalyse", "Hypnose", "Musicothérapie")))
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+TCC avec exposition", "Psychanalyse", "Hypnose", "Thérapie familiale")))
 C(Carte("v71-066-83", "066-23", "maladies", "Impossible de franchir le portail", "unique", 2,
     "Enfant paniqué devant la classe, apaisé dès le retour à la maison : quel trouble ?",
     ["Refus scolaire anxieux"],
@@ -3170,7 +3170,7 @@ C(Carte("v71-066-94", "066-45", "medicaments", "Plus haut que d’habitude", "un
     ["Paliers", "Délai long"],
     "Doses",
     "Le délai d’efficacité dépasse huit semaines.",
-    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Des doses plus élevées", "Des doses divisées par deux", "Des doses identiques pédiatriques", "Des doses homéopathiques")))
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Des doses plus élevées", "Des doses divisées par deux", "Des doses identiques pédiatriques", "Des doses adaptées au dosage sanguin")))
 C(Carte("v71-066-95", "066-45", "medicaments", "Le vieux tricyclique", "unique", 2,
     "TOC de l’adulte résistant aux ISRS : quelle alternative médicamenteuse ?",
     ["La clomipramine"],
@@ -3212,7 +3212,7 @@ C(Carte("v71-066-100", "066-41", "signes", "Il sait que c’est idiot", "unique"
     ["Lutte anxieuse", "Rituels"],
     "Élément",
     "La personnalité obsessionnelle n’en souffre pas.",
-    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Des pensées vécues comme absurdes", "Un perfectionnisme vécu comme normal", "Une rigidité morale", "Une avarice ancienne")))
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Des pensées vécues comme absurdes", "Un perfectionnisme vécu comme normal", "Une rigidité morale", "Un perfectionnisme ancien")))
 C(Carte("v71-066-101", "066-41", "signes", "Et si, et si, et si…", "unique", 2,
     "Pensée répétitive de l’anxiété généralisée : sur quoi porte-t-elle ?",
     ["Des soucis réalistes excessifs"],

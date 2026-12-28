@@ -1495,7 +1495,7 @@ C(Carte("v70-234-57", "234-19", "sante-publique", "Insuffisance cardiaque", "uni
     ["Risque sous spironolactone", "« Sel de régime »"],
     "Santé publique",
     "Préférer les épices et aromates.",
-    ("HAS · Insuffisance cardiaque", "https://www.has-sante.fr/jcms/c_1242981/fr/points-critiques-parcours-de-soins-ic"), saisie=unique("+Sel de potassium", "Poivre", "Herbes aromatiques", "Jus de citron")))
+    ("HAS · Insuffisance cardiaque", "https://www.has-sante.fr/jcms/c_1242981/fr/points-critiques-parcours-de-soins-ic"), saisie=unique("+Sel de potassium", "Sel iodé", "Herbes aromatiques", "Jus de citron")))
 C(Carte("v70-234-58", "234-20", "medicaments", "Insuffisance cardiaque", "unique", 7,
     "IC à FE réduite, intolérance aux IEC et ARA2 : quelle association utiliser ?",
     ["Hydralazine et dérivé nitré"],
@@ -1825,7 +1825,7 @@ C(Carte("v71-234-31", "234-14", "imagerie", "Queues de comète", "unique", 3,
     "Les lignes A signent un poumon aéré.",
     ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Lignes B multiples bilatérales", "Lignes A isolées symétriques", "Absence de glissement pleural", "Condensation d’une seule base")))
 C(Carte("v71-234-32", "234-14", "imagerie", "Bronches trop dessinées", "unique", 4,
-    "Manchons péribronchiques et scissures épaissies : à quel stade d’œdème sommes-nous ?",
+    "Manchons péribronchiques et scissures épaissies : quelle phase de l’œdème ?",
     ["Interstitielle"],
     ["Pression de 20 à 25 mmHg", "Hiles flous"],
     "Stade",

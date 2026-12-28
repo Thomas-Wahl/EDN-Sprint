@@ -499,7 +499,7 @@ C(Carte("v71-015-07", "015-05", "sante-publique", "Contester", "unique", 5,
     ["Quinze jours", "Cour, chambre des mineurs"],
     "Recours",
     "Il ne suspend pas le placement.",
-    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Appel", "Recours gracieux auprès du préfet", "Pourvoi au Conseil d’État", "Plainte à l’Ordre")))
+    ("Code civil · Article 375-9 (placement d’un mineur en établissement psychiatrique)", "https://www.legifrance.gouv.fr"), saisie=unique("+Appel", "Plainte auprès du maire", "Pourvoi au Conseil d’État", "Plainte à l’Ordre")))
 C(Carte("v71-015-08", "015-05", "sante-publique", "Où dormira-t-il ?", "unique", 3,
     "Placement ordonné ce soir par le procureur : qui trouve la famille d’accueil ?",
     ["Aide sociale à l’enfance"],
@@ -569,7 +569,7 @@ C(Carte("v71-015-17", "015-02", "sante-publique", "Pas l’équipe soignante", "
     ["Relation antérieure à la demande", "Lettre manuscrite"],
     "Qualité",
     "Un soignant de l’établissement ne peut pas l’être.",
-    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Proche agissant dans son intérêt", "Infirmier du service d’accueil", "Voisin de la même rue", "Assureur du patient")))
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Proche agissant dans son intérêt", "Infirmier du service d’accueil", "Voisin de la même rue", "Médecin de l’établissement")))
 C(Carte("v71-015-18", "015-02", "sante-publique", "Suivi de près, mais chez soi", "unique", 2,
     "Schizophrène stabilisé, consultations imposées : que permet le programme de soins ?",
     ["Soins obligés hors temps plein"],

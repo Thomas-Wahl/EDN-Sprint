@@ -720,7 +720,7 @@ C(Carte("v70-239-26", "239-06", "etiologies", "Phénomène de Raynaud", "unique"
     ["Tronçonneuse", "Maladie professionnelle 69"],
     "Étiologie",
     "Marteau-piqueur et ponceuse aussi ; atteinte de la main dominante.",
-    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Bûcheron", "Infirmier", "Comptable", "Vendeur")))
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Bûcheron", "Infirmier", "Comptable", "Standardiste")))
 C(Carte("v70-239-27", "239-09", "biologie", "Sclérodermie", "unique", 6,
     "Raynaud, doigts boudinés et capillaroscopie : quelle anomalie typique ?",
     ["Mégacapillaires"],
@@ -1136,7 +1136,7 @@ C(Carte("v71-239-41", "239-06", "prises-en-charge", "Avant tout comprimé", "uni
     ["Protection contre le froid", "Bêtabloquants à éviter"],
     "Mesures",
     "Elles suffisent dans la plupart des formes primitives.",
-    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Gants et arrêt du tabac", "Bains glacés et café", "Repos des mains et attelles", "Régime sans sel et marche")))
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Gants et arrêt du tabac", "Bains glacés et caféine", "Repos des mains et attelles", "Régime sans sel et marche")))
 C(Carte("v71-239-42", "239-06", "sante-publique", "Des outils qui vibrent", "unique", 1,
     "Maladie professionnelle des vibrations : quel métier l’illustre ?",
     ["Bûcheron"],
@@ -1269,7 +1269,7 @@ C(Carte("v71-239-60", "239-07", "prises-en-charge", "Des gants avant tout", "uni
     ["Gants et chaussettes", "Arrêt du tabac"],
     "Conseil",
     "La nifédipine est réservée aux formes rebelles.",
-    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Se protéger du froid", "Prendre de la cortisone", "Prendre des antibiotiques", "Se frictionner à la neige")))
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Se protéger du froid", "Prendre de la cortisone", "Prendre des antibiotiques", "Percer les lésions")))
 C(Carte("v71-239-61", "239-02", "etiologies", "Des cristaux dans les orteils", "unique", 7,
     "Taches pourpres des orteils sous anticoagulant, athérome diffus : quel mécanisme ?",
     ["Des embolies de cholestérol"],

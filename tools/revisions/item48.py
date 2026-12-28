@@ -820,7 +820,7 @@ C(Carte("v71-048-30", "048-04", "prises-en-charge", "Patience et répétition", 
     ["Huit à dix essais", "Sans pression"],
     "Conduite",
     "Le goût s’acquiert par expositions répétées.",
-    ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Le reproposer plus tard", "Le forcer à finir", "Le remplacer par un dessert", "Le supprimer définitivement")))
+    ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Le reproposer plus tard", "Le forcer à finir", "L’imposer à chaque repas", "Le supprimer définitivement")))
 C(Carte("v71-048-31", "048-04", "prises-en-charge", "Des légumes à limiter", "unique", 2,
     "Quels légumes, gardés puis réchauffés, exposent un bébé à la méthémoglobine ?",
     ["Épinards et betteraves"],
@@ -855,7 +855,7 @@ C(Carte("v71-048-35", "048-02", "prises-en-charge", "Le pilier de la première a
     ["500 mL par jour", "Calcium"],
     "Aliment",
     "Les autres aliments le complètent sans le remplacer.",
-    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Le lait", "La viande", "Le riz", "Les légumes")))
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Le lait", "La viande", "Les céréales", "Les légumes")))
 C(Carte("v71-048-36", "048-02", "mecanismes", "Des morceaux assez tôt", "unique", 2,
     "Diversification : que facilitent des morceaux proposés avant 10 mois ?",
     ["L’acceptation des textures"],

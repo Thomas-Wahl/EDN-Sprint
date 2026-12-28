@@ -946,7 +946,7 @@ C(Carte("v71-269-01", "269-01", "signes", "Douleur de nuit", "unique", 4,
     ["Perte de poids, sang", "Loin de l’ombilic"],
     "Moment",
     "Une douleur fonctionnelle disparaît pendant le sommeil et les vacances.",
-    ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Réveil nocturne", "Départ à l’école", "Après le dessert", "Dimanche soir")))
+    ("Pédiadol · Échelles d’évaluation de la douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Réveil nocturne", "Départ à l’école", "Après le repas", "Avant l’école")))
 C(Carte("v71-269-02", "269-01", "signes", "Test du saut", "unique", 4,
     "Quel mouvement refuse un enfant dont le péritoine est irrité ?",
     ["Sauter à cloche-pied"],

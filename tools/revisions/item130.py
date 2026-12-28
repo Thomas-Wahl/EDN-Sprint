@@ -946,7 +946,7 @@ C(Carte("v71-130-41", "130-10", "prises-en-charge", "Une ordonnance qui s’allo
     ["Balance bénéfice-risque", "Liste complète"],
     "Réflexe",
     "On demande aussi si le symptôme vient d’un traitement.",
-    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+En chercher une à supprimer", "En doubler une autre", "En changer la couleur", "En avancer l’heure")))
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+En chercher une à supprimer", "En doubler une autre", "En changer l’horaire", "En avancer l’heure")))
 C(Carte("v71-130-42", "130-08", "mecanismes", "Des dominos au grand âge", "unique", 7,
     "Vieillissement, maladie chronique et facteur aigu : quel modèle gériatrique les additionne ?",
     ["Syndrome 1 + 2 + 3"],

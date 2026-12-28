@@ -299,7 +299,7 @@ C(Carte("ifer-u2-int1", "038-04", "signes", "Interrogatoire de l’infertilité 
     ["Couple", "Conception"],
     "Anamnèse",
     "Interrogatoire de la femme : âge (facteur pronostique majeur), durée d’infertilité, antécédents orientant vers une cause tubaire (salpingite, IST, chirurgie pelvienne, GEU), antécédents de fausses couches, cycle (régularité), fréquence des rapports, toxiques. Puis examen général (IMC, hyperandrogénie) et examen gynécologique.",
-    CNGOF, saisie=multiple("+Âge", "+Durée d’infertilité", "+Antécédents de salpingite ou chirurgie pelvienne", "+Fréquence des rapports", "Groupe sanguin du conjoint", "Couleur des yeux")))
+    CNGOF, saisie=multiple("+Âge", "+Durée d’infertilité", "+Antécédents de salpingite ou chirurgie pelvienne", "+Fréquence des rapports", "Groupe sanguin du conjoint", "Rang dans la fratrie")))
 
 # --- couverture 2026-12 (vague 29) ---
 C(Carte("ifer-w2-ori1", "038-06", "etiologies", "Orientation d’une infertilité féminine", "match", 3,
@@ -358,7 +358,7 @@ C(Carte("ifer-d3-int1", "038-04", "signes", "Infertilité : bilan clinique", "mu
     ["Infertilité", "Femme"],
     "Éléments",
     "Interrogatoire : âge (facteur pronostique majeur), durée d’infertilité, cycles, antécédents orientant vers une cause tubaire (GEU, infection, chirurgie), antécédents de fausses couches, tabac, poids ; examen général (IMC, hyperandrogénie, galactorrhée) puis examen gynécologique ; ne pas oublier frottis, vaccination rubéole, sérologies, acide folique.",
-    CNGOF, saisie=multiple("+Antécédents de fausses couches", "+Statut vaccinal rubéole", "+Frottis à jour", "Groupe sanguin du conjoint", "Couleur des cheveux")))
+    CNGOF, saisie=multiple("+Antécédents de fausses couches", "+Statut vaccinal rubéole", "+Frottis à jour", "Groupe sanguin du conjoint", "Rang dans la fratrie")))
 C(Carte("ifer-d3-bil1", "038-07", "biologie", "Infertilité : bilan de première intention", "multiple", 2,
     "Infertilité du couple : examens de première intention ?",
     ["Spermogramme", "AMH", "Sérologie chlamydia"],

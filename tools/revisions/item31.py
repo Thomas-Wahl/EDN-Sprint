@@ -626,4 +626,4 @@ C(Carte("v71-031-15", "031-06", "signes", "Juste avant le placenta", "unique", 7
     ["Main au-dessus du pubis", "Fond utérin refoulé"],
     "Signe",
     "On ne tire jamais avant ce signe.",
-    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Le cordon ne remonte pas", "Le cordon change de couleur", "Le cordon bat encore", "Le cordon se raccourcit")))
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Le cordon ne remonte pas", "Le cordon cesse de battre", "Le cordon bat encore", "Le cordon se raccourcit")))

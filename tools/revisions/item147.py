@@ -487,7 +487,7 @@ C(Carte("fiev-r3-int1", "147-03", "etiologies", "Fièvre aiguë : interrogatoire
     ["Interrogatoire", "Fièvre"],
     "Orientation",
     "Démarche devant une fièvre aiguë : rechercher des signes de gravité et un terrain à risque, interrogatoire (voyage, contage, comportements à risque, animaux, matériel étranger, porte d’entrée), examen complet, bandelette urinaire ; fièvre au retour de zone d’endémie : paludisme jusqu’à preuve du contraire, frottis-goutte épaisse ou test rapide en urgence.",
-    PILLY, saisie=multiple("+Voyage récent", "+Contage", "+Comportements à risque", "+Matériel étranger implanté", "Groupe sanguin", "Couleur des yeux")))
+    PILLY, saisie=multiple("+Voyage récent", "+Contage", "+Comportements à risque", "+Matériel étranger implanté", "Groupe sanguin", "Poids de naissance")))
 
 # --- couverture 2026-12 (vague 51) ---
 C(Carte("fiev-s3-phy1", "147-06", "prises-en-charge", "Fièvre de l’enfant : mesures physiques", "unique", 2,
@@ -720,7 +720,7 @@ C(Carte("v71-147-13", "147-01", "imagerie", "Le mercure a disparu", "unique", 1,
     ["Embout souple", "Signal sonore"],
     "Appareil",
     "Les bandelettes frontales sont peu fiables.",
-    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+Thermomètre électronique", "Bandelette frontale colorée", "Caméra thermique", "Capteur de peau")))
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+Thermomètre électronique", "Bandelette frontale colorée", "Main sur le front", "Capteur de peau")))
 C(Carte("v71-147-14", "147-05", "medicaments", "La réanimation des tropiques", "unique", 1,
     "Accès palustre grave : quel traitement débuter en réanimation ?",
     ["Artésunate IV"],
@@ -867,7 +867,7 @@ C(Carte("v71-147-34", "147-02", "signes", "Il gémit et tient mal sa tête", "un
     ["Teint gris", "Ne fixe pas"],
     "Comportement",
     "Un âge inférieur à trois mois et un purpura en sont d’autres.",
-    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Geignard et hypotonique", "Souriant et joueur", "Affamé et agité", "Bavard et insomniaque")))
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Geignard et hypotonique", "Souriant et joueur", "Affamé et agité", "Pleurs calmés dans les bras")))
 C(Carte("v71-147-35", "147-02", "signes", "Trois secondes et plus", "unique", 2,
     "Fièvre de l’enfant : quel signe cutané de gravité mesurer à la pulpe ?",
     ["Un temps de recoloration allongé"],

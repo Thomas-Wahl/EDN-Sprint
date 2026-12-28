@@ -695,7 +695,7 @@ C(Carte("rch-h3-int1", "094-03", "signes", "Rachialgie : interrogatoire", "multi
     ["Dos", "Interrogatoire"],
     "Interrogatoire",
     "Interrogatoire d’une rachialgie : ancienneté, horaire mécanique ou inflammatoire, terrain (ostéoporose, corticoïdes, cancer), troubles sphinctériens ; examen : sensibilité périnéale si troubles sphinctériens et tonus anal au toucher rectal.",
-    COFER, saisie=multiple("+Ancienneté", "+Prise de corticoïdes", "+Ostéoporose connue", "Groupe sanguin", "Couleur des cheveux")))
+    COFER, saisie=multiple("+Ancienneté", "+Prise de corticoïdes", "+Ostéoporose connue", "Groupe sanguin", "Rang dans la fratrie")))
 C(Carte("rch-h3-ex1", "094-03", "signes", "Rachialgie : examen neurologique", "multiple", 2,
     "Rachialgie avec troubles sphinctériens : examen à faire ?",
     ["Sensibilité périnéale", "Tonus anal au toucher rectal"],
@@ -1313,7 +1313,7 @@ C(Carte("v71-094-39", "094-05", "etiologies", "Obéir sans choisir", "unique", 3
     ["Karasek", "Stress"],
     "Facteur",
     "Les facteurs psychosociaux pèsent autant que les contraintes physiques.",
-    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Une faible latitude décisionnelle", "Une forte autonomie", "Un salaire variable", "Un trajet court")))
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Une faible latitude décisionnelle", "Une forte autonomie", "Un horaire à temps partiel", "Un trajet court")))
 C(Carte("v71-094-40", "094-05", "etiologies", "Le siège qui tremble", "unique", 2,
     "Conducteur d’engins et rachis lombaire : quelle exposition est en cause ?",
     ["Des vibrations du corps entier"],
@@ -1327,7 +1327,7 @@ C(Carte("v71-094-41", "094-05", "mecanismes", "Le pire est à venir", "unique", 
     ["Drapeau jaune", "Questionnaire"],
     "Facteur",
     "Peur-évitement et insatisfaction au travail sont les autres drapeaux jaunes.",
-    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Le catastrophisme", "Le perfectionnisme", "Le déni", "Le fatalisme religieux")))
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Le catastrophisme", "Le perfectionnisme", "Le déni", "L’hypochondrie")))
 C(Carte("v71-094-42", "094-13", "scores", "Trois niveaux de risque", "unique", 7,
     "Neuf questions classent le lombalgique en trois risques : quel outil ?",
     ["STarT Back"],

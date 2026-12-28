@@ -572,7 +572,7 @@ C(Carte("v70-215-04", "215-03", "prises-en-charge", "Purpura", "unique", 5,
     ["Extension", "Entourer les lésions"],
     "Prise en charge",
     "Déshabiller entièrement : sièges, extension, éléments nécrotiques.",
-    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Tous ses vêtements", "Ses lunettes", "Sa montre", "Ses chaussures seulement")))
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Tous ses vêtements", "Ses lunettes", "Sa montre", "Le haut seulement")))
 C(Carte("v70-215-05", "215-03", "signes", "Purpura", "unique", 5,
     "Purpura : quel signe hémodynamique précoce chez l’enfant en sepsis ?",
     ["Temps de recoloration allongé"],
@@ -990,7 +990,7 @@ C(Carte("v71-215-28", "215-03", "signes", "Sous la chemise", "unique", 2,
     ["Couche comprise", "Pression au verre"],
     "Consigne",
     "La pression avec un verre ne l’efface pas.",
-    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Tous ses vêtements", "Ses chaussures seulement", "Son manteau et son bonnet", "Le haut uniquement")))
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Tous ses vêtements", "Le haut seulement", "Son manteau et son bonnet", "Le haut uniquement")))
 C(Carte("v71-215-29", "215-03", "signes", "Avant la chute de tension", "unique", 3,
     "Enfant infecté : quel signe périphérique précède l’hypotension ?",
     ["Temps de recoloration allongé"],
@@ -1025,7 +1025,7 @@ C(Carte("v71-215-33", "215-05", "prises-en-charge", "Tout regarder", "unique", 2
     ["Plis, conjonctives, sièges", "Vitropression"],
     "Geste",
     "On entoure les lésions pour suivre leur extension.",
-    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Déshabillage complet", "Lampe de Wood", "Bilan sanguin seul", "Photographie du visage")))
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Déshabillage complet", "Lampe de Wood", "Bilan sanguin seul", "Examen du visage et du cou")))
 C(Carte("v71-215-34", "215-05", "imagerie", "Voir un saignement caché", "unique", 4,
     "Plaquettes à 5 G/L : quel examen non sanguin cherche une hémorragie rétinienne ?",
     ["Fond d’œil"],

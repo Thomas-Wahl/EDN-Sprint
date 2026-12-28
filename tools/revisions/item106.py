@@ -965,7 +965,7 @@ C(Carte("v70-106-24", "106-10", "medicaments", "Maladie de Parkinson", "unique",
     ["Compétition d’absorption", "30 minutes avant"],
     "Traitement",
     "Repas riche : effet diminué.",
-    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+À distance des protéines", "Avec un steak", "Pendant le dessert lacté", "Seulement au coucher")))
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+À distance des protéines", "Avec un steak", "Juste après un repas riche en viande", "Seulement au coucher")))
 C(Carte("v70-106-25", "106-11", "etiologies", "Syndrome parkinsonien", "unique", 7,
     "Valproate au long cours : quelle complication motrice ?",
     ["Parkinsonisme réversible"],
@@ -1364,7 +1364,7 @@ C(Carte("v71-106-56", "106-10", "medicaments", "Un repas concurrent", "unique", 
     ["30 minutes avant", "Compétition d’absorption"],
     "Conseil",
     "Les acides aminés partagent son transporteur intestinal.",
-    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+À distance des protéines", "Au milieu du dîner", "Avec un produit laitier", "Juste après le dessert")))
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+À distance des protéines", "Au milieu du dîner", "Avec un produit laitier", "Au milieu du repas")))
 C(Carte("v71-106-57", "106-12", "medicaments", "Propranolol ou primidone", "unique", 7,
     "Propranolol ou primidone : quelle affection du mouvement traitent-ils ?",
     ["Tremblement essentiel"],

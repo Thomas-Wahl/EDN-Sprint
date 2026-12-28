@@ -172,7 +172,7 @@ C(Carte("ssan-i-def2", "016-01", "sante-publique", "Fondement du système franç
     ["1945", "Sécurité sociale"],
     "Fondement",
     "Le système de santé français repose sur la solidarité nationale, avec la Sécurité sociale de 1945 (ordonnances) : chacun cotise selon ses moyens et reçoit selon ses besoins.",
-    DREES, saisie=unique("+Solidarité nationale", "Assurance privée imposée", "Paiement direct intégral", "Charité religieuse")))
+    DREES, saisie=unique("+Solidarité nationale", "Assurance privée imposée", "Paiement direct intégral", "Assurance privée obligatoire")))
 C(Carte("ssan-i-css1", "016-18", "sante-publique", "Complémentaire santé solidaire", "truefalse", 3,
     "Complémentaire santé solidaire : vrai ou faux ?",
     ["Évaluer"],

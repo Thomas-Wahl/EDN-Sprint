@@ -271,7 +271,7 @@ C(Carte("pnut-c-ent1", "248-04", "prises-en-charge", "Interroger sur l’activit
     ["Habitudes", "Évaluation"],
     "Entretien",
     "À l’entretien : type, fréquence, durée, intensité de l’activité (domestique, professionnelle ou scolaire, loisirs, transports) et temps de sédentarité (heures assises, écrans), pour fixer des objectifs personnalisés.",
-    OMS, saisie=multiple("+Fréquence", "+Intensité", "+Heures assises", "Groupe sanguin", "Taille des chaussures")))
+    OMS, saisie=multiple("+Fréquence", "+Intensité", "+Heures assises", "Groupe sanguin", "Type d’alimentation")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("pnut-e3-fib1", "248-06", "sante-publique", "Alimentation : fibres", "multiple", 2,

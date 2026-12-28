@@ -254,7 +254,7 @@ C(Carte("v71-144-12", "144-02", "etiologies", "Aimer et en vouloir", "unique", 3
     ["Culpabilité", "Conflits anciens"],
     "Relation",
     "Une dépendance affective ou matérielle est l’autre relation à risque.",
-    ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Une ambivalence envers le défunt", "Une relation lointaine", "Une relation professionnelle", "Une amitié récente")))
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Une ambivalence envers le défunt", "Une relation lointaine", "Une relation professionnelle", "Une relation éloignée et cordiale")))
 C(Carte("v71-144-13", "144-02", "etiologies", "Sans elle, je ne sais rien faire", "unique", 2,
     "Deuil compliqué : quel facteur de risque tient au lien entre époux ?",
     ["Une relation de dépendance au défunt"],

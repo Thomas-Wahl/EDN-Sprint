@@ -73,7 +73,7 @@ C(Carte("tme-gravite", "131-09", "signes", "Signes de gravité d’une chute", "
     ["Sol", "Relever"],
     "Signes de gravité",
     "Gravité liée aux conséquences : traumatisme (fracture, traumatisme crânien surtout sous anticoagulant, hématome), station au sol prolongée (plus d’une heure : rhabdomyolyse, hypothermie, déshydratation, escarres, pneumopathie d’inhalation), incapacité à se relever seul, syndrome post-chute. Gravité liée à la cause : malaise ou syncope, AVC, trouble du rythme, sepsis. Gravité liée au terrain : chutes répétées, ostéoporose, anticoagulants, isolement social.",
-    HAS, saisie=multiple("+Station au sol de plus d’une heure", "+Incapacité à se relever seul", "+Traumatisme crânien sous anticoagulant", "+Chute précédée d’une perte de connaissance", "Chute sans conséquence avec relevé immédiat", "Chute sur un tapis sans douleur")))
+    HAS, saisie=multiple("+Station au sol de plus d’une heure", "+Incapacité à se relever seul", "+Traumatisme crânien sous anticoagulant", "+Chute précédée d’une perte de connaissance", "Chute sans conséquence avec relevé immédiat", "Chute unique relevée aussitôt")))
 C(Carte("tme-imagerie-objectif", "131-10", "imagerie", "Objectifs de l’imagerie après une chute", "sort", 2,
     "Classez chaque examen d’imagerie : objectif traumatique ou étiologique ?",
     ["Radiographie de hanche → traumatique"],
@@ -145,7 +145,7 @@ C(Carte("tme-imagerie-indic", "131-19", "imagerie", "Indications de l’imagerie
     ["Triade de Hakim", "Examen neurologique"],
     "Indications de l’imagerie",
     "L’imagerie cérébrale (IRM de préférence, scanner à défaut) est indiquée devant un trouble de la marche inexpliqué avec signes neurologiques focaux, syndrome frontal ou sous-cortical, troubles cognitifs, suspicion d’hydrocéphalie à pression normale (triade de Hakim-Adams), aggravation rapide. IRM médullaire si syndrome pyramidal des membres inférieurs, signes de myélopathie cervicale. Radiographies orientées si douleurs ostéoarticulaires. L’imagerie n’est pas systématique devant une chute simple d’explication évidente.",
-    CEN, saisie=multiple("+Suspicion d’hydrocéphalie à pression normale", "+Signes neurologiques focaux", "+Troubles cognitifs associés", "+Syndrome pyramidal des membres inférieurs", "Chute mécanique sur un tapis sans autre signe", "Arthrose du genou connue")))
+    CEN, saisie=multiple("+Suspicion d’hydrocéphalie à pression normale", "+Signes neurologiques focaux", "+Troubles cognitifs associés", "+Syndrome pyramidal des membres inférieurs", "Chute mécanique unique sans autre signe", "Arthrose du genou connue")))
 C(Carte("tme-autres-examens", "131-20", "biologie", "Autres examens après une chute", "multi", 2,
     "Quels autres examens réaliser chez un patient âgé chuteur ?",
     ["ECG, glycémie, ionogramme, vitamine D, B12"],

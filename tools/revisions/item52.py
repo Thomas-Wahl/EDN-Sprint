@@ -519,7 +519,7 @@ C(Carte("v70-052-19", "052-02", "prises-en-charge", "Strabisme", "unique", 7,
     ["Port permanent", "Correction totale"],
     "Prise en charge",
     "Réfraction sous cycloplégie.",
-    ("HAS · Propositions portant sur le dépistage individuel chez l’enfant de 28 jours à 6 ans, 2005 ; examens obligatoires de l’enfant", "https://www.has-sante.fr"), saisie=unique("+Lunettes d’hypermétrope", "Injection de corticoïde", "Lentilles teintées", "Jeux de console")))
+    ("HAS · Propositions portant sur le dépistage individuel chez l’enfant de 28 jours à 6 ans, 2005 ; examens obligatoires de l’enfant", "https://www.has-sante.fr"), saisie=unique("+Lunettes d’hypermétrope", "Injection de corticoïde", "Lentilles teintées", "Collyre antiseptique")))
 C(Carte("v70-052-20", "052-02", "methodologie", "Strabisme", "unique", 7,
     "Bébé non verbal : quel test mesure l’acuité visuelle ?",
     ["Regard préférentiel"],
@@ -563,7 +563,7 @@ C(Carte("v71-052-03", "052-03", "prises-en-charge", "Derrière un œil qui louch
     ["Rétinoblastome", "Cataracte congénitale"],
     "But",
     "Un reflet blanc dans la pupille impose un avis urgent.",
-    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Éliminer une cause organique", "Mesurer l’angle de déviation", "Choisir la couleur du cache", "Prévoir la date opératoire")))
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Éliminer une cause organique", "Mesurer l’angle de déviation", "Choisir l’œil à cacher", "Prévoir la date opératoire")))
 C(Carte("v71-052-04", "052-03", "imagerie", "Deux gouttes avant de mesurer", "unique", 4,
     "Enfant qui louche : quelle mesure objective précède la prescription de lunettes ?",
     ["Skiascopie sous cycloplégie"],

@@ -57,7 +57,7 @@ C(Carte("presc-individualiser", "326-07", "prises-en-charge", "Ajuster au patien
     ["Terrain", "Décision partagée"],
     "Individualisation",
     "Le rapport bénéfice/risque se module selon le patient : âge (sujet âgé, enfant), poids, fonction rénale et hépatique, grossesse et allaitement, comorbidités, polymédication et interactions, antécédents d’effets indésirables, observance prévisible, préférences et valeurs du patient (décision partagée), contexte social et coût. On adapte la molécule, la dose, la forme, la durée et la surveillance.",
-    CNPM, saisie=multiple("+Clairance de la créatinine", "+Grossesse", "+Interactions médicamenteuses", "+Préférences du patient", "Groupe sanguin", "Couleur du comprimé")))
+    CNPM, saisie=multiple("+Clairance de la créatinine", "+Grossesse", "+Interactions médicamenteuses", "+Préférences du patient", "Groupe sanguin", "Pays de fabrication")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {
@@ -266,7 +266,7 @@ C(Carte("v70-326-02", "326-02", "sante-publique", "Biosimilaire", "unique", 6,
     ["Anticorps, insuline", "Traçabilité du lot"],
     "Santé publique",
     "Il n’est pas identique : production par cellules vivantes.",
-    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Biologique", "Chimique", "Homéopathique", "Phytothérapique")))
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Biologique", "Chimique", "Princeps", "Phytothérapique")))
 C(Carte("v70-326-03", "326-05", "scores", "Balance bénéfice/risque", "unique", 6,
     "Nombre à traiter de 20 : combien d’événements évités pour 100 traités ?",
     ["5"],
@@ -361,14 +361,14 @@ C(Carte("v71-326-06", "326-02", "medicaments", "Copie d’un vivant", "unique", 
     ["Insuline, anti-TNF", "Produit par des cellules"],
     "Type",
     "La molécule n’est pas strictement identique, d’où le mot « similaire ».",
-    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Biologique", "Homéopathique", "Chimique", "Radioactif")))
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Biologique", "Princeps", "Chimique", "Radioactif")))
 C(Carte("v71-326-07", "326-02", "medicaments", "Même taux dans le sang", "unique", 4,
     "Quelle qualité du générique est vérifiée chez des volontaires sains ?",
     ["Bioéquivalence"],
     ["Même vitesse et même quantité", "Principe actif"],
     "Qualité",
     "Les excipients peuvent changer.",
-    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Bioéquivalence", "Couleur identique", "Goût", "Efficacité supérieure")))
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Bioéquivalence", "Excipients identiques", "Goût", "Efficacité supérieure")))
 C(Carte("v71-326-08", "326-02", "medicaments", "Mention sur l’ordonnance", "unique", 4,
     "Quels mots empêchent le pharmacien de donner un générique ?",
     ["Non substituable"],

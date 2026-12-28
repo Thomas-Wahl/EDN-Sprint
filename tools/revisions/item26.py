@@ -591,7 +591,7 @@ C(Carte("v71-026-22", "026-04", "medicaments", "Protéger un cerveau de 1 200 g"
     "Les corticoïdes, eux, accélèrent la maturation des poumons.",
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Neuroprotection fœtale", "Maturation pulmonaire", "Arrêt des contractions", "Prévention des hémorragies")))
 C(Carte("v71-026-23", "026-04", "prises-en-charge", "Sauver l’une sauve l’autre", "unique", 1,
-    "Collapsus d’une femme enceinte de 30 SA : de qui s’occuper en premier ?",
+    "Collapsus d’une femme enceinte de 30 SA : quelle priorité ?",
     ["Réanimation maternelle d’abord"],
     ["Décubitus latéral gauche", "Remplissage"],
     "Priorité",

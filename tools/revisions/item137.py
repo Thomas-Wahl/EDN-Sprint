@@ -22,7 +22,7 @@ C(Carte("dlre-reperer", "137-02", "signes", "Manifestations douloureuses chez l�
     ["Faciès", "Prolongée"],
     "Repérage",
     "Douleur aiguë : cris, pleurs, grimace (froncement des sourcils, yeux serrés, sillon nasogénien creusé, bouche ouverte), agitation, posture antalgique, tachycardie. Douleur prolongée : atonie psychomotrice (enfant immobile, triste, peu réactif, « trop sage »), retrait, troubles du sommeil et de l’alimentation : un calme apparent ne signifie pas absence de douleur. Chez le grand enfant : plainte verbale, limitation des mouvements, protection de la zone douloureuse.",
-    PED, saisie=multiple("+Froncement des sourcils", "+Cris inconsolables", "Agitation joyeuse", "+Refus de s’alimenter", "Un enfant calme n’a pas mal", "Sourire social conservé")))
+    PED, saisie=multiple("+Froncement des sourcils", "+Cris inconsolables", "Sommeil calme prolongé", "+Refus de s’alimenter", "Un enfant calme n’a pas mal", "Sourire social conservé")))
 C(Carte("dlre-evaluation", "137-03", "scores", "Évaluation de la douleur", "match", 2,
     "Associez chaque situation à l’outil d’évaluation adapté.",
     ["Enfant de 2 ans aux urgences → EVENDOL"],

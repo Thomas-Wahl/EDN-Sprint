@@ -590,7 +590,7 @@ C(Carte("v70-323-04", "323-08", "mecanismes", "Information thérapeutique", "uni
     ["Revue systématique", "Méta-analyse"],
     "Mécanisme",
     "Primaire : étude originale ; tertiaire : manuel ou base.",
-    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Secondaire", "Primaire", "Publicitaire", "Orale")))
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Secondaire", "Primaire", "Expérimentale", "Orale")))
 C(Carte("v70-323-05", "323-24", "mecanismes", "Essai randomisé", "unique", 6,
     "Essai croisé : quel danger si la pause est trop courte ?",
     ["Effet résiduel"],
@@ -678,7 +678,7 @@ C(Carte("v70-323-16", "323-08", "methodologie", "Sources d’information", "uniq
     ["ANSM, HAS, Assurance maladie", "Notice aussi"],
     "Méthode",
     "Thésaurus des interactions : ANSM.",
-    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Base publique des médicaments", "Wikipédia", "PubMed", "Cochrane")))
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Base publique des médicaments", "Thériaque pour abonnés", "PubMed", "Cochrane")))
 C(Carte("v70-323-17", "323-08", "methodologie", "Sources d’information", "unique", 7,
     "Quelle collaboration publie des revues systématiques indépendantes ?",
     ["Cochrane"],
@@ -699,7 +699,7 @@ C(Carte("v70-323-19", "323-21", "methodologie", "Protocole d’essai", "unique",
     ["ClinicalTrials.gov", "Avant inclusion"],
     "Méthode",
     "Aussi protocole publié.",
-    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Registre public d’essais", "Conclusion de l’essai", "Bibliographie", "Remerciements")))
+    ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Registre public d’essais", "Conclusion de l’essai", "Bibliographie", "Discussion de l’article")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-323-20", "323-11", "methodologie", "Niveaux de preuve", "unique", 7,
@@ -722,7 +722,7 @@ C(Carte("v71-323-02", "323-23", "sante-publique", "Pharmacovigilance", "unique",
     ["Pharmacovigilance", "Agence du médicament"],
     "Mesure",
     "L’autorisation peut être suspendue ou retirée à tout moment. Le déremboursement, lui, répond à un service médical insuffisant.",
-    ("HAS · Niveau de preuve et gradation des recommandations de bonne pratique (2013)", "https://www.has-sante.fr"), saisie=unique("+Retrait de l’AMM", "Baisse du prix", "Déremboursement", "Changement de nom")))
+    ("HAS · Niveau de preuve et gradation des recommandations de bonne pratique (2013)", "https://www.has-sante.fr"), saisie=unique("+Retrait de l’AMM", "Baisse du prix", "Déremboursement", "Baisse du remboursement")))
 C(Carte("v71-323-03", "323-23", "methodologie", "NNT", "unique", 5,
     "100 patients traités, 5 AVC évités : quel NNT ?",
     ["20"],
@@ -771,7 +771,7 @@ C(Carte("v71-323-09", "323-10", "sante-publique", "Un site public", "unique", 1,
     ["Loi Bertrand", "Conventions et repas"],
     "Site",
     "Conventions, repas et rémunérations y figurent.",
-    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Base Transparence Santé", "Vidal en ligne", "Ameli.fr", "Doctolib")))
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Base Transparence Santé", "Vidal en ligne", "Ameli.fr", "Site de l’ANSM")))
 C(Carte("v71-323-10", "323-06", "methodologie", "Le jumeau du comprimé", "unique", 1,
     "Double aveugle réussi : que doit être l’aspect du placebo ?",
     ["Identique au traitement testé"],

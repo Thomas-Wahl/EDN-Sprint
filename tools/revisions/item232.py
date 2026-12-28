@@ -952,7 +952,7 @@ C(Carte("v69-232-06", "232-13", "etiologies", "Sport et FA", "unique", 5,
     ["Marathoniens", "Oreillettes dilatées"],
     "Des années d’entraînement",
     "L’activité modérée protège ; des années d’endurance intense augmentent le risque de FA par dilatation des oreillettes et tonus vagal.",
-    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Endurance très intense", "Marche quotidienne", "Yoga", "Natation douce")))
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Endurance très intense", "Marche quotidienne", "Natation de loisir", "Natation douce")))
 
 # --- questions nouvelles v70, lot 2 ---
 C(Carte("v70-232-01", "232-01", "mecanismes", "Fibrillation atriale", "unique", 5,
@@ -1087,7 +1087,7 @@ C(Carte("v70-232-19", "232-11", "imagerie", "Fibrillation atriale", "unique", 5,
     ["ETT", "Volume indexé"],
     "Imagerie",
     "Plus l’oreillette gauche est grande, plus le rythme sinusal est difficile à maintenir.",
-    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Dilatation", "Épaisseur", "Couleur", "Longueur du septum")))
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Dilatation", "Épaisseur", "Longueur de l’auricule droit", "Longueur du septum")))
 C(Carte("v70-232-20", "232-11", "biologie", "Fibrillation atriale", "unique", 5,
     "FA : bilan hépatique, pourquoi avant traitement ?",
     ["Amiodarone et AOD"],
@@ -1733,7 +1733,7 @@ C(Carte("v71-232-53", "232-09", "etiologies", "Le revers de l’effort", "unique
     ["Marathoniens, skieurs de fond", "Tonus vagal élevé"],
     "Facteur",
     "Le tonus vagal élevé y contribue.",
-    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Sport d’endurance intensif", "Marche quotidienne", "Yoga et gymnastique douce au quotidien", "Jeûne intermittent")))
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Sport d’endurance intensif", "Marche quotidienne", "Marche rapide trente minutes par jour", "Jeûne intermittent")))
 C(Carte("v71-232-54", "232-07", "medicaments", "Aucun score à calculer", "unique", 2,
     "Quelles anomalies valvulaires imposent d’anticoaguler une FA sans calculer de score ?",
     ["Rétrécissement mitral serré ou valve mécanique"],
@@ -2146,7 +2146,7 @@ C(Carte("v71-232-112", "232-13", "prises-en-charge", "Bouger sans excès", "uniq
     ["150 minutes par semaine", "Perte de poids associée"],
     "Activité",
     "L’endurance extrême a l’effet inverse.",
-    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Modérée et régulière", "Maximale et fractionnée", "Nulle et prolongée", "Compétitive et annuelle")))
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Modérée et régulière", "Maximale et fractionnée", "Nulle et prolongée", "Intense et occasionnelle")))
 C(Carte("v71-232-113", "232-01", "mecanismes", "Une oreillette qui frémit", "unique", 5,
     "FA : quel temps du remplissage du ventricule est perdu ?",
     ["La systole atriale"],

@@ -830,7 +830,7 @@ C(Carte("v70-355-23", "355-11", "signes", "Hémorragie digestive", "unique", 6,
     "Il précède souvent la chute tensionnelle franche.",
     ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Supérieur à 1", "Supérieur à 0,3", "Inférieur à 0,5", "Supérieur à 4")))
 C(Carte("v70-355-24", "355-12", "complications", "Hémorragie digestive basse", "unique", 8,
-    "Invagination compliquant un purpura rhumatoïde : quel segment ?",
+    "Quelle invagination complique un purpura rhumatoïde ?",
     ["Iléo-iléale"],
     ["Hématome pariétal", "Lavement inefficace"],
     "Anatomie",
@@ -1263,7 +1263,7 @@ C(Carte("v71-355-45", "355-03", "etiologies", "Rouge comme une salade", "unique"
     ["Urines roses aussi", "Bandelette négative"],
     "Légume",
     "La rifampicine colore aussi, mais plutôt les urines.",
-    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Betterave", "Poireau", "Aubergine", "Endive")))
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Betterave", "Carotte", "Aubergine", "Épinard")))
 C(Carte("v71-355-46", "355-03", "mecanismes", "Du café sans café", "unique", 1,
     "Sang noirâtre vomi : qui a transformé l’hémoglobine ?",
     ["Acide gastrique"],

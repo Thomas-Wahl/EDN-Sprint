@@ -709,7 +709,7 @@ C(Carte("v70-344-08", "344-05", "signes", "Pré-éclampsie", "unique", 4,
     ["Avec céphalées, acouphènes", "ROT vifs"],
     "Sémiologie",
     "Céphalées, phosphènes, acouphènes, ROT vifs, barre épigastrique.",
-    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Phosphènes", "Larmoiement", "Photopsie bleue", "Daltonisme")))
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Phosphènes", "Larmoiement", "Photopsie bleue", "Myopie")))
 C(Carte("v70-344-09", "344-05", "signes", "Pré-éclampsie", "unique", 5,
     "Pré-éclampsie : sous quelle diurèse parler d’oligurie sévère ?",
     ["20 mL/heure"],

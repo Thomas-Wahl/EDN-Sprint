@@ -948,7 +948,7 @@ C(Carte("v71-114-09", "114-02", "prises-en-charge", "La peau ne protège plus", 
     ["Hypothermie, sepsis", "Émollients et bilan"],
     "Lieu",
     "Les pertes hydriques et le sepsis menacent.",
-    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Hospitalisation", "Consultation dans un mois", "Cure thermale", "Téléconsultation")))
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Hospitalisation", "Consultation dans un mois", "Hôpital de jour", "Téléconsultation")))
 C(Carte("v71-114-10", "114-17", "sante-publique", "Sans cause retrouvée", "unique", 3,
     "Rougeur de plus de 90 % du corps, bilan complet négatif : quelle fréquence de ces formes ?",
     ["10 à 20 %"],
@@ -1074,7 +1074,7 @@ C(Carte("v71-114-27", "114-09", "prises-en-charge", "Ne pas la laisser chez elle
     ["Pertes hydriques", "Chambre chauffée"],
     "Décision",
     "On corrige les pertes et on arrête les médicaments suspects.",
-    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Hospitalisation", "Contrôle dans un mois", "Puvathérapie en ville", "Cure thermale")))
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Hospitalisation", "Contrôle dans un mois", "Puvathérapie en ville", "Corticoïde oral au domicile")))
 C(Carte("v71-114-28", "114-05", "maladies", "Un antibiotique révélateur", "unique", 2,
     "Angine de l’adolescent, éruption après amoxicilline, rate palpable : quel diagnostic ?",
     ["Mononucléose infectieuse"],

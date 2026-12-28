@@ -556,7 +556,7 @@ C(Carte("v70-237-06", "237-06", "etiologies", "Tachycardie sinusale", "unique", 
     ["Hémorragie aussi", "Dyspnée"],
     "Étiologie",
     "Toujours chercher : douleur, fièvre, saignement, embolie, sevrage.",
-    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Embolie pulmonaire", "Ennui", "Hypothyroïdie", "Péricardite chronique")))
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Embolie pulmonaire", "Reflux gastro-œsophagien", "Hypothyroïdie", "Péricardite chronique")))
 C(Carte("v70-237-07", "237-06", "signes", "Tachycardie sinusale", "unique", 5,
     "Tachycardie sinusale : comment débute-t-elle ?",
     ["Progressivement"],

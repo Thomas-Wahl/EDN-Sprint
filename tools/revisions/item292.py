@@ -120,7 +120,7 @@ C(Carte("dgk-pronostic-anapath", "292-16", "scores", "Facteurs pronostiques anat
     ["Ki-67", "Invasion"],
     "Pronostic anatomopathologique",
     "Facteurs pronostiques anatomopathologiques : type histologique, grade de différenciation, taille et extension (pT), nombre de ganglions envahis (pN), emboles vasculaires et lymphatiques, engainements périnerveux, qualité de l’exérèse (R0, R1, R2), index de prolifération (Ki-67), biomarqueurs (HER2, récepteurs hormonaux, instabilité microsatellitaire).",
-    CNEC, saisie=multiple("+Grade histologique", "+Nombre de ganglions envahis", "+Emboles lymphovasculaires", "+Marges de résection", "Âge du chirurgien", "Couleur macroscopique de la pièce")))
+    CNEC, saisie=multiple("+Grade histologique", "+Nombre de ganglions envahis", "+Emboles lymphovasculaires", "+Marges de résection", "Âge du chirurgien", "Poids de la pièce opératoire")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {

@@ -1088,7 +1088,7 @@ C(Carte("v71-084-04", "084-14", "mecanismes", "Petit œil", "unique", 5,
     ["Œil court", "Chambre antérieure étroite"],
     "Défaut",
     "Le cristallin qui grossit avec l’âge ferme encore l’angle.",
-    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Hypermétropie", "Myopie", "Astigmatisme", "Daltonisme")))
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Hypermétropie", "Myopie", "Astigmatisme", "Presbytie")))
 C(Carte("v71-084-05", "084-14", "signes", "Couleurs autour des lampes", "unique", 4,
     "Que voit autour des lampes le patient en crise de glaucome aigu ?",
     ["Halos colorés"],

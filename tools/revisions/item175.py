@@ -526,7 +526,7 @@ C(Carte("voy-y2-cut1", "175-18", "signes", "Lésion cutanée au retour de voyage
     ["Voyage", "Peau"],
     "Anamnèse",
     "Démarche : interrogatoire (zone visitée, activités, baignades, marche pieds nus, piqûres d’insectes, contacts animaux, relations sexuelles, délai d’apparition), examen clinique, puis examens orientés (prélèvement bactériologique, biopsie, examen parasitologique, sérologies).",
-    PILLY, saisie=multiple("+Baignades", "+Contacts animaux", "+Relations sexuelles", "Groupe sanguin", "Couleur des yeux")))
+    PILLY, saisie=multiple("+Baignades", "+Contacts animaux", "+Relations sexuelles", "Groupe sanguin", "Rang dans la fratrie")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("voy-c3-vfr1", "175-03", "sante-publique", "VFR : paludisme", "unique", 2,

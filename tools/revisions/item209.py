@@ -991,7 +991,7 @@ C(Carte("v70-209-50", "209-11", "prises-en-charge", "BPCO", "unique", 7,
     ["Observance", "Erreurs chez plus d’un patient sur deux"],
     "Prise en charge",
     "Avant d’ajouter une molécule.",
-    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Technique d’inhalation", "Couleur du dispositif", "Position de sommeil", "Vaccin contre la fièvre jaune")))
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Technique d’inhalation", "Date du dernier scanner", "Position de sommeil", "Vaccin contre la fièvre jaune")))
 
 # --- questions nouvelles v70, lot 9 ---
 C(Carte("v70-209-51", "209-07", "imagerie", "BPCO", "unique", 7,
@@ -1121,7 +1121,7 @@ C(Carte("v71-209-14", "209-11", "prises-en-charge", "Avant d’ajouter", "unique
     ["Observance", "Démonstration"],
     "Élément",
     "Plus d’un patient sur deux fait une erreur.",
-    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Technique d’inhalation", "Couleur du dispositif", "Heure du coucher", "Groupe sanguin")))
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Technique d’inhalation", "Prix du dispositif", "Heure du coucher", "Groupe sanguin")))
 C(Carte("v71-209-15", "209-11", "prises-en-charge", "Réentraînement", "unique", 4,
     "Quel programme améliore le plus la qualité de vie dans la BPCO ?",
     ["Réhabilitation respiratoire"],

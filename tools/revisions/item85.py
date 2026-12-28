@@ -346,7 +346,7 @@ C(Carte("v71-085-11", "085-03", "maladies", "Lunettes de lecture", "unique", 2,
     ["Cristallin moins souple", "Verres progressifs"],
     "Trouble",
     "L’accommodation baisse avec l’âge chez tout le monde.",
-    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Presbytie", "Myopie", "Astigmatisme", "Daltonisme")))
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Presbytie", "Myopie", "Astigmatisme", "Hétérophorie")))
 C(Carte("v71-085-12", "085-02", "mecanismes", "Un œil trop long", "unique", 1,
     "Quelle amétropie progresse avec la lecture et le manque de plein air ?",
     ["Myopie"],

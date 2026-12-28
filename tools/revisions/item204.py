@@ -357,7 +357,7 @@ C(Carte("toux-a3-sem1", "204-04", "signes", "Sémiologie de la toux", "multiple"
     ["Toux", "Interrogatoire"],
     "Analyse",
     "Analyse sémiologique : mode de début (brutale avec syndrome de pénétration), ancienneté, caractère sec ou productif, aspect de l’expectoration, horaire, facteurs déclenchants (décubitus, effort, repas), signes associés, tabac, médicaments (IEC).",
-    CEP, saisie=multiple("+Mode de début", "+Aspect de l’expectoration", "+Facteurs déclenchants", "Groupe sanguin", "Taille des chaussures")))
+    CEP, saisie=multiple("+Mode de début", "+Aspect de l’expectoration", "+Facteurs déclenchants", "Groupe sanguin", "Couleur des urines")))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("toux-b3-nour1", "204-03", "signes", "Toux du nourrisson : gravité", "multiple", 2,
@@ -400,7 +400,7 @@ C(Carte("toux-h3-sem1", "204-04", "signes", "Toux : sémiologie", "multiple", 2,
     ["Poumon", "Interrogatoire"],
     "Sémiologie",
     "Analyse sémiologique d’une toux : ancienneté, caractère sec ou productif, horaire, facteurs déclenchants ; signes associés : hémoptysie, dyspnée, fièvre ; début brutal avec syndrome de pénétration = corps étranger.",
-    CEP, saisie=multiple("+Ancienneté", "+Caractère sec ou productif", "+Hémoptysie associée", "Groupe sanguin", "Couleur des yeux")))
+    CEP, saisie=multiple("+Ancienneté", "+Caractère sec ou productif", "+Hémoptysie associée", "Groupe sanguin", "Rang dans la fratrie")))
 C(Carte("toux-h3-sem2", "204-04", "signes", "Toux : types évocateurs", "match", 2,
     "Associer chaque toux à son orientation",
     ["Appariement"],

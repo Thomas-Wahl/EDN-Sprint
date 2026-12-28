@@ -1139,7 +1139,7 @@ C(Carte("v71-169-47", "169-12", "sante-publique", "Le dire suffit", "unique", 1,
     ["Jamais à l’insu", "Mineur : secret possible"],
     "Forme de l’accord",
     "Tester sans prévenir est une faute.",
-    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+Oral, après information", "Écrit devant témoin", "Implicite, sans rien dire", "Notarié")))
+    ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+Oral, après information", "Écrit devant témoin", "Implicite, sans rien dire", "Tacite, sans information")))
 C(Carte("v71-169-48", "169-12", "seuils", "Seul dans sa salle de bains", "unique", 2,
     "Autotest VIH acheté en pharmacie : combien de temps après le rapport est-il fiable ?",
     ["3 mois"],

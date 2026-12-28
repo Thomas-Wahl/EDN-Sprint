@@ -509,7 +509,7 @@ C(Carte("v71-273-06", "273-03", "signes", "La balance avant l’endoscope", "uni
     "Une endoscopie rapide est alors demandée.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Amaigrissement", "Prise de poids", "Poids stable", "Variation d’un jour à l’autre")))
 C(Carte("v71-273-07", "273-03", "signes", "Ça passe par le nez", "unique", 2,
-    "Aliments qui refluent par le nez, toux au premier temps, après un AVC : quel étage ?",
+    "Aliments qui refluent par le nez, toux immédiate, après un AVC : quelle dysphagie ?",
     ["Oropharyngée"],
     ["Voix mouillée", "Bilan orthophonique"],
     "Type de dysphagie",

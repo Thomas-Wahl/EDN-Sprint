@@ -786,7 +786,7 @@ C(Carte("v70-310-24", "310-05", "signes", "Cancer de la prostate", "unique", 4,
     "L’altération de l’état général est tardive.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Asthénie et amaigrissement", "Sueurs au froid", "Fièvre à frissons", "Prurit isolé")))
 C(Carte("v70-310-25", "310-05", "signes", "Cancer de la prostate", "unique", 5,
-    "Toucher rectal : quel aspect évoque une prostatite plutôt qu’un cancer ?",
+    "Toucher rectal : quelle prostate évoque une prostatite plutôt qu’un cancer ?",
     ["Chaude et douloureuse"],
     ["Fièvre", "ECBU"],
     "Sémiologie",

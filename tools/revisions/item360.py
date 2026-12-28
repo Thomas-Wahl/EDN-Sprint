@@ -558,7 +558,7 @@ C(Carte("v70-360-01", "360-01", "etiologies", "Pneumothorax", "unique", 4,
     ["Fumeur", "Bulles apicales"],
     "Étiologie",
     "Homme de 15-35 ans, grand, mince, fumeur.",
-    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Homme jeune longiligne", "Femme obèse et sédentaire", "Enfant trapu", "Sujet âgé voûté")))
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Homme jeune longiligne", "Femme obèse et sédentaire", "Femme âgée obèse", "Sujet âgé voûté")))
 C(Carte("v70-360-02", "360-01", "etiologies", "Pneumothorax", "unique", 5,
     "Pneumothorax rythmé par les règles : quel nom ?",
     ["Cataménial"],

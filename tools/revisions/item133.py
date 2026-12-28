@@ -140,7 +140,7 @@ C(Carte("depa-f-aid1", "133-07", "methodologie", "Domicile : aménagement", "sin
     ["Salle de bains", "Chute"],
     "Aide technique",
     "Aides au domicile : humaines (aide à domicile, auxiliaire de vie, SSIAD ou infirmier pour la toilette, portage de repas) et techniques (téléassistance, aménagement du logement : douche de plain-pied, barres d’appui, lit médicalisé, déambulateur) ; financement APA.",
-    CNEG, saisie=unique("+Douche de plain-pied", "Tapis de bain épais", "Baignoire plus haute", "Éclairage tamisé")))
+    CNEG, saisie=unique("+Douche de plain-pied", "Siège posé sur le rebord", "Baignoire plus haute", "Éclairage tamisé")))
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("depa-d-cause1", "133-03", "etiologies", "Entrée en institution", "single", 4,
@@ -445,7 +445,7 @@ C(Carte("v71-133-01", "133-07", "prises-en-charge", "Enjamber devient dangereux"
     ["Barre d’appui", "Tapis antidérapant"],
     "Aménagement",
     "Une aide de l’ANAH existe.",
-    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Douche de plain-pied", "Baignoire plus profonde", "Bidet surélevé", "Jacuzzi")))
+    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Douche de plain-pied", "Baignoire plus profonde", "Cabine à marche haute", "Baignoire sabot")))
 C(Carte("v71-133-02", "133-07", "prises-en-charge", "Un bouton autour du cou", "unique", 1,
     "Restée huit heures au sol sans secours : quel dispositif prévoir ?",
     ["Téléalarme"],
@@ -459,7 +459,7 @@ C(Carte("v71-133-03", "133-07", "prises-en-charge", "Le repas sonne à la porte"
     ["CCAS", "Financé en partie par l’APA"],
     "Service",
     "L’APA peut en couvrir une partie.",
-    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Portage à domicile", "Bon d’essence", "Cours de cuisine obligatoire", "Colis de Noël")))
+    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Portage à domicile", "Bon d’essence", "Cours de cuisine obligatoire", "Épicerie solidaire")))
 C(Carte("v71-133-04", "133-07", "prises-en-charge", "Souffler quinze jours", "unique", 2,
     "Épouse à bout, mari dément : quelle formule de quelques semaines ?",
     ["Hébergement de répit"],
@@ -480,7 +480,7 @@ C(Carte("v71-133-06", "133-04", "scores", "La tâche la plus risquée", "unique"
     ["Pilulier", "Passage infirmier"],
     "Tâche",
     "C’est souvent la première aide professionnelle à mettre en place.",
-    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Gestion des médicaments", "Gestion du budget", "Usage du téléphone", "Ménage")))
+    ("Collège national des enseignants de gériatrie · Référentiel, item 133 Autonomie et dépendance", "https://www.sfgg.org"), saisie=unique("+Gestion des médicaments", "Gestion du budget", "Usage du téléphone", "Préparation des repas")))
 C(Carte("v71-133-07", "133-04", "scores", "Dix-huit items, sept niveaux", "unique", 7,
     "Dix-huit items cotés de 1 à 7 : quel domaine la MIF explore-t-elle ?",
     ["Autonomie motrice et cognitive"],

@@ -1547,7 +1547,7 @@ C(Carte("v71-290-57", "290-07", "sante-publique", "Un cancer de l’âge mûr", 
     "Neuf cas sur dix surviennent après cinquante ans.",
     ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Environ 70 ans", "Environ 45 ans", "Environ 55 ans", "Environ 85 ans")))
 C(Carte("v71-290-58", "290-06", "sante-publique", "Un classement masculin", "unique", 4,
-    "PSA et statistiques nationales : à quelle place se situe la prostate ?",
+    "PSA et statistiques nationales : à quel rang se situe la prostate ?",
     ["Premier"],
     ["Près de 60 000 cas", "Usage du PSA"],
     "Rang",

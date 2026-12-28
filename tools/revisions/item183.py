@@ -612,7 +612,7 @@ C(Carte("v70-183-30", "183-08", "sante-publique", "Risque professionnel", "uniqu
     ["Cotation dans le document unique", "Hiérarchise les actions"],
     "Santé publique",
     "Le danger est la propriété, le risque l’exposition.",
-    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Probabilité et gravité", "Âge et ancienneté", "Coût et bénéfice", "Salaire et durée")))
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Probabilité et gravité", "Âge et ancienneté", "Coût et bénéfice", "Durée et fréquence")))
 C(Carte("v70-183-31", "183-08", "sante-publique", "Risque professionnel", "unique", 6,
     "Danger et risque au travail : qu’ajoute la notion de risque ?",
     ["L’exposition"],
@@ -661,7 +661,7 @@ C(Carte("v71-183-06", "183-08", "sante-publique", "Quitter son poste", "unique",
     ["Alerte de l’employeur", "Sans sanction"],
     "Condition",
     "Aucune retenue de salaire n’est possible.",
-    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Danger grave et imminent", "Désaccord avec un collègue", "Salaire en retard", "Fatigue en fin de semaine")))
+    ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+Danger grave et imminent", "Désaccord avec un collègue", "Surcharge de travail habituelle", "Fatigue en fin de semaine")))
 C(Carte("v71-183-07", "183-08", "sante-publique", "Le visiteur de l’État", "unique", 3,
     "Machine sans carter de sécurité : quel agent public peut arrêter les travaux ?",
     ["L’inspecteur (DREETS)"],
@@ -740,7 +740,7 @@ C(Carte("v71-183-17", "183-01", "sante-publique", "Pour les petites entreprises"
     "Elle regroupe médecins, infirmiers et préventeurs.",
     ("INRS · Évaluation des risques professionnels et principes généraux de prévention (Code du travail L4121-2)", "https://www.inrs.fr"), saisie=unique("+SPSTI", "CARSAT", "MDPH départementale", "CPAM")))
 C(Carte("v71-183-18", "183-06", "prises-en-charge", "Au bout de la chaîne", "unique", 1,
-    "Harnais, masque FFP3, lunettes : quel niveau de protection au travail ?",
+    "Harnais, masque FFP3, lunettes : quelle protection au travail ?",
     ["Individuelle"],
     ["Dernier recours", "Fournie gratuitement par l’employeur"],
     "Type",

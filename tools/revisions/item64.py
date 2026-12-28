@@ -777,7 +777,7 @@ C(Carte("v70-064-20", "064-13", "prises-en-charge", "Épisode maniaque", "unique
     ["Anesthésie générale", "Possible pendant la grossesse"],
     "Prise en charge",
     "La luminothérapie et la privation de sommeil risquent d’aggraver la manie.",
-    ("CANMAT-ISBD · Recommandations sur le trouble bipolaire, Bipolar Disord 2018", "https://doi.org/10.1111/bdi.12609"), saisie=unique("+Électroconvulsivothérapie", "Luminothérapie", "Privation de sommeil", "Acupuncture")))
+    ("CANMAT-ISBD · Recommandations sur le trouble bipolaire, Bipolar Disord 2018", "https://doi.org/10.1111/bdi.12609"), saisie=unique("+Électroconvulsivothérapie", "Luminothérapie", "Privation de sommeil", "Restriction de sommeil")))
 C(Carte("v70-064-21", "064-15", "prises-en-charge", "Trouble bipolaire", "unique", 4,
     "Trouble bipolaire stabilisé : quel rythme de vie protéger en premier ?",
     ["Le sommeil"],

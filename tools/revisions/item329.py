@@ -336,7 +336,7 @@ C(Carte("tf-w-pre-info", "329-09", "sante-publique", "Étapes pré-transfusionne
     ["Risques", "Consentement", "Document"],
     "Droit du patient",
     "Le patient est informé (bénéfices, risques, alternatives) avant la transfusion, sauf urgence, et reçoit après la transfusion un document d’information post-transfusionnelle.",
-    EFS, saisie=unique("+Information éclairée", "Signature d’un avocat", "Accord du procureur", "Bilan sérologique du conjoint")))
+    EFS, saisie=unique("+Information éclairée", "Accord de la personne de confiance", "Accord du procureur", "Bilan sérologique du conjoint")))
 C(Carte("tf-w-cat-arret", "329-12", "prises-en-charge", "Réaction transfusionnelle", "single", 6,
     "Frissons et malaise pendant une transfusion : premier geste ?",
     ["Arrêter la transfusion"],
@@ -1677,7 +1677,7 @@ C(Carte("v71-329-60", "329-09", "prises-en-charge", "Piquer une seconde fois", "
     ["Identité revérifiée", "Idéalement, préleveurs différents"],
     "Condition",
     "Remplir les tubes d’un seul coup annule la sécurité recherchée.",
-    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Deux moments distincts", "Deux tubes de la même ponction", "Deux bras différents", "Deux couleurs de bouchon")))
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Deux moments distincts", "Deux tubes de la même ponction", "Deux bras différents", "Deux aiguilles différentes")))
 C(Carte("v71-329-61", "329-09", "prises-en-charge", "Dix jours avant", "unique", 1,
     "Transfusion programmée dans dix jours : que doit le médecin au patient ?",
     ["Information éclairée"],

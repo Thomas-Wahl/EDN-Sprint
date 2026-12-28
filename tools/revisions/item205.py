@@ -698,7 +698,7 @@ C(Carte("v71-205-14", "205-03", "signes", "Mesurer sans éprouvette", "unique", 
     "Un verre plein fait environ 200 mL.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Crachats, cuillère, verre", "Litres, pintes, gallons", "Gouttes, taches, traces", "Seau, bassine, bouteille")))
 C(Carte("v71-205-15", "205-03", "complications", "Le petit saignement d’avant", "unique", 3,
-    "Fistule trachéo-artérielle : quel adjectif pour le petit saignement précurseur ?",
+    "Fistule trachéo-artérielle : comment nommer la petite hémoptysie qui prévient ?",
     ["Sentinelle"],
     ["Quelques heures avant", "Trachéotomisé"],
     "Adjectif",

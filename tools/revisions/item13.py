@@ -868,7 +868,7 @@ C(Carte("v71-013-06", "013-08", "sante-publique", "Moment de la rupture", "uniqu
     ["Menaces à prendre au sérieux", "Plan de sécurité"],
     "Moment",
     "Préparer le départ avec une association protège.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Séparation", "Mariage", "Départ en vacances", "Retraite")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Séparation", "Installation du couple", "Départ en vacances", "Retraite")))
 C(Carte("v71-013-07", "013-08", "sante-publique", "Témoin à la maison", "unique", 3,
     "Enfant qui assiste aux coups entre ses parents : quel est son statut ?",
     ["Victime"],
@@ -1183,7 +1183,7 @@ C(Carte("v71-013-51", "013-08", "sante-publique", "La phrase qui ouvre", "unique
     ["Posée seul à seul", "Sans jugement"],
     "Question",
     "Posée de façon systématique, elle est bien acceptée.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Vous sentez-vous en sécurité ?", "Avez-vous provoqué la dispute ?", "Pourquoi restez-vous avec lui ?", "Votre mari est-il gentil ?")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Vous sentez-vous en sécurité ?", "Avez-vous provoqué la dispute ?", "Pourquoi restez-vous avec lui ?", "Votre couple va-t-il bien ?")))
 C(Carte("v71-013-52", "013-02", "sante-publique", "Avant la fin de la semaine", "unique", 6,
     "Nouveau-né rentré de maternité à J3 : quel document un médecin doit-il remplir ?",
     ["Certificat de santé du 8e jour"],
@@ -1211,4 +1211,4 @@ C(Carte("v71-013-55", "013-13", "sante-publique", "Pas de flamme avant l’enqu�
     ["Détruirait les preuves", "Autorisation du parquet"],
     "Opération",
     "Les soins de conservation sont eux aussi suspendus.",
-    ("Ministère de la Santé · Certificat de décès et décret du 2 décembre 1996 sur la mort encéphalique", "https://www.legifrance.gouv.fr"), saisie=unique("+Crémation", "Publication d’un avis", "Choix du cercueil", "Cérémonie religieuse sans corps")))
+    ("Ministère de la Santé · Certificat de décès et décret du 2 décembre 1996 sur la mort encéphalique", "https://www.legifrance.gouv.fr"), saisie=unique("+Crémation", "Publication d’un avis", "Choix du cercueil", "Transport vers la chambre mortuaire")))

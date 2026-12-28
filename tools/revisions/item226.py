@@ -1623,7 +1623,7 @@ C(Carte("v71-226-60", "226-13", "prises-en-charge", "Un plâtre, faut-il piquer 
     ["Âge, antécédent, appui possible", "Pas de règle automatique"],
     "Décision",
     "L’absence d’appui et un antécédent pèsent lourd.",
-    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Selon le risque individuel", "Chez tout le monde", "Chez aucun patient", "Selon la couleur du plâtre")))
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Selon le risque individuel", "Chez tout le monde", "Chez aucun patient", "Selon la durée du sommeil")))
 C(Carte("v71-226-61", "226-13", "prises-en-charge", "Quand piquer un malade alité", "unique", 3,
     "Pneumopathie hospitalisée, 78 ans, insuffisant cardiaque : quel critère fait prescrire l’héparine préventive ?",
     ["Alitement prolongé avec facteur de risque"],

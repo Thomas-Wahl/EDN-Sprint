@@ -869,7 +869,7 @@ C(Carte("v71-078-22", "078-04", "prises-en-charge", "Trente secondes d’alcool"
     ["Alcool puis séchage", "Kit stérile"],
     "Geste",
     "On laisse ensuite sécher.",
-    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Désinfecter la peau", "Masser avec une pommade", "Garrotter dix minutes", "Réchauffer à la bougie")))
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Désinfecter la peau", "Masser avec une pommade", "Garrotter dix minutes", "Masser la veine")))
 C(Carte("v71-078-23", "078-11", "seuils", "Le trouble commence tôt", "unique", 2,
     "Onze critères du DSM-5 sur un an : combien suffisent pour parler de trouble ?",
     ["2"],
@@ -883,7 +883,7 @@ C(Carte("v71-078-24", "078-11", "signes", "Le corps s’est habitué", "unique",
     ["Non comptés si opioïde prescrit", "Doses croissantes"],
     "Signes",
     "Ils ne comptent pas si le produit est prescrit et bien suivi.",
-    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Tolérance et sevrage", "Craving et isolement", "Euphorie et honte", "Retards et mensonges")))
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Tolérance et sevrage", "Craving et isolement", "Euphorie et honte", "Envie et isolement")))
 C(Carte("v71-078-25", "078-01", "scores", "Au milieu de l’échelle", "unique", 2,
     "Cinq critères sur onze réunis pour le cannabis : quelle sévérité ?",
     ["Modéré"],
@@ -953,4 +953,4 @@ C(Carte("v71-078-34", "078-10", "sante-publique", "Une scie devant lui", "unique
     ["Accident possible", "Prévenir"],
     "Activité",
     "Conduire ou être enceinte place dans la même catégorie.",
-    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Travailler sur une machine", "Regarder un film", "Faire les courses", "Dormir seul")))
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Travailler sur une machine", "Travailler sur un ordinateur", "Faire les courses", "Dormir seul")))

@@ -1396,7 +1396,7 @@ C(Carte("v71-350-60", "350-08", "prises-en-charge", "Une raison non médicale", 
     ["Isolement", "Suivi à 48 heures impossible"],
     "Motif",
     "Échec à 72 heures et comorbidités décompensées en sont d’autres.",
-    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Contexte social défavorable", "Souhait d’un arrêt de travail", "Distance du cabinet dentaire", "Période de vacances")))
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Contexte social défavorable", "Souhait d’un arrêt de travail", "Distance du cabinet dentaire", "Refus de la contention")))
 C(Carte("v71-350-61", "350-02", "maladies", "La peau crépite", "unique", 6,
     "Jambe rouge, douleur atroce, zones froides et insensibles, choc : quel diagnostic ?",
     ["Fasciite nécrosante"],

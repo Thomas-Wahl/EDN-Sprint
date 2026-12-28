@@ -63,7 +63,7 @@ C(Carte("dopg-champ", "80-07", "sante-publique", "Champ de la réglementation an
     ["Licenciés", "Manifestations autorisées"],
     "Pas seulement l’élite",
     "La réglementation antidopage s’applique à tout sportif participant à une manifestation sportive organisée ou autorisée par une fédération, ou s’y préparant, qu’il soit professionnel ou amateur, licencié ou non, ainsi qu’à son entourage (prescription, administration, incitation, trafic : délits pénaux). Les sportifs du groupe cible doivent transmettre leur localisation pour les contrôles inopinés.",
-    MS, saisie=unique("+Tout sportif licencié ou en compétition", "Sportifs professionnels", "Seulement les athlètes olympiques", "Seulement les majeurs")))
+    MS, saisie=unique("+Tout sportif licencié ou en compétition", "Sportifs professionnels", "Seulement les médaillés", "Seulement les majeurs")))
 C(Carte("dopg-prescription", "80-08", "medicaments", "Prescription chez le sportif", "multi", 2,
     "Prescription chez un sportif licencié : bonnes pratiques ?",
     ["Vérifier la liste des interdictions"],

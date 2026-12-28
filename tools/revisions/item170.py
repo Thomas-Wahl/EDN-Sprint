@@ -750,7 +750,7 @@ C(Carte("v70-170-15", "170-07", "prises-en-charge", "Prise en charge du paludism
     ["Hôpital proche", "Pharmacie avec le médicament"],
     "Prise en charge",
     "Ambulatoire si forme simple, plaquettes > 50 G/L, pas de vomissement, entourage, suivi assuré.",
-    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Personne présente à domicile", "Âge supérieur à 80 ans", "Animal éloigné", "Présence d’un médecin au domicile")))
+    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Personne présente à domicile", "Âge supérieur à 80 ans", "Infirmier présent la nuit", "Présence d’un médecin au domicile")))
 C(Carte("v70-170-16", "170-07", "seuils", "Prise en charge du paludisme", "unique", 5,
     "Accès simple : seuil de plaquettes imposant l’hospitalisation ?",
     ["< 50 G/L"],
@@ -1163,7 +1163,7 @@ C(Carte("v71-170-09", "170-11", "mecanismes", "Lieu de ponte", "unique", 6,
     ["Mares, rizières", "Aedes en ville"],
     "Lieu",
     "C’est pourquoi le paludisme sévit moins dans le centre des grandes villes d’Asie.",
-    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Eaux calmes en zone rurale", "Pots de fleurs des villes", "Eau de mer", "Torrents")))
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Eaux calmes en zone rurale", "Eaux stagnantes des villes", "Eau de mer", "Torrents")))
 C(Carte("v71-170-10", "170-08", "medicaments", "Repas et comprimé", "unique", 4,
     "Avec quoi prend-on l’artéméther-luméfantrine ?",
     ["Repas gras"],
@@ -1639,7 +1639,7 @@ C(Carte("v71-170-77", "170-01", "sante-publique", "Qui écrit le guide ?", "uniq
     ["Mise à jour annuelle", "BEH"],
     "Instance",
     "Les cartes mondiales viennent, elles, de l’OMS.",
-    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Le HCSP", "La CNAM", "L’Ordre des pharmaciens", "Le ministère du Tourisme")))
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Le HCSP", "La CNAM", "L’Ordre des pharmaciens", "La Haute Autorité de santé")))
 C(Carte("v71-170-78", "170-01", "sante-publique", "Le bulletin de chaque printemps", "unique", 2,
     "Zones d’endémie du paludisme : qui publie les recommandations françaises aux voyageurs ?",
     ["Le HCSP"],

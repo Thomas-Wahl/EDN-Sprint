@@ -588,7 +588,7 @@ C(Carte("v71-097-11", "097-01", "mecanismes", "Une question d’anatomie", "uniq
     "Une neuropathie purement distale ne la modifie pas.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Racines baignant dans le LCS", "Moelle comprimée par un abcès", "Cortex irrité", "Méninges infectées")))
 C(Carte("v71-097-12", "097-01", "signes", "Des hanches aux orteils", "unique", 2,
-    "Guillain-Barré : quelle répartition du déficit l’oppose à la neuropathie diabétique ?",
+    "Guillain-Barré : quel déficit l’oppose à la neuropathie diabétique ?",
     ["Proximal et distal"],
     ["Quatre membres", "Aréflexie"],
     "Répartition",

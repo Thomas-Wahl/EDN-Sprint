@@ -203,7 +203,7 @@ C(Carte("mict-i3-int1", "051-01", "signes", "Trouble mictionnel de l’enfant : 
     ["Enfant", "Vessie"],
     "Enquête",
     "Enquête clinique : âge d’acquisition de la propreté, caractère primaire ou secondaire, manœuvres de retenue, constipation, infections urinaires, contexte familial, retentissement psychologique ; examen : fosse lombaire, organes génitaux, rachis (touffe de poils, fossette : dysraphisme), examen neurologique des membres inférieurs.",
-    ICCS, saisie=multiple("+Âge d’acquisition de la propreté", "+Manœuvres de retenue", "+Touffe de poils lombosacrée", "Groupe sanguin", "Couleur des yeux")))
+    ICCS, saisie=multiple("+Âge d’acquisition de la propreté", "+Manœuvres de retenue", "+Touffe de poils lombosacrée", "Groupe sanguin", "Rang dans la fratrie")))
 C(Carte("mict-i3-orient1", "051-03", "maladies", "Trouble mictionnel : orientation", "match", 2,
     "Associer chaque situation à son orientation",
     ["Appariement"],
@@ -369,7 +369,7 @@ C(Carte("v71-051-11", "051-06", "prises-en-charge", "Réveillé par la première
     ["Trois mois environ", "Famille motivée"],
     "Traitement",
     "Elle demande environ trois mois et une famille motivée.",
-    ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Alarme nocturne", "Punition", "Réveil par les parents", "Couches culottes")))
+    ("ICCS · Standardisation de la terminologie des troubles du bas appareil urinaire de l’enfant (Austin 2016), doi:10.1002/nau.22751", "https://doi.org/10.1002/nau.22751"), saisie=unique("+Alarme nocturne", "Restriction totale de boissons", "Réveil par les parents", "Couches culottes")))
 C(Carte("v71-051-12", "051-06", "prises-en-charge", "Un verre de trop", "unique", 2,
     "Minirin et pyjama-party à grandes bouteilles d’eau : quelle consigne prévient l’hyponatrémie ?",
     ["Limiter les boissons du soir"],

@@ -78,7 +78,7 @@ C(Carte("toxi-imputabilite", "115-10", "methodologie", "Imputabilité d’un mé
     ["Chronologie", "Calendrier"],
     "Imputabilité",
     "Imputabilité intrinsèque (méthode française) : critères chronologiques (délai d’apparition compatible selon le type de toxidermie, évolution favorable à l’arrêt, effet de la réintroduction, généralement non réalisée volontairement) et sémiologiques (aspect clinique évocateur, absence d’autre cause, examens complémentaires) ; imputabilité extrinsèque : données de la littérature sur le médicament. Établir un calendrier précis de toutes les prises médicamenteuses. Déclaration au centre régional de pharmacovigilance, remise d’une carte d’allergie.",
-    ANSM, saisie=multiple("+Délai entre la prise et l’éruption", "+Évolution après l’arrêt", "+Aspect clinique évocateur", "Couleur du comprimé", "Prix du médicament", "Ancienneté de la mise sur le marché")))
+    ANSM, saisie=multiple("+Délai entre la prise et l’éruption", "+Évolution après l’arrêt", "+Aspect clinique évocateur", "Forme galénique du médicament", "Prix du médicament", "Ancienneté de la mise sur le marché")))
 C(Carte("toxi-dress", "115-11", "maladies", "DRESS", "multi", 2,
     "DRESS : quels éléments orientent vers ce diagnostic ?",
     ["Délai 2-6 semaines, fièvre, œdème du visage, éosinophilie, atteinte hépatique, adénopathies"],
@@ -669,7 +669,7 @@ C(Carte("v70-115-20", "115-10", "etiologies", "Toxidermie", "unique", 7,
     ["Pour une première prise", "Chronologie"],
     "Étiologie",
     "Exception : IEC, angioœdème tardif.",
-    ("ANSM · Pharmacovigilance, déclaration des effets indésirables ; méthode française d’imputabilité (Bégaud, actualisée 2011)", "https://ansm.sante.fr"), saisie=unique("+Introduits depuis moins de 2 mois", "Pris depuis 10 ans", "Arrêtés il y a un an", "Homéopathiques")))
+    ("ANSM · Pharmacovigilance, déclaration des effets indésirables ; méthode française d’imputabilité (Bégaud, actualisée 2011)", "https://ansm.sante.fr"), saisie=unique("+Introduits depuis moins de 2 mois", "Pris depuis 10 ans", "Arrêtés il y a un an", "Pris une seule fois l’an dernier")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-115-21", "115-04", "medicaments", "Photosensibilité", "unique", 7,

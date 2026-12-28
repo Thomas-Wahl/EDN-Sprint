@@ -36,7 +36,7 @@ C(Carte("nfs-urgence", "212-04", "prises-en-charge", "Hémogramme en urgence", "
     ["Agranulocytose", "Résultat dans l’heure"],
     "Urgence",
     "Hémogramme urgent : fièvre chez un patient sous chimiothérapie ou sous médicament à risque d’agranulocytose (antithyroïdiens, clozapine, métamizole), purpura ou syndrome hémorragique (thrombopénie profonde), hémorragie aiguë, anémie mal tolérée, suspicion de leucémie aiguë (cytopénies, douleurs osseuses, adénopathies), de microangiopathie thrombotique, sepsis. Le résultat doit être transmis et interprété sans délai.",
-    HEMA, saisie=multiple("+Fièvre sous carbimazole", "+Purpura pétéchial extensif", "Fièvre au retour de vacances en Normandie", "+Anémie mal tolérée", "Contrôle annuel d’une hypertension", "Céphalée chronique stable")))
+    HEMA, saisie=multiple("+Fièvre sous carbimazole", "+Purpura pétéchial extensif", "Fatigue isolée depuis six mois", "+Anémie mal tolérée", "Contrôle annuel d’une hypertension", "Céphalée chronique stable")))
 C(Carte("nfs-frottis", "212-05", "biologie", "Indications du frottis sanguin", "multi", 2,
     "Indications d’un frottis sanguin ?",
     ["Cytopénie inexpliquée, hyperleucocytose, suspicion de blastes ou de schizocytes, paludisme"],

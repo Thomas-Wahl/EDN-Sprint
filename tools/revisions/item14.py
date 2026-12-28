@@ -245,7 +245,7 @@ C(Carte("v70-014-10", "014-02", "mecanismes", "Fin de vie", "unique", 7,
     ["Mécanisme mature", "Peinture, bénévolat"],
     "Mécanisme",
     "Voisin de l’humour et de l’altruisme.",
-    ("SFAP · Accompagnement psychologique en fin de vie ; loi n° 2016-87 du 2 février 2016 (Claeys-Leonetti)", "https://www.sfap.org"), saisie=unique("+Créer ou aider les autres", "Oublier le nom du traitement", "Se replier sur soi", "Accuser le médecin")))
+    ("SFAP · Accompagnement psychologique en fin de vie ; loi n° 2016-87 du 2 février 2016 (Claeys-Leonetti)", "https://www.sfap.org"), saisie=unique("+Créer ou aider les autres", "Transformer l’angoisse en symptôme", "Se replier sur soi", "Accuser le médecin")))
 C(Carte("v70-014-11", "014-02", "sante-publique", "Fin de vie", "unique", 7,
     "Kübler-Ross : quelle critique fait-on au modèle ?",
     ["Étapes non linéaires"],

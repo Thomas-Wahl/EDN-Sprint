@@ -36,7 +36,7 @@ C(Carte("exan-orientation", "164-03", "signes", "Orientation diagnostique", "mul
     ["Interrogatoire", "Toxidermie"],
     "Orientation",
     "Orientation : âge, statut vaccinal (rougeole, rubéole), contage et saison, chronologie entre fièvre et éruption (éruption après défervescence : exanthème subit), topographie et évolution de l’éruption, énanthème (Köplik, langue framboisée), signes associés (conjonctivite, adénopathies, arthralgies, angine), prises médicamenteuses (toxidermie, amoxicilline et EBV).",
-    SFP, saisie=multiple("+Statut vaccinal", "+Notion de contage", "+Chronologie fièvre et éruption", "Couleur des yeux", "Groupe sanguin", "Poids de naissance")))
+    SFP, saisie=multiple("+Statut vaccinal", "+Notion de contage", "+Chronologie fièvre et éruption", "Rang dans la fratrie", "Groupe sanguin", "Poids de naissance")))
 C(Carte("exan-rougeole", "164-04", "maladies", "Rougeole", "multi", 1,
     "Caractéristiques de la rougeole ?",
     ["Catarrhe oculo-nasal, toux, Köplik, éruption morbilliforme descendante, fièvre élevée"],

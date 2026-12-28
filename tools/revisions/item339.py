@@ -1724,7 +1724,7 @@ C(Carte("v71-339-84", "339-01", "biologie", "Deux dosages valent mieux qu’un",
     ["H0 puis H1 ou H3", "Élévation ou baisse"],
     "Condition",
     "Un taux élevé mais fixe oriente vers une atteinte chronique.",
-    ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une cinétique", "Un taux stable", "Une couleur anormale", "Une concordance avec les CPK")))
+    ("Quatrième définition universelle de l’infarctus", "https://doi.org/10.1093/eurheartj/ehy462"), saisie=unique("+Une cinétique", "Un taux stable", "Un taux supérieur à 100 fois la norme", "Une concordance avec les CPK")))
 C(Carte("v71-339-85", "339-01", "biologie", "Haut mais plat", "unique", 3,
     "Troponine élevée et inchangée à trois heures : que conclure ?",
     ["Une atteinte myocardique chronique"],

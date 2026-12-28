@@ -2164,7 +2164,7 @@ C(Carte("v71-188-62", "188-22", "prises-en-charge", "L’air de la maison", "uni
     ["Substituts pour les parents", "Fumer dehors ne suffit pas"],
     "Mesure",
     "On propose une aide au sevrage aux parents.",
-    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Arrêt du tabagisme passif", "Retrait du téléviseur", "Purificateur d’air", "Tenture murale neuve")))
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Arrêt du tabagisme passif", "Éviction des œufs", "Purificateur d’air", "Tenture murale neuve")))
 C(Carte("v71-188-63", "188-22", "seuils", "Un air plus sec", "unique", 2,
     "Lutter contre les acariens : quel taux d’humidité maximal dans la chambre ?",
     ["50 %"],
@@ -2185,7 +2185,7 @@ C(Carte("v71-188-65", "188-22", "sante-publique", "Une visite chez vous", "uniqu
     ["Visite à domicile", "Rapport au médecin"],
     "Professionnel",
     "Il remet un rapport au médecin.",
-    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Conseiller en environnement intérieur", "Agent immobilier", "Architecte", "Inspecteur de la répression des fraudes")))
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Conseiller en environnement intérieur", "Agent immobilier", "Inspecteur du travail", "Inspecteur de la répression des fraudes")))
 C(Carte("v71-188-66", "188-22", "seuils", "Un lavage chaud", "unique", 1,
     "Draps d’un allergique aux acariens : quelle température de lavage ?",
     ["60 °C"],
@@ -2549,7 +2549,7 @@ C(Carte("v71-188-117", "188-06", "signes", "Mieux le dimanche", "unique", 2,
     ["Au travail et en congé", "Plusieurs mesures par jour"],
     "Preuve",
     "On compare les périodes de travail et de repos.",
-    ("INRS · Tableau 66 du régime général (affections respiratoires allergiques)", "https://www.inrs.fr"), saisie=unique("+Courbes de débit de pointe", "Radiographies répétées", "Dosage unique des IgE", "Scanner du lundi")))
+    ("INRS · Tableau 66 du régime général (affections respiratoires allergiques)", "https://www.inrs.fr"), saisie=unique("+Courbes de débit de pointe", "Radiographies répétées", "Dosage unique des IgE", "IgE totales en janvier")))
 C(Carte("v71-188-118", "188-06", "sante-publique", "Levé avant l’aube, le nez qui coule", "unique", 1,
     "Allergie aux céréales et à l’alpha-amylase : quel artisan est exposé ?",
     ["Boulanger"],

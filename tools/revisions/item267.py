@@ -2577,7 +2577,7 @@ C(Carte("v70-267-64", "267-28", "mecanismes", "Hyponatrémie", "unique", 8,
     "Les régions extrapontines peuvent aussi souffrir.",
     ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Oligodendrocyte", "Neurone moteur", "Microglie", "Cellule épendymaire")))
 C(Carte("v70-267-65", "267-31", "signes", "Hypernatrémie", "unique", 7,
-    "Hypernatrémie du nourrisson : quel aspect a la peau du pli cutané ?",
+    "Hypernatrémie du nourrisson : quelle peau au pli cutané ?",
     ["Pâteuse"],
     ["Déshydratation intracellulaire dominante", "Fièvre"],
     "Sémiologie",
@@ -3762,7 +3762,7 @@ C(Carte("v71-267-150", "267-11", "etiologies", "Le remède de la salière", "uni
     ["IEC ou sartan", "Insuffisance rénale"],
     "Produit",
     "Il faut l’interdire en cas d’insuffisance rénale.",
-    ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Sel de régime", "Édulcorant", "Levure de bière", "Vinaigre de cidre")))
+    ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Sel de régime", "Édulcorant", "Levure de bière", "Sucre roux")))
 C(Carte("v71-267-151", "267-28", "signes", "Muet et paralysé", "unique", 7,
     "Hyponatrémie corrigée trop vite : quels déficits au troisième jour ?",
     ["Tétraparésie et dysarthrie"],

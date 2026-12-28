@@ -57,7 +57,7 @@ C(Carte("bioth-situations", "202-07", "prises-en-charge", "Situations nécessita
     ["Demi-vie", "Vaccins vivants"],
     "Ajustements",
     "Chirurgie programmée : interrompre le traitement selon sa demi-vie et le risque infectieux, reprendre après cicatrisation en l’absence d’infection. Voyage : vaccins vivants contre-indiqués (fièvre jaune : certificat de contre-indication), précautions alimentaires et prophylaxies. Grossesse : à planifier ; certains anti-TNF peuvent être poursuivis (le certolizumab passe peu le placenta) ; vaccins vivants (rotavirus, BCG) différés chez l’enfant exposé au 3e trimestre ; anti-JAK et méthotrexate contre-indiqués. Infection intercurrente : suspension temporaire.",
-    CRI, saisie=multiple("+Chirurgie programmée", "+Voyage nécessitant le vaccin contre la fièvre jaune", "Projet de vacances en France", "+Infection intercurrente", "Simple consultation de suivi sans événement", "Prise de paracétamol occasionnelle")))
+    CRI, saisie=multiple("+Chirurgie programmée", "+Voyage nécessitant le vaccin contre la fièvre jaune", "Changement de lunettes", "+Infection intercurrente", "Simple consultation de suivi sans événement", "Prise de paracétamol occasionnelle")))
 C(Carte("bioth-autogreffe", "202-08", "prises-en-charge", "Autogreffe de cellules souches hématopoïétiques", "order", 3,
     "Ordonnez les étapes d’une autogreffe de cellules souches.",
     ["Mobilisation, recueil, chimiothérapie intensive, réinjection"],

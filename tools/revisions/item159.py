@@ -887,7 +887,7 @@ C(Carte("v70-159-20", "159-06", "sante-publique", "Tuberculose", "unique", 7,
     ["Pas de caverne", "Peu de bacilles"],
     "Santé publique",
     "Rechercher l’adulte contaminateur.",
-    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Quasi nulle", "Élevée pendant deux ans", "Égale à l’adulte bacillifère", "Élevée par les jouets")))
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Quasi nulle", "Élevée pendant deux ans", "Égale à l’adulte bacillifère", "Élevée par les objets de la crèche")))
 C(Carte("v70-159-21", "159-08", "signes", "Tuberculose", "unique", 7,
     "Mal de Pott : quelle déformation tardive ?",
     ["Cyphose angulaire"],
@@ -959,7 +959,7 @@ C(Carte("v71-159-04", "159-03", "sante-publique", "Métier exposé", "unique", 3
     ["Pneumologie, laboratoire", "Maladie professionnelle"],
     "Métier",
     "Un test de référence permet d’interpréter un contact futur.",
-    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Soignant", "Comptable", "Agriculteur", "Informaticien")))
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Soignant", "Comptable", "Agriculteur", "Chauffeur routier")))
 C(Carte("v71-159-05", "159-16", "sante-publique", "Agence prévenue", "unique", 3,
     "Quelle agence reçoit la déclaration d’une tuberculose ?",
     ["ARS"],

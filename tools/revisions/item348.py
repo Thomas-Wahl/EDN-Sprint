@@ -1882,7 +1882,7 @@ C(Carte("v71-348-60", "348-14", "seuils", "Il urine encore", "unique", 2,
     "Une diurèse normale n’écarte donc pas une IRA.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+> 500 mL/24 h", "> 50 mL/24 h", "> 200 mL/24 h", "> 4 000 mL/24 h")))
 C(Carte("v71-348-61", "348-07", "mecanismes", "Le rein obéit encore", "unique", 2,
-    "IRA avec sodium urinaire effondré : quel mécanisme ?",
+    "IRA avec sodium urinaire effondré : quelle origine ?",
     ["Fonctionnelle"],
     ["Osmolarité urinaire élevée", "Réversible après remplissage"],
     "Mécanisme",

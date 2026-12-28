@@ -260,7 +260,7 @@ C(Carte("vieil-a-bio2", "123-13", "mecanismes", "Modulateurs du vieillissement",
     ["Longévité", "Modèles"],
     "Modulateurs",
     "Le vieillissement est modulé par la génétique, l’environnement et des interventions comme la restriction calorique (allonge la vie dans des modèles animaux).",
-    CNEG, saisie=multiple("+Génétique", "+Environnement", "+Restriction calorique", "Signe astrologique", "Groupe sanguin")))
+    CNEG, saisie=multiple("+Génétique", "+Environnement", "+Restriction calorique", "Groupe sanguin ABO", "Groupe sanguin")))
 C(Carte("vieil-a-phy1", "123-10", "mecanismes", "Physiopathologie du vieillissement", "truefalse", 3,
     "Vieillissement d’organe : vrai ou faux ?",
     ["Évaluer"],

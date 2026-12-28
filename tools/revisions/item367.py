@@ -135,7 +135,7 @@ C(Carte("envi-o-str1", "367-07", "sante-publique", "Santé environnementale : st
     ["Logement", "Vigilance"],
     "Structures",
     "Consultations hospitalières spécialisées (pathologies professionnelles et environnementales), réseau RNV3PE (vigilance), conseillers médicaux en environnement intérieur (visite du logement d’un patient asthmatique), ARS (habitat insalubre, évaluation des risques), Santé publique France (surveillance), centres antipoison.",
-    SPF, saisie=multiple("+Consultations hospitalières spécialisées", "+Conseiller en environnement intérieur", "+Réseau RNV3PE", "+Santé publique France", "Conseil de l’Ordre des avocats", "Chambre de commerce")))
+    SPF, saisie=multiple("+Consultations hospitalières spécialisées", "+Conseiller en environnement intérieur", "+Réseau RNV3PE", "+Santé publique France", "Établissement français du sang", "Chambre de commerce")))
 
 # --- couverture 2026-12 (vague 21) ---
 C(Carte("envi-a-epi1", "367-02", "sante-publique", "Pathologies environnementales en chiffres", "match", 3,
@@ -275,7 +275,7 @@ C(Carte("v70-367-04", "367-06", "sante-publique", "Santé et environnement", "un
     ["Acide S-phénylmercapturique", "Fumeur à interpréter"],
     "Santé publique",
     "Fin de semaine selon le toxique.",
-    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+En fin de poste", "Avant l’embauche", "Le dimanche", "Au réveil à jeun")))
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+En fin de poste", "Avant l’embauche", "Après une semaine de repos", "Au réveil à jeun")))
 
 # --- questions nouvelles v70, lot 11 ---
 C(Carte("v70-367-05", "367-02", "sante-publique", "Environnement", "unique", 7,
@@ -333,7 +333,7 @@ C(Carte("v71-367-06", "367-07", "sante-publique", "Un visiteur à la maison", "u
     ["Sur prescription médicale", "Mesures d’humidité"],
     "Professionnel",
     "Il remet un rapport au médecin et à l’occupant.",
-    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Conseiller en environnement intérieur", "Inspecteur du travail", "Architecte des bâtiments", "Expert en assurances")))
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Conseiller en environnement intérieur", "Inspecteur du travail", "Technicien du gaz", "Expert en assurances")))
 C(Carte("v71-367-07", "367-05", "sante-publique", "Dans le corps ou dans l’air", "unique", 6,
     "Surveillance d’un toxique au travail : comment nomme-t-on sa mesure dans l’air de l’atelier ?",
     ["La métrologie d’ambiance"],

@@ -895,7 +895,7 @@ C(Carte("v70-081-39", "081-06", "signes", "DMLA", "unique", 6,
     ["Un œil à la fois", "Consulter en urgence"],
     "Sémiologie",
     "À faire chaque semaine à la maison.",
-    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Lignes ondulées", "Couleurs plus vives", "Halos colorés", "Éclairs")))
+    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Lignes ondulées", "Tache fixe depuis l’enfance", "Halos colorés", "Éclairs")))
 C(Carte("v70-081-40", "081-06", "medicaments", "DMLA", "unique", 7,
     "DMLA intermédiaire : quels compléments ralentissent l’évolution ?",
     ["Lutéine, zéaxanthine, zinc"],
@@ -1368,7 +1368,7 @@ C(Carte("v71-081-48", "081-06", "signes", "Le carrelage qui bouge", "unique", 1,
     ["Un œil après l’autre", "Consultation sous une semaine"],
     "Changement",
     "Elles traduisent un œdème ou des néovaisseaux sous la macula.",
-    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Lignes ondulées", "Couleurs plus vives", "Points lumineux fixes", "Grille dédoublée")))
+    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Lignes ondulées", "Halo coloré", "Points lumineux fixes", "Grille dédoublée")))
 C(Carte("v71-081-49", "081-06", "medicaments", "Des gélules pour la macula", "unique", 2,
     "Formule AREDS2 : que contient-elle ?",
     ["Lutéine, zéaxanthine, zinc"],
@@ -1536,7 +1536,7 @@ C(Carte("v71-081-72", "081-07", "prises-en-charge", "Nourrir sa macula", "unique
     ["Régime méditerranéen", "Tabac à arrêter"],
     "Aliments",
     "Le sevrage du tabac reste la mesure la plus efficace.",
-    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Poissons gras et légumes verts", "Fromages et beurre", "Viandes rouges et sel", "Pain blanc et confiture")))
+    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Poissons gras et légumes verts", "Fromages et beurre", "Viandes rouges et sel", "Agrumes et céréales complètes")))
 C(Carte("v71-081-73", "081-10", "sante-publique", "La lumière à portée de scalpel", "unique", 1,
     "Quelle affection oculaire opérable prive le plus d’humains de la vue ?",
     ["Cataracte"],

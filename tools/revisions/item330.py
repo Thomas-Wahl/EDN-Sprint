@@ -2094,7 +2094,7 @@ C(Carte("v71-330-112", "330-02", "medicaments", "Vite dans la seringue", "unique
     "Par la bouche, il faut 30 à 60 minutes.",
     ("ANSM · Base de données publique des médicaments", "https://base-donnees-publique.medicaments.gouv.fr"), saisie=unique("+Quelques minutes", "Douze heures", "Deux jours", "Une semaine")))
 C(Carte("v71-330-113", "330-02", "complications", "Un bolus trop rapide", "unique", 2,
-    "Forte dose de furosémide poussée en deux minutes : quel sens menace-t-elle ?",
+    "Forte dose de furosémide poussée en deux minutes : quelle fonction menace-t-elle ?",
     ["Auditive"],
     ["Acouphènes", "Aminoside associé"],
     "Toxicité",

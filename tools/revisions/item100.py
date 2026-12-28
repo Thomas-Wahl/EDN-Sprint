@@ -15,7 +15,7 @@ C(Carte("ceph-demarche", "100-01", "signes", "Démarche devant une céphalée", 
     ["Primaire ou secondaire", "Examen"],
     "Interrogatoire",
     "L’interrogatoire distingue céphalée aiguë récente (installation brutale ou rapide), récente d’aggravation progressive, et chronique ancienne (épisodique ou quotidienne), et repère le caractère inhabituel. Il précise le contexte (effort, post-partum, traitement anticoagulant, traumatisme, entourage), les signes associés (fièvre, signes neurologiques, troubles visuels). Examen : neurologique, température, pression artérielle, raideur de nuque, artères temporales, œil, fond d’œil.",
-    CEN, saisie=multiple("+Mode d’installation", "Couleur des cheveux", "+Caractère inhabituel", "+Signes associés", "Groupe sanguin", "Latéralité manuelle")))
+    CEN, saisie=multiple("+Mode d’installation", "Rang dans la fratrie", "+Caractère inhabituel", "+Signes associés", "Groupe sanguin", "Latéralité manuelle")))
 C(Carte("ceph-drapeaux", "100-01", "signes", "Signes d’alarme", "multi", 1,
     "Signes d’alarme devant une céphalée ?",
     ["Brutale, progressive récente, fièvre, signes neurologiques, après 50 ans, immunodépression"],
@@ -201,7 +201,7 @@ C(Carte("ceph-w-diag", "100-01", "methodologie", "Diagnostic", "single", 6,
     ["Brutal", "Progressif", "Profil évolutif"],
     "Chronologie",
     "Interrogatoire d’une céphalée : mode d’installation (brutal, rapide, progressif), ancienneté (aiguë, récente, chronique), profil évolutif, caractéristiques (siège, type, intensité), facteurs déclenchants, signes associés, antécédents et médicaments (abus).",
-    CEN, saisie=unique("+Mode d’installation", "Groupe sanguin", "Profession", "Couleur des yeux")))
+    CEN, saisie=unique("+Mode d’installation", "Groupe sanguin", "Profession", "Heure du dernier repas")))
 C(Carte("ceph-w-aig", "100-03", "etiologies", "Céphalée aiguë", "single", 6,
     "Céphalée aiguë fébrile avec raideur de nuque : diagnostic ?",
     ["Méningite"],

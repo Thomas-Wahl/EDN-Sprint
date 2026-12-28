@@ -1430,7 +1430,7 @@ C(Carte("v70-278-65", "278-10", "signes", "Insuffisance hépatique", "unique", 7
     ["Classification de West Haven", "Astérixis net"],
     "Sémiologie",
     "Stade III : stupeur.",
-    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Léthargie, désorientation", "Coma aréactif", "Conscience strictement normale", "Agitation joyeuse seule")))
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Léthargie, désorientation", "Coma aréactif", "Conscience strictement normale", "Vigilance normale")))
 C(Carte("v70-278-66", "278-11", "complications", "Insuffisance hépatique", "unique", 7,
     "Hépatite aiguë grave : quelle infection fongique redouter ?",
     ["Candidose invasive"],

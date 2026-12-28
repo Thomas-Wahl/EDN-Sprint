@@ -982,7 +982,7 @@ C(Carte("v70-224-04", "224-13", "sante-publique", "HTA", "unique", 5,
     ["Entretien ouvert", "Effets indésirables"],
     "Santé publique",
     "Normaliser l’oubli facilite l’aveu : questionnaire de Girerd.",
-    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+« Vous arrive-t-il d’oublier ? »", "« Pourquoi désobéissez-vous ? »", "« Êtes-vous négligent ? »", "Aucune")))
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+« Vous arrive-t-il d’oublier ? »", "« Pourquoi refusez-vous de guérir ? »", "« Êtes-vous négligent ? »", "Aucune")))
 C(Carte("v70-224-05", "224-13", "sante-publique", "HTA", "unique", 5,
     "Annonce d’une HTA : combien de temps prévoir le contrôle tensionnel ?",
     ["6 mois"],
@@ -1356,7 +1356,7 @@ C(Carte("v71-224-21", "224-22", "prises-en-charge", "Ni trop large, ni trop étr
     ["Plusieurs tailles au cabinet", "Surestimation si étroite"],
     "Critère",
     "Trop étroite, elle surestime les chiffres.",
-    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Adaptée au bras", "Adaptée à la taille des parents", "Universelle", "Choisie selon la couleur")))
+    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Adaptée au bras", "Adaptée à la taille des parents", "Universelle", "Choisie selon la taille debout")))
 C(Carte("v71-224-22", "224-22", "seuils", "Quatre dixièmes", "unique", 4,
     "Manchette pédiatrique : quelle largeur par rapport au tour de bras ?",
     ["≈ 40 % du périmètre brachial"],
@@ -1421,7 +1421,7 @@ C(Carte("v71-224-30", "224-14", "seuils", "Le chiffre du salon", "unique", 2,
     "Le domicile donne des chiffres plus bas qu’au cabinet.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+< 135/85 mmHg", "< 140/90 mmHg", "< 150/95 mmHg", "< 160/100 mmHg")))
 C(Carte("v71-224-31", "224-14", "medicaments", "Une molécule à la fois", "unique", 3,
-    "88 ans, chutes, 168/80 mmHg : combien de molécules au départ ?",
+    "88 ans, chutes, 168/80 mmHg : quelle stratégie médicamenteuse au départ ?",
     ["Monothérapie"],
     ["Hypotension orthostatique", "Commencer bas, monter lentement"],
     "Stratégie",
@@ -1573,7 +1573,7 @@ C(Carte("v71-224-52", "224-21", "signes", "Un manchon trop grand", "unique", 2,
     ["Sous-estimation", "Tour de bras"],
     "Réglage",
     "On confirme par trois mesures élevées.",
-    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Un brassard adulte", "Un tabouret bas", "Une montre arrêtée", "Un stéthoscope pédiatrique")))
+    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Un brassard adulte", "Un tensiomètre auscultatoire", "Une montre arrêtée", "Un stéthoscope pédiatrique")))
 C(Carte("v71-224-53", "224-21", "mecanismes", "Plus grand, plus haut", "unique", 2,
     "HTA de l’enfant, âge et sexe connus : de quoi les normes tiennent-elles aussi compte ?",
     ["De la taille"],

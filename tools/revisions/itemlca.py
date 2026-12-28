@@ -1570,7 +1570,7 @@ C(Carte("v69-lca-26", "jo2023-lca-02", "methodologie", "Registre d’essais", "u
     ["Critère principal prévu", "Numéro NCT"],
     "Avant le premier patient",
     "On y compare le critère principal prévu à celui publié et on y repère les essais jamais publiés.",
-    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+ClinicalTrials.gov", "Wikipédia", "Vidal", "Légifrance")))
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+ClinicalTrials.gov", "EudraVigilance", "Vidal", "Légifrance")))
 C(Carte("v69-lca-27", "jo2023-lca-02", "methodologie", "Protocole d’une revue", "unique", 6,
     "Protocole d’une revue systématique : où l’enregistrer ?",
     ["PROSPERO"],
@@ -2134,7 +2134,7 @@ C(Carte("v70-lca-45", "jo2023-lca-05", "methodologie", "Plan d’étude", "uniqu
     "La cohorte recrute sur l’exposition.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Cohorte", "Cas-témoins", "Transversale", "Série de cas")))
 C(Carte("v70-lca-46", "jo2023-lca-05", "methodologie", "Plan d’étude", "unique", 4,
-    "Quel plan mesure la prévalence d’une maladie ?",
+    "Quelle étude mesure la prévalence d’une maladie ?",
     ["Transversale"],
     ["Un seul instant", "Échantillon représentatif"],
     "Méthode",
@@ -2428,7 +2428,7 @@ C(Carte("v70-lca-87", "jo2023-lca-01", "methodologie", "Critère de jugement", "
     ["SF-36, EQ-5D", "Reproductible"],
     "Méthode",
     "La validité doit porter sur la population étudiée.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Questionnaire validé", "Photographie", "Question ouverte", "Nombre de consultations")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Questionnaire validé", "Dosage biologique", "Question ouverte", "Nombre de consultations")))
 C(Carte("v70-lca-88", "jo2023-lca-01", "methodologie", "Critère de jugement", "unique", 4,
     "Critère subjectif comme la douleur : quelle protection est indispensable ?",
     ["Aveugle"],
@@ -2512,7 +2512,7 @@ C(Carte("v70-lca-99", "jo2023-lca-02", "methodologie", "Lecture d’article", "u
     ["medRxiv", "Mis en ligne en quelques jours"],
     "Méthode",
     "Le lire avec encore plus de prudence.",
-    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Relecture par les pairs", "Auteurs identifiés", "Résultats chiffrés", "Titre et résumé en anglais")))
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Relecture par les pairs", "Auteurs identifiés", "Résultats chiffrés", "Résumé structuré")))
 C(Carte("v70-lca-100", "jo2023-lca-02", "methodologie", "Lecture d’article", "unique", 6,
     "AGREE II : quel type de document évalue-t-elle ?",
     ["Recommandation"],
@@ -4100,7 +4100,7 @@ C(Carte("v71-lca-166", "jo2023-lca-01", "methodologie", "Choix d’un critère f
     "Plus l’événement est fréquent, plus l’effectif baisse. Mais l’hospitalisation dépend aussi des habitudes locales.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Moins de sujets nécessaires", "Critère plus grave", "Aucun biais", "Aucun suivi")))
 C(Carte("v71-lca-167", "jo2023-lca-01", "methodologie", "Étude observationnelle", "unique", 4,
-    "Suivre des femmes qui ont choisi elles-mêmes leur contraception : quel genre d’étude ?",
+    "Suivre des femmes qui ont choisi elles-mêmes leur contraception : quelle étude ?",
     ["Observationnelle"],
     ["Pas d’attribution", "Confusion possible"],
     "Genre",
@@ -4203,7 +4203,7 @@ C(Carte("v71-lca-181", "jo2023-lca-02", "methodologie", "Essais non publiés", "
     ["Résultats négatifs", "Protocoles déposés"],
     "Source",
     "On compare la liste des essais déclarés à celle des essais publiés.",
-    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Registre d’essais", "Page d’accueil de la revue", "Encyclopédie médicale", "Dictionnaire")))
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Registre d’essais", "Page d’accueil de la revue", "Encyclopédie médicale", "Un seul éditorial")))
 C(Carte("v71-lca-182", "jo2023-lca-02", "methodologie", "Sources non commerciales", "unique", 5,
     "Thèses, rapports et congrès oubliés d’une revue : quelles sources manquent ?",
     ["Littérature grise"],
@@ -4301,7 +4301,7 @@ C(Carte("v71-lca-195", "jo2023-lca-02", "methodologie", "Transparence", "unique"
     ["Indépendance", "Rôle du promoteur"],
     "Rubrique",
     "Un financement industriel n’invalide pas l’étude, mais impose une lecture plus critique.",
-    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Financement et liens d’intérêts", "Références", "Remerciements au personnel", "Mots-clés")))
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Financement et liens d’intérêts", "Références", "Résumé", "Mots-clés")))
 C(Carte("v71-lca-196", "jo2023-lca-02", "methodologie", "Revue narrative", "unique", 5,
     "Expert citant surtout ses propres travaux dans une synthèse : quel défaut ?",
     ["Choix subjectif des articles"],
@@ -4714,7 +4714,7 @@ C(Carte("v71-lca-254", "jo2023-lca-07", "methodologie", "Entonnoir troué", "uni
     ["Biais de publication", "Tiroir"],
     "Études",
     "Les petites études décevantes restent dans les tiroirs. L’effet moyen est surestimé.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Petites études négatives", "Grandes études positives", "Études en anglais", "Études randomisées")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Petites études négatives", "Grandes études positives", "Études en double aveugle", "Études randomisées")))
 C(Carte("v71-lca-255", "jo2023-lca-07", "methodologie", "Tester l’asymétrie", "unique", 8,
     "Quel test statistique cherche l’asymétrie d’un funnel plot ?",
     ["Test d’Egger"],
@@ -5078,7 +5078,7 @@ C(Carte("v71-lca-306", "jo2023-lca-01", "methodologie", "Groupe de comparaison",
     ["Évolution spontanée", "Effet placebo"],
     "Manque",
     "Beaucoup de maladies guérissent seules. On compare à des patients non traités.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un groupe contrôle", "Un test unilatéral", "Un second médecin", "Un logo")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un groupe contrôle", "Un test unilatéral", "Un second médecin", "Une analyse par quartiles")))
 C(Carte("v71-lca-307", "jo2023-lca-01", "methodologie", "Responsable légal", "unique", 5,
     "Assurance, déclaration des événements graves, financement : qui en répond dans un essai ?",
     ["Le promoteur"],
@@ -5185,7 +5185,7 @@ C(Carte("v71-lca-321", "jo2023-lca-04", "methodologie", "Médiane non atteinte",
     "Il faut attendre, ou décrire la survie à un temps donné.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Non atteinte", "Égale à 62 mois", "Nulle", "Égale à la moyenne")))
 C(Carte("v71-lca-322", "jo2023-lca-04", "methodologie", "Patient censuré", "unique", 6,
-    "Patiente vue en mai, vivante, étude arrêtée en juin : quel statut ?",
+    "Patiente vue en mai, vivante, étude arrêtée en juin : comment est sa donnée ?",
     ["Censurée"],
     ["Dernières nouvelles", "Sans événement"],
     "Statut",
@@ -5794,7 +5794,7 @@ C(Carte("v71-lca-408", "jo2023-lca-04", "methodologie", "Un essai plus sensible"
     "Il a fallu augmenter l’effectif pour l’abaisser.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+10 %", "1 %", "5 %", "90 %")))
 C(Carte("v71-lca-409", "jo2023-lca-04", "methodologie", "Vivante au dernier rendez-vous", "unique", 2,
-    "Courbe de survie : quel statut pour un sujet sans événement à la date de point ?",
+    "Courbe de survie, sujet sans événement à la date de point : comment est sa donnée ?",
     ["Censurée"],
     ["Petit trait sur la courbe", "Information incomplète"],
     "Statut",
@@ -5918,7 +5918,7 @@ C(Carte("v71-lca-426", "jo2023-lca-07", "methodologie", "Faire voir un petit ris
     ["Dénominateur constant", "Fréquences naturelles"],
     "Support",
     "On garde le même dénominateur pour chaque option.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Cent pictogrammes, dont quatre colorés", "Une courbe de Kaplan-Meier", "Un risque relatif en gras", "Un camembert sans légende")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Cent pictogrammes, dont quatre colorés", "Une courbe de Kaplan-Meier", "Un risque relatif en gras", "Un intervalle de confiance à 95 %")))
 C(Carte("v71-lca-427", "jo2023-lca-07", "methodologie", "Lire un carré", "unique", 1,
     "Forest plot : quel aspect du symbole reflète un essai aux nombreux participants ?",
     ["Carré plus grand"],
@@ -6219,7 +6219,7 @@ C(Carte("v71-lca-469", "jo2023-lca-05", "methodologie", "Parler seul à seul", "
     ["Intimité", "Confidentialité"],
     "Sujet",
     "Le groupe convient mieux aux opinions partagées.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Vécu d’un avortement", "Opinions sur un menu", "Avis sur un logiciel", "Attentes envers une salle d’attente")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Vécu d’un avortement", "Opinions sur une brochure", "Avis sur un logiciel", "Attentes envers une salle d’attente")))
 C(Carte("v71-lca-470", "jo2023-lca-05", "methodologie", "L’usine de 1980", "unique", 2,
     "Cohorte historique : sur quoi s’appuie-t-elle ?",
     ["Des données déjà recueillies"],
@@ -6541,14 +6541,14 @@ C(Carte("v71-lca-515", "jo2023-lca-07", "methodologie", "A, B, C ou accord d’e
     ["Grade A", "Accord d’experts"],
     "Élément",
     "AGREE II évalue aussi l’indépendance et la recherche bibliographique.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Une gradation explicite", "Une illustration", "Un prix indicatif", "Une signature du ministre")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Une gradation explicite", "Une illustration", "Un prix indicatif", "Une date de péremption")))
 C(Carte("v71-lca-516", "jo2023-lca-07", "methodologie", "Un bon test ne guérit pas", "unique", 3,
     "Évaluer un test diagnostique : quel critère compte au-delà de la spécificité ?",
     ["Un apport décisionnel"],
     ["Change la prise en charge", "Bénéfice"],
     "Preuve",
     "Un essai de stratégies diagnostiques peut l’apporter.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un apport décisionnel", "Un prix élevé", "Un nom de marque", "Une couleur de tube")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Un apport décisionnel", "Un prix élevé", "Un nom de marque", "Une notoriété du fabricant")))
 C(Carte("v71-lca-517", "jo2023-lca-07", "methodologie", "L’équipe danoise", "unique", 2,
     "Discussion d’un article : que faire des publications déjà parues ?",
     ["Une comparaison aux autres études"],
@@ -6891,7 +6891,7 @@ C(Carte("v71-lca-565", "jo2023-lca-01", "methodologie", "Combien de patients ?",
     ["Effet attendu", "Puissance"],
     "Utilité",
     "Un seul critère principal limite le risque alpha.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Le calcul du nombre de sujets", "Le choix de la revue", "Le montant du salaire", "Le nombre d’auteurs")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Le calcul du nombre de sujets", "Le choix de la revue", "Le choix des relecteurs", "Le nombre d’auteurs")))
 C(Carte("v71-lca-566", "jo2023-lca-02", "methodologie", "Que des essais bien résumés", "unique", 1,
     "Quelle bibliothèque est la référence des revues systématiques ?",
     ["La Cochrane Library"],
@@ -6947,7 +6947,7 @@ C(Carte("v71-lca-573", "jo2023-lca-02", "methodologie", "Ratisser large", "uniqu
     ["Protocole enregistré", "Équation publiée"],
     "Méthode",
     "Cette méthode limite le biais de sélection des études.",
-    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Plusieurs bases sont interrogées", "Un seul journal est dépouillé", "Les amis des auteurs sont sollicités", "Les plus cités sont retenus")))
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Plusieurs bases sont interrogées", "Un seul journal est dépouillé", "Seuls les articles gratuits sont lus", "Les plus cités sont retenus")))
 C(Carte("v71-lca-574", "jo2023-lca-06", "methodologie", "Trop peu de monde", "unique", 2,
     "Survie de Kaplan-Meier : que penser de l’extrémité droite ?",
     ["La fin de courbe est imprécise"],
@@ -7010,7 +7010,7 @@ C(Carte("v71-lca-582", "jo2023-lca-02", "methodologie", "Un forest plot en logo"
     ["Mise à jour régulière", "Groupe international"],
     "Source",
     "PubMed, lui, recense surtout des articles isolés.",
-    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+La Cochrane Library", "Le journal Le Monde", "Wikipédia", "Le Vidal")))
+    ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+La Cochrane Library", "Le journal Le Monde", "Google Scholar", "Le Vidal")))
 C(Carte("v71-lca-583", "jo2023-lca-03", "methodologie", "Le même dosage partout", "unique", 3,
     "Pourquoi tirer au sort séparément dans chaque hôpital ?",
     ["Pour l’équilibre d’un facteur pronostique"],

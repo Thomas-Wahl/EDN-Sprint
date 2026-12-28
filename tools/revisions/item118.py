@@ -309,7 +309,7 @@ C(Carte("phan-a-log1", "118-14", "prises-en-charge", "Adaptation du logement", "
     ["Ergothérapeute", "Domicile"],
     "Logement",
     "Adaptation du logement après visite à domicile par l’ergothérapeute : suppression des obstacles (marches, tapis), circulation en fauteuil (portes élargies), salle de bains adaptée (douche de plain-pied, barres d’appui). Changement de logement parfois nécessaire.",
-    COFEMER, saisie=multiple("+Suppression des obstacles", "+Salle de bains adaptée", "+Largeur de passage pour le fauteuil", "Baignoire à rebord haut", "Ajout de tapis")))
+    COFEMER, saisie=multiple("+Suppression des obstacles", "+Salle de bains adaptée", "+Largeur de passage pour le fauteuil", "Escalier avec double rampe", "Installation de seuils surélevés")))
 C(Carte("phan-a-log2", "118-14", "sante-publique", "Financement du logement adapté", "unique", 3,
     "Aménagement du logement d’une personne handicapée : aide financière ?",
     ["PCH"],

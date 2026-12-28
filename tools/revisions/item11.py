@@ -51,7 +51,7 @@ C(Carte("vio-depist2", "11-03", "signes", "Signes d’alerte de violences", "mul
     ["Chez l’enfant : changement de comportement", "Retard au recours"],
     "Alerte",
     "Signes : lésions mal expliquées ou d’âges différents, retard à consulter, plaintes somatiques répétées, anxiété, dépression, addictions, troubles du sommeil, IVG ou IST répétées, accompagnant qui répond à la place du patient ; chez l’enfant : chute des résultats, troubles du comportement, absentéisme.",
-    HAS_VC, saisie=multiple("+Ecchymoses d’âges différents", "+Accompagnant qui répond à sa place", "+Consultations répétées pour plaintes vagues", "+Phobie scolaire", "Bonne humeur constante", "Suivi médical régulier sans plainte")))
+    HAS_VC, saisie=multiple("+Ecchymoses d’âges différents", "+Accompagnant qui répond à sa place", "+Consultations répétées pour plaintes vagues", "+Phobie scolaire", "Récit clair et constant", "Suivi médical régulier sans plainte")))
 C(Carte("vio-depist3", "11-03", "prises-en-charge", "Conduite après repérage", "order", 2,
     "Ordonne la conduite du médecin face à une victime de violences",
     ["Écouter, évaluer le danger, soigner, certificat, orienter"],
@@ -605,7 +605,7 @@ C(Carte("v70-011-13", "011-07", "prises-en-charge", "Violences dans les soins", 
     ["À chaque étape", "Révocable"],
     "Exploration",
     "Expliquer, demander l’accord, pouvoir arrêter.",
-    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+L’accord de la patiente", "Un acompte", "L’avis du mari", "Une signature d’avocat")))
+    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+L’accord de la patiente", "Un acompte", "L’avis du mari", "Un formulaire de l’Ordre")))
 C(Carte("v70-011-14", "011-07", "prises-en-charge", "Violences dans les soins", "unique", 4,
     "Examen gynécologique sans symptôme avant une première pilule : est-il obligatoire ?",
     ["Non, tension et entretien suffisent"],
@@ -795,14 +795,14 @@ C(Carte("v70-011-39", "011-03", "signes", "Violences", "unique", 7,
     ["Papiers, clés, argent", "Chez une voisine sûre"],
     "Sémiologie",
     "Mot de code avec un proche.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Sac et plan de sortie", "Lettre au conjoint", "Caméra cachée", "Abonnement téléphonique commun")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Sac et plan de sortie", "Lettre au conjoint", "Courrier d’explication au conjoint", "Abonnement téléphonique commun")))
 C(Carte("v70-011-40", "011-03", "scores", "Violences", "unique", 7,
     "Danger immédiat d’une victime de violences conjugales : quel objet augmente le plus le risque ?",
     ["Arme à feu"],
     ["Menaces de mort", "Séparation récente"],
     "Évaluation",
     "Critères d’évaluation à cocher avec elle.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Arme à feu", "Voiture", "Téléphone portable", "Ordinateur")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Arme à feu", "Voiture", "Téléphone portable", "Alcool au domicile")))
 C(Carte("v70-011-41", "011-07", "sante-publique", "Soins", "unique", 7,
     "Quel mot désigne des attitudes respectueuses de la dignité ?",
     ["Bientraitance"],
@@ -1142,7 +1142,7 @@ C(Carte("v71-011-38", "011-07", "prises-en-charge", "Jouer pour piquer", "unique
     ["Crème anesthésiante en plus", "Présence des parents"],
     "Alternative",
     "La présence d’un parent aide aussi.",
-    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+MEOPA et distraction", "Anesthésie générale", "Promesse de punition", "Maintien à quatre adultes")))
+    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+MEOPA et distraction", "Anesthésie générale", "Sédation profonde systématique", "Maintien à quatre adultes")))
 C(Carte("v71-011-39", "011-07", "seuils", "Une heure sous pansement", "unique", 1,
     "EMLA avant une prise de sang : quel temps de pose ?",
     ["1 heure"],
@@ -1177,7 +1177,7 @@ C(Carte("v71-011-43", "011-01", "sante-publique", "Un groupe sans elle", "unique
     ["Répétition", "Captures d’écran à garder"],
     "Faits",
     "On conserve les captures d’écran.",
-    ("OMS · Rapport mondial sur la violence et la santé", "https://www.who.int"), saisie=unique("+Cyberharcèlement scolaire", "Outrage à agent", "Bizutage", "Diffamation politique")))
+    ("OMS · Rapport mondial sur la violence et la santé", "https://www.who.int"), saisie=unique("+Cyberharcèlement scolaire", "Outrage à agent", "Bizutage", "Bizutage étudiant")))
 C(Carte("v71-011-44", "011-01", "sante-publique", "Papiers sous clé", "unique", 2,
     "Mari qui garde le passeport et le titre de séjour de sa femme : quelle violence ?",
     ["Administrative"],
@@ -1289,7 +1289,7 @@ C(Carte("v71-011-59", "011-03", "sante-publique", "Ce que l’on cherche à la m
     ["Saisie possible", "Menaces de mort"],
     "Objet",
     "Sa saisie peut être ordonnée.",
-    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Arme à feu", "Ordinateur partagé", "Voiture familiale", "Alcool de cuisine")))
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Arme à feu", "Téléphone partagé", "Voiture familiale", "Alcool de cuisine")))
 C(Carte("v71-011-60", "011-04", "sante-publique", "Protéger malgré elle", "unique", 3,
     "Emprise et risque de mort, elle refuse toute aide : que permet la loi ?",
     ["Signaler au procureur en l’informant"],

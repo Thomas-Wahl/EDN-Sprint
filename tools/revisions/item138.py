@@ -221,7 +221,7 @@ C(Carte("v70-138-01", "138-02", "signes", "Douleur et psychiatrie", "unique", 5,
     ["Dents, abdomen, vessie", "Expression atypique"],
     "Sémiologie",
     "Agitation ou repli récents imposent un examen somatique complet, bouche comprise.",
-    ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Douleur", "Faim de sel", "Alopécie", "Calvitie")))
+    ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Douleur", "Faim de sel", "Alopécie", "Carie indolore")))
 C(Carte("v70-138-02", "138-03", "scores", "Douleur et psychiatrie", "unique", 5,
     "Trouble psychiatrique sévère, patient mutique : quel type d’évaluation de la douleur ?",
     ["Hétéroévaluation"],
@@ -306,7 +306,7 @@ C(Carte("v71-138-03", "138-02", "signes", "Agitation muette", "unique", 4,
     ["Dents, abdomen, globe", "Examen physique"],
     "Cause",
     "Il en parle peu ou autrement, ce qui retarde le diagnostic.",
-    ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Douleur", "Faim", "Ennui", "Simulation")))
+    ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Douleur", "Faim", "Effet du tabac", "Simulation")))
 C(Carte("v71-138-04", "138-02", "medicaments", "Lithium et entorse", "unique", 5,
     "Quelle classe d’antalgiques fait monter la lithiémie ?",
     ["AINS"],
@@ -341,7 +341,7 @@ C(Carte("v71-138-08", "138-03", "scores", "Quand les mots manquent", "unique", 2
     ["Observation des mimiques", "Équipe formée"],
     "Méthode",
     "On observe visage, plaintes et posture.",
-    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Hétéroévaluation", "Échelle verbale", "Questionnaire DN4 complet", "Dessin du corps")))
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Hétéroévaluation", "Échelle verbale", "Questionnaire DN4 complet", "Échelle numérique")))
 C(Carte("v71-138-09", "138-03", "scores", "Se cogner la tête pour le dire", "unique", 3,
     "Enfant autiste non verbal qui se frappe la joue : quel type d’outil utiliser ?",
     ["Grille d’observation"],

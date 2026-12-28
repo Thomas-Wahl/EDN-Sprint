@@ -1095,7 +1095,7 @@ C(Carte("v70-075-28", "075-20", "signes", "Tabac", "unique", 7,
     ["Moins de 5 minutes après le lever", "Nicotine nocturne basse"],
     "Sémiologie",
     "Deux items suffisent.",
-    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Fume dès le réveil", "Fume après 18 h", "Fume le week-end", "Fume un cigare annuel")))
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Fume dès le réveil", "Fume après 18 h", "Fume le week-end", "Fume un jour sur deux")))
 C(Carte("v70-075-29", "075-22", "complications", "Tabac", "unique", 7,
     "Tabac : quelle artérite touche le jeune fumeur ?",
     ["Maladie de Buerger"],
@@ -1295,7 +1295,7 @@ C(Carte("v71-075-19", "075-02", "mecanismes", "Trois chaînes à la fois", "uniq
     ["Nicotine, gestes, plaisir", "Aides différentes"],
     "Dimensions",
     "Chacune relève d’une aide différente.",
-    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Pharmacologique, comportementale, psychologique", "Génétique, sociale, religieuse", "Visuelle, auditive, tactile", "Digestive, cardiaque, pulmonaire")))
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Pharmacologique, comportementale, psychologique", "Génétique, hormonale, immunitaire", "Visuelle, auditive, tactile", "Digestive, cardiaque, pulmonaire")))
 C(Carte("v71-075-20", "075-02", "scores", "Le matin au réveil", "unique", 1,
     "Heure de la première cigarette et nombre quotidien : quel type de dépendance chiffrent-ils ?",
     ["Physique"],
@@ -1456,7 +1456,7 @@ C(Carte("v71-075-42", "075-29", "signes", "Rien que du tabac ?", "unique", 2,
     ["Joint", "CAST"],
     "Produit",
     "On interroge aussi sur l’alcool.",
-    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+L’usage de cannabis", "L’usage de bétel", "L’usage de cacao", "L’usage de caféine")))
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+L’usage de cannabis", "L’usage de bétel", "L’usage de cocaïne basée", "L’usage de caféine")))
 C(Carte("v71-075-43", "075-29", "imagerie", "Souffler dans l’appareil", "unique", 1,
     "Fumeur à 30 paquets-années : quel examen dépiste une obstruction bronchique ?",
     ["Une spirométrie"],
@@ -1505,7 +1505,7 @@ C(Carte("v71-075-49", "075-26", "medicaments", "Changer ses réflexes", "unique"
     ["Situations à risque", "Pensées"],
     "Psychothérapie",
     "L’entretien motivationnel prépare cette étape.",
-    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+La thérapie cognitivo-comportementale", "La psychanalyse", "L’hypnose de spectacle", "La graphothérapie")))
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+La thérapie cognitivo-comportementale", "La psychanalyse", "La relaxation seule", "La graphothérapie")))
 C(Carte("v71-075-50", "075-26", "signes", "Pas assez de nicotine", "unique", 2,
     "Quel symptôme sous patch traduit un sous-dosage ?",
     ["Une envie de fumer persistante"],
@@ -1519,7 +1519,7 @@ C(Carte("v71-075-51", "075-28", "prises-en-charge", "Après l’hôpital, ça co
     ["Effort encadré", "Éducation"],
     "Structure",
     "Les substituts nicotiniques sont possibles dès l’hospitalisation.",
-    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+La réadaptation cardiaque", "La cure thermale", "Le centre de dialyse", "La maison de retraite")))
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+La réadaptation cardiaque", "L’hospitalisation en pneumologie", "Le centre de dialyse", "La maison de retraite")))
 C(Carte("v71-075-52", "075-06", "seuils", "Un chiffre mondial", "unique", 7,
     "Quel bilan annuel mondial l’OMS attribue-t-elle au tabagisme ?",
     ["Plus de 7 millions"],
@@ -1547,7 +1547,7 @@ C(Carte("v71-075-55", "075-24", "prises-en-charge", "Peser le pour et le contre"
     ["Écoute réflective", "Balance décisionnelle"],
     "Technique",
     "On évite l’argumentation et la confrontation.",
-    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Entretien motivationnel", "Hypnose", "Thérapie par aversion", "Acupuncture")))
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Entretien motivationnel", "Hypnose", "Thérapie par aversion", "Exposition avec prévention de la réponse")))
 C(Carte("v71-075-56", "075-27", "sante-publique", "Le forfait a disparu", "unique", 6,
     "Patchs et gommes prescrits : comment sont-ils remboursés depuis 2019 ?",
     ["À 65 %, sans plafond annuel"],
@@ -1561,7 +1561,7 @@ C(Carte("v71-075-57", "075-27", "sante-publique", "Quatre chiffres sur le paquet
     ["Coach téléphonique", "Application"],
     "Service",
     "Plusieurs entretiens sont possibles avec la même personne.",
-    ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Un suivi par un tabacologue", "Une livraison de patchs", "Une cure thermale", "Une radiographie")))
+    ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Un suivi par un tabacologue", "Une livraison de patchs", "Une prescription de varénicline", "Une radiographie")))
 C(Carte("v71-075-58", "075-23", "medicaments", "Des fumées qui n’agissent plus", "unique", 7,
     "Quel neuroleptique voit son taux monter quand le CYP1A2 n’est plus induit ?",
     ["Clozapine"],

@@ -259,7 +259,7 @@ C(Carte("v71-229-03", "229-01", "prises-en-charge", "Chambre implantable", "uniq
     ["Biseau tangentiel", "Membrane en silicone"],
     "Aiguille",
     "Son biseau particulier ne découpe pas la membrane. Une aiguille ordinaire l’abîme et crée des fuites.",
-    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Aiguille de Huber", "Aiguille de Tuohy", "Aiguille de Quincke", "Trocart de Mallarmé")))
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Aiguille de Huber", "Aiguille de Tuohy", "Aiguille de Quincke", "Aiguille de Veress")))
 C(Carte("v71-229-04", "229-01", "seuils", "Midline", "unique", 7,
     "Cathéter midline : quelle durée maximale d’utilisation ?",
     ["1 mois environ"],

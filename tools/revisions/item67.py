@@ -197,7 +197,7 @@ C(Carte("tnd-w-tdah1", "067-04", "signes", "TDAH", "single", 6,
     ["Triade", "Comportement", "Attention"],
     "Sémiologie",
     "TDAH : inattention (difficultés à soutenir l’attention, oublis, désorganisation), hyperactivité motrice et impulsivité (ne peut attendre son tour, coupe la parole). Présentations : inattentive, hyperactive-impulsive, combinée.",
-    HAS_TDAH, saisie=unique("+Inattention, hyperactivité, impulsivité", "Tics, anxiété, dyslexie", "Agressivité, opposition, mensonges", "Langage, motricité, énurésie")))
+    HAS_TDAH, saisie=unique("+Inattention, hyperactivité, impulsivité", "Tics, anxiété, dyslexie", "Opposition, colère, provocation", "Langage, motricité, énurésie")))
 C(Carte("tnd-w-tdah2", "067-04", "seuils", "TDAH", "single", 6,
     "TDAH (DSM-5) : âge d’apparition des symptômes ?",
     ["Avant 12 ans"],
@@ -1132,7 +1132,7 @@ C(Carte("v71-067-44", "067-01", "signes", "Un casque sur les oreilles", "unique"
     ["Aspirateur, cantine", "Critère du DSM-5"],
     "Particularité",
     "Le DSM-5 inclut ces particularités sensorielles.",
-    ("HAS 2018 · Trouble du spectre de l’autisme : signes d’alerte, repérage, diagnostic et évaluation chez l’enfant", "https://www.has-sante.fr"), saisie=unique("+Hypersensibilité aux bruits", "Insensibilité aux couleurs", "Perte de l’odorat", "Vision double")))
+    ("HAS 2018 · Trouble du spectre de l’autisme : signes d’alerte, repérage, diagnostic et évaluation chez l’enfant", "https://www.has-sante.fr"), saisie=unique("+Hypersensibilité aux bruits", "Insensibilité à la douleur", "Perte de l’odorat", "Vision double")))
 C(Carte("v71-067-45", "067-01", "sante-publique", "Plus souvent des garçons", "unique", 1,
     "Autisme : quelle répartition entre les sexes ?",
     ["≈ 3 garçons pour 1 fille"],

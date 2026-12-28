@@ -1498,7 +1498,7 @@ x Une hépatite C guérie sur cirrhose dispense de surveillance ⇄ Une hépatit
 = Nodule hépatique : premier élément d’orientation ? ⇒ Foie sain ou cirrhotique
 ~ Devant un nodule hépatique, quelle question se poser en premier ?
 ~ Qu’est-ce qui oriente d’emblée vers bénin ou malin pour un nodule hépatique ?
-- Couleur des urines / Taux de cholestérol
+- Taille du pancréas / Taux de cholestérol
 ~ Avant même de regarder l’image d’un nodule hépatique : quel terrain préciser ?
 
 @ r61-tfoie-w-hep1
@@ -2377,7 +2377,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 
 @ r61-tos-w-orient1
 = Suspicion de sarcome osseux : où réaliser la biopsie ? ⇒ En centre de référence
-~ Os suspect de sarcome : qui doit piquer ?
+~ Os suspect de sarcome : où faire la biopsie ?
 ~ Avant de biopsier un os suspect : où adresser le patient ?
 - Chez le médecin traitant / Aux urgences la nuit
 ~ « Je peux la biopsier demain », dit le chirurgien de garde : où faut-il plutôt adresser ?
@@ -2735,9 +2735,9 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 
 @ r61-kbp-epid
 = Rang du cancer du poumon parmi les causes de décès par cancer en France ? ⇒ Premier
-~ Décès par cancer en France : à quelle place se situe le poumon ?
+~ Décès par cancer en France : à quel rang se situe le poumon ?
 ~ Mortalité par cancer en France : quel rang pour le poumon ?
-~ Classement des cancers mortels : quelle place occupe le bronchique ?
+~ Classement des cancers mortels : quel rang occupe le bronchique ?
 - Quatrième / Sixième / Dixième
 
 @ r61-kbp-fibro
@@ -3318,7 +3318,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 = Radon : où s’accumule-t-il dans une maison ? ⇒ Sous-sol et rez-de-chaussée
 ~ Gaz radioactif du sol : quelle partie de l’habitat est la plus exposée ?
 ~ Quelle pièce aérer en priorité contre le radon ?
-- Dernier étage / Balcon / Cheminée
+- Dernier étage / Salle de bains
 ~ Maison bretonne sur du granite : à quel étage mesurer le radon ?
 
 @ r61-v70-309-07
@@ -3582,8 +3582,8 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 
 @ r61-v70-309-45
 = Cancer bronchique : quelle douleur thoracique traduit l’envahissement de la paroi ? ⇒ Fixe et insomniante
-~ Quel caractère a la douleur d’une atteinte costale tumorale ?
-~ Fumeur, point latéral permanent depuis six semaines : quel caractère ?
+~ Quelle douleur traduit une atteinte costale tumorale ?
+~ Fumeur, point latéral permanent depuis six semaines : comment est la douleur ?
 - Constrictive à l’effort / Pulsatile / Positionnelle bénigne
 ~ Côtes rongées par un cancer bronchique : comment décrire cette douleur ?
 
@@ -3726,9 +3726,9 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 
 @ r61-pros-epid
 = Rang du cancer de la prostate en incidence chez l’homme en France ? ⇒ Premier
-~ Hommes français : quelle place occupe le cancer de la prostate en nombre de cas ?
+~ Hommes français : quel rang occupe le cancer de la prostate en nombre de cas ?
 ~ Nouveaux cancers masculins : quel rang pour la prostate ?
-~ Prostate, poumon, côlon : quelle place a la première en incidence ?
+~ Prostate, poumon, côlon : quel rang d’incidence a la première ?
 - Quatrième / Sixième / Dixième
 
 @ r61-pros-extension
@@ -4394,9 +4394,9 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Prostate métastatique : quels signes la famille remarque-t-elle à la maison ?
 
 @ r61-v70-310-25
-= Toucher rectal : quel aspect évoque une prostatite plutôt qu’un cancer ? ⇒ Chaude et douloureuse
+= Toucher rectal : quelle prostate évoque une prostatite plutôt qu’un cancer ? ⇒ Chaude et douloureuse
 ~ Fièvre et brûlures : comment est la prostate au doigt ?
-~ Quel toucher rectal oriente vers une infection ?
+~ Quelle prostate au toucher oriente vers une infection ?
 - Disparition de la glande / Sillon médian dur / Consistance de bois
 ~ Homme de 40 ans, 39 °C, dysurie : que sent le doigt avec prudence ?
 
@@ -5111,9 +5111,9 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Nodule rénal de 25 mm, néphrectomie partielle prévue : quelle catégorie T ?
 
 @ r61-v69-311-03
-= Hématurie d’un cancer du rein : à quel temps de la miction ? ⇒ Totale
-~ Épreuve des trois verres et tumeur du rein : quels verres sont teintés ?
-~ Saignement venu du haut appareil urinaire : à quel moment de la miction ?
+= Hématurie d’un cancer du rein : comment est-elle au cours de la miction ? ⇒ Totale
+~ Épreuve des trois verres et tumeur du rein : quelle hématurie ?
+~ Saignement venu du haut appareil urinaire : quelle hématurie ?
 - Seulement au réveil / Dernier jet / Premier jet
 
 @ r61-v70-311-01
@@ -6644,7 +6644,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 = Mammographie : quelle préparation de peau le jour de l’examen ? ⇒ Ni crème ni déodorant
 ~ Que demander à la patiente avant une mammographie ?
 ~ Quel produit cosmétique peut simuler des microcalcifications ?
-- Jeûne strict / Vernis à ongles / Maquillage
+- Jeûne strict / Vernis à ongles / Crème anesthésiante
 ~ Rendez-vous de mammographie ce matin : quelle consigne de toilette donner ?
 
 @ r61-v70-312-37
@@ -7091,7 +7091,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 @ r61-ttes-n-dem2
 = Tumeur testiculaire : voie de l’orchidectomie ? ⇒ Inguinale
 ~ Cancer du testicule : par où l’enlever ?
-~ Orchidectomie pour cancer : quel abord ?
+~ Orchidectomie pour cancer : quelle voie ?
 - Laparoscopique / Rectale
 
 @ r61-ttes-o-exa1
@@ -7169,7 +7169,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 = Tumeur de vessie : quel métier expose le plus ? ⇒ Teinture et caoutchouc
 ~ Quelle industrie utilise les amines aromatiques en cause ?
 ~ 64 ans, hématurie, trente ans dans l’industrie chimique : quelle activité rechercher ?
-- Coiffure de théâtre / Menuiserie / Pêche
+- Agriculture / Menuiserie / Pêche
 
 @ r61-v70-314-02
 = Hématurie : à quelle fréquence révèle-t-elle une tumeur de vessie ? ⇒ Dans 80 % des cas
@@ -7818,7 +7818,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 @ r61-v70-317-08
 = Thrombocytémie essentielle à haut risque : quel cytoréducteur ? ⇒ Hydroxyurée
 ~ Plaquettes à 1 100 G/L, 68 ans : quel traitement de fond ?
-~ Quel cytoréducteur oral réduit les plaquettes ?
+~ Quelle molécule orale réduit les plaquettes ?
 - Cyclophosphamide / Rituximab / Bléomycine
 ~ Thrombocytémie essentielle avec antécédent d’AVC : quelle gélule prescrire au long cours ?
 
@@ -8183,7 +8183,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 @ r61-lymph-s-histo2
 = Biopsie ganglionnaire pour lymphome : territoire à éviter si possible ? ⇒ Inguinal
 ~ Plusieurs ganglions suspects : lequel ne pas choisir ?
-~ Biopsier un ganglion : quelle région est peu fiable ?
+~ Biopsier un ganglion : quel siège est peu fiable ?
 - Épitrochléen / Mammaire interne
 ~ Ganglions du cou, de l’aisselle et de l’aine : lequel éviter de biopsier ?
 
@@ -9555,7 +9555,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Préparation des injectables : mesure de sécurité ? ⇒ Limiter les interruptions
 ~ Préparer une perfusion sans se tromper : quelle mesure aide ?
 ~ Infirmière au poste de soins : que faut-il lui éviter ?
-- Préparer plusieurs patients ensemble / Garder les seringues sans nom
+- Préparer plusieurs patients ensemble
 
 @ r61-iatr-b-pv1
 = Pharmacovigilance : échelon régional ? ⇒ CRPV
@@ -9568,7 +9568,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Pharmacovigilance : pourquoi après l’AMM ? ⇒ Détecter les effets rares
 ~ Un médicament est autorisé : pourquoi le surveiller encore ?
 ~ À quoi sert la surveillance après l’AMM ?
-- Choisir le nom commercial / Prolonger le brevet
+- Prolonger le brevet
 ~ Trois mille patients dans les essais : que pourra révéler la vie réelle ?
 
 @ r61-iatr-b-pv3
@@ -9856,7 +9856,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Règle des 5 B : quel « B » manque : patient, médicament, dose, moment ? ⇒ Bonne voie
 ~ Quel dernier élément vérifier avant d’administrer ?
 ~ Ampoule prévue en intramusculaire, seringue branchée sur la perfusion : quel « B » est faux ?
-- Bonne couleur / Bon service / Bon fournisseur
+- Bonne marque / Bon service / Bon fournisseur
 ~ Injection destinée au muscle, passée dans la veine : quelle vérification a manqué ?
 
 @ r61-v70-325-18
@@ -9978,7 +9978,7 @@ x Les effets indésirables ne comptent pas ⇄ Les effets indésirables se mette
 = Générique : propriété exigée par rapport au médicament de référence ? ⇒ Bioéquivalence
 ~ Que doit prouver un générique pour être autorisé ?
 ~ Même molécule, même dose : quelle preuve pour le générique ?
-- Même couleur de comprimé / Efficacité supérieure
+- Mêmes excipients / Efficacité supérieure
 
 @ r61-v69-326-01
 = Un traitement réduit le risque absolu de 2 % : combien de patients traiter ? ⇒ 50
@@ -11920,7 +11920,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 
 @ r61-v70-330-26
 = Furosémide à forte dose en IV rapide : quelle toxicité ? ⇒ Auditive
-~ Quel organe des sens le furosémide peut-il léser ?
+~ Quelle fonction le furosémide peut-il léser ?
 ~ Insuffisant rénal, 250 mg de furosémide en bolus, acouphènes : quelle toxicité ?
 - Pulmonaire / Médullaire / Surrénalienne
 ~ Furosémide poussé en deux minutes, « ça siffle » : quel type de toxicité ?
@@ -12161,7 +12161,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Range chaque rythme : choquable ou non choquable ? ⇒ Choquables : FV, TV sans pouls
 ~ Arrêt cardiaque : faut-il choquer ce tracé ?
 ~ Trie ces tracés d’arrêt cardiaque.
-~ Le scope s’allume pendant le massage : pour quels tracés délivrer un choc ?
+~ Le scope s’allume pendant le massage : choc à délivrer, ou non ?
 
 @ r61-acr-arret
 = Éléments qui orientent vers l’arrêt de la réanimation ? ⇒ Asystolie persistante plus de 20 minutes ; Absence de cause réversible ; Directives anticipées refusant la réanimation
@@ -12714,7 +12714,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 @ r61-v70-331-11
 = Nourrisson en arrêt : où chercher le pouls ? ⇒ Brachial
 ~ Bébé inconscient : quel pouls un soignant palpe-t-il ?
-~ Avant l’âge d’un an, quelle artère palper ?
+~ Avant l’âge d’un an, quel pouls palper ?
 - Radial / Poplité / Facial
 ~ Bébé de 6 mois sans réaction : à quel endroit du bras ou du cou palper ?
 
@@ -13510,7 +13510,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 @ r61-brul-b-prof1
 = Brûlure rouge, douloureuse, avec phlyctènes : profondeur ? ⇒ Superficielle
 ~ Peau rouge, cloques, très mal : quelle profondeur de brûlure ?
-~ Brûlure avec cloques et recoloration : à quel niveau ?
+~ Brûlure avec cloques et recoloration : quelle profondeur ?
 - Sous-cutanée / 4e degré
 
 @ r61-brul-b-prof2
@@ -14322,7 +14322,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Garrot de membre : quelle information noter ? ⇒ Heure de pose
 ~ Quelle donnée écrire sur la peau du blessé ?
 ~ Cuisse arrachée, garrot serré par un témoin : que marquer au feutre ?
-- Âge du blessé / Météo / Tension du témoin
+- Âge du blessé / Marque du garrot / Tension du témoin
 ~ Tourniquet en place depuis l’accident : quelle mention guidera le chirurgien ?
 
 @ r61-v70-334-10
@@ -15472,7 +15472,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Incarcération du droit inférieur non opérée : quelle séquelle ? ⇒ Diplopie définitive
 ~ Muscle oculaire pincé trop longtemps : quel trouble persistant ?
 ~ Quelle séquelle fonctionnelle justifie l’urgence de libérer le muscle ?
-- Daltonisme / Larmoiement
+- Cataracte immédiate / Larmoiement
 ~ Plancher orbitaire opéré trop tard : quelle gêne visuelle restera ?
 
 @ r61-v70-335-25
@@ -15700,7 +15700,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 
 @ r61-v70-335-57
 = Le Fort II : quel trait particulier ? ⇒ Pyramidal
-~ Quelle forme décrit la fracture intermédiaire de Le Fort ?
+~ Quel trait décrit la fracture intermédiaire de Le Fort ?
 ~ Nez mobile avec le palais, pommettes stables : quelle forme de trait ?
 - Sagittal / Circulaire du crâne / En bois vert
 
@@ -16207,7 +16207,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Intoxication de l’enfant : élément qui décide de la surveillance ? ⇒ Dose maximale ingérée
 ~ Enfant ayant avalé des comprimés : sur quoi fonder la surveillance ?
 ~ Comprimés manquants dans la boîte : que calcule-t-on pour décider ?
-- Couleur des comprimés
+- Forme des comprimés
 ~ Petit retrouvé avec une plaquette entamée : quelle estimation guide la conduite ?
 
 @ r61-tox-d-enf2
@@ -16236,7 +16236,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 
 @ r61-tox-e-charb2
 = Décontamination digestive par charbon activé : schéma habituel ? ⇒ Dose unique
-~ Charbon activé : combien de fois le donner ?
+~ Charbon activé : quel schéma d’administration ?
 ~ Intoxication récente : comment donne-t-on le charbon ?
 - Matin et soir pendant une semaine / En lavement répété
 
@@ -16805,7 +16805,7 @@ x On fait vomir à la maison ⇄ On ne fait pas vomir
 
 @ r61-tox-w-fumees
 = Victime d’incendie : oxygène à quel débit dès la prise en charge ? ⇒ Haut débit au masque
-~ Sorti des flammes : combien d’oxygène ?
+~ Sorti des flammes : comment administrer l’oxygène ?
 ~ Fumées d’incendie : comment donner l’oxygène ?
 - 1 L/min la nuit / À partir de l’hôpital
 ~ Fumées inhalées, saturation affichée à 99 % : quelle oxygénothérapie quand même ?
@@ -17017,7 +17017,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Intoxication accidentelle du jeune enfant : où survient-elle surtout ? ⇒ À la maison
 ~ Où prévenir en priorité les intoxications d’un enfant de 2 ans ?
 ~ Produits avalés par un tout-petit : dans quel lieu le plus souvent ?
-- En voiture / Au supermarché / Chez le dentiste
+- En voiture / Chez l’assistante maternelle / Chez le dentiste
 ~ Ingestion d’un produit ménager à 2 ans : quel lieu est le plus en cause ?
 
 @ r61-v70-337-01
@@ -17177,14 +17177,14 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Suicidant : comment poser la question des idées de mort ? ⇒ Directement
 ~ Crainte d’inciter au suicide : de quelle façon aborder le sujet ?
 ~ Quelle manière d’interroger sur les idées suicidaires ?
-- En plaisantant / Par sous-entendus / Après un mois
+- Par sous-entendus / Après un mois
 ~ « Pensez-vous à vous tuer ? » : comment cette question est-elle posée ?
 
 @ r61-v70-337-24
 = Adolescent suicidant : où le prendre en charge au départ ? ⇒ À l’hôpital
 ~ Jeune de 15 ans, intoxication volontaire bénigne : quel lieu de soins ?
 ~ Quel lieu de prise en charge recommande-t-on après un geste d’adolescent ?
-- En maison d’arrêt / Chez un ami / En cure thermale
+- En maison d’arrêt / En internat scolaire
 ~ Collégienne, dix comprimés de paracétamol, bilan normal : où passe-t-elle la nuit ?
 
 @ r61-v70-337-25
@@ -17251,7 +17251,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Ivresse simple : quand autoriser la sortie ? ⇒ Examen clinique normal
 ~ Patient dégrisé aux urgences : quel critère de sortie ?
 ~ Quelle condition permet le retour après une ivresse ?
-- À l’aube / Après signature seule / Quand il le demande
+- À l’aube / Dès que le patient le demande / Quand il le demande
 ~ Après une nuit de dégrisement : que faut-il constater avant le départ ?
 
 @ r61-v70-337-35
@@ -17285,7 +17285,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Qui dirige les secours lors d’une catastrophe départementale ? ⇒ Le préfet
 ~ Attentat chimique : quelle autorité commande les opérations ?
 ~ Quelle autorité déclenche le dispositif ORSEC ?
-- Le procureur / Le recteur / Le médecin traitant
+- Le procureur / Le médecin traitant
 ~ Catastrophe à l’échelle du département : à qui revient le commandement ?
 
 @ r61-v70-337-40
@@ -17340,7 +17340,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Caustique avalé par un enfant : peut-on donner à boire ? ⇒ Non, rester à jeun
 ~ Soude ingérée : faut-il diluer avec de l’eau ?
 ~ Bouche brûlée par un déboucheur : verre d’eau autorisé ?
-- Oui, du vinaigre / Non, sauf une tisane / Oui, abondamment
+- Oui, du vinaigre / Oui, un verre de lait / Oui, abondamment
 ~ Produit corrosif bu : un verre de lait aide-t-il l’enfant ?
 
 @ r61-v70-337-48
@@ -17367,7 +17367,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Quel dispositif prévient l’intoxication au CO à la maison ? ⇒ Entretien annuel de la chaudière
 ~ Chauffage au gaz avec un bébé : quelle précaution prendre chaque automne ?
 ~ Quelle mesure à domicile évite un drame hivernal au CO ?
-- Fermer les grilles / Peinture neuve
+- Fermer les grilles / Détecteur de fumée
 ~ Maux de tête de toute la famille en hiver : quelle mesure l’aurait évité ?
 
 @ r61-v70-337-52
@@ -17407,7 +17407,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Enfant ayant bu un produit inconnu : que garder pour les secours ? ⇒ Le flacon ou l’emballage
 ~ Que montrer au centre antipoison après une ingestion ?
 ~ Bidon entamé près de l’enfant : que conserver ?
-- Une mèche de cheveux / Le doudou / La vaisselle
+- Une mèche de cheveux / Le doudou
 ~ « Il a bu dans une bouteille du garage » : que demander aux parents d’apporter ?
 
 @ r61-v70-337-58
@@ -17442,7 +17442,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Oxyde de carbone : quelle circonstance collective fait penser à lui ? ⇒ Même logement, mêmes symptômes
 ~ Quel contexte évoque un gaz inodore de combustion ?
 ~ Trois cousins nauséeux depuis l’allumage de la chaudière : quel indice collectif ?
-- Même piscine, mêmes otites / Même bus, même toux / Même club, mêmes entorses
+- Même bus, même toux / Même club, mêmes entorses
 ~ Toute la famille a mal à la tête, même le chien : quel indice d’intoxication ?
 
 @ r61-v70-337-63
@@ -17505,7 +17505,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Intoxications à domicile : où ranger produits ménagers et médicaments ? ⇒ En hauteur, fermé à clé
 ~ Quelle règle de rangement protège les jeunes enfants ?
 ~ Jumeaux de 18 mois qui ouvrent tout : où placer la javel ?
-- Sous l’évier / Sur le bord du lavabo / Au réfrigérateur
+- Sous l’évier / Au réfrigérateur
 ~ Grands-parents recevant un enfant de deux ans : où mettre les produits toxiques ?
 
 @ r61-v70-337-72
@@ -17534,7 +17534,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Par où un proche administre-t-il l’antidote d’une surdose ?
 ~ Ami bleu et inconscient, kit reçu au CAARUD : quelle voie ?
 - Orale / Rectale / Sublinguale
-~ Naloxone prête à l’emploi en pharmacie : par quel orifice la donner ?
+~ Naloxone prête à l’emploi en pharmacie : par quelle voie la donner ?
 
 @ r61-v70-337-76
 = Surdose de benzodiazépine : comment sont les pupilles, contrairement aux opioïdes ? ⇒ Normales
@@ -17624,7 +17624,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Quel domaine de la maison expose le plus aux ingestions accidentelles ? ⇒ Cuisine
 ~ Dans quelle pièce surviennent la plupart des accidents toxiques ?
 ~ 18 mois, tablettes de lave-vaisselle avalées : dans quelle pièce sécuriser d’abord ?
-- Couloir / Salon / Balcon
+- Couloir / Salon
 ~ Prévention à domicile avec un nourrisson qui marche : quelle pièce inspecter la première ?
 
 # --- item 338 ---
@@ -18129,7 +18129,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 = Allergie au latex : quels aliments éviter par réaction croisée ? ⇒ Banane, avocat, kiwi
 ~ Infirmier allergique aux gants : quels fruits surveiller ?
 ~ Allergique aux gants médicaux : quels fruits risquent de croiser ?
-- Pomme de terre, navet, chou / Sel, sucre, poivre / Riz, maïs, blé
+- Blé, seigle, orge / Lait, œuf, soja / Riz, maïs, blé
 
 @ r61-v70-338-14
 = Étiquette alimentaire : combien d’allergènes doivent y figurer en évidence ? ⇒ 14
@@ -18245,7 +18245,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 = Stylo d’adrénaline : que vérifier régulièrement ? ⇒ Date de péremption
 ~ Quel contrôle simple faire sur sa trousse d’urgence d’allergique ?
 ~ Stylo rangé depuis trois ans dans un sac : que regarder ?
-- Numéro de série / Notice en anglais / Volume de l’aiguille
+- Numéro de série / Nom du fabricant / Volume de l’aiguille
 
 @ r61-v70-338-31
 = Anaphylaxie au blé déclenchée par l’effort : quel délai entre repas et sport ? ⇒ 4 heures
@@ -18315,7 +18315,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 = SCA : ancienne règle ou règle actuelle ? ⇒ Actuelle : oxygène seulement si SpO2 < 90 %
 ~ Infarctus : cette règle est-elle encore valable ?
 ~ SCA : classe chaque phrase, avant ou maintenant.
-~ Prise en charge de l’infarctus : quelles habitudes ont changé ?
+~ Prise en charge de l’infarctus : habitude dépassée, ou toujours valable ?
 
 @ r61-sca-b-ang1
 = Angor d’effort stable : durée de la douleur au repos ? ⇒ Quelques minutes
@@ -18409,9 +18409,9 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 @ r61-sca-f3-ecg1
 = Sus-décalage du ST en D2, D3, aVF : territoire ? ⇒ Inférieur
 ~ ECG : D2, D3 et aVF s’élèvent. Où est l’infarctus ?
-~ Quelle paroi souffre si D2, D3 et aVF sont sus-décalés ?
+~ Quel territoire souffre si D2, D3 et aVF sont sus-décalés ?
 - Apical / Septal profond
-~ Occlusion coronaire droite : quelle paroi ventriculaire est touchée ?
+~ Occlusion coronaire droite : quel territoire ventriculaire est touché ?
 
 @ r61-sca-f3-rev1
 = SCA ST+ : délai maximal diagnostic-ponction pour préférer l’angioplastie ? ⇒ 120 minutes
@@ -18480,7 +18480,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 = SCA non ST+ : range chaque situation selon le délai de coronarographie. ⇒ Immédiate : choc, douleur réfractaire ; < 24 h : infarctus confirmé
 ~ SCA sans ST+ : coronarographie en 2 heures ou 24 heures ?
 ~ Classe chaque situation selon l’urgence de la coronarographie.
-~ Syndrome coronarien sans sus-décalage : qui part tout de suite en salle ? Classe.
+~ Syndrome coronarien sans sus-décalage : salle tout de suite, ou demain ?
 
 @ r61-sca-o-epi1
 = Syndrome coronarien aigu : vrai ou faux ? ⇒ Évaluer
@@ -18709,10 +18709,10 @@ x Le patient peut rentrer chez lui sans troponine ⇄ Le patient reste jusqu’a
 
 @ r61-sca-v2-miroir
 = Sus-décalage ST en D2, D3, aVF avec sous-décalage en D1, aVL. Territoire ? ⇒ Inférieur
-~ ST qui monte en D2, D3, aVF : quelle paroi ?
+~ ST qui monte en D2, D3, aVF : quel infarctus ?
 ~ Infarctus de la coronaire droite : quel territoire en D2, D3, aVF ?
 - Apical / Postérieur isolé
-~ Nausées, 48 battements par minute, ST haut en D2, D3, aVF : quelle paroi ?
+~ Nausées, 48 battements par minute, ST haut en D2, D3, aVF : quel territoire ?
 
 @ r61-sca-v2-revasc
 = Associe chaque situation coronaire à la revascularisation habituelle. ⇒ ST+ < 12 h : angioplastie ; tritronculaire diabétique : pontage
@@ -18962,7 +18962,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 
 @ r61-v70-339-10
 = Sous-décalage de V1 à V3 : quel infarctus rechercher ? ⇒ Postérieur
-~ Miroir en V1-V3 : quelle paroi est en occlusion ?
+~ Miroir en V1-V3 : quel territoire est en occlusion ?
 ~ Sous-décalage de V1 à V3 : quel territoire explorer en V7-V9 ?
 - Apical / Antérieur / Inférieur droit
 
@@ -19060,7 +19060,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 @ r61-v70-339-25
 = Coronarographie : quelle voie artérielle privilégier ? ⇒ Radiale
 ~ Par quelle artère passer pour une coronarographie ?
-~ Angioplastie en urgence : quel point de ponction diminue les hématomes ?
+~ Angioplastie en urgence : quelle voie diminue les hématomes ?
 - Axillaire / Poplitée / Ulnaire systématique
 
 @ r61-v70-339-26
@@ -19989,8 +19989,8 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 
 @ r61-v70-340-02
 = AVC : quel rang parmi les causes de handicap acquis de l’adulte ? ⇒ Premier
-~ Handicap acquis non traumatique : quelle place pour l’AVC ?
-~ Quelle position occupe l’AVC parmi les causes de handicap ?
+~ Handicap acquis non traumatique : quel rang pour l’AVC ?
+~ Quel rang occupe l’AVC parmi les causes de handicap ?
 - Quatrième / Huitième / Deuxième
 ~ Handicap non traumatique de l’adulte : à quel rang placer l’AVC ?
 
@@ -20305,7 +20305,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 = Infarctus cérébral de la femme jeune migraineuse : quel facteur associé multiplie le risque ? ⇒ Tabac et œstrogènes
 ~ Quelle association potentialise le danger de la migraine avec aura ?
 ~ 33 ans, pilule combinée, un paquet par jour, aura : quel facteur ?
-- Alcool et sel / Café et chocolat / Sport et caféine
+- Alcool et sel / Sport et déshydratation / Sport et caféine
 ~ Fortifications lumineuses avant ses migraines : quelles deux expositions faut-il supprimer ?
 
 @ r61-v70-340-49
@@ -20955,7 +20955,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 
 @ r61-v70-341-22
 = Hémorragie méningée : que devient la protéinorachie ? ⇒ Élevée
-~ Quel est l’effet du sang sur les protéines du LCS ?
+~ LCS sanglant : comment est la protéinorachie ?
 ~ LCS rosé, 80 000 hématies : comment sont les protéines ?
 - Négative / Divisée par deux / Abaissée
 ~ Hématies par milliers dans le liquide rachidien : comment interpréter le taux de protéines ?
@@ -22026,7 +22026,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 @ r61-v70-342-34
 = Chauffeur de poids lourd après une première crise non provoquée : que faire ? ⇒ Arrêt de la conduite professionnelle
 ~ Camionneur de 35 ans, crise tonicoclonique inaugurale : que décider pour son travail ?
-- Changement de camion / Trajet de moins de 100 km / Port de lunettes
+- Trajet de moins de 100 km / Port de lunettes
 ~ Conducteur de bus après une crise d’épilepsie isolée : quelle consigne immédiate ?
 ~ Permis du groupe lourd et première convulsion : quel conseil écrire au dossier ?
 
@@ -22559,7 +22559,7 @@ x La forme hypoactive a un meilleur pronostic ⇄ La forme hypoactive a un prono
 = Mesure non médicamenteuse de la confusion du sujet âgé ? ⇒ Réorientation et présence des proches
 ~ Patient âgé confus : que faire avant tout médicament ?
 ~ Quel soin relationnel aide un patient âgé désorienté ?
-- Télévision allumée toute la nuit / Changement de chambre quotidien
+- Isolement en chambre close / Changement de chambre quotidien
 ~ Horloge visible, lunettes, visage familier : quelle stratégie contre la confusion ?
 
 @ r61-cfs-w-pec-sedation
@@ -22929,7 +22929,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Prévention de la confusion à l’hôpital : quelle mesure sensorielle compte ? ⇒ Lunettes et prothèses auditives
 ~ Quels appareils ramener au patient âgé hospitalisé ?
 ~ 91 ans, malvoyant sans ses affaires, opéré demain : que demander à la famille ?
-- Fauteuil bloqué / Musique forte / Somnifère
+- Fauteuil bloqué / Chambre sans fenêtre / Somnifère
 ~ Entrée à l’hôpital d’un nonagénaire : que glisser dans sa valise contre la confusion ?
 
 @ r61-v70-343-33
@@ -22950,7 +22950,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Confusion : quelle épreuve d’orientation poser en premier ? ⇒ Date et lieu
 ~ Quelles deux orientations tester au lit ?
 ~ Regard perplexe, on suspecte un trouble aigu : que lui demander ?
-- Poids et taille / Couleurs et formes / Recette de cuisine
+- Poids et taille / Calcul mental / Définition de proverbes
 ~ Deux questions simples pour dépister une confusion : lesquelles ?
 
 @ r61-v70-343-36
@@ -23006,7 +23006,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Confusion : quel appareillage du patient ne jamais laisser au tiroir ? ⇒ Prothèses auditives
 ~ Quel objet personnel réduit la privation sensorielle à l’hôpital ?
 ~ N’entend pas les consignes, s’agite, sourd appareillé : quel objet réclamer ?
-- Téléphone / Bijoux / Canne
+- Téléphone / Bas de contention / Canne
 ~ Vieil homme confus qui répond à côté : quel appareil vérifier sur la table de nuit ?
 
 @ r61-v70-343-44
@@ -23824,11 +23824,11 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Après une simple convulsion fébrile : quel risque d’épilepsie ?
 ~ Rassurer les parents après une crise fébrile : quel risque d’épilepsie ?
 - Épilepsie certaine si récidive / Une chance sur trois
-~ « Deviendra-t-il épileptique ? » : à combien estimer ce risque après une crise fébrile ?
+~ « Deviendra-t-il épileptique ? » : quel risque annoncer après une crise fébrile ?
 
 @ r61-conv-b-prn2
 = Convulsion fébrile : facteur de récidive principal ? ⇒ Premier épisode avant 18 mois
-~ Convulsion fébrile : qui risque le plus de recommencer ?
+~ Convulsion fébrile : quel élément expose à la récidive ?
 ~ Quel élément annonce une nouvelle crise fébrile ?
 - Crise de nuit / Paracétamol donné trop tôt
 
@@ -24858,9 +24858,9 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 @ r61-ira-v-fonct
 = IRA avec natriurèse < 20 mmol/L et rapport urée urinaire/plasmatique élevé. Type ? ⇒ Fonctionnelle
 ~ Créatinine élevée, sodium urinaire très bas : quel type d’insuffisance rénale ?
-~ Rein qui retient le sel et concentre l’urée : quel mécanisme d’IRA ?
+~ Rein qui retient le sel et concentre l’urée : quelle IRA ?
 - Organique interstitielle / Terminale
-~ Fraction d’excrétion du sodium à 0,4 %, urines concentrées : quel mécanisme d’IRA ?
+~ Fraction d’excrétion du sodium à 0,4 %, urines concentrées : quelle IRA ?
 
 @ r61-ira-v-iode
 = IRA 48 h après injection de produit de contraste iodé. Mécanisme ? ⇒ Nécrose tubulaire aiguë
@@ -25097,7 +25097,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 
 @ r61-ira-z-en2
 = SHU pédiatrique : surveillance épidémiologique ? ⇒ Signalement à Santé publique France
-~ Enfant atteint de SHU : qui prévenir pour l’enquête ?
+~ Enfant atteint de SHU : quelle démarche pour l’enquête ?
 ~ SHU de l’enfant : comment participe-t-on à la surveillance ?
 - Lettre au centre antipoison / Déclaration à la CPAM
 
@@ -25149,14 +25149,14 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 @ r61-v70-348-06
 = Cirrhose avec ascite et créatinine qui monte : quel syndrome fonctionnel ? ⇒ Hépatorénal
 ~ Ascite réfractaire et IRA sans protéinurie : quel syndrome ?
-~ Quelle IRA du cirrhotique répond à la terlipressine ?
+~ Quel syndrome du cirrhotique en IRA répond à la terlipressine ?
 - Hémolytique / Néphritique / Tubulaire proximal
 ~ Cirrhose sans choc ni néphrotoxique, IRA malgré l’albumine : quel syndrome évoquer ?
 
 @ r61-v70-348-07
 = IRA sous IEC en cas de déshydratation : quelle artériole est dilatée ? ⇒ Efférente
-~ IEC et hypovolémie : sur quel vaisseau glomérulaire agit le médicament ?
-~ Quel vaisseau l’angiotensine II contracte-t-elle pour maintenir la filtration ?
+~ IEC et hypovolémie : sur quelle artériole agit le médicament ?
+~ Quelle artériole l’angiotensine II contracte-t-elle pour maintenir la filtration ?
 - Vasa recta / Segmentaire / Capsulaire
 
 @ r61-v70-348-08
@@ -25280,10 +25280,10 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 
 @ r61-v70-348-26
 = AINS : quelle artériole du glomérule se resserre ? ⇒ Afférente
-~ Quel vaisseau glomérulaire dépend des prostaglandines pour rester ouvert ?
-~ Ibuprofène chez un déshydraté : quel vaisseau glomérulaire se ferme ?
+~ Quelle artériole dépend des prostaglandines pour rester ouverte ?
+~ Ibuprofène chez un déshydraté : quelle artériole se ferme ?
 - Artère rénale / Veine rénale / Vasa recta
-~ Anti-inflammatoire et rein : quel petit vaisseau se contracte ?
+~ Anti-inflammatoire et rein : quelle artériole se contracte ?
 
 @ r61-v70-348-27
 = Herbes chinoises amincissantes : quelle substance détruit le rein ? ⇒ Acide aristolochique
@@ -26247,7 +26247,7 @@ x L’absence de fièvre exclut une forme nécrosante ⇄ Une forme nécrosante 
 = Grosse jambe rouge fébrile : première question de l’algorithme ? ⇒ Signes de gravité ?
 ~ Jambe rouge et fièvre : que se demander avant tout ?
 ~ Quelle question décide d’appeler le chirurgien devant une jambe rouge fébrile ?
-- Chaussures neuves ? / Voyage récent ?
+- Statut vaccinal ? / Voyage récent ?
 ~ Crépitation, zone livide, douleur excessive d’une jambe fébrile : que recherche-t-on ainsi ?
 
 @ r61-gjr-w-algo-tvp
@@ -26537,8 +26537,8 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 
 @ r61-v70-350-09
 = Érysipèle : que montre la CRP habituellement ? ⇒ Élevée
-~ Jambe rouge fébrile : quel résultat inflammatoire attendre ?
-~ Quel profil biologique accompagne un érysipèle franc ?
+~ Jambe rouge fébrile : comment est la CRP ?
+~ Érysipèle franc : quelle CRP attendre ?
 - Effondrée / Fluctuante / Négative toujours
 ~ Érysipèle typique : comment est le marqueur de l’inflammation ?
 
@@ -26734,7 +26734,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 
 @ r61-v70-350-38
 = Fasciite nécrosante de type I : quelle flore ? ⇒ Polymicrobienne
-~ Quels germes trouve-t-on dans une forme post-chirurgicale abdominale ?
+~ Quelle flore trouve-t-on dans une forme post-chirurgicale abdominale ?
 ~ Diabétique, odeur fétide, crépitation de la paroi abdominale : quelle flore ?
 - Pseudomonas exclusif / Virale / Pneumocoque
 ~ Gangrène de Fournier : une seule bactérie ou autre flore ?
@@ -29504,7 +29504,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Essai de phase I : objectif principal ? ⇒ Tolérance et pharmacocinétique
 ~ Que cherche-t-on dans une phase I ?
 ~ Première administration à l’homme : quel but ?
-- Coût pour la collectivité / Recherche d’effets rares après vente / Choix du nom commercial
+- Coût pour la collectivité / Recherche d’effets rares après vente
 ~ Molécule jamais testée chez l’homme : que mesure le tout premier essai ?
 
 @ r61-tf-w2-fer2
@@ -32472,7 +32472,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Classez chaque médicament : adaptation à la fonction rénale ou non nécessaire ? ⇒ Aminosides → adaptation
 ~ Rein malade : faut-il adapter la dose de chaque médicament ?
 ~ Insuffisance rénale : médicament à adapter ou non ?
-~ Clairance à 25 mL/min : quelle dose faut-il réduire ?
+~ Clairance à 25 mL/min : dose à réduire, ou inchangée ?
 
 @ edn-308-03-v58
 = Tumeur de la tête ou du corps et de la queue du pancréas ? ⇒ Ictère cholestatique : tête
@@ -33052,10 +33052,10 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-presc-i-dpc2
 = Développement professionnel continu : périodicité de l’obligation ? ⇒ Triennale
-~ Tous les combien le médecin doit-il justifier de son DPC ?
+~ Quelle périodicité pour justifier de son DPC ?
 ~ DPC du médecin : durée du cycle d’obligation ?
 - Semestrielle / Quinquennale / Biennale
-~ Formation obligatoire du médecin : quel rythme de contrôle ?
+~ Formation obligatoire du médecin : quelle périodicité de contrôle ?
 
 @ r61-presc-o-pro2
 = Ordonnance dangereuse : devoir du pharmacien ? ⇒ Refuser ou contacter le prescripteur
@@ -33512,7 +33512,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-pe-f-sur1
 = Pré-éclampsie sévère hospitalisée : fréquence de la mesure de la pression artérielle ? ⇒ Pluriquotidienne
-~ Femme hospitalisée pour pré-éclampsie : à quel rythme prendre la tension ?
+~ Femme hospitalisée pour pré-éclampsie : quelle surveillance de la tension ?
 ~ Pré-éclampsie sévère : surveillance tensionnelle ?
 - Un jour sur deux / Deux fois par semaine / En cas de céphalée seulement
 
@@ -35625,7 +35625,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quel type de substance relève du réseau d’addictovigilance ? ⇒ Psychoactives
 ~ Que suivent les centres d’évaluation de la pharmacodépendance ?
 ~ Ado consommant du protoxyde d’azote chaque jour : quel type de produit signaler ?
-- Homéopathiques / Radioactives / Alimentaires
+- Antibiotiques / Radioactives / Alimentaires
 
 @ r61-v71-325-11
 = Un abus de médicament aux conséquences graves : quand le signaler ? ⇒ Sans délai
@@ -36137,7 +36137,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quels mots empêchent le pharmacien de donner un générique ? ⇒ Non substituable
 ~ Quelle mention justifiée impose le médicament de marque ?
 ~ Épileptique stable, prescripteur qui veut garder la même marque : que doit-il écrire ?
-- À titre gracieux / Exonérant / Ne pas délivrer
+- Exonérant / Ne pas délivrer
 
 @ r61-v71-326-09
 = Quelle propriété des antiépileptiques fait garder la même marque ? ⇒ Marge thérapeutique étroite
@@ -37252,7 +37252,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Occlusion coronaire : comment est l’onde T des toutes premières minutes ? ⇒ Ample et pointue
 ~ Quelle onde T géante annonce le ST qui va monter ?
 ~ Douleur depuis dix minutes, T géantes de V2 à V4 : quel aspect ?
-- Crochetée / Absente / En dos de chameau
+- Crochetée / Absente / En double bosse
 
 @ r61-v71-337-31
 = Neurotoxique organophosphoré : quel couple d’antidotes injecter ? ⇒ Atropine et pralidoxime
@@ -37341,7 +37341,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Diabétique décompensé, dos de la main infecté : ambulatoire ou autre choix ? ⇒ Hospitalisation
 ~ Où traiter une infection de la main chez un diabétique très déséquilibré ?
 ~ HbA1c à 12 %, abcès du pouce, acétone positive : quelle orientation ?
-- Retour avec antalgiques / Soins de pédicure / Hôpital de jour dans un mois
+- Retour avec antalgiques / Contrôle à une semaine / Hôpital de jour dans un mois
 ~ Phlegmon digital et glycémies à 4 g/L : dans quel cadre le soigner ?
 
 @ r61-v71-349-05
@@ -37476,7 +37476,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Sténose tumorale de l’œsophage : quels aliments bloquent en premier ? ⇒ Solides
 ~ Quelle texture ne passe plus au début d’un cancer œsophagien ?
 ~ Il coupe sa viande de plus en plus petit : quelle texture le gêne ?
-- Glacés / Sucrés / Pâteux
+- Acides / Sucrés / Pâteux
 ~ Dysphagie organique débutante : pour quels aliments apparaît-elle ?
 
 @ r61-v71-315-02
@@ -38420,10 +38420,10 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-v71-310-29
 = Cancer masculin en France : quel rang occupe la glande qui sécrète le PSA ? ⇒ Premier
-~ Quelle place pour le carcinome prostatique parmi les tumeurs de l’homme, en nouveaux cas ?
-~ Présentation à des étudiants, histogramme des cancers masculins : quelle place pour la prostate ?
+~ Quel rang pour le carcinome prostatique parmi les tumeurs de l’homme, en nouveaux cas ?
+~ Présentation à des étudiants, histogramme des cancers masculins : quel rang pour la prostate ?
 - Huitième / Sixième / Neuvième
-~ Tumeurs de l’homme classées par fréquence : à quelle place figure la prostate ?
+~ Tumeurs de l’homme classées par fréquence : à quel rang figure la prostate ?
 
 @ r61-v71-310-30
 = Carcinome prostatique : combien de diagnostics par an dans notre pays ? ⇒ ≈ 60 000
@@ -38641,7 +38641,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Hématurie d’un ouvrier exposé aux amines aromatiques : quel secteur d’activité ? ⇒ Teinture et caoutchouc
 ~ Quelles industries ont exposé leurs ouvriers aux amines aromatiques ?
 ~ Carcinome urothélial, non-fumeur, 30 ans d’usine : quelle industrie ?
-- Carrelage et maçonnerie / Pêche et marine / Coiffure et esthétique
+- Carrelage et maçonnerie / Pêche et marine
 
 @ r61-v71-325-12
 = Éruption sous un nouvel antibiotique, lien incertain : peut-on déjà déclarer ? ⇒ Simple suspicion suffit
@@ -38676,7 +38676,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel coprescrit prévient l’effet digestif constant de l’oxycodone ?
 ~ Cancer osseux, morphine débutée hier, transit déjà lent : qu’a-t-on oublié ?
 - Diurétique / Antiagrégant / Benzodiazépine
-~ Opioïde fort au long cours : quelle coprescription d’office ?
+~ Opioïde fort au long cours : quel médicament associer d’office ?
 
 @ r61-v71-330-39
 = DFG à 20, somnolence après trois jours de morphine : quel mécanisme ? ⇒ Accumulation des métabolites actifs
@@ -38731,7 +38731,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Signaler au CRPV est un devoir légal : pour quelles professions ? ⇒ Médecins, dentistes, sages-femmes, pharmaciens
 ~ Pour quelles professions déclarer un effet indésirable est-il un devoir ?
 ~ Une infirmière et une officinale notent une urticaire : qui a l’obligation légale ?
-- Kinésithérapeutes, orthoptistes / Vétérinaires, opticiens / Juges, avocats
+- Kinésithérapeutes, orthoptistes / Vétérinaires, opticiens / Assistants sociaux
 ~ Effet indésirable constaté : quels métiers sont tenus par la loi d’avertir le CRPV ?
 
 @ r61-v71-331-24
@@ -39410,14 +39410,14 @@ x La dilution est faible ⇄ La dilution est extrême
 = Berlingots sous l’évier d’une famille avec un enfant de 18 mois : quel conseil ? ⇒ En hauteur, fermé à clé
 ~ Quel rangement évite qu’un tout-petit atteigne un produit toxique ?
 ~ Visite de prévention, déboucheur au ras du sol : que dire aux parents ?
-- Près des jouets / Sous le lit / Dans une boîte à biscuits
+- Sous le lit / Dans un bocal sans étiquette
 ~ Où placer la javel quand un enfant commence à marcher ?
 
 @ r61-v71-337-57
 = Visite d’une maison avec un enfant de 2 ans : quelle pièce sécuriser d’abord ? ⇒ Cuisine
 ~ Quelle pièce cumule brûlures et produits ménagers ?
 ~ Appel au centre antipoison un mercredi midi : dans quelle pièce était l’enfant ?
-- Balcon / Grenier / Salon
+- Grenier / Salon
 ~ Accidents domestiques toxiques avant 4 ans : dans quelle pièce surviennent-ils surtout ?
 
 @ r61-v71-337-58
@@ -40579,7 +40579,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Porteur d’une prothèse de hanche : où lire le modèle et le lot ? ⇒ Carte d’implant
 ~ Quel document permet de retrouver les patients lors d’un rappel de lot ?
 ~ Prothèse mammaire rappelée par le fabricant, elle cherche sa marque : quel document ?
-- Carte de groupe / Facture / Livret d’accueil
+- Carte de groupe / Dossier de la mairie / Livret d’accueil
 ~ Traçabilité d’une prothèse : quel document reçoit le patient ?
 
 @ r61-v71-338-29
@@ -40600,7 +40600,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Consultation de suivi d’un allergique : que lire sur son auto-injecteur ? ⇒ Date de péremption
 ~ Quelle vérification s’ajoute à celle de la limpidité du produit ?
 ~ Son kit d’urgence a deux ans, jamais ouvert : que regarder dessus ?
-- Couleur du bouchon / Code postal / Taille de l’aiguille
+- Code postal / Taille de l’aiguille
 ~ Trousse d’urgence d’un allergique : quelle mention surveiller ?
 
 @ r61-v71-338-32
@@ -40989,7 +40989,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Solvant pétrolier avalé : que penser du charbon activé ?
 
 @ r61-v71-337-78
-= Intoxication médicamenteuse vue tôt : combien de fois donner le charbon ? ⇒ Dose unique
+= Intoxication médicamenteuse vue tôt : quel schéma pour le charbon ? ⇒ Dose unique
 ~ Quel schéma suffit hors toxiques recyclés par la bile ?
 ~ Paracétamol, 45 minutes, consciente, coopérante : quel schéma ?
 - Trois jours de suite / Tous les matins / Avant les repas
@@ -41347,7 +41347,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-v71-309-24
 = Tumeur périphérique atteignant côtes et plèvre : comment est la douleur ? ⇒ Fixe et insomniante
-~ Quel caractère a une douleur pariétale tumorale demandant de la morphine ?
+~ Quelle douleur pariétale tumorale demande de la morphine ?
 ~ Il montre toujours le même point du thorax et ne dort plus : comment la qualifier ?
 - Rythmée par la marche / En éclair / Positionnelle et brève
 ~ Envahissement pariétal d’un cancer bronchique : quel type de douleur ?
@@ -41902,7 +41902,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Gaz radioactif du granite : quelles pièces mesurer en priorité ? ⇒ Sous-sol et rez-de-chaussée
 ~ Quelles pièces aérer pour réduire un gaz venu du sol ?
 ~ Maison bretonne, dosimètre à poser deux mois : dans quelles pièces ?
-- Toiture et balcon / Garage isolé / Chambre du deuxième étage
+- Garage isolé / Chambre du deuxième étage
 ~ Radon : à quels niveaux d’une maison est-il le plus concentré ?
 
 @ r61-v71-309-42
@@ -42504,7 +42504,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Alcoolique sevré, agité, terrorisé par ce qu’il aperçoit : quel type de perceptions ? ⇒ Visuelles, animales
 ~ Quelles hallucinations appelle-t-on zoopsies ?
 ~ Il écrase des insectes invisibles sur son drap, 38,5 °C : quelles hallucinations ?
-- Cénesthésiques, sexuelles / Auditives, élogieuses / Psychiques, sans objet
+- Cénesthésiques, sexuelles / Auditives, insultantes / Psychiques, sans objet
 ~ Perceptions sans objet du delirium tremens : de quelle nature sont-elles ?
 
 @ r61-v71-343-45
@@ -42525,21 +42525,21 @@ x La dilution est faible ⇄ La dilution est extrême
 = Allaitement bien installé : quel objet, au coucher, réduit la mort inattendue ? ⇒ La sucette
 ~ Quel objet est-il inutile de remettre pendant la nuit s’il tombe ?
 ~ Jeunes parents, bébé de 6 semaines : quel accessoire du coucher est protecteur ?
-- L’oreiller plat / Le cale-bébé / Le bonnet
+- L’oreiller plat / Le cale-bébé / Le tour de lit
 ~ Mort inattendue du nourrisson : quel accessoire a un effet protecteur démontré ?
 
 @ r61-v71-343-46
 = Delirium : quelles informations le patient ne parvient-il plus à garder ? ⇒ Faits récents
 ~ Quelles informations une attention défaillante empêche-t-elle d’enregistrer ?
 ~ Sa fille sort de la chambre, il demande si elle est venue : qu’oublie-t-il ?
-- Prénom de sa mère / Métier exercé / Langue maternelle
+- Gestes automatiques / Métier exercé / Langue maternelle
 ~ Mémoire d’un patient confus : que perd-il le plus nettement ?
 
 @ r61-v71-343-47
 = Première vérification devant un malade qui paraît perdu : que lui demander ? ⇒ Date et lieu
 ~ Que demander, alors que l’identité reste le plus souvent connue ?
 ~ « On est en 1985, à l’école », dit-il à 80 ans : que vient-on de tester ?
-- Adresse et téléphone / Allergies et traitements / Goûts et loisirs
+- Adresse et téléphone / Allergies et traitements / Antécédents familiaux
 ~ Désorientation temporospatiale : quelles deux questions la révèlent ?
 
 @ r61-v71-348-49
@@ -42552,7 +42552,7 @@ x La dilution est faible ⇄ La dilution est extrême
 @ r61-v71-348-50
 = Cas de SHU chez un enfant de 3 ans : quelle démarche collective ? ⇒ Signalement à Santé publique France
 ~ Quelle démarche repose sur un réseau volontaire de néphrologues pédiatres ?
-~ Trois enfants d’une même crèche dialysés en une semaine : qui prévenir, et comment ?
+~ Trois enfants d’une même crèche dialysés en une semaine : quelle démarche ?
 - Plainte au procureur / Information préoccupante / Certificat à la mairie
 ~ Repérer un aliment contaminé derrière plusieurs SHU : par quel circuit ?
 
@@ -42728,7 +42728,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Nodule découvert par hasard : quel premier réflexe évite des examens inutiles ? ⇒ Comparer aux clichés antérieurs
 ~ Quel réflexe permet de constater une stabilité de deux ans ?
 ~ Visite d’embauche, tache de 9 mm, scanner de 2020 dans un tiroir : que faire ?
-- Répéter la radio chaque semaine / Prescrire un antibiotique / Demander une IRM du rachis
+- Répéter la radio dans un mois / Prescrire un antibiotique / Demander une IRM du rachis
 ~ Opacité ronde de 1 cm sans symptôme : que demander au patient d’apporter ?
 
 @ r61-v71-334-31
@@ -43022,7 +43022,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Stade CCS maximal de l’angor : dans quelle circonstance la douleur survient-elle ? ⇒ Au repos
 ~ Quelle situation déclenche la douleur dans la classe IV canadienne ?
 ~ Il a mal en se brossant les dents et même au lit : quelle circonstance ?
-- En portant une valise / Au froid seulement / En vélo sur le plat
+- En portant une valise / Au froid seulement / En montée rapide
 ~ Classification canadienne : que signifie la gravité maximale ?
 
 @ r61-v71-304-39
@@ -43211,7 +43211,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Conflits d’intérêts : sur quel site vérifier les avantages perçus par un médecin ? ⇒ Base Transparence Santé
 ~ Loi Bertrand de 2011 : quel site public en découle ?
 ~ Conférencier enthousiaste pour un nouveau comprimé : où vérifier ses liens ?
-- Légifrance / Annuaire de l’Ordre / PubMed
+- Légifrance / PubMed
 ~ Un confrère a-t-il reçu de l’argent d’un laboratoire ? Où chercher ?
 
 @ r61-v71-337-90
@@ -44219,7 +44219,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Aménorrhée et bouffées après un cancer du sein traité : quelle prescription est contre-indiquée ? ⇒ Traitement hormonal substitutif
 ~ Bouffées après un cancer du sein : quel traitement augmente la récidive ?
 ~ 43 ans, chimiothérapie finie, sueurs nocturnes, demande « un patch d’œstrogènes » : que refuser ?
-- Gabapentine / Acupuncture / Thérapie cognitive
+- Gabapentine / Thérapie cognitive
 ~ Œstrogènes et progestérone de la ménopause : quel traitement un cancer du sein interdit-il ?
 
 @ r61-v71-350-36
@@ -44324,7 +44324,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Nourrisson après son premier œuf : quel comportement inhabituel fait craindre un choc ? ⇒ Léthargie soudaine
 ~ Bébé qui devient mou après un aliment nouveau : quel signe d’anaphylaxie ?
 ~ 8 mois, purée de cacahuète, urticaire puis tout mou dans les bras : quel signe d’alerte ?
-- Agitation joyeuse / Hoquet / Bâillements isolés
+- Faim soudaine / Hoquet / Bâillements isolés
 ~ Quel changement de vigilance chez un nourrisson annonce une anaphylaxie grave ?
 
 @ r61-v71-335-72
@@ -44959,7 +44959,7 @@ x La dilution est faible ⇄ La dilution est extrême
 
 @ r61-v71-331-51
 = Bébé de 5 mois inerte : sur quelle artère poser les doigts ? ⇒ Brachiale
-~ Face interne du bras d’un bébé : quel pouls y cherche-t-on ?
+~ Face interne du bras d’un bébé : quelle artère y cherche-t-on ?
 ~ Neuf mois, bleu, cou dodu impossible à palper : où prendre le pouls ?
 - Temporale / Poplitée / Faciale
 ~ Pouls central d’un bébé de moins d’un an : quelle artère ?
@@ -45038,7 +45038,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Hémiplégie sous apixaban : que demander à l’épouse avant de partir ? ⇒ Heure de la dernière prise
 ~ Thrombolyse possible ou non chez un patient sous dabigatran : quelle donnée du domicile ?
 ~ Boîte d’Eliquis sur la table, aphasique, sa fille présente : quelle question lui poser ?
-- Taille et pointure / Dernière consultation dentaire / Couleur des gélules
+- Taille et pointure / Dernière consultation dentaire
 ~ Rivaroxaban et déficit brutal : quel renseignement horaire recueillir ?
 
 @ r61-v71-340-84
@@ -45171,7 +45171,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Homme transfusé au bloc sans le savoir : que lui donner avant la sortie ? ⇒ Information écrite
 ~ Produits reçus et date, copie au médecin traitant : que remet-on au transfusé ?
 ~ « On m’a donné du sang ? », découvre-t-elle au moment de faire sa valise : que lui doit-on ?
-- Facture détaillée / Attestation de don / Excuse orale
+- Attestation de don / Excuse orale
 ~ Traçabilité côté patient après un culot : sous quelle forme ?
 
 @ r61-v71-329-44
@@ -46456,9 +46456,9 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Nausées simultanées de toute une famille : quel test au domicile ?
 
 @ r61-v71-348-61
-= IRA avec sodium urinaire effondré : quel mécanisme ? ⇒ Fonctionnelle
-~ Osmolarité urinaire élevée, réversible après remplissage : quel mécanisme ?
-~ Randonneuse vidée par une gastro-entérite, urines rares et foncées : quel mécanisme d’IRA ?
+= IRA avec sodium urinaire effondré : quelle origine ? ⇒ Fonctionnelle
+~ Osmolarité urinaire élevée, réversible après remplissage : quelle IRA ?
+~ Randonneuse vidée par une gastro-entérite, urines rares et foncées : quelle IRA ?
 - Vasculaire / Interstitielle / Néoplasique
 ~ Na/K urinaire inférieur à 1 au cours d’une IRA : quel type ?
 
@@ -46592,7 +46592,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Posologie, contre-indications, avis de la Transparence : quel site officiel gratuit les réunit ? ⇒ Base publique des médicaments
 ~ ANSM, HAS et Assurance maladie, RCP et notice : quel site ?
 ~ Étudiant de garde, abonnement expiré, doute sur une contre-indication : quel site ouvrir ?
-- Encyclopédie collaborative / Site du fabricant / Annuaire des professionnels
+- Encyclopédie collaborative / Site du fabricant / Transparence-Santé
 ~ Fiches officielles sur les spécialités pharmaceutiques : quel site consulter sans payer ?
 
 @ r61-v71-323-15
@@ -47362,7 +47362,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Blessé garrotté en attente d’évacuation : quelle mention écrire sur lui ? ⇒ Heure de pose
 ~ Guide la levée, transmise au chirurgien : quelle mention ?
 ~ Main arrachée, saignement stoppé par un lien serré : que transmettre au SAMU ?
-- Marque du matériel / Âge du témoin / Couleur du lien
+- Marque du matériel / Âge du témoin / Numéro de chambre
 ~ Garrot tactique sur une cuisse : quelle donnée noter au feutre ?
 
 @ r61-v71-334-53
@@ -47593,7 +47593,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quels objets personnels rendre dès le réveil pour éviter un delirium ? ⇒ Lunettes et prothèses auditives
 ~ Repères conservés, mobilisation précoce associée : quels objets rendre ?
 ~ 85 ans, hanche opérée, valise restée en salle d’attente : que lui remettre d’abord ?
-- Téléphone et chargeur / Livres et journaux / Photos et courrier
+- Téléphone et chargeur / Photos et courrier
 ~ Programme HELP à l’hôpital : quels équipements vérifier au chevet du patient âgé ?
 
 @ r61-v71-320-11
@@ -47677,14 +47677,14 @@ x La dilution est faible ⇄ La dilution est extrême
 = Carte de contrôle ABO : qui la réalise et où ? ⇒ L’infirmier au lit du patient
 ~ Juste avant la pose, identité vérifiée à voix haute : qui contrôle ?
 ~ Goutte de sang au doigt, carton, poche accrochée : qui effectue ce test ?
-- L’aide-soignant à la lingerie / Le pharmacien à l’officine / Le coursier au dépôt
+- Le brancardier au dépôt de sang / Le pharmacien à l’officine / Le coursier au dépôt
 ~ Test ABO ultime avant la transfusion : par qui, à quel endroit ?
 
 @ r61-v71-329-65
 = Refus d’un culot par un adulte lucide, hors urgence : quelle attitude ? ⇒ Respecter et tracer
 ~ Alternatives proposées, fer et EPO : quelle conduite devant un refus de sang ?
 ~ Témoin de Jéhovah, prothèse prévue dans deux mois, refuse le sang : que faire ?
-- Saisir le préfet / Mentir sur la poche / Exiger un avis religieux
+- Saisir le préfet / Mentir sur la poche / Obtenir l’accord de la famille
 ~ Choix éclairé d’un patient opposé au sang : quelle obligation du médecin ?
 
 @ r61-v71-329-66
@@ -47999,7 +47999,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Se protéger du soleil : quelle mesure passe avant l’écran solaire ? ⇒ Vêtements et ombre
 ~ Chapeau, lunettes, éviter le milieu de journée : quelle mesure en premier ?
 ~ Bébé de 8 mois à la plage, parents tube en main : quelle première protection ?
-- Huile solaire / Eau thermale / Cure de vitamine D
+- Huile solaire / Gélules de carotène / Cure de vitamine D
 ~ Photoprotection : quels moyens simples viennent en tête ?
 
 @ r61-v71-302-38
@@ -48097,7 +48097,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Prescription en dehors de l’autorisation : quelles obligations écrites et orales ? ⇒ Motiver dans le dossier, informer
 ~ « Prescription hors AMM », non remboursé parfois : quelle obligation ?
 ~ Baclofène, indication non prévue au Vidal, patient d’accord : que consigner et faire ?
-- Demander un rescrit, attendre / Saisir l’Ordre, patienter / Changer le nom, dater
+- Demander un rescrit, attendre / Saisir l’Ordre, patienter / Prévenir le maire, dater
 ~ Hors AMM décidé : quelles formalités envers le malade ?
 
 @ r61-v71-330-109
@@ -48129,7 +48129,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Diurétique de l’anse en intraveineux : au bout de combien de temps agit-il ?
 
 @ r61-v71-330-113
-= Forte dose de furosémide poussée en deux minutes : quel sens menace-t-elle ? ⇒ Auditive
+= Forte dose de furosémide poussée en deux minutes : quelle fonction menace-t-elle ? ⇒ Auditive
 ~ Acouphènes, aminoside associé : quelle toxicité du furosémide ?
 ~ Dialysé, 500 mg en bolus, bourdonnements puis surdité : quelle toxicité ?
 - Cutanée / Pulmonaire / Osseuse
@@ -48258,7 +48258,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Malaises répétés à 80 ans : quel document demander à la famille ? ⇒ Ordonnance
 ~ Antihypertenseurs, alphabloquants, doses récentes : quel document ?
 ~ 83 ans, tombe en se levant, sept boîtes sur la table : quel papier lire ?
-- Relevé de retraite / Certificat de naissance / Facture
+- Relevé de retraite / Certificat de naissance
 ~ Bilan d’un malaise du sujet âgé : quel écrit apporte la clé ?
 
 @ r61-v71-342-77
@@ -48286,7 +48286,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Perte de connaissance avec secousses : quelle donnée d’après-coup fait la différence ? ⇒ Durée de la confusion
 ~ Plusieurs minutes : crise, quelques secondes : syncope : quelle donnée ?
 ~ Secousses dans la file d’attente, puis réponses incohérentes un quart d’heure : que mesure-t-on ?
-- Taille du témoin / Goût dans la bouche / Position des chaussures
+- Taille du témoin / Goût dans la bouche / Couleur du visage au réveil
 ~ Crise ou syncope : quelle information sur le réveil demander ?
 
 @ r61-v71-347-17
@@ -48370,7 +48370,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Conseils de sécurité domestique : à quel stade du développement les donner ? ⇒ Avant la marche
 ~ Consultation des 9 mois, exploration à venir : à quel moment conseiller ?
 ~ Il se met debout contre le canapé : quel stade impose de tout ranger ?
-- Avant l’écriture / Avant le vélo / Avant la première dent
+- Avant l’écriture / Avant l’entrée à l’école / Avant la première dent
 ~ Produits ménagers et nourrisson : quand sensibiliser la famille ?
 
 @ r61-v71-337-139
@@ -48720,7 +48720,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Malaise vagal : quelle erreur éviter devant le patient au sol ? ⇒ Remettre vite debout
 ~ Récidive, position allongée : quelle erreur ?
 ~ Les collègues l’assoient aussitôt, il retombe : quelle faute ont-ils faite ?
-- Appeler son nom / Compter son pouls / Chercher une plaie
+- Compter son pouls / Chercher une plaie
 ~ Entourage d’une syncope réflexe : quel geste provoque une rechute ?
 
 @ r61-v71-342-82
@@ -48860,7 +48860,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = AVC de la femme jeune : quel trio de facteurs de risque est explosif ? ⇒ Pilule, tabac et migraine
 ~ Œstrogènes, contre-indication : quel trio dangereux ?
 ~ 28 ans, scotome scintillant, un paquet par jour, elle veut une contraception : quel trio éviter ?
-- Laitage, soleil et vitamines / Vitamine C, zinc et thé / Alcool, théine et voyage
+- Laitage, soleil et vitamines / Asthme, allergie et anémie / Alcool, théine et voyage
 ~ AVC avant 40 ans : quels trois éléments de l’interrogatoire se multiplient ?
 
 @ r61-v71-342-84
@@ -49182,7 +49182,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Syncope vasovagale : quel stimulus peut la déclencher ? ⇒ Une douleur intense
 ~ Émotion, station debout prolongée : quel autre stimulus ?
 ~ Orteil cogné contre le lit, il pâlit, transpire et tombe : quel stimulus en cause ?
-- Une odeur neutre / Une musique calme / Un bain tiède
+- Une odeur neutre / Une marche lente / Un bain tiède
 ~ Prise de sang, porte refermée sur les doigts : quel facteur commun au malaise ?
 
 @ r61-v71-342-86
@@ -49686,7 +49686,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Coupe coronale, sinus maxillaire, opacité arrondie au plafond : quel nom imagé ? ⇒ La goutte pendante
 ~ Graisse orbitaire, plancher : quelle image ?
 ~ Balle de squash dans l’œil, diplopie, une « bulle » sous l’orbite au scanner : quel nom ?
-- Le verre à bordeaux / La tête de clou / La queue de radis
+- Le nid d’abeilles / La tête de clou / La queue de radis
 ~ Hernie du contenu de l’orbite : quel aspect a-t-elle au scanner ?
 
 @ r61-v71-331-71
@@ -49697,7 +49697,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Troisième minute sans pouls, secours en route : que faire de ses mains ?
 
 @ r61-v71-331-72
-= Fibrillation ventriculaire d’un enfant de 6 ans : après combien de chocs l’amiodarone ? ⇒ Après le troisième choc
+= Fibrillation ventriculaire d’un enfant de 6 ans : à quel moment l’amiodarone ? ⇒ Après le troisième choc
 ~ 5 mg/kg, adrénaline au même moment : quel moment ?
 ~ Deux décharges de 4 J/kg sans succès : quand la seringue antiarythmique partira-t-elle ?
 - Après le sixième choc / Après le huitième choc / Dès la reprise du pouls
@@ -49833,7 +49833,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Vertiges au saut du lit à 80 ans : quel conseil donner ? ⇒ Un lever en plusieurs temps
 ~ Assis au bord du lit, contention : quel conseil ?
 ~ Tension qui perd 35 mmHg debout, chute la nuit : que lui apprendre ?
-- Un repas copieux au lit / Un verre de vin / Une marche yeux fermés
+- Un lever rapide / Un verre de vin / Une restriction en eau
 ~ Hypotension orthostatique : quel conseil pour passer du lit au fauteuil ?
 
 @ r61-v71-344-59
@@ -50611,7 +50611,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Conversion périphérique, densitométrie initiale : quelles patientes ?
 ~ 61 ans et 38 ans, même tumeur hormonosensible, deux ordonnances : à qui le létrozole ?
 - Aux femmes qui allaitent / Aux porteuses de prothèse / Aux moins de 30 ans
-~ Bloquer la synthèse d’œstrogènes dans la graisse : chez qui cela suffit-il ?
+~ Bloquer la synthèse d’œstrogènes dans la graisse : à qui cela suffit-il ?
 
 @ r61-v71-312-154
 = Radiothérapie du cancer du sein : de quoi dépend-elle après mastectomie ? ⇒ Des facteurs de risque
@@ -51807,7 +51807,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Cancer du sein : quel traitement de la ménopause accroît le risque avec les années ? ⇒ Le traitement hormonal
 ~ Œstroprogestatif surtout, réévaluer chaque année : quel traitement ?
 ~ 58 ans, patch et comprimé depuis neuf ans pour des bouffées de chaleur : quel facteur ?
-- La phytothérapie / Le magnésium / La paroxétine
+- Le magnésium / La paroxétine
 ~ Cancer du sein à 62 ans, bouffées de chaleur traitées dix ans : quel facteur ?
 
 @ r61-v71-312-162
@@ -51972,11 +51972,11 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Cœur d’un petit arrêté par asphyxie : quel geste passe avant le massage ?
 
 @ r61-v71-331-81
-= Enfant en arrêt cardiaque : quel accès vasculaire poser après un échec veineux d’une minute ? ⇒ Intra-osseuse
+= Enfant en arrêt cardiaque : quelle voie poser après une minute d’échec veineux ? ⇒ Intra-osseuse
 ~ Tibia proximal, Adrénaline 10 µg/kg : quelle voie ?
 ~ 18 mois, bras potelés, deux ponctions ratées, massage en cours : par où passer l’adrénaline ?
 - Intranasale / Sublinguale / Épidurale
-~ Quel abord se fait à la perceuse, sous la tubérosité tibiale ?
+~ Quelle voie se pose à la perceuse, sous la tubérosité tibiale ?
 
 @ r61-v71-331-82
 = DAE adulte sur un enfant de 2 ans : comment placer les électrodes ? ⇒ Antéropostérieure
@@ -52031,7 +52031,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Sirop pédiatrique : quel dispositif garantit la bonne dose à la maison ? ⇒ Pipette doseuse
 ~ Propre à chaque médicament, graduée en kg ou en mL : quel dispositif ?
 ~ Paracétamol donné à la petite cuillère, enfant de 9 kg : quel outil recommander ?
-- Seringue à insuline / Biberon / Gobelet
+- Seringue à insuline / Biberon / Cuillère à soupe
 ~ Pourquoi ne jamais jeter le petit accessoire gradué rangé dans la boîte d’un sirop ?
 
 @ r61-v71-331-83
@@ -52177,7 +52177,7 @@ x La dilution est faible ⇄ La dilution est extrême
 @ r61-v71-342-113
 = Syncope avec bloc auriculoventriculaire complet : quel avis demander tout de suite ? ⇒ Avis cardiologique
 ~ Stimulation cardiaque, scope : quel avis ?
-~ Pouls à 28, deux chutes ce matin, ondes P bloquées : qui appeler ?
+~ Pouls à 28, deux chutes ce matin, ondes P bloquées : quel avis urgent ?
 - Avis psychiatrique / Avis gériatrique / Avis rhumatologique
 ~ Malaise sans prodrome, ECG avec dissociation P et QRS : quel spécialiste en urgence ?
 

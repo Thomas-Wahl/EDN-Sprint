@@ -1701,7 +1701,7 @@ C(Carte("v71-213-62", "213-01", "signes", "Vite ou lentement", "unique", 2,
     ["Terrain aussi", "Adaptation du 2,3-DPG"],
     "Facteur",
     "Une baisse lente laisse le temps de s’adapter.",
-    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Rapidité d’installation", "Groupe sanguin", "Couleur de peau", "Heure du prélèvement")))
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Rapidité d’installation", "Groupe sanguin", "Poids du patient", "Heure du prélèvement")))
 C(Carte("v71-213-63", "213-10", "biologie", "Un dosage à déclarer", "unique", 2,
     "Quel dosage sanguin de l’enfant est à déclaration obligatoire dès 50 µg/L ?",
     ["Plombémie"],

@@ -49,7 +49,7 @@ C(Carte("tlms-evaluation", "17-06", "methodologie", "Évaluation de la télémé
     ["Économie", "Usagers"],
     "Multidimensionnelle",
     "Évaluation (HAS, modèle MAST) : impact clinique et de santé publique (qualité des soins, morbidité, hospitalisations évitées), accès aux soins, organisation et pratiques professionnelles, aspects économiques (coût-efficacité, transports évités), satisfaction et acceptabilité des patients et des professionnels, sécurité (incidents, données), aspects éthiques et juridiques. Méthodes : indicateurs de suivi, études comparatives, essais randomisés quand c’est possible.",
-    HAS, saisie=multiple("+Impact clinique", "+Efficience économique", "+Satisfaction des patients", "+Sécurité des données", "Nombre de connexions au site web", "Couleur de l’interface")))
+    HAS, saisie=multiple("+Impact clinique", "+Efficience économique", "+Satisfaction des patients", "+Sécurité des données", "Nombre de connexions au site web", "Taille de l’écran")))
 
 # Reprise de l’historique des anciennes cartes de l’item.
 HISTORIQUE = {

@@ -2533,7 +2533,7 @@ C(Carte("v71-247-36", "247-06", "prises-en-charge", "Tous les deux ans si tout v
     "La grossesse et la puberté imposent un suivi serré.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Tous les 1 à 2 ans", "Tous les 2 mois", "Tous les 5 ans", "Une fois dans la vie")))
 C(Carte("v71-247-37", "247-06", "prises-en-charge", "Le rendez-vous du rein", "unique", 1,
-    "DT2 sans atteinte rénale : quelle périodicité pour DFG et microalbuminurie ?",
+    "DT2 sans atteinte rénale : quel rythme pour DFG et microalbuminurie ?",
     ["Annuel"],
     ["Échantillon d’urines", "Dès le diagnostic"],
     "Périodicité",

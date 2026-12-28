@@ -628,7 +628,7 @@ C(Carte("v71-160-14", "160-02", "sante-publique", "Un service national en moins"
     ["Service militaire", "Médecine du travail"],
     "Raison",
     "L’armée et le travail ont fait vacciner les hommes.",
-    ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Moins de rappels que les hommes", "Peau plus fine après la ménopause", "Jardinage réservé aux veuves", "Anticorps détruits par les œstrogènes")))
+    ("CMIT · E. Pilly, ECN Pilly, item 160", "https://www.infectiologie.com"), saisie=unique("+Moins de rappels que les hommes", "Peau plus fine après la ménopause", "Réponse vaccinale plus faible", "Anticorps détruits par les œstrogènes")))
 C(Carte("v71-160-15", "160-04", "maladies", "La plaie de jardin", "unique", 1,
     "Plaie souillée de terre, rappels oubliés depuis trente ans : quelle infection craindre ?",
     ["Tétanos"],

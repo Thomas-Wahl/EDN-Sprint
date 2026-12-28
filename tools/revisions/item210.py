@@ -512,7 +512,7 @@ C(Carte("v71-210-02", "210-02", "imagerie", "Silicose", "unique", 7,
     ["Tailleur de pierre", "Liseré périphérique"],
     "Aspect",
     "Seul le pourtour du ganglion se calcifie. On peut aussi le voir dans la sarcoïdose.",
-    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Calcifications en coquille d’œuf", "Nécrose centrale", "Aspect en gâteau", "Cavitation")))
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Calcifications en coquille d’œuf", "Nécrose centrale", "Ganglions tous mous", "Cavitation")))
 C(Carte("v71-210-03", "210-02", "sante-publique", "Interroger le métier", "unique", 3,
     "Fibrose pulmonaire d’un retraité : quel élément du passé reconstituer ?",
     ["Exposition professionnelle"],
@@ -645,7 +645,7 @@ C(Carte("v71-210-21", "210-04", "medicaments", "Le site qui recense les poumons 
     ["Service de Dijon", "Classement par molécule"],
     "Site",
     "Il est tenu par une équipe de Dijon.",
-    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Pneumotox", "Orphanet", "Le CRAT", "Theriaque pédiatrique")))
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Pneumotox", "Orphanet", "Le CRAT", "ClinicalTrials.gov")))
 C(Carte("v71-210-22", "210-04", "maladies", "Ne pas confondre avec une fibrose", "unique", 2,
     "Verre dépoli diffus, hypoxémie et tacrolimus : quelle infection opportuniste ?",
     ["Pneumocystose"],

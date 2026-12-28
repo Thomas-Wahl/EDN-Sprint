@@ -389,7 +389,7 @@ C(Carte("marc-a3-int1", "109-01", "signes", "Trouble de la marche : interrogatoi
     ["Démarche", "Chute"],
     "Interrogatoire",
     "Interrogatoire : mode d’installation, ancienneté, périmètre de marche, douleur (claudication artérielle douloureuse, radiculaire canalaire), médicaments, chutes et peur de tomber, signes associés, retentissement sur l’autonomie.",
-    CEN, saisie=multiple("+Périmètre de marche", "+Peur de tomber", "+Médicaments", "Groupe sanguin", "Pointure des chaussures")))
+    CEN, saisie=multiple("+Périmètre de marche", "+Peur de tomber", "+Médicaments", "Groupe sanguin", "Âge des premiers pas")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("marc-c3-ex1", "109-02", "signes", "Marche : épreuves de l’examen", "multiple", 2,
@@ -453,7 +453,7 @@ C(Carte("marc-h3-int1", "109-01", "signes", "Trouble de la marche : interrogatoi
     ["Marche", "Interrogatoire"],
     "Interrogatoire",
     "Interrogatoire devant un trouble de la marche : mode d’installation (brutal, progressif), ancienneté, douleur (claudication artérielle douloureuse, claudication radiculaire canalaire), chutes, retentissement sur l’autonomie, médicaments ; évoquer compression médullaire, cause vasculaire ou neurodégénérative.",
-    CEN, saisie=multiple("+Mode d’installation", "+Retentissement sur l’autonomie", "+Claudication douloureuse", "Groupe sanguin", "Couleur des yeux")))
+    CEN, saisie=multiple("+Mode d’installation", "+Retentissement sur l’autonomie", "+Claudication douloureuse", "Groupe sanguin", "Rang dans la fratrie")))
 
 # --- couverture 2026-12 (vague 41) ---
 C(Carte("marc-i3-ast1", "109-06", "signes", "Astasie-abasie", "truefalse", 3,
@@ -494,7 +494,7 @@ C(Carte("marc-n3-int1", "109-01", "signes", "Trouble de la marche : interrogatoi
     ["Marche", "Anamnèse"],
     "Interrogatoire",
     "Interrogatoire : ancienneté et mode d’installation (brutal : cause vasculaire ; progressif : tumoral, neurodégénératif), périmètre de marche, douleur (claudication artérielle douloureuse ou radiculaire canalaire ; claudication médullaire indolore : évoquer compression médullaire), chutes, troubles sphinctériens, médicaments (neuroleptiques, sédatifs), alcool, antécédents.",
-    CEN, saisie=multiple("+Mode d’installation", "+Périmètre de marche", "+Troubles sphinctériens", "+Médicaments psychotropes", "Groupe sanguin", "Couleur des cheveux")))
+    CEN, saisie=multiple("+Mode d’installation", "+Périmètre de marche", "+Troubles sphinctériens", "+Médicaments psychotropes", "Groupe sanguin", "Statut vaccinal")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-109-01", "109-03", "signes", "Équilibre et marche", "unique", 7,

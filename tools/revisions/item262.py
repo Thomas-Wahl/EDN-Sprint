@@ -300,7 +300,7 @@ C(Carte("v70-262-07", "262-02", "biologie", "Néphrite interstitielle", "unique"
     ["Polyurie, nycturie", "Médullaire lésée"],
     "Biologie",
     "L’anémie est précoce et l’HTA tardive.",
-    ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Pouvoir de concentration", "Couleur", "Odeur", "Acidité totale")))
+    ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Pouvoir de concentration", "Pouvoir oxydant", "Odeur", "Acidité totale")))
 C(Carte("v70-262-08", "262-03", "mecanismes", "Néphrite interstitielle", "unique", 7,
     "Quelle maladie systémique à granulomes donne une néphrite interstitielle ?",
     ["Sarcoïdose"],

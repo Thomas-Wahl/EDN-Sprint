@@ -131,7 +131,7 @@ C(Carte("amen-w-dem2", "042-03", "signes", "Démarche devant une aménorrhée", 
     ["Puberté", "Tanner", "Imprégnation œstrogénique"],
     "Caractères sexuels secondaires",
     "Aménorrhée primaire : apprécier le développement pubertaire (seins, pilosité). Seins présents = cause anatomique (utérus, vagin) ou insensibilité aux androgènes ; absents = hypogonadisme haut ou bas.",
-    COLL, saisie=unique("+Développement des seins", "Taille des mains", "Couleur des cheveux", "Mesure de la pression artérielle au bras gauche")))
+    COLL, saisie=unique("+Développement des seins", "Taille des mains", "Poids de naissance", "Mesure de la pression artérielle au bras gauche")))
 C(Carte("amen-w-def1", "042-01", "seuils", "Définition de l’aménorrhée", "single", 6,
     "Aménorrhée primaire : âge limite sans règles retenu ?",
     ["15 ans"],

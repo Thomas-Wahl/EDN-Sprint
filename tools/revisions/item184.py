@@ -883,7 +883,7 @@ C(Carte("v71-184-38", "184-05", "sante-publique", "Trois volets utiles", "unique
     ["Remise par l’employeur", "Soins à 100 %"],
     "Intérêt",
     "Elle est remise par l’employeur ou la caisse.",
-    ("Assurance maladie · Accident du travail, accident de trajet, maladie professionnelle : démarches", "https://www.ameli.fr"), saisie=unique("+Éviter l’avance de frais", "Toucher son salaire en avance", "Prolonger seul son arrêt", "Choisir son taux d’incapacité")))
+    ("Assurance maladie · Accident du travail, accident de trajet, maladie professionnelle : démarches", "https://www.ameli.fr"), saisie=unique("+Éviter l’avance de frais", "Obtenir un arrêt de travail", "Prolonger seul son arrêt", "Choisir son taux d’incapacité")))
 C(Carte("v71-184-39", "184-05", "sante-publique", "Le dossier n’est pas clos", "unique", 2,
     "Séquelle d’accident du travail aggravée sans nouveau choc : quel document établir ?",
     ["Certificat de rechute"],

@@ -287,7 +287,7 @@ C(Carte("v71-068-11", "068-02", "signes", "Toujours prêt à se disputer", "uniq
     ["Défi", "Au moins 6 mois"],
     "Attitude",
     "L’humeur est colérique, sans violation grave des droits d’autrui.",
-    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Un comportement querelleur", "Un mutisme sélectif", "Une indifférence affective", "Une obéissance excessive")))
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Un comportement querelleur", "Un mutisme sélectif", "Une indifférence affective", "Une peur envahissante")))
 C(Carte("v71-068-12", "068-04", "signes", "Avant dix ans, sans remords", "unique", 7,
     "Trouble des conduites grave : quel acte précoce inquiète le plus ?",
     ["Cruauté envers les animaux"],

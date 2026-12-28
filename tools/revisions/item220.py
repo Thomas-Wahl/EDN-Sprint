@@ -400,7 +400,7 @@ C(Carte("adp-c3-schema1", "220-03", "signes", "Adénopathie : description", "mul
     ["Ganglion", "Examen"],
     "Description",
     "Description d’une adénopathie : siège, taille (> 1 cm, > 1,5 cm inguinal), consistance, mobilité, sensibilité, signes inflammatoires, fistulisation ; examen de toutes les aires et des organes lymphoïdes ; schéma daté.",
-    HEMA, saisie=multiple("+Taille", "+Consistance", "+Mobilité", "Couleur des ongles", "Groupe sanguin")))
+    HEMA, saisie=multiple("+Taille", "+Consistance", "+Mobilité", "Forme des ongles", "Groupe sanguin")))
 C(Carte("adp-c3-kaw1", "220-08", "etiologies", "Adénopathie de l’enfant : Kawasaki", "unique", 3,
     "Enfant, fièvre > 5 jours, adénopathie cervicale, conjonctivite : diagnostic ?",
     ["Maladie de Kawasaki"],
@@ -671,7 +671,7 @@ C(Carte("v71-220-04", "220-09", "imagerie", "Aiguille insuffisante", "unique", 6
     ["Biopsie-exérèse", "Pièce fraîche"],
     "Manque",
     "On garde le ganglion entier, une partie fraîche, sans formol.",
-    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Architecture ganglionnaire", "Couleur du pus", "Cellules sanguines", "Résultat rapide")))
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Architecture ganglionnaire", "Taille du ganglion", "Cellules sanguines", "Résultat rapide")))
 C(Carte("v71-220-05", "220-01", "signes", "Boule médiane", "unique", 4,
     "Quelle masse médiane du cou suit la langue quand on la tire ?",
     ["Kyste thyréoglosse"],

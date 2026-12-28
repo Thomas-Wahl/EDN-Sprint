@@ -271,7 +271,7 @@ C(Carte("gn-w-decl-droits", "023-06", "sante-publique", "Déclaration de grosses
     ["Assurance maladie", "CAF", "Prestations"],
     "Protection sociale",
     "La déclaration de grossesse, faite par le médecin ou la sage-femme avant 14 SA, ouvre les droits à l’assurance maternité et aux prestations familiales.",
-    AMELI, saisie=unique("+Ouverture des droits", "Choix du prénom", "Inscription à la crèche", "Autorisation de travail de nuit pour la future mère")))
+    AMELI, saisie=unique("+Ouverture des droits", "Dépistage de la trisomie 21", "Inscription à la crèche", "Autorisation de travail de nuit pour la future mère")))
 C(Carte("gn-w-echo-22", "023-12", "imagerie", "Échographies obstétricales", "single", 6,
     "Échographie de 22 SA : objectif principal ?",
     ["Morphologie fœtale"],
@@ -1024,7 +1024,7 @@ C(Carte("v70-023-23", "023-19", "sante-publique", "Violences obstétricales", "u
     ["Information claire", "Loi de 2002"],
     "Santé publique",
     "Examen vaginal compris.",
-    ("Haut Conseil à l’égalité 2018 · Actes sexistes durant le suivi gynécologique et obstétrical", "https://www.haut-conseil-egalite.gouv.fr"), saisie=unique("+Consentement", "Signature du père", "Accord du cadre", "Devis")))
+    ("Haut Conseil à l’égalité 2018 · Actes sexistes durant le suivi gynécologique et obstétrical", "https://www.haut-conseil-egalite.gouv.fr"), saisie=unique("+Consentement", "Accord du père", "Accord du cadre", "Devis")))
 
 # --- questions nouvelles v70, lot 10 ---
 C(Carte("v70-023-24", "023-01", "mecanismes", "Grossesse", "unique", 7,
@@ -1287,7 +1287,7 @@ C(Carte("v71-023-34", "023-09", "sante-publique", "Une signature avant le diagno
     ["Information préalable tracée", "Conservé avec le résultat"],
     "Document",
     "L’information préalable est elle aussi tracée au dossier.",
-    ("HAS 2017 · Dépistage de la trisomie 21 par ADN libre circulant", "https://www.has-sante.fr"), saisie=unique("+Un consentement écrit", "Un accord du conjoint", "Une ordonnance du généraliste", "Un certificat de mariage")))
+    ("HAS 2017 · Dépistage de la trisomie 21 par ADN libre circulant", "https://www.has-sante.fr"), saisie=unique("+Un consentement écrit", "Un accord du conjoint", "Une ordonnance du généraliste", "Une autorisation du tribunal")))
 C(Carte("v71-023-35", "023-15", "biologie", "Des démangeaisons qui inquiètent l’obstétricien", "unique", 1,
     "Paumes et plantes qui grattent la nuit à 33 SA, peau saine : quel dosage ?",
     ["Acides biliaires"],

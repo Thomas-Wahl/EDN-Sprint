@@ -993,7 +993,7 @@ C(Carte("v70-343-35", "343-03", "signes", "Confusion", "unique", 7,
     ["Temps perdu avant l’espace", "Identité conservée longtemps"],
     "Sémiologie",
     "Reposer la question plus tard.",
-    ("Confusion Assessment Method (Inouye 1990)", "https://doi.org/10.7326/0003-4819-113-12-941"), saisie=unique("+Date et lieu", "Capitale du pays", "Table de multiplication", "Nom des ministres")))
+    ("Confusion Assessment Method (Inouye 1990)", "https://doi.org/10.7326/0003-4819-113-12-941"), saisie=unique("+Date et lieu", "Capitale du pays", "Table de multiplication", "Dates d’événements historiques")))
 C(Carte("v70-343-36", "343-04", "signes", "Confusion", "unique", 7,
     "Confusion hyperactive : quel risque cardiovasculaire ou métabolique de l’agitation ?",
     ["Rhabdomyolyse"],
@@ -1487,7 +1487,7 @@ C(Carte("v71-343-58", "343-10", "prises-en-charge", "Entendre pour comprendre", 
     ["Lunettes aussi", "Privation sensorielle"],
     "Appareillage",
     "Les lunettes comptent autant.",
-    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Prothèses auditives", "Montre connectée", "Chaussures", "Téléphone")))
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Prothèses auditives", "Montre connectée", "Montre", "Téléphone")))
 C(Carte("v71-343-59", "343-07", "etiologies", "Soulagé en cinq minutes", "unique", 1,
     "Vieil homme soudain agité, matité sus-pubienne : quelle cause chercher ?",
     ["Rétention aiguë d’urine"],
@@ -1522,7 +1522,7 @@ C(Carte("v71-343-63", "343-07", "prises-en-charge", "Au chevet dès le réveil",
     ["Repères conservés", "Mobilisation précoce associée"],
     "Objets",
     "Une horloge et la visite des proches aident aussi.",
-    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Lunettes et prothèses auditives", "Clés et papiers", "Bijoux et portefeuille", "Vêtements et chaussures")))
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Lunettes et prothèses auditives", "Clés et papiers", "Livres et radio", "Canne et bas de contention")))
 C(Carte("v71-343-64", "343-06", "signes", "Un thermomètre utile", "unique", 6,
     "Confusion aiguë aux urgences : que fait chercher la fièvre ?",
     ["Une infection neuroméningée"],

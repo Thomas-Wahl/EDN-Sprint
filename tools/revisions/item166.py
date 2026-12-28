@@ -822,7 +822,7 @@ C(Carte("v71-166-20", "166-04", "signes", "Cloué au lit", "unique", 1,
     ["Début brutal", "Myalgies"],
     "Argument",
     "Elle peut durer plusieurs semaines.",
-    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Une asthénie intense", "Une agitation joyeuse", "Un appétit augmenté", "Une soif vive")))
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Une asthénie intense", "Une prostration avec purpura", "Un appétit augmenté", "Une soif vive")))
 C(Carte("v71-166-21", "166-04", "signes", "Ça ne crache pas", "unique", 2,
     "Diagnostic de la grippe : quelle toux n’est pas caractéristique ?",
     ["Grasse et productive"],

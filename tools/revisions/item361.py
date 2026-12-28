@@ -996,7 +996,7 @@ C(Carte("v70-361-18", "361-04", "signes", "Bursite", "unique", 6,
     ["Appui à genoux", "Tableau 57"],
     "Sémiologie",
     "Genouillères en prévention.",
-    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Carreleur", "Pianiste", "Coiffeur", "Chauffeur")))
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Carreleur", "Facteur", "Coiffeur", "Chauffeur")))
 C(Carte("v70-361-19", "361-13", "imagerie", "Pathologie de l’épaule", "unique", 7,
     "Rupture de la coiffe : quel examen avant la chirurgie ?",
     ["IRM ou arthroscanner"],

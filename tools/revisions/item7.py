@@ -495,7 +495,7 @@ C(Carte("v70-007-07", "007-08", "mecanismes", "Éthique", "unique", 5,
     "Autos (soi) et nomos (loi).",
     ("Collège des enseignants de médecine légale et de santé publique · Item 7, droits du patient", "https://www.uness.fr"), saisie=unique("+Se donner sa propre loi", "Vivre sans aide extérieure", "Se soigner soi-même", "Obéir au groupe")))
 C(Carte("v70-007-08", "007-09", "prises-en-charge", "Refus de soins", "unique", 4,
-    "Refus d’un traitement vital : combien de temps laisser avant la confirmation ?",
+    "Refus d’un traitement vital : quel délai avant la confirmation ?",
     ["Délai raisonnable"],
     ["Réitération", "Second avis possible"],
     "Prise en charge",

@@ -803,7 +803,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Méningite à pneumocoque guérie : séquelle sensorielle la plus fréquente ? ⇒ Surdité
 ~ Quel sens contrôler après une méningite de l’enfant ?
 ~ Séquelle à dépister en 2 semaines après une méningite bactérienne ?
-- Perte du goût / Daltonisme / Ataxie sensitive
+- Perte du goût / Perte de la sensibilité / Ataxie sensitive
 
 @ r61-v70-151-10
 = Méningite et peau marbrée, temps de recoloration à 5 secondes : que signale-t-on ? ⇒ Choc débutant
@@ -1107,7 +1107,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Méningocoque : quelle bouche-à-bouche est une situation de contact ? ⇒ Baiser intime
 ~ Quel geste affectif expose à la contamination ?
 ~ Lycéen hospitalisé, liste des contacts : lequel de ces gestes compte ?
-- Même bus scolaire / Salut de loin / Piscine
+- Même bus scolaire / Verre posé sur la même table / Piscine
 ~ Méningocoque : bise, poignée de main ou autre, quel contact compte ?
 
 @ r61-v70-151-55
@@ -1380,7 +1380,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 @ r61-ei-embole-cerebral
 = Localisation embolique de l’endocardite qui est la deuxième cause de décès ? ⇒ Cérébrale
 ~ Endocardite : quelle localisation d’embole tue le plus ?
-~ Endocardite et hémiplégie brutale : quel territoire d’embolie ?
+~ Endocardite et hémiplégie brutale : quelle embolie ?
 ~ Quelle embolie systémique est la plus redoutée dans l’endocardite gauche ?
 - Fémorale / Rétinienne / Coronaire
 
@@ -1782,9 +1782,9 @@ x Toute fièvre se traite d’abord par antibiotique ⇄ Toute fièvre fait d’
 
 @ r61-ei-v2-groupe-a
 = Classe ces cardiopathies selon le risque d’endocardite. ⇒ Haut risque : prothèse, antécédent d’EI
-~ Quels cardiaques risquent le plus une endocardite ?
+~ Cœur malade et endocardite : risque élevé, ou moindre ?
 ~ Endocardite : trie les cardiopathies selon le risque.
-~ Avant une extraction dentaire : quels cœurs mettre dans le groupe à haut risque ?
+~ Avant une extraction dentaire : cœur à haut risque, ou non ?
 
 @ r61-ei-v2-hemoc-modalites
 = Hémocultures en cas de suspicion d’endocardite : vrai ou faux ? ⇒ 3 paires avant antibiotique, même sans fièvre
@@ -1885,11 +1885,11 @@ x Un piercing est sans risque ⇄ Un piercing peut faire entrer un germe
 
 @ r61-ei-w-embol
 = Endocardite mitrale : localisation embolique la plus fréquente et grave ? ⇒ Cérébrale
-~ Endocardite mitrale : quel organe est le plus menacé par les emboles ?
+~ Endocardite mitrale : quelle embolie menace le plus ?
 ~ Emboles d’une valve mitrale infectée : où sont-ils les plus graves ?
 - Rétinienne / Cutanée
 ~ Végétation mitrale de 15 mm : quelle migration embolique redoute-t-on le plus ?
-~ Valve mitrale infectée : vers quel territoire un fragment ferait-il le plus de dégâts ?
+~ Valve mitrale infectée : quelle embolie ferait le plus de dégâts ?
 
 @ r61-ei-w-germes-levure
 = Agents des endocardites infectieuses : vrai ou faux ? ⇒ Candida : terrain à risque, matériel
@@ -2056,7 +2056,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 @ r61-v69-152-03
 = Endocardite traitée : jusqu’à quand répéter les hémocultures ? ⇒ Jusqu’à leur négativation
 ~ Antibiotique adapté commencé : jusqu’à quand prélever des hémocultures ?
-~ Endocardite sous traitement : pendant combien de temps refaire des hémocultures ?
+~ Endocardite sous traitement : jusqu’à quand refaire des hémocultures ?
 - Jusqu’à l’apyrexie seule / Jusqu’à la sortie / Jusqu’au relais oral
 ~ Valve infectée, traitement débuté mardi : quand cesser de piquer pour hémocultures ?
 
@@ -2230,7 +2230,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 ~ Suspicion d’endocardite grave : comment administrer l’antibiotique ?
 ~ Quelle voie garantit des concentrations suffisantes dans une végétation ?
 - Sous-cutanée / Rectale / Intrathécale
-~ Hémocultures prélevées, valve infectée : par quel accès donner les antibiotiques ?
+~ Hémocultures prélevées, valve infectée : par quelle voie donner les antibiotiques ?
 
 @ r61-v70-152-25
 = Prothèse posée il y a 3 ans, endocardite : traitement probabiliste ? ⇒ Comme une valve native
@@ -2633,10 +2633,10 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 
 @ r61-prov-n-sur2
 = Porteur de prothèse valvulaire : consultation dentaire ? ⇒ Semestrielle
-~ Prothèse valvulaire : à quel rythme voir le dentiste ?
-~ Porteur de valve : combien de visites dentaires ?
+~ Prothèse valvulaire : quelle périodicité pour la visite dentaire ?
+~ Porteur de valve : à quel rythme voir le dentiste ?
 - Mensuelle / Tous les trois ans
-~ Valve mécanique : tous les combien contrôler les dents ?
+~ Valve mécanique : quelle périodicité pour le contrôle des dents ?
 
 @ r61-prov-s2-inr1
 = Associer chaque situation à l’INR cible d’une prothèse mécanique. ⇒ Appariement
@@ -3614,7 +3614,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Bronchiolite : quel bruit s’entend à l’auscultation ? ⇒ Sibilants
 ~ Quel râle expiratoire est typique de l’infection à VRS ?
 ~ Nourrisson de 5 mois, distension, toux sèche : que s’attend-on à entendre ?
-- Stridor / Ronflement unilatéral / Bruit de drapeau
+- Stridor / Ronflement unilatéral
 ~ Stéthoscope posé sur un bébé de 3 mois en épidémie de VRS : quel bruit ?
 
 @ r61-v70-154-25
@@ -4981,7 +4981,7 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 @ r61-bcm-ov4-bact1
 = Frissons, hémocultures à Bacteroides fragilis : porte d’entrée probable ? ⇒ Digestive
 ~ Bacteroides fragilis dans le sang : d’où vient-il ?
-~ Hémocultures à anaérobie du groupe fragilis : quel foyer chercher ?
+~ Hémocultures à anaérobie du groupe fragilis : quelle porte d’entrée chercher ?
 - Dentaire et sinusienne / Articulaire
 
 @ r61-bcm-ov4-bil1
@@ -5273,7 +5273,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 @ r61-v70-157-02
 = Bactériémie à streptocoque du groupe A : porte d’entrée à chercher ? ⇒ Cutanée
 ~ Streptococcus pyogenes dans le sang : où regarder ?
-~ Hémoculture à streptocoque A : quel site a laissé entrer le germe ?
+~ Hémoculture à streptocoque A : quelle porte d’entrée ?
 - Biliaire / Sinusienne / Prostatique
 
 @ r61-v70-157-03
@@ -6344,7 +6344,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 
 @ r61-v70-158-31
 = Procalcitonine : dans quelle infection reste-t-elle souvent basse ? ⇒ Virale
-~ Quel type d’agent n’élève guère ce marqueur ?
+~ Quelle infection n’élève guère ce marqueur ?
 ~ Grippe confirmée, 39,5 °C, marqueur à 0,08 µg/L : quel type d’infection ?
 - Méningocoque / Péritonite / Candidose invasive
 ~ L’interféron gamma freine sa production : quelle étiologie d’infection laisse la procalcitonine basse ?
@@ -7322,7 +7322,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 @ r61-v70-160-19
 = Tétanos céphalique : quel nerf est paralysé ? ⇒ Facial
 ~ Plaie du cuir chevelu, trismus et visage asymétrique : quel nerf ?
-~ Tétanos de Rose : quelle paralysie crânienne ?
+~ Tétanos de Rose : quel nerf crânien est paralysé ?
 - Hypoglosse / Oculomoteur / Accessoire
 ~ Plaie de la face, trismus, sourcil immobile : quel nerf crânien ?
 
@@ -7478,7 +7478,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 @ r61-iu-classification
 = Range chaque situation : infection urinaire simple ou à risque de complication ? ⇒ Risque de complication : homme, grossesse, uropathie, âge > 65 ans fragile, DFG < 30, immunodépression
 ~ Infection urinaire : simple ou à risque ? Trie.
-~ Qui a une infection urinaire à risque de complication ?
+~ Ce patient a une infection urinaire : simple, ou à risque de complication ?
 ~ Classe ces patients infectés : terrain sans risque ou terrain fragile ?
 
 @ r61-iu-colonisation
@@ -8546,7 +8546,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Cystites récidivantes : quel jus ou extrait végétal est proposé ? ⇒ Canneberge
 ~ Quel fruit rouge limite l’adhésion bactérienne ?
 ~ Cinq cystites par an, refuse les antibiotiques : quel complément proposer ?
-- Ginseng / Curcuma / Ortie
+- Ginseng / Ginkgo
 ~ Quelle petite baie rouge est proposée contre les cystites à E. coli ?
 
 @ r61-v70-161-55
@@ -9427,7 +9427,7 @@ x Seul le patient décide d’alerter ⇄ Des cas groupés s’annoncent à l’
 = Coqueluche de l’adulte vacciné dans l’enfance : présentation habituelle ? ⇒ Toux prolongée banale
 ~ Coqueluche chez un adulte vacciné enfant : à quoi ressemble-t-elle ?
 ~ Pourquoi rate-t-on la coqueluche de l’adulte ?
-- Pneumonie avec épanchement / Chant du coq dans tous les cas
+- Pneumonie avec épanchement / Apnées et cyanose
 ~ Adulte coquelucheux : quel tableau clinique trompe le médecin ?
 
 @ r61-coq-x-ma1
@@ -9588,7 +9588,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Médecin de crèche, deux coqueluches : que faire avant le résultat de l’ARS ? ⇒ Informer les familles
 ~ Épidémie en crèche : quelle mesure immédiate envers les parents ?
 ~ Quelle action simple limite une coqueluche groupée ?
-- Isoler le bâtiment / Jeter les jouets / Attendre 3 semaines
+- Isoler le bâtiment / Attendre 3 semaines
 
 @ r61-v70-163-13
 = Immunité vaccinale contre la coqueluche : durée ? ⇒ 5 à 10 ans
@@ -9619,7 +9619,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Nourrisson de moins de 3 mois atteint de coqueluche : où le soigner ? ⇒ À l’hôpital, sous monitorage
 ~ Bébé de 6 semaines, quintes et pauses respiratoires : quel lieu de soins ?
 ~ Quelle orientation pour un très jeune nourrisson coquelucheux ?
-- En cure thermale / Chez la grand-mère / En PMI
+- En hôpital de jour / Chez la grand-mère / En PMI
 ~ Coqueluche à deux mois : peut-on le garder à la maison ?
 
 @ r61-v70-163-18
@@ -9666,10 +9666,10 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 
 @ r61-v70-163-24
 = Coqueluche : comment appelle-t-on la phase initiale de rhume ? ⇒ Catarrhale
-~ Quel nom porte la première étape, banale mais très contagieuse, de la coqueluche ?
+~ Coqueluche : quelle phase, banale, est la plus contagieuse ?
 ~ Nez qui coule, toux débutante, contact coquelucheux : quelle phase ?
 - Icterique / Éruptive / Spasmodique
-~ Dix jours de toux banale avant les quintes : quel nom porte cette période ?
+~ Dix jours de toux banale avant les quintes : quelle phase ?
 
 @ r61-v70-163-25
 = Coqueluche : combien de personnes un malade contamine-t-il en moyenne ? ⇒ ≈ 15
@@ -10074,7 +10074,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Scarlatine : comment devient la langue ?
 ~ Langue rouge vif à gros grains après l’enduit blanc : quel adjectif ?
 - Fissurée / Lisse et dépapillée
-~ Cinquième jour de scarlatine, l’enduit blanc est parti : quel aspect a la langue ?
+~ Cinquième jour de scarlatine, l’enduit blanc est parti : comment est la langue ?
 
 @ r61-exan-w-subit
 = Exanthème subit du nourrisson : virus en cause ? ⇒ HHV-6
@@ -10381,7 +10381,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 
 @ r61-grip-w-terrain
 = Grippe : terrain à risque de complications ? ⇒ Grossesse
-~ Qui doit craindre une grippe grave ?
+~ Quel terrain expose à une grippe grave ?
 ~ Quel état rend la grippe dangereuse ?
 - Migraine / Myopie forte
 ~ Épidémie hivernale : quelle situation physiologique expose à une forme sévère ?
@@ -10858,7 +10858,7 @@ x Un vaccin existe contre le VHC ⇄ Aucun vaccin n’existe contre le VHC
 = Range chaque virus : à ADN ou à ARN ? ⇒ ADN : VHB ; ARN : VHA, VHC, VHD, VHE
 ~ A, B, C, D, E : quel matériel génétique ?
 ~ Classe chaque virus d’hépatite selon son acide nucléique.
-~ Hépatites virales : lequel de ces virus possède de l’ADN ?
+~ Hépatites virales : génome fait d’ADN ou d’ARN ?
 
 @ r61-hep-w-bilan-hbe
 = Hépatite aiguë : marqueur confirmant une hépatite A ? ⇒ IgM anti-VHA
@@ -11667,7 +11667,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 = Herpès : évoque une primo-infection ou une récurrence ? ⇒ Primo-infection : fièvre, lésions étendues ; récurrence : prodromes, bouquet localisé
 ~ Première poussée d’herpès ou récidive ?
 ~ Trie ces signes : premier contact ou réactivation de l’herpès.
-~ Lésions labiales d’herpès : quels signes marquent un premier épisode ?
+~ Lésions labiales d’herpès : premier épisode ou récidive ?
 
 @ r61-herp-v-zona-diag
 = Zona thoracique typique chez un adulte : examen nécessaire ? ⇒ Clinique suffisante
@@ -12472,7 +12472,7 @@ x Les ultrasons éloignent les moustiques ⇄ Les ultrasons sont inefficaces
 = Anophèle : horaire de piqûre ? ⇒ Du coucher au lever du soleil
 ~ À quel moment l’anophèle pique-t-il ?
 ~ Quand se protéger du moustique du paludisme ?
-- En plein midi / Seulement après la pluie
+- En plein midi / En pleine journée
 ~ Moustiquaire et répulsif contre le paludisme : à quelles heures surtout ?
 
 @ r61-palu-b-pav2
@@ -12608,7 +12608,7 @@ x Avoir vécu là-bas protège à vie ⇄ L’immunité se perd après le dépar
 = Paludisme : période de protection antivectorielle ? ⇒ Du coucher au lever
 ~ Moustique du paludisme : quand se protéger ?
 ~ Anophèle : à quel moment pique-t-il ?
-- Une heure après le repas / Seulement par temps de pluie
+- Une heure après le repas / Aux heures les plus chaudes
 
 @ r61-palu-m-sur2
 = Paludisme traité : parasitémie attendue à J3 ? ⇒ < 25 % de J0
@@ -13072,7 +13072,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 = Paludisme autochtone en métropole : que faire ? ⇒ Déclaration obligatoire
 ~ Accès palustre sans voyage près d’un aéroport : quelle démarche ?
 ~ Paludisme contracté en métropole : quelle obligation pour le médecin ?
-- Alerte Europol / Isolement strict
+- Isolement du patient à l’hôpital / Isolement strict
 
 @ r61-v70-170-20
 = Accès simple à falciparum : alternative à l’artéméther-luméfantrine ? ⇒ Atovaquone-proguanil
@@ -13114,7 +13114,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 = Protection la plus efficace contre le paludisme la nuit ? ⇒ Moustiquaire imprégnée
 ~ Nourrisson en zone impaludée : quelle protection prioriser ?
 ~ Dormir en zone palustre : quel équipement choisir ?
-- Ail / Vitamine B1 / Bougie parfumée
+- Ail / Vitamine B1
 
 @ r61-v70-170-27
 = Femme enceinte et voyage en zone de forte transmission palustre ? ⇒ Déconseillé
@@ -13551,7 +13551,7 @@ x Un seul examen négatif suffit ⇄ Un seul examen négatif ne suffit pas
 @ r61-pdig-w-trt
 = Oxyurose de l’enfant : traitement ? ⇒ Flubendazole, cure renouvelée
 ~ Enfant qui se gratte l’anus la nuit : quel vermifuge ?
-~ Oxyures : quel traitement, et combien de cures ?
+~ Oxyures : quel traitement, et selon quel schéma ?
 - Amoxicilline / Nystatine
 
 @ r61-v70-172-01
@@ -13590,7 +13590,7 @@ x Un seul examen négatif suffit ⇄ Un seul examen négatif ne suffit pas
 = Par quel aliment attrape-t-on Taenia saginata ? ⇒ Bœuf peu cuit
 ~ Quelle viande transmet le ténia le plus fréquent en France ?
 ~ Adore la viande saignante, anneaux blancs dans les draps : quel aliment en cause ?
-- Escargots / Volaille / Crudités
+- Salade mal lavée / Volaille / Crudités
 ~ Carpaccio et tartare, anneaux mobiles dans le slip : quelle origine alimentaire ?
 
 @ r61-v70-172-07
@@ -13621,7 +13621,7 @@ x Un seul examen négatif suffit ⇄ Un seul examen négatif ne suffit pas
 
 @ r61-v70-172-11
 = Abcès amibien du foie : après quel délai du séjour peut-il survenir ? ⇒ Mois, voire années
-~ Combien de temps après un voyage faut-il encore y penser ?
+~ Accès palustre : quel délai après un voyage peut encore l’expliquer ?
 ~ Fièvre et douleur du foie, retour d’Inde ancien : quel délai reste compatible ?
 - Moins d’une semaine / 24 heures / Moins de 3 jours
 
@@ -14192,7 +14192,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Diarrhée aiguë de l’enfant : traitement de base ? ⇒ Soluté de réhydratation orale
 ~ Enfant qui a la gastro : que lui faire boire ?
 ~ Quel est le vrai traitement d’une gastroentérite de l’enfant ?
-- Eau de riz seule / Bouillon salé maison
+- Eau pure en petites quantités / Bouillon salé maison
 ~ Gastro-entérite d’un enfant : que mettre dans le biberon d’eau ?
 
 @ r61-dia-d-reh2
@@ -14716,7 +14716,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Lopéramide : à éviter dans quelle diarrhée ? ⇒ Fébrile ou sanglante
 ~ Glaires, sang, 39 °C : quel type de diarrhée interdit le ralentisseur ?
 ~ Dans quel cas ne pas prescrire de ralentisseur du transit ?
-- Liée au café / Du marathonien / De courte durée sans fièvre
+- Liée au café / Du côlon irritable / De courte durée sans fièvre
 
 @ r61-v70-176-07
 = Suspicion d’E. coli entérohémorragique : pourquoi éviter l’antibiotique ? ⇒ Risque de SHU
@@ -14951,9 +14951,9 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 
 @ lot-177-21
 = Antibiotique particulièrement générateur de résistance ou non ? ⇒ Générateurs : amoxicilline-clavulanate, C3G, fluoroquinolones
-~ Quel antibiotique sélectionne le plus de résistances ?
+~ Résistances bactériennes : cet antibiotique en sélectionne-t-il beaucoup ou peu ?
 ~ Trie les antibiotiques selon leur risque de résistance.
-~ Co-amoxiclav, céfixime, amoxicilline : lequel faut-il épargner ?
+~ Co-amoxiclav, céfixime, amoxicilline : forte ou faible pression de sélection ?
 
 @ lot-177-25
 = Règles de bon usage des antibiotiques chez l’adulte ? ⇒ Réévaluation à 48-72 heures ; Spectre le plus étroit possible ; Prélèvements avant traitement
@@ -15036,7 +15036,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 
 @ r61-ainf-e-vanc1
 = Vancomycine : activité sur les bacilles à Gram négatif ? ⇒ Inactive
-~ Vancomycine contre E. coli : quel effet ?
+~ Vancomycine contre E. coli : quelle activité ?
 ~ Paroi à Gram négatif : que peut la vancomycine ?
 - Partielle à forte dose / Retardée de 24 heures
 ~ Glycopeptide et entérobactérie : quelle efficacité attendre ?
@@ -15815,7 +15815,7 @@ x Le médecin traitant prononce l’inaptitude ⇄ Le médecin du travail pronon
 @ r61-hst-r3-pre1
 = Maladie inscrite à un tableau, conditions remplies : preuve à apporter par le salarié ? ⇒ Aucune (présomption d’origine)
 ~ Maladie dans un tableau professionnel : que doit prouver le salarié ?
-~ Tableau rempli : qui doit démontrer le lien avec le travail ?
+~ Tableau rempli : quelle preuve du lien avec le travail ?
 - La faute de l’employeur / Sa bonne santé antérieure
 ~ Tableau 57 rempli point par point : quelle preuve le salarié doit-il encore fournir ?
 
@@ -16077,7 +16077,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 = Essai encadré pendant l’arrêt de travail : quel est son but ? ⇒ Tester sa capacité à reprendre
 ~ À quoi sert cette période en entreprise avant la fin de l’arrêt ?
 ~ Lombalgique arrêté depuis 3 mois, inquiet : à quoi sert l’essai encadré ?
-- Former un apprenti / Fixer le salaire / Déclarer une invalidité
+- Former un apprenti / Prouver l’origine professionnelle / Déclarer une invalidité
 ~ Quatorze jours à son poste tout en restant arrêté : dans quel but ?
 
 # --- item 183 ---
@@ -16313,7 +16313,7 @@ x Le document unique est rédigé par le médecin traitant ⇄ Le document uniqu
 = Bruit en atelier : mesure à privilégier avant les bouchons d’oreille ? ⇒ Agir à la source
 ~ Machine trop bruyante : quelle action en premier ?
 ~ Prévenir la surdité professionnelle : quelle mesure est la plus efficace ?
-- Affichage d’un panneau / Rotation annuelle du personnel
+- Raccourcir la formation / Rotation annuelle du personnel
 
 @ r61-smt-w-pgp-vf
 = Principes de gestion des risques professionnels : vrai ou faux ? ⇒ Supprimer avant de protéger
@@ -16455,7 +16455,7 @@ x Elle a lieu après trois ans de travail ⇄ Elle a lieu dans les 3 mois après
 = Droit de retrait du salarié : dans quelle situation ? ⇒ Danger grave et imminent
 ~ Échafaudage qui menace de céder : que peut invoquer l’ouvrier, dans quelles conditions ?
 ~ Quand un salarié peut-il se retirer sans autorisation ?
-- Mauvaise météo / Collègue absent
+- Refus d’une heure supplémentaire / Collègue absent
 
 @ r61-v70-183-12
 = Qui contrôle l’application du droit du travail en entreprise ? ⇒ L’inspecteur (DREETS)
@@ -16589,7 +16589,7 @@ x Elle a lieu après trois ans de travail ⇄ Elle a lieu dans les 3 mois après
 = Danger et risque au travail : qu’ajoute la notion de risque ? ⇒ L’exposition
 ~ Quel élément transforme un danger en risque ?
 ~ Acide dans une armoire fermée, personne ne l’ouvre : que manque-t-il pour parler de risque ?
-- Le salaire / L’arrêt de travail / L’assurance
+- La réparation / L’arrêt de travail / L’assurance
 
 # --- item 184 ---
 
@@ -16858,7 +16858,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 = Certificat initial d’accident du travail : que doit-il décrire ? ⇒ Lésions constatées
 ~ Blessé au travail : que note le médecin sur le formulaire ?
 ~ Quel contenu essentiel pour le certificat d’un accident du travail ?
-- Antécédents du patient / Montant du salaire / Avis sur le contrat
+- Antécédents du patient / Responsabilité de l’employeur / Avis sur le contrat
 ~ Chute sur un chantier : que doit détailler le premier certificat ?
 
 @ r61-v70-184-01
@@ -16975,7 +16975,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 = Médecin du travail et arrêt maladie : peut-il le contrôler ? ⇒ Non
 ~ Employeur soupçonneux : peut-il demander au médecin du travail de vérifier l’arrêt ?
 ~ Contrôle d’un arrêt : est-ce la mission du médecin du travail ?
-- Oui, après 3 jours / Oui, le dimanche / Oui, par téléphone
+- Oui, après 3 jours / Oui, à la demande de l’employeur / Oui, par téléphone
 ~ Un salarié est en arrêt pour grippe : le médecin du travail en vérifie-t-il le bien-fondé ?
 
 @ r61-v70-184-19
@@ -17044,7 +17044,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 @ r61-v70-184-28
 = Trajet du travail : quel arrêt en route reste couvert ? ⇒ Acheter son pain
 ~ Quelle halte sur le chemin du retour garde la protection ?
-- Visiter une exposition / Jouer au tennis / Boire un verre au bar
+- Visiter une exposition / Boire un verre au bar
 ~ Chute devant la boulangerie en rentrant du bureau : quel motif d’arrêt est admis ?
 ~ Accident de trajet : quel détour de la vie courante ne fait pas perdre les droits ?
 
@@ -17109,7 +17109,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Comment calcule-t-on la cotisation d’une grande entreprise ?
 ~ Usine de 400 personnes, dix accidents graves : comment son taux varie-t-il ?
 - Nulle / Forfaitaire par salarié / Mixte
-~ Grand groupe industriel et accidents du travail : quel mode de tarification le concerne ?
+~ Grand groupe industriel et accidents du travail : quelle tarification le concerne ?
 
 @ r61-v70-184-38
 = Affection hors tableau : quel taux d’incapacité permet une reconnaissance ? ⇒ ≥ 25 %
@@ -17241,7 +17241,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 = VS élevée, CRP normale : quelle situation physiologique ? ⇒ Grossesse
 ~ Quel état normal accélère la sédimentation ?
 ~ 29 ans, bilan prescrit par erreur, VS à 45, CRP à 2 : quel état ?
-- Sommeil / Altitude / Bronzage
+- Sommeil / Altitude / Ménopause
 ~ VS à 50 sans inflammation, femme de 30 ans en pleine forme : quelle explication ?
 
 @ r61-v70-185-04
@@ -17421,8 +17421,8 @@ x Le chat est un allergène exceptionnel ⇄ Le chat est une source d’allergè
 @ r61-allg-multitest-indic
 = Range chaque situation : test multiallergénique utile ou non ? ⇒ Utile : orientation d’une rhinite chronique en ville ; inutile : allergie déjà identifiée, diagnostic d’allergie alimentaire
 ~ Test Phadiatop ou équivalent : utile ou pas ? Trie.
-~ Test multiallergénique : dans quels cas le demander ?
-~ Médecin de ville tenté par un Phadiatop : dans quelles situations est-il utile ?
+~ Test multiallergénique : à demander ou à éviter ici ?
+~ Médecin de ville tenté par un Phadiatop : bonne ou mauvaise idée ici ?
 
 @ r61-allg-p-ali1
 = Allergie alimentaire IgE-dépendante : aliments pourvoyeurs d’anaphylaxie ? ⇒ Arachide ; Noix de cajou ; Pistache ; Noisette
@@ -17567,7 +17567,7 @@ x La vision baisse nettement ⇄ La vision reste normale
 = Trois allergènes alimentaires majeurs du jeune enfant ? ⇒ Lait, œuf, arachide
 ~ Nourrisson urticarien après un repas : quels aliments suspecter ?
 ~ Quels aliments causent la plupart des allergies avant 3 ans ?
-- Chocolat, banane, carotte / Bœuf, poulet, pain / Raisin, melon, café
+- Chocolat, banane, carotte / Porc, poisson, tomate / Raisin, melon, café
 ~ Allergie IgE-dépendante avant 3 ans : quel trio alimentaire domine ?
 
 @ r61-v70-186-05
@@ -17587,7 +17587,7 @@ x La vision baisse nettement ⇄ La vision reste normale
 = Allergie au pollen de bouleau : quel fruit provoque des démangeaisons de bouche ? ⇒ Pomme
 ~ Rhinite d’avril et bouche qui pique en croquant un fruit : lequel ?
 ~ Quel fruit partage des protéines avec le pollen de bouleau ?
-- Ananas / Citron / Myrtille
+- Citron / Myrtille
 
 @ r61-v70-186-08
 = Piqûre avec dard resté dans la peau : quel insecte ? ⇒ Abeille
@@ -18429,7 +18429,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 
 @ r61-v70-187-08
 = Urticaire aiguë : durée du traitement antihistaminique ? ⇒ Jusqu’à disparition
-~ Combien de temps prendre l’anti-H1 après une poussée d’urticaire ?
+~ Anti-H1 après une poussée d’urticaire : jusqu’à quand le prendre ?
 ~ Urticaire aiguë sous desloratadine : quand arrêter ?
 - 1 an / 3 jours stricts / À vie
 ~ Plaques prurigineuses fugaces depuis hier, anti-H1 débuté : quelle durée prescrire ?
@@ -18746,7 +18746,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Anaphylaxie : quel signe psychique est classiquement ressenti ? ⇒ Sensation de mort imminente
 ~ Quel ressenti subjectif accompagne l’effondrement tensionnel ?
 ~ Cinq minutes après une piqûre de frelon : quel ressenti inquiétant ?
-- Déjà-vu / Ennui / Euphorie
+- Déjà-vu / Euphorie
 ~ « J’ai cru que c’était la fin » : quel symptôme d’alerte de l’anaphylaxie ?
 
 @ r61-v70-187-57
@@ -20056,12 +20056,12 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Radiographie d’un emphysème : quelle forme prend le cœur ? ⇒ Goutte verticale
 ~ Quelle silhouette cardiaque accompagne la distension pulmonaire ?
 ~ Cliché d’un BPCO très distendu : à quoi ressemble la silhouette du cœur ?
-- Botte / Bonnet phrygien / Triangle large
+- Botte / Triangle large
 
 @ r61-v70-188-56
 = Cliché de profil : quel espace s’élargit dans la distension ? ⇒ Rétrosternal
 ~ Où s’accumule la clarté de profil chez un emphysémateux ?
-~ Profil d’un grand distendu : quelle zone paraît trop noire ?
+~ Profil d’un grand distendu : quel espace paraît trop noir ?
 - Paravertébral / Médiastin postérieur / Sus-claviculaire
 ~ Poumon distendu, sternum bombé : quel espace clair s’agrandit de profil ?
 
@@ -20180,7 +20180,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Allergie aux acariens : quel revêtement de sol retirer de la chambre ? ⇒ Moquette
 ~ Quel sol héberge le plus d’allergènes de poussière ?
 ~ Enfant sensibilisé, chambre à refaire : que faut-il enlever ?
-- Béton ciré / Lino vinyle / Pierre
+- Lino vinyle / Pierre
 ~ Eczéma et acariens, chambre d’enfant : quel sol remplacer par du lino ?
 
 @ r61-v70-188-74
@@ -20236,7 +20236,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Asthme et candidose buccale : quel geste la prévient ? ⇒ Rincer la bouche
 ~ Que faire après chaque bouffée de corticoïde ?
 ~ Langue blanche sous béclométasone : quel conseil quotidien ?
-- Boire du café / Sucer un bonbon / Changer de brosse
+- Boire du café / Inhaler plus lentement / Changer de brosse
 ~ Voix rauque et muguet sous budésonide inhalé : que faire après chaque prise ?
 
 @ r61-v70-188-82
@@ -21306,7 +21306,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 
 @ r61-v70-193-10
 = Vascularite des vaisseaux moyens avec hépatite B : quel traitement en premier ? ⇒ Antiviral
-~ Quelle priorité thérapeutique devant une PAN virale ?
+~ Quel traitement prioritaire devant une PAN virale ?
 ~ Livedo, mononévrite, AgHBs positif : quel traitement domine la stratégie ?
 - Rituximab / Colchicine / Anti-TNF
 
@@ -22437,7 +22437,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 
 @ r61-v70-194-34
 = SAPL obstétrical sans thrombose : quelle dose d’HBPM pendant la grossesse ? ⇒ Préventive
-~ Quel niveau d’anticoagulation prescrire après trois fausses couches sur SAPL ?
+~ Quelle anticoagulation prescrire après trois fausses couches sur SAPL ?
 ~ SAPL, une mort fœtale, jamais de phlébite, enceinte : quelle dose d’énoxaparine ?
 - Aucune / Une injection par mois / Triplée
 ~ Aspirine et héparine dès le test positif, SAPL sans phlébite : à quelle posologie ?
@@ -23177,7 +23177,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Maladie de Horton : quand rechute-t-elle surtout ? ⇒ Baisse des corticoïdes
 ~ Artérite à cellules géantes : à quel moment craindre une rechute ?
 ~ Horton stabilisé : quelle étape du traitement expose à la récidive ?
-- Repas riche en sel / Grossesse / Voyage en avion
+- Repas riche en sel / Grossesse / Arrêt de l’aspirine
 ~ Horton équilibré depuis des mois, céphalées de retour : quelle modification récente soupçonner ?
 
 @ r61-v70-195-01
@@ -23311,8 +23311,8 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 
 @ r61-v70-195-21
 = Takayasu : quelle artère est le plus souvent atteinte ? ⇒ Sous-clavière
-~ Quel vaisseau explique l’absence de pouls au bras dans le Takayasu ?
-~ Takayasu avec claudication du bras : quel tronc est rétréci ?
+~ Quelle artère explique l’absence de pouls au bras dans le Takayasu ?
+~ Takayasu avec claudication du bras : quelle artère est rétrécie ?
 - Poplitée / Splénique / Tibiale antérieure
 
 @ r61-v70-195-22
@@ -23326,7 +23326,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Horton : quel trouble visuel, hors baisse de la vue, doit alerter ? ⇒ Diplopie
 ~ Quel symptôme oculaire passager précède parfois la perte de vue du Horton ?
 ~ 74 ans, voit double depuis hier, cuir chevelu sensible : quel symptôme d’alerte est présent ?
-- Daltonisme / Presbytie / Larmoiement
+- Astigmatisme / Presbytie / Larmoiement
 ~ « Je vois deux images depuis hier », tempes douloureuses : quel signe est-ce ?
 
 @ r61-v70-195-24
@@ -24959,7 +24959,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 @ r61-sdrc-bio
 = Biologie attendue dans un SDRC de type 1 ? ⇒ Normale
 ~ Que montre la prise de sang dans une algodystrophie ?
-~ SDRC sans autre maladie : quel résultat biologique attendre ?
+~ SDRC sans autre maladie : comment est la biologie ?
 - Hyperuricémie / Facteur rhumatoïde positif
 ~ Main gonflée et douloureuse après un plâtre : à quoi ressemble la CRP ?
 
@@ -25513,7 +25513,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 @ r61-v70-199-27
 = Syndrome douloureux régional complexe : que vaut la CRP ? ⇒ Normale
 ~ Que montre la biologie inflammatoire dans l’algodystrophie ?
-~ Pied chaud et gonflé après plâtre, algodystrophie : quel résultat de CRP ?
+~ Pied chaud et gonflé après plâtre, algodystrophie : comment est la CRP ?
 - Entre 50 et 100 mg/L / Constamment élevée / Doublée
 ~ Main chaude et raide après fracture du poignet : que donne la prise de sang ?
 
@@ -25605,7 +25605,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 = SDRC : quel facteur déclenchant est le plus fréquent ? ⇒ Traumatisme
 ~ Quelle circonstance précède le plus souvent ce syndrome ?
 ~ Main gonflée et chaude un mois après le retrait du plâtre : quel déclencheur ?
-- Grippe / Exposition au soleil / Voyage en avion
+- Grippe / Exposition au soleil
 ~ Pied froid, bleu et raide après une entorse : quel type de déclencheur ?
 
 @ r61-v70-199-41
@@ -26889,7 +26889,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 
 @ r61-vihi-vaccins
 = Vaccin contre-indiqué ou autorisé si VIH avec CD4 à 150 ? ⇒ Contre-indiqués : vivants (BCG, ROR, varicelle, fièvre jaune) ; autorisés : inactivés
-~ CD4 très bas : quels vaccins restent possibles ?
+~ CD4 très bas : vaccin possible, ou interdit ?
 ~ Patient VIH immunodéprimé : trie les vaccins.
 ~ VIH avec CD4 à 150 : ce vaccin est-il permis ?
 
@@ -26897,7 +26897,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Examen virologique indiqué ou non ? ⇒ Indiqué : hospitalisé, grave, immunodéprimé, cas groupés ; non : grippe simple
 ~ Suspicion de grippe : faut-il une PCR ?
 ~ Trie ces patients selon l’intérêt d’un test grippal.
-~ Fièvre hivernale : pour quels patients le prélèvement nasal est-il utile ?
+~ Fièvre hivernale : prélèvement nasal utile ou superflu chez ce patient ?
 
 @ r61-epan-horaire
 = Caractère de douleur mécanique ou inflammatoire ? ⇒ Mécanique : effort, calmée au repos ; inflammatoire : nocturne, dérouillage long
@@ -28894,7 +28894,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Comment définit-on une zoonose ? ⇒ Infection transmise de l’animal à l’homme
 ~ Zoonose : quelle définition ?
 ~ Qu’est-ce qu’une zoonose ?
-- Maladie réservée aux animaux / Allergie aux animaux / Infection par un parasite
+- Maladie réservée aux animaux / Infection transmise par l’eau / Infection par un parasite
 ~ Que désigne le terme « zoonose » ?
 
 @ r61-ainf-b3-azo1
@@ -29536,7 +29536,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 
 @ r61-ainf-u3-pkd1
 = Aminosides : modalité d’administration découlant de leur activité concentration-dépendante ? ⇒ Dose unique journalière
-~ Gentamicine : en combien d’injections par jour ?
+~ Gentamicine : quel rythme d’administration ?
 ~ Pourquoi et comment donner un aminoside dans la journée ?
 - Une dose hebdomadaire / Une dose toutes les 4 heures / Voie orale fractionnée
 
@@ -32765,7 +32765,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 
 @ r61-fimd-vaccins
 = Chez l’immunodéprimé sévère : vaccin recommandé ou contre-indiqué ? ⇒ Recommandés : grippe, pneumocoque, Covid, zona inactivé ; contre-indiqués : vaccins vivants
-~ Déficit immunitaire sévère : quels vaccins sont permis ?
+~ Déficit immunitaire sévère : vaccin recommandé ou interdit ?
 ~ Immunodépression sévère : vaccin à faire ou à proscrire ?
 ~ Greffé sous traitement lourd : grippe, ROR, pneumocoque, lesquels injecter ?
 
@@ -32887,7 +32887,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Incubation : moins de 7 jours, ou parfois plus d’un mois ? ⇒ Dengue → moins de 7 jours
 ~ Maladie du voyageur : incubation courte ou parfois longue ?
 ~ Retour de voyage : cette infection peut-elle se déclarer après un mois ?
-~ Fièvre deux mois après un retour : quelles infections restent possibles ?
+~ Fièvre deux mois après un retour : infection encore possible, ou exclue ?
 
 @ r61-coq-complications
 = Complication du nourrisson ou de l’adulte ? ⇒ Nourrisson : apnées, maligne ; adulte : fractures de côtes, incontinence
@@ -32928,7 +32928,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Fluoroquinolones : usage abandonné ou indication actuelle ? ⇒ Abandonné : cystite simple, bronchite ; actuel : infection urinaire masculine, PNA
 ~ Fluoroquinolones : usage encore admis ou abandonné ?
 ~ Trie ces usages des fluoroquinolones : abandonnés ou actuels.
-~ Prescrire une fluoroquinolone aujourd’hui : dans quels cas est-ce encore acceptable ?
+~ Prescrire une fluoroquinolone aujourd’hui : usage permis, ou à oublier ?
 
 @ r61-remg-classes
 = Classez chaque agent dans la catégorie CDC. ⇒ Catégorie A : charbon
@@ -33204,7 +33204,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Enfant d’âge scolaire : allergène alimentaire le plus fréquent ? ⇒ Arachide
 ~ Quel aliment donne le plus d’allergies chez l’écolier ?
 ~ Allergie alimentaire à 8 ans : quel aliment domine ?
-- Banane / Poulet / Courgette
+- Banane / Fraise / Courgette
 ~ Goûter d’anniversaire et choc chez un enfant de 7 ans : quel aliment suspecter ?
 
 @ r61-sep-ov3-site1
@@ -34515,7 +34515,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 @ r61-orei-a-evo3
 = Après des oreillons : immunité ? ⇒ Durable
 ~ Peut-on refaire les oreillons ?
-~ Oreillons guéris : combien de temps est-on protégé ?
+~ Oreillons guéris : quelle immunité ensuite ?
 - Limitée à 5 ans / Présente chez l’enfant seul / Limitée à une saison
 
 @ r61-orei-evolution
@@ -34839,13 +34839,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Leptospirose : quel animal est le principal réservoir ? ⇒ Rat
 ~ Quel animal contamine l’eau douce en leptospires ?
 ~ Ictère fébrile et insuffisance rénale après du canoë : quel animal réservoir incriminer ?
-- Chauve-souris / Hérisson / Tique
+- Chauve-souris / Tique
 
 @ r61-v71-173-04
 = Tularémie : quel gibier contamine classiquement le chasseur ? ⇒ Lièvre
 ~ Dépecer quel animal expose à la tularémie ?
 ~ Chasseur, ulcération du doigt et adénopathie épitrochléenne : quel gibier a-t-il manipulé ?
-- Chevreuil / Perdrix / Renard
+- Perdrix / Renard
 
 @ r61-v71-173-05
 = Fièvre Q : quels animaux d’élevage sont le principal réservoir ? ⇒ Chèvres et moutons
@@ -35822,7 +35822,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Contrat suspendu après un accident du travail : quel motif de licenciement reste valable ? ⇒ Faute grave
 ~ Qu’est-ce qui lève la protection du salarié accidenté ?
 ~ Employeur voulant rompre le contrat d’un accidenté pour le remplacer : quel motif serait recevable ?
-- Retard de courrier / Refus de mutation / Mauvaise humeur
+- Retard de courrier / Refus de mutation
 
 @ r61-v71-182-03
 = Tester son poste sans rompre l’arrêt de travail : pour combien de jours ? ⇒ 14 jours
@@ -35842,13 +35842,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Nez qui coule en avril dans l’est de la France : quel arbre ? ⇒ Bouleau
 ~ Quel arbre du nord de la France pollinise en avril ?
 ~ Strasbourg, début avril, yeux rouges et éternuements : quel arbre ?
-- Platane mort / Palmier / Pin maritime
+- Platane mort / Peuplier / Pin maritime
 
 @ r61-v71-186-04
 = Quel fruit partage un allergène avec le pollen de bouleau ? ⇒ Pomme
 ~ Bouche qui gratte en croquant un fruit cru, printemps difficile : quel fruit ?
 ~ Allergique au bouleau, tarte bien tolérée, fruit cru non : quel fruit ?
-- Melon / Ananas / Orange
+- Melon / Orange
 
 @ r61-v71-186-05
 = Quel fruit exotique croise avec le latex ? ⇒ Banane
@@ -36311,7 +36311,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Traiter deux fois par semaine une zone d’eczéma guérie : quel nom ? ⇒ Traitement proactif
 ~ Quelle stratégie prévient un eczéma qui récidive aux mêmes endroits ?
 ~ Plis des genoux guéris puis rouges chaque mois : quelle stratégie ?
-- Traitement homéopathique / Traitement de secours / Traitement d’épreuve
+- Traitement de secours / Traitement d’épreuve
 
 @ r61-v71-187-08
 = Combien de temps laisse-t-on un enfant atopique dans son bain ? ⇒ 5 à 10 minutes
@@ -36513,7 +36513,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Qui traite-t-on quand un enfant a des oxyures ? ⇒ Toute la famille
 ~ À qui donner aussi le flubendazole ?
 ~ Frère de 8 ans infesté, parents sans symptôme : qui reçoit le traitement ?
-- Le frère aîné / Les moins de 6 ans / Les animaux
+- Le frère aîné / Les moins de 6 ans / L’enfant seul
 
 @ r61-v71-172-04
 = Pourquoi le traitement de l’oxyurose est-il répété ? ⇒ Œufs non détruits
@@ -36592,7 +36592,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quel critère sépare un étranger d’un immigré ? ⇒ Nationalité
 ~ Qu’est-ce qui change le statut d’étranger mais pas celui d’immigré ?
 ~ Née à Lyon de parents portugais, passeport portugais : quel critère la dit étrangère ?
-- Âge / Religion / Revenu
+- Âge / Revenu
 
 @ r61-v71-162-08
 = Quelle bactérie est la première cause d’infection génitale haute ? ⇒ Chlamydia trachomatis
@@ -37095,7 +37095,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Neuropathie optique ischémique antérieure : quelle séquelle redouter ? ⇒ Cécité
 ~ Que devient la vision d’un œil dont les artères ciliaires se bouchent ?
 ~ Horton non traité, voile noir ce matin, papille pâle : quelle séquelle ?
-- Daltonisme / Ptosis / Presbytie
+- Ptosis / Presbytie
 ~ Corticoïdes débutés trop tard dans une maladie de Horton : quel handicap définitif ?
 
 @ r61-v71-161-28
@@ -37864,7 +37864,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 
 @ r61-v71-196-19
 = Nodule de PR sans douleur ni ulcération : que proposer ? ⇒ Abstention
-~ Faut-il traiter un nodule rhumatoïde qui ne fait pas mal ?
+~ Nodule rhumatoïde indolore : quelle conduite ?
 ~ Boule du coude indolore, elle demande à l’enlever : que conseiller ?
 - Radiothérapie / Cryothérapie / Colchicine
 ~ Bosse rhumatoïde bien tolérée à l’olécrâne : quelle attitude ?
@@ -38139,7 +38139,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Séjour sous les tropiques : quelle eau pour se brosser les dents ? ⇒ Capsulée ou bouillie
 ~ Turista : quelle boisson conseiller au voyageur ?
 ~ Départ pour le Népal, elle demande quoi boire : que répondre ?
-- De puits, filtrée sur coton / De pluie / De source, au torrent
+- De puits, filtrée sur coton / Du robinet refroidie / De source, au torrent
 ~ Diarrhée du voyageur à éviter : quelle eau est sûre ?
 
 @ r61-v71-176-20
@@ -38770,7 +38770,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Sortie après une infection valvulaire : que doit toujours porter le patient sur lui ? ⇒ Carte de cardiopathie à risque
 ~ Quel papier rappelle au dentiste l’antibioprophylaxie nécessaire ?
 ~ Il oublie toujours de dire qu’il a eu une endocardite : que lui remettre ?
-- Passeport phytosanitaire / Certificat d’arrêt de travail / Bracelet d’allergie
+- Ordonnance de corticoïdes / Certificat d’arrêt de travail / Bracelet d’allergie
 ~ Prothèse valvulaire et futurs soins dentaires : quel document garder dans son portefeuille ?
 
 @ r61-v71-152-49
@@ -38962,7 +38962,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Deux convives malades après un même plat : à qui incombe la déclaration ? ⇒ Tout médecin ou responsable d’établissement
 ~ Cantine et diarrhées groupées : quelles personnes alertent l’ARS ?
 ~ Douze élèves vomissent après le déjeuner : qui prévient les autorités ?
-- Les parents d’élèves / Le livreur / Le préfet de région
+- Les parents d’élèves / Le laboratoire d’analyses seul / Le préfet de région
 ~ TIAC suspectée : à qui revient le signalement à l’ARS ?
 
 @ r61-v71-191-02
@@ -39205,7 +39205,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = 39 °C, lombalgie droite, 25 SA : en quel lieu commence l’antibiotique ? ⇒ À l’hôpital
 ~ Pyélonéphrite gravidique : quel lieu pour les premières perfusions ?
 ~ Frissons et fosse lombaire sensible à 30 SA : où passer la nuit ?
-- En cure thermale / En pharmacie / En PMI
+- À domicile, par le partenaire / En pharmacie / En PMI
 ~ Enceinte de 22 SA, 39,2 °C et douleur du flanc : où la traiter ?
 
 @ r61-v71-161-49
@@ -39268,7 +39268,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel traitement guérit une syphilis de moins d’un an ?
 ~ Éruption des paumes, chancre il y a deux mois : quelle injection ?
 - Ceftriaxone 1 g / Azithromycine 2 g / Doxycycline unique
-~ Syphilis précoce, pas d’allergie : quelle injection, combien de fois ?
+~ Syphilis précoce, pas d’allergie : quel traitement, selon quel schéma ?
 
 @ r61-v71-164-08
 = Étudiant avec grosses amygdales, rash au 3e jour d’un antibiotique : quelle infection ? ⇒ Mononucléose infectieuse
@@ -39302,7 +39302,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Enfant fébrile couvert de vésicules : quel antalgique proscrire ? ⇒ Ibuprofène
 ~ Quel antipyrétique expose à une fasciite chez un varicelleux ?
 ~ Vésicules depuis deux jours, 39 °C, armoire à pharmacie ouverte : quel sirop écarter ?
-- Soluté de réhydratation / Homéopathie / Vitamine D
+- Soluté de réhydratation / Vitamine D
 ~ Varicelle et fièvre : quel anti-inflammatoire est à bannir ?
 
 @ r61-v71-168-17
@@ -39532,7 +39532,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle priorité quand une valve infectée se rompt ?
 ~ Osler connu, orthopnée brutale, souffle diastolique neuf : quelle priorité ?
 - Coloscopie / Rééducation / ETO à 7 jours
-~ Endocardite avec insuffisance cardiaque brutale : qui appeler immédiatement ?
+~ Endocardite avec insuffisance cardiaque brutale : quel recours immédiat ?
 
 @ r61-v71-152-81
 = Fièvre et souffle, état stable : combien de prélèvements sanguins espacés avant de traiter ? ⇒ 3 paires
@@ -39886,7 +39886,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Vacances d’été d’une lupique : quelle mesure quotidienne conseiller ? ⇒ Photoprotection
 ~ Quelle mesure évite que les UV ne réveillent la maladie ?
 ~ Éruption du décolleté à chaque printemps, anti-ADN positifs : que recommander ?
-- Vaccin vivant / Cure thermale / Crème dépilatoire
+- Vaccin vivant / Jeûne prolongé / Crème dépilatoire
 ~ Poussée après une randonnée au soleil : quel conseil lupique rappeler ?
 
 @ r61-v71-194-16
@@ -40046,7 +40046,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Chute rare mais mortelle : quels éléments croise la matrice d’évaluation ? ⇒ Probabilité et gravité
 ~ Quels éléments croise-t-on pour coter un poste de travail ?
 ~ Tableau coloré du vert au rouge dans l’inventaire : que croisent ses axes ?
-- Sexe et métier / Temps et distance / Salaire et horaire
+- Sexe et métier / Temps et distance / Durée et coût
 ~ Document unique : sur quels deux critères hiérarchise-t-on les situations ?
 
 @ r61-v71-183-13
@@ -40283,7 +40283,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quels éléments traduisent la composante trophique de Budapest ? ⇒ Ongles, poils, peau
 ~ Troubles trophiques d’un SDRC : que regarder sur la main ?
 ~ Main douloureuse, pilosité accrue et stries récentes : quels éléments examiner ?
-- Force, tonus, réflexes / Muscles, nerfs, gaines / Couleur, goût, odeur
+- Force, tonus, réflexes / Muscles, nerfs, gaines / Couleur, chaleur, sueur
 ~ Pilosité modifiée dans un SDRC : que comparer d’un côté à l’autre ?
 
 @ r61-v71-199-31
@@ -40435,10 +40435,10 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 
 @ r61-v71-163-07
 = Coqueluche sans complication : que montre la radiographie du thorax ? ⇒ Normale
-~ Quel aspect du cliché thoracique attendre dans une coqueluche simple ?
-~ Quintes depuis trois semaines, rien aux poumons, cliché demandé : quel aspect ?
+~ Coqueluche simple : comment est la radiographie thoracique ?
+~ Quintes depuis trois semaines, rien aux poumons : quelle radiographie attendre ?
 - Miliaire / Atélectasie / Cavité
-~ Coqueluche simple : quel résultat attendre du cliché thoracique ?
+~ Coqueluche sans complication : quelle radiographie thoracique attendre ?
 
 @ r61-v71-163-08
 = Quelle classe provoque une toux par accumulation de bradykinine ? ⇒ Inhibiteur de l’enzyme de conversion
@@ -40493,7 +40493,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Tétanos : quels stimuli évite-t-on en isolant le patient ? ⇒ Bruit ou lumière
 ~ Contre quels stimuli protège une chambre isolée en réanimation ?
 ~ La porte claque, tout son corps se raidit : quels déclencheurs limiter ?
-- Repas ou boisson / Rêves / Couleurs
+- Repas ou boisson / Rêves
 ~ Tétanos : qu’est-ce qui déclenche les spasmes ?
 
 @ r61-v71-160-18
@@ -40905,7 +40905,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Ralentir le transit : dans quel type de diarrhée est-ce interdit ? ⇒ Fébrile ou sanglante
 ~ Quelle diarrhée contre-indique les ralentisseurs du transit ?
 ~ 39,5 °C, glaires rouges, demande de l’Imodium : quelle diarrhée le contre-indique ?
-- Fonctionnelle / Osmotique / Du marathonien
+- Fonctionnelle / Osmotique / Du côlon irritable
 ~ Lopéramide : quel aspect de la diarrhée doit y faire renoncer ?
 
 @ r61-v71-176-23
@@ -41045,7 +41045,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Prophylaxie autour d’un cas de méningocoque : qui est concerné ? ⇒ Proches à moins d’un mètre
 ~ Quels contacts prennent un antibiotique pendant deux jours ?
 ~ Étudiante hospitalisée, colocataire, voisin de palier, guichetier : qui traiter ?
-- Voisins d’immeuble / Passagers du bus / Livreurs
+- Voisins d’immeuble / Passagers du bus / Voisins de palier
 ~ Méningocoque : à quelle distance un contact est-il jugé à risque ?
 
 @ r61-v71-158-37
@@ -41164,7 +41164,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quel trait psychologique avant une fracture expose à l’algodystrophie ? ⇒ Anxiété
 ~ Quel facteur psychique dépister avant une chirurgie de la main ?
 ~ Craint l’opération, ne dort plus, poignet cassé : quel facteur de risque ?
-- Optimisme / Apathie / Curiosité
+- Apathie / Curiosité
 ~ SDRC : quel facteur psychologique est retrouvé plus souvent ?
 
 @ r61-v71-199-37
@@ -41192,7 +41192,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Conjonctivite aux graminées malgré antihistaminique et collyres : quel traitement de fond ? ⇒ Immunothérapie allergénique
 ~ Quel traitement de trois ans modifie l’évolution de la maladie ?
 ~ Quatre printemps gâchés malgré les collyres, test positif au pollen : que proposer ?
-- Occlusion des points / Ciclosporine orale / Homéopathie
+- Occlusion des points / Ciclosporine orale / Corticoïde retard intramusculaire
 ~ Rhinoconjonctivite rebelle : quelle désensibilisation proposer ?
 
 @ r61-v71-199-39
@@ -41255,7 +41255,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Allergique au bouleau préparant un pique-nique : quelle information consulter ? ⇒ Bulletin pollinique
 ~ Quelle information, publiée par département, guide un allergique ?
 ~ Rhinite d’avril, footing prévu dimanche : que regarder la veille ?
-- Horoscope / Trafic routier / Risque d’avalanche
+- Trafic routier / Risque d’avalanche
 ~ Risque allergique du jour : où le trouver ?
 
 @ r61-v71-188-65
@@ -41283,7 +41283,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Chambre d’un enfant allergique aux acariens : quel sol déconseiller ? ⇒ Moquette
 ~ Quel revêtement garde la poussière et les acariens ?
 ~ Six ans, asthme, chambre au sol épais en laine : que retirer ?
-- Béton ciré / Bois vitrifié / Lames de vinyle
+- Bois vitrifié / Lames de vinyle
 ~ Aménager la chambre d’un asthmatique : quel sol éviter ?
 
 @ r61-v71-188-69
@@ -41528,7 +41528,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Accidents du travail : quelle ressource alimente la caisse qui les indemnise ? ⇒ Cotisations des employeurs
 ~ Quelle ressource varie selon la sinistralité de l’entreprise ?
 ~ Fiche de paie : aucune retenue au titre des accidents : qui paie, et comment ?
-- Impôt sur le revenu / Loterie nationale / Taxe foncière
+- Impôt sur le revenu / Taxe sur le tabac / Taxe foncière
 ~ Qui finance la réparation des maladies professionnelles, et par quel moyen ?
 
 @ r61-v71-184-15
@@ -41661,7 +41661,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Horton : quel symptôme d’un œil, de quelques minutes, impose des corticoïdes immédiats ? ⇒ Amaurose fugace
 ~ Quel symptôme précède parfois de quelques heures une cécité définitive ?
 ~ « J’ai vu noir de l’œil droit cinq minutes ce matin », 75 ans : quel symptôme ?
-- Photopsies / Daltonisme / Presbytie
+- Photopsies / Presbytie
 ~ Perte de vue brève d’un œil au cours d’une artérite temporale : comment la nommer ?
 
 @ r61-v71-195-40
@@ -41900,7 +41900,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle forme touche surtout le garçon avant la puberté, en climat chaud ?
 ~ Garçon marseillais, fuit la lumière, saillies géantes au tarse : quelle forme ?
 - Phlycténulaire / Gonococcique / Neurotrophique
-~ Allergie oculaire grave de l’enfant à papilles géantes : quel adjectif la qualifie ?
+~ Allergie oculaire grave de l’enfant à papilles géantes : quelle kératoconjonctivite ?
 
 @ r61-v71-200-03
 = Arthrose du genou, liquide clair et visqueux : combien d’éléments par millimètre cube ? ⇒ Moins de 2 000
@@ -41941,7 +41941,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Asthme aigu grave au cabinet : comment gagner l’hôpital ? ⇒ Transport médicalisé (SMUR)
 ~ Quel moyen permet de poursuivre les nébulisations pendant le trajet ?
 ~ Huit ans, ne peut plus parler, SpO2 à 89 % chez lui : quel moyen ?
-- Attendre le lendemain / Bus / Vélo
+- Attendre le lendemain / Bus
 ~ Enfant en crise sévère à la maison : qui doit l’emmener ?
 
 @ r61-v71-188-71
@@ -42004,7 +42004,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Hémocultures mal remplies : quel facteur clé de positivité est négligé ? ⇒ Volume de sang prélevé
 ~ Quel facteur augmente la sensibilité à chaque millilitre ajouté ?
 ~ Trois flacons de 2 mL chacun, tous négatifs, sepsis évident : quel défaut ?
-- Marque du flacon / Couleur du bouchon / Heure du repas
+- Marque du flacon / Heure du prélèvement / Heure du repas
 ~ Détecter une bactériémie : de quoi dépend surtout le rendement des flacons ?
 
 @ r61-v71-176-35
@@ -42130,7 +42130,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Enfant guéri d’une méningite bactérienne : quelle séquelle dépister tôt ? ⇒ Surdité
 ~ Quelle séquelle craint-on parce que la cochlée s’ossifie vite ?
 ~ Sorti de réanimation, 2 ans, ne se retourne plus à son prénom : quelle séquelle ?
-- Mutisme / Anosmie / Daltonisme
+- Mutisme / Anosmie / Perte du goût
 ~ Après une méningite à pneumocoque : pourquoi un contrôle ORL ?
 
 @ r61-v71-151-36
@@ -42284,7 +42284,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Porteur d’une valve à disques : quel bruit normal cherche le stéthoscope ? ⇒ Un clic de fermeture
 ~ Quel bruit normal, s’il disparaît, fait craindre une thrombose de prothèse ?
 ~ « Mon cœur fait tic-tac la nuit », opéré en 2015 : quel bruit entend-il ?
-- Un souffle continu / Un bruit de pluie / Un craquement
+- Un souffle continu / Un craquement
 ~ Valve en carbone qui fonctionne bien : que perçoit-on à chaque battement ?
 
 @ r61-v71-155-16
@@ -42676,7 +42676,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Herpès génital maternel : quel moment menace le plus l’enfant ? ⇒ L’accouchement
 ~ À quel moment le risque culmine-t-il après une primo-infection du dernier mois ?
 ~ Vésicules vulvaires apparues à 38 SA, contractions : quel moment redouter ?
-- L’échographie / Le baptême / La fin du deuxième trimestre
+- L’échographie / La première tétée / La fin du deuxième trimestre
 ~ Lésions vulvaires en fin de grossesse : à quelle étape protéger le bébé ?
 
 @ r61-v71-168-30
@@ -42796,7 +42796,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel lobe contient l’hippocampe, première cible de HSV-1 ?
 ~ Fièvre, odeurs étranges, mots oubliés depuis trois jours : quel lobe brille en FLAIR ?
 - Frontal postérieur / Rolandique / Bulbaire
-~ Aciclovir débuté devant une aphasie fébrile : quelle région l’IRM confirme-t-elle ?
+~ Aciclovir débuté devant une aphasie fébrile : quel lobe l’IRM montre-t-elle atteint ?
 
 @ r61-v71-151-45
 = Méningite traitée depuis deux jours, fièvre persistante : quelle collection chercher ? ⇒ Empyème
@@ -42844,7 +42844,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Urticaire au froid : quel conseil de vie est le plus vital ? ⇒ Pas de baignade seul
 ~ Quel conseil évite une noyade après un choc dû au froid ?
 ~ Test au glaçon positif, vacances en Bretagne prévues : quelle consigne pour la plage ?
-- Pas de glace en été / Pas de soleil / Pas de sauna
+- Pas de glace en été / Pas de soleil
 ~ Glaçon posé sur l’avant-bras, plaque en cinq minutes : que déconseiller à la mer ?
 
 @ r61-v71-187-37
@@ -42935,7 +42935,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Comprimés antipaludiques avant un séjour au Mali : qui règle la facture ? ⇒ Le voyageur
 ~ Qui paie un médicament préventif que l’Assurance maladie ne rembourse pas ?
 ~ Soixante euros à la pharmacie, carte Vitale refusée, départ pour le Mali : qui paie ?
-- La mutuelle d’office / Le médecin traitant / Le consulat
+- La mutuelle d’office / Le médecin traitant / L’employeur
 ~ Ordonnance de Malarone : par qui est-elle prise en charge ?
 
 @ r61-v71-170-39
@@ -43157,8 +43157,8 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 
 @ r61-v71-187-47
 = Poussée d’urticaire : quelle durée de desloratadine conseiller ? ⇒ Jusqu’à disparition
-~ Combien de temps poursuivre un anti-H1 pour une urticaire commune ?
-~ Plaques migratrices depuis hier, cétirizine prescrite : pour combien de temps ?
+~ Urticaire commune : jusqu’à quand poursuivre un anti-H1 ?
+~ Plaques migratrices depuis hier, cétirizine prescrite : quand l’arrêter ?
 - Un an au moins / Un jour sur deux / Dix jours après la rechute
 ~ Urticaire aiguë simple : quand cesser les comprimés ?
 
@@ -43173,7 +43173,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Urticaire chronique : quels deux éléments noter chaque soir ? ⇒ Plaques et prurit
 ~ Quelles deux manifestations composent le suivi quotidien d’une urticaire ?
 ~ Carnet de suivi à remplir chaque soir par une urticarienne : que doit-elle coter ?
-- Douleur et rougeur / Fatigue et humeur / Desquamation et surface
+- Douleur et rougeur / Desquamation et surface
 ~ UAS7 : de quelles deux observations est-il la somme ?
 
 @ r61-v71-187-50
@@ -43432,7 +43432,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Pour protéger un futur nouveau-né, quel contact de coqueluche traiter ? ⇒ Femme enceinte au 3e trimestre
 ~ Contact occasionnel d’un coquelucheux : quel exemple de personne à traiter malgré tout ?
 ~ Salle d’attente, un adulte tousse en quintes, coqueluche confirmée : qui prévenir en priorité ?
-- Étudiant vacciné hier / Livreur masqué / Homme jeune fumeur
+- Étudiant vacciné hier / Collègue adolescent vacciné / Homme jeune fumeur
 ~ Coqueluche : quelle adulte fragile faut-il protéger même après une rencontre brève ?
 
 @ r61-v71-163-30
@@ -43838,7 +43838,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quel type de boisson sans alcool fait monter l’uricémie ? ⇒ Sucré au fructose
 ~ Goutteux qui ne boit pas d’alcool : quel type de soda en cause ?
 ~ Deux litres de cola par jour, uricémie élevée : quel type de soda en cause ?
-- Salé et citronné / Amer et tiède / Décaféiné et filtré
+- Amer et tiède / Décaféiné et filtré
 ~ Sodas et goutte : quel type augmente la synthèse d’urate ?
 
 @ r61-v71-153-08
@@ -44150,7 +44150,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Nitrites des charcuteries : quel cancer favorisent-ils ?
 
 @ r61-v71-183-18
-= Harnais, masque FFP3, lunettes : quel niveau de protection au travail ? ⇒ Individuelle
+= Harnais, masque FFP3, lunettes : quelle protection au travail ? ⇒ Individuelle
 ~ EPI : que protège-t-on avec cet équipement ?
 ~ Couvreur attaché à son harnais, faute de garde-corps : quel type de protection ?
 - Communautaire / Primordiale / Environnementale
@@ -44265,7 +44265,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Dermatite en stries après avoir taillé une haie ou cueilli des primevères : quel responsable ? ⇒ Plante
 ~ Lésions en coups de pinceau sur les avant-bras : quel type de contact ?
 ~ Week-end à arracher le lierre, stries vésiculeuses mardi : quel responsable ?
-- Lessive / Ciment / Parfum
+- Lessive / Ciment / Détergent
 ~ Lésions linéaires d’un jardinier : qu’a-t-il touché ?
 
 @ r61-v71-187-74
@@ -44328,7 +44328,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Détour pour acheter un cadeau, puis blessure : est-ce un accident de trajet ? ⇒ Non, en principe
 ~ Itinéraire abandonné pour un motif personnel : la protection du trajet joue-t-elle ?
 ~ Cinéma après le bureau, chute devant la salle : l’assurance trajet la couvre-t-elle ?
-- Oui, le vendredi / Oui, avec un témoin / Oui, dans la même ville
+- Oui, si le détour est bref / Oui, avec un témoin / Oui, dans la même ville
 ~ Trajet interrompu pour un loisir : est-on encore couvert ?
 
 @ r61-v71-184-31
@@ -44342,7 +44342,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Salarié renversé devant un commerce en rentrant : quelle emplette laisse le trajet couvert ? ⇒ Acheter son pain
 ~ Nécessité essentielle de la vie courante : quel exemple d’arrêt sur le trajet ?
 ~ Vélo contre portière à 18 h 10, retour du bureau : quel motif d’arrêt est accepté ?
-- Prendre un cours de tennis / Boire un verre entre amis / Aller au casino
+- Dîner chez des amis / Boire un verre entre amis / Rendre visite à un cousin
 ~ Arrêt court admis entre l’usine et la maison : lequel ?
 
 @ r61-v71-154-65
@@ -44587,7 +44587,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Prise de sang au lit : quels éléments faire énoncer par le malade avant de piquer ? ⇒ Nom, prénom, date de naissance, sexe
 ~ Bracelet à comparer avec la réponse à une question ouverte : quelles informations ?
 ~ Deux « Marie Martin » dans le même service, deux perfusions prêtes : que vérifier au minimum ?
-- Profession, âge du conjoint, ville, loisirs / Diagnostic, traitement, régime, isolement / Date d’entrée, numéro, service, interne
+- Diagnostic, traitement, régime, isolement / Date d’entrée, numéro, service, interne
 ~ Identitovigilance : quels traits stricts relire sur l’étiquette ?
 
 @ r61-v71-162-33
@@ -45861,7 +45861,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Récidive d’herpès labial après une journée de ski : quel déclencheur ? ⇒ Soleil
 ~ Au même titre que la fièvre ou le stress, un stick en protège : quel déclencheur ?
 ~ Terrasse plein sud, lunettes sur le front, lèvre qui bourgeonne le lendemain : quel coupable ?
-- Chocolat / Vent du nord / Café
+- Port du masque / Café
 ~ Herpès des lèvres : contre quoi protéger la bouche en été ?
 
 @ r61-v71-168-36
@@ -46456,7 +46456,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Salarié inapte à son poste, formation sur le terrain pendant l’arrêt : quel dispositif ? ⇒ Convention de rééducation professionnelle
 ~ Accord entre employeur, salarié et caisse, 18 mois au plus : quel dispositif ?
 ~ Cariste qui découvre le bureau des plannings, indemnités journalières maintenues : quel dispositif ?
-- Mise en invalidité / Contrat aidé / Portage salarial
+- Mise en invalidité / Contrat aidé / Contrat d’apprentissage
 ~ Indemnités journalières et salaire cumulés pendant un nouvel apprentissage : quel dispositif ?
 
 @ r61-v71-182-33
@@ -46484,7 +46484,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Chute sur un chantier : que décrire sur le certificat médical ? ⇒ Lésions constatées
 ~ Siège, nature, retentissement : que rapporte ainsi le médecin ?
 ~ Couvreur au bras bandé, médecin qui note chaque ecchymose au centimètre : que rapporte-t-il ?
-- Salaire perdu / Horaires de travail / Assurance de l’entreprise
+- Responsabilité de l’employeur / Horaires de travail / Assurance de l’entreprise
 ~ Certificat initial après un accident au travail : quel contenu médical ?
 
 @ r61-v71-184-36
@@ -46587,10 +46587,10 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 
 @ r61-v71-199-45
 = Pied chaud, gonflé, douloureux depuis un mois : quelle CRP conforte un SDRC ? ⇒ Normale
-~ Pas de fièvre, infection écartée : quel résultat de CRP dans un SDRC ?
-~ Pied qui semble infecté, laboratoire qui rappelle avec un chiffre rassurant : quel résultat ?
+~ Pas de fièvre, infection écartée : comment est la CRP dans un SDRC ?
+~ Pied d’allure infectée, laboratoire qui rappelle, rassurant : comment est la CRP ?
 - Élevée la nuit seulement / Au-dessus de 100 / Indosable par excès
-~ Algodystrophie : quel résultat inflammatoire attendre ?
+~ Algodystrophie : quelle CRP attendre ?
 
 @ r61-v71-199-46
 = Main raide et moite après un plâtre : quelle imagerie simple au départ ? ⇒ Radiographies comparatives
@@ -47002,7 +47002,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Vol long-courrier et thrombose veineuse ancienne : quel dispositif conseiller ? ⇒ Chaussettes de compression
 ~ 15 à 20 mmHg à la cheville, marcher et boire : quel dispositif ?
 ~ Paris-Tokyo la semaine prochaine, phlébite en 2015 : que glisser dans son bagage ?
-- Bouillotte / Attelle de poignet / Genouillère articulée
+- Attelle de cheville / Attelle de poignet / Genouillère articulée
 ~ Syndrome de la classe économique : quel moyen mécanique de prévention ?
 
 @ r61-v71-175-19
@@ -47125,8 +47125,8 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Après l’induction d’une polyangéite microscopique : combien de temps poursuivre ?
 
 @ r61-v71-193-24
-= Périartérite noueuse avec antigène HBs : quelle classe est au centre du traitement ? ⇒ Antiviral
-~ Échanges plasmatiques, corticoïdes brefs : quelle classe au centre ?
+= Périartérite noueuse avec antigène HBs : quel médicament est au centre du traitement ? ⇒ Antiviral
+~ Échanges plasmatiques, corticoïdes brefs : quel médicament au centre ?
 ~ Orchite, livedo, micro-anévrismes rénaux, transaminases hautes, HBV positif : quoi donner ?
 - Anti-IL5 / Biphosphonate / Antihistaminique
 ~ Vascularite due à une infection chronique du foie : que faut-il contrôler ?
@@ -47926,7 +47926,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Prescrire une sérologie VIH : sous quelle forme obtenir l’accord ? ⇒ Oral, après information
 ~ Jamais à l’insu, mineur : secret possible : quelle forme de consentement ?
 ~ « Je peux ajouter le VIH à votre bilan ? », « Oui » : cet accord suffit-il ?
-- Signé par le conjoint / Donné par l’employeur / Rédigé par un avocat
+- Signé par le conjoint / Donné par l’employeur / Donné par le médecin traitant
 ~ Dépistage du VIH : quelle sorte de consentement recueillir ?
 
 @ r61-v71-169-48
@@ -48535,7 +48535,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Diarrhée aiguë : quelle situation de voyageur est à prendre en charge en urgence ? ⇒ Un retour de zone tropicale
 ~ Frottis, moins de trois mois : quel contexte ?
 ~ 39 °C et selles liquides, avion atterri de Dakar mardi : qu’est-ce qui change tout ?
-- Un séjour au ski / Une grève de la cantine / Un jeûne religieux
+- Un séjour au ski / Une grève de la cantine / Un voyage dans un pays voisin
 ~ Diarrhée et fièvre : quelle donnée de l’interrogatoire fait craindre un paludisme ?
 
 @ r61-v71-156-51
@@ -48584,7 +48584,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Condylomes : quelle méthode destructrice est réalisable en consultation ? ⇒ La cryothérapie
 ~ Azote liquide, séances répétées : quelle méthode ?
 ~ Trois petites verrues de la verge, geste rapide au cabinet : lequel ?
-- La mésothérapie / La curiethérapie / La balnéothérapie
+- La curiethérapie
 ~ Lésions à HPV 6 et 11 : quel traitement physique, quelques secondes par lésion ?
 
 @ r61-v71-169-50
@@ -48752,7 +48752,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Tuberculose chez un étudiant arrivé de Dakar : quel facteur d’exposition ? ⇒ Un séjour en zone d’endémie
 ~ Afrique, Asie, deux premières années : quelle origine ?
 ~ Arrivé il y a huit mois, il tousse, ses parents vivent à Dakar : quel facteur ?
-- Une enfance à la campagne / Un métier de bureau / Un séjour en cure thermale
+- Une enfance à la campagne / Un vaccin BCG reçu dans l’enfance / Un séjour en montagne
 ~ Interroger un tousseur sur ses origines : quel facteur chercher ?
 
 @ r61-v71-159-42
@@ -48934,7 +48934,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Mesures antivectorielles : quel accessoire de mode est sans efficacité ? ⇒ Les bracelets
 ~ Silicone parfumé, HCSP : quel accessoire ?
 ~ En pharmacie, présentoir coloré à la caisse, citronnelle au poignet : que déconseiller ?
-- Les chaussettes montantes / Les ventilateurs / Les prises insecticides
+- Les vêtements longs / Les ventilateurs / Les prises insecticides
 ~ Prévention des piqûres : quel objet en vogue n’apporte pas de protection ?
 
 @ r61-v71-177-50
@@ -49101,7 +49101,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 @ r61-v71-166-21
 = Diagnostic de la grippe : quelle toux n’est pas caractéristique ? ⇒ Grasse et productive
 ~ Surinfection, crachats sales : quelle toux ?
-~ Au sixième jour, il remplit des mouchoirs jaunes : quel changement de toux inquiète ?
+~ Au sixième jour, il remplit des mouchoirs jaunes : quelle toux inquiète ?
 - Irritative / Nocturne et sèche / Rauque
 ~ Trachéite grippale : à quoi sa toux ne ressemble-t-elle pas ?
 
@@ -49228,7 +49228,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Facteurs de risque de tuberculose : lequel tient à l’état civil ? ⇒ Les âges extrêmes
 ~ Moins de 5 ans, sujet âgé : quel facteur ?
 ~ Dans la famille du malade, un nourrisson et un arrière-grand-père : pourquoi s’en soucier d’abord ?
-- La gémellité / La petite taille / Le signe zodiacal
+- La gémellité / La petite taille / Le statut marital
 ~ Aux deux bouts de la vie, l’infection latente s’éveille plus : quel facteur ?
 
 @ r61-v71-162-41
@@ -49417,7 +49417,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Trois vomissements et cinq selles liquides à 9 mois, bonne conscience : que donner ? ⇒ Un soluté de réhydratation orale
 ~ Sachet dans 200 mL, à volonté : quelle boisson ?
 ~ Couches trempées, il boit volontiers, pli cutané normal : que préparer à la maison ?
-- Du bouillon salé / De la tisane / Du lait de vache dilué
+- Du bouillon salé / De l’eau pure / Du lait de vache dilué
 ~ Gastro-entérite sans gravité à 10 mois : quelle boisson conseiller ?
 
 @ r61-v71-176-65
@@ -49767,7 +49767,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Cytolyse virale aiguë : quels produits suspendre jusqu’à la guérison ? ⇒ Alcool et hépatotoxiques
 ~ Paracétamol compris, pas de régime strict : que suspendre ?
 ~ Retour du Maroc, yeux jaunes, elle demande ce qu’elle peut boire et prendre : que proscrire ?
-- Pain et pâtes / Café et thé / Sucre et miel
+- Sel et potassium / Café et thé / Sucre et miel
 ~ Ictère d’hépatite A, soirée prévue samedi : que bannir ?
 
 @ r61-v71-168-47
@@ -50110,7 +50110,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = VHE autochtone : quel aliment est en cause ? ⇒ Viande de porc mal cuite
 ~ Figatelli, zoonose : quel aliment ?
 ~ Ictère à 62 ans, retour de Corse, charcuterie artisanale : quel aliment accuser ?
-- Fromage à pâte cuite / Légumes en conserve / Pain au levain
+- Fromage à pâte cuite / Légumes en conserve / Lait cru
 ~ Zoonose à virus à ARN et hépatite aiguë en France : quel aliment en cause ?
 
 @ r61-v71-167-82
@@ -50138,7 +50138,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Hépatite A : quel public vacciner avant un départ lointain ? ⇒ Voyageurs en zone d’endémie
 ~ Hygiène précaire, une dose avant de partir : quel public ?
 ~ Trois semaines sac au dos en Inde, sérologie négative : à quel titre la vacciner ?
-- Voyageurs au Canada / Voyageurs en Islande / Voyageurs en train de nuit
+- Voyageurs au Canada / Voyageurs en Amérique du Nord / Voyageurs en train de nuit
 ~ Consultation des départs lointains : pour qui ajouter ce vaccin à virus inactivé du foie ?
 
 @ r61-v71-169-57
@@ -50166,7 +50166,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Agneau rosé et grossesse : quelle alternative à la cuisson à cœur ? ⇒ −20 °C plusieurs jours
 ~ Kystes tissulaires, séronégative : quelle alternative ?
 ~ IgG et IgM négatives, elle refuse la viande grise : que lui proposer avant la poêle ?
-- 0 °C pendant deux heures / Fumage à froid / Citron une nuit
+- 0 °C pendant deux heures / Citron une nuit
 ~ Toxoplasma dans un gigot : quel froid en vient à bout ?
 
 @ r61-v71-175-23
@@ -50607,7 +50607,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Présomption d’imputabilité d’un accident : sur quelles notions repose-t-elle ? ⇒ Temps et lieu de travail
 ~ Salarié dispensé de prouver, employeur qui conteste : quelles notions ?
 ~ Chute dans l’atelier à 10 h, sans témoin : pourquoi l’accident est-il présumé professionnel ?
-- Port du casque et formation / Contrat et salaire / Témoin et certificat
+- Port du casque et formation / Salaire et horaire / Témoin et certificat
 ~ Malaise au poste à 15 h : quels éléments dispensent la victime de preuve ?
 
 @ r61-v71-185-20
@@ -50747,7 +50747,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Interrogatoire d’une articulation : quelle plainte plaide contre l’arthrose ? ⇒ Réveils nocturnes
 ~ Dérouillage long, gonflement : quelle plainte ?
 ~ Poignets gonflés, elle se lève à 4 h pour les passer sous l’eau : quelle plainte ?
-- Raideur après le film / Dérobement du genou / Gêne à la marche
+- Raideur après une station assise / Dérobement du genou / Gêne à la marche
 ~ Rythme inflammatoire ou mécanique : quelle plainte fait pencher pour le premier ?
 
 @ r61-v71-200-26
@@ -50872,7 +50872,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 @ r61-v71-160-43
 = Tétanos généralisé : que dire de l’altération de la conscience ? ⇒ Absente
 ~ Contractures douloureuses, spasmes au bruit : quelle altération de conscience ?
-~ Corps arqué, visage figé, il suit chaque geste du regard : quel trouble de vigilance ?
+~ Corps arqué, visage figé, regard qui suit chaque geste : comment est la confusion ?
 - Progressive / Alternante / Intermittente
 ~ Spasmes déclenchés par la lumière : quelle confusion associée attendre ?
 
@@ -51244,7 +51244,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Méthotrexate dans la PR : quelle erreur peut être mortelle ? ⇒ Une prise quotidienne
 ~ Pancytopénie, jour écrit sur l’ordonnance : quelle erreur ?
 ~ Aphtes, fièvre, neutrophiles à 0,2, boîte finie en dix jours : quelle erreur ?
-- Une prise un lundi / Une prise à jeun / Une prise avec le petit-déjeuner
+- Une prise à jeun / Une prise avec le petit-déjeuner
 ~ Pourquoi le pharmacien note-t-il « UNE FOIS PAR SEMAINE » en majuscules sur la boîte ?
 
 @ r61-v71-196-49
@@ -51720,7 +51720,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Médecin du travail : quel écrit présente ses actions de l’année écoulée ? ⇒ Rapport annuel d’activité
 ~ Remis à l’employeur et au CSE, données anonymes : quel écrit ?
 ~ Janvier, le CSE réclame le compte rendu des visites de l’an passé : quel document ?
-- Registre des dangers graves / Attestation de salaire / Carnet de vaccination
+- Registre des dangers graves / Fiche d’entreprise / Carnet de vaccination
 ~ Visites, études de poste, actions menées : quel document les récapitule en janvier ?
 
 @ r61-v71-187-113
