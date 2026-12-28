@@ -614,6 +614,7 @@ function renderResults(history) {
     ['fiches', 'Fiches de révision'],
     ['programme', 'Programme'],
     ['revoir', 'Mémoire · ' + dueIds.length + ' à réviser'],
+    ['corriger', 'À corriger · ' + openReports().length],
   ];
   const nav = dashboardNode('div', undefined, 'dashboard-tabs');
   nav.setAttribute('role', 'tablist');
@@ -653,7 +654,9 @@ function renderResults(history) {
       content.push(focusButton((ids.length > 1 ? 'Rejouer les ' + ids.length + ' questions manquées' : 'Rejouer la question manquée') + ' jusqu’à la réussite', {
         label: 'Questions manquées', mode: 'errors', ids: new Set(ids),
       }));
-    content.push(renderGroup(review(), true));
+    content.push(...confusionList(), renderGroup(review(), true));
+  } else if (dashboardTab === 'corriger') {
+    content.push(...reportPanel(() => renderResults(history)));
   } else if (dashboardTab === 'session') {
     content.push(...sessionSummary(session, history));
     const wrong = new Map();

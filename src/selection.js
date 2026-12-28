@@ -108,7 +108,9 @@ function setFocus(plan) {
   renderFocus();
 }
 function focusSelect(history) {
-  const pool = cards.filter((card) => focusPlan.ids.has(card.id));
+  const targets = cards.filter((card) => focusPlan.ids.has(card.id));
+  const kept = targets.filter((card) => !isReported(card.id));
+  const pool = kept.length ? kept : targets;
   const recent = new Set(
     sessionAttempts().slice(-Math.floor(pool.length / 2)).map((attempt) => attempt.card),
   );
@@ -132,7 +134,7 @@ function dueReview() {
   const due = [];
   for (const [id, state] of states) {
     if (state.due > now || id === lastCard || recent.has(id) || !cardsById.has(id)) continue;
-    if (!inScope(cardsById.get(id).item)) continue;
+    if (!drawable(cardsById.get(id))) continue;
     due.push({ card: cardsById.get(id), state });
   }
   if (!due.length) return null;
@@ -190,7 +192,7 @@ function siblingFor(card, states, recent, now) {
   const twins = new Set(twinsOf(card.id));
   const options = (cardsByObjective.get(card.objective) ?? []).filter((other) => {
     if (other.id === card.id || other.id === lastCard || twins.has(other.id) || recent.has(other.id)) return false;
-    if (!cardsById.has(other.id)) return false;
+    if (!cardsById.has(other.id) || isReported(other.id)) return false;
     const state = states.get(other.id);
     return !state || (state.lastOk && state.last < now - 10 * 60e3);
   });
@@ -268,7 +270,7 @@ function relayFor(card, states, recent, now) {
   const twins = new Set(twinsOf(card.id));
   const options = [];
   for (const other of cardsByObjective.get(card.objective) ?? []) {
-    if (other.id === card.id || other.id === lastCard || twins.has(other.id) || recent.has(other.id)) continue;
+    if (other.id === card.id || other.id === lastCard || twins.has(other.id) || recent.has(other.id) || isReported(other.id)) continue;
     const state = states.get(other.id);
     if (state && !(state.lastOk && state.last < now - 5 * day)) continue;
     const kin = kinship(card, other);
@@ -307,10 +309,12 @@ function selectCard() {
   if (focusPlan) return focusSelect(history);
   const review = dueReview();
   if (review) return review;
+  const duel = confusionDuel();
+  if (duel) return duel;
   // Certaines phases secrètes tirent des questions un cran plus difficiles.
   const level = Math.min(maxLevel, calculate().level + secretLevelBoost());
   const recent = recentCardIds();
-  const isFresh = (card) => card.id !== lastCard && !recent.has(card.id);
+  const isFresh = (card) => card.id !== lastCard && !recent.has(card.id) && !isReported(card.id);
   let pool = playable().filter(isFresh);
   if (!pool.length) {
     const alternatives = playable().filter((card) => card.id !== lastCard);
@@ -419,7 +423,7 @@ function planCombo(card, level) {
       (link) =>
         !visited.has(link.to) &&
         !recent.has(cardsByAnswer.get(link.to).id) &&
-        inScope(cardsByAnswer.get(link.to).item) &&
+        drawable(cardsByAnswer.get(link.to)) &&
         Math.abs((cardsByAnswer.get(link.to).difficulty ?? 3) - level) <= radius,
     );
     while (choices.length) {

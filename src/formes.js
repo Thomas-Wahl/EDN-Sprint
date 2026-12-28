@@ -90,7 +90,14 @@ function drawContent(card, original) {
   if (input.mode === 'single') {
     const right = input.options.filter((option) => option.correct);
     const wrong = input.options.filter((option) => !option.correct);
-    next.input = { ...input, options: [...right, ...sampleMissed(wrong, original.input.options.length - 1, card.missedPrint, (option) => option.label)] };
+    const traps = sampleMissed(wrong, original.input.options.length - 1, card.missedPrint, (option) => option.label);
+    // Une notion que le joueur a confondue avec la réponse revient comme piège (confusions.js).
+    const confusion = quantityOf(original) ? null : confusionIn(right[0].label, wrong);
+    if (confusion) {
+      if (!traps.includes(confusion.option)) traps[traps.length - 1] = confusion.option;
+      next.confusion = { ...confusion.entry };
+    }
+    next.input = { ...input, options: [...right, ...traps] };
   } else if (input.mode === 'multi') {
     const right = input.options.filter((option) => option.correct);
     const wrong = input.options.filter((option) => !option.correct);

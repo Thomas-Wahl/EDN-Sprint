@@ -573,7 +573,8 @@ function startRound() {
   if (!demoAttempts && attempts.length < 3) el('nextHint').textContent = 'Si tu hésites, la bonne réponse s’allume.';
   el('next').textContent = 'Question suivante';
   el('next').disabled = true;
-  for (const id of ['brake', 'skip', 'validate']) el(id).disabled = false;
+  for (const id of ['brake', 'skip', 'validate', 'report']) el(id).disabled = false;
+  renderReport();
   el('response').hidden = false;
   el('timer').value = 1;
   showCourse();
@@ -819,6 +820,11 @@ const plainAnswers = new Set([
   'oui', 'non', 'vrai', 'faux', 'aucun', 'aucune', 'normal', 'normale', 'normaux', 'augmente', 'augmentee',
   'diminue', 'diminuee', 'eleve', 'elevee', 'bas', 'basse', 'les deux', 'aucun des deux', 'tous', 'toutes',
 ]);
+// Cartes dont ce nom, ou un autre nom de la même notion, est la bonne réponse.
+const homesOf = (label) =>
+  answerHomesReady
+    ? [...new Set([label, ...otherNames(label)].map(labelKey))].flatMap((key) => (answerHomes.get(key) ?? []).map((index) => cards[index]))
+    : [];
 // Hors de l’item, seules ces cases donnent un rappel utile (« 10 % » ou « Tous les
 // ans » répondent à trop de questions sans rapport).
 const contrastKinds = new Set(['maladies', 'germes', 'medicaments', 'imagerie', 'biologie', 'signes', 'scores', 'mecanismes']);
@@ -850,7 +856,7 @@ function followUpFor(label, card) {
   const recent = recentCardIds();
   return contrastFor(label, card, (home) => {
     const last = history.get(home.id)?.last.date;
-    return inScope(home.item) && !recent.has(home.id) && !(last > Date.now() - day);
+    return drawable(home) && !recent.has(home.id) && !(last > Date.now() - day);
   });
 }
 // Explication courte : la phrase de la correction qui parle de l’erreur est
@@ -957,7 +963,12 @@ function finish(result) {
     vu: card.vu,
     rate: missed ? textPrint(missed.source ?? missed.label) : undefined,
     aide: round.aided || undefined,
+    faux: round.phase === 'core' && verdict === 'incorrect' ? confusedLabel(card, missed, typed) : undefined,
+    piege: card.confusion?.key,
+    pieges: shownTraps(card),
+    eclair: outcome === 'correct' && !demoAttempts ? skimmed(card, elapsed) : undefined,
   };
+  round.attempt = attempt;
   standInFor.delete(card.id);
   relayedBy.delete(card.id);
   const previousLevel = calculate().level;
@@ -1018,7 +1029,7 @@ function finish(result) {
     incorrect: 'À revoir' + partial,
     timeout: 'Temps écoulé',
     skipped: 'Question passée',
-    ungraded: aided === 1 ? 'Trouvée avec l’aide' : 'Trouvée avec un coup de pouce',
+    ungraded: !aided ? 'Question signalée' : aided === 1 ? 'Trouvée avec l’aide' : 'Trouvée avec un coup de pouce',
   };
   const title = document.createElement('strong');
   title.textContent = label[outcome];
@@ -1091,6 +1102,8 @@ function finish(result) {
   // Question liée à l’erreur précédente : les deux notions côte à côte.
   if (round.followed)
     notes.push(dashboardNode('p', 'À distinguer de « ' + round.followed.answer + ' » · ' + round.followed.question, 'contrast'));
+  const confusion = confusionNote(card.confusion, attempt);
+  if (confusion) notes.push(dashboardNode('p', confusion, 'contrast'));
   // Bonnes réponses de la carte que ce tirage n’affichait pas.
   if (card.restAnswers)
     notes.push(dashboardNode('p', (card.restLabel ?? 'À savoir aussi') + ' · ' + card.restAnswers.join(card.form === 'rang' ? ' → ' : ' ; '), 'rest-answers'));
@@ -1098,7 +1111,7 @@ function finish(result) {
   const memory = memoryStates().get(card.id);
   if (aided)
     notes.push(dashboardNode('p', 'Mémoire · à retenir · elle reviendra bientôt, ' + (aided === 1 ? 'sans la réponse' : 'sans aide'), 'memory-note'));
-  else if (memory)
+  else if (memory && outcome !== 'ungraded')
     notes.push(dashboardNode('p', !memory.lastOk
       ? 'Mémoire · notion en rouge · elle reviendra dans quelques questions'
       : 'Mémoire · acquise · ' + memory.ok + ' rappel' + (memory.ok > 1 ? 's' : '') +
@@ -1356,6 +1369,38 @@ el('brake').onclick = () => {
   el('brake').textContent = braking ? 'Reprendre la vitesse' : 'Ralentir';
   if (round?.active) round.response.focus.focus({ preventScroll: true });
 };
+// Drapeau « question bizarre » (signalements.js). Pendant la question, il l’arrête
+// sans la noter ; pendant la correction, il annule l’erreur. Un second appui défait tout.
+function renderReport() {
+  const on = Boolean(round) && isReported(round.card.id);
+  el('report').setAttribute('aria-pressed', String(on));
+  el('report').title = on ? 'Annuler le signalement (B)' : 'Question bizarre : la signaler (B)';
+}
+function toggleReport() {
+  if (!round || demoAttempts || pausedAt !== null) return;
+  const { card } = round;
+  if (isReported(card.id)) {
+    removeReport(card.id);
+    if (round.unreported) correctAttempt(round.unreported);
+    el('nextHint').textContent = 'Signalement annulé.';
+  } else {
+    if (round.active) finish('ungraded');
+    addReport(card, round.coreGiven ?? round.attempt.faux, Math.round(round.attempt.elapsed / 100) / 10);
+    round.unreported = round.attempt.outcome;
+    if (round.attempt.outcome !== 'correct') correctAttempt('ungraded');
+    el('nextHint').textContent = 'Signalée · elle ne reviendra pas avant d’être corrigée. Appuie encore pour annuler.';
+  }
+  renderReport();
+  render();
+}
+function correctAttempt(outcome) {
+  const { attempt } = round;
+  if (attempt.outcome === outcome) return;
+  attempt.outcome = outcome;
+  attemptEdited();
+  store([attempt]);
+}
+el('report').onclick = toggleReport;
 for (const bank of musicBanks) {
   const option = document.createElement('option');
   option.value = bank.id;
@@ -1372,7 +1417,7 @@ el('musicBank').onchange = (event) => {
 // Un bouton du pupitre cliqué à la souris garde le focus : Espace ou Entrée le
 // rejouaient (plein écran, son, LCA…) au lieu de passer à la question suivante.
 document.addEventListener('click', (event) => {
-  const button = event.target.closest?.('#sound, #lcaToggle, #fullscreen, #pause, #skip, #brake');
+  const button = event.target.closest?.('#sound, #lcaToggle, #fullscreen, #pause, #skip, #brake, #report');
   if (button && event.detail > 0 && document.activeElement === button) button.blur();
 });
 // Le choix du son est mémorisé. Le navigateur n’autorise l’audio qu’après un
@@ -1508,6 +1553,11 @@ document.addEventListener('keydown', (event) => {
     return;
   }
   if (!running || pausedAt !== null) return;
+  if (key === 'b') {
+    event.preventDefault();
+    toggleReport();
+    return;
+  }
   if (round?.active) {
     const host = el('specialAnswer');
     // Rangée du haut : la position de la touche (Digit1 à Digit9) compte autant

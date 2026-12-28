@@ -39,7 +39,7 @@ const before = [
   'data/notions.js',
   'src/questions.js',
 ];
-const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js'];
+const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js'];
 vm.runInContext(
   before.map(read).join('\n') +
     '\nconst maxLevel = 12, curveVersion = 7; let lastCard = null;' +

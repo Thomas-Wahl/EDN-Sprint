@@ -1259,8 +1259,18 @@ button:disabled {
 }
 
 #pause,
-#skip {
+#skip,
+#report {
   min-width: 38px;
+}
+
+#report[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+#report[aria-pressed="true"] svg {
+  fill: currentColor;
 }
 
 #pause .resume-icon,
@@ -1803,6 +1813,17 @@ button:disabled {
 
 .dashboard-hint {
   color: #a9b6cf;
+}
+
+.plain-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.plain-list button {
+  padding: 3px 10px;
 }
 
 @media (prefers-reduced-motion: reduce) {

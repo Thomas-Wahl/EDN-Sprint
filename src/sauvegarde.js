@@ -78,6 +78,10 @@ function cleanAttempt(a) {
     vu: typeof a.vu === 'string' ? a.vu : undefined,
     rate: typeof a.rate === 'string' ? a.rate : undefined,
     aide: a.aide === 1 || a.aide === 2 ? a.aide : undefined,
+    faux: typeof a.faux === 'string' ? a.faux : undefined,
+    piege: typeof a.piege === 'string' ? a.piege : undefined,
+    pieges: typeof a.pieges === 'string' ? a.pieges : undefined,
+    eclair: typeof a.eclair === 'string' ? a.eclair : undefined,
   };
 }
 // Lit un fichier exporté ou l’ancienne sauvegarde. Une réponse illisible est
