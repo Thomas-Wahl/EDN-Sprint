@@ -1358,6 +1358,13 @@
     holdClock(audio, oui);
   }
   $('pause').onclick = () => pauser(!enPause);
+  // Le drapeau et sa fiche sont communs à tous les jeux (src/retours.js).
+  createFeedback({
+    place: document.querySelector('.controls'),
+    pause: pauser,
+    card: () => partie?.carte && (partie.carte.medicament ?? partie.carte.x.nom),
+    says: '#dit',
+  });
   function quitter() {
     partie = null;
     enPause = false;

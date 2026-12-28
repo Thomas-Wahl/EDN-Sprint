@@ -49,7 +49,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 - La musique s'inspire de l'énergie de Geometry Dash et doit rester originale.
 - Phases secrètes : rares au début, plus fréquentes aux hautes difficultés, avec leurs propres décors, couleurs et musiques.
 - Un seul écran de pause pour le jeu et tous les mini-jeux : `createPauseScreen` dans `src/pause.js`, avec l'aspect de l'écran de départ (`.launch-overlay` et `.play-disc` dans `src/pause.css`). Un nouveau jeu l'appelle, il ne refait pas le sien. « Quitter la partie » ramène à l'écran de départ sans compter la question en cours.
-- Touches : F plein écran, P pause, ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
+- Touches : F plein écran, P pause, B retour (drapeau), ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
 
 ## 3. Organisation
 
@@ -107,6 +107,8 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/sauvegarde.js` | Lecture, écriture, export et import de la progression |
 | `src/reponses.js` | Tous les formats de réponse et leur correction |
 | `src/pause.js`, `src/pause.css` | Écran de départ et écran de pause, communs à tous les jeux |
+| `src/retours.js`, `src/retours.css` | Drapeau et fiche de retour, communs à tous les jeux |
+| `src/signalements.js` | Questions signalées ou trop faciles, onglet « À corriger » |
 | `src/game.js` | Déroulement d'une manche, clavier, panneau de réponse |
 | `src/dashboard.js` | Progression, grades, programme, statistiques |
 | `src/secrets.js`, `musique.js`, `decors.js`, `piste.js`, `propulsion.js`, `visuels.js` | Phases secrètes, son et rendu |
@@ -129,7 +131,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 
 ### Mini-jeux
 
-Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js` et `src/pause.*`, et entre eux que `commun.css` (habillage) et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
+Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js`, `src/pause.*` et `src/retours.*`, et entre eux que `commun.css` (habillage) et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
 
 L'écran « Mini-jeux » est rangé par rubrique (`section.bloc`) : Vaccins, Médicaments, puis les suivantes. Dans Médicaments, chaque matière est un `details.matiere` à déplier, une seule ouverte à la fois ; elle le reste au retour d'un jeu.
 
@@ -168,6 +170,16 @@ Règles de l'auteur, valables pour les prochains :
 - Peu de boutons et peu de texte à la fois : du général au particulier avec les noms officiels des classes, un dessin plutôt qu'une phrase, la phrase complète après la réponse.
 - Médicaments : formule développée et noms commerciaux avec ®. Le nombre de noms et leur taille suivent les délivrances réelles.
 - Contenu vaccins : calendrier 2026, sources en tête de chaque fichier. Les généralités (voies d'injection, effets indésirables, douleur, carnet) restent dans le jeu principal.
+
+### Retours du joueur
+
+Un drapeau (touche B) dans tous les jeux, demandé par l'auteur le 28 décembre 2026. Rien n'est envoyé : le joueur copie la liste et la colle dans le projet.
+
+- **Mini-jeux et cours** : `createFeedback` (`src/retours.js`) pose le drapeau à côté de la pause. La partie s'arrête, une fiche s'ouvre : la carte en cours, la précédente ou tout le jeu ; un ou plusieurs motifs ; un commentaire facultatif. Le jeu, la famille, le niveau, la carte et la phrase affichée sont notés d'eux-mêmes. Une carte signalée reste dans le mini-jeu, contrairement au jeu principal.
+- **Jeu principal** : un appui signale la question et la retire du tirage, comme avant ; « Dire pourquoi » ouvre la fiche. En pause ou hors partie, le drapeau ouvre la fiche directement. « Idée » ou « J'aime » seuls ne retirent pas la question.
+- **Liste** : l'onglet « À corriger » réunit tout (localStorage `edn-sprint-retours` et `edn-sprint-signalements`). Un retour copié passe dans « Retours déjà copiés » et n'est plus recopié.
+- **Nouveau mini-jeu** : charger `retours.css` et `retours.js` dans la page et appeler `createFeedback` après l'écran de pause, avec `card` (le nom de la carte, sans jamais donner la réponse).
+- Contrôles : `pages.cjs` et `principal.cjs` dans `/mnt/project-files/retours/`.
 
 ### Cours
 

@@ -614,7 +614,7 @@ function renderResults(history) {
     ['fiches', 'Fiches de révision'],
     ['programme', 'Programme'],
     ['revoir', 'Mémoire · ' + dueIds.length + ' à réviser'],
-    ['corriger', 'À corriger · ' + openReports().length],
+    ['corriger', 'À corriger · ' + (openReports().length + newFeedback().length)],
   ];
   const nav = dashboardNode('div', undefined, 'dashboard-tabs');
   nav.setAttribute('role', 'tablist');

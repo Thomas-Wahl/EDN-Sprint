@@ -54,6 +54,12 @@ function addReport(card, given, seconds) {
   });
   saveReports();
 }
+// Le motif et le commentaire, ajoutés après coup depuis la fiche de retour.
+function explainReport(id, motifs, note) {
+  const report = reports.find((entry) => entry.card === id);
+  if (report) Object.assign(report, { motifs, note: note || undefined });
+  saveReports();
+}
 function removeReport(id) {
   reports = reports.filter((report) => report.card !== id);
   saveReports();
@@ -120,74 +126,89 @@ function reportText() {
   const line = (text) => text.replace(/\s+/g, ' ');
   const stats = trapStats();
   const flagged = openReports().map((report) =>
-    line('- ' + report.card + ' [' + report.forme + '] ' + report.question + ' :: ' + report.contenu +
-      (report.reponse ? ' :: répondu « ' + report.reponse + ' »' : '') + (report.secondes ? ' :: ' + report.secondes + ' s' : '')));
+    line('- ' + report.card + ' [' + [report.forme, ...(report.motifs ?? [])].join(', ') + '] ' + report.question + ' :: ' + report.contenu +
+      (report.reponse ? ' :: répondu « ' + report.reponse + ' »' : '') + (report.secondes ? ' :: ' + report.secondes + ' s' : '') +
+      (report.note ? ' :: commentaire : ' + report.note : '')));
   const easy = tooEasy().slice(0, 40).map(({ card, elapsed }) =>
     line('- ' + card.id + ' ' + card.opening.context + ' :: ' + shownContent(card) + ' :: ' + (elapsed / 1000).toFixed(1) + ' s'));
   const dull = neverChosen(stats).slice(0, 40).map((trap) =>
     line('- « ' + trap.label + ' » montré ' + trap.shown + ' fois, jamais choisi :: ' + [...trap.cards].slice(0, 6).join(' ')));
+  const games = newFeedback();
   const share = ({ shown, chosen }) => chosen + ' / ' + shown;
   return [
     'EDN Sprint · questions à corriger · ' + new Date().toLocaleDateString('fr-FR') + ' · ' + attempts.length + ' réponses',
     ...(flagged.length ? ['', 'Signalées', ...flagged] : []),
+    ...(games.length ? ['', 'Retours sur les jeux', ...games.map(feedbackLine)] : []),
     ...(easy.length ? ['', 'Réussies trop vite pour avoir été lues', ...easy] : []),
     ...(dull.length ? ['', 'Pièges jamais choisis', ...dull] : []),
     '', 'Pièges choisis lors d’une erreur : même famille ' + share(stats.kinds.proche) + ', autre ' + share(stats.kinds.autre),
   ].join('\n');
 }
 
+// Rend vrai si la liste est dans le presse-papiers, faux si elle est devenue un fichier.
+async function copyReportText() {
+  const sent = newFeedback().map((entry) => entry.id);
+  const copied = await copyOrSave(reportText(), 'edn-sprint-a-corriger.txt');
+  markFeedback(sent, Date.now());
+  return copied;
+}
 async function copyReports(button) {
-  const text = reportText();
-  try {
-    await navigator.clipboard.writeText(text);
-    button.textContent = 'Liste copiée';
-  } catch {
-    // Presse-papiers refusé (page ouverte par double-clic) : la liste devient un fichier.
-    const url = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
-    const link = dashboardNode('a');
-    link.href = url;
-    link.download = 'edn-sprint-a-corriger.txt';
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 3000);
-    button.textContent = 'Liste enregistrée dans un fichier';
-  }
+  const copied = await copyReportText();
+  button.textContent = copied ? 'Liste copiée' : 'Liste enregistrée dans un fichier';
 }
 // Onglet « À corriger » du tableau de bord.
 function reportPanel(refresh) {
   const flagged = openReports();
   const easy = tooEasy();
   const dull = neverChosen();
+  const games = newFeedback();
+  const sent = readFeedback().filter((entry) => entry.copie);
   const section = (title, hint, rows) => {
     if (!rows.length) return [];
     const list = dashboardNode('ul', undefined, 'plain-list');
     list.append(...rows.slice(0, 40));
     return [dashboardNode('h3', title + ' · ' + rows.length), dashboardNode('p', hint, 'dashboard-hint'), list];
   };
+  const action = (label, run) => {
+    const button = dashboardNode('button', label);
+    button.type = 'button';
+    button.onclick = () => {
+      run();
+      refresh();
+    };
+    return button;
+  };
+  const feedbackRow = (entry, ...actions) => {
+    const about = [entry.motifs?.join(', '), entry.carte ?? 'tout le jeu', entry.note].filter(Boolean).join(' · ');
+    const row = dashboardNode('li', feedbackWhere(entry) + ' : ' + about + ' ');
+    row.append(...actions);
+    return row;
+  };
   const nodes = [
-    dashboardNode('p', 'Une question te paraît bizarre ? Appuie sur le drapeau pendant la question ou sa correction (touche B). Le jeu repère aussi tout seul celles qui sont trop faciles.', 'dashboard-hint'),
+    dashboardNode('p', 'Une question te paraît bizarre ? Appuie sur le drapeau pendant la question ou sa correction (touche B). Les cours et les mini-jeux ont le même drapeau. Le jeu repère aussi tout seul les questions trop faciles.', 'dashboard-hint'),
   ];
-  if (flagged.length || easy.length || dull.length) {
+  if (flagged.length || games.length || easy.length || dull.length) {
     const copy = dashboardNode('button', 'Copier la liste à corriger', 'focus-start');
     copy.type = 'button';
     copy.onclick = () => copyReports(copy);
-    nodes.push(copy, dashboardNode('p', 'Colle-la dans ton projet EDN Sprint sur Claude : ces questions seront corrigées, avec celles qui ont le même défaut.', 'dashboard-hint'));
+    nodes.push(copy, dashboardNode('p', 'Colle-la dans ton projet EDN Sprint sur Claude : tout ce qui s’y trouve sera corrigé, avec les questions qui ont le même défaut.', 'dashboard-hint'));
   }
   nodes.push(
     ...section('Signalées', 'Hors du tirage jusqu’à leur correction.', flagged.map((report) => {
       const row = dashboardNode('li', report.question + ' ');
-      const undo = dashboardNode('button', 'Retirer');
-      undo.type = 'button';
-      undo.onclick = () => {
-        removeReport(report.card);
-        refresh();
-      };
-      row.append(undo);
+      const why = [report.motifs?.join(', '), report.note].filter(Boolean).join(' · ');
+      if (why) row.append(dashboardNode('small', why), ' ');
+      row.append(action('Retirer', () => removeReport(report.card)));
       return row;
     })),
+    ...section('Retours sur les jeux', 'Pas encore copiés.',
+      games.map((entry) => feedbackRow(entry, action('Retirer', () => removeFeedback(entry.id))))),
     ...section('Trop faciles', 'Réussies du premier coup, plus vite que le temps de les lire.',
       easy.map(({ card, elapsed }) => dashboardNode('li', fillTemplate(card.opening.context, false) + ' · ' + (elapsed / 1000).toFixed(1).replace('.', ',') + ' s'))),
     ...section('Pièges jamais choisis', 'Montrés souvent, même quand tu t’es trompé, et jamais retenus.',
       dull.map((trap) => dashboardNode('li', trap.label + ' · montré ' + trap.shown + ' fois'))),
+    ...section('Retours déjà copiés', 'Ils ne sont plus dans la liste à copier.',
+      sent.map((entry) => feedbackRow(entry, action('Recopier', () => markFeedback([entry.id])), ' ', action('Effacer', () => removeFeedback(entry.id))))),
   );
   return nodes;
 }

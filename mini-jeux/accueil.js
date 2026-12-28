@@ -42,6 +42,9 @@ addEventListener('pageshow', montrerBilans);
 
 // La matière dépliée le reste au retour d’un jeu. toggle part aussi quand le
 // navigateur referme une matière parce qu’une autre s’ouvre.
+// Un retour sur l’ensemble des mini-jeux ; chaque jeu a aussi son drapeau.
+createFeedback({ place: document.querySelector('.game-header'), name: 'Écran des mini-jeux' });
+
 const cleMatiere = 'edn-sprint-mini-matiere';
 for (const matiere of document.querySelectorAll('.matiere')) {
   matiere.addEventListener('toggle', () => {

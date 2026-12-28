@@ -573,7 +573,7 @@ function startRound() {
   if (!demoAttempts && attempts.length < 3) el('nextHint').textContent = 'Si tu hésites, la bonne réponse s’allume.';
   el('next').textContent = 'Question suivante';
   el('next').disabled = true;
-  for (const id of ['brake', 'skip', 'validate', 'report']) el(id).disabled = false;
+  for (const id of ['brake', 'skip', 'validate']) el(id).disabled = false;
   renderReport();
   el('response').hidden = false;
   el('timer').value = 1;
@@ -1205,6 +1205,7 @@ function updatePauseControls() {
   for (const id of ['brake', 'skip', 'validate']) el(id).disabled = paused || !round?.active;
   el('next').disabled = paused || !round || round.active;
   showPause(paused);
+  renderReport();
 }
 // Écran de pause commun à tous les jeux (src/pause.js), posé sur la piste.
 // Quitter ramène à l'écran de départ ; la question en cours n'est pas comptée.
@@ -1377,13 +1378,20 @@ el('brake').onclick = () => {
 };
 // Drapeau « question bizarre » (signalements.js). Pendant la question, il l’arrête
 // sans la noter ; pendant la correction, il annule l’erreur. Un second appui défait tout.
+// Hors d’une question, ou en pause, il ouvre la fiche de retour (retours.js).
+const canReport = () => Boolean(round) && !demoAttempts;
 function renderReport() {
-  const on = Boolean(round) && isReported(round.card.id);
+  const on = canReport() && isReported(round.card.id);
+  const label = !canReport() || pausedAt !== null
+    ? 'Donner un retour'
+    : on ? 'Annuler le signalement' : 'Question bizarre : la signaler';
   el('report').setAttribute('aria-pressed', String(on));
-  el('report').title = on ? 'Annuler le signalement (B)' : 'Question bizarre : la signaler (B)';
+  el('report').setAttribute('aria-label', label);
+  el('report').title = label + ' (B)';
+  el('reportWhy').hidden = !on || pausedAt !== null;
 }
 function toggleReport() {
-  if (!round || demoAttempts || pausedAt !== null) return;
+  if (!canReport() || pausedAt !== null) return openFeedback();
   const { card } = round;
   if (isReported(card.id)) {
     removeReport(card.id);
@@ -1406,7 +1414,28 @@ function correctAttempt(outcome) {
   attemptEdited();
   store([attempt]);
 }
+// La fiche garde le motif avec la question, ou un retour sur tout le jeu.
+const openFeedback = createFeedback({
+  name: 'Jeu principal',
+  pause: (on) => running && on === (pausedAt === null) && togglePause(),
+  card: () => canReport() && fillTemplate(round.card.clues?.[0]?.text ?? round.card.opening.context, false),
+  reportCard: (reasons, note) => {
+    if (!isReported(round.card.id)) {
+      // Un compliment ou une idée ne retire pas la question du tirage.
+      if (reasons.length && reasons.every((reason) => ['Idée', 'J’aime'].includes(reason))) return round.card.id;
+      // En pause, la question ne peut pas s’arrêter : on reprend le temps de la clore.
+      const held = pausedAt !== null;
+      if (held) togglePause();
+      toggleReport();
+      if (held) togglePause();
+    }
+    explainReport(round.card.id, reasons, note);
+  },
+  copy: { count: () => openReports().length + newFeedback().length, run: copyReportText },
+});
 el('report').onclick = toggleReport;
+el('reportWhy').onclick = openFeedback;
+renderReport();
 for (const bank of musicBanks) {
   const option = document.createElement('option');
   option.value = bank.id;
@@ -1560,12 +1589,12 @@ document.addEventListener('keydown', (event) => {
     togglePause();
     return;
   }
-  if (!running || pausedAt !== null) return;
   if (key === 'b') {
     event.preventDefault();
     toggleReport();
     return;
   }
+  if (!running || pausedAt !== null) return;
   if (round?.active) {
     const host = el('specialAnswer');
     // Rangée du haut : la position de la touche (Digit1 à Digit9) compte autant

@@ -1273,6 +1273,28 @@ button:disabled {
   fill: currentColor;
 }
 
+.flight-controls {
+  position: relative;
+}
+
+/* Bulle sous le drapeau, là où le doigt vient d’appuyer. */
+.report-why {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 9px);
+  right: 0;
+  padding: 7px 12px;
+  border-color: var(--accent);
+  background: #0b1225;
+  color: var(--accent);
+  box-shadow: 0 6px 20px #000a;
+  white-space: nowrap;
+}
+
+.report-why[hidden] {
+  display: none;
+}
+
 #pause .resume-icon,
 .arena[data-paused] #pause .pause-icon {
   display: none;
