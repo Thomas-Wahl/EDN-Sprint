@@ -332,7 +332,7 @@ const cours = (() => {
       {
         id: 'microangiopathie',
         nom: 'Microangiopathie thrombotique',
-        coup: 'De petits caillots coupent les globules.',
+        coup: 'Des caillots coupent les globules.',
         donne: {},
         panne: {
           epo: 1.8,
