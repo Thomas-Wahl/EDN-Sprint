@@ -96,8 +96,13 @@
     background-color 0.2s,
     opacity 0.2s;
 }
+/* Un cours à plusieurs « axes » cache les jauges des autres. */
+.noeud[hidden] {
+  display: none;
+}
 .noeud b {
   font-size: clamp(15px, 1.6vw, 19px);
+  letter-spacing: -0.01em;
 }
 .puce {
   display: inline-block;
@@ -156,7 +161,7 @@
 .noeud:has(.signe) {
   grid-template-columns: 1fr auto;
   column-gap: 6px;
-  padding-right: 10px;
+  padding-right: 6px;
 }
 /* Le nom prend toute la largeur : « Haptoglobine » passerait sinon sous le dessin. */
 .noeud:has(.signe) b {

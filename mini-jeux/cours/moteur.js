@@ -175,6 +175,20 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     traits[0].setAttribute('d', trait);
     traits[1].setAttribute('d', plein);
   }
+  // Un cours peut avoir plusieurs « axes » (la thyroïde, la surrénale…) : seules les jauges du cas se
+  // montrent, et la scène se remet en place autour d’elles.
+  let vues = '';
+  function cadrer({ axe } = {}) {
+    if (!cours.axes) return;
+    const liste = Array.isArray(axe) ? axe : (cours.axes[axe] ?? Object.values(cours.axes)[0]);
+    if (vues === liste.join()) return;
+    vues = liste.join();
+    for (const k of cles) noeud(k).hidden = !liste.includes(k);
+    const n = liste.filter((k) => cles.indexOf(k) < cours.gauche).length;
+    racine.style.setProperty('--colonnes', `repeat(${n}, 1fr)`);
+    racine.style.setProperty('--colonnes-bas', `repeat(${liste.length - n}, 1fr)`);
+    taille();
+  }
   function regler(k, but, classe, texte) {
     etat[k].but = but;
     etat[k].connu = true;
@@ -196,6 +210,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     }
   }
   function installer(cas) {
+    cadrer(cas);
     reposer(true);
     scene.poser(cas);
     for (const [k, v] of Object.entries(cas.donne)) regler(k, v, 'frappe');
@@ -215,7 +230,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       .sort((a, b) => a[0] - b[0])
       .map((x) => x[1]);
   const espacer = (texte) =>
-    texte.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/(\d) (mmol|g|%)/g, '$1\u00a0$2');
+    texte
+      .replace(/ ([:;?!»])/g, '\u00a0$1')
+      .replace(/« /g, '«\u00a0')
+      .replace(/(\d) (mmol|g|%)/g, '$1\u00a0$2');
   const dire = (texte, genre = '') => {
     $('dit').textContent = espacer(texte);
     $('dit').className = genre;
@@ -294,6 +312,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     });
     $('etape').textContent = '1 · Manipuler';
     avancer(n, gestes.length, 0, 0.12);
+    cadrer(g);
     if (!g.suite) reposer(false);
     annoncer(g.nom, g.coup);
     $('moins').textContent = g.bouts[0];
@@ -383,12 +402,15 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   const secourir = (delai) =>
     (partie.secours = partie.tour.aide ? audio.currentTime + delai : Infinity);
   // Une jauge à plus de trois valeurs n’en propose que trois : la bonne et deux autres, tirées une
-  // fois par passage. « rares » : les valeurs qui ne servent qu’à deux causes ensemble.
-  function tirerValeurs([k, juste]) {
+  // fois par passage. « rares » : les valeurs qui ne servent qu’à deux causes ensemble. « sauf » :
+  // celles qu’on pourrait défendre aussi dans ce cas.
+  function tirerValeurs([k, juste, , sauf = []]) {
     const toutes = signes ? signes[k].map((_, i) => i - 1) : [-1, 0, 1];
     if (toutes.length < 4) return toutes;
     const { tour } = partie,
-      autres = toutes.filter((v) => v !== juste && (tour.duo || !cours.rares?.[k]?.includes(v)));
+      autres = toutes.filter(
+        (v) => v !== juste && !sauf.includes(v) && (tour.duo || !cours.rares?.[k]?.includes(v)),
+      );
     tour.valeurs ??= {};
     return (tour.valeurs[k] ??= [juste, ...melanger(autres).slice(0, 2)].sort((a, b) => a - b));
   }
@@ -577,6 +599,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.vues = vues;
     partie.offre = melanger([cas, ...pieges]);
     partie.attendu = cas;
+    cadrer(cas);
     reposer(true);
     figee = true;
     for (const k of vues) regler(k, cas.etat[k]);
@@ -853,6 +876,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const x = partie.questions[n];
     if (!x) return finir();
     partie.question = n;
+    cadrer(x.cas);
     reposer(true);
     annoncer(x.q.question, '', true);
     dire(`Question ${n + 1} sur ${nombre}`);
@@ -1141,6 +1165,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     $('avancement').value = 0;
     $('etape').textContent = '';
     annoncer('');
+    cadrer();
     reposer(false);
     montrer('sens');
     dire('Une seule idée, beaucoup de questions.');

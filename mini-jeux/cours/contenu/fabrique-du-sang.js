@@ -163,7 +163,7 @@ const cours = (() => {
           nom: 'Électrophorèse de l’hémoglobine',
           issues: ['normale', 'HbA2 haute'],
           sauf: ['bilan'],
-          pourquoi: 'Petits globules sans manque de fer : c’est l’hémoglobine qui est en cause.',
+          pourquoi: 'Petits globules, fer présent : l’hémoglobine est en cause.',
         },
         myelogramme: {
           nom: 'Myélogramme',
