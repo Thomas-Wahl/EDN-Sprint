@@ -1,0 +1,515 @@
+/* Habillage commun aux jeux d’ECG : le papier d’abord, tout le reste autour. */
+.arena {
+  padding: clamp(10px, 1.6vw, 18px);
+}
+.outils {
+  min-height: 0;
+}
+#type {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.metrics {
+  position: static;
+}
+.metric {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  min-width: 0;
+  padding: 3px 10px 4px;
+}
+.metric small {
+  font-size: 12px;
+}
+.metric b {
+  font-size: 16px;
+}
+progress {
+  height: 6px;
+  margin: 8px 0;
+}
+#question {
+  margin: 0 0 8px;
+  min-height: 1.2em;
+  font-size: clamp(19px, 2.4vw, 26px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.course {
+  border-color: #35425c;
+  background: #070b16;
+}
+#toile {
+  touch-action: none;
+  cursor: pointer;
+}
+/* Un vrai patient de la base PTB-XL, et non un tracé calculé. */
+#vrai {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 3;
+  padding: 3px 10px 4px;
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  background: #0b1020e6;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 750;
+  pointer-events: none;
+}
+#bravo {
+  left: 50%;
+  z-index: 4;
+}
+.drop {
+  animation: battement 0.42s ease-out;
+}
+@keyframes battement {
+  25% {
+    box-shadow: 0 0 0 3px #5fdc9a88;
+    transform: scale(1.006);
+  }
+}
+
+/* Sous le papier : ce qu’on lit, les réponses, la phrase. */
+.dock {
+  display: grid;
+  gap: 8px;
+  margin-top: 9px;
+}
+#lu {
+  min-height: 1.3em;
+  color: #ffb45c;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.3;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+#reponses {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+  min-height: 54px;
+}
+#reponses button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 54px;
+  padding: 6px 14px;
+  border: 1px solid #8292af66;
+  border-radius: 12px;
+  background: linear-gradient(#17223b, #111a2f);
+  color: #e3eaf7;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.15;
+  touch-action: none;
+}
+#reponses kbd,
+#continuer kbd {
+  position: absolute;
+  right: 7px;
+  top: 6px;
+  color: #7d8ba8;
+  font: 11px system-ui;
+}
+@media (hover: hover) {
+  #reponses button:not(:disabled):hover,
+  #continuer:hover {
+    border-color: #c6d3ed;
+  }
+}
+#reponses button:disabled:not(.juste, .faux) {
+  opacity: 0.42;
+}
+#reponses button:disabled {
+  opacity: 1;
+}
+/* L’aide allume la réponse, en bleu : jamais le vert, réservé à ce qui est trouvé. */
+#reponses .guide {
+  border-color: #8fd0ff;
+  background: #173048;
+  box-shadow: 0 0 18px #8fd0ff44;
+}
+#reponses .juste {
+  border-color: #5fdc9a;
+  background: #143524;
+  color: #c9f7dc;
+}
+#reponses .faux {
+  border-color: #ff7d8c;
+  background: #4e1420;
+  color: #ffd9de;
+}
+#reponses :is(.juste, .faux)::after {
+  position: absolute;
+  left: 9px;
+  top: 5px;
+  font-size: 16px;
+}
+#reponses .juste::after {
+  content: '✓';
+  color: #5fdc9a;
+}
+#reponses .faux::after {
+  content: '✗';
+  color: #ff7d8c;
+}
+.tete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 50px;
+}
+#dit {
+  flex: 1;
+  color: #bcc6db;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+#dit.oui {
+  color: #8ff0b2;
+}
+#dit.non {
+  color: #ff9b91;
+}
+#continuer {
+  position: relative;
+  flex: none;
+  min-height: 46px;
+  padding: 8px 26px;
+  border: 2px solid var(--accent);
+  border-radius: 23px;
+  background: #0b1020;
+  font-weight: 800;
+}
+#continuer kbd {
+  right: 10px;
+}
+
+/* Écran de départ : tous les niveaux d’un coup d’œil. */
+#accueil {
+  place-content: safe center;
+  background: #070b16e8;
+}
+#accueil p {
+  margin: 0;
+  max-width: 34em;
+  color: #dfe6f5;
+  line-height: 1.4;
+}
+#nomNiveau {
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+.niveaux {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+  width: min(100%, 820px);
+  margin-top: 6px;
+}
+.niveaux button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  text-align: left;
+  line-height: 1.15;
+}
+.niveaux b {
+  color: var(--accent);
+  font-size: 19px;
+}
+.niveaux span {
+  font-size: 14.5px;
+  font-weight: 650;
+}
+.niveaux small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+}
+.niveaux button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, #121c32);
+}
+.source,
+.source a {
+  color: #8f9cb6;
+  font-size: 12px;
+}
+
+/* Bilan. */
+#bilan {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(13px, 2.2vw, 25px);
+  border-radius: 14px;
+  background: #1b2335;
+}
+#bilan > * {
+  width: min(100%, 860px);
+  margin-inline: auto;
+}
+#bilan > :first-child {
+  margin-top: auto;
+}
+#bilan > :last-child {
+  margin-bottom: auto;
+}
+h2 {
+  margin: 0;
+  font-size: clamp(24px, 3.8vw, 38px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+#texte {
+  margin-block: 8px 0;
+  line-height: 1.5;
+  color: #dfe6f5;
+}
+#carnet {
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 15px;
+}
+#carnet :is(th, td) {
+  padding: 7px 0;
+  border-top: 1px solid #35425c;
+  vertical-align: top;
+  line-height: 1.35;
+}
+#carnet th {
+  width: 34%;
+  padding-right: 14px;
+  text-align: left;
+  font-weight: 650;
+}
+.su {
+  color: #8ff0b2;
+}
+.rate {
+  color: #ff9b91;
+}
+.encours {
+  color: #dfe6f5;
+}
+.suite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  main {
+    width: 100%;
+    padding: 6px 6px 4px;
+  }
+  .game-header {
+    padding-inline: 6px;
+  }
+  .arena {
+    margin-top: 5px;
+    padding: 8px;
+    border-radius: 14px;
+  }
+  .metric {
+    padding: 2px 7px 3px;
+    gap: 5px;
+  }
+  .metric small {
+    font-size: 11px;
+  }
+  .metric b {
+    font-size: 14px;
+  }
+  .icon-control {
+    width: 34px;
+    height: 34px;
+    padding: 6px;
+  }
+  #question {
+    margin-bottom: 6px;
+  }
+  .dock {
+    gap: 6px;
+    margin-top: 7px;
+  }
+  #lu {
+    font-size: 17px;
+  }
+  #reponses :is(.juste, .faux)::after {
+    left: 5px;
+    top: 1px;
+    font-size: 14px;
+  }
+  #reponses kbd,
+  #continuer kbd {
+    display: none;
+  }
+  #reponses button {
+    min-height: 50px;
+    padding: 4px 6px;
+    font-size: clamp(14px, 4.2vw, 17px);
+  }
+  .tete {
+    height: 78px;
+  }
+  #dit {
+    font-size: 14.5px;
+  }
+  #continuer {
+    padding-inline: 18px;
+  }
+  .niveaux {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .niveaux button {
+    padding: 5px 8px;
+  }
+  .niveaux span {
+    font-size: 13.5px;
+  }
+  .launch-overlay {
+    padding: 8px;
+  }
+  .launch-overlay .play-disc {
+    width: 56px;
+    height: 56px;
+  }
+  #carnet {
+    font-size: 14px;
+  }
+}
+/* Le nom du niveau est déjà sur l’écran de départ : sur un téléphone, la place va au papier. */
+@media (max-width: 480px) {
+  #type {
+    visibility: hidden;
+  }
+}
+@media (max-height: 700px) and (max-width: 700px) {
+  .game-header {
+    display: none;
+  }
+  #accueil .play-disc {
+    width: 44px;
+    height: 44px;
+  }
+  #accueil {
+    gap: 0.3rem;
+  }
+  #accueil p {
+    font-size: 13.5px;
+  }
+  .tete {
+    height: 68px;
+  }
+  #dit {
+    font-size: 13.5px;
+    line-height: 1.25;
+  }
+  #reponses,
+  #reponses button {
+    min-height: 44px;
+  }
+}
+/* Téléphone couché : tout ce qui n’est pas le papier tient sur deux lignes. */
+@media (max-height: 560px) and (orientation: landscape) {
+  .game-header,
+  #type {
+    display: none;
+  }
+  main {
+    width: 100%;
+    padding: 4px 8px;
+  }
+  .arena {
+    display: grid;
+    grid-template: auto auto minmax(0, 1fr) / minmax(0, 1fr) 270px;
+    gap: 5px 10px;
+    margin-top: 0;
+    padding: 6px 8px;
+  }
+  .outils {
+    grid-area: 1 / 2;
+    justify-content: flex-end;
+  }
+  progress {
+    grid-area: 1 / 1;
+    align-self: center;
+    margin: 0;
+  }
+  .metrics {
+    display: none;
+  }
+  #question {
+    grid-area: 2 / 2;
+    margin: 0;
+    font-size: 17px;
+  }
+  .course {
+    grid-area: 2 / 1 / 4 / 2;
+  }
+  .dock {
+    grid-area: 3 / 2;
+    align-content: start;
+    margin: 0;
+    overflow: auto;
+  }
+  #lu {
+    font-size: 15px;
+  }
+  #reponses {
+    grid-auto-flow: row;
+    min-height: 0;
+    gap: 5px;
+  }
+  #reponses button {
+    min-height: 38px;
+    font-size: 15px;
+  }
+  .tete {
+    display: grid;
+    height: auto;
+    min-height: 0;
+  }
+  #dit {
+    font-size: 13px;
+  }
+  #continuer {
+    min-height: 38px;
+  }
+  .launch-overlay {
+    gap: 0.25rem;
+  }
+  .launch-overlay .play-disc {
+    width: 40px;
+    height: 40px;
+  }
+  .niveaux span {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drop {
+    animation: none;
+  }
+}

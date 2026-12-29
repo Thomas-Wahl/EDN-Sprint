@@ -165,7 +165,7 @@
       nom: 'Fibrillation atriale',
       tirer: (e) => ({ oreillettes: 'fibrillation', fc: e(72, 155), maille: 0.35 }),
       attendus: ['irregulier', 'sansP'],
-      permis: ['tachycardie', 'qtLong', 'qtCourt'],
+      permis: ['tachycardie', 'bradycardie', 'qtLong', 'qtCourt'],
     },
     fibrillationBloquee: {
       nom: 'Fibrillation atriale avec bloc atrioventriculaire complet',
@@ -583,6 +583,15 @@
       ['aVL', 'D1'],
       ['prLong'],
     ),
+    // Le même, et la droite monte aussi : seules V3R et V4R le disent.
+    susInferieurDroit: infarctus(
+      'inférieur étendu au ventricule droit',
+      { D1: -0.13, D2: 0.17, V1: 0.03, V2: -0.05, V3: -0.06, V4: -0.04, V5: 0.0, V6: 0.02 },
+      ['D2', 'D3', 'aVF'],
+      ['aVL', 'D1'],
+      ['prLong'],
+      (e) => ({ stDroit: e(0.12, 0.26) }),
+    ),
     susLateral: infarctus(
       'latéral',
       { D1: 0.18, D2: 0.0, V1: -0.06, V2: -0.05, V3: 0.0, V4: 0.05, V5: 0.2, V6: 0.2 },
@@ -743,7 +752,7 @@
     },
   };
 
-  function infarctus(ou, profil, territoire, miroir = [], permis = []) {
+  function infarctus(ou, profil, territoire, miroir = [], permis = [], enPlus = () => ({})) {
     return {
       nom: `Syndrome coronarien aigu avec sus‑décalage, ${ou}`,
       tirer(e) {
@@ -755,6 +764,7 @@
           tPlus: Object.fromEntries(
             Object.entries(profil).map(([d, v]) => [d, 0.4 * Math.max(v, -0.1) * force]),
           ),
+          ...enPlus(e),
         };
       },
       attendus: ['susDecalage'],
@@ -907,7 +917,8 @@
   function tirer(
     noms,
     graine = Math.floor(Math.random() * 2 ** 31),
-    { duree = 10, essais = 400 } = {},
+    // « avec » impose des réglages après ceux du cas ; « accepter » refuse un tirage conforme.
+    { duree = 10, essais = 400, avec = () => ({}), accepter = () => true } = {},
   ) {
     const fiches = [noms].flat().map((n) => cas[n]),
       attendus = new Set(fiches.flatMap((f) => f.attendus ?? [])),
@@ -917,7 +928,7 @@
         hasard = ECG.semer(g ^ 0x3c6ef372),
         e = (a, b) => a + (b - a) * hasard(),
         un = (l) => l[Math.floor(hasard() * l.length)],
-        reglages = Object.assign(base(e), ...fiches.map((f) => f.tirer(e, un))),
+        reglages = Object.assign(base(e), ...fiches.map((f) => f.tirer(e, un)), avec(e, un)),
         coeur = ECG.creer('sinusal', reglages, g).etendre(duree),
         lecture = ECG.lire(
           coeur,
@@ -933,8 +944,16 @@
               : permis.has(a) || (!signes[a] && signes[a] !== null),
           ) &&
             fiches.every((f) => !f.verifier || f.verifier(lecture, signes)));
-      if (conforme)
-        return { noms: [noms].flat(), graine: g, essais: k + 1, reglages, coeur, lecture, signes };
+      const x = conforme && {
+        noms: [noms].flat(),
+        graine: g,
+        essais: k + 1,
+        reglages,
+        coeur,
+        lecture,
+        signes,
+      };
+      if (x && accepter(x)) return x;
     }
     return null;
   }

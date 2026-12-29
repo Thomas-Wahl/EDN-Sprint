@@ -60,6 +60,29 @@ const ECG = (() => {
   };
   const propres = ['D1', 'D2', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'];
 
+  // Les électrodes que l’on ajoute dans le dos (V7 à V9) et à droite (V3R, V4R). Les huit tensions donnent
+  // d’abord le vecteur du cœur (matrice inverse de Dower : Edenbrandt et Pahlm, 1988 ; ici z va vers le dos),
+  // qu’elles regardent chacune de leur place, d’un peu plus loin que V6 ou V1.
+  const retour = [
+    [0.156, -0.01, -0.172, -0.074, 0.122, 0.231, 0.239, 0.194],
+    [-0.227, 0.887, 0.057, -0.019, -0.106, -0.022, 0.041, 0.048],
+    [0.022, 0.102, -0.229, -0.31, -0.246, -0.063, 0.055, 0.108],
+  ];
+  const lointaines = {
+    V3R: [-0.5, 0.1, -0.35],
+    V4R: [-0.45, 0.08, -0.13],
+    V7: [0.6, 0.06, 0.42],
+    V8: [0.38, 0.05, 0.55],
+    V9: [0.15, 0.04, 0.6],
+  };
+  // Le treizième nombre d’un vecteur : la lésion du ventricule droit, vue par V4R seule ou presque.
+  const projeterLoin = (nom, v) => {
+    const huit = propres.map((d) => projeter(d, v)),
+      [x, y, z] = retour.map((l) => l.reduce((n, k, i) => n + k * huit[i], 0)),
+      [a, b, c] = lointaines[nom];
+    return a * x + b * y + c * z + (v[12] ?? 0) * ({ V4R: 1, V3R: 0.8 }[nom] ?? 0);
+  };
+
   // ---------- Réglages ----------
   const repos = {
     oreillettes: 'sinus', // ou 'fibrillation', 'flutter', 'muettes'
@@ -83,6 +106,7 @@ const ECG = (() => {
     qtc: 0.41, // en secondes
     // Décalage de ST, en millivolts : vecteur (gauche, pieds, avant), ou { D1, D2, V1, … V6 }.
     st: [0, 0, 0],
+    stDroit: 0, // sus-décalage propre à V3R et V4R : infarctus étendu au ventricule droit
     formeSt: '', // '' : plateau qui s’efface ; ou 'dome', 'pente', 'cupule', 'horizontal'
     t: 1, // amplitude de T
     pointue: 0, // 1 : ondes T étroites, amples et symétriques
@@ -777,6 +801,7 @@ const ECG = (() => {
       if (retouche && r.tPlus)
         ondesT.push(bosse(sommet, 0.36 * reste, 0.28 * reste, etendu(r.tPlus), 'molle'));
       const st = retouche ? etendu(r.st) : [0];
+      if (r.stDroit && retouche) st.push(r.stDroit);
       if (st.some(Boolean)) {
         // Un plateau s’efface vers T ; un dôme l’emporte avec lui ; une pente descend dès le point J ;
         // une cupule se creuse puis remonte ; l’horizontal reste plat, puis laisse voir T.
@@ -930,7 +955,7 @@ const ECG = (() => {
 
     // ---------- Lecture ----------
     function vecteur(t) {
-      const total = new Array(r.patient ? 12 : 4).fill(0);
+      const total = new Array(r.patient ? 13 : 4).fill(0);
       // Une onde ne dure jamais plus d’une seconde ; la liste est triée.
       for (let i = debutDe(t + 0.05) - 1; i >= 0 && ondes[i].debut > t - 1.2; i--)
         for (const b of ondes[i].bosses) {
@@ -1009,7 +1034,7 @@ const ECG = (() => {
       const numero = battements.indexOf(battement),
         siennes = ondes.filter((o) => o.battement === numero && 'QRSTSTU'.includes(o.genre));
       return (t) => {
-        const total = new Array(r.patient ? 12 : 4).fill(0);
+        const total = new Array(r.patient ? 13 : 4).fill(0);
         for (const o of siennes)
           for (const b of o.bosses) {
             const n = niveau(b, t);
@@ -1045,8 +1070,10 @@ const ECG = (() => {
       mesures,
       oublier,
       reglages: () => ({ ...r }),
-      regler(nouveaux) {
+      // « attente » : les oreillettes se taisaient, le sinus repart après ce délai.
+      regler({ attente, ...nouveaux }) {
         r = { ...r, ...nouveaux };
+        if (attente !== undefined) prochaineP = calcule + attente;
         if (!r.esv) prochaineEsv = Infinity;
         return api;
       },
@@ -1066,14 +1093,22 @@ const ECG = (() => {
 
   // Les douze dérivations d’un coup, avec le bruit d’un vrai enregistrement si on le demande.
   function tracer(noms, { duree = 10, cadence = 500, ...reglages } = {}, graine) {
-    const coeur = creer(noms, reglages, graine).etendre(duree),
-      n = Math.round(duree * cadence),
+    return echantillonner(creer(noms, reglages, graine), { duree, cadence });
+  }
+  // « loin » : y ajouter V3R, V4R et V7 à V9.
+  function echantillonner(coeur, { duree = 10, cadence = 500, loin = false } = {}) {
+    coeur.etendre(duree);
+    const n = Math.round(duree * cadence),
       bruit = coeur.reglages().bruit,
       grain = semer(coeur.graine ^ 0x5bd1e995),
       signaux = Object.fromEntries(derivations.map((d) => [d, new Float32Array(n)]));
     for (let i = 0; i < n; i++) {
       const v = coeur.vecteur(i / cadence);
       for (const d of derivations) signaux[d][i] = projeter(d, v);
+      if (loin)
+        for (const d in lointaines)
+          (signaux[d] ??= new Float32Array(n))[i] =
+            projeterLoin(d, v) + (grain() - 0.5) * 2 * bruit;
       if (bruit) {
         // Einthoven reste vrai avec le bruit : D3 et les dérivations unipolaires en découlent.
         const un = (grain() - 0.5) * 2 * bruit,
@@ -1105,8 +1140,11 @@ const ECG = (() => {
     types,
     repos,
     projeter,
+    projeterLoin,
+    lointaines: Object.keys(lointaines),
     creer,
     tracer,
+    echantillonner,
     apprises: null,
   };
   return moteur;
