@@ -120,7 +120,7 @@ contenus.addictions = {
       tempos: [104, 112, 120, 130],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['opioides', 'Héroïne', 'Dans le corps, elle devient de la morphine', 1],
         ['opioides', 'Morphine', 'La référence contre la douleur forte', 1],
@@ -168,7 +168,7 @@ contenus.addictions = {
       tempos: [146, 154, 164, 174],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quel produit penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quel produit penser en premier ?',
       gelules: [
         [
           'opioides',
@@ -349,7 +349,7 @@ contenus.addictions = {
       tempos: [146, 154, 164, 174],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'Quelle dépendance, puis quel rôle ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle dépendance, puis quel rôle ?',
       gelules: [
         ['substitution', 'Méthadone', 'Agoniste complet ; un ECG si le QT est à risque', 1],
         ['substitution', 'Buprénorphine', 'Agoniste partiel : moins de surdoses', 1],

@@ -102,7 +102,7 @@
         nom: 'Bêtalactamines',
         quoi: 'Trouve les bactéries sensibles à chaque antibiotique',
         tempos: [112, 120, 128, 138],
-        depart: 'Si tu hésites, la bonne colonne s’allume et la carte revient plus tard.',
+        depart: '',
         cartes: [
           [
             ['Pénicilline G'],
@@ -275,7 +275,7 @@
         nom: 'Paroi, membrane, ADN',
         quoi: 'Trouve les bactéries sensibles à chaque antibiotique',
         tempos: [116, 124, 132, 142],
-        depart: 'Si tu hésites, la bonne colonne s’allume et la carte revient plus tard.',
+        depart: '',
         cartes: [
           [
             ['Vancomycine'],
@@ -427,7 +427,7 @@
         nom: 'Ribosome',
         quoi: 'Trouve les bactéries sensibles à chaque antibiotique',
         tempos: [120, 128, 136, 146],
-        depart: 'Si tu hésites, la bonne colonne s’allume et la carte revient plus tard.',
+        depart: '',
         cartes: [
           [
             ['Gentamicine'],

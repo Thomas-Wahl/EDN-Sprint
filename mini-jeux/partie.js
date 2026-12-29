@@ -15,6 +15,7 @@
 // est appelée quarante fois par seconde.
 //
 // Trois crans d’aide par notion : 0, la zone et la réponse sont allumées ; 1, la zone seule ; 2, rien.
+// Aide coupée (interrupteur commun, navigation.js) : cran 2 partout, sauf sur une notion ratée deux fois de suite.
 // « Sue » veut dire trouvée du premier coup au cran 2, sur un patient jamais vu.
 function creerJeu({
   cle,
@@ -57,13 +58,16 @@ function creerJeu({
   };
   const sauve = { niveau: 0, n: {}, ...lire() };
   for (const { id } of niveaux)
-    sauve.n[id] = { cran: {}, erreurs: {}, su: {}, franc: 0, ...sauve.n[id] };
+    sauve.n[id] = { cran: {}, erreurs: {}, su: {}, perdue: {}, franc: 0, ...sauve.n[id] };
   const etatDe = (niveau) => sauve.n[niveau.id];
   // Une notion d’un autre niveau garde l’état qu’elle y a : elle progresse et régresse partout.
   function etatPour(notion) {
     if (niveau.notions.includes(notion)) return etatDe(niveau);
     const chez = niveaux.find((v) => v.notions.some((x) => x.id === notion.id));
     return etatDe(chez ?? niveau);
+  }
+  function cranDe({ id }, e) {
+    return aideActive || e.perdue[id] ? e.cran[id] : 2;
   }
   const sues = (niveau) => niveau.notions.filter((x) => etatDe(niveau).su[x.id]).length;
   function garder() {
@@ -165,7 +169,7 @@ function creerJeu({
     e.cran[notion.id] ??= notion.depart?.(etatPour) ?? (sues(niveau) >= 2 ? 1 : 0);
     partie.carte = {
       notion,
-      cran: e.cran[notion.id],
+      cran: cranDe(notion, e),
       franc: etatDe(niveau).franc, // 0 : tracés francs ; 1 : moins typiques ; 2 : bruités, à la limite du critère
       vrai,
       etat: '', // juste, faux
@@ -200,10 +204,12 @@ function creerJeu({
       partie.serie++;
       partie.glisse.push(1);
       partie.justes.add(id);
+      delete e.perdue[id];
+      e.cran[id] = Math.min(2, c.cran + 1);
       if (c.cran === 2) {
         e.su[id] = 1;
         delete e.erreurs[id];
-      } else e.cran[id] = c.cran + 1;
+      }
       if (partie.serie % 5 === 0) feliciter(`Série de ${partie.serie}`);
     } else partie.serie = 0;
     accordJuste();
@@ -225,6 +231,7 @@ function creerJeu({
     if (e.erreurs[id] > 1) {
       e.cran[id] = 0;
       e.erreurs[id] = 0;
+      e.perdue[id] = 1;
     }
     musique.sfx('wrong');
     conclure(`✗ ${phrase}`, 'non', x);
@@ -522,7 +529,18 @@ function creerJeu({
     enPause = oui;
     montrerPause(oui);
     holdClock(audio, oui);
-    if (!oui) boucle();
+    if (oui) return;
+    // L’aide a changé pendant la pause : le même patient revient, avec ou sans elle.
+    const c = partie.carte;
+    if (c && !c.etat) {
+      const cran = cranDe(c.notion, etatPour(c.notion));
+      if (cran !== c.cran) {
+        c.cran = cran;
+        cesser();
+        poser(c);
+      }
+    }
+    boucle();
   }
   function quitter() {
     cesser();
@@ -601,8 +619,6 @@ function creerJeu({
     dire('');
     $('continuer').hidden = $('vrai').hidden = true;
     $('scene').classList.remove('fini', 'drop');
-    const su = sues(niveau),
-      total = niveau.notions.length;
     $('type').textContent = `Niveau ${niveaux.indexOf(niveau) + 1} · ${niveau.nom}`;
     $('nomNiveau').textContent = niveau.nom;
     $('reprise').textContent = lier(niveau.depart);
@@ -612,9 +628,7 @@ function creerJeu({
         return `<button type="button" data-n="${i}" aria-pressed="${v === niveau}"><b>${i + 1}</b><span>${v.nom}<small>${n === v.notions.length ? '✓ ' : ''}${n} / ${v.notions.length}</small></span></button>`;
       })
       .join('');
-    // Qui connaît déjà commence sans aide ; elle revient d’elle-même après deux erreurs.
-    $('sans').hidden =
-      su === total || niveau.notions.every((x) => (etatDe(niveau).cran[x.id] ?? 0) === 2);
+    reglerAide(`${cle}-${niveau.id}`);
     mesurer();
     $('distance').value = 0;
     $('accueil').hidden = false;
@@ -631,17 +645,8 @@ function creerJeu({
     $('niveaux').children[b.dataset.n].focus();
   };
   $('aide').onclick = lancer;
-  $('sans').onclick = () => {
-    for (const x of [...niveau.notions, ...(niveau.rappels ?? [])]) etatPour(x).cran[x.id] = 2;
-    lancer();
-  };
   // Un appui parti pour le dernier patient ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('raz').onclick = () => {
-    Object.assign(etatDe(niveau), { cran: {}, erreurs: {}, franc: 0 });
-    for (const x of niveau.rappels ?? []) delete etatPour(x).cran[x.id];
-    lancer();
-  };
   $('suivant').onclick = () => {
     partie = null;
     $('bilan').hidden = true;

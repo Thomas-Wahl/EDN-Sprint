@@ -1698,7 +1698,7 @@
     angle = -135;
     active = 0;
     if (k.dossier) {
-      const d = k.dossier();
+      const d = typeof k.dossier === 'function' ? k.dossier() : k.dossier; // déjà tiré si l’aide change en route
       k.dossier = d;
       k.x = d.x;
       k.plan = d.plans[jeu.niveau.notions.indexOf(n)];

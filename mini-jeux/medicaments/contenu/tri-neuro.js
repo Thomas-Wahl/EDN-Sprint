@@ -322,7 +322,7 @@ contenus.neuro = {
       tempos: [118, 126, 134, 144],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['sodique', 'Carbamazépine', 'Inducteur : la pilule ne protège plus', 1],
         ['sodique', 'Oxcarbazépine', 'Comme la carbamazépine ; le sodium baisse plus', 1],
@@ -372,7 +372,7 @@ contenus.neuro = {
       tempos: [140, 148, 158, 168],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'sodique',
@@ -554,7 +554,7 @@ contenus.neuro = {
       tempos: [112, 120, 128, 138],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['ains', 'Ibuprofène', 'Dès le début de la crise ; 8 jours par mois au plus', 1],
         ['ains', 'Kétoprofène', 'Un AINS, à prendre dès le début de la crise', 1],
@@ -602,7 +602,7 @@ contenus.neuro = {
       tempos: [136, 144, 154, 164],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'ains',
@@ -719,7 +719,7 @@ contenus.neuro = {
       tempos: [106, 114, 122, 132],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['achCentral', 'Donépézil', 'Nausées, pouls lent ; n’est plus remboursé', 1],
         ['achCentral', 'Rivastigmine', 'Existe en patch ; aussi dans la maladie de Parkinson', 1],
@@ -744,7 +744,7 @@ contenus.neuro = {
       tempos: [132, 140, 150, 160],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'achCentral',

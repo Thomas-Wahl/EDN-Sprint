@@ -135,7 +135,7 @@ contenus.metabolisme = {
       tempos: [112, 120, 128, 138],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['statine', 'Atorva|statine', '‑statine ; la plus délivrée en France', 1],
         ['statine', 'Rosuva|statine', 'La plus puissante, à dose égale', 1],
@@ -180,7 +180,7 @@ contenus.metabolisme = {
       tempos: [152, 160, 172, 184],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'statine',

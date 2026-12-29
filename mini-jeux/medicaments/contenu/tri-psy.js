@@ -203,7 +203,7 @@ contenus.psy = {
       tempos: [104, 112, 120, 130],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['premiere', 'Halopéridol', 'Très puissant sur D2 : raideur, tremblements', 1],
         ['premiere', 'Loxapine', 'Souvent en injection dans l’agitation aiguë', 1],
@@ -253,7 +253,7 @@ contenus.psy = {
       tempos: [146, 154, 164, 174],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'premiere',
@@ -426,7 +426,7 @@ contenus.psy = {
       tempos: [108, 116, 124, 134],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['courte', 'Oxazépam', '8 heures, sans métabolite actif : celle de la cirrhose', 1],
         ['courte', 'Lorazépam', '10 à 20 heures, sans métabolite actif', 1],
@@ -464,7 +464,7 @@ contenus.psy = {
       tempos: [146, 154, 164, 174],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'anxioBenzo|hypnoBenzo',

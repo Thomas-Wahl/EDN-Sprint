@@ -28,8 +28,7 @@
 const cours = {
   titre: 'Le robinet du rein',
   matiere: 'nephro',
-  accroche:
-    'Tourne le robinet, prédis ce qui suit, puis réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+  accroche: 'Tourne le robinet, prédis ce qui suit, puis réponds à cinq questions du jeu.',
   idee: 'Une seule idée : l’aldostérone ouvre le robinet qui garde le sel et jette le potassium.',
   rappel: 'Pense au robinet : ouvert ou fermé ?',
   // Réponses à faire tomber par paires dans les questions finales : il faut trancher.

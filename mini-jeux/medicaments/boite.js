@@ -433,6 +433,10 @@ const fonds = {
 // Deux erreurs de suite sur une carte, d’une partie à l’autre : l’aide revient pour elle seule, et plus tôt.
 // Réussie avec l’aide, la carte se retente de mémoire ; réussie seule, elle est de nouveau acquise.
 const perdue = (sauve, id) => sauve.erreurs?.[id] > 1;
+// Une carte est nouvelle tant qu’elle n’a été ni trouvée ni ratée de mémoire : sa réponse s’allume si elle tarde,
+// à sa première rencontre de la partie, quand l’aide est active (interrupteur commun, navigation.js).
+const nouvelle = (sauve, carte) => sauve.su[carte.id ?? carte.cle ?? carte.classe] === undefined;
+const aider = (sauve, cartes) => aideActive && cartes.some((x) => nouvelle(sauve, x));
 function compterErreur(sauve, id, juste, aidee) {
   const erreurs = (sauve.erreurs ??= {});
   if (!juste) erreurs[id] = Math.min(2, (erreurs[id] ?? 0) + 1);

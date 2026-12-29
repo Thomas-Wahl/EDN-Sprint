@@ -96,7 +96,7 @@ contenus.douleur = {
       tempos: [112, 120, 128, 138],
       cran: 1,
       chutes: [14, 14, 12, 12],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['nonselectif', 'Ibu|profène', '‑profène ; aussi vendu sans ordonnance', 1],
         ['nonselectif', 'Kéto|profène', 'En gel, protéger la peau du soleil', 1],
@@ -133,7 +133,7 @@ contenus.douleur = {
       tempos: [152, 160, 172, 184],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'ains',

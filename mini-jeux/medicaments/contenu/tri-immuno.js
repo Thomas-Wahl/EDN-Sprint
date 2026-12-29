@@ -143,7 +143,7 @@ contenus.immuno = {
       tempos: [108, 116, 124, 134],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Comment freine‑t‑il l’immunité ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Comment freine‑t‑il l’immunité ?',
       gelules: [
         ['folates', 'Méthotrexate', 'Une prise par semaine, et de l’acide folique', 1],
         ['purines', 'Azathioprine', 'Jamais avec l’allopurinol ; possible enceinte', 1],
@@ -172,7 +172,7 @@ contenus.immuno = {
       tempos: [136, 144, 154, 164],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe ?',
       gelules: [
         [
           'folates',
@@ -352,7 +352,7 @@ contenus.immuno = {
       tempos: [112, 120, 128, 138],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Que bloque‑t‑il ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Que bloque‑t‑il ?',
       gelules: [
         ['tnf', 'Infliximab', '‑ximab : en partie de souris ; en perfusion', 1],
         ['tnf', 'Adalimumab', '‑umab : tout humain ; tous les 15 jours', 1],
@@ -384,7 +384,7 @@ contenus.immuno = {
       tempos: [140, 148, 158, 168],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle cytokine est bloquée ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle cytokine est bloquée ?',
       gelules: [
         [
           'tnf',
@@ -540,7 +540,7 @@ contenus.immuno = {
       tempos: [106, 114, 122, 132],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Que vise‑t‑il ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Que vise‑t‑il ?',
       gelules: [
         ['cd20', 'Rituximab', 'Vascularites, polyarthrite, lymphomes', 1],
         ['cd20', 'Obinutuzumab', 'Leucémie lymphoïde chronique, lymphome', 1],
@@ -566,7 +566,7 @@ contenus.immuno = {
       tempos: [134, 142, 152, 162],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle cible ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle cible ?',
       gelules: [
         [
           'cd20',

@@ -298,7 +298,7 @@
 
   // ---------- Progression par niveau : « su » vaut 1 quand la carte est réussie sans aide ni faute ----------
   const lire = (n) => {
-    const vide = { su: {}, aide: true, tempo: 0, record: 0 };
+    const vide = { su: {}, tempo: 0, record: 0 };
     try {
       return { ...vide, ...JSON.parse(localStorage.getItem(n.cle)) };
     } catch {
@@ -473,7 +473,9 @@
     $('pause').disabled = false;
     taille();
     boutons();
-    dire(sauve.aide ? `${niveau.geste} Si tu hésites, il s’allume.` : niveau.accueil);
+    dire(
+      aider(sauve, niveau.cartes) ? `${niveau.geste} Si tu hésites, il s’allume.` : niveau.accueil,
+    );
     mesurer();
   }
   // Appelée au moment de programmer chaque mesure : change de carte, ou lance le drop.
@@ -517,9 +519,10 @@
       corrige: 0, // heure où la bonne réponse remplace la fausse
       passe: 0, // heure où commence l’étape suivante
       // Première rencontre : la réponse s’allume si elle tarde.
-      essai:
-        !partie.vues.has(x.classe) &&
-        (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.classe])),
+      neuve: !partie.vues.has(x.classe) && nouvelle(sauve, x),
+      get essai() {
+        return this.neuve && aideActive;
+      },
       perdue: perdue(sauve, x.classe), // l’aide revient, plus tôt
       aidee: false,
       secours: quand + temps() * (perdue(sauve, x.classe) ? 2.5 : 5),
@@ -684,7 +687,6 @@
   function finir() {
     partie.finie = true;
     partie.carte = null;
-    sauve.aide = false;
     const { cartes } = niveau,
       n = cartes.length,
       ratees = cartes.filter((x) => partie.ratees.has(x.classe)),
@@ -1336,14 +1338,6 @@
   $('aide').onclick = lancer;
   // Un appui parti pour la dernière carte ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('sans').onclick = () => {
-    sauve.aide = false;
-    lancer();
-  };
-  $('raz').onclick = () => {
-    sauve.aide = 'toutes';
-    lancer();
-  };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
   const montrerPause = createPauseScreen($('scene'), {
     resume: () => pauser(false),
@@ -1452,12 +1446,12 @@
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(v, lire(v))} / ${v.cartes.length} sues</small></button>`,
       )
       .join('');
-    $('reprise').textContent = sauve.aide
+    $('reprise').textContent = !sauve.record
       ? niveau.depart
       : n === total
         ? `Tout est su sans aide. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Déjà ${n} sur ${total} du premier coup.`;
-    $('sans').hidden = !sauve.aide;
+    reglerAide(niveau.cle);
     taille();
   }
   choisir(niveaux[0]);

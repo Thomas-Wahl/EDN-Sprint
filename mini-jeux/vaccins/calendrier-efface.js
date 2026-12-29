@@ -226,6 +226,8 @@
 
   // ---------- Progression par grille ----------
   // etape 0 : quelques cases effacées ; etape 1 : tout effacé, puis seulement les lignes qui ne sont pas encore sues.
+  // Aide coupée (interrupteur commun, navigation.js) : on commence à l’étape 1.
+  const debute = () => aideActive && !sauve.etape[rang];
   const cle = 'edn-sprint-mini-vaccins-calendrier';
   let sauve = { etape: [0, 0], su: [{}, {}], erreurs: [{}, {}] };
   try {
@@ -246,11 +248,11 @@
   const terminee = (i) => sues(i) === grilles[i].lignes.length;
   const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
   // Ce qui attend le joueur, dit sur l’accueil et sur le bouton du bilan.
-  function suite(i) {
-    const reste = grilles[i].lignes.length - sues(i);
-    return !sauve.etape[i]
+  function suite() {
+    const reste = grille.lignes.length - sues(rang);
+    return debute()
       ? 'quelques cases effacées'
-      : !reste || reste === grilles[i].lignes.length
+      : !reste || reste === grille.lignes.length
         ? 'tout effacer'
         : `refaire ${pluriel(reste, 'ligne')}`;
   }
@@ -327,6 +329,19 @@
       .sort((a, b) => a[0] - b[0])
       .map((x) => x[1]);
   const perdue = (id) => sauve.erreurs[rang]?.[id] > 1;
+  const moitie = (v) => new Set(melange(v.bons).slice(0, Math.ceil(v.bons.length / 2)));
+  // L’aide change pendant la partie : les lignes pas encore touchées gagnent ou perdent la moitié de leurs cases.
+  function changerAide() {
+    partie.premiere = debute();
+    for (const l of partie.lignes) {
+      const aidee = debute() || perdue(l.v.id);
+      if (!l.jouee || l.finie || l.mis.size || l.faux.size || aidee === l.aidee) continue;
+      l.aidee = aidee;
+      l.efface = aidee ? moitie(l.v) : new Set(l.v.bons);
+      l.pleines = new Set(l.v.bons.filter((x) => partie.phase !== 'jeu' || !l.efface.has(x)));
+    }
+    montrer();
+  }
   // Les cases à effacer : la moitié de chaque ligne au premier passage, puis des lignes entières.
   function preparer() {
     const { lignes } = grille,
@@ -334,10 +349,8 @@
       tout = terminee(rang);
     return lignes.map((v) => {
       // Deux erreurs de suite sur une ligne : la gomme n’en efface plus que la moitié, le temps de la retrouver.
-      const aidee = !sauve.etape[rang] || perdue(v.id);
-      const efface = aidee
-        ? new Set(melange(v.bons).slice(0, Math.ceil(v.bons.length / 2)))
-        : new Set(!tout && su[v.id] ? [] : v.bons);
+      const aidee = debute() || perdue(v.id);
+      const efface = aidee ? moitie(v) : new Set(!tout && su[v.id] ? [] : v.bons);
       return {
         v,
         aidee,
@@ -358,6 +371,7 @@
     const debut = audio.currentTime + 0.12;
     partie = {
       phase: 'lecture',
+      premiere: debute(),
       bpm: grille.bpm,
       debut,
       pas: 0,
@@ -376,7 +390,7 @@
     $('pause').disabled = false;
     dire('');
     montrer();
-    if (sauve.etape[rang]) gommer();
+    if (!partie.premiere) gommer();
   }
   // ---------- La gomme ----------
   // Elle passe sur chaque ligne à effacer, une fois vers la droite, une fois vers la gauche.
@@ -557,7 +571,7 @@
       rien = new Set();
     return {
       v,
-      pleines: new Set(!sauve.etape[rang] || sauve.su[rang][v.id] ? v.bons : []),
+      pleines: new Set(debute() || sauve.su[rang][v.id] ? v.bons : []),
       mis: rien,
       faux: rien,
       neutres: rien,
@@ -808,9 +822,9 @@
       justes = jouees.filter(propre).length,
       n = grille.lignes.length,
       avant = terminee(rang),
-      premier = !sauve.etape[rang];
-    if (premier) sauve.etape[rang] = 1;
-    else
+      premier = partie.premiere;
+    sauve.etape[rang] = 1;
+    if (!premier)
       for (const l of jouees) {
         const { id } = l.v,
           erreurs = (sauve.erreurs[rang] ??= {});
@@ -848,7 +862,7 @@
         );
       })
       .join('');
-    $('encore').textContent = majuscule(suite(rang));
+    $('encore').textContent = majuscule(suite());
     $('autre').textContent = `Grille « ${grilles[1 - rang].nom} »`;
     // Grille terminée : l’autre passe devant, tant qu’elle n’est pas terminée elle aussi.
     const [un, deux] = fini && !terminee(1 - rang) ? ['autre', 'encore'] : ['encore', 'autre'];
@@ -912,11 +926,6 @@
     accueillir();
   }
   $('jouer').onclick = lancer;
-  $('sans').onclick = () => {
-    sauve.etape[rang] = 1;
-    garder();
-    lancer();
-  };
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
   $('autre').onclick = () => {
     if (performance.now() - finA < 600) return;
@@ -1014,7 +1023,13 @@
     }
   });
   function accueillir() {
-    $('nomNiveau').textContent = `${grille.titre} : ${suite(rang)}`;
+    // Avec ou sans aide, ce n’est pas le même départ : le calendrier derrière l’écran le montre.
+    reglerAide(`${cle}-${rang}`, () => {
+      if (!partie) choisir(rang);
+      else if (partie.phase === 'bilan') $('encore').textContent = majuscule(suite());
+      else changerAide();
+    });
+    $('nomNiveau').textContent = `${grille.titre} : ${suite()}`;
     $('niveaux').innerHTML = grilles
       .map(
         (v, i) =>
@@ -1022,7 +1037,6 @@
       )
       .join('');
     $('reprise').textContent = grille.dit;
-    $('sans').hidden = Boolean(sauve.etape[rang]);
   }
   new ResizeObserver(taille).observe($('scene'));
   dresser();

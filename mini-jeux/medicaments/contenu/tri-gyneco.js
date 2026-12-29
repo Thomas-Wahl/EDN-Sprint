@@ -166,7 +166,7 @@ contenus.gyneco = {
       tempos: [104, 112, 120, 130],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Avec ou sans estrogène ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Avec ou sans estrogène ?',
       gelules: [
         ['g2', 'Éthinylestradiol + lévonorgestrel', '‑norgestrel : la 2ᵉ génération', 1],
         ['g3', 'Éthinylestradiol + désogestrel', 'La 3ᵉ génération, non remboursée', 1],
@@ -197,7 +197,7 @@ contenus.gyneco = {
       tempos: [132, 140, 150, 160],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle contraception ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle contraception ?',
       gelules: [
         [
           'estro',
@@ -393,8 +393,7 @@ contenus.gyneco = {
       tempos: [106, 114, 122, 132],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart:
-        'Pour contracter, calmer, traiter ou prévenir ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Pour contracter, calmer, traiter ou prévenir ?',
       gelules: [
         ['ocytocine', 'Ocytocine', 'L’hormone de l’hypophyse, en perfusion', 1],
         ['ocytocine', 'Carbétocine', '‑tocine : une seule injection, après la naissance', 1],
@@ -437,7 +436,7 @@ contenus.gyneco = {
       tempos: [134, 142, 152, 162],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe ?',
       gelules: [
         [
           'ocytocine',
@@ -633,7 +632,7 @@ contenus.gyneco = {
       tempos: [104, 112, 120, 130],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Une hormone, ou ce qui la commande ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Une hormone, ou ce qui la commande ?',
       gelules: [
         ['estrogene', 'Estradiol', '‑estr‑ ; l’hormone naturelle, par la peau de préférence', 1],
         ['estrogene', 'Estriol', '‑estr‑ ; au vagin', 1],
@@ -668,7 +667,7 @@ contenus.gyneco = {
       tempos: [136, 144, 154, 166],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe ?',
       gelules: [
         [
           'estrogene',

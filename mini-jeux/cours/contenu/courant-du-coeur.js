@@ -31,7 +31,7 @@ const cours = {
   titre: 'Le courant du cœur',
   matiere: 'cardio',
   accroche:
-    'Pousse le courant, détourne-le, coupe-lui la route, et regarde le tracé. Puis réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+    'Pousse le courant, détourne-le, coupe-lui la route, et regarde le tracé. Puis réponds à cinq questions du jeu.',
   idee: 'Une seule idée : l’endroit où le courant naît, et celui où il s’arrête, se lisent sur P, PR et QRS.',
   rappel: 'Où naît le courant ? Où s’arrête-t-il ?',
   gauche: 3,

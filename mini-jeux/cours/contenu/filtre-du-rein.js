@@ -29,7 +29,7 @@ const cours = {
   titre: 'Le filtre du rein',
   matiere: 'nephro',
   accroche:
-    'Perce le filtre, casse le tubule, bouche la sortie, et regarde l’urine. Puis réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+    'Perce le filtre, casse le tubule, bouche la sortie, et regarde l’urine. Puis réponds à cinq questions du jeu.',
   idee: 'Une seule idée : ce qu’on trouve dans l’urine dit où est la panne, avant le filtre, dans le filtre, dans le tubule ou après.',
   rappel: 'Où est la panne : avant, filtre, tubule ou après ?',
   gauche: 3,

@@ -2,7 +2,7 @@
 
 // Navigation commune à toutes les pages de cours et de mini-jeux (choix de l’auteur, 29 décembre 2026) :
 // où mène « ‹ » en haut à gauche, les deux sorties de la pause, le bouton coloré du bilan, le son retenu
-// d’une page à l’autre. À charger après bilans.js et avant le jeu.
+// d’une page à l’autre, l’interrupteur de l’aide. À charger après bilans.js et avant le jeu.
 
 // Le choix du son est celui du jeu principal (src/game.js). Jamais choisi : le son est allumé ici.
 const cleSon = 'edn-sprint-son';
@@ -17,6 +17,63 @@ function retenirSon(allume) {
   try {
     localStorage.setItem(cleSon, allume ? 'on' : 'off');
   } catch {}
+}
+
+// L’aide : allumée par défaut, coupée par le même interrupteur au départ, en pause et au bilan de tous les
+// cours et mini-jeux (choix de l’auteur, 29 décembre 2026). Chaque niveau, ou chaque cours, garde le sien.
+// Le jeu appelle reglerAide quand il change de niveau, puis lit « aideActive » au moment d’aider : coupée,
+// rien ne s’allume, sauf sur ce qui vient d’être raté deux fois de suite.
+const cleAide = 'edn-sprint-sans-aide';
+let aideActive = true,
+  lieuAide = '',
+  suivreAide;
+const interrupteurs = [];
+function lireSansAide() {
+  try {
+    const liste = JSON.parse(localStorage.getItem(cleAide));
+    return Array.isArray(liste) ? liste : [];
+  } catch {
+    return [];
+  }
+}
+function montrerAide() {
+  for (const b of interrupteurs) {
+    b.setAttribute('aria-checked', String(aideActive));
+    b.querySelector('small').textContent = aideActive
+      ? 'Elle guide tes premiers essais, puis s’efface.'
+      : 'Elle ne revient qu’après deux erreurs de suite.';
+  }
+}
+// « lieu » : la clé du niveau ou du cours ; « suivre » : ce que le jeu refait quand le joueur change d’avis.
+function reglerAide(lieu, suivre) {
+  lieuAide = lieu;
+  suivreAide = suivre;
+  aideActive = !lireSansAide().includes(lieu);
+  montrerAide();
+}
+function creerInterrupteur() {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'interrupteur';
+  b.setAttribute('role', 'switch');
+  b.innerHTML = '<span><b>Aide</b><small></small></span><i aria-hidden="true"></i>';
+  b.onclick = (e) => {
+    aideActive = !aideActive;
+    const autres = lireSansAide().filter((x) => x !== lieuAide);
+    try {
+      localStorage.setItem(cleAide, JSON.stringify(aideActive ? autres : [...autres, lieuAide]));
+    } catch {}
+    montrerAide();
+    suivreAide?.();
+    // Au doigt ou à la souris, Entrée reste au bouton pour jouer.
+    if (e.detail)
+      b.closest('.launch-overlay, .suite')
+        .querySelector('.play-disc, .primary')
+        ?.focus({ preventScroll: true });
+  };
+  interrupteurs.push(b);
+  montrerAide();
+  return b;
 }
 
 // Cours et mini-jeux proposés d’après les erreurs : la liste est écrite par le jeu principal (src/cours.js).
@@ -87,7 +144,14 @@ const sortiesPause = {};
       apres: cours ? () => $('commencer').click() : undefined,
       quitter: cours ? 'Quitter vers les cours' : 'Quitter vers ' + nom,
       href: retour.href,
+      aide: creerInterrupteur,
     });
+    const choix = document.querySelector('#accueil .choix'), // d’autres réglages, sur une même ligne
+      niveaux = $('niveaux');
+    if (choix) choix.prepend(creerInterrupteur());
+    else if (niveaux) niveaux.before(creerInterrupteur());
+    else $('accueil').append(creerInterrupteur());
+    sortie.before(creerInterrupteur());
     $('son').setAttribute('aria-pressed', String(!sonCoupe()));
 
     // Bilan : la suite est en couleur quand ce niveau (ou ce cours) est acquis, sinon c’est « Rejouer ».

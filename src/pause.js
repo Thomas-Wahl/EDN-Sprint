@@ -4,7 +4,8 @@
 // bouton pour reprendre, « Quitter la partie ». Chaque jeu le pose sur sa scène
 // et dit comment reprendre et comment quitter. Dans les cours et les mini-jeux,
 // sortiesPause (mini-jeux/navigation.js) remplace ce bouton par deux sorties :
-// revenir au début du jeu, ou aller droit à sa matière. L'aspect est celui de l'écran de
+// revenir au début du jeu, ou aller droit à sa matière ; et ajoute l'interrupteur
+// de l'aide. L'aspect est celui de l'écran de
 // départ (.launch-overlay et .play-disc dans pause.css). Le bouton du pupitre,
 // s'il est donné, devient « Reprendre » pendant la pause.
 function createPauseScreen(scene, { resume, quit, button }) {
@@ -30,6 +31,7 @@ function createPauseScreen(scene, { resume, quit, button }) {
     leave.href = exits.href;
     leave.textContent = exits.quitter;
     quitButton.after(leave);
+    quitButton.before(exits.aide());
   }
   scene.append(screen);
   return (open) => {

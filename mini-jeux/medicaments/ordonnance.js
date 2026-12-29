@@ -51,7 +51,7 @@
 
   // ---------- Progression par niveau : « su » vaut 1 quand tout est bon du premier coup, sans aide ----------
   const lire = (n) => {
-    const vide = { su: {}, aide: true, tempo: 0, record: 0, tour: {} };
+    const vide = { su: {}, tempo: 0, record: 0, tour: {} };
     try {
       return { ...vide, ...JSON.parse(localStorage.getItem(n.cle)) };
     } catch {
@@ -213,7 +213,7 @@
       debut: audio.currentTime + 0.12,
       pas: 0, // prochaine double croche à programmer
       file: melanger(niveau.cartes),
-      aide: sauve.aide,
+      aide: aider(sauve, niveau.cartes),
       carte: null,
       change: 1, // mesure où arrive la carte suivante
       sues: new Set(),
@@ -230,7 +230,7 @@
     $('accueil').hidden = $('bilan').hidden = true;
     $('pause').disabled = false;
     dire(
-      sauve.aide
+      aider(sauve, niveau.cartes)
         ? 'Si tu hésites, la bonne réponse s’allume.'
         : 'Réponds avant la fin de la barre.',
     );
@@ -244,17 +244,18 @@
     }
     const mesureDe = temps() * 4,
       // Première rencontre : la réponse s’allume si elle tarde.
-      essai =
-        !partie.vues.has(x.id) && (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.id])),
+      neuve = !partie.vues.has(x.id) && nouvelle(sauve, x),
       // Deux erreurs de suite : l’aide revient, plus tôt.
       aRevoir = perdue(sauve, x.id),
       a = {
         x,
-        essai,
+        get essai() {
+          return neuve && aideActive;
+        },
         perdue: aRevoir,
         debut: quand,
         libre: quand + 0.15, // un appui parti pour la carte précédente ne compte pas
-        fin: quand + mesureDe * (essai || aRevoir ? 7 : niveau === retour ? 4 : 5),
+        fin: quand + mesureDe * ((neuve && aideActive) || aRevoir ? 7 : niveau === retour ? 4 : 5),
         sonne: 0, // moment où l’ordonnance est délivrée, ou le tampon donné
         revele: false,
         fautes: 0,
@@ -391,7 +392,6 @@
   function finir() {
     partie.finie = true;
     partie.carte = null;
-    sauve.aide = false;
     const { cartes } = niveau,
       n = cartes.length,
       ratees = cartes.filter((x) => partie.ratees.has(x.id)),
@@ -718,14 +718,6 @@
   $('aide').onclick = lancer;
   // Un appui parti pour la dernière carte ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('sans').onclick = () => {
-    sauve.aide = false;
-    lancer();
-  };
-  $('raz').onclick = () => {
-    sauve.aide = 'toutes';
-    lancer();
-  };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
   const montrerPause = createPauseScreen($('scene'), {
     resume: () => pauser(false),
@@ -824,12 +816,12 @@
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(v, lire(v))} / ${v.cartes.length} sus</small></button>`,
       )
       .join('');
-    $('reprise').textContent = sauve.aide
+    $('reprise').textContent = !sauve.record
       ? lier(niveau.depart)
       : n === total
         ? `Tout est su sans aide. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Tu réussis déjà ${n} ${niveau.unite.toLowerCase().slice(0, n > 1 ? undefined : -1)} sur ${total} du premier coup.`;
-    $('sans').hidden = !sauve.aide;
+    reglerAide(niveau.cle);
     taille();
   }
   choisir(niveaux[0]);

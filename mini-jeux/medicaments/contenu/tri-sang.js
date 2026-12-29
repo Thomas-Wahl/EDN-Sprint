@@ -108,7 +108,7 @@ contenus.sang = {
       tempos: [112, 120, 128, 138],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['cox', 'Aspirine', 'Agit pendant toute la vie de la plaquette', 1],
         ['p2y12', 'Clopido|grel', 'Prodrogue, activée par le foie', 1],
@@ -141,7 +141,7 @@ contenus.sang = {
       tempos: [152, 160, 172, 184],
       cran: 2,
       chutes: [13, 13, 12, 12],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'cox',

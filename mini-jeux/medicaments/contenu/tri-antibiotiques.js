@@ -188,7 +188,7 @@ contenus.antibiotiques = {
       tempos: [104, 112, 120, 130],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['gv', 'Pénicilline G', 'En perfusion : la neurosyphilis', 1],
         ['gv', 'Pénicilline V', 'Par la bouche : après une ablation de la rate', 1],
@@ -229,7 +229,7 @@ contenus.antibiotiques = {
       tempos: [136, 144, 154, 164],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle bêtalactamine en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle bêtalactamine en premier ?',
       gelules: [
         [
           'a',
@@ -410,7 +410,7 @@ contenus.antibiotiques = {
       tempos: [108, 116, 124, 134],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Que bloque‑t‑il ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Que bloque‑t‑il ?',
       gelules: [
         ['glyco', 'Vancomycine', '‑ancomycine ; en perfusion lente, taux à doser', 1],
         ['glyco', 'Téicoplanine', 'Comme la vancomycine, une injection par jour', 1],
@@ -454,7 +454,7 @@ contenus.antibiotiques = {
       tempos: [138, 146, 156, 166],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'quinolones',
@@ -668,7 +668,7 @@ contenus.antibiotiques = {
       tempos: [128, 136, 146, 156],
       cran: 1,
       chutes: [12, 12, 11, 11],
-      depart: 'Lequel des quatre ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Lequel des quatre ?',
       gelules: [
         [
           'isoniazide',

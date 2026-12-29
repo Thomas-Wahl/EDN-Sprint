@@ -97,7 +97,7 @@ contenus.os = {
       tempos: [104, 112, 120, 130],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Que fait‑il à l’os ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Que fait‑il à l’os ?',
       gelules: [
         ['bisphosphonate', 'Alendronate', '‑dronate ; un comprimé par semaine', 1],
         ['bisphosphonate', 'Risédronate', '‑dronate ; femmes et hommes', 1],
@@ -127,7 +127,7 @@ contenus.os = {
       tempos: [132, 140, 150, 160],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe se prend ainsi ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe se prend ainsi ?',
       gelules: [
         [
           'bisphosphonate',
@@ -251,7 +251,7 @@ contenus.os = {
       tempos: [134, 142, 152, 162],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe ?',
       gelules: [
         [
           'bisphosphonate',
@@ -399,7 +399,7 @@ contenus.os = {
       tempos: [106, 114, 122, 132],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Pour la crise, ou au long cours ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Pour la crise, ou au long cours ?',
       gelules: [
         ['tubuline', 'Colchicine', 'Tirée du colchique ; elle fige les globules blancs', 1],
         ['ains', 'Naproxène', '‑oxène ; un AINS à pleine dose, peu de jours', 1],
@@ -422,7 +422,7 @@ contenus.os = {
       tempos: [136, 144, 154, 166],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe ?',
       gelules: [
         [
           'tubuline',

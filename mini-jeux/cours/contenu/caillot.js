@@ -46,7 +46,7 @@ const cours = (() => {
     titre: 'Le caillot',
     matiere: 'hemato',
     accroche:
-      'Perce un vaisseau, retire les plaquettes, ferme les entrées de la coagulation. Puis trouve la panne et réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+      'Perce un vaisseau, retire les plaquettes, ferme les entrées de la coagulation. Puis trouve la panne et réponds à cinq questions du jeu.',
     idee: 'Une seule idée : les plaquettes font le bouchon, les facteurs tissent le filet qui le tient. Cherche ce qui manque, ou ce qui ne s’arrête plus.',
     rappel: 'Le bouchon, le filet, ou un caillot de trop ?',
     gauche: 3,

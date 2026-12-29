@@ -98,7 +98,7 @@ contenus.tension = {
       tempos: [112, 120, 128, 138],
       cran: 1, // temps de musique par cran de l’éprouvette
       chutes: [14, 14, 12, 12], // crans avant le fond, à chaque tempo
-      depart: 'Si tu hésites, le bon bouton s’allume et la gélule revient plus tard.',
+      depart: '',
       gelules: [
         ['anse', 'Furosémide', 'Par voie veineuse, agit en quelques minutes', 1],
         ['anse', 'Bumétanide', 'Même action que le furosémide', 1],
@@ -137,7 +137,7 @@ contenus.tension = {
       tempos: [152, 160, 172, 184],
       cran: 2,
       chutes: [12, 12, 11, 11],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'anse',

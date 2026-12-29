@@ -29,7 +29,7 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
 
   // ---------- Progression par niveau : « su » vaut 1 quand tout est trouvé du premier coup, sans aide ----------
   const lire = (n) => {
-    const vide = { su: {}, aide: true, tempo: 0, record: 0, tour: {} };
+    const vide = { su: {}, tempo: 0, record: 0, tour: {} };
     try {
       return { ...vide, ...JSON.parse(localStorage.getItem(n.cle)) };
     } catch {
@@ -182,7 +182,7 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
     $('accueil').hidden = $('bilan').hidden = true;
     $('pause').disabled = false;
     dire(
-      sauve.aide
+      aider(sauve, niveau.cartes)
         ? 'Si tu hésites, la réponse s’allume en jaune.'
         : 'Un voyant sur la boîte par réponse à trouver.',
     );
@@ -228,7 +228,10 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
       fautes: 0,
       aidee: false,
       // Première rencontre : la réponse s’allume si elle tarde.
-      essai: !partie.vues.has(x.id) && (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.id])),
+      neuve: !partie.vues.has(x.id) && nouvelle(sauve, x),
+      get essai() {
+        return this.neuve && aideActive;
+      },
       perdue: perdue(sauve, x.id), // l’aide revient, plus tôt
       depart: n,
       ouverte: quand,
@@ -355,7 +358,6 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
   function finir() {
     partie.finie = true;
     partie.carte = null;
-    sauve.aide = false;
     const { cartes } = niveau,
       n = cartes.length,
       ratees = cartes.filter((x) => partie.ratees.has(x.id)),
@@ -650,14 +652,6 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
   $('aide').onclick = lancer;
   // Un appui parti pour la dernière carte ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('sans').onclick = () => {
-    sauve.aide = false;
-    lancer();
-  };
-  $('raz').onclick = () => {
-    sauve.aide = 'toutes';
-    lancer();
-  };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
   const montrerPause = createPauseScreen($('scene'), {
     resume: () => pauser(false),
@@ -747,12 +741,12 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(v, lire(v))} / ${v.cartes.length} sues</small></button>`,
       )
       .join('');
-    $('reprise').textContent = sauve.aide
+    $('reprise').textContent = !sauve.record
       ? niveau.depart
       : n === total
         ? `Tout est su sans aide. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Tu trouves déjà ${n} carte${n > 1 ? 's' : ''} sur ${total} du premier coup.`;
-    $('sans').hidden = !sauve.aide;
+    reglerAide(niveau.cle);
     taille();
   }
   choisir(niveaux[0]);

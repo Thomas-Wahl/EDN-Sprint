@@ -41,7 +41,7 @@ const cours = (() => {
     titre: 'La fabrique du sang',
     matiere: 'hemato',
     accroche:
-      'Fais tourner la moelle, vide ses réserves, ouvre une fuite. Puis trouve la panne et réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+      'Fais tourner la moelle, vide ses réserves, ouvre une fuite. Puis trouve la panne et réponds à cinq questions du jeu.',
     idee: 'Une seule idée : les réticulocytes disent si la moelle répond, et la taille des globules dit ce qui lui manque.',
     rappel: 'La moelle répond-elle ? Que lui manque‑t‑il ?',
     gauche: 3,

@@ -26,7 +26,7 @@
 
   // ---------- Progression par niveau : « su » vaut 1 quand tout est réglé du premier coup, sans aide ----------
   const lire = (n) => {
-    const vide = { su: {}, aide: true, tempo: 0, record: 0, tour: {} };
+    const vide = { su: {}, tempo: 0, record: 0, tour: {} };
     try {
       return { ...vide, ...JSON.parse(localStorage.getItem(n.cle)) };
     } catch {
@@ -177,7 +177,7 @@
     $('accueil').hidden = $('bilan').hidden = true;
     $('pause').disabled = false;
     dire(
-      sauve.aide
+      aider(sauve, niveau.cartes)
         ? 'Si tu hésites, la bonne réponse s’allume.'
         : 'Un voyant par réponse à trouver, avant le drop.',
     );
@@ -219,9 +219,10 @@
       sonne: 0,
       revele: false,
       // Première rencontre : la réponse s’allume si elle tarde.
-      essai:
-        !partie.vues.has(x.classe) &&
-        (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[x.classe])),
+      neuve: !partie.vues.has(x.classe) && nouvelle(sauve, x),
+      get essai() {
+        return this.neuve && aideActive;
+      },
       perdue: perdue(sauve, x.classe), // l’aide revient, plus tôt
       aidee: false,
       guide: null,
@@ -368,7 +369,6 @@
   function finir() {
     partie.finie = true;
     partie.carte = null;
-    sauve.aide = false;
     const { cartes } = niveau,
       n = cartes.length,
       ratees = cartes.filter((x) => partie.ratees.has(x.classe)),
@@ -955,14 +955,6 @@
   $('aide').onclick = lancer;
   // Un appui parti pour la dernière carte ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('sans').onclick = () => {
-    sauve.aide = false;
-    lancer();
-  };
-  $('raz').onclick = () => {
-    sauve.aide = 'toutes';
-    lancer();
-  };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
   const montrerPause = createPauseScreen($('scene'), {
     resume: () => pauser(false),
@@ -1067,12 +1059,12 @@
       )
       .join('');
     $('niveaux').hidden = niveaux.length < 2;
-    $('reprise').textContent = sauve.aide
+    $('reprise').textContent = !sauve.record
       ? niveau.depart
       : n === total
         ? `Tout est su sans aide. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Tu règles déjà ${n} classe${n > 1 ? 's' : ''} sur ${total} du premier coup.`;
-    $('sans').hidden = !sauve.aide;
+    reglerAide(niveau.cle);
     taille();
   }
   choisir(niveaux[0]);

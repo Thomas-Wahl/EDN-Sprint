@@ -712,7 +712,7 @@
 
   // ---------- Progression par situation : 0 à revoir, 1 ou 2 passages de suite sans faute ; « rates » garde les vaccins ratés ----------
   const cle = 'edn-sprint-mini-vaccins-centre-2';
-  let sauve = { su: {}, rates: {}, tempo: [0, 0], record: [0, 0], jours: [0, 0] };
+  let sauve = { su: {}, rates: {}, erreurs: {}, tempo: [0, 0], record: [0, 0], jours: [0, 0] };
   try {
     sauve = { ...sauve, ...JSON.parse(localStorage.getItem(cle)) };
   } catch {}
@@ -892,7 +892,10 @@
       sues: 0,
       fautes: [],
       rep: [],
-      aide: su(id) === 0,
+      // Aide coupée (interrupteur commun, navigation.js) : seulement après deux passages ratés de suite.
+      get aide() {
+        return su(id) === 0 && (aideActive || sauve.erreurs[id] > 1);
+      },
       h: teintes[partie.numero++ % teintes.length],
       choc: -9,
     };
@@ -1093,6 +1096,7 @@
     }
     const parfait = !p.fautes.length;
     sauve.su[p.id] = parfait ? Math.min(2, su(p.id) + 1) : 0;
+    sauve.erreurs[p.id] = parfait ? 0 : (sauve.erreurs[p.id] ?? 0) + 1;
     sauve.rates[p.id] = p.props.filter((_, i) => !p.rep[i]).map((q) => q.nom);
     if (parfait) {
       partie.serie++;
@@ -1125,6 +1129,7 @@
   }
   function abandonner(p) {
     sauve.su[p.id] = 0;
+    sauve.erreurs[p.id] = (sauve.erreurs[p.id] ?? 0) + 1;
     partie.serie = partie.suite = 0;
     musique.sfx('demote');
     dire(`✗ Parti trop tard : ${p.dit}.`, 'non');
@@ -2279,6 +2284,7 @@
       )
       .join('');
     $('reprise').textContent = niveau.dit;
+    reglerAide(`${cle}-${rang}`, () => partie && !partie.finie && montrer());
   }
   $('salle').innerHTML = Array.from(
     { length: places },

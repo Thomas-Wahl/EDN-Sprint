@@ -244,7 +244,7 @@ contenus.virus = {
       tempos: [110, 118, 126, 136],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Pour quel virus, et comment ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Pour quel virus, et comment ?',
       gelules: [
         ['nucHerpes', 'Aciclovir', '‑ciclovir ; bien hydrater pendant la perfusion', 1],
         ['nucHerpes', 'Valaciclovir', '‑ciclovir ; se transforme en aciclovir', 1],
@@ -278,7 +278,7 @@ contenus.virus = {
       tempos: [140, 148, 158, 168],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quel virus, quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quel virus, quelle classe ?',
       gelules: [
         [
           'nucHerpes',
@@ -428,7 +428,7 @@ contenus.virus = {
       tempos: [114, 122, 130, 140],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Que bloque‑t‑il ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Que bloque‑t‑il ?',
       gelules: [
         ['inti', 'Ténofovir', 'Actif aussi sur l’hépatite B ; rein et os', 1],
         ['inti', 'Emtricitabine', 'Avec le ténofovir : la PrEP', 1],
@@ -462,7 +462,7 @@ contenus.virus = {
       tempos: [144, 152, 162, 172],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'Quelle classe ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Quelle classe ?',
       gelules: [
         [
           'inti',
@@ -595,7 +595,7 @@ contenus.virus = {
       tempos: [106, 114, 122, 132],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Que vise‑t‑il ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Que vise‑t‑il ?',
       gelules: [
         ['triazole', 'Fluconazole', '‑conazole ; Candida, jamais Aspergillus', 1],
         ['triazole', 'Itraconazole', '‑conazole ; Microsporum ; à éviter si le cœur est faible', 1],
@@ -624,7 +624,7 @@ contenus.virus = {
       tempos: [134, 142, 152, 162],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'echinocandine',
@@ -765,7 +765,7 @@ contenus.virus = {
       tempos: [112, 120, 128, 138],
       cran: 1,
       chutes: [14, 14, 13, 13],
-      depart: 'Pour quel parasite ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'Pour quel parasite ?',
       gelules: [
         ['artemisinine', 'Artésunate', 'Perfusion : le paludisme grave', 1],
         ['artemisinine', 'Artéméther + luméfantrine', 'L’accès simple ; avec un repas gras', 1],
@@ -803,7 +803,7 @@ contenus.virus = {
       tempos: [142, 150, 160, 170],
       cran: 2,
       chutes: [14, 14, 13, 13],
-      depart: 'À quelle classe penser en premier ? Si tu hésites, le bon bouton s’allume.',
+      depart: 'À quelle classe penser en premier ?',
       gelules: [
         [
           'artemisinine',

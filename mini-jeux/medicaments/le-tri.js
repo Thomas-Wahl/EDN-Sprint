@@ -38,7 +38,7 @@
 
   // ---------- Progression par niveau : « su » vaut 1 quand la gélule a été rangée du premier coup, sans aide ----------
   const lire = (n) => {
-    const vide = { su: {}, aide: true, tempo: 0, record: 0 };
+    const vide = { su: {}, tempo: 0, record: 0 };
     const range = (cle) => JSON.parse(localStorage.getItem(cle));
     try {
       // Un niveau tiré d’un ancien garde ce qui y était su.
@@ -142,7 +142,7 @@
       file.push(g);
     }
     // Une gélule sans aide se devine à sa terminaison : une autre de sa classe passe avant elle.
-    if (sauve.aide)
+    if (aideActive)
       file.forEach((g, i) => {
         if (g.aide || file.slice(0, i).some((x) => x.classe === g.classe)) return;
         const j = file.findIndex((x) => x.classe === g.classe && x.aide);
@@ -185,7 +185,7 @@
     garnir();
     taille();
     annoncer(
-      sauve.aide
+      aider(sauve, niveau.gelules)
         ? 'Si tu hésites, le bon bouton s’allume.'
         : 'La famille, puis la classe, de mémoire.',
     );
@@ -202,10 +202,7 @@
     }
     const t = audio.currentTime,
       // Première rencontre : le bon bouton s’allume si la réponse tarde.
-      essai =
-        g.aide &&
-        !partie.vues.has(g.id) &&
-        (sauve.aide === 'toutes' || (sauve.aide && !sauve.su[g.id])),
+      neuve = g.aide && !partie.vues.has(g.id) && nouvelle(sauve, g),
       // Deux erreurs de suite : l’aide revient, plus tôt.
       aRevoir = perdue(sauve, g.id);
     partie.vues.add(g.id);
@@ -213,7 +210,9 @@
       g,
       chemin: chemin(g.classe),
       etage: 0,
-      essai,
+      get essai() {
+        return neuve && aideActive;
+      },
       perdue: aRevoir,
       aidee: false,
       allume: false,
@@ -367,7 +366,6 @@
   }
   function finir() {
     partie.finie = true;
-    sauve.aide = false;
     const n = niveau.gelules.length,
       ratees = niveau.gelules.filter((g) => partie.ratees.has(g.id)),
       record = partie.points > sauve.record;
@@ -941,14 +939,6 @@
   $('aide').onclick = lancer;
   // Un appui parti pour la dernière gélule ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('sans').onclick = () => {
-    sauve.aide = false;
-    lancer();
-  };
-  $('raz').onclick = () => {
-    sauve.aide = 'toutes';
-    lancer();
-  };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
   const montrerPause = createPauseScreen($('scene'), {
     resume: () => pauser(false),
@@ -1030,12 +1020,12 @@
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(v, lire(v))} / ${v.gelules.length} sues</small></button>`,
       )
       .join('');
-    $('reprise').textContent = sauve.aide
+    $('reprise').textContent = !sauve.record
       ? niveau.depart
       : n === total
         ? `Tout est su sans aide. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Tu ranges déjà ${n} ${niveau.quoi[n > 1 ? 1 : 0]} sur ${total} du premier coup.`;
-    $('sans').hidden = !sauve.aide;
+    reglerAide(niveau.cle);
     taille();
   }
   accueillir();

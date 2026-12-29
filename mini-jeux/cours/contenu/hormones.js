@@ -61,7 +61,7 @@ const cours = (() => {
     titre: 'Les hormones',
     matiere: 'endo',
     accroche:
-      'Abîme la glande ou l’hypophyse qui la commande, et regarde qui réagit. Puis trouve laquelle est en panne et réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+      'Abîme la glande ou l’hypophyse qui la commande, et regarde qui réagit. Puis trouve laquelle est en panne et réponds à cinq questions du jeu.',
     idee: 'Une seule idée : l’hypophyse réagit à l’envers de la glande. Si elle le fait, la glande est en panne. Si elle ne le fait pas, c’est elle.',
     rappel: 'L’hypophyse réagit-elle à l’envers de la glande ? Alors elle va bien.',
     gauche: 8,

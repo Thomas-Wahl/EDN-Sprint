@@ -293,6 +293,56 @@ a.primary {
   border-color: transparent;
 }
 
+.launch-overlay p:empty {
+  display: none;
+}
+/* L’interrupteur de l’aide (navigation.js), le même au départ, en pause et au bilan. */
+.interrupteur {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  max-width: 21rem;
+  text-align: left;
+}
+.interrupteur small {
+  display: block;
+  font-size: 13px;
+  text-wrap: balance;
+}
+.interrupteur i {
+  position: relative;
+  flex: none;
+  width: 42px;
+  height: 24px;
+  border: 1px solid #62718f;
+  border-radius: 12px;
+  background: #10141f;
+  transition: background 0.15s;
+}
+.interrupteur i::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #bcc6db;
+  transition: translate 0.15s;
+}
+.interrupteur[aria-checked='true'] i {
+  background: var(--accent);
+  border-color: transparent;
+}
+.interrupteur[aria-checked='true'] i::after {
+  background: #10201c;
+  translate: 18px 0;
+}
+.suite .interrupteur small {
+  display: none;
+}
+
 /* Écran étroit : le nom passe sous les boutons ; écran étroit et bas : il s’efface. */
 @media (max-width: 760px) {
   .barre {
@@ -370,6 +420,14 @@ a.primary {
   .launch-overlay .play-disc {
     width: 50px;
     height: 50px;
+  }
+
+  .launch-overlay .interrupteur small {
+    display: none;
+  }
+
+  .launch-overlay .interrupteur i {
+    margin-block: -3px;
   }
 
   .launch-overlay p {

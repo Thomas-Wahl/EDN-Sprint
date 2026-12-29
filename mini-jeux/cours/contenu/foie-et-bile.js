@@ -24,7 +24,7 @@ const cours = {
   titre: 'Le foie et la bile',
   matiere: 'gastro',
   accroche:
-    'Bouche un canal, casse des cellules, et regarde la prise de sang. Puis réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+    'Bouche un canal, casse des cellules, et regarde la prise de sang. Puis réponds à cinq questions du jeu.',
   idee: 'Une seule idée : le foie vide la bile et fabrique les facteurs. Cherche lequel des deux est en panne.',
   rappel: 'Où est la panne : avant le foie, dans l’usine, ou après ?',
   gauche: 3,

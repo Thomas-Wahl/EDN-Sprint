@@ -45,7 +45,16 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
 
   // ---------- Progression ----------
   const cle = `edn-sprint-cours-${nomCours}`;
-  const vide = { palier: {}, fautes: {}, alertes: {}, quand: {}, posees: {}, justes: {}, finis: 0 };
+  const vide = {
+    palier: {},
+    fautes: {},
+    alertes: {},
+    quand: {},
+    perdues: {},
+    posees: {},
+    justes: {},
+    finis: 0,
+  };
   let sauve = structuredClone(vide);
   try {
     const { su, ...ancien } = JSON.parse(localStorage.getItem(cle)) ?? {};
@@ -80,7 +89,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
         liees = new Set([...posees.map((q) => q.id), ...proches]),
         depuis = sauve.quand[id] ?? 0,
         n = erreurs.filter((a) => liees.has(a.card) && a.date > depuis).length;
-      if (n + (sauve.alertes[id] ?? 0) >= 2) descendre(id, sauve.palier[id]);
+      if (n + (sauve.alertes[id] ?? 0) >= 2) {
+        descendre(id, sauve.palier[id]);
+        sauve.perdues[id] = true;
+      }
     }
   }
   // Les questions déjà ratées dans le jeu principal. Sa sauvegarde est lue, jamais modifiée ; si elle
@@ -399,8 +411,12 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     if (tour.palier === 1) demander();
     else enchainer();
   }
-  const secourir = (delai) =>
-    (partie.secours = partie.tour.aide ? audio.currentTime + delai : Infinity);
+  const secourir = (delai) => (partie.secours = audio.currentTime + delai);
+  // Aide coupée (interrupteur commun, navigation.js) : seulement sur une situation ratée deux fois de suite.
+  const aider = () =>
+    partie.phase === 'manipuler'
+      ? aideActive
+      : partie.tour?.aide && (aideActive || sauve.perdues[partie.tour.cas.id]);
   // Une jauge à plus de trois valeurs n’en propose que trois : la bonne et deux autres, tirées une
   // fois par passage. « rares » : les valeurs qui ne servent qu’à deux causes ensemble. « sauf » :
   // celles qu’on pourrait défendre aussi dans ce cas.
@@ -777,6 +793,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       if (propre) {
         sauve.palier[id] = atteint > 4 ? 5 : palier + 1;
         sauve.fautes[id] = sauve.alertes[id] = 0;
+        delete sauve.perdues[id];
         sauve.quand[id] = Date.now();
         partie.reussies[id] = true;
       } else if (juste) {
@@ -789,6 +806,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
         partie.reussies[id] = false;
         sauve.palier[id] = atteint;
         sauve.fautes[id] = (sauve.fautes[id] ?? 0) + 1;
+        if (sauve.fautes[id] > 1) sauve.perdues[id] = true;
         const chute = sauve.fautes[id] > 1 || (tour.neuve && palier > 1 && passage === 1);
         if (chute) descendre(id, palier);
         if (id === tour.cas.id)
@@ -961,7 +979,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       prets = rendezVous.filter(([quand]) => quand <= t);
     rendezVous = rendezVous.filter(([quand]) => quand > t);
     for (const [, action] of prets) action();
-    if (!partie || t < partie.secours) return;
+    if (!partie || t < partie.secours || !aider()) return;
     // Il hésite : la bonne réponse s’allume, et le cas reviendra sans aide.
     partie.secours = Infinity;
     if (partie.phase === 'manipuler') $('glissiere').classList.add('guide');
@@ -1173,6 +1191,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     $('reprise').textContent = sauve.finis
       ? `Tu trouves seul toute la chaîne de ${n} situation${n > 1 ? 's' : ''} sur ${situations.length}.`
       : cours.accroche;
+    reglerAide(`cours-${nomCours}`);
   }
   accueillir();
   taille();

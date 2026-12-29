@@ -45,7 +45,7 @@ const cours = (() => {
     titre: 'Les nerfs',
     matiere: 'neuro',
     accroche:
-      'Coupe un fil entre le cerveau et le muscle, et regarde ce qui s’éteint. Puis trouve où ça coupe et réponds à cinq questions du jeu. Si tu hésites, la bonne réponse s’allume.',
+      'Coupe un fil entre le cerveau et le muscle, et regarde ce qui s’éteint. Puis trouve où ça coupe et réponds à cinq questions du jeu.',
     idee: 'Une seule idée : au-dessus, le réflexe perd son frein ; au-dessous, il perd son fil. Puis la carte de la faiblesse dit à quel étage.',
     rappel: 'Au-dessus ou au-dessous ? Et sur quelle partie du corps ?',
     gauche: 3,

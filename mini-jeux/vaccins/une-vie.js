@@ -171,7 +171,7 @@
   // ---------- Progression par niveau : une aide par porte (0 : vaccins montrés, 1 : nombre montré, 2 : rien) ----------
   const lire = (n) => {
     const zeros = () => n.portes.map(() => 0),
-      vide = { aide: zeros(), passe: zeros(), tempo: 0, record: 0, parfait: 0 };
+      vide = { aide: zeros(), passe: zeros(), rates: zeros(), tempo: 0, record: 0, parfait: 0 };
     try {
       const lu = JSON.parse(localStorage.getItem(n.cle));
       if (lu?.aide?.length === n.portes.length) return { ...vide, ...lu };
@@ -199,8 +199,10 @@
       niveaux.map((n) => [n.nom, sues(lire(n)), n.portes.length]),
     );
   }
-  const sus = () => sauve.aide.filter((a) => a === 2).length;
-  // Une porte est sue quand elle a été passée juste et que l’aide a disparu : « Je connais » ne suffit pas.
+  // Aide coupée (interrupteur commun, navigation.js) : rien, sauf aux portes ratées deux fois de suite.
+  const cranDe = (i) => (aideActive || sauve.rates[i] > 1 ? sauve.aide[i] : 2);
+  const sus = () => portes.filter((_, i) => cranDe(i) === 2).length;
+  // Une porte est sue quand elle a été passée juste et que l’aide a disparu.
   const sues = (s) => s.aide.filter((a, i) => a === 2 && s.passe[i]).length;
 
   // ---------- Musique : le moteur du jeu principal (musique.js) avec un morceau écrit pour ce mini-jeu ----------
@@ -397,17 +399,25 @@
     $('dit').textContent = texte;
     $('dit').className = genre;
   };
+  // Les bons vaccins de la porte, allumés tant qu’ils sont à trouver avec l’aide.
+  function eclairer() {
+    const { cible } = partie;
+    for (const b of $('main').children)
+      b.classList.toggle(
+        'aide',
+        Boolean(portes[cible]?.bons.includes(b.dataset.v)) &&
+          cranDe(cible) === 0 &&
+          !b.classList.contains('parti'),
+      );
+  }
   function preparerPorte() {
     const porte = portes[partie.cible];
     mesurer();
     for (const b of $('main').children) {
       b.classList.remove('parti', 'rate', 'neutre');
       b.disabled = !porte;
-      b.classList.toggle(
-        'aide',
-        Boolean(porte) && sauve.aide[partie.cible] === 0 && porte.bons.includes(b.dataset.v),
-      );
     }
+    eclairer();
     $('passer').disabled = !porte || partie.cible !== partie.porte;
   }
   function progres(t) {
@@ -486,7 +496,8 @@
     j.manque = porte.bons.filter((v) => !j.mis.includes(v));
     const juste = !j.manque.length && !j.trop.length;
     // L’aide recule d’un cran après une réussite, revient d’un cran après une erreur.
-    sauve.aide[i] = Math.max(0, Math.min(2, sauve.aide[i] + (juste ? 1 : -1)));
+    sauve.aide[i] = juste ? Math.min(2, cranDe(i) + 1) : Math.max(0, sauve.aide[i] - 1);
+    sauve.rates[i] = juste ? 0 : sauve.rates[i] + 1;
     sauve.passe[i] = juste ? 1 : 0;
     garder();
     partie.cible++;
@@ -577,12 +588,13 @@
         sauve.tempo++;
         suite = `Le tempo passe de ${partie.bpm} à ${tempos[sauve.tempo]}.`;
       } else suite = 'C’est le tempo maximal : ce niveau est terminé.';
-    } else if (sus() === portes.length)
+    } else if (partie.su && !aideActive) suite = 'Refais les portes ratées de mémoire.';
+    else if (sus() === portes.length)
       suite =
         'La prochaine fois, plus aucune aide : l’ordre des flacons change et deux intrus s’ajoutent.';
     else {
       const n = sus(),
-        m = sauve.aide.filter((a) => a === 1).length,
+        m = portes.filter((_, i) => cranDe(i) === 1).length,
         dit = [];
       if (n) dit.push(`${n} porte${n > 1 ? 's' : ''} sans aucune aide`);
       if (m)
@@ -988,7 +1000,7 @@
       );
     };
     // Emplacements vides : montrés tant que l’aide n’a pas disparu.
-    if (i === partie.cible && sauve.aide[i] < 2) {
+    if (i === partie.cible && cranDe(i) < 2) {
       c.setLineDash([5, 5]);
       c.lineWidth = 1.4;
       c.strokeStyle = voileAccent(0.6);
@@ -1615,17 +1627,6 @@
   $('aide').onclick = lancer;
   // Un appui parti pour la dernière porte ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
-  $('sans').onclick = () => {
-    sauve.aide = portes.map(() => 2);
-    garder();
-    lancer();
-  };
-  $('raz').onclick = () => {
-    sauve.aide = portes.map(() => 0);
-    sauve.tempo = 0;
-    garder();
-    lancer();
-  };
   // L’écran de pause est commun à tous les jeux (src/pause.js).
   let enPause = false;
   const montrerPause = createPauseScreen($('scene'), {
@@ -1711,11 +1712,10 @@
           `<button type="button" data-n="${i}" aria-pressed="${v === niveau}">${v.nom}<small>${sues(lire(v))} / ${v.portes.length} sues</small></button>`,
       )
       .join('');
-    $('reprise').textContent =
-      'Au début, les bons vaccins s’allument. L’aide disparaît porte par porte, dès que tu réussis.';
-    if (!sauve.record) return;
-    $('reprise').textContent =
-      n === portes.length
+    reglerAide(niveau.cle, () => partie && !partie.finie && eclairer());
+    $('reprise').textContent = !sauve.record
+      ? ''
+      : n === portes.length
         ? `Toutes les portes sont sues sans aide. Tempo actuel : ${tempos[sauve.tempo]} bpm.`
         : `Tu connais déjà ${n} porte${n > 1 ? 's' : ''} sur ${portes.length} sans aide.`;
   }
