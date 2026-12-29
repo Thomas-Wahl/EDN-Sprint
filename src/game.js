@@ -733,9 +733,15 @@ function roundPoints(card, fraction, distance, length, seen) {
 }
 // Découpe une réponse composée en sous-réponses affichées une à une, avec un
 // petit son par sous-réponse ; les précisions bonus suivent, en doré.
+// Restent d’un seul tenant (signalé par l’auteur, 2026-12-29) : un nombre décimal
+// (« 0,5 mg »), une énumération de nombres (« 2, 4 et 11 mois »), un intervalle
+// (« entre 6 et 18 mois »), et ce qui est entre parenthèses ou guillemets
+// (« t(14;18) »).
+const answerSeparator =
+  /\s*(?:→|;|,(?!\d|(?<=\d,)\s+\d)|(?<!\bentre\s[^,;→]*)\s+et\s+(?!(?<=\d(?:er|e)?\s+et\s+)\d))(?![^()]*\))(?![^«»]*»)\s*/iu;
 function splitAnswer(text) {
   const parts = text
-    .split(/\s*(?:→|;|,(?![^()]*\))|\s+et\s+)\s*/u)
+    .split(answerSeparator)
     .map((part) => part.trim())
     .filter(Boolean)
     // Majuscule initiale, sauf pour les sigles et symboles (pH, iSGLT2, β-hCG).
