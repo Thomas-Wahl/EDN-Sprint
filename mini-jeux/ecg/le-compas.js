@@ -570,7 +570,10 @@
             let t = b.t;
             while (t < b.t + 0.04 && tension(x, n, t) > y0 - 0.02) t += PAS;
             return t - PAS;
-          };
+          },
+          [min, max] = notion.classe === 'large' ? [0.034, 0.1] : [0.01, 0.026];
+        // Sur chaque battement, une onde Q qui commence, descend et revient vraiment.
+        if (l.some((b) => retour(b) - debut(b) < min || retour(b) - debut(b) > max)) return null;
         return {
           derivation: n,
           duree: 0.55,
@@ -595,17 +598,17 @@
   };
 
   // ---------- Notions et niveaux ----------
-  const notion = (id, mesure, classe, nom, retenir, cas, avec, reels, accepte) => ({
-    id,
-    mesure,
-    classe,
-    nom,
-    retenir,
-    cas,
-    avec,
-    reels,
-    accepte,
-  });
+  const notion = (id, mesure, classe, nom, retenir, cas, avec, reels, accepte) => {
+    const n = { id, mesure, classe, nom, retenir, cas, avec, reels };
+    // Un vrai ECG ne sert que si la mesure s’y lit sans discussion.
+    if (accepte)
+      n.accepte = (r) => {
+        if (!accepte(r)) return false;
+        const plan = mesures[mesure].preparer(r, { notion: n });
+        return !!plan && mesures[mesure].classer(plan.valeur, plan) === classe;
+      };
+    return n;
+  };
   // Selon la netteté, une plage large ou serrée autour du seuil : [franc, moyen, limite].
   const selon = (franc, ...plages) => plages[franc];
   const SINUS = ['normal'];
@@ -730,8 +733,6 @@
           'Moins de 120 ms : préexcitation par un faisceau accessoire.',
           ['preexcitation'],
           () => ({}),
-          ['preexcitation'],
-          (r) => r.lecture.pr > 60 && r.lecture.pr <= 106,
         ),
         notion(
           'qrs-normal',
@@ -795,8 +796,6 @@
           'Au-delà de +90° : D1 négatif, aVF positif.',
           ['hemiblocPosterieur', 'ventriculeDroit'],
           () => ({}),
-          ['hemiblocPosterieur', 'ventriculeDroit'],
-          (r) => r.lecture.axe >= 100 && r.lecture.axe < 165,
         ),
       ],
     },
@@ -1020,7 +1019,7 @@
         'hypercalcemie',
         'necroseInferieure',
       ],
-      vrais: ['normal', 'bav1', 'hemiblocAnterieur'],
+      vrais: ['normal', 'bradycardieSinusale', 'qtLong', 'necroseInferieure', 'atriumGauche'],
       // Le même patient cinq fois de suite, une mesure après l’autre.
       choisir(partie) {
         const rang = partie.rang % 5;

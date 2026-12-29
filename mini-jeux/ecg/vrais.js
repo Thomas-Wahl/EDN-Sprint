@@ -6,7 +6,7 @@
 //
 //   const patients = await ECG.vrais('blocDroit'); // [] si le fichier manque
 //
-// Un patient s’utilise comme un tirage d’ECG.tirer : trace, coeur (battements, ondes), lecture.
+// Un patient s’utilise comme un tirage d’ECG.tirer : trace, coeur (battements, ondes), lecture, signes.
 ECG.vrais = (() => {
   const recus = {},
     attente = {};
@@ -63,28 +63,69 @@ ECG.vrais = (() => {
         fin: fin / 1000,
       })),
       [frequence, pr, qrs, qt, qtc, axe, regulier] = r.m;
-    let trace;
-    return {
+    let trace, lu, signes;
+    const x = {
       vrai: r.id,
       noms: [nom],
       reglages: {},
-      coeur: { battements, ondes },
-      lecture: {
-        frequence,
-        pr,
-        qrs,
-        qt,
-        qtc,
-        axe,
-        regulier: !!regulier,
-        principal: battements.at(-1),
-      },
       // Déplié seulement quand on le montre.
       get trace() {
         return (trace ??= { cadence, duree: r.n / cadence, signaux: deplier(r, 0.005) });
       },
+      // Lu avec les mêmes critères qu’un tracé calculé ; les durées viennent de deux logiciels d’accord.
+      get lecture() {
+        if (lu) return lu;
+        const mesures = { frequence, pr, qrs, qt, qtc, axe, regulier: !!regulier };
+        lu = { ...ECG.lire({ ...x.coeur, ...seul(x), mesures: () => mesures }), ...mesures };
+        const { d } = lu;
+        lu.sokolow = 10 * (Math.max(d.V5.r, d.V6.r) - Math.min(d.V1.s, d.V1.q));
+        return lu;
+      },
+      get signes() {
+        return (signes ??= ECG.signes(x.lecture));
+      },
+      coeur: { battements, ondes },
+    };
+    return x;
+  }
+  // Un battement, une onde P : la moyenne de tous leurs semblables, qui efface le bruit.
+  function seul(x) {
+    const { signaux, cadence, duree } = x.trace,
+      lire = (d, t) => {
+        const k = Math.max(0, Math.min(signaux[d].length - 1.001, t * cadence)),
+          i = Math.floor(k);
+        return signaux[d][i] + (signaux[d][i + 1] - signaux[d][i]) * (k - i);
+      },
+      // Quatre zéros d’abord : le vecteur du générateur, qu’un vrai tracé n’a pas (voir ECG.projeter).
+      moyenne = (debuts) => (dt) => [
+        0,
+        0,
+        0,
+        0,
+        ...ECG.propres.map(
+          (d) => debuts.reduce((s, t) => s + lire(d, t + dt) - lire(d, t), 0) / debuts.length,
+        ),
+      ];
+    return {
+      battementSeul(b) {
+        const f = moyenne(
+          x.coeur.battements
+            .filter((v) => v.origine === b.origine && v.t > 0.02 && v.t + v.qt < duree)
+            .map((v) => v.t),
+        );
+        return (t) => f(t - b.t);
+      },
+      ondeSeule(o) {
+        const f = moyenne(
+          x.coeur.ondes
+            .filter((v) => v.origine === o.origine && v.debut > 0 && v.fin < duree)
+            .map((v) => v.debut),
+        );
+        return (t) => f(t - o.debut);
+      },
     };
   }
   charger.recevoir = (nom, liste) => (recus[nom] = liste);
+  charger.ouvrir = ouvrir;
   return charger;
 })();

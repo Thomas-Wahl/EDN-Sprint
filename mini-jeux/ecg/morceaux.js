@@ -97,3 +97,99 @@ const morceauxCompas = [
     ],
   },
 ];
+
+const morceauxDechiffrage = [
+  // On cherche : une basse qui marche à pas comptés, une cloche qui interroge.
+  {
+    id: 'dechiffrage-filature',
+    bpm: 92,
+    key: 40,
+    scale: [0, 2, 3, 5, 7, 8, 11],
+    kick: 'x... ..x. .... x...',
+    snare: '.... x... .... x...',
+    hat: '..x. ..x. ..xx ..x.',
+    bass: { synth: 'pluck', pattern: '0.2. 4.2. 0.2. 5.4.' },
+    arp: 'triangle',
+    lead: 'bell',
+    bright: 4400,
+    swing: 0.14,
+    chords: [
+      [0, 3, 0, 4],
+      [5, 3, 1, 4],
+    ],
+    melodies: [
+      '0--- ..2. 4--- .... 5--- ..4. 1--- ....',
+      '4--- ..5. 7--- .... 8--- ..7. 4--- ....',
+      '9--- ..8. 7--- 5--- 4--- ..2. 0--- ----',
+    ],
+  },
+  // L’influx descend et se perd en route : un motif de trois notes contre quatre temps.
+  {
+    id: 'dechiffrage-relais',
+    bpm: 100,
+    key: 42,
+    scale: [0, 1, 3, 5, 7, 8, 10],
+    kick: 'x..x ..x. x... ..x.',
+    snare: '.... x... .... x..x',
+    hat: 'x.x. .x.x x.x. .x.x',
+    bass: { synth: 'reese', pattern: '0--0 --0- -3-- 1---' },
+    arp: 'pluck',
+    lead: 'chip',
+    bright: 5000,
+    chords: [
+      [0, 1, 5, 6],
+      [0, 5, 3, 1],
+    ],
+    melodies: [
+      '7..4 ..2. .7.. 4..2 ..5. .4.. 2--- ....',
+      '4..2 ..0. .4.. 2..0 ..3. .1.. 0--- ....',
+      '9..7 ..5. .9.. 7..5 ..8. .7.. 4--- ----',
+    ],
+  },
+  // Le muscle souffre : grave, large, presque sans batterie.
+  {
+    id: 'dechiffrage-ischemie',
+    bpm: 84,
+    key: 38,
+    scale: [0, 2, 3, 5, 7, 8, 10],
+    kick: 'x... .... x..x ....',
+    snare: '.... .... x... ....',
+    hat: 'x... x... x... x.x.',
+    bass: { synth: 'sub', pattern: '0--- ---- 5--- 4---' },
+    arp: 'bell',
+    lead: 'triangle',
+    bright: 3900,
+    chords: [
+      [0, 5, 3, 4],
+      [0, 2, 5, 3],
+    ],
+    melodies: [
+      '4--- ---- 3--- 2--- 0--- ---- 2--- ....',
+      '7--- ---- 5--- 4--- 5--- ---- 4--- ....',
+      '9--- 7--- 5--- 4--- 2--- 1--- 0--- ----',
+    ],
+  },
+  // La garde : tout arrive en même temps, et il faut rester calme.
+  {
+    id: 'dechiffrage-garde',
+    bpm: 112,
+    key: 45,
+    scale: [0, 2, 3, 5, 7, 9, 10],
+    kick: 'x..x ..x. x..x ..x.',
+    snare: '.... x... .... x...',
+    hat: 'xxx. x.xx xxx. x.x.',
+    bass: { synth: 'reese', pattern: '0-0- 3-3- 4-4- 6-5-' },
+    arp: 'chip',
+    lead: 'supersaw',
+    bright: 5600,
+    chords: [
+      [0, 3, 4, 6],
+      [0, 6, 3, 4],
+    ],
+    melodies: [
+      '0.4. 7... 6.4. 3... 4.7. 9... 7--- ....',
+      '7.7. 9... 7.6. 4... 3.4. 6... 4--- ....',
+      '9.b. 9... 7.9. 7... 6.4. 3... 4--- 0---',
+    ],
+  },
+];

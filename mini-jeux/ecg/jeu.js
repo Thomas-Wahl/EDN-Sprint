@@ -37,8 +37,15 @@ function creerJeu({
     }
   };
   const sauve = { niveau: 0, n: {}, ...lire() };
-  const etatDe = (niveau) =>
-    (sauve.n[niveau.id] = { cran: {}, erreurs: {}, su: {}, franc: 0, ...sauve.n[niveau.id] });
+  for (const { id } of niveaux)
+    sauve.n[id] = { cran: {}, erreurs: {}, su: {}, franc: 0, ...sauve.n[id] };
+  const etatDe = (niveau) => sauve.n[niveau.id];
+  // Une notion d’un autre niveau garde l’état qu’elle y a : elle progresse et régresse partout.
+  function etatPour(notion) {
+    if (niveau.notions.includes(notion)) return etatDe(niveau);
+    const chez = niveaux.find((v) => v.notions.some((x) => x.id === notion.id));
+    return etatDe(chez ?? niveau);
+  }
   const sues = (niveau) => niveau.notions.filter((x) => etatDe(niveau).su[x.id]).length;
   function garder() {
     try {
@@ -92,13 +99,13 @@ function creerJeu({
 
   // La notion qui a le plus besoin d’être revue, sans répéter la précédente.
   function choisir() {
-    const e = etatDe(niveau),
-      p = partie,
-      connue = (x) => e.cran[x.id] !== undefined,
-      enCours = niveau.notions.filter((x) => connue(x) && !e.su[x.id]).length,
+    const p = partie,
+      connue = (x) => etatPour(x).cran[x.id] !== undefined,
+      enCours = niveau.notions.filter((x) => connue(x) && !etatPour(x).su[x.id]).length,
       vraiment = p.rang >= p.total - 2; // les deux derniers patients sont de vrais ECG
     const besoin = (x) => {
       const rappel = !niveau.notions.includes(x),
+        e = etatPour(x),
         cran = e.cran[x.id] ?? 0,
         depuis = p.dernieres.lastIndexOf(x.id),
         ecart = depuis < 0 ? 9 : p.dernieres.length - depuis;
@@ -123,9 +130,9 @@ function creerJeu({
       finir();
       return;
     }
-    const e = etatDe(niveau),
-      choix = niveau.choisir ? niveau.choisir(partie, e) : choisir(),
+    const choix = niveau.choisir ? niveau.choisir(partie, etatPour) : choisir(),
       { notion, ...enPlus } = choix.notion ? choix : { notion: choix },
+      e = etatPour(notion),
       vrais = (partie.vrais[notion.id] ?? []).filter(convient(notion)),
       vrai =
         partie.rang >= partie.total - 2 && vrais.length
@@ -133,11 +140,11 @@ function creerJeu({
           : null;
     if (vrai) partie.vrais[notion.id] = partie.vrais[notion.id].filter((x) => x !== vrai);
     // Deux notions déjà sues dans ce niveau : les autres commencent sans la réponse allumée.
-    e.cran[notion.id] ??= sues(niveau) >= 2 ? 1 : 0;
+    e.cran[notion.id] ??= notion.depart?.(etatPour) ?? (sues(niveau) >= 2 ? 1 : 0);
     partie.carte = {
       notion,
       cran: e.cran[notion.id],
-      franc: e.franc, // 0 : tracés francs ; 1 : moins typiques ; 2 : bruités, à la limite du critère
+      franc: etatDe(niveau).franc, // 0 : tracés francs ; 1 : moins typiques ; 2 : bruités, à la limite du critère
       vrai,
       etat: '', // juste, faux
       reprise: false, // une première erreur, sans conséquence
@@ -163,7 +170,7 @@ function creerJeu({
   }
   function juste(phrase, x) {
     const c = partie.carte,
-      e = etatDe(niveau),
+      e = etatPour(c.notion),
       { id } = c.notion;
     c.etat = 'juste';
     if (!c.reprise) {
@@ -184,7 +191,7 @@ function creerJeu({
   }
   function faux(phrase, x) {
     const c = partie.carte,
-      e = etatDe(niveau),
+      e = etatPour(c.notion),
       { id } = c.notion;
     c.etat = 'faux';
     partie.serie = 0;
@@ -261,8 +268,8 @@ function creerJeu({
     ]
       .filter(Boolean)
       .join(' ');
-    $('carnet').innerHTML = niveau.notions
-      .filter((x) => e.cran[x.id] !== undefined)
+    $('carnet').innerHTML = [...new Set([...niveau.notions, ...ratees])]
+      .filter((x) => p.ratees.has(x.id) || e.cran[x.id] !== undefined)
       .map(
         (x) =>
           `<tr><th><span class="${p.ratees.has(x.id) ? 'rate' : e.su[x.id] ? 'su' : 'encours'}">${p.ratees.has(x.id) ? '✗' : e.su[x.id] ? '✓' : '○'} ${lier(x.nom)}</span></th><td>${lier(x.retenir)}</td></tr>`,
@@ -446,7 +453,7 @@ function creerJeu({
     $('reponses').innerHTML = liste
       .map(
         (b, i) =>
-          `<button type="button" data-id="${b.id}" class="${b.guide ? 'guide' : ''} ${b.genre ?? ''}">${lier(b.nom)}<kbd>${i + 1}</kbd></button>`,
+          `<button type="button" data-id="${b.id}" class="${b.guide ? 'guide' : ''} ${b.genre ?? ''} ${b.nom.length > 26 ? 'long' : ''}">${lier(b.nom)}<kbd>${i + 1}</kbd></button>`,
       )
       .join('');
     $('reponses').dataset.n = liste.length;
@@ -580,14 +587,14 @@ function creerJeu({
   };
   $('aide').onclick = lancer;
   $('sans').onclick = () => {
-    const e = etatDe(niveau);
-    for (const x of [...niveau.notions, ...(niveau.rappels ?? [])]) e.cran[x.id] = 2;
+    for (const x of [...niveau.notions, ...(niveau.rappels ?? [])]) etatPour(x).cran[x.id] = 2;
     lancer();
   };
   // Un appui parti pour le dernier patient ne doit pas relancer la partie.
   $('encore').onclick = () => performance.now() - finA > 600 && lancer();
   $('raz').onclick = () => {
     Object.assign(etatDe(niveau), { cran: {}, erreurs: {}, franc: 0 });
+    for (const x of niveau.rappels ?? []) delete etatPour(x).cran[x.id];
     lancer();
   };
   $('suivant').onclick = () => {
@@ -626,6 +633,7 @@ function creerJeu({
     lecture,
     lier,
     accueillir,
+    etatPour,
     get carte() {
       return partie?.carte;
     },

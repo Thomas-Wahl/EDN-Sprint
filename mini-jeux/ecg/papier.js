@@ -5,12 +5,18 @@
 //
 //   const papier = ECG.papier(canvas);
 //   papier.montrer(trace);            // ce que rend ECG.tracer
-//   papier.ou(x, y);                  // { derivation, t } ou null
-//   papier.marquer([{ derivation, de, a, couleur }]);
+//   papier.montrer(trace, { derivations: ['D2', 'V2'], colonnes: 1, duree: 5, longue: null });
+//   papier.ou(x, y);                  // { derivation, t, rang } ou null ; « rang » : la case touchée
+//   papier.marquer([{ derivation, de, a, couleur, rang }]); // « rang » : dans cette case seulement
+//   papier.curseur(t);                // l’instant que l’on entend, sur la dérivation longue
+//   papier.loupe({ x, y, texte });    // au-dessus du doigt ; sans argument, elle disparaît
 ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {}) => {
   const c = toile.getContext('2d');
   let trace = null,
     marques = [],
+    disposition = {},
+    lu = null,
+    loupe = null,
     cases = [], // { derivation, x, y, l, h, de, a } : une dérivation, de l’instant « de » à « a »
     mm = 4, // pixels par millimètre
     largeur = 0,
@@ -19,15 +25,19 @@ ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {})
   // Quatre colonnes de 2,5 secondes et D2 en longueur, comme sur le papier ; deux colonnes debout.
   function ranger() {
     const debout = largeur < 620 || largeur < hauteur * 0.9,
-      colonnes = debout ? 2 : 4,
-      lignes = 12 / colonnes,
-      duree = trace.duree,
-      part = debout ? 2.5 : duree / 4;
-    mm = largeur / (colonnes * part * 25);
-    const h = hauteur / (lignes + 1);
-    // Couché, les colonnes se suivent dans le temps ; debout, elles se superposent deux à deux.
-    cases = ECG.derivations.map((derivation, i) => {
-      const colonne = debout ? +(i >= 6) : Math.floor(i / lignes),
+      {
+        derivations = ECG.derivations,
+        colonnes = debout ? 2 : 4,
+        duree = debout ? 5 : trace.duree,
+        longue = 'D2',
+      } = disposition,
+      lignes = Math.ceil(derivations.length / colonnes),
+      part = duree / colonnes;
+    mm = largeur / (duree * 25);
+    const h = hauteur / (lignes + +!!longue);
+    // Les colonnes se suivent dans le temps, comme sur un vrai enregistrement.
+    cases = derivations.map((derivation, i) => {
+      const colonne = Math.floor(i / lignes),
         de = colonne * part;
       return {
         derivation,
@@ -39,16 +49,18 @@ ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {})
         a: de + part,
       };
     });
-    cases.push({
-      derivation: 'D2',
-      longue: true,
-      x: 0,
-      y: lignes * h,
-      l: largeur,
-      h,
-      de: 0,
-      a: Math.min(duree, largeur / (25 * mm)),
-    });
+    if (longue)
+      cases.push({
+        derivation: longue,
+        longue: true,
+        x: 0,
+        y: lignes * h,
+        l: largeur,
+        h,
+        de: 0,
+        a: duree,
+      });
+    cases.forEach((k, i) => (k.rang = i));
   }
   const milieu = (k) => k.y + k.h * 0.58;
   const ici = (k, t) => k.x + (t - k.de) * 25 * mm;
@@ -71,10 +83,44 @@ ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {})
   }
   function dessiner() {
     if (!trace || !largeur) return;
+    peindre();
+    if (!loupe) return;
+    // Au-dessus du doigt, ou au-dessous quand il touche le haut du papier.
+    const r = Math.min(74, largeur * 0.22),
+      { x, y, texte } = loupe,
+      cx = Math.max(r + 4, Math.min(largeur - r - 4, x)),
+      cy = y - r - 40 > r * 0.4 ? Math.max(r + 4, y - r - 40) : y + r + 46;
+    c.save();
+    c.beginPath();
+    c.arc(cx, cy, r, 0, 7);
+    c.clip();
+    c.translate(cx, cy);
+    c.scale(2.3, 2.3);
+    c.translate(-x, -y);
+    peindre();
+    c.restore();
+    c.strokeStyle = '#c6d3ed';
+    c.lineWidth = 2.5;
+    c.beginPath();
+    c.arc(cx, cy, r, 0, 7);
+    c.stroke();
+    if (!texte) return;
+    c.font = '750 15px system-ui, sans-serif';
+    c.textAlign = 'center';
+    c.textBaseline = 'middle';
+    c.lineWidth = 5;
+    c.strokeStyle = fond;
+    c.strokeText(texte, cx, cy + r - 14);
+    c.fillStyle = '#ffd9a3';
+    c.fillText(texte, cx, cy + r - 14);
+    c.textAlign = 'start';
+  }
+  function peindre() {
     quadrille();
-    for (const { derivation, de, a, couleur = '#ffb45c' } of marques)
+    for (const { derivation, de, a, couleur = '#ffb45c', rang } of marques)
       for (const k of cases) {
         if (k.derivation !== derivation || a <= k.de || de >= k.a) continue;
+        if (rang !== undefined && rang !== k.rang && !(rang === 'longue' && k.longue)) continue;
         const g = ici(k, Math.max(de, k.de)),
           d = ici(k, Math.min(a, k.a));
         c.fillStyle = couleur + '38';
@@ -108,6 +154,12 @@ ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {})
       c.fillStyle = '#9fb0d0';
       c.fillText(k.derivation, k.x + 5, k.y + 4);
     }
+    if (lu !== null)
+      for (const k of cases) {
+        if (!k.longue || lu < k.de || lu > k.a) continue;
+        c.fillStyle = '#ffffff55';
+        c.fillRect(ici(k, lu) - 1.5, k.y, 3, k.h);
+      }
   }
   function mesurer() {
     const cadre = toile.getBoundingClientRect(),
@@ -124,9 +176,11 @@ ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {})
   new ResizeObserver(mesurer).observe(toile);
 
   return {
-    montrer(nouveau) {
+    montrer(nouveau, nouvelle = {}) {
       trace = nouveau;
+      disposition = nouvelle;
       marques = [];
+      lu = loupe = null;
       if (largeur) ranger();
       dessiner();
     },
@@ -136,7 +190,18 @@ ECG.papier = (toile, { teinte = 350, fond = '#070b16', encre = '#e8edf8' } = {})
     },
     ou(x, y) {
       const k = cases.find((k) => x >= k.x && x < k.x + k.l && y >= k.y && y < k.y + k.h);
-      return k && { derivation: k.derivation, t: k.de + (x - k.x) / (25 * mm) };
+      return k && { derivation: k.derivation, t: k.de + (x - k.x) / (25 * mm), rang: k.rang };
+    },
+    curseur(t) {
+      lu = t;
+      dessiner();
+    },
+    loupe(nouvelle = null) {
+      loupe = nouvelle;
+      dessiner();
+    },
+    get cases() {
+      return cases;
     },
     get millimetre() {
       return mm;

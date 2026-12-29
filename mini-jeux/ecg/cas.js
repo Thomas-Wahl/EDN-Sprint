@@ -561,7 +561,7 @@
 
     // ---------- Coronaires ----------
     susAnterieur: infarctus(
-      'antérieur',
+      'antéro-septo-apical',
       { D1: 0.02, D2: -0.04, V1: 0.13, V2: 0.36, V3: 0.42, V4: 0.24, V5: 0.03, V6: 0 },
       ['V1', 'V2', 'V3', 'V4'],
     ),
@@ -836,6 +836,8 @@
       necroseInferieure: { QRS: ['D3', 'aVF', 'D2'] },
       necroseAnterieure: { QRS: ['V1', 'V2', 'V3', 'V4'] },
       tNegatives: { T: ['V2', 'V3', 'V4', 'V5'] },
+      susBasal: { ST: ['V1', 'V2', 'V3', 'V7', 'V8', 'V9'] },
+      susInferieurDroit: { ST: [...membresBas, 'V3R', 'V4R'] },
       stimulationAtriale: { spicule: null },
       stimulationVentriculaire: { spicule: null },
       stimulationDouble: { spicule: null },

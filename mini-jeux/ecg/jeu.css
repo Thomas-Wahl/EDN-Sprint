@@ -198,6 +198,72 @@ progress {
   right: 10px;
 }
 
+/* Le déchiffrage : jusqu’à quatre noms, et le papier ne change jamais de taille pendant qu’on lit. */
+#lu.oui {
+  color: #8ff0b2;
+}
+#lu.non {
+  color: #ff9b91;
+}
+#reponses .geste {
+  border-style: dashed;
+  background: #121c32;
+  color: #bcc6db;
+}
+[data-jeu='dechiffrage'] #reponses button {
+  font-size: 17px;
+}
+#tri {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  grid-template: 1fr 1fr / 1fr 1fr;
+  gap: 8px;
+  padding: 8px;
+  background: #0b1020;
+}
+#tri[hidden] {
+  display: none;
+}
+#tri button {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid #35425c;
+  border-radius: 12px;
+  background: #070b16;
+}
+#tri button:is(:hover, :focus-visible) {
+  border-color: #c6d3ed;
+}
+#tri .guide {
+  border-color: #8fd0ff;
+  box-shadow: 0 0 18px #8fd0ff55;
+}
+#tri .faux {
+  border-color: #ff7d8c;
+}
+#tri canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#tri b {
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  width: 26px;
+  height: 26px;
+  border-radius: 13px;
+  background: #1c2740;
+  font-size: 15px;
+  line-height: 26px;
+}
+
 /* Écran de départ : tous les niveaux d’un coup d’œil. */
 #accueil {
   place-content: safe center;
@@ -355,10 +421,22 @@ h2 {
   #lu {
     font-size: 17px;
   }
+  /* Une pastille dans le coin, pour ne jamais couvrir le début d’un nom long. */
   #reponses :is(.juste, .faux)::after {
-    left: 5px;
-    top: 1px;
-    font-size: 14px;
+    left: -4px;
+    top: -7px;
+    display: grid;
+    place-items: center;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: #5fdc9a;
+    color: #06140c;
+    font-size: 12px;
+  }
+  #reponses .faux::after {
+    background: #ff7d8c;
+    color: #1d0509;
   }
   #reponses kbd,
   #continuer kbd {
@@ -371,6 +449,36 @@ h2 {
   }
   .tete {
     height: 78px;
+  }
+  [data-jeu='dechiffrage'] #lu {
+    display: grid;
+    place-content: center;
+    height: 2.5em;
+    font-size: 15px;
+    line-height: 1.25;
+  }
+  [data-jeu='dechiffrage'] #lu.long {
+    height: 37.5px;
+    font-size: clamp(11px, 3.2vw, 12.5px);
+    line-height: 1.2;
+  }
+  [data-jeu='dechiffrage'] #reponses {
+    height: 106px;
+    align-content: center;
+  }
+  [data-jeu='dechiffrage'] #reponses button {
+    font-size: 14.5px;
+  }
+  [data-jeu='dechiffrage'] #reponses .long {
+    font-size: 13px;
+  }
+  [data-jeu='dechiffrage'] #reponses:is([data-n='3'], [data-n='4']) {
+    grid: auto-flow 50px / 1fr 1fr;
+    gap: 6px;
+  }
+  #tri {
+    gap: 5px;
+    padding: 5px;
   }
   #dit {
     font-size: 14.5px;
