@@ -38,6 +38,7 @@ const sortiesPause = {};
   // Mêmes noms que les sections de index.html. Un nouveau dossier ou une nouvelle famille s’ajoute ici.
   const matieres = {
     ecg: 'cardio',
+    auscultation: 'cardio',
     vaccins: 'prevention',
     tension: 'cardio',
     sang: 'hemato',

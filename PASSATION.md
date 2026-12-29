@@ -167,11 +167,24 @@ L'écran « Mini-jeux » est rangé par matière (`section.matiere`), puis par t
 | `le-compas` | un tracé, le mesurer : écarter les pointes d'un compas (fréquence, PR, QRS, QT corrigé, onde P, onde Q), compter les QRS d'un rythme irrégulier, tourner l'axe, monter un curseur (Sokolow, ST), puis dire si c'est normal. Huit niveaux, 35 mesures |
 | `le-dechiffrage` | un tracé, le nommer : toucher l'onde qui prouve le diagnostic, puis choisir son nom, du général au particulier. Douze niveaux ; le dernier, « La garde », présente quatre patients, dont un en danger |
 
-Les jeux ECG (28 et 29 décembre 2026) partagent `mini-jeux/ecg/jeu.js` et `jeu.css` : choix de la notion, aide en trois crans, régression, netteté des tracés (`franc` 0 à 2, qui suit le joueur dans les deux sens), battement du patient joué sur le tracé après la réponse, bilan. Le tracé est tiré au sort et vérifié à chaque fois (voir « Générateur d'ECG »), donc jamais deux fois le même.
+Les jeux à patients calculés (ECG, auscultation) partagent `mini-jeux/partie.js` et `partie.css` : choix de la notion, aide en trois crans, régression, netteté du cas (`franc` 0 à 2, qui suit le joueur dans les deux sens), cas réels en fin de niveau, bilan. Un nouveau jeu de ce genre part de là (`creerJeu`, options en tête du fichier). Pour l'ECG, le battement du patient est joué sur le tracé après la réponse. Le tracé est tiré au sort et vérifié à chaque fois (voir « Générateur d'ECG »), donc jamais deux fois le même.
 
 - `le-compas.js` : une entrée de `mesures` par grandeur. `preparer` rend les bornes attendues, ou `null` si la mesure se discute sur ce tracé (il est alors retiré du sort) ; `tolerance` suit la netteté. Un QT ou un axe discutable n'est donc jamais demandé.
 - `le-dechiffrage.js` : `ondes` découpe le tracé en éléments à toucher, `prouve` dit si l'élément montre le diagnostic, `constat` décrit ce qu'il montre. Une onde normale est une erreur (la première ne coûte rien) ; une vraie anomalie qui n'est pas la cause ne coûte rien. Noms, critères et arbres des noms dans `diagnostics.js` : quatre branches au plus.
 - `vrais.js` et `vrais/<diagnostic>.js` : de vrais ECG de PTB-XL (CC BY 4.0, à citer), montrés parmi les deux derniers patients d'un niveau. Chacun a passé les critères du jeu puis une relecture à l'œil. Fabriqués par `vrais_export.py` et `vrais_filtre.cjs` ; la liste des refusés est dans `refus.json`, au même endroit que les contrôles.
+
+| Auscultation | Sens de restitution |
+| --- | --- |
+| `le-stethoscope` | un patient, l'écouter : promener le pavillon jusqu'au bruit, peindre le moment du bruit sur la boucle B1-B2 (ou inspiration-expiration), puis le nommer. Onze niveaux, 53 notions : cœur, poumons, percussion, larynx, cou, ventre, et « La garde » (quatre patients, dont un en danger) |
+
+Le stéthoscope (29 décembre 2026, dossier `mini-jeux/auscultation/`) : aucun son n'est un fichier, sauf les vrais enfants.
+
+- `sons.js` fabrique les bruits (bruit filtré et sinusoïdes, une graine par patient), `cas.js` tire un patient : fréquence, foyer, irradiation, moment et force de chaque bruit. La boucle, le son, le tracé et le guide se lisent tous dans ce cas : corriger un bruit se fait là, et nulle part ailleurs.
+- `notions.js` : les onze niveaux, les phrases, les réponses de chaque niveau et ses gestes (où, quand, quel signe est grave, qui, ce qui le renforce, la garde). `corps.js` dessine le corps et les foyers, `ecoute.js` joue le son selon la place du pavillon, `le-stethoscope.js` enchaîne les gestes.
+- « Sans casque » remonte les bruits graves (table `HP` de `sons.js`), sans changer le rythme : un haut-parleur de téléphone ne rend pas les fréquences d'un souffle.
+- `vrais.js` et `vrais/` : 29 vrais enfants (CirCor, ODC-By ; SPRSound, CC BY 4.0, à citer), chargés seulement quand leur niveau arrive au bout. Aucun son réel d'adulte réutilisable n'a été trouvé.
+- Limites : aucun son n'a été jugé à l'oreille par un médecin ; galops, frottement, prothèse et percussion n'ont été comparés à aucun enregistrement.
+- Contrôles dans `/mnt/project-files/mini-jeux/auscultation/controles/` (LISEZ-MOI.md).
 
 | Médicaments | Sens de restitution |
 | --- | --- |

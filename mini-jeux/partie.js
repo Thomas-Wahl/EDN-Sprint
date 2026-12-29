@@ -1,15 +1,18 @@
 'use strict';
 
-// Ce que les jeux d’ECG ont en commun : le choix du prochain patient, l’aide qui s’efface et qui revient,
-// la difficulté, la musique, le rythme du patient joué après la réponse, l’écran de départ et le bilan.
-// Un jeu ne garde que son geste.
+// Ce que les jeux à patients (ECG, auscultation) ont en commun : le choix du prochain patient, l’aide qui
+// s’efface et qui revient, la difficulté, la musique, l’écran de départ et le bilan. Un jeu ne garde que son
+// geste.
 //
-// Rien ici ne dépend du temps : pas de chrono, on lit un ECG à son rythme.
+// Rien ici ne dépend du temps : pas de chrono, on examine un patient à son rythme.
 //
 //   const jeu = creerJeu({ cle, nom, unite, niveaux, morceaux, poser });
 //   niveaux : [{ id, nom, depart, morceau, notions: [{ id, nom, retenir, reels }], rappels, choisir }]
 //   poser(carte)  : montrer le patient ; carte = { notion, cran, franc, vrai, … }
 //   jeu.juste(phrase, x), jeu.faux(phrase, x), jeu.reprise(phrase)
+//
+// Pour un jeu où l’on écoute : « horlogePropre(t) » remplace le morceau et
+// est appelée quarante fois par seconde.
 //
 // Trois crans d’aide par notion : 0, la zone et la réponse sont allumées ; 1, la zone seule ; 2, rien.
 // « Sue » veut dire trouvée du premier coup au cran 2, sur un patient jamais vu.
@@ -22,11 +25,27 @@ function creerJeu({
   poser,
   ranger = () => {},
   carteDite,
+  // Ce qui n’est pas propre aux ECG, et qu’un autre jeu change :
+  matiere = () => 'cardio', // la matière d’un niveau : couleur et musique
+  charger = (fichier) => ECG.vrais(fichier), // les vrais patients d’une notion
+  cesser = () => {}, // le patient s’en va
+  horlogePropre = null,
+  surSon = () => {}, // le bouton du son vient de changer : vrai quand tout est coupé
+  mots = {
+    franc: 'Les prochains tracés seront plus francs.',
+    fin: 'Les prochains tracés seront moins typiques.',
+    monte: 'Les tracés deviennent moins typiques.',
+    su: 'sue',
+    sus: 'sues',
+  },
 }) {
   const $ = (id) => document.getElementById(id),
-    theme = themes.cardio,
     cleSauve = `edn-sprint-mini-${cle}`;
-  document.documentElement.style.setProperty('--subject-hue', theme.hue);
+  let theme;
+  function habiller() {
+    theme = themes[matiere(niveau)];
+    document.documentElement.style.setProperty('--subject-hue', theme.hue);
+  }
 
   // ---------- Progression ----------
   const lire = () => {
@@ -83,12 +102,12 @@ function creerJeu({
       debut: audio.currentTime + 0.1,
       pas: 0,
     };
-    // Les vrais ECG du niveau arrivent pendant qu’on joue ; sans eux, le jeu continue avec les siens.
+    // Les vrais patients du niveau arrivent pendant qu’on joue ; sans eux, le jeu continue avec les siens.
     partie.vrais = Object.fromEntries(toutes.filter((x) => x.reels).map((x) => [x.id, null]));
     const p = partie;
     for (const x of toutes)
       for (const fichier of x.reels ?? [])
-        ECG.vrais(fichier).then((l) => (p.vrais[x.id] = [...(p.vrais[x.id] ?? []), ...l]));
+        charger(fichier).then((l) => (p.vrais[x.id] = [...(p.vrais[x.id] ?? []), ...l]));
     musique.resetArrangement();
     voiler(true);
     $('accueil').hidden = $('bilan').hidden = true;
@@ -102,7 +121,7 @@ function creerJeu({
     const p = partie,
       connue = (x) => etatPour(x).cran[x.id] !== undefined,
       enCours = niveau.notions.filter((x) => connue(x) && !etatPour(x).su[x.id]).length,
-      vraiment = p.rang >= p.total - 2; // les deux derniers patients sont de vrais ECG
+      vraiment = p.rang >= p.total - 2; // les deux derniers patients sont de vrais patients
     const besoin = (x) => {
       const rappel = !niveau.notions.includes(x),
         e = etatPour(x),
@@ -118,7 +137,9 @@ function creerJeu({
       if (p.justes.has(x.id)) n -= 1;
       if (ecart === 1) n -= 20;
       else if (ecart === 2) n -= 2.5;
-      if (vraiment) n += p.vrais[x.id]?.some(convient(x)) ? 6 : 0;
+      const reel = vraiment && p.vrais[x.id]?.some(convient(x));
+      if (reel) n += 6;
+      else if (x.seulementVrai) n -= 99;
       return n;
     };
     return p.toutes.map((x) => [besoin(x), x]).sort((a, b) => b[0] - a[0])[0][1];
@@ -126,6 +147,7 @@ function creerJeu({
   const convient = (notion) => (reel) => !notion.accepte || notion.accepte(reel);
   function suivante() {
     taire();
+    cesser();
     if (partie.rang >= partie.total) {
       finir();
       return;
@@ -247,12 +269,12 @@ function creerJeu({
     let suite = '';
     if (p.change >= 0 && rates * 3 > n && e.franc) {
       e.franc--;
-      suite = 'Les prochains tracés seront plus francs.';
-    } else if (p.change < 0) suite = 'Les prochains tracés seront plus francs.';
+      suite = mots.franc;
+    } else if (p.change < 0) suite = mots.franc;
     else if (!p.change && rates <= 1 && sues(niveau) === niveau.notions.length && e.franc < 2) {
       e.franc++;
-      suite = 'Les prochains tracés seront moins typiques.';
-    } else if (p.change > 0) suite = 'Les tracés deviennent moins typiques.';
+      suite = mots.fin;
+    } else if (p.change > 0) suite = mots.monte;
     garder();
     musique.releasePad();
     voiler(false);
@@ -263,7 +285,7 @@ function creerJeu({
     $('texte').textContent = [
       su === total
         ? 'Tout le niveau est su sans aide.'
-        : `${su} sur ${total} ${unite.toLowerCase()} ${su > 1 ? 'sues' : 'sue'} sans aide.`,
+        : `${su} sur ${total} ${unite.toLowerCase()} ${su > 1 ? mots.sus : mots.su} sans aide.`,
       suite,
     ]
       .filter(Boolean)
@@ -393,6 +415,10 @@ function creerJeu({
   function horloge() {
     if (!enCours() || enPause) return;
     const t = audio.currentTime;
+    if (horlogePropre) {
+      horlogePropre(t);
+      return;
+    }
     if (coeur) {
       while (coeur.file.length && coeur.debut + coeur.file[0].t - coeur.de < t + 0.12) {
         const o = coeur.file.shift();
@@ -499,6 +525,7 @@ function creerJeu({
     if (!oui) boucle();
   }
   function quitter() {
+    cesser();
     partie = null;
     coeur = null;
     enPause = false;
@@ -520,6 +547,7 @@ function creerJeu({
     retenirSon(!muet);
     $('son').setAttribute('aria-pressed', String(!muet));
     if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : volume, audio.currentTime, 0.02);
+    surSon(muet);
   };
   const pleinEcran = () => {
     if (!document.fullscreenEnabled) return;
@@ -551,6 +579,7 @@ function creerJeu({
 
   // ---------- Écran de départ ----------
   function accueillir() {
+    habiller();
     ranger();
     boutons([]);
     demander('');
@@ -622,7 +651,13 @@ function creerJeu({
     })();
   }
   garder();
+  // Un pas du morceau (une double croche), pour le jeu qui bat la mesure lui-même.
+  const pulser = (pas, duree, couche, quand) =>
+    musique.pulse(pas, duree, couche, theme, morceau(), 1, quand);
   return {
+    pulser,
+    ouvrirSon,
+    suivante,
     juste,
     faux,
     reprise,
@@ -635,6 +670,18 @@ function creerJeu({
     lier,
     accueillir,
     etatPour,
+    get audio() {
+      return audio;
+    },
+    get musique() {
+      return musique;
+    },
+    get enPause() {
+      return enPause;
+    },
+    get muet() {
+      return muet;
+    },
     get carte() {
       return partie?.carte;
     },

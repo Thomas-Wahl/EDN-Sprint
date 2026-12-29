@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261229d" />
-    <link rel="stylesheet" href="../src/retours.css?v=20261229d" />
-    <link rel="stylesheet" href="accueil.css?v=20261229d" />
+    <link rel="stylesheet" href="commun.css?v=20261229e" />
+    <link rel="stylesheet" href="../src/retours.css?v=20261229e" />
+    <link rel="stylesheet" href="accueil.css?v=20261229e" />
   </head>
   <body>
     <main>
@@ -71,7 +71,7 @@
             </a>
           </nav>
         </section>
-        <section class="matiere" id="cardio" data-sous="Et ECG" hidden>
+        <section class="matiere" id="cardio" data-sous="ECG, auscultation" hidden>
           <h2>ECG</h2>
           <p>Un nouveau tracé à chaque fois, puis ceux de vrais patients.</p>
           <nav class="cartes" aria-label="ECG">
@@ -93,6 +93,20 @@
               </svg>
               <strong>Le déchiffrage</strong>
               <span>Touche la preuve sur le tracé, puis nomme le diagnostic.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+          <h2>Auscultation</h2>
+          <p>Un nouveau patient à chaque fois, puis de vrais enfants. Au casque, c’est mieux.</p>
+          <nav class="cartes" aria-label="Auscultation">
+            <a class="carte" href="auscultation/le-stethoscope.html" data-jeu="le-stethoscope">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h240" />
+                <path class="trait" d="M14 34v52M17 46v28M19 53v15M22 56v8M24 56v8M27 53v15M30 48v24M32 47v26M35 47v26M37 44v32M40 41v37M43 45v30M45 50v21M48 56v8M50 59v2M53 41v38M56 51v19M58 55v9M61 58v4M63 59v2M66 59v2M69 59v2M71 59v2M74 59v2M76 59v2M79 59v2M88 34v52M91 46v28M93 53v15M96 56v8M98 55v10M101 52v16M104 49v21M106 48v25M109 46v29M111 40v41M114 42v36M117 45v30M119 49v21M122 56v8M124 59v2M127 41v38M130 51v19M132 55v9M135 58v4M137 59v2M140 59v2M143 59v2M145 59v2M148 59v2M150 59v2M153 59v2" />
+                <path class="lueur" d="M156 14h-6v26a22 22 0 0 0 44 0V14h-6M172 62v18a20 20 0 0 0 40 0v-6M202 64a10 10 0 1 0 20 0 10 10 0 1 0-20 0" />
+              </svg>
+              <strong>Le stéthoscope</strong>
+              <span>Écoute, trouve où et quand, puis nomme : cœur, poumons, cou, ventre.</span>
               <span class="bilan"></span>
             </a>
           </nav>
@@ -781,11 +795,11 @@
         </section>
       </section>
     </main>
-    <script src="../data/pictogrammes.js?v=20261229d" defer></script>
-    <script src="../data/themes.js?v=20261229d" defer></script>
-    <script src="../src/retours.js?v=20261229d" defer></script>
-    <script src="bilans.js?v=20261229d" defer></script>
-    <script src="navigation.js?v=20261229d" defer></script>
-    <script src="accueil.js?v=20261229d" defer></script>
+    <script src="../data/pictogrammes.js?v=20261229e" defer></script>
+    <script src="../data/themes.js?v=20261229e" defer></script>
+    <script src="../src/retours.js?v=20261229e" defer></script>
+    <script src="bilans.js?v=20261229e" defer></script>
+    <script src="navigation.js?v=20261229e" defer></script>
+    <script src="accueil.js?v=20261229e" defer></script>
   </body>
 </html>

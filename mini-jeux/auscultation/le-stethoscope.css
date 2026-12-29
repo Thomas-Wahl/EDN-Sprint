@@ -1,0 +1,538 @@
+/* Le stéthoscope : le corps, la boucle et l’organe se partagent la scène ; le tracé reste dessous. */
+[data-jeu='stethoscope'] {
+  --os: #6f83b5;
+  --trait: #8ea3d8;
+  --rose: #ff5d7d;
+  --orange: #ffb45c;
+  --bleu: #8fd0ff;
+  --vert: #5fdc9a;
+}
+/* La scène garde sa taille d’un geste à l’autre, avec ou sans boutons. */
+[data-jeu='stethoscope'] #reponses[hidden] {
+  display: grid !important;
+  visibility: hidden;
+}
+#vues {
+  position: absolute;
+  inset: 6px 6px 70px;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+#vues > svg {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transition: opacity 0.25s;
+}
+#vues svg {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* Un seul dessin à la fois. */
+#vues > svg:not(.la) {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+#corps {
+  touch-action: none;
+  cursor: grab;
+  outline-offset: -4px;
+}
+#corps .peau {
+  stroke: var(--trait);
+  stroke-width: 1.2;
+}
+#corps .os {
+  stroke: var(--os);
+  stroke-width: 0.55;
+  opacity: 0.6;
+}
+#vues text {
+  fill: #a9b6d3;
+  stroke: none;
+  font: 5px system-ui;
+}
+#cibles circle {
+  stroke: var(--bleu);
+  stroke-width: 0.8;
+  fill: #8fd0ff22;
+  animation: appel 1.6s ease-in-out infinite;
+}
+@keyframes appel {
+  50% {
+    opacity: 0.35;
+  }
+}
+#cibles .juste {
+  stroke: var(--vert);
+  fill: #5fdc9a2b;
+  animation: none;
+}
+#cibles .foyer {
+  stroke: #6f83b5;
+  stroke-width: 0.5;
+  stroke-dasharray: 1.5 2;
+  fill: none;
+  animation: none;
+}
+#pavillon circle {
+  fill: #0a0e1dcc;
+  stroke: var(--orange);
+  stroke-width: 1.6;
+}
+#pavillon .onde {
+  fill: none;
+  stroke-width: 0.6;
+  opacity: 0.7;
+}
+#pavillon .tuyau {
+  stroke: var(--orange);
+  stroke-width: 1.1;
+  opacity: 0.8;
+}
+#pavillon .pose,
+#peinture .pose {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.5;
+  stroke-linecap: butt;
+  stroke-dasharray: 0 999;
+}
+#pavillon.juste :is(circle, .tuyau) {
+  stroke: var(--vert);
+}
+#pavillon.loin {
+  opacity: 0.35;
+}
+#doigt {
+  stroke: var(--orange);
+  stroke-width: 1;
+  opacity: 0;
+}
+
+/* La boucle */
+#boucle {
+  touch-action: none;
+  cursor: crosshair;
+}
+#boucle .piste {
+  fill: #1d2640;
+}
+#boucle .temps {
+  fill: #2b3657;
+}
+#boucle text {
+  font: 700 11px system-ui;
+}
+#boucle .marque text {
+  fill: #f2f5fb;
+}
+#boucle .nomTemps {
+  font: 600 8.5px system-ui;
+}
+#boucle .marque path {
+  stroke: #f2f5fb;
+  stroke-width: 3.4;
+}
+#boucle .absent path {
+  stroke-dasharray: 2 5;
+  stroke: var(--rose);
+}
+#boucle .guide {
+  fill: #8fd0ff3d;
+  stroke: var(--bleu);
+  stroke-width: 1;
+}
+#boucle .trace {
+  fill: #ffb45c55;
+  stroke: var(--orange);
+  stroke-width: 1.4;
+}
+#boucle .juste .trace {
+  fill: #5fdc9a33;
+  stroke: var(--vert);
+}
+#boucle .faux .trace {
+  fill: #ff7d8c33;
+  stroke: #ff7d8c;
+}
+#boucle .peigne {
+  stroke: var(--rose);
+  stroke-width: 2;
+}
+#boucle #aiguille {
+  fill: #fff;
+}
+
+/* L’organe */
+#organe .miroir {
+  transform: translateX(200px) scaleX(-1);
+}
+#organe .miroir .legende {
+  transform-origin: 100px;
+  transform: scaleX(-1);
+}
+#organe .cote {
+  font: 9px system-ui;
+}
+#organe .muscle {
+  fill: #3a2038;
+}
+#organe :is(.artere, .veine, .poumon, .plevre) {
+  stroke: var(--trait);
+  stroke-width: 2;
+}
+#organe .artere {
+  fill: #7d2c45;
+}
+#organe .veine {
+  fill: #2b4279;
+}
+#organe .bord {
+  stroke: var(--trait);
+}
+#organe .artereT {
+  stroke: #7d2c45;
+}
+#organe .veineT {
+  stroke: #2b4279;
+}
+#organe .artereT.malade {
+  stroke: var(--orange);
+}
+#organe .passage {
+  stroke: #4a2f55;
+  stroke-width: 9;
+  stroke-linecap: butt;
+}
+#organe .valve {
+  stroke: #f2f5fb;
+  stroke-width: 2.4;
+}
+#organe .valve.malade {
+  stroke: var(--orange);
+  stroke-width: 3.4;
+}
+#organe .jet {
+  stroke: #ff9db0;
+  stroke-width: 3.2;
+  filter: drop-shadow(0 0 3px #ff5d7d);
+}
+#organe .flux {
+  stroke: #dfe6f5;
+  stroke-width: 1.8;
+}
+#organe .onde {
+  stroke: #ffd58d;
+  stroke-width: 2.2;
+}
+#organe .claque {
+  stroke: #ffd58d;
+  stroke-width: 5;
+  filter: drop-shadow(0 0 5px #ffb45c);
+}
+#organe .rape {
+  stroke: var(--orange);
+  stroke-width: 2.8;
+}
+#organe .epais {
+  fill: var(--orange);
+}
+#organe .metal {
+  stroke: #dfe6f5;
+  stroke-width: 5;
+}
+#organe .metalMobile {
+  stroke: var(--orange);
+  stroke-width: 3;
+}
+#organe .efface {
+  opacity: 0.16;
+}
+#vues .legende {
+  fill: var(--orange);
+  font: 700 12px system-ui;
+}
+#organe :is(.sys, .dia, .insp, .exp) {
+  opacity: 0.08;
+  transition: opacity 0.08s;
+}
+#organe[data-temps='sys'] .sys,
+#organe[data-temps='dia'] .dia,
+#organe[data-temps='insp'] .insp,
+#organe[data-temps='exp'] .exp,
+#organe[data-temps='tout'] :is(.insp, .exp) {
+  opacity: 1;
+}
+#organe .poumon {
+  fill: #274a5e;
+}
+#organe .poumon.malade {
+  stroke: var(--orange);
+  stroke-width: 4;
+}
+#organe .plevre {
+  fill: #0d1526;
+  stroke-dasharray: 5 5;
+}
+#organe .air {
+  transform-origin: 100px 62px;
+  transform: scale(calc(0.96 + 0.06 * var(--air, 0)));
+}
+#organe .petites {
+  stroke: #a9c8d8;
+  stroke-width: 3.4;
+}
+#organe .petites.serrees {
+  stroke: var(--orange);
+  stroke-width: 2;
+}
+#organe .petites.bouchees {
+  stroke-dasharray: 3 6;
+}
+#organe .bronche {
+  stroke: #a9c8d8;
+  stroke-width: 13;
+}
+#organe .lumiere {
+  stroke: #12233a;
+  stroke-width: 8;
+}
+#organe .plein {
+  fill: #ffb45c55;
+}
+#organe :is(.pus, .mucus) {
+  fill: var(--orange);
+}
+#organe .mucus {
+  stroke: #1b2335;
+}
+#organe :is(.eau, .liquide) {
+  fill: #6db7ff;
+}
+#organe .liquide {
+  fill: #6db7ffcc;
+  stroke: #bfe0ff;
+  stroke-width: 1.6;
+}
+#organe .filet {
+  stroke: var(--orange);
+  stroke-width: 1.8;
+}
+#organe .bulle {
+  stroke: #ffd58d;
+  stroke-width: 1.8;
+}
+#organe .pince {
+  fill: var(--orange);
+  stroke: var(--orange);
+  stroke-width: 3;
+}
+#organe .objet {
+  fill: #d9a066;
+  stroke: #ffe2ba;
+  stroke-width: 2;
+}
+#organe .contourCou {
+  stroke: var(--trait);
+  stroke-width: 2;
+}
+#organe .thyroide {
+  fill: #7d2c45;
+  stroke: var(--orange);
+  stroke-width: 2;
+}
+#organe .rein {
+  fill: #5b2c4a;
+  stroke: var(--trait);
+  stroke-width: 2;
+}
+#organe .anse {
+  stroke: #6d4560;
+  stroke-width: 22;
+}
+#organe .anse.vive {
+  stroke-width: 16;
+}
+
+/* La garde : quatre patients, on écoute celui que l’on touche. */
+#toile {
+  position: absolute;
+  inset: auto 6px 4px;
+  width: calc(100% - 12px);
+  height: 60px;
+  pointer-events: none;
+}
+#gardeVue {
+  grid-area: 1 / 1;
+  z-index: 2;
+  display: grid;
+  grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+  touch-action: none;
+}
+#gardeVue[hidden] {
+  display: none;
+}
+.tuile {
+  position: relative;
+  border: 2px solid #35425c;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.tuile svg {
+  position: absolute;
+  inset: 4px;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
+}
+.tuile .peau {
+  stroke: var(--trait);
+  stroke-width: 1.4;
+}
+.tuile .os {
+  stroke: var(--os);
+  stroke-width: 0.6;
+  opacity: 0.5;
+}
+.tuile text {
+  display: none;
+}
+.tuile .pav {
+  opacity: 0;
+}
+.tuile .pav circle {
+  fill: #0a0e1dcc;
+  stroke: var(--orange);
+  stroke-width: 2;
+}
+.tuile .pav .pose {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: butt;
+  stroke-dasharray: 0 999;
+}
+.tuile.ici {
+  border-color: var(--orange);
+}
+.tuile.ici .pav {
+  opacity: 1;
+}
+.tuile.guide {
+  border-color: var(--bleu);
+  box-shadow: 0 0 18px #8fd0ff44;
+}
+.tuile.juste {
+  border-color: var(--vert);
+}
+.tuile.faux {
+  border-color: #ff7d8c;
+}
+.tuile b {
+  position: absolute;
+  left: 9px;
+  top: 6px;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.tuile .chaud {
+  color: var(--orange);
+}
+.tuile:is(.juste, .faux)::after {
+  position: absolute;
+  right: 9px;
+  top: 4px;
+  content: '✓';
+  color: var(--vert);
+  font-size: 19px;
+  font-weight: 800;
+}
+.tuile.faux::after {
+  content: '✗';
+  color: #ff7d8c;
+}
+#pavillon {
+  transform-box: view-box;
+}
+#pavillon.glisse {
+  transition: transform 0.35s ease-out;
+}
+#outilsPatient {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+#outilsPatient[hidden] {
+  display: none;
+}
+#outilsPatient button {
+  min-height: 40px;
+  padding: 5px 13px;
+  border-radius: 20px;
+  background: #111a2fe6;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+#outilsPatient :is(.guide, [aria-pressed='true']) {
+  border-color: var(--bleu);
+  background: #173048;
+}
+#casque {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 4px 14px;
+  border-radius: 19px;
+  font-size: 14.5px;
+}
+#casque svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+#casque[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+#accueil .choix {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+@media (min-width: 701px) {
+  [data-jeu='stethoscope'] #reponses button {
+    font-size: 16px;
+  }
+}
+[data-montre='garde'] #vues {
+  bottom: 6px;
+}
+@media (max-width: 700px) {
+  #outilsPatient {
+    flex-direction: row;
+  }
+  [data-montre='boucle']:has(#outilsPatient:not([hidden])) #vues {
+    top: 48px;
+  }
+  #accueil .choix button {
+    min-height: 34px;
+    padding: 4px 11px;
+    font-size: 13.5px;
+  }
+  #outilsPatient button {
+    min-height: 36px;
+    padding: 4px 11px;
+    font-size: 14px;
+  }
+}

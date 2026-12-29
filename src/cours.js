@@ -132,6 +132,17 @@ const courses = [
     wrong: /pericardite|infarctus (inferieur|anterieur|posterieur|lateral)|brugada|torsade|hemibloc|hypertrophie (atriale|ventriculaire)|bifascic/,
   },
   {
+    key: 'le-stethoscope',
+    name: 'Le stéthoscope',
+    family: 'Auscultation',
+    page: 'auscultation/le-stethoscope.html',
+    theme: 'cardio',
+    items: ['152', '153', '154', '188', '203', '204', '206', '209', '210', '224', '230', '232', '233', '234', '235', '238', '241', '354', '357', '359'],
+    idea: /\bsouffles? (\w+ ){0,2}(systol|diastol|cardiaque|continu|carotid|abdominal|tubaire|pleuretique|innocent|fonctionnel|anorganique|aortique|mitral|irradi|nouveau|orbit|vasculaire|au foyer|proto|holo|meso|ejection|regurgit)\w*|\b(nouveau|quel|aucun) souffle|\bsouffle\b.*(auscult|foyer|\bb[12]\b|valv|irradi)|\bb[1-4]\b (eclat|dedoubl|aboli|diminu|protodias|presys|galop)|(eclat|dedoubl|aboli)\w* (de |du )?b[12]\b|\bgalop|crepitant|\bronchi\b|\bronchus\b|\bsibil|\bwheez|\bstridor|\bcornage|murmure vesiculaire|\bfrottement|\bmatite|tympanisme|\bpercussion|\bpercuter|roulement diastol|claquement d ouverture|carvallo|(quel|signe|bruit)\w* .*\bauscult/,
+    except: /vitamine|hemocultures?\b|echocardiograph|radiographi|antibio|traitement|traiter|imagerie|scanner|prelevement|prednisolone|biologique|son souffle|fin de souffle|souffle (plus )?court/,
+    wrong: /\bsouffle|crepitant|ronchi|sibilant|stridor|cornage|frottement|galop|retrecissement (aortique|mitral)|insuffisance (aortique|mitrale|tricuspide)/,
+  },
+  {
     key: 'le-tri',
     name: 'Le tri',
     family: 'Tension et cœur',

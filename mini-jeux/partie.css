@@ -256,6 +256,9 @@ progress {
 }
 
 /* Écran de départ : tous les niveaux d’un coup d’œil. */
+.arena:has(#accueil:not([hidden])) .dock {
+  display: none;
+}
 #accueil {
   place-content: safe center;
   background: #070b16e8;
@@ -458,17 +461,17 @@ h2 {
     font-size: clamp(11px, 3.2vw, 12.5px);
     line-height: 1.2;
   }
-  [data-jeu='dechiffrage'] #reponses {
+  :is([data-jeu='dechiffrage'], [data-jeu='stethoscope']) #reponses {
     height: 106px;
     align-content: center;
   }
-  [data-jeu='dechiffrage'] #reponses button {
+  :is([data-jeu='dechiffrage'], [data-jeu='stethoscope']) #reponses button {
     font-size: 14.5px;
   }
-  [data-jeu='dechiffrage'] #reponses .long {
+  :is([data-jeu='dechiffrage'], [data-jeu='stethoscope']) #reponses .long {
     font-size: 13px;
   }
-  [data-jeu='dechiffrage'] #reponses:is([data-n='3'], [data-n='4']) {
+  :is([data-jeu='dechiffrage'], [data-jeu='stethoscope']) #reponses:is([data-n='3'], [data-n='4']) {
     grid: auto-flow 50px / 1fr 1fr;
     gap: 6px;
   }
@@ -559,6 +562,13 @@ h2 {
   }
   .course {
     grid-area: 2 / 1 / 4 / 2;
+  }
+  /* La liste des niveaux prend toute la largeur ; la barre remplace le trait d’avancée. */
+  .arena:has(#accueil:not([hidden])) .course {
+    grid-column: 1 / 3;
+  }
+  .arena:has(#accueil:not([hidden])) progress {
+    visibility: hidden;
   }
   .dock {
     grid-area: 3 / 2;
