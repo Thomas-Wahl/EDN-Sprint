@@ -168,7 +168,7 @@ L'écran « Mini-jeux » est rangé par matière (`section.matiere`), puis par t
 | `le-compas` | un tracé, le mesurer : écarter les pointes d'un compas (fréquence, PR, QRS, QT corrigé, onde P, onde Q), compter les QRS d'un rythme irrégulier, tourner l'axe, monter un curseur (Sokolow, ST), puis dire si c'est normal. Huit niveaux, 35 mesures |
 | `le-dechiffrage` | un tracé, le nommer : toucher l'onde qui prouve le diagnostic, puis choisir son nom, du général au particulier. Douze niveaux ; le dernier, « La garde », présente quatre patients, dont un en danger |
 
-Les jeux à patients calculés (ECG, auscultation) partagent `mini-jeux/partie.js` et `partie.css` : choix de la notion, aide en trois crans, régression, netteté du cas (`franc` 0 à 2, qui suit le joueur dans les deux sens), cas réels en fin de niveau, bilan. Un nouveau jeu de ce genre part de là (`creerJeu`, options en tête du fichier). Pour l'ECG, le battement du patient est joué sur le tracé après la réponse. Le tracé est tiré au sort et vérifié à chaque fois (voir « Générateur d'ECG »), donc jamais deux fois le même.
+Les jeux à patients calculés (ECG, auscultation, examen neurologique) partagent `mini-jeux/partie.js` et `partie.css` : choix de la notion, aide en trois crans, régression, netteté du cas (`franc` 0 à 2, qui suit le joueur dans les deux sens), cas réels en fin de niveau, bilan. Un nouveau jeu de ce genre part de là (`creerJeu`, options en tête du fichier). Pour l'ECG, le battement du patient est joué sur le tracé après la réponse. Le tracé est tiré au sort et vérifié à chaque fois (voir « Générateur d'ECG »), donc jamais deux fois le même.
 
 - `le-compas.js` : une entrée de `mesures` par grandeur. `preparer` rend les bornes attendues, ou `null` si la mesure se discute sur ce tracé (il est alors retiré du sort) ; `tolerance` suit la netteté. Un QT ou un axe discutable n'est donc jamais demandé.
 - `le-dechiffrage.js` : `ondes` découpe le tracé en éléments à toucher, `prouve` dit si l'élément montre le diagnostic, `constat` décrit ce qu'il montre. Une onde normale est une erreur (la première ne coûte rien) ; une vraie anomalie qui n'est pas la cause ne coûte rien. Noms, critères et arbres des noms dans `diagnostics.js` : quatre branches au plus.
@@ -186,6 +186,20 @@ Le stéthoscope (29 décembre 2026, dossier `mini-jeux/auscultation/`) : aucun s
 - `vrais.js` et `vrais/` : 29 vrais enfants (CirCor, ODC-By ; SPRSound, CC BY 4.0, à citer), chargés seulement quand leur niveau arrive au bout. Aucun son réel d'adulte réutilisable n'a été trouvé.
 - Limites : aucun son n'a été jugé à l'oreille par un médecin ; galops, frottement, prothèse et percussion n'ont été comparés à aucun enregistrement.
 - Contrôles dans `/mnt/project-files/mini-jeux/auscultation/controles/` (LISEZ-MOI.md).
+
+| Examen neurologique | Sens de restitution |
+| --- | --- |
+| `la-lesion` | un patient, l'examiner (bouger, piquer, frapper au marteau, faire parler), puis poser les ciseaux sur le fil coupé ; dans la moelle, peindre la lésion sur une tranche orientée comme à l'IRM. Onze niveaux, 65 notions : au-dessus ou au-dessous, hauteur dans la moelle, tranche, racines du bras et de la jambe, nerfs coincés, racine ou nerf, atteintes diffuses, cerveau, tronc cérébral, et « La garde » (quatre patients, dont un en danger) |
+
+La lésion (29 décembre 2026, dossier `mini-jeux/neurologie/`) : aucun tableau clinique n'est écrit, tout se calcule.
+
+- `lesion.js` est le moteur : chaque fonction (un muscle, un coin de peau, un réflexe, un œil) suit un chemin d'étapes, du cerveau au bout du corps. `coupes(id)` rend les étapes coupées, `examen(étapes)` tous les signes. Corriger un signe se fait là, et nulle part ailleurs. Limites voulues : une racine principale par muscle, un patient vu à distance (pas de choc médullaire).
+- Juste veut dire « ce patient-là » : deux endroits qui donneraient le même examen sont tous deux acceptés (`memePatient`). Le contrôle `unicite.cjs` vérifie qu'à chaque niveau tous les endroits donnent des examens différents.
+- Après une première erreur, le jeu montre côte à côte le patient et celui que la coupure aurait donné, sur le signe qui les sépare (`rater`, `comparer`, ordre des signes dans `POIDS`).
+- `notions.js` : les onze niveaux, les plaintes, les phrases. `figures.js` : les trois patients (corps, bras, jambe) et les cartes où l'on coupe. `morceaux.js` : chaque membre est un instrument, qui se tait quand on a trouvé que son fil est coupé.
+- Aide : au premier cran, tous les signes sont affichés et la bonne place est allumée ; au deuxième, les signes seuls ; au troisième, il faut examiner. La netteté (`franc`) retire ensuite des signes, sans jamais rendre deux endroits possibles (`alleger`).
+- Limites : aucun neurologue n'a relu ; sources dans `/mnt/project-files/mini-jeux/lesion/prototype/sources.js`.
+- Contrôles dans `/mnt/project-files/mini-jeux/lesion/controles/` (LISEZ-MOI.md).
 
 | Médicaments | Sens de restitution |
 | --- | --- |

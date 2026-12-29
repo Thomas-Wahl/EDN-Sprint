@@ -96,6 +96,7 @@ const sortiesPause = {};
   const matieres = {
     ecg: 'cardio',
     auscultation: 'cardio',
+    neurologie: 'neuro',
     vaccins: 'prevention',
     tension: 'cardio',
     sang: 'hemato',

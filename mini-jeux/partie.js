@@ -563,7 +563,9 @@ function creerJeu({
       const detail = carteDite(c);
       // Le nom est la réponse : la fiche ne le montre qu’une fois la carte corrigée.
       return {
-        label: c.etat ? detail.replace(/, (?:vrai|tracé|son) .*/, '') : $('question').textContent || 'Cette carte',
+        label: c.etat
+          ? detail.replace(/, (?:vrai|tracé|son) .*/, '')
+          : $('question').textContent || 'Cette carte',
         detail,
         key: c,
         answered: Boolean(c.etat),
@@ -605,8 +607,8 @@ function creerJeu({
       // « Continuer » ; une touche gardée enfoncée depuis la réponse ne passe pas la correction.
       e.preventDefault();
       if (!e.repeat) continuer();
-    }
-    else if (/^[1-4]$/.test(k) && !e.repeat) repondre($('reponses').children[k - 1]);
+    } else if (/^[1-4]$/.test(k) && !e.repeat && $('reponses').children.length)
+      repondre($('reponses').children[k - 1]);
     else if (auClavier(e)) e.preventDefault();
   });
 
@@ -712,6 +714,7 @@ function creerJeu({
       return partie;
     },
     libre: () => enCours() && !enPause && partie.carte && !partie.carte.etat,
+    repondre,
     auClavier: (f) => (auClavier = f),
     peindre: (f) => (peindre = f),
   };

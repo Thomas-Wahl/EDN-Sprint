@@ -1,0 +1,706 @@
+/* La lésion : le patient, ses fils, et la carte où l’on coupe. */
+[data-jeu='lesion'] {
+  --chair: #4d4386;
+  --contour: #a498e2;
+  --force: #ff9d3f;
+  --piqure: #6cc0ff;
+  --vibration: #ff8be0;
+  --reflexe: #ffe066;
+  --fil: #ffd166;
+  --guide: #8fd0ff;
+  --vert: #5fdc9a;
+  --rouge: #ff7d8c;
+}
+.defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+#hachures rect {
+  fill: #6cc0ff;
+}
+#grains circle {
+  fill: #ff8be0;
+}
+.dessin {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dessin text {
+  fill: #dcd6f7;
+  stroke: none;
+  font: 700 7px system-ui;
+  text-anchor: middle;
+}
+.dessin .petit {
+  fill: #a79fd0;
+  font: 600 6px system-ui;
+}
+
+/* Le corps */
+.dessin .peau {
+  stroke: var(--chair);
+}
+.dessin .bord {
+  stroke: var(--contour);
+}
+.dessin .troncBord {
+  fill: var(--chair);
+  stroke: var(--contour);
+  stroke-width: 0.8;
+}
+.dessin .bordRond {
+  fill: var(--contour);
+}
+.dessin .rond {
+  fill: var(--chair);
+}
+.dessin .peauRond {
+  fill: var(--chair);
+  stroke: var(--contour);
+  stroke-width: 0.8;
+}
+.dessin .bordSemelle {
+  fill: var(--chair);
+  stroke: var(--contour);
+  stroke-width: 1;
+}
+.dessin .reperes {
+  stroke: #c9c0f2;
+  stroke-width: 0.8;
+}
+.dessin .force {
+  stroke: var(--force);
+}
+.dessin .force.rempli {
+  fill: var(--force);
+  stroke: none;
+  opacity: 0.8;
+}
+.dessin .force.fatigue {
+  stroke-dasharray: 0.1 6;
+}
+.dessin .piqure {
+  stroke: url('#hachures');
+  stroke-linecap: butt;
+}
+.dessin .piqure.rempli {
+  fill: url('#hachures');
+  stroke: none;
+}
+.dessin .vibration {
+  stroke: url('#grains');
+  stroke-linecap: butt;
+}
+.dessin .vibration.rempli {
+  fill: url('#grains');
+  stroke: none;
+}
+.dessin .orteil {
+  fill: var(--reflexe);
+}
+.dessin .tremble {
+  stroke: var(--force);
+  stroke-width: 1.6;
+}
+
+/* Le visage */
+.dessin .blanc {
+  fill: #fff;
+}
+.dessin .iris {
+  fill: #6a5bc0;
+}
+.dessin .pupille {
+  fill: #0d0920;
+}
+.dessin .paupiere {
+  fill: #75689f;
+  stroke: var(--force);
+  stroke-width: 0.8;
+}
+.dessin .sourcil,
+.dessin .bouche {
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+.dessin .rides {
+  stroke: #c9c0f2;
+  stroke-width: 0.8;
+}
+.dessin .champ path:first-child {
+  fill: #05030fcc;
+  stroke: var(--vibration);
+  stroke-width: 0.8;
+  stroke-dasharray: 2 2.4;
+}
+.dessin .croix {
+  stroke: var(--vibration);
+  stroke-width: 1.8;
+}
+.dessin .doigtVu {
+  stroke: #c9c0f2;
+  stroke-width: 3.4;
+}
+.dessin .bulle :is(path, rect) {
+  fill: #efeaff;
+}
+.dessin .bulle text {
+  fill: #221a45;
+  font-size: 5.6px;
+}
+.dessin .bulle.signe :is(path, rect) {
+  fill: var(--vibration);
+}
+
+/* Ce que l’examen a montré */
+.dessin .normal {
+  fill: #c9c0f2;
+}
+.dessin .reflexe rect {
+  fill: #17112f;
+  stroke: #8f86bd;
+  stroke-width: 0.8;
+}
+.dessin .reflexe text {
+  fill: #c9c0f2;
+  font: 800 7px system-ui;
+}
+.dessin .reflexe.signe rect {
+  stroke: var(--reflexe);
+  fill: #3b3212;
+}
+.dessin .reflexe.signe text {
+  fill: var(--reflexe);
+}
+.dessin .geste circle {
+  fill: #17112f;
+  stroke: #8f86bd;
+  stroke-width: 0.8;
+}
+.dessin .geste path {
+  stroke: #dcd6f7;
+  stroke-width: 1.4;
+}
+.dessin .geste.signe circle {
+  fill: var(--force);
+  stroke: #ffd7a8;
+}
+.dessin .geste.signe path {
+  stroke: #2a1400;
+}
+.dessin .loupe {
+  fill: #120d26;
+}
+.dessin .cerne {
+  stroke: #6c61a8;
+  stroke-width: 1;
+}
+.dessin .os {
+  fill: #e4def8;
+  stroke: none;
+}
+.dessin .bassin path:not(.os) {
+  stroke: #e4def8;
+  stroke-width: 5;
+}
+.dessin .bassin.signe .os {
+  fill: var(--force);
+}
+
+/* Les fils, par transparence */
+.dessin.transparent {
+  --chair: #2f2856;
+  --contour: #7166ad;
+}
+.dessin.transparent .chair .force {
+  opacity: 0.72;
+}
+.dessin.transparent .chair :is(.reperes, .oeil, .bouche, .petit, .rides) {
+  opacity: 0.4;
+}
+.dessin .fil {
+  stroke: var(--fil);
+}
+.dessin .fil.gros {
+  stroke-width: 3.6;
+}
+.dessin .fil.moelle {
+  stroke-width: 7;
+}
+.dessin .cerveau path:not(.pli) {
+  fill: #9c8ce0;
+  stroke: #e4def8;
+  stroke-width: 0.7;
+}
+.dessin .pli {
+  stroke: #5b4e9c;
+  stroke-width: 1;
+}
+.dessin .nom {
+  fill: #fff;
+  paint-order: stroke;
+  stroke: #0b0820;
+  stroke-width: 2.4px;
+}
+
+/* Les cartes */
+.dessin .vertebres rect {
+  fill: #2b2450;
+  stroke: #6c61a8;
+  stroke-width: 0.8;
+}
+.dessin .substance,
+.dessin .pont {
+  fill: #6d5fb4;
+  stroke: #cfc7f2;
+  stroke-width: 1;
+}
+.dessin .canal {
+  stroke: #a498e2;
+  stroke-width: 1.2;
+}
+.dessin .blanche {
+  fill: #a094d6;
+  stroke: #e4def8;
+  stroke-width: 1.2;
+}
+.dessin .cellule {
+  fill: #a094d6;
+  stroke: #6d5fb4;
+  stroke-width: 1;
+}
+.dessin .cellule.grise,
+.dessin .grise {
+  fill: #54498f;
+}
+.dessin .grisePost {
+  stroke: #54498f;
+  stroke-width: 8;
+}
+.dessin .fente {
+  stroke: #17112f;
+  stroke-width: 1.6;
+}
+.dessin .gaine {
+  stroke: #54498f;
+}
+.dessin .chairMuscle {
+  fill: #a34863;
+  stroke: #f0a9bb;
+  stroke-width: 1;
+}
+.dessin .stries {
+  stroke: #d97c95;
+  stroke-width: 1.2;
+}
+.dessin .bouton {
+  stroke: var(--fil);
+  stroke-width: 2.4;
+}
+.dessin .peauBout {
+  stroke: var(--contour);
+  stroke-width: 5;
+}
+.dessin .corpsCellulaire {
+  fill: var(--fil);
+}
+.dessin .crane {
+  fill: #2b2450;
+  stroke: #e4def8;
+  stroke-width: 1.6;
+}
+.dessin .territoire {
+  fill: #7a6cc0;
+  stroke: #2b2450;
+  stroke-width: 1;
+}
+.dessin .territoire:is(.capsule) {
+  fill: #cfc7f2;
+}
+.dessin .territoire.thalamus {
+  fill: #9c8ce0;
+}
+.dessin .ventricule {
+  fill: #0d0920;
+}
+.dessin .plis {
+  stroke: #4b4089;
+  stroke-width: 1.4;
+}
+.dessin .lobe {
+  fill: #54498f;
+  stroke: #a498e2;
+  stroke-width: 1;
+}
+.dessin .pyramides {
+  stroke: #a498e2;
+  stroke-width: 1.4;
+}
+
+/* La scène : un patient seul, le patient et la carte, deux patients, ou quatre. */
+#scene {
+  container-type: size;
+}
+#vues {
+  position: absolute;
+  inset: 6px;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  gap: 8px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.volet {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  display: none;
+}
+.volet small {
+  position: absolute;
+  left: 8px;
+  top: 6px;
+  display: none;
+  padding: 2px 9px 3px;
+  border-radius: 10px;
+  background: #0b0820d9;
+  color: #efeaff;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+#voletPatient {
+  display: block;
+}
+#gardeVue {
+  display: none;
+}
+#vues[data-vue='couper']:not([data-plan='']) {
+  grid-template-columns: minmax(0, 36fr) minmax(0, 64fr) !important;
+}
+#vues[data-vue='couper']:not([data-plan='']) #voletPlan {
+  display: block;
+}
+#vues[data-vue='jumeaux'] {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+}
+#vues[data-vue='jumeaux'] .volet:not(#voletPlan) {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #6c61a8;
+  border-radius: 12px;
+}
+#vues[data-vue='jumeaux'] #voletJumeau {
+  border-color: var(--rouge);
+}
+#vues[data-vue='jumeaux'] .volet small {
+  display: block;
+}
+@container (aspect-ratio < 0.95) {
+  #vues[data-vue='jumeaux'] {
+    grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 1fr) !important;
+  }
+}
+@container (width < 400px) {
+  #vues[data-vue='jumeaux'] .volet small {
+    left: 4px;
+    padding: 2px 6px;
+    font-size: 0.68rem;
+    white-space: nowrap;
+  }
+}
+#vues[data-vue='garde'] .volet {
+  display: none;
+}
+#vues[data-vue='garde'] #gardeVue {
+  display: grid;
+  grid-template: minmax(0, 1fr) minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+}
+@container (aspect-ratio > 1.1) {
+  #vues[data-vue='garde'] #gardeVue {
+    grid-template: minmax(0, 1fr) / repeat(4, minmax(0, 1fr));
+  }
+}
+.tuile {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 4px;
+  border: 2px solid #4a4185;
+  border-radius: 12px;
+  background: #120d26;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .tuile:hover {
+    border-color: #c9c0f2;
+  }
+}
+.tuile b {
+  position: absolute;
+  left: 9px;
+  top: 6px;
+  font-size: 15px;
+}
+.tuile.guide {
+  border-color: var(--guide);
+  box-shadow: 0 0 18px #8fd0ff55;
+}
+.tuile.juste {
+  border-color: var(--vert);
+}
+.tuile.faux {
+  border-color: var(--rouge);
+}
+.tuile:is(.juste, .faux)::after {
+  position: absolute;
+  right: 9px;
+  top: 4px;
+  content: '✓';
+  color: var(--vert);
+  font-size: 19px;
+  font-weight: 800;
+}
+.tuile.faux::after {
+  content: '✗';
+  color: var(--rouge);
+}
+
+/* Où toucher, où couper */
+.dessin .aToucher circle {
+  fill: #ffffff26;
+  stroke: #fff;
+  stroke-width: 0.9;
+  animation: battre 1.5s ease-in-out infinite;
+}
+[data-outil='piquer'] .aToucher circle {
+  stroke: var(--piqure);
+}
+[data-outil='bouger'] .aToucher circle {
+  stroke: var(--force);
+}
+[data-outil='marteau'] .aToucher circle {
+  stroke: var(--reflexe);
+}
+[data-outil='diapason'] .aToucher circle {
+  stroke: var(--vibration);
+}
+@keyframes battre {
+  50% {
+    opacity: 0.4;
+  }
+}
+#vues[data-vue='examen'] #patient {
+  cursor: pointer;
+}
+#vues[data-vue='couper'] :is(#patient, #plan) {
+  cursor: none;
+}
+#vues[data-vue='couper']:not([data-plan='']) #patient,
+[data-plan='tranche'] #plan {
+  cursor: pointer;
+}
+.fini :is(#patient, #plan) {
+  cursor: default !important;
+}
+.dessin .touche {
+  stroke: #fff;
+  stroke-width: 1.4;
+  animation: onde 0.45s ease-out forwards;
+}
+@keyframes onde {
+  from {
+    opacity: 1;
+    stroke-width: 3;
+  }
+  to {
+    opacity: 0;
+    stroke-width: 0.3;
+  }
+}
+.dessin .place {
+  fill: #17112fcc;
+  stroke: #fff;
+  stroke-width: 1.3;
+}
+.dessin .finie .place:not(.juste, .faux) {
+  opacity: 0;
+}
+.dessin .place.guide {
+  fill: #8fd0ff66;
+  stroke: var(--guide);
+  stroke-width: 2.4;
+  animation: battre 1.2s ease-in-out infinite;
+}
+.dessin .place.juste {
+  fill: #143524;
+  stroke: var(--vert);
+  stroke-width: 2;
+}
+.dessin .place.faux {
+  fill: #4e1420;
+  stroke: var(--rouge);
+  stroke-width: 2;
+}
+.dessin .marque {
+  stroke: var(--vert);
+  stroke-width: 1.8;
+}
+.dessin .marque.faux {
+  stroke: var(--rouge);
+}
+.dessin .territoire.juste {
+  fill: #2c7a52;
+}
+.dessin .territoire.faux {
+  fill: #8f3044;
+}
+#ciseaux {
+  pointer-events: none;
+}
+#ciseaux.cache {
+  display: none;
+}
+#ciseaux .cible {
+  fill: #0b0820aa;
+  stroke: #ffffff66;
+  stroke-width: 1;
+}
+#ciseaux .lame,
+#ciseaux .anse {
+  stroke: #fff;
+  stroke-width: 1.7;
+}
+.dessin .prend {
+  stroke: #fff;
+  stroke-width: 2.4;
+  stroke-linecap: butt;
+  stroke-dasharray: 0 100;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+.dessin .difference {
+  stroke: #fff;
+  stroke-width: 1.8;
+  animation: battre 0.9s ease-in-out infinite;
+}
+.dessin .curseur {
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-dasharray: 3 2.4;
+}
+/* La tranche se peint : violet clair avant, rouge sombre après. */
+.dessin .cellule.peinte {
+  fill: #d8485f;
+  stroke: #ffc3cc;
+}
+.dessin .cellule.guide {
+  fill: #5aa7d8;
+  stroke: var(--guide);
+  animation: battre 1.2s ease-in-out infinite;
+}
+.dessin .cellule.juste {
+  fill: #2c7a52;
+  stroke: var(--vert);
+}
+.dessin :is(.grisePost, .fente, text) {
+  pointer-events: none;
+}
+
+/* Les outils */
+[data-jeu='lesion'] #reponses[hidden] {
+  display: grid !important;
+  visibility: hidden;
+}
+[data-jeu='lesion'] #reponses button[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 24%, #121c32);
+}
+[data-jeu='lesion'] #reponses button {
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: 9px;
+}
+[data-jeu='lesion'] #reponses [data-id]::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  background: currentColor;
+  -webkit-mask: var(--icone) center / contain no-repeat;
+  mask: var(--icone) center / contain no-repeat;
+}
+#reponses [data-id='bouger'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19C5 9 11 6 19 7M14 2.500l5.500 4.500-4.500 5.500'/%3E%3C/svg%3E");
+}
+#reponses [data-id='piquer'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21 15 9M13 5l6 6M16.500 7.500 21 3'/%3E%3C/svg%3E");
+}
+#reponses [data-id='marteau'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 21 13.500 10.500' fill='none'/%3E%3Cpath d='M10 4l10 9-3 3L8 8z'/%3E%3C/svg%3E");
+}
+#reponses [data-id='diapason'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v7a4 4 0 0 0 8 0V2M12 13v9M3.500 4v4M20.500 4v4'/%3E%3C/svg%3E");
+}
+#reponses [data-id='parler'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4h16v11h-9l-5 5v-5H4z'/%3E%3C/svg%3E");
+}
+#reponses [data-id='couper'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 15.500 18 3M16 15.500 6 3'/%3E%3Ccircle cx='6.500' cy='18.500' r='3'/%3E%3Ccircle cx='17.500' cy='18.500' r='3'/%3E%3C/svg%3E");
+}
+#reponses [data-id='examiner'],
+#reponses [data-id='reessayer'] {
+  --icone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6 3.500 11.500 9 17M4 11.500h10a6 6 0 0 1 6 6'/%3E%3C/svg%3E");
+}
+#lu.oui {
+  color: #8ff0b2;
+}
+#lu.non {
+  color: #ff9b91;
+}
+@media (max-width: 700px) {
+  [data-jeu='lesion'] #lu {
+    display: grid;
+    place-content: center;
+    height: 40px;
+    font-size: 15.5px;
+    line-height: 1.25;
+  }
+  [data-jeu='lesion'] #reponses button {
+    grid-auto-flow: row;
+    align-content: center;
+    gap: 2px;
+    padding: 3px 2px;
+    font-size: 13.5px;
+  }
+  [data-jeu='lesion'] #reponses [data-id]::before {
+    width: 18px;
+    height: 18px;
+  }
+  [data-jeu='lesion'] #dit {
+    font-size: 14px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  [data-jeu='lesion'] #reponses {
+    grid: auto-flow auto / 1fr 1fr;
+  }
+  [data-jeu='lesion'] #reponses[data-n='1'] {
+    grid-template-columns: 1fr;
+  }
+  [data-jeu='lesion'] #reponses[hidden] {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dessin * {
+    animation: none !important;
+  }
+}
