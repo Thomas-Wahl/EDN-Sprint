@@ -731,23 +731,6 @@ function roundPoints(card, fraction, distance, length, seen) {
   const effort = 0.75 + 0.25 * (card.formLoad ?? answerLoad(card.input));
   return Math.round(base * difficultyFactor(card) * effort * fraction);
 }
-// Découpe une réponse composée en sous-réponses affichées une à une, avec un
-// petit son par sous-réponse ; les précisions bonus suivent, en doré.
-// Restent d’un seul tenant (signalé par l’auteur, 2026-12-29) : un nombre décimal
-// (« 0,5 mg »), une énumération de nombres (« 2, 4 et 11 mois »), un intervalle
-// (« entre 6 et 18 mois »), et ce qui est entre parenthèses ou guillemets
-// (« t(14;18) »).
-const answerSeparator =
-  /\s*(?:→|;|,(?!\d|(?<=\d,)\s+\d)|(?<!\bentre\s[^,;→]*)\s+et\s+(?!(?<=\d(?:er|e)?\s+et\s+)\d))(?![^()]*\))(?![^«»]*»)\s*/iu;
-function splitAnswer(text) {
-  const parts = text
-    .split(answerSeparator)
-    .map((part) => part.trim())
-    .filter(Boolean)
-    // Majuscule initiale, sauf pour les sigles et symboles (pH, iSGLT2, β-hCG).
-    .map((part) => (/^\p{Ll}\p{Ll}/u.test(part) ? part[0].toLocaleUpperCase('fr') + part.slice(1) : part));
-  return parts.length > 1 && parts.every((part) => part.length < 80) ? parts : [text];
-}
 // Projecteur : chaque sous-réponse trouvée s’affiche en grand sur la piste,
 // une à la fois, au lieu d’une liste complète à la fin.
 let spotlightTimer;
@@ -778,8 +761,7 @@ function trackSequence(parts, caption, gap, start) {
   parts.forEach((part, index) =>
     trackSequenceTimers.push(
       setTimeout(() => {
-        const solution = el('trackSolution');
-        solution.textContent = part;
+        const solution = showSolution(part);
         el('trackOutcome').textContent = caption + ' · ' + (index + 1) + ' / ' + parts.length;
         solution.classList.remove('seq-pop');
         void solution.offsetWidth;
@@ -789,12 +771,11 @@ function trackSequence(parts, caption, gap, start) {
     ),
   );
 }
-function revealAnswer(text, precisionLog, success, timing = null, parts = null) {
+function revealAnswer(parts, precisionLog, success, timing = null) {
   const list = document.createElement('ol');
   list.className = 'answer-reveal' + (success ? ' success' : '');
-  // Sans texte (QCM déjà corrigé en dessous), seules les précisions sont listées.
-  // Une autre forme (formes.js) fournit ses sous-réponses toutes prêtes.
-  const items = text ? (parts ?? splitAnswer(text)).map((part) => ({ text: part, kind: 'main' })) : [];
+  // Sans réponse (grille déjà corrigée à côté), seules les précisions sont listées.
+  const items = (parts ?? []).map((part) => ({ text: part, kind: 'main' }));
   for (const { step, ok } of precisionLog)
     items.push({ text: (step.whatIf ? step.prompt + ' ' : step.prompt.replace(/\s*\?$/, '') + ' · ') + preciseAnswer(step), kind: ok ? 'bonus' : 'missed' });
   const gap = timing ? timing.gap : items.length > 1 ? Math.max(140, Math.min(320, 1300 / items.length)) : 0;
@@ -1071,28 +1052,26 @@ function finish(result) {
   const factOnly = Boolean(missed?.fact) && !card.form;
   if (factOnly) {
     el('trackOutcome').textContent = 'À retenir';
-    el('trackSolution').textContent = missed.fact;
+    showSolution(missed.fact);
   }
   // Sous-réponses : défilé en grand sur la piste, synchronisé avec les pastilles.
   const multi = round.coreMode === 'multi';
-  const parts =
-    card.formParts ??
-    (multi ? card.input.options.filter((option) => option.correct).map((option) => option.label) : splitAnswer(card.answers[0]));
+  const parts = solutionParts(card);
   const sequenced = parts.length > 1 && !(multi && fraction === 1) && !factOnly;
   const timing = sequenced
-    ? { start: 320, gap: Math.max(demoAttempts ? 180 : 420, Math.min(760, (correctionDuration(comboSuccess) - 900) / parts.length)) }
+    ? { start: 320, gap: Math.max(demoAttempts ? 180 : 420, Math.min(verdict === 'correct' ? 560 : 760, (correctionDuration(comboSuccess) - 900) / parts.length)) }
     : null;
   clearSpotlight();
-  if (multi && fraction === 1 && parts.length > 1) el('trackSolution').textContent = parts.length + ' / ' + parts.length + ' trouvées';
+  if (multi && fraction === 1 && parts.length > 1) showSolution(parts.length + ' / ' + parts.length + ' trouvées');
   if (sequenced) trackSequence(parts, el('trackOutcome').textContent, timing.gap, timing.start);
   const answeredGrid =
     round.phase === 'core' && fraction < 1 && (round.response.live || Boolean(round.response.reveal));
   const reveal = revealAnswer(
-    (multi && answeredGrid) || factOnly ? null : card.answers[0],
+    // La grille corrigée, juste à côté, donne déjà la réponse.
+    (['multi', 'match', 'sort', 'order'].includes(round.coreMode) && answeredGrid) || factOnly ? null : parts,
     round.precisionLog,
     verdict === 'correct',
     timing,
-    card.formParts,
   );
   const detail = document.createElement('p');
   const explain = () =>

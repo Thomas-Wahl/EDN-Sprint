@@ -413,7 +413,7 @@ const contextualEntry = kept((card) => {
       return [
         dashboardNode('li', card.subject + ' · ' + itemLabel(dashboardItems.get(card.item))),
         ...card.k.slice(1).map((forms) => dashboardNode('li', forms[0])),
-        dashboardNode('li', 'Réponse attendue · ' + card.answers[0]),
+        dashboardNode('li', 'Réponse attendue · ' + solutionParts(card).join(' ; ')),
         ...relatedAbbreviations(card.answers).map((meaning) =>
           dashboardNode('li', meaning, 'revision-abbreviation'),
         ),

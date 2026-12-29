@@ -102,6 +102,40 @@ function kindByLabel(label) {
   labelKinds ??= new Map(ednProgramme.notions.map((notion) => [labelKey(notion.label), notion.kind]));
   return labelKinds.get(labelKey(label));
 }
+// Découpe une réponse composée en sous-réponses affichées une à une, avec un
+// petit son par sous-réponse ; les précisions bonus suivent, en doré.
+// Restent d’un seul tenant (signalé par l’auteur, 2026-12-29) : un nombre décimal
+// (« 0,5 mg »), une énumération de nombres (« 2, 4 et 11 mois »), un intervalle
+// (« entre 6 et 18 mois »), et ce qui est entre parenthèses ou guillemets
+// (« t(14;18) »).
+const answerSeparator =
+  /\s*(?:→|;|,(?!\d|(?<=\d,)\s+\d)|(?<!\bentre\s[^,;→]*)\s+et\s+(?!(?<=\d(?:er|e)?\s+et\s+)\d))(?![^()]*\))(?![^«»]*»)\s*/iu;
+function splitAnswer(text) {
+  const parts = text
+    .split(answerSeparator)
+    .map((part) => part.trim())
+    .filter(Boolean)
+    // Majuscule initiale, sauf pour les sigles et symboles (pH, iSGLT2, β-hCG).
+    .map((part) => (/^\p{Ll}\p{Ll}/u.test(part) ? part[0].toLocaleUpperCase('fr') + part.slice(1) : part));
+  return parts.length > 1 && parts.every((part) => part.length < 80) ? parts : [text];
+}
+// Bonne réponse d’une carte, élément par élément : c’est elle qui s’affiche, jamais
+// le nom de l’exercice (« Appariement », « Ordre », « Vrai/Faux ») écrit dans
+// `answers` (choix de l’auteur, 2026-12-29). Une affirmation fausse est montrée dans
+// sa version juste ; sans version juste, elle est omise, sauf s’il ne reste qu’elle.
+function solutionParts(card) {
+  const { input } = card;
+  if (card.formParts) return card.formParts;
+  if (input?.mode === 'multi') return input.options.filter((option) => option.correct).map((option) => option.label);
+  if (input?.pairs) return input.pairs.map(([left, right]) => left + ' → ' + right);
+  if (input?.steps) return input.steps.map((step, index) => index + 1 + '. ' + step);
+  if (input?.items) return input.items.map(([label, column]) => label + ' → ' + input.columns[column]);
+  if (input?.statements) {
+    const facts = input.statements.map(([text, truth, inverse, fact]) => (truth ? text : (inverse ?? fact))).filter(Boolean);
+    return facts.length ? facts : input.statements.map(([text]) => 'Faux · ' + text);
+  }
+  return splitAnswer(card.answers[0]);
+}
 function answerTypeLabel(kind, input, answers = []) {
   const unit = input?.fields?.[0]?.unit ?? input?.field?.unit;
   if (input?.mode === 'range' || input?.mode === 'interval') {

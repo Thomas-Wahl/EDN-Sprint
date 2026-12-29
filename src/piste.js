@@ -224,8 +224,16 @@ function showObstacleResult(
     : success
       ? 'Bien joué'
       : 'Réponse attendue';
-  el('trackSolution').textContent = card.answers[0];
+  showSolution(solutionParts(card)[0]);
   reveal.hidden = false;
+}
+
+// Un texte long s’écrit plus petit, pour rester au-dessus du panneau de réponse.
+function showSolution(text) {
+  const solution = el('trackSolution');
+  solution.textContent = text;
+  solution.classList.toggle('long', text.length > 36);
+  return solution;
 }
 
 function resetObstacle() {
