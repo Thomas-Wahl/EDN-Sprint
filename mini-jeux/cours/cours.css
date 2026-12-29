@@ -146,6 +146,13 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+/* La partie du dessin qui compte, en trait épais sur une silhouette pâle. */
+.signe .plein {
+  stroke-width: 4;
+}
+.signe path:has(+ .plein[d^='M']) {
+  opacity: 0.55;
+}
 .noeud:has(.signe) {
   grid-template-columns: 1fr auto;
   column-gap: 6px;

@@ -132,7 +132,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   }
 
   // ---------- Machine : ce que chaque grandeur vaut, et ce qu’elle affiche ----------
-  const signe = (v) => (v > 0.25 ? 1 : v < -0.25 ? -1 : 0),
+  // Au-delà de 1, une jauge à plus de trois valeurs (« signes ») : le rang de son mot.
+  const signe = (v) => (v > 1.5 ? Math.round(v) : v > 0.25 ? 1 : v < -0.25 ? -1 : 0),
     mots = { 1: '↑ monte', 0: '= stable', '-1': '↓ baisse' };
   // Un cours peut avoir ses propres mots, chacun avec un petit dessin (« signes ») : « PR long » au
   // lieu de « PR ↑ monte ».
@@ -142,8 +143,9 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     bref = (k, v) => signes?.[k][v + 1][0] ?? mots[v][0],
     // « Ferritine basse », mais « Signes cliniques : hématomes » (« separees »).
     relier = (k) => (cours.separees?.includes(k) ? ' : ' : ' '),
-    dessin = (trait) =>
-      `<svg class="signe" viewBox="0 0 48 20" aria-hidden="true"><path d="${trait}" /></svg>`;
+    // « plein » : la partie du dessin à faire ressortir, en trait épais.
+    dessin = (trait = '', plein = '') =>
+      `<svg class="signe" viewBox="0 0 48 20" aria-hidden="true"><path d="${trait}" /><path class="plein" d="${plein}" /></svg>`;
   const etat = Object.fromEntries(cles.map((k) => [k, { but: 0, v: 0, connu: true }]));
   // Valeur au repos : 0, sauf si le cours en donne une autre (« repos ») ; null, la jauge reste éteinte.
   const repos = (k) => (cours.repos?.[k] === undefined ? 0 : cours.repos[k]);
@@ -157,7 +159,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     $(cles.indexOf(k) < cours.gauche ? 'chaine' : 'jauges').insertAdjacentHTML(
       'beforeend',
       `<div class="noeud" id="n-${k}" data-k="${k}"><b>${puce(k)}${grandeurs[k]}</b><em></em>${
-        signes ? dessin('') : '<span class="niveau" aria-hidden="true"><i></i></span>'
+        signes ? dessin() : '<span class="niveau" aria-hidden="true"><i></i></span>'
       }</div>`,
     );
   const noeud = (k) => $(`n-${k}`);
@@ -165,13 +167,12 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const e = etat[k];
     noeud(k).className = `noeud ${e.connu ? '' : 'muet'} ${classe}`;
     noeud(k).querySelector('em').textContent = texte ?? (e.connu ? mot(k, signe(e.but)) : '');
-    if (signes)
-      noeud(k)
-        .querySelector('path')
-        .setAttribute(
-          'd',
-          e.connu && texte !== '?' && e.but !== null ? signes[k][signe(e.but) + 1][1] : '',
-        );
+    if (!signes) return;
+    const [, trait = '', plein = ''] =
+      e.connu && texte !== '?' && e.but !== null ? signes[k][signe(e.but) + 1] : [];
+    const traits = noeud(k).querySelectorAll('path');
+    traits[0].setAttribute('d', trait);
+    traits[1].setAttribute('d', plein);
   }
   function regler(k, but, classe, texte) {
     etat[k].but = but;
@@ -380,17 +381,30 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   }
   const secourir = (delai) =>
     (partie.secours = partie.tour.aide ? audio.currentTime + delai : Infinity);
-  function ouvrirSens(k) {
-    for (const b of $('sens').children) {
+  // Une jauge à plus de trois valeurs n’en propose que trois : la bonne et deux autres, tirées une
+  // fois par passage. « rares » : les valeurs qui ne servent qu’à deux causes ensemble.
+  function tirerValeurs([k, juste]) {
+    const toutes = signes ? signes[k].map((_, i) => i - 1) : [-1, 0, 1];
+    if (toutes.length < 4) return toutes;
+    const { tour } = partie,
+      autres = toutes.filter((v) => v !== juste && (tour.duo || !cours.rares?.[k]?.includes(v)));
+    tour.valeurs ??= {};
+    return (tour.valeurs[k] ??= [juste, ...melanger(autres).slice(0, 2)].sort((a, b) => a - b));
+  }
+  const boutonDe = (v) => $('sens').children[partie.valeurs.indexOf(v)];
+  function ouvrirSens(demande) {
+    const [k] = demande;
+    partie.valeurs = tirerValeurs(demande);
+    [...$('sens').children].forEach((b, i) => {
       b.className = '';
-      if (!signes) continue;
+      if (!signes) return;
       // Une jauge peut n’avoir que deux valeurs.
-      const valeur = signes[k][+b.dataset.v + 1];
+      const valeur = signes[k][partie.valeurs[i] + 1];
       b.hidden = !valeur;
-      if (!valeur) continue;
-      const [nom, trait] = valeur;
-      b.innerHTML = `${dessin(trait)}${nom}<kbd>${+b.dataset.v + 2}</kbd>`;
-    }
+      if (!valeur) return;
+      const [nom, trait, plein] = valeur;
+      b.innerHTML = `${dessin(trait, plein)}${nom}<kbd>${i + 1}</kbd>`;
+    });
     montrer('sens');
   }
 
@@ -402,16 +416,17 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.demande = demande;
     partie.libre = performance.now() + 200;
     secourir(4.5);
-    ouvrirSens(demande[0]);
+    ouvrirSens(demande);
     habiller(demande[0], 'demande', '?');
     dire(`${long(demande[0])} ${signes ? '?' : ': que se passe-t-il ?'}`);
   }
-  function repondre(v) {
+  function repondre(rang) {
     if (!partie?.demande || enPause || performance.now() < partie.libre) return;
-    if ($('sens').children[v + 1].hidden) return;
+    const bouton = $('sens').children[rang],
+      v = partie.valeurs[rang];
+    if (bouton.hidden) return;
     if (partie.mode === 'chaine') return poserJauge(v);
-    const [k, juste, pourquoi] = partie.demande,
-      bouton = $('sens').children[v + 1];
+    const [k, juste, pourquoi] = partie.demande;
     partie.demande = null;
     partie.secours = Infinity;
     for (const b of $('sens').children) b.classList.remove('guide');
@@ -461,10 +476,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.demande = demande;
     partie.libre = performance.now() + 120;
     secourir(6);
-    ouvrirSens(demande[0]);
+    ouvrirSens(demande);
     const pose = partie.poses[demande[0]];
     habiller(demande[0], 'reglable demande', pose === undefined ? '?' : undefined);
-    if (pose !== undefined) $('sens').children[pose + 1].classList.add('choisi');
+    if (pose !== undefined) boutonDe(pose).classList.add('choisi');
     dire(`${long(demande[0])} ?`);
   }
   function poserJauge(v) {
@@ -927,7 +942,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     if (partie.phase === 'manipuler') $('glissiere').classList.add('guide');
     else if (partie.demande) {
       partie.guidee = true;
-      $('sens').children[partie.demande[1] + 1].classList.add('guide');
+      boutonDe(partie.demande[1]).classList.add('guide');
     } else if (partie.mode === 'envers' || partie.mode === 'examen') {
       // À l’envers, deux pièges s’éteignent.
       partie.guidee = true;
@@ -1041,7 +1056,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       if (b && e.detail === 0) action(b);
     });
   }
-  auDoigt($('sens'), 'button', (b) => repondre(+b.dataset.v));
+  auDoigt($('sens'), 'button', (b) => repondre([...$('sens').children].indexOf(b)));
   auDoigt($('choix'), 'button', (b) => choisir(+b.dataset.r));
   auDoigt($('scene'), '.reglable', (n) => reprendre(n.dataset.k));
   $('suite').onclick = poursuivre;
@@ -1112,11 +1127,11 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       e.preventDefault();
       parcourir(cote);
     } else if (partie.demande) {
-      const haut = $('sens').children[2].hidden ? 0 : 1, // une jauge peut n’avoir que deux valeurs
-        v = { ArrowDown: -1, ArrowUp: haut }[e.key] ?? (n && n <= 3 ? n - 2 : null);
-      if (v === null) return;
+      const haut = $('sens').children[2].hidden ? 1 : 2, // une jauge peut n’avoir que deux valeurs
+        rang = { ArrowDown: 0, ArrowUp: haut }[e.key] ?? (n && n <= 3 ? n - 1 : null);
+      if (rang === null) return;
       e.preventDefault();
-      repondre(v);
+      repondre(rang);
     } else if (n) choisir(n - 1);
   });
   function accueillir() {
