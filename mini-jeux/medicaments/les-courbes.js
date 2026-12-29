@@ -1408,7 +1408,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;
@@ -1419,7 +1419,7 @@
       if (!b.disabled) appuyer(b);
       return;
     }
-    if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('button') && libre() && vise) {
+    if (e.key === 'Enter' && !e.target.closest('button') && libre() && vise) {
       e.preventDefault();
       const rang = vise;
       lacher();

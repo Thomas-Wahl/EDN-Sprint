@@ -655,7 +655,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;

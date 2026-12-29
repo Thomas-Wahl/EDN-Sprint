@@ -186,7 +186,8 @@ progress {
   font-weight: 800;
 }
 #continuer kbd {
-  right: 10px;
+  position: static;
+  margin-left: 10px;
 }
 
 /* Le déchiffrage : jusqu’à quatre noms, et le papier ne change jamais de taille pendant qu’on lit. */

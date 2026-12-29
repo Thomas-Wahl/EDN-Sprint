@@ -827,7 +827,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;
@@ -839,7 +839,7 @@
     if (fleche) {
       e.preventDefault();
       deplacer(...fleche);
-    } else if (e.key.toLowerCase() === 'c' && niveau.oublis) {
+    } else if (e.key === 'Enter' && niveau.oublis && !document.activeElement?.closest('button, a')) {
       e.preventDefault();
       repondre('continuer');
     }

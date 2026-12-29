@@ -2240,14 +2240,14 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (touche === 'escape' || touche === 'p') {
+    if (touche === 'escape') {
       e.preventDefault();
       pauser(!enPause);
       return;
     }
     if (enPause) return;
     if (partie.gele) {
-      if (touche === 'enter' || touche === ' ') {
+      if (touche === 'enter') {
         e.preventDefault();
         continuer();
       }

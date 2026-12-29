@@ -1227,7 +1227,7 @@ function updatePauseControls() {
   const button = el('pause');
   const label = paused ? 'Reprendre la partie' : 'Mettre en pause';
   button.setAttribute('aria-label', label);
-  button.title = label + ' (P)';
+  button.title = label + ' (Espace)';
   el('arena').toggleAttribute('data-paused', paused);
   el('response').inert = paused;
   for (const id of ['brake', 'skip', 'validate']) el(id).disabled = paused || !round?.active;
@@ -1423,7 +1423,7 @@ function renderReport() {
     : on ? 'Annuler le signalement' : 'Question bizarre : la signaler';
   el('report').setAttribute('aria-pressed', String(on));
   el('report').setAttribute('aria-label', label);
-  el('report').title = label + ' (B)';
+  el('report').title = label + ' (R)';
   el('reportWhy').hidden = !on || pausedAt !== null;
 }
 function toggleReport() {
@@ -1481,12 +1481,12 @@ for (const bank of musicBanks) {
 selectMusicBank();
 el('musicBank').onchange = (event) => {
   selectMusicBank(event.target.value);
-  // Sans ce retrait du focus, la liste gardait la main : P, E, Espace et les
+  // Sans ce retrait du focus, la liste gardait la main : F, Espace et les
   // choix au clavier restaient muets jusqu’au prochain clic ailleurs.
   event.target.blur();
 };
-// Un bouton du pupitre cliqué à la souris garde le focus : Espace ou Entrée le
-// rejouaient (plein écran, son, LCA…) au lieu de passer à la question suivante.
+// Un bouton du pupitre cliqué à la souris garde le focus : Entrée le
+// rejouait (plein écran, son, LCA…) au lieu de passer à la question suivante.
 document.addEventListener('click', (event) => {
   const button = event.target.closest?.('#sound, #lcaToggle, #fullscreen, #pause, #skip, #brake, #report');
   if (button && event.detail > 0 && document.activeElement === button) button.blur();
@@ -1498,7 +1498,7 @@ const soundKey = 'edn-sprint-son';
 let soundPending = false;
 function renderSound() {
   const on = sound || soundPending;
-  el('sound').title = on ? 'Couper le son' : 'Activer le son';
+  el('sound').title = (on ? 'Couper le son' : 'Activer le son') + ' (S)';
   el('sound').setAttribute('aria-pressed', String(on));
 }
 async function setSound(on) {
@@ -1594,8 +1594,8 @@ answerDock.addEventListener('focusin', () => (readingHold = !round?.active));
 answerDock.addEventListener('focusout', () => (readingHold = false));
 
 // Raccourcis clavier : 1-9 pour les choix et l’ordre, ← / → (ou V / N) pour la rafale,
-// Entrée pour valider une grille complète (ordre, appariement, tri), P pour la
-// pause, F pour le plein écran (Échap pour en sortir), Entrée ou Espace pour la
+// Entrée pour valider une grille complète (ordre, appariement, tri), Espace ou Échap
+// pour la pause (Espace : src/pause.js), F pour le plein écran, Entrée pour la
 // question suivante. Inactifs pendant une saisie. F est rendu au plein écran
 // (choix de Neperion, 2026-12-09) : « Faux » passe sur → ou N.
 document.addEventListener('keydown', (event) => {
@@ -1622,12 +1622,12 @@ document.addEventListener('keydown', (event) => {
     toggleFullscreen();
     return;
   }
-  if (pauseKey || (key === 'p' && running)) {
+  if (pauseKey) {
     event.preventDefault();
     togglePause();
     return;
   }
-  if (key === 'b') {
+  if (key === 'r') {
     event.preventDefault();
     toggleReport();
     return;
@@ -1655,13 +1655,13 @@ document.addEventListener('keydown', (event) => {
     } else if (key === 'enter' && round.response.check && !round.response.live) {
       // Entrée valide (grille complète ou curseurs) et ne rejoue jamais le
       // bouton sous le focus, qui retirait une étape ou défaisait un lien.
-      // Espace reste là pour activer ce bouton au clavier.
+      // Espace active un bouton atteint avec Tab (src/pause.js).
       event.preventDefault();
       if (round.response.check() !== null) el('response').requestSubmit();
     }
     return;
   }
-  if ((key === 'enter' || key === ' ') && !el('next').disabled && !(target instanceof HTMLButtonElement || target instanceof HTMLAnchorElement)) {
+  if (key === 'enter' && !el('next').disabled && !(target instanceof HTMLButtonElement || target instanceof HTMLAnchorElement)) {
     event.preventDefault();
     el('next').click();
   }

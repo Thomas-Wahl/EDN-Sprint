@@ -982,7 +982,7 @@
       return;
     }
     if (!partie || partie.phase === 'bilan') return;
-    if (touche === 'escape' || touche === 'p') {
+    if (touche === 'escape') {
       e.preventDefault();
       pauser(!enPause);
       return;

@@ -507,7 +507,7 @@
                 `<button type="button" data-k="${k}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${trait}"/></svg>${nom}<kbd>${i + 1}</kbd></button>`,
             )
             .join('')
-        : `<button type="button" data-k="delivrer" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v5l-2 4v2h-4v-2L8 8ZM4 14h16v4H4ZM4 21h16"/></svg>Délivrer<kbd>Espace</kbd></button>`;
+        : `<button type="button" data-k="delivrer" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8v5l-2 4v2h-4v-2L8 8ZM4 14h16v4H4ZM4 21h16"/></svg>Délivrer<kbd>Entrée</kbd></button>`;
   }
   // Pose la carte : le patient et sa feuille, ou la boîte et le compte rendu.
   function poser(a) {
@@ -782,7 +782,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;
@@ -795,7 +795,7 @@
       if (niveau === retour) tamponner(Object.keys(gestes)[n - 1]);
       else barrer(n - 1);
     } else if (
-      (e.key === ' ' || e.key === 'Enter') &&
+      e.key === 'Enter' &&
       niveau !== retour &&
       // Sur un bouton atteint avec Tab, la touche appuie sur ce bouton.
       !document.activeElement.closest('button')

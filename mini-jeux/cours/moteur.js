@@ -1140,7 +1140,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       return;
     }
     if (!partie || partie.phase === 'fin') return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;

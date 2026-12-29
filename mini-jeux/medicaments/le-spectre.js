@@ -649,7 +649,7 @@
     e.preventDefault();
     repondre(b.dataset.k);
   });
-  // Au clavier, Entrée ou Espace sur une colonne ; le pointeur a déjà répondu.
+  // Au clavier, Entrée sur une colonne ; le pointeur a déjà répondu.
   $('spectre').addEventListener('click', (e) => {
     const b = e.target.closest('.colonne');
     if (b && e.detail === 0) repondre(b.dataset.k);
@@ -733,7 +733,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;

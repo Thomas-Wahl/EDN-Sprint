@@ -2000,13 +2000,13 @@
     carteDite: (k) =>
       `${k.m?.question ?? ''}, ${k.vrai ? `vrai ECG ${k.vrai.vrai}` : `tracé ${k.x?.noms.map((n) => Object.keys(ECG.cas).indexOf(n)).join('+')}.${k.x?.graine}`}`,
   });
-  // Au clavier : les flèches déplacent la pointe en cours, la barre d’espace passe à l’autre.
+  // Au clavier : les flèches déplacent la pointe en cours, Tab passe à l’autre.
   jeu.auClavier((e) => {
     if (!jeu.libre()) return false;
     const { outil } = carte.m,
       sens = { ArrowLeft: -1, ArrowRight: 1, ArrowDown: -1, ArrowUp: 1 }[e.key];
-    if (e.key === ' ' && document.activeElement?.tagName !== 'BUTTON') {
-      if (pointes.length) active = (active + 1) % pointes.length;
+    if (e.key === 'Tab' && !e.shiftKey && pointes.length > 1) {
+      if (!e.repeat) active = (active + 1) % pointes.length;
     } else if (!sens) return false;
     else if (outil === 'cadran')
       angle =

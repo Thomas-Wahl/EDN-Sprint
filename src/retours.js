@@ -244,11 +244,11 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
     flag = make('button', 'icon-control retour-drapeau');
     flag.innerHTML = flagIcon;
     flag.setAttribute('aria-label', 'Donner un retour');
-    flag.title = 'Donner un retour (B)';
+    flag.title = 'Donner un retour (R)';
     flag.onclick = open;
     place.append(flag);
     document.addEventListener('keydown', (event) => {
-      if (event.key.toLowerCase() !== 'b' || event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
+      if (event.key.toLowerCase() !== 'r' || event.ctrlKey || event.metaKey || event.altKey || event.repeat) return;
       event.preventDefault();
       open();
     });

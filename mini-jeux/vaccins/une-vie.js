@@ -1682,7 +1682,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;
@@ -1693,7 +1693,7 @@
     if (n && partie.main[n - 1]) {
       e.preventDefault();
       lancerFlacon(partie.main[n - 1]);
-    } else if (e.key === 'Enter' || e.key === ' ') {
+    } else if (e.key === 'Enter') {
       e.preventDefault();
       passer();
     }

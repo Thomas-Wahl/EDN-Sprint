@@ -568,11 +568,15 @@ function creerJeu({
       e.preventDefault();
       pleinEcran();
     } else if (!enCours()) return;
-    else if ((e.key === 'Escape' || k === 'p') && !e.repeat) {
+    else if (e.key === 'Escape' && !e.repeat) {
       e.preventDefault();
       pauser(!enPause);
     } else if (enPause) return;
-    else if (k === 'c' && !e.repeat) continuer();
+    else if (e.key === 'Enter' && partie.carte?.etat && !e.target.closest?.('.barre')) {
+      // « Continuer » ; une touche gardée enfoncée depuis la réponse ne passe pas la correction.
+      e.preventDefault();
+      if (!e.repeat) continuer();
+    }
     else if (/^[1-4]$/.test(k) && !e.repeat) repondre($('reponses').children[k - 1]);
     else if (auClavier(e)) e.preventDefault();
   });

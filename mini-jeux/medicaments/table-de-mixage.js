@@ -926,7 +926,7 @@
   });
   $('corps').addEventListener('keydown', (e) => {
     const z = e.target.closest('.zone');
-    if (!z || e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return;
+    if (!z || e.repeat || e.defaultPrevented || (e.key !== 'Enter' && e.key !== ' ')) return;
     e.preventDefault();
     repondre(z.dataset.k);
   });
@@ -1017,7 +1017,7 @@
       return;
     }
     if (!partie || partie.finie) return;
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'p') {
+    if (e.key === 'Escape') {
       e.preventDefault();
       pauser(!enPause);
       return;

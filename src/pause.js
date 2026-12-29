@@ -38,11 +38,63 @@ function createPauseScreen(scene, { resume, quit, button }) {
     if (button) {
       const label = open ? 'Reprendre la partie' : 'Mettre en pause';
       button.setAttribute('aria-label', label);
-      button.title = label + ' (P)';
+      button.title = label + ' (Espace)';
       button.querySelector('path').setAttribute('d', open ? 'M8 5v14l11-7z' : 'M8 5v14m8-14v14');
     }
     if (open) resumeButton.focus({ preventScroll: true });
   };
+}
+
+// Espace met en pause et reprend, dans toutes les pages qui ont un bouton #pause (choix de
+// l'auteur, 29 décembre 2026 ; Échap fait de même, dans chaque jeu). Un bouton cliqué ou choisi par le
+// jeu garde le focus : Espace ne doit pas le rejouer, ni à l'appui ni au relâchement (Firefox). Deux
+// exceptions : la saisie d'un texte, où c'est un espace, et un bouton atteint avec Tab, qu'Espace active.
+// S coupe ou remet le son, de la même façon, avec le bouton #son ou #sound.
+{
+  const typed = 'textarea, select, input:not([type="range"]), [contenteditable]';
+  let tabbing = false,
+    tabbed = null, // l'élément atteint avec Tab, tant qu'il garde le focus
+    held = false; // l'appui en cours a servi à la pause
+  addEventListener('keydown', (event) => {
+    if (event.key !== 'Tab' || event.defaultPrevented) return;
+    tabbing = true;
+    setTimeout(() => (tabbing = false));
+  });
+  addEventListener('focusin', (event) => (tabbed = tabbing ? event.target : null));
+  addEventListener('pointerdown', () => (tabbed = null), true);
+  addEventListener(
+    'keydown',
+    (event) => {
+      const sound = event.key.toLowerCase() === 's';
+      if ((event.key !== ' ' && !sound) || event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
+      if (event.repeat) {
+        if (held && !sound) event.preventDefault();
+        return;
+      }
+      if (!sound) held = false;
+      const button = sound ? document.querySelector('#son, #sound') : document.getElementById('pause'),
+        target = event.target;
+      if (!button || button.disabled || document.querySelector('dialog[open]') || target.closest?.(typed)) return;
+      if (sound) {
+        button.click();
+        return;
+      }
+      if (tabbed === target && !target.matches('a, input')) return;
+      held = true;
+      event.preventDefault();
+      button.click();
+    },
+    true,
+  );
+  addEventListener(
+    'keyup',
+    (event) => {
+      if (event.key !== ' ' || !held) return;
+      held = false;
+      event.preventDefault();
+    },
+    true,
+  );
 }
 
 // Arrête ou relance l'horloge du son, un ordre après l'autre : lancés presque

@@ -185,7 +185,7 @@ function reportPanel(refresh) {
     return row;
   };
   const nodes = [
-    dashboardNode('p', 'Une question te paraît bizarre ? Appuie sur le drapeau pendant la question ou sa correction (touche B). Les cours et les mini-jeux ont le même drapeau. Le jeu repère aussi tout seul les questions trop faciles.', 'dashboard-hint'),
+    dashboardNode('p', 'Une question te paraît bizarre ? Appuie sur le drapeau pendant la question ou sa correction (touche R). Les cours et les mini-jeux ont le même drapeau. Le jeu repère aussi tout seul les questions trop faciles.', 'dashboard-hint'),
   ];
   if (flagged.length || games.length || easy.length || dull.length) {
     const copy = dashboardNode('button', 'Copier la liste à corriger', 'focus-start');

@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Le stéthoscope · EDN Sprint</title>
-    <link rel="stylesheet" href="../../src/pause.css?v=20261229g" />
-    <link rel="stylesheet" href="../../src/retours.css?v=20261229g" />
-    <link rel="stylesheet" href="../commun.css?v=20261229g" />
-    <link rel="stylesheet" href="../partie.css?v=20261229g" />
-    <link rel="stylesheet" href="le-stethoscope.css?v=20261229g" />
+    <link rel="stylesheet" href="../../src/pause.css?v=20261229h" />
+    <link rel="stylesheet" href="../../src/retours.css?v=20261229h" />
+    <link rel="stylesheet" href="../commun.css?v=20261229h" />
+    <link rel="stylesheet" href="../partie.css?v=20261229h" />
+    <link rel="stylesheet" href="le-stethoscope.css?v=20261229h" />
   </head>
   <body>
 <main>
@@ -18,9 +18,9 @@
     <div class="intitule"><h1>Le stéthoscope</h1><small id="type"></small></div>
     <div class="metrics" id="mesures"><div class="metric"><small>Sus</small><b id="mSues"></b></div><div class="metric"><small>Série</small><b id="mSerie">0</b></div></div>
     <div class="controls">
-        <button id="son" class="icon-control" type="button" aria-label="Son" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="muet" d="m16 9 5 6m0-6-5 6"/><path class="sonne" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
+        <button id="son" class="icon-control" type="button" aria-label="Son" title="Son (S)" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="muet" d="m16 9 5 6m0-6-5 6"/><path class="sonne" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
         <button id="plein" class="icon-control" type="button" aria-label="Plein écran" title="Plein écran (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
-        <button id="pause" class="icon-control" type="button" aria-label="Mettre en pause" title="Mettre en pause (P)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg></button>
+        <button id="pause" class="icon-control" type="button" aria-label="Mettre en pause" title="Mettre en pause (Espace)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg></button>
       </div>
   </header>
   <section class="arena" id="jeu" data-jeu="stethoscope">
@@ -52,7 +52,7 @@
     <div class="dock">
       <div id="lu" role="status"></div>
       <div id="reponses" role="group" aria-label="Réponses"></div>
-      <div class="tete"><div id="dit" role="status"></div><button id="continuer" type="button" hidden>Continuer<kbd>C</kbd></button></div>
+      <div class="tete"><div id="dit" role="status"></div><button id="continuer" type="button" hidden>Continuer<kbd>Entrée</kbd></button></div>
     </div>
     <section id="bilan" hidden>
       <h2 id="titre"></h2><p id="texte"></p>
@@ -66,21 +66,21 @@
     </section>
   </section>
 </main>
-    <script src="../../data/pictogrammes.js?v=20261229g" defer></script>
-    <script src="../../data/themes.js?v=20261229g" defer></script>
-    <script src="../../src/musique.js?v=20261229g" defer></script>
-    <script src="../../src/pause.js?v=20261229g" defer></script>
-    <script src="../../src/retours.js?v=20261229g" defer></script>
-    <script src="../bilans.js?v=20261229g" defer></script>
-    <script src="../navigation.js?v=20261229g" defer></script>
-    <script src="sons.js?v=20261229g" defer></script>
-    <script src="cas.js?v=20261229g" defer></script>
-    <script src="corps.js?v=20261229g" defer></script>
-    <script src="ecoute.js?v=20261229g" defer></script>
-    <script src="notions.js?v=20261229g" defer></script>
-    <script src="vrais.js?v=20261229g" defer></script>
-    <script src="../partie.js?v=20261229g" defer></script>
-    <script src="morceaux.js?v=20261229g" defer></script>
-    <script src="le-stethoscope.js?v=20261229g" defer></script>
+    <script src="../../data/pictogrammes.js?v=20261229h" defer></script>
+    <script src="../../data/themes.js?v=20261229h" defer></script>
+    <script src="../../src/musique.js?v=20261229h" defer></script>
+    <script src="../../src/pause.js?v=20261229h" defer></script>
+    <script src="../../src/retours.js?v=20261229h" defer></script>
+    <script src="../bilans.js?v=20261229h" defer></script>
+    <script src="../navigation.js?v=20261229h" defer></script>
+    <script src="sons.js?v=20261229h" defer></script>
+    <script src="cas.js?v=20261229h" defer></script>
+    <script src="corps.js?v=20261229h" defer></script>
+    <script src="ecoute.js?v=20261229h" defer></script>
+    <script src="notions.js?v=20261229h" defer></script>
+    <script src="vrais.js?v=20261229h" defer></script>
+    <script src="../partie.js?v=20261229h" defer></script>
+    <script src="morceaux.js?v=20261229h" defer></script>
+    <script src="le-stethoscope.js?v=20261229h" defer></script>
   </body>
 </html>
