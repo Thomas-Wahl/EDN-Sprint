@@ -57,7 +57,7 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
     musique,
     voileSon,
     hachoir,
-    muet = false;
+    muet = sonCoupe();
   function ouvrirSon() {
     if (audio) return;
     audio = new (window.AudioContext || window.webkitAudioContext)();
@@ -689,6 +689,7 @@ function jeuDePoints({ id, nom: nomDuJeu, legende, maitrise, elan = 0, gener, de
   }
   $('son').onclick = () => {
     muet = !muet;
+    retenirSon(!muet);
     $('son').setAttribute('aria-pressed', String(!muet));
     if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : volume, audio.currentTime, 0.02);
   };

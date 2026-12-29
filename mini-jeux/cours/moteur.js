@@ -36,6 +36,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     cles = Object.keys(grandeurs);
   const racine = document.documentElement;
   racine.dataset.matiere = cours.matiere;
+  racine.dataset.cours = nomCours; // lu par navigation.js au bilan
   racine.style.setProperty('--subject-hue', theme.hue);
   if (cours.colonnes) racine.style.setProperty('--colonnes', cours.colonnes);
   if (cours.colonnesBas) racine.style.setProperty('--colonnes-bas', cours.colonnesBas);
@@ -108,7 +109,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     pasMusique = 15 / bpm;
   let audio,
     musique,
-    muet = false,
+    muet = sonCoupe(),
     prochain = 0,
     pas = 0;
   function ouvrirSon() {
@@ -1093,6 +1094,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   }
   $('son').onclick = () => {
     muet = !muet;
+    retenirSon(!muet);
     $('son').setAttribute('aria-pressed', String(!muet));
     if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : volume, audio.currentTime, 0.02);
   };

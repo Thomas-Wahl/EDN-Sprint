@@ -1227,12 +1227,20 @@ function updatePauseControls() {
 // Quitter ramène à l'écran de départ ; la question en cours n'est pas comptée.
 const showPause = createPauseScreen(el('course'), {
   resume: togglePause,
-  quit: () => {
-    if (demoAttempts) return el('demo').onclick();
-    resetTrack();
-    el('play').focus({ preventScroll: true });
-  },
+  quit: quitGame,
 });
+function quitGame() {
+  if (demoAttempts) return el('demo').onclick();
+  resetTrack();
+  el('play').focus({ preventScroll: true });
+}
+// « EDN Sprint » ramène à l’écran de départ, comme « Quitter la partie » (choix de l’auteur, 29 décembre 2026).
+el('marque').onclick = (event) => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  if (running) quitGame();
+  scrollTo({ top: 0 });
+};
 createCourseLinks(el('course').querySelector('.pause-screen'), true);
 // Hauteur que le panneau de réponse peut garder sur la piste pendant la pause : elle
 // laisse voir au moins une ligne de cours proposé, s’il y en a.
@@ -1587,8 +1595,10 @@ document.addEventListener('keydown', (event) => {
     target instanceof HTMLInputElement && target.type !== 'range'
       ? true
       : target instanceof HTMLSelectElement || target instanceof HTMLTextAreaElement;
-  if (typing) return;
   const key = event.key.toLowerCase();
+  // Échap met en pause, comme dans les mini-jeux, même pendant une saisie.
+  const pauseKey = key === 'escape' && running && !event.repeat;
+  if (typing && !(pauseKey && target === el('answer'))) return;
   if (key === 'f') {
     event.preventDefault();
     toggleFullscreen();
@@ -1600,7 +1610,7 @@ document.addEventListener('keydown', (event) => {
     toggleFullscreen();
     return;
   }
-  if (key === 'p' && running) {
+  if (pauseKey || (key === 'p' && running)) {
     event.preventDefault();
     togglePause();
     return;

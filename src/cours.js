@@ -306,6 +306,17 @@ function courseRow({ course, errors }, newTab) {
   return row;
 }
 
+// Les écrans « Cours » et « Mini-jeux » n’ont pas la banque : ils lisent cette liste (navigation.js).
+function storeProposals(tally) {
+  if (demoAttempts) return;
+  const list = [...tally]
+    .sort((a, b) => b.weight - a.weight)
+    .map(({ course }) => ({ page: course.page, nom: course.name, famille: course.family, theme: course.theme }));
+  try {
+    localStorage.setItem('edn-sprint-proposes', JSON.stringify(list));
+  } catch {}
+}
+
 // Un bloc par écran (départ, pause). Il montre ce que la place permet, du plus au moins
 // d’erreurs : trois lignes au plus, sans jamais pousser le bouton hors de l’écran.
 function createCourseLinks(screen, newTab) {
@@ -327,7 +338,9 @@ function createCourseLinks(screen, newTab) {
     }
   };
   const refresh = (fresh) => {
-    shown = drawCourses(courseTally(), fresh ? [] : shown.map((entry) => entry.course));
+    const tally = courseTally();
+    storeProposals(tally);
+    shown = drawCourses(tally, fresh ? [] : shown.map((entry) => entry.course));
     fit();
   };
   // L’écran vient de s’ouvrir : nouveau tirage. Il a changé de taille : mêmes lignes.

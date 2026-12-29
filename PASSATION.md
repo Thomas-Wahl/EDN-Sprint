@@ -48,8 +48,9 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 - Pendant la correction, la musique peut ralentir mais ne perd pas ses couches.
 - La musique s'inspire de l'énergie de Geometry Dash et doit rester originale.
 - Phases secrètes : rares au début, plus fréquentes aux hautes difficultés, avec leurs propres décors, couleurs et musiques.
-- Un seul écran de pause pour le jeu et tous les mini-jeux : `createPauseScreen` dans `src/pause.js`, avec l'aspect de l'écran de départ (`.launch-overlay` et `.play-disc` dans `src/pause.css`). Un nouveau jeu l'appelle, il ne refait pas le sien. « Quitter la partie » ramène à l'écran de départ sans compter la question en cours.
-- Touches : F plein écran, P pause, B retour (drapeau), ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
+- Un seul écran de pause pour le jeu et tous les mini-jeux : `createPauseScreen` dans `src/pause.js`, avec l'aspect de l'écran de départ (`.launch-overlay` et `.play-disc` dans `src/pause.css`). Un nouveau jeu l'appelle, il ne refait pas le sien. « Quitter la partie » ramène à l'écran de départ sans compter la question en cours ; dans un mini-jeu ou un cours, deux sorties la remplacent (section « Navigation »).
+- Une seule navigation pour tout le site, cours et mini-jeux séparés dès l'écran de départ, mini-jeux rangés par matière (29 décembre 2026) : section « Navigation ».
+- Touches : F plein écran, P ou Échap pause, B retour (drapeau), ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
 
 ## 3. Organisation
 
@@ -133,11 +134,27 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 - Au chargement d'un script, éviter de recopier ou de parcourir la banque : préparer à la première utilisation (`cluesOf`, `cardType`, `kept`) ou avec `inSteps`.
 - Pour mesurer : Chrome, outils de développement, Performance, CPU « 4x slowdown ».
 
+### Navigation
+
+Demandée par l'auteur le 29 décembre 2026 : accès et boutons identiques partout.
+
+- **Écrans** : départ → « Cours » (`mini-jeux/cours.html`, une carte par cours) ou « Mini-jeux » (`mini-jeux/index.html`, une tuile par matière, puis ses jeux). `accueil.js` fabrique les tuiles, lit la progression et ouvre la matière donnée par l'adresse (`index.html#neuro`). Les deux écrans proposent aussi des pages « D'après tes erreurs récentes » : le jeu principal en écrit la liste (`storeProposals`, `src/cours.js`, clé `edn-sprint-proposes`), car ils n'ont pas la banque.
+- **Barre** (`.barre` dans `commun.css`), dans cet ordre : « EDN Sprint » (retour au départ), « ‹ » avec le nom de l'écran d'au-dessus, titre et sous-titre, mesures s'il y en a, puis son, plein écran, pause et drapeau. En pleine partie, « EDN Sprint » et « ‹ » mettent d'abord en pause ; un second appui quitte. Dans un jeu sur téléphone, « EDN Sprint » est masqué, faute de place ; téléphone couché, la barre se pose sur la scène.
+- **Pause** : reprendre, « Changer de niveau » (« Recommencer » dans un cours), « Quitter vers… ». Échap met en pause partout, y compris pendant une saisie (la première pression ferme d'abord la liste de suggestions).
+- **Bilan** : la suite, « Rejouer », puis la matière. Le bouton coloré est la suite si le niveau est su, sinon « Rejouer ». Un cours peut proposer un mini-jeu de sa matière (`#apres`).
+- **Son** : un seul choix pour tout le site (clé `edn-sprint-son`), par `sonCoupe()` et `retenirSon()`.
+- Tout cela est dans `mini-jeux/navigation.js`, chargé après `bilans.js` et avant le jeu. **Nouvelle page** :
+  1. copier l'en-tête, le bloc `.suite` et l'ordre des scripts d'une page existante (`ecg/le-compas.html`, ou `cours/nerfs.html` pour un cours) ; une page à l'ancien format se convertit avec `python3 /mnt/project-files/navigation/convertir.py <dépôt>` ;
+  2. ajouter sa carte dans la bonne `section.matiere` de `mini-jeux/index.html`, ou dans `mini-jeux/cours.html` ;
+  3. pour un nouveau dossier, une nouvelle famille ou un jeu qui change de matière, compléter la table `matieres` de `navigation.js` ;
+  4. dans le jeu, `let muet = sonCoupe()` et `retenirSon(!muet)` quand le bouton du son change.
+- Contrôles dans `/mnt/project-files/navigation/controles/` : `navigation.cjs <adresse> [captures] [tailles]` (toutes les pages, cinq tailles d'écran, à lancer en parallèle taille par taille) et `principal.cjs <adresse>`.
+
 ### Mini-jeux
 
-Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js`, `src/pause.*` et `src/retours.*`, et entre eux que `commun.css` (habillage) et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
+Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js`, `src/pause.*` et `src/retours.*`, et entre eux que `commun.css` (habillage), `navigation.js` (section « Navigation ») et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
 
-L'écran « Mini-jeux » est rangé par rubrique (`section.bloc`) : Vaccins, ECG, Médicaments, puis les suivantes. Dans Médicaments, chaque matière est un `details.matiere` à déplier, une seule ouverte à la fois ; elle le reste au retour d'un jeu.
+L'écran « Mini-jeux » est rangé par matière (`section.matiere`), puis par thème à l'intérieur (ECG et « Tension et cœur » en cardiologie, par exemple).
 
 | Vaccins | Sens de restitution |
 | --- | --- |

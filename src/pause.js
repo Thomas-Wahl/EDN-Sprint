@@ -2,7 +2,9 @@
 
 // Écran de pause commun au jeu et à tous les mini-jeux : le voile, le gros
 // bouton pour reprendre, « Quitter la partie ». Chaque jeu le pose sur sa scène
-// et dit comment reprendre et comment quitter. L'aspect est celui de l'écran de
+// et dit comment reprendre et comment quitter. Dans les cours et les mini-jeux,
+// sortiesPause (mini-jeux/navigation.js) remplace ce bouton par deux sorties :
+// revenir au début du jeu, ou aller droit à sa matière. L'aspect est celui de l'écran de
 // départ (.launch-overlay et .play-disc dans pause.css). Le bouton du pupitre,
 // s'il est donné, devient « Reprendre » pendant la pause.
 function createPauseScreen(scene, { resume, quit, button }) {
@@ -16,6 +18,19 @@ function createPauseScreen(scene, { resume, quit, button }) {
   const [resumeButton, quitButton] = screen.querySelectorAll('button');
   resumeButton.onclick = resume;
   quitButton.onclick = quit;
+  const exits = typeof sortiesPause === 'undefined' ? {} : sortiesPause;
+  if (exits.href) {
+    quitButton.textContent = exits.debut;
+    quitButton.onclick = () => {
+      quit();
+      exits.apres?.();
+    };
+    const leave = document.createElement('a');
+    leave.className = 'bouton';
+    leave.href = exits.href;
+    leave.textContent = exits.quitter;
+    quitButton.after(leave);
+  }
   scene.append(screen);
   return (open) => {
     if (open !== screen.hidden) return;

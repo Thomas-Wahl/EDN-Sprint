@@ -52,7 +52,7 @@
   let audio,
     musique,
     voileSon,
-    muet = false;
+    muet = sonCoupe();
   function ouvrirSon() {
     if (audio) return;
     audio = new (window.AudioContext || window.webkitAudioContext)();
@@ -633,6 +633,7 @@
   }
   $('son').onclick = () => {
     muet = !muet;
+    retenirSon(!muet);
     $('son').setAttribute('aria-pressed', String(!muet));
     if (audio) musique.bus.gain.setTargetAtTime(muet ? 0 : volume, audio.currentTime, 0.02);
   };

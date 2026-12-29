@@ -4,136 +4,27 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261229c" />
-    <link rel="stylesheet" href="../src/retours.css?v=20261229c" />
-    <link rel="stylesheet" href="accueil.css?v=20261229c" />
+    <link rel="stylesheet" href="commun.css?v=20261229d" />
+    <link rel="stylesheet" href="../src/retours.css?v=20261229d" />
+    <link rel="stylesheet" href="accueil.css?v=20261229d" />
   </head>
   <body>
     <main>
-      <header class="game-header">
-        <h1>EDN Sprint</h1>
-        <small>Mini-jeux</small>
-        <a class="bouton" href="../index.html">Jeu principal</a>
+      <header class="game-header barre">
+        <a class="marque" href="../index.html">EDN Sprint</a>
+        <a class="bouton" id="versMenu" href="../index.html">‹ Accueil</a>
+        <div class="intitule"><h1>Mini-jeux</h1><small id="sousTitre">Choisis une matière</small></div>
+        <div class="controls"></div>
       </header>
       <section class="arena">
-        <section class="bloc" style="--subject-hue: 210">
-          <header class="theme">
-            <svg viewBox="0 0 32 32" aria-hidden="true">
-              <path d="M4 12l12-6 12 6-12 6Zm4 2v7q8 6 16 0v-7m4-2v9" />
-            </svg>
-            <h2>Cours</h2>
-            <p>Une idée à manipuler, qui débloque beaucoup de questions.</p>
-          </header>
-          <nav class="cartes" aria-label="Cours">
-            <a class="carte" href="cours/robinet-du-rein.html" data-jeu="cours-robinet">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path
-                  class="sol"
-                  d="M0 14h240M0 46h84M108 46h36M172 46h68M0 78h84M108 78h36M172 78h68M0 110h240"
-                />
-                <path class="porte" d="M84 46v32M108 46v32M144 46v32M172 46v32" />
-                <g class="trait">
-                  <circle cx="126" cy="62" r="13" />
-                  <path d="M126 49v26M113 62h26" />
-                </g>
-                <path class="lueur" d="M96 24v76m-6-7 6 7 6-7M158 100V24m-6 7 6-7 6 7" />
-              </svg>
-              <strong>Le robinet du rein</strong>
-              <span>Tourne le robinet, prédis ce qui suit : sel, potassium, acidité, rénine.</span>
-              <span class="bilan"></span>
-            </a>
-            <a class="carte" href="cours/foie-et-bile.html" data-jeu="cours-foie">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path class="sol" d="M22 14h46v92H22zM172 14h46v92h-46z" />
-                <path class="porte" d="M92 14h56v92H92z" />
-                <path
-                  class="trait"
-                  d="m108 30 8 5v9l-8 5-8-5v-9zm24 0 8 5v9l-8 5-8-5v-9zM108 71l8 5v9l-8 5-8-5v-9zm24 0 8 5v9l-8 5-8-5v-9z"
-                />
-                <path class="lueur" d="M46 40h44m-7-6 7 6-7 6M150 40h44m-7-6 7 6-7 6M194 80h-44m7-6-7 6 7 6M90 80H46m7-6-7 6 7 6" />
-              </svg>
-              <strong>Le foie et la bile</strong>
-              <span>Trouve la panne : bilirubine, ALAT, PAL, TP et facteur V.</span>
-              <span class="bilan"></span>
-            </a>
-            <a class="carte" href="cours/filtre-du-rein.html" data-jeu="cours-filtre">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path class="sol" d="M20 14h40v92H20zM60 78h96v28H60z" />
-                <path class="porte" d="M70 14h38v50H70zM108 30h72v18h-72z" />
-                <path
-                  class="trait"
-                  d="M65 14v8m0 5v8m0 5v8m0 5v8M116 18h12v12h-12zm18 0h12v12h-12zm18 0h12v12h-12zM116 48h12v12h-12zm18 0h12v12h-12zm18 0h12v12h-12zM180 30c0-20 34-20 34 4 0 18-12 20-12 30v12h14v26h-38V76h14V64c0-8-12-8-12-16"
-                />
-                <path class="lueur" d="M30 39h26m-7-6 7 6-7 6M140 48v44m-6-7 6 7 6-7M197 80v34m-6-7 6 7 6-7" />
-              </svg>
-              <strong>Le filtre du rein</strong>
-              <span>Lis l’urine, trouve la panne : avant, filtre, tubule ou après.</span>
-              <span class="bilan"></span>
-            </a>
-            <a class="carte" href="cours/courant-du-coeur.html" data-jeu="cours-courant">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path class="sol" d="M100 14h124v92H100z" />
-                <path
-                  class="porte"
-                  d="M22 30a14 13 0 1 0 28 0 14 13 0 1 0-28 0m30 0a14 13 0 1 0 28 0 14 13 0 1 0-28 0M18 48h66q6 38-33 62-39-24-33-62"
-                />
-                <path class="trait" d="m34 26 16 20 2 14-8 24-14-10-6-14m28 0 12 24 12-14 4-14" />
-                <path class="lueur" d="M100 68h14q6-10 12 0h8l4 6 7-48 7 56 5-14h10q10-18 20 0h37" />
-              </svg>
-              <strong>Le courant du cœur</strong>
-              <span>Suis le courant d’un battement à l’autre : l’ECG se lit tout seul.</span>
-              <span class="bilan"></span>
-            </a>
-            <a class="carte" href="cours/fabrique-du-sang.html" data-jeu="cours-fabrique">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path class="sol" d="M10 82h220v26H10z" />
-                <path class="porte" d="M26 12h188q8 0 8 8v40q0 8-8 8H26q-8 0-8-8V20q0-8 8-8" />
-                <path
-                  class="trait"
-                  d="M36 40a11 11 0 1 0 22 0 11 11 0 1 0-22 0m53-13a8 8 0 1 0 16 0 8 8 0 1 0-16 0m0 26a8 8 0 1 0 16 0 8 8 0 1 0-16 0m51-24a5 5 0 1 0 10 0 5 5 0 1 0-10 0m16 0a5 5 0 1 0 10 0 5 5 0 1 0-10 0m-16 22a5 5 0 1 0 10 0 5 5 0 1 0-10 0m16 0a5 5 0 1 0 10 0 5 5 0 1 0-10 0M36 95a5 5 0 1 0 10 0 5 5 0 1 0-10 0m38 0a5 5 0 1 0 10 0 5 5 0 1 0-10 0m46 0a5 5 0 1 0 10 0 5 5 0 1 0-10 0"
-                />
-                <path class="lueur" d="M65 40h14m-6-5 6 5-6 5M114 40h14m-6-5 6 5-6 5M178 40h20v55h-46m7-6-7 6 7 6" />
-              </svg>
-              <strong>La fabrique du sang</strong>
-              <span>Remplis les globules, puis mène l’enquête : quel examen, quelle anémie ?</span>
-              <span class="bilan"></span>
-            </a>
-            <a class="carte" href="cours/caillot.html" data-jeu="cours-caillot">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path class="sol" d="M10 86h220v22H10z" />
-                <path class="porte" d="M10 28h220M10 86h84m52 0h84" />
-                <path
-                  class="trait"
-                  d="M28 48a9 9 0 1 0 18 0 9 9 0 1 0-18 0m34 20a9 9 0 1 0 18 0 9 9 0 1 0-18 0m106-22a9 9 0 1 0 18 0 9 9 0 1 0-18 0m30 20a9 9 0 1 0 18 0 9 9 0 1 0-18 0M97 82q5-9 14-7 9-7 18 0 9-2 14 7-4 9-14 7-9 6-18 0-10 2-14-7m14-7 4 14m14-14-4 14"
-                />
-                <path class="lueur" d="m88 66 64 34M88 82l50 26M106 62l46 24M152 66l-64 34M152 82l-50 26M134 62 88 86" />
-              </svg>
-              <strong>Le caillot</strong>
-              <span>Bouche la brèche, tisse le filet, puis trouve ce qui manque.</span>
-              <span class="bilan"></span>
-            </a>
-            <a class="carte" href="cours/nerfs.html" data-jeu="cours-nerfs">
-              <svg viewBox="0 0 240 120" aria-hidden="true">
-                <path class="sol" d="M37 24q-1-14 12-14 9-6 18 0 13 0 12 14 2 13-12 13v63H49V37q-14 0-12-13z" />
-                <path class="porte" d="M37 24q-1-14 12-14 9-6 18 0 13 0 12 14 2 13-12 13v63H49V37q-14 0-12-13z" />
-                <path class="trait" d="M58 20v26M58 84v8q0 20 30 16l44-16q16-5 26-20M156 20h32l4 56q0 8 10 10l22 6q8 4 4 14h-60l-6-30zM48 60l20 20m0-20L48 80" />
-                <path class="lueur" d="M58 84v8q0 20 30 16l44-16q16-5 26-20" />
-              </svg>
-              <strong>Les nerfs</strong>
-              <span>Coupe un fil, teste les réflexes, puis trouve où ça coupe.</span>
-              <span class="bilan"></span>
-            </a>
-          </nav>
-        </section>
-        <section class="bloc">
-          <header class="theme">
-            <svg viewBox="0 0 32 32" aria-hidden="true">
-              <path d="M8 25 4 29m3-7 4 4m-1-8 6 6L27 13l-6-6Zm8-11 8 8m0-13 5 5M25 7l4-4" />
-            </svg>
-            <h2>Vaccins</h2>
-            <p>Trois jeux qui se complètent autour du calendrier vaccinal.</p>
-          </header>
-          <nav class="cartes" aria-label="Mini-jeux sur les vaccins">
+        <nav class="proposes" id="proposes" aria-label="Proposé d’après tes erreurs" hidden></nav>
+        <!-- Les tuiles sont faites par accueil.js : une par section.matiere, à la couleur et à l’emblème de sa
+             matière (data/themes.js). Un nouveau jeu : une carte dans sa section, et sa matière dans navigation.js. -->
+        <nav class="tuiles" id="tuiles" aria-label="Matières"></nav>
+        <section class="matiere" id="prevention" data-sous="Vaccins" hidden>
+          <h2>Vaccins</h2>
+          <p>Trois jeux qui se complètent autour du calendrier vaccinal.</p>
+          <nav class="cartes" aria-label="Vaccins">
             <a class="carte" href="vaccins/une-vie.html" data-jeu="une-vie">
               <svg viewBox="0 0 240 120" aria-hidden="true">
                 <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
@@ -180,15 +71,10 @@
             </a>
           </nav>
         </section>
-        <section class="bloc" style="--subject-hue: 347">
-          <header class="theme">
-            <svg viewBox="0 0 32 32" aria-hidden="true">
-              <path d="M2 17h6l2-3 2 3h2l2-11 4 20 3-9h2q2-4 4 0h1" />
-            </svg>
-            <h2>ECG</h2>
-            <p>Un nouveau tracé à chaque fois, puis ceux de vrais patients.</p>
-          </header>
-          <nav class="cartes" aria-label="Mini-jeux sur l’ECG">
+        <section class="matiere" id="cardio" data-sous="Et ECG" hidden>
+          <h2>ECG</h2>
+          <p>Un nouveau tracé à chaque fois, puis ceux de vrais patients.</p>
+          <nav class="cartes" aria-label="ECG">
             <a class="carte" href="ecg/le-compas.html" data-jeu="le-compas">
               <svg viewBox="0 0 240 120" aria-hidden="true">
                 <path class="sol" d="M0 26h240M0 54h240M0 82h240M0 110h240M36 0v120M76 0v120M116 0v120M156 0v120M196 0v120" />
@@ -210,786 +96,696 @@
               <span class="bilan"></span>
             </a>
           </nav>
+          <h2>Médicaments · Tension et cœur</h2>
+          <p>Diurétiques, bêtabloquants, IEC, sartans, inhibiteurs calciques.</p>
+          <nav class="cartes" aria-label="Médicaments · Tension et cœur">
+            <a class="carte" href="medicaments/le-tri.html" data-jeu="le-tri">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M137 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/table-de-mixage.html" data-jeu="table-de-mixage">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
+                <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
+                <g class="trait">
+                  <path d="M16 34h58v64H16ZM16 80h58" />
+                  <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
+                  <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
+                </g>
+                <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
+              </svg>
+              <strong>La table de mixage</strong>
+              <span>Règle ce que chaque médicament fait bouger dans le corps, avant le drop.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html" data-jeu="ordonnance">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, quatre lignes : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
         </section>
-        <section class="bloc medicaments">
-          <header class="theme">
-            <svg viewBox="0 0 32 32" aria-hidden="true">
-              <path d="M7 26a7 7 0 0 1 0-10l9-9a7 7 0 0 1 10 10l-9 9a7 7 0 0 1-10 0Zm5-15 9 9" />
-            </svg>
-            <h2>Médicaments</h2>
-            <p>Choisis une matière.</p>
-          </header>
-          <div class="matieres">
-            <details class="matiere" name="matiere" id="coeur" style="--subject-hue: 347">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M16 27 5 17C-1 9 9 3 16 11 23 3 33 9 27 17ZM3 17h7l3-4 3 8 3-5h10" />
-                </svg>
-                <h3>Tension et cœur</h3>
-                <p>Diurétiques, bêtabloquants, IEC, sartans, inhibiteurs calciques.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de la tension et du cœur">
-                <a class="carte" href="medicaments/le-tri.html" data-jeu="le-tri">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M137 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/table-de-mixage.html" data-jeu="table-de-mixage">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
-                    <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
-                    <g class="trait">
-                      <path d="M16 34h58v64H16ZM16 80h58" />
-                      <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
-                      <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
-                    </g>
-                    <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
-                  </svg>
-                  <strong>La table de mixage</strong>
-                  <span>Règle ce que chaque médicament fait bouger dans le corps, avant le drop.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html" data-jeu="ordonnance">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, quatre lignes : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="sang" style="--subject-hue: 5">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M16 3c-3 6-10 12-10 17a10 10 0 0 0 20 0c0-5-7-11-10-17Zm-5 17a5 5 0 0 0 5 5" />
-                </svg>
-                <h3>Sang</h3>
-                <p>Antiagrégants, héparines, AVK, anticoagulants oraux directs, fibrinolytiques.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments du sang">
-                <a class="carte" href="medicaments/le-tri.html?famille=sang" data-jeu="le-tri-sang">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M137 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/la-cascade.html" data-jeu="la-cascade">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 10h240M0 48h240M34 48v14M88 48v14M206 48v36M62 97h12M118 97h12M174 97h12" />
-                    <path class="porte" d="M14 62h40v22H14ZM68 62h40v22H68ZM14 86h48v22H14ZM74 86h44v22H74ZM130 86h44v22h-44ZM186 86h40v22h-40Z" />
-                    <g class="trait">
-                      <path d="M20 26a8 6 0 1 0 16 0 8 6 0 1 0-16 0M58 36a8 6 0 1 0 16 0 8 6 0 1 0-16 0M176 22a8 6 0 1 0 16 0 8 6 0 1 0-16 0M208 36a8 6 0 1 0 16 0 8 6 0 1 0-16 0" />
-                      <path d="M98 42a8 6 0 1 0 16 0 8 6 0 1 0-16 0M114 40a8 6 0 1 0 16 0 8 6 0 1 0-16 0M130 42a8 6 0 1 0 16 0 8 6 0 1 0-16 0M106 30a8 6 0 1 0 16 0 8 6 0 1 0-16 0M123 28a8 6 0 1 0 16 0 8 6 0 1 0-16 0" />
-                    </g>
-                    <path class="lueur" d="M89 86v-5a7 7 0 0 1 14 0v5M86 86h20v13H86Z" />
-                  </svg>
-                  <strong>La cascade</strong>
-                  <span>Un caillot grossit : pose le verrou là où le médicament agit, puis trouve l’antidote.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=sang" data-jeu="ordonnance-sang">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, quatre lignes : barre ce qui est dangereux pour lui, puis suis son traitement, antidotes compris.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="douleur" style="--subject-hue: 65">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="m6 4 9 8q6-1 5 4-1 3-4 4-5 1-4-5L4 6m24 22-9-8m1-6 8 8" />
-                </svg>
-                <h3>Douleur et inflammation</h3>
-                <p>AINS, corticoïdes, paracétamol et néfopam, opioïdes.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de la douleur">
-                <a class="carte" href="medicaments/le-tri.html?famille=douleur" data-jeu="le-tri-douleur">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/table-de-mixage.html?famille=douleur" data-jeu="table-de-mixage-douleur">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M150 6a24 24 0 0 1 14 43q14 4 22 26l4 13q-7 6-12-1l-8-18v43h-12V94h-16v18h-12V69l-8 18q-5 7-12 1l4-13q8-22 22-26A24 24 0 0 1 150 6Z" />
-                    <g class="trait">
-                      <path d="M16 34h58v64H16ZM16 80h58" />
-                      <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
-                    </g>
-                    <path class="lueur" d="M143 22a7 7 0 1 0 14 0 7 7 0 1 0-14 0M152 74a7 7 0 1 0 14 0 7 7 0 1 0-14 0M136 60a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
-                  </svg>
-                  <strong>La table de mixage</strong>
-                  <span>Touche le corps là où chaque médicament peut faire du mal, avant le drop.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/la-balance.html" data-jeu="la-balance">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 100h240M30 100 6 120m54-20-14 20m44-20-6 20m66-20 6 20m24-20 14 20m16-20 24 20" />
-                    <path class="porte" d="M117 20h6l3 80h-12ZM98 104h44M40 82h56M144 82h56" />
-                    <g class="trait">
-                      <path d="M68 24h104M68 24 40 82q28 14 56 0L68 24M172 24l-28 58q28 14 56 0l-28-58" />
-                      <path d="M52 50h32v32H52ZM52 70h32" />
-                    </g>
-                    <path class="lueur" d="M154 74h12v7h-12ZM170 74h12v7h-12ZM162 64h12v7h-12Z" />
-                  </svg>
-                  <strong>La balance</strong>
-                  <span>Combien de morphine, ou de prednisone, pour le même effet ? Équilibre les plateaux.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=douleur" data-jeu="ordonnance-douleur">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="metabolisme" style="--subject-hue: 112">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M16 15C9 4 4 6 5 13c1 8 7 9 11 4 4 5 10 4 11-4 1-7-4-9-11 2Z" />
-                </svg>
-                <h3>Métabolisme</h3>
-                <p>Hypolipémiants, antidiabétiques, insulines.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments du métabolisme">
-                <a class="carte" href="medicaments/le-tri.html?famille=metabolisme" data-jeu="le-tri-metabolisme">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/table-de-mixage.html?famille=metabolisme" data-jeu="table-de-mixage-metabolisme">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
-                    <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
-                    <g class="trait">
-                      <path d="M16 34h58v64H16ZM16 80h58" />
-                      <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
-                      <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
-                    </g>
-                    <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
-                  </svg>
-                  <strong>La table de mixage</strong>
-                  <span>Règle LDL, triglycérides, glycémie et poids, puis touche le corps là où le médicament peut faire du mal.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/les-courbes.html" data-jeu="les-courbes">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M24 12h192v86H24ZM56 12v86M88 12v86M120 12v86M152 12v86M184 12v86" />
-                    <g class="trait">
-                      <path d="M24 98h12C48 98 50 28 64 28s18 70 36 70" />
-                      <path d="M24 98c14 0 16-34 34-34h158" />
-                    </g>
-                    <path class="lueur" d="M132 20v78" />
-                  </svg>
-                  <strong>Les courbes</strong>
-                  <span>Trace l’action de chaque insuline, puis trouve laquelle changer quand la glycémie sort de la zone.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=metabolisme" data-jeu="ordonnance-metabolisme">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="psy" style="--subject-hue: 275">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M11 28v-5H6v-5l-3-2 4-6c1-5 6-8 12-7 7 1 10 6 10 12 0 5-3 7-4 13M12 12q3-5 6 0t6 0" />
-                </svg>
-                <h3>Psychiatrie</h3>
-                <p>Antidépresseurs, antipsychotiques, lithium, anxiolytiques, hypnotiques.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de la psychiatrie">
-                <a class="carte" href="medicaments/le-tri.html?famille=psy" data-jeu="le-tri-psy">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe exacte, en deux parties.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/la-synapse.html?famille=psy" data-jeu="la-synapse-psy">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M76 120V96q0-10 10-10h68q10 0 10 10v24M96 82v8m6-8v8m15-8v8m6-8v8m15-8v8m6-8v8" />
-                    <g class="trait">
-                      <path d="M112 0v14c0 12-28 10-28 28 0 12 10 16 20 16h32c10 0 20-4 20-16 0-18-28-16-28-28V0" />
-                      <path d="M96 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0M114 48a6 6 0 1 0 12 0 6 6 0 1 0-12 0M132 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
-                    </g>
-                    <path class="lueur" d="M106 66v.1M120 70v.1M134 65v.1M113 77v.1M128 78v.1M190 46v-6a8 8 0 0 1 16 0v6M186 46h24v17h-24ZM30 56h22M41 45v22" />
-                  </svg>
-                  <strong>La synapse</strong>
-                  <span>Le message passe mal entre deux neurones : touche l’endroit où le médicament agit.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/table-de-mixage.html?famille=psy" data-jeu="table-de-mixage-psy">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
-                    <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
-                    <g class="trait">
-                      <path d="M16 34h58v64H16ZM16 80h58" />
-                      <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
-                      <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
-                    </g>
-                    <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
-                  </svg>
-                  <strong>La table de mixage</strong>
-                  <span>Règle vigilance, poids, QT et sodium, puis touche le corps là où le médicament peut faire du mal.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/le-calendrier.html" data-jeu="le-calendrier-psy">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M78 48h42v26H78ZM128 48h42v26h-42ZM178 48h42v26h-42ZM78 82h42v26H78ZM128 82h42v26h-42ZM178 82h42v26h-42Z" />
-                    <g class="trait">
-                      <path d="M14 34h50v64H14ZM14 80h50M30 50l9-5 9 5v11l-9 5-9-5Z" />
-                      <path d="M86 14h126a9 9 0 0 1 0 18H86a9 9 0 0 1 0-18M92 14v18m10-18v18m10-18v18m10-18v18" />
-                      <path d="M86 58h26M86 65h26M136 61h12M186 61h26M86 95h26M136 92h26M136 99h26" />
-                    </g>
-                    <path class="lueur" d="M132 8v30M190 95h18m-5-4 5 4-5 4" />
-                  </svg>
-                  <strong>Le calendrier</strong>
-                  <span>Une boucle tourne : trouve quand le médicament agit, quand il s’arrête et quand le contrôler.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=psy" data-jeu="ordonnance-psy">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="addictions" style="--subject-hue: 275">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M6 4h6v6c0 2 4 4 4 8v10H2V18c0-4 4-6 4-8ZM2 20h14M21 23h9v5h-9ZM27 23v5M24 18q-3-2.500 0-5t0-5" />
-                </svg>
-                <h3>Drogues et addictions</h3>
-                <p>Opioïdes, cocaïne, cannabis, alcool, tabac, et leurs traitements.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les drogues et les addictions">
-                <a class="carte" href="medicaments/le-tri.html?famille=addictions" data-jeu="le-tri-addictions">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Du produit à sa famille exacte, puis des signes au produit, puis des traitements à leur rôle.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/la-synapse.html?famille=addictions" data-jeu="la-synapse-addictions">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M76 120V96q0-10 10-10h68q10 0 10 10v24M96 82v8m6-8v8m15-8v8m6-8v8m15-8v8m6-8v8" />
-                    <g class="trait">
-                      <path d="M112 0v14c0 12-28 10-28 28 0 12 10 16 20 16h32c10 0 20-4 20-16 0-18-28-16-28-28V0" />
-                      <path d="M96 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0M114 48a6 6 0 1 0 12 0 6 6 0 1 0-12 0M132 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
-                    </g>
-                    <path class="lueur" d="M106 66v.1M120 70v.1M134 65v.1M113 77v.1M128 78v.1M190 46v-6a8 8 0 0 1 16 0v6M186 46h24v17h-24ZM30 56h22M41 45v22" />
-                  </svg>
-                  <strong>La synapse</strong>
-                  <span>Un produit arrive entre deux neurones : touche l’endroit où il agit, puis celui de son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/table-de-mixage.html?famille=addictions" data-jeu="table-de-mixage-addictions">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
-                    <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
-                    <g class="trait">
-                      <path d="M16 34h58v64H16ZM16 80h58" />
-                      <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
-                      <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
-                    </g>
-                    <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
-                  </svg>
-                  <strong>La table de mixage</strong>
-                  <span>Règle pupilles, pouls, température et respiration, pendant l’effet puis le manque. Puis touche les dégâts.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=addictions" data-jeu="ordonnance-addictions">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Méthadone, sevrage, grossesse : barre ce qui est dangereux, puis suis le traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="neuro" style="--subject-hue: 255">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M16 6c-4-4-9-1-9 3-5 1-5 8-1 10-1 5 6 8 10 5 4 3 11 0 10-5 4-2 4-9-1-10 0-4-5-7-9-3v18M10 10l3 4-3 3m12-7-3 4 3 3" />
-                </svg>
-                <h3>Neurologie</h3>
-                <p>Épilepsie, Parkinson, migraine, sclérose en plaques, mémoire, muscle.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de la neurologie">
-                <a class="carte" href="medicaments/le-tri.html?famille=neuro" data-jeu="le-tri-neuro">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe exacte, en trois parties.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/la-synapse.html" data-jeu="la-synapse-neuro">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M76 120V96q0-10 10-10h68q10 0 10 10v24M96 82v8m6-8v8m15-8v8m6-8v8m15-8v8m6-8v8" />
-                    <g class="trait">
-                      <path d="M112 0v14c0 12-28 10-28 28 0 12 10 16 20 16h32c10 0 20-4 20-16 0-18-28-16-28-28V0" />
-                      <path d="M96 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0M114 48a6 6 0 1 0 12 0 6 6 0 1 0-12 0M132 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
-                    </g>
-                    <path class="lueur" d="M106 66v.1M120 70v.1M134 65v.1M113 77v.1M128 78v.1M190 46v-6a8 8 0 0 1 16 0v6M186 46h24v17h-24ZM30 56h22M41 45v22" />
-                  </svg>
-                  <strong>La synapse</strong>
-                  <span>Un neurone s’emballe ou se tait : touche l’endroit où le médicament agit.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=neuro" data-jeu="ordonnance-neuro">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="antibiotiques" style="--subject-hue: 48">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M9 7h9a6 6 0 0 1 0 12H9A6 6 0 0 1 9 7ZM9 13h.1M14 11.500h.1M18 14.500h.1M23 9l5-3M24 14h5M22 18l4 4M4 18l-2 4M12 19v5q0 3 3 5" />
-                </svg>
-                <h3>Antibiotiques</h3>
-                <p>Bêtalactamines, macrolides, fluoroquinolones, aminosides, antituberculeux.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les antibiotiques">
-                <a class="carte" href="medicaments/le-tri.html?famille=antibiotiques" data-jeu="le-tri-antibiotiques">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve ce qu’elle attaque, puis sa classe exacte, en trois parties.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/le-spectre.html" data-jeu="le-spectre-antibiotiques">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M64 56a50 50 0 1 0 100 0 50 50 0 1 0-100 0M71 56a43 43 0 1 0 86 0 43 43 0 1 0-86 0" />
-                    <g class="trait">
-                      <path d="m80 40 8-5M78 62l9 3M88 82l8-5M136 26l8 5M144 46l8-3M146 68l-8 5M124 92l6-7M104 20l3 8" />
-                      <path d="M12 40h34M12 52h26M12 64h38M12 76h20M192 34h36M192 46h28M192 58h36M192 70h22" />
-                    </g>
-                    <path class="lueur" d="M94 56a22 22 0 1 0 44 0 22 22 0 1 0-44 0M109 56a7 7 0 1 0 14 0 7 7 0 1 0-14 0" />
-                  </svg>
-                  <strong>Le spectre</strong>
-                  <span>Un antibiotique tombe dans la culture : touche les bactéries qu’il tue.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/le-calendrier.html?famille=antibiotiques" data-jeu="le-calendrier-antibiotiques">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M78 48h42v26H78ZM128 48h42v26h-42ZM178 48h42v26h-42ZM78 82h42v26H78ZM128 82h42v26h-42ZM178 82h42v26h-42Z" />
-                    <g class="trait">
-                      <path d="M14 34h50v64H14ZM14 80h50M30 50l9-5 9 5v11l-9 5-9-5Z" />
-                      <path d="M86 14h126a9 9 0 0 1 0 18H86a9 9 0 0 1 0-18M92 14v18m10-18v18m10-18v18m10-18v18" />
-                      <path d="M86 58h26M86 65h26M136 61h12M186 61h26M86 95h26M136 92h26M136 99h26" />
-                    </g>
-                    <path class="lueur" d="M132 8v30M190 95h18m-5-4 5 4-5 4" />
-                  </svg>
-                  <strong>Le calendrier</strong>
-                  <span>Une infection, son antibiotique : trouve combien de jours il faut le prendre.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=antibiotiques" data-jeu="ordonnance-antibiotiques">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="virus" style="--subject-hue: 48">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M12 9a5.5 5.5 0 1 0 0 11 5.5 5.5 0 1 0 0-11M12 9V5M12 24v-4M6.500 14.500h-4M21.500 14.500h-4M8 10.500 5 8M16 10.500 19 8M8 18.500 5 21M16 18.500l2 2M20 29q0-4 4-4.500t4-4-3-4 0-4 4-2.500" />
-                </svg>
-                <h3>Virus, champignons et parasites</h3>
-                <p>Herpès, grippe, hépatites, VIH, antifongiques, paludisme, vers, gale.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les virus, les champignons et les parasites">
-                <a class="carte" href="medicaments/le-tri.html?famille=virus" data-jeu="le-tri-virus">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <rect x="92" y="22" width="56" height="24" rx="12" />
-                      <path d="M120 22v24" />
-                    </g>
-                    <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve ce qu’elle attaque, puis sa classe exacte, en quatre parties.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/l-invasion.html" data-jeu="l-invasion-virus">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M62 60a58 48 0 1 0 116 0 58 48 0 1 0-116 0M68 60a52 42 0 1 0 104 0 52 42 0 1 0-104 0" />
-                    <path class="porte" d="M112 74a18 15 0 1 0 36 0 18 15 0 1 0-36 0" />
-                    <g class="trait">
-                      <path d="M22 26a9 9 0 1 0 18 0 9 9 0 1 0-18 0M31 17v-6M31 41v-6M22 26h-6M46 26h-6M24.500 19.500l-4-4M37.500 19.500l4-4M24.500 32.500l-4 4M37.500 32.500l4 4" />
-                      <path d="M196 30a7 7 0 1 0 14 0 7 7 0 1 0-14 0M203 23v-5M203 42v-5M196 30h-5M215 30h-5M206 84a7 7 0 1 0 14 0 7 7 0 1 0-14 0M213 77v-5M213 96v-5M206 84h-5M225 84h-5" />
-                      <path d="M118 71q6-5 12 0t12 0M118 78q6-5 12 0t12 0" />
-                    </g>
-                    <path class="lueur" d="M48 34 82 50q10 5 16 12M96 58h16v14H96ZM99 58v-5a5 5 0 0 1 10 0v5" />
-                  </svg>
-                  <strong>L’invasion</strong>
-                  <span>Un médicament arrive : ferme l’étape qu’il bloque avant que le microbe se multiplie.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=virus" data-jeu="ordonnance-virus">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 48l70-4M118 88l62-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="immuno" style="--subject-hue: 65">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M14 29V16L4.500 6.500M18 29V16l9.500-9.500M2 11l8.500 8.500M30 11l-8.500 8.500M14 23h4" />
-                </svg>
-                <h3>Immunité</h3>
-                <p>Immunosuppresseurs, anticorps contre les cytokines et les lymphocytes, inhibiteurs de JAK.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de l’immunité">
-                <a class="carte" href="medicaments/le-tri.html?famille=immuno" data-jeu="le-tri-immuno">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <path d="M117 50V32l-14-14M123 50V32l14-14M98 24l13 13M142 24l-13 13M117 42h6" />
-                    </g>
-                    <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule ou un anticorps tombe : trouve ce qu’il bloque, puis sa classe exacte, en trois parties.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/table-de-mixage.html?famille=immuno" data-jeu="table-de-mixage-immuno">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
-                    <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
-                    <g class="trait">
-                      <path d="M16 34h58v64H16ZM16 80h58" />
-                      <path d="M43 74V60L33 50M47 74V60l10-10M29 54l9 9M61 54l-9 9" />
-                      <path d="M101 80h16M135 36h16M169 40h16M203 34h16" />
-                    </g>
-                    <path class="lueur" d="M109 74V59m34-17v17m34-13v13m34-19v19" />
-                  </svg>
-                  <strong>La table de mixage</strong>
-                  <span>Règle neutrophiles, créatinine, transaminases et cholestérol, puis touche le corps là où le médicament peut faire du mal.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=immuno" data-jeu="ordonnance-immuno">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M34 52 50 68M40 47l15 15M48 74a7 7 0 1 0 12-7M55 77l10 13M61 71l10 13" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 28l56-4M118 68l48-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="os" style="--subject-hue: 65">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M9 11.500a4 4 0 1 1 1.500-6.500 4 4 0 1 1 6 3.500l7.500 11.500a4 4 0 1 1-1.500 7 4 4 0 1 1-6-3.500ZM26 5l2-2M27.500 9.500H30M22 3.500V1.500" />
-                </svg>
-                <h3>Os et goutte</h3>
-                <p>Bisphosphonates, dénosumab, vitamine D et calcium ; colchicine, allopurinol et leurs voisins.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur les médicaments de l’os et de la goutte">
-                <a class="carte" href="medicaments/le-tri.html?famille=os" data-jeu="le-tri-os">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <path d="M112 24a5 5 0 1 1 8-6 5 5 0 1 1 8 6v18a5 5 0 1 1-8 6 5 5 0 1 1-8-6Z" />
-                    </g>
-                    <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve ce qu’elle fait à l’os ou à l’acide urique, puis sa classe exacte, en deux parties.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=os" data-jeu="ordonnance-os">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M42 46v20q0 6-5 11-4 9 4 11h26q8-1 4-8-8-4-13-13V46M62 81a5 5 0 1 0 .1 0" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 28l56-4M118 68l48-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-            <details class="matiere" name="matiere" id="gyneco" style="--subject-hue: 300">
-              <summary class="theme">
-                <svg viewBox="0 0 32 32" aria-hidden="true">
-                  <path d="M4 6q-2 7 6 8h3m15-8q2 7-6 8h-3M11 11q5-3 10 0 2 7-3 10v7h-4v-7q-5-3-3-10Z" />
-                </svg>
-                <h3>Contraception et grossesse</h3>
-                <p>Pilules, stérilets, urgence et IVG ; grossesse et accouchement ; ménopause, règles et fertilité.</p>
-                <span class="joues"></span>
-              </summary>
-              <nav class="cartes" aria-label="Mini-jeux sur la contraception et la grossesse">
-                <a class="carte" href="medicaments/le-tri.html?famille=gyneco" data-jeu="le-tri-gyneco">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
-                    <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
-                    <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
-                    <g class="trait">
-                      <path d="M104 14h32v32h-32ZM112 22h.1M120 22h.1M128 22h.1M112 30h.1M120 30h.1M128 30h.1M112 38h.1M120 38h.1M128 38h.1" />
-                    </g>
-                    <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
-                  </svg>
-                  <strong>Le tri</strong>
-                  <span>Une gélule tombe : trouve sa famille, puis sa classe exacte. Trois parties : contraception, grossesse, ménopause et fertilité.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/la-plaquette.html" data-jeu="la-plaquette-gyneco">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 100h240M14 100V62h26v38M20 62v-9h14v9M206 100V70h22v30" />
-                    <path class="porte" d="M60 14h136v92H60Z" />
-                    <g class="trait">
-                      <path d="M78 28a5.500 5.500 0 1 0 .1 0M95 28a5.500 5.500 0 1 0 .1 0M112 28a5.500 5.500 0 1 0 .1 0M129 28a5.500 5.500 0 1 0 .1 0M146 28a5.500 5.500 0 1 0 .1 0M163 28a5.500 5.500 0 1 0 .1 0M180 28a5.500 5.500 0 1 0 .1 0M78 46a5.500 5.500 0 1 0 .1 0M95 46a5.500 5.500 0 1 0 .1 0M129 46a5.500 5.500 0 1 0 .1 0M146 46a5.500 5.500 0 1 0 .1 0M180 46a5.500 5.500 0 1 0 .1 0M78 64a5.500 5.500 0 1 0 .1 0M95 64a5.500 5.500 0 1 0 .1 0M112 64a5.500 5.500 0 1 0 .1 0M129 64a5.500 5.500 0 1 0 .1 0M146 64a5.500 5.500 0 1 0 .1 0M163 64a5.500 5.500 0 1 0 .1 0M180 64a5.500 5.500 0 1 0 .1 0M78 82a5.500 5.500 0 1 0 .1 0M95 82a5.500 5.500 0 1 0 .1 0M112 82a5.500 5.500 0 1 0 .1 0M129 82a5.500 5.500 0 1 0 .1 0M146 82a5.500 5.500 0 1 0 .1 0M163 82a5.500 5.500 0 1 0 .1 0M180 82a5.500 5.500 0 1 0 .1 0" />
-                    </g>
-                    <path class="lueur" d="M112 46a5.500 5.500 0 1 0 .1 0M163 57l-5-5a3 3 0 0 1 5-4 3 3 0 0 1 5 4Z" />
-                  </svg>
-                  <strong>La plaquette</strong>
-                  <span>Une pilule oubliée, un cas tiré au sort à chaque fois : que faire ? Puis touche le bon jour, et la bonne semaine de grossesse.</span>
-                  <span class="bilan"></span>
-                </a>
-                <a class="carte" href="medicaments/ordonnance.html?famille=gyneco" data-jeu="ordonnance-gyneco">
-                  <svg viewBox="0 0 240 120" aria-hidden="true">
-                    <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
-                    <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
-                    <path class="porte" d="M112 14v78M206 14v78" />
-                    <g class="trait">
-                      <path d="M22 40h56v58H22Z" />
-                      <path d="M50 52a7 7 0 1 0 .1 0M44 90q-2-17 8-19 12-1 10 10-2 8-12 6" />
-                      <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
-                    </g>
-                    <path class="lueur" d="M118 28l56-4M118 68l48-4" />
-                  </svg>
-                  <strong>L’ordonnance</strong>
-                  <span>Une patiente, son ordonnance : barre ce qui est dangereux pour elle ou pour le bébé, puis suis son traitement.</span>
-                  <span class="bilan"></span>
-                </a>
-              </nav>
-            </details>
-          </div>
+        <section class="matiere" id="hemato" data-sous="Caillot" hidden>
+          <h2>Médicaments · Sang</h2>
+          <p>Antiagrégants, héparines, AVK, anticoagulants oraux directs, fibrinolytiques.</p>
+          <nav class="cartes" aria-label="Médicaments · Sang">
+            <a class="carte" href="medicaments/le-tri.html?famille=sang" data-jeu="le-tri-sang">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M137 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-cascade.html" data-jeu="la-cascade">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 10h240M0 48h240M34 48v14M88 48v14M206 48v36M62 97h12M118 97h12M174 97h12" />
+                <path class="porte" d="M14 62h40v22H14ZM68 62h40v22H68ZM14 86h48v22H14ZM74 86h44v22H74ZM130 86h44v22h-44ZM186 86h40v22h-40Z" />
+                <g class="trait">
+                  <path d="M20 26a8 6 0 1 0 16 0 8 6 0 1 0-16 0M58 36a8 6 0 1 0 16 0 8 6 0 1 0-16 0M176 22a8 6 0 1 0 16 0 8 6 0 1 0-16 0M208 36a8 6 0 1 0 16 0 8 6 0 1 0-16 0" />
+                  <path d="M98 42a8 6 0 1 0 16 0 8 6 0 1 0-16 0M114 40a8 6 0 1 0 16 0 8 6 0 1 0-16 0M130 42a8 6 0 1 0 16 0 8 6 0 1 0-16 0M106 30a8 6 0 1 0 16 0 8 6 0 1 0-16 0M123 28a8 6 0 1 0 16 0 8 6 0 1 0-16 0" />
+                </g>
+                <path class="lueur" d="M89 86v-5a7 7 0 0 1 14 0v5M86 86h20v13H86Z" />
+              </svg>
+              <strong>La cascade</strong>
+              <span>Un caillot grossit : pose le verrou là où le médicament agit, puis trouve l’antidote.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=sang" data-jeu="ordonnance-sang">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, quatre lignes : barre ce qui est dangereux pour lui, puis suis son traitement, antidotes compris.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="neuro" hidden>
+          <h2>Médicaments · Neurologie</h2>
+          <p>Épilepsie, Parkinson, migraine, sclérose en plaques, mémoire, muscle.</p>
+          <nav class="cartes" aria-label="Médicaments · Neurologie">
+            <a class="carte" href="medicaments/le-tri.html?famille=neuro" data-jeu="le-tri-neuro">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe exacte, en trois parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-synapse.html" data-jeu="la-synapse-neuro">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M76 120V96q0-10 10-10h68q10 0 10 10v24M96 82v8m6-8v8m15-8v8m6-8v8m15-8v8m6-8v8" />
+                <g class="trait">
+                  <path d="M112 0v14c0 12-28 10-28 28 0 12 10 16 20 16h32c10 0 20-4 20-16 0-18-28-16-28-28V0" />
+                  <path d="M96 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0M114 48a6 6 0 1 0 12 0 6 6 0 1 0-12 0M132 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
+                </g>
+                <path class="lueur" d="M106 66v.1M120 70v.1M134 65v.1M113 77v.1M128 78v.1M190 46v-6a8 8 0 0 1 16 0v6M186 46h24v17h-24ZM30 56h22M41 45v22" />
+              </svg>
+              <strong>La synapse</strong>
+              <span>Un neurone s’emballe ou se tait : touche l’endroit où le médicament agit.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=neuro" data-jeu="ordonnance-neuro">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="infectio" hidden>
+          <h2>Antibiotiques</h2>
+          <p>Bêtalactamines, macrolides, fluoroquinolones, aminosides, antituberculeux.</p>
+          <nav class="cartes" aria-label="Antibiotiques">
+            <a class="carte" href="medicaments/le-tri.html?famille=antibiotiques" data-jeu="le-tri-antibiotiques">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve ce qu’elle attaque, puis sa classe exacte, en trois parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/le-spectre.html" data-jeu="le-spectre-antibiotiques">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M64 56a50 50 0 1 0 100 0 50 50 0 1 0-100 0M71 56a43 43 0 1 0 86 0 43 43 0 1 0-86 0" />
+                <g class="trait">
+                  <path d="m80 40 8-5M78 62l9 3M88 82l8-5M136 26l8 5M144 46l8-3M146 68l-8 5M124 92l6-7M104 20l3 8" />
+                  <path d="M12 40h34M12 52h26M12 64h38M12 76h20M192 34h36M192 46h28M192 58h36M192 70h22" />
+                </g>
+                <path class="lueur" d="M94 56a22 22 0 1 0 44 0 22 22 0 1 0-44 0M109 56a7 7 0 1 0 14 0 7 7 0 1 0-14 0" />
+              </svg>
+              <strong>Le spectre</strong>
+              <span>Un antibiotique tombe dans la culture : touche les bactéries qu’il tue.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/le-calendrier.html?famille=antibiotiques" data-jeu="le-calendrier-antibiotiques">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M78 48h42v26H78ZM128 48h42v26h-42ZM178 48h42v26h-42ZM78 82h42v26H78ZM128 82h42v26h-42ZM178 82h42v26h-42Z" />
+                <g class="trait">
+                  <path d="M14 34h50v64H14ZM14 80h50M30 50l9-5 9 5v11l-9 5-9-5Z" />
+                  <path d="M86 14h126a9 9 0 0 1 0 18H86a9 9 0 0 1 0-18M92 14v18m10-18v18m10-18v18m10-18v18" />
+                  <path d="M86 58h26M86 65h26M136 61h12M186 61h26M86 95h26M136 92h26M136 99h26" />
+                </g>
+                <path class="lueur" d="M132 8v30M190 95h18m-5-4 5 4-5 4" />
+              </svg>
+              <strong>Le calendrier</strong>
+              <span>Une infection, son antibiotique : trouve combien de jours il faut le prendre.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=antibiotiques" data-jeu="ordonnance-antibiotiques">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+          <h2>Virus, champignons et parasites</h2>
+          <p>Herpès, grippe, hépatites, VIH, antifongiques, paludisme, vers, gale.</p>
+          <nav class="cartes" aria-label="Virus, champignons et parasites">
+            <a class="carte" href="medicaments/le-tri.html?famille=virus" data-jeu="le-tri-virus">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve ce qu’elle attaque, puis sa classe exacte, en quatre parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/l-invasion.html" data-jeu="l-invasion-virus">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M62 60a58 48 0 1 0 116 0 58 48 0 1 0-116 0M68 60a52 42 0 1 0 104 0 52 42 0 1 0-104 0" />
+                <path class="porte" d="M112 74a18 15 0 1 0 36 0 18 15 0 1 0-36 0" />
+                <g class="trait">
+                  <path d="M22 26a9 9 0 1 0 18 0 9 9 0 1 0-18 0M31 17v-6M31 41v-6M22 26h-6M46 26h-6M24.500 19.500l-4-4M37.500 19.500l4-4M24.500 32.500l-4 4M37.500 32.500l4 4" />
+                  <path d="M196 30a7 7 0 1 0 14 0 7 7 0 1 0-14 0M203 23v-5M203 42v-5M196 30h-5M215 30h-5M206 84a7 7 0 1 0 14 0 7 7 0 1 0-14 0M213 77v-5M213 96v-5M206 84h-5M225 84h-5" />
+                  <path d="M118 71q6-5 12 0t12 0M118 78q6-5 12 0t12 0" />
+                </g>
+                <path class="lueur" d="M48 34 82 50q10 5 16 12M96 58h16v14H96ZM99 58v-5a5 5 0 0 1 10 0v5" />
+              </svg>
+              <strong>L’invasion</strong>
+              <span>Un médicament arrive : ferme l’étape qu’il bloque avant que le microbe se multiplie.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=virus" data-jeu="ordonnance-virus">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="endo" data-sous="Métabolisme" hidden>
+          <h2>Médicaments · Métabolisme</h2>
+          <p>Hypolipémiants, antidiabétiques, insulines.</p>
+          <nav class="cartes" aria-label="Médicaments · Métabolisme">
+            <a class="carte" href="medicaments/le-tri.html?famille=metabolisme" data-jeu="le-tri-metabolisme">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/table-de-mixage.html?famille=metabolisme" data-jeu="table-de-mixage-metabolisme">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
+                <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
+                <g class="trait">
+                  <path d="M16 34h58v64H16ZM16 80h58" />
+                  <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
+                  <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
+                </g>
+                <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
+              </svg>
+              <strong>La table de mixage</strong>
+              <span>Règle LDL, triglycérides, glycémie et poids, puis touche le corps là où le médicament peut faire du mal.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/les-courbes.html" data-jeu="les-courbes">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M24 12h192v86H24ZM56 12v86M88 12v86M120 12v86M152 12v86M184 12v86" />
+                <g class="trait">
+                  <path d="M24 98h12C48 98 50 28 64 28s18 70 36 70" />
+                  <path d="M24 98c14 0 16-34 34-34h158" />
+                </g>
+                <path class="lueur" d="M132 20v78" />
+              </svg>
+              <strong>Les courbes</strong>
+              <span>Trace l’action de chaque insuline, puis trouve laquelle changer quand la glycémie sort de la zone.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=metabolisme" data-jeu="ordonnance-metabolisme">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="psy" data-sous="Et addictions" hidden>
+          <h2>Médicaments · Psychiatrie</h2>
+          <p>Antidépresseurs, antipsychotiques, lithium, anxiolytiques, hypnotiques.</p>
+          <nav class="cartes" aria-label="Médicaments · Psychiatrie">
+            <a class="carte" href="medicaments/le-tri.html?famille=psy" data-jeu="le-tri-psy">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe exacte, en deux parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-synapse.html?famille=psy" data-jeu="la-synapse-psy">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M76 120V96q0-10 10-10h68q10 0 10 10v24M96 82v8m6-8v8m15-8v8m6-8v8m15-8v8m6-8v8" />
+                <g class="trait">
+                  <path d="M112 0v14c0 12-28 10-28 28 0 12 10 16 20 16h32c10 0 20-4 20-16 0-18-28-16-28-28V0" />
+                  <path d="M96 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0M114 48a6 6 0 1 0 12 0 6 6 0 1 0-12 0M132 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
+                </g>
+                <path class="lueur" d="M106 66v.1M120 70v.1M134 65v.1M113 77v.1M128 78v.1M190 46v-6a8 8 0 0 1 16 0v6M186 46h24v17h-24ZM30 56h22M41 45v22" />
+              </svg>
+              <strong>La synapse</strong>
+              <span>Le message passe mal entre deux neurones : touche l’endroit où le médicament agit.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/table-de-mixage.html?famille=psy" data-jeu="table-de-mixage-psy">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
+                <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
+                <g class="trait">
+                  <path d="M16 34h58v64H16ZM16 80h58" />
+                  <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
+                  <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
+                </g>
+                <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
+              </svg>
+              <strong>La table de mixage</strong>
+              <span>Règle vigilance, poids, QT et sodium, puis touche le corps là où le médicament peut faire du mal.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/le-calendrier.html" data-jeu="le-calendrier-psy">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M78 48h42v26H78ZM128 48h42v26h-42ZM178 48h42v26h-42ZM78 82h42v26H78ZM128 82h42v26h-42ZM178 82h42v26h-42Z" />
+                <g class="trait">
+                  <path d="M14 34h50v64H14ZM14 80h50M30 50l9-5 9 5v11l-9 5-9-5Z" />
+                  <path d="M86 14h126a9 9 0 0 1 0 18H86a9 9 0 0 1 0-18M92 14v18m10-18v18m10-18v18m10-18v18" />
+                  <path d="M86 58h26M86 65h26M136 61h12M186 61h26M86 95h26M136 92h26M136 99h26" />
+                </g>
+                <path class="lueur" d="M132 8v30M190 95h18m-5-4 5 4-5 4" />
+              </svg>
+              <strong>Le calendrier</strong>
+              <span>Une boucle tourne : trouve quand le médicament agit, quand il s’arrête et quand le contrôler.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=psy" data-jeu="ordonnance-psy">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+          <h2>Drogues et addictions</h2>
+          <p>Opioïdes, cocaïne, cannabis, alcool, tabac, et leurs traitements.</p>
+          <nav class="cartes" aria-label="Drogues et addictions">
+            <a class="carte" href="medicaments/le-tri.html?famille=addictions" data-jeu="le-tri-addictions">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Du produit à sa famille exacte, puis des signes au produit, puis des traitements à leur rôle.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-synapse.html?famille=addictions" data-jeu="la-synapse-addictions">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M76 120V96q0-10 10-10h68q10 0 10 10v24M96 82v8m6-8v8m15-8v8m6-8v8m15-8v8m6-8v8" />
+                <g class="trait">
+                  <path d="M112 0v14c0 12-28 10-28 28 0 12 10 16 20 16h32c10 0 20-4 20-16 0-18-28-16-28-28V0" />
+                  <path d="M96 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0M114 48a6 6 0 1 0 12 0 6 6 0 1 0-12 0M132 44a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
+                </g>
+                <path class="lueur" d="M106 66v.1M120 70v.1M134 65v.1M113 77v.1M128 78v.1M190 46v-6a8 8 0 0 1 16 0v6M186 46h24v17h-24ZM30 56h22M41 45v22" />
+              </svg>
+              <strong>La synapse</strong>
+              <span>Un produit arrive entre deux neurones : touche l’endroit où il agit, puis celui de son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/table-de-mixage.html?famille=addictions" data-jeu="table-de-mixage-addictions">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
+                <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
+                <g class="trait">
+                  <path d="M16 34h58v64H16ZM16 80h58" />
+                  <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
+                  <path d="M101 34h16M135 82h16M169 59h16M203 40h16" />
+                </g>
+                <path class="lueur" d="M109 40v18m34 0v18m68-30v12" />
+              </svg>
+              <strong>La table de mixage</strong>
+              <span>Règle pupilles, pouls, température et respiration, pendant l’effet puis le manque. Puis touche les dégâts.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=addictions" data-jeu="ordonnance-addictions">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Méthadone, sevrage, grossesse : barre ce qui est dangereux, puis suis le traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="rhumato" data-sous="Douleur, immunité, os" hidden>
+          <h2>Médicaments · Douleur et inflammation</h2>
+          <p>AINS, corticoïdes, paracétamol et néfopam, opioïdes.</p>
+          <nav class="cartes" aria-label="Médicaments · Douleur et inflammation">
+            <a class="carte" href="medicaments/le-tri.html?famille=douleur" data-jeu="le-tri-douleur">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h46v24H20ZM72 84h46v24H72ZM124 84h46v24h-46ZM176 84h46v24h-46Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <rect x="92" y="22" width="56" height="24" rx="12" />
+                  <path d="M120 22v24" />
+                </g>
+                <path class="lueur" d="M120 54v12m-6-5 6 6 6-6M189 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe, en rythme.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/table-de-mixage.html?famille=douleur" data-jeu="table-de-mixage-douleur">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M150 6a24 24 0 0 1 14 43q14 4 22 26l4 13q-7 6-12-1l-8-18v43h-12V94h-16v18h-12V69l-8 18q-5 7-12 1l4-13q8-22 22-26A24 24 0 0 1 150 6Z" />
+                <g class="trait">
+                  <path d="M16 34h58v64H16ZM16 80h58" />
+                  <path d="m34 50 9-5 9 5v11l-9 5-9-5Zm18 0 9-5" />
+                </g>
+                <path class="lueur" d="M143 22a7 7 0 1 0 14 0 7 7 0 1 0-14 0M152 74a7 7 0 1 0 14 0 7 7 0 1 0-14 0M136 60a6 6 0 1 0 12 0 6 6 0 1 0-12 0" />
+              </svg>
+              <strong>La table de mixage</strong>
+              <span>Touche le corps là où chaque médicament peut faire du mal, avant le drop.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-balance.html" data-jeu="la-balance">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 100h240M30 100 6 120m54-20-14 20m44-20-6 20m66-20 6 20m24-20 14 20m16-20 24 20" />
+                <path class="porte" d="M117 20h6l3 80h-12ZM98 104h44M40 82h56M144 82h56" />
+                <g class="trait">
+                  <path d="M68 24h104M68 24 40 82q28 14 56 0L68 24M172 24l-28 58q28 14 56 0l-28-58" />
+                  <path d="M52 50h32v32H52ZM52 70h32" />
+                </g>
+                <path class="lueur" d="M154 74h12v7h-12ZM170 74h12v7h-12ZM162 64h12v7h-12Z" />
+              </svg>
+              <strong>La balance</strong>
+              <span>Combien de morphine, ou de prednisone, pour le même effet ? Équilibre les plateaux.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=douleur" data-jeu="ordonnance-douleur">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 48v18m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 48l70-4M118 88l62-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+          <h2>Médicaments · Immunité</h2>
+          <p>Immunosuppresseurs, anticorps contre les cytokines et les lymphocytes, inhibiteurs de JAK.</p>
+          <nav class="cartes" aria-label="Médicaments · Immunité">
+            <a class="carte" href="medicaments/le-tri.html?famille=immuno" data-jeu="le-tri-immuno">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <path d="M117 50V32l-14-14M123 50V32l14-14M98 24l13 13M142 24l-13 13M117 42h6" />
+                </g>
+                <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule ou un anticorps tombe : trouve ce qu’il bloque, puis sa classe exacte, en trois parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/table-de-mixage.html?famille=immuno" data-jeu="table-de-mixage-immuno">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M96 14h26v90H96ZM130 14h26v90h-26ZM164 14h26v90h-26ZM198 14h26v90h-26Z" />
+                <path class="porte" d="M109 24v70M143 24v70M177 24v70M211 24v70" />
+                <g class="trait">
+                  <path d="M16 34h58v64H16ZM16 80h58" />
+                  <path d="M43 74V60L33 50M47 74V60l10-10M29 54l9 9M61 54l-9 9" />
+                  <path d="M101 80h16M135 36h16M169 40h16M203 34h16" />
+                </g>
+                <path class="lueur" d="M109 74V59m34-17v17m34-13v13m34-19v19" />
+              </svg>
+              <strong>La table de mixage</strong>
+              <span>Règle neutrophiles, créatinine, transaminases et cholestérol, puis touche le corps là où le médicament peut faire du mal.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=immuno" data-jeu="ordonnance-immuno">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M34 52 50 68M40 47l15 15M48 74a7 7 0 1 0 12-7M55 77l10 13M61 71l10 13" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 28l56-4M118 68l48-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+          <h2>Médicaments · Os et goutte</h2>
+          <p>Bisphosphonates, dénosumab, vitamine D et calcium ; colchicine, allopurinol et leurs voisins.</p>
+          <nav class="cartes" aria-label="Médicaments · Os et goutte">
+            <a class="carte" href="medicaments/le-tri.html?famille=os" data-jeu="le-tri-os">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <path d="M112 24a5 5 0 1 1 8-6 5 5 0 1 1 8 6v18a5 5 0 1 1-8 6 5 5 0 1 1-8-6Z" />
+                </g>
+                <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve ce qu’elle fait à l’os ou à l’acide urique, puis sa classe exacte, en deux parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=os" data-jeu="ordonnance-os">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M42 46v20q0 6-5 11-4 9 4 11h26q8-1 4-8-8-4-13-13V46M62 81a5 5 0 1 0 .1 0" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 28l56-4M118 68l48-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="gyn" data-sous="Et contraception" hidden>
+          <h2>Médicaments · Contraception et grossesse</h2>
+          <p>Pilules, stérilets, urgence et IVG ; grossesse et accouchement ; ménopause, règles et fertilité.</p>
+          <nav class="cartes" aria-label="Médicaments · Contraception et grossesse">
+            <a class="carte" href="medicaments/le-tri.html?famille=gyneco" data-jeu="le-tri-gyneco">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <path d="M104 14h32v32h-32ZM112 22h.1M120 22h.1M128 22h.1M112 30h.1M120 30h.1M128 30h.1M112 38h.1M120 38h.1M128 38h.1" />
+                </g>
+                <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une gélule tombe : trouve sa famille, puis sa classe exacte. Trois parties : contraception, grossesse, ménopause et fertilité.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-plaquette.html" data-jeu="la-plaquette-gyneco">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 100h240M14 100V62h26v38M20 62v-9h14v9M206 100V70h22v30" />
+                <path class="porte" d="M60 14h136v92H60Z" />
+                <g class="trait">
+                  <path d="M78 28a5.500 5.500 0 1 0 .1 0M95 28a5.500 5.500 0 1 0 .1 0M112 28a5.500 5.500 0 1 0 .1 0M129 28a5.500 5.500 0 1 0 .1 0M146 28a5.500 5.500 0 1 0 .1 0M163 28a5.500 5.500 0 1 0 .1 0M180 28a5.500 5.500 0 1 0 .1 0M78 46a5.500 5.500 0 1 0 .1 0M95 46a5.500 5.500 0 1 0 .1 0M129 46a5.500 5.500 0 1 0 .1 0M146 46a5.500 5.500 0 1 0 .1 0M180 46a5.500 5.500 0 1 0 .1 0M78 64a5.500 5.500 0 1 0 .1 0M95 64a5.500 5.500 0 1 0 .1 0M112 64a5.500 5.500 0 1 0 .1 0M129 64a5.500 5.500 0 1 0 .1 0M146 64a5.500 5.500 0 1 0 .1 0M163 64a5.500 5.500 0 1 0 .1 0M180 64a5.500 5.500 0 1 0 .1 0M78 82a5.500 5.500 0 1 0 .1 0M95 82a5.500 5.500 0 1 0 .1 0M112 82a5.500 5.500 0 1 0 .1 0M129 82a5.500 5.500 0 1 0 .1 0M146 82a5.500 5.500 0 1 0 .1 0M163 82a5.500 5.500 0 1 0 .1 0M180 82a5.500 5.500 0 1 0 .1 0" />
+                </g>
+                <path class="lueur" d="M112 46a5.500 5.500 0 1 0 .1 0M163 57l-5-5a3 3 0 0 1 5-4 3 3 0 0 1 5 4Z" />
+              </svg>
+              <strong>La plaquette</strong>
+              <span>Une pilule oubliée, un cas tiré au sort à chaque fois : que faire ? Puis touche le bon jour, et la bonne semaine de grossesse.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=gyneco" data-jeu="ordonnance-gyneco">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M50 52a7 7 0 1 0 .1 0M44 90q-2-17 8-19 12-1 10 10-2 8-12 6" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 28l56-4M118 68l48-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Une patiente, son ordonnance : barre ce qui est dangereux pour elle ou pour le bébé, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
         </section>
       </section>
     </main>
-    <script src="bilans.js?v=20261229c" defer></script>
-    <script src="../src/retours.js?v=20261229c" defer></script>
-    <script src="accueil.js?v=20261229c" defer></script>
+    <script src="../data/pictogrammes.js?v=20261229d" defer></script>
+    <script src="../data/themes.js?v=20261229d" defer></script>
+    <script src="../src/retours.js?v=20261229d" defer></script>
+    <script src="bilans.js?v=20261229d" defer></script>
+    <script src="navigation.js?v=20261229d" defer></script>
+    <script src="accueil.js?v=20261229d" defer></script>
   </body>
 </html>

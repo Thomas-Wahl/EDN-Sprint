@@ -456,6 +456,12 @@ td {
   color: var(--accent);
 }
 
+/* La démo se lance de l’écran de départ et se quitte pendant qu’elle tourne. */
+.arena:has(#launch[hidden]) #demo,
+#stopDemo:disabled {
+  display: none;
+}
+
 #demo[aria-pressed="true"] {
   border-color: var(--accent);
   color: var(--accent);
@@ -648,6 +654,11 @@ main > header {
   flex-wrap: wrap;
   align-items: baseline;
   column-gap: 0.65rem;
+}
+
+.game-header h1 a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .game-header h1 {
@@ -3355,15 +3366,34 @@ button:disabled {
 }
 
 .launch-links {
-  display: flex;
-  gap: 6px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+  padding-inline: 8px;
+}
+
+.launch-links svg {
+  flex: none;
+  width: 32px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.launch-links span {
+  display: grid;
+  line-height: 1.25;
 }
 
 .launch-links a {
-  display: inline-grid;
-  place-items: center;
-  padding: 8px 12px;
-  border: 1px solid #62718f;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px 7px 10px;
+  border: 1px solid var(--accent);
   border-radius: 9px;
   background: #28344f;
   color: inherit;

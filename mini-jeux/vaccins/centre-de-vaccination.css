@@ -387,7 +387,6 @@ h2 {
   }
 }
 @media (max-height: 700px) {
-  .game-header,
   #dit {
     display: none;
   }
@@ -505,22 +504,9 @@ h2 {
   main {
     padding: 4px 0;
   }
-  .game-header {
-    display: none;
-  }
   .arena {
     margin-top: 0;
     padding: 6px 10px;
-  }
-  #type {
-    display: none;
-  }
-  .outils {
-    min-height: 0;
-    position: absolute;
-    right: 18px;
-    top: 20px;
-    z-index: 4;
   }
   .icon-control {
     width: 34px;

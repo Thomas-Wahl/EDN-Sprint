@@ -4,15 +4,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>EDN Sprint</title>
-    <link rel="stylesheet" href="style.css?v=20261229c" />
-    <link rel="stylesheet" href="src/pause.css?v=20261229c" />
-    <link rel="stylesheet" href="src/retours.css?v=20261229c" />
+    <link rel="stylesheet" href="style.css?v=20261229d" />
+    <link rel="stylesheet" href="src/pause.css?v=20261229d" />
+    <link rel="stylesheet" href="src/retours.css?v=20261229d" />
   </head>
   <body>
     <main>
       <header class="game-header">
-        <h1>EDN Sprint</h1>
-        <small>Cas cliniques · Lecture critique</small>
+        <h1><a id="marque" href="index.html">EDN Sprint</a></h1>
+        <small>Réviser en jouant</small>
         <span id="playerBadge" class="player-badge"></span>
       </header>
       <section class="panel arena" id="arena" aria-label="Question">
@@ -222,7 +222,7 @@
               <path class="cockpit" d="M 38 19 H 51 L 63 23 L 53 26 H 35 Z" />
             </svg>
           </div>
-          <script src="src/decors.js?v=20261229c"></script>
+          <script src="src/decors.js?v=20261229d"></script>
           <div id="subjectBadge" hidden>
             <span id="signature" aria-hidden="true"></span><span id="subjectName"></span>
           </div>
@@ -244,8 +244,18 @@
             <strong>En piste</strong>
             <small class="launch-hint">F pour jouer en plein écran</small>
             <div class="launch-links">
-              <a href="mini-jeux/index.html">Mini-jeux</a>
-              <button id="demo" type="button" aria-pressed="false">Lancer la démo</button>
+              <a href="mini-jeux/cours.html">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M4 12l12-6 12 6-12 6Zm4 2v7q8 6 16 0v-7m4-2v9" />
+                </svg>
+                <span><strong>Cours</strong><small>Comprendre une idée</small></span>
+              </a>
+              <a href="mini-jeux/index.html">
+                <svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path d="M10 9h12q7 0 8 9 1 8-4 8-3 0-5-5H11q-2 5-5 5-5 0-4-8 1-9 8-9Zm0 4v6m-3-3h6m8-2h.2m3 4h.2" />
+                </svg>
+                <span><strong>Mini-jeux</strong><small>S’entraîner par matière</small></span>
+              </a>
             </div>
           </div>
         </div>
@@ -292,7 +302,8 @@
         <div class="row">
           <small id="nextHint">Démarre une partie ou lance la démo.</small>
           <div class="controls">
-            <button id="stopDemo" type="button" disabled>Quitter la démo</button
+            <button id="demo" type="button" aria-pressed="false">Lancer la démo</button
+            ><button id="stopDemo" type="button" disabled>Quitter la démo</button
             ><button id="next" class="primary" disabled>Question suivante</button>
           </div>
         </div>
@@ -331,36 +342,36 @@
       Le navigateur refuse d’enregistrer tes réponses.
       <button id="saveAlertExport" type="button">Exporter ma progression</button>
     </div>
-    <script src="data/offline-data.js?v=20261229c" defer></script>
-    <script src="data/offline-data-2.js?v=20261229c" defer></script>
-    <script src="data/offline-data-3.js?v=20261229c" defer></script>
-    <script src="data/offline-programme.js?v=20261229c" defer></script>
-    <script src="data/themes.js?v=20261229c" defer></script>
-    <script src="data/pictogrammes.js?v=20261229c" defer></script>
-    <script src="data/banques-musicales.js?v=20261229c" defer></script>
-    <script src="data/obstacles.js?v=20261229c" defer></script>
-    <script src="src/questions.js?v=20261229c" defer></script>
-    <script src="src/visuels.js?v=20261229c" defer></script>
-    <script src="src/musique.js?v=20261229c" defer></script>
-    <script src="src/reponses.js?v=20261229c" defer></script>
-    <script src="src/pause.js?v=20261229c" defer></script>
-    <script src="src/sauvegarde.js?v=20261229c" defer></script>
-    <script src="src/progression.js?v=20261229c" defer></script>
-    <script src="src/dashboard.js?v=20261229c" defer></script>
-    <script src="src/selection.js?v=20261229c" defer></script>
-    <script src="data/notions.js?v=20261229c" defer></script>
-    <script src="src/chiffres.js?v=20261229c" defer></script>
-    <script src="src/formes.js?v=20261229c" defer></script>
-    <script src="src/cours.js?v=20261229c" defer></script>
-    <script src="src/retours.js?v=20261229c" defer></script>
-    <script src="src/signalements.js?v=20261229c" defer></script>
-    <script src="src/confusions.js?v=20261229c" defer></script>
-    <script src="src/envers.js?v=20261229c" defer></script>
-    <script src="data/etsi.js?v=20261229c" defer></script>
-    <script src="src/etsi.js?v=20261229c" defer></script>
-    <script src="src/piste.js?v=20261229c" defer></script>
-    <script src="src/propulsion.js?v=20261229c" defer></script>
-    <script src="src/secrets.js?v=20261229c" defer></script>
-    <script src="src/game.js?v=20261229c" defer></script>
+    <script src="data/offline-data.js?v=20261229d" defer></script>
+    <script src="data/offline-data-2.js?v=20261229d" defer></script>
+    <script src="data/offline-data-3.js?v=20261229d" defer></script>
+    <script src="data/offline-programme.js?v=20261229d" defer></script>
+    <script src="data/themes.js?v=20261229d" defer></script>
+    <script src="data/pictogrammes.js?v=20261229d" defer></script>
+    <script src="data/banques-musicales.js?v=20261229d" defer></script>
+    <script src="data/obstacles.js?v=20261229d" defer></script>
+    <script src="src/questions.js?v=20261229d" defer></script>
+    <script src="src/visuels.js?v=20261229d" defer></script>
+    <script src="src/musique.js?v=20261229d" defer></script>
+    <script src="src/reponses.js?v=20261229d" defer></script>
+    <script src="src/pause.js?v=20261229d" defer></script>
+    <script src="src/sauvegarde.js?v=20261229d" defer></script>
+    <script src="src/progression.js?v=20261229d" defer></script>
+    <script src="src/dashboard.js?v=20261229d" defer></script>
+    <script src="src/selection.js?v=20261229d" defer></script>
+    <script src="data/notions.js?v=20261229d" defer></script>
+    <script src="src/chiffres.js?v=20261229d" defer></script>
+    <script src="src/formes.js?v=20261229d" defer></script>
+    <script src="src/cours.js?v=20261229d" defer></script>
+    <script src="src/retours.js?v=20261229d" defer></script>
+    <script src="src/signalements.js?v=20261229d" defer></script>
+    <script src="src/confusions.js?v=20261229d" defer></script>
+    <script src="src/envers.js?v=20261229d" defer></script>
+    <script src="data/etsi.js?v=20261229d" defer></script>
+    <script src="src/etsi.js?v=20261229d" defer></script>
+    <script src="src/piste.js?v=20261229d" defer></script>
+    <script src="src/propulsion.js?v=20261229d" defer></script>
+    <script src="src/secrets.js?v=20261229d" defer></script>
+    <script src="src/game.js?v=20261229d" defer></script>
   </body>
 </html>

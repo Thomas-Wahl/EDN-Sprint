@@ -4,22 +4,19 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Le caillot · EDN Sprint</title>
-    <link rel="stylesheet" href="../../src/pause.css?v=20261229c" />
-    <link rel="stylesheet" href="../../src/retours.css?v=20261229c" />
-    <link rel="stylesheet" href="../commun.css?v=20261229c" />
-    <link rel="stylesheet" href="../medicaments/medicaments.css?v=20261229c" />
-    <link rel="stylesheet" href="cours.css?v=20261229c" />
+    <link rel="stylesheet" href="../../src/pause.css?v=20261229d" />
+    <link rel="stylesheet" href="../../src/retours.css?v=20261229d" />
+    <link rel="stylesheet" href="../commun.css?v=20261229d" />
+    <link rel="stylesheet" href="../medicaments/medicaments.css?v=20261229d" />
+    <link rel="stylesheet" href="cours.css?v=20261229d" />
   </head>
   <body>
     <main>
-      <header class="game-header">
-        <h1>EDN Sprint</h1>
-        <small>Cours</small>
-      </header>
-      <section class="arena" id="jeu">
-        <div class="outils">
-          <small id="etape"></small>
-          <div class="controls">
+      <header class="game-header barre">
+        <a class="marque" href="../../index.html">EDN Sprint</a>
+        <a class="bouton" id="versMenu" href="../cours.html">‹ Cours</a>
+        <div class="intitule"><h1>Le caillot</h1><small id="etape"></small></div>
+        <div class="controls">
             <button
               id="son"
               class="icon-control"
@@ -55,7 +52,8 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" /></svg>
             </button>
           </div>
-        </div>
+      </header>
+      <section class="arena" id="jeu">
         <progress id="avancement" max="1" value="0" aria-label="Avancement du cours"></progress>
         <div class="course" id="scene">
           <canvas id="toile" aria-hidden="true"></canvas>
@@ -72,7 +70,6 @@
             <div class="colonne" id="jauges"></div>
           </div>
           <div class="launch-overlay" id="accueil">
-            <a class="bouton retour" href="../index.html">‹ Mini-jeux</a>
             <button class="play-disc" id="commencer" type="button" aria-label="Commencer">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16l13-8z" /></svg>
             </button>
@@ -115,22 +112,23 @@
           <ul id="revoir"></ul>
           <table id="carnet"></table>
           <div class="suite">
-            <button class="primary" id="encore" type="button">Rejouer</button
-            ><a class="bouton" href="../index.html">Mini-jeux</a
-            ><a class="bouton" href="../../index.html">Jeu principal</a>
+            <a class="bouton" id="apres" href="../medicaments/la-cascade.html">S’entraîner : La cascade</a>
+            <button class="primary" id="encore" type="button">Rejouer</button>
+            <a class="bouton" id="sortie" href="../cours.html">Cours</a>
           </div>
         </section>
       </section>
     </main>
-    <script src="../../data/pictogrammes.js?v=20261229c" defer></script>
-    <script src="../../data/themes.js?v=20261229c" defer></script>
-    <script src="../../src/musique.js?v=20261229c" defer></script>
-    <script src="../../src/pause.js?v=20261229c" defer></script>
-    <script src="../../src/retours.js?v=20261229c" defer></script>
-    <script src="../bilans.js?v=20261229c" defer></script>
-    <script src="contenu/caillot.js?v=20261229c" defer></script>
-    <script src="contenu/caillot-questions.js?v=20261229c" defer></script>
-    <script src="moteur.js?v=20261229c" defer></script>
-    <script src="caillot.js?v=20261229c" defer></script>
+    <script src="../../data/pictogrammes.js?v=20261229d" defer></script>
+    <script src="../../data/themes.js?v=20261229d" defer></script>
+    <script src="../../src/musique.js?v=20261229d" defer></script>
+    <script src="../../src/pause.js?v=20261229d" defer></script>
+    <script src="../../src/retours.js?v=20261229d" defer></script>
+    <script src="../bilans.js?v=20261229d" defer></script>
+    <script src="../navigation.js?v=20261229d" defer></script>
+    <script src="contenu/caillot.js?v=20261229d" defer></script>
+    <script src="contenu/caillot-questions.js?v=20261229d" defer></script>
+    <script src="moteur.js?v=20261229d" defer></script>
+    <script src="caillot.js?v=20261229d" defer></script>
   </body>
 </html>

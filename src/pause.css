@@ -19,6 +19,11 @@
   display: none;
 }
 
+/* Les sorties de la pause ont la même largeur. */
+.pause-screen > :is(button, .bouton):not(.play-disc) {
+  min-width: 14.5rem;
+}
+
 .play-disc {
   display: grid;
   place-items: center;

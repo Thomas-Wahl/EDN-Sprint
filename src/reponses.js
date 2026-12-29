@@ -1056,7 +1056,11 @@ function navigateSuggestions(event) {
           : suggestions.length - 1
         : (selected + step + suggestions.length) % suggestions.length;
     highlight();
-  } else if (event.key === 'Escape') closeSuggestions();
+  } else if (event.key === 'Escape' && !el('suggestions').hidden) {
+    // Une première pression ferme la liste, la suivante met en pause (game.js).
+    event.preventDefault();
+    closeSuggestions();
+  }
 }
 
 function currentAnswer() {
