@@ -4843,3 +4843,50 @@ body:not(.immersive) .arena[data-compact="true"] .course {
   border-style: dotted;
   text-decoration: line-through;
 }
+
+/* Élément faux pour le geste en cours, mais peut-être juste pour le suivant. */
+#arena .dim {
+  opacity: 0.5;
+  border-style: dotted;
+}
+
+#arena :is(.dim, .choice-card[data-state="off"]) {
+  transition: opacity 0.35s;
+}
+
+/* Zone où chercher, derrière le curseur : 34 px de bouton, 8 px d’écart, 8 px de demi-poignée. */
+.quantity-row,
+.quantity.interval label {
+  position: relative;
+}
+
+.quantity .zone {
+  --bord: 50px;
+  position: absolute;
+  z-index: 0;
+  left: calc(var(--bord) + var(--from) * (100% - 2 * var(--bord)));
+  width: calc((var(--to) - var(--from)) * (100% - 2 * var(--bord)));
+  bottom: 50%;
+  height: 22px;
+  transform: translateY(50%);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--montre) 38%, transparent);
+  box-shadow: 0 0 0 1px var(--montre);
+  pointer-events: none;
+  transition: left 0.4s, width 0.4s;
+}
+
+.quantity.interval .zone {
+  --bord: 8px;
+  bottom: 0;
+  transform: none;
+}
+
+.quantity input {
+  position: relative;
+  z-index: 1;
+}
+
+.quantity .zone[hidden] {
+  display: none;
+}

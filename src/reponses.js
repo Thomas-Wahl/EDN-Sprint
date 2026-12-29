@@ -34,22 +34,116 @@ const modeHints = {
   match: 'Relie chaque élément à son partenaire · clique ou glisse',
   sort: 'Envoie chaque élément dans sa colonne avec les flèches',
 };
-// Aide progressive : chaque format a sa fonction help(cran), rappelée tant que le
-// joueur hésite. Cran 1 : elle allume le prochain geste juste. Cran 2 : un coup de
-// pouce, une fois. Elle retourne 'new' si elle vient d’allumer quelque chose, 'same'
-// si c’est déjà allumé, null si elle n’a rien à montrer.
+// Aide progressive : chaque format a sa fonction help(all), rappelée tant que le joueur
+// hésite. Chaque appel en dit un peu plus : un piège de moins, une lettre de plus, une zone
+// plus étroite (Thomas, 2026-12-29). « all » vrai (notion nouvelle ou perdue) : le dernier
+// pas montre la réponse ; faux (notion en cours) : l’aide s’arrête avant, il reste à choisir.
+// Retour : 'hint' (un indice de plus), 'answer' (la réponse est montrée), 'same' (elle
+// l’était déjà), null (plus rien à dire).
+function clearLights() {
+  for (const node of document.querySelectorAll('#arena .guide, #arena .dim')) node.classList.remove('guide', 'dim');
+}
 function light(...nodes) {
   if (nodes.every((node) => node.classList.contains('guide'))) return 'same';
   for (const lit of document.querySelectorAll('#arena .guide')) lit.classList.remove('guide');
   for (const node of nodes) node.classList.add('guide');
-  return 'new';
+  return 'answer';
 }
-function showHint(text) {
+// Prochain geste : la moitié des mauvais éléments pâlit, puis le bon s’allume. Ils restent
+// cliquables, car un élément faux ici sera juste plus loin.
+function narrow(all, wrong, ...right) {
+  if (wrong.length > 1 && !wrong.some((node) => node.classList.contains('dim'))) {
+    for (const node of shuffledCopy(wrong).slice(0, Math.ceil(wrong.length / 2))) node.classList.add('dim');
+    return 'hint';
+  }
+  return all ? light(...right) : null;
+}
+function showHint(text, kind = 'hint') {
   const hint = el('helpHint');
   if (text && hint.textContent === text) return 'same';
   hint.textContent = text;
   hint.hidden = !text;
-  return 'new';
+  return kind;
+}
+// Premières lettres d’une réponse écrite, une à une, puis la moitié du nom, puis le nom. Elles
+// portent sur le mot utile (« Brown-Séquard », pas « Syndrome de… ») et partent de ce qui est déjà bien écrit.
+function letterHelp(card, field) {
+  let name = null;
+  let shown = 0;
+  const useful = (answer) => {
+    const plain = bareName(answer);
+    const core = answerKeys(plain).at(-1);
+    const start = [0, ...[...plain.matchAll(/[\s’'(]+/g)].map((gap) => gap.index + gap[0].length)].find(
+      (at) => normalizeAnswer(plain.slice(at)) === core,
+    );
+    return plain.slice(start ?? 0);
+  };
+  return (all) => {
+    const typed = normalizeAnswer(field.value);
+    const begins = (answer) => normalizeAnswer(useful(answer)).startsWith(typed);
+    if (!shown) name = (typed && card.answers.find(begins)) || card.answers[0];
+    const letters = [...useful(name)];
+    const half = Math.ceil(letters.length / 2);
+    const known = Math.max(shown, typed && begins(name) ? typed.length : 0);
+    const steps = all ? [1, 2, 3, half, letters.length].sort((a, b) => a - b) : [1, 2, 3].filter((n) => n < half);
+    shown = steps.find((n) => n > known) ?? (all ? letters.length : 0);
+    if (!shown) return ((shown = known), null);
+    if (shown >= letters.length) return showHint('Réponse · ' + name, 'answer');
+    // Jamais d’arrêt sur une espace ou un tiret.
+    while (/[\s’'-]/.test(letters[shown - 1])) shown++;
+    letters[0] = letters[0].toLocaleUpperCase('fr');
+    return showHint('Début · ' + letters.slice(0, shown).join('') + '…');
+  };
+}
+// Zones de recherche emboîtées sur une échelle : la moitié, puis le quart, puis le huitième
+// si elles gardent au moins trois valeurs. Placées au hasard autour de la réponse.
+function searchZones(field, low, high) {
+  const at = (value) => Math.round((value - field.min) / field.step);
+  const count = at(field.max);
+  let from = 0;
+  let to = count;
+  const zones = [];
+  for (const part of [2, 4, 8]) {
+    const size = Math.max(at(high) - at(low) + 1, Math.round(count / part));
+    if (size < 2 || size >= to - from) continue;
+    const first = Math.max(from, at(high) - size);
+    const last = Math.min(to - size, at(low));
+    from = first + Math.floor(Math.random() * (last - first + 1));
+    to = from + size;
+    zones.push([from, to]);
+  }
+  const edge = (n) => formatQuantity(Number((field.min + n * field.step).toFixed(6)), field);
+  return zones.map(([a, b]) => ({ text: 'entre ' + edge(a) + ' et ' + edge(b), from: a / count, to: b / count }));
+}
+// Un pas d’aide sur une ou plusieurs échelles : la zone se resserre, puis la réponse.
+// Notion en cours : deux zones au plus.
+function narrowScale(all, zones, bands, step, answer) {
+  const last = Math.max(...zones.map((list) => list.length));
+  if (step < (all ? last : Math.min(2, last))) {
+    const now = zones.map((list) => list[Math.min(step, list.length - 1)]);
+    bands.forEach((band, i) => band(now[i]));
+    showHint('Cherche ' + (now.length > 1 ? 'dans les zones allumées' : now[0].text));
+    return 'hint';
+  }
+  return all ? showHint('Réponse · ' + answer(), 'answer') : null;
+}
+// « 2 étapes sur 4 bien placées », sans dire lesquelles.
+const rightCount = (good, total, noun, adjective) =>
+  good
+    ? good + ' ' + noun + (good > 1 ? 's' : '') + ' sur ' + total + ' ' + adjective + (good > 1 ? 's' : '')
+    : 'Aucune ' + noun + ' ' + adjective;
+// Bande posée sous le curseur : la zone où chercher.
+function zoneBand(row) {
+  const band = document.createElement('i');
+  band.className = 'zone';
+  band.hidden = true;
+  row.append(band);
+  return (zone) => {
+    band.hidden = !zone;
+    if (!zone) return;
+    band.style.setProperty('--from', zone.from);
+    band.style.setProperty('--to', zone.to);
+  };
 }
 function prepareResponse(card, done) {
   const text = el('answer');
@@ -90,10 +184,9 @@ function prepareResponse(card, done) {
       given() {
         return this.typed;
       },
-      help: (step) =>
-        showHint(step === 1 ? 'Réponse · ' + card.answers[0] : 'Commence par « ' + [...bareName(card.answers[0])][0].toLocaleUpperCase('fr') + ' »'),
+      help: letterHelp(card, text),
     }),
-    single: () => prepareChoices(host, control.options, true, finish),
+    single: () => prepareChoices(host, control.options, true, finish, card.confusion?.trap),
     multi: () => prepareChoices(host, control.options, false, finish),
     truefalse: () => prepareTrueFalse(host, control.statements, finish),
     range: () => prepareRange(host, control.fields),
@@ -113,10 +206,11 @@ const setProgress = (textValue) => (el('answerProgress').textContent = textValue
 
 // Choix unique ou multiples : chaque clic est validé aussitôt. Une bonne
 // réponse se verrouille ; une erreur arrête la question et dévoile la solution.
-function prepareChoices(host, options, single, finish) {
+function prepareChoices(host, options, single, finish, favourite) {
   const grid = document.createElement('div');
   grid.className = 'choice-grid';
   const total = options.filter((option) => option.correct).length;
+  const trapCount = options.length - total;
   let found = 0;
   let over = false;
   let missed = null;
@@ -143,6 +237,7 @@ function prepareChoices(host, options, single, finish) {
     if (over || button.dataset.state) return;
     if (option.correct) {
       button.dataset.state = 'right';
+      button.classList.remove('guide');
       juice(button, 'right', found, total);
       if (!single) spotlight(option.label, found, total);
       found++;
@@ -170,17 +265,23 @@ function prepareChoices(host, options, single, finish) {
     // Temps écoulé ou question passée : les bonnes réponses non trouvées
     // apparaissent en pointillé, comme après une erreur.
     reveal: () => over || reveal(),
-    help(step) {
+    help(all) {
       if (over) return null;
-      const next = cards.find(({ button, option }) => option.correct && !button.dataset.state);
-      if (step === 1) return light(next.button);
-      // Il reste toujours au moins un piège.
-      const traps = shuffledCopy(cards.filter(({ option }) => !option.correct)).slice(1, 3);
-      for (const { button } of traps) {
+      const open = cards.filter(({ button }) => !button.dataset.state);
+      const rights = open.filter(({ option }) => option.correct).map(({ button }) => button);
+      // Les pièges s’éteignent un à un. Celui que le joueur confond d’habitude part le dernier.
+      const traps = shuffledCopy(open.filter(({ option }) => !option.correct)).sort(
+        (a, b) => Number(a.option.label === favourite) - Number(b.option.label === favourite),
+      );
+      // Notion en cours : la moitié des pièges reste, et toujours au moins un.
+      const kept = all ? 0 : Math.max(1, Math.floor(trapCount / 2));
+      const out = traps.slice(0, Math.min(Math.ceil(trapCount / 3), traps.length - kept));
+      for (const { button } of out) {
         button.disabled = true;
         button.dataset.state = 'off';
       }
-      return traps.length ? 'new' : null;
+      if (all && out.length === traps.length) return light(...rights);
+      return out.length ? 'hint' : null;
     },
     fill: (progress) => {
       const right = cards.filter(({ option }) => option.correct);
@@ -216,12 +317,10 @@ function prepareTrueFalse(host, source, finish) {
   let index = 0;
   let over = false;
   let turning = false;
-  // Coup de pouce : le nombre d’affirmations vraies encore à venir.
+  // Premier indice : le nombre d’affirmations vraies dans la rafale.
   let counted = false;
-  const truthsLeft = () => {
-    const left = order.slice(index).filter((i) => statements[i].truth).length;
-    return left ? 'encore ' + left + ' vraie' + (left > 1 ? 's' : '') : 'plus aucune vraie';
-  };
+  const truths = statements.filter(({ truth }) => truth).length;
+  const truthsText = () => (truths ? truths + ' vraie' + (truths > 1 ? 's' : '') + ' en tout' : 'aucune vraie');
   const buttons = [true, false].map((value) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -245,7 +344,7 @@ function prepareTrueFalse(host, source, finish) {
   function show() {
     statement.textContent = statements[order[index]].text;
     pips.forEach((pip, i) => (pip.dataset.current = String(i === index)));
-    setProgress(index + 1 + ' / ' + order.length + (counted ? ' · ' + truthsLeft() : ''));
+    setProgress(index + 1 + ' / ' + order.length + (counted ? ' · ' + truthsText() : ''));
   }
   function settleButtons() {
     for (const button of buttons) {
@@ -322,14 +421,19 @@ function prepareTrueFalse(host, source, finish) {
     focus: box,
     check: null,
     missed: () => missed,
-    help(step) {
-      if (over) return null;
-      if (turning) return 'same';
-      if (step === 1) return light(buttons[statements[order[index]].truth ? 0 : 1]);
-      counted = true;
-      show();
-      return 'new';
+    help(all) {
+      if (over || turning) return null;
+      const rest = order.slice(index).map((i) => statements[i].truth);
+      // Le nombre de vraies ne doit pas suffire à répondre à la place du joueur.
+      if (!counted && rest.includes(true) && rest.includes(false)) {
+        counted = true;
+        show();
+        return 'hint';
+      }
+      return all ? light(buttons[rest[0] ? 0 : 1]) : null;
     },
+    // Le temps de lire l’affirmation avant l’indice suivant.
+    pace: () => 1400 + 260 * wordsIn([statement.textContent]),
     // Temps écoulé ou rafale passée : l’affirmation en cours est corrigée et
     // les boutons se figent, comme après une erreur.
     reveal() {
@@ -350,6 +454,7 @@ function prepareTrueFalse(host, source, finish) {
 }
 
 function prepareRange(host, fields) {
+  const bands = [];
   const sliders = fields.map((field, index) => {
     const label = document.createElement('label');
     const caption = document.createElement('span');
@@ -397,25 +502,18 @@ function prepareRange(host, fields) {
     row.append(nudge(-1), slider, nudge(1));
     label.append(caption, value, row, scale);
     host.append(label);
+    bands.push(zoneBand(row));
     return slider;
   });
+  const zones = fields.map((field) => searchZones(field, field.low ?? field.value, field.high ?? field.value));
+  let narrowed = 0;
   return {
     live: false,
     given: () => sliders.map((slider, i) => formatQuantity(Number(slider.value), fields[i])).join(' · '),
     focus: sliders[0],
-    help(step) {
-      if (step === 1) return showHint('Réponse · ' + fields.map((field) => field.answer ?? formatQuantity(field.value, field)).join(' · '));
-      // Un quart de l’échelle, placé au hasard autour de la réponse.
-      const zones = fields.map((field) => {
-        const count = Math.round((field.max - field.min) / field.step);
-        const size = Math.max(1, Math.round(count / 4));
-        const at = Math.round((field.value - field.min) / field.step);
-        const from = Math.max(0, Math.min(count - size, at - Math.floor(Math.random() * (size + 1))));
-        const edge = (n) => formatQuantity(Number((field.min + n * field.step).toFixed(6)), field);
-        return 'entre ' + edge(from) + ' et ' + edge(from + size);
-      });
-      return showHint('Cherche ' + zones.join(' · '));
-    },
+    help: (all) => narrowScale(all, zones, bands, narrowed++, () =>
+      fields.map((field) => field.answer ?? formatQuantity(field.value, field)).join(' · ')),
+    pace: () => 2800,
     check: () =>
       sliders.filter((slider, i) => {
         // Fourchette ou ordre de grandeur : plusieurs crans sont justes (chiffres.js).
@@ -466,7 +564,11 @@ function prepareOrder(host, steps) {
     pool.append(button);
     return { button, index };
   });
+  let counted = false;
   function refresh() {
+    clearLights();
+    showHint('');
+    counted = false;
     for (const { button, index } of buttons) {
       const position = chosen.indexOf(index);
       button.dataset.rank = position < 0 ? '' : String(position + 1);
@@ -483,15 +585,26 @@ function prepareOrder(host, steps) {
   return {
     live: false,
     focus: buttons[0].button,
-    help() {
-      // Les étapes mal placées reviennent, puis la prochaine étape juste s’allume.
+    help(all) {
+      // Combien d’étapes sont bien placées, puis les mauvaises reviennent, puis la suivante se précise.
       const wrong = chosen.findIndex((index, position) => index !== position);
+      if (wrong >= 0 && !counted) {
+        counted = true;
+        const good = chosen.filter((index, position) => index === position).length;
+        return showHint(rightCount(good, chosen.length, 'étape', 'bien placée'));
+      }
       if (wrong >= 0) {
         chosen.splice(wrong);
         refresh();
+        return 'hint';
       }
       if (chosen.length === steps.length) return light(el('validate'));
-      return light(buttons.find(({ index }) => index === chosen.length).button);
+      const free = buttons.filter(({ index }) => !chosen.includes(index));
+      return narrow(
+        all,
+        free.filter(({ index }) => index !== chosen.length).map(({ button }) => button),
+        free.find(({ index }) => index === chosen.length).button,
+      );
     },
     check: () =>
       chosen.length === steps.length
@@ -665,7 +778,11 @@ function prepareMatch(host, pairs) {
     watcher.observe(copy);
     paint();
   }
+  let counted = false;
   function refresh() {
+    clearLights();
+    showHint('');
+    counted = false;
     let hueIndex = 0;
     for (const chip of lefts) {
       chip.hue = chip.link ? linkHues[hueIndex++ % linkHues.length] : undefined;
@@ -693,18 +810,36 @@ function prepareMatch(host, pairs) {
   return {
     live: false,
     focus: lefts[0].node,
-    help() {
-      if (drag) return 'same';
-      // Les liens faux se défont, puis les deux étiquettes d’une paire s’allument.
-      const wrong = lefts.filter((chip) => chip.link && chip.link.label !== chip.right);
-      for (const chip of wrong) {
-        chip.link.link = null;
-        chip.link = null;
+    help(all) {
+      if (drag) return null;
+      // Combien de paires sont justes, puis les liens faux se défont, puis une paire se précise.
+      const linked = lefts.filter((chip) => chip.link);
+      const wrong = linked.filter((chip) => chip.link.label !== chip.right);
+      if (wrong.length && !counted) {
+        counted = true;
+        return showHint(rightCount(linked.length - wrong.length, linked.length, 'paire', 'juste'));
       }
-      if (wrong.length) refresh();
+      if (wrong.length) {
+        for (const chip of wrong) {
+          chip.link.link = null;
+          chip.link = null;
+        }
+        refresh();
+        return 'hint';
+      }
       const chip = (selected && !selected.side && !selected.link && selected) || lefts.find(({ link }) => !link);
       if (!chip) return light(el('validate'));
-      return light(chip.node, rights.find((right) => right.label === chip.right && !right.link).node);
+      const free = rights.filter(({ link }) => !link);
+      const good = free.find((right) => right.label === chip.right);
+      const shown = narrow(
+        all,
+        free.filter(({ label }) => label !== chip.right).map(({ node }) => node),
+        chip.node,
+        good.node,
+      );
+      // L’étiquette de gauche dont on parle.
+      if (shown === 'hint') chip.node.classList.add('guide');
+      return shown;
     },
     check: () =>
       lefts.every((chip) => chip.link)
@@ -786,7 +921,9 @@ function prepareSort(host, columns, items) {
     juice(state.chip, 'select', side ?? 0);
     refresh();
   }
+  let counted = 0;
   function refresh() {
+    clearLights();
     for (const row of rows) row.chip.dataset.side = row.chosen === null ? '' : String(row.chosen);
     box.dataset.empty = String(rows.every((row) => row.chosen !== null));
     setProgress(rows.filter((row) => row.chosen !== null).length + ' / ' + rows.length);
@@ -796,11 +933,20 @@ function prepareSort(host, columns, items) {
   return {
     live: false,
     focus: rows[0].arrows[0],
-    help() {
-      // Les éléments mal rangés reviennent au centre, puis la bonne flèche s’allume.
-      for (const row of rows) if (row.chosen !== null && row.chosen !== row.column) place(row, null);
+    help(all) {
+      // Combien d’éléments par colonne, puis les mal rangés reviennent, puis la bonne flèche s’allume.
+      if (!counted++) {
+        const left = rows.filter(({ column }) => column === 0).length;
+        return showHint(left + ' à gauche · ' + (rows.length - left) + ' à droite');
+      }
+      const wrong = rows.filter((row) => row.chosen !== null && row.chosen !== row.column);
+      if (wrong.length) {
+        for (const row of wrong) place(row, null);
+        return 'hint';
+      }
       const row = rows.find(({ chosen }) => chosen === null);
-      return light(row ? row.arrows[row.column] : el('validate'));
+      if (!row) return light(el('validate'));
+      return all ? light(row.arrows[row.column]) : null;
     },
     check: () =>
       rows.every((row) => row.chosen !== null)
@@ -850,7 +996,7 @@ function prepareInterval(host, field) {
     slider.setAttribute('aria-label', field.label + ' · ' + name);
     slider.oninput = update;
     label.append(title, slider);
-    return { label, slider };
+    return { label, slider, band: zoneBand(label) };
   };
   const low = make('Borne basse', field.min);
   const high = make('Borne haute', field.max);
@@ -863,17 +1009,16 @@ function prepareInterval(host, field) {
   wrapper.append(caption, value, low.label, high.label);
   update();
   host.append(wrapper);
+  const zones = [field.low, field.high].map((value) => searchZones(field, value, value));
+  let narrowed = 0;
   const near = (slider, target) => Math.abs(Number(slider.value) - target) < field.step / 1000;
   return {
     live: false,
     given: () => value.textContent,
     focus: low.slider,
-    help: (step) =>
-      showHint(
-        step === 1
-          ? 'Réponse · ' + formatQuantity(field.low, field) + ' – ' + formatQuantity(field.high, field)
-          : 'Borne basse · ' + formatQuantity(field.low, field),
-      ),
+    help: (all) => narrowScale(all, zones, [low.band, high.band], narrowed++,
+      () => formatQuantity(field.low, field) + ' – ' + formatQuantity(field.high, field)),
+    pace: () => 3400,
     check: () => (Number(near(low.slider, field.low)) + Number(near(high.slider, field.high))) / 2,
     fill: (progress) => {
       const steps = (target, from) => from + Math.round(((target - from) / field.step) * progress) * field.step;

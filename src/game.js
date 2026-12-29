@@ -393,32 +393,42 @@ function showCourse(now = gameTime()) {
 }
 // Aide progressive (helpLevel, progression.js) : elle arrive quand le joueur hésite,
 // soit passé 62 % du temps, la limite d’une réponse rapide (helpDelay), et sans geste récent.
-// Chaque geste montré laisse au moins quatre secondes pour le faire.
+// Elle avance ensuite d’un pas chaque fois qu’il hésite encore (response.help) : elle dit
+// d’abord peu, puis de plus en plus. Notion nouvelle ou perdue (help à 1) : jusqu’à montrer la
+// réponse, et le chrono l’attend. Notion en cours (help à 2) : trois indices au plus.
+// Chaque pas laisse au moins quatre secondes pour répondre.
 const HELP_AT = 0.62;
+const HELP_HINTS = 3;
 function offerHelp(now) {
   if (!round.help || round.phase !== 'core') return;
-  if (round.aided) {
-    if (round.aided === 2 || now < round.helpNext) return;
+  const all = round.help === 1;
+  if (round.helpNext !== undefined) {
+    if (!all && round.hints >= HELP_HINTS) return;
+    if (all && !round.helpDone) round.length = Math.max(round.length, round.distance + velocity * 4);
+    const pace = round.response.pace?.() ?? (round.aided === 1 ? 1500 : 2300);
+    if (now < Math.max(round.helpNext, round.touchedAt) + pace) return;
   } else {
     const calm = round.touched / round.length + 0.15;
     if (round.distance < round.length * Math.min(0.85, Math.max(round.helpAt, calm))) return;
   }
-  const shown = round.response.help(round.help);
-  if (!shown) {
-    if (!round.aided) round.help = 0;
-    return;
-  }
-  round.aided = round.help;
-  round.helpNext = now + 900;
-  if (shown === 'new') {
-    sfx('select');
-    round.length = Math.max(round.length, round.distance + velocity * 4);
-  }
+  const shown = round.response.help(all);
+  round.helpNext = now;
+  round.helpDone = shown === 'same';
+  if (shown !== 'hint' && shown !== 'answer') return;
+  round.hints++;
+  // Ce qui a suffi au joueur : 1, la réponse montrée ; 2, un ou plusieurs indices.
+  round.aided = shown === 'answer' || round.aided === 1 ? 1 : 2;
+  sfx('select');
+  round.length = Math.max(round.length, round.distance + velocity * 4);
 }
 const noteGesture = () => {
-  if (round?.active) round.touched = round.distance;
+  if (!round?.active) return;
+  round.touched = round.distance;
+  round.touchedAt = gameTime();
+  round.helpDone = false;
 };
 el('response').addEventListener('pointerdown', noteGesture, true);
+el('response').addEventListener('input', noteGesture, true);
 document.addEventListener('keydown', noteGesture, true);
 // Une seule horloge anime le décor, révèle les indices et fait avancer le chrono.
 // Le pas est borné pour qu’une reprise après un onglet inactif reste progressive.
@@ -570,7 +580,7 @@ function startRound() {
       ? 'Item repéré dans les annales'
       : 'Observe les indices sur la piste.';
   // Les toutes premières questions disent comment marche l’aide.
-  if (!demoAttempts && attempts.length < 3) el('nextHint').textContent = 'Si tu hésites, la bonne réponse s’allume.';
+  if (!demoAttempts && attempts.length < 3) el('nextHint').textContent = 'Si tu hésites, l’aide arrive petit à petit.';
   el('next').textContent = 'Question suivante';
   el('next').disabled = true;
   for (const id of ['brake', 'skip', 'validate']) el(id).disabled = false;
@@ -584,6 +594,8 @@ function startRound() {
   round.help = demoAttempts ? 0 : helpLevel(card);
   round.helpAt = helpDelay(card);
   round.touched = 0;
+  round.touchedAt = 0;
+  round.hints = 0;
   round.bonus = 0;
   round.precisionLog = [];
   el('answerPrompt').hidden = true;
@@ -912,7 +924,7 @@ function finish(result) {
   // Trouvée avec l’aide : réussie à l’écran, « non notée » dans l’historique.
   const aided = verdict === 'correct' ? (round.aided ?? 0) : 0;
   const outcome = aided ? 'ungraded' : verdict;
-  for (const lit of document.querySelectorAll('#arena .guide')) lit.classList.remove('guide');
+  clearLights();
   const perfect = fraction === 1;
   round.active = false;
   el('answerPrompt').hidden = true;
@@ -1129,7 +1141,7 @@ function finish(result) {
   // Répétition espacée : quand la carte reviendra.
   const memory = memoryStates().get(card.id);
   if (aided)
-    notes.push(dashboardNode('p', 'Mémoire · à retenir · elle reviendra bientôt, ' + (aided === 1 ? 'sans la réponse' : 'sans aide'), 'memory-note'));
+    notes.push(dashboardNode('p', 'Mémoire · à retenir · elle reviendra bientôt, ' + (round.help === 1 ? 'avec moins d’aide' : 'sans aide'), 'memory-note'));
   else if (memory && outcome !== 'ungraded')
     notes.push(dashboardNode('p', !memory.lastOk
       ? 'Mémoire · notion en rouge · elle reviendra dans quelques questions'

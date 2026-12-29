@@ -97,7 +97,7 @@ function drawContent(card, original) {
     const confusion = quantityOf(original) ? null : confusionIn(right[0].label, wrong);
     if (confusion) {
       if (!traps.includes(confusion.option)) traps[traps.length - 1] = confusion.option;
-      next.confusion = { ...confusion.entry };
+      next.confusion = { ...confusion.entry, trap: confusion.option.label };
     }
     next.input = { ...input, options: [...right, ...traps] };
   } else if (input.mode === 'multi') {

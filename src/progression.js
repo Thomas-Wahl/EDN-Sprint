@@ -174,15 +174,17 @@ const relearnStep = (misses) => relearnSteps[Math.max(0, Math.min(relearnSteps.l
 // Variante réussie : la carte ratée revient plus tard, pour vérifier la notion
 // sous sa forme d’origine sans doubler la file des erreurs.
 const standInSuccessDelay = 30 * 60e3;
-// Réponse trouvée avec l’aide (1 : réponse allumée, 2 : coup de pouce). Elle est
+// Réponse trouvée avec l’aide (1 : réponse montrée, 2 : un ou plusieurs indices). Elle est
 // enregistrée « non notée » : ni le niveau, ni le grade, ni la série ne bougent.
 const wasAided = (attempt) => attempt.outcome === 'ungraded' && Boolean(attempt.aide);
 // Aide progressive (Thomas, 2026-12-27), par objectif du programme : une question ne
 // revient presque jamais à l’identique, l’aide suit donc la notion.
-//   1 : si le joueur hésite, la bonne réponse s’allume ;
-//   2 : un coup de pouce (pièges éteints, première lettre…) ;
+//   1 : si le joueur hésite, l’aide avance pas à pas (pièges éteints un à un, lettres…)
+//       jusqu’à montrer la réponse ;
+//   2 : les premiers pas seulement, il reste toujours à choisir ;
 //   3 : plus d’aide.
-// Une réussite avance d’un cran, jusqu’au bout si la réponse n’a pas été montrée.
+// Trouver sans aide mène au bout. Trouver avec l’aide avance d’un seul cran, car deux
+// pièges éteints laissent une chance sur deux.
 // Rien n’est acquis pour toujours (Thomas, 2026-12-28) : une erreur recule d’un cran,
 // donc deux erreurs de suite rallument la réponse sur une notion qui était sue, même
 // pour une question déjà réussie. À partir de deux erreurs de suite, l’aide arrive
@@ -195,7 +197,7 @@ const helpTally = runningTally(
     const card = cardsById.get(attempt.card);
     if (!card) return;
     const step = notions.get(card.objective) ?? (strongSubject(subjects.get(card.subject)) ? 2 : 1);
-    if (wasAided(attempt)) notions.set(card.objective, attempt.aide === 1 ? Math.max(step, 2) : 3);
+    if (wasAided(attempt)) notions.set(card.objective, attempt.aide === 1 ? Math.max(step, 2) : Math.min(3, step + 1));
     else if (attempt.outcome === 'correct') notions.set(card.objective, 3);
     else if (attempt.outcome === 'incorrect' || attempt.outcome === 'timeout')
       notions.set(card.objective, Math.max(1, step - 1));
