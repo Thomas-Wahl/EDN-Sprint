@@ -244,7 +244,7 @@ Un drapeau (touche R) dans tous les jeux, demandé par l'auteur le 28 décembre 
 
 ### Cours
 
-Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). En ligne : `mini-jeux/cours/robinet-du-rein`, le modèle des autres, `mini-jeux/cours/foie-et-bile`, `mini-jeux/cours/filtre-du-rein`, `mini-jeux/cours/courant-du-coeur`, `mini-jeux/cours/fabrique-du-sang`, `mini-jeux/cours/caillot`, `mini-jeux/cours/nerfs` et `mini-jeux/cours/hormones`. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026).
+Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). En ligne : `mini-jeux/cours/robinet-du-rein`, le modèle des autres, `mini-jeux/cours/foie-et-bile`, `mini-jeux/cours/filtre-du-rein`, `mini-jeux/cours/courant-du-coeur`, `mini-jeux/cours/fabrique-du-sang`, `mini-jeux/cours/caillot`, `mini-jeux/cours/nerfs`, `mini-jeux/cours/hormones` et `mini-jeux/cours/choc`. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026).
 
 - **Fichiers** : `moteur.js` (déroulé, paliers, questions finales, commandes) et `cours.css` sont communs. Chaque cours a sa page, son contenu (`contenu/<cours>.js`) et sa scène (`<cours>.js` : ce qu'elle dessine, et ce que le curseur y change).
 - **Trois temps** : manipuler (bouger une cause, tout suit), prédire (huit situations par partie, les moins sues d'abord : `parPartie`), vérifier (cinq questions de la banque, puis la machine rejoue le mécanisme).
@@ -263,6 +263,10 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
   - `axes` donne les jauges de chaque axe (thyroïde, surrénale, gonades) ; `axe`, dans une situation, un duo ou un geste, dit lequel montrer, ou une liste de jauges pour un cas à cheval sur deux axes. Les autres jauges sont cachées et les colonnes se resserrent (`cadrer` dans `moteur.js`).
   - Un chef a quatre valeurs : freinée, normale, haute, et « inadaptée » (normale ou à peine haute alors que la glande est vide), qui signe une panne du chef.
   - Le quatrième élément d'une `demande` liste les valeurs à ne pas proposer parce qu'elles se défendent aussi dans ce cas (TSH « normale » ou « haute » d'un adénome à TSH, par exemple).
+- **Le choc** : tension = débit × résistances. La pompe, le volume, un obstacle ou les tuyaux : quand l'un lâche, les autres compensent, et l'examen le montre. Peau froide : tuyaux serrés, donc débit bas ; les jugulaires et les poumons disent pourquoi. Absents exprès : doses des amines, choix des solutés et des dérivés du sang, antibiothérapie du sepsis, définitions chiffrées, échographie et cathétérisme.
+  - Les situations sont rangées pour que la première partie croise les quatre pannes. Avec quatre hémorragies d'affilée, « débit bas, résistances hautes » se devinerait sans comprendre.
+  - Quatrième élément d'une demande : les valeurs à ne pas proposer, quand elles se défendent aussi (débit normal ou haut d'un choc septique rempli).
+  - La scène (`choc.js`) montre la cause dès l'énoncé (`panne`), et une conséquence seulement une fois sa jauge connue.
 - **L'enquête** (palier 3 des cours qui ont un `arbre`, dessinée par `arbre.js`) : la numération est connue, le joueur choisit l'examen suivant parmi quatre, la bille descend vers le résultat, puis il nomme la cause.
   - `arbre.suivant(vu)` donne l'examen attendu, ou rien quand la cause se déduit. `issues` : les résultats d'un examen sans jauge. `sauf` : les examens qu'on pourrait défendre au même moment, donc jamais proposés comme pièges. `enquete` (dans une situation) : ses résultats ; à plusieurs valeurs, l'une est tirée au sort.
   - Après toute retouche, lancer `arbre.cjs` (même dossier que les autres contrôles) : chaque chemin doit mener à une seule cause, avec trois pièges au moins à chaque étape.

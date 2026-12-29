@@ -437,10 +437,11 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     [...$('sens').children].forEach((b, i) => {
       b.className = '';
       if (!signes) return;
-      // Une jauge peut n’avoir que deux valeurs.
-      const valeur = signes[k][partie.valeurs[i] + 1];
-      b.hidden = !valeur;
-      if (!valeur) return;
+      // Une jauge peut n’avoir que deux valeurs ; celle qui se défendrait aussi ici n’est pas proposée.
+      const v = partie.valeurs[i],
+        valeur = signes[k][v + 1];
+      b.hidden = !valeur || Boolean(demande[3]?.includes(v));
+      if (b.hidden) return;
       const [nom, trait, plein] = valeur;
       b.innerHTML = `${dessin(trait, plein)}${nom}<kbd>${i + 1}</kbd>`;
     });
