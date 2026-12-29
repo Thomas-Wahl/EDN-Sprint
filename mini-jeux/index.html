@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261229p" />
-    <link rel="stylesheet" href="../src/retours.css?v=20261229p" />
-    <link rel="stylesheet" href="accueil.css?v=20261229p" />
+    <link rel="stylesheet" href="commun.css?v=20261229q" />
+    <link rel="stylesheet" href="../src/retours.css?v=20261229q" />
+    <link rel="stylesheet" href="accueil.css?v=20261229q" />
   </head>
   <body>
     <main>
@@ -762,6 +762,55 @@
             </a>
           </nav>
         </section>
+        <section class="matiere" id="ophtalmo" data-sous="Médicaments de l’œil" hidden>
+          <h2>Médicaments · Œil</h2>
+          <p>Glaucome, crise de fermeture de l’angle, infections, allergie, inflammation, examen de l’œil et injections dans l’œil.</p>
+          <nav class="cartes" aria-label="Médicaments · Œil">
+            <a class="carte" href="medicaments/le-tri.html?famille=oeil" data-jeu="le-tri-oeil">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <path d="M92 34q28-26 56 0-28 26-56 0ZM109 34a11 11 0 1 0 22 0 11 11 0 1 0-22 0" />
+                </g>
+                <path class="lueur" d="M116 34a4 4 0 1 0 8 0 4 4 0 1 0-8 0M120 56v12m-6-5 6 6 6-6M110 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une boîte tombe : trouve ce qu’elle fait à l’œil, puis sa classe exacte, en trois parties.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/l-oeil-sous-pression.html" data-jeu="l-oeil-sous-pression">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 108h240M22 108V92M58 108V84M182 108V84M218 108V92" />
+                <path class="porte" d="M34 104Q28 20 120 14q92 6 86 90" />
+                <g class="trait">
+                  <path d="M52 78Q120 2 188 78M52 78l34-4M188 78l-34-4M86 74q34 26 68 0-34-20-68 0" />
+                </g>
+                <path class="lueur" d="M60 92q18 8 24-8 4-18 18-22M94 58l9 3-3 9M180 92q-18 8-24-8-4-18-18-22M146 58l-9 3 3 9" />
+              </svg>
+              <strong>L’œil sous pression</strong>
+              <span>Une goutte tombe dans l’œil : touche l’endroit où elle agit, ouvre ou ferme, et regarde la pression bouger.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=oeil" data-jeu="ordonnance-oeil">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M28 69q22-20 44 0-22 20-44 0ZM42 69a8 8 0 1 0 16 0 8 8 0 1 0-16 0" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 28l56-4M118 68l48-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, ses collyres et ses comprimés : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
         <section class="matiere" id="gyn" data-sous="Et contraception" hidden>
           <h2>Médicaments · Contraception et grossesse</h2>
           <p>Pilules, stérilets, urgence et IVG ; grossesse et accouchement ; ménopause, règles et fertilité.</p>
@@ -813,11 +862,11 @@
         </section>
       </section>
     </main>
-    <script src="../data/pictogrammes.js?v=20261229p" defer></script>
-    <script src="../data/themes.js?v=20261229p" defer></script>
-    <script src="../src/retours.js?v=20261229p" defer></script>
-    <script src="bilans.js?v=20261229p" defer></script>
-    <script src="navigation.js?v=20261229p" defer></script>
-    <script src="accueil.js?v=20261229p" defer></script>
+    <script src="../data/pictogrammes.js?v=20261229q" defer></script>
+    <script src="../data/themes.js?v=20261229q" defer></script>
+    <script src="../src/retours.js?v=20261229q" defer></script>
+    <script src="bilans.js?v=20261229q" defer></script>
+    <script src="navigation.js?v=20261229q" defer></script>
+    <script src="accueil.js?v=20261229q" defer></script>
   </body>
 </html>

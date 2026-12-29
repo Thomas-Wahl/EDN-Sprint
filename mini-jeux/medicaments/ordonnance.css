@@ -200,6 +200,11 @@
   line-height: 1.2;
   white-space: nowrap;
 }
+/* « collyre », « perfusion » : ce que c’est, avant les marques. */
+.forme {
+  font-weight: 600;
+  font-style: italic;
+}
 .ligne sup {
   font-size: 0.6em;
   line-height: 0;

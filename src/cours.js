@@ -184,6 +184,17 @@ const courses = [
     wrong: /queue de cheval|cone terminal|brown sequard|syringomyel|\bracines? [clst]\d|radiculopath|plexopath|nerf (median|ulnaire|radial|fibulaire|axillaire|cutane)|canal carpien|guyon|polyneuropath|polyradiculo|guillain|myasthenie|\bsla\b|sclerose laterale|jonction neuromusculaire|wallenberg|\bweber\b|millard|capsule interne|cerebrale (moyenne|anterieure|posterieure)|sylvien|tronc cerebral|paralysie faciale (centrale|peripherique)/,
   },
   {
+    key: 'l-oeil-sous-pression',
+    name: 'L’œil sous pression',
+    family: 'Médicaments de l’œil',
+    page: 'medicaments/l-oeil-sous-pression.html',
+    theme: 'ophtalmo',
+    items: ['81', '83', '84'],
+    idea: /prostaglandine|latanoprost|timolol|collyres? beta ?bloquant|beta ?bloquants? (en )?collyre|brimonidine|anhydrase carbonique|acetazolamide|mannitol|hyperosmol|osmotique|pilocarpine|hypotonisant|humeur aqueuse|uveoscleral|trabeculum|iridotomie|percer aussi|oeil (sain|adelphe|indemne|encore sain)|(fermeture|crise) (aigue )?(de|d) (l )?angle|angle (ferme|etroit)|glaucome aigu|glaucome cortisonique|comprimer|20 a 30|(anticholinergique|mydriatique|corticoide).*(glaucome|angle|pression|tension)|(glaucome|angle|pression|tension).*(anticholinergique|mydriatique|corticoide)/,
+    except: /adie\b|horner|hypermetrop|terrain|asi(e|atique)|chinois|ethni|trijumeau|halos|atrophie optique|gonioscop|lentille a miroirs|trabeculoplast|trabeculectom|laser slt|tableau digestif|diagnostic|chambre anterieure|combien|sans conservateur|suivi|benzalkonium|obscurite|cataracte et glaucome|herpetique|echelle|prelevement|bilan|appariez|depist|hyperhemie|avec ou sans baisse|resiste a la pilocarpine/,
+    wrong: /anhydrase carbonique|uveoscleral|humeur aqueuse|prostaglandine en collyre|collyre (prostaglandine|beta ?bloquant)|timolol|latanoprost|brimonidine|iridotomie|acetazolamide|mannitol/,
+  },
+  {
     key: 'le-tri',
     name: 'Le tri',
     family: 'Tension et cœur',
@@ -254,6 +265,17 @@ const courses = [
     page: 'medicaments/le-tri.html?famille=gyneco',
     theme: 'gyn',
     drugs: /\b(o?estroprogestatifs?|progestatifs?|ethinylestradiol|levonorgestrel|desogestrel|etonogestrel|drospirenone|ulipristal|contraception d urgence|contraception (o?estro)?progestative|diu|dispositifs? intra uterins?|mifepristone|misoprostol|dinoprostone|sulprostone|prostaglandines?|ocytocine|atosiban|tocoly\w+|sulfate de magnesium|methyldopa|acide folique|(immunoglobulines?|gammaglobulines?) anti (rh )?d|estradiol|progesterone|traitement hormonal( substitutif)? de la menopause|thm|clomifene|gonadotrophines?|(agonistes?|analogues?|antagonistes?) de la (gnrh|lh rh)|triptoreline|leuproreline|fezolinetant)\b/,
+  },
+  {
+    key: 'le-tri-oeil',
+    name: 'Le tri',
+    family: 'Médicaments de l’œil',
+    page: 'medicaments/le-tri.html?famille=oeil',
+    theme: 'ophtalmo',
+    items: ['81', '82', '83'],
+    idea: /collyre|larmes artificielles|anesthesique|valaciclovir|aciclovir|anti ?vegf|intravitre/,
+    except: /blanchit|prelev|glaucome|angle|horner|adie|pilocarpine|tension oculaire|mydriase|neosynephrine|sans collyre/,
+    drugs: /\b(collyres?|timolol|carteolol|betaxolol|latanoprost|bimatoprost|travoprost|brimonidine|apraclonidine|dorzolamide|brinzolamide|mydriatiques?|tropicamide|cyclopentolate|oxybuprocaine|tetracaine|fluoresceine|aflibercept|ranibizumab|faricimab|anti vegf intra\w+|cromoglicate|ketotifene|larmes artificielles|hyaluronate)\b/,
   },
 ];
 const courseWindow = 28 * day;

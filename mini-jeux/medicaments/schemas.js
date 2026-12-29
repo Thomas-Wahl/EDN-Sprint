@@ -227,6 +227,28 @@ const schemas = (() => {
     biberon = 'M8 11h13v15q0 3-3 3h-7q-3 0-3-3ZM10 11q0-4 3-5 0-4 1.500-4t1.500 4q3 1 3 5',
     lune = (x, y) => `M${x} ${y}a8 8 0 1 0 9 11 7 7 0 0 1-9-11Z`,
     sterilet = 'M7 9h18M16 9v16M16 25l-1.500 5M16 25l1.500 5',
+    // Œil : l’œil et son iris, une pupille, une ordonnance, un livre, une fleur, un cadran de pression.
+    iris = rond(16, 16, 5.8),
+    oeilA = (x = 0, y = 0, p = 2.4) =>
+      `M${x + 2} ${y + 16}c5-8 23-8 28 0-5 8-23 8-28 0Z${rond(x + 16, y + 16, 5.8)}${rond(x + 16, y + 16, p)}`,
+    feuille = (x = 0) =>
+      `M${x + 5} 3h15l5 5v21H${x + 5}ZM${x + 9} 10h9M${x + 9} 15h12M${x + 9} 20h12`,
+    livre = (x = 0, y = 0) =>
+      `M${x + 2} ${y + 8}q7-3.500 14 0 7-3.500 14 0v17q-7-3.500-14 0-7-3.500-14 0ZM${x + 16} ${y + 8}v17`,
+    fleur = (x, y) =>
+      `${rond(x, y, 2)}${[0, 72, 144, 216, 288]
+        .map((a) =>
+          rond(
+            x + 4.6 * Math.sin((a * Math.PI) / 180),
+            y - 4.6 * Math.cos((a * Math.PI) / 180),
+            2.4,
+          ),
+        )
+        .join('')}M${x} ${y + 7}V${y + 16}`,
+    cadran = (x, y, a, r = 9) =>
+      `M${x - r} ${y}a${r} ${r} 0 1 1 ${2 * r} 0M${x} ${y}L${x + (r - 2.5) * Math.sin((a * Math.PI) / 180)} ${y - (r - 2.5) * Math.cos((a * Math.PI) / 180)}`,
+    dendrite = (x, y) =>
+      `M${x} ${y}l3-3 3 1 3-4M${x + 3} ${y - 3}l-1-3M${x + 6} ${y - 2}l2 2.500M${x + 9} ${y - 6}l3-.500M${x + 9} ${y - 6}l-1-2.500`,
     // Une main qui tremble, et l’âge du patient.
     mainTremble = (age) => ({
       cadre: [0, 6, 226, 196],
@@ -2829,6 +2851,324 @@ const schemas = (() => {
       [[marks.brain], [rond(52, 16, 9)]],
       `${rond(16, 28, 2)}M34 16h2M38 16h2`,
       [2, 1, 61, 31],
+    ),
+    // ---------- Œil : la pression ----------
+    cilsLongs: picto(
+      oeilA(0, 3),
+      'M6.500 11.500 3 6M11 9.500 9.500 3.500M16 9V2.500M21 9.500l1.500-6M25.500 11.500 29 6',
+      [0, 1, 32, 27],
+    ),
+    irisFonce: picto(
+      [[oeilA(0, 0, 1.6)], [oeilA(33, 0)]],
+      `${rond(16, 16, 4.6)}${rond(16, 16, 3.4)}${rond(16, 16, 2.4)}`,
+      [0, 6, 66, 20],
+    ),
+    goutteSoir: picto([[oeilA(0, 6)]], `${goutteDe(16, 0)}${lune(38, 5)}`, [0, -1, 54, 30]),
+    asthmeGoutte: picto(
+      [[marks.lungs]],
+      `${goutteDe(39, 5)}M34 24l10 0M39 20.500v.1`,
+      [2, 1, 45, 29],
+    ),
+    poulsGoutte: {
+      ...picto([[coeurPetit]], '', [1, 3, 66, 26]),
+      mots: [[50, 21, '45', 16]],
+    },
+    blocCoeur: picto(
+      'M2 24h4q2.500-5 5 0h4l2 2 3-20 3 22 1.500-4H29q2.500-5 5 0h9q2.500-5 5 0h4l2 2 3-20 3 22 1.500-4H64',
+      'M39 5v13M39 22.500v.1',
+      [0, 2, 66, 28],
+    ),
+    reinPotassium: {
+      ...picto([[rein]], baisse(64, 9), [4, 1, 68, 30]),
+      mots: [[50, 20, 'K⁺', 13]],
+    },
+    criseVeine: picto(
+      [[poche], [oeilA(22, 4)]],
+      'M27 12l-3-3M34 8.500V4M42 8.500 43 4.500M49 12l3-3',
+      [2, 1, 54, 28],
+    ),
+    bebeDort: {
+      ...picto([[marks.child]], 'M30 6h5l-5 6h5M38 2h4l-4 5h4', [4, 1, 66, 28]),
+      mots: [[53, 23, '< 2 ans', 9]],
+    },
+    goutteImao: {
+      ...picto([[goutteDe(9, 7)]], panneau(28), [2, 3, 78, 24]),
+      mots: [[62, 20, 'IMAO', 11]],
+    },
+    boucheSecheDort: picto([[levres, 0, 6]], 'M31 12h6l-6 7h6M41 5h5l-5 6h5', [1, 3, 47, 26]),
+    laserOeil: picto(
+      oeilA(0, 3),
+      'M31 1 20.500 13M31 7v.1M25 1v.1M12 7.500 10 4M8 10 5 7',
+      [0, 0, 33, 28],
+    ),
+    pupilleSerree: picto(
+      'M2 16c5-8 23-8 28 0-5 8-23 8-28 0Z' + rond(16, 16, 5.8),
+      `${rond(16, 16, 0.9)}M4 16h5m-2-2 2 2-2 2M28 16h-5m2-2-2 2 2 2`,
+      [0, 7, 32, 18],
+    ),
+    oeilSain: {
+      ...picto([[oeilA(0, 0, 3.6)], [oeilA(35, 0)]], goutteDe(51, -5), [0, -6, 68, 35]),
+      mots: [
+        [16, 28, 'crise', 6.5],
+        [51, 28, 'sain', 6.5],
+      ],
+    },
+    crampeFront: picto(crane, 'M9 1.500 11.500 7M16 0v6M23 1.500 20.500 7', [2, -1, 28, 32]),
+    eauVersSang: picto(
+      [['M2 16c5-8 23-8 28 0-5 8-23 8-28 0Z'], ['M46 3q-4 13 0 26M58 3q-4 13 0 26']],
+      `${goutteDe(16, 9)}${fleche(29, 16, 12)}`,
+      [0, 2, 62, 28],
+    ),
+    coeurPlein: picto(
+      [[coeurPetit]],
+      'M6.500 16.500q2.500-2 5 0t5 0 5 0 4 0M9.500 20.500q2-1.500 4 0t4 0 4 0M13.500 24.500q1.500-1 3 0t3 0',
+      [2, 4, 28, 25],
+    ),
+    // ---------- Œil : l’examen et la rétine ----------
+    pupilleRepos: picto(
+      `M2 16c5-8 23-8 28 0-5 8-23 8-28 0Z${rond(16, 16, 5.8)}M11 18.500h10`,
+      'M34 9h6l-6 7h6M43 4h4l-4 5h4',
+      [0, 3, 49, 24],
+    ),
+    lunettesEnfant: picto(
+      [[marks.child]],
+      `${rond(11.5, 15, 3.6)}${rond(20.5, 15, 3.6)}M15.100 15h1.800`,
+      [4, 1, 24, 27],
+    ),
+    presFlou: picto(
+      livre(),
+      'M5 12q1.500-1.500 3 0t3 0 2 0M5 16.500q1.500-1.500 3 0t3 0 2 0M19 12q1.500-1.500 3 0t3 0 2 0M19 16.500q1.500-1.500 3 0t3 0 2 0',
+      [1, 4, 30, 23],
+    ),
+    enfantRouge: picto(
+      [[marks.child]],
+      `${rond(8.5, 18, 1.7)}${rond(23.5, 18, 1.7)}M33 26V8q0-3 2.500-3T38 8v18M35.500 14v12`,
+      [4, 1, 36, 28],
+    ),
+    tensionGoutte: {
+      ...picto([[goutteDe(8, 6)]], monte(22, 24), [1, 2, 66, 28]),
+      mots: [[47, 21, '19/11', 13]],
+    },
+    pupilleLivre: picto(
+      [[oeilA(0, 0, 4.4)], [livre(34, 0)]],
+      'M39 12h6M39 16h6M39 20h6M53 12h6M53 16h6M53 20h6',
+      [0, 3, 66, 24],
+    ),
+    angleEtroit: picto(
+      'M2 25C6 4 26 4 30 25M12 13.500q-5 1.500-7.500 6M20 13.500q5 1.500 7.500 6M8 26q8-9 16 0-8 5-16 0Z',
+      'M6 14.500 1.500 11M26 14.500l4.500-3.500',
+      [0, 7, 32, 23],
+    ),
+    ordonnanceBarree: picto(
+      [[feuille()], [goutteDe(37, 9)]],
+      'M30 6l14 18M44 6 30 24',
+      [3, 1, 43, 30],
+    ),
+    trenteSecondes: {
+      ...picto([[oeilA(0, 5)]], 'M9 6 6.500 2M16 5V0M23 6l2.500-4', [0, -1, 68, 31]),
+      mots: [[51, 25, '30 s', 13]],
+    },
+    tonometre: picto(oeilA(0, 9), 'M12.500 1h7l-1.500 12h-4ZM12.500 4.500h7', [0, 0, 32, 34]),
+    plaieVerte: picto(
+      oeilA(0, 2, 2),
+      'M18 15q4-2 5 1t-3 5q-3 0-3-2.500T18 15ZM30 2 23 10M26 1l-5 7',
+      [0, 0, 33, 27],
+    ),
+    peauJaune: picto(
+      [[debout], ['M27 4h10M28.500 4v6l-3 4v13h13V14l-3-4V4', 0, 0]],
+      'M25.500 19h13M25.500 23h13',
+      [1, 1, 40, 30],
+    ),
+    oeilPerce: picto(
+      oeilA(0, 0),
+      'M19 14q2.500 4 1 8t1 8M22 14.500q2.500 3.500 1 7.500t1 8M17 13l1.500 2.500',
+      [0, 7, 32, 25],
+    ),
+    piqureOeil3: {
+      ...picto([[oeilA(0, 5)], [marks.needle, 21, -5, 0.9]], '', [0, -3, 78, 31]),
+      mots: [[64, 24, '3 mois', 9]],
+    },
+    lignesTordues: picto(
+      'M3 3h26v26H3ZM3 9.500h26M9.500 3v26M22.500 3v26M3 22.500h26',
+      'M3 16q6 0 9-3.500t8 1 9 2.500M16 3q0 6 3.500 9t-1 8-2.500 9',
+      [1, 1, 30, 30],
+    ),
+    maculaSucre: picto(
+      [[oeilA(0, 0)]],
+      `${glucose(43, 16, 8)}M35 16h-3M51 16h3M47 9l1.500-2.500`,
+      [0, 5, 56, 22],
+    ),
+    oeilApresPiqure: picto(
+      [[oeilA(0, 5)], [marks.needle, 24, -3, 0.8]],
+      'M5 13 2 10M11 9.500 9.500 6M18 9l.5-3.500M46 12l-3.500 6h4.500l-3 7',
+      [0, -2, 52, 32],
+    ),
+    avcMois: {
+      ...picto([[marks.brain]], 'M22 11l3 2.500-3 2.500 3 2.500', [4, 3, 74, 25]),
+      mots: [[55, 20, '3 mois', 10]],
+    },
+    // ---------- Œil : œil rouge, œil sec ----------
+    cilsDedans: picto(
+      oeilA(0, 0),
+      'M8 11.500q2 1 3 3.500M12 9.800q1 1.500 1.500 3.500M20 9.800q-1 1.500-1.500 3.500M24 11.500q-2 1-3 3.500M8 20.500q2-1 3-3M24 20.500q-2-1-3-3',
+      [0, 7, 32, 18],
+    ),
+    lentilleTachee: picto(
+      'M3 21q13-24 26 0-13 6-26 0Z',
+      'M9 17.500q3-2 5 0t4.500 1T24 17M12 12.500q2 1.500 4 0t4 .500',
+      [1, 6, 30, 20],
+    ),
+    pusOeil: picto(
+      oeilA(0, -2),
+      `${goutteDe(8, 20)}${goutteDe(18, 22)}M4 9 2 6M28 9l2-3`,
+      [0, 3, 32, 34],
+    ),
+    abcesHoraire: {
+      ...picto([[oeilA(0, 0)]], `${rond(20, 13.5, 2)}${horloge(43, 16, 8)}`, [0, 5, 78, 22]),
+      mots: [[65, 19.5, '1 h', 10]],
+    },
+    fougere: picto(rond(16, 16, 13), dendrite(8, 21), [1, 1, 30, 30]),
+    lavageOeil: picto(
+      [[oeilA(0, 6)], ['M20 1h12v5H20ZM20 3.500h-3l-2 3']],
+      'M14 9.500q-1 5 1 9t-1 9M10.500 11q-1 4 .500 8t-1 8',
+      [0, 0, 34, 32],
+    ),
+    avantInjection: picto(
+      [[oeilA(0, 5)], [marks.needle, 34, -1, 0.85]],
+      `${goutteDe(16, -2)}M6 8 3.500 5.500M26 8l2.500-2.500`,
+      [0, -4, 62, 32],
+    ),
+    gratte: {
+      ...picto(
+        [[oeilA(0, 0)]],
+        'M4 8l2-3 2 3 2-3 2 3 2-3 2 3 2-3 2 3 2-3 2 3 2-3 2 3',
+        [0, 3, 68, 22],
+      ),
+      mots: [[51, 20, '5 min', 11]],
+    },
+    avantPollen: picto(
+      [[calendrier]],
+      `${fleur(45, 12)}M36 24l-3 0m1.500-1.500L33 24l1.500 1.500`,
+      [1, 2, 54, 28],
+    ),
+    grainsFermes: picto(
+      [[rond(16, 16, 12)]],
+      `${[
+        [11, 12],
+        [17, 10],
+        [21, 15],
+        [12, 18],
+        [17, 21],
+        [16, 15.5],
+      ]
+        .map(([x, y]) => rond(x, y, 1.6))
+        .join('')}`,
+      [2, 2, 28, 28],
+    ),
+    corneePercee: picto(
+      'M2 24Q6 7 14 5.500M20 5.700Q27 8 30 24',
+      `${dendrite(10, 21)}M17 9V1m-3 3 3-3 3 3`,
+      [0, -1, 32, 27],
+    ),
+    pressionSemaines: {
+      ...picto([[cadran(14, 21, 62, 11)], [calendrier, 34]], '', [1, 3, 64, 27]),
+      mots: [[50, 25, '3 sem', 7.5]],
+    },
+    cristallinTrouble: picto(
+      'M2 16Q16 4 30 16 16 28 2 16Z',
+      'M8 16h16M11 12.500h10M11 19.500h10M13.500 9.800h5M13.500 22.200h5',
+      [0, 6, 32, 20],
+    ),
+    cercleRouge: picto(
+      oeilA(0, 0, 1.6),
+      'M16 8.700v-2M20 9.500l1-2M12 9.500l-1-2M8.700 13l-2-1M23.300 13l2-1M8.700 19l-2 1M23.300 19l2 1M12 22.500l-1 2M20 22.500l1 2M16 23.300v2',
+      [0, 5, 32, 22],
+    ),
+    apresCataracte: {
+      ...picto(
+        [[oeilA(0, 0, 3.6)]],
+        'M13.500 16h5M8 9.500q-3-3-5-1M24 22.500q3 3 5 1',
+        [0, 5, 84, 22],
+      ),
+      mots: [[60, 20, 'opérée', 10]],
+    },
+    pupilleOuverte: picto(
+      `M2 16c5-8 23-8 28 0-5 8-23 8-28 0Z${rond(16, 16, 5.8)}`,
+      `${rond(16, 16, 4.6)}M29 3 19 14M29 3l2.500-2`,
+      [0, 0, 34, 25],
+    ),
+    goutteSixMois: {
+      ...picto([[foetus]], goutteDe(38, 9), [3, 3, 78, 26]),
+      mots: [[63, 20, '6 mois', 9]],
+    },
+    secMalgreLarmes: picto(
+      [[oeilA(0, 0)]],
+      `M5 12l3 1.500M24 13.500l3-1.500M6 20.500l3-1.500M23 19l3 1.500${goutteDe(42, 8)}M35 6l14 18`,
+      [0, 4, 51, 22],
+    ),
+    enfantFleur: picto([[marks.child]], fleur(40, 9), [4, 1, 44, 28]),
+    sableSoir: picto(
+      [[oeilA(0, 0)]],
+      `M7 14h.1M10.500 20.500h.1M22 11.500h.1M25 17h.1M13 11h.1M20 21.500h.1${lune(41, 6)}`,
+      [0, 5, 58, 22],
+    ),
+    paupiereOuverte: picto(
+      rond(16, 16, 12.5),
+      `${rond(21, 14, 3)}M21 14h.1M8 14q2.500 2 5 0M10 23q5-3 11 1.500`,
+      [2, 2, 28, 28],
+    ),
+    boucheOeilSecs: picto(
+      [[oeilA(0, 0)], [levres, 34, 1]],
+      'M6 12l3 1.500M23 13.500l3-1.500M42 17v4M48 16v5M54 17v4',
+      [0, 5, 64, 22],
+    ),
+    // ---------- Œil : l’ordonnance ----------
+    tacheRouge: picto(
+      oeilA(0, 0),
+      'M4.500 15.500q2-4 5.500-3.500 1 3.500-.500 6.500-3 0-5-3ZM6.500 15h1.500M6 16.800h2',
+      [0, 7, 32, 18],
+    ),
+    paupieresGonflees: picto(
+      oeilA(0, 3),
+      'M3 13q13-13 26 0M5 9.500q11-10 22 0M4 26q12 9 24 0',
+      [0, 1, 32, 31],
+    ),
+    corneeLisse: picto(
+      [[rond(16, 16, 12.5)]],
+      'M9 12q2.500-4.500 7-5M8.500 15.500h.1M12 21l3 3 6-7',
+      [2, 2, 28, 28],
+    ),
+    bebeOeil: picto([[marks.child]], goutteDe(36, 9), [4, 1, 40, 28]),
+    bebeMou: picto([[marks.child]], 'M30 6h5l-5 6h5M38 2h4l-4 5h4', [4, 1, 42, 28]),
+    prendImao: {
+      ...picto(
+        [['M3 16a6 6 0 0 1 6-6h12a6 6 0 0 1 0 12H9a6 6 0 0 1-6-6ZM15 10v12']],
+        '',
+        [1, 5, 70, 22],
+      ),
+      mots: [[51, 20, 'IMAO', 11]],
+    },
+    oeilPotassium: {
+      ...picto([[oeilA(0, 0)]], '', [0, 5, 74, 22]),
+      mots: [[54, 20, 'K⁺ 2,9', 11]],
+    },
+    enceinteOeil: picto([[foetus], [oeilA(33, 0)]], '', [3, 3, 64, 27]),
+    dixParJour: {
+      ...picto([[oeilA(0, 5)]], `${goutteDe(16, 0)}`, [0, 0, 74, 31]),
+      mots: [[54, 22, '10/jour', 10]],
+    },
+    ...Object.fromEntries(
+      [17, 26, 34].map((v) => [
+        `pression${v}`,
+        {
+          ...picto(
+            [['M3 24a14 14 0 1 1 28 0']],
+            `M17 24L${(17 + 10.5 * Math.sin((v - 25) / 14)).toFixed(1)} ${(24 - 10.5 * Math.cos((v - 25) / 14)).toFixed(1)}`,
+            [1, 7, 58, 20],
+          ),
+          mots: [[46, 23, `${v}`, 15]],
+        },
+      ]),
     ),
   };
 })();

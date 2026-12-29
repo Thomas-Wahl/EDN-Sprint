@@ -113,6 +113,8 @@ const sortiesPause = {};
     antibiotiques: 'infectio',
     virus: 'infectio',
     gyneco: 'gyn',
+    oeil: 'ophtalmo',
+    'l-oeil-sous-pression': 'ophtalmo',
   };
   const $ = (id) => document.getElementById(id),
     [dossier, fichier] = location.pathname.split('/').slice(-2),

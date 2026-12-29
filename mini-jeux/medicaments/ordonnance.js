@@ -515,7 +515,7 @@
     $('feuille').hidden = false;
     if (niveau === retour) {
       $('boite').hidden = false;
-      ecrireBoite($('dci'), $('noms'), a.nom);
+      ecrireBoite($('dci'), $('noms'), a.nom, contenu.formes?.[a.nom]);
       $('formule').setAttribute('aria-label', `Formule développée : ${a.nom}`);
       relancer($('boite'), 'entre');
       $('papier').innerHTML =
@@ -545,9 +545,11 @@
         const [b, noms] = e.firstChild.children,
           { nom } = a.lignes[i];
         b.textContent = nom;
-        noms.innerHTML = marquesDe(nom, 15, 10)
-          .map(([marque, px, r]) => `<span data-px="${px}">${marque}<sup>${r}</sup></span>`)
-          .join('');
+        noms.innerHTML =
+          ecrireForme(contenu.formes?.[nom], 13) +
+          marquesDe(nom, 15, 10)
+            .map(([marque, px, r]) => `<span data-px="${px}">${marque}<sup>${r}</sup></span>`)
+            .join('');
         // Des marques trop longues pour la feuille se resserrent.
         const place = e.clientWidth - e.lastChild.offsetWidth - 16;
         let k = 1;

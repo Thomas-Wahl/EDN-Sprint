@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>L’œil sous pression · EDN Sprint</title>
+    <link rel="stylesheet" href="../../src/pause.css?v=20261229q" />
+    <link rel="stylesheet" href="../../src/retours.css?v=20261229q" />
+    <link rel="stylesheet" href="../commun.css?v=20261229q" />
+    <link rel="stylesheet" href="../partie.css?v=20261229q" />
+    <link rel="stylesheet" href="l-oeil-sous-pression.css?v=20261229q" />
+  </head>
+  <body>
+<main>
+  <header class="game-header barre">
+    <a class="marque" href="../../index.html">EDN Sprint</a>
+    <a class="bouton" id="versMenu" href="../index.html">‹ Mini-jeux</a>
+    <div class="intitule"><h1>L’œil sous pression</h1><small id="type"></small></div>
+    <div class="metrics" id="mesures"><div class="metric"><small>Sues</small><b id="mSues"></b></div><div class="metric"><small>Série</small><b id="mSerie">0</b></div></div>
+    <div class="controls">
+        <button id="son" class="icon-control" type="button" aria-label="Son" title="Son (S)" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="muet" d="m16 9 5 6m0-6-5 6"/><path class="sonne" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
+        <button id="plein" class="icon-control" type="button" aria-label="Plein écran" title="Plein écran (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+        <button id="pause" class="icon-control" type="button" aria-label="Mettre en pause" title="Mettre en pause (Espace)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg></button>
+      </div>
+  </header>
+  <section class="arena" id="jeu" data-jeu="pression">
+    <progress id="distance" max="1" value="0" aria-label="Avancée du niveau"></progress>
+    <p id="question" role="heading" aria-level="2"></p>
+    <div class="course" id="scene">
+      <div id="vues" data-vue="accueil">
+        <div class="volet" id="voletOeil"><svg class="dessin" id="oeil" preserveAspectRatio="xMidYMax meet" role="group" aria-label="L’avant de l’œil, en coupe"></svg></div>
+        <div class="volet" id="voletFiche">
+          <div class="boite" id="boite" hidden>
+            <div class="face"><canvas id="formule" role="img" aria-label="Formule développée"></canvas></div>
+            <div class="bandeau"><b id="dci"></b><div id="noms"></div></div>
+          </div>
+          <svg class="dessin" id="figure" role="img" aria-label="Le patient"></svg>
+          <ul id="etat"></ul>
+        </div>
+      </div>
+      <span id="vrai" hidden></span>
+      <div id="bravo"></div>
+      <div class="launch-overlay" id="accueil">
+        <button class="play-disc" id="aide" type="button" aria-label="Commencer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16l13-8z"/></svg></button>
+        <strong id="nomNiveau"></strong>
+        <p id="reprise"></p>
+        <div class="niveaux" id="niveaux" role="group" aria-label="Niveau"></div>
+      </div>
+    </div>
+    <div class="dock">
+      <div id="lu" role="status"></div>
+      <div id="reponses" role="group" aria-label="Réponses"></div>
+      <div class="tete"><div id="dit" role="status"></div><button id="continuer" type="button" hidden>Continuer<kbd>Entrée</kbd></button></div>
+    </div>
+    <section id="bilan" hidden>
+      <h2 id="titre"></h2><p id="texte"></p>
+      <table id="carnet"></table>
+      <div class="suite">
+        <button id="suivant" type="button">Niveau suivant</button>
+        <button class="primary" id="encore" type="button">Rejouer</button>
+        <a class="bouton" id="sortie" href="../index.html">Mini-jeux</a>
+      </div>
+    </section>
+  </section>
+</main>
+    <script src="../../data/pictogrammes.js?v=20261229q" defer></script>
+    <script src="../../data/themes.js?v=20261229q" defer></script>
+    <script src="../../src/musique.js?v=20261229q" defer></script>
+    <script src="../../src/pause.js?v=20261229q" defer></script>
+    <script src="../../src/retours.js?v=20261229q" defer></script>
+    <script src="../bilans.js?v=20261229q" defer></script>
+    <script src="../navigation.js?v=20261229q" defer></script>
+    <script src="formules.js?v=20261229q" defer></script>
+    <script src="marques.js?v=20261229q" defer></script>
+    <script src="boite.js?v=20261229q" defer></script>
+    <script src="oeil.js?v=20261229q" defer></script>
+    <script src="oeil-dessins.js?v=20261229q" defer></script>
+    <script src="oeil-notions.js?v=20261229q" defer></script>
+    <script src="../partie.js?v=20261229q" defer></script>
+    <script src="l-oeil-sous-pression.js?v=20261229q" defer></script>
+  </body>
+</html>

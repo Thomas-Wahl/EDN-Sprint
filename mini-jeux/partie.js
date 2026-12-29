@@ -31,6 +31,7 @@ function creerJeu({
   charger = (fichier) => ECG.vrais(fichier), // les vrais patients d’une notion
   cesser = () => {}, // le patient s’en va
   horlogePropre = null,
+  voile = () => 2400, // le morceau pendant qu’on cherche : plus la fréquence est basse, plus il est étouffé
   surSon = () => {}, // le bouton du son vient de changer : vrai quand tout est coupé
   mots = {
     franc: 'Les prochains tracés seront plus francs.',
@@ -334,7 +335,7 @@ function creerJeu({
   function voiler(oui) {
     if (!audio) return;
     voileSon.frequency.cancelScheduledValues(audio.currentTime);
-    voileSon.frequency.setTargetAtTime(oui ? 2400 : 18000, audio.currentTime, 0.18);
+    voileSon.frequency.setTargetAtTime(oui ? voile() : 18000, audio.currentTime, 0.18);
   }
   const morceau = () => morceaux[niveau.morceau ?? 0];
   function accordJuste() {
@@ -679,6 +680,7 @@ function creerJeu({
   return {
     pulser,
     ouvrirSon,
+    voiler,
     suivante,
     juste,
     faux,

@@ -1,0 +1,613 @@
+/* L’œil sous pression : l’avant de l’œil et son manomètre d’un côté, le médicament ou le patient de l’autre. */
+[data-jeu='pression'] {
+  --eau: #4fd8ff;
+  --jaune: #ffd166;
+  --guide: #8fd0ff;
+  --vert: #5fdc9a;
+  --rouge: #ff7d8c;
+}
+.dessin {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dessin text {
+  fill: #e3eaf7;
+  stroke: none;
+  font: 700 21px system-ui;
+}
+
+/* La coupe */
+.dessin .orbite {
+  fill: #1a2338;
+}
+.dessin .chambre {
+  fill: #10386a;
+}
+.dessin .vitre {
+  fill: #1b2f58;
+}
+.dessin .blanc {
+  fill: #dfe6f5;
+}
+.dessin .cornee {
+  fill: #9fc4f5;
+  opacity: 0.62;
+}
+.dessin .cornee.trouble {
+  fill: #e6ecf7;
+  opacity: 0.95;
+}
+.dessin .ciliaire {
+  fill: #c65a6d;
+  stroke: #f0a5b2;
+  stroke-width: 2;
+}
+.dessin .fils {
+  stroke: #dfe6f5;
+  stroke-width: 1.6;
+  opacity: 0.7;
+}
+.dessin .cristallin {
+  fill: #a9c6ee;
+  fill-opacity: 0.35;
+  stroke: #cfe0f8;
+  stroke-width: 2.5;
+}
+.dessin .cristallin.voile {
+  fill: #f1ecd9;
+  fill-opacity: 0.88;
+}
+.dessin .iris {
+  fill: #7e72d8;
+  stroke: #b3a9f5;
+  stroke-width: 2;
+}
+.dessin .trou {
+  stroke: #10386a;
+  stroke-width: 13;
+  stroke-linecap: butt;
+}
+.dessin .trabeculum {
+  stroke: #ffc857;
+  stroke-width: 9;
+  stroke-dasharray: 5 6;
+  stroke-linecap: butt;
+}
+.dessin .trabeculum.ouvert {
+  stroke-width: 13;
+  stroke-dasharray: 5 9;
+}
+.dessin .trabeculum.encrasse {
+  stroke: #a06b3c;
+  stroke-width: 13;
+  stroke-dasharray: 11 1.5;
+}
+.dessin .trabeculum.bouche {
+  stroke: var(--rouge);
+  stroke-dasharray: none;
+}
+.dessin .canal {
+  fill: #2d6ab8;
+  stroke: #9cc7ff;
+  stroke-width: 2;
+}
+
+/* L’eau : des gouttes qui avancent le long de chaque trajet. */
+.dessin .eau {
+  stroke: var(--eau);
+  stroke-dasharray: 0 22;
+  animation: couler 1.6s linear infinite;
+}
+.dessin .eau:is(.grande, .petite) {
+  stroke: #9beaff;
+}
+@keyframes couler {
+  to {
+    stroke-dashoffset: -44;
+  }
+}
+.dessin .stagne circle {
+  fill: var(--eau);
+  opacity: 0.85;
+}
+.dessin .debit rect {
+  fill: #0a1226e6;
+  stroke: #6f7f9f;
+  stroke-width: 1.5;
+}
+.dessin .debit text {
+  text-anchor: middle;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.dessin .debit.change rect {
+  fill: #3a2f0d;
+  stroke: var(--jaune);
+}
+.dessin .debit.change text {
+  fill: var(--jaune);
+}
+.dessin .debit.pareil {
+  opacity: 0.78;
+}
+
+/* Les quatre endroits à toucher. */
+.dessin .lieu {
+  cursor: pointer;
+}
+.fini .dessin .lieu {
+  cursor: default;
+}
+.dessin .touche {
+  fill: transparent;
+}
+.dessin .rond {
+  fill: #0a1226e0;
+  stroke: #fff;
+  stroke-width: 2.5;
+}
+.dessin .numero {
+  text-anchor: middle;
+  font-size: 19px;
+  font-weight: 800;
+}
+.dessin .nom {
+  font-size: 19px;
+  paint-order: stroke;
+  stroke: #0a1226;
+  stroke-width: 6px;
+}
+@media (hover: hover) {
+  .dessin .lieu:not(.juste, .faux):hover .rond {
+    fill: #2b3f66;
+  }
+}
+.dessin .lieu.guide .rond {
+  fill: #173048;
+  stroke: var(--guide);
+  stroke-width: 5;
+}
+.dessin .lieu.juste .rond {
+  fill: #143524;
+  stroke: var(--vert);
+  stroke-width: 4;
+}
+.dessin .lieu.faux .rond {
+  fill: #4e1420;
+  stroke: var(--rouge);
+  stroke-width: 4;
+}
+.dessin .marque {
+  stroke-width: 4.5;
+}
+.dessin .juste .marque {
+  stroke: var(--vert);
+}
+.dessin .faux .marque {
+  stroke: var(--rouge);
+}
+
+/* Le manomètre */
+.dessin .mano .fond {
+  fill: #0a1226;
+  stroke: #55668a;
+  stroke-width: 3;
+}
+.dessin .mano .arc {
+  stroke: #55668a;
+  stroke-width: 11;
+  stroke-linecap: butt;
+}
+.dessin .mano .normal {
+  stroke: #3d9c74;
+  stroke-width: 11;
+  stroke-linecap: butt;
+}
+.dessin .mano .avant {
+  stroke: #7b89a8;
+  stroke-width: 4;
+}
+.dessin .mano .cible {
+  stroke: var(--jaune);
+  stroke-width: 6;
+}
+.dessin .mano .aiguille {
+  stroke: #ff9d5c;
+  stroke-width: 6;
+}
+.dessin .mano .axe {
+  fill: #e3eaf7;
+}
+.dessin .mano text {
+  text-anchor: middle;
+}
+.dessin .mano .valeur {
+  fill: #ffb27d;
+  font-size: 40px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.dessin .mano .unite {
+  fill: #aab6d0;
+  font-size: 17px;
+}
+.dessin .mano.bien .aiguille {
+  stroke: #8ff0b2;
+}
+.dessin .mano.bien .valeur {
+  fill: #8ff0b2;
+}
+.dessin .mano.rouge .aiguille {
+  stroke: #ff5468;
+}
+.dessin .mano.rouge .valeur {
+  fill: #ff8b98;
+}
+
+/* L’œil vu de face */
+.dessin .globe {
+  fill: #eef2fa;
+}
+.dessin .globe.rouge {
+  fill: #f6c9cd;
+}
+.dessin .veines {
+  stroke: #d2404f;
+  stroke-width: 2.4;
+}
+.dessin .fibres {
+  stroke-width: 2.4;
+}
+.dessin .pupille {
+  fill: #05070f;
+}
+.dessin .pupille.opaque {
+  fill: #cdd2dc;
+}
+.dessin .buee {
+  fill: #dfe7f5;
+  opacity: 0.42;
+}
+.dessin .reflet {
+  fill: #fff;
+}
+.dessin .paupiere {
+  stroke: #d8b7a4;
+  stroke-width: 5;
+}
+.dessin .cils {
+  stroke: #e2cdbf;
+}
+.dessin .trouLaser {
+  stroke: #05070f;
+  stroke-width: 9;
+}
+#figure text {
+  text-anchor: middle;
+  fill: #aab6d0;
+  font-size: 24px;
+}
+
+/* Le patient */
+.dessin .tronc {
+  fill: hsl(var(--subject-hue) 34% 40%);
+  stroke: hsl(var(--subject-hue) 60% 76%);
+  stroke-width: 3.5;
+}
+.dessin .traits {
+  stroke: #fff;
+  stroke-width: 5;
+}
+.dessin .oeilPlein {
+  fill: #fff;
+}
+.dessin .bronches {
+  stroke: #dfe6f5;
+  stroke-width: 6;
+}
+.dessin .poumons {
+  fill: #9db6e6;
+  fill-opacity: 0.4;
+  stroke: #cddcf7;
+  stroke-width: 3;
+}
+.dessin .poumons.alerte {
+  fill: #c2354a;
+  fill-opacity: 0.9;
+  stroke: #ffc4cc;
+}
+.dessin .bronches.alerte {
+  stroke: #ffc4cc;
+  stroke-width: 3;
+}
+.dessin .ventre {
+  fill: #9db6e6;
+  fill-opacity: 0.45;
+  stroke: #cddcf7;
+  stroke-width: 3;
+}
+.dessin .ventre.alerte {
+  fill: #c2354a;
+  fill-opacity: 0.9;
+  stroke: #ffc4cc;
+}
+.dessin .coeur {
+  fill: #e0455a;
+  stroke: #ffc4cc;
+  stroke-width: 1.6;
+}
+.dessin .mal {
+  stroke: var(--rouge);
+  stroke-width: 7;
+}
+.dessin .taches {
+  stroke: #e0455a;
+  stroke-width: 15;
+}
+
+/* La scène : côte à côte, ou l’un sous l’autre sur un téléphone. */
+#scene {
+  container-type: size;
+}
+#vues {
+  position: absolute;
+  inset: 8px;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 57fr) minmax(0, 43fr);
+  gap: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.volet {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+#voletOeil {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0a1226;
+}
+#voletFiche {
+  display: grid;
+  grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
+  gap: 8px;
+  place-items: center;
+}
+#figure {
+  grid-area: 1 / 1;
+}
+/* Deux yeux en largeur : leurs signes juste dessous, et non au bas du panneau. */
+#scene:is([data-genre='signe'], [data-genre='crise']) #voletFiche {
+  grid-template-rows: fit-content(100%) auto;
+  align-content: center;
+}
+#scene:is([data-genre='signe'], [data-genre='crise']) #figure {
+  aspect-ratio: 520 / 200;
+  height: auto;
+  max-height: 100%;
+}
+#boite {
+  grid-area: 1 / 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(94%, 320px);
+  height: min(100%, 320px);
+  border: 2px solid var(--accent);
+  border-top-width: 10px;
+  border-radius: 7px;
+  background: #0b1020;
+}
+#boite[hidden] {
+  display: none;
+}
+.face {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+#formule {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.bandeau {
+  padding: 6px 12px 8px;
+  background: hsl(var(--subject-hue) 52% 34%);
+}
+#dci {
+  display: block;
+  font-size: 25px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+#noms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  min-height: 21px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+#noms sup {
+  margin-left: 1px;
+  font-size: 0.5em;
+  line-height: 0;
+}
+#etat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#etat li {
+  padding: 4px 12px 5px;
+  border: 1px solid #55668a;
+  border-radius: 10px;
+  background: #121c32;
+  color: #e3eaf7;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+#etat .utile {
+  border-color: var(--jaune);
+  background: #3a2f0d;
+  color: var(--jaune);
+}
+#etat .neutre {
+  border-color: transparent;
+  background: none;
+  color: #aab6d0;
+}
+/* « Où agit‑il ? » se répond sur l’œil : pas de rangée de boutons vide. */
+.arena:has([data-genre='lieu']) #reponses {
+  visibility: hidden;
+}
+#reponses small {
+  display: block;
+  color: var(--jaune);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+#reponses .donnee {
+  border-style: dashed;
+  opacity: 0.62;
+}
+#reponses .donnee small {
+  color: #aab6d0;
+}
+[data-jeu='pression'] #reponses button {
+  min-height: 62px;
+  padding: 6px 10px;
+  font-size: 17px;
+}
+/* Une pastille dans le coin, pour ne jamais couvrir le début d’un nom long. */
+[data-jeu='pression'] #reponses :is(.juste, .faux)::after {
+  left: -5px;
+  top: -8px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--vert);
+  color: #06140c;
+  font-size: 13px;
+}
+[data-jeu='pression'] #reponses .faux::after {
+  background: var(--rouge);
+  color: #1d0509;
+}
+[data-jeu='pression'] #lu:empty {
+  visibility: hidden;
+}
+#lu {
+  color: #dfe6f5;
+}
+
+@container (aspect-ratio < 1.25) {
+  #vues {
+    grid-template: minmax(0, 56fr) minmax(0, 44fr) / minmax(0, 1fr);
+    gap: 6px;
+  }
+  #voletFiche {
+    gap: 5px;
+  }
+  /* Un patient tient debout : ses maladies à côté de lui. */
+  #scene[data-genre='patient'] #voletFiche {
+    grid-template: minmax(0, 1fr) / minmax(0, 3fr) minmax(0, 5fr);
+  }
+  #scene[data-genre='patient'] #etat {
+    flex-direction: column;
+  }
+  #etat li {
+    font-size: 14.5px;
+    padding: 3px 9px 4px;
+  }
+  #dci {
+    font-size: 21px;
+  }
+  .bandeau {
+    padding: 4px 9px 5px;
+  }
+}
+@media (max-width: 700px) {
+  [data-jeu='pression'] #reponses {
+    grid: repeat(2, 63px) / 1fr 1fr;
+    gap: 6px;
+    height: 132px;
+  }
+  [data-jeu='pression'] #reponses button {
+    min-height: 0;
+    padding: 3px 5px;
+    font-size: 15px;
+    text-wrap: balance;
+  }
+  [data-jeu='pression'] #reponses .long {
+    font-size: 13.5px;
+  }
+  #reponses small {
+    font-size: 13px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  [data-jeu='pression'] #reponses {
+    grid: auto-flow 52px / 1fr 1fr;
+    height: auto;
+    min-height: 109px;
+  }
+  .arena:has([data-genre='lieu']) #reponses {
+    display: none !important;
+  }
+  [data-jeu='pression'] #reponses button {
+    min-height: 0;
+    padding: 2px;
+    font-size: 13.5px;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  [data-jeu='pression'] #reponses .long {
+    font-size: 11.5px;
+  }
+  #reponses kbd {
+    display: none;
+  }
+  #reponses small {
+    font-size: 11.5px;
+  }
+  #etat {
+    gap: 4px;
+  }
+  #etat li {
+    padding: 2px 8px 3px;
+    font-size: 14px;
+  }
+}
+/* Petit téléphone : trois maladies tiennent à côté du patient. */
+@container (aspect-ratio < 1.25) and (height < 330px) {
+  #etat {
+    gap: 4px;
+  }
+  #etat li {
+    padding: 1px 7px 2px;
+    font-size: 12.5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dessin .eau {
+    animation: none;
+  }
+}

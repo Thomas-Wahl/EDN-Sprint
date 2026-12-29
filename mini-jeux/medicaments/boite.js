@@ -18,6 +18,7 @@ function choisirFamille() {
   document.documentElement.style.setProperty('--subject-hue', hue);
   document.documentElement.dataset.matiere = contenu.matiere;
   document.querySelector('.badge path').setAttribute('d', marks[emblem]);
+  Object.assign(marques, marquesDeFamille[famille()]);
   // Le décor animé de la matière ; à défaut, le pouls.
   return { ...contenu, animer: fonds[contenu.matiere] ?? tracerPouls };
 }
@@ -72,12 +73,18 @@ const marquesDe = (nom, base, mini) =>
       marque[0] === '«' ? '' : '®',
     ]);
 
+// Ce que c’est, à côté des marques, quand le même nom existe en comprimé et en gouttes : « collyre », « perfusion ».
+const ecrireForme = (forme, px) =>
+  forme ? `<span class="forme" data-px="${px}">${forme}</span>` : '';
+
 // Écrit le nom et les marques sur le bandeau d’une boîte (éléments « dci » et « noms »).
-function ecrireBoite(dci, noms, nom) {
+function ecrireBoite(dci, noms, nom, forme) {
   dci.textContent = nom;
-  noms.innerHTML = marquesDe(nom, 19, 12)
-    .map(([marque, px, r]) => `<span data-px="${px}">${marque}<sup>${r}</sup></span>`)
-    .join('');
+  noms.innerHTML =
+    ecrireForme(forme, 14) +
+    marquesDe(nom, 19, 12)
+      .map(([marque, px, r]) => `<span data-px="${px}">${marque}<sup>${r}</sup></span>`)
+      .join('');
   ajusterBoite(dci, noms);
 }
 // Resserre le nom, puis les marques, pour tenir sur le bandeau ; les tailles relatives restent les mêmes.
@@ -416,6 +423,49 @@ function tracerCulture(c, { L, H, teinte }, battue, bat) {
       c.restore();
     }
 }
+// Un grand œil suit lentement un point qui va et vient ; à chaque temps, la pupille se serre puis se relâche.
+function tracerRegard(c, { L, H, teinte }, battue, bat) {
+  const x = L / 2,
+    y = H * 0.4,
+    l = Math.min(L * 0.46, H * 0.62),
+    h = H * 0.27,
+    iris = H * 0.17,
+    vers = Math.sin(battue * 0.39) * (l - iris) * 0.42,
+    haut = Math.sin(battue * 0.17) * h * 0.12,
+    pupille = iris * (0.5 - bat * 0.16);
+  c.lineCap = 'round';
+  c.strokeStyle = `hsl(${teinte} 83% 77% / ${0.28 + bat * 0.14})`;
+  c.fillStyle = `hsl(${teinte} 50% 34% / .3)`;
+  c.lineWidth = 2;
+  const paupieres = new Path2D();
+  paupieres.moveTo(x - l, y);
+  paupieres.quadraticCurveTo(x, y - h * 2, x + l, y);
+  paupieres.quadraticCurveTo(x, y + h * 2, x - l, y);
+  c.stroke(paupieres);
+  c.save();
+  c.clip(paupieres);
+  c.beginPath();
+  c.arc(x + vers, y + haut, iris, 0, 7);
+  c.fill();
+  c.stroke();
+  // Les fibres de l’iris s’allongent quand la pupille se serre.
+  c.lineWidth = 1.2;
+  c.beginPath();
+  for (let i = 0; i < 36; i++) {
+    const a = (i / 36) * Math.PI * 2,
+      long = 0.93 - 0.1 * ((i * 7) % 3);
+    c.moveTo(x + vers + Math.cos(a) * pupille * 1.12, y + haut + Math.sin(a) * pupille * 1.12);
+    c.lineTo(x + vers + Math.cos(a) * iris * long, y + haut + Math.sin(a) * iris * long);
+  }
+  c.stroke();
+  c.beginPath();
+  c.arc(x + vers, y + haut, pupille, 0, 7);
+  c.fillStyle = `hsl(${teinte} 45% 8% / .8)`;
+  c.fill();
+  c.lineWidth = 2;
+  c.stroke();
+  c.restore();
+}
 // Une ligne ne commence jamais par « : », « ? » ou « % », ni par une unité.
 const lier = (texte) => texte.replace(/ (?=[:;?!%»]|ms\b|°C)|(?<=«) /g, '\u00a0');
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
@@ -427,6 +477,7 @@ const fonds = {
   psy: tracerNeurones,
   neuro: tracerNeurones,
   infectio: tracerCulture,
+  ophtalmo: tracerRegard,
 };
 
 // ---------- Rien n’est acquis pour toujours ----------
