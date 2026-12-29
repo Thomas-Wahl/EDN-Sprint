@@ -19,7 +19,7 @@ function surChemin(chemin, d) {
 // contenu (contenu/<cours>.js) et sa scène : ce qu’elle dessine et ce que le curseur y change.
 //
 // Difficulté (Thomas, 2026-12-28) : elle suit le joueur, situation par situation.
-//   1 : un maillon à la fois, et la bonne réponse s’allume s’il hésite ;
+//   1 : un maillon à la fois ;
 //   2 : toute la chaîne à régler, puis à valider ;
 //   3 : à l’envers, trouver la cause d’après les jauges, ou en choisissant les examens un par un
 //       quand le cours a un « arbre » (arbre.js) ;
@@ -28,6 +28,10 @@ function surChemin(chemin, d) {
 // ratée deux fois de suite, elle redescend d’un palier. Rien n’est acquis pour toujours, et le
 // joueur n’est jamais dans une impasse. « Sue » veut dire palier 2 réussi : au palier 1, répondre
 // au hasard suffit parfois.
+//
+// L’aide avance pas à pas quand il hésite, comme dans le jeu de base (Thomas, 2026-12-29) : les
+// pièges s’éteignent un à un. La réponse ne s’allume qu’au dernier pas, et seulement au palier 1 ou
+// sur une situation perdue ; ailleurs, il reste toujours deux propositions à départager.
 function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
   const $ = (id) => document.getElementById(id);
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -304,6 +308,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       demande: null,
       reussies: {},
       manquees: {},
+      confusions: {}, // le piège choisi à tort, qui s’éteindra en dernier
       vus: new Set(),
       elan: false,
     };
@@ -411,12 +416,63 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     if (tour.palier === 1) demander();
     else enchainer();
   }
-  const secourir = (delai) => (partie.secours = audio.currentTime + delai);
   // Aide coupée (interrupteur commun, navigation.js) : seulement sur une situation ratée deux fois de suite.
-  const aider = () =>
-    partie.phase === 'manipuler'
-      ? aideActive
-      : partie.tour?.aide && (aideActive || sauve.perdues[partie.tour.cas.id]);
+  const perdue = () => sauve.perdues[partie.tour?.cas.id],
+    aider = () =>
+      partie.phase === 'manipuler' ? aideActive : partie.tour?.aide && (aideActive || perdue());
+  // En secondes : avant le premier pas de l’aide, puis entre deux pas. Une situation perdue
+  // n’attend que la moitié.
+  const rythme = { maillon: [4.5, 3], chaine: [6, 3], envers: [9, 4], examen: [9, 4] };
+  function secourir(premier = true) {
+    const [avant, entre] = rythme[partie.mode];
+    // Une jauge à deux valeurs n’a pas de piège à éteindre : l’attente est la même qu’ailleurs.
+    const attente = !premier ? entre : pieges().length > 1 ? avant : avant + entre;
+    partie.secours = audio.currentTime + attente * (perdue() ? 0.5 : 1);
+  }
+  const boutonBon = () =>
+      partie.demande
+        ? boutonDe(partie.demande[1])
+        : $('choix').children[partie.offre.indexOf(partie.attendu)],
+    pieges = () =>
+      [...$(partie.demande ? 'sens' : 'choix').children].filter(
+        (b) => b !== boutonBon() && !b.hidden && !b.disabled,
+      );
+  // La même question, d’un passage à l’autre : la jauge, l’examen ou la cause demandés.
+  const enJeu = () =>
+    `${partie.tour.cas.id} ${partie.demande?.[0] ?? (partie.mode === 'examen' ? partie.attendu : '')}`;
+  function confondre(valeur, question = enJeu()) {
+    partie.confusions[question] = valeur;
+  }
+  // Un pas de plus : un piège s’éteint, ou la réponse s’allume.
+  function eclairer() {
+    const reste = pieges(),
+      { demande, tour, tentants } = partie,
+      confondue = partie.confusions[enJeu()];
+    partie.secours = Infinity;
+    if (reste.length > 1) {
+      const valeur = (b) =>
+        demande ? partie.valeurs[[...$('sens').children].indexOf(b)] : partie.offre[b.dataset.r];
+      // Les plus tentants restent : la valeur déjà posée, le piège confondu, la cause ressemblante.
+      const tentation = (b) =>
+        (b.classList.contains('choisi') ? 8 : 0) +
+        (valeur(b) === confondue ? 4 : 0) +
+        (tentants ? 1 - tentants.indexOf(valeur(b)) / 10 : 0) +
+        Math.random() / 20;
+      const [b] = reste.sort((x, y) => tentation(x) - tentation(y));
+      if (demande) ((tour.eteints ??= {})[demande[0]] ??= []).push(valeur(b));
+      eteindreBouton(b);
+    } else if (tour.palier === 1 || perdue()) {
+      for (const b of reste) eteindreBouton(b);
+      boutonBon().classList.add('guide');
+    } else return;
+    partie.guidee = true;
+    musique.sfx('select', 3 - reste.length);
+    if (reste.length > 1) secourir(false);
+  }
+  function eteindreBouton(b, oui = true) {
+    b.disabled = oui;
+    b.classList.toggle('eteint', oui);
+  }
   // Une jauge à plus de trois valeurs n’en propose que trois : la bonne et deux autres, tirées une
   // fois par passage. « rares » : les valeurs qui ne servent qu’à deux causes ensemble. « sauf » :
   // celles qu’on pourrait défendre aussi dans ce cas.
@@ -436,6 +492,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.valeurs = tirerValeurs(demande);
     [...$('sens').children].forEach((b, i) => {
       b.className = '';
+      // Un piège éteint le reste quand le joueur revient sur la jauge.
+      eteindreBouton(b, Boolean(partie.tour.eteints?.[k]?.includes(partie.valeurs[i])));
       if (!signes) return;
       // Une jauge peut n’avoir que deux valeurs ; celle qui se défendrait aussi ici n’est pas proposée.
       const v = partie.valeurs[i],
@@ -455,8 +513,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.mode = 'maillon';
     partie.demande = demande;
     partie.libre = performance.now() + 200;
-    secourir(4.5);
     ouvrirSens(demande);
+    secourir();
     habiller(demande[0], 'demande', '?');
     dire(`${long(demande[0])} ${signes ? '?' : ': que se passe-t-il ?'}`);
   }
@@ -464,9 +522,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     if (!partie?.demande || enPause || performance.now() < partie.libre) return;
     const bouton = $('sens').children[rang],
       v = partie.valeurs[rang];
-    if (bouton.hidden) return;
+    if (bouton.hidden || bouton.disabled) return;
     if (partie.mode === 'chaine') return poserJauge(v);
     const [k, juste, pourquoi] = partie.demande;
+    if (v !== juste) confondre(v);
     partie.demande = null;
     partie.secours = Infinity;
     for (const b of $('sens').children) b.classList.remove('guide');
@@ -515,8 +574,8 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.attend = null;
     partie.demande = demande;
     partie.libre = performance.now() + 120;
-    secourir(6);
     ouvrirSens(demande);
+    secourir();
     const pose = partie.poses[demande[0]];
     habiller(demande[0], 'reglable demande', pose === undefined ? '?' : undefined);
     if (pose !== undefined) boutonDe(pose).classList.add('choisi');
@@ -553,6 +612,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     figee = false;
     for (const [k, juste] of chaine) {
       const bon = poses[k] === juste;
+      if (!bon) confondre(poses[k], `${tour.cas.id} ${k}`);
       regler(k, juste, bon ? 'juste' : 'faux');
       if (bon) continue;
       const faute = `✗ ${mot(k, poses[k]).replace(/^[↑=↓] /, '')}`,
@@ -614,6 +674,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
       { vues, pieges } = cacher(cas);
     partie.mode = 'envers';
     partie.vues = vues;
+    partie.tentants = pieges;
     partie.offre = melanger([cas, ...pieges]);
     partie.attendu = cas;
     cadrer(cas);
@@ -624,7 +685,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     pointer(3);
     dire('Une seule de ces causes explique les trois jauges.');
     proposer(partie.offre.map((s) => s.nom));
-    secourir(9);
+    secourir();
   }
   function proposer(noms) {
     $('choix').innerHTML = noms
@@ -640,6 +701,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const { offre, attendu } = partie,
       bouton = $('choix').children[i];
     if (enPause || performance.now() < partie.libre || !bouton || bouton.disabled) return null;
+    const question = enJeu();
     partie.mode = '';
     partie.secours = Infinity;
     if (partie.guidee) partie.propre = false;
@@ -647,6 +709,7 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     const bon = offre[i] === attendu;
     bouton.classList.add(bon ? 'juste' : 'faux');
     if (bon) return true;
+    confondre(offre[i], question);
     partie.propre = partie.juste = false;
     partie.serie = 0;
     musique.sfx('wrong');
@@ -740,8 +803,9 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     partie.attendu = k;
     partie.offre = melanger([k, ...melanger(autres).slice(0, 3)]);
     dire('Quel examen demandes-tu ?');
+    partie.tentants = null;
     proposer(partie.offre.map((e) => arbre.examens[e].nom));
-    secourir(9);
+    secourir();
   }
   function demanderExamen(i) {
     const { tour, attendu: k, etapes } = partie,
@@ -766,20 +830,18 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
         Object.keys(vu).filter((k) => possibles(s, k).includes(vu[k])).length + Math.random();
     partie.mode = 'envers';
     partie.attendu = cas;
-    partie.offre = melanger([
-      cas,
-      ...situations
-        .filter((s) => s !== cas && dedit(s, vu))
-        .map((s) => [pareil(s), s])
-        .sort((a, b) => b[0] - a[0])
-        .slice(0, 3)
-        .map((x) => x[1]),
-    ]);
+    partie.tentants = situations
+      .filter((s) => s !== cas && dedit(s, vu))
+      .map((s) => [pareil(s), s])
+      .sort((a, b) => b[0] - a[0])
+      .slice(0, 3)
+      .map((x) => x[1]);
+    partie.offre = melanger([cas, ...partie.tentants]);
     annoncer('Quelle est la cause ?', 'Les examens suffisent.');
     pointer(3);
     dire('Relis le chemin de la bille.');
     proposer(partie.offre.map((s) => s.nom));
-    secourir(9);
+    secourir();
   }
 
   // Fin d’une situation : elle monte, revient avec ou sans aide, ou redescend.
@@ -981,19 +1043,10 @@ function lancerCours({ cle: nomCours, cours, questions, gestes, creerScene }) {
     rendezVous = rendezVous.filter(([quand]) => quand > t);
     for (const [, action] of prets) action();
     if (!partie || t < partie.secours || !aider()) return;
-    // Il hésite : la bonne réponse s’allume, et le cas reviendra sans aide.
+    // Il hésite : un pas de plus, et le cas reviendra sans aide.
+    if (partie.phase !== 'manipuler') return eclairer();
     partie.secours = Infinity;
-    if (partie.phase === 'manipuler') $('glissiere').classList.add('guide');
-    else if (partie.demande) {
-      partie.guidee = true;
-      boutonDe(partie.demande[1]).classList.add('guide');
-    } else if (partie.mode === 'envers' || partie.mode === 'examen') {
-      // À l’envers, deux pièges s’éteignent.
-      partie.guidee = true;
-      const { offre, attendu } = partie;
-      for (const i of melanger([0, 1, 2, 3].filter((i) => offre[i] !== attendu)).slice(0, 2))
-        $('choix').children[i].disabled = true;
-    }
+    $('glissiere').classList.add('guide');
   }, 25);
 
   // ---------- Dessin ----------

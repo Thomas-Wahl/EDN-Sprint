@@ -195,6 +195,13 @@
 .noeud.montre .signe {
   color: var(--montre);
 }
+/* Piège éteint par l’aide : le même aspect que dans le jeu de base. */
+.tampons .eteint {
+  border-style: dotted;
+  opacity: 0.35;
+  text-decoration: line-through;
+  transition: opacity 0.35s;
+}
 /* Une jauge à deux valeurs n’a que deux boutons. */
 .tampons button[hidden] {
   display: none;
