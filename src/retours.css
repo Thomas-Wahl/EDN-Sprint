@@ -85,6 +85,13 @@
   text-align: left;
 }
 
+.retour-cible small {
+  display: block;
+  margin-bottom: 2px;
+  color: #bcc6db;
+  font-size: 12px;
+}
+
 .retour-fiche textarea {
   width: 100%;
   padding: 10px;

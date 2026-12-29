@@ -927,6 +927,7 @@ function finish(result) {
   clearLights();
   const perfect = fraction === 1;
   round.active = false;
+  renderReport();
   el('answerPrompt').hidden = true;
   el('questionRecall').hidden = true;
   el('clues').replaceChildren();
@@ -1412,39 +1413,42 @@ el('brake').onclick = () => {
   el('brake').textContent = braking ? 'Reprendre la vitesse' : 'Ralentir';
   if (round?.active) round.response.focus.focus({ preventScroll: true });
 };
-// Drapeau « question bizarre » (signalements.js). Pendant la question, il l’arrête
-// sans la noter ; pendant la correction, il annule l’erreur. Un second appui défait tout.
-// Hors d’une question, ou en pause, il ouvre la fiche de retour (retours.js).
+// Drapeau « question bizarre » (signalements.js). Pendant la correction, un appui signale
+// la question et annule l’erreur ; un second défait tout. Le reste du temps, il ouvre la
+// fiche de retour (retours.js) : souvent, l’appui vise la question qui vient de partir.
 const canReport = () => Boolean(round) && !demoAttempts;
 function renderReport() {
   const on = canReport() && isReported(round.card.id);
-  const label = !canReport() || pausedAt !== null
+  const label = !canReport() || pausedAt !== null || round.active
     ? 'Donner un retour'
     : on ? 'Annuler le signalement' : 'Question bizarre : la signaler';
   el('report').setAttribute('aria-pressed', String(on));
   el('report').setAttribute('aria-label', label);
   el('report').title = label + ' (R)';
-  el('reportWhy').hidden = !on || pausedAt !== null;
+  el('reportWhy').hidden = !on || pausedAt !== null || round.active;
 }
 function toggleReport() {
-  if (!canReport() || pausedAt !== null) return openFeedback();
+  if (!canReport() || pausedAt !== null || round.active) return openFeedback();
   const { card } = round;
   if (isReported(card.id)) {
     removeReport(card.id);
     if (round.unreported) correctAttempt(round.unreported);
     el('nextHint').textContent = 'Signalement annulé.';
   } else {
-    if (round.active) finish('ungraded');
-    addReport(card, round.coreGiven ?? round.attempt.faux, Math.round(round.attempt.elapsed / 100) / 10, round.phase === 'precision' ? round.precisions[round.stepIndex] : undefined);
-    round.unreported = round.attempt.outcome;
-    if (round.attempt.outcome !== 'correct') correctAttempt('ungraded');
+    reportRound(round);
     el('nextHint').textContent = 'Signalée · elle ne reviendra pas avant d’être corrigée. Appuie encore pour annuler.';
   }
   renderReport();
   render();
 }
-function correctAttempt(outcome) {
-  const { attempt } = round;
+// « played » : la question en cours, ou la précédente, déjà corrigée.
+function reportRound(played) {
+  if (played.active) finish('ungraded');
+  addReport(played.card, played.coreGiven ?? played.attempt.faux, Math.round(played.attempt.elapsed / 100) / 10, played.phase === 'precision' ? played.precisions[played.stepIndex] : undefined);
+  played.unreported = played.attempt.outcome;
+  if (played.attempt.outcome !== 'correct') correctAttempt('ungraded', played);
+}
+function correctAttempt(outcome, { attempt } = round) {
   if (attempt.outcome === outcome) return;
   attempt.outcome = outcome;
   attemptEdited();
@@ -1454,18 +1458,24 @@ function correctAttempt(outcome) {
 const openFeedback = createFeedback({
   name: 'Jeu principal',
   pause: (on) => running && on === (pausedAt === null) && togglePause(),
-  card: () => canReport() && fillTemplate(round.card.clues?.[0]?.text ?? round.card.opening.context, false),
-  reportCard: (reasons, note) => {
-    if (!isReported(round.card.id)) {
+  card: () => canReport() && {
+    label: fillTemplate(round.card.clues?.[0]?.text ?? round.card.opening.context, false),
+    key: round,
+    answered: !round.active,
+  },
+  reportCard: (reasons, note, played) => {
+    if (!isReported(played.card.id)) {
       // Un compliment ou une idée ne retire pas la question du tirage.
-      if (reasons.length && reasons.every((reason) => ['Idée', 'J’aime'].includes(reason))) return round.card.id;
+      if (reasons.length && reasons.every((reason) => ['Idée', 'J’aime'].includes(reason))) return played.card.id;
       // En pause, la question ne peut pas s’arrêter : on reprend le temps de la clore.
-      const held = pausedAt !== null;
+      const held = played.active && pausedAt !== null;
       if (held) togglePause();
-      toggleReport();
+      reportRound(played);
       if (held) togglePause();
+      renderReport();
+      render();
     }
-    explainReport(round.card.id, reasons, note);
+    if (reasons.length || note) explainReport(played.card.id, reasons, note);
   },
   copy: { count: () => openReports().length + newFeedback().length, run: copyReportText },
 });

@@ -69,9 +69,12 @@ const flagIcon =
   '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12l-3 4.5L18 13H6" /></svg>';
 
 // place : où poser le drapeau (rien : le jeu a déjà le sien, il appelle la fonction rendue).
-// pause(oui) : arrête ou relance la partie. card() : ce qui est à l’écran, en quelques mots.
-// says : où le jeu écrit ses phrases. reportCard(motifs, note) : le jeu garde lui-même un
-// retour sur la carte en cours, ou rend le numéro de la carte pour le laisser à la fiche. copy : { count, run } remplace la copie des seuls retours.
+// pause(oui) : arrête ou relance la partie. card() : ce qui est à l’écran, en quelques mots,
+// ou { label, key, answered, detail } : key distingue deux cartes de même nom, answered dit
+// que la correction est affichée, detail remplace label dans le retour copié. says : où le jeu écrit ses phrases. reportCard(motifs, note, key) :
+// le jeu garde lui-même un retour sur une carte, ou rend son numéro pour le laisser à la
+// fiche. copy : { count, run } remplace la copie des seuls retours.
+const justShown = 4000;
 function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -88,16 +91,20 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
   let seen = [];
   let stale = '';
   function look() {
-    const label = oneLine(card?.() || '');
+    const now = card?.() || '';
+    const label = oneLine(now.label ?? now);
+    const key = now.key ?? label;
     const phrase = says ? wording(says) : '';
-    if (label && label !== seen[0]?.label) {
+    if (label && key !== seen[0]?.key) {
       stale = seen[0]?.phrase ?? '';
-      seen = [{ label, phrase: '' }, ...seen].slice(0, 2);
+      seen = [{ label, key, phrase: '', since: Date.now() }, ...seen].slice(0, 2);
     }
     if (seen[0] && label && phrase && phrase !== stale) seen[0].phrase = phrase;
+    if (seen[0] && label) Object.assign(seen[0], { label, detail: now.detail });
+    if (seen[0] && label) seen[0].answered = now.answered ?? /^([✓✗]|Trop tard)/.test(seen[0].phrase);
     return label;
   }
-  if (card && !reportCard) setInterval(look, 250);
+  if (card) setInterval(look, 250);
 
   const sheet = make('dialog', 'retour-fiche');
   sheet.setAttribute('aria-label', 'Donner un retour');
@@ -121,13 +128,13 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
     return [button];
   };
 
-  function choices(labels, multiple, onchange) {
+  function choices(labels, multiple, onchange, first = 0) {
     const group = make('div', 'retour-choix');
     group.setAttribute('role', 'group');
     group.append(
       ...labels.map((label, index) => {
         const button = make('button', '', label);
-        button.setAttribute('aria-pressed', String(!multiple && !index));
+        button.setAttribute('aria-pressed', String(!multiple && index === first));
         button.onclick = () => {
           const on = multiple ? button.getAttribute('aria-pressed') !== 'true' : true;
           if (!multiple) for (const other of group.children) other.setAttribute('aria-pressed', 'false');
@@ -142,10 +149,15 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
 
   function ask() {
     const current = look();
-    const cards = reportCard ? (current ? [{ label: current }] : []) : [...seen];
+    const cards = [...seen];
     // Entre deux parties, le retour porte d’abord sur le jeu.
     const targets = current ? [...cards, null] : [null, ...cards];
-    const target = choices(targets.map((entry) => entry?.label ?? 'Tout le jeu'));
+    // Appui juste après un changement de carte : il visait sans doute la précédente.
+    const late = current && seen[1] && !seen[0].answered && Date.now() - seen[0].since < justShown;
+    const target = choices(targets.map((entry) => entry?.label ?? 'Tout le jeu'), false, () => (save.disabled = empty()), late ? 1 : 0);
+    targets.forEach((entry, i) => {
+      if (entry) target.group.children[i].prepend(make('small', '', current && entry === seen[0] ? 'En cours' : 'Précédente'));
+    });
     target.group.classList.add('retour-cible');
     target.group.setAttribute('aria-label', 'Sur quoi porte le retour');
     const why = choices(feedbackReasons, true, () => (save.disabled = empty()));
@@ -155,11 +167,12 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
     note.maxLength = 1000;
     note.placeholder = 'Un mot de plus, si tu veux';
     note.setAttribute('aria-label', 'Commentaire');
-    const empty = () => !why.picked().length && !note.value.trim();
+    // Une carte peut se signaler sans dire pourquoi ; tout le jeu, non.
+    const empty = () => !targets[target.picked()[0]] && !why.picked().length && !note.value.trim();
     note.oninput = () => (save.disabled = empty());
     const save = make('button', 'primary', 'Noter');
     save.type = 'submit';
-    save.disabled = true;
+    save.disabled = empty();
     const close = make('button', 'retour-fermer', '×');
     close.setAttribute('aria-label', 'Fermer sans rien noter');
     close.onclick = () => sheet.close();
@@ -172,7 +185,7 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
       const motifs = why.picked().map((i) => feedbackReasons[i]);
       const comment = note.value.trim();
       let kept = true;
-      const ref = chosen && reportCard?.(motifs, comment);
+      const ref = chosen && reportCard?.(motifs, comment, chosen.key);
       if (!chosen || !reportCard || ref)
         kept = writeFeedback([
           ...readFeedback(),
@@ -182,7 +195,7 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
             jeu: game,
             famille: wording('#famille') || undefined,
             niveau: wording('#nomNiveau').replace(game + ' · ', '') || undefined,
-            carte: chosen?.label,
+            carte: chosen?.detail ?? chosen?.label,
             numero: ref || undefined,
             phrase: chosen?.phrase || undefined,
             motifs,
@@ -223,6 +236,7 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
     const arena = document.querySelector('.arena');
     if (arena) sheet.style.setProperty('--accent', getComputedStyle(arena).getPropertyValue('--accent'));
     sheet.showModal();
+    form.querySelector('.primary:enabled')?.focus();
   }
   sheet.addEventListener('close', () => {
     if (document.activeElement === flag) flag?.blur();

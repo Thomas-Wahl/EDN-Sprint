@@ -539,7 +539,18 @@ function creerJeu({
   createFeedback({
     place: document.querySelector('.controls'),
     pause: pauser,
-    card: () => enCours() && partie.carte && carteDite(partie.carte),
+    card: () => {
+      const c = enCours() && partie.carte;
+      if (!c) return '';
+      const detail = carteDite(c);
+      // Le nom est la réponse : la fiche ne le montre qu’une fois la carte corrigée.
+      return {
+        label: c.etat ? detail.replace(/, (?:vrai|tracé|son) .*/, '') : $('question').textContent || 'Cette carte',
+        detail,
+        key: c,
+        answered: Boolean(c.etat),
+      };
+    },
     says: '#dit',
   });
   $('son').onclick = () => {
