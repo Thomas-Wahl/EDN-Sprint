@@ -137,13 +137,24 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 
 Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js`, `src/pause.*` et `src/retours.*`, et entre eux que `commun.css` (habillage) et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
 
-L'écran « Mini-jeux » est rangé par rubrique (`section.bloc`) : Vaccins, Médicaments, puis les suivantes. Dans Médicaments, chaque matière est un `details.matiere` à déplier, une seule ouverte à la fois ; elle le reste au retour d'un jeu.
+L'écran « Mini-jeux » est rangé par rubrique (`section.bloc`) : Vaccins, ECG, Médicaments, puis les suivantes. Dans Médicaments, chaque matière est un `details.matiere` à déplier, une seule ouverte à la fois ; elle le reste au retour d'un jeu.
 
 | Vaccins | Sens de restitution |
 | --- | --- |
 | `une-vie` | un âge, trouver tous ses vaccins, en rythme |
 | `centre-de-vaccination` | un patient, dire quoi faire (consultation, urgences) |
 | `calendrier-efface` | un vaccin, retrouver ses âges et ses caractères |
+
+| ECG | Sens de restitution |
+| --- | --- |
+| `le-compas` | un tracé, le mesurer : écarter les pointes d'un compas (fréquence, PR, QRS, QT corrigé, onde P, onde Q), compter les QRS d'un rythme irrégulier, tourner l'axe, monter un curseur (Sokolow, ST), puis dire si c'est normal. Huit niveaux, 35 mesures |
+| `le-dechiffrage` | un tracé, le nommer : toucher l'onde qui prouve le diagnostic, puis choisir son nom, du général au particulier. Douze niveaux ; le dernier, « La garde », présente quatre patients, dont un en danger |
+
+Les jeux ECG (28 et 29 décembre 2026) partagent `mini-jeux/ecg/jeu.js` et `jeu.css` : choix de la notion, aide en trois crans, régression, netteté des tracés (`franc` 0 à 2, qui suit le joueur dans les deux sens), battement du patient joué sur le tracé après la réponse, bilan. Le tracé est tiré au sort et vérifié à chaque fois (voir « Générateur d'ECG »), donc jamais deux fois le même.
+
+- `le-compas.js` : une entrée de `mesures` par grandeur. `preparer` rend les bornes attendues, ou `null` si la mesure se discute sur ce tracé (il est alors retiré du sort) ; `tolerance` suit la netteté. Un QT ou un axe discutable n'est donc jamais demandé.
+- `le-dechiffrage.js` : `ondes` découpe le tracé en éléments à toucher, `prouve` dit si l'élément montre le diagnostic, `constat` décrit ce qu'il montre. Une onde normale est une erreur (la première ne coûte rien) ; une vraie anomalie qui n'est pas la cause ne coûte rien. Noms, critères et arbres des noms dans `diagnostics.js` : quatre branches au plus.
+- `vrais.js` et `vrais/<diagnostic>.js` : de vrais ECG de PTB-XL (CC BY 4.0, à citer), montrés parmi les deux derniers patients d'un niveau. Chacun a passé les critères du jeu puis une relecture à l'œil. Fabriqués par `vrais_export.py` et `vrais_filtre.cjs` ; la liste des refusés est dans `refus.json`, au même endroit que les contrôles.
 
 | Médicaments | Sens de restitution |
 | --- | --- |
@@ -203,7 +214,7 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
 - **L'enquête** (palier 3 des cours qui ont un `arbre`, dessinée par `arbre.js`) : la numération est connue, le joueur choisit l'examen suivant parmi quatre, la bille descend vers le résultat, puis il nomme la cause.
   - `arbre.suivant(vu)` donne l'examen attendu, ou rien quand la cause se déduit. `issues` : les résultats d'un examen sans jauge. `sauf` : les examens qu'on pourrait défendre au même moment, donc jamais proposés comme pièges. `enquete` (dans une situation) : ses résultats ; à plusieurs valeurs, l'une est tirée au sort.
   - Après toute retouche, lancer `arbre.cjs` (même dossier que les autres contrôles) : chaque chemin doit mener à une seule cause, avec trois pièges au moins à chaque étape.
-- **Générateur d'ECG** (`mini-jeux/ecg/traces.js`, commun au cours et au futur mini-jeu ECG) : aucun tracé n'est dessiné à la main. Un vecteur électrique fait battre le cœur, chaque dérivation en est la projection, et tout est tiré au sort à partir d'une graine. Après toute retouche, lancer `ecg.cjs` (un lecteur indépendant remesure 1 000 tracés) et `courant-contenu.cjs` (les jauges du cours disent ce que montre le tracé), dans `/mnt/project-files/aide-et-cours/controles/`.
+- **Générateur d'ECG** (`mini-jeux/ecg/traces.js`, commun au cours et aux mini-jeux ECG) : aucun tracé n'est dessiné à la main. Un vecteur électrique fait battre le cœur, chaque dérivation en est la projection, et tout est tiré au sort à partir d'une graine. Après toute retouche, lancer `ecg.cjs` (un lecteur indépendant remesure 1 000 tracés) et `courant-contenu.cjs` (les jauges du cours disent ce que montre le tracé), dans `/mnt/project-files/aide-et-cours/controles/`.
   - Réglage `patient` (mini-jeux ECG) : les formes des battements viennent alors de `patients.js`, appris sur 20 914 vrais ECG de PTB-XL et PTB-XL+ (CC BY 4.0, à citer), une population par maladie. Sans ce réglage, donc dans le cours, les tracés sont exactement ceux d'avant. `patients.js` est fabriqué par `exporter.py` : ne pas le retoucher à la main.
   - `criteres.js` lit un tracé comme un médecin (seuils publiés, avec une zone grise entre oui et non). `cas.js` contient les 63 diagnostics : comment les tirer, les signes attendus, les signes permis, où toucher la preuve. `ECG.tirer('blocGauche')` recommence jusqu'à ce que le tracé remplisse ses critères et aucun de ceux d'un autre. `papier.js` dessine les douze dérivations.
   - Contrôles dans `/mnt/project-files/mini-jeux/ecg/controles/` : `identique.cjs` (le cours n'a pas bougé), `rendement.cjs` (combien de tirages par diagnostic, et pourquoi ils sont rejetés), `aveugle.py` (un lecteur indépendant remesure tout), `classeur.py` (un programme entraîné sur les seuls vrais ECG juge les tracés générés).
@@ -348,5 +359,5 @@ Par ordre d'intérêt :
 3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
 5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
-6. **Mini-jeux thématiques** : en ligne, trois jeux sur les vaccins et 41 sur les médicaments (28 décembre 2026), en douze familles. Suite : l'ECG, puis les autres familles (yeux, souffle et allergie…).
+6. **Mini-jeux thématiques** : en ligne, trois jeux sur les vaccins, deux sur l'ECG et 41 sur les médicaments en douze familles (29 décembre 2026). Suite : La composition, troisième jeu ECG, une fois l'avis de l'auteur reçu sur les deux premiers ; puis les autres familles (yeux, souffle et allergie…).
 7. **Synchroniser la progression entre appareils** : aujourd'hui, Exporter puis Importer.

@@ -46,7 +46,6 @@
     'blocDroit',
     'blocGauche',
     'blocDroitIncomplet',
-    'hemiblocAnterieur',
     'bifasciculaireAnterieur',
     'necroseInferieure',
     'necroseAnterieure',

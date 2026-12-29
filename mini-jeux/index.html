@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261229" />
-    <link rel="stylesheet" href="../src/retours.css?v=20261229" />
-    <link rel="stylesheet" href="accueil.css?v=20261229" />
+    <link rel="stylesheet" href="commun.css?v=20261229b" />
+    <link rel="stylesheet" href="../src/retours.css?v=20261229b" />
+    <link rel="stylesheet" href="accueil.css?v=20261229b" />
   </head>
   <body>
     <main>
@@ -165,6 +165,37 @@
               </svg>
               <strong>Le calendrier effacé</strong>
               <span>La gomme passe : remets chaque dose à son âge et rejoue le morceau.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="bloc" style="--subject-hue: 347">
+          <header class="theme">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M2 17h6l2-3 2 3h2l2-11 4 20 3-9h2q2-4 4 0h1" />
+            </svg>
+            <h2>ECG</h2>
+            <p>Un nouveau tracé à chaque fois, puis ceux de vrais patients.</p>
+          </header>
+          <nav class="cartes" aria-label="Mini-jeux sur l’ECG">
+            <a class="carte" href="ecg/le-compas.html" data-jeu="le-compas">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 26h240M0 54h240M0 82h240M0 110h240M36 0v120M76 0v120M116 0v120M156 0v120M196 0v120" />
+                <path class="trait" d="M0 92h26q6-10 12 0h10l5 6 8-60 8 64 5-10h14q12-18 24 0h28q6-10 12 0h10l5 6 8-60 8 64 5-10h14q12-18 24 0h14" />
+                <path class="lueur" d="M61 104V28l57-16 57 16v76M111 12h14" />
+              </svg>
+              <strong>Le compas</strong>
+              <span>Mesure : fréquence, PR, QRS, axe, QT corrigé, ST et onde Q.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="ecg/le-dechiffrage.html" data-jeu="le-dechiffrage">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 26h240M0 54h240M0 82h240M0 110h240M36 0v120M76 0v120M116 0v120M156 0v120M196 0v120" />
+                <path class="trait" d="M0 88h14q6-10 12 0h10l4 5 7-48 8 21q18-6 26 8 5 14 14 14h6q6-10 12 0h10l4 5 7-48 8 21q18-6 26 8 5 14 14 14h6q6-10 12 0h42" />
+                <path class="lueur" d="M130 60a19 19 0 1 0 38 0 19 19 0 1 0-38 0m32 14 20 22" />
+              </svg>
+              <strong>Le déchiffrage</strong>
+              <span>Touche la preuve sur le tracé, puis nomme le diagnostic.</span>
               <span class="bilan"></span>
             </a>
           </nav>
@@ -946,8 +977,8 @@
         </section>
       </section>
     </main>
-    <script src="bilans.js?v=20261229" defer></script>
-    <script src="../src/retours.js?v=20261229" defer></script>
-    <script src="accueil.js?v=20261229" defer></script>
+    <script src="bilans.js?v=20261229b" defer></script>
+    <script src="../src/retours.js?v=20261229b" defer></script>
+    <script src="accueil.js?v=20261229b" defer></script>
   </body>
 </html>
