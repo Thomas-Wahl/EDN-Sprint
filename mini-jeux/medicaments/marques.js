@@ -578,9 +578,62 @@ const marques = {
   Povidone: { Dulcilarmes: 68, Fluidabak: 14, Refresh: 14 },
   Tamsulosine: { Omexel: 60, Omix: 23, Mecir: 17 },
   Salbutamol: { Ventoline: 90, Airomir: 9 },
+  // Souffle et allergie. Vilantérol, tézacaftor et élexacaftor n’existent qu’associés : le nom est celui de l’association.
+  Terbutaline: { Bricanyl: 100 },
+  Formotérol: { Foradil: 70, Formoair: 21, Asmelor: 10 },
+  Salmétérol: { Serevent: 100 },
+  Indacatérol: { Onbrez: 100 },
+  Olodatérol: { Striverdi: 100 },
+  Vilantérol: { Relvar: 48, Trelegy: 16, Anoro: 15, Revinty: 13 },
+  Ipratropium: { Atrovent: 100 },
+  Tiotropium: { Spiriva: 100 },
+  Glycopyrronium: { Seebri: 100 },
+  Uméclidinium: { Incruse: 100 },
+  Béclométasone: { Bécotide: 41, Qvar: 38, Beclospin: 8, Beclojet: 5 },
+  Budésonide: { Pulmicort: 76, Miflonil: 16, Novopulmon: 7 },
+  Fluticasone: { Flixotide: 85 }, // Flixonase et Fixorinox : le même, dans le nez
+  Ciclésonide: { Alvesco: 100 },
+  Montélukast: { Singulair: 100 },
+  Théophylline: { Dilatrane: 91, Tedralan: 9 },
+  Dexchlorphéniramine: { Polaramine: 0 },
+  Prométhazine: { Phénergan: 0 },
+  Cétirizine: { Zyrtec: 100, Virlix: 0 },
+  Lévocétirizine: { Xyzall: 100 },
+  Loratadine: { Clarityne: 100 },
+  Desloratadine: { Aerius: 100 },
+  Bilastine: { Bilaska: 66, Inorial: 34 },
+  Ébastine: { Kestinlyo: 74, Kestin: 26 },
+  Fexofénadine: { Telfast: 79, Allervi: 21 },
+  Rupatadine: { Wystamm: 57, Murtipa: 43 },
+  Adrénaline: { EpiPen: 45, Anapen: 42, Jext: 12 },
+  Pseudoéphédrine: { 'Humex Rhume': 0, Dolirhume: 0, 'Actifed Rhume': 0 }, // jamais remboursés, donc absents des données
+  Oxymétazoline: { Aturgyl: 60, Pernazène: 40 },
+  Mométasone: { Nasonex: 100 },
+  Triamcinolone: { Nasacort: 100 },
+  Tixocortol: { Pivalone: 100 },
+  'Extrait d’acariens': { Acarizax: 75, Orylmyte: 25 },
+  'Extrait de graminées': { Grazax: 59, Oralair: 41 },
+  'Extrait de bouleau': { Itulazax: 100 },
+  'Venin d’hyménoptères': { Albey: 0, Alutard: 0 },
+  Omalizumab: { Xolair: 100 },
+  Mépolizumab: { Nucala: 100 },
+  Benralizumab: { Fasenra: 100 },
+  Tézépélumab: { Tezspire: 100 },
+  Icatibant: { Firazyr: 0 }, // arrêté fin 2025, le nom reste cité ; des génériques le remplacent
+  'Concentré de C1‑inhibiteur': { Berinert: 0, Cinryze: 0 }, // réservés à l’hôpital
+  Lanadélumab: { Takhzyro: 100 },
+  Bérotralstat: { Orladeyo: 100 },
+  Ivacaftor: { Kalydeco: 100 },
+  Tézacaftor: { Kaftrio: 99, Symkevi: 0 },
+  Élexacaftor: { Kaftrio: 100 },
+  Oxomémazine: { Toplexil: 0 },
+  Acétylcystéine: { Mucomystendo: 100, Mucomyst: 0 },
+  Carbocistéine: { Bronchokod: 0, Rhinathiol: 0 },
+  'Dornase alfa': { Pulmozyme: 100 },
 };
 
-// Même molécule, autre boîte : les noms des collyres remplacent ceux des comprimés dans la famille « Œil ».
+// Même molécule, autre boîte : dans la famille « Œil », les noms des collyres remplacent ceux des comprimés ; dans
+// « Souffle et allergie », la codéine est celle des sirops.
 const marquesDeFamille = {
   oeil: {
     Azithromycine: { Azyter: 100 },
@@ -592,5 +645,8 @@ const marquesDeFamille = {
     Dexaméthasone: { Dexafree: 85, Dexocol: 8 },
     Flurbiprofène: { Ocufen: 100 },
     Ciclosporine: { Verkazia: 100, Ikervis: 0 },
+  },
+  souffle: {
+    Codéine: { Poléry: 36, Euphon: 26, Tussipax: 12, 'Néo‑Codion': 11, Paderyl: 8 },
   },
 };

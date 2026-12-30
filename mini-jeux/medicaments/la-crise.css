@@ -1,0 +1,131 @@
+/* La crise : le patient d’un côté, l’outil de l’autre. Le reste, commun à « L’escalier », est dans souffle.css. */
+.figure text,
+#outil text {
+  font-variant-numeric: tabular-nums;
+}
+#outil {
+  touch-action: none;
+  cursor: pointer;
+}
+.fini #outil,
+.fini #outil * {
+  cursor: default;
+}
+/* On répond sur l’outil : il prend la place des boutons. */
+#reponses[hidden] {
+  display: none !important;
+}
+/* Un geste à choisir : pas d’outil, le patient prend toute la place. */
+[data-genre='choix'] #vues {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+[data-genre='choix'] #voletScene {
+  display: none;
+}
+[data-genre='choix'] #voletSignes {
+  grid-template: minmax(0, 1fr) / minmax(0, 5fr) minmax(0, 6fr);
+  gap: 14px;
+  padding: 8px 22px;
+  border-radius: 10px;
+  background: linear-gradient(hsl(var(--subject-hue) 52% 15%), #0b1a1c 78%);
+}
+[data-genre='choix'] #voletSignes .figure {
+  max-height: none;
+}
+[data-genre='choix'] #etat {
+  justify-self: start;
+  max-width: 460px;
+  gap: 9px;
+}
+[data-genre='choix'] #etat li {
+  padding-block: 8px;
+  font-size: 19px;
+}
+
+/* Les graduations à toucher */
+#outil .cran circle,
+#outil .cran rect {
+  fill: #0d2b2b;
+  stroke: #6fb5a9;
+  stroke-width: 2.5;
+}
+#outil .cran text {
+  fill: #dff2ee;
+}
+#outil .cran.plein circle {
+  fill: #69b7ff;
+  stroke: #d7ecff;
+}
+#outil .cran.plein text {
+  fill: #06182b;
+}
+#outil .cran.guide :is(circle, rect) {
+  fill: #173c58;
+  stroke: #8fd0ff;
+  stroke-width: 6;
+}
+#outil .cran.juste :is(circle, rect) {
+  fill: #143524;
+  stroke: var(--vert);
+  stroke-width: 6;
+}
+#outil .cran.faux :is(circle, rect) {
+  fill: #4e1420;
+  stroke: var(--rouge);
+  stroke-width: 6;
+}
+#outil .cran:is(.juste, .faux, .guide) text {
+  fill: #fff;
+}
+@media (hover: hover) {
+  .course:not(.fini) #outil .lieu:not(.faux):hover rect {
+    fill: #1b4a48;
+  }
+}
+
+@container (aspect-ratio < 1.25) or (width < 500px) {
+  [data-genre='choix'] #vues {
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  [data-genre='choix'] #voletSignes {
+    grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
+    gap: 6px;
+    padding: 6px 10px 8px;
+  }
+  [data-genre='choix'] #voletSignes .figure {
+    position: static;
+    width: 100%;
+    max-height: 100%;
+  }
+  [data-genre='choix'] #etat {
+    grid-column: 1;
+    justify-self: stretch;
+    max-width: none;
+    gap: 4px;
+  }
+  [data-genre='choix'] #etat li {
+    padding-block: 3px;
+    font-size: 15px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  [data-genre='choix'] #voletSignes {
+    padding: 4px 10px;
+  }
+  [data-genre='choix'] #etat {
+    gap: 4px;
+  }
+  [data-genre='choix'] #etat li {
+    padding-block: 3px;
+    font-size: 14px;
+  }
+}
+/* Six signes sur un petit téléphone : le patient passe à côté d’eux. */
+@container (width < 500px) and (height < 360px) {
+  [data-genre='choix'] #voletSignes:has(li:nth-child(5)) {
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 2.4fr);
+  }
+  [data-genre='choix'] #voletSignes:has(li:nth-child(5)) #etat {
+    grid-column: 2;
+  }
+}

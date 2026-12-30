@@ -1,0 +1,249 @@
+/* L’escalier : les marches, la cascade et la boîte. Le reste, commun à « La crise », est dans souffle.css. */
+[data-genre='cible'] :is(#bronche, #marches),
+#scene:not([data-genre='cible']) #cascade {
+  display: none;
+}
+/* Les marches */
+.marche .face {
+  fill: hsl(var(--subject-hue) 48% 20%);
+}
+.marche .bord {
+  fill: none;
+  stroke: hsl(var(--subject-hue) 42% 55%);
+  stroke-width: 2;
+}
+.marche.ici .face {
+  fill: hsl(var(--subject-hue) 52% 27%);
+}
+.marche.ici .bord {
+  stroke-width: 4;
+}
+.marche .touche {
+  fill: transparent;
+}
+.marche text {
+  font-weight: 800;
+}
+.marche.ouverte {
+  cursor: pointer;
+}
+.fini .marche {
+  cursor: default;
+}
+.marche.guide .face {
+  fill: #173c58;
+}
+.marche.guide .bord {
+  stroke: var(--guide);
+  stroke-width: 5;
+}
+.marche.juste .bord {
+  stroke: var(--vert);
+  stroke-width: 5;
+}
+.marche.faux .face {
+  fill: #4e1420;
+}
+.marche.faux .bord {
+  stroke: var(--rouge);
+  stroke-width: 5;
+}
+.marche .signe {
+  fill: none;
+  stroke: var(--vert);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.marche.faux .signe {
+  stroke: var(--rouge);
+}
+@media (hover: hover) {
+  .marche.ouverte:not(.faux, .guide):hover .face {
+    fill: hsl(var(--subject-hue) 52% 30%);
+  }
+}
+#lui {
+  pointer-events: none;
+  transition: transform 0.55s cubic-bezier(0.3, 0.9, 0.3, 1);
+}
+.brique {
+  animation: poser 0.28s ease-out;
+}
+@keyframes poser {
+  from {
+    transform: translateY(-14px);
+    opacity: 0;
+  }
+}
+
+/* Sept lignes à lire au retour du patient : la bronche leur laisse la place. */
+[data-genre='suivi'] #etat li {
+  padding-block: 3px;
+  font-size: 15px;
+}
+[data-genre='suivi'] #etat svg {
+  width: 22px;
+  height: 22px;
+}
+[data-genre='cible'] #voletSignes {
+  align-content: center;
+}
+[data-genre='cible'] #voletSignes:has(#boite[hidden]) {
+  grid-template-rows: auto;
+}
+
+/* La cascade */
+#cascade .lieu {
+  cursor: pointer;
+}
+.fini #cascade .lieu {
+  cursor: default;
+}
+#cascade .pastille {
+  fill: #0d2b2b;
+  stroke: #8ff0dc;
+  stroke-width: 2.5;
+}
+#cascade .touche {
+  fill: transparent;
+}
+#cascade .guide .pastille {
+  fill: #173c58;
+  stroke: var(--guide);
+  stroke-width: 6;
+}
+#cascade .juste .pastille {
+  fill: #143524;
+  stroke: var(--vert);
+  stroke-width: 5;
+}
+#cascade .faux .pastille {
+  fill: #4e1420;
+  stroke: var(--rouge);
+  stroke-width: 5;
+}
+#cascade .eteint {
+  opacity: 0.22;
+}
+@media (hover: hover) {
+  #cascade .lieu:not(.juste, .faux, .guide):hover .pastille {
+    fill: #1b4a48;
+  }
+}
+.anticorps {
+  animation: poser 0.35s ease-out;
+}
+
+/* La boîte de l’anticorps */
+#boite {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(94%, 320px);
+  height: min(100%, 300px);
+  border: 2px solid var(--accent);
+  border-top-width: 10px;
+  border-radius: 7px;
+  background: #0b1020;
+}
+#boite[hidden] {
+  display: none;
+}
+.face {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+#formule {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.bandeau {
+  padding: 6px 12px 8px;
+  background: hsl(var(--subject-hue) 52% 26%);
+}
+#dci {
+  display: block;
+  font-size: 25px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+#noms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  min-height: 21px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+#noms sup {
+  margin-left: 1px;
+  font-size: 0.5em;
+  line-height: 0;
+}
+
+.arena:has([data-genre='suivi']) #lu,
+.arena:has([data-genre='cible']) :is(#reponses, #lu) {
+  display: none !important;
+}
+@container (aspect-ratio < 1.25) or (width < 500px) {
+  [data-genre='suivi'] #voletSignes {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+  }
+  [data-genre='suivi'] #bronche {
+    width: 19%;
+  }
+  [data-genre='cible'] #vues {
+    grid-template-rows: minmax(0, 34fr) minmax(0, 66fr);
+  }
+  [data-genre='cible'] #voletSignes {
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  [data-genre='cible'] #etat {
+    grid-column: 1;
+  }
+  [data-genre='suivi'] #etat {
+    gap: 2px;
+  }
+  [data-genre='suivi'] #etat li {
+    padding: 1px 7px;
+    font-size: 13px;
+  }
+  [data-genre='suivi'] #etat svg {
+    width: 19px;
+    height: 19px;
+  }
+  .brique text {
+    display: none;
+  }
+  #dci {
+    font-size: 21px;
+  }
+  .bandeau {
+    padding: 4px 9px 5px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  [data-genre='suivi'] #etat li {
+    padding: 1px 7px;
+    font-size: 13px;
+  }
+  [data-genre='suivi'] #etat svg {
+    width: 17px;
+    height: 17px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #lui {
+    transition: none;
+  }
+  .brique,
+  .anticorps {
+    animation: none;
+  }
+}

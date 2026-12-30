@@ -385,6 +385,16 @@ h2 {
   #dit {
     font-size: 15px;
   }
+  /* Quatre lignes ne tiennent pas : un message long s’écrit un peu plus petit. */
+  #dit[data-long] {
+    font-size: 13px;
+    line-height: 1.15;
+  }
+  /* Sept niveaux : quatre lignes de boutons, donc un disque plus petit. */
+  .launch-overlay:has(.niveaux :nth-child(7)) .play-disc {
+    width: 42px;
+    height: 42px;
+  }
   .niveaux {
     flex-wrap: nowrap;
   }
@@ -450,6 +460,9 @@ h2 {
     font-size: 13.5px;
     line-height: 1.2;
   }
+  #dit[data-long] {
+    font-size: 12px;
+  }
   .launch-overlay p,
   .niveaux button {
     font-size: 13px;
@@ -463,6 +476,13 @@ h2 {
   .launch-overlay .play-disc {
     width: 42px;
     height: 42px;
+  }
+  .launch-overlay:has(.niveaux :nth-child(7)) .play-disc {
+    width: 34px;
+    height: 34px;
+  }
+  .niveaux:has(:nth-child(7)) button {
+    padding-block: 1px;
   }
 }
 @media (max-height: 640px) {

@@ -249,6 +249,20 @@ const schemas = (() => {
       `M${x - r} ${y}a${r} ${r} 0 1 1 ${2 * r} 0M${x} ${y}L${x + (r - 2.5) * Math.sin((a * Math.PI) / 180)} ${y - (r - 2.5) * Math.cos((a * Math.PI) / 180)}`,
     dendrite = (x, y) =>
       `M${x} ${y}l3-3 3 1 3-4M${x + 3} ${y - 3}l-1-3M${x + 6} ${y - 2}l2 2.500M${x + 9} ${y - 6}l3-.500M${x + 9} ${y - 6}l-1-2.500`,
+    // Souffle et allergie : un inhalateur et sa bouffée, un flacon pour le nez, un stylo, une guêpe, un masque, une cellule.
+    spray = (x = 0, y = 0) =>
+      `M${x + 3} ${y + 9}V${y + 1}h9v8M${x + 1} ${y + 9}h13v11h9v8H${x + 1}Z`,
+    bouffee = (x, y) => `M${x} ${y}l5-2.500M${x} ${y + 3.5}h6M${x} ${y + 7}l5 2.500`,
+    flaconNez = (x, y) =>
+      `M${x} ${y + 12}h12v15h-12ZM${x + 3} ${y + 12}v-5h6v5M${x + 4.5} ${y + 7}v-6h3v6`,
+    stylo = (x, y) =>
+      `M${x} ${y + 4}h8v20h-8ZM${x + 1.5} ${y + 4}v-3h5v3M${x + 4} ${y + 24}v5M${x + 2} ${y + 9}h4v8h-4Z`,
+    guepe = (x, y) =>
+      `${rond(x, y, 2.2)}M${x} ${y + 3}q-6 6 0 13 6-7 0-13ZM${x - 2.6} ${y + 8}h5.200M${x - 2.2} ${y + 11.5}h4.400M${x} ${y + 16}v4M${x - 1} ${y + 3.5}q-10-7-10-1 1 5 9 3M${x + 1} ${y + 3.5}q10-7 10-1-1 5-9 3`,
+    masque = `${rond(16, 14, 11.5)}M8 14q8-5 16 0v5q-2 6-8 6t-8-6ZM16 25v6`,
+    eosino = (x, y) =>
+      `${rond(x, y, 10)}${rond(x - 3.6, y - 2, 3.4)}${rond(x + 3.6, y - 2, 3.4)}M${x - 4} ${y + 5}h.1M${x} ${y + 4}h.1M${x + 4} ${y + 5}h.1M${x - 2} ${y + 7}h.1M${x + 2} ${y + 7}h.1`,
+    brique = (x, y, l = 13) => `M${x} ${y}h${l}v8h${-l}Z`,
     // Une main qui tremble, et l’âge du patient.
     mainTremble = (age) => ({
       cadre: [0, 6, 226, 196],
@@ -3169,6 +3183,353 @@ const schemas = (() => {
           mots: [[46, 23, `${v}`, 15]],
         },
       ]),
+    ),
+    // ---------- Souffle et allergie : les bronches ----------
+    dixBouffees: {
+      ...picto([[spray()]], bouffee(26, 21), [0, 0, 82, 30]),
+      mots: [[59, 22, '4 à 10', 13]],
+    },
+    flaconMois: {
+      ...picto([[calendrier, 0, 0], [spray(35, 0)]], '', [2, 0, 80, 30]),
+      mots: [
+        [16, 24, '30 j', 8],
+        [69, 19, '!', 18],
+      ],
+    },
+    nebulPotassium: {
+      ...picto([[masque]], baisse(66, 9), [3, 1, 70, 32]),
+      mots: [[50, 20, 'K⁺', 13]],
+    },
+    tremblePouls: picto(
+      [[main5], [coeurPetit, 32, 0]],
+      'M1 7q-3 3 0 6M23 7q3 3 0 6M33 2l-2-2M64 2l2-2M48 5V1',
+      [-2, 0, 70, 31],
+    ),
+    jamaisSeul: picto([[spray()], [marks.lungs, 27, 0]], 'M31 4l24 24M55 4 31 28', [0, 0, 60, 30]),
+    renfortSpray: {
+      ...picto([[brique(2, 18, 34)], [brique(2, 8, 34)]], 'M44 23V9m-4 4 4-4 4 4', [0, 6, 52, 22]),
+      mots: [
+        [19, 24.5, 'corticoïde', 6],
+        [19, 14.5, '+ ?', 7],
+      ],
+    },
+    fondSecours: picto(
+      [[spray()], [calendrier, 28, 0]],
+      'M69 2 61 16h7l-1 12 9-15h-7Z',
+      [0, 0, 80, 30],
+    ),
+    nebulDeux: picto(
+      [[masque]],
+      `M33 12q3-3 6 0t6 0M33 18q3-3 6 0t6 0${fleche(50, 15, 9)}`,
+      [3, 1, 58, 31],
+    ),
+    bpcoPoussees: picto(
+      [[marks.lungs], [cigarette(30, 24)]],
+      'M34 6l3 6 3-9 3 14 3-11',
+      [3, 1, 50, 30],
+    ),
+    bpcoFond: picto(
+      [[marks.lungs], [cigarette(30, 24)]],
+      `${fumee(50, 21)}${fumee(46, 21)}M32 6h12v11H32ZM32 9.500h12`,
+      [3, 1, 50, 30],
+    ),
+    boucheVessie: picto(
+      [
+        [levres, 0, 5],
+        [marks.bladder, 32, 0],
+      ],
+      'M7 17v3M15 19v4M23 17v3M44 29h8M44 32h8',
+      [1, 2, 60, 31],
+    ),
+    angleSpray: picto([[spray(0, 1)], [oeilA(30, 0, 4)]], 'M33 8 30 4M59 8l3-4', [0, 0, 64, 31]),
+    rincerBouche: picto(
+      [
+        [levres, 0, 4],
+        [verre, 34, 1],
+      ],
+      'M37 12q3-2 5.500 0t5.500 0 5.500 0M8 20q2 2 4 0t4 0 4 0',
+      [1, 3, 58, 28],
+    ),
+    fondAsthme: picto(
+      [[calendrier], [marks.lungs, 30, 0]],
+      `${jours.join('')}M7 25h.1M10 25h.1M13 25h.1M16 25h.1M19 25h.1M22 25h.1`,
+      [2, 1, 60, 30],
+    ),
+    pneumonieSpray: picto(
+      [[marks.lungs]],
+      `${rond(9.5, 19, 1.7)}${rond(12, 23, 1.4)}${rond(7, 23, 1.4)}M33 26V8q0-3 2.500-3T38 8v18M35.500 13v13`,
+      [3, 1, 37, 29],
+    ),
+    comprimeSoir: picto(
+      [['M3 16a6 6 0 0 1 6-6h12a6 6 0 0 1 0 12H9a6 6 0 0 1-6-6ZM15 10v12']],
+      lune(38, 5),
+      [1, 3, 48, 22],
+    ),
+    margeEtroite: picto(
+      [[tubeSang], ['M30 5v22M52 5v22']],
+      'M39 5v22M43 5v22M41 9v14',
+      [7, 1, 48, 29],
+    ),
+    vomitConvulse: picto(
+      [[marks.stomach], [marks.brain, 32, 0]],
+      'M13 1V-4m-2.500 2.500L13-4l2.500 2.500M46 0l-3 6h5l-3 6',
+      [1, -5, 62, 35],
+    ),
+    tauxMacrolide: {
+      ...picto([[tubeSang]], monte(28, 24), [7, 2, 68, 28]),
+      mots: [[55, 21, 'macrolide', 9]],
+    },
+    // ---------- Souffle et allergie : les patients de L’ordonnance ----------
+    asthmeMigraine: picto(
+      [[marks.lungs], [marks.mind, 34, 0]],
+      'M58 3l-4 6h5l-4 6',
+      [3, 1, 62, 30],
+    ),
+    nezInfarctus: picto([[nez], [coeurPetit, 32, 4]], 'M34 18h7l2-5 4 9 2-4h9', [4, 1, 60, 30]),
+    foinProstate: picto(
+      [[marks.bladder, 32, 0]],
+      `${fleur(14, 12)}M44 29h8M44 32h8`,
+      [2, 1, 58, 32],
+    ),
+    asthmeLune: picto([[marks.lungs]], lune(38, 5), [3, 1, 50, 29]),
+    enfantRhume: {
+      ...picto([[marks.child], [nez, 32, 0]], goutteDe(43, 25), [4, 1, 84, 32]),
+      mots: [[74, 20, '8 ans', 11]],
+    },
+    plaquesSemaines: picto(
+      [[marks.skin], [calendrier, 34, 0]],
+      `${rond(8, 5.5, 2.5)}${rond(16, 5, 3)}${rond(24, 5.5, 2.5)}${jours.map((j) => j.replace(/^M([\d.]+)/, (_, x) => `M${+x + 34}`)).join('')}`,
+      [2, 1, 62, 28],
+    ),
+    visageTension: picto(
+      [[tete], [coeurPetit, 32, 2]],
+      'M7 24q9 9 18 0-9-7-18 0ZM9 12q3-3 5 0M18 12q3-3 5 0M62 26V8m-4 4 4-4 4 4',
+      [2, 2, 66, 30],
+    ),
+    enceinteAsthme: picto([[foetus], [marks.lungs, 34, 0]], '', [2, 1, 64, 29]),
+    volantFleur: picto(
+      [[`${rond(16, 16, 12.5)}${rond(16, 16, 3)}M4 14l9 1M28 14l-9 1M16 19v9.5`]],
+      fleur(44, 9),
+      [2, 2, 54, 28],
+    ),
+    asthmePolypes: picto(
+      [[marks.lungs], [nez, 32, 0]],
+      `${rond(43.5, 20, 2.2)}${rond(52.5, 20, 2.2)}${rond(44.5, 15.5, 1.5)}`,
+      [3, 1, 58, 29],
+    ),
+    enfantTrois: {
+      ...picto([[marks.child], [spray(32, 0)]], '', [4, 1, 78, 29]),
+      mots: [[70, 20, '3 ans', 10]],
+    },
+    cortiCinq: picto(
+      [[calendrier], [marks.lungs, 30, 0]],
+      `${jours.slice(0, 5).join('')}M7 25h18`,
+      [2, 1, 60, 30],
+    ),
+    // ---------- Souffle et allergie : l’allergie et le nez ----------
+    volantDort: picto(
+      [[`${rond(16, 16, 12.5)}${rond(16, 16, 3)}M4 14l9 1M28 14l-9 1M16 19v9.500`]],
+      'M32 14h7l-7 9h7M41 5h5l-5 6h5',
+      [2, 2, 46, 28],
+    ),
+    vessieAge: {
+      ...picto([[marks.cane], [marks.bladder, 32, 0]], 'M44 29h8M44 32h8', [2, 2, 60, 31]),
+      mots: [],
+    },
+    bebePause: {
+      ...picto([[marks.child]], 'M32 10h7M42 10h3M48 10h1', [4, 1, 66, 28]),
+      mots: [[51, 25, '< 2 ans', 9]],
+    },
+    quatreFois: {
+      ...picto([[marks.skin]], `${rond(11, 6, 2.5)}${rond(20, 5, 3)}`, [2, 1, 72, 26]),
+      mots: [[54, 22, 'x 4', 17]],
+    },
+    rhiniteLegere: picto([[nez], [marks.drug, 32, 0]], `${goutteDe(12, 24)}`, [4, 1, 58, 36]),
+    testPeau: picto(
+      [['M2 10q14-5 28 0 6 3 14 1v13q-8 2-14-1-14-5-28 0Z']],
+      `${rond(10, 15, 1)}${rond(18, 14.5, 1)}${rond(26, 15.5, 1)}M10 6V1M18 5V0M26 6V1`,
+      [1, -1, 45, 27],
+    ),
+    guepeTension: picto(
+      [[guepe(13, 5)], ['M36 4h26v24H36Z']],
+      'M40 10l6 3 5 5 7 6M58 19v5h-5',
+      [1, 1, 63, 29],
+    ),
+    cuissePiqure: picto(
+      [['M3 2q-3 16 5 30M29 2q2 16-5 30M8 25q8 3 16 0']],
+      'M50 12H33M50 7v10M50 9h12v6H50M62 12h4M33 12l3-2M33 12l3 2',
+      [0, 1, 68, 32],
+    ),
+    deuxStylos: picto(
+      [[stylo(4, 0)], [stylo(17, 0)]],
+      'M31 28V14q0-4 4-4h12q4 0 4 4v14ZM37 10V7h8v3M31 18h20',
+      [2, 0, 52, 30],
+    ),
+    freinBeta: {
+      ...picto([[stylo(2, 1)], [coeurPetit, 28, 1]], 'M15 15h9M24 11v8', [0, 0, 62, 32]),
+      mots: [[44, 20, 'bêta', 7]],
+    },
+    nezRebond: picto(
+      [[nez], [flaconNez(38, 1)]],
+      'M10 20.500h5M18 20.500h5M33 8q-7-1-7 6m-2.500-2.500L26 14l2.500-2.500',
+      [4, 0, 48, 30],
+    ),
+    rhumeAvc: picto([[nez], [marks.brain, 30, 0]], 'M49 3l-4 8h5l-3 8', [4, 1, 58, 28]),
+    quinzeAns: {
+      ...picto([[flaconNez(3, 1)]], 'M22 7l14 17M36 7 22 24', [1, 0, 76, 30]),
+      mots: [[57, 21, '< 15 ans', 9]],
+    },
+    nezCalendrier: picto(
+      [[nez], [calendrier, 32, 0]],
+      jours.map((j) => j.replace(/^M([\d.]+)/, (_, x) => `M${+x + 32}`)).join('') +
+        'M10 20.500h5M18 20.500h5',
+      [4, 1, 60, 28],
+    ),
+    polypes: picto(
+      [[nez]],
+      `${rond(11.5, 20, 2.2)}${rond(20.5, 20, 2.2)}${rond(12.5, 15.5, 1.5)}M30 9q5 4 5 9m-2.500-2.500L35 18l2.500-2.500`,
+      [4, 1, 36, 26],
+    ),
+    aileNez: picto([[nez]], 'M34 6 22 18M22 18h5M22 18v-5M16 9v12', [4, 1, 32, 26]),
+    asthmeNonControle: picto(
+      [[marks.lungs]],
+      'M33 8q3-3 6 0t6 0M33 14q3-3 6 0t6 0M33 20q3-3 6 0t6 0M9 13l14 14M23 13 9 27',
+      [3, 1, 44, 29],
+    ),
+    troisAns: {
+      ...picto([[calendrier]], fleche(34, 17, 8), [1, 1, 80, 28]),
+      mots: [[62, 22, '3 ans', 12]],
+    },
+    premierePrise: {
+      ...picto([[levres, 0, 6]], 'M10 14h11v3H10Z', [1, 3, 82, 26]),
+      mots: [[58, 23, '30 min', 11]],
+    },
+    guepeProtege: picto([[marks.shield, 30, 0]], guepe(13, 5), [1, 1, 58, 29]),
+    // ---------- Souffle et allergie : les cibles précises ----------
+    poidsIge: {
+      ...picto([['M4 28h24l-3-15H7ZM11 13a5 5 0 1 1 10 0'], [ig(48, 13, 1.3)]], '', [2, 1, 64, 29]),
+      mots: [[16, 24, 'kg', 9]],
+    },
+    urticaireResiste: {
+      ...picto(
+        [[marks.skin]],
+        `${rond(8, 5.5, 2.5)}${rond(16, 5, 3)}${rond(24, 5.5, 2.5)}M38 8l14 17M52 8 38 25`,
+        [2, 1, 80, 27],
+      ),
+      mots: [[68, 21, 'H1', 13]],
+    },
+    eosinoSang: picto([[eosino(13, 16)], [tubeSang, 26, 0]], monte(54, 24), [2, 2, 58, 27]),
+    eosinoMort: {
+      ...picto([[eosino(13, 16)]], 'M4 7l18 18M22 7 4 25', [2, 3, 66, 26]),
+      mots: [[48, 22, '1 jour', 11]],
+    },
+    vascularite: picto(
+      [['M2 12q14-7 30 0M2 22q14-7 30 0'], [marks.lungs, 34, 0]],
+      `${rond(9, 14.5, 1.3)}${rond(17, 13.5, 1.3)}${rond(25, 14.5, 1.3)}M12 8 10 4M20 8l2-4`,
+      [0, 2, 65, 28],
+    ),
+    sansEosino: {
+      ...picto([[marks.lungs], [eosino(46, 16)]], 'M35 27 57 5', [3, 1, 56, 29]),
+    },
+    eczemaAsthme: picto(
+      [[marks.lungs]],
+      'M36 9q3-3 6 0t6 0 6 0M36 15h.1M40 14h.1M45 16h.1M50 14h.1M54 16h.1M36 21q3-3 6 0t6 0 6 0M38 26h.1M44 25h.1M50 26h.1',
+      [3, 1, 54, 29],
+    ),
+    yeuxBiotherapie: picto(
+      [[oeilA()], [oeilA(33)]],
+      'M5 15l3 .500M24 17l4-1M38 15l3 .500M57 17l4-1M8 6l2 3M16 4v3M24 6l-2 3M41 6l2 3M49 4v3M57 6l-2 3',
+      [0, 2, 66, 24],
+    ),
+    visageIec: {
+      ...picto([[tete]], 'M7 24q9 9 18 0-9-7-18 0ZM9 12q3-3 5 0M18 12q3-3 5 0', [2, 2, 58, 29]),
+      mots: [[46, 21, 'IEC', 12]],
+    },
+    piqureSixHeures: {
+      ...picto(
+        [
+          [marks.needle, 0, 0, 0.9],
+          [marks.needle, 48, 0, 0.9],
+        ],
+        'M29 17h16m-3.500-3.500L45 17l-3.500 3.500',
+        [2, 1, 72, 28],
+      ),
+      mots: [[36, 11, '6 h', 9]],
+    },
+    enceinteGonfle: picto(
+      [[foetus], [levres, 34, 2]],
+      'M37 8q12-9 24 0M37 26q12 8 24 0',
+      [3, 2, 62, 28],
+    ),
+    previentCrises: picto(
+      [[calendrier], [marks.shield, 30, 0]],
+      `${jours.join('')}`,
+      [2, 1, 58, 29],
+    ),
+    sueurSalee: {
+      ...picto([[marks.child]], `${goutteDe(34, 3)}${goutteDe(42, 11)}`, [4, 1, 72, 28]),
+      mots: [[61, 20, 'NaCl', 10]],
+    },
+    mutation: {
+      ...picto(
+        'M4 3q0 6 6 13t6 13M16 3q0 6-6 13T4 29M5.500 7h9M5.500 25h9M7 11h6M7 21h6',
+        'M10 14.500h.1',
+        [2, 1, 72, 30],
+      ),
+      mots: [[48, 21, 'F508del', 11]],
+    },
+    foieTrois: picto(
+      [
+        [foie, 0, 4],
+        [calendrier, 34, 0],
+      ],
+      'M41 19l4 4 8-7',
+      [1, 2, 64, 28],
+    ),
+    // ---------- Souffle et allergie : la toux et le mucus ----------
+    douzeAns: {
+      ...picto([[marks.child]], 'M32 10h7M42 10h3M48 10h1', [4, 1, 72, 28]),
+      mots: [[55, 25, '< 12 ans', 9]],
+    },
+    serotonineToux: {
+      ...picto([[marks.fever, -8, 0]], '', [2, 1, 72, 28]),
+      mots: [
+        [48, 13, 'anti‑', 9],
+        [48, 23, 'dépresseur', 9],
+      ],
+    },
+    constipe: picto(
+      [[intestin]],
+      `${rond(12, 10, 1.8)}${rond(18, 10, 1.8)}${rond(24, 10, 1.8)}M45 11h-4a5 5 0 0 0 0 10h4M43 16h9M50 11h4a5 5 0 0 1 0 10h-4`,
+      [2, 2, 58, 26],
+    ),
+    secheEnfant: {
+      ...picto([[marks.child], [levres, 32, 0]], 'M40 14v4M47 15v5M54 14v4', [4, 1, 60, 36]),
+      mots: [[47, 33, '< 2 ans', 9]],
+    },
+    touxGrasse: picto([[marks.mind]], `${goutteDe(-6, 14)}${goutteDe(-14, 19)}`, [-19, 3, 48, 31]),
+    nourrissonMucus: picto(
+      [[marks.lungs]],
+      'M5 21q3-2.500 5 0t4 0M18 21q2-2.500 4 0t5 0M34 26v-7q0-3 3-3t3 3v7ZM35.500 16v-3h3v3',
+      [3, 1, 40, 29],
+    ),
+    ulcereMucus: picto(
+      [[marks.stomach]],
+      'M14 21q2.500-4 5 0-2.500 4-5 0ZM16.500 14v3M22 16l-2 3M11 17l2 2',
+      [1, 1, 30, 29],
+    ),
+    foieParacetamol: picto(
+      [
+        [foie, 0, 4],
+        [poche, 32, 0],
+      ],
+      `${goutteDe(26, 4)}`,
+      [1, 1, 54, 28],
+    ),
+    nebulMuco: picto(
+      [[masque], [calendrier, 34, 0]],
+      jours.map((j) => j.replace(/^M([\d.]+)/, (_, x) => `M${+x + 34}`)).join(''),
+      [3, 1, 62, 31],
     ),
   };
 })();

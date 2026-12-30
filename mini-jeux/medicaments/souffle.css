@@ -1,0 +1,281 @@
+/* « L’escalier » et « La crise » : le patient et ses signes d’un côté, ce que l’on touche de l’autre. */
+.souffle {
+  --jaune: #ffd166;
+  --guide: #8fd0ff;
+  --vert: #5fdc9a;
+  --rouge: #ff7d8c;
+}
+.dessin {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.dessin text {
+  font-family: system-ui, sans-serif;
+}
+
+/* La scène : côte à côte, ou l’un sous l’autre sur un téléphone. */
+#scene {
+  container-type: size;
+}
+#vues {
+  position: absolute;
+  inset: 8px;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 37fr) minmax(0, 63fr);
+  gap: 12px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.volet {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+#voletScene {
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(hsl(var(--subject-hue) 52% 15%), #0b1a1c 78%);
+}
+#voletSignes {
+  display: grid;
+  grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
+  gap: 8px;
+  place-items: center;
+}
+#voletSignes .figure {
+  max-height: 300px;
+}
+[data-genre='accueil'] #voletSignes {
+  visibility: hidden;
+}
+
+/* Les signes du patient */
+#etat {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#etat li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 4px 12px;
+  border: 1px solid #4d6472;
+  border-radius: 10px;
+  background: #10202a;
+  color: #e3eaf7;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+#etat svg {
+  flex: none;
+  width: 25px;
+  height: 25px;
+}
+#etat .utile {
+  border-color: var(--jaune);
+  background: #3a2f0d;
+  color: var(--jaune);
+}
+#etat .mieux {
+  border-color: var(--vert);
+  background: #143524;
+  color: #c9f7dc;
+}
+#etat .neutre {
+  border-color: transparent;
+  background: none;
+  color: #a9c9c4;
+}
+#etat .grand {
+  padding: 16px 18px;
+  border-color: var(--accent);
+  font-size: 20px;
+  line-height: 1.3;
+}
+/* Sous la scène */
+#lu {
+  height: 1.35em;
+  color: #dfe6f5;
+}
+#lu.marques span {
+  flex: none;
+}
+#lu.marques {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 14px;
+  color: #fff;
+  font-weight: 800;
+}
+.souffle #reponses button {
+  min-height: 62px;
+  padding: 6px 12px;
+  font-size: 17px;
+}
+/* Chaque classe garde sa couleur, du bouton à la brique. */
+#reponses button:is(.cort, .longue, .cholin, .courte)::before {
+  content: '';
+  position: absolute;
+  inset: auto 14px 5px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--classe);
+}
+#reponses .cort {
+  --classe: #ff9d57;
+}
+#reponses .longue {
+  --classe: #69b7ff;
+}
+#reponses .cholin {
+  --classe: #c9a2ff;
+}
+#reponses .courte {
+  --classe: #d7ecff;
+}
+#reponses .pose {
+  border-color: var(--classe);
+}
+/* On répond sur la scène : pas de rangée de boutons vide. */
+#reponses[hidden] {
+  display: grid !important;
+  visibility: hidden;
+}
+.souffle #reponses :is(.juste, .faux)::after {
+  left: -5px;
+  top: -8px;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--vert);
+  color: #06140c;
+  font-size: 13px;
+}
+.souffle #reponses .faux::after {
+  background: var(--rouge);
+  color: #1d0509;
+}
+
+@container (aspect-ratio < 1.25) or (width < 500px) {
+  /* Les signes prennent la hauteur qu’il leur faut, la scène le reste. */
+  #vues {
+    grid-template: fit-content(72%) minmax(0, 1fr) / minmax(0, 1fr);
+    gap: 6px;
+  }
+  #voletSignes {
+    grid-template: minmax(0, auto) / minmax(0, 1fr) minmax(0, 2fr);
+    min-height: 30cqh;
+  }
+  #voletSignes .figure {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 32%;
+  }
+  #etat {
+    grid-column: 2;
+    gap: 4px;
+  }
+  #etat li {
+    padding: 2px 8px;
+    gap: 7px;
+    font-size: 14px;
+  }
+  #etat svg {
+    width: 19px;
+    height: 19px;
+  }
+  #etat .grand {
+    padding: 10px 12px;
+    font-size: 17px;
+  }
+  #etat .grand svg {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  /* Tant qu’on répond sur la scène, elle prend la place des boutons : tout est plus large sous le doigt. */
+  #reponses[hidden] {
+    display: none !important;
+  }
+  .souffle #reponses {
+    grid: repeat(2, 60px) / 1fr 1fr;
+    gap: 6px;
+    height: 126px;
+  }
+  .souffle #reponses button {
+    min-height: 0;
+    padding: 3px 5px 8px;
+    font-size: 15px;
+    text-wrap: balance;
+  }
+  .souffle #reponses .long {
+    font-size: 14px;
+  }
+  #lu.marques {
+    gap: 9px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .souffle #reponses {
+    grid: auto-flow 50px / 1fr 1fr;
+    height: auto;
+    min-height: 105px;
+  }
+  #reponses[hidden] {
+    display: none !important;
+  }
+  .souffle #reponses button {
+    min-height: 0;
+    padding: 2px 3px 6px;
+    font-size: 13.5px;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+  .souffle #reponses .long {
+    font-size: 12px;
+  }
+  #reponses kbd {
+    display: none;
+  }
+  #etat {
+    gap: 3px;
+  }
+  #etat li {
+    padding: 1px 7px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  #etat svg {
+    width: 17px;
+    height: 17px;
+  }
+  #etat .grand {
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+  #etat .grand svg {
+    display: none;
+  }
+  #lu.marques {
+    gap: 8px;
+    font-size: 0.8em;
+    overflow: hidden;
+  }
+}
+#lu sup {
+  margin-left: 1px;
+  font-size: 0.5em;
+  line-height: 0;
+}

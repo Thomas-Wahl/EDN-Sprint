@@ -175,7 +175,8 @@
       ),
       sures = auHasard(x.garder),
       max = Math.min(x.max ?? 3, partie.aide ? 2 : 3, x.barrer.length + 1, dangers.length),
-      voulu = 1 + Math.floor(Math.random() * max),
+      // « rien » : la part des tirages où ce patient n’a aucune ligne dangereuse.
+      voulu = Math.random() < (x.rien ?? 0) ? 0 : 1 + Math.floor(Math.random() * max),
       lignes = [],
       groupe = (nom) => classes[classeDe(nom)][1];
     while (lignes.length < voulu) {
@@ -198,6 +199,7 @@
     }
     // Peu de lignes sans danger pour ce patient : une de plus à barrer.
     while (
+      voulu &&
       lignes.length + gardees.length < 4 &&
       dangers.length &&
       lignes.length < Math.max(2, 4 - x.garder.length)
@@ -609,6 +611,7 @@
   // Pas de deux-points seuls en début de ligne.
   const dire = (texte, genre = '') => {
     $('dit').textContent = lier(texte);
+    $('dit').toggleAttribute('data-long', texte.length > 105);
     $('dit').className = genre;
   };
 

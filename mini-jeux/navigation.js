@@ -115,6 +115,9 @@ const sortiesPause = {};
     gyneco: 'gyn',
     oeil: 'ophtalmo',
     'l-oeil-sous-pression': 'ophtalmo',
+    souffle: 'pneumo',
+    'l-escalier': 'pneumo',
+    'la-crise': 'pneumo',
   };
   const $ = (id) => document.getElementById(id),
     [dossier, fichier] = location.pathname.split('/').slice(-2),

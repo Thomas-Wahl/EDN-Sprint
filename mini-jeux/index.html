@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261229q" />
-    <link rel="stylesheet" href="../src/retours.css?v=20261229q" />
-    <link rel="stylesheet" href="accueil.css?v=20261229q" />
+    <link rel="stylesheet" href="commun.css?v=20261230" />
+    <link rel="stylesheet" href="../src/retours.css?v=20261230" />
+    <link rel="stylesheet" href="accueil.css?v=20261230" />
   </head>
   <body>
     <main>
@@ -158,6 +158,68 @@
               </svg>
               <strong>L’ordonnance</strong>
               <span>Un patient, quatre lignes : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+        </section>
+        <section class="matiere" id="pneumo" data-sous="Souffle et allergie" hidden>
+          <h2>Médicaments · Souffle et allergie</h2>
+          <p>Asthme, BPCO, rhinite, urticaire, anaphylaxie, angio‑œdème, toux et mucoviscidose.</p>
+          <nav class="cartes" aria-label="Médicaments · Souffle et allergie">
+            <a class="carte" href="medicaments/le-tri.html?famille=souffle" data-jeu="le-tri-souffle">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <path d="M120 14v17m0 0-7-7m7 7 7-7m-7 7-6-6c-5-2-10 9-10 15 0 8 10 9 12 2l4-9Zm0 0 6-6c5-2 10 9 10 15 0 8-10 9-12 2l-4-9Z" />
+                </g>
+                <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une boîte tombe : trouve sa famille, puis sa classe exacte. Quatre parties : les bronches, l’allergie et le nez, les cibles précises, la toux et le mucus.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/l-escalier.html" data-jeu="l-escalier">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 112h240M18 112V86h16v26M206 112V92h16v20" />
+                <path class="porte" d="M48 112V94h34V76h34V58h34V40h34v72" />
+                <g class="trait">
+                  <path d="M99 32a7 7 0 1 0 .1 0M89 76V60q0-12 10-12t10 12v16M95 76V64M103 76V64M89 60l-6 8M109 60l6 8" />
+                </g>
+                <path class="lueur" d="M196 18a18 18 0 1 0 .1 0M196 27a9 9 0 1 0 .1 0M126 30h20m-6-6 6 6-6 6" />
+              </svg>
+              <strong>L’escalier</strong>
+              <span>Le traitement de tous les jours : trouve la marche du patient, pose les bonnes classes, et regarde sa bronche s’ouvrir.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-crise.html" data-jeu="la-crise">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 108h240M16 108V80h20v28M204 108V74h20v34" />
+                <path class="porte" d="M58 40h104v28H58ZM74 40v9M90 40v13M106 40v9M122 40v13M138 40v9" />
+                <g class="trait">
+                  <path d="M58 54H30M112 40v28M112 54h72M184 44v20M162 46h8v16h-8" />
+                </g>
+                <path class="lueur" d="M20 92h44l7-14 11 24 9-18 6 8h34l7-14 11 24 9-18 6 8h48" />
+              </svg>
+              <strong>La crise</strong>
+              <span>L’urgence, sans chrono : remplis la seringue, compte les bouffées, règle l’oxygène, puis choisis le premier geste.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/ordonnance.html?famille=souffle" data-jeu="ordonnance-souffle">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 98h240M30 98 6 120m54-22-14 22m44-22-6 22m66-22 6 22m24-22 14 22m16-22 24 22" />
+                <path class="porte" d="M104 8h110v96l-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6-5.5 6-5.5-6Z" />
+                <path class="porte" d="M112 14v78M206 14v78" />
+                <g class="trait">
+                  <path d="M22 40h56v58H22Z" />
+                  <path d="M32 58h6v-5h10v8M46 61h14v20H46ZM46 81H34V65M66 62l6-4M66 68h7M66 74l6 4" />
+                  <path d="M122 26h48M122 46h60M122 66h40M122 86h52" />
+                </g>
+                <path class="lueur" d="M118 28l56-4M118 68l48-4" />
+              </svg>
+              <strong>L’ordonnance</strong>
+              <span>Un patient, son ordonnance : barre ce qui est dangereux pour lui, puis suis son traitement.</span>
               <span class="bilan"></span>
             </a>
           </nav>
@@ -862,11 +924,11 @@
         </section>
       </section>
     </main>
-    <script src="../data/pictogrammes.js?v=20261229q" defer></script>
-    <script src="../data/themes.js?v=20261229q" defer></script>
-    <script src="../src/retours.js?v=20261229q" defer></script>
-    <script src="bilans.js?v=20261229q" defer></script>
-    <script src="navigation.js?v=20261229q" defer></script>
-    <script src="accueil.js?v=20261229q" defer></script>
+    <script src="../data/pictogrammes.js?v=20261230" defer></script>
+    <script src="../data/themes.js?v=20261230" defer></script>
+    <script src="../src/retours.js?v=20261230" defer></script>
+    <script src="bilans.js?v=20261230" defer></script>
+    <script src="navigation.js?v=20261230" defer></script>
+    <script src="accueil.js?v=20261230" defer></script>
   </body>
 </html>

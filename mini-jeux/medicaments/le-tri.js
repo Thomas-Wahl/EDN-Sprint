@@ -277,6 +277,7 @@
   }
   const annoncer = (texte, genre = '') => {
     $('dit').textContent = lier(texte);
+    $('dit').toggleAttribute('data-long', texte.length > 105);
     $('dit').className = genre;
   };
   // « Ramipril : IEC. La terminaison ‑pril suffit. »

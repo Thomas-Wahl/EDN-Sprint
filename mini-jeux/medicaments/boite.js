@@ -466,6 +466,57 @@ function tracerRegard(c, { L, H, teinte }, battue, bat) {
   c.stroke();
   c.restore();
 }
+// Deux poumons qui respirent, une inspiration et une expiration en huit temps ; l’air suit les bronches.
+function tracerSouffle(c, { L, H, teinte }, battue, bat) {
+  const x = L / 2,
+    y = H * 0.42,
+    souffle = 0.5 - 0.5 * Math.cos((battue / 4) * Math.PI),
+    k = (H / 100) * (0.86 + 0.12 * souffle);
+  c.save();
+  c.translate(x, y);
+  c.scale(k, k);
+  c.lineCap = c.lineJoin = 'round';
+  const poumon = new Path2D(
+      'M7-20c5-9 15-6 21 5 6 12 9 26 6 34-2 6-8 5-13 2-6-3-13-3-14-9-1-9-3-20 0-32Z',
+    ),
+    bronches = new Path2D('M0-14 8-7 15-4M8-7l3 9 7 5M11 2l0 10M15-4l8-3M15-4l6 5');
+  for (const cote of [1, -1]) {
+    c.save();
+    c.scale(cote, 1);
+    c.fillStyle = `hsl(${teinte} 50% 34% / ${0.18 + souffle * 0.16})`;
+    c.strokeStyle = `hsl(${teinte} 70% 72% / ${0.26 + bat * 0.12})`;
+    c.lineWidth = 0.55;
+    c.fill(poumon);
+    c.stroke(poumon);
+    c.strokeStyle = `hsl(${teinte} 70% 72% / .3)`;
+    c.lineWidth = 0.9;
+    c.stroke(bronches);
+    c.restore();
+  }
+  c.strokeStyle = `hsl(${teinte} 70% 72% / .34)`;
+  c.lineWidth = 1.2;
+  c.beginPath();
+  c.moveTo(0, -36);
+  c.lineTo(0, -14);
+  c.stroke();
+  // Les grains d’air descendent quand la poitrine se gonfle et remontent quand elle se vide.
+  c.fillStyle = `hsl(${teinte} 85% 82% / .7)`;
+  for (let i = 0; i < 10; i++) {
+    const t = (((souffle * 0.62 + i * 0.1) % 1) + 1) % 1,
+      cote = i % 2 ? 1 : -1,
+      haut = t < 0.42;
+    c.beginPath();
+    c.arc(
+      haut ? 0 : cote * ((t - 0.42) / 0.58) * 17,
+      haut ? -38 + (t / 0.42) * 24 : -14 + ((t - 0.42) / 0.58) * (i % 3 ? 11 : 20),
+      0.75,
+      0,
+      7,
+    );
+    c.fill();
+  }
+  c.restore();
+}
 // Une ligne ne commence jamais par « : », « ? » ou « % », ni par une unité.
 const lier = (texte) => texte.replace(/ (?=[:;?!%»]|ms\b|°C)|(?<=«) /g, '\u00a0');
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
@@ -478,6 +529,7 @@ const fonds = {
   neuro: tracerNeurones,
   infectio: tracerCulture,
   ophtalmo: tracerRegard,
+  pneumo: tracerSouffle,
 };
 
 // ---------- Rien n’est acquis pour toujours ----------
