@@ -517,6 +517,63 @@ function tracerSouffle(c, { L, H, teinte }, battue, bat) {
   }
   c.restore();
 }
+// Une cellule se divise en huit temps : les chromosomes s’alignent, le fuseau les tire, la taille se pince.
+function tracerDivision(c, { L, H, teinte }, battue, bat) {
+  const x = L / 2,
+    y = H * 0.42,
+    k = H / 100,
+    t = (((battue / 8) % 1) + 1) % 1,
+    // De 0 (une seule cellule) à 1 (deux cellules), puis un fondu vers la cellule suivante.
+    e = Math.min(1, Math.max(0, (t - 0.25) / 0.5)),
+    ecart = e * e * (3 - 2 * e),
+    voile = t > 0.88 ? (1 - t) / 0.12 : Math.min(1, t / 0.1);
+  c.save();
+  c.translate(x, y);
+  c.scale(k, k);
+  c.globalAlpha *= voile;
+  c.lineCap = c.lineJoin = 'round';
+  c.fillStyle = `hsl(${teinte} 46% 32% / .24)`;
+  c.strokeStyle = `hsl(${teinte} 62% 70% / ${0.28 + bat * 0.12})`;
+  c.lineWidth = 0.6;
+  // Le contour : deux cercles qui s’écartent, réunis par une taille de plus en plus fine.
+  const r = 25 - 6.5 * ecart,
+    d = ecart * (r + 1.5),
+    taille = r * Math.sqrt(1 - Math.min(1, ecart * 1.02)),
+    pli = Math.min(d, r * 0.7),
+    haut = Math.sqrt(r * r - pli * pli),
+    a = Math.acos(pli / r);
+  c.beginPath();
+  c.arc(-d, 0, r, a, 2 * Math.PI - a);
+  c.quadraticCurveTo(0, -taille - (haut - taille) * 0.12, d - pli, -haut);
+  c.arc(d, 0, r, Math.PI + a, Math.PI - a);
+  c.quadraticCurveTo(0, taille + (haut - taille) * 0.12, -d + pli, haut);
+  c.closePath();
+  c.fill();
+  c.stroke();
+  // Le fuseau, d’un pôle à l’autre.
+  const pole = d + r * 0.72;
+  c.strokeStyle = `hsl(${teinte} 70% 74% / ${0.24 * (1 - ecart * 0.8)})`;
+  c.lineWidth = 0.4;
+  c.beginPath();
+  for (const h of [-15, -7.5, 0, 7.5, 15]) {
+    c.moveTo(-pole, 0);
+    c.quadraticCurveTo(0, h * 1.5, pole, 0);
+  }
+  c.stroke();
+  // Les chromosomes, en deux lots.
+  c.strokeStyle = `hsl(${teinte} 85% 80% / .62)`;
+  c.lineWidth = 1.5;
+  c.beginPath();
+  for (const cote of [-1, 1])
+    for (let i = 0; i < 4; i++) {
+      const cx = cote * (1.4 + ecart * (d + 5)),
+        cy = (i - 1.5) * (7.4 - ecart * 2.6);
+      c.moveTo(cx - cote * ecart * 2.6, cy - 2.6);
+      c.quadraticCurveTo(cx + cote * 1.4, cy, cx - cote * ecart * 2.6, cy + 2.6);
+    }
+  c.stroke();
+  c.restore();
+}
 // Une ligne ne commence jamais par « : », « ? » ou « % », ni par une unité.
 const lier = (texte) => texte.replace(/ (?=[:;?!%»]|ms\b|°C)|(?<=«) /g, '\u00a0');
 // Tracé d’un dessin (schemas.js) : un chemin, ou plusieurs avec leur décalage et leur échelle.
@@ -530,6 +587,7 @@ const fonds = {
   infectio: tracerCulture,
   ophtalmo: tracerRegard,
   pneumo: tracerSouffle,
+  prevention: tracerDivision,
 };
 
 // ---------- Rien n’est acquis pour toujours ----------

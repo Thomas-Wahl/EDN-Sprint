@@ -228,6 +228,9 @@
   .armoire[data-n] {
     height: 122px;
   }
+  .armoire[data-n] b {
+    line-height: 1.04;
+  }
   .tiroir span {
     gap: 4px;
   }

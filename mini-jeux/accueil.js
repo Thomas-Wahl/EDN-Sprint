@@ -23,8 +23,10 @@ if (cases)
 
 const embleme = (matiere) =>
   `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${marks[themes[matiere].emblem]}" /></svg>`;
+// « data-nom » : une matière qui porte ici un nom plus large que dans le jeu principal (« Prévention et cancer »).
+const nomDe = (section) => section.dataset.nom ?? themes[section.id].label;
 const sections = [...document.querySelectorAll('.matiere')].sort((a, b) =>
-  themes[a.id].label.localeCompare(themes[b.id].label, 'fr'),
+  nomDe(a).localeCompare(nomDe(b), 'fr'),
 );
 const tuiles = document.getElementById('tuiles');
 const pluriel = (n) => `${n} mini-jeu${n > 1 ? 'x' : ''}`;
@@ -32,10 +34,10 @@ for (const section of sections) section.style.setProperty('--subject-hue', theme
 if (tuiles)
   tuiles.innerHTML = sections
     .map((section) => {
-      const { label, hue } = themes[section.id];
+      const { hue } = themes[section.id];
       return (
         `<a class="tuile" style="--subject-hue:${hue}" href="#${section.id}">${embleme(section.id)}` +
-        `<span><strong>${label}</strong>${section.dataset.sous ? `<small>${section.dataset.sous}</small>` : ''}` +
+        `<span><strong>${nomDe(section)}</strong>${section.dataset.sous ? `<small>${section.dataset.sous}</small>` : ''}` +
         `<small>${pluriel(section.querySelectorAll('.carte').length)}</small></span>` +
         `<progress max="1" value="0" aria-label="Su"></progress></a>`
       );
@@ -106,7 +108,7 @@ function montrerMatiere() {
   versMenu.textContent = ouverte ? '‹ Mini-jeux' : '‹ Accueil';
   versMenu.href = ouverte ? '#' : '../index.html';
   [titre.textContent, sousTitre.textContent] = ouverte
-    ? [themes[ouverte.id].label, pluriel(ouverte.querySelectorAll('.carte').length)]
+    ? [nomDe(ouverte), pluriel(ouverte.querySelectorAll('.carte').length)]
     : depart;
   document.documentElement.style.setProperty(
     '--subject-hue',

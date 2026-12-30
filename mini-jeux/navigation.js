@@ -118,6 +118,8 @@ const sortiesPause = {};
     souffle: 'pneumo',
     'l-escalier': 'pneumo',
     'la-crise': 'pneumo',
+    chimio: 'prevention',
+    'la-cure': 'prevention',
   };
   const $ = (id) => document.getElementById(id),
     [dossier, fichier] = location.pathname.split('/').slice(-2),

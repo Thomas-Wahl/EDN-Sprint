@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Mini-jeux · EDN Sprint</title>
-    <link rel="stylesheet" href="commun.css?v=20261230d" />
-    <link rel="stylesheet" href="../src/retours.css?v=20261230d" />
-    <link rel="stylesheet" href="../src/sigles.css?v=20261230d" />
-    <link rel="stylesheet" href="../src/pertinence.css?v=20261230d" />
-    <link rel="stylesheet" href="accueil.css?v=20261230d" />
+    <link rel="stylesheet" href="commun.css?v=20261230e" />
+    <link rel="stylesheet" href="../src/retours.css?v=20261230e" />
+    <link rel="stylesheet" href="../src/sigles.css?v=20261230e" />
+    <link rel="stylesheet" href="../src/pertinence.css?v=20261230e" />
+    <link rel="stylesheet" href="accueil.css?v=20261230e" />
   </head>
   <body>
     <main>
@@ -23,7 +23,7 @@
         <!-- Les tuiles sont faites par accueil.js : une par section.matiere, à la couleur et à l’emblème de sa
              matière (data/themes.js). Un nouveau jeu : une carte dans sa section, et sa matière dans navigation.js. -->
         <nav class="tuiles" id="tuiles" aria-label="Matières"></nav>
-        <section class="matiere" id="prevention" data-sous="Vaccins" hidden>
+        <section class="matiere" id="prevention" data-nom="Prévention et cancer" data-sous="Vaccins, chimiothérapie" hidden>
           <h2>Vaccins</h2>
           <p>Trois jeux qui se complètent autour du calendrier vaccinal.</p>
           <nav class="cartes" aria-label="Vaccins">
@@ -69,6 +69,37 @@
               </svg>
               <strong>Le calendrier effacé</strong>
               <span>La gomme passe : remets chaque dose à son âge et rejoue le morceau.</span>
+              <span class="bilan"></span>
+            </a>
+          </nav>
+          <h2>Médicaments · Chimiothérapie</h2>
+          <p>Les médicaments qui tuent la cellule en division, leurs dangers, et ce qui en protège.</p>
+          <nav class="cartes" aria-label="Médicaments · Chimiothérapie">
+            <a class="carte" href="medicaments/le-tri.html?famille=chimio" data-jeu="le-tri-chimio">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 60h70M170 60h70M14 60V34h16v26M18 34v-7h8v7M42 60V28h18v32M184 60V38h20v22M214 60V30h14v30" />
+                <path class="porte" d="M20 84h62v24H20ZM89 84h62v24H89ZM158 84h62v24h-62Z" />
+                <path class="porte" d="M82 8v66M158 8v66M150 20h8m-5 12h5m-5 12h5m-8 12h8" />
+                <g class="trait">
+                  <path d="M104 12q0 9 16 17t16 17M136 12q0 9-16 17t-16 17M107 18h26M112 24h16M112 35h16M107 41h26" />
+                </g>
+                <path class="lueur" d="M120 56v12m-6-5 6 6 6-6M110 96h20" />
+              </svg>
+              <strong>Le tri</strong>
+              <span>Une boîte tombe : trouve sa famille, puis sa classe exacte. Trois parties : l’ADN et ses briques, la division, ce qui protège pendant la cure.</span>
+              <span class="bilan"></span>
+            </a>
+            <a class="carte" href="medicaments/la-cure.html" data-jeu="la-cure">
+              <svg viewBox="0 0 240 120" aria-hidden="true">
+                <path class="sol" d="M0 108h240M18 108V76h22v32M200 108V70h22v38" />
+                <path class="porte" d="M52 108V14M44 14h16M46 30h12v22H46ZM52 52v10" />
+                <g class="trait">
+                  <path d="M132 16a40 40 0 1 0 .1 0M132 16v8M172 56h-8M132 96v-8M92 56h8M160 28l-5 5M160 84l-5-5M104 84l5-5M104 28l5 5" />
+                </g>
+                <path class="lueur" d="M106 50q8 0 14 14t16 8q12-6 24-26M52 62q0 18 40 16" />
+              </svg>
+              <strong>La cure</strong>
+              <span>Sans chrono : donne le feu vert, prépare la perfusion, suis les 21 jours, puis place chaque danger, des minutes aux années.</span>
               <span class="bilan"></span>
             </a>
           </nav>
@@ -926,15 +957,15 @@
         </section>
       </section>
     </main>
-    <script src="../data/pictogrammes.js?v=20261230d" defer></script>
-    <script src="../data/themes.js?v=20261230d" defer></script>
-    <script src="../src/retours.js?v=20261230d" defer></script>
-    <script src="../data/sens-sigles.js?v=20261230d" defer></script>
-    <script src="../src/sigles.js?v=20261230d" defer></script>
-    <script src="../data/pertinence.js?v=20261230d" defer></script>
-    <script src="../src/pertinence.js?v=20261230d" defer></script>
-    <script src="bilans.js?v=20261230d" defer></script>
-    <script src="navigation.js?v=20261230d" defer></script>
-    <script src="accueil.js?v=20261230d" defer></script>
+    <script src="../data/pictogrammes.js?v=20261230e" defer></script>
+    <script src="../data/themes.js?v=20261230e" defer></script>
+    <script src="../src/retours.js?v=20261230e" defer></script>
+    <script src="../data/sens-sigles.js?v=20261230e" defer></script>
+    <script src="../src/sigles.js?v=20261230e" defer></script>
+    <script src="../data/pertinence.js?v=20261230e" defer></script>
+    <script src="../src/pertinence.js?v=20261230e" defer></script>
+    <script src="bilans.js?v=20261230e" defer></script>
+    <script src="navigation.js?v=20261230e" defer></script>
+    <script src="accueil.js?v=20261230e" defer></script>
   </body>
 </html>
