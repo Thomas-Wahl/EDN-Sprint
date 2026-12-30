@@ -75,6 +75,8 @@ const flagIcon =
 // le jeu garde lui-même un retour sur une carte, ou rend son numéro pour le laisser à la
 // fiche. copy : { count, run } remplace la copie des seuls retours.
 const justShown = 4000;
+// Vrai tant qu’une carte attend sa réponse (sigles.js masque alors les sens qui la donneraient).
+let cardOpen = () => false;
 function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -105,6 +107,7 @@ function createFeedback({ place, name, pause, card, says, reportCard, copy }) {
     return label;
   }
   if (card) setInterval(look, 250);
+  if (card) cardOpen = () => Boolean(look()) && !seen[0].answered;
 
   const sheet = make('dialog', 'retour-fiche');
   sheet.setAttribute('aria-label', 'Donner un retour');

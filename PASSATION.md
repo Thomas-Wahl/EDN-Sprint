@@ -65,6 +65,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 | `data/referentiel.json` | Programme officiel (items, objectifs, rangs) | Seulement si le programme change |
 | `data/sigles.json`, `themes.js`, `pictogrammes.js`, `banques-musicales.js`, `obstacles.js` | Sigles, matières, icônes, musiques, piste | Oui |
 | `data/notions.js` | Notions de cours à écrire au clavier, avec leurs autres noms, par famille | Oui |
+| `data/sens-sigles.js` | Sens des sigles affichés au survol | Oui |
 | `data/etsi.js` | Questions « Et si… », une ligne par question | Oui |
 | `data/relations*.json`, `notions.json`, `retirees.json` | Banque assemblée par `appliquer.py` | Non |
 | `data/offline-*.js`, `couverture.csv` | Fichiers chargés par le jeu | Non |
@@ -114,6 +115,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/reponses.js` | Tous les formats de réponse et leur correction |
 | `src/pause.js`, `src/pause.css` | Écran de départ et écran de pause, communs à tous les jeux |
 | `src/retours.js`, `src/retours.css` | Drapeau et fiche de retour, communs à tous les jeux |
+| `src/sigles.js`, `src/sigles.css` | Sens des sigles au survol, communs à tous les jeux |
 | `src/signalements.js` | Questions signalées ou trop faciles, onglet « À corriger » |
 | `src/game.js` | Déroulement d'une manche, clavier, panneau de réponse |
 | `src/dashboard.js` | Progression, grades, programme, statistiques |
@@ -266,6 +268,17 @@ Un drapeau (touche R) dans tous les jeux, demandé par l'auteur le 28 décembre 
 - **Liste** : l'onglet « À corriger » réunit tout (localStorage `edn-sprint-retours` et `edn-sprint-signalements`). Un retour copié passe dans « Retours déjà copiés » et n'est plus recopié.
 - **Nouveau mini-jeu** : charger `retours.css` et `retours.js` dans la page et appeler `createFeedback` après l'écran de pause, avec `card` (le nom de la carte, sans jamais donner la réponse).
 - Contrôles : `pages.cjs` et `principal.cjs` dans `/mnt/project-files/retours/`.
+
+### Sigles
+
+Demandé par l'auteur le 30 décembre 2026 : tout sigle connu est souligné en pointillés et son sens s'affiche au survol, de la même façon dans le jeu, les cours et les mini-jeux.
+
+- **Dictionnaire** : `data/sens-sigles.js`, une ligne par sens, `SIGLE = sens`. Il donne la forme développée, jamais une explication. Un sigle à plusieurs sens a plusieurs lignes, `SIGLE = sens ~ motif` : le motif est cherché dans le texte voisin (sans accents, en minuscules), la première ligne qui convient gagne, la ligne sans motif sert par défaut. `data/sigles.json` est autre chose : les réponses équivalentes acceptées au clavier.
+- **Rien à écrire dans les pages** : `src/sigles.js` repère les sigles dans le texte affiché, sans toucher au HTML. Un nouveau sigle se règle dans le dictionnaire seul.
+- **Jamais d'indice** : tant que la question est ouverte, `hides` compare le sens aux réponses et à l'énoncé. S'il pouvait trancher, la bulle dit « sens affiché après ta réponse ». Si une seule proposition est concernée, toutes le sont, pour ne pas la désigner. Environ 9 % des sigles d'énoncé et 25 % de ceux des propositions.
+- **Téléphone** : toucher un sigle dans un texte, appui long sur un bouton de réponse (l'appui long ne répond pas). Dans les mini-jeux, un bouton répond dès qu'on le touche : le sens s'y lit après la réponse. Un texte dessiné dans un `canvas` n'est pas couvert.
+- **Nouvelle page** : charger `sigles.css` après `retours.css`, puis `data/sens-sigles.js` et `src/sigles.js` après `retours.js`.
+- Contrôles : `principal.cjs`, `pages.cjs` et `divers.cjs` dans `/mnt/project-files/sigles/controles/`.
 
 ### Cours
 

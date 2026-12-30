@@ -1,0 +1,38 @@
+/* Sigles : soulignés en pointillés, leur sens au survol (sigles.js). */
+::highlight(sigle) {
+  text-decoration: underline dotted 1.5px;
+  text-decoration-color: rgb(150 190 255 / 0.75);
+}
+.sigle-bulle {
+  position: fixed;
+  inset: 0 auto auto 0;
+  z-index: 200;
+  display: none;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(340px, calc(100vw - 16px));
+  margin: 0;
+  padding: 7px 11px;
+  border: 1px solid rgb(150 190 255 / 0.45);
+  border-radius: 9px;
+  background: #101a33;
+  color: #eef3ff;
+  box-shadow: 0 6px 22px rgb(0 0 0 / 0.5);
+  font: 500 14px/1.35 system-ui, sans-serif;
+  text-align: left;
+  letter-spacing: normal;
+  text-transform: none;
+  overflow: visible;
+  pointer-events: none;
+}
+.sigle-bulle.on {
+  display: block;
+}
+.sigle-bulle strong {
+  margin-right: 0.35em;
+  color: #9cc3ff;
+}
+.sigle-bulle[data-hidden='true'] {
+  color: #b9c4de;
+  font-style: italic;
+}

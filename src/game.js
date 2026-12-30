@@ -1593,10 +1593,10 @@ answerDock.addEventListener('pointerenter', (event) => {
   if (event.pointerType === 'mouse') readingHold = true;
 });
 // Au doigt, il n’y a pas de survol : toucher la correction la garde affichée, la
-// toucher encore la libère.
+// toucher encore la libère. Un sigle touché (sigles.js) la garde toujours.
 answerDock.addEventListener('pointerup', (event) => {
   if (event.pointerType === 'mouse' || round?.active || event.target.closest('a, button')) return;
-  touchHold = !touchHold;
+  touchHold = event.sigle || !touchHold;
 });
 answerDock.addEventListener('pointerleave', () => (readingHold = false));
 answerDock.addEventListener('focusin', () => (readingHold = !round?.active));
