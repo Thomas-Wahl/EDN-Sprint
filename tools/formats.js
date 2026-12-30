@@ -6,6 +6,8 @@
 //  - une rafale vrai/faux tirée d’un QRM a au moins deux vraies et une fausse ;
 //  - une question à l’envers montre quatre descriptions de noms différents, sans le nom donné ;
 //  - une forme « associations » ne montre jamais deux fois un vis-à-vis unique ;
+//  - une autre forme ne garde pas un énoncé qui dicte le geste d’origine (« Relie », « Trie »…),
+//    et chaque association a ses deux noms (« quel âge », « quelle cause », src/paires.js) ;
 //  - « Et si… » (data/etsi.js) : cartes à choix unique, quatre choix différents, textes courts,
 //    et assez de réponses qui ne changent pas pour que « ça change » ne se devine pas.
 // --liste montre aussi les cartes à écrire d’origine absentes de data/notions.js.
@@ -42,17 +44,17 @@ const before = [
   'data/notions.js',
   'src/questions.js',
 ];
-const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js', 'data/etsi.js', 'src/etsi.js'];
+const after = ['src/sauvegarde.js', 'src/progression.js', 'src/selection.js', 'src/chiffres.js', 'data/paires.js', 'src/paires.js', 'src/formes.js', 'src/signalements.js', 'src/confusions.js', 'src/envers.js', 'data/etsi.js', 'src/etsi.js'];
 vm.runInContext(
   before.map(read).join('\n') +
     '\nconst maxLevel = 12, curveVersion = 7; let lastCard = null;' +
     'const formatQuantity = (value, field) => (field.crans ? field.crans[value] : String(value));' +
     'function shuffledCopy(list) { return shuffled(list); }\n' +
     after.map(read).join('\n') +
-    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes, whatIfs, whatIfStep };',
+    ';globalThis.game = { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes, whatIfs, whatIfStep, pairNouns, gestureStem };',
   context,
 );
-const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes, whatIfs, whatIfStep } = context.game;
+const { cards, enrichCard, formsFor, buildForm, notionOf, quantityOf, ednNotions, labelKey, namesIn, listCaseHomes, whatIfs, whatIfStep, pairNouns, gestureStem } = context.game;
 listCaseHomes();
 
 const seen = { correct: 1, last: { outcome: 'correct' } };
@@ -65,6 +67,7 @@ for (const card of cards) {
   const enriched = enrichCard(card);
   const forms = formsFor(enriched, seen).map(([form]) => form);
   const mode = card.input?.mode ?? 'texte';
+  if (mode === 'match' && !(pairNouns(card).left && pairNouns(card).right)) faults.push(card.id + ' : association sans nom à demander (data/paires.js)');
   if (!forms.length) count(mode + ' · sans autre forme');
   for (const form of forms) {
     count(mode + ' · ' + form);
@@ -73,6 +76,10 @@ for (const card of cards) {
       if (form !== 'curseur') faults.push(card.id + ' : forme ' + form + ' impossible');
       else count('single · curseur sans échelle (reste en choix unique)');
       continue;
+    }
+    if (['tri', 'colonne', 'rang', 'valeur'].includes(form)) {
+      const stem = shown.opening.context.replace(/ · Trouve tout ce qui va dans « .*$/, '');
+      if (gestureStem.test(stem)) faults.push(card.id + ' : forme ' + form + ', mais l’énoncé dicte un autre geste : ' + stem);
     }
     if (mode === 'single' && form === 'vf') faults.push(card.id + ' : choix unique en vrai/faux');
     if (form === 'rappel' && (/^\D{0,12}\d+([.,]\d+)?\D{0,12}$/.test(shown.answers[0]) && quantityOf(card)))

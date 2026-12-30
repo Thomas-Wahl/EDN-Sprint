@@ -2218,7 +2218,7 @@ C(Carte("v71-279-128", "279-05", "biologie", "Deux fois plus d’ASAT", "unique"
     "Dans la stéatose métabolique, les ALAT dominent d’abord.",
     ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+L’alcool", "L’hépatite A", "L’hépatite B aiguë", "Le paracétamol")))
 C(Carte("v71-279-129", "279-09", "prises-en-charge", "Zéro verre", "unique", 7,
-    "Cirrhose virale compensée : que conseiller sur la consommation d’alcool ?",
+    "Cirrhose virale compensée : quelle consommation d’alcool conseiller ?",
     ["Aucune"],
     ["Abstinence complète", "Même hors cause alcoolique"],
     "Quantité",

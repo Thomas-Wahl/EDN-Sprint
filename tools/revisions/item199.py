@@ -946,7 +946,7 @@ C(Carte("v71-199-21", "199-02", "seuils", "Autour de la soixantaine", "unique", 
     "Les femmes sont trois fois plus touchées.",
     ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+50 à 70 ans", "5 à 10 ans", "80 à 95 ans", "15 à 20 ans")))
 C(Carte("v71-199-22", "199-04", "signes", "Une douleur qui dépasse sa cause", "unique", 1,
-    "Algodystrophie : qu’a la douleur de si particulier ?",
+    "Algodystrophie : comment est l’intensité de la douleur ?",
     ["Disproportionnée au traumatisme"],
     ["Allodynie", "Effleurement pénible"],
     "Caractère",

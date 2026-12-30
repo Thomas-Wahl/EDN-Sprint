@@ -2416,7 +2416,7 @@ C(Carte("v70-lca-85", "jo2023-lca-07", "methodologie", "Conflits d’intérêts"
 
 # --- questions nouvelles v70, lot 6 ---
 C(Carte("v70-lca-86", "jo2023-lca-01", "methodologie", "Question de recherche", "unique", 5,
-    "Critères FINER : que désigne le F ?",
+    "Critères FINER : quel adjectif commence par F ?",
     ["Faisable"],
     ["Effectif, temps, moyens", "Avant d’écrire le protocole"],
     "Méthode",
@@ -6683,7 +6683,7 @@ C(Carte("v71-lca-535", "jo2023-lca-02", "methodologie", "Deux fois le même", "u
     "Le tri sur titres et résumés suit, puis la lecture complète.",
     ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+La suppression des doublons", "La lecture du texte intégral", "Le calcul de l’effet global", "L’extraction des données")))
 C(Carte("v71-lca-536", "jo2023-lca-02", "methodologie", "Refaire la même récolte", "unique", 3,
-    "Revue systématique : qu’est-ce qui caractérise sa recherche d’articles ?",
+    "Revue systématique : comment doit être la recherche d’articles ?",
     ["Exhaustive et reproductible"],
     ["Équation publiée", "Protocole"],
     "Caractère",
@@ -6704,7 +6704,7 @@ C(Carte("v71-lca-538", "jo2023-lca-01", "methodologie", "P, I, C et le reste", "
     "P désigne les patients, I l’intervention, C le comparateur.",
     ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+La survenue d’un infarctus", "Le groupe sans traitement", "La dose de statine", "Le diabète")))
 C(Carte("v71-lca-539", "jo2023-lca-01", "methodologie", "Le même mètre pour tous", "unique", 2,
-    "Critère de jugement principal : que faut-il pour comparer deux bras équitablement ?",
+    "Critère de jugement principal : comment doit-il être mesuré dans les deux bras ?",
     ["Mesuré de la même façon"],
     ["Reproductible", "Aveugle"],
     "Qualité",

@@ -262,6 +262,7 @@ function prepareChoices(host, options, single, finish, favourite) {
     focus: cards[0].button,
     check: null,
     missed: () => missed,
+    faults: () => cards.filter(({ button }) => button.dataset.state === 'missed').map(({ option }) => option.label),
     // Temps écoulé ou question passée : les bonnes réponses non trouvées
     // apparaissent en pointillé, comme après une erreur.
     reveal: () => over || reveal(),
@@ -421,6 +422,7 @@ function prepareTrueFalse(host, source, finish) {
     focus: box,
     check: null,
     missed: () => missed,
+    faults: () => (missed?.fact ? [missed.fact] : []),
     help(all) {
       if (over || turning) return null;
       const rest = order.slice(index).map((i) => statements[i].truth);
@@ -845,6 +847,7 @@ function prepareMatch(host, pairs) {
       lefts.every((chip) => chip.link)
         ? lefts.filter((chip) => chip.link.label === chip.right).length / lefts.length
         : null,
+    faults: () => lefts.filter((chip) => chip.state === 'wrong').map((chip) => chip.label + ' → ' + chip.right),
     decorate,
     reveal() {
       solved = true;
@@ -952,14 +955,21 @@ function prepareSort(host, columns, items) {
       rows.every((row) => row.chosen !== null)
         ? rows.filter((row) => row.chosen === row.column).length / rows.length
         : null,
+    faults: () => rows.filter((row) => row.chosen !== row.column).map((row) => row.label + ' → ' + columns[row.column]),
     reveal() {
       box.dataset.solved = 'true';
-      // Un élément resté au centre rejoint sa bonne colonne, en pointillé
-      // (comme une bonne réponse manquée) ; un élément mal rangé reste en rouge.
+      // Un élément resté au centre rejoint sa bonne colonne, en pointillé (comme une
+      // bonne réponse manquée). Un élément mal rangé reste en rouge, barré, là où il a
+      // été mis, et sa bonne place apparaît de même en pointillé dans l’autre colonne.
       for (const row of rows) {
         row.chip.dataset.state = row.chosen === row.column ? 'right' : row.chosen === null ? 'missed' : 'wrong';
-        if (row.chosen === null) bins[row.column].list.append(row.chip);
         [...row.arrows, row.name].forEach((button) => (button.disabled = true));
+        if (row.chosen === null) bins[row.column].list.append(row.chip);
+        else if (row.chosen !== row.column) {
+          const place = row.chip.cloneNode(true);
+          place.dataset.state = 'missed';
+          bins[row.column].list.append(place);
+        }
       }
       box.dataset.empty = 'true';
     },

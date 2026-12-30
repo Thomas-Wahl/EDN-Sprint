@@ -1284,7 +1284,7 @@ C(Carte("ist-ov4-prep1", "162-03", "prises-en-charge", "PrEP du VIH : indication
 
 # --- questions nouvelles v70, lot 5 ---
 C(Carte("v70-162-01", "162-04", "sante-publique", "Partenaires et IST", "unique", 6,
-    "Que désigne le traitement accéléré du partenaire d’IST ?",
+    "IST, traitement accéléré du partenaire : comment lui parvient l’antibiotique ?",
     ["Remis par le patient"],
     ["Sans consultation préalable", "Chlamydia"],
     "Santé publique",

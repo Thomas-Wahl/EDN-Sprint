@@ -691,7 +691,7 @@ C(Carte("v70-355-04", "355-08", "etiologies", "Hémorragie digestive", "unique",
     "Ulcère ≈ 35 %, puis hypertension portale, œsophagite.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Ulcère gastroduodénal", "Gastrite érosive des AINS", "Mallory-Weiss", "Cancer gastrique")))
 C(Carte("v70-355-05", "355-09", "biologie", "Hémorragie digestive", "unique", 4,
-    "Hémoglobine à l’arrivée d’un saignement aigu : que vaut-elle ?",
+    "Saignement aigu : comment est l’hémoglobine mesurée dès l’arrivée ?",
     ["Faussement rassurante"],
     ["Hémodilution retardée", "À répéter"],
     "Biologie",

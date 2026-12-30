@@ -28,8 +28,15 @@ function cardPrint(id) {
   return cardPrints.get(id);
 }
 const stillSame = (id, print) => !print || !cardPrint(id) || cardPrint(id) === print;
-const openReports = () => reports.filter((report) => stillSame(report.card, report.print));
-const isReported = (id) => reports.some((report) => report.card === id && stillSame(id, report.print));
+// Défaut corrigé dans l’affichage, sans toucher au texte de la question : le
+// signalement fait avant cette date tombe aussi (liste collée par l’auteur).
+const handledReports = {
+  'lot-054-07': Date.UTC(2026, 11, 30, 15, 34),
+  'r61-infl-proteines': Date.UTC(2026, 11, 30, 15, 34),
+};
+const stillOpen = (report) => stillSame(report.card, report.print) && !(report.date <= handledReports[report.card]);
+const openReports = () => reports.filter(stillOpen);
+const isReported = (id) => reports.some((report) => report.card === id && stillOpen(report));
 // Question que le tirage peut poser.
 const drawable = (card) => inScope(card.item) && !isReported(card.id);
 

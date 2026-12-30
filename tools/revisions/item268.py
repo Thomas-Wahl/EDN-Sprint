@@ -1185,7 +1185,7 @@ C(Carte("v71-268-42", "268-08", "mecanismes", "Des granulomes actifs", "unique",
     "Les macrophages activent eux-mêmes la vitamine D.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Calcitriol des granulomes", "PTH des ganglions", "Cortisol des surrénales", "Calcitonine de la thyroïde")))
 C(Carte("v71-268-43", "268-05", "signes", "Un ECG qui ralentit", "unique", 2,
-    "Calcémie à 3,6 mmol/L, QT court : que mesure-t-on entre P et QRS ?",
+    "Calcémie à 3,6 mmol/L, QT court : comment est l’espace PR ?",
     ["Allongé"],
     ["Conduction ralentie", "BAV possible"],
     "Intervalle",

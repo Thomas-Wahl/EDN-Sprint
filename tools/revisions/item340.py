@@ -1694,7 +1694,7 @@ C(Carte("v71-340-18", "340-02", "medicaments", "Bénéfice du traitement", "uniq
     "Le gain tient à la baisse de pression, plus qu’à la classe choisie.",
     ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Environ un quart", "Environ 2 %", "Environ deux tiers", "Aucune")))
 C(Carte("v71-340-19", "340-02", "sante-publique", "Âge et risque", "unique", 5,
-    "Risque d’AVC à 75 ans comparé à 65 ans : que vaut-il ?",
+    "Risque d’AVC à 75 ans comparé à 65 ans : comment a-t-il changé ?",
     ["Il a doublé"],
     ["Tous les dix ans après 55 ans", "Non modifiable"],
     "Rapport",

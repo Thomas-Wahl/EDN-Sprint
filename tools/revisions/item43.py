@@ -587,7 +587,7 @@ C(Carte("v70-043-12", "043-01", "signes", "Hémorragie génitale", "unique", 7,
     "Interroger sur le moment : miction, selle ou permanent.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Hématurie et rectorragie", "Glycosurie et stéatorrhée", "Otorragie et épistaxis", "Hémoptysie et hématémèse")))
 C(Carte("v70-043-13", "043-03", "methodologie", "Hémorragie génitale", "unique", 7,
-    "COEIN : que désigne la lettre E ?",
+    "COEIN : quelle cause de saignement désigne la lettre E ?",
     ["Endométriale"],
     ["Trouble local de l’hémostase", "Diagnostic d’élimination"],
     "Méthode",

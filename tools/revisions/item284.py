@@ -478,7 +478,7 @@ C(Carte("v71-284-09", "284-08", "medicaments", "Calmer le ventre", "unique", 1,
     "Un régime pauvre en FODMAP peut s’y ajouter.",
     ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Antispasmodique", "Antiacide", "Prokinétique", "Antisécrétoire")))
 C(Carte("v71-284-10", "284-04", "signes", "Après les toilettes", "unique", 1,
-    "Douleurs du syndrome de l’intestin irritable : que deviennent-elles après une selle ?",
+    "Syndrome de l’intestin irritable : comment sont les douleurs après une selle ?",
     ["Soulagées ou modifiées"],
     ["Transit perturbé", "Un critère de Rome IV"],
     "Évolution",

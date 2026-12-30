@@ -602,7 +602,7 @@ C(Carte("v71-292-15", "292-07", "biologie", "Des enzymes de la bile", "unique", 
     "La bilirubine monte plus tard.",
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Phosphatases alcalines et GGT", "Amylase et lipase", "CPK et troponine", "Aldolase et rénine")))
 C(Carte("v71-292-16", "292-07", "biologie", "Une prise de sang réclamée", "unique", 4,
-    "Marqueurs tumoraux chez un sujet sain : que faut-il en dire ?",
+    "Marqueurs tumoraux chez un sujet sain : conviennent-ils au dépistage ?",
     ["Inadaptés au dépistage"],
     ["Faux positifs", "Suivi sous traitement"],
     "Usage",

@@ -2736,7 +2736,7 @@ C(Carte("v71-334-56", "334-40", "signes", "La douleur qui ne ment pas", "unique"
     "Attendre la perte du pouls ferait perdre le muscle.",
     ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr"), saisie=unique("+Syndrome des loges", "Algodystrophie", "Pseudarthrose", "Infection du site")))
 C(Carte("v71-334-57", "334-40", "signes", "Un pouls qui rassure à tort", "unique", 2,
-    "Loge antérieure de jambe sous pression : que trouve-t-on en palpant le pied ?",
+    "Loge antérieure de jambe sous pression : comment sont les pouls du pied ?",
     ["Souvent présents"],
     ["Pression inférieure à l’artérielle", "Ne pas être rassuré"],
     "Pouls distaux",

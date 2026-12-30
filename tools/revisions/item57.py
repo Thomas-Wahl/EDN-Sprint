@@ -1812,7 +1812,7 @@ C(Carte("v70-057-74", "057-13", "signes", "Maltraitance", "unique", 7,
     "Scanner cérébral systématique.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Complexe et multiple", "Linéaire unique", "Suture normale", "Fontanelle postérieure")))
 C(Carte("v70-057-75", "057-17", "sante-publique", "Maltraitance", "unique", 7,
-    "Violence éducative ordinaire : que dit la loi depuis 2019 ?",
+    "Violence éducative ordinaire : quel est son statut légal depuis 2019 ?",
     ["Interdite"],
     ["Autorité parentale sans violence", "Article 371-1"],
     "Cadre légal",
@@ -2752,7 +2752,7 @@ C(Carte("v71-057-121", "057-30", "sante-publique", "Avant la fin du premier trim
     "Il repère besoins, fragilités et projet de naissance.",
     ("Code de l’action sociale et des familles · Protection de l’enfance", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000006157594"), saisie=unique("+L’entretien prénatal précoce", "La visite de reprise", "La consultation d’anesthésie", "Le staff de parentalité")))
 C(Carte("v71-057-122", "057-07", "sante-publique", "Rarement une seule fois", "unique", 7,
-    "Nourrisson secoué : que montrent les aveux sur la répétition des gestes ?",
+    "Nourrisson secoué : comment est la répétition des gestes selon les aveux ?",
     ["Fréquente, plus d’un cas sur 2"],
     ["Enquêtes judiciaires", "Pleurs"],
     "Constat",

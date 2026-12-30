@@ -1249,7 +1249,7 @@ C(Carte("v71-167-11", "167-06", "biologie", "Virus encore présent", "unique", 4
     "Un quart des patients guérissent spontanément, sans perdre leurs anticorps.",
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+ARN du VHC détectable", "Anticorps anti-VHC", "ALAT", "Génotype")))
 C(Carte("v71-167-12", "167-06", "biologie", "Trace de l’hépatite C", "unique", 5,
-    "Que restent les anticorps anti-VHC après la guérison ?",
+    "Après la guérison de l’hépatite C, que deviennent les anticorps ?",
     ["Positifs à vie"],
     ["Cicatrice sérologique", "Pas de protection"],
     "Statut",

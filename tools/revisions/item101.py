@@ -1721,7 +1721,7 @@ C(Carte("v71-101-70", "101-03", "signes", "Un masque sans expression", "unique",
     "On pense aussi à Lyme et à la sarcoïdose.",
     ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+Figé, sans mimique", "Grimaçant d’un côté", "Rouge et gonflé", "Agité de tics")))
 C(Carte("v71-101-71", "101-03", "signes", "Plus un son", "unique", 2,
-    "« Sifflez » : que donne l’épreuve quand l’orbiculaire des lèvres est paralysé ?",
+    "Orbiculaire des lèvres paralysé : comment est le sifflement ?",
     ["Impossible"],
     ["Lèvres qui ne s’arrondissent plus", "Prononciation des B et P gênée"],
     "Résultat",
@@ -1805,7 +1805,7 @@ C(Carte("v71-101-82", "101-06", "medicaments", "Les 72 premières heures", "uniq
     "Une dose de 1 mg/kg pendant une semaine est usuelle.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Corticoïde", "Antibiotique", "Anticoagulant", "Antiépileptique")))
 C(Carte("v71-101-83", "101-06", "signes", "Le seul nerf touché", "unique", 1,
-    "Paralysie a frigore : que donne l’examen des paires crâniennes voisines ?",
+    "Paralysie a frigore : comment sont les paires crâniennes voisines ?",
     ["Normaux"],
     ["VIII, V et VI à tester", "Sinon IRM"],
     "Résultat",

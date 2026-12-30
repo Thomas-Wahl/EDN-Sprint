@@ -1759,7 +1759,7 @@ C(Carte("v70-312-87", "312-06", "signes", "Cancer du sein", "unique", 7,
     "Comparer les deux côtés.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Penchée en avant", "Couchée sur le ventre", "Debout de dos", "Jambes surélevées")))
 C(Carte("v70-312-88", "312-06", "signes", "Cancer du sein", "unique", 7,
-    "Eczéma des deux mamelons chez une atopique : qu’est-ce qui l’oppose au Paget ?",
+    "Eczéma du mamelon ou maladie de Paget : comment se présente l’eczéma ?",
     ["Bilatéral et guérit"],
     ["Dermocorticoïde efficace", "Aréole d’abord"],
     "Sémiologie",
@@ -2862,7 +2862,7 @@ C(Carte("v71-312-140", "312-07", "signes", "Par où la rougeur a commencé", "un
     "On biopsie la peau et on explore la glande.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Mamelon atteint avant l’aréole", "Aréole atteinte avant le mamelon", "Atteinte d’emblée des deux seins", "Atteinte du pli sous-mammaire")))
 C(Carte("v71-312-141", "312-08", "scores", "Le chiffre de la surveillance", "unique", 6,
-    "ACR 3 en mammographie : que signifie cette classe ?",
+    "ACR 3 en mammographie : quelle est la nature probable de l’image ?",
     ["Probablement bénigne"],
     ["Contrôle à 4 à 6 mois", "Moins de 2 % de cancers"],
     "Sens",

@@ -929,7 +929,7 @@ C(Carte("v71-114-06", "114-03", "signes", "Comme un coup de soleil granuleux", "
     "Les mains pèlent en doigt de gant.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Scarlatiniforme", "Morbilliforme", "Roséoliforme", "Vésiculeux")))
 C(Carte("v71-114-07", "114-03", "signes", "Du papier de verre", "unique", 1,
-    "Scarlatine : que sent la main posée sur la peau ?",
+    "Scarlatine : comment est la peau sous la main ?",
     ["Rugueux, granité"],
     ["Papier de verre", "Plis rouges"],
     "Toucher",

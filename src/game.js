@@ -751,6 +751,14 @@ function clearSpotlight() {
   clearTimeout(spotlightTimer);
   el('spotlight').replaceChildren();
 }
+// « 6 justes sur 7 » se lit mieux qu’un pourcentage, quand la réponse a des éléments à compter.
+function partialScore(fraction, input) {
+  const list = input?.options?.filter((option) => option.correct) ?? input?.pairs ?? input?.steps ?? input?.items ?? input?.statements;
+  const right = Math.round(fraction * (list?.length ?? 0));
+  return right && Math.abs(right / list.length - fraction) < 0.001
+    ? right + ' juste' + (right > 1 ? 's' : '') + ' sur ' + list.length
+    : Math.round(fraction * 100) + ' % réussi';
+}
 // Correction sur la piste : les réponses composées défilent une par une en grand.
 let trackSequenceTimers = [];
 function trackSequence(parts, caption, gap, start) {
@@ -937,6 +945,9 @@ function finish(result) {
         (matchMedia('(hover: none)').matches ? 'touche' : 'survole') + ' la correction pour la garder.';
   // Tri, appariement, ordre : la grille se corrige en place (vert, rouge, liens manquants).
   if (round.phase === 'core' && fraction < 1) round.response.reveal?.();
+  // Réussite partielle : seul ce qui était faux ou manquant défile, jamais ce qui était
+  // juste, sinon l’erreur passe pour une bonne réponse (retour de Thomas, 2026-12-30).
+  const faults = (round.phase === 'core' && fraction < 1 && round.response.faults?.()) || [];
   // Ce qui a trompé le joueur : affirmation mal jugée, option ou réponse fausse.
   const typed = round.coreMode === 'text' && round.coreFraction === 0 ? round.coreGiven : null;
   const missed =
@@ -1034,13 +1045,13 @@ function finish(result) {
   nextAt = gameTime() + correctionDuration(comboSuccess);
   nextSpan = correctionDuration(comboSuccess);
   el('next').textContent = 'Question suivante';
-  const partial = fraction > 0 && fraction < 1 ? ' · ' + Math.round(fraction * 100) + ' % réussi' : '';
+  const partial = fraction > 0 && fraction < 1 ? ' · ' + partialScore(fraction, card.input) : '';
   const whatIf = round.precisionLog.find(({ step }) => step.whatIf);
   const precisionLabel = whatIf
     ? whatIf.ok ? ' · « Et si » réussi' : ' · « Et si » à revoir'
     : round.bonus ? ' · ' + round.bonus + ' précision' + (round.bonus > 1 ? 's' : '') : '';
   const label = {
-    correct: 'Correct' + partial + precisionLabel,
+    correct: (perfect ? 'Correct' : 'Presque') + partial + precisionLabel,
     incorrect: 'À revoir' + partial,
     timeout: 'Temps écoulé',
     skipped: 'Question passée',
@@ -1057,20 +1068,23 @@ function finish(result) {
   // Sous-réponses : défilé en grand sur la piste, synchronisé avec les pastilles.
   const multi = round.coreMode === 'multi';
   const parts = solutionParts(card);
-  const sequenced = parts.length > 1 && !(multi && fraction === 1) && !factOnly;
+  const shown = faults.length ? faults : parts;
+  if (verdict === 'correct' && !perfect) el('trackOutcome').textContent = 'À retenir';
+  if (!factOnly) showSolution(shown[0]);
+  const sequenced = shown.length > 1 && !(multi && fraction === 1) && !factOnly;
   const timing = sequenced
-    ? { start: 320, gap: Math.max(demoAttempts ? 180 : 420, Math.min(verdict === 'correct' ? 560 : 760, (correctionDuration(comboSuccess) - 900) / parts.length)) }
+    ? { start: 320, gap: Math.max(demoAttempts ? 180 : 420, Math.min(verdict === 'correct' ? 560 : 760, (correctionDuration(comboSuccess) - 900) / shown.length)) }
     : null;
   clearSpotlight();
   if (multi && fraction === 1 && parts.length > 1) showSolution(parts.length + ' / ' + parts.length + ' trouvées');
-  if (sequenced) trackSequence(parts, el('trackOutcome').textContent, timing.gap, timing.start);
+  if (sequenced) trackSequence(shown, el('trackOutcome').textContent, timing.gap, timing.start);
   const answeredGrid =
     round.phase === 'core' && fraction < 1 && (round.response.live || Boolean(round.response.reveal));
   const reveal = revealAnswer(
     // La grille corrigée, juste à côté, donne déjà la réponse.
     (['multi', 'match', 'sort', 'order'].includes(round.coreMode) && answeredGrid) || factOnly ? null : parts,
     round.precisionLog,
-    verdict === 'correct',
+    perfect,
     timing,
   );
   const detail = document.createElement('p');

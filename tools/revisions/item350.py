@@ -709,7 +709,7 @@ C(Carte("v70-350-08", "350-03", "medicaments", "Grosse jambe rouge", "unique", 4
     "Amoxicilline 50 mg/kg/j (max 6 g) pendant 7 jours.",
     ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+7 jours", "2 jours", "14 jours", "21 jours")))
 C(Carte("v70-350-09", "350-05", "biologie", "Grosse jambe rouge", "unique", 4,
-    "Érysipèle : que montre la CRP habituellement ?",
+    "Érysipèle : comment est habituellement la CRP ?",
     ["Élevée"],
     ["Hyperleucocytose", "Non indispensable"],
     "Biologie",

@@ -232,7 +232,7 @@ function showObstacleResult(
 function showSolution(text) {
   const solution = el('trackSolution');
   solution.textContent = text;
-  solution.classList.toggle('long', text.length > 36);
+  solution.classList.toggle('long', text.length > 28);
   return solution;
 }
 

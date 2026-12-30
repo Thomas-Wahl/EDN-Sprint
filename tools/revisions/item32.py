@@ -1494,7 +1494,7 @@ C(Carte("v71-032-74", "032-02", "signes", "L’écharpe", "unique", 2,
     "Chez le prématuré, le bras s’enroule autour du cou.",
     ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Coude n’atteignant pas la ligne médiane", "Coude touchant l’épaule opposée", "Coude collé à la hanche", "Coude derrière le dos")))
 C(Carte("v71-032-75", "032-02", "signes", "Un signe discret de maturité", "unique", 2,
-    "Vulve d’une fille de 40 SA : que font les replis externes ?",
+    "Vulve d’une fille de 40 SA : comment sont les grandes lèvres ?",
     ["Recouvrent les petites lèvres"],
     ["Critère de Farr", "Clitoris saillant chez la prématurée"],
     "Aspect",

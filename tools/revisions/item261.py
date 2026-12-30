@@ -780,7 +780,7 @@ C(Carte("v71-261-15", "261-01", "prises-en-charge", "Traiter sans piquer", "uniq
     "La réponse aux corticoïdes confirme le diagnostic.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+SNLGM corticosensible de l’enfant", "Glomérulonéphrite extracapillaire", "Amylose secondaire", "Lupus")))
 C(Carte("v71-261-16", "261-08", "signes", "Pure ou impure", "unique", 2,
-    "Néphrose pure de l’enfant : que trouve-t-on comme sang urinaire et pression haute ?",
+    "Néphrose pure de l’enfant : hématurie et HTA sont-elles présentes ?",
     ["Absentes le plus souvent"],
     ["Sinon, biopsie", "Créatinine normale"],
     "Présence",

@@ -461,7 +461,7 @@ C(Carte("v71-308-19", "308-04", "biologie", "Un faux positif", "unique", 2,
     "L’interprétation n’est fiable qu’une fois la bilirubine normalisée.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer du pancréas", "https://www.snfge.org/tncd"), saisie=unique("+Cholestase", "Déshydratation", "Hémolyse", "Dénutrition")))
 C(Carte("v71-308-20", "308-04", "biologie", "Un marqueur inutile chez certains", "unique", 3,
-    "Groupe Lewis négatif : que donne le marqueur du cancer pancréatique ?",
+    "Groupe Lewis négatif : comment est le marqueur du cancer pancréatique ?",
     ["Indosable"],
     ["5 à 10 % de la population", "Antigène non synthétisé"],
     "Résultat",

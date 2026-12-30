@@ -917,7 +917,7 @@ C(Carte("v71-102-12", "102-03", "signes", "Là où le muscle devrait tirer", "un
     "Le patient tourne la tête pour l’éviter.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Champ du muscle paralysé", "Regard opposé au muscle atteint", "Regard au loin, tout droit", "Yeux fermés")))
 C(Carte("v71-102-13", "102-10", "biologie", "Un dosage qui manque", "unique", 2,
-    "Que montre souvent le dosage des anti-RACh dans une myasthénie purement oculaire ?",
+    "Myasthénie purement oculaire : comment sont souvent les anticorps anti-RACh ?",
     ["Parfois négatifs"],
     ["Une fois sur deux environ", "EMG utile"],
     "Résultat",

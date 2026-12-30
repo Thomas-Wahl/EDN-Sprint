@@ -185,7 +185,7 @@ const formHints = {
   zone: 'Règle le curseur sur une valeur juste (plusieurs crans acceptés) puis valide',
   envers: 'Autre forme · le nom est donné, retrouve sa description · clique ou tape son numéro',
   vf: 'Autre forme · juge chaque proposition seule pour cette question (← Vrai, → Faux)',
-  paire: 'Autre forme · une seule paire à retrouver · clique ou tape son numéro',
+  paire: 'Une seule réponse · clique ou tape son numéro',
   tri: 'Autre forme · chaque élément est-il dans la bonne colonne ? (← Vrai, → Faux)',
   intrus: 'Autre forme · une seule proposition est fausse · clique ou tape son numéro',
   liens: 'Autre forme · chaque association est-elle juste ? (← Vrai, → Faux)',
@@ -316,6 +316,7 @@ function buildForm(card, form) {
     const picked = shuffledCopy([...right.slice(0, shownRight), ...wrong.slice(0, shownWrong)]);
     const parts = input.options.filter((option) => option.correct).map((option) => option.label);
     return formCard(card, form, {
+      opening: { ...card.opening, context: askingStem(card) },
       input: { mode: 'truefalse', statements: picked.map((option) => [option.label, option.correct]) },
       answers: [parts.join(' ; ')],
       formParts: parts,
@@ -326,14 +327,15 @@ function buildForm(card, form) {
     const [left, right] = pairs[Math.floor(Math.random() * pairs.length)];
     const reverse = Math.random() < 0.5;
     const target = reverse ? left : right;
-    const instruction = card.opening.context.replace(/\s*[.?:!]+\s*$/u, '');
-    const context = instruction + ' · ' + (reverse ? '? → ' + right : left + ' → ?');
+    // « Relie chaque… » demanderait un autre geste : la paire a sa propre question.
+    const asked = pairNouns(card)[reverse ? 'left' : 'right'] ?? 'que lui associer';
+    const context = (reverse ? right : left) + ' : ' + asked + ' ?';
     return formCard(card, form, {
       opening: { ...card.opening, context },
       input: {
         mode: 'single',
         // « pair » : l’association juste d’une mauvaise réponse, montrée à la correction.
-        options: [...new Set(pairs.map(([l, r]) => (reverse ? l : r)))].map((label) => ({
+        options: [...new Set(pairs.filter(([l, r]) => !reverse || l === left || r !== right).map(([l, r]) => (reverse ? l : r)))].map((label) => ({
           label,
           correct: label === target,
           pair: pairs.find((pair) => pair[reverse ? 0 : 1] === label).join(' → '),
@@ -348,7 +350,7 @@ function buildForm(card, form) {
     const right = input.options.filter((option) => option.correct);
     const [odd] = sample(input.options.filter((option) => !option.correct), 1);
     return formCard(card, form, {
-      opening: { ...card.opening, context: 'Cherche l’intrus · ' + card.opening.context },
+      opening: { ...card.opening, context: 'Cherche l’intrus · ' + askingStem(card) },
       input: {
         mode: 'single',
         options: [{ label: odd.label, correct: true }, ...sample(right, 3).map(({ label }) => ({ label, correct: false }))],
@@ -374,6 +376,7 @@ function buildForm(card, form) {
     );
     const parts = picked.map(([left, right]) => left + ' → ' + right);
     return formCard(card, form, {
+      opening: { ...card.opening, context: linkStem(card) },
       input: { mode: 'truefalse', statements },
       answers: [parts.join(' ; ')],
       formParts: parts,
@@ -387,7 +390,7 @@ function buildForm(card, form) {
     if (counts[side] < 2) return null;
     const right = input.items.filter(([, column]) => column === side).map(([label]) => label);
     return formCard(card, form, {
-      opening: { ...card.opening, context: 'Que faut-il ranger dans « ' + input.columns[side] + ' » ? · ' + neutralStem(card) },
+      opening: { ...card.opening, context: neutralStem(card) + ' · Trouve tout ce qui va dans « ' + input.columns[side] + ' »' },
       input: { mode: 'multi', options: input.items.map(([label, column]) => ({ label, correct: column === side })) },
       answers: [right.join(' ; ')],
       formParts: right,
@@ -413,6 +416,7 @@ function buildForm(card, form) {
     const [field] = input.fields;
     const right = formatQuantity(field.value, field);
     return formCard(card, form, {
+      opening: { ...card.opening, context: askingStem(card) },
       input: {
         mode: 'single',
         options: [
@@ -442,25 +446,43 @@ function buildForm(card, form) {
   return null;
 }
 
-// Énoncé d’un tri qui nomme les deux colonnes ou demande de trier. Une
-// reformulation tournée vers une seule colonne (« quel signe trahit une
-// embolie ? ») contredirait la forme qui demande l’autre : l’énoncé d’origine
-// la remplace.
+// Un énoncé qui dicte le geste d’origine (« Relie chaque… », « Trie ces… »,
+// « Place le seuil… ») ne va pas à une autre forme (2026-12-30, signalé par
+// l’auteur) : une autre formulation de la carte, qui pose une question, le remplace.
+const gestureStem =
+  /(?:^|: |, |\. |\? |! |· )(?:trie|classe|range|sépare|réparti|attribue|associe|relie|rattache|place|mets|remet|ordonne|enchaîne|reconstitue|déroule|coche|complète|distingue|appari|oppose|départage)(?:[rsz]|tre|ssez|t)?(?!\p{L})/iu;
+const wordingsOf = (card) => {
+  const home = cardsById.get(card.id);
+  return [card.opening.context, ...shuffledCopy([home.opening.context, ...(variantsOf(home)?.e ?? [])])];
+};
+const askingStem = (card, fits = () => true) =>
+  wordingsOf(card).find((stem) => !gestureStem.test(stem) && fits(stem)) ?? card.opening.context;
+
+// Énoncé d’un tri qui nomme les deux colonnes. Une reformulation tournée vers une
+// seule (« quel signe trahit une embolie ? ») contredirait la forme qui demande
+// l’autre ; à défaut, les deux colonnes font la question.
 function neutralStem(card) {
-  const stem = card.opening.context;
-  if (/ ou |^(?:trie|classe|range|sépare|répartis|à quel)/i.test(stem)) return stem;
-  return cardsById.get(card.id)?.opening.context ?? stem;
+  const stem = askingStem(card, (text) => / ou /.test(text));
+  if (/ ou /.test(stem) && !gestureStem.test(stem)) return stem;
+  const small = (text) => (/^\p{Lu}\p{Ll}/u.test(text) ? text[0].toLowerCase() + text.slice(1) : text);
+  return card.opening.label + ' : ' + card.input.columns.map(small).join(' ou ') + ' ?';
+}
+// Rafale d’associations : chaque affirmation relie un élément à un autre.
+function linkStem(card) {
+  const { left, right } = pairNouns(card);
+  const [from, to] = [left, right].map((asked) => /^quel(?:le)?s? (.+)$/u.exec(asked ?? '')?.[1]);
+  if (!from || !to || / ou quel/.test(from + to)) return card.opening.label + ' : cette association est-elle juste ?';
+  return from[0].toUpperCase() + from.slice(1) + ' → ' + to + ' : est-ce juste ?';
 }
 
 // Énoncé d’un ordre dont on ne demande que le premier ou le dernier élément.
 // Le sujet (avant les deux-points) suffit : la suite de l’énoncé demande
 // l’ordre entier (« que faire d’abord, puis ensuite ? »).
 function rankStem(card, last) {
-  const question = 'qu’est-ce qui vient en ' + (last ? 'dernier' : 'premier') + ' ?';
-  const at = card.opening.context.indexOf(' : ');
-  const subject = at > 0 ? card.opening.context.slice(0, at) : '';
-  if (subject && !/premier|dernier|début|fin\b|ordonne|classe|range|remets/i.test(subject)) return subject + ' : dans cette liste, ' + question;
-  return 'Dans cette liste, ' + question + ' · ' + (cardsById.get(card.id)?.opening.context ?? card.opening.context);
+  if (typeof ednRanks !== 'undefined' && ednRanks.has(card.id)) return ednRanks.get(card.id)[last ? 1 : 0];
+  const subjects = wordingsOf(card).map((stem) => stem.slice(0, Math.max(0, stem.indexOf(' : '))));
+  const subject = subjects.find((text) => text && !/premier|dernier|début|fin\b|\?/i.test(text) && !gestureStem.test(text)) ?? card.opening.label;
+  return subject + ' : dans cette liste, qu’est-ce qui vient en ' + (last ? 'dernier' : 'premier') + ' ?';
 }
 
 // Indices d’une forme : ceux de la carte d’origine, sauf ceux qui citeraient

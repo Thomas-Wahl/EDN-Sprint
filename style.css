@@ -4200,6 +4200,23 @@ body.immersive .course {
   border-color: #8ff0b2;
 }
 
+/* Mal rangé : barré là où il a été mis, sa bonne place est en pointillé dans l’autre colonne. */
+.sorter-chip[data-state="wrong"] .sorter-name {
+  text-decoration: line-through;
+  text-decoration-color: #ff7a8a;
+}
+
+.sorter-chip[data-state="wrong"] .sorter-name::before,
+.sorter-chip[data-state="missed"] .sorter-name::before {
+  content: "✗ ";
+  color: #ff9b91;
+}
+
+.sorter-chip[data-state="missed"] .sorter-name::before {
+  content: "→ ";
+  color: #8ff0b2;
+}
+
 .order-board {
   display: grid;
   gap: 10px;
