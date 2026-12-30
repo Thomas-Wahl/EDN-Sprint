@@ -70,6 +70,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 | `data/relations*.json`, `notions.json`, `retirees.json` | Banque assemblée par `appliquer.py` | Non |
 | `data/offline-*.js`, `couverture.csv` | Fichiers chargés par le jeu | Non |
 | `data/modele.json` | Probabilités produites par `tools/build_model.py` | Non |
+| `data/pertinence.js` | Chance de tomber de chaque item, cours et mini-jeu, produite par `tools/build_pertinence.js` | Non |
 
 `relations.json` et `notions.json` contiennent aussi quelques données de structure (lexique, liste de notions à suivre) qui n'existent pas dans les modules : ne pas supprimer ces fichiers en pensant tout régénérer.
 
@@ -116,6 +117,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/pause.js`, `src/pause.css` | Écran de départ et écran de pause, communs à tous les jeux |
 | `src/retours.js`, `src/retours.css` | Drapeau et fiche de retour, communs à tous les jeux |
 | `src/sigles.js`, `src/sigles.css` | Sens des sigles au survol, communs à tous les jeux |
+| `src/pertinence.js`, `src/pertinence.css` | Chance de tomber aux EDN, commune à tout le site |
 | `src/signalements.js` | Questions signalées ou trop faciles, onglet « À corriger » |
 | `src/game.js` | Déroulement d'une manche, clavier, panneau de réponse |
 | `src/dashboard.js` | Progression, grades, programme, statistiques |
@@ -280,6 +282,17 @@ Demandé par l'auteur le 30 décembre 2026 : tout sigle connu est souligné en p
 - **Nouvelle page** : charger `sigles.css` après `retours.css`, puis `data/sens-sigles.js` et `src/sigles.js` après `retours.js`.
 - Contrôles : `principal.cjs`, `pages.cjs` et `divers.cjs` dans `/mnt/project-files/sigles/controles/`.
 
+### Chance de tomber
+
+Demandé par l'auteur le 30 décembre 2026 : un même repère partout, cinq barres et « EDN 45 % ». C'est la chance qu'au moins une question porte dessus à la prochaine session ; la bulle (survol, ou toucher) donne le détail et les sessions où l'item est tombé.
+
+- **Item** : cas des sujets 2023-2026 et note par item, puis recalage en cachant chaque session à son tour (`build_model.py`, point 5). Il affiche la chance annoncée et la fréquence observée : elles doivent rester proches. Aucun item ne dépasse 75 % environ, c'est normal.
+- **Cours et mini-jeux** : part de chaque item expliquée par les questions que `src/cours.js` relie à la page (`tools/build_pertinence.js`). Tous les jeux d'une même famille de médicaments ont donc la même valeur.
+- **Où** : cartes des menus, écran de départ de chaque cours et mini-jeu, lignes « D'après tes erreurs récentes », à côté de la matière pendant une question, correction, items du tableau « Programme » et des fiches. Pas sur les tuiles des matières : toutes seraient à plus de 95 %.
+- **Pendant une question**, barres seules : le titre de l'item, qui peut contenir la réponse, n'est donné qu'à la correction. La valeur est celle de l'item, pas de la question.
+- **Nouvelle page** : charger `pertinence.css`, `data/pertinence.js` et `src/pertinence.js` après les fichiers des sigles, puis relancer `node tools/build_pertinence.js`. Il s'arrête si une page n'a pas de questions reliées : lui donner une entrée dans `courses`, ou compléter `famillesDe` ou `pagesDe`.
+- Contrôles : `pages.cjs`, `corr.cjs` et `vues.cjs` dans `/mnt/project-files/pertinence/controles/`.
+
 ### Cours
 
 Un cours explique une seule idée qui débloque beaucoup de questions, sans texte brut (demande de l'auteur, 25 décembre 2026). En ligne : `mini-jeux/cours/robinet-du-rein`, le modèle des autres, `mini-jeux/cours/foie-et-bile`, `mini-jeux/cours/filtre-du-rein`, `mini-jeux/cours/courant-du-coeur`, `mini-jeux/cours/fabrique-du-sang`, `mini-jeux/cours/caillot`, `mini-jeux/cours/nerfs`, `mini-jeux/cours/hormones`, `mini-jeux/cours/choc` et `mini-jeux/cours/souffle`. L'ordre des cours et leur classement sont dans le plan ; la LCA passe en dernier (choix de l'auteur, 28 décembre 2026).
@@ -328,7 +341,7 @@ Un cours explique une seule idée qui débloque beaucoup de questions, sans text
 ## 4. Comment le jeu choisit une question
 
 - **Poids d'une question** = probabilité de son objectif aux EDN, partagée entre ses questions, × proximité entre le niveau et la difficulté × priorité aux questions jamais vues. Le niveau oriente le tirage, il ne ferme jamais une partie de la banque.
-- **Probabilités** : elles combinent les sujets officiels 2023-2026 et une note par item. Après une nouvelle session, la coder dans `data/annales.txt`, puis lancer `build_model.py` et `build_content.py`.
+- **Probabilités** : elles combinent les sujets officiels 2023-2026 et une note par item. Après une nouvelle session, la coder dans `data/annales.txt`, puis lancer `build_model.py`, `build_content.py` et `node tools/build_pertinence.js`.
 - **Après une erreur** : une autre question du même objectif revient au bout d'une minute, puis l'originale. Ratée encore, elle s'espace : 5 min, 20 min, 2 h, le lendemain (`relearnSteps`). Les rappels d'erreurs prennent au plus 75 % des tirages.
 - **Leçon d'une erreur** (24 décembre 2026, demandée par l'auteur ; `finish` dans `game.js`, `prepareTrueFalse` dans `reponses.js`) :
   - Vrai/faux : la version juste s'affiche sous l'affirmation ratée, puis celle des affirmations pas encore vues. Elle vient de la version opposée écrite dans la carte (`"V texte vrai | texte faux"`), d'où l'intérêt de toujours l'écrire.

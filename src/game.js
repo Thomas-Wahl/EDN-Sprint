@@ -549,6 +549,8 @@ function startRound() {
   el('type').textContent = 'Suis les indices sur la piste';
   el('signature').replaceChildren(glyph(themes[variant.theme].emblem));
   el('subjectName').textContent = variant.subject;
+  // Barres seules : l’item n’est nommé qu’à la correction, son titre peut contenir la réponse.
+  el('subjectChance').replaceChildren(pertinence.deItem(card.item, { court: true }) ?? '');
   el('subjectBadge').hidden = false;
   prepareObstacle(variant, offset, Boolean(combo), stats.streak);
   el('clues').replaceChildren(
@@ -1104,6 +1106,8 @@ function finish(result) {
   const footer = document.createElement('div');
   footer.className = 'row';
   footer.append(source);
+  const chance = pertinence.deItem(card.item, { titre: itemLabel(dashboardItems.get(card.item)) });
+  if (chance) footer.append(chance);
   // Les modalités cliquées restent visibles, corrigées, sous le titre.
   const answered = answeredGrid
       ? el('specialAnswer').firstChild?.cloneNode(true)

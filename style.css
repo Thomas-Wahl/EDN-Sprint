@@ -3471,7 +3471,7 @@ button:disabled {
 }
 
 /* Une barre pleine : vingt erreurs. */
-.course-link i {
+.course-link > i {
   grid-column: 2 / -1;
   height: 4px;
   border-radius: 2px;
@@ -4911,4 +4911,17 @@ body:not(.immersive) .arena[data-compact="true"] .course {
 
 .quantity .zone[hidden] {
   display: none;
+}
+
+/* Chance de tomber aux EDN (src/pertinence.js). */
+#subjectChance {
+  display: inline-flex;
+  pointer-events: auto;
+}
+
+.dashboard-row strong .pertinence,
+.dashboard-entry li .pertinence,
+.course-link .pertinence {
+  margin-left: 6px;
+  vertical-align: -1px;
 }

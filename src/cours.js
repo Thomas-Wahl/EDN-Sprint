@@ -409,6 +409,8 @@ function courseRow({ course, errors }, newTab) {
   row.style.setProperty('--share', Math.min(100, errors * 5) + '%');
   const name = dashboardNode('strong', course.name);
   if (course.family) name.append(' ', dashboardNode('small', course.family));
+  const chance = pertinence.dePage(course.page, { court: true });
+  if (chance) name.append(' ', chance);
   row.append(glyph(themes[course.theme].emblem), name, dashboardNode('span', errors + ' erreurs', 'course-errors'), dashboardNode('i'));
   return row;
 }

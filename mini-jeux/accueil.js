@@ -85,6 +85,8 @@ function montrerBilans() {
     const lien = proposes.querySelectorAll('a')[i];
     lien.querySelector('strong').textContent = x.nom;
     lien.querySelector('small').textContent = x.famille ?? themes[x.theme].label;
+    const chance = pertinence.dePage(x.page, { court: true });
+    if (chance) lien.append(chance);
   });
   proposes.dataset.nombre = liste.length;
   montrerMatiere();

@@ -23,10 +23,17 @@ Méthode
   4. Répartition dans l'item : rang A = 1, rang B = 0,35, multiplié par
      un coefficient de rubrique (le diagnostic et la prise en charge sont
      plus souvent testés que l'épidémiologie).
+  5. Chance de tomber (indicateur affiché sur le site) : probabilité qu'au moins
+     un cas de la prochaine session porte sur l'item. On compte ici les cas, pas
+     leur masse : nombre attendu l = (cas observés + 4 · a priori) / (années + 4),
+     puis chance = 1 - exp(-a · l ** b). a et b sont réglés en cachant chaque
+     session à son tour et en la prédisant avec les autres : sans ce recalage, les
+     items favoris étaient annoncés trop sûrs et les autres trop improbables.
 """
 
 from collections import defaultdict
 import json
+import math
 import re
 from pathlib import Path
 
@@ -92,6 +99,60 @@ def parse_annales(path):
     return observed, papers, lca
 
 
+def appearances(path):
+    """Nombre de cas qui portent sur chaque item, par année."""
+    counts = defaultdict(lambda: defaultdict(int))
+    year = None
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith(("#", "LCA|")):
+            continue
+        if re.match(r"^\d{4}\|", line):
+            year = int(line[:4])
+            continue
+        for case in line.split(";"):
+            for item in case.split(":")[1].split(","):
+                counts[year][int(item)] += 1
+    return counts
+
+
+def expected_cases(counts, years, share):
+    """Nombre de cas attendus par session pour chaque item (observé et a priori)."""
+    mean = sum(sum(counts[y].values()) for y in years) / len(years)
+    return {
+        item: (sum(counts[y][item] for y in years) + PRIOR_YEARS * p * mean) / (len(years) + PRIOR_YEARS)
+        for item, p in share.items()
+    }
+
+
+def item_rates(counts, share):
+    """Taux par item, tel que chance = 1 - exp(-taux), et contrôle du recalage."""
+    years = sorted(counts)
+    trials = []
+    for hidden in years:
+        guess = expected_cases(counts, [y for y in years if y != hidden], share)
+        trials += [(guess[item], counts[hidden][item] > 0) for item in share]
+
+    def loss(a, b):
+        total = 0.0
+        for cases, seen in trials:
+            rate = a * cases ** b
+            total += rate if not seen else -math.log(1 - math.exp(-rate))
+        return total
+
+    _, a, b = min((loss(a / 50, b / 20), a / 50, b / 20) for a in range(20, 80) for b in range(4, 24))
+    bands = defaultdict(list)
+    for cases, seen in trials:
+        chance = 1 - math.exp(-a * cases ** b)
+        bands[min(4, int(chance * 5))].append((chance, seen))
+    check = [
+        dict(items=len(l), announced=round(sum(c for c, _ in l) / len(l), 2), observed=round(sum(s for _, s in l) / len(l), 2))
+        for _, l in sorted(bands.items())
+    ]
+    guess = expected_cases(counts, years, share)
+    return {item: a * guess[item] ** b for item in share}, dict(a=a, b=b, bands=check)
+
+
 def main():
     base = json.loads((ROOT / "referentiel.json").read_text(encoding="utf-8"))
     observed, papers, lca = parse_annales(ROOT / "annales.txt")
@@ -137,12 +198,16 @@ def main():
         for o, w in zip(objs, weights):
             objective_p[o["id"]] = p * w / total
 
+    counts = appearances(ROOT / "annales.txt")
+    rates, calibration = item_rates(counts, {item: prior[item] / prior_total for item in clinical_items})
+
     result = dict(
         version=1,
         method=__doc__.strip(),
         years=years,
         papers=[{k: p[k] for k in ("year", "paper", "url", "cases", "mass")} for p in papers],
         lca_questions=lca,
+        calibration=calibration,
         clinical_mass=clinical_mass,
         lca_mass=lca_mass,
         items={
@@ -150,6 +215,8 @@ def main():
                 p=round(item_p[item], 6),
                 observed=round(observed.get(item, 0.0) / (len(years)), 2) if item != "lca" else round(lca_mass / len(years), 2),
                 prior=round(prior.get(item, 0.0) / prior_total, 6) if item != "lca" else None,
+                rate=round(rates[item], 4) if item != "lca" else None,
+                seen=[y for y in years if item == "lca" or counts[y][item]],
             )
             for item in item_p
         },
@@ -157,6 +224,8 @@ def main():
     )
     (ROOT / "modele.json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(papers)} épreuves, {sum(p['cases'] for p in papers)} cas, masse clinique {clinical_mass:.0f}, LCA {lca_mass:.0f} ({item_p['lca']:.1%})")
+    for band in calibration["bands"]:
+        print("chance annoncée {announced:.0%}, observée {observed:.0%} ({items} essais)".format(**band))
     print(f"somme des probabilités : {sum(item_p.values()):.4f}, objectifs : {sum(objective_p.values()):.4f}")
 
 

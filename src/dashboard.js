@@ -203,7 +203,15 @@ function focusButton(text, plan) {
 }
 const percentFormat = new Intl.NumberFormat('fr-FR', { maximumSignificantDigits: 2 });
 const itemShare = (id) => ednProgramme.itemP[id];
+const itemChance = (id) => ednPertinence.items[id]?.[0] ?? 0;
 
+// Un item cité dans une liste, avec sa chance de tomber.
+function itemRow(item, before = '') {
+  const row = dashboardNode('li', before + itemLabel(item) + ' ');
+  const chip = pertinence.deItem(item.id);
+  if (chip) row.append(chip);
+  return row;
+}
 function itemLabel(item) {
   const name = item.name.replace(/\.\s*$/, '').replace(/\.\s*\(voir/, ' (voir');
   return item.id === 'lca' ? name : 'Item ' + item.id + ' · ' + name;
@@ -213,6 +221,7 @@ const itemEntry = kept((item) => {
   const label = itemLabel(item);
   return {
     label,
+    chance: item.id,
     search: [label, ...item.objectives.map((objective) => objective.title)].join(' '),
     stats(history) {
       const totals = totalCoverage(item.objectives, item.cards, history);
@@ -279,7 +288,7 @@ function sectionEntry(code, name) {
       return { ...totals, memory, rank: rankFor(memory.green), caption: memoryCaption(memory) + ' · ' + totals.covered + ' / ' + totals.total + ' dans la banque' };
     },
     expand: () => {
-      const rows = items.map((item) => dashboardNode('li', 'Item ' + item.id + ' · ' + item.name));
+      const rows = items.map((item) => itemRow(item));
       if (linked.length > 1) {
         const row = dashboardNode('li', undefined, 'focus-row');
         row.append(focusButton('S’entraîner sur l’UE ' + code + ' · ' + linked.length + ' questions', {
@@ -315,7 +324,7 @@ function subjectEntry(name, ids) {
         mode: 'theme',
         ids: new Set(linked.map((card) => card.id)),
       }));
-      return [row, ...items.map((item) => dashboardNode('li', 'Item ' + item.id + ' · ' + item.name))];
+      return [row, ...items.map((item) => itemRow(item))];
     },
   };
 }
@@ -378,7 +387,7 @@ const notionEntry = kept((notion) => {
       return [
         ...meanings().map((meaning) => dashboardNode('li', meaning, 'revision-abbreviation')),
         ...[...details].map(([detail, source]) => revisionDetail(detail, source)),
-        ...notion.items.map((id) => dashboardNode('li', itemLabel(dashboardItems.get(id)))),
+        ...notion.items.map((id) => itemRow(dashboardItems.get(id))),
       ];
     },
   };
@@ -411,7 +420,7 @@ const contextualEntry = kept((card) => {
     },
     expand() {
       return [
-        dashboardNode('li', card.subject + ' · ' + itemLabel(dashboardItems.get(card.item))),
+        itemRow(dashboardItems.get(card.item), card.subject + ' · '),
         ...card.k.slice(1).map((forms) => dashboardNode('li', forms[0])),
         dashboardNode('li', 'Réponse attendue · ' + solutionParts(card).join(' ; ')),
         ...relatedAbbreviations(card.answers).map((meaning) =>
@@ -494,7 +503,7 @@ function renderResults(history) {
       ['priorites', 'Par item · du plus au moins probable aux EDN',
         scopedItems()
           .filter((item) => item.cards.length)
-          .sort((a, b) => (itemShare(b.id) ?? 0) - (itemShare(a.id) ?? 0))
+          .sort((a, b) => itemChance(b.id) - itemChance(a.id) || itemShare(b.id) - itemShare(a.id))
           .map(itemEntry)],
       ['ue', 'Par UE · tout le programme', sections],
       ['matieres', 'Par matière',
@@ -541,6 +550,8 @@ function renderResults(history) {
           if (entry.hue !== undefined) kicker.style.setProperty('--entry-hue', entry.hue);
           line.querySelector('strong').prepend(kicker);
         }
+        const chip = entry.chance && pertinence.deItem(entry.chance);
+        if (chip) line.querySelector('strong').append(' ', chip);
         if (tally.memory) line.dataset.state = tally.memory.red ? 'red' : tally.memory.tested ? 'green' : 'empty';
         header.append(line);
         const list = dashboardNode('ul');

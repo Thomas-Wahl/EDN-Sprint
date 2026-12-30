@@ -1,6 +1,6 @@
 {
  "version": 1,
- "method": "Estime la probabilité qu'un item ou un objectif du programme soit évalué aux EDN.\n\nEntrées\n  data/annales.txt      codage des sujets officiels 2023-2026 (CNG)\n  data/referentiel.json items et objectifs du programme (rang, rubrique)\nSortie\n  data/modele.json      probabilités par item et par objectif, part de la LCA\n\nMéthode\n  1. Masse observée : chaque cas pèse selon son format (QI 1 question,\n     KFP et TCS 3, DP 6). Le premier item du cas reçoit 65 % de la masse,\n     les items suivants se partagent le reste.\n     La LCA reçoit 2 × son nombre de questions (pondération double au concours).\n  2. A priori « concepteur » (data/apriori-expert.txt) : chaque item est noté\n     de 0 à 3 sur la médecine générale (G), l'urgence ou la gravité (U),\n     l'utilité pour un interne (I) et la densité de notions questionnables (Q).\n     Score = 1 + G + U + 0,7 I + 1,2 Q, élevé au carré pour séparer les\n     items majeurs des items descriptifs, puis multiplié par\n     (nA + 0,35 nB) ** 0,35 : un gros item n'est pas proportionnellement plus testé.\n  3. Estimation bayésienne : p_item = (observé + κ · a priori) / (total + κ),\n     κ équivalant à 4 années de sujets : quatre sessions observées restent\n     un petit échantillon, l'a priori pèse donc autant qu'elles.\n  4. Répartition dans l'item : rang A = 1, rang B = 0,35, multiplié par\n     un coefficient de rubrique (le diagnostic et la prise en charge sont\n     plus souvent testés que l'épidémiologie).",
+ "method": "Estime la probabilité qu'un item ou un objectif du programme soit évalué aux EDN.\n\nEntrées\n  data/annales.txt      codage des sujets officiels 2023-2026 (CNG)\n  data/referentiel.json items et objectifs du programme (rang, rubrique)\nSortie\n  data/modele.json      probabilités par item et par objectif, part de la LCA\n\nMéthode\n  1. Masse observée : chaque cas pèse selon son format (QI 1 question,\n     KFP et TCS 3, DP 6). Le premier item du cas reçoit 65 % de la masse,\n     les items suivants se partagent le reste.\n     La LCA reçoit 2 × son nombre de questions (pondération double au concours).\n  2. A priori « concepteur » (data/apriori-expert.txt) : chaque item est noté\n     de 0 à 3 sur la médecine générale (G), l'urgence ou la gravité (U),\n     l'utilité pour un interne (I) et la densité de notions questionnables (Q).\n     Score = 1 + G + U + 0,7 I + 1,2 Q, élevé au carré pour séparer les\n     items majeurs des items descriptifs, puis multiplié par\n     (nA + 0,35 nB) ** 0,35 : un gros item n'est pas proportionnellement plus testé.\n  3. Estimation bayésienne : p_item = (observé + κ · a priori) / (total + κ),\n     κ équivalant à 4 années de sujets : quatre sessions observées restent\n     un petit échantillon, l'a priori pèse donc autant qu'elles.\n  4. Répartition dans l'item : rang A = 1, rang B = 0,35, multiplié par\n     un coefficient de rubrique (le diagnostic et la prise en charge sont\n     plus souvent testés que l'épidémiologie).\n  5. Chance de tomber (indicateur affiché sur le site) : probabilité qu'au moins\n     un cas de la prochaine session porte sur l'item. On compte ici les cas, pas\n     leur masse : nombre attendu l = (cas observés + 4 · a priori) / (années + 4),\n     puis chance = 1 - exp(-a · l ** b). a et b sont réglés en cachant chaque\n     session à son tour et en la prédisant avec les autres : sans ce recalage, les\n     items favoris étaient annoncés trop sûrs et les autres trop improbables.",
  "years": [
   2023,
   2024,
@@ -99,1848 +99,3480 @@
   "2025": 29,
   "2026": 27
  },
+ "calibration": {
+  "a": 0.78,
+  "b": 0.55,
+  "bands": [
+   {
+    "items": 167,
+    "announced": 0.14,
+    "observed": 0.16
+   },
+   {
+    "items": 513,
+    "announced": 0.32,
+    "observed": 0.31
+   },
+   {
+    "items": 722,
+    "announced": 0.49,
+    "observed": 0.48
+   },
+   {
+    "items": 66,
+    "announced": 0.64,
+    "observed": 0.71
+   }
+  ]
+ },
  "clinical_mass": 1297.0,
  "lca_mass": 222.0,
  "items": {
   "1": {
    "p": 0.000695,
    "observed": 0.0,
-   "prior": 0.001629
+   "prior": 0.001629,
+   "rate": 0.293,
+   "seen": []
   },
   "2": {
    "p": 0.000267,
    "observed": 0.0,
-   "prior": 0.000625
+   "prior": 0.000625,
+   "rate": 0.1731,
+   "seen": []
   },
   "3": {
    "p": 0.001361,
    "observed": 0.59,
-   "prior": 0.001377
+   "prior": 0.001377,
+   "rate": 0.543,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "4": {
    "p": 0.003603,
    "observed": 1.51,
-   "prior": 0.003775
+   "prior": 0.003775,
+   "rate": 0.8386,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "5": {
    "p": 0.001212,
    "observed": 0.38,
-   "prior": 0.001664
+   "prior": 0.001664,
+   "rate": 0.4854,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "6": {
    "p": 0.000263,
    "observed": 0.0,
-   "prior": 0.000615
+   "prior": 0.000615,
+   "rate": 0.1715,
+   "seen": []
   },
   "7": {
    "p": 0.002171,
    "observed": 0.64,
-   "prior": 0.003101
+   "prior": 0.003101,
+   "rate": 0.639,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "8": {
    "p": 0.001984,
    "observed": 1.39,
-   "prior": 0.000369
+   "prior": 0.000369,
+   "rate": 0.4797,
+   "seen": [
+    2026
+   ]
   },
   "9": {
    "p": 0.002503,
    "observed": 1.06,
-   "prior": 0.002587
+   "prior": 0.002587,
+   "rate": 0.5431,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "10": {
    "p": 5e-05,
    "observed": 0.0,
-   "prior": 0.000117
+   "prior": 0.000117,
+   "rate": 0.0689,
+   "seen": []
   },
   "11": {
    "p": 0.003643,
    "observed": 2.05,
-   "prior": 0.00221
+   "prior": 0.00221,
+   "rate": 0.6554,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "12": {
    "p": 0.003838,
    "observed": 1.73,
-   "prior": 0.003669
+   "prior": 0.003669,
+   "rate": 0.6048,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "13": {
    "p": 0.002862,
    "observed": 0.75,
-   "prior": 0.004391
+   "prior": 0.004391,
+   "rate": 0.7038,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "14": {
    "p": 0.001133,
    "observed": 0.52,
-   "prior": 0.001034
+   "prior": 0.001034,
+   "rate": 0.3492,
+   "seen": [
+    2026
+   ]
   },
   "15": {
    "p": 0.001644,
    "observed": 0.52,
-   "prior": 0.002232
+   "prior": 0.002232,
+   "rate": 0.442,
+   "seen": [
+    2024
+   ]
   },
   "16": {
    "p": 0.000662,
    "observed": 0.25,
-   "prior": 0.000781
+   "prior": 0.000781,
+   "rate": 0.3269,
+   "seen": [
+    2023
+   ]
   },
   "17": {
    "p": 0.000487,
    "observed": 0.25,
-   "prior": 0.000371
+   "prior": 0.000371,
+   "rate": 0.288,
+   "seen": [
+    2025
+   ]
   },
   "18": {
    "p": 8.3e-05,
    "observed": 0.0,
-   "prior": 0.000193
+   "prior": 0.000193,
+   "rate": 0.0908,
+   "seen": []
   },
   "19": {
    "p": 0.000882,
    "observed": 0.13,
-   "prior": 0.001662
+   "prior": 0.001662,
+   "rate": 0.4001,
+   "seen": [
+    2025
+   ]
   },
   "20": {
    "p": 0.002789,
    "observed": 1.36,
-   "prior": 0.00233
+   "prior": 0.00233,
+   "rate": 0.8286,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "21": {
    "p": 0.00126,
    "observed": 0.5,
-   "prior": 0.001408
+   "prior": 0.001408,
+   "rate": 0.4685,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "22": {
    "p": 0.00044,
    "observed": 0.25,
-   "prior": 0.00026
+   "prior": 0.00026,
+   "rate": 0.2767,
+   "seen": [
+    2024
+   ]
   },
   "23": {
    "p": 0.003448,
    "observed": 1.23,
-   "prior": 0.004279
+   "prior": 0.004279,
+   "rate": 0.9079,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "24": {
    "p": 0.00352,
    "observed": 0.16,
-   "prior": 0.007744
+   "prior": 0.007744,
+   "rate": 0.7479,
+   "seen": [
+    2024
+   ]
   },
   "25": {
    "p": 0.004108,
    "observed": 1.16,
-   "prior": 0.006037
+   "prior": 0.006037,
+   "rate": 0.8818,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "26": {
    "p": 0.0014,
    "observed": 0.0,
-   "prior": 0.003279
+   "prior": 0.003279,
+   "rate": 0.4305,
+   "seen": []
   },
   "27": {
    "p": 0.001992,
    "observed": 0.16,
-   "prior": 0.004164
+   "prior": 0.004164,
+   "rate": 0.5648,
+   "seen": [
+    2023
+   ]
   },
   "28": {
    "p": 0.001199,
    "observed": 0.0,
-   "prior": 0.002807
+   "prior": 0.002807,
+   "rate": 0.3953,
+   "seen": []
   },
   "29": {
    "p": 0.001805,
    "observed": 1.23,
-   "prior": 0.00045
+   "prior": 0.00045,
+   "rate": 0.3997,
+   "seen": [
+    2023
+   ]
   },
   "30": {
    "p": 0.00123,
    "observed": 0.49,
-   "prior": 0.001378
+   "prior": 0.001378,
+   "rate": 0.3778,
+   "seen": [
+    2025
+   ]
   },
   "31": {
    "p": 0.000933,
    "observed": 0.0,
-   "prior": 0.002185
+   "prior": 0.002185,
+   "rate": 0.3443,
+   "seen": []
   },
   "32": {
    "p": 0.004091,
    "observed": 2.1,
-   "prior": 0.003105
+   "prior": 0.003105,
+   "rate": 0.7,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "33": {
    "p": 0.001283,
    "observed": 0.44,
-   "prior": 0.001656
+   "prior": 0.001656,
+   "rate": 0.4849,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "34": {
    "p": 0.001577,
    "observed": 0.26,
-   "prior": 0.002885
+   "prior": 0.002885,
+   "rate": 0.5607,
+   "seen": [
+    2023
+   ]
   },
   "35": {
    "p": 0.001433,
    "observed": 0.25,
-   "prior": 0.002585
+   "prior": 0.002585,
+   "rate": 0.4664,
+   "seen": [
+    2023
+   ]
   },
   "36": {
    "p": 0.004073,
    "observed": 1.98,
-   "prior": 0.003448
+   "prior": 0.003448,
+   "rate": 0.657,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "37": {
    "p": 0.001156,
    "observed": 0.25,
-   "prior": 0.001936
+   "prior": 0.001936,
+   "rate": 0.4206,
+   "seen": [
+    2024
+   ]
   },
   "38": {
    "p": 0.001245,
    "observed": 0.52,
-   "prior": 0.001297
+   "prior": 0.001297,
+   "rate": 0.3712,
+   "seen": [
+    2023
+   ]
   },
   "39": {
    "p": 0.000493,
    "observed": 0.25,
-   "prior": 0.000384
+   "prior": 0.000384,
+   "rate": 0.2893,
+   "seen": [
+    2024
+   ]
   },
   "40": {
    "p": 0.001475,
    "observed": 0.09,
-   "prior": 0.003185
+   "prior": 0.003185,
+   "rate": 0.5056,
+   "seen": [
+    2025
+   ]
   },
   "41": {
    "p": 0.000778,
    "observed": 0.16,
-   "prior": 0.00132
+   "prior": 0.00132,
+   "rate": 0.3731,
+   "seen": [
+    2025
+   ]
   },
   "42": {
    "p": 0.002011,
    "observed": 0.92,
-   "prior": 0.001857
+   "prior": 0.001857,
+   "rate": 0.6371,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "43": {
    "p": 0.002196,
    "observed": 0.7,
-   "prior": 0.002985
+   "prior": 0.002985,
+   "rate": 0.6329,
+   "seen": [
+    2024
+   ]
   },
   "44": {
    "p": 0.001202,
    "observed": 0.0,
-   "prior": 0.002817
+   "prior": 0.002817,
+   "rate": 0.396,
+   "seen": []
   },
   "45": {
    "p": 0.009987,
    "observed": 6.93,
-   "prior": 0.002037
+   "prior": 0.002037,
+   "rate": 1.1687,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "46": {
    "p": 0.000431,
    "observed": 0.25,
-   "prior": 0.00024
+   "prior": 0.00024,
+   "rate": 0.2746,
+   "seen": [
+    2024
+   ]
   },
   "47": {
    "p": 0.003941,
    "observed": 1.55,
-   "prior": 0.004451
+   "prior": 0.004451,
+   "rate": 0.763,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "48": {
    "p": 0.002745,
    "observed": 1.55,
-   "prior": 0.001648
+   "prior": 0.001648,
+   "rate": 0.559,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "49": {
    "p": 0.001384,
    "observed": 0.42,
-   "prior": 0.00193
+   "prior": 0.00193,
+   "rate": 0.5026,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "50": {
    "p": 0.003279,
    "observed": 0.98,
-   "prior": 0.004673
+   "prior": 0.004673,
+   "rate": 0.5936,
+   "seen": [
+    2023
+   ]
   },
   "51": {
    "p": 0.000666,
    "observed": 0.25,
-   "prior": 0.000789
+   "prior": 0.000789,
+   "rate": 0.3277,
+   "seen": [
+    2024
+   ]
   },
   "52": {
    "p": 0.002134,
    "observed": 1.27,
-   "prior": 0.001067
+   "prior": 0.001067,
+   "rate": 0.445,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "53": {
    "p": 0.001756,
    "observed": 0.98,
-   "prior": 0.001107
+   "prior": 0.001107,
+   "rate": 0.3554,
+   "seen": [
+    2025
+   ]
   },
   "54": {
    "p": 0.001224,
    "observed": 0.0,
-   "prior": 0.002866
+   "prior": 0.002866,
+   "rate": 0.3998,
+   "seen": []
   },
   "55": {
    "p": 0.001606,
    "observed": 0.52,
-   "prior": 0.002142
+   "prior": 0.002142,
+   "rate": 0.4356,
+   "seen": [
+    2024
+   ]
   },
   "56": {
    "p": 0.000259,
    "observed": 0.0,
-   "prior": 0.000606
+   "prior": 0.000606,
+   "rate": 0.1702,
+   "seen": []
   },
   "57": {
    "p": 0.00719,
    "observed": 3.7,
-   "prior": 0.005431
+   "prior": 0.005431,
+   "rate": 0.9969,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "58": {
    "p": 0.000387,
    "observed": 0.0,
-   "prior": 0.000907
+   "prior": 0.000907,
+   "rate": 0.2124,
+   "seen": []
   },
   "59": {
    "p": 0.00411,
    "observed": 2.33,
-   "prior": 0.002456
+   "prior": 0.002456,
+   "rate": 0.7267,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "60": {
    "p": 0.000245,
    "observed": 0.0,
-   "prior": 0.000575
+   "prior": 0.000575,
+   "rate": 0.1652,
+   "seen": []
   },
   "61": {
    "p": 6.6e-05,
    "observed": 0.0,
-   "prior": 0.000154
+   "prior": 0.000154,
+   "rate": 0.0801,
+   "seen": []
   },
   "62": {
    "p": 0.000213,
    "observed": 0.0,
-   "prior": 0.0005
+   "prior": 0.0005,
+   "rate": 0.1529,
+   "seen": []
   },
   "63": {
    "p": 0.00369,
    "observed": 1.5,
-   "prior": 0.004017
+   "prior": 0.004017,
+   "rate": 0.5562,
+   "seen": [
+    2025
+   ]
   },
   "64": {
    "p": 0.00312,
    "observed": 0.84,
-   "prior": 0.004725
+   "prior": 0.004725,
+   "rate": 0.6605,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "65": {
    "p": 0.000577,
    "observed": 0.0,
-   "prior": 0.001352
+   "prior": 0.001352,
+   "rate": 0.2644,
+   "seen": []
   },
   "66": {
    "p": 0.006976,
    "observed": 2.44,
-   "prior": 0.008823
+   "prior": 0.008823,
+   "rate": 1.0318,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "67": {
    "p": 0.003387,
    "observed": 2.2,
-   "prior": 0.001149
+   "prior": 0.001149,
+   "rate": 0.6629,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "68": {
    "p": 0.000529,
    "observed": 0.16,
-   "prior": 0.000738
+   "prior": 0.000738,
+   "rate": 0.3231,
+   "seen": [
+    2023
+   ]
   },
   "69": {
    "p": 0.000318,
    "observed": 0.0,
-   "prior": 0.000746
+   "prior": 0.000746,
+   "rate": 0.1906,
+   "seen": []
   },
   "70": {
    "p": 0.000389,
    "observed": 0.0,
-   "prior": 0.00091
+   "prior": 0.00091,
+   "rate": 0.2127,
+   "seen": []
   },
   "71": {
    "p": 0.004587,
    "observed": 1.91,
-   "prior": 0.004846
+   "prior": 0.004846,
+   "rate": 0.7255,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "72": {
    "p": 0.001071,
    "observed": 0.51,
-   "prior": 0.000928
+   "prior": 0.000928,
+   "rate": 0.4351,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "73": {
    "p": 0.000156,
    "observed": 0.0,
-   "prior": 0.000365
+   "prior": 0.000365,
+   "rate": 0.1286,
+   "seen": []
   },
   "74": {
    "p": 0.002419,
    "observed": 0.33,
-   "prior": 0.004664
+   "prior": 0.004664,
+   "rate": 0.6574,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "75": {
    "p": 0.003342,
    "observed": 1.52,
-   "prior": 0.003124
+   "prior": 0.003124,
+   "rate": 0.6402,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "76": {
    "p": 0.004187,
    "observed": 1.06,
-   "prior": 0.006532
+   "prior": 0.006532,
+   "rate": 0.7477,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "77": {
    "p": 0.001159,
    "observed": 0.25,
-   "prior": 0.001943
+   "prior": 0.001943,
+   "rate": 0.4212,
+   "seen": [
+    2025
+   ]
   },
   "78": {
    "p": 0.00168,
    "observed": 0.0,
-   "prior": 0.003936
+   "prior": 0.003936,
+   "rate": 0.476,
+   "seen": []
   },
   "79": {
    "p": 0.000152,
    "observed": 0.0,
-   "prior": 0.000356
+   "prior": 0.000356,
+   "rate": 0.1269,
+   "seen": []
   },
   "80": {
    "p": 7.5e-05,
    "observed": 0.0,
-   "prior": 0.000176
+   "prior": 0.000176,
+   "rate": 0.0863,
+   "seen": []
   },
   "81": {
    "p": 0.00396,
    "observed": 2.52,
-   "prior": 0.001487
+   "prior": 0.001487,
+   "rate": 0.6799,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "82": {
    "p": 0.001986,
    "observed": 0.51,
-   "prior": 0.003071
+   "prior": 0.003071,
+   "rate": 0.5714,
+   "seen": [
+    2025
+   ]
   },
   "83": {
    "p": 0.002466,
    "observed": 0.5,
-   "prior": 0.004235
+   "prior": 0.004235,
+   "rate": 0.6352,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "84": {
    "p": 0.003679,
    "observed": 1.73,
-   "prior": 0.003297
+   "prior": 0.003297,
+   "rate": 0.7092,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "85": {
    "p": 0.000562,
    "observed": 0.25,
-   "prior": 0.000545
+   "prior": 0.000545,
+   "rate": 0.305,
+   "seen": [
+    2025
+   ]
   },
   "86": {
    "p": 0.00168,
    "observed": 0.91,
-   "prior": 0.00112
+   "prior": 0.00112,
+   "rate": 0.4487,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "87": {
    "p": 0.001751,
    "observed": 0.25,
-   "prior": 0.00333
+   "prior": 0.00333,
+   "rate": 0.5147,
+   "seen": [
+    2025
+   ]
   },
   "88": {
    "p": 0.000453,
    "observed": 0.0,
-   "prior": 0.001061
+   "prior": 0.001061,
+   "rate": 0.2314,
+   "seen": []
   },
   "89": {
    "p": 0.000711,
    "observed": 0.0,
-   "prior": 0.001665
+   "prior": 0.001665,
+   "rate": 0.2965,
+   "seen": []
   },
   "90": {
    "p": 0.004914,
    "observed": 3.25,
-   "prior": 0.001487
+   "prior": 0.001487,
+   "rate": 0.5495,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "91": {
    "p": 0.002967,
    "observed": 0.16,
-   "prior": 0.006448
+   "prior": 0.006448,
+   "rate": 0.6863,
+   "seen": [
+    2023
+   ]
   },
   "92": {
    "p": 0.001291,
    "observed": 0.25,
-   "prior": 0.002252
+   "prior": 0.002252,
+   "rate": 0.4434,
+   "seen": [
+    2025
+   ]
   },
   "93": {
    "p": 0.007233,
    "observed": 3.7,
-   "prior": 0.005531
+   "prior": 0.005531,
+   "rate": 1.0005,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "94": {
    "p": 0.00339,
    "observed": 1.44,
-   "prior": 0.003508
+   "prior": 0.003508,
+   "rate": 0.8273,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "95": {
    "p": 0.003811,
    "observed": 1.59,
-   "prior": 0.004031
+   "prior": 0.004031,
+   "rate": 0.7979,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "96": {
    "p": 0.001117,
    "observed": 0.0,
-   "prior": 0.002616
+   "prior": 0.002616,
+   "rate": 0.3802,
+   "seen": []
   },
   "97": {
    "p": 0.001456,
    "observed": 0.0,
-   "prior": 0.003411
+   "prior": 0.003411,
+   "rate": 0.4399,
+   "seen": []
   },
   "98": {
    "p": 0.000733,
    "observed": 0.0,
-   "prior": 0.001717
+   "prior": 0.001717,
+   "rate": 0.3016,
+   "seen": []
   },
   "99": {
    "p": 0.003608,
    "observed": 1.48,
-   "prior": 0.003901
+   "prior": 0.003901,
+   "rate": 0.6798,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "100": {
    "p": 0.002619,
    "observed": 0.17,
-   "prior": 0.005595
+   "prior": 0.005595,
+   "rate": 0.7036,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "101": {
    "p": 0.004787,
    "observed": 2.48,
-   "prior": 0.003579
+   "prior": 0.003579,
+   "rate": 0.5999,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "102": {
    "p": 0.002732,
    "observed": 1.23,
-   "prior": 0.002622
+   "prior": 0.002622,
+   "rate": 0.5451,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "103": {
    "p": 0.004177,
    "observed": 2.25,
-   "prior": 0.002844
+   "prior": 0.002844,
+   "rate": 0.5582,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "104": {
    "p": 0.004692,
    "observed": 2.6,
-   "prior": 0.002972
+   "prior": 0.002972,
+   "rate": 0.7506,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "105": {
    "p": 0.003632,
    "observed": 0.52,
-   "prior": 0.006887
+   "prior": 0.006887,
+   "rate": 0.7077,
+   "seen": [
+    2023
+   ]
   },
   "106": {
    "p": 0.003463,
    "observed": 1.56,
-   "prior": 0.003293
+   "prior": 0.003293,
+   "rate": 0.709,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "107": {
    "p": 0.00024,
    "observed": 0.0,
-   "prior": 0.000563
+   "prior": 0.000563,
+   "rate": 0.1633,
+   "seen": []
   },
   "108": {
    "p": 0.006428,
    "observed": 2.34,
-   "prior": 0.007848
+   "prior": 0.007848,
+   "rate": 0.9057,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "109": {
    "p": 0.001176,
    "observed": 0.26,
-   "prior": 0.001946
+   "prior": 0.001946,
+   "rate": 0.4213,
+   "seen": [
+    2026
+   ]
   },
   "110": {
    "p": 0.003169,
    "observed": 1.75,
-   "prior": 0.002025
+   "prior": 0.002025,
+   "rate": 0.7062,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "111": {
    "p": 0.001611,
    "observed": 0.5,
-   "prior": 0.002231
+   "prior": 0.002231,
+   "rate": 0.5215,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "112": {
    "p": 0.001816,
    "observed": 0.66,
-   "prior": 0.00221
+   "prior": 0.00221,
+   "rate": 0.6554,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "113": {
    "p": 0.000148,
    "observed": 0.0,
-   "prior": 0.000346
+   "prior": 0.000346,
+   "rate": 0.125,
+   "seen": []
   },
   "114": {
    "p": 0.002056,
    "observed": 0.52,
-   "prior": 0.003196
+   "prior": 0.003196,
+   "rate": 0.5063,
+   "seen": [
+    2024
+   ]
   },
   "115": {
    "p": 0.002308,
    "observed": 0.51,
-   "prior": 0.003826
+   "prior": 0.003826,
+   "rate": 0.6134,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "116": {
    "p": 0.001007,
    "observed": 0.41,
-   "prior": 0.001086
+   "prior": 0.001086,
+   "rate": 0.4463,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "117": {
    "p": 0.001734,
    "observed": 0.76,
-   "prior": 0.001711
+   "prior": 0.001711,
+   "rate": 0.5626,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "118": {
    "p": 0.000437,
    "observed": 0.09,
-   "prior": 0.000753
+   "prior": 0.000753,
+   "rate": 0.3245,
+   "seen": [
+    2023
+   ]
   },
   "119": {
    "p": 9.8e-05,
    "observed": 0.0,
-   "prior": 0.000229
+   "prior": 0.000229,
+   "rate": 0.0996,
+   "seen": []
   },
   "120": {
    "p": 0.001298,
    "observed": 0.59,
-   "prior": 0.001228
+   "prior": 0.001228,
+   "rate": 0.534,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "121": {
    "p": 5.7e-05,
    "observed": 0.0,
-   "prior": 0.000132
+   "prior": 0.000132,
+   "rate": 0.0737,
+   "seen": []
   },
   "122": {
    "p": 0.000418,
    "observed": 0.09,
-   "prior": 0.00071
+   "prior": 0.00071,
+   "rate": 0.3205,
+   "seen": [
+    2024
+   ]
   },
   "123": {
    "p": 0.000485,
    "observed": 0.0,
-   "prior": 0.001136
+   "prior": 0.001136,
+   "rate": 0.2403,
+   "seen": []
   },
   "124": {
    "p": 0.001783,
    "observed": 0.59,
-   "prior": 0.002364
+   "prior": 0.002364,
+   "rate": 0.5995,
+   "seen": [
+    2023
+   ]
   },
   "125": {
    "p": 0.000848,
    "observed": 0.34,
-   "prior": 0.000945
+   "prior": 0.000945,
+   "rate": 0.4364,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "126": {
    "p": 0.000676,
    "observed": 0.25,
-   "prior": 0.000812
+   "prior": 0.000812,
+   "rate": 0.3298,
+   "seen": [
+    2023
+   ]
   },
   "127": {
    "p": 0.00083,
    "observed": 0.0,
-   "prior": 0.001943
+   "prior": 0.001943,
+   "rate": 0.3228,
+   "seen": []
   },
   "128": {
    "p": 0.002822,
    "observed": 1.26,
-   "prior": 0.002717
+   "prior": 0.002717,
+   "rate": 0.681,
+   "seen": [
+    2024
+   ]
   },
   "129": {
    "p": 0.002101,
    "observed": 0.75,
-   "prior": 0.002609
+   "prior": 0.002609,
+   "rate": 0.6129,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "130": {
    "p": 0.001883,
    "observed": 0.75,
-   "prior": 0.002098
+   "prior": 0.002098,
+   "rate": 0.5847,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "131": {
    "p": 0.001332,
    "observed": 0.0,
-   "prior": 0.003121
+   "prior": 0.003121,
+   "rate": 0.419,
+   "seen": []
   },
   "132": {
    "p": 0.003883,
    "observed": 1.76,
-   "prior": 0.003659
+   "prior": 0.003659,
+   "rate": 0.6677,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "133": {
    "p": 0.000938,
    "observed": 0.41,
-   "prior": 0.000926
+   "prior": 0.000926,
+   "rate": 0.435,
+   "seen": [
+    2023
+   ]
   },
   "134": {
    "p": 0.001277,
    "observed": 0.75,
-   "prior": 0.000678
+   "prior": 0.000678,
+   "rate": 0.3176,
+   "seen": [
+    2026
+   ]
   },
   "135": {
    "p": 0.003488,
    "observed": 0.83,
-   "prior": 0.005625
+   "prior": 0.005625,
+   "rate": 0.7614,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "136": {
    "p": 0.001261,
    "observed": 0.66,
-   "prior": 0.00091
+   "prior": 0.00091,
+   "rate": 0.5144,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "137": {
    "p": 0.000979,
    "observed": 0.0,
-   "prior": 0.002293
+   "prior": 0.002293,
+   "rate": 0.3536,
+   "seen": []
   },
   "138": {
    "p": 0.000899,
    "observed": 0.51,
-   "prior": 0.000526
+   "prior": 0.000526,
+   "rate": 0.4055,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "139": {
    "p": 0.001857,
    "observed": 0.77,
-   "prior": 0.00196
+   "prior": 0.00196,
+   "rate": 0.5769,
+   "seen": [
+    2025
+   ]
   },
   "140": {
    "p": 0.000271,
    "observed": 0.0,
-   "prior": 0.000634
+   "prior": 0.000634,
+   "rate": 0.1744,
+   "seen": []
   },
   "141": {
    "p": 0.000208,
    "observed": 0.0,
-   "prior": 0.000486
+   "prior": 0.000486,
+   "rate": 0.1507,
+   "seen": []
   },
   "142": {
    "p": 4.6e-05,
    "observed": 0.0,
-   "prior": 0.000108
+   "prior": 0.000108,
+   "rate": 0.0659,
+   "seen": []
   },
   "143": {
    "p": 0.001063,
    "observed": 0.69,
-   "prior": 0.000369
+   "prior": 0.000369,
+   "rate": 0.3934,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "144": {
    "p": 0.000492,
    "observed": 0.16,
-   "prior": 0.000652
+   "prior": 0.000652,
+   "rate": 0.3151,
+   "seen": [
+    2023
+   ]
   },
   "145": {
    "p": 0.000795,
    "observed": 0.25,
-   "prior": 0.001091
+   "prior": 0.001091,
+   "rate": 0.3541,
+   "seen": [
+    2026
+   ]
   },
   "146": {
    "p": 0.003298,
    "observed": 1.43,
-   "prior": 0.003331
+   "prior": 0.003331,
+   "rate": 0.8701,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "147": {
    "p": 0.002212,
    "observed": 0.0,
-   "prior": 0.00518
+   "prior": 0.00518,
+   "rate": 0.5536,
+   "seen": []
   },
   "148": {
    "p": 0.004191,
    "observed": 1.98,
-   "prior": 0.003725
+   "prior": 0.003725,
+   "rate": 0.671,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "149": {
    "p": 0.003624,
    "observed": 0.99,
-   "prior": 0.005443
+   "prior": 0.005443,
+   "rate": 0.7532,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "150": {
    "p": 0.001933,
    "observed": 0.5,
-   "prior": 0.002985
+   "prior": 0.002985,
+   "rate": 0.5664,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "151": {
    "p": 0.005415,
    "observed": 1.75,
-   "prior": 0.007288
+   "prior": 0.007288,
+   "rate": 0.7818,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "152": {
    "p": 0.007507,
    "observed": 4.14,
-   "prior": 0.004823
+   "prior": 0.004823,
+   "rate": 0.8319,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "153": {
    "p": 0.001406,
    "observed": 0.52,
-   "prior": 0.001674
+   "prior": 0.001674,
+   "rate": 0.401,
+   "seen": [
+    2026
+   ]
   },
   "154": {
    "p": 0.004487,
    "observed": 0.75,
-   "prior": 0.008197
+   "prior": 0.008197,
+   "rate": 0.8213,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "155": {
    "p": 0.002887,
    "observed": 0.5,
-   "prior": 0.00522
+   "prior": 0.00522,
+   "rate": 0.6853,
+   "seen": [
+    2025
+   ]
   },
   "156": {
    "p": 0.00345,
    "observed": 1.5,
-   "prior": 0.003455
+   "prior": 0.003455,
+   "rate": 0.5225,
+   "seen": [
+    2025
+   ]
   },
   "157": {
    "p": 0.003359,
    "observed": 1.4,
-   "prior": 0.00355
+   "prior": 0.00355,
+   "rate": 0.6621,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "158": {
    "p": 0.004679,
    "observed": 1.41,
-   "prior": 0.006604
+   "prior": 0.006604,
+   "rate": 0.8557,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "159": {
    "p": 0.002845,
    "observed": 0.77,
-   "prior": 0.004274
+   "prior": 0.004274,
+   "rate": 0.6981,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "160": {
    "p": 0.002463,
    "observed": 1.5,
-   "prior": 0.001144
+   "prior": 0.001144,
+   "rate": 0.3585,
+   "seen": [
+    2024
+   ]
   },
   "161": {
    "p": 0.005454,
    "observed": 1.65,
-   "prior": 0.007687
+   "prior": 0.007687,
+   "rate": 0.8994,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "162": {
    "p": 0.003802,
    "observed": 1.25,
-   "prior": 0.005051
+   "prior": 0.005051,
+   "rate": 0.8414,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "163": {
    "p": 0.00306,
    "observed": 1.5,
-   "prior": 0.002541
+   "prior": 0.002541,
+   "rate": 0.4634,
+   "seen": [
+    2026
+   ]
   },
   "164": {
    "p": 0.002528,
    "observed": 0.75,
-   "prior": 0.003608
+   "prior": 0.003608,
+   "rate": 0.5318,
+   "seen": [
+    2026
+   ]
   },
   "165": {
    "p": 0.000162,
    "observed": 0.0,
-   "prior": 0.00038
+   "prior": 0.00038,
+   "rate": 0.1316,
+   "seen": []
   },
   "166": {
    "p": 0.001889,
    "observed": 0.25,
-   "prior": 0.003653
+   "prior": 0.003653,
+   "rate": 0.5346,
+   "seen": [
+    2026
+   ]
   },
   "167": {
    "p": 0.004817,
    "observed": 2.49,
-   "prior": 0.003611
+   "prior": 0.003611,
+   "rate": 0.7795,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "168": {
    "p": 0.00264,
    "observed": 0.75,
-   "prior": 0.003871
+   "prior": 0.003871,
+   "rate": 0.6783,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "169": {
    "p": 0.002659,
    "observed": 0.49,
-   "prior": 0.004725
+   "prior": 0.004725,
+   "rate": 0.5965,
+   "seen": [
+    2026
+   ]
   },
   "170": {
    "p": 0.004461,
    "observed": 1.71,
-   "prior": 0.005168
+   "prior": 0.005168,
+   "rate": 0.7405,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "171": {
    "p": 0.000854,
    "observed": 0.16,
-   "prior": 0.0015
+   "prior": 0.0015,
+   "rate": 0.3875,
+   "seen": [
+    2023
+   ]
   },
   "172": {
    "p": 0.001138,
    "observed": 0.5,
-   "prior": 0.001124
+   "prior": 0.001124,
+   "rate": 0.449,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "173": {
    "p": 0.001406,
    "observed": 0.25,
-   "prior": 0.002523
+   "prior": 0.002523,
+   "rate": 0.4622,
+   "seen": [
+    2023
+   ]
   },
   "174": {
    "p": 0.00024,
    "observed": 0.0,
-   "prior": 0.000563
+   "prior": 0.000563,
+   "rate": 0.1633,
+   "seen": []
   },
   "175": {
    "p": 0.001451,
    "observed": 0.52,
-   "prior": 0.001779
+   "prior": 0.001779,
+   "rate": 0.493,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "176": {
    "p": 0.004074,
    "observed": 1.48,
-   "prior": 0.004994
+   "prior": 0.004994,
+   "rate": 0.7872,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "177": {
    "p": 0.002988,
    "observed": 0.17,
-   "prior": 0.006459
+   "prior": 0.006459,
+   "rate": 0.7444,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "178": {
    "p": 0.000127,
    "observed": 0.0,
-   "prior": 0.000298
+   "prior": 0.000298,
+   "rate": 0.1152,
+   "seen": []
   },
   "179": {
    "p": 0.000673,
    "observed": 0.0,
-   "prior": 0.001578
+   "prior": 0.001578,
+   "rate": 0.2879,
+   "seen": []
   },
   "180": {
    "p": 0.00081,
    "observed": 0.51,
-   "prior": 0.000317
+   "prior": 0.000317,
+   "rate": 0.3894,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "181": {
    "p": 0.000589,
    "observed": 0.0,
-   "prior": 0.00138
+   "prior": 0.00138,
+   "rate": 0.2675,
+   "seen": []
   },
   "182": {
    "p": 0.00174,
    "observed": 1.18,
-   "prior": 0.000433
+   "prior": 0.000433,
+   "rate": 0.745,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "183": {
    "p": 0.002295,
    "observed": 1.45,
-   "prior": 0.000903
+   "prior": 0.000903,
+   "rate": 0.6503,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "184": {
    "p": 0.002462,
    "observed": 1.41,
-   "prior": 0.00143
+   "prior": 0.00143,
+   "rate": 0.7352,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "185": {
    "p": 0.00102,
    "observed": 0.0,
-   "prior": 0.002389
+   "prior": 0.002389,
+   "rate": 0.3617,
+   "seen": []
   },
   "186": {
    "p": 0.002155,
    "observed": 0.6,
-   "prior": 0.003197
+   "prior": 0.003197,
+   "rate": 0.644,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "187": {
    "p": 0.005377,
    "observed": 2.79,
-   "prior": 0.003998
+   "prior": 0.003998,
+   "rate": 0.8479,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "188": {
    "p": 0.006699,
    "observed": 2.74,
-   "prior": 0.007248
+   "prior": 0.007248,
+   "rate": 0.9749,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "189": {
    "p": 0.001539,
    "observed": 0.75,
-   "prior": 0.001292
+   "prior": 0.001292,
+   "rate": 0.3708,
+   "seen": [
+    2024
+   ]
   },
   "190": {
    "p": 0.000731,
    "observed": 0.0,
-   "prior": 0.001712
+   "prior": 0.001712,
+   "rate": 0.3011,
+   "seen": []
   },
   "191": {
    "p": 0.001703,
    "observed": 0.16,
-   "prior": 0.003488
+   "prior": 0.003488,
+   "rate": 0.5245,
+   "seen": [
+    2024
+   ]
   },
   "192": {
    "p": 0.001787,
    "observed": 1.05,
-   "prior": 0.000948
+   "prior": 0.000948,
+   "rate": 0.4365,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "193": {
    "p": 0.001394,
    "observed": 0.5,
-   "prior": 0.001722
+   "prior": 0.001722,
+   "rate": 0.4892,
+   "seen": [
+    2025
+   ]
   },
   "194": {
    "p": 0.004814,
    "observed": 2.74,
-   "prior": 0.002833
+   "prior": 0.002833,
+   "rate": 0.6249,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "195": {
    "p": 0.004114,
    "observed": 1.99,
-   "prior": 0.003508
+   "prior": 0.003508,
+   "rate": 0.66,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "196": {
    "p": 0.003331,
    "observed": 1.46,
-   "prior": 0.003293
+   "prior": 0.003293,
+   "rate": 0.584,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "197": {
    "p": 0.002557,
    "observed": 1.24,
-   "prior": 0.002172
+   "prior": 0.002172,
+   "rate": 0.5178,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "198": {
    "p": 0.002028,
    "observed": 0.25,
-   "prior": 0.003979
+   "prior": 0.003979,
+   "rate": 0.554,
+   "seen": [
+    2024
+   ]
   },
   "199": {
    "p": 0.003511,
    "observed": 2.5,
-   "prior": 0.000514
+   "prior": 0.000514,
+   "rate": 0.4892,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "200": {
    "p": 0.001834,
    "observed": 0.0,
-   "prior": 0.004297
+   "prior": 0.004297,
+   "rate": 0.4995,
+   "seen": []
   },
   "201": {
    "p": 0.000477,
    "observed": 0.25,
-   "prior": 0.000347
+   "prior": 0.000347,
+   "rate": 0.2855,
+   "seen": [
+    2026
+   ]
   },
   "202": {
    "p": 0.00084,
    "observed": 0.25,
-   "prior": 0.001198
+   "prior": 0.001198,
+   "rate": 0.363,
+   "seen": [
+    2023
+   ]
   },
   "203": {
    "p": 0.005984,
    "observed": 1.73,
-   "prior": 0.008697
+   "prior": 0.008697,
+   "rate": 0.9838,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "204": {
    "p": 0.001924,
    "observed": 0.41,
-   "prior": 0.003235
+   "prior": 0.003235,
+   "rate": 0.5807,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "205": {
    "p": 0.002244,
    "observed": 0.99,
-   "prior": 0.00221
+   "prior": 0.00221,
+   "rate": 0.591,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "206": {
    "p": 0.002295,
    "observed": 1.01,
-   "prior": 0.002252
+   "prior": 0.002252,
+   "rate": 0.717,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "207": {
    "p": 0.001913,
    "observed": 0.86,
-   "prior": 0.001821
+   "prior": 0.001821,
+   "rate": 0.5689,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "208": {
    "p": 0.00159,
    "observed": 0.69,
-   "prior": 0.001603
+   "prior": 0.001603,
+   "rate": 0.4815,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "209": {
    "p": 0.00433,
    "observed": 1.63,
-   "prior": 0.00513
+   "prior": 0.00513,
+   "rate": 0.8447,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "210": {
    "p": 0.001341,
    "observed": 0.63,
-   "prior": 0.001195
+   "prior": 0.001195,
+   "rate": 0.6016,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "211": {
    "p": 0.002134,
    "observed": 1.14,
-   "prior": 0.001491
+   "prior": 0.001491,
+   "rate": 0.474,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "212": {
    "p": 0.002251,
    "observed": 0.16,
-   "prior": 0.004772
+   "prior": 0.004772,
+   "rate": 0.5991,
+   "seen": [
+    2023
+   ]
   },
   "213": {
    "p": 0.00569,
    "observed": 2.69,
-   "prior": 0.005039
+   "prior": 0.005039,
+   "rate": 0.9373,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "214": {
    "p": 0.004407,
    "observed": 2.2,
-   "prior": 0.003538
+   "prior": 0.003538,
+   "rate": 0.6615,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "215": {
    "p": 0.003232,
    "observed": 1.14,
-   "prior": 0.004063
+   "prior": 0.004063,
+   "rate": 0.6878,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "216": {
    "p": 0.00426,
    "observed": 2.48,
-   "prior": 0.002345
+   "prior": 0.002345,
+   "rate": 0.7769,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "217": {
    "p": 0.001365,
    "observed": 0.5,
-   "prior": 0.001656
+   "prior": 0.001656,
+   "rate": 0.4849,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "218": {
    "p": 0.001264,
    "observed": 0.75,
-   "prior": 0.000648
+   "prior": 0.000648,
+   "rate": 0.3147,
+   "seen": [
+    2023
+   ]
   },
   "219": {
    "p": 0.002885,
    "observed": 1.21,
-   "prior": 0.003017
+   "prior": 0.003017,
+   "rate": 0.6346,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "220": {
    "p": 0.002429,
    "observed": 0.98,
-   "prior": 0.002683
+   "prior": 0.002683,
+   "rate": 0.473,
+   "seen": [
+    2025
+   ]
   },
   "221": {
    "p": 0.000904,
    "observed": 0.5,
-   "prior": 0.000577
+   "prior": 0.000577,
+   "rate": 0.4093,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "222": {
    "p": 0.003423,
    "observed": 1.5,
-   "prior": 0.003391
+   "prior": 0.003391,
+   "rate": 0.654,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "223": {
    "p": 0.001921,
    "observed": 0.5,
-   "prior": 0.002957
+   "prior": 0.002957,
+   "rate": 0.5648,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "224": {
    "p": 0.004412,
    "observed": 1.19,
-   "prior": 0.006672
+   "prior": 0.006672,
+   "rate": 0.907,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "225": {
    "p": 0.00268,
    "observed": 0.75,
-   "prior": 0.003965
+   "prior": 0.003965,
+   "rate": 0.7407,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "226": {
    "p": 0.004586,
    "observed": 0.82,
-   "prior": 0.008197
+   "prior": 0.008197,
+   "rate": 0.9194,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "227": {
    "p": 0.001261,
    "observed": 0.5,
-   "prior": 0.001412
+   "prior": 0.001412,
+   "rate": 0.4687,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "228": {
    "p": 0.002108,
    "observed": 1.24,
-   "prior": 0.001122
+   "prior": 0.001122,
+   "rate": 0.4489,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "229": {
    "p": 0.00045,
    "observed": 0.09,
-   "prior": 0.000783
+   "prior": 0.000783,
+   "rate": 0.3272,
+   "seen": [
+    2024
+   ]
   },
   "230": {
    "p": 0.003312,
    "observed": 0.0,
-   "prior": 0.007758
+   "prior": 0.007758,
+   "rate": 0.6913,
+   "seen": []
   },
   "231": {
    "p": 0.004196,
    "observed": 0.6,
-   "prior": 0.007978
+   "prior": 0.007978,
+   "rate": 0.8625,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "232": {
    "p": 0.005322,
    "observed": 2.06,
-   "prior": 0.006125
+   "prior": 0.006125,
+   "rate": 0.8358,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "233": {
    "p": 0.002808,
    "observed": 1.36,
-   "prior": 0.002395
+   "prior": 0.002395,
+   "rate": 0.6012,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "234": {
    "p": 0.006118,
    "observed": 1.8,
-   "prior": 0.008779
+   "prior": 0.008779,
+   "rate": 1.0723,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "235": {
    "p": 0.001576,
    "observed": 0.0,
-   "prior": 0.003692
+   "prior": 0.003692,
+   "rate": 0.4595,
+   "seen": []
   },
   "236": {
    "p": 0.002114,
    "observed": 0.98,
-   "prior": 0.001945
+   "prior": 0.001945,
+   "rate": 0.4213,
+   "seen": [
+    2025
+   ]
   },
   "237": {
    "p": 0.002319,
    "observed": 0.98,
-   "prior": 0.002426
+   "prior": 0.002426,
+   "rate": 0.4555,
+   "seen": [
+    2026
+   ]
   },
   "238": {
    "p": 0.000125,
    "observed": 0.0,
-   "prior": 0.000292
+   "prior": 0.000292,
+   "rate": 0.1138,
+   "seen": []
   },
   "239": {
    "p": 0.003816,
    "observed": 2.45,
-   "prior": 0.001382
+   "prior": 0.001382,
+   "rate": 0.6118,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "240": {
    "p": 0.002763,
    "observed": 0.77,
-   "prior": 0.004081
+   "prior": 0.004081,
+   "rate": 0.627,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "241": {
    "p": 0.003139,
    "observed": 1.64,
-   "prior": 0.002303
+   "prior": 0.002303,
+   "rate": 0.6602,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "242": {
    "p": 0.002153,
    "observed": 0.77,
-   "prior": 0.002653
+   "prior": 0.002653,
+   "rate": 0.547,
+   "seen": [
+    2024
+   ]
   },
   "243": {
    "p": 0.002173,
    "observed": 0.84,
-   "prior": 0.002508
+   "prior": 0.002508,
+   "rate": 0.6705,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "244": {
    "p": 0.00267,
    "observed": 1.6,
-   "prior": 0.00132
+   "prior": 0.00132,
+   "rate": 0.6715,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "245": {
    "p": 0.001865,
    "observed": 0.17,
-   "prior": 0.00383
+   "prior": 0.00383,
+   "rate": 0.5452,
+   "seen": [
+    2025
+   ]
   },
   "246": {
    "p": 0.000148,
    "observed": 0.0,
-   "prior": 0.000348
+   "prior": 0.000348,
+   "rate": 0.1253,
+   "seen": []
   },
   "247": {
    "p": 0.008533,
    "observed": 3.41,
-   "prior": 0.009463
+   "prior": 0.009463,
+   "rate": 1.2852,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "248": {
    "p": 0.00032,
    "observed": 0.0,
-   "prior": 0.000749
+   "prior": 0.000749,
+   "rate": 0.1912,
+   "seen": []
   },
   "249": {
    "p": 0.000657,
    "observed": 0.25,
-   "prior": 0.000768
+   "prior": 0.000768,
+   "rate": 0.3258,
+   "seen": [
+    2024
+   ]
   },
   "250": {
    "p": 0.001857,
    "observed": 0.66,
-   "prior": 0.002306
+   "prior": 0.002306,
+   "rate": 0.5963,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "251": {
    "p": 0.000328,
    "observed": 0.0,
-   "prior": 0.000768
+   "prior": 0.000768,
+   "rate": 0.1937,
+   "seen": []
   },
   "252": {
    "p": 0.000346,
    "observed": 0.09,
-   "prior": 0.000542
+   "prior": 0.000542,
+   "rate": 0.3047,
+   "seen": [
+    2025
+   ]
   },
   "253": {
    "p": 0.003205,
    "observed": 1.75,
-   "prior": 0.00211
+   "prior": 0.00211,
+   "rate": 0.514,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "254": {
    "p": 0.000484,
    "observed": 0.25,
-   "prior": 0.000363
+   "prior": 0.000363,
+   "rate": 0.2872,
+   "seen": [
+    2026
+   ]
   },
   "255": {
    "p": 0.000768,
    "observed": 0.17,
-   "prior": 0.001258
+   "prior": 0.001258,
+   "rate": 0.368,
+   "seen": [
+    2023
+   ]
   },
   "256": {
    "p": 0.000396,
    "observed": 0.0,
-   "prior": 0.000928
+   "prior": 0.000928,
+   "rate": 0.215,
+   "seen": []
   },
   "257": {
    "p": 0.002579,
    "observed": 0.98,
-   "prior": 0.003033
+   "prior": 0.003033,
+   "rate": 0.4959,
+   "seen": [
+    2023
+   ]
   },
   "258": {
    "p": 0.001771,
    "observed": 0.0,
-   "prior": 0.004149
+   "prior": 0.004149,
+   "rate": 0.49,
+   "seen": []
   },
   "259": {
    "p": 0.002437,
    "observed": 1.04,
-   "prior": 0.002508
+   "prior": 0.002508,
+   "rate": 0.6074,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "260": {
    "p": 0.002245,
    "observed": 0.98,
-   "prior": 0.002252
+   "prior": 0.002252,
+   "rate": 0.4434,
+   "seen": [
+    2026
+   ]
   },
   "261": {
    "p": 0.001511,
    "observed": 0.6,
-   "prior": 0.001688
+   "prior": 0.001688,
+   "rate": 0.5613,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "262": {
    "p": 0.001187,
    "observed": 0.75,
-   "prior": 0.000467
+   "prior": 0.000467,
+   "rate": 0.2975,
+   "seen": [
+    2026
+   ]
   },
   "263": {
    "p": 0.000602,
    "observed": 0.0,
-   "prior": 0.00141
+   "prior": 0.00141,
+   "rate": 0.2707,
+   "seen": []
   },
   "264": {
    "p": 0.004061,
    "observed": 1.73,
-   "prior": 0.004192
+   "prior": 0.004192,
+   "rate": 0.6329,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "265": {
    "p": 0.001811,
    "observed": 0.0,
-   "prior": 0.004243
+   "prior": 0.004243,
+   "rate": 0.4961,
+   "seen": []
   },
   "266": {
    "p": 0.000111,
    "observed": 0.0,
-   "prior": 0.00026
+   "prior": 0.00026,
+   "rate": 0.1067,
+   "seen": []
   },
   "267": {
    "p": 0.010033,
    "observed": 4.59,
-   "prior": 0.009354
+   "prior": 0.009354,
+   "rate": 1.3519,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "268": {
    "p": 0.003534,
    "observed": 1.75,
-   "prior": 0.002881
+   "prior": 0.002881,
+   "rate": 0.6274,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "269": {
    "p": 0.003863,
    "observed": 0.66,
-   "prior": 0.007005
+   "prior": 0.007005,
+   "rate": 0.822,
+   "seen": [
+    2024
+   ]
   },
   "270": {
    "p": 0.000948,
    "observed": 0.0,
-   "prior": 0.00222
+   "prior": 0.00222,
+   "rate": 0.3474,
+   "seen": []
   },
   "271": {
    "p": 0.000728,
    "observed": 0.0,
-   "prior": 0.001704
+   "prior": 0.001704,
+   "rate": 0.3004,
+   "seen": []
   },
   "272": {
    "p": 0.001995,
    "observed": 0.51,
-   "prior": 0.003092
+   "prior": 0.003092,
+   "rate": 0.5726,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "273": {
    "p": 0.001604,
    "observed": 0.76,
-   "prior": 0.001406
+   "prior": 0.001406,
+   "rate": 0.5447,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "274": {
    "p": 0.000932,
    "observed": 0.0,
-   "prior": 0.002183
+   "prior": 0.002183,
+   "rate": 0.3442,
+   "seen": []
   },
   "275": {
    "p": 0.000792,
    "observed": 0.49,
-   "prior": 0.000351
+   "prior": 0.000351,
+   "rate": 0.286,
+   "seen": [
+    2023
+   ]
   },
   "276": {
    "p": 0.00022,
    "observed": 0.0,
-   "prior": 0.000516
+   "prior": 0.000516,
+   "rate": 0.1557,
+   "seen": []
   },
   "277": {
    "p": 0.002597,
    "observed": 0.52,
-   "prior": 0.004463
+   "prior": 0.004463,
+   "rate": 0.5819,
+   "seen": [
+    2026
+   ]
   },
   "278": {
    "p": 0.006693,
    "observed": 3.54,
-   "prior": 0.004768
+   "prior": 0.004768,
+   "rate": 0.7772,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "279": {
    "p": 0.005779,
    "observed": 3.05,
-   "prior": 0.004131
+   "prior": 0.004131,
+   "rate": 0.8023,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "280": {
    "p": 0.00234,
    "observed": 1.3,
-   "prior": 0.001471
+   "prior": 0.001471,
+   "rate": 0.5486,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "281": {
    "p": 0.000237,
    "observed": 0.0,
-   "prior": 0.000554
+   "prior": 0.000554,
+   "rate": 0.1619,
+   "seen": []
   },
   "282": {
    "p": 0.000522,
    "observed": 0.0,
-   "prior": 0.001222
+   "prior": 0.001222,
+   "rate": 0.2502,
+   "seen": []
   },
   "283": {
    "p": 0.000529,
    "observed": 0.0,
-   "prior": 0.001239
+   "prior": 0.001239,
+   "rate": 0.2521,
+   "seen": []
   },
   "284": {
    "p": 0.001204,
    "observed": 0.49,
-   "prior": 0.001316
+   "prior": 0.001316,
+   "rate": 0.3727,
+   "seen": [
+    2024
+   ]
   },
   "285": {
    "p": 0.001259,
    "observed": 0.34,
-   "prior": 0.001907
+   "prior": 0.001907,
+   "rate": 0.5012,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "286": {
    "p": 0.002028,
    "observed": 0.0,
-   "prior": 0.00475
+   "prior": 0.00475,
+   "rate": 0.5279,
+   "seen": []
   },
   "287": {
    "p": 0.002042,
    "observed": 0.5,
-   "prior": 0.003242
+   "prior": 0.003242,
+   "rate": 0.5811,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "288": {
    "p": 0.001154,
    "observed": 0.34,
-   "prior": 0.001662
+   "prior": 0.001662,
+   "rate": 0.4853,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "289": {
    "p": 0.000798,
    "observed": 0.0,
-   "prior": 0.00187
+   "prior": 0.00187,
+   "rate": 0.3161,
+   "seen": []
   },
   "290": {
    "p": 0.003647,
    "observed": 1.39,
-   "prior": 0.004263
+   "prior": 0.004263,
+   "rate": 0.6976,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "291": {
    "p": 0.002115,
    "observed": 1.26,
-   "prior": 0.00106
+   "prior": 0.00106,
+   "rate": 0.7178,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "292": {
    "p": 0.001047,
    "observed": 0.38,
-   "prior": 0.001276
+   "prior": 0.001276,
+   "rate": 0.5369,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "293": {
    "p": 0.001336,
    "observed": 0.76,
-   "prior": 0.000778
+   "prior": 0.000778,
+   "rate": 0.7043,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "294": {
    "p": 0.001461,
    "observed": 0.59,
-   "prior": 0.00161
+   "prior": 0.00161,
+   "rate": 0.6859,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "295": {
    "p": 0.001913,
    "observed": 1.14,
-   "prior": 0.000974
+   "prior": 0.000974,
+   "rate": 0.4384,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "296": {
    "p": 0.002758,
    "observed": 1.07,
-   "prior": 0.003144
+   "prior": 0.003144,
+   "rate": 0.6413,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "297": {
    "p": 0.001847,
    "observed": 0.98,
-   "prior": 0.00132
+   "prior": 0.00132,
+   "rate": 0.3731,
+   "seen": [
+    2026
+   ]
   },
   "298": {
    "p": 0.003565,
    "observed": 2.25,
-   "prior": 0.00141
+   "prior": 0.00141,
+   "rate": 0.6134,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "299": {
    "p": 0.000612,
    "observed": 0.0,
-   "prior": 0.001434
+   "prior": 0.001434,
+   "rate": 0.2732,
+   "seen": []
   },
   "300": {
    "p": 0.002644,
    "observed": 1.48,
-   "prior": 0.001644
+   "prior": 0.001644,
+   "rate": 0.6259,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "301": {
    "p": 0.002455,
    "observed": 0.67,
-   "prior": 0.003669
+   "prior": 0.003669,
+   "rate": 0.7269,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "302": {
    "p": 0.003018,
    "observed": 1.35,
-   "prior": 0.002905
+   "prior": 0.002905,
+   "rate": 0.8015,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "303": {
    "p": 0.000811,
    "observed": 0.41,
-   "prior": 0.000628
+   "prior": 0.000628,
+   "rate": 0.4132,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "304": {
    "p": 0.002918,
    "observed": 1.75,
-   "prior": 0.001438
+   "prior": 0.001438,
+   "rate": 0.4705,
+   "seen": [
+    2026
+   ]
   },
   "305": {
    "p": 0.001114,
    "observed": 0.69,
-   "prior": 0.00047
+   "prior": 0.00047,
+   "rate": 0.4863,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "306": {
    "p": 0.00022,
    "observed": 0.0,
-   "prior": 0.000516
+   "prior": 0.000516,
+   "rate": 0.1557,
+   "seen": []
   },
   "307": {
    "p": 0.00215,
    "observed": 1.23,
-   "prior": 0.001258
+   "prior": 0.001258,
+   "rate": 0.4583,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "308": {
    "p": 0.000736,
    "observed": 0.16,
-   "prior": 0.001222
+   "prior": 0.001222,
+   "rate": 0.3651,
+   "seen": [
+    2023
+   ]
   },
   "309": {
    "p": 0.004898,
    "observed": 2.64,
-   "prior": 0.003339
+   "prior": 0.003339,
+   "rate": 0.7673,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "310": {
    "p": 0.005122,
    "observed": 3.34,
-   "prior": 0.001704
+   "prior": 0.001704,
+   "rate": 0.6291,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "311": {
    "p": 0.003558,
    "observed": 2.55,
-   "prior": 0.00047
+   "prior": 0.00047,
+   "rate": 0.4863,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "312": {
    "p": 0.009174,
    "observed": 5.9,
-   "prior": 0.003293
+   "prior": 0.003293,
+   "rate": 0.9165,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "313": {
    "p": 0.000589,
    "observed": 0.25,
-   "prior": 0.000608
+   "prior": 0.000608,
+   "rate": 0.311,
+   "seen": [
+    2026
+   ]
   },
   "314": {
    "p": 0.000214,
    "observed": 0.0,
-   "prior": 0.000502
+   "prior": 0.000502,
+   "rate": 0.1533,
+   "seen": []
   },
   "315": {
    "p": 0.001529,
    "observed": 0.34,
-   "prior": 0.002541
+   "prior": 0.002541,
+   "rate": 0.5403,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "316": {
    "p": 0.001105,
    "observed": 0.75,
-   "prior": 0.000276
+   "prior": 0.000276,
+   "rate": 0.2783,
+   "seen": [
+    2024
+   ]
   },
   "317": {
    "p": 0.001592,
    "observed": 0.85,
-   "prior": 0.001107
+   "prior": 0.001107,
+   "rate": 0.6607,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "318": {
    "p": 0.00071,
    "observed": 0.26,
-   "prior": 0.000854
+   "prior": 0.000854,
+   "rate": 0.3336,
+   "seen": [
+    2026
+   ]
   },
   "319": {
    "p": 0.003148,
    "observed": 1.75,
-   "prior": 0.001977
+   "prior": 0.001977,
+   "rate": 0.5779,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "320": {
    "p": 0.001626,
    "observed": 0.57,
-   "prior": 0.002035
+   "prior": 0.002035,
+   "rate": 0.5812,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "321": {
    "p": 0.000315,
    "observed": 0.0,
-   "prior": 0.000738
+   "prior": 0.000738,
+   "rate": 0.1895,
+   "seen": []
   },
   "322": {
    "p": 0.001295,
    "observed": 0.0,
-   "prior": 0.003033
+   "prior": 0.003033,
+   "rate": 0.4125,
+   "seen": []
   },
   "323": {
    "p": 0.001536,
    "observed": 0.66,
-   "prior": 0.001554
+   "prior": 0.001554,
+   "rate": 0.5535,
+   "seen": [
+    2023
+   ]
   },
   "324": {
    "p": 0.000723,
    "observed": 0.16,
-   "prior": 0.001192
+   "prior": 0.001192,
+   "rate": 0.3626,
+   "seen": [
+    2026
+   ]
   },
   "325": {
    "p": 0.002653,
    "observed": 0.33,
-   "prior": 0.005212
+   "prior": 0.005212,
+   "rate": 0.6849,
+   "seen": [
+    2023
+   ]
   },
   "326": {
    "p": 0.000866,
    "observed": 0.25,
-   "prior": 0.001258
+   "prior": 0.001258,
+   "rate": 0.368,
+   "seen": [
+    2024
+   ]
   },
   "327": {
    "p": 4.6e-05,
    "observed": 0.0,
-   "prior": 0.000108
+   "prior": 0.000108,
+   "rate": 0.0659,
+   "seen": []
   },
   "328": {
    "p": 0.000183,
    "observed": 0.0,
-   "prior": 0.000429
+   "prior": 0.000429,
+   "rate": 0.1406,
+   "seen": []
   },
   "329": {
    "p": 0.00484,
    "observed": 2.25,
-   "prior": 0.004398
+   "prior": 0.004398,
+   "rate": 0.7606,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "330": {
    "p": 0.00545,
    "observed": 2.12,
-   "prior": 0.006212
+   "prior": 0.006212,
+   "rate": 1.108,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "331": {
    "p": 0.003964,
    "observed": 1.0,
-   "prior": 0.006201
+   "prior": 0.006201,
+   "rate": 0.7324,
+   "seen": [
+    2023,
+    2026
+   ]
   },
   "332": {
    "p": 0.002246,
    "observed": 0.09,
-   "prior": 0.004992
+   "prior": 0.004992,
+   "rate": 0.6111,
+   "seen": [
+    2025
+   ]
   },
   "333": {
    "p": 0.000118,
    "observed": 0.0,
-   "prior": 0.000276
+   "prior": 0.000276,
+   "rate": 0.1104,
+   "seen": []
   },
   "334": {
    "p": 0.005908,
    "observed": 2.31,
-   "prior": 0.006707
+   "prior": 0.006707,
+   "rate": 1.084,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "335": {
    "p": 0.006606,
    "observed": 4.33,
-   "prior": 0.002135
+   "prior": 0.002135,
+   "rate": 0.9645,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "336": {
    "p": 0.001801,
    "observed": 0.0,
-   "prior": 0.004218
+   "prior": 0.004218,
+   "rate": 0.4945,
+   "seen": []
   },
   "337": {
    "p": 0.008431,
    "observed": 4.0,
-   "prior": 0.007412
+   "prior": 0.007412,
+   "rate": 0.8885,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "338": {
    "p": 0.00329,
    "observed": 0.25,
-   "prior": 0.006936
+   "prior": 0.006936,
+   "rate": 0.71,
+   "seen": [
+    2024
+   ]
   },
   "339": {
    "p": 0.004424,
    "observed": 1.36,
-   "prior": 0.006179
+   "prior": 0.006179,
+   "rate": 0.8381,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "340": {
    "p": 0.006009,
    "observed": 2.36,
-   "prior": 0.006789
+   "prior": 0.006789,
+   "rate": 0.9116,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "341": {
    "p": 0.00272,
    "observed": 0.77,
-   "prior": 0.00398
+   "prior": 0.00398,
+   "rate": 0.6216,
+   "seen": [
+    2025,
+    2026
+   ]
   },
   "342": {
    "p": 0.005597,
    "observed": 1.84,
-   "prior": 0.007443
+   "prior": 0.007443,
+   "rate": 0.8897,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "343": {
    "p": 0.004538,
    "observed": 1.26,
-   "prior": 0.006737
+   "prior": 0.006737,
+   "rate": 0.9095,
+   "seen": [
+    2023,
+    2024,
+    2026
+   ]
   },
   "344": {
    "p": 0.003464,
    "observed": 1.5,
-   "prior": 0.003488
+   "prior": 0.003488,
+   "rate": 0.5245,
+   "seen": [
+    2026
+   ]
   },
   "345": {
    "p": 0.000752,
    "observed": 0.0,
-   "prior": 0.001762
+   "prior": 0.001762,
+   "rate": 0.306,
+   "seen": []
   },
   "346": {
    "p": 0.001914,
    "observed": 0.0,
-   "prior": 0.004484
+   "prior": 0.004484,
+   "rate": 0.5113,
+   "seen": []
   },
   "347": {
    "p": 0.001653,
    "observed": 0.16,
-   "prior": 0.00337
+   "prior": 0.00337,
+   "rate": 0.5172,
+   "seen": [
+    2024
+   ]
   },
   "348": {
    "p": 0.004999,
    "observed": 1.5,
-   "prior": 0.007084
+   "prior": 0.007084,
+   "rate": 0.7728,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "349": {
    "p": 0.002597,
    "observed": 0.83,
-   "prior": 0.003538
+   "prior": 0.003538,
+   "rate": 0.6615,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "350": {
    "p": 0.004006,
    "observed": 1.73,
-   "prior": 0.004063
+   "prior": 0.004063,
+   "rate": 0.6261,
+   "seen": [
+    2024,
+    2025
+   ]
   },
   "351": {
    "p": 0.003099,
    "observed": 0.98,
-   "prior": 0.004251
+   "prior": 0.004251,
+   "rate": 0.5698,
+   "seen": [
+    2024
+   ]
   },
   "352": {
    "p": 0.001173,
    "observed": 0.0,
-   "prior": 0.002748
+   "prior": 0.002748,
+   "rate": 0.3906,
+   "seen": []
   },
   "353": {
    "p": 0.004451,
    "observed": 1.23,
-   "prior": 0.006648
+   "prior": 0.006648,
+   "rate": 0.753,
+   "seen": [
+    2024
+   ]
   },
   "354": {
    "p": 0.004542,
    "observed": 1.71,
-   "prior": 0.005357
+   "prior": 0.005357,
+   "rate": 0.7492,
+   "seen": [
+    2023,
+    2025,
+    2026
+   ]
   },
   "355": {
    "p": 0.003387,
    "observed": 0.41,
-   "prior": 0.00666
+   "prior": 0.00666,
+   "rate": 0.7536,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "356": {
    "p": 0.004299,
    "observed": 1.75,
-   "prior": 0.004673
+   "prior": 0.004673,
+   "rate": 0.6578,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "357": {
    "p": 0.00247,
    "observed": 0.78,
-   "prior": 0.003376
+   "prior": 0.003376,
+   "rate": 0.6533,
+   "seen": [
+    2024,
+    2025,
+    2026
+   ]
   },
   "358": {
    "p": 0.002585,
    "observed": 0.38,
-   "prior": 0.00488
+   "prior": 0.00488,
+   "rate": 0.6683,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "359": {
    "p": 0.00474,
    "observed": 1.3,
-   "prior": 0.007094
+   "prior": 0.007094,
+   "rate": 0.8258,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "360": {
    "p": 0.002657,
    "observed": 0.66,
-   "prior": 0.004179
+   "prior": 0.004179,
+   "rate": 0.7506,
+   "seen": [
+    2023,
+    2025
+   ]
   },
   "361": {
    "p": 0.003627,
    "observed": 1.74,
-   "prior": 0.003138
+   "prior": 0.003138,
+   "rate": 0.8115,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   },
   "362": {
    "p": 0.001711,
    "observed": 1.14,
-   "prior": 0.0005
+   "prior": 0.0005,
+   "rate": 0.4035,
+   "seen": [
+    2023,
+    2024
+   ]
   },
   "363": {
    "p": 0.002499,
    "observed": 0.66,
-   "prior": 0.00381
+   "prior": 0.00381,
+   "rate": 0.6752,
+   "seen": [
+    2024,
+    2026
+   ]
   },
   "364": {
    "p": 0.00225,
    "observed": 1.02,
-   "prior": 0.00211
+   "prior": 0.00211,
+   "rate": 0.6503,
+   "seen": [
+    2023,
+    2024,
+    2025
+   ]
   },
   "365": {
    "p": 0.001742,
    "observed": 0.75,
-   "prior": 0.001767
+   "prior": 0.001767,
+   "rate": 0.408,
+   "seen": [
+    2026
+   ]
   },
   "366": {
    "p": 0.002572,
    "observed": 0.75,
-   "prior": 0.003711
+   "prior": 0.003711,
+   "rate": 0.5381,
+   "seen": [
+    2026
+   ]
   },
   "367": {
    "p": 0.000537,
    "observed": 0.25,
-   "prior": 0.000486
+   "prior": 0.000486,
+   "rate": 0.2994,
+   "seen": [
+    2024
+   ]
   },
   "lca": {
    "p": 0.146149,
    "observed": 55.5,
-   "prior": null
+   "prior": null,
+   "rate": null,
+   "seen": [
+    2023,
+    2024,
+    2025,
+    2026
+   ]
   }
  },
  "objectives": {

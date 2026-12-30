@@ -285,16 +285,17 @@
     font-size: 18px;
   }
 
-  .carte > small {
+  .carte > small,
+  .carte > .pertinence {
     grid-column: 2;
   }
 
   .carte:has(> small) svg {
-    grid-row: 1 / 4;
+    grid-row: 1 / 5;
   }
 
   .carte svg {
-    grid-row: 1 / 3;
+    grid-row: 1 / 4;
     align-self: center;
   }
 
